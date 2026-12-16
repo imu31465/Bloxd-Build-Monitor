@@ -1,11 +1,11 @@
 export const id = 26;
 export const ids = [26];
 export const modules = {
-  67274: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      default: () => pI
+  66763: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      default: () => Fw
     });
-    const pI = () => ({
+    const Fw = () => ({
       plugins: {
         cosmeticCompanions: null
       }
@@ -13,4 +13,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

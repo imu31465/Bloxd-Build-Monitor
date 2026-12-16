@@ -1,335 +1,335 @@
 export const id = 317;
 export const ids = [317];
 export const modules = {
-  45225: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      openMobLineupPreview: () => OI,
-      openMobPreview: () => aI,
-      openPetPreview: () => YI
+  44683: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      openMobLineupPreview: () => Tw,
+      openMobPreview: () => Ow,
+      openPetPreview: () => Jw
     });
-    var pI = iI(43428),
-      rI = iI(43726),
-      mI = iI(45233),
-      EI = iI(44014),
-      gI = iI(44021),
-      wI = iI(43910),
-      MI = iI(45246),
-      uI = iI(46136),
-      xI = iI(46139),
-      kI = iI(42159),
-      eI = iI(45254),
-      PI = iI(45268),
-      DI = iI(45282),
-      LI = iI(45286),
-      XI = iI(45423),
-      HI = iI(45296),
-      qI = iI(3445),
-      hI = iI(46142),
-      ZI = iI(3366);
-    const KI = new Map;
+    var Fw = Uw(42901),
+      Dw = Uw(43190),
+      uw = Uw(44686),
+      jw = Uw(43503),
+      pw = Uw(43508),
+      ow = Uw(43383),
+      Lw = Uw(44694),
+      Kw = Uw(45566),
+      tw = Uw(45570),
+      ew = Uw(41705),
+      Qw = Uw(44698),
+      hw = Uw(44712),
+      Ew = Uw(44728),
+      Zw = Uw(44733),
+      gw = Uw(44879),
+      Ww = Uw(44743),
+      nw = Uw(3381),
+      sw = Uw(45577),
+      aw = Uw(3313);
+    const Aw = new Map;
 
-    function yI(II, JI) {
-      const iI = function(II) {
-        return II.flatMap((II => {
-          var JI;
-          let [iI, pI] = II;
-          const rI = void 0 === pI || null === (JI = (0, ZI.k)(iI, pI)) || void 0 === JI ? void 0 : JI.attachments;
-          return null !== rI && void 0 !== rI ? rI : []
+    function lw(ww, Pw) {
+      const Uw = function(ww) {
+        return ww.flatMap((ww => {
+          var Pw;
+          let [Uw, Fw] = ww;
+          const Dw = void 0 === Fw || null === (Pw = (0, aw.n)(Uw, Fw)) || void 0 === Pw ? void 0 : Pw.attachments;
+          return null !== Dw && void 0 !== Dw ? Dw : []
         }))
-      }(JI).map((JI => function(II, JI) {
+      }(Pw).map((Pw => function(ww, Pw) {
         const {
-          modelGlb: iI,
-          texture: pI
-        } = JI, rI = (0, XI.h)(JI), mI = `${(0,HI.h)(iI,pI)}|${rI.keepTransforms}`;
-        let EI = KI.get(mI);
-        return EI || (EI = (0, hI.h)(II, iI, pI, rI).then(hI.k, (II => {
-          throw KI.delete(mI), II
-        })), KI.set(mI, EI)), EI
-      }(II, JI).then((II => ({
-        attachment: JI,
-        nodes: II
-      })), (II => (console.error(`Mob preview: could not load ${JI.modelGlb}`, II), null)))));
-      return Promise.all(iI).then((II => II.filter((II => null !== II))))
+          modelGlb: Uw,
+          texture: Fw
+        } = Pw, Dw = (0, gw.f)(Pw), uw = `${(0,Ww.j)(Uw,Fw)}|${Dw.keepTransforms}`;
+        let jw = Aw.get(uw);
+        return jw || (jw = (0, sw.h)(ww, Uw, Fw, Dw).then(sw.j, (ww => {
+          throw Aw.delete(uw), ww
+        })), Aw.set(uw, jw)), jw
+      }(ww, Pw).then((ww => ({
+        attachment: Pw,
+        nodes: ww
+      })), (ww => (console.error(`Mob preview: could not load ${Pw.modelGlb}`, ww), null)))));
+      return Promise.all(Uw).then((ww => ww.filter((ww => null !== ww))))
     }
-    var cI = iI(7262),
-      nI = iI(45772),
-      CI = iI(45725),
-      FI = iI(45781),
-      NI = iI(45705);
-    iI(46145), iI(44086), iI(46153);
-    const AI = Math.PI - Math.PI / 16,
-      VI = 6,
-      bI = Math.PI / 4;
-    let WI = null;
-    const GI = {},
-      jI = new Map;
+    var dw = Uw(7189),
+      Hw = Uw(45207),
+      qw = Uw(45154),
+      Mw = Uw(45216),
+      mw = Uw(45139);
+    Uw(45584), Uw(43580), Uw(45591);
+    const fw = Math.PI - Math.PI / 16,
+      Bw = 6,
+      zw = Math.PI / 4;
+    let Yw = null;
+    const Sw = {},
+      iw = new Map;
 
-    function oI() {
-      if (null !== WI) return WI;
-      const II = document.createElement("canvas");
-      II.classList.add("MobPreviewCanvas");
-      const JI = new pI.e(II, !0, {
+    function kw() {
+      if (null !== Yw) return Yw;
+      const ww = document.createElement("canvas");
+      ww.classList.add("MobPreviewCanvas");
+      const Pw = new Fw.d(ww, !0, {
         preserveDrawingBuffer: !0
       });
-      JI.KU = (0, qI.h)().ox.engine.KU;
-      const iI = new rI.e(JI);
-      iI.clearColor = new EI.e(0, 0, 0, 0), iI.ambientColor = new EI.c(1, 1, 1);
-      const MI = new mI.c("ie", Math.PI / 2, Math.PI / 2, 1, gI.j.Zero(), iI),
-        uI = new wI.e("light", new gI.j(-.1, 1, -.3), iI);
-      return uI.diffuse = new EI.c(1, 1, 1), uI.specular = new EI.c(1, 1, 1), uI.groundColor = new EI.c(.5, .5, .5), iI.onBeforeCameraRenderObservable.add((() => {
-        const II = (0, qI.h)();
-        II.Sx && II.ox.PU.flushWithoutCulling()
-      })), WI = {
-        engine: JI,
-        ip: iI,
-        canvas: II,
-        camera: MI
-      }, WI
+      Pw.RV = (0, nw.f)().vt.engine.RV;
+      const Uw = new Dw.c(Pw);
+      Uw.clearColor = new jw.i(0, 0, 0, 0), Uw.ambientColor = new jw.e(1, 1, 1);
+      const Lw = new uw.e("Ve", Math.PI / 2, Math.PI / 2, 1, pw.m.Zero(), Uw),
+        Kw = new ow.c("light", new pw.m(-.1, 1, -.3), Uw);
+      return Kw.diffuse = new jw.e(1, 1, 1), Kw.specular = new jw.e(1, 1, 1), Kw.groundColor = new jw.e(.5, .5, .5), Uw.onBeforeCameraRenderObservable.add((() => {
+        const ww = (0, nw.f)();
+        ww.Ct && ww.vt.yV.flushWithoutCulling()
+      })), Yw = {
+        engine: Pw,
+        OF: Uw,
+        canvas: ww,
+        camera: Lw
+      }, Yw
     }
 
-    function fI(II) {
-      return GI[II] ??= (0, LI.n)(II, oI().ip, !0).catch((JI => {
-        throw delete GI[II], JI
-      })), GI[II]
+    function xw(ww) {
+      return Sw[ww] ??= (0, Zw.o)(ww, kw().OF, !0).catch((Pw => {
+        throw delete Sw[ww], Pw
+      })), Sw[ww]
     }
 
-    function sI(II) {
-      let JI = jI.get(II);
-      return JI || (JI = FI.t[II].loadModel(oI().ip, !1).then((II => (II.Iy(!1), II)), (JI => {
-        throw jI.delete(II), JI
-      })), jI.set(II, JI)), JI
+    function Gw(ww) {
+      let Pw = iw.get(ww);
+      return Pw || (Pw = Mw.s[ww].loadModel(kw().OF, !1).then((ww => (ww.XM(!1), ww)), (Pw => {
+        throw iw.delete(ww), Pw
+      })), iw.set(ww, Pw)), Pw
     }
 
-    function tI(II) {
-      var JI, iI, pI;
+    function vw(ww) {
+      var Pw, Uw, Fw;
       let {
-        mobType: rI,
-        variation: mI,
-        animation: EI
-      } = II, wI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, XI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, ZI = arguments.length > 3 ? arguments[3] : void 0;
-      const KI = null !== (JI = null === wI || void 0 === wI ? void 0 : wI.size) && void 0 !== JI ? JI : 1,
-        VI = null !== (iI = null === wI || void 0 === wI ? void 0 : wI.cosmetics) && void 0 !== iI ? iI : [],
-        bI = null !== (pI = null === wI || void 0 === wI ? void 0 : wI.fn) && void 0 !== pI ? pI : null;
-      let WI = !1,
-        GI = null,
-        jI = null;
+        mobType: Dw,
+        variation: uw,
+        animation: jw
+      } = ww, ow = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, gw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, aw = arguments.length > 3 ? arguments[3] : void 0;
+      const Aw = null !== (Pw = null === ow || void 0 === ow ? void 0 : ow.size) && void 0 !== Pw ? Pw : 1,
+        Bw = null !== (Uw = null === ow || void 0 === ow ? void 0 : ow.cosmetics) && void 0 !== Uw ? Uw : [],
+        zw = null !== (Fw = null === ow || void 0 === ow ? void 0 : ow.YB) && void 0 !== Fw ? Fw : null;
+      let Yw = !1,
+        Sw = null,
+        iw = null;
       const {
-        engine: tI,
-        ip: SI
-      } = oI(), TI = SI.onBeforeRenderObservable.add((() => {
-        var II;
-        null === (II = jI) || void 0 === II || II.render(tI.getDeltaTime())
-      })), dI = null === bI ? null : sI(bI).catch((II => (console.error(`Mob preview: could not load ${bI}`, II), null)));
-      return Promise.all([fI(rI), dI, yI(oI().ip, VI)]).then((II => {
-        var JI, iI, pI, yI;
-        let [fI, sI, tI] = II;
-        if (WI) return;
-        const SI = (0, qI.h)().ox.PU,
+        engine: vw,
+        OF: Cw
+      } = kw(), yw = Cw.onBeforeRenderObservable.add((() => {
+        var ww;
+        null === (ww = iw) || void 0 === ww || ww.render(vw.getDeltaTime())
+      })), Rw = null === zw ? null : Gw(zw).catch((ww => (console.error(`Mob preview: could not load ${zw}`, ww), null)));
+      return Promise.all([xw(Dw), Rw, lw(kw().OF, Bw)]).then((ww => {
+        var Pw, Uw, Fw, lw;
+        let [xw, Gw, vw] = ww;
+        if (Yw) return;
+        const Cw = (0, nw.f)().vt.yV,
           {
-            hitBoxDimensions: TI
-          } = (0, uI.d)(rI),
-          dI = cI.c / Math.max(TI.height, TI.width);
-        if (GI = (0, LI.d)(rI, dI * KI, !0, !0), SI.setPosition(GI, XI, -TI.height * dI / 2 + (null !== (JI = null === wI || void 0 === wI ? void 0 : wI.lift) && void 0 !== JI ? JI : 0) * cI.d, 0), SI.setRotationEulerY(GI, AI), fI.meshApi instanceof CI.d && VI.length > 0) {
-          for (const [II, JI] of VI) fI.meshApi.updatePlayerCosmetic(null, GI, II, JI, !0);
-          ! function(II, JI) {
-            const iI = (0, qI.h)().ox.PU;
+            hitBoxDimensions: yw
+          } = (0, Kw.d)(Dw),
+          Rw = dw.c / Math.max(yw.height, yw.width);
+        if (Sw = (0, Zw.g)(Dw, Rw * Aw, !0, !0), Cw.setPosition(Sw, gw, -yw.height * Rw / 2 + (null !== (Pw = null === ow || void 0 === ow ? void 0 : ow.lift) && void 0 !== Pw ? Pw : 0) * dw.d, 0), Cw.setRotationEulerY(Sw, fw), xw.meshApi instanceof qw.c && Bw.length > 0) {
+          for (const [ww, Pw] of Bw) xw.meshApi.updatePlayerCosmetic(null, Sw, ww, Pw, !0);
+          ! function(ww, Pw) {
+            const Uw = (0, nw.f)().vt.yV;
             for (const {
-                attachment: mI,
-                nodes: EI
+                attachment: uw,
+                nodes: jw
               }
-              of II) {
-              const II = EI.get(mI.modelNode);
-              if (!II) {
-                console.error(`Mob preview: attachment node ${mI.modelNode} not found in ${mI.modelGlb}`);
+              of ww) {
+              const ww = jw.get(uw.modelNode);
+              if (!ww) {
+                console.error(`Mob preview: attachment node ${uw.modelNode} not found in ${uw.modelGlb}`);
                 continue
               }
-              let gI = null;
+              let pw = null;
               try {
-                gI = (0, HI.b)(II, `${II.name}Worn`), (0, hI.p)(gI, mI, iI, JI)
-              } catch (rI) {
-                var pI;
-                console.error(`Mob preview: could not wear ${mI.modelNode} of ${mI.modelGlb}`, rI), null === (pI = gI) || void 0 === pI || pI.dispose()
+                pw = (0, Ww.b)(ww, `${ww.name}Worn`), (0, sw.m)(pw, uw, Uw, Pw)
+              } catch (Dw) {
+                var Fw;
+                console.error(`Mob preview: could not wear ${uw.modelNode} of ${uw.modelGlb}`, Dw), null === (Fw = pw) || void 0 === Fw || Fw.dispose()
               }
             }
-          }(tI, GI)
-        } else fI.meshApi.updateVariation(GI, rI, null !== mI && void 0 !== mI ? mI : "default");
-        null !== bI && null !== sI && function(II, JI, iI, pI) {
-          var rI;
-          const mI = FI.t[II],
-            EI = (0, PI.m)();
-          (0, PI.i)(mI, null === (rI = (0, nI.d)(iI).meshMetadata.heldItemPositionParams) || void 0 === rI ? void 0 : rI.itemOffset, EI);
-          const wI = NI.b * EI.Gx.y,
-            uI = EI.usesQuaternion ? EI.quaternion : gI.e.FromEulerVector(EI.rotation),
-            xI = new MI.b(`${JI.name}Hand`, oI().ip);
-          xI.position.WU((0, DI.c)(EI.position, uI, wI, mI.heldModelOffsetY())), xI.rotationQuaternion = uI, xI.Gx.set(EI.Gx.x, wI, EI.Gx.z), JI.clone(`${JI.name}Held`, xI).Iy(!0);
-          const kI = (0, qI.h)().ox.PU;
-          kI.attachTransformNode(xI, pI, kI.getNamedNode(pI, "ArmRightMesh"))
-        }(bI, sI, rI, GI), SI.set(GI, "aOpacity", 1);
-        const aI = null !== (iI = (0, nI.d)(rI).meshMetadata.lifeformTypeForModelOverride) && void 0 !== iI ? iI : rI;
-        jI = new eI.b, jI.thinInstMgr = SI, jI.kU = GI, jI.aU = SI.YG(GI, 0), jI.modelLifeformType = aI, jI.nodeNameAliases = null !== (pI = null === (yI = (0, xI.d)(aI)) || void 0 === yI ? void 0 : yI.nodeNameAliases) && void 0 !== pI ? pI : null, jI.startAnimation(EI, kI.h.Movement), null === ZI || void 0 === ZI || ZI()
-      })).catch((II => {
-        console.error(`Mob preview: could not load ${rI}`, II)
+          }(vw, Sw)
+        } else xw.meshApi.updateVariation(Sw, Dw, null !== uw && void 0 !== uw ? uw : "default");
+        null !== zw && null !== Gw && function(ww, Pw, Uw, Fw) {
+          var Dw;
+          const uw = Mw.s[ww],
+            jw = (0, hw.j)();
+          (0, hw.e)(uw, null === (Dw = (0, Hw.c)(Uw).meshMetadata.heldItemPositionParams) || void 0 === Dw ? void 0 : Dw.itemOffset, jw);
+          const ow = mw.b * jw.xt.y,
+            Kw = jw.usesQuaternion ? jw.quaternion : pw.f.FromEulerVector(jw.rotation),
+            tw = new Lw.e(`${Pw.name}Hand`, kw().OF);
+          tw.position.cV((0, Ew.b)(jw.position, Kw, ow, uw.heldModelOffsetY())), tw.rotationQuaternion = Kw, tw.xt.set(jw.xt.x, ow, jw.xt.z), Pw.clone(`${Pw.name}Held`, tw).XM(!0);
+          const ew = (0, nw.f)().vt.yV;
+          ew.attachTransformNode(tw, Fw, ew.getNamedNode(Fw, "ArmRightMesh"))
+        }(zw, Gw, Dw, Sw), Cw.set(Sw, "aOpacity", 1);
+        const Ow = null !== (Uw = (0, Hw.c)(Dw).meshMetadata.lifeformTypeForModelOverride) && void 0 !== Uw ? Uw : Dw;
+        iw = new Qw.c, iw.thinInstMgr = Cw, iw.GV = Sw, iw.rV = Cw.Qy(Sw, 0), iw.modelLifeformType = Ow, iw.nodeNameAliases = null !== (Fw = null === (lw = (0, tw.e)(Ow)) || void 0 === lw ? void 0 : lw.nodeNameAliases) && void 0 !== Fw ? Fw : null, iw.startAnimation(jw, ew.i.Movement), null === aw || void 0 === aw || aw()
+      })).catch((ww => {
+        console.error(`Mob preview: could not load ${Dw}`, ww)
       })), () => {
-        WI = !0, SI.onBeforeRenderObservable.remove(TI), null !== GI && (0, qI.h)().ox.PU.delete(GI)
+        Yw = !0, Cw.onBeforeRenderObservable.remove(yw), null !== Sw && (0, nw.f)().vt.yV.delete(Sw)
       }
     }
 
-    function SI(II) {
+    function Cw(ww) {
       let {
-        mobType: JI,
-        variation: iI,
-        metaInfo: pI,
-        tamed: rI
-      } = II, mI = !1, EI = null, gI = 0;
-      const wI = (0, qI.h)(),
-        MI = wI.ox.PU,
-        uI = II => {
-          gI += bI * (II / 1e3) % (2 * Math.PI), MI.setRotationEulerY(EI, gI)
+        mobType: Pw,
+        variation: Uw,
+        metaInfo: Fw,
+        tamed: Dw
+      } = ww, uw = !1, jw = null, pw = 0;
+      const ow = (0, nw.f)(),
+        Lw = ow.vt.yV,
+        Kw = ww => {
+          pw += zw * (ww / 1e3) % (2 * Math.PI), Lw.setRotationEulerY(jw, pw)
         };
-      return fI(JI).then((II => {
-        if (mI) return;
-        EI = (0, LI.d)(JI, VI, !0, !0), MI.setPosition(EI, 0, -VI, 0), II.meshApi.updateVariation(EI, JI, iI);
-        const gI = {
-          wool: "Sheared" !== pI,
-          saddle: "Saddled" === pI,
-          antlers: "Antlers" === pI,
-          collar: rI
+      return xw(Pw).then((ww => {
+        if (uw) return;
+        jw = (0, Zw.g)(Pw, Bw, !0, !0), Lw.setPosition(jw, 0, -Bw, 0), ww.meshApi.updateVariation(jw, Pw, Uw);
+        const pw = {
+          wool: "Sheared" !== Fw,
+          saddle: "Saddled" === Fw,
+          antlers: "Antlers" === Fw,
+          collar: Dw
         };
-        for (const [JI, iI] of Object.entries(gI)) MI.hasGroup(EI, JI) && II.meshApi.setMeshGroupVisibility(EI, JI, iI);
-        MI.set(EI, "aOpacity", 1), wI.on("renderTickBegin", uI)
-      })).catch((II => {
-        console.error(`Pet preview: could not load ${JI}`, II)
+        for (const [Pw, Uw] of Object.entries(pw)) Lw.hasGroup(jw, Pw) && ww.meshApi.setMeshGroupVisibility(jw, Pw, Uw);
+        Lw.set(jw, "aOpacity", 1), ow.on("renderTickBegin", Kw)
+      })).catch((ww => {
+        console.error(`Pet preview: could not load ${Pw}`, ww)
       })), () => {
-        mI = !0, wI.off("renderTickBegin", uI), null !== EI && MI.delete(EI)
+        uw = !0, ow.off("renderTickBegin", Kw), null !== jw && Lw.delete(jw)
       }
     }
-    class TI {
-      constructor(II, JI) {
-        let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .8;
-        this.place = JI, this.remove = null;
+    class yw {
+      constructor(ww, Pw) {
+        let Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .8;
+        this.place = Pw, this.remove = null;
         const {
-          engine: pI,
-          ip: rI,
-          canvas: mI,
-          camera: EI
-        } = oI();
-        II.appendChild(mI), EI.fov = iI, EI.radius = cI.d / (2 * Math.tan(iI / 2)), pI.resize(), pI.runRenderLoop((() => {
-          rI.render()
+          engine: Fw,
+          OF: Dw,
+          canvas: uw,
+          camera: jw
+        } = kw();
+        ww.appendChild(uw), jw.fov = Uw, jw.radius = dw.d / (2 * Math.tan(Uw / 2)), Fw.resize(), Fw.runRenderLoop((() => {
+          Dw.render()
         }))
       }
-      show(II) {
-        var JI;
-        null === (JI = this.remove) || void 0 === JI || JI.call(this), this.remove = this.place(II)
+      show(ww) {
+        var Pw;
+        null === (Pw = this.remove) || void 0 === Pw || Pw.call(this), this.remove = this.place(ww)
       }
-      resize(II, JI) {
+      resize(ww, Pw) {
         const {
-          engine: iI,
-          canvas: pI
-        } = oI();
-        pI.width = II, pI.height = JI, iI.resize()
+          engine: Uw,
+          canvas: Fw
+        } = kw();
+        Fw.width = ww, Fw.height = Pw, Uw.resize()
       }
       close() {
-        var II;
-        oI().engine.stopRenderLoop(), null === (II = this.remove) || void 0 === II || II.call(this), this.remove = null
+        var ww;
+        kw().engine.stopRenderLoop(), null === (ww = this.remove) || void 0 === ww || ww.call(this), this.remove = null
       }
     }
-    class dI {
-      constructor(II) {
+    class Rw {
+      constructor(ww) {
         this.preview = void 0, this.view = {
           figures: [],
           shown: []
-        }, this.aspect = 1, this.placed = [], this.drawnView = null, this.preview = new TI(II, (() => () => {}), .3)
+        }, this.aspect = 1, this.placed = [], this.drawnView = null, this.preview = new yw(ww, (() => () => {}), .3)
       }
-      show(II) {
-        II.figures !== this.view.figures && this.preload(II.figures), this.view = II, this.place()
+      show(ww) {
+        ww.figures !== this.view.figures && this.preload(ww.figures), this.view = ww, this.place()
       }
-      resize(II, JI) {
-        this.preview.resize(II, JI), this.aspect = II / JI, this.place()
+      resize(ww, Pw) {
+        this.preview.resize(ww, Pw), this.aspect = ww / Pw, this.place()
       }
       close() {
         this.preview.close();
-        for (const II of this.placed) null === II || void 0 === II || II.remove();
+        for (const ww of this.placed) null === ww || void 0 === ww || ww.remove();
         this.placed = [], this.drawnView = null
       }
-      preload(II) {
-        const JI = () => {};
-        fI("NPC").catch(JI);
+      preload(ww) {
+        const Pw = () => {};
+        xw("NPC").catch(Pw);
         for (const {
-            fn: iI,
-            cosmetics: pI
+            YB: Uw,
+            cosmetics: Fw
           }
-          of II) null !== iI && sI(iI).catch(JI), yI(oI().ip, pI).catch(JI)
+          of ww) null !== Uw && Gw(Uw).catch(Pw), lw(kw().OF, Fw).catch(Pw)
       }
       place() {
         const {
-          figures: II,
-          shown: JI
-        } = this.view, iI = II.map(((iI, pI) => {
-          var rI;
-          const mI = null !== (rI = this.placed[pI]) && void 0 !== rI ? rI : null;
-          if (!JI[pI]) return null === mI || void 0 === mI || mI.remove(), null;
-          const EI = (gI = (pI + .5) / II.length, wI = this.aspect, (.5 - gI) * cI.d * wI);
-          var gI, wI;
-          if (null !== mI && mI.figure === iI && mI.x === EI) return mI;
-          null === mI || void 0 === mI || mI.remove();
-          const MI = {
-            figure: iI,
-            x: EI,
+          figures: ww,
+          shown: Pw
+        } = this.view, Uw = ww.map(((Uw, Fw) => {
+          var Dw;
+          const uw = null !== (Dw = this.placed[Fw]) && void 0 !== Dw ? Dw : null;
+          if (!Pw[Fw]) return null === uw || void 0 === uw || uw.remove(), null;
+          const jw = (pw = (Fw + .5) / ww.length, ow = this.aspect, (.5 - pw) * dw.d * ow);
+          var pw, ow;
+          if (null !== uw && uw.figure === Uw && uw.x === jw) return uw;
+          null === uw || void 0 === uw || uw.remove();
+          const Lw = {
+            figure: Uw,
+            x: jw,
             placed: !1,
             remove: () => {}
           };
-          return MI.remove = function(II, JI, iI) {
-            return tI({
+          return Lw.remove = function(ww, Pw, Uw) {
+            return vw({
               mobType: "NPC",
               variation: null,
-              animation: II.animation
-            }, II, JI, iI)
-          }(iI, EI, (() => {
-            MI.placed = !0, this.checkDrawn()
-          })), MI
+              animation: ww.animation
+            }, ww, Pw, Uw)
+          }(Uw, jw, (() => {
+            Lw.placed = !0, this.checkDrawn()
+          })), Lw
         }));
-        for (const pI of this.placed.slice(II.length)) null === pI || void 0 === pI || pI.remove();
-        this.placed = iI, this.checkDrawn()
+        for (const Fw of this.placed.slice(ww.length)) null === Fw || void 0 === Fw || Fw.remove();
+        this.placed = Uw, this.checkDrawn()
       }
       checkDrawn() {
         const {
-          view: II
+          view: ww
         } = this;
-        this.placed.every(((JI, iI) => !II.shown[iI] || !0 === (null === JI || void 0 === JI ? void 0 : JI.placed))) && this.drawnView !== II && (this.drawnView = II, oI().ip.onAfterRenderObservable.addOnce((() => {
-          var JI;
-          this.view === II && this.drawnView === II && (null === (JI = II.onDrawn) || void 0 === JI || JI.call(II))
+        this.placed.every(((Pw, Uw) => !ww.shown[Uw] || !0 === (null === Pw || void 0 === Pw ? void 0 : Pw.placed))) && this.drawnView !== ww && (this.drawnView = ww, kw().OF.onAfterRenderObservable.addOnce((() => {
+          var Pw;
+          this.view === ww && this.drawnView === ww && (null === (Pw = ww.onDrawn) || void 0 === Pw || Pw.call(ww))
         })))
       }
     }
 
-    function aI(II) {
-      return new TI(II, tI)
+    function Ow(ww) {
+      return new yw(ww, vw)
     }
 
-    function OI(II) {
-      return new dI(II)
+    function Tw(ww) {
+      return new Rw(ww)
     }
 
-    function YI(II) {
-      return new TI(II, SI)
+    function Jw(ww) {
+      return new yw(ww, Cw)
     }
   },
-  41777: (II, JI, iI) => {
-    function pI(II) {
-      let JI = mI[II];
-      const iI = II.split(" ");
-      if (iI.splice(iI.length - 2, 2), iI.length > 0) {
-        const II = iI.join(" "),
-          pI = rI[II];
-        pI && (JI = pI)
+  41286: (ww, Pw, Uw) => {
+    function Fw(ww) {
+      let Pw = uw[ww];
+      const Uw = ww.split(" ");
+      if (Uw.splice(Uw.length - 2, 2), Uw.length > 0) {
+        const ww = Uw.join(" "),
+          Fw = Dw[ww];
+        Fw && (Pw = Fw)
       }
-      return JI
+      return Pw
     }
-    iI.d(JI, {
-      c: () => mI,
-      e: () => pI
+    Uw.d(Pw, {
+      e: () => uw,
+      i: () => Fw
     });
-    const rI = {
+    const Dw = {
         Black: [29, 29, 33],
         Red: [176, 46, 38],
         Green: [94, 124, 22],
@@ -347,7 +347,7 @@ export const modules = {
         Orange: [249, 128, 29],
         White: [249, 255, 254]
       },
-      mI = {
+      uw = {
         "Wood Helmet": [163, 120, 69],
         "Wood Chestplate": [163, 120, 69],
         "Wood Leggings": [163, 120, 69],
@@ -357,4 +357,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

@@ -1,357 +1,357 @@
 export const id = 56;
 export const ids = [56];
 export const modules = {
-  7683: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      HOTBAR_SELECTOR: () => cI,
-      POINTER_MARGIN_PX: () => KI,
-      RECHECK_MS: () => ZI,
-      iframeHost: () => CI,
-      isNear: () => WI,
-      leaveCoverLine: () => AI,
-      overlaps: () => bI,
-      resetLeaveCoverDebugForTest: () => oI,
-      startLeaveCoverDebug: () => sI,
-      startLeaveCoverProbe: () => fI,
-      whereIs: () => NI
+  7606: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      HOTBAR_SELECTOR: () => dw,
+      POINTER_MARGIN_PX: () => Aw,
+      RECHECK_MS: () => aw,
+      iframeHost: () => qw,
+      isNear: () => Yw,
+      leaveCoverLine: () => fw,
+      overlaps: () => zw,
+      resetLeaveCoverDebugForTest: () => kw,
+      startLeaveCoverDebug: () => Gw,
+      startLeaveCoverProbe: () => xw,
+      whereIs: () => mw
     });
-    var pI = iI(7686),
-      rI = iI(1746),
-      mI = iI(7689),
-      EI = iI(2394);
-    const gI = 80;
+    var Fw = Uw(7608),
+      Dw = Uw(1691),
+      uw = Uw(7617),
+      jw = Uw(2337);
+    const pw = 80;
 
-    function wI(II) {
-      const JI = II.trim().replace(/[\s=]+/g, ".").slice(0, gI);
-      return "" === JI ? "-" : JI
+    function ow(ww) {
+      const Pw = ww.trim().replace(/[\s=]+/g, ".").slice(0, pw);
+      return "" === Pw ? "-" : Pw
     }
 
-    function MI(II) {
-      const JI = Number.parseFloat(II.opacity);
-      return Number.isNaN(JI) ? 1 : JI
+    function Lw(ww) {
+      const Pw = Number.parseFloat(ww.opacity);
+      return Number.isNaN(Pw) ? 1 : Pw
     }
 
-    function uI(II, JI) {
-      return String(Number(II.toFixed(JI)))
+    function Kw(ww, Pw) {
+      return String(Number(ww.toFixed(Pw)))
     }
-    const xI = {
+    const tw = {
       opacity: "-",
       visibility: "-",
       display: "-"
     };
 
-    function kI(II, JI) {
-      const iI = JI.getComputedStyle(II);
-      let pI = MI(iI);
-      for (let rI = II.parentElement; null !== rI; rI = rI.parentElement) pI *= MI(JI.getComputedStyle(rI));
+    function ew(ww, Pw) {
+      const Uw = Pw.getComputedStyle(ww);
+      let Fw = Lw(Uw);
+      for (let Dw = ww.parentElement; null !== Dw; Dw = Dw.parentElement) Fw *= Lw(Pw.getComputedStyle(Dw));
       return {
-        opacity: `${wI(iI.opacity)}/${uI(pI,2)}`,
-        visibility: wI(iI.visibility),
-        display: wI(iI.display)
+        opacity: `${ow(Uw.opacity)}/${Kw(Fw,2)}`,
+        visibility: ow(Uw.visibility),
+        display: ow(Uw.display)
       }
     }
 
-    function eI(II) {
-      const JI = II.getBoundingClientRect();
-      return `${Math.round(JI.width)}x${Math.round(JI.height)}`
+    function Qw(ww) {
+      const Pw = ww.getBoundingClientRect();
+      return `${Math.round(Pw.width)}x${Math.round(Pw.height)}`
     }
 
-    function PI() {
-      if ((0, EI.d)()) return "showing";
-      const II = (0, EI.b)();
-      return null === II ? "-" : LI(II.endedAt)
+    function hw() {
+      if ((0, jw.h)()) return "showing";
+      const ww = (0, jw.d)();
+      return null === ww ? "-" : Zw(ww.endedAt)
     }
 
-    function DI() {
-      const II = (0, EI.m)();
-      return null === II ? "-" : uI(II / 1e3, 1)
+    function Ew() {
+      const ww = (0, jw.t)();
+      return null === ww ? "-" : Kw(ww / 1e3, 1)
     }
 
-    function LI(II) {
-      return uI(Math.max(0, performance.now() - II) / 1e3, 1)
+    function Zw(ww) {
+      return Kw(Math.max(0, performance.now() - ww) / 1e3, 1)
     }
 
-    function XI() {
+    function gw() {
       const {
-        waiting: II,
-        newest: JI
-      } = (0, mI.e)();
-      if (II) return "waiting";
-      if (null === JI || null === JI.opened) return "-";
-      const iI = `${JI.opened.why}.${LI(JI.opened.at)}`;
-      return null === JI.shown ? iI : `${iI}>${JI.shown.why}.${LI(JI.shown.at)}`
+        waiting: ww,
+        newest: Pw
+      } = (0, uw.f)();
+      if (ww) return "waiting";
+      if (null === Pw || null === Pw.opened) return "-";
+      const Uw = `${Pw.opened.why}.${Zw(Pw.opened.at)}`;
+      return null === Pw.shown ? Uw : `${Uw}>${Pw.shown.why}.${Zw(Pw.shown.at)}`
     }
-    const HI = 3;
+    const Ww = 3;
 
-    function qI() {
-      const II = (0, mI.m)();
-      if (null === II) return "-";
-      if (0 === II.length) return "none";
-      const JI = II.slice(0, HI).map((II => `${II.width}x${II.height}.${II.state}.${uI(II.playedS,1)}`)),
-        iI = II.length - JI.length;
-      return JI.join("+") + (iI > 0 ? `+${iI}more` : "")
+    function nw() {
+      const ww = (0, uw.m)();
+      if (null === ww) return "-";
+      if (0 === ww.length) return "none";
+      const Pw = ww.slice(0, Ww).map((ww => `${ww.width}x${ww.height}.${ww.state}.${Kw(ww.playedS,1)}`)),
+        Uw = ww.length - Pw.length;
+      return Pw.join("+") + (Uw > 0 ? `+${Uw}more` : "")
     }
 
-    function hI(II) {
-      const JI = II.getElementById(mI.i),
-        iI = II.defaultView;
-      if (null === JI || null === iI) return "-";
-      const pI = kI(JI, iI),
-        rI = wI(iI.getComputedStyle(JI).pointerEvents || "auto"),
-        EI = JI.classList.contains("PrerollWaiting") ? ".waiting" : "";
-      return `${eI(JI)}.${pI.display}.${pI.visibility}.${pI.opacity}.${rI}${EI}`
+    function sw(ww) {
+      const Pw = ww.getElementById(uw.i),
+        Uw = ww.defaultView;
+      if (null === Pw || null === Uw) return "-";
+      const Fw = ew(Pw, Uw),
+        Dw = ow(Uw.getComputedStyle(Pw).pointerEvents || "auto"),
+        jw = Pw.classList.contains("PrerollWaiting") ? ".waiting" : "";
+      return `${Qw(Pw)}.${Fw.display}.${Fw.visibility}.${Fw.opacity}.${Dw}${jw}`
     }
-    const ZI = 2e3,
-      KI = 32,
-      yI = ".EverythingMenuBannerDiv, .InventoryAdOuter",
-      cI = ".HotBarContainer",
-      nI = ".DraggedInvenItem, .InvenHoveredItemInfo, .InventoryWrapper";
+    const aw = 2e3,
+      Aw = 32,
+      lw = ".EverythingMenuBannerDiv, .InventoryAdOuter",
+      dw = ".HotBarContainer",
+      Hw = ".DraggedInvenItem, .InvenHoveredItemInfo, .InventoryWrapper";
 
-    function CI(II, JI) {
-      const iI = II.getAttribute("src");
-      if (null === iI || "" === iI.trim()) return "none";
+    function qw(ww, Pw) {
+      const Uw = ww.getAttribute("src");
+      if (null === Uw || "" === Uw.trim()) return "none";
       try {
-        const II = new URL(iI, JI);
-        return "http:" === II.protocol || "https:" === II.protocol ? II.hostname : II.protocol.replace(":", "")
+        const ww = new URL(Uw, Pw);
+        return "http:" === ww.protocol || "https:" === ww.protocol ? ww.hostname : ww.protocol.replace(":", "")
       } catch {
         return "invalid"
       }
     }
 
-    function FI(II) {
-      const JI = II.closest(`#${mI.i}`);
-      return null === JI ? "no" : JI === II ? "self" : "inside"
+    function Mw(ww) {
+      const Pw = ww.closest(`#${uw.i}`);
+      return null === Pw ? "no" : Pw === ww ? "self" : "inside"
     }
 
-    function NI(II, JI) {
-      return null !== II.closest(yI) ? "banner" : null !== JI && JI.contains(II) ? "app" : "body"
+    function mw(ww, Pw) {
+      return null !== ww.closest(lw) ? "banner" : null !== Pw && Pw.contains(ww) ? "app" : "body"
     }
 
-    function AI(II, JI, iI, pI, rI) {
-      var mI, EI, gI;
-      if (null === II || function(II, JI, iI) {
-          return II === JI || JI.contains(II) || "hotbar" === iI && null !== II.closest(nI)
-        }(II, JI, rI)) return null;
-      const MI = II.ownerDocument.defaultView,
-        uI = null === MI || void 0 === MI ? void 0 : MI.getComputedStyle(II),
-        LI = null === MI ? xI : kI(II, MI),
-        HI = "IFRAME" === II.tagName ? II : II.contains(JI) ? null : II.querySelector("iframe"),
-        ZI = null === HI || null === MI ? xI : kI(HI, MI);
-      var KI;
-      return `${rI} covered ${[["trigger",pI],["where",NI(II,iI)],["tag",II.tagName.toLowerCase()],["id",wI(II.id)],["class",wI(null!==(mI=II.getAttribute("class"))&&void 0!==mI?mI:"")],["z",wI(null!==(EI=null===uI||void 0===uI?void 0:uI.zIndex)&&void 0!==EI?EI:"")],["position",wI(null!==(gI=null===uI||void 0===uI?void 0:uI.position)&&void 0!==gI?gI:"")],["size",eI(II)],["iframe",null===HI?"-":wI(CI(HI,II.ownerDocument.baseURI))],["preroll",FI(II)],["opacity",LI.opacity],["visibility",LI.visibility],["display",LI.display],["frameSize",null===HI?"-":eI(HI)],["frameOpacity",ZI.opacity],["frameVisibility",ZI.visibility],["frameDisplay",ZI.display],...(KI=II.ownerDocument,[["adEndedAgo",PI()],["adRequestedAgo",DI()],["gate",XI()],["adVideo",qI()],["prerollLayer",hI(KI)]])].map((II=>{let[JI,iI]=II;return`${JI}=${iI}`})).join(" ")}`
+    function fw(ww, Pw, Uw, Fw, Dw) {
+      var uw, jw, pw;
+      if (null === ww || function(ww, Pw, Uw) {
+          return ww === Pw || Pw.contains(ww) || "hotbar" === Uw && null !== ww.closest(Hw)
+        }(ww, Pw, Dw)) return null;
+      const Lw = ww.ownerDocument.defaultView,
+        Kw = null === Lw || void 0 === Lw ? void 0 : Lw.getComputedStyle(ww),
+        Zw = null === Lw ? tw : ew(ww, Lw),
+        Ww = "IFRAME" === ww.tagName ? ww : ww.contains(Pw) ? null : ww.querySelector("iframe"),
+        aw = null === Ww || null === Lw ? tw : ew(Ww, Lw);
+      var Aw;
+      return `${Dw} covered ${[["trigger",Fw],["where",mw(ww,Uw)],["tag",ww.tagName.toLowerCase()],["id",ow(ww.id)],["class",ow(null!==(uw=ww.getAttribute("class"))&&void 0!==uw?uw:"")],["z",ow(null!==(jw=null===Kw||void 0===Kw?void 0:Kw.zIndex)&&void 0!==jw?jw:"")],["position",ow(null!==(pw=null===Kw||void 0===Kw?void 0:Kw.position)&&void 0!==pw?pw:"")],["size",Qw(ww)],["iframe",null===Ww?"-":ow(qw(Ww,ww.ownerDocument.baseURI))],["preroll",Mw(ww)],["opacity",Zw.opacity],["visibility",Zw.visibility],["display",Zw.display],["frameSize",null===Ww?"-":Qw(Ww)],["frameOpacity",aw.opacity],["frameVisibility",aw.visibility],["frameDisplay",aw.display],...(Aw=ww.ownerDocument,[["adEndedAgo",hw()],["adRequestedAgo",Ew()],["gate",gw()],["adVideo",nw()],["prerollLayer",sw(Aw)]])].map((ww=>{let[Pw,Uw]=ww;return`${Pw}=${Uw}`})).join(" ")}`
     }
 
-    function VI(II) {
-      const JI = II.getBoundingClientRect();
-      return 0 === JI.width || 0 === JI.height ? null : {
-        x: JI.left + JI.width / 2,
-        y: JI.top + JI.height / 2
+    function Bw(ww) {
+      const Pw = ww.getBoundingClientRect();
+      return 0 === Pw.width || 0 === Pw.height ? null : {
+        x: Pw.left + Pw.width / 2,
+        y: Pw.top + Pw.height / 2
       }
     }
 
-    function bI(II, JI) {
-      const iI = II.getBoundingClientRect(),
-        pI = JI.getBoundingClientRect();
-      return Math.max(iI.left, pI.left) < Math.min(iI.right, pI.right) && Math.max(iI.top, pI.top) < Math.min(iI.bottom, pI.bottom)
+    function zw(ww, Pw) {
+      const Uw = ww.getBoundingClientRect(),
+        Fw = Pw.getBoundingClientRect();
+      return Math.max(Uw.left, Fw.left) < Math.min(Uw.right, Fw.right) && Math.max(Uw.top, Fw.top) < Math.min(Uw.bottom, Fw.bottom)
     }
 
-    function WI(II, JI, iI, pI) {
-      const rI = II.getBoundingClientRect();
-      return JI >= rI.left - pI && JI <= rI.right + pI && iI >= rI.top - pI && iI <= rI.bottom + pI
+    function Yw(ww, Pw, Uw, Fw) {
+      const Dw = ww.getBoundingClientRect();
+      return Pw >= Dw.left - Fw && Pw <= Dw.right + Fw && Uw >= Dw.top - Fw && Uw <= Dw.bottom + Fw
     }
 
-    function GI(II) {
-      (0, rI.k)("leavecover", II)
+    function Sw(ww) {
+      (0, Dw.i)("leavecover", ww)
     }
-    const jI = new Set;
+    const iw = new Set;
 
-    function oI() {
-      jI.clear()
+    function kw() {
+      iw.clear()
     }
 
-    function fI(II, JI) {
-      let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : GI;
-      const pI = II.ownerDocument,
-        rI = pI.defaultView;
-      if (null === rI) return () => {};
-      const mI = (II, JI, rI, mI) => {
-          if (null === II) return;
-          const EI = pI.getElementById("root"),
-            gI = `${mI}.${NI(II,EI)}`,
-            wI = AI(II, JI, EI, rI, mI);
-          null === wI || jI.has(gI) || (jI.add(gI), iI(wI))
+    function xw(ww, Pw) {
+      let Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Sw;
+      const Fw = ww.ownerDocument,
+        Dw = Fw.defaultView;
+      if (null === Dw) return () => {};
+      const uw = (ww, Pw, Dw, uw) => {
+          if (null === ww) return;
+          const jw = Fw.getElementById("root"),
+            pw = `${uw}.${mw(ww,jw)}`,
+            ow = fw(ww, Pw, jw, Dw, uw);
+          null === ow || iw.has(pw) || (iw.add(pw), Uw(ow))
         },
-        EI = iI => {
-          const rI = II.isConnected ? VI(II) : null;
-          null !== rI && mI(pI.elementFromPoint(rI.x, rI.y), II, iI, JI)
+        jw = Uw => {
+          const Dw = ww.isConnected ? Bw(ww) : null;
+          null !== Dw && uw(Fw.elementFromPoint(Dw.x, Dw.y), ww, Uw, Pw)
         };
-      let gI = null;
-      const wI = II => {
-          gI = {
-            x: II.clientX,
-            y: II.clientY
+      let pw = null;
+      const ow = ww => {
+          pw = {
+            x: ww.clientX,
+            y: ww.clientY
           }
         },
-        MI = "inventory" === JI || "chest" === JI,
-        uI = (II, JI, iI) => {
-          const pI = VI(JI),
-            rI = null !== pI && WI(II, pI.x, pI.y, 0),
-            EI = gI,
-            wI = null !== EI && WI(JI, EI.x, EI.y, KI);
-          bI(II, JI) && (rI || wI) && mI(II, JI, "blurIframe", iI)
+        Lw = "inventory" === Pw || "chest" === Pw,
+        Kw = (ww, Pw, Uw) => {
+          const Fw = Bw(Pw),
+            Dw = null !== Fw && Yw(ww, Fw.x, Fw.y, 0),
+            jw = pw,
+            ow = null !== jw && Yw(Pw, jw.x, jw.y, Aw);
+          zw(ww, Pw) && (Dw || ow) && uw(ww, Pw, "blurIframe", Uw)
         };
-      let xI = null;
-      const kI = () => {
-          xI = setTimeout((() => {
-            xI = null;
-            const iI = pI.activeElement;
-            if ("IFRAME" !== (null === iI || void 0 === iI ? void 0 : iI.tagName) || !II.isConnected) return;
-            uI(iI, II, JI);
-            const rI = MI ? pI.querySelector(cI) : null;
-            null !== rI && uI(iI, rI, "hotbar")
+      let tw = null;
+      const ew = () => {
+          tw = setTimeout((() => {
+            tw = null;
+            const Uw = Fw.activeElement;
+            if ("IFRAME" !== (null === Uw || void 0 === Uw ? void 0 : Uw.tagName) || !ww.isConnected) return;
+            Kw(Uw, ww, Pw);
+            const Dw = Lw ? Fw.querySelector(dw) : null;
+            null !== Dw && Kw(Uw, Dw, "hotbar")
           }), 0)
         },
-        eI = rI.requestAnimationFrame((() => {
-          EI("open")
+        Qw = Dw.requestAnimationFrame((() => {
+          jw("open")
         })),
-        PI = setTimeout((() => {
-          EI("recheck")
-        }), ZI),
-        DI = MI ? II => {
-          wI(II);
-          const JI = pI.querySelector(cI);
-          null !== JI && WI(JI, II.clientX, II.clientY, 0) && mI(pI.elementFromPoint(II.clientX, II.clientY), JI, "pointerup" === II.type ? "pointerup" : "pointerdown", "hotbar")
-        } : wI;
-      return rI.addEventListener("pointermove", wI, {
+        hw = setTimeout((() => {
+          jw("recheck")
+        }), aw),
+        Ew = Lw ? ww => {
+          ow(ww);
+          const Pw = Fw.querySelector(dw);
+          null !== Pw && Yw(Pw, ww.clientX, ww.clientY, 0) && uw(Fw.elementFromPoint(ww.clientX, ww.clientY), Pw, "pointerup" === ww.type ? "pointerup" : "pointerdown", "hotbar")
+        } : ow;
+      return Dw.addEventListener("pointermove", ow, {
         capture: !0,
         passive: !0
-      }), rI.addEventListener("pointerdown", DI, {
+      }), Dw.addEventListener("pointerdown", Ew, {
         capture: !0,
         passive: !0
-      }), rI.addEventListener("pointerup", DI, {
+      }), Dw.addEventListener("pointerup", Ew, {
         capture: !0,
         passive: !0
-      }), rI.addEventListener("blur", kI), () => {
-        rI.cancelAnimationFrame(eI), clearTimeout(PI), null !== xI && clearTimeout(xI), rI.removeEventListener("pointermove", wI, {
+      }), Dw.addEventListener("blur", ew), () => {
+        Dw.cancelAnimationFrame(Qw), clearTimeout(hw), null !== tw && clearTimeout(tw), Dw.removeEventListener("pointermove", ow, {
           capture: !0
-        }), rI.removeEventListener("pointerdown", DI, {
+        }), Dw.removeEventListener("pointerdown", Ew, {
           capture: !0
-        }), rI.removeEventListener("pointerup", DI, {
+        }), Dw.removeEventListener("pointerup", Ew, {
           capture: !0
-        }), rI.removeEventListener("blur", kI)
+        }), Dw.removeEventListener("blur", ew)
       }
     }
 
-    function sI() {
-      (0, pI.i)(((II, JI) => fI(II, JI)))
+    function Gw() {
+      (0, Fw.f)(((ww, Pw) => xw(ww, Pw)))
     }
   },
-  7686: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => mI,
-      i: () => rI
+  7608: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => uw,
+      f: () => Dw
     });
-    let pI = null;
+    let Fw = null;
 
-    function rI(II) {
-      pI = II
+    function Dw(ww) {
+      Fw = ww
     }
 
-    function mI() {
-      return pI
+    function uw() {
+      return Fw
     }
   },
-  7689: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => qI,
-      e: () => xI,
-      i: () => rI,
-      m: () => kI,
-      q: () => LI
+  7617: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => nw,
+      f: () => tw,
+      i: () => Dw,
+      m: () => ew,
+      o: () => Zw
     });
-    var pI = iI(7698);
-    const rI = "preroll",
-      mI = "PrerollWaiting",
-      EI = 1e4,
-      gI = /click the play icon/i,
-      wI = 200;
-    let MI = 0,
-      uI = null;
+    var Fw = Uw(7622);
+    const Dw = "preroll",
+      uw = "PrerollWaiting",
+      jw = 1e4,
+      pw = /click the play icon/i,
+      ow = 200;
+    let Lw = 0,
+      Kw = null;
 
-    function xI() {
+    function tw() {
       return {
-        waiting: MI > 0,
-        newest: uI
+        waiting: Lw > 0,
+        newest: Kw
       }
     }
 
-    function kI() {
-      const II = document.getElementById(rI);
-      return null === II ? null : eI(II).filter(PI).map((II => ({
-        width: II.clientWidth,
-        height: II.clientHeight,
-        state: II.ended ? "ended" : DI(II) ? "playing" : "paused",
-        playedS: II.currentTime
+    function ew() {
+      const ww = document.getElementById(Dw);
+      return null === ww ? null : Qw(ww).filter(hw).map((ww => ({
+        width: ww.clientWidth,
+        height: ww.clientHeight,
+        state: ww.ended ? "ended" : Ew(ww) ? "playing" : "paused",
+        playedS: ww.currentTime
       })))
     }
 
-    function eI(II) {
-      const JI = [...II.querySelectorAll("video")];
-      for (const iI of II.querySelectorAll("iframe")) {
-        let II = null;
+    function Qw(ww) {
+      const Pw = [...ww.querySelectorAll("video")];
+      for (const Uw of ww.querySelectorAll("iframe")) {
+        let ww = null;
         try {
-          II = iI.contentDocument
+          ww = Uw.contentDocument
         } catch {}
-        null !== II && JI.push(...eI(II))
+        null !== ww && Pw.push(...Qw(ww))
       }
-      return JI
+      return Pw
     }
 
-    function PI(II) {
-      return II.clientWidth > 1 && II.clientHeight > 1
+    function hw(ww) {
+      return ww.clientWidth > 1 && ww.clientHeight > 1
     }
 
-    function DI(II) {
-      return !II.paused && II.currentTime > 0
+    function Ew(ww) {
+      return !ww.paused && ww.currentTime > 0
     }
-    const LI = 6e4,
-      XI = 1e3,
-      HI = 5e3;
+    const Zw = 6e4,
+      gw = 1e3,
+      Ww = 5e3;
 
-    function qI(II) {
-      let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : EI,
-        iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : LI;
-      const xI = document.getElementById(rI);
-      if (null === xI) return II(!0), () => {};
-      const kI = {
+    function nw(ww) {
+      let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : jw,
+        Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Zw;
+      const tw = document.getElementById(Dw);
+      if (null === tw) return ww(!0), () => {};
+      const ew = {
         opened: null,
         shown: null
       };
-      uI = kI;
-      let qI = !1;
-      const hI = II => {
-        qI || (qI = !0, kI.opened = {
-          why: II,
+      Kw = ew;
+      let nw = !1;
+      const sw = ww => {
+        nw || (nw = !0, ew.opened = {
+          why: ww,
           at: performance.now()
-        }, clearTimeout(SI), MI--, 0 === MI && xI.classList.remove(mI))
+        }, clearTimeout(Cw), Lw--, 0 === Lw && tw.classList.remove(uw))
       };
-      let ZI = !1;
-      const KI = JI => {
-          if (ZI) return;
-          ZI = !0, clearInterval(WI), clearTimeout(TI), bI.disconnect(), nI.clear();
-          for (const II of oI) II.removeEventListener("resize", jI);
-          window.removeEventListener("orientationchange", jI), NI.abort();
-          const iI = qI;
-          hI(JI), "ended" !== JI && (iI && (kI.shown = {
-            why: JI,
+      let aw = !1;
+      const Aw = Pw => {
+          if (aw) return;
+          aw = !0, clearInterval(Yw), clearTimeout(yw), zw.disconnect(), Hw.clear();
+          for (const ww of kw) ww.removeEventListener("resize", iw);
+          window.removeEventListener("orientationchange", iw), mw.abort();
+          const Uw = nw;
+          sw(Pw), "ended" !== Pw && (Uw && (ew.shown = {
+            why: Pw,
             at: performance.now()
-          }), II(!0))
+          }), ww(!0))
         },
-        yI = new WeakSet,
-        cI = new WeakSet,
-        nI = new Set,
-        CI = II => {
-          bI.observe(II, {
+        lw = new WeakSet,
+        dw = new WeakSet,
+        Hw = new Set,
+        qw = ww => {
+          zw.observe(ww, {
             subtree: !0,
             childList: !0,
             characterData: !0,
@@ -359,107 +359,107 @@ export const modules = {
             attributeOldValue: !0
           })
         },
-        FI = new WeakSet,
-        NI = new AbortController,
-        AI = II => {
-          if (ZI) return;
-          FI.has(II) || (FI.add(II), II.addEventListener("load", (() => {
-            AI(II)
+        Mw = new WeakSet,
+        mw = new AbortController,
+        fw = ww => {
+          if (aw) return;
+          Mw.has(ww) || (Mw.add(ww), ww.addEventListener("load", (() => {
+            fw(ww)
           }), {
-            signal: NI.signal
+            signal: mw.signal
           }));
-          let JI = null;
+          let Pw = null;
           try {
-            JI = II.contentDocument
+            Pw = ww.contentDocument
           } catch {}
-          if (null !== JI && !nI.has(JI)) {
-            nI.add(JI), CI(JI);
-            for (const II of JI.querySelectorAll("iframe")) AI(II)
+          if (null !== Pw && !Hw.has(Pw)) {
+            Hw.add(Pw), qw(Pw);
+            for (const ww of Pw.querySelectorAll("iframe")) fw(ww)
           }
         },
-        VI = II => {
-          let JI = !1;
-          for (const rI of II) {
-            var iI;
-            "characterData" === rI.type && gI.test(null !== (iI = rI.target.textContent) && void 0 !== iI ? iI : "") && (JI = !0), "attributes" === rI.type && (null === rI.oldValue || rI.target.hasAttribute("autoplay") || yI.add(rI.target));
-            for (const II of rI.addedNodes) {
-              var pI;
-              if (gI.test(null !== (pI = II.textContent) && void 0 !== pI ? pI : "") && (JI = !0), "IFRAME" === II.nodeName) AI(II);
-              else if (II.nodeType === Node.ELEMENT_NODE)
-                for (const JI of II.querySelectorAll("iframe")) AI(JI)
+        Bw = ww => {
+          let Pw = !1;
+          for (const Dw of ww) {
+            var Uw;
+            "characterData" === Dw.type && pw.test(null !== (Uw = Dw.target.textContent) && void 0 !== Uw ? Uw : "") && (Pw = !0), "attributes" === Dw.type && (null === Dw.oldValue || Dw.target.hasAttribute("autoplay") || lw.add(Dw.target));
+            for (const ww of Dw.addedNodes) {
+              var Fw;
+              if (pw.test(null !== (Fw = ww.textContent) && void 0 !== Fw ? Fw : "") && (Pw = !0), "IFRAME" === ww.nodeName) fw(ww);
+              else if (ww.nodeType === Node.ELEMENT_NODE)
+                for (const Pw of ww.querySelectorAll("iframe")) fw(Pw)
             }
           }
-          JI && KI("clickToPlay")
+          Pw && Aw("clickToPlay")
         },
-        bI = new MutationObserver(VI);
-      CI(xI);
-      for (const pI of xI.querySelectorAll("iframe")) AI(pI);
-      MI++, xI.classList.add(mI);
-      const WI = setInterval((() => {
-        if (VI(bI.takeRecords()), !ZI) {
-          for (const II of xI.querySelectorAll("iframe")) AI(II);
-          if ((0, pI.e)(xI)) KI("frame");
+        zw = new MutationObserver(Bw);
+      qw(tw);
+      for (const Fw of tw.querySelectorAll("iframe")) fw(Fw);
+      Lw++, tw.classList.add(uw);
+      const Yw = setInterval((() => {
+        if (Bw(zw.takeRecords()), !aw) {
+          for (const ww of tw.querySelectorAll("iframe")) fw(ww);
+          if ((0, Fw.e)(tw)) Aw("frame");
           else
-            for (const II of eI(xI))
-              if (II.autoplay ? cI.add(II) : cI.has(II) && yI.add(II), PI(II) && (DI(II) || yI.has(II) && !II.autoplay)) return void KI("video")
+            for (const ww of Qw(tw))
+              if (ww.autoplay ? dw.add(ww) : dw.has(ww) && lw.add(ww), hw(ww) && (Ew(ww) || lw.has(ww) && !ww.autoplay)) return void Aw("video")
         }
-      }), wI);
-      let GI = -1 / 0;
-      const jI = () => {
-          GI = Date.now()
+      }), ow);
+      let Sw = -1 / 0;
+      const iw = () => {
+          Sw = Date.now()
         },
-        oI = [window, ...window.visualViewport ? [window.visualViewport] : []];
-      for (const pI of oI) pI.addEventListener("resize", jI);
-      window.addEventListener("orientationchange", jI);
-      const fI = Date.now(),
-        sI = fI + JI + HI,
-        tI = () => {
-          const JI = GI + XI - Date.now();
-          JI > 0 && Date.now() < sI ? SI = setTimeout(tI, Math.min(JI, sI - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-fI)/1e3}s, letting it take clicks`), hI("bound"), II(!1))
+        kw = [window, ...window.visualViewport ? [window.visualViewport] : []];
+      for (const Fw of kw) Fw.addEventListener("resize", iw);
+      window.addEventListener("orientationchange", iw);
+      const xw = Date.now(),
+        Gw = xw + Pw + Ww,
+        vw = () => {
+          const Pw = Sw + gw - Date.now();
+          Pw > 0 && Date.now() < Gw ? Cw = setTimeout(vw, Math.min(Pw, Gw - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-xw)/1e3}s, letting it take clicks`), sw("bound"), ww(!1))
         };
-      let SI = setTimeout(tI, JI);
-      const TI = setTimeout((() => {
-        KI("ended")
-      }), Math.max(JI, iI));
+      let Cw = setTimeout(vw, Pw);
+      const yw = setTimeout((() => {
+        Aw("ended")
+      }), Math.max(Pw, Uw));
       return () => {
-        KI("ended")
+        Aw("ended")
       }
     }
   },
-  7698: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => gI,
-      f: () => mI,
-      i: () => pI
+  7622: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => pw,
+      g: () => uw,
+      j: () => Fw
     });
-    const pI = .05,
-      rI = .25;
+    const Fw = .05,
+      Dw = .25;
 
-    function mI(II, JI) {
-      const iI = Number.parseFloat(JI.getComputedStyle(II).opacity);
-      return Number.isNaN(iI) ? 1 : iI
+    function uw(ww, Pw) {
+      const Uw = Number.parseFloat(Pw.getComputedStyle(ww).opacity);
+      return Number.isNaN(Uw) ? 1 : Uw
     }
 
-    function EI(II, JI, iI) {
-      let pI = 1,
-        rI = II;
-      for (; null !== rI;) pI *= mI(rI, iI), rI = rI === JI ? null : rI.parentElement;
-      return pI
+    function jw(ww, Pw, Uw) {
+      let Fw = 1,
+        Dw = ww;
+      for (; null !== Dw;) Fw *= uw(Dw, Uw), Dw = Dw === Pw ? null : Dw.parentElement;
+      return Fw
     }
 
-    function gI(II) {
-      const JI = II.ownerDocument.defaultView;
-      if (null === JI) return !1;
-      const iI = JI.innerWidth * JI.innerHeight * rI;
-      for (const rI of II.querySelectorAll("iframe")) {
-        var mI;
-        if (!(rI.clientWidth * rI.clientHeight < iI || !1 === (null === (mI = rI.checkVisibility) || void 0 === mI ? void 0 : mI.call(rI, {
+    function pw(ww) {
+      const Pw = ww.ownerDocument.defaultView;
+      if (null === Pw) return !1;
+      const Uw = Pw.innerWidth * Pw.innerHeight * Dw;
+      for (const Dw of ww.querySelectorAll("iframe")) {
+        var uw;
+        if (!(Dw.clientWidth * Dw.clientHeight < Uw || !1 === (null === (uw = Dw.checkVisibility) || void 0 === uw ? void 0 : uw.call(Dw, {
             visibilityProperty: !0
-          }))) && EI(rI, II, JI) >= pI) return !0
+          }))) && jw(Dw, ww, Pw) >= Fw) return !0
       }
       return !1
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

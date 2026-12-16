@@ -1,331 +1,331 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var II = __webpack_require__.u,
-        JI = __webpack_require__.e,
-        iI = {},
-        pI = {};
-      __webpack_require__.u = function(JI) {
-        return II(JI) + (iI.hasOwnProperty(JI) ? "?" + iI[JI] : "")
-      }, __webpack_require__.e = function(rI) {
-        return JI(rI).catch((function(JI) {
-          var mI = pI.hasOwnProperty(rI) ? pI[rI] : 4;
-          if (mI < 1) {
-            var EI = II(rI);
-            if (JI.message = "Loading chunk " + rI + " failed after 4 retries.\n(" + EI + ")", JI.request = EI, iI[rI] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete pI[rI]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === JI.code) {
-              var gI = __webpack_require__.miniCssF(rI);
-              JI.message = JI.message.replace("Loading chunk", "Loading CSS chunk").replace(EI, gI), JI.request = gI, "function" === typeof reportError ? reportError(JI) : console.error(JI);
-              var wI = [];
-              return __webpack_require__.f.j(rI, wI), Promise.all(wI)
+      var ww = __webpack_require__.u,
+        Pw = __webpack_require__.e,
+        Uw = {},
+        Fw = {};
+      __webpack_require__.u = function(Pw) {
+        return ww(Pw) + (Uw.hasOwnProperty(Pw) ? "?" + Uw[Pw] : "")
+      }, __webpack_require__.e = function(Dw) {
+        return Pw(Dw).catch((function(Pw) {
+          var uw = Fw.hasOwnProperty(Dw) ? Fw[Dw] : 4;
+          if (uw < 1) {
+            var jw = ww(Dw);
+            if (Pw.message = "Loading chunk " + Dw + " failed after 4 retries.\n(" + jw + ")", Pw.request = jw, Uw[Dw] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete Fw[Dw]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === Pw.code) {
+              var pw = __webpack_require__.miniCssF(Dw);
+              Pw.message = Pw.message.replace("Loading chunk", "Loading CSS chunk").replace(jw, pw), Pw.request = pw, "function" === typeof reportError ? reportError(Pw) : console.error(Pw);
+              var ow = [];
+              return __webpack_require__.f.j(Dw, ow), Promise.all(ow)
             }
-            throw JI
+            throw Pw
           }
-          return new Promise((function(II) {
-            var JI = 4 - mI + 1;
+          return new Promise((function(ww) {
+            var Pw = 4 - uw + 1;
             setTimeout((function() {
-              var JI = "cache-bust=" + Date.now();
-              iI[rI] = JI, pI[rI] = mI - 1, II(__webpack_require__.e(rI))
-            }), function(II) {
-              return 500 * Math.pow(2, II)
-            }(JI))
+              var Pw = "cache-bust=" + Date.now();
+              Uw[Dw] = Pw, Fw[Dw] = uw - 1, ww(__webpack_require__.e(Dw))
+            }), function(ww) {
+              return 500 * Math.pow(2, ww)
+            }(Pw))
           }))
         }))
       }
     }
   })();
-  const II = Math.SQRT1_2,
-    JI = Math.SQRT1_2 / 2,
-    iI = Math.sqrt(3) / 2,
-    pI = 2 * II,
-    rI = 2 * JI + iI;
+  const ww = Math.SQRT1_2,
+    Pw = Math.SQRT1_2 / 2,
+    Uw = Math.sqrt(3) / 2,
+    Fw = 2 * ww,
+    Dw = 2 * Pw + Uw;
 
-  function mI(JI, iI) {
-    const pI = iI > 0 ? iI + 1 : 0,
-      mI = .6 * JI - iI / II;
-    return Math.max(0, Math.min(mI, (JI - 2 * pI) / rI))
+  function uw(Pw, Uw) {
+    const Fw = Uw > 0 ? Uw + 1 : 0,
+      uw = .6 * Pw - Uw / ww;
+    return Math.max(0, Math.min(uw, (Pw - 2 * Fw) / Dw))
   }
-  const EI = [15, 15, 15],
-    gI = {
+  const jw = [15, 15, 15],
+    pw = {
       top: 1,
       left: .85,
       right: .7
     };
 
-  function wI(II, JI, iI, EI) {
+  function ow(ww, Pw, Uw, jw) {
     const {
-      vertices: gI,
-      uvs: wI,
-      indices: MI,
-      shades: uI
-    } = II, kI = function(II, JI) {
-      const iI = mI(II, JI),
-        EI = pI * iI,
-        gI = rI * iI;
+      vertices: pw,
+      uvs: ow,
+      indices: Lw,
+      shades: Kw
+    } = ww, ew = function(ww, Pw) {
+      const Uw = uw(ww, Pw),
+        jw = Fw * Uw,
+        pw = Dw * Uw;
       return {
-        left: (II - EI) / 2,
-        top: (II - gI) / 2,
-        width: EI,
-        height: gI
+        left: (ww - jw) / 2,
+        top: (ww - pw) / 2,
+        width: jw,
+        height: pw
       }
-    }(iI, EI), eI = new Float32Array(gI.length);
-    for (let pI = 0; pI < gI.length; pI += 3) eI[pI] = kI.left + gI[pI] * kI.width, eI[pI + 1] = kI.top + gI[pI + 1] * kI.height, eI[pI + 2] = gI[pI + 2];
-    const PI = new Float32Array(iI * iI).fill(-1 / 0),
-      DI = new Uint8ClampedArray(iI * iI * 4),
-      LI = 255 * II.alphaCutoff;
-    for (let pI = 0; pI < MI.length; pI += 3) {
-      const [II, rI, mI] = [MI[pI], MI[pI + 1], MI[pI + 2]], [EI, gI, xI] = [3 * II, 3 * rI, 3 * mI], [kI, XI, HI, qI, hI, ZI] = [eI[EI], eI[EI + 1], eI[gI], eI[gI + 1], eI[xI], eI[xI + 1]], KI = (HI - kI) * (ZI - XI) - (hI - kI) * (qI - XI);
-      if (Math.abs(KI) < 1e-9) continue;
-      const yI = uI[pI / 3],
-        [cI, nI, CI, FI, NI, AI] = [wI[2 * II], wI[2 * II + 1], wI[2 * rI], wI[2 * rI + 1], wI[2 * mI], wI[2 * mI + 1]],
-        VI = Math.max(0, Math.floor(Math.min(kI, HI, hI))),
-        bI = Math.min(iI - 1, Math.ceil(Math.max(kI, HI, hI))),
-        WI = Math.max(0, Math.floor(Math.min(XI, qI, ZI))),
-        GI = Math.min(iI - 1, Math.ceil(Math.max(XI, qI, ZI)));
-      for (let pI = WI; pI <= GI; pI++)
-        for (let II = VI; II <= bI; II++) {
-          const [rI, mI] = [II + .5, pI + .5], wI = ((rI - kI) * (ZI - XI) - (hI - kI) * (mI - XI)) / KI, MI = ((HI - kI) * (mI - XI) - (rI - kI) * (qI - XI)) / KI, uI = 1 - wI - MI;
-          if (uI < 0 || wI < 0 || MI < 0) continue;
-          const VI = uI * eI[EI + 2] + wI * eI[gI + 2] + MI * eI[xI + 2],
-            bI = pI * iI + II;
-          if (VI <= PI[bI]) continue;
-          const WI = Math.max(0, Math.min(JI.width - 1, Math.floor((uI * cI + wI * CI + MI * NI) * JI.width))),
-            GI = 4 * (Math.max(0, Math.min(JI.height - 1, Math.floor((uI * nI + wI * FI + MI * AI) * JI.height))) * JI.width + WI);
-          JI.pixels[GI + 3] < LI || (PI[bI] = VI, DI[4 * bI] = JI.pixels[GI] * yI, DI[4 * bI + 1] = JI.pixels[GI + 1] * yI, DI[4 * bI + 2] = JI.pixels[GI + 2] * yI, DI[4 * bI + 3] = 255)
+    }(Uw, jw), Qw = new Float32Array(pw.length);
+    for (let Fw = 0; Fw < pw.length; Fw += 3) Qw[Fw] = ew.left + pw[Fw] * ew.width, Qw[Fw + 1] = ew.top + pw[Fw + 1] * ew.height, Qw[Fw + 2] = pw[Fw + 2];
+    const hw = new Float32Array(Uw * Uw).fill(-1 / 0),
+      Ew = new Uint8ClampedArray(Uw * Uw * 4),
+      Zw = 255 * ww.alphaCutoff;
+    for (let Fw = 0; Fw < Lw.length; Fw += 3) {
+      const [ww, Dw, uw] = [Lw[Fw], Lw[Fw + 1], Lw[Fw + 2]], [jw, pw, tw] = [3 * ww, 3 * Dw, 3 * uw], [ew, gw, Ww, nw, sw, aw] = [Qw[jw], Qw[jw + 1], Qw[pw], Qw[pw + 1], Qw[tw], Qw[tw + 1]], Aw = (Ww - ew) * (aw - gw) - (sw - ew) * (nw - gw);
+      if (Math.abs(Aw) < 1e-9) continue;
+      const lw = Kw[Fw / 3],
+        [dw, Hw, qw, Mw, mw, fw] = [ow[2 * ww], ow[2 * ww + 1], ow[2 * Dw], ow[2 * Dw + 1], ow[2 * uw], ow[2 * uw + 1]],
+        Bw = Math.max(0, Math.floor(Math.min(ew, Ww, sw))),
+        zw = Math.min(Uw - 1, Math.ceil(Math.max(ew, Ww, sw))),
+        Yw = Math.max(0, Math.floor(Math.min(gw, nw, aw))),
+        Sw = Math.min(Uw - 1, Math.ceil(Math.max(gw, nw, aw)));
+      for (let Fw = Yw; Fw <= Sw; Fw++)
+        for (let ww = Bw; ww <= zw; ww++) {
+          const [Dw, uw] = [ww + .5, Fw + .5], ow = ((Dw - ew) * (aw - gw) - (sw - ew) * (uw - gw)) / Aw, Lw = ((Ww - ew) * (uw - gw) - (Dw - ew) * (nw - gw)) / Aw, Kw = 1 - ow - Lw;
+          if (Kw < 0 || ow < 0 || Lw < 0) continue;
+          const Bw = Kw * Qw[jw + 2] + ow * Qw[pw + 2] + Lw * Qw[tw + 2],
+            zw = Fw * Uw + ww;
+          if (Bw <= hw[zw]) continue;
+          const Yw = Math.max(0, Math.min(Pw.width - 1, Math.floor((Kw * dw + ow * qw + Lw * mw) * Pw.width))),
+            Sw = 4 * (Math.max(0, Math.min(Pw.height - 1, Math.floor((Kw * Hw + ow * Mw + Lw * fw) * Pw.height))) * Pw.width + Yw);
+          Pw.pixels[Sw + 3] < Zw || (hw[zw] = Bw, Ew[4 * zw] = Pw.pixels[Sw] * lw, Ew[4 * zw + 1] = Pw.pixels[Sw + 1] * lw, Ew[4 * zw + 2] = Pw.pixels[Sw + 2] * lw, Ew[4 * zw + 3] = 255)
         }
     }
-    return xI(DI, iI, EI), DI
+    return tw(Ew, Uw, jw), Ew
   }
-  let MI = NaN,
-    uI = new Int32Array(0);
+  let Lw = NaN,
+    Kw = new Int32Array(0);
 
-  function xI(II, JI, iI) {
-    let pI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : JI => 0 !== II[4 * JI + 3];
-    const rI = new Uint8Array(JI * JI);
-    for (let EI = 0; EI < JI * JI; EI++) rI[EI] = pI(EI) ? 1 : 0;
-    const mI = (II, iI) => II >= 0 && iI >= 0 && II < JI && iI < JI && 0 === rI[iI * JI + II],
-      gI = new Float32Array(JI * JI).fill(1 / 0),
-      wI = function(II) {
-        if (II !== MI) {
-          const JI = Math.ceil(II + 1),
-            iI = [];
-          for (let pI = -JI; pI <= JI; pI++)
-            for (let rI = -JI; rI <= JI; rI++) {
-              const JI = rI * rI + pI * pI;
-              JI > 0 && JI < (II + 1) ** 2 && iI.push(rI, pI, JI)
+  function tw(ww, Pw, Uw) {
+    let Fw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Pw => 0 !== ww[4 * Pw + 3];
+    const Dw = new Uint8Array(Pw * Pw);
+    for (let jw = 0; jw < Pw * Pw; jw++) Dw[jw] = Fw(jw) ? 1 : 0;
+    const uw = (ww, Uw) => ww >= 0 && Uw >= 0 && ww < Pw && Uw < Pw && 0 === Dw[Uw * Pw + ww],
+      pw = new Float32Array(Pw * Pw).fill(1 / 0),
+      ow = function(ww) {
+        if (ww !== Lw) {
+          const Pw = Math.ceil(ww + 1),
+            Uw = [];
+          for (let Fw = -Pw; Fw <= Pw; Fw++)
+            for (let Dw = -Pw; Dw <= Pw; Dw++) {
+              const Pw = Dw * Dw + Fw * Fw;
+              Pw > 0 && Pw < (ww + 1) ** 2 && Uw.push(Dw, Fw, Pw)
             }
-          MI = II, uI = Int32Array.from(iI)
+          Lw = ww, Kw = Int32Array.from(Uw)
         }
-        return uI
-      }(iI);
-    for (let EI = 0; EI < JI; EI++)
-      for (let II = 0; II < JI; II++) {
-        if (1 === rI[EI * JI + II] && (mI(II - 1, EI) || mI(II + 1, EI) || mI(II, EI - 1) || mI(II, EI + 1)))
-          for (let iI = 0; iI < wI.length; iI += 3) {
-            const pI = II + wI[iI],
-              rI = EI + wI[iI + 1];
-            if (pI >= 0 && rI >= 0 && pI < JI && rI < JI) {
-              const II = rI * JI + pI;
-              gI[II] = Math.min(gI[II], wI[iI + 2])
+        return Kw
+      }(Uw);
+    for (let jw = 0; jw < Pw; jw++)
+      for (let ww = 0; ww < Pw; ww++) {
+        if (1 === Dw[jw * Pw + ww] && (uw(ww - 1, jw) || uw(ww + 1, jw) || uw(ww, jw - 1) || uw(ww, jw + 1)))
+          for (let Uw = 0; Uw < ow.length; Uw += 3) {
+            const Fw = ww + ow[Uw],
+              Dw = jw + ow[Uw + 1];
+            if (Fw >= 0 && Dw >= 0 && Fw < Pw && Dw < Pw) {
+              const ww = Dw * Pw + Fw;
+              pw[ww] = Math.min(pw[ww], ow[Uw + 2])
             }
           }
       }
-    for (let MI = 0; MI < JI * JI; MI++) 1 !== rI[MI] && gI[MI] !== 1 / 0 && (II.set(EI, 4 * MI), II[4 * MI + 3] = Math.round(255 * Math.min(1, iI + 1 - Math.sqrt(gI[MI]))))
+    for (let Lw = 0; Lw < Pw * Pw; Lw++) 1 !== Dw[Lw] && pw[Lw] !== 1 / 0 && (ww.set(jw, 4 * Lw), ww[4 * Lw + 3] = Math.round(255 * Math.min(1, Uw + 1 - Math.sqrt(pw[Lw]))))
   }
-  const kI = {
+  const ew = {
       boxes: [
         [0, 0, 0, 1, 1, 1]
       ],
       cropFaces: !1
     },
-    eI = {
+    Qw = {
       boxes: [
         [0, 0, 0, 1, .5, 1]
       ],
       cropFaces: !1
     },
-    PI = {
+    hw = {
       boxes: [
         [0, 0, 0, 1, .5, 1],
         [0, .5, 0, .5, 1, 1]
       ],
       cropFaces: !0
     };
-  const DI = 1e-6;
+  const Ew = 1e-6;
 
-  function LI(II, JI, iI, pI) {
+  function Zw(ww, Pw, Uw, Fw) {
     let {
-      origin: rI,
-      across: mI,
-      down: EI,
-      texture: gI,
-      rect: [wI, MI, uI, xI],
-      shade: kI
-    } = pI;
-    const eI = mI.x * EI.y - mI.y * EI.x;
-    if (Math.abs(eI) < 1e-9) return;
-    const PI = [rI.x, rI.x + mI.x, rI.x + EI.x, rI.x + mI.x + EI.x],
-      LI = [rI.y, rI.y + mI.y, rI.y + EI.y, rI.y + mI.y + EI.y],
-      XI = Math.max(0, Math.floor(Math.min(...PI))),
-      HI = Math.min(iI - 1, Math.ceil(Math.max(...PI))),
-      qI = Math.max(0, Math.floor(Math.min(...LI))),
-      hI = Math.min(iI - 1, Math.ceil(Math.max(...LI)));
-    for (let ZI = qI; ZI <= hI; ZI++)
-      for (let pI = XI; pI <= HI; pI++) {
-        const PI = pI + .5 - rI.x,
-          LI = ZI + .5 - rI.y,
-          XI = (PI * EI.y - LI * EI.x) / eI,
-          HI = (mI.x * LI - mI.y * PI) / eI;
-        if (XI < -DI || XI > 1 + DI || HI < -DI || HI > 1 + DI) continue;
-        const qI = ZI * iI + pI;
-        JI[qI] = 1;
-        const hI = wI + Math.min(Math.max(XI, 0), 1) * (uI - wI),
-          KI = MI + Math.min(Math.max(HI, 0), 1) * (xI - MI),
-          yI = Math.min(gI.width - 1, Math.floor(hI * gI.width)),
-          cI = 4 * (Math.min(gI.height - 1, Math.floor(KI * gI.height)) * gI.width + yI),
-          nI = gI.pixels[cI + 3] / 255;
-        if (0 === nI) continue;
-        const CI = 4 * qI,
-          FI = II[CI + 3] / 255 * (1 - nI),
-          NI = nI + FI;
-        for (let JI = 0; JI < 3; JI++) II[CI + JI] = (gI.pixels[cI + JI] * kI * nI + II[CI + JI] * FI) / NI;
-        II[CI + 3] = 255 * NI
+      origin: Dw,
+      across: uw,
+      down: jw,
+      texture: pw,
+      rect: [ow, Lw, Kw, tw],
+      shade: ew
+    } = Fw;
+    const Qw = uw.x * jw.y - uw.y * jw.x;
+    if (Math.abs(Qw) < 1e-9) return;
+    const hw = [Dw.x, Dw.x + uw.x, Dw.x + jw.x, Dw.x + uw.x + jw.x],
+      Zw = [Dw.y, Dw.y + uw.y, Dw.y + jw.y, Dw.y + uw.y + jw.y],
+      gw = Math.max(0, Math.floor(Math.min(...hw))),
+      Ww = Math.min(Uw - 1, Math.ceil(Math.max(...hw))),
+      nw = Math.max(0, Math.floor(Math.min(...Zw))),
+      sw = Math.min(Uw - 1, Math.ceil(Math.max(...Zw)));
+    for (let aw = nw; aw <= sw; aw++)
+      for (let Fw = gw; Fw <= Ww; Fw++) {
+        const hw = Fw + .5 - Dw.x,
+          Zw = aw + .5 - Dw.y,
+          gw = (hw * jw.y - Zw * jw.x) / Qw,
+          Ww = (uw.x * Zw - uw.y * hw) / Qw;
+        if (gw < -Ew || gw > 1 + Ew || Ww < -Ew || Ww > 1 + Ew) continue;
+        const nw = aw * Uw + Fw;
+        Pw[nw] = 1;
+        const sw = ow + Math.min(Math.max(gw, 0), 1) * (Kw - ow),
+          Aw = Lw + Math.min(Math.max(Ww, 0), 1) * (tw - Lw),
+          lw = Math.min(pw.width - 1, Math.floor(sw * pw.width)),
+          dw = 4 * (Math.min(pw.height - 1, Math.floor(Aw * pw.height)) * pw.width + lw),
+          Hw = pw.pixels[dw + 3] / 255;
+        if (0 === Hw) continue;
+        const qw = 4 * nw,
+          Mw = ww[qw + 3] / 255 * (1 - Hw),
+          mw = Hw + Mw;
+        for (let Pw = 0; Pw < 3; Pw++) ww[qw + Pw] = (pw.pixels[dw + Pw] * ew * Hw + ww[qw + Pw] * Mw) / mw;
+        ww[qw + 3] = 255 * mw
       }
   }
 
-  function XI(II, JI, iI) {
-    const pI = II.get(JI);
-    if (void 0 === pI) throw new Error(`no ${iI} was sent for ${JI.slice(0,100)}`);
-    return pI
+  function gw(ww, Pw, Uw) {
+    const Fw = ww.get(Pw);
+    if (void 0 === Fw) throw new Error(`no ${Uw} was sent for ${Pw.slice(0,100)}`);
+    return Fw
   }
-  const HI = {
-      pixelsOf(II) {
-        const JI = new OffscreenCanvas(II.width, II.height),
-          iI = JI.getContext("2d");
-        if (!iI) throw new Error("no 2D context");
-        return iI.drawImage(II, 0, 0), II.close(), {
-          width: JI.width,
-          height: JI.height,
-          pixels: iI.getImageData(0, 0, JI.width, JI.height).data
+  const Ww = {
+      pixelsOf(ww) {
+        const Pw = new OffscreenCanvas(ww.width, ww.height),
+          Uw = Pw.getContext("2d");
+        if (!Uw) throw new Error("no 2D context");
+        return Uw.drawImage(ww, 0, 0), ww.close(), {
+          width: Pw.width,
+          height: Pw.height,
+          pixels: Uw.getImageData(0, 0, Pw.width, Pw.height).data
         }
       },
-      async encode(II, JI) {
-        const iI = new OffscreenCanvas(JI, JI),
-          pI = iI.getContext("2d");
-        if (!pI) throw new Error("no 2D context");
-        pI.putImageData(new ImageData(II, JI, JI), 0, 0);
-        const rI = await iI.convertToBlob();
-        return new Promise(((II, JI) => {
-          const iI = new FileReader;
-          iI.onload = () => {
-            II(iI.result)
-          }, iI.onerror = () => {
-            var II;
-            JI(null !== (II = iI.error) && void 0 !== II ? II : new Error("the icon did not encode"))
-          }, iI.readAsDataURL(rI)
+      async encode(ww, Pw) {
+        const Uw = new OffscreenCanvas(Pw, Pw),
+          Fw = Uw.getContext("2d");
+        if (!Fw) throw new Error("no 2D context");
+        Fw.putImageData(new ImageData(ww, Pw, Pw), 0, 0);
+        const Dw = await Uw.convertToBlob();
+        return new Promise(((ww, Pw) => {
+          const Uw = new FileReader;
+          Uw.onload = () => {
+            ww(Uw.result)
+          }, Uw.onerror = () => {
+            var ww;
+            Pw(null !== (ww = Uw.error) && void 0 !== ww ? ww : new Error("the icon did not encode"))
+          }, Uw.readAsDataURL(Dw)
         }))
       }
     },
-    qI = globalThis.WorkerGlobalScope;
-  void 0 !== qI && globalThis instanceof qI && function(pI, rI) {
-    const EI = new Map,
-      MI = new Map,
-      uI = (II, JI, iI) => {
+    nw = globalThis.WorkerGlobalScope;
+  void 0 !== nw && globalThis instanceof nw && function(Fw, Dw) {
+    const jw = new Map,
+      Lw = new Map,
+      Kw = (ww, Pw, Uw) => {
         (async () => {
           try {
-            pI.postMessage({
+            Fw.postMessage({
               type: "drawn",
-              id: II,
-              url: await rI.encode(iI(), JI)
+              id: ww,
+              url: await Dw.encode(Uw(), Pw)
             })
-          } catch (mI) {
-            pI.postMessage({
+          } catch (uw) {
+            Fw.postMessage({
               type: "failed",
-              message: String(mI)
+              message: String(uw)
             })
           }
         })()
       };
-    pI.onmessage = pI => {
+    Fw.onmessage = Fw => {
       let {
-        data: DI
-      } = pI;
-      if ("texture" === DI.type) EI.set(DI.url, rI.pixelsOf(DI.bitmap));
-      else if ("model" === DI.type) MI.set(DI.name, {
-        geometry: DI.geometry,
-        texture: rI.pixelsOf(DI.bitmap)
+        data: Ew
+      } = Fw;
+      if ("texture" === Ew.type) jw.set(Ew.url, Dw.pixelsOf(Ew.bitmap));
+      else if ("model" === Ew.type) Lw.set(Ew.name, {
+        geometry: Ew.geometry,
+        texture: Dw.pixelsOf(Ew.bitmap)
       });
-      else if ("draw" === DI.type) {
+      else if ("draw" === Ew.type) {
         const {
-          id: pI,
-          top: rI,
-          left: wI,
-          right: MI,
-          itemType: HI,
-          size: qI,
-          outlineWidth: hI
-        } = DI;
-        uI(pI, qI, (() => function(pI, rI, EI, wI) {
-          const MI = mI(EI, wI),
-            uI = MI * II,
-            kI = MI * JI,
-            eI = MI * iI,
-            PI = Math.max(...rI.boxes.map((II => II[4]))),
-            DI = EI / 2,
-            XI = kI + (EI - kI - kI - PI * eI) / 2,
-            HI = (II, JI, iI) => ({
-              x: DI + (II - iI) * uI,
-              y: XI - kI + (II + iI) * kI + (PI - JI) * eI
+          id: Fw,
+          top: Dw,
+          left: ow,
+          right: Lw,
+          itemType: Ww,
+          size: nw,
+          outlineWidth: sw
+        } = Ew;
+        Kw(Fw, nw, (() => function(Fw, Dw, jw, ow) {
+          const Lw = uw(jw, ow),
+            Kw = Lw * ww,
+            ew = Lw * Pw,
+            Qw = Lw * Uw,
+            hw = Math.max(...Dw.boxes.map((ww => ww[4]))),
+            Ew = jw / 2,
+            gw = ew + (jw - ew - ew - hw * Qw) / 2,
+            Ww = (ww, Pw, Uw) => ({
+              x: Ew + (ww - Uw) * Kw,
+              y: gw - ew + (ww + Uw) * ew + (hw - Pw) * Qw
             }),
-            qI = (II, JI, iI, pI, mI, EI) => ({
-              origin: II,
+            nw = (ww, Pw, Uw, Fw, uw, jw) => ({
+              origin: ww,
               across: {
-                x: JI.x - II.x,
-                y: JI.y - II.y
+                x: Pw.x - ww.x,
+                y: Pw.y - ww.y
               },
               down: {
-                x: iI.x - II.x,
-                y: iI.y - II.y
+                x: Uw.x - ww.x,
+                y: Uw.y - ww.y
               },
-              texture: pI,
-              rect: rI.cropFaces ? mI : [0, 0, 1, 1],
-              shade: EI
+              texture: Fw,
+              rect: Dw.cropFaces ? uw : [0, 0, 1, 1],
+              shade: jw
             }),
-            hI = new Uint8ClampedArray(EI * EI * 4),
-            ZI = new Uint8Array(EI * EI),
-            KI = gI;
-          for (const [II, JI, iI, mI, gI, xI] of rI.boxes) {
-            const rI = qI(HI(mI, gI, xI), HI(mI, gI, iI), HI(mI, JI, xI), pI.right, [1 - xI, 1 - gI, 1 - iI, 1 - JI], KI.right),
-              wI = qI(HI(II, gI, xI), HI(mI, gI, xI), HI(II, JI, xI), pI.left, [II, 1 - gI, mI, 1 - JI], KI.left),
-              MI = qI(HI(II, gI, iI), HI(mI, gI, iI), HI(II, gI, xI), pI.top, [II, iI, mI, xI], KI.top);
-            for (const II of [rI, wI, MI]) LI(hI, ZI, EI, II)
+            sw = new Uint8ClampedArray(jw * jw * 4),
+            aw = new Uint8Array(jw * jw),
+            Aw = pw;
+          for (const [ww, Pw, Uw, uw, pw, tw] of Dw.boxes) {
+            const Dw = nw(Ww(uw, pw, tw), Ww(uw, pw, Uw), Ww(uw, Pw, tw), Fw.right, [1 - tw, 1 - pw, 1 - Uw, 1 - Pw], Aw.right),
+              ow = nw(Ww(ww, pw, tw), Ww(uw, pw, tw), Ww(ww, Pw, tw), Fw.left, [ww, 1 - pw, uw, 1 - Pw], Aw.left),
+              Lw = nw(Ww(ww, pw, Uw), Ww(uw, pw, Uw), Ww(ww, pw, tw), Fw.top, [ww, Uw, uw, tw], Aw.top);
+            for (const ww of [Dw, ow, Lw]) Zw(sw, aw, jw, ww)
           }
-          return xI(hI, EI, wI, (II => 1 === ZI[II])), hI
+          return tw(sw, jw, ow, (ww => 1 === aw[ww])), sw
         }({
-          top: XI(EI, rI, "texture"),
-          left: XI(EI, wI, "texture"),
-          right: XI(EI, MI, "texture")
-        }, function(II) {
-          return "SlabBlock" === II ? eI : "StairsBlock" === II ? PI : kI
-        }(HI), qI, hI)))
+          top: gw(jw, Dw, "texture"),
+          left: gw(jw, ow, "texture"),
+          right: gw(jw, Lw, "texture")
+        }, function(ww) {
+          return "SlabBlock" === ww ? Qw : "StairsBlock" === ww ? hw : ew
+        }(Ww), nw, sw)))
       } else {
         const {
-          id: II,
-          name: JI,
-          size: iI,
-          outlineWidth: pI
-        } = DI;
-        uI(II, iI, (() => {
+          id: ww,
+          name: Pw,
+          size: Uw,
+          outlineWidth: Fw
+        } = Ew;
+        Kw(ww, Uw, (() => {
           const {
-            geometry: II,
-            texture: rI
-          } = XI(MI, JI, "model");
-          return wI(II, rI, iI, pI)
+            geometry: ww,
+            texture: Dw
+          } = gw(Lw, Pw, "model");
+          return ow(ww, Dw, Uw, Fw)
         }))
       }
-    }, pI.postMessage({
+    }, Fw.postMessage({
       type: "started"
     })
-  }(globalThis, HI)
+  }(globalThis, Ww)
 })();

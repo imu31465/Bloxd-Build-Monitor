@@ -1,194 +1,194 @@
 export const id = 45;
 export const ids = [45];
 export const modules = {
-  38552: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => wI,
-      e: () => kI,
-      f: () => uI,
-      h: () => gI,
-      i: () => xI,
-      k: () => EI
+  38212: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => ow,
+      i: () => ew,
+      l: () => Kw,
+      p: () => pw,
+      q: () => tw,
+      u: () => jw
     });
-    var pI = iI(2421);
-    let rI = !1;
-    const mI = [];
+    var Fw = Uw(2360);
+    let Dw = !1;
+    const uw = [];
 
-    function EI(II) {
-      if (II !== rI) {
-        rI = II;
-        for (const II of mI) II()
+    function jw(ww) {
+      if (ww !== Dw) {
+        Dw = ww;
+        for (const ww of uw) ww()
       }
     }
 
-    function gI(II) {
-      mI.push(II)
+    function pw(ww) {
+      uw.push(ww)
     }
 
-    function wI() {
-      return rI
+    function ow() {
+      return Dw
     }
-    const MI = [];
+    const Lw = [];
 
-    function uI() {
-      for (const II of MI) II()
-    }
-
-    function xI(II) {
-      MI.push(II)
+    function Kw() {
+      for (const ww of Lw) ww()
     }
 
-    function kI() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
-      return rI || (0, pI.isTextEntry)(II)
+    function tw(ww) {
+      Lw.push(ww)
+    }
+
+    function ew() {
+      let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
+      return Dw || (0, Fw.isTextEntry)(ww)
     }
   },
-  12418: (II, JI, iI) => {
-    function pI(II, JI) {
-      return 0 === II.length ? 0 : II[Math.min(II.length - 1, Math.floor(JI * II.length))]
+  12205: (ww, Pw, Uw) => {
+    function Fw(ww, Pw) {
+      return 0 === ww.length ? 0 : ww[Math.min(ww.length - 1, Math.floor(Pw * ww.length))]
     }
 
-    function rI(II) {
-      return II.toFixed(1)
+    function Dw(ww) {
+      return ww.toFixed(1)
     }
-    iI.d(JI, {
-      c: () => rI,
-      f: () => pI
+    Uw.d(Pw, {
+      b: () => Dw,
+      e: () => Fw
     })
   },
-  38539: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      FIRST_SUMMARIES_FOR_MS: () => QI,
-      FIRST_SUMMARY_MS: () => RI,
-      FrameDebugLog: () => pJ,
-      OUTLIER_BURST: () => lI,
-      OUTLIER_MS: () => UI,
-      OUTLIER_REFILL_MS: () => vI,
-      SUMMARY_MS: () => YI,
-      startFrameDebug: () => mJ
+  38200: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      FIRST_SUMMARIES_FOR_MS: () => rw,
+      FIRST_SUMMARY_MS: () => Vw,
+      FrameDebugLog: () => DP,
+      OUTLIER_BURST: () => Xw,
+      OUTLIER_MS: () => Iw,
+      OUTLIER_REFILL_MS: () => Nw,
+      SUMMARY_MS: () => Jw,
+      startFrameDebug: () => jP
     });
-    var pI = iI(7864),
-      rI = iI(7850),
-      mI = iI(12418),
-      EI = iI(1746),
-      gI = iI(7713),
-      wI = iI(1441),
-      MI = iI(1429),
-      uI = iI(1761),
-      xI = iI(19),
-      kI = iI(38546);
-    const eI = 9e4;
+    var Fw = Uw(7782),
+      Dw = Uw(7767),
+      uw = Uw(12205),
+      jw = Uw(1691),
+      pw = Uw(7642),
+      ow = Uw(1409),
+      Lw = Uw(1392),
+      Kw = Uw(1710),
+      tw = Uw(25),
+      ew = Uw(38204);
+    const Qw = 9e4;
 
-    function PI(II) {
+    function hw(ww) {
       requestAnimationFrame((() => {
-        setTimeout(II, 0)
+        setTimeout(ww, 0)
       }))
     }
 
-    function DI(II) {
-      return performance.getEntriesByName(II, "mark").map((II => II.startTime))
+    function Ew(ww) {
+      return performance.getEntriesByName(ww, "mark").map((ww => ww.startTime))
     }
 
-    function LI(II) {
-      return function(II) {
-        if (II.length <= 70) return II;
-        const JI = Math.floor(33.5);
-        return `${II.slice(0,JI)}...${II.slice(II.length-(67-JI))}`
-      }(II.replace(/^https?:\/\//, ""))
+    function Zw(ww) {
+      return function(ww) {
+        if (ww.length <= 70) return ww;
+        const Pw = Math.floor(33.5);
+        return `${ww.slice(0,Pw)}...${ww.slice(ww.length-(67-Pw))}`
+      }(ww.replace(/^https?:\/\//, ""))
     }
 
-    function XI(II) {
+    function gw(ww) {
       return {
-        source: (0, uI.t)(II.sourceURL, 1 / 0),
-        invoker: (0, uI.l)(II.invoker, II.invokerType, 1 / 0)
+        source: (0, Kw.s)(ww.sourceURL, 1 / 0),
+        invoker: (0, Kw.k)(ww.invoker, ww.invokerType, 1 / 0)
       }
     }
 
-    function HI(II) {
+    function Ww(ww) {
       const {
-        source: JI,
-        invoker: iI
-      } = XI(II), pI = [II.invokerType || "-"];
-      iI !== JI && pI.push(LI(iI)), pI.push(`src ${""===JI?"-":LI(JI)}`), II.sourceCharPosition >= 0 && pI.push(`@${II.sourceCharPosition}`);
-      const rI = (0, uI.i)(II.sourceFunctionName).slice(0, 70);
-      return "" !== rI && pI.push(`fn ${rI}`), pI.join(" ")
+        source: Pw,
+        invoker: Uw
+      } = gw(ww), Fw = [ww.invokerType || "-"];
+      Uw !== Pw && Fw.push(Zw(Uw)), Fw.push(`src ${""===Pw?"-":Zw(Pw)}`), ww.sourceCharPosition >= 0 && Fw.push(`@${ww.sourceCharPosition}`);
+      const Dw = (0, Kw.g)(ww.sourceFunctionName).slice(0, 70);
+      return "" !== Dw && Fw.push(`fn ${Dw}`), Fw.join(" ")
     }
 
-    function qI(II) {
+    function nw(ww) {
       const {
-        source: JI,
-        invoker: iI
-      } = XI(II);
-      return [II.invokerType, iI, JI, II.sourceFunctionName, II.sourceCharPosition].join("\n")
+        source: Pw,
+        invoker: Uw
+      } = gw(ww);
+      return [ww.invokerType, Uw, Pw, ww.sourceFunctionName, ww.sourceCharPosition].join("\n")
     }
 
-    function hI(II, JI) {
-      const iI = JI.startTime + JI.duration;
-      return iI > II.joinMs && iI <= II.untilMs && (null === II.endedAtMs || JI.startTime <= II.endedAtMs)
+    function sw(ww, Pw) {
+      const Uw = Pw.startTime + Pw.duration;
+      return Uw > ww.joinMs && Uw <= ww.untilMs && (null === ww.endedAtMs || Pw.startTime <= ww.endedAtMs)
     }
-    class ZI {
-      constructor(II) {
-        var JI, iI;
-        this.deps = II, this.window = null, this.cutWindow = null, this.loggedWindow = null, this.lastOpenedJoinMs = -1, this.framesLogged = 0, this.droppedFrames = 0, this.marks = void 0, this.afterNextFrame = void 0, this.timedOut = () => {
-          const II = this.window;
-          if (null === II) return;
-          II.endedAtMs = performance.now();
-          const JI = () => {
-            this.window === II && this.close()
+    class aw {
+      constructor(ww) {
+        var Pw, Uw;
+        this.deps = ww, this.window = null, this.cutWindow = null, this.loggedWindow = null, this.lastOpenedJoinMs = -1, this.framesLogged = 0, this.droppedFrames = 0, this.marks = void 0, this.afterNextFrame = void 0, this.timedOut = () => {
+          const ww = this.window;
+          if (null === ww) return;
+          ww.endedAtMs = performance.now();
+          const Pw = () => {
+            this.window === ww && this.close()
           };
-          II.timer = setTimeout(JI, 15e3), this.afterNextFrame(JI)
-        }, this.marks = null !== (JI = II.marks) && void 0 !== JI ? JI : DI, this.afterNextFrame = null !== (iI = II.afterNextFrame) && void 0 !== iI ? iI : PI
+          ww.timer = setTimeout(Pw, 15e3), this.afterNextFrame(Pw)
+        }, this.marks = null !== (Pw = ww.marks) && void 0 !== Pw ? Pw : Ew, this.afterNextFrame = null !== (Uw = ww.afterNextFrame) && void 0 !== Uw ? Uw : hw
       }
-      onEntry(II) {
-        const JI = II.startTime + II.duration,
-          iI = this.window,
-          pI = this.cutWindow,
-          rI = this.loggedWindow;
-        if (null !== pI && hI(pI, II) ? this.addToWindow(pI, II) : null !== iI && hI(iI, II) ? this.addToWindow(iI, II) : null !== rI && hI(rI, II) && rI.lateFrames < 3 && (rI.lateFrames++, this.logLateFrame(rI, II)), Math.max(II.blockingDuration, (0, uI.r)(II)) < 1e3) return;
-        const mI = this.marks(kI.h)[0];
-        void 0 === mI || JI <= mI || (this.framesLogged >= 10 ? this.droppedFrames++ : (this.framesLogged++, this.logLongFrame(II)))
+      onEntry(ww) {
+        const Pw = ww.startTime + ww.duration,
+          Uw = this.window,
+          Fw = this.cutWindow,
+          Dw = this.loggedWindow;
+        if (null !== Fw && sw(Fw, ww) ? this.addToWindow(Fw, ww) : null !== Uw && sw(Uw, ww) ? this.addToWindow(Uw, ww) : null !== Dw && sw(Dw, ww) && Dw.lateFrames < 3 && (Dw.lateFrames++, this.logLateFrame(Dw, ww)), Math.max(ww.blockingDuration, (0, Kw.o)(ww)) < 1e3) return;
+        const uw = this.marks(ew.e)[0];
+        void 0 === uw || Pw <= uw || (this.framesLogged >= 10 ? this.droppedFrames++ : (this.framesLogged++, this.logLongFrame(ww)))
       }
       get dropped() {
         return this.droppedFrames
       }
-      joined(II) {
-        var JI;
-        const iI = null !== (JI = this.marks(kI.h).at(-1)) && void 0 !== JI ? JI : II;
-        if (iI === this.lastOpenedJoinMs) return;
-        const pI = this.window;
-        this.open(iI, II, !1), null !== pI && (clearTimeout(pI.timer), pI.untilMs = iI, this.cutWindow = pI, this.deps.drain(), this.cutWindow = null, this.logWindow(pI, "cut by join"))
+      joined(ww) {
+        var Pw;
+        const Uw = null !== (Pw = this.marks(ew.e).at(-1)) && void 0 !== Pw ? Pw : ww;
+        if (Uw === this.lastOpenedJoinMs) return;
+        const Fw = this.window;
+        this.open(Uw, ww, !1), null !== Fw && (clearTimeout(Fw.timer), Fw.untilMs = Uw, this.cutWindow = Fw, this.deps.drain(), this.cutWindow = null, this.logWindow(Fw, "cut by join"))
       }
-      playable(II) {
-        const JI = this.window;
-        if (null === JI || null !== JI.firstView || null !== JI.endedAtMs) return;
-        const iI = this.marks(kI.e).at(-1);
-        this.setFirstView(JI, void 0 !== iI && iI > JI.joinMs ? {
-          atMs: iI,
+      playable(ww) {
+        const Pw = this.window;
+        if (null === Pw || null !== Pw.firstView || null !== Pw.endedAtMs) return;
+        const Uw = this.marks(ew.c).at(-1);
+        this.setFirstView(Pw, void 0 !== Uw && Uw > Pw.joinMs ? {
+          atMs: Uw,
           anchor: "mark"
         } : {
-          atMs: II,
+          atMs: ww,
           anchor: "playable event"
-        }, II)
+        }, ww)
       }
-      lateStart(II) {
-        const JI = this.marks(kI.h).at(-1);
-        if (void 0 === JI || JI === this.lastOpenedJoinMs || II - JI >= eI) return;
-        const iI = this.open(JI, II, !0),
-          pI = this.marks(kI.e).at(-1);
-        void 0 !== pI && pI > JI && this.setFirstView(iI, {
-          atMs: pI,
+      lateStart(ww) {
+        const Pw = this.marks(ew.e).at(-1);
+        if (void 0 === Pw || Pw === this.lastOpenedJoinMs || ww - Pw >= Qw) return;
+        const Uw = this.open(Pw, ww, !0),
+          Fw = this.marks(ew.c).at(-1);
+        void 0 !== Fw && Fw > Pw && this.setFirstView(Uw, {
+          atMs: Fw,
           anchor: "mark"
-        }, II)
+        }, ww)
       }
       hide() {
-        const II = this.window;
-        null === II || II.hiddenLogged || (II.hiddenLogged = !0, this.deps.drain(), this.logWindow(II, "so far, tab hidden"))
+        const ww = this.window;
+        null === ww || ww.hiddenLogged || (ww.hiddenLogged = !0, this.deps.drain(), this.logWindow(ww, "so far, tab hidden"))
       }
-      open(II, JI, iI) {
-        this.lastOpenedJoinMs = II;
-        const pI = {
-          joinMs: II,
-          lateStart: iI,
+      open(ww, Pw, Uw) {
+        this.lastOpenedJoinMs = ww;
+        const Fw = {
+          joinMs: ww,
+          lateStart: Uw,
           firstView: null,
           frames: 0,
           durationMs: 0,
@@ -196,177 +196,177 @@ export const modules = {
           scriptMs: 0,
           keys: new Map,
           otherMs: 0,
-          timer: setTimeout(this.timedOut, Math.max(0, II + eI - JI)),
+          timer: setTimeout(this.timedOut, Math.max(0, ww + Qw - Pw)),
           hiddenLogged: !1,
           endedAtMs: null,
           untilMs: 1 / 0,
           lateFrames: 0
         };
-        return this.window = pI, pI
+        return this.window = Fw, Fw
       }
-      setFirstView(II, JI, iI) {
-        II.firstView = JI, clearTimeout(II.timer);
-        const pI = Math.min(JI.atMs + 2e4, II.joinMs + eI);
-        II.timer = setTimeout(this.timedOut, Math.max(0, pI - iI))
+      setFirstView(ww, Pw, Uw) {
+        ww.firstView = Pw, clearTimeout(ww.timer);
+        const Fw = Math.min(Pw.atMs + 2e4, ww.joinMs + Qw);
+        ww.timer = setTimeout(this.timedOut, Math.max(0, Fw - Uw))
       }
-      addToWindow(II, JI) {
-        II.frames++, II.durationMs += JI.duration, II.blockingMs += JI.blockingDuration, II.scriptMs += (0, uI.r)(JI);
-        for (const iI of JI.scripts) {
-          const JI = qI(iI),
-            pI = II.keys.get(JI);
-          void 0 !== pI ? (pI.ms += iI.duration, pI.count++) : II.keys.size < 64 ? II.keys.set(JI, {
-            ms: iI.duration,
+      addToWindow(ww, Pw) {
+        ww.frames++, ww.durationMs += Pw.duration, ww.blockingMs += Pw.blockingDuration, ww.scriptMs += (0, Kw.o)(Pw);
+        for (const Uw of Pw.scripts) {
+          const Pw = nw(Uw),
+            Fw = ww.keys.get(Pw);
+          void 0 !== Fw ? (Fw.ms += Uw.duration, Fw.count++) : ww.keys.size < 64 ? ww.keys.set(Pw, {
+            ms: Uw.duration,
             count: 1,
-            names: HI(iI)
-          }) : II.otherMs += iI.duration
+            names: Ww(Uw)
+          }) : ww.otherMs += Uw.duration
         }
       }
       close() {
         this.deps.drain();
-        const II = this.window;
-        null !== II && (this.window = null, clearTimeout(II.timer), this.logWindow(II, null), this.loggedWindow = II)
+        const ww = this.window;
+        null !== ww && (this.window = null, clearTimeout(ww.timer), this.logWindow(ww, null), this.loggedWindow = ww)
       }
-      logLateFrame(II, JI) {
-        this.deps.log(`join late frame (window from ${Math.round(II.joinMs)} ms): ${Math.round(JI.duration)} ms at ${Math.round(JI.startTime)} ms, blocking ${Math.round(JI.blockingDuration)}, script ${Math.round((0,uI.r)(JI))}`);
-        const iI = [...JI.scripts].sort(((II, JI) => JI.duration - II.duration))[0];
-        void 0 !== iI && this.deps.log(`join late s1 ${Math.round(iI.duration)} ms ${HI(iI)}`)
+      logLateFrame(ww, Pw) {
+        this.deps.log(`join late frame (window from ${Math.round(ww.joinMs)} ms): ${Math.round(Pw.duration)} ms at ${Math.round(Pw.startTime)} ms, blocking ${Math.round(Pw.blockingDuration)}, script ${Math.round((0,Kw.o)(Pw))}`);
+        const Uw = [...Pw.scripts].sort(((ww, Pw) => Pw.duration - ww.duration))[0];
+        void 0 !== Uw && this.deps.log(`join late s1 ${Math.round(Uw.duration)} ms ${Ww(Uw)}`)
       }
-      logWindow(II, JI) {
-        var iI;
-        const pI = null !== (iI = II.endedAtMs) && void 0 !== iI ? iI : performance.now(),
-          rI = [null === II.firstView ? "no first view yet" : `first view +${((II.firstView.atMs-II.joinMs)/1e3).toFixed(1)} s (${II.firstView.anchor})`, `window ${((pI-II.joinMs)/1e3).toFixed(1)} s`, `${II.frames} frames ${Math.round(II.durationMs)} ms, blocking ${Math.round(II.blockingMs)}, script ${Math.round(II.scriptMs)}`, `keys ${II.keys.size} (other ${Math.round(II.otherMs)} ms)`];
-        null !== JI && rI.push(JI), this.deps.log(`join loafs${II.lateStart?" (late start)":""}: ${rI.join(", ")}`);
-        [...II.keys.values()].sort(((II, JI) => JI.ms - II.ms)).slice(0, 5).forEach(((II, JI) => {
-          this.deps.log(`join s${JI+1} ${Math.round(II.ms)} ms x${II.count} ${II.names}`)
+      logWindow(ww, Pw) {
+        var Uw;
+        const Fw = null !== (Uw = ww.endedAtMs) && void 0 !== Uw ? Uw : performance.now(),
+          Dw = [null === ww.firstView ? "no first view yet" : `first view +${((ww.firstView.atMs-ww.joinMs)/1e3).toFixed(1)} s (${ww.firstView.anchor})`, `window ${((Fw-ww.joinMs)/1e3).toFixed(1)} s`, `${ww.frames} frames ${Math.round(ww.durationMs)} ms, blocking ${Math.round(ww.blockingMs)}, script ${Math.round(ww.scriptMs)}`, `keys ${ww.keys.size} (other ${Math.round(ww.otherMs)} ms)`];
+        null !== Pw && Dw.push(Pw), this.deps.log(`join loafs${ww.lateStart?" (late start)":""}: ${Dw.join(", ")}`);
+        [...ww.keys.values()].sort(((ww, Pw) => Pw.ms - ww.ms)).slice(0, 5).forEach(((ww, Pw) => {
+          this.deps.log(`join s${Pw+1} ${Math.round(ww.ms)} ms x${ww.count} ${ww.names}`)
         }))
       }
-      logLongFrame(II) {
-        const JI = II.startTime + II.duration,
-          iI = II.renderStart > 0 ? JI - II.renderStart : 0,
-          pI = II.styleAndLayoutStart > 0 ? JI - II.styleAndLayoutStart : 0;
-        this.deps.log(`loaf ${Math.round(II.duration)} ms at ${Math.round(II.startTime)} ms: blocking ${Math.round(II.blockingDuration)}, script ${Math.round((0,uI.r)(II))}, render ${Math.round(iI)}, style/layout ${Math.round(pI)}, ${II.scripts.length} scripts, menus ${this.deps.openMenus()}`);
-        [...II.scripts].sort(((II, JI) => JI.duration - II.duration)).slice(0, 3).forEach(((II, JI) => {
-          this.deps.log(`loaf s${JI+1} ${Math.round(II.duration)} ms forced ${Math.round(II.forcedStyleAndLayoutDuration)} ${HI(II)}`)
+      logLongFrame(ww) {
+        const Pw = ww.startTime + ww.duration,
+          Uw = ww.renderStart > 0 ? Pw - ww.renderStart : 0,
+          Fw = ww.styleAndLayoutStart > 0 ? Pw - ww.styleAndLayoutStart : 0;
+        this.deps.log(`loaf ${Math.round(ww.duration)} ms at ${Math.round(ww.startTime)} ms: blocking ${Math.round(ww.blockingDuration)}, script ${Math.round((0,Kw.o)(ww))}, render ${Math.round(Uw)}, style/layout ${Math.round(Fw)}, ${ww.scripts.length} scripts, menus ${this.deps.openMenus()}`);
+        [...ww.scripts].sort(((ww, Pw) => Pw.duration - ww.duration)).slice(0, 3).forEach(((ww, Pw) => {
+          this.deps.log(`loaf s${Pw+1} ${Math.round(ww.duration)} ms forced ${Math.round(ww.forcedStyleAndLayoutDuration)} ${Ww(ww)}`)
         }))
       }
     }
-    var KI = iI(1765);
-    class yI {
+    var Aw = Uw(1713);
+    class lw {
       constructor() {
-        this.kind = void 0, this.entries = new Float64Array(256), this.next = 0, this.size = 0, this.loafObserver = void 0, this.listener = null, this.onLongFrame = II => {
-          var JI;
-          const iI = II;
-          this.add(iI.startTime, iI.duration, iI.blockingDuration, (0, uI.r)(iI)), null === (JI = this.listener) || void 0 === JI || JI.call(this, iI)
-        }, this.onLongTask = II => {
-          this.add(II.startTime, II.duration, 0, 0)
-        }, this.loafObserver = (0, KI.d)("long-animation-frame", this.onLongFrame), null !== this.loafObserver ? this.kind = "loaf" : this.kind = null !== (0, KI.d)("longtask", this.onLongTask) ? "longtask" : null
+        this.kind = void 0, this.entries = new Float64Array(256), this.next = 0, this.size = 0, this.loafObserver = void 0, this.listener = null, this.onLongFrame = ww => {
+          var Pw;
+          const Uw = ww;
+          this.add(Uw.startTime, Uw.duration, Uw.blockingDuration, (0, Kw.o)(Uw)), null === (Pw = this.listener) || void 0 === Pw || Pw.call(this, Uw)
+        }, this.onLongTask = ww => {
+          this.add(ww.startTime, ww.duration, 0, 0)
+        }, this.loafObserver = (0, Aw.d)("long-animation-frame", this.onLongFrame), null !== this.loafObserver ? this.kind = "loaf" : this.kind = null !== (0, Aw.d)("longtask", this.onLongTask) ? "longtask" : null
       }
-      listen(II) {
-        this.listener = II
+      listen(ww) {
+        this.listener = ww
       }
       drain() {
-        var II;
-        null === (II = this.loafObserver) || void 0 === II || II.takeRecords().forEach(this.onLongFrame)
+        var ww;
+        null === (ww = this.loafObserver) || void 0 === ww || ww.takeRecords().forEach(this.onLongFrame)
       }
-      add(II, JI, iI, pI) {
-        this.entries.set([II, JI, iI, pI], 4 * this.next), this.next = (this.next + 1) % 64, this.size = Math.min(this.size + 1, 64)
+      add(ww, Pw, Uw, Fw) {
+        this.entries.set([ww, Pw, Uw, Fw], 4 * this.next), this.next = (this.next + 1) % 64, this.size = Math.min(this.size + 1, 64)
       }
-      describe(II, JI) {
+      describe(ww, Pw) {
         if (null === this.kind) return "long tasks n/a";
-        let iI = 0,
-          pI = 0,
-          rI = 0,
-          mI = 0;
-        for (let gI = 0; gI < this.size; gI++) {
-          const EI = 4 * gI,
-            wI = this.entries[EI] + this.entries[EI + 1];
-          wI > II && wI <= JI + 2 && (iI++, pI += this.entries[EI + 1], rI += this.entries[EI + 2], mI += this.entries[EI + 3])
+        let Uw = 0,
+          Fw = 0,
+          Dw = 0,
+          uw = 0;
+        for (let pw = 0; pw < this.size; pw++) {
+          const jw = 4 * pw,
+            ow = this.entries[jw] + this.entries[jw + 1];
+          ow > ww && ow <= Pw + 2 && (Uw++, Fw += this.entries[jw + 1], Dw += this.entries[jw + 2], uw += this.entries[jw + 3])
         }
-        const EI = "loaf" === this.kind && iI > 0 ? ` (blocking ${rI.toFixed(0)}, script ${mI.toFixed(0)})` : "";
-        return `${iI} ${this.kind} ${pI.toFixed(0)} ms${EI}`
+        const jw = "loaf" === this.kind && Uw > 0 ? ` (blocking ${Dw.toFixed(0)}, script ${uw.toFixed(0)})` : "";
+        return `${Uw} ${this.kind} ${Fw.toFixed(0)} ms${jw}`
       }
     }
-    var cI = iI(38549);
-    const nI = 1e4;
+    var dw = Uw(38206);
+    const Hw = 1e4;
 
-    function CI(II) {
-      return Math.round(II).toString()
+    function qw(ww) {
+      return Math.round(ww).toString()
     }
 
-    function FI(II, JI) {
-      return II < 0 ? "not yet" : II < JI ? "before the join" : `+${((II-JI)/1e3).toFixed(1)} s`
+    function Mw(ww, Pw) {
+      return ww < 0 ? "not yet" : ww < Pw ? "before the join" : `+${((ww-Pw)/1e3).toFixed(1)} s`
     }
-    let NI = !1,
-      AI = null;
+    let mw = !1,
+      fw = null;
 
-    function VI(II, JI, iI) {
-      (0, EI.k)("frame", function(II, JI, iI, pI, rI) {
-        const mI = iI.textureMs - JI.textureMs,
-          EI = iI.rasterMs - JI.rasterMs,
-          gI = iI.encodeMs - JI.encodeMs,
-          wI = iI.modelMs - JI.modelMs,
-          MI = iI.pageDraws - JI.pageDraws,
-          uI = iI.modelPageDraws - JI.modelPageDraws;
-        return `icons ${II} (${FI(rI,pI)}): page ${MI+uI} drawn (models ${uI}), ${CI(mI+EI+gI+wI)} ms main thread (textures ${CI(mI)}, raster ${CI(EI)}, encode ${CI(gI)}, models ${CI(wI)}), longest piece ${CI(iI.maxMs)} ms; worker ${iI.workerDraws-JI.workerDraws} drawn, asked ${FI(iI.workerAskedMs,pI)}, started ${FI(iI.workerStartedMs,pI)}`
-      }(II, JI, (0, cI.e)(), iI, performance.now()))
+    function Bw(ww, Pw, Uw) {
+      (0, jw.i)("frame", function(ww, Pw, Uw, Fw, Dw) {
+        const uw = Uw.textureMs - Pw.textureMs,
+          jw = Uw.rasterMs - Pw.rasterMs,
+          pw = Uw.encodeMs - Pw.encodeMs,
+          ow = Uw.modelMs - Pw.modelMs,
+          Lw = Uw.pageDraws - Pw.pageDraws,
+          Kw = Uw.modelPageDraws - Pw.modelPageDraws;
+        return `icons ${ww} (${Mw(Dw,Fw)}): page ${Lw+Kw} drawn (models ${Kw}), ${qw(uw+jw+pw+ow)} ms main thread (textures ${qw(uw)}, raster ${qw(jw)}, encode ${qw(pw)}, models ${qw(ow)}), longest piece ${qw(Uw.maxMs)} ms; worker ${Uw.workerDraws-Pw.workerDraws} drawn, asked ${Mw(Uw.workerAskedMs,Fw)}, started ${Mw(Uw.workerStartedMs,Fw)}`
+      }(ww, Pw, (0, dw.b)(), Uw, performance.now()))
     }
-    var bI = iI(12410),
-      WI = iI(38552);
-    const GI = 250,
-      jI = 40,
-      oI = 240,
-      fI = "ChatInput";
-    let sI = !1;
+    var zw = Uw(12195),
+      Yw = Uw(38212);
+    const Sw = 250,
+      iw = 40,
+      kw = 240,
+      xw = "ChatInput";
+    let Gw = !1;
 
-    function tI(II) {
-      let JI = 0;
-      return iI => {
-        JI >= II || (JI++, (0, EI.k)("frame", `${iI}${JI===II?" (last of these lines)":""}`))
+    function vw(ww) {
+      let Pw = 0;
+      return Uw => {
+        Pw >= ww || (Pw++, (0, jw.i)("frame", `${Uw}${Pw===ww?" (last of these lines)":""}`))
       }
     }
 
-    function SI() {
-      if (sI) return;
-      sI = !0;
-      const II = tI(jI),
-        JI = tI(jI),
-        iI = tI(oI);
-      let pI = 0,
-        rI = !1,
-        EI = 0,
-        gI = 0,
-        wI = 0,
-        MI = 0,
-        uI = null;
+    function Cw() {
+      if (Gw) return;
+      Gw = !0;
+      const ww = vw(iw),
+        Pw = vw(iw),
+        Uw = vw(kw);
+      let Fw = 0,
+        Dw = !1,
+        jw = 0,
+        pw = 0,
+        ow = 0,
+        Lw = 0,
+        Kw = null;
 
-      function xI() {
-        null !== uI && (clearTimeout(uI), uI = null), 0 !== wI && (iI(`chat keys ${wI} in ${(0,mI.c)(performance.now()-MI)} ms from ${(0,mI.c)(MI)} ms`), wI = 0, gI++)
+      function tw() {
+        null !== Kw && (clearTimeout(Kw), Kw = null), 0 !== ow && (Uw(`chat keys ${ow} in ${(0,uw.b)(performance.now()-Lw)} ms from ${(0,uw.b)(Lw)} ms`), ow = 0, pw++)
       }
 
-      function kI() {
-        let JI = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        pI = performance.now(), rI = !1, EI = 0, gI = 0, II(`chat ${JI?"already open":"opened"} at ${(0,mI.c)(pI)} ms`)
-      }(0, WI.h)((() => {
-        (0, WI.b)() ? kI(): function() {
-          xI();
-          const II = performance.now();
-          JI(`chat closed (${rI?"sent":"not sent"}) at ${(0,mI.c)(II)} ms: open ${(0,mI.c)(II-pI)} ms, ${EI} keys in ${gI} batches`)
+      function ew() {
+        let Pw = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        Fw = performance.now(), Dw = !1, jw = 0, pw = 0, ww(`chat ${Pw?"already open":"opened"} at ${(0,uw.b)(Fw)} ms`)
+      }(0, Yw.p)((() => {
+        (0, Yw.e)() ? ew(): function() {
+          tw();
+          const ww = performance.now();
+          Pw(`chat closed (${Dw?"sent":"not sent"}) at ${(0,uw.b)(ww)} ms: open ${(0,uw.b)(ww-Fw)} ms, ${jw} keys in ${pw} batches`)
         }()
-      })), (0, WI.i)((() => {
-        (0, WI.b)() && (rI = !0)
-      })), document.addEventListener("input", (II => {
-        (0, WI.b)() && II.target instanceof HTMLElement && II.target.classList.contains(fI) && (EI++, 0 === wI && (MI = performance.now(), uI = setTimeout(xI, GI)), wI++)
+      })), (0, Yw.q)((() => {
+        (0, Yw.e)() && (Dw = !0)
+      })), document.addEventListener("input", (ww => {
+        (0, Yw.e)() && ww.target instanceof HTMLElement && ww.target.classList.contains(xw) && (jw++, 0 === ow && (Lw = performance.now(), Kw = setTimeout(tw, Sw)), ow++)
       }), {
         capture: !0,
         passive: !0
-      }), (0, WI.b)() && kI(!0)
+      }), (0, Yw.e)() && ew(!0)
     }
-    var TI = iI(38559);
+    var yw = Uw(38221);
 
-    function dI(II, JI) {
-      return JI < 0 || II < JI ? II : II - JI
+    function Rw(ww, Pw) {
+      return Pw < 0 || ww < Pw ? ww : ww - Pw
     }
-    class aI {
+    class Ow {
       constructor() {
         this.source = null, this.now = {
           chunksReceived: -1,
@@ -386,15 +386,15 @@ export const modules = {
           jobsInFlight: -1,
           workersLive: -1,
           workersRetired: -1
-        }, this.lastMs = 0, this.hidden = new TI.c, this.hiddenBefore = {
+        }, this.lastMs = 0, this.hidden = new yw.e, this.hiddenBefore = {
           changes: 0,
           hiddenMs: 0
         }
       }
-      setSource(II) {
-        this.source = II
+      setSource(ww) {
+        this.source = ww
       }
-      start(II) {
+      start(ww) {
         this.before = {
           chunksReceived: -1,
           chunksCancelled: -1,
@@ -404,148 +404,148 @@ export const modules = {
           jobsInFlight: -1,
           workersLive: -1,
           workersRetired: -1
-        }, this.lastMs = II
+        }, this.lastMs = ww
       }
-      take(II) {
-        var JI;
-        const iI = [];
-        if (!0 === (null === (JI = this.source) || void 0 === JI ? void 0 : JI.call(this, this.now)) && (pI = this.now, rI = this.before, pI.chunksReceived !== rI.chunksReceived || pI.chunksCancelled !== rI.chunksCancelled || pI.chunksStored !== rI.chunksStored || pI.jobsSent !== rI.jobsSent || pI.jobsDone !== rI.jobsDone || pI.jobsInFlight !== rI.jobsInFlight || pI.workersLive !== rI.workersLive || pI.workersRetired !== rI.workersRetired)) {
-          iI.push(function(II, JI) {
-            const iI = [`chunks +${dI(II.chunksReceived,JI.chunksReceived)} got`, `+${dI(II.chunksCancelled,JI.chunksCancelled)} cancelled`];
-            II.chunksStored >= 0 && iI.push(`${II.chunksStored} stored`);
-            const pI = `jobs +${dI(II.jobsSent,JI.jobsSent)} sent, +${dI(II.jobsDone,JI.jobsDone)} done, ${II.jobsInFlight} in flight`;
-            return `${iI.join(", ")}; ${pI}; workers ${II.workersLive} live, ${II.workersRetired} retired`
+      take(ww) {
+        var Pw;
+        const Uw = [];
+        if (!0 === (null === (Pw = this.source) || void 0 === Pw ? void 0 : Pw.call(this, this.now)) && (Fw = this.now, Dw = this.before, Fw.chunksReceived !== Dw.chunksReceived || Fw.chunksCancelled !== Dw.chunksCancelled || Fw.chunksStored !== Dw.chunksStored || Fw.jobsSent !== Dw.jobsSent || Fw.jobsDone !== Dw.jobsDone || Fw.jobsInFlight !== Dw.jobsInFlight || Fw.workersLive !== Dw.workersLive || Fw.workersRetired !== Dw.workersRetired)) {
+          Uw.push(function(ww, Pw) {
+            const Uw = [`chunks +${Rw(ww.chunksReceived,Pw.chunksReceived)} got`, `+${Rw(ww.chunksCancelled,Pw.chunksCancelled)} cancelled`];
+            ww.chunksStored >= 0 && Uw.push(`${ww.chunksStored} stored`);
+            const Fw = `jobs +${Rw(ww.jobsSent,Pw.jobsSent)} sent, +${Rw(ww.jobsDone,Pw.jobsDone)} done, ${ww.jobsInFlight} in flight`;
+            return `${Uw.join(", ")}; ${Fw}; workers ${ww.workersLive} live, ${ww.workersRetired} retired`
           }(this.now, this.before));
-          const II = this.before;
-          this.before = this.now, this.now = II
+          const ww = this.before;
+          this.before = this.now, this.now = ww
         }
-        var pI, rI;
-        const mI = this.hidden.totals(II),
-          EI = mI.changes - this.hiddenBefore.changes,
-          gI = mI.hiddenMs - this.hiddenBefore.hiddenMs;
-        if ((EI > 0 || gI > 0) && (iI.push((0, TI.d)({
-            changes: EI,
-            hiddenMs: gI
-          })), this.hiddenBefore = mI), 0 === iI.length) return null;
-        const wI = `load ${Math.round((II-this.lastMs)/1e3)}s: ${iI.join("; ")}`;
-        return this.lastMs = II, wI
+        var Fw, Dw;
+        const uw = this.hidden.totals(ww),
+          jw = uw.changes - this.hiddenBefore.changes,
+          pw = uw.hiddenMs - this.hiddenBefore.hiddenMs;
+        if ((jw > 0 || pw > 0) && (Uw.push((0, yw.f)({
+            changes: jw,
+            hiddenMs: pw
+          })), this.hiddenBefore = uw), 0 === Uw.length) return null;
+        const ow = `load ${Math.round((ww-this.lastMs)/1e3)}s: ${Uw.join("; ")}`;
+        return this.lastMs = ww, ow
       }
     }
-    class OI {
+    class Tw {
       constructor() {
         this.count = 0, this.paced = 0, this.skipped = 0, this.run = 0, this.longest = 0, this.longestMs = 0, this.longestAhead = -1
       }
       drawn() {
         this.run = 0
       }
-      add(II, JI, iI) {
-        this.count++, "paced" === II ? this.paced++ : "skipped" === II && this.skipped++, this.run++, this.run > this.longest && (this.longest = this.run, this.longestMs = JI, this.longestAhead = iI)
+      add(ww, Pw, Uw) {
+        this.count++, "paced" === ww ? this.paced++ : "skipped" === ww && this.skipped++, this.run++, this.run > this.longest && (this.longest = this.run, this.longestMs = Pw, this.longestAhead = Uw)
       }
       describe() {
         if (0 === this.count) return "0 undrawn";
-        const II = this.count - this.paced - this.skipped;
-        return `${this.count} undrawn: ${this.paced} paced, ${this.skipped} skipped, ${II} other, longest ${this.longest} in ${(0,mI.c)(this.longestMs)} ms at ${this.longestAhead} ahead`
+        const ww = this.count - this.paced - this.skipped;
+        return `${this.count} undrawn: ${this.paced} paced, ${this.skipped} skipped, ${ww} other, longest ${this.longest} in ${(0,uw.b)(this.longestMs)} ms at ${this.longestAhead} ahead`
       }
       reset() {
         this.count = 0, this.paced = 0, this.skipped = 0, this.longest = 0, this.longestMs = 0, this.longestAhead = -1
       }
     }
-    const YI = 2e4,
-      RI = 5e3,
-      QI = 6e4,
-      UI = 250,
-      lI = 10,
-      vI = 6e4,
-      zI = 8192;
+    const Jw = 2e4,
+      Vw = 5e3,
+      rw = 6e4,
+      Iw = 250,
+      Xw = 10,
+      Nw = 6e4,
+      bw = 8192;
 
-    function BI(II) {
-      return II.mainMs = 0, II.renderMs = 0, II.ticks = 0, II.tickMs = 0, II.rafs = 0, II.pendingBefore = -1, II.pendingMax = -1, II.pendingAfter = -1, II
+    function wP(ww) {
+      return ww.mainMs = 0, ww.renderMs = 0, ww.ticks = 0, ww.tickMs = 0, ww.rafs = 0, ww.pendingBefore = -1, ww.pendingMax = -1, ww.pendingAfter = -1, ww
     }
 
-    function IJ() {
-      return BI({})
+    function PP() {
+      return wP({})
     }
-    class JJ {
+    class UP {
       constructor() {
-        this.intervals = new Float64Array(zI), this.totals = IJ(), this.frames = 0, this.slow = 0, this.maxMs = 0, this.undrawn = new OI, this.shown = 0, this.dropped = 0
+        this.intervals = new Float64Array(bw), this.totals = PP(), this.frames = 0, this.slow = 0, this.maxMs = 0, this.undrawn = new Tw, this.shown = 0, this.dropped = 0
       }
       reset() {
-        BI(this.totals), this.frames = 0, this.slow = 0, this.maxMs = 0, this.undrawn.reset(), this.shown = 0, this.dropped = 0
+        wP(this.totals), this.frames = 0, this.slow = 0, this.maxMs = 0, this.undrawn.reset(), this.shown = 0, this.dropped = 0
       }
     }
 
-    function iJ() {
-      var II, JI;
-      const iI = MI.b.stack();
-      return [null !== (II = null === (JI = (0, gI.g)(iI)) || void 0 === JI ? void 0 : JI.toLowerCase()) && void 0 !== II ? II : null, (0, wI.n)(iI)].filter((II => null !== II)).join("+") || "none"
+    function FP() {
+      var ww, Pw;
+      const Uw = Lw.b.stack();
+      return [null !== (ww = null === (Pw = (0, pw.f)(Uw)) || void 0 === Pw ? void 0 : Pw.toLowerCase()) && void 0 !== ww ? ww : null, (0, ow.n)(Uw)].filter((ww => null !== ww)).join("+") || "none"
     }
-    class pJ {
+    class DP {
       constructor() {
-        this.longTasks = new yI, this.loafScripts = function(II, JI) {
-          const iI = new ZI({
-            openMenus: JI,
-            log: II => {
-              (0, EI.k)("frame", II)
+        this.longTasks = new lw, this.loafScripts = function(ww, Pw) {
+          const Uw = new aw({
+            openMenus: Pw,
+            log: ww => {
+              (0, jw.i)("frame", ww)
             },
             drain: () => {
-              II.drain()
+              ww.drain()
             }
           });
-          return "loaf" !== II.kind || (II.listen((II => {
-            iI.onEntry(II)
-          })), xI.p.subscribe("gameJoined", (() => {
-            iI.joined(performance.now())
-          })), xI.p.subscribe("gamePlayable", (() => {
-            iI.playable(performance.now())
-          })), (0, EI.A)((() => {
-            iI.hide()
-          })), iI.lateStart(performance.now())), iI
-        }(this.longTasks, iJ), this.summary = new JJ, this.current = IJ(), this.lastDrawnStartMs = -1, this.lastPending = -1, this.ahead = -1, this.tokens = lI, this.lastRefillMs = performance.now(), this.waiting = [], this.outlierTimer = null, this.flushTimer = null, this.startedMs = 0, this.lastFlushMs = 0, this.loadLine = new aI, this.inGameSinceFlush = !1, this.visibilityChanged = () => {
+          return "loaf" !== ww.kind || (ww.listen((ww => {
+            Uw.onEntry(ww)
+          })), tw.l.subscribe("gameJoined", (() => {
+            Uw.joined(performance.now())
+          })), tw.l.subscribe("gamePlayable", (() => {
+            Uw.playable(performance.now())
+          })), (0, jw.x)((() => {
+            Uw.hide()
+          })), Uw.lateStart(performance.now())), Uw
+        }(this.longTasks, FP), this.summary = new UP, this.current = PP(), this.lastDrawnStartMs = -1, this.lastPending = -1, this.ahead = -1, this.tokens = Xw, this.lastRefillMs = performance.now(), this.waiting = [], this.outlierTimer = null, this.flushTimer = null, this.startedMs = 0, this.lastFlushMs = 0, this.loadLine = new Ow, this.inGameSinceFlush = !1, this.visibilityChanged = () => {
           this.restart(), this.loadLine.hidden.changed(performance.now())
         }, this.restart = () => {
           this.lastDrawnStartMs = -1
         }, this.animationFrame = () => {
           this.current.rafs++
-        }, this.wasmFrame = (II, JI, iI, rI, mI, EI) => {
-          this.ahead = II.headerWord(pI.I.Pacing) & pI.fb.AheadMask, this.frame(JI, iI, rI, mI, II.headerWord(pI.I.RenderUs) / 1e3, II.headerWord(pI.I.TicksRun), EI, II.headerWord(pI.I.RenderPending))
-        }, this.wasmPeekPaced = II => {
-          const JI = performance.now();
-          this.frame(JI, JI, "paced", II, 0, 0, 0, this.lastPending)
-        }, this.jsFrame = (II, JI, iI) => {
-          this.frame(II, JI, "drawn", iI, JI - II, 0, 0, -1)
-        }, this.jsTick = II => {
-          this.current.mainMs += II, this.current.ticks++, this.current.tickMs += II
+        }, this.wasmFrame = (ww, Pw, Uw, Dw, uw, jw) => {
+          this.ahead = ww.headerWord(Fw.J.Pacing) & Fw.hb.AheadMask, this.frame(Pw, Uw, Dw, uw, ww.headerWord(Fw.J.RenderUs) / 1e3, ww.headerWord(Fw.J.TicksRun), jw, ww.headerWord(Fw.J.RenderPending))
+        }, this.wasmPeekPaced = ww => {
+          const Pw = performance.now();
+          this.frame(Pw, Pw, "paced", ww, 0, 0, 0, this.lastPending)
+        }, this.jsFrame = (ww, Pw, Uw) => {
+          this.frame(ww, Pw, "drawn", Uw, Pw - ww, 0, 0, -1)
+        }, this.jsTick = ww => {
+          this.current.mainMs += ww, this.current.ticks++, this.current.tickMs += ww
         }, this.logOutliers = () => {
           this.outlierTimer = null;
-          const II = performance.now();
-          let JI = 0;
-          for (const iI of this.waiting) {
-            if (iI.dueMs > II) {
-              this.waiting[JI++] = iI;
+          const ww = performance.now();
+          let Pw = 0;
+          for (const Uw of this.waiting) {
+            if (Uw.dueMs > ww) {
+              this.waiting[Pw++] = Uw;
               continue
             }
-            const pI = [`long frame ${(0,mI.c)(iI.intervalMs)} ms ending at ${(0,mI.c)(iI.endMs)} ms: main ${(0,mI.c)(iI.mainMs)} (render ${(0,mI.c)(iI.renderMs)}, ${iI.ticks} ticks ${(0,mI.c)(iI.tickMs)}), outside ${(0,mI.c)(iI.intervalMs-iI.mainMs)}`, `${iI.rafs} rafs`];
-            iI.pendingBefore >= 0 && pI.push(`pending ${iI.pendingBefore} -> ${iI.pendingAfter} (max ${iI.pendingMax})`), pI.push(this.longTasks.describe(iI.endMs - iI.intervalMs, iI.endMs)), (0, EI.k)("frame", pI.join("; "))
+            const Fw = [`long frame ${(0,uw.b)(Uw.intervalMs)} ms ending at ${(0,uw.b)(Uw.endMs)} ms: main ${(0,uw.b)(Uw.mainMs)} (render ${(0,uw.b)(Uw.renderMs)}, ${Uw.ticks} ticks ${(0,uw.b)(Uw.tickMs)}), outside ${(0,uw.b)(Uw.intervalMs-Uw.mainMs)}`, `${Uw.rafs} rafs`];
+            Uw.pendingBefore >= 0 && Fw.push(`pending ${Uw.pendingBefore} -> ${Uw.pendingAfter} (max ${Uw.pendingMax})`), Fw.push(this.longTasks.describe(Uw.endMs - Uw.intervalMs, Uw.endMs)), (0, jw.i)("frame", Fw.join("; "))
           }
-          this.waiting.length = JI, JI > 0 && (this.outlierTimer = setTimeout(this.logOutliers, this.waiting[0].dueMs - II))
+          this.waiting.length = Pw, Pw > 0 && (this.outlierTimer = setTimeout(this.logOutliers, this.waiting[0].dueMs - ww))
         }, this.flush = () => {
           this.flushTimer = null;
-          const II = performance.now(),
-            JI = Math.round((II - this.lastFlushMs) / 1e3);
-          this.lastFlushMs = II, this.scheduleFlush();
-          if (this.logSummary(JI) || this.inGameSinceFlush) {
-            const JI = this.loadLine.take(II);
-            null !== JI && (0, EI.k)("frame", JI)
+          const ww = performance.now(),
+            Pw = Math.round((ww - this.lastFlushMs) / 1e3);
+          this.lastFlushMs = ww, this.scheduleFlush();
+          if (this.logSummary(Pw) || this.inGameSinceFlush) {
+            const Pw = this.loadLine.take(ww);
+            null !== Pw && (0, jw.i)("frame", Pw)
           }
           this.inGameSinceFlush = !1, this.summary.reset()
         }, document.addEventListener("visibilitychange", this.visibilityChanged)
       }
-      start(II, JI) {
-        var iI;
-        this.restart(), this.startedMs = performance.now(), this.lastFlushMs = this.startedMs, this.loadLine.start(this.startedMs), this.scheduleFlush(), (0, EI.k)("frame", `start: ${II} client, ${JI}, dpr ${window.devicePixelRatio}, long tasks ${null!==(iI=this.longTasks.kind)&&void 0!==iI?iI:"n/a"}; a summary each ${YI/1e3} s in game (${RI/1e3} s for the first ${QI/1e3} s), outliers over ${UI} ms`)
+      start(ww, Pw) {
+        var Uw;
+        this.restart(), this.startedMs = performance.now(), this.lastFlushMs = this.startedMs, this.loadLine.start(this.startedMs), this.scheduleFlush(), (0, jw.i)("frame", `start: ${ww} client, ${Pw}, dpr ${window.devicePixelRatio}, long tasks ${null!==(Uw=this.longTasks.kind)&&void 0!==Uw?Uw:"n/a"}; a summary each ${Jw/1e3} s in game (${Vw/1e3} s for the first ${rw/1e3} s), outliers over ${Iw} ms`)
       }
-      setLoadCounts(II) {
-        this.loadLine.setSource(II)
+      setLoadCounts(ww) {
+        this.loadLine.setSource(ww)
       }
       joined() {
         this.startedMs = performance.now(), this.scheduleFlush()
@@ -555,328 +555,328 @@ export const modules = {
       }
       scheduleFlush() {
         null !== this.flushTimer && clearTimeout(this.flushTimer);
-        const II = performance.now() - this.startedMs < QI;
-        this.flushTimer = setTimeout(this.flush, II ? RI : YI)
+        const ww = performance.now() - this.startedMs < rw;
+        this.flushTimer = setTimeout(this.flush, ww ? Vw : Jw)
       }
-      frame(II, JI, iI, pI, mI, EI, gI, wI) {
-        if (!pI) return this.restart(), void(this.lastPending = wI);
-        const MI = this.current;
-        (0, rI.d)(iI) ? (this.lastDrawnStartMs >= 0 && (MI.pendingAfter = this.lastPending, this.closeInterval(II - this.lastDrawnStartMs, II)), this.lastDrawnStartMs = II, BI(MI).pendingBefore = this.lastPending, this.summary.undrawn.drawn()) : this.lastDrawnStartMs >= 0 && this.summary.undrawn.add(iI, JI - this.lastDrawnStartMs, this.ahead), MI.mainMs += JI - II, MI.renderMs += mI, MI.ticks += EI, MI.tickMs += gI, MI.pendingMax = Math.max(MI.pendingMax, wI), this.lastPending = wI, this.summary.totals.pendingMax = Math.max(this.summary.totals.pendingMax, wI)
+      frame(ww, Pw, Uw, Fw, uw, jw, pw, ow) {
+        if (!Fw) return this.restart(), void(this.lastPending = ow);
+        const Lw = this.current;
+        (0, Dw.e)(Uw) ? (this.lastDrawnStartMs >= 0 && (Lw.pendingAfter = this.lastPending, this.closeInterval(ww - this.lastDrawnStartMs, ww)), this.lastDrawnStartMs = ww, wP(Lw).pendingBefore = this.lastPending, this.summary.undrawn.drawn()) : this.lastDrawnStartMs >= 0 && this.summary.undrawn.add(Uw, Pw - this.lastDrawnStartMs, this.ahead), Lw.mainMs += Pw - ww, Lw.renderMs += uw, Lw.ticks += jw, Lw.tickMs += pw, Lw.pendingMax = Math.max(Lw.pendingMax, ow), this.lastPending = ow, this.summary.totals.pendingMax = Math.max(this.summary.totals.pendingMax, ow)
       }
-      closeInterval(II, JI) {
-        const iI = this.summary,
-          pI = this.current;
-        iI.frames < zI && (iI.intervals[iI.frames] = II), iI.frames++, iI.maxMs = Math.max(iI.maxMs, II), (0, bI.t)(II);
-        const rI = iI.totals;
-        rI.mainMs += pI.mainMs, rI.renderMs += pI.renderMs, rI.ticks += pI.ticks, rI.tickMs += pI.tickMs, rI.rafs += pI.rafs, II > 50 && iI.slow++, II > UI && this.outlier(II, JI)
+      closeInterval(ww, Pw) {
+        const Uw = this.summary,
+          Fw = this.current;
+        Uw.frames < bw && (Uw.intervals[Uw.frames] = ww), Uw.frames++, Uw.maxMs = Math.max(Uw.maxMs, ww), (0, zw.x)(ww);
+        const Dw = Uw.totals;
+        Dw.mainMs += Fw.mainMs, Dw.renderMs += Fw.renderMs, Dw.ticks += Fw.ticks, Dw.tickMs += Fw.tickMs, Dw.rafs += Fw.rafs, ww > 50 && Uw.slow++, ww > Iw && this.outlier(ww, Pw)
       }
-      outlier(II, JI) {
-        const iI = Math.floor((JI - this.lastRefillMs) / vI);
-        iI > 0 && (this.tokens = Math.min(lI, this.tokens + iI), this.lastRefillMs += iI * vI), 0 !== this.tokens ? (this.tokens--, this.summary.shown++, this.waiting.push({
+      outlier(ww, Pw) {
+        const Uw = Math.floor((Pw - this.lastRefillMs) / Nw);
+        Uw > 0 && (this.tokens = Math.min(Xw, this.tokens + Uw), this.lastRefillMs += Uw * Nw), 0 !== this.tokens ? (this.tokens--, this.summary.shown++, this.waiting.push({
           ...this.current,
-          endMs: JI,
-          intervalMs: II,
+          endMs: Pw,
+          intervalMs: ww,
           dueMs: performance.now() + 1e3
         }), this.outlierTimer ??= setTimeout(this.logOutliers, 1e3)) : this.summary.dropped++
       }
-      logSummary(II) {
-        const JI = this.summary,
-          iI = JI.totals;
-        if (0 === JI.frames) return JI.undrawn.count > 0 && (0, EI.k)("frame", `${II}s: no frames drawn, ${JI.undrawn.describe()}; pending max ${iI.pendingMax}`), JI.undrawn.count > 0;
-        const pI = JI.intervals.subarray(0, Math.min(JI.frames, zI)).sort(),
-          rI = [`${JI.frames} frames, median ${(0,mI.c)((0,mI.f)(pI,.5))} p95 ${(0,mI.c)((0,mI.f)(pI,.95))} max ${(0,mI.c)(JI.maxMs)} ms, ${JI.slow} over 50, ${JI.shown+JI.dropped} over ${UI}`, `${iI.rafs} rafs, ${JI.undrawn.describe()}`, `main ${(0,mI.c)(iI.mainMs)} ms (render ${(0,mI.c)(iI.renderMs)}, ${iI.ticks} ticks ${(0,mI.c)(iI.tickMs)})`];
-        return iI.pendingMax >= 0 && rI.push(`pending max ${iI.pendingMax}`), this.ahead >= 0 && rI.push(`${this.ahead} frames ahead`), rI.push(`outliers ${JI.shown} logged, ${JI.dropped} dropped`), this.loafScripts.dropped > 0 && rI.push(`loaf lines dropped ${this.loafScripts.dropped}`), (0, EI.k)("frame", `${II}s: ${rI.join("; ")}`), !0
+      logSummary(ww) {
+        const Pw = this.summary,
+          Uw = Pw.totals;
+        if (0 === Pw.frames) return Pw.undrawn.count > 0 && (0, jw.i)("frame", `${ww}s: no frames drawn, ${Pw.undrawn.describe()}; pending max ${Uw.pendingMax}`), Pw.undrawn.count > 0;
+        const Fw = Pw.intervals.subarray(0, Math.min(Pw.frames, bw)).sort(),
+          Dw = [`${Pw.frames} frames, median ${(0,uw.b)((0,uw.e)(Fw,.5))} p95 ${(0,uw.b)((0,uw.e)(Fw,.95))} max ${(0,uw.b)(Pw.maxMs)} ms, ${Pw.slow} over 50, ${Pw.shown+Pw.dropped} over ${Iw}`, `${Uw.rafs} rafs, ${Pw.undrawn.describe()}`, `main ${(0,uw.b)(Uw.mainMs)} ms (render ${(0,uw.b)(Uw.renderMs)}, ${Uw.ticks} ticks ${(0,uw.b)(Uw.tickMs)})`];
+        return Uw.pendingMax >= 0 && Dw.push(`pending max ${Uw.pendingMax}`), this.ahead >= 0 && Dw.push(`${this.ahead} frames ahead`), Dw.push(`outliers ${Pw.shown} logged, ${Pw.dropped} dropped`), this.loafScripts.dropped > 0 && Dw.push(`loaf lines dropped ${this.loafScripts.dropped}`), (0, jw.i)("frame", `${ww}s: ${Dw.join("; ")}`), !0
       }
     }
-    let rJ = null;
+    let uP = null;
 
-    function mJ(II, JI) {
-      return rJ ??= new pJ, (0, bI.I)(JI.split(",", 1)[0]), NI || (NI = !0, xI.p.subscribe("gameJoined", (() => {
-        null !== AI && (clearTimeout(AI), AI = null)
-      })), xI.p.subscribe("gamePlayable", (() => {
-        const II = (0, cI.f)();
-        null !== II ? (VI("at playable", II.atJoin, II.joinedMs), AI = setTimeout((() => {
-          AI = null, VI(nI / 1e3 + " s after playable", II.atJoin, II.joinedMs)
-        }), nI)) : (0, EI.k)("frame", "icons at playable: no join noted (blockIconTimings.ts loaded after the join)")
-      }))), (0, bI.M)(), SI(), rJ.start(II, JI), rJ
+    function jP(ww, Pw) {
+      return uP ??= new DP, (0, zw.J)(Pw.split(",", 1)[0]), mw || (mw = !0, tw.l.subscribe("gameJoined", (() => {
+        null !== fw && (clearTimeout(fw), fw = null)
+      })), tw.l.subscribe("gamePlayable", (() => {
+        const ww = (0, dw.d)();
+        null !== ww ? (Bw("at playable", ww.atJoin, ww.joinedMs), fw = setTimeout((() => {
+          fw = null, Bw(Hw / 1e3 + " s after playable", ww.atJoin, ww.joinedMs)
+        }), Hw)) : (0, jw.i)("frame", "icons at playable: no join noted (blockIconTimings.ts loaded after the join)")
+      }))), (0, zw.N)(), Cw(), uP.start(ww, Pw), uP
     }
   },
-  12410: (II, JI, iI) => {
-    iI.d(JI, {
-      A: () => qI,
-      E: () => PI,
-      I: () => AI,
-      M: () => eI,
-      b: () => LI,
-      d: () => DI,
-      e: () => hI,
-      h: () => jI,
-      l: () => XI,
-      m: () => bI,
-      q: () => GI,
-      t: () => cI,
-      w: () => HI
+  12195: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      A: () => Ww,
+      D: () => nw,
+      H: () => hw,
+      J: () => fw,
+      N: () => Qw,
+      e: () => Zw,
+      h: () => Ew,
+      l: () => sw,
+      o: () => iw,
+      p: () => gw,
+      r: () => zw,
+      u: () => Sw,
+      x: () => dw
     });
-    var pI = iI(19),
-      rI = iI(12414),
-      mI = iI(12418),
-      EI = iI(1746);
-    const gI = 40;
-    let wI = !1,
-      MI = null,
-      uI = null,
-      xI = 0;
+    var Fw = Uw(25),
+      Dw = Uw(12199),
+      uw = Uw(12205),
+      jw = Uw(1691);
+    const pw = 40;
+    let ow = !1,
+      Lw = null,
+      Kw = null,
+      tw = 0;
 
-    function kI() {
-      let II = 0;
-      return JI => {
-        II >= gI || (II++, (0, EI.k)("frame", `${JI} at ${(0,mI.c)(performance.now())} ms${II===gI?" (last of these lines)":""}`))
+    function ew() {
+      let ww = 0;
+      return Pw => {
+        ww >= pw || (ww++, (0, jw.i)("frame", `${Pw} at ${(0,uw.b)(performance.now())} ms${ww===pw?" (last of these lines)":""}`))
       }
     }
 
-    function eI() {
-      if (xI = 0, wI) return;
-      wI = !0, document.hidden && (MI = performance.now()), document.addEventListener("visibilitychange", (() => {
-        document.hidden ? (MI = performance.now(), uI = null) : uI = performance.now()
+    function Qw() {
+      if (tw = 0, ow) return;
+      ow = !0, document.hidden && (Lw = performance.now()), document.addEventListener("visibilitychange", (() => {
+        document.hidden ? (Lw = performance.now(), Kw = null) : Kw = performance.now()
       }));
-      const II = kI();
-      pI.p.subscribe("cameraZoomSet", (JI => {
-        0 === xI && JI > 0 ? II(`zoom left first person (to ${JI.toFixed(1)})`) : xI > 0 && 0 === JI && II("zoom back to first person"), xI = JI
+      const ww = ew();
+      Fw.l.subscribe("cameraZoomSet", (Pw => {
+        0 === tw && Pw > 0 ? ww(`zoom left first person (to ${Pw.toFixed(1)})`) : tw > 0 && 0 === Pw && ww("zoom back to first person"), tw = Pw
       }));
-      const JI = kI(),
-        iI = {
+      const Pw = ew(),
+        Uw = {
           requestEmoteWheelHoldOpen: "held key",
           requestToggleEmoteWheel: "toggle",
           requestEmoteWheelPadOpen: "pad",
           requestEmoteRepeatLast: "pad tap, or the last emote"
         };
-      for (const [rI, mI] of Object.entries(iI)) pI.p.subscribe(rI, (() => {
-        JI(`emote wheel asked for (${mI})`)
+      for (const [Dw, uw] of Object.entries(Uw)) Fw.l.subscribe(Dw, (() => {
+        Pw(`emote wheel asked for (${uw})`)
       }))
     }
 
-    function PI(II, JI, iI) {
-      (0, EI.r)("frame") && (0, EI.k)("frame", `${II} prewarm ${JI} after ${Math.round(iI)} ms, at ${(0,mI.c)(performance.now())} ms`)
+    function hw(ww, Pw, Uw) {
+      (0, jw.l)("frame") && (0, jw.i)("frame", `${ww} prewarm ${Pw} after ${Math.round(Uw)} ms, at ${(0,uw.b)(performance.now())} ms`)
     }
 
-    function DI(II, JI) {
-      (0, EI.r)("frame") && (0, EI.k)("frame", `chat effect prewarm scope ${II}, worn in the room: [${JI.join(", ")}], at ${(0,mI.c)(performance.now())} ms`)
+    function Ew(ww, Pw) {
+      (0, jw.l)("frame") && (0, jw.i)("frame", `chat effect prewarm scope ${ww}, worn in the room: [${Pw.join(", ")}], at ${(0,uw.b)(performance.now())} ms`)
     }
 
-    function LI(II, JI, iI) {
-      if ((0, EI.r)("frame")) {
-        const pI = "menu" === iI ? "for the menu's tiles" : "for a player present";
-        (0, EI.k)("frame", `chat effect prewarm drew ${II} ${pI} after ${Math.round(JI)} ms, at ${(0,mI.c)(performance.now())} ms`)
+    function Zw(ww, Pw, Uw) {
+      if ((0, jw.l)("frame")) {
+        const Fw = "menu" === Uw ? "for the menu's tiles" : "for a player present";
+        (0, jw.i)("frame", `chat effect prewarm drew ${ww} ${Fw} after ${Math.round(Pw)} ms, at ${(0,uw.b)(performance.now())} ms`)
       }
     }
 
-    function XI(II, JI, iI) {
-      (0, EI.r)("frame") && (0, EI.k)("frame", `emote wheel drawn closed (opacity ${iI}) ${II} after ${Math.round(JI)} ms, at ${(0,mI.c)(performance.now())} ms`)
+    function gw(ww, Pw, Uw) {
+      (0, jw.l)("frame") && (0, jw.i)("frame", `emote wheel drawn closed (opacity ${Uw}) ${ww} after ${Math.round(Pw)} ms, at ${(0,uw.b)(performance.now())} ms`)
     }
 
-    function HI(II, JI, iI) {
-      (0, EI.r)("frame") && (0, EI.k)("frame", `join wait prewarm ${II} ${JI} after ${Math.round(iI)} ms, at ${(0,mI.c)(performance.now())} ms`)
+    function Ww(ww, Pw, Uw) {
+      (0, jw.l)("frame") && (0, jw.i)("frame", `join wait prewarm ${ww} ${Pw} after ${Math.round(Uw)} ms, at ${(0,uw.b)(performance.now())} ms`)
     }
 
-    function qI(II) {
-      (0, EI.r)("frame") && (0, EI.k)("frame", `join wait prewarm off (${II}), at ${(0,mI.c)(performance.now())} ms`)
+    function nw(ww) {
+      (0, jw.l)("frame") && (0, jw.i)("frame", `join wait prewarm off (${ww}), at ${(0,uw.b)(performance.now())} ms`)
     }
 
-    function hI() {
-      (0, EI.r)("frame") && (0, EI.k)("frame", `emote wheel closed draw off (wheelClosedDraw=off), at ${(0,mI.c)(performance.now())} ms`)
+    function sw() {
+      (0, jw.l)("frame") && (0, jw.i)("frame", `emote wheel closed draw off (wheelClosedDraw=off), at ${(0,uw.b)(performance.now())} ms`)
     }
-    const ZI = 1e3,
-      KI = 5e3,
-      yI = {
+    const aw = 1e3,
+      Aw = 5e3,
+      lw = {
         watching: !1,
         longestMs: 0,
         frames: 0
       };
 
-    function cI(II) {
-      var JI;
-      yI.watching && (yI.frames++, yI.longestMs = Math.max(yI.longestMs, II), null !== (JI = FI) && void 0 !== JI && JI.tailOver && WI())
+    function dw(ww) {
+      var Pw;
+      lw.watching && (lw.frames++, lw.longestMs = Math.max(lw.longestMs, ww), null !== (Pw = Mw) && void 0 !== Pw && Pw.tailOver && Yw())
     }
-    let nI = "unknown",
-      CI = null,
-      FI = null,
-      NI = 0;
+    let Hw = "unknown",
+      qw = null,
+      Mw = null,
+      mw = 0;
 
-    function AI(II) {
-      nI = II
-    }
-
-    function VI(II) {
-      return II.join(",")
+    function fw(ww) {
+      Hw = ww
     }
 
-    function bI(II, JI) {
-      CI = {
+    function Bw(ww) {
+      return ww.join(",")
+    }
+
+    function zw(ww, Pw) {
+      qw = {
         atMs: performance.now(),
-        by: II,
-        slots: VI(JI)
+        by: ww,
+        slots: Bw(Pw)
       }
     }
 
-    function WI() {
-      var II;
-      const JI = FI;
-      if (null === JI) return;
-      FI = null, null !== JI.timer && clearTimeout(JI.timer);
+    function Yw() {
+      var ww;
+      const Pw = Mw;
+      if (null === Pw) return;
+      Mw = null, null !== Pw.timer && clearTimeout(Pw.timer);
       const {
-        longestMs: iI,
-        frames: pI
-      } = yI;
-      yI.watching = !1;
-      const rI = performance.now(),
-        wI = null !== (II = JI.closedMs) && void 0 !== II ? II : rI,
-        MI = `to ${Math.round(rI-wI)} ms after its close ${Math.round(wI-JI.openedMs)} ms in`,
-        uI = 0 === pI ? "no drawn frames counted" : `longest frame ${(0,mI.c)(iI)} ms of ${pI}`;
-      NI++, (0, EI.k)("frame", `${JI.text}; ${uI} ${MI}${NI===gI?" (last of these lines)":""}`)
+        longestMs: Uw,
+        frames: Fw
+      } = lw;
+      lw.watching = !1;
+      const Dw = performance.now(),
+        ow = null !== (ww = Pw.closedMs) && void 0 !== ww ? ww : Dw,
+        Lw = `to ${Math.round(Dw-ow)} ms after its close ${Math.round(ow-Pw.openedMs)} ms in`,
+        Kw = 0 === Fw ? "no drawn frames counted" : `longest frame ${(0,uw.b)(Uw)} ms of ${Fw}`;
+      mw++, (0, jw.i)("frame", `${Pw.text}; ${Kw} ${Lw}${mw===pw?" (last of these lines)":""}`)
     }
 
-    function GI(II, JI, iI) {
-      if (null !== FI && null === FI.closedMs) return;
-      if (WI(), !(0, EI.r)("frame") || NI >= gI) return;
-      const pI = performance.now(),
-        wI = (0, rI.d)(),
-        xI = [`emote wheel opened (${II}) at ${(0,mI.c)(pI)} ms`];
-      null === CI ? xI.push("never drawn before", null === wI ? "no render loss" : "a render loss before") : xI.push(`last drawn ${Math.round(pI-CI.atMs)} ms before (${CI.by})`, CI.slots === VI(JI) ? "slots same" : "slots changed", null !== wI && wI >= CI.atMs ? "a render loss since" : "no render loss since"), xI.push(iI ? "face drawn afresh" : "face same", function(II) {
-        return null === MI ? "page not hidden since the frame topic started" : null === uI ? `page hidden ${Math.round(II-MI)} ms before, not shown since` : `page last hidden ${Math.round(II-MI)} ms before (for ${Math.round(uI-MI)} ms)`
-      }(pI), `backend ${nI}`), FI = {
-        openedMs: pI,
+    function Sw(ww, Pw, Uw) {
+      if (null !== Mw && null === Mw.closedMs) return;
+      if (Yw(), !(0, jw.l)("frame") || mw >= pw) return;
+      const Fw = performance.now(),
+        ow = (0, Dw.c)(),
+        tw = [`emote wheel opened (${ww}) at ${(0,uw.b)(Fw)} ms`];
+      null === qw ? tw.push("never drawn before", null === ow ? "no render loss" : "a render loss before") : tw.push(`last drawn ${Math.round(Fw-qw.atMs)} ms before (${qw.by})`, qw.slots === Bw(Pw) ? "slots same" : "slots changed", null !== ow && ow >= qw.atMs ? "a render loss since" : "no render loss since"), tw.push(Uw ? "face drawn afresh" : "face same", function(ww) {
+        return null === Lw ? "page not hidden since the frame topic started" : null === Kw ? `page hidden ${Math.round(ww-Lw)} ms before, not shown since` : `page last hidden ${Math.round(ww-Lw)} ms before (for ${Math.round(Kw-Lw)} ms)`
+      }(Fw), `backend ${Hw}`), Mw = {
+        openedMs: Fw,
         closedMs: null,
         tailOver: !1,
-        text: xI.join(", "),
+        text: tw.join(", "),
         timer: null
-      }, yI.longestMs = 0, yI.frames = 0, yI.watching = !0
+      }, lw.longestMs = 0, lw.frames = 0, lw.watching = !0
     }
 
-    function jI(II) {
-      bI("open", II);
-      const JI = FI;
-      null !== JI && null === JI.closedMs && (JI.closedMs = performance.now(), JI.timer = setTimeout((() => {
-        JI.tailOver = !0, JI.timer = setTimeout(WI, KI)
-      }), ZI))
+    function iw(ww) {
+      zw("open", ww);
+      const Pw = Mw;
+      null !== Pw && null === Pw.closedMs && (Pw.closedMs = performance.now(), Pw.timer = setTimeout((() => {
+        Pw.tailOver = !0, Pw.timer = setTimeout(Yw, Aw)
+      }), aw))
     }
   },
-  7713: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => kI,
-      g: () => MI,
-      k: () => eI
+  7642: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => ew,
+      f: () => Lw,
+      i: () => Qw
     });
-    var pI = iI(2424),
-      rI = iI(1441);
-    const mI = 300,
-      EI = 2e3,
-      gI = 500,
-      wI = 40;
+    var Fw = Uw(2368),
+      Dw = Uw(1409);
+    const uw = 300,
+      jw = 2e3,
+      pw = 500,
+      ow = 40;
 
-    function MI(II) {
-      const JI = II.findLast((II => "dialog" !== II.kind));
-      return void 0 === JI ? null : (0, rI.m)(JI)
+    function Lw(ww) {
+      const Pw = ww.findLast((ww => "dialog" !== ww.kind));
+      return void 0 === Pw ? null : (0, Dw.l)(Pw)
     }
 
-    function uI(II) {
-      const JI = (null !== II && void 0 !== II ? II : "").trim().replace(/[\s=,:]+/g, ".").slice(0, wI);
-      return "" === JI ? "-" : JI
+    function Kw(ww) {
+      const Pw = (null !== ww && void 0 !== ww ? ww : "").trim().replace(/[\s=,:]+/g, ".").slice(0, ow);
+      return "" === Pw ? "-" : Pw
     }
 
-    function xI(II) {
-      return II ? "1" : "0"
+    function tw(ww) {
+      return ww ? "1" : "0"
     }
 
-    function kI(II) {
-      const JI = new Map;
-      let iI = 0,
-        pI = II.everythingMenu(),
-        rI = II.inGameMenu(),
-        wI = "inventory" === rI && II.chestOpen(),
-        MI = null,
-        kI = !1;
-      const eI = pI => {
-        II.defer((() => {
-          (JI => {
-            if (!kI) {
-              if (iI === mI) return kI = !0, void II.log(`menu line cap reached: ${mI} lines logged this page load`);
-              iI++, II.log(JI)
+    function ew(ww) {
+      const Pw = new Map;
+      let Uw = 0,
+        Fw = ww.everythingMenu(),
+        Dw = ww.inGameMenu(),
+        ow = "inventory" === Dw && ww.chestOpen(),
+        Lw = null,
+        ew = !1;
+      const Qw = Fw => {
+        ww.defer((() => {
+          (Pw => {
+            if (!ew) {
+              if (Uw === uw) return ew = !0, void ww.log(`menu line cap reached: ${uw} lines logged this page load`);
+              Uw++, ww.log(Pw)
             }
-          })(`${pI} ${function(II,JI){const iI=[...II].filter((II=>{let[,iI]=II;return JI-iI<=EI})).sort(((II,JI)=>JI[1]-II[1])).map((II=>{let[iI,pI]=II;return`
+          })(`${Fw} ${function(ww,Pw){const Uw=[...ww].filter((ww=>{let[,Uw]=ww;return Pw-Uw<=jw})).sort(((ww,Pw)=>Pw[1]-ww[1])).map((ww=>{let[Uw,Fw]=ww;return`
             $ {
-              iI
+              Uw
             }: $ {
-              Math.max(0, Math.round(JI - pI))
+              Math.max(0, Math.round(Pw - Fw))
             }
-            `}));return iI.length>0?`
+            `}));return Uw.length>0?`
             recent = $ {
-              iI.join(",")
+              Uw.join(",")
             }
-            `:"via=programmatic"}(JI,II.now())} ${(()=>{const JI=II.page();return`locked=${xI(JI.locked)} hidden=${xI(JI.hidden)} focus=${xI(JI.focused)}`})()}`)
+            `:"via=programmatic"}(Pw,ww.now())} ${(()=>{const Pw=ww.page();return`locked=${tw(Pw.locked)} hidden=${tw(Pw.hidden)} focus=${tw(Pw.focused)}`})()}`)
         }))
       };
       return {
-        signal: iI => {
-          JI.set(iI, II.now())
+        signal: Uw => {
+          Pw.set(Uw, ww.now())
         },
-        everythingMenuChanged: II => {
-          const JI = pI;
-          pI = II, null === JI && null !== II ? eI(`menu open name=${uI(II)}`) : null !== JI && null === II && eI(`menu close name=${uI(JI)}`)
+        everythingMenuChanged: ww => {
+          const Pw = Fw;
+          Fw = ww, null === Pw && null !== ww ? Qw(`menu open name=${Kw(ww)}`) : null !== Pw && null === ww && Qw(`menu close name=${Kw(Pw)}`)
         },
-        inGameMenuChanged: JI => {
-          const iI = rI;
-          if (rI = JI, "inventory" === JI) return void(wI = II.chestOpen() || null !== MI && II.now() - MI <= gI);
-          const pI = "inventory" === iI && (wI || II.chestOpen());
-          wI = !1, pI && eI(`chest close to=${uI(JI)} menu=${uI(II.everythingMenu())} alive=${xI(II.alive())}`)
+        inGameMenuChanged: Pw => {
+          const Uw = Dw;
+          if (Dw = Pw, "inventory" === Pw) return void(ow = ww.chestOpen() || null !== Lw && ww.now() - Lw <= pw);
+          const Fw = "inventory" === Uw && (ow || ww.chestOpen());
+          ow = !1, Fw && Qw(`chest close to=${Kw(Pw)} menu=${Kw(ww.everythingMenu())} alive=${tw(ww.alive())}`)
         },
-        chestToggled: iI => {
-          if (!iI) return void JI.set("serverClose", II.now());
-          MI = II.now();
-          eI(`chest open again=${xI("inventory"===rI)}`)
+        chestToggled: Uw => {
+          if (!Uw) return void Pw.set("serverClose", ww.now());
+          Lw = ww.now();
+          Qw(`chest open again=${tw("inventory"===Dw)}`)
         }
       }
     }
 
-    function eI(II) {
-      return "Escape" === II.key ? "escape" : (0, pI.g)(II.target) ? null : "Tab" === II.key ? "tab" : "key"
+    function Qw(ww) {
+      return "Escape" === ww.key ? "escape" : (0, Fw.e)(ww.target) ? null : "Tab" === ww.key ? "tab" : "key"
     }
   },
-  38559: (II, JI, iI) => {
-    function pI(II) {
-      return `hidden ${II.changes} changes, ${Math.round(II.hiddenMs)} ms`
+  38221: (ww, Pw, Uw) => {
+    function Fw(ww) {
+      return `hidden ${ww.changes} changes, ${Math.round(ww.hiddenMs)} ms`
     }
-    iI.d(JI, {
-      c: () => rI,
-      d: () => pI
+    Uw.d(Pw, {
+      e: () => Dw,
+      f: () => Fw
     });
-    class rI {
+    class Dw {
       constructor() {
         this.changes = 0, this.hiddenMs = 0, this.hiddenSinceMs = document.hidden ? performance.now() : -1
       }
-      changed(II) {
-        this.changes++, document.hidden ? this.hiddenSinceMs = II : this.hiddenSinceMs >= 0 && (this.hiddenMs += II - this.hiddenSinceMs, this.hiddenSinceMs = -1)
+      changed(ww) {
+        this.changes++, document.hidden ? this.hiddenSinceMs = ww : this.hiddenSinceMs >= 0 && (this.hiddenMs += ww - this.hiddenSinceMs, this.hiddenSinceMs = -1)
       }
-      totals(II) {
+      totals(ww) {
         return {
           changes: this.changes,
-          hiddenMs: this.hiddenMs + (this.hiddenSinceMs >= 0 ? II - this.hiddenSinceMs : 0)
+          hiddenMs: this.hiddenMs + (this.hiddenSinceMs >= 0 ? ww - this.hiddenSinceMs : 0)
         }
       }
     }
   },
-  38549: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => PI,
-      f: () => eI,
-      i: () => uI,
-      j: () => xI,
-      n: () => wI,
-      q: () => MI,
-      r: () => gI
+  38206: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => hw,
+      d: () => Qw,
+      g: () => Kw,
+      h: () => tw,
+      j: () => ow,
+      m: () => Lw,
+      n: () => pw
     });
-    var pI = iI(1746),
-      rI = iI(19);
-    const mI = {
+    var Fw = Uw(1691),
+      Dw = Uw(25);
+    const uw = {
       pageDraws: 0,
       modelPageDraws: 0,
       textureMs: 0,
@@ -889,77 +889,77 @@ export const modules = {
       workerStartedMs: -1
     };
 
-    function EI() {
-      return (0, pI.r)("frame")
+    function jw() {
+      return (0, Fw.l)("frame")
     }
 
-    function gI(II, JI) {
-      if (!EI()) return JI();
-      const iI = performance.now();
+    function pw(ww, Pw) {
+      if (!jw()) return Pw();
+      const Uw = performance.now();
       try {
-        return JI()
+        return Pw()
       } finally {
-        const JI = performance.now() - iI;
-        mI[II] += JI, mI.maxMs = Math.max(mI.maxMs, JI)
+        const Pw = performance.now() - Uw;
+        uw[ww] += Pw, uw.maxMs = Math.max(uw.maxMs, Pw)
       }
     }
 
-    function wI(II) {
-      EI() && (II ? mI.modelPageDraws++ : mI.pageDraws++)
+    function ow(ww) {
+      jw() && (ww ? uw.modelPageDraws++ : uw.pageDraws++)
     }
 
-    function MI() {
-      EI() && mI.workerDraws++
+    function Lw() {
+      jw() && uw.workerDraws++
     }
 
-    function uI() {
-      EI() && mI.workerAskedMs < 0 && (mI.workerAskedMs = performance.now())
+    function Kw() {
+      jw() && uw.workerAskedMs < 0 && (uw.workerAskedMs = performance.now())
     }
 
-    function xI() {
-      EI() && mI.workerStartedMs < 0 && (mI.workerStartedMs = performance.now())
+    function tw() {
+      jw() && uw.workerStartedMs < 0 && (uw.workerStartedMs = performance.now())
     }
-    let kI = null;
+    let ew = null;
 
-    function eI() {
-      return kI
+    function Qw() {
+      return ew
     }
 
-    function PI() {
+    function hw() {
       return {
-        ...mI
+        ...uw
       }
     }
-    rI.p.subscribe("gameJoined", (() => {
-      EI() && (mI.maxMs = 0, kI = {
-        atJoin: PI(),
+    Dw.l.subscribe("gameJoined", (() => {
+      jw() && (uw.maxMs = 0, ew = {
+        atJoin: hw(),
         joinedMs: performance.now()
       })
     }))
   },
-  12414: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => mI,
-      f: () => rI
+  12199: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => uw,
+      f: () => Dw
     });
-    let pI = null;
+    let Fw = null;
 
-    function rI() {
-      pI = performance.now()
+    function Dw() {
+      Fw = performance.now()
     }
 
-    function mI() {
-      return pI
+    function uw() {
+      return Fw
     }
   },
-  38546: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => rI,
-      h: () => pI
+  38204: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => Dw,
+      e: () => Fw
     });
-    const pI = "bloxd-wasm-joined",
-      rI = "bloxd-wasm-first-view"
+    const Fw = "bloxd-wasm-joined",
+      Dw = "bloxd-wasm-first-view"
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

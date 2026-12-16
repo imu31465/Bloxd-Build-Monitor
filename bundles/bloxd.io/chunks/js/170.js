@@ -1,19 +1,19 @@
 export const id = 170;
 export const ids = [170];
 export const modules = {
-  9666: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => EI,
-      f: () => rI,
-      g: () => mI
+  9423: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => jw,
+      g: () => Dw,
+      k: () => uw
     });
-    var pI = iI(1169);
-    class rI extends Error {
-      constructor(II) {
-        super("The game server didn't answer in time"), this.leg = II, this.name = "SeatRequestTimedOut"
+    var Fw = Uw(1161);
+    class Dw extends Error {
+      constructor(ww) {
+        super("The game server didn't answer in time"), this.leg = ww, this.name = "SeatRequestTimedOut"
       }
     }
-    const mI = new class {
+    const uw = new class {
       constructor() {
         this.count = 0, this.answers = 0, this.waiting = new Set
       }
@@ -25,186 +25,186 @@ export const modules = {
       }
       add() {
         this.count++;
-        for (const II of this.waiting) II()
+        for (const ww of this.waiting) ww()
       }
       remove() {
         this.count--
       }
-      whenSlow(II) {
-        return this.count > 0 || II.aborted ? Promise.resolve(!II.aborted) : new Promise((JI => {
-          const iI = () => {
-            this.waiting.delete(iI), JI(!II.aborted)
+      whenSlow(ww) {
+        return this.count > 0 || ww.aborted ? Promise.resolve(!ww.aborted) : new Promise((Pw => {
+          const Uw = () => {
+            this.waiting.delete(Uw), Pw(!ww.aborted)
           };
-          this.waiting.add(iI), II.addEventListener("abort", iI, {
+          this.waiting.add(Uw), ww.addEventListener("abort", Uw, {
             once: !0
           })
         }))
       }
     };
-    class EI {
-      constructor(II) {
-        this.timeout = void 0, this.slow = void 0, this.countedSlow = !1, this.timeout = new pI.c(45e3, II), this.slow = new pI.c(8e3, (() => {
-          this.countedSlow = !0, mI.add()
+    class jw {
+      constructor(ww) {
+        this.timeout = void 0, this.slow = void 0, this.countedSlow = !1, this.timeout = new Fw.e(45e3, ww), this.slow = new Fw.e(8e3, (() => {
+          this.countedSlow = !0, uw.add()
         }))
       }
       restart() {
-        mI.answer(), this.uncountSlow(), this.timeout.restart(), this.slow.restart()
+        uw.answer(), this.uncountSlow(), this.timeout.restart(), this.slow.restart()
       }
       stop() {
         this.timeout.stop(), this.slow.stop(), this.uncountSlow()
       }
       answered() {
-        this.stop(), mI.answer()
+        this.stop(), uw.answer()
       }
       socketOpened() {
-        this.slow.stop(), this.uncountSlow(), mI.answer()
+        this.slow.stop(), this.uncountSlow(), uw.answer()
       }
       uncountSlow() {
-        this.countedSlow && (this.countedSlow = !1, mI.remove())
+        this.countedSlow && (this.countedSlow = !1, uw.remove())
       }
     }
   },
-  41565: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => pI,
-      f: () => rI,
-      j: () => mI
+  41112: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Fw,
+      f: () => Dw,
+      g: () => uw
     });
-    const pI = 1024,
-      rI = 1024 * pI;
+    const Fw = 1024,
+      Dw = 1024 * Fw;
 
-    function mI(II) {
-      return (II / rI).toFixed(1)
+    function uw(ww) {
+      return (ww / Dw).toFixed(1)
     }
   },
-  41842: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => mI,
-      h: () => wI,
-      i: () => gI,
-      j: () => EI,
-      k: () => MI,
-      m: () => uI
+  41367: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => uw,
+      c: () => ow,
+      e: () => pw,
+      f: () => jw,
+      g: () => Lw,
+      i: () => Kw
     });
-    var pI = iI(955);
-    const rI = 32 * iI(41565).f,
-      mI = 6144,
-      EI = 4608,
-      gI = 512,
-      wI = function() {
-        const II = kI(pI.g.maxChunkHorizAddDistance + 1, pI.g.maxChunkVertAddDistance + 1);
-        let JI = II;
-        for (; xI(JI) < II;) JI++;
-        return JI
+    var Fw = Uw(958);
+    const Dw = 32 * Uw(41112).f,
+      uw = 6144,
+      jw = 4608,
+      pw = 512,
+      ow = function() {
+        const ww = ew(Fw.h.maxChunkHorizAddDistance + 1, Fw.h.maxChunkVertAddDistance + 1);
+        let Pw = ww;
+        for (; tw(Pw) < ww;) Pw++;
+        return Pw
       }();
 
-    function MI(II) {
-      return Math.floor(rI * II / mI)
+    function Lw(ww) {
+      return Math.floor(Dw * ww / uw)
     }
 
-    function uI(II) {
-      const JI = xI(II);
-      let iI = pI.g.maxChunkHorizAddDistance,
-        rI = pI.g.maxChunkVertAddDistance;
-      if (kI(iI + 1, rI + 1) <= JI) return null;
-      for (; kI(iI + 1, rI + 1) > JI && (iI > 0 || rI > 0);) iI > rI ? iI-- : rI--;
+    function Kw(ww) {
+      const Pw = tw(ww);
+      let Uw = Fw.h.maxChunkHorizAddDistance,
+        Dw = Fw.h.maxChunkVertAddDistance;
+      if (ew(Uw + 1, Dw + 1) <= Pw) return null;
+      for (; ew(Uw + 1, Dw + 1) > Pw && (Uw > 0 || Dw > 0);) Uw > Dw ? Uw-- : Dw--;
       return {
-        horizontal: iI,
-        vertical: rI
+        horizontal: Uw,
+        vertical: Dw
       }
     }
 
-    function xI(II) {
-      return II - Math.floor(II / 6)
+    function tw(ww) {
+      return ww - Math.floor(ww / 6)
     }
 
-    function kI(II, JI) {
-      const iI = (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2]) && JI >= 2 && II >= 2.5,
-        pI = Math.max(II, JI);
-      let rI = 0;
-      for (let mI = -pI; mI <= pI; mI++)
-        for (let EI = -pI; EI <= pI; EI++)
-          for (let gI = -pI; gI <= pI; gI++) eI(II, JI, mI, iI && 1 === Math.abs(EI) ? 0 : EI, gI) && rI++;
-      return rI
+    function ew(ww, Pw) {
+      const Uw = (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2]) && Pw >= 2 && ww >= 2.5,
+        Fw = Math.max(ww, Pw);
+      let Dw = 0;
+      for (let uw = -Fw; uw <= Fw; uw++)
+        for (let jw = -Fw; jw <= Fw; jw++)
+          for (let pw = -Fw; pw <= Fw; pw++) Qw(ww, Pw, uw, Uw && 1 === Math.abs(jw) ? 0 : jw, pw) && Dw++;
+      return Dw
     }
 
-    function eI(II, JI, iI, pI, rI) {
-      const mI = iI * iI + rI * rI;
-      return II === JI ? mI + pI * pI <= II * II : II > JI ? Math.abs(pI) <= JI && mI + pI * pI <= II * II : mI <= II * II && mI + pI * pI <= JI * JI
+    function Qw(ww, Pw, Uw, Fw, Dw) {
+      const uw = Uw * Uw + Dw * Dw;
+      return ww === Pw ? uw + Fw * Fw <= ww * ww : ww > Pw ? Math.abs(Fw) <= Pw && uw + Fw * Fw <= ww * ww : uw <= ww * ww && uw + Fw * Fw <= Pw * Pw
     }
   },
-  41854: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => CI,
-      i: () => KI,
-      l: () => qI,
-      n: () => cI,
-      t: () => eI
+  41380: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => qw,
+      g: () => Aw,
+      k: () => nw,
+      o: () => dw,
+      v: () => Qw
     });
-    var pI = iI(41565),
-      rI = iI(41842);
-    const mI = 64 * pI.d,
-      EI = 40 * pI.f,
-      gI = 36 * pI.f,
-      wI = 20 * pI.f,
-      MI = 2 * pI.f,
-      uI = 5 * pI.f,
-      xI = 3 * pI.f;
+    var Fw = Uw(41112),
+      Dw = Uw(41367);
+    const uw = 64 * Fw.e,
+      jw = 40 * Fw.f,
+      pw = 36 * Fw.f,
+      ow = 20 * Fw.f,
+      Lw = 2 * Fw.f,
+      Kw = 5 * Fw.f,
+      tw = 3 * Fw.f;
 
-    function kI(II) {
-      return "footprint" !== II && "gcPressure" !== II
+    function ew(ww) {
+      return "footprint" !== ww && "gcPressure" !== ww
     }
 
-    function eI(II) {
-      return kI(II) ? "wasm memory was refused" : "gcPressure" === II ? "the page's full GCs ran high" : "the tab's footprint reached its budget"
+    function Qw(ww) {
+      return ew(ww) ? "wasm memory was refused" : "gcPressure" === ww ? "the page's full GCs ran high" : "the tab's footprint reached its budget"
     }
-    const PI = 2 * pI.f,
-      DI = 4 * pI.f,
-      LI = 35 * pI.f + PI + DI,
-      XI = 6.5 * pI.f,
-      HI = 132.5 * pI.d;
+    const hw = 2 * Fw.f,
+      Ew = 4 * Fw.f,
+      Zw = 35 * Fw.f + hw + Ew,
+      gw = 6.5 * Fw.f,
+      Ww = 132.5 * Fw.e;
 
-    function qI(II) {
-      const JI = XI + (0, rI.k)(II) + II * HI;
-      return Math.ceil((2 * LI + JI) / mI) * mI
+    function nw(ww) {
+      const Pw = gw + (0, Dw.g)(ww) + ww * Ww;
+      return Math.ceil((2 * Zw + Pw) / uw) * uw
     }
-    qI(rI.d), pI.f, pI.f, pI.f;
-    const hI = {
-        targetBytes: EI,
-        leastBytes: wI
+    nw(Dw.b), Fw.f, Fw.f, Fw.f;
+    const sw = {
+        targetBytes: jw,
+        leastBytes: ow
       },
-      ZI = {
-        targetBytes: gI,
-        leastBytes: wI
+      aw = {
+        targetBytes: pw,
+        leastBytes: ow
       };
 
-    function KI(II) {
-      return II >= rI.d ? hI : ZI
+    function Aw(ww) {
+      return ww >= Dw.b ? sw : aw
     }
-    const yI = 2 * mI;
+    const lw = 2 * uw;
 
-    function cI(II, JI, iI) {
-      return II + JI + yI > iI
+    function dw(ww, Pw, Uw) {
+      return ww + Pw + lw > Uw
     }
-    const nI = {
+    const Hw = {
       now: () => performance.now(),
-      requestIdle: "function" === typeof requestIdleCallback ? II => {
-        requestIdleCallback(II)
+      requestIdle: "function" === typeof requestIdleCallback ? ww => {
+        requestIdleCallback(ww)
       } : null
     };
-    class CI {
-      constructor(II, JI, iI) {
-        let pI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : nI;
-        this.memory = II, this.readPeakStoredChunks = JI, this.onError = iI, this.clock = pI, this.pendingSince = null, this.stepsRefused = !1, this.stepsHeldUntil = null, this.shedding = null, this.sheds = 0, this.gcSheds = 0, this.shedCap = null, this.stopped = !1, this.statsAt = -1 / 0, this.main = null, this.peakStoredChunks = 0, this.workers = new Map, this.replacedRefusals = {
+    class qw {
+      constructor(ww, Pw, Uw) {
+        let Fw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Hw;
+        this.memory = ww, this.readPeakStoredChunks = Pw, this.onError = Uw, this.clock = Fw, this.pendingSince = null, this.stepsRefused = !1, this.stepsHeldUntil = null, this.shedding = null, this.sheds = 0, this.gcSheds = 0, this.shedCap = null, this.stopped = !1, this.statsAt = -1 / 0, this.main = null, this.peakStoredChunks = 0, this.workers = new Map, this.replacedRefusals = {
           reserves: 0,
           allocations: 0
         }, this.joinReserveTaken = null, this.ceilingBytes = null, this.ballastCheckAt = -1 / 0, this.ballastPeakBytes = 0, this.shedUntilBallast = !1, this.distanceInUse = null, this.footprint = null, this.gcPressure = null
       }
-      setShed(II, JI, iI) {
+      setShed(ww, Pw, Uw) {
         this.shedding = {
-          shed: II,
-          qx: JI,
-          readDistanceInUse: iI
+          shed: ww,
+          Wt: Pw,
+          readDistanceInUse: Uw
         }
       }
       setShedUntilBallast() {
@@ -216,206 +216,206 @@ export const modules = {
       shedDistanceInUse() {
         return this.distanceInUse
       }
-      setFootprint(II) {
-        this.footprint = II
+      setFootprint(ww) {
+        this.footprint = ww
       }
-      setGcPressure(II) {
+      setGcPressure(ww) {
         this.gcPressure = {
-          highEpisode: II,
+          highEpisode: ww,
           shedEpisode: null,
           nextAt: null
         }
       }
-      setCeiling(II) {
-        this.ceilingBytes = II, this.call((() => {
-          this.memory.setCeiling(II)
+      setCeiling(ww) {
+        this.ceilingBytes = ww, this.call((() => {
+          this.memory.setCeiling(ww)
         }), void 0)
       }
-      ceilingMayRefuse(II, JI) {
-        var iI;
-        return cI(this.memory.memoryBytes(), II, null !== (iI = this.ceilingBytes) && void 0 !== iI ? iI : JI)
+      ceilingMayRefuse(ww, Pw) {
+        var Uw;
+        return dw(this.memory.memoryBytes(), ww, null !== (Uw = this.ceilingBytes) && void 0 !== Uw ? Uw : Pw)
       }
-      reserveAtJoin(II) {
+      reserveAtJoin(ww) {
         let {
-          targetBytes: JI,
-          leastBytes: iI
-        } = II;
-        const pI = this.memory.memoryBytes(),
-          rI = pI + iI,
-          mI = Math.max(JI + (this.ballastOn() ? uI : 0), rI),
-          EI = this.call((() => this.memory.reserveUpFront(mI) ? "target" : mI > rI && this.memory.reserveUpFront(rI) ? "least" : "none"), "none");
+          targetBytes: Pw,
+          leastBytes: Uw
+        } = ww;
+        const Fw = this.memory.memoryBytes(),
+          Dw = Fw + Uw,
+          uw = Math.max(Pw + (this.ballastOn() ? Kw : 0), Dw),
+          jw = this.call((() => this.memory.reserveUpFront(uw) ? "target" : uw > Dw && this.memory.reserveUpFront(Dw) ? "least" : "none"), "none");
         if (this.stopped) return !1;
-        if ("target" !== EI) {
-          const II = "least" === EI ? `took ${rI} bytes instead` : "frames grow it in steps";
-          console.warn(`[bloxd-wasm-client] wasm memory: the join's reserve to ${mI} bytes was refused at ${pI} bytes; ${II}`)
+        if ("target" !== jw) {
+          const ww = "least" === jw ? `took ${Dw} bytes instead` : "frames grow it in steps";
+          console.warn(`[bloxd-wasm-client] wasm memory: the join's reserve to ${uw} bytes was refused at ${Fw} bytes; ${ww}`)
         }
-        return this.joinReserveTaken = EI, this.takePressure(), this.takeBallast(this.clock.now()), this.refreshStats(), "target" !== EI && this.shedFor("joinReserve"), "none" !== EI
+        return this.joinReserveTaken = jw, this.takePressure(), this.takeBallast(this.clock.now()), this.refreshStats(), "target" !== jw && this.shedFor("joinReserve"), "none" !== jw
       }
       afterFrame() {
         if (this.stopped) return;
-        const II = this.clock.now(),
-          JI = null !== this.stepsHeldUntil && II >= this.stepsHeldUntil;
-        if (JI && (this.stepsHeldUntil = null), this.takePressure() && null === this.stepsHeldUntil && !this.stepsRefused && this.shedFor("allocation"), this.stopped) return;
-        if (null === this.stepsHeldUntil && II >= this.ballastCheckAt) {
-          const JI = this.takeBallast(II);
+        const ww = this.clock.now(),
+          Pw = null !== this.stepsHeldUntil && ww >= this.stepsHeldUntil;
+        if (Pw && (this.stepsHeldUntil = null), this.takePressure() && null === this.stepsHeldUntil && !this.stepsRefused && this.shedFor("allocation"), this.stopped) return;
+        if (null === this.stepsHeldUntil && ww >= this.ballastCheckAt) {
+          const Pw = this.takeBallast(ww);
           if (this.stopped) return;
-          if (0 === JI && this.shedUntilBallast && !this.stepsRefused && (this.stepForBallast(II), this.stopped)) return
+          if (0 === Pw && this.shedUntilBallast && !this.stepsRefused && (this.stepForBallast(ww), this.stopped)) return
         }
-        const iI = this.stepsRefused || null !== this.stepsHeldUntil ? "none" : this.call((() => this.memory.lowWater()), "none"),
-          pI = JI && "now" === iI ? "none" : iI,
+        const Uw = this.stepsRefused || null !== this.stepsHeldUntil ? "none" : this.call((() => this.memory.lowWater()), "none"),
+          Fw = Pw && "now" === Uw ? "none" : Uw,
           {
-            requestIdle: rI
+            requestIdle: Dw
           } = this.clock;
-        "now" === pI || null !== this.pendingSince && II - this.pendingSince >= 500 ? this.step() : "idle" === pI && null === this.pendingSince && (null === rI ? this.step() : (this.pendingSince = II, rI((() => {
+        "now" === Fw || null !== this.pendingSince && ww - this.pendingSince >= 500 ? this.step() : "idle" === Fw && null === this.pendingSince && (null === Dw ? this.step() : (this.pendingSince = ww, Dw((() => {
           null !== this.pendingSince && this.step()
-        })))), II - this.statsAt >= 1e3 && (this.statsAt = II, this.refreshStats(), this.checkFootprint(), this.checkGcPressure(II))
+        })))), ww - this.statsAt >= 1e3 && (this.statsAt = ww, this.refreshStats(), this.checkFootprint(), this.checkGcPressure(ww))
       }
       refreshStats() {
         this.call((() => {
-          var II, JI;
-          (this.main = this.memory.stats(), this.peakStoredChunks = this.readPeakStoredChunks(), this.sheds > 0 && null !== this.shedding) && (this.distanceInUse = null !== (JI = this.shedding.readDistanceInUse()) && void 0 !== JI ? JI : this.distanceInUse);
-          null === (II = this.footprint) || void 0 === II || II.read(this.memory.memoryBytes() + this.workersMemoryBytes())
+          var ww, Pw;
+          (this.main = this.memory.stats(), this.peakStoredChunks = this.readPeakStoredChunks(), this.sheds > 0 && null !== this.shedding) && (this.distanceInUse = null !== (Pw = this.shedding.readDistanceInUse()) && void 0 !== Pw ? Pw : this.distanceInUse);
+          null === (ww = this.footprint) || void 0 === ww || ww.read(this.memory.memoryBytes() + this.workersMemoryBytes())
         }), void 0)
       }
       stop() {
         this.stopped = !0, this.pendingSince = null
       }
-      noteMeshWorker(II, JI) {
-        this.noteWorker(`Mesh${II}`, JI)
+      noteMeshWorker(ww, Pw) {
+        this.noteWorker(`Mesh${ww}`, Pw)
       }
-      meshWorkerGone(II) {
-        this.workerGone(`Mesh${II}`)
+      meshWorkerGone(ww) {
+        this.workerGone(`Mesh${ww}`)
       }
-      noteWorldgen(II) {
-        this.noteWorker("Worldgen", II)
+      noteWorldgen(ww) {
+        this.noteWorker("Worldgen", ww)
       }
       worldgenGone() {
         this.workerGone("Worldgen")
       }
-      noteWorker(II, JI) {
-        const iI = this.workers.get(II);
-        null !== iI && void 0 !== iI && iI.gone && (this.replacedRefusals.reserves += iI.stats.reservesRefused, this.replacedRefusals.allocations += iI.stats.allocationsRefused), this.workers.set(II, {
-          stats: JI,
+      noteWorker(ww, Pw) {
+        const Uw = this.workers.get(ww);
+        null !== Uw && void 0 !== Uw && Uw.gone && (this.replacedRefusals.reserves += Uw.stats.reservesRefused, this.replacedRefusals.allocations += Uw.stats.allocationsRefused), this.workers.set(ww, {
+          stats: Pw,
           gone: !1
         })
       }
-      workerGone(II) {
-        const JI = this.workers.get(II);
-        JI && (JI.gone = !0)
+      workerGone(ww) {
+        const Pw = this.workers.get(ww);
+        Pw && (Pw.gone = !0)
       }
       details() {
-        var II, JI;
-        const iI = this.memory.memoryBytes(),
-          rI = {
-            wasmMemoryNow: `${(0,pI.j)(iI)} MiB`,
-            wasmMemoryMiB: String(Math.floor(iI / pI.f))
+        var ww, Pw;
+        const Uw = this.memory.memoryBytes(),
+          Dw = {
+            wasmMemoryNow: `${(0,Fw.g)(Uw)} MiB`,
+            wasmMemoryMiB: String(Math.floor(Uw / Fw.f))
           };
-        null !== this.joinReserveTaken && (rI.wasmMemoryJoinReserve = this.joinReserveTaken), this.sheds > 0 && (rI.wasmMemoryShed = `${this.sheds}, chunk cap ${this.shedCap}`);
-        const mI = this.main;
-        if (mI) {
-          rI.wasmMemoryMain = FI(mI);
-          const II = Math.max(0, mI.peakLiveBytes - this.ballastPeakBytes),
-            JI = 0 === this.peakStoredChunks ? "-" : (II / this.peakStoredChunks / pI.d).toFixed(1);
-          rI.wasmMemoryChunks = `peak stored ${this.peakStoredChunks}, peak live per stored chunk ${JI} KiB`
+        null !== this.joinReserveTaken && (Dw.wasmMemoryJoinReserve = this.joinReserveTaken), this.sheds > 0 && (Dw.wasmMemoryShed = `${this.sheds}, chunk cap ${this.shedCap}`);
+        const uw = this.main;
+        if (uw) {
+          Dw.wasmMemoryMain = Mw(uw);
+          const ww = Math.max(0, uw.peakLiveBytes - this.ballastPeakBytes),
+            Pw = 0 === this.peakStoredChunks ? "-" : (ww / this.peakStoredChunks / Fw.e).toFixed(1);
+          Dw.wasmMemoryChunks = `peak stored ${this.peakStoredChunks}, peak live per stored chunk ${Pw} KiB`
         }
-        for (const [pI, {
-            stats: gI,
-            gone: wI
-          }] of this.workers) rI[`wasmMemory${pI}`] = FI(gI) + (wI ? " (gone)" : "");
-        const EI = null !== (II = null === (JI = this.footprint) || void 0 === JI ? void 0 : JI.describe()) && void 0 !== II ? II : null;
-        return null !== EI && (rI.wasmMemoryFootprint = EI), rI
+        for (const [Fw, {
+            stats: pw,
+            gone: ow
+          }] of this.workers) Dw[`wasmMemory${Fw}`] = Mw(pw) + (ow ? " (gone)" : "");
+        const jw = null !== (ww = null === (Pw = this.footprint) || void 0 === Pw ? void 0 : Pw.describe()) && void 0 !== ww ? ww : null;
+        return null !== jw && (Dw.wasmMemoryFootprint = jw), Dw
       }
       pageKillSnapshot() {
-        var II, JI, iI, rI, mI;
-        let EI = (null !== (II = null === (JI = this.main) || void 0 === JI ? void 0 : JI.reservesRefused) && void 0 !== II ? II : 0) + this.replacedRefusals.reserves,
-          gI = (null !== (iI = null === (rI = this.main) || void 0 === rI ? void 0 : rI.allocationsRefused) && void 0 !== iI ? iI : 0) + this.replacedRefusals.allocations;
+        var ww, Pw, Uw, Dw, uw;
+        let jw = (null !== (ww = null === (Pw = this.main) || void 0 === Pw ? void 0 : Pw.reservesRefused) && void 0 !== ww ? ww : 0) + this.replacedRefusals.reserves,
+          pw = (null !== (Uw = null === (Dw = this.main) || void 0 === Dw ? void 0 : Dw.allocationsRefused) && void 0 !== Uw ? Uw : 0) + this.replacedRefusals.allocations;
         for (const {
-            stats: pI
+            stats: Fw
           }
-          of this.workers.values()) EI += pI.reservesRefused, gI += pI.allocationsRefused;
+          of this.workers.values()) jw += Fw.reservesRefused, pw += Fw.allocationsRefused;
         return {
-          wasmMainMiB: Number((0, pI.j)(this.memory.memoryBytes())),
-          wasmWorkersMiB: Number((0, pI.j)(this.workersMemoryBytes())),
+          wasmMainMiB: Number((0, Fw.g)(this.memory.memoryBytes())),
+          wasmWorkersMiB: Number((0, Fw.g)(this.workersMemoryBytes())),
           peakStoredChunks: this.peakStoredChunks,
-          refusedReserves: EI,
-          refusedAllocations: gI,
+          refusedReserves: jw,
+          refusedAllocations: pw,
           sheds: this.sheds,
-          ...null === (mI = this.footprint) || void 0 === mI ? void 0 : mI.snapshot()
+          ...null === (uw = this.footprint) || void 0 === uw ? void 0 : uw.snapshot()
         }
       }
       workersMemoryBytes() {
-        let II = 0;
+        let ww = 0;
         for (const {
-            stats: JI,
-            gone: iI
+            stats: Pw,
+            gone: Uw
           }
-          of this.workers.values()) II += iI ? 0 : JI.memoryBytes;
-        return II
+          of this.workers.values()) ww += Uw ? 0 : Pw.memoryBytes;
+        return ww
       }
       checkFootprint() {
         null === this.footprint || null === this.shedding || this.stepsRefused || null !== this.stepsHeldUntil || this.footprint.takeShed() && this.shedFor("footprint")
       }
-      checkGcPressure(II) {
-        const JI = this.gcPressure;
-        if (null === JI) return;
-        if (null !== JI.nextAt || "undefined" !== typeof document && document.hidden || (JI.nextAt = II + 6e4), null === JI.nextAt || II < JI.nextAt) return;
+      checkGcPressure(ww) {
+        const Pw = this.gcPressure;
+        if (null === Pw) return;
+        if (null !== Pw.nextAt || "undefined" !== typeof document && document.hidden || (Pw.nextAt = ww + 6e4), null === Pw.nextAt || ww < Pw.nextAt) return;
         if (this.stopped || null === this.shedding || this.stepsRefused || null !== this.stepsHeldUntil) return;
-        const iI = JI.highEpisode();
-        null !== iI && iI !== JI.shedEpisode && (JI.shedEpisode = iI, JI.nextAt = II + 3e4, this.shedFor("gcPressure"))
+        const Uw = Pw.highEpisode();
+        null !== Uw && Uw !== Pw.shedEpisode && (Pw.shedEpisode = Uw, Pw.nextAt = ww + 3e4, this.shedFor("gcPressure"))
       }
       step() {
-        this.reserveStep(MI, !0) || (null === this.shedding ? this.stopSteps("a step ahead was refused (the ceiling, or the browser)") : this.shedFor("step"))
+        this.reserveStep(Lw, !0) || (null === this.shedding ? this.stopSteps("a step ahead was refused (the ceiling, or the browser)") : this.shedFor("step"))
       }
-      reserveStep(II, JI) {
-        return this.pendingSince = null, this.call((() => this.memory.reserveAhead(II)), JI)
+      reserveStep(ww, Pw) {
+        return this.pendingSince = null, this.call((() => this.memory.reserveAhead(ww)), Pw)
       }
       ballastOn() {
         return null !== this.shedding
       }
-      takeBallast(II) {
+      takeBallast(ww) {
         if (!this.ballastOn() || null === this.joinReserveTaken) return null;
-        this.ballastCheckAt = II + 1e3;
-        const JI = this.call((() => this.memory.takeBallast()), 0);
-        return this.ballastPeakBytes = Math.max(this.ballastPeakBytes, JI), JI
+        this.ballastCheckAt = ww + 1e3;
+        const Pw = this.call((() => this.memory.takeBallast()), 0);
+        return this.ballastPeakBytes = Math.max(this.ballastPeakBytes, Pw), Pw
       }
-      stepForBallast(II) {
-        const JI = this.reserveStep(xI, !1);
-        this.stopped || (JI ? 0 !== this.takeBallast(II) || this.stopped || this.shedFor("allocation") : this.shedFor("step"))
+      stepForBallast(ww) {
+        const Pw = this.reserveStep(tw, !1);
+        this.stopped || (Pw ? 0 !== this.takeBallast(ww) || this.stopped || this.shedFor("allocation") : this.shedFor("step"))
       }
       takePressure() {
         return this.ballastOn() && this.call((() => this.memory.takePressure()), !1)
       }
-      stopSteps(II) {
-        this.stepsRefused = !0, console.warn(`[bloxd-wasm-client] wasm memory: ${II}: frames grow on demand from here`)
+      stopSteps(ww) {
+        this.stepsRefused = !0, console.warn(`[bloxd-wasm-client] wasm memory: ${ww}: frames grow on demand from here`)
       }
-      shedFor(II) {
+      shedFor(ww) {
         const {
-          shedding: JI
+          shedding: Pw
         } = this;
-        if (null === JI) return;
+        if (null === Pw) return;
         this.pendingSince = null;
-        const iI = this.call((() => JI.shed(II)), null);
+        const Uw = this.call((() => Pw.shed(ww)), null);
         if (this.stopped) return;
-        if (null === iI) return void(kI(II) && this.stopSteps("nothing is left to shed"));
-        this.sheds++, this.shedCap = iI, this.stepsHeldUntil = this.clock.now() + 5e3, this.refreshStats();
-        const pI = "gcPressure" === II ? ++this.gcSheds : this.sheds - this.gcSheds;
-        JI.qx(II, pI, this.details())
+        if (null === Uw) return void(ew(ww) && this.stopSteps("nothing is left to shed"));
+        this.sheds++, this.shedCap = Uw, this.stepsHeldUntil = this.clock.now() + 5e3, this.refreshStats();
+        const Fw = "gcPressure" === ww ? ++this.gcSheds : this.sheds - this.gcSheds;
+        Pw.Wt(ww, Fw, this.details())
       }
-      call(II, JI) {
-        if (this.stopped) return JI;
+      call(ww, Pw) {
+        if (this.stopped) return Pw;
         try {
-          return II()
-        } catch (iI) {
-          return this.stop(), this.onError(iI), JI
+          return ww()
+        } catch (Uw) {
+          return this.stop(), this.onError(Uw), Pw
         }
       }
     }
 
-    function FI(II) {
-      const JI = (II, JI) => `${II}/${(0,pI.j)(JI)}`;
-      return `memory ${(0,pI.j)(II.memoryBytes)} live ${(0,pI.j)(II.liveBytes)} peak ${(0,pI.j)(II.peakLiveBytes)} unused ${(0,pI.j)(II.unusedBytes)} ceiling ${(0,pI.j)(II.ceilingBytes)} MiB; grows upFront ${JI(II.grows.upFront,II.grownBytes.upFront)} ahead ${JI(II.grows.ahead,II.grownBytes.ahead)} inFrame ${JI(II.grows.onDemandInFrame,II.grownBytes.onDemandInFrame)} other ${JI(II.grows.onDemand,II.grownBytes.onDemand)}; refused reserves ${II.reservesRefused} allocations ${II.allocationsRefused}`
+    function Mw(ww) {
+      const Pw = (ww, Pw) => `${ww}/${(0,Fw.g)(Pw)}`;
+      return `memory ${(0,Fw.g)(ww.memoryBytes)} live ${(0,Fw.g)(ww.liveBytes)} peak ${(0,Fw.g)(ww.peakLiveBytes)} unused ${(0,Fw.g)(ww.unusedBytes)} ceiling ${(0,Fw.g)(ww.ceilingBytes)} MiB; grows upFront ${Pw(ww.grows.upFront,ww.grownBytes.upFront)} ahead ${Pw(ww.grows.ahead,ww.grownBytes.ahead)} inFrame ${Pw(ww.grows.onDemandInFrame,ww.grownBytes.onDemandInFrame)} other ${Pw(ww.grows.onDemand,ww.grownBytes.onDemand)}; refused reserves ${ww.reservesRefused} allocations ${ww.allocationsRefused}`
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

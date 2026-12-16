@@ -1,141 +1,141 @@
 export const id = 320;
 export const ids = [320];
 export const modules = {
-  42049: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      default: () => FI
+  41590: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      default: () => Mw
     });
-    var pI = iI(1427),
-      rI = iI.n(pI),
-      mI = iI(66),
-      EI = iI(2089),
-      gI = iI(1417),
-      wI = iI(134),
-      MI = iI(1566),
-      uI = iI(2704),
-      xI = iI(6638),
-      kI = iI(2083),
-      eI = iI(6615),
-      PI = iI(1908),
-      DI = iI(6557),
-      LI = iI(1453);
-    const XI = 2;
+    var Fw = Uw(1390),
+      Dw = Uw.n(Fw),
+      uw = Uw(76),
+      jw = Uw(2030),
+      pw = Uw(1374),
+      ow = Uw(157),
+      Lw = Uw(1527),
+      Kw = Uw(2652),
+      tw = Uw(6524),
+      ew = Uw(2014),
+      Qw = Uw(6491),
+      hw = Uw(1853),
+      Ew = Uw(6436),
+      Zw = Uw(1428);
+    const gw = 2;
 
-    function HI(II) {
-      return "firstPartyGame" === II.type ? {
+    function Ww(ww) {
+      return "firstPartyGame" === ww.type ? {
         type: "game",
-        gameNameWithVariation: II.gameNameWithVariation
+        gameNameWithVariation: ww.gameNameWithVariation
       } : {
         type: "preview",
-        preview: II.preview
+        preview: ww.preview
       }
     }
 
-    function qI(II) {
+    function nw(ww) {
       let {
-        game: JI,
-        showPlaceholder: iI
-      } = II;
-      return null !== JI ? (0, LI.jsx)(DI.f, {
-        source: HI(JI),
+        game: Pw,
+        showPlaceholder: Uw
+      } = ww;
+      return null !== Pw ? (0, Zw.jsx)(Ew.h, {
+        source: Ww(Pw),
         gameWidth: "100%",
         useLongRatio: !0,
         entrySource: "customGamePlace"
-      }) : iI ? (0, LI.jsx)(DI.d, {
+      }) : Uw ? (0, Zw.jsx)(Ew.e, {
         gameWidth: "100%",
         useLongRatio: !0
       }) : null
     }
 
-    function hI(II) {
-      var JI;
+    function sw(ww) {
+      var Pw;
       let {
-        category: iI,
-        title: pI,
-        tintColour: rI,
-        layout: mI,
-        gameCount: EI,
-        games: gI,
-        landscape: wI = !1
-      } = II;
-      const MI = null !== (JI = null === gI || void 0 === gI ? void 0 : gI.slice(0, EI)) && void 0 !== JI ? JI : [],
-        uI = {
-          "--custom-game-place-tint": rI
+        category: Uw,
+        title: Fw,
+        tintColour: Dw,
+        layout: uw,
+        gameCount: jw,
+        games: pw,
+        landscape: ow = !1
+      } = ww;
+      const Lw = null !== (Pw = null === pw || void 0 === pw ? void 0 : pw.slice(0, jw)) && void 0 !== Pw ? Pw : [],
+        Kw = {
+          "--custom-game-place-tint": Dw
         },
-        xI = mI.bigTiles ? "calc(var(--custom-game-place-tile-width) * 2 + var(--custom-game-place-inner-gap))" : "var(--custom-game-place-tile-width)",
-        eI = mI.bigTiles ? 1 : XI;
-      return (0, LI.jsxs)("div", {
+        tw = uw.bigTiles ? "calc(var(--custom-game-place-tile-width) * 2 + var(--custom-game-place-inner-gap))" : "var(--custom-game-place-tile-width)",
+        Qw = uw.bigTiles ? 1 : gw;
+      return (0, Zw.jsxs)("div", {
         className: "CustomGamePlacePanel AnimFadeIn",
-        style: uI,
-        children: [(0, LI.jsx)("h2", {
+        style: Kw,
+        children: [(0, Zw.jsx)("h2", {
           className: "CustomGamePlacePanelHeading",
-          children: (0, LI.jsxs)(kI.LinkPreserveSearch, {
-            to: `/custom-games/${encodeURIComponent(iI)}`,
+          children: (0, Zw.jsxs)(ew.LinkPreserveSearch, {
+            to: `/custom-games/${encodeURIComponent(Uw)}`,
             className: "CustomGamePlacePanelTitle SmallTextBold",
-            children: [(0, LI.jsx)("span", {
-              children: pI
-            }), (0, LI.jsx)(PI.d, {
+            children: [(0, Zw.jsx)("span", {
+              children: Fw
+            }), (0, Zw.jsx)(hw.b, {
               name: "arrow-up"
             })]
           })
-        }), (0, LI.jsx)("div", {
+        }), (0, Zw.jsx)("div", {
           className: "CustomGamePlacePanelGames",
           style: {
-            gridTemplateColumns: `repeat(${wI?mI.columnCount:eI}, ${wI?xI:"minmax(0, 1fr)"})`,
-            rowGap: wI && mI.bigTiles ? "calc(var(--custom-game-place-inner-gap) * 5 / 3)" : void 0
+            gridTemplateColumns: `repeat(${ow?uw.columnCount:Qw}, ${ow?tw:"minmax(0, 1fr)"})`,
+            rowGap: ow && uw.bigTiles ? "calc(var(--custom-game-place-inner-gap) * 5 / 3)" : void 0
           },
           children: Array.from({
-            length: EI
-          }, ((II, JI) => {
-            var iI;
-            return (0, LI.jsx)(qI, {
-              game: null !== (iI = MI[JI]) && void 0 !== iI ? iI : null,
-              showPlaceholder: !gI
-            }, JI)
+            length: jw
+          }, ((ww, Pw) => {
+            var Uw;
+            return (0, Zw.jsx)(nw, {
+              game: null !== (Uw = Lw[Pw]) && void 0 !== Uw ? Uw : null,
+              showPlaceholder: !pw
+            }, Pw)
           }))
         })]
       })
     }
-    const ZI = {
-      parkourPlace: II => (0, LI.jsxs)("div", {
+    const aw = {
+      parkourPlace: ww => (0, Zw.jsxs)("div", {
         className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape AnimFadeIn",
-        children: [(0, LI.jsxs)("div", {
+        children: [(0, Zw.jsxs)("div", {
           className: "CustomGamePlaceUpper",
-          children: [(0, LI.jsxs)("div", {
+          children: [(0, Zw.jsxs)("div", {
             className: "CustomGamePlaceMain",
-            children: [(0, LI.jsxs)("div", {
+            children: [(0, Zw.jsxs)("div", {
               className: "CustomGamePlaceRow",
-              children: [II(0), II(2)]
-            }), II(1)]
-          }), II(4)]
-        }), (0, LI.jsxs)("div", {
+              children: [ww(0), ww(2)]
+            }), ww(1)]
+          }), ww(4)]
+        }), (0, Zw.jsxs)("div", {
           className: "CustomGamePlaceRow",
-          children: [II(3), II(5)]
+          children: [ww(3), ww(5)]
         })]
       }),
-      holidayPlace: II => (0, LI.jsx)("div", {
+      holidayPlace: ww => (0, Zw.jsx)("div", {
         className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape HolidayPlaceMosaic AnimFadeIn",
-        children: (0, LI.jsxs)("div", {
+        children: (0, Zw.jsxs)("div", {
           className: "CustomGamePlaceRow",
-          children: [II(0), II(1)]
+          children: [ww(0), ww(1)]
         })
       })
     };
 
-    function KI(II) {
+    function Aw(ww) {
       let {
-        place: JI,
-        categories: iI
-      } = II;
-      return ZI[JI]((II => {
-        const JI = iI[II];
-        return (0, LI.jsx)(hI, {
-          ...JI,
+        place: Pw,
+        categories: Uw
+      } = ww;
+      return aw[Pw]((ww => {
+        const Pw = Uw[ww];
+        return (0, Zw.jsx)(sw, {
+          ...Pw,
           landscape: !0
-        }, JI.id)
+        }, Pw.id)
       }))
     }
-    const yI = {
+    const lw = {
       parkourPlace: [{
         columnCount: 2
       }, {
@@ -156,364 +156,364 @@ export const modules = {
         columnCount: 5
       }]
     };
-    var cI = iI(1477),
-      nI = iI(42045);
-    const CI = !1;
+    var dw = Uw(1448),
+      Hw = Uw(41584);
+    const qw = !1;
 
-    function FI() {
-      var II;
+    function Mw() {
+      var ww;
       const {
-        t: JI
-      } = (0, MI.D)(), iI = (0, EI.A)(), pI = (0, cI.w)(), PI = (0, eI.e)({
+        t: Pw
+      } = (0, Lw.F)(), Uw = (0, jw.A)(), Fw = (0, dw.w)(), hw = (0, Qw.b)({
         refresh: !0
-      }), DI = function(II) {
-        const [JI, iI] = (0, mI.useState)((() => Date.now())), pI = (0, gI.p)(II) ? (0, gI.f)(II, JI) : null;
-        return (0, mI.useEffect)((() => {
-          if (null === pI) return;
-          const II = setTimeout((() => {
-            iI(Date.now())
-          }), Math.min(pI, uI.c));
+      }), Ew = function(ww) {
+        const [Pw, Uw] = (0, uw.useState)((() => Date.now())), Fw = (0, pw.p)(ww) ? (0, pw.i)(ww, Pw) : null;
+        return (0, uw.useEffect)((() => {
+          if (null === Fw) return;
+          const ww = setTimeout((() => {
+            Uw(Date.now())
+          }), Math.min(Fw, Kw.d));
           return () => {
-            clearTimeout(II)
+            clearTimeout(ww)
           }
-        }), [pI]), CI && (0, gI.p)(II) ? (0, gI.m)(II, JI) : null
-      }(iI.customGamePlace), XI = iI.customGamePlace;
-      if (!(0, gI.p)(XI)) return (0, LI.jsx)(kI.NavigatePreserveSearch, {
+        }), [Fw]), qw && (0, pw.p)(ww) ? (0, pw.n)(ww, Pw) : null
+      }(Uw.customGamePlace), gw = Uw.customGamePlace;
+      if (!(0, pw.p)(gw)) return (0, Zw.jsx)(ew.NavigatePreserveSearch, {
         to: "/"
       });
-      const HI = wI.d[XI],
-        qI = gI.b[XI],
-        ZI = null !== (II = null === PI || void 0 === PI ? void 0 : PI[XI]) && void 0 !== II ? II : null,
-        FI = yI[XI],
-        NI = qI.map(((II, iI) => {
-          var pI;
+      const Ww = ow.b[gw],
+        nw = pw.d[gw],
+        aw = null !== (ww = null === hw || void 0 === hw ? void 0 : hw[gw]) && void 0 !== ww ? ww : null,
+        Mw = lw[gw],
+        mw = nw.map(((ww, Uw) => {
+          var Fw;
           return {
-            id: II.id,
-            category: II.category,
-            title: JI(II.displayTranslationKey),
-            tintColour: II.tintColour,
-            layout: FI[iI],
-            gameCount: II.maxGames,
-            games: null !== (pI = null === ZI || void 0 === ZI ? void 0 : ZI[II.id]) && void 0 !== pI ? pI : null
+            id: ww.id,
+            category: ww.category,
+            title: Pw(ww.displayTranslationKey),
+            tintColour: ww.tintColour,
+            layout: Mw[Uw],
+            gameCount: ww.maxGames,
+            games: null !== (Fw = null === aw || void 0 === aw ? void 0 : aw[ww.id]) && void 0 !== Fw ? Fw : null
           }
         }));
-      return (0, LI.jsxs)("div", {
-        className: rI()("CustomGamePlaceContainer", "AnimFadeIn", {
-          HolidayPlace: "holidayPlace" === XI
+      return (0, Zw.jsxs)("div", {
+        className: Dw()("CustomGamePlaceContainer", "AnimFadeIn", {
+          HolidayPlace: "holidayPlace" === gw
         }),
-        children: [(0, LI.jsx)("div", {
+        children: [(0, Zw.jsx)("div", {
           className: "BackgroundImage",
           style: {
-            backgroundImage: `url(/textures/games/${XI}/${HI.largePicture}.png)`
+            backgroundImage: `url(/textures/games/${gw}/${Ww.largePicture}.png)`
           }
-        }), (0, LI.jsx)("h1", {
+        }), (0, Zw.jsx)("h1", {
           className: "VisuallyHidden",
-          children: JI(HI.title)
-        }), (0, LI.jsx)("div", {
+          children: Pw(Ww.title)
+        }), (0, Zw.jsx)("div", {
           className: "CustomGamePlaceHeaderContainer",
-          children: (0, LI.jsx)(xI.d, {
-            onClick: () => (0, kI.navigatePreserveSearch)("/"),
-            children: JI("homePage:backToGames")
+          children: (0, Zw.jsx)(tw.b, {
+            onClick: () => (0, ew.navigatePreserveSearch)("/"),
+            children: Pw("homePage:backToGames")
           })
-        }), !pI && (0, LI.jsx)(KI, {
-          place: XI,
-          categories: NI
-        }), pI && (0, LI.jsx)("div", {
-          className: rI()("CustomGamePlaceMosaic", "CustomGamePlaceMosaicPortrait"),
-          children: NI.map((II => (0, LI.jsx)(hI, {
-            ...II
-          }, II.id)))
-        }), null !== DI && (0, LI.jsx)(nI.c, {
-          eventName: DI,
+        }), !Fw && (0, Zw.jsx)(Aw, {
+          place: gw,
+          categories: mw
+        }), Fw && (0, Zw.jsx)("div", {
+          className: Dw()("CustomGamePlaceMosaic", "CustomGamePlaceMosaicPortrait"),
+          children: mw.map((ww => (0, Zw.jsx)(sw, {
+            ...ww
+          }, ww.id)))
+        }), null !== Ew && (0, Zw.jsx)(Hw.e, {
+          eventName: Ew,
           inPlace: !0
         })]
       })
     }
   },
-  42045: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => hI
+  41584: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => sw
     });
-    var pI = iI(1639),
-      rI = iI(1422),
-      mI = iI(1427),
-      EI = iI.n(mI),
-      gI = iI(66),
-      wI = iI(2066),
-      MI = iI(5093),
-      uI = iI(1566),
-      xI = iI(4122),
-      kI = iI(2021),
-      eI = iI(5030),
-      PI = iI(4742),
-      DI = iI(5158),
-      LI = iI(1481),
-      XI = iI(1453);
-    const HI = 15e3,
-      qI = 2500;
+    var Fw = Uw(1597),
+      Dw = Uw(1383),
+      uw = Uw(1390),
+      jw = Uw.n(uw),
+      pw = Uw(76),
+      ow = Uw(1998),
+      Lw = Uw(5028),
+      Kw = Uw(1527),
+      tw = Uw(4118),
+      ew = Uw(1951),
+      Qw = Uw(4950),
+      hw = Uw(4665),
+      Ew = Uw(5074),
+      Zw = Uw(1455),
+      gw = Uw(1428);
+    const Ww = 15e3,
+      nw = 2500;
 
-    function hI(II) {
-      var JI;
+    function sw(ww) {
+      var Pw;
       let {
-        eventName: iI,
-        inPlace: mI = !1,
-        children: hI
-      } = II;
+        eventName: Uw,
+        inPlace: uw = !1,
+        children: sw
+      } = ww;
       const {
-        t: KI
-      } = (0, uI.D)(), yI = rI.f[iI], [cI, nI] = (0, gI.useState)((() => Date.now() >= yI.endsAt.getTime())), [CI, FI] = (0, gI.useState)("overall"), NI = function(II, JI) {
+        t: Aw
+      } = (0, Kw.F)(), lw = Dw.g[Uw], [dw, Hw] = (0, pw.useState)((() => Date.now() >= lw.endsAt.getTime())), [qw, Mw] = (0, pw.useState)("overall"), mw = function(ww, Pw) {
         const {
-          userContext: iI,
-          isUserContextUpdating: pI
-        } = (0, LI.b)(), rI = `${II}:${JI}`, [mI, EI] = (0, gI.useState)({
-          requestKey: rI,
+          userContext: Uw,
+          isUserContextUpdating: Fw
+        } = (0, Zw.b)(), Dw = `${ww}:${Pw}`, [uw, jw] = (0, pw.useState)({
+          requestKey: Dw,
           leaderboard: {
             status: "loading"
           }
         });
-        return (0, gI.useEffect)((() => {
-          if (pI) return;
-          let mI, gI = !1;
-          const MI = async () => {
+        return (0, pw.useEffect)((() => {
+          if (Fw) return;
+          let uw, pw = !1;
+          const Lw = async () => {
             if ("visible" === document.visibilityState) try {
-              const pI = await wI.e.getGameEventLeaderboard(iI, {
-                event: II,
-                scope: JI
+              const Fw = await ow.e.getGameEventLeaderboard(Uw, {
+                event: ww,
+                scope: Pw
               });
-              gI || EI({
-                requestKey: rI,
+              pw || jw({
+                requestKey: Dw,
                 leaderboard: {
                   status: "loaded",
-                  leaderboard: pI
+                  leaderboard: Fw
                 }
               })
             } catch {
-              gI || EI((II => II.requestKey === rI && "loaded" === II.leaderboard.status ? II : {
-                requestKey: rI,
+              pw || jw((ww => ww.requestKey === Dw && "loaded" === ww.leaderboard.status ? ww : {
+                requestKey: Dw,
                 leaderboard: {
                   status: "unavailable"
                 }
               }))
             }
-            gI || (mI = setTimeout(MI, HI))
+            pw || (uw = setTimeout(Lw, Ww))
           };
-          return MI(), () => {
-            gI = !0, clearTimeout(mI)
+          return Lw(), () => {
+            pw = !0, clearTimeout(uw)
           }
-        }), [II, JI, rI, iI, pI]), mI.requestKey === rI ? mI.leaderboard : {
+        }), [ww, Pw, Dw, Uw, Fw]), uw.requestKey === Dw ? uw.leaderboard : {
           status: "loading"
         }
-      }(iI, CI), AI = function(II) {
-        const JI = (0, gI.useRef)(null),
-          iI = (0, gI.useRef)(0),
-          pI = (0, gI.useRef)(),
-          [rI, mI] = (0, gI.useState)({});
-        return (0, gI.useEffect)((() => {
-          const rI = null === II || void 0 === II ? void 0 : II.entries;
-          if (!rI) return;
-          const EI = new Map(rI.map((II => [II.player.name, II.value]))),
-            gI = JI.current;
-          if (JI.current = EI, null === gI) return;
-          const wI = {};
-          for (const [II, JI] of EI) {
-            const pI = gI.get(II);
-            void 0 !== pI && JI > pI && (wI[II] = {
-              amount: JI - pI,
-              key: iI.current++
+      }(Uw, qw), fw = function(ww) {
+        const Pw = (0, pw.useRef)(null),
+          Uw = (0, pw.useRef)(0),
+          Fw = (0, pw.useRef)(),
+          [Dw, uw] = (0, pw.useState)({});
+        return (0, pw.useEffect)((() => {
+          const Dw = null === ww || void 0 === ww ? void 0 : ww.entries;
+          if (!Dw) return;
+          const jw = new Map(Dw.map((ww => [ww.player.name, ww.value]))),
+            pw = Pw.current;
+          if (Pw.current = jw, null === pw) return;
+          const ow = {};
+          for (const [ww, Pw] of jw) {
+            const Fw = pw.get(ww);
+            void 0 !== Fw && Pw > Fw && (ow[ww] = {
+              amount: Pw - Fw,
+              key: Uw.current++
             })
           }
-          0 !== Object.keys(wI).length && (mI(wI), clearTimeout(pI.current), pI.current = setTimeout((() => {
-            mI({})
-          }), qI))
-        }), [II]), (0, gI.useEffect)((() => () => {
-          clearTimeout(pI.current)
-        }), []), rI
-      }("loaded" === NI.status ? NI.leaderboard : null), VI = function(II) {
-        const [JI, iI] = (0, gI.useState)(null), pI = "loaded" === II.status ? II.leaderboard.goalProgress : void 0;
-        return (0, gI.useEffect)((() => {
-          pI && iI(pI)
-        }), [pI]), JI
-      }(NI), bI = xI.g[`profileEffect_${yI.prizePack}`], WI = bI ? null : (0, MI.e)(yI.prizePack);
-      if (cI) return null;
-      const GI = "loaded" === NI.status ? NI.leaderboard : null,
-        jI = null !== (JI = null === GI || void 0 === GI ? void 0 : GI.entries) && void 0 !== JI ? JI : null,
-        oI = null !== GI && void 0 !== GI && GI.own && null !== jI && !jI.some((II => II.isOwn)) ? GI.own : null;
-      return (0, XI.jsx)("section", {
-        className: EI()("GameEventPanel", "AnimFadeIn", {
-          GameEventPanelInPlace: mI
+          0 !== Object.keys(ow).length && (uw(ow), clearTimeout(Fw.current), Fw.current = setTimeout((() => {
+            uw({})
+          }), nw))
+        }), [ww]), (0, pw.useEffect)((() => () => {
+          clearTimeout(Fw.current)
+        }), []), Dw
+      }("loaded" === mw.status ? mw.leaderboard : null), Bw = function(ww) {
+        const [Pw, Uw] = (0, pw.useState)(null), Fw = "loaded" === ww.status ? ww.leaderboard.goalProgress : void 0;
+        return (0, pw.useEffect)((() => {
+          Fw && Uw(Fw)
+        }), [Fw]), Pw
+      }(mw), zw = tw.i[`profileEffect_${lw.prizePack}`], Yw = zw ? null : (0, Lw.b)(lw.prizePack);
+      if (dw) return null;
+      const Sw = "loaded" === mw.status ? mw.leaderboard : null,
+        iw = null !== (Pw = null === Sw || void 0 === Sw ? void 0 : Sw.entries) && void 0 !== Pw ? Pw : null,
+        kw = null !== Sw && void 0 !== Sw && Sw.own && null !== iw && !iw.some((ww => ww.isOwn)) ? Sw.own : null;
+      return (0, gw.jsx)("section", {
+        className: jw()("GameEventPanel", "AnimFadeIn", {
+          GameEventPanelInPlace: uw
         }),
-        children: (0, XI.jsxs)(pI.d, {
+        children: (0, gw.jsxs)(Fw.d, {
           level: 3,
           size: "medium",
           className: "GameEventPanelCard",
-          children: [(0, XI.jsxs)("div", {
+          children: [(0, gw.jsxs)("div", {
             className: "GameEventPanelInfo",
-            children: [(0, XI.jsxs)("div", {
+            children: [(0, gw.jsxs)("div", {
               className: "GameEventPanelStatus",
-              children: [(0, XI.jsxs)("span", {
+              children: [(0, gw.jsxs)("span", {
                 className: "GameEventPanelLive",
-                children: [(0, XI.jsx)("span", {
+                children: [(0, gw.jsx)("span", {
                   className: "GameEventPanelLiveDot"
-                }), KI("gameEvents:live")]
-              }), (0, XI.jsxs)("span", {
+                }), Aw("gameEvents:live")]
+              }), (0, gw.jsxs)("span", {
                 className: "GameEventPanelEndsIn",
-                children: [KI("gameEvents:endsIn"), (0, XI.jsx)(PI.e, {
-                  toTime: yI.endsAt,
+                children: [Aw("gameEvents:endsIn"), (0, gw.jsx)(hw.c, {
+                  toTime: lw.endsAt,
                   onReachEndOfCountdown: () => {
-                    nI(!0)
+                    Hw(!0)
                   }
                 })]
               })]
-            }), (0, XI.jsx)("h2", {
+            }), (0, gw.jsx)("h2", {
               className: "GameEventPanelTitle",
-              children: KI(yI.titleKey)
-            }), yI.descriptionKey && (0, XI.jsx)("p", {
+              children: Aw(lw.titleKey)
+            }), lw.descriptionKey && (0, gw.jsx)("p", {
               className: "GameEventPanelDescription",
-              children: KI(yI.descriptionKey)
-            }), (0, XI.jsxs)("div", {
+              children: Aw(lw.descriptionKey)
+            }), (0, gw.jsxs)("div", {
               className: "GameEventPanelPrize",
-              children: [(0, XI.jsxs)("div", {
+              children: [(0, gw.jsxs)("div", {
                 className: "GameEventPanelPrizeSummary",
-                children: [(bI || WI) && (0, XI.jsxs)("div", {
+                children: [(zw || Yw) && (0, gw.jsxs)("div", {
                   className: "GameEventPanelPrizePreview",
-                  children: [bI && (0, XI.jsx)(bI, {}), WI && (0, XI.jsx)("img", {
+                  children: [zw && (0, gw.jsx)(zw, {}), Yw && (0, gw.jsx)("img", {
                     className: "GameEventPanelPrizeImage",
-                    src: WI,
+                    src: Yw,
                     alt: ""
                   })]
-                }), (0, XI.jsxs)("div", {
+                }), (0, gw.jsxs)("div", {
                   className: "GameEventPanelPrizeText",
-                  children: [(0, XI.jsx)("div", {
+                  children: [(0, gw.jsx)("div", {
                     className: "GameEventPanelPrizeLabel",
-                    children: KI("gameEvents:prize")
-                  }), (0, XI.jsx)("div", {
+                    children: Aw("gameEvents:prize")
+                  }), (0, gw.jsx)("div", {
                     className: "GameEventPanelPrizeName",
-                    children: KI(yI.prizeNameKey)
+                    children: Aw(lw.prizeNameKey)
                   })]
                 })]
-              }), (0, XI.jsx)(ZI, {
-                event: yI,
-                progress: VI
+              }), (0, gw.jsx)(aw, {
+                event: lw,
+                progress: Bw
               })]
             })]
-          }), (0, XI.jsxs)("div", {
+          }), (0, gw.jsxs)("div", {
             className: "GameEventPanelLeaderboard",
-            children: [(0, XI.jsxs)("div", {
+            children: [(0, gw.jsxs)("div", {
               className: "GameEventPanelLeaderboardHeader",
-              children: [(0, XI.jsx)("h3", {
+              children: [(0, gw.jsx)("h3", {
                 className: "GameEventPanelLeaderboardTitle",
-                children: KI(yI.leaderboard.titleKey)
-              }), (0, XI.jsx)(DI.c, {
-                ariaLabel: KI("gameEvents:leaderboardScope"),
-                options: rI.e.map((II => ({
-                  value: II,
-                  label: KI(`gameEvents:${II}Scope`)
+                children: Aw(lw.leaderboard.titleKey)
+              }), (0, gw.jsx)(Ew.c, {
+                ariaLabel: Aw("gameEvents:leaderboardScope"),
+                options: Dw.e.map((ww => ({
+                  value: ww,
+                  label: Aw(`gameEvents:${ww}Scope`)
                 }))),
-                value: CI,
-                onChange: FI
+                value: qw,
+                onChange: Mw
               })]
-            }), "loading" === NI.status && (0, XI.jsx)("div", {
+            }), "loading" === mw.status && (0, gw.jsx)("div", {
               className: "GameEventPanelLeaderboardLoader AnimFadeIn",
-              children: (0, XI.jsx)(kI.d, {})
-            }), ("unavailable" === NI.status || "loaded" === NI.status && null === jI) && (0, XI.jsx)("div", {
+              children: (0, gw.jsx)(ew.d, {})
+            }), ("unavailable" === mw.status || "loaded" === mw.status && null === iw) && (0, gw.jsx)("div", {
               className: "GameEventPanelLeaderboardMessage",
-              children: KI("gameEvents:leaderboardUnavailable")
-            }), null !== jI && 0 === jI.length && (0, XI.jsx)("div", {
+              children: Aw("gameEvents:leaderboardUnavailable")
+            }), null !== iw && 0 === iw.length && (0, gw.jsx)("div", {
               className: "GameEventPanelLeaderboardMessage",
-              children: KI("friends" === CI ? "gameEvents:friendsLeaderboardEmpty" : "gameEvents:leaderboardEmpty")
-            }), null !== jI && jI.length > 0 && (0, XI.jsx)("ol", {
+              children: Aw("friends" === qw ? "gameEvents:friendsLeaderboardEmpty" : "gameEvents:leaderboardEmpty")
+            }), null !== iw && iw.length > 0 && (0, gw.jsx)("ol", {
               className: "GameEventPanelRows",
-              children: jI.map((II => {
-                const JI = AI[II.player.name];
-                return (0, XI.jsxs)("li", {
-                  className: EI()("GameEventPanelRow", {
-                    GameEventPanelRowOwn: II.isOwn,
-                    GameEventPanelRowTop: II.rank <= 3
+              children: iw.map((ww => {
+                const Pw = fw[ww.player.name];
+                return (0, gw.jsxs)("li", {
+                  className: jw()("GameEventPanelRow", {
+                    GameEventPanelRowOwn: ww.isOwn,
+                    GameEventPanelRowTop: ww.rank <= 3
                   }),
-                  children: [(0, XI.jsxs)("span", {
+                  children: [(0, gw.jsxs)("span", {
                     className: "GameEventPanelRank",
-                    children: ["#", II.rank]
-                  }), (0, XI.jsx)("div", {
+                    children: ["#", ww.rank]
+                  }), (0, gw.jsx)("div", {
                     className: "GameEventPanelPlayer",
-                    children: (0, XI.jsx)(eI.e, {
+                    children: (0, gw.jsx)(Qw.c, {
                       playerSocialPreview: {
-                        ...II.player,
+                        ...ww.player,
                         location: {
                           status: "offline"
                         }
                       },
                       showLocation: !1
                     })
-                  }), void 0 !== JI && (0, XI.jsxs)("span", {
+                  }), void 0 !== Pw && (0, gw.jsxs)("span", {
                     className: "GameEventPanelGain",
-                    children: ["+", JI.amount.toLocaleString()]
-                  }, JI.key), (0, XI.jsx)("span", {
+                    children: ["+", Pw.amount.toLocaleString()]
+                  }, Pw.key), (0, gw.jsx)("span", {
                     className: "GameEventPanelScore",
-                    children: II.value.toLocaleString()
+                    children: ww.value.toLocaleString()
                   })]
-                }, II.player.name)
+                }, ww.player.name)
               }))
-            }), oI && (0, XI.jsxs)("div", {
+            }), kw && (0, gw.jsxs)("div", {
               className: "GameEventPanelRow GameEventPanelRowOwn GameEventPanelOwnRow",
-              children: [(0, XI.jsxs)("span", {
+              children: [(0, gw.jsxs)("span", {
                 className: "GameEventPanelRank",
-                children: ["#", oI.rank.toLocaleString()]
-              }), (0, XI.jsx)("span", {
+                children: ["#", kw.rank.toLocaleString()]
+              }), (0, gw.jsx)("span", {
                 className: "GameEventPanelPlayer",
-                children: KI("gameEvents:yourPlace")
-              }), (0, XI.jsx)("span", {
+                children: Aw("gameEvents:yourPlace")
+              }), (0, gw.jsx)("span", {
                 className: "GameEventPanelScore",
-                children: oI.value.toLocaleString()
+                children: kw.value.toLocaleString()
               })]
             })]
-          }), hI]
+          }), sw]
         })
       })
     }
 
-    function ZI(II) {
+    function aw(ww) {
       let {
-        event: JI,
-        progress: iI
-      } = II;
+        event: Pw,
+        progress: Uw
+      } = ww;
       const {
-        t: pI
-      } = (0, uI.D)(), rI = null !== iI && JI.prizeGoals.some(((II, JI) => iI[JI] >= II.target));
-      let mI = 1 === JI.prizeGoals.length ? "gameEvents:goalHeading" : "gameEvents:goalsHeading";
-      return rI && (mI = "gameEvents:prizeEarned"), (0, XI.jsxs)("div", {
+        t: Fw
+      } = (0, Kw.F)(), Dw = null !== Uw && Pw.prizeGoals.some(((ww, Pw) => Uw[Pw] >= ww.target));
+      let uw = 1 === Pw.prizeGoals.length ? "gameEvents:goalHeading" : "gameEvents:goalsHeading";
+      return Dw && (uw = "gameEvents:prizeEarned"), (0, gw.jsxs)("div", {
         className: "GameEventPanelGoals",
-        children: [(0, XI.jsx)("div", {
+        children: [(0, gw.jsx)("div", {
           className: "GameEventPanelGoalsHeading",
-          children: pI(mI)
-        }), (0, XI.jsx)("div", {
+          children: Fw(uw)
+        }), (0, gw.jsx)("div", {
           className: "GameEventPanelGoalRow",
-          children: JI.prizeGoals.map(((II, JI) => {
-            const rI = null === iI ? null : Math.min(iI[JI], II.target);
-            return (0, XI.jsxs)(gI.Fragment, {
-              children: [JI > 0 && (0, XI.jsx)("div", {
+          children: Pw.prizeGoals.map(((ww, Pw) => {
+            const Dw = null === Uw ? null : Math.min(Uw[Pw], ww.target);
+            return (0, gw.jsxs)(pw.Fragment, {
+              children: [Pw > 0 && (0, gw.jsx)("div", {
                 className: "GameEventPanelGoalsOr",
-                children: pI("gameEvents:goalsOr")
-              }), (0, XI.jsxs)("div", {
-                className: EI()("GameEventPanelGoal", {
-                  GameEventPanelGoalDone: rI === II.target
+                children: Fw("gameEvents:goalsOr")
+              }), (0, gw.jsxs)("div", {
+                className: jw()("GameEventPanelGoal", {
+                  GameEventPanelGoalDone: Dw === ww.target
                 }),
-                children: [(0, XI.jsx)("span", {
+                children: [(0, gw.jsx)("span", {
                   className: "GameEventPanelGoalLabel",
-                  children: pI(II.labelKey)
-                }), (0, XI.jsxs)("div", {
+                  children: Fw(ww.labelKey)
+                }), (0, gw.jsxs)("div", {
                   className: "GameEventPanelGoalBar",
-                  children: [(0, XI.jsx)("div", {
+                  children: [(0, gw.jsx)("div", {
                     className: "GameEventPanelGoalBarFill",
                     style: {
-                      width: (null !== rI && void 0 !== rI ? rI : 0) / II.target * 100 + "%"
+                      width: (null !== Dw && void 0 !== Dw ? Dw : 0) / ww.target * 100 + "%"
                     }
-                  }), null !== rI && (0, XI.jsxs)("span", {
+                  }), null !== Dw && (0, gw.jsxs)("span", {
                     className: "GameEventPanelGoalCount",
-                    children: [rI.toLocaleString(), " / ", II.target.toLocaleString()]
+                    children: [Dw.toLocaleString(), " / ", ww.target.toLocaleString()]
                   })]
                 })]
               })]
-            }, II.board)
+            }, ww.board)
           }))
         })]
       })
@@ -521,4 +521,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

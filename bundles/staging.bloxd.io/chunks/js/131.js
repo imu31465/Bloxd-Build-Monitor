@@ -1,247 +1,247 @@
 export const id = 131;
 export const ids = [131];
 export const modules = {
-  7915: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => GI,
-      e: () => WI
+  7836: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => Sw,
+      f: () => Yw
     });
-    var pI = iI(7921),
-      rI = iI(453);
-    const mI = 120,
-      EI = 260,
-      gI = 1.15,
-      wI = 1.2,
-      MI = 2,
-      uI = 1.08,
-      xI = .8,
-      kI = .95,
-      eI = 8,
-      PI = "[\"')\\]\u300d\u300f\uff09]*",
-      DI = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${PI}$`),
-      LI = new RegExp(`[?\uff1f]${PI}$`),
-      XI = new RegExp(`[!\uff01]${PI}$`),
-      HI = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
-      qI = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
-      hI = new RegExp(`[${qI}]`),
-      ZI = new RegExp(`[${qI}]|[^${qI}]+`, "g"),
-      KI = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+    var Fw = Uw(7845),
+      Dw = Uw(459);
+    const uw = 120,
+      jw = 260,
+      pw = 1.15,
+      ow = 1.2,
+      Lw = 2,
+      Kw = 1.08,
+      tw = .8,
+      ew = .95,
+      Qw = 8,
+      hw = "[\"')\\]\u300d\u300f\uff09]*",
+      Ew = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${hw}$`),
+      Zw = new RegExp(`[?\uff1f]${hw}$`),
+      gw = new RegExp(`[!\uff01]${hw}$`),
+      Ww = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
+      nw = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
+      sw = new RegExp(`[${nw}]`),
+      aw = new RegExp(`[${nw}]|[^${nw}]+`, "g"),
+      Aw = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
 
-    function yI(II) {
-      let JI = 2166136261;
-      for (let iI = 0; iI < II.length; iI++) JI ^= II.charCodeAt(iI), JI = Math.imul(JI, 16777619);
-      return (JI >>> 0) / 4294967295 * 2 - 1
+    function lw(ww) {
+      let Pw = 2166136261;
+      for (let Uw = 0; Uw < ww.length; Uw++) Pw ^= ww.charCodeAt(Uw), Pw = Math.imul(Pw, 16777619);
+      return (Pw >>> 0) / 4294967295 * 2 - 1
     }
 
-    function cI(II) {
-      var JI;
-      if (hI.test(II)) return 1;
-      const iI = II.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
-        pI = iI.replace(/[^0-9]/g, "");
-      if (pI.length > 0 && !/\p{L}/u.test(iI)) return Math.min(pI.length, 4);
-      const rI = null !== (JI = iI.match(KI)) && void 0 !== JI ? JI : [];
-      if (0 === rI.length) {
-        var mI, EI;
-        const II = null !== (mI = null === (EI = iI.match(/\p{L}/gu)) || void 0 === EI ? void 0 : EI.length) && void 0 !== mI ? mI : 0;
-        return 0 === II ? 0 : Math.min(Math.max(1, Math.round(II / 2.5)), eI)
+    function dw(ww) {
+      var Pw;
+      if (sw.test(ww)) return 1;
+      const Uw = ww.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
+        Fw = Uw.replace(/[^0-9]/g, "");
+      if (Fw.length > 0 && !/\p{L}/u.test(Uw)) return Math.min(Fw.length, 4);
+      const Dw = null !== (Pw = Uw.match(Aw)) && void 0 !== Pw ? Pw : [];
+      if (0 === Dw.length) {
+        var uw, jw;
+        const ww = null !== (uw = null === (jw = Uw.match(/\p{L}/gu)) || void 0 === jw ? void 0 : jw.length) && void 0 !== uw ? uw : 0;
+        return 0 === ww ? 0 : Math.min(Math.max(1, Math.round(ww / 2.5)), Qw)
       }
-      const gI = iI.replace(/[^\p{L}]/gu, ""),
-        wI = rI.length > 1 && "e" === rI.at(-1) && gI.endsWith("e") && !gI.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(II.replace(/[^\p{L}]/gu, ""));
-      return Math.min(rI.length - (wI ? 1 : 0), eI)
+      const pw = Uw.replace(/[^\p{L}]/gu, ""),
+        ow = Dw.length > 1 && "e" === Dw.at(-1) && pw.endsWith("e") && !pw.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(ww.replace(/[^\p{L}]/gu, ""));
+      return Math.min(Dw.length - (ow ? 1 : 0), Qw)
     }
 
-    function nI(II) {
-      return II.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+    function Hw(ww) {
+      return ww.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
     }
 
-    function CI(II) {
-      const JI = II.replace(/[^\p{L}]/gu, "");
-      return JI.length >= 2 && JI === JI.toUpperCase() && JI !== JI.toLowerCase()
+    function qw(ww) {
+      const Pw = ww.replace(/[^\p{L}]/gu, "");
+      return Pw.length >= 2 && Pw === Pw.toUpperCase() && Pw !== Pw.toLowerCase()
     }
 
-    function FI(II, JI) {
-      var iI;
-      const eI = JI && (0, pI.i)(JI),
-        PI = null !== (iI = null === eI || void 0 === eI ? void 0 : eI.syllableMs) && void 0 !== iI ? iI : pI.c,
-        qI = function(II) {
-          const JI = [];
-          for (const pI of (0, rI.Jc)(II))
-            if ("string" === typeof pI)
-              for (const II of pI.split(/(\s+)/)) {
-                if ("" === II) continue;
-                if (/^\s+$/.test(II)) {
-                  JI.push({
+    function Mw(ww, Pw) {
+      var Uw;
+      const Qw = Pw && (0, Fw.i)(Pw),
+        hw = null !== (Uw = null === Qw || void 0 === Qw ? void 0 : Qw.syllableMs) && void 0 !== Uw ? Uw : Fw.b,
+        nw = function(ww) {
+          const Pw = [];
+          for (const Fw of (0, Dw.xc)(ww))
+            if ("string" === typeof Fw)
+              for (const ww of Fw.split(/(\s+)/)) {
+                if ("" === ww) continue;
+                if (/^\s+$/.test(ww)) {
+                  Pw.push({
                     kind: "space",
-                    text: II
+                    text: ww
                   });
                   continue
                 }
-                if (!hI.test(II)) {
-                  JI.push({
+                if (!sw.test(ww)) {
+                  Pw.push({
                     kind: "word",
-                    text: II,
+                    text: ww,
                     delayMs: 0
                   });
                   continue
                 }
-                let pI = !0;
-                for (const rI of null !== (iI = II.match(ZI)) && void 0 !== iI ? iI : []) {
-                  var iI;
-                  const II = JI.at(-1);
-                  pI || "word" !== (null === II || void 0 === II ? void 0 : II.kind) || hI.test(rI) || /[\p{L}\p{N}]/u.test(rI) ? (pI || JI.push({
+                let Fw = !0;
+                for (const Dw of null !== (Uw = ww.match(aw)) && void 0 !== Uw ? Uw : []) {
+                  var Uw;
+                  const ww = Pw.at(-1);
+                  Fw || "word" !== (null === ww || void 0 === ww ? void 0 : ww.kind) || sw.test(Dw) || /[\p{L}\p{N}]/u.test(Dw) ? (Fw || Pw.push({
                     kind: "space",
                     text: "\u200b"
-                  }), JI.push({
+                  }), Pw.push({
                     kind: "word",
-                    text: rI,
+                    text: Dw,
                     delayMs: 0
-                  }), pI = !1) : II.text += rI
+                  }), Fw = !1) : ww.text += Dw
                 }
-              } else JI.push({
+              } else Pw.push({
                 kind: "icon",
-                text: pI.icon,
+                text: Fw.icon,
                 delayMs: 0
               });
-          return JI
-        }(II),
-        KI = [];
-      let FI = [];
-      for (const pI of qI) "space" !== pI.kind && (FI.push(pI), DI.test(pI.text) && (KI.push(FI), FI = []));
-      KI.push(FI);
-      const NI = [];
-      let AI = 0;
-      for (const pI of KI) {
-        var VI, bI;
-        const II = null !== (VI = null === (bI = pI.at(-1)) || void 0 === bI ? void 0 : bI.text) && void 0 !== VI ? VI : "",
-          JI = LI.test(II),
-          iI = XI.test(II),
-          rI = pI.map((II => "word" === II.kind ? cI(II.text) : 1)),
-          qI = rI.findLastIndex((II => II > 0));
-        for (const [LI, XI] of pI.entries()) {
-          const II = "word" === XI.kind,
-            pI = rI[LI];
-          XI.delayMs = AI;
-          for (let rI = 0; eI && rI < pI; rI++) {
+          return Pw
+        }(ww),
+        Aw = [];
+      let Mw = [];
+      for (const Fw of nw) "space" !== Fw.kind && (Mw.push(Fw), Ew.test(Fw.text) && (Aw.push(Mw), Mw = []));
+      Aw.push(Mw);
+      const mw = [];
+      let fw = 0;
+      for (const Fw of Aw) {
+        var Bw, zw;
+        const ww = null !== (Bw = null === (zw = Fw.at(-1)) || void 0 === zw ? void 0 : zw.text) && void 0 !== Bw ? Bw : "",
+          Pw = Zw.test(ww),
+          Uw = gw.test(ww),
+          Dw = Fw.map((ww => "word" === ww.kind ? dw(ww.text) : 1)),
+          nw = Dw.findLastIndex((ww => ww > 0));
+        for (const [Zw, gw] of Fw.entries()) {
+          const ww = "word" === gw.kind,
+            Fw = Dw[Zw];
+          gw.delayMs = fw;
+          for (let Dw = 0; Qw && Dw < Fw; Dw++) {
             const {
-              intonation: mI
-            } = eI;
-            let EI = qI > 0 ? -mI.declineSemitones * (LI / qI) : 0;
-            EI += yI(`${nI(XI.text)}|${rI}`) * mI.variationSemitones;
-            const DI = Math.min(1, mI.variationSemitones);
-            let HI = eI.glideSemitones,
-              hI = 1;
-            iI && (EI += mI.exclaimLiftSemitones, hI *= gI), JI && LI === qI && (EI += mI.questionRiseSemitones * (pI > 1 ? .5 + .5 * rI / (pI - 1) : 1), rI === pI - 1 && (HI = Math.abs(HI) + mI.questionRiseSemitones / 2)), II && CI(XI.text) && (EI += MI * DI, hI *= wI), pI > 1 && 0 === rI && (EI += xI * DI, hI *= uI), NI.push({
-              atMs: AI + rI * PI,
-              semitones: EI,
-              glideSemitones: HI,
-              durationMs: rI < pI - 1 ? Math.min(eI.durationMs, PI * kI) : eI.durationMs,
-              level: hI
+              intonation: uw
+            } = Qw;
+            let jw = nw > 0 ? -uw.declineSemitones * (Zw / nw) : 0;
+            jw += lw(`${Hw(gw.text)}|${Dw}`) * uw.variationSemitones;
+            const Ew = Math.min(1, uw.variationSemitones);
+            let Ww = Qw.glideSemitones,
+              sw = 1;
+            Uw && (jw += uw.exclaimLiftSemitones, sw *= pw), Pw && Zw === nw && (jw += uw.questionRiseSemitones * (Fw > 1 ? .5 + .5 * Dw / (Fw - 1) : 1), Dw === Fw - 1 && (Ww = Math.abs(Ww) + uw.questionRiseSemitones / 2)), ww && qw(gw.text) && (jw += Lw * Ew, sw *= ow), Fw > 1 && 0 === Dw && (jw += tw * Ew, sw *= Kw), mw.push({
+              atMs: fw + Dw * hw,
+              semitones: jw,
+              glideSemitones: Ww,
+              durationMs: Dw < Fw - 1 ? Math.min(Qw.durationMs, hw * ew) : Qw.durationMs,
+              level: sw
             })
           }
-          AI += pI * PI + (DI.test(XI.text) ? EI : HI.test(XI.text) ? mI : 0)
+          fw += Fw * hw + (Ew.test(gw.text) ? jw : Ww.test(gw.text) ? uw : 0)
         }
       }
       return {
-        pieces: qI.map((II => "space" === II.kind ? II : "icon" === II.kind ? {
+        pieces: nw.map((ww => "space" === ww.kind ? ww : "icon" === ww.kind ? {
           kind: "icon",
-          icon: II.text,
-          delayMs: II.delayMs
+          icon: ww.text,
+          delayMs: ww.delayMs
         } : {
           kind: "word",
-          text: II.text,
-          delayMs: II.delayMs
+          text: ww.text,
+          delayMs: ww.delayMs
         })),
-        blips: NI
+        blips: mw
       }
     }
-    var NI = iI(1566),
-      AI = iI(1612),
-      VI = iI(2687);
+    var mw = Uw(1527),
+      fw = Uw(1577),
+      Bw = Uw(2634);
 
-    function bI(II) {
-      if ("string" === typeof II) return II;
-      const JI = AI.i.get().getCurrentLanguageCode();
-      return (0, NI.s)(JI, II.translationKey, (0, NI.o)(II.params, VI.b.shown))
+    function zw(ww) {
+      if ("string" === typeof ww) return ww;
+      const Pw = fw.i.get().getCurrentLanguageCode();
+      return (0, mw.v)(Pw, ww.translationKey, (0, mw.u)(ww.params, Bw.b.shown))
     }
 
-    function WI(II) {
-      const JI = void 0 === II.voice ? null : (0, pI.k)(II.voice),
-        iI = JI && (0, pI.i)(JI);
+    function Yw(ww) {
+      const Pw = void 0 === ww.voice ? null : (0, Fw.m)(ww.voice),
+        Uw = Pw && (0, Fw.i)(Pw);
       return {
-        plan: FI(bI(II.line), iI),
-        synth: iI
+        plan: Mw(zw(ww.line), Uw),
+        synth: Uw
       }
     }
 
-    function GI(II) {
-      const JI = [];
-      let iI = [];
-      for (const [rI, mI] of II.entries()) {
-        var pI;
-        "space" === mI.kind && (" " !== mI.text || "icon" !== (null === (pI = II[rI + 1]) || void 0 === pI ? void 0 : pI.kind)) ? (iI.length > 0 && JI.push(iI), JI.push([mI]), iI = []) : iI.push(mI)
+    function Sw(ww) {
+      const Pw = [];
+      let Uw = [];
+      for (const [Dw, uw] of ww.entries()) {
+        var Fw;
+        "space" === uw.kind && (" " !== uw.text || "icon" !== (null === (Fw = ww[Dw + 1]) || void 0 === Fw ? void 0 : Fw.kind)) ? (Uw.length > 0 && Pw.push(Uw), Pw.push([uw]), Uw = []) : Uw.push(uw)
       }
-      return iI.length > 0 && JI.push(iI), JI
+      return Uw.length > 0 && Pw.push(Uw), Pw
     }
   },
-  66761: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => MJ
+  66221: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => KP
     });
-    var pI = iI(991),
-      rI = iI(114),
-      mI = iI(4034),
-      EI = iI(45935),
-      gI = iI(66752),
-      wI = iI(47002);
-    class MI {
+    var Fw = Uw(997),
+      Dw = Uw(127),
+      uw = Uw(4014),
+      jw = Uw(45347),
+      pw = Uw(66214),
+      ow = Uw(46418);
+    class Lw {
       constructor() {
-        this.bounds = new Int32Array(6 * wI.f), this.next = new Float64Array(4 * wI.f), this.sent = new Float64Array(4 * wI.f), this.nG = 0, this.midX = 0, this.midY = 0, this.midZ = 0
+        this.bounds = new Int32Array(6 * ow.h), this.next = new Float64Array(4 * ow.h), this.sent = new Float64Array(4 * ow.h), this.Uy = 0, this.midX = 0, this.midY = 0, this.midZ = 0
       }
-      Ax(II, JI, iI, pI, rI) {
-        this.midX = II + pI / 2, this.midY = JI + rI / 2, this.midZ = iI + pI / 2;
-        const mI = this.bounds;
-        for (let EI = 0; EI < mI.length; EI += 6) mI[EI] = mI[EI + 1] = mI[EI + 2] = 2147483647, mI[EI + 3] = mI[EI + 4] = mI[EI + 5] = -2147483648
+      zt(ww, Pw, Uw, Fw, Dw) {
+        this.midX = ww + Fw / 2, this.midY = Pw + Dw / 2, this.midZ = Uw + Fw / 2;
+        const uw = this.bounds;
+        for (let jw = 0; jw < uw.length; jw += 6) uw[jw] = uw[jw + 1] = uw[jw + 2] = 2147483647, uw[jw + 3] = uw[jw + 4] = uw[jw + 5] = -2147483648
       }
-      add(II, JI, iI, pI) {
-        const rI = (II >= this.midX ? 1 : 0) | (iI >= this.midY ? 2 : 0) | (pI >= this.midZ ? 4 : 0),
-          mI = this.bounds,
-          EI = 6 * rI;
-        mI[EI] = Math.min(mI[EI], II), mI[EI + 1] = Math.min(mI[EI + 1], JI), mI[EI + 2] = Math.min(mI[EI + 2], pI), mI[EI + 3] = Math.max(mI[EI + 3], II), mI[EI + 4] = Math.max(mI[EI + 4], iI), mI[EI + 5] = Math.max(mI[EI + 5], pI)
+      add(ww, Pw, Uw, Fw) {
+        const Dw = (ww >= this.midX ? 1 : 0) | (Uw >= this.midY ? 2 : 0) | (Fw >= this.midZ ? 4 : 0),
+          uw = this.bounds,
+          jw = 6 * Dw;
+        uw[jw] = Math.min(uw[jw], ww), uw[jw + 1] = Math.min(uw[jw + 1], Pw), uw[jw + 2] = Math.min(uw[jw + 2], Fw), uw[jw + 3] = Math.max(uw[jw + 3], ww), uw[jw + 4] = Math.max(uw[jw + 4], Uw), uw[jw + 5] = Math.max(uw[jw + 5], Fw)
       }
-      finish(II) {
-        const JI = this.bounds,
-          iI = this.next;
-        iI.fill(0);
-        let pI = 0;
-        for (let rI = 0; rI < JI.length; rI += 6) {
-          if (JI[rI] > JI[rI + 3]) continue;
-          const II = JI[rI + 3] + 1 - JI[rI],
-            mI = JI[rI + 4] + 1 - JI[rI + 1],
-            EI = JI[rI + 5] + 1 - JI[rI + 2],
-            gI = 4 * pI;
-          iI[gI] = JI[rI] + II / 2, iI[gI + 1] = JI[rI + 1] + mI / 2, iI[gI + 2] = JI[rI + 2] + EI / 2, iI[gI + 3] = Math.sqrt(II * II + mI * mI + EI * EI) / 2 + 8, pI++
+      finish(ww) {
+        const Pw = this.bounds,
+          Uw = this.next;
+        Uw.fill(0);
+        let Fw = 0;
+        for (let Dw = 0; Dw < Pw.length; Dw += 6) {
+          if (Pw[Dw] > Pw[Dw + 3]) continue;
+          const ww = Pw[Dw + 3] + 1 - Pw[Dw],
+            uw = Pw[Dw + 4] + 1 - Pw[Dw + 1],
+            jw = Pw[Dw + 5] + 1 - Pw[Dw + 2],
+            pw = 4 * Fw;
+          Uw[pw] = Pw[Dw] + ww / 2, Uw[pw + 1] = Pw[Dw + 1] + uw / 2, Uw[pw + 2] = Pw[Dw + 2] + jw / 2, Uw[pw + 3] = Math.sqrt(ww * ww + uw * uw + jw * jw) / 2 + 8, Fw++
         }
-        this.send(II, pI)
+        this.send(ww, Fw)
       }
-      clear(II) {
-        this.next.fill(0), this.send(II, 0)
+      clear(ww) {
+        this.next.fill(0), this.send(ww, 0)
       }
-      send(II, JI) {
+      send(ww, Pw) {
         const {
-          next: iI,
-          sent: pI
+          next: Uw,
+          sent: Fw
         } = this;
-        let rI = JI === this.nG;
-        for (let mI = 0; rI && mI < iI.length; mI++) rI = iI[mI] === pI[mI];
-        rI || (pI.set(iI), this.nG = JI, II.setLavaLights(pI, JI))
+        let Dw = Pw === this.Uy;
+        for (let uw = 0; Dw && uw < Uw.length; uw++) Dw = Uw[uw] === Fw[uw];
+        Dw || (Fw.set(Uw), this.Uy = Pw, ww.setLavaLights(Fw, Pw))
       }
     }
-    var uI = iI(12989),
-      xI = iI(45947);
-    const kI = 16,
-      eI = Math.sqrt(16 / 24),
-      PI = .05,
-      DI = {
+    var Kw = Uw(12813),
+      tw = Uw(45367);
+    const ew = 16,
+      Qw = Math.sqrt(16 / 24),
+      hw = .05,
+      Ew = {
         colours: [
           [255, 130, 35],
           [255, 95, 20]
@@ -253,27 +253,27 @@ export const modules = {
         lift: 0,
         spread: 0,
         count: 1,
-        blendMode: mI.f.Add,
+        blendMode: uw.g.Add,
         soft: !1,
         hold: .95
       },
-      LI = {
-        ...DI,
-        life: [eI, eI],
+      Zw = {
+        ...Ew,
+        life: [Qw, Qw],
         lift: -24,
         hold: .7
       };
 
-    function XI(II) {
-      return Math.sqrt(2 * (II / 4 - PI) / 24)
+    function gw(ww) {
+      return Math.sqrt(2 * (ww / 4 - hw) / 24)
     }
 
-    function HI(II) {
-      const JI = uI.e[II];
-      return 0 !== II && !JI.model && !JI.Pk && !JI.transTex
+    function Ww(ww) {
+      const Pw = Kw.h[ww];
+      return 0 !== ww && !Pw.model && !Pw.pe && !Pw.transTex
     }
-    const qI = {
-        ...DI,
+    const nw = {
+        ...Ew,
         colours: [
           [255, 110, 30],
           [200, 60, 15]
@@ -282,35 +282,35 @@ export const modules = {
         life: [.8, 1.4],
         hold: .4
       },
-      hI = [0, 0, 0];
-    var ZI = function(II) {
-      return II[II.Free = 0] = "Free", II[II.Hanging = 1] = "Hanging", II[II.Falling = 2] = "Falling", II
-    }(ZI || {});
+      sw = [0, 0, 0];
+    var aw = function(ww) {
+      return ww[ww.Free = 0] = "Free", ww[ww.Hanging = 1] = "Hanging", ww[ww.Falling = 2] = "Falling", ww
+    }(aw || {});
 
-    function KI() {
+    function Aw() {
       return {
-        xs: new Int32Array(kI),
-        ys: new Int32Array(kI),
-        zs: new Int32Array(kI),
-        ceilings: new Uint16Array(kI)
+        xs: new Int32Array(ew),
+        ys: new Int32Array(ew),
+        zs: new Int32Array(ew),
+        ceilings: new Uint16Array(ew)
       }
     }
-    class yI {
-      constructor(II, JI) {
-        this.lava = II, this.fluidColumn = JI, this.hang = new gI.e(DI, 4, hI), this.land = new gI.e(qI, 4, hI), this.falls = Array.from({
+    class lw {
+      constructor(ww, Pw) {
+        this.lava = ww, this.fluidColumn = Pw, this.hang = new pw.c(Ew, 4, sw), this.land = new pw.c(nw, 4, sw), this.falls = Array.from({
           length: 33
-        }, ((II, JI) => new gI.e(function(II) {
-          if (0 === II) return LI;
-          const JI = XI(II) + .05;
+        }, ((ww, Pw) => new pw.c(function(ww) {
+          if (0 === ww) return Zw;
+          const Pw = gw(ww) + .05;
           return {
-            ...LI,
-            life: [JI, JI],
+            ...Zw,
+            life: [Pw, Pw],
             hold: .9
           }
-        }(JI), 4, hI))), this.live = KI(), this.count = 0, this.next = KI(), this.seen = 0, this.budget = 0, this.drips = Array.from({
+        }(Pw), 4, sw))), this.live = Aw(), this.count = 0, this.next = Aw(), this.seen = 0, this.budget = 0, this.drips = Array.from({
           length: 4
         }, (() => ({
-          phase: ZI.Free,
+          phase: aw.Free,
           timer: 0,
           at: [0, 0, 0],
           drop: 0,
@@ -323,102 +323,102 @@ export const modules = {
       beginSweep() {
         this.seen = 0
       }
-      consider(II, JI, iI, pI) {
-        let rI = iI;
-        for (; rI > iI - 2 + 1 && this.lava[II.getBlockId(JI, rI - 1, pI)];) rI--;
-        const mI = rI - 1,
-          EI = II.getBlockId(JI, mI, pI);
-        if (!(0, xI.i)(EI) || !this.dripsUnder(II, JI, mI, pI)) return;
+      consider(ww, Pw, Uw, Fw) {
+        let Dw = Uw;
+        for (; Dw > Uw - 2 + 1 && this.lava[ww.getBlockId(Pw, Dw - 1, Fw)];) Dw--;
+        const uw = Dw - 1,
+          jw = ww.getBlockId(Pw, uw, Fw);
+        if (!(0, tw.f)(jw) || !this.dripsUnder(ww, Pw, uw, Fw)) return;
         this.seen++;
-        const gI = this.seen <= kI ? this.seen - 1 : Math.floor(Math.random() * this.seen);
-        if (gI < kI) {
-          const II = this.next;
-          II.xs[gI] = JI, II.ys[gI] = mI, II.zs[gI] = pI, II.ceilings[gI] = EI
+        const pw = this.seen <= ew ? this.seen - 1 : Math.floor(Math.random() * this.seen);
+        if (pw < ew) {
+          const ww = this.next;
+          ww.xs[pw] = Pw, ww.ys[pw] = uw, ww.zs[pw] = Fw, ww.ceilings[pw] = jw
         }
       }
       endSweep() {
-        this.count = Math.min(this.seen, kI);
-        const II = this.next;
-        this.next = this.live, this.live = II
+        this.count = Math.min(this.seen, ew);
+        const ww = this.next;
+        this.next = this.live, this.live = ww
       }
-      update(II, JI, iI) {
-        this.active > 0 && this.step(II, JI, iI), 0 !== this.count ? (this.budget = Math.min(this.budget + Math.min(this.count / 20, 1) * JI, 1), this.budget >= 1 && this.active < 4 && this.start(II, iI) && this.budget--) : this.budget = 0
+      update(ww, Pw, Uw) {
+        this.active > 0 && this.step(ww, Pw, Uw), 0 !== this.count ? (this.budget = Math.min(this.budget + Math.min(this.count / 20, 1) * Pw, 1), this.budget >= 1 && this.active < 4 && this.start(ww, Uw) && this.budget--) : this.budget = 0
       }
       reset() {
         this.count = 0, this.budget = 0;
-        for (const II of this.drips) II.phase = ZI.Free;
+        for (const ww of this.drips) ww.phase = aw.Free;
         this.active = 0, this.hang.dispose(), this.land.dispose();
-        for (const II of this.falls) II.dispose()
+        for (const ww of this.falls) ww.dispose()
       }
-      dripsUnder(II, JI, iI, pI) {
-        return 0 === II.getBlockId(JI, iI - 1, pI) && II.isBlockInLoadedChunk(JI, iI - 1, pI)
+      dripsUnder(ww, Pw, Uw, Fw) {
+        return 0 === ww.getBlockId(Pw, Uw - 1, Fw) && ww.isBlockInLoadedChunk(Pw, Uw - 1, Fw)
       }
-      start(II, JI) {
-        const iI = Math.floor(Math.random() * this.count),
-          pI = this.live,
-          rI = pI.xs[iI],
-          mI = pI.ys[iI],
-          gI = pI.zs[iI];
-        if (II.getBlockId(rI, mI, gI) !== pI.ceilings[iI] || !this.lava[II.getBlockId(rI, mI + 1, gI)] || !this.dripsUnder(II, rI, mI, gI)) return !1;
-        const wI = this.drips.find((II => II.phase === ZI.Free)),
-          MI = wI.at;
-        if (MI[0] = rI + .5 + .35 * (2 * Math.random() - 1), MI[1] = mI - PI, MI[2] = gI + .5 + .35 * (2 * Math.random() - 1), !this.hang.emit(II, MI, JI)) return !1;
-        wI.phase = ZI.Hanging, wI.timer = 2, wI.drop = 0, wI.speck = !1;
-        let kI = 0;
-        for (let eI = mI - 2; eI > mI - 1 - 8; eI--) {
-          const JI = II.getBlockId(rI, eI, gI);
-          if (0 !== JI) {
-            if (uI.e[JI].Pk) {
-              const iI = !HI(kI) && JI < this.fluidColumn.length && II.drawsLoweredFluidTops() ? this.fluidColumn[JI] & EI.c : 0;
-              wI.drop = Math.ceil((16 * (mI - eI - 1) + iI) / 4);
+      start(ww, Pw) {
+        const Uw = Math.floor(Math.random() * this.count),
+          Fw = this.live,
+          Dw = Fw.xs[Uw],
+          uw = Fw.ys[Uw],
+          pw = Fw.zs[Uw];
+        if (ww.getBlockId(Dw, uw, pw) !== Fw.ceilings[Uw] || !this.lava[ww.getBlockId(Dw, uw + 1, pw)] || !this.dripsUnder(ww, Dw, uw, pw)) return !1;
+        const ow = this.drips.find((ww => ww.phase === aw.Free)),
+          Lw = ow.at;
+        if (Lw[0] = Dw + .5 + .35 * (2 * Math.random() - 1), Lw[1] = uw - hw, Lw[2] = pw + .5 + .35 * (2 * Math.random() - 1), !this.hang.emit(ww, Lw, Pw)) return !1;
+        ow.phase = aw.Hanging, ow.timer = 2, ow.drop = 0, ow.speck = !1;
+        let ew = 0;
+        for (let Qw = uw - 2; Qw > uw - 1 - 8; Qw--) {
+          const Pw = ww.getBlockId(Dw, Qw, pw);
+          if (0 !== Pw) {
+            if (Kw.h[Pw].pe) {
+              const Uw = !Ww(ew) && Pw < this.fluidColumn.length && ww.drawsLoweredFluidTops() ? this.fluidColumn[Pw] & jw.e : 0;
+              ow.drop = Math.ceil((16 * (uw - Qw - 1) + Uw) / 4);
               break
             }
-            if (II.isSolidToPlayerBlockId(JI)) {
-              wI.speck = (0, xI.i)(JI), wI.drop = 4 * (mI - eI - (wI.speck ? 1 : 0));
+            if (ww.isSolidToPlayerBlockId(Pw)) {
+              ow.speck = (0, tw.f)(Pw), ow.drop = 4 * (uw - Qw - (ow.speck ? 1 : 0));
               break
             }
-            kI = JI
-          } else kI = JI
+            ew = Pw
+          } else ew = Pw
         }
         return this.active++, !0
       }
-      step(II, JI, iI) {
-        for (const pI of this.drips) {
-          if (pI.phase === ZI.Free) continue;
-          if (pI.timer -= JI, pI.timer > 0) continue;
-          if (pI.phase === ZI.Hanging) {
-            this.falls[pI.drop].emit(II, pI.at, iI) && (pI.phase = ZI.Falling, pI.timer = pI.drop ? XI(pI.drop) + .05 : eI);
+      step(ww, Pw, Uw) {
+        for (const Fw of this.drips) {
+          if (Fw.phase === aw.Free) continue;
+          if (Fw.timer -= Pw, Fw.timer > 0) continue;
+          if (Fw.phase === aw.Hanging) {
+            this.falls[Fw.drop].emit(ww, Fw.at, Uw) && (Fw.phase = aw.Falling, Fw.timer = Fw.drop ? gw(Fw.drop) + .05 : Qw);
             continue
           }
-          const rI = this.at;
-          rI[0] = pI.at[0], rI[1] = pI.at[1] + PI - pI.drop / 4 + .03, rI[2] = pI.at[2], pI.speck && !this.land.emit(II, rI, iI) || (pI.phase = ZI.Free, this.active--)
+          const Dw = this.at;
+          Dw[0] = Fw.at[0], Dw[1] = Fw.at[1] + hw - Fw.drop / 4 + .03, Dw[2] = Fw.at[2], Fw.speck && !this.land.emit(ww, Dw, Uw) || (Fw.phase = aw.Free, this.active--)
         }
       }
     }
-    class cI {
+    class dw {
       constructor() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        this.marginMs = II, this.in = !1, this.inSinceMs = 1 / 0, this.outSinceMs = -1 / 0, this.fresh = !1
+        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        this.marginMs = ww, this.in = !1, this.inSinceMs = 1 / 0, this.outSinceMs = -1 / 0, this.fresh = !1
       }
       get isIn() {
         return this.in
       }
-      update(II, JI, iI) {
-        if (II === this.in) return !1;
-        if (this.in = II, II) {
-          const II = iI - this.outSinceMs;
-          return this.fresh = Number.isNaN(II) || II >= 1e3 - this.marginMs, this.inSinceMs = iI, !1
+      update(ww, Pw, Uw) {
+        if (ww === this.in) return !1;
+        if (this.in = ww, ww) {
+          const ww = Uw - this.outSinceMs;
+          return this.fresh = Number.isNaN(ww) || ww >= 1e3 - this.marginMs, this.inSinceMs = Uw, !1
         }
-        const pI = iI - this.inSinceMs;
-        this.outSinceMs = iI;
-        const rI = this.marginMs;
-        return JI && pI >= 250 - rI && (this.fresh || pI >= 1500 - rI)
+        const Fw = Uw - this.inSinceMs;
+        this.outSinceMs = Uw;
+        const Dw = this.marginMs;
+        return Pw && Fw >= 250 - Dw && (this.fresh || Fw >= 1500 - Dw)
       }
       reset() {
         this.in = !1, this.inSinceMs = 1 / 0, this.outSinceMs = -1 / 0, this.fresh = !1
       }
     }
-    class nI {
+    class Hw {
       constructor() {
         this.held = !1, this.inSinceMs = 1 / 0, this.outSinceMs = -1 / 0, this.redip = !1, this.dryFromMs = 1 / 0
       }
@@ -428,19 +428,19 @@ export const modules = {
       get busy() {
         return this.held || this.inSinceMs !== 1 / 0
       }
-      update(II, JI, iI) {
-        return II ? (this.outSinceMs = -1 / 0, this.redip && iI - this.dryFromMs >= 1e3 && (this.redip = !1), this.dryFromMs = 1 / 0, !this.held && (this.inSinceMs === 1 / 0 && (this.inSinceMs = iI), iI - this.inSinceMs >= (this.redip ? 1e3 : 200) && (this.held = !0, this.redip = !1, !0))) : (this.inSinceMs = 1 / 0, this.held ? (this.outSinceMs === -1 / 0 && (this.outSinceMs = iI), iI - this.outSinceMs >= (JI ? 1e3 : 150) && (this.held = !1, !0)) : (this.dryFromMs === 1 / 0 && (this.dryFromMs = iI), !1))
+      update(ww, Pw, Uw) {
+        return ww ? (this.outSinceMs = -1 / 0, this.redip && Uw - this.dryFromMs >= 1e3 && (this.redip = !1), this.dryFromMs = 1 / 0, !this.held && (this.inSinceMs === 1 / 0 && (this.inSinceMs = Uw), Uw - this.inSinceMs >= (this.redip ? 1e3 : 200) && (this.held = !0, this.redip = !1, !0))) : (this.inSinceMs = 1 / 0, this.held ? (this.outSinceMs === -1 / 0 && (this.outSinceMs = Uw), Uw - this.outSinceMs >= (Pw ? 1e3 : 150) && (this.held = !1, !0)) : (this.dryFromMs === 1 / 0 && (this.dryFromMs = Uw), !1))
       }
-      lift(II) {
-        this.reset(), this.redip = !0, this.dryFromMs = II
+      lift(ww) {
+        this.reset(), this.redip = !0, this.dryFromMs = ww
       }
       reset() {
         this.held = !1, this.inSinceMs = 1 / 0, this.outSinceMs = -1 / 0, this.redip = !1, this.dryFromMs = 1 / 0
       }
     }
-    class CI {
-      constructor(II, JI) {
-        this.localPlayerId = II, this.lava = JI, this.hold = new nI, this.surface = new cI(100)
+    class qw {
+      constructor(ww, Pw) {
+        this.localPlayerId = ww, this.lava = Pw, this.hold = new Hw, this.surface = new dw(100)
       }
       get isInside() {
         return this.hold.isIn
@@ -448,143 +448,143 @@ export const modules = {
       get busy() {
         return this.hold.busy
       }
-      update(II, JI) {
-        const iI = this.inLava(II);
-        if (this.surface.update(iI, !0, JI) && this.hold.isIn) return this.hold.lift(JI), II.setLavaMuffle(!1), !0;
-        const pI = !iI && this.hold.isIn && II.isAlive(this.localPlayerId) && this.bodyInLava(II);
-        return !!this.hold.update(iI, pI, JI) && (II.setLavaMuffle(this.hold.isIn), !0)
+      update(ww, Pw) {
+        const Uw = this.inLava(ww);
+        if (this.surface.update(Uw, !0, Pw) && this.hold.isIn) return this.hold.lift(Pw), ww.setLavaMuffle(!1), !0;
+        const Fw = !Uw && this.hold.isIn && ww.isAlive(this.localPlayerId) && this.bodyInLava(ww);
+        return !!this.hold.update(Uw, Fw, Pw) && (ww.setLavaMuffle(this.hold.isIn), !0)
       }
-      reset(II) {
-        this.hold.isIn && II.setLavaMuffle(!1), this.hold.reset(), this.surface.reset()
+      reset(ww) {
+        this.hold.isIn && ww.setLavaMuffle(!1), this.hold.reset(), this.surface.reset()
       }
-      inLava(II) {
-        const JI = II.getCameraPosition(),
-          iI = Math.floor(JI[0]),
-          pI = Math.floor(JI[1]),
-          rI = Math.floor(JI[2]);
-        return !!(Number.isFinite(iI) && Number.isFinite(pI) && Number.isFinite(rI)) && (0 !== this.lava[II.getBlockId(iI, pI, rI)] && II.isAlive(this.localPlayerId))
+      inLava(ww) {
+        const Pw = ww.getCameraPosition(),
+          Uw = Math.floor(Pw[0]),
+          Fw = Math.floor(Pw[1]),
+          Dw = Math.floor(Pw[2]);
+        return !!(Number.isFinite(Uw) && Number.isFinite(Fw) && Number.isFinite(Dw)) && (0 !== this.lava[ww.getBlockId(Uw, Fw, Dw)] && ww.isAlive(this.localPlayerId))
       }
-      bodyInLava(II) {
-        const JI = II.getPositionView(this.localPlayerId);
-        if (!JI) return !1;
-        const iI = Math.floor(JI[0]),
-          pI = Math.floor(JI[1]),
-          rI = Math.floor(JI[2]);
-        return 0 !== this.lava[II.getBlockId(iI, pI, rI)] || 0 !== this.lava[II.getBlockId(iI, pI + 1, rI)]
+      bodyInLava(ww) {
+        const Pw = ww.getPositionView(this.localPlayerId);
+        if (!Pw) return !1;
+        const Uw = Math.floor(Pw[0]),
+          Fw = Math.floor(Pw[1]),
+          Dw = Math.floor(Pw[2]);
+        return 0 !== this.lava[ww.getBlockId(Uw, Fw, Dw)] || 0 !== this.lava[ww.getBlockId(Uw, Fw + 1, Dw)]
       }
     }
-    var FI = iI(955),
-      NI = iI(12961),
-      AI = iI(19);
-    const VI = [.5, .75],
-      bI = [.9, 1.1],
-      WI = FI.g.ue * FI.g.playerEyeToHeightRatio;
-    class GI {
-      constructor(II) {
-        let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : oI;
-        this.localPlayerId = II, this.ambientLoops = JI, this.loops = [null, null], this.levels = [0, 0], this.volumeWatch = null, this.adWatch = null, this.placed = [
+    var Mw = Uw(958),
+      mw = Uw(12782),
+      fw = Uw(25);
+    const Bw = [.5, .75],
+      zw = [.9, 1.1],
+      Yw = Mw.h.FQ * Mw.h.playerEyeToHeightRatio;
+    class Sw {
+      constructor(ww) {
+        let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kw;
+        this.localPlayerId = ww, this.ambientLoops = Pw, this.loops = [null, null], this.levels = [0, 0], this.volumeWatch = null, this.adWatch = null, this.placed = [
           [0, 0, 0],
           [0, 0, 0]
         ], this.ear = [0, 0, 0], this.upStretch = 1, this.downStretch = 1, this.nearest = [0, 0, 0], this.nearestSq = 1 / 0, this.nearestCell = [0, 0, 0], this.nearestId = 0, this.firstCell = [0, 0, 0], this.firstId = 0, this.secondCell = [0, 0, 0], this.secondId = 0, this.second = [0, 0, 0], this.popAt = [0, 0, 0], this.popSettings = {
-          Up: this.popAt,
+          TF: this.popAt,
           maxHearDist: 6,
           refDistance: 2
         }, this.loopsOn = !0, this.relevel = () => {
-          var II, JI;
-          null === (II = this.loops[0]) || void 0 === II || II.setRelativeVolume(this.levels[0]), null === (JI = this.loops[1]) || void 0 === JI || JI.setRelativeVolume(this.levels[1])
+          var ww, Pw;
+          null === (ww = this.loops[0]) || void 0 === ww || ww.setRelativeVolume(this.levels[0]), null === (Pw = this.loops[1]) || void 0 === Pw || Pw.setRelativeVolume(this.levels[1])
         }
       }
-      beginSweep(II, JI, iI) {
-        tI(this.ear, II[0], II[1] + WI, II[2]), this.downStretch = Math.max(1, 9 / Math.max(this.ear[1] - JI, .001)), this.upStretch = Math.max(1, 9 / Math.max(iI + 2 - this.ear[1], .001)), this.nearestSq = 1 / 0, this.loopsOn = this.ambientLoops()
+      beginSweep(ww, Pw, Uw) {
+        vw(this.ear, ww[0], ww[1] + Yw, ww[2]), this.downStretch = Math.max(1, 9 / Math.max(this.ear[1] - Pw, .001)), this.upStretch = Math.max(1, 9 / Math.max(Uw + 2 - this.ear[1], .001)), this.nearestSq = 1 / 0, this.loopsOn = this.ambientLoops()
       }
-      offer(II, JI, iI, pI) {
+      offer(ww, Pw, Uw, Fw) {
         if (!this.loopsOn) return;
-        const rI = this.earSq(II + .5, JI + 1, iI + .5);
-        rI < this.nearestSq && (this.nearestSq = rI, tI(this.nearest, II + .5, JI + 1, iI + .5), tI(this.nearestCell, II, JI, iI), this.nearestId = pI)
+        const Dw = this.earSq(ww + .5, Pw + 1, Uw + .5);
+        Dw < this.nearestSq && (this.nearestSq = Dw, vw(this.nearest, ww + .5, Pw + 1, Uw + .5), vw(this.nearestCell, ww, Pw, Uw), this.nearestId = Fw)
       }
-      endSweep(II, JI, iI, pI) {
-        const rI = this.nearestSq < 81;
-        this.loopsOn && (rI || pI) ? (rI || (tI(this.nearest, this.ear[0], this.ear[1] - WI, this.ear[2]), this.nearestId = -1), this.loops[1] && fI(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[1]) < fI(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[0]) && (this.loops.reverse(), this.placed.reverse(), this.levels.reverse(), sI(this.secondCell, this.firstCell), this.secondId = this.firstId, sI(this.second, this.placed[1])), this.place(II, 0, this.nearest, pI ? .6 : 0), sI(this.firstCell, this.nearestCell), this.firstId = this.nearestId, this.pickSecond(II, JI, iI) ? this.place(II, 1, this.second) : this.stopLoop(1)) : this.stop()
+      endSweep(ww, Pw, Uw, Fw) {
+        const Dw = this.nearestSq < 81;
+        this.loopsOn && (Dw || Fw) ? (Dw || (vw(this.nearest, this.ear[0], this.ear[1] - Yw, this.ear[2]), this.nearestId = -1), this.loops[1] && xw(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[1]) < xw(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[0]) && (this.loops.reverse(), this.placed.reverse(), this.levels.reverse(), Gw(this.secondCell, this.firstCell), this.secondId = this.firstId, Gw(this.second, this.placed[1])), this.place(ww, 0, this.nearest, Fw ? .6 : 0), Gw(this.firstCell, this.nearestCell), this.firstId = this.nearestId, this.pickSecond(ww, Pw, Uw) ? this.place(ww, 1, this.second) : this.stopLoop(1)) : this.stop()
       }
-      pop(II, JI) {
-        var iI;
-        if (fI(JI[0], JI[1], JI[2], this.ear) > 36) return;
-        const pI = (0, NI.f)("lavaPop");
-        pI && (sI(this.popAt, JI), null === (iI = II.playSound(this.localPlayerId, pI, SI(VI), SI(bI), this.popSettings)) || void 0 === iI || iI.setPannerAttr(jI))
+      pop(ww, Pw) {
+        var Uw;
+        if (xw(Pw[0], Pw[1], Pw[2], this.ear) > 36) return;
+        const Fw = (0, mw.e)("lavaPop");
+        Fw && (Gw(this.popAt, Pw), null === (Uw = ww.playSound(this.localPlayerId, Fw, Cw(Bw), Cw(zw), this.popSettings)) || void 0 === Uw || Uw.setPannerAttr(iw))
       }
-      loopAt(II) {
-        return this.loops[II] ? this.placed[II] : null
+      loopAt(ww) {
+        return this.loops[ww] ? this.placed[ww] : null
       }
       stop() {
-        this.stopLoop(0), this.stopLoop(1), this.volumeWatch && (AI.p.unsubscribe(this.volumeWatch), this.volumeWatch = null), this.adWatch && (AI.p.unsubscribe(this.adWatch), this.adWatch = null)
+        this.stopLoop(0), this.stopLoop(1), this.volumeWatch && (fw.l.unsubscribe(this.volumeWatch), this.volumeWatch = null), this.adWatch && (fw.l.unsubscribe(this.adWatch), this.adWatch = null)
       }
-      pickSecond(II, JI, iI) {
+      pickSecond(ww, Pw, Uw) {
         let {
-          xs: pI,
-          ys: rI,
-          zs: mI,
-          blockIds: EI
-        } = JI, gI = -1, wI = 81;
-        for (let DI = 0; DI < iI; DI++) {
-          const II = pI[DI] + .5,
-            JI = rI[DI] + 1,
-            iI = mI[DI] + .5;
-          if (fI(II, JI, iI, this.nearest) < 25) continue;
-          const EI = this.earSq(II, JI, iI);
-          EI < wI && (wI = EI, gI = DI)
+          xs: Fw,
+          ys: Dw,
+          zs: uw,
+          blockIds: jw
+        } = Pw, pw = -1, ow = 81;
+        for (let Ew = 0; Ew < Uw; Ew++) {
+          const ww = Fw[Ew] + .5,
+            Pw = Dw[Ew] + 1,
+            Uw = uw[Ew] + .5;
+          if (xw(ww, Pw, Uw, this.nearest) < 25) continue;
+          const jw = this.earSq(ww, Pw, Uw);
+          jw < ow && (ow = jw, pw = Ew)
         }
-        const [MI, uI, xI] = this.secondCell, [kI, eI, PI] = this.second;
-        return !!(this.loops[1] && II.getBlockId(MI, uI, xI) === this.secondId && 0 === II.getBlockId(MI, uI + 1, xI) && fI(kI, eI, PI, this.nearest) >= 25 && Math.sqrt(this.earSq(kI, eI, PI)) < Math.min(9, Math.sqrt(wI) + 2)) || !(gI < 0) && (tI(this.secondCell, pI[gI], rI[gI], mI[gI]), this.secondId = EI[gI], tI(this.second, pI[gI] + .5, rI[gI] + 1, mI[gI] + .5), !0)
+        const [Lw, Kw, tw] = this.secondCell, [ew, Qw, hw] = this.second;
+        return !!(this.loops[1] && ww.getBlockId(Lw, Kw, tw) === this.secondId && 0 === ww.getBlockId(Lw, Kw + 1, tw) && xw(ew, Qw, hw, this.nearest) >= 25 && Math.sqrt(this.earSq(ew, Qw, hw)) < Math.min(9, Math.sqrt(ow) + 2)) || !(pw < 0) && (vw(this.secondCell, Fw[pw], Dw[pw], uw[pw]), this.secondId = jw[pw], vw(this.second, Fw[pw] + .5, Dw[pw] + 1, uw[pw] + .5), !0)
       }
-      place(II, JI, iI) {
-        let pI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        const rI = Math.sqrt(this.earSq(iI[0], iI[1], iI[2])),
-          mI = Math.max(0, Math.min(1, (9 - rI) / 5)),
-          EI = Math.sqrt(fI(iI[0], iI[1] + WI, iI[2], this.ear)),
-          gI = Math.max(pI, .6 * mI * Math.min(1, 4 / EI));
-        sI(this.placed[JI], iI);
-        const wI = this.loops[JI];
-        wI ? Math.abs(gI - this.levels[JI]) > .002 && (this.levels[JI] = gI, wI.setRelativeVolume(gI)) : (this.levels[JI] = gI, this.loops[JI] = II.playSound(this.localPlayerId, "lavaNear", gI, 1, void 0, !0), this.volumeWatch ??= AI.p.subscribe("appManagerUpdated|soundVolume", this.relevel), this.adWatch ??= AI.p.subscribe("appManagerUpdated|soundOnFromAd", this.relevel))
+      place(ww, Pw, Uw) {
+        let Fw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        const Dw = Math.sqrt(this.earSq(Uw[0], Uw[1], Uw[2])),
+          uw = Math.max(0, Math.min(1, (9 - Dw) / 5)),
+          jw = Math.sqrt(xw(Uw[0], Uw[1] + Yw, Uw[2], this.ear)),
+          pw = Math.max(Fw, .6 * uw * Math.min(1, 4 / jw));
+        Gw(this.placed[Pw], Uw);
+        const ow = this.loops[Pw];
+        ow ? Math.abs(pw - this.levels[Pw]) > .002 && (this.levels[Pw] = pw, ow.setRelativeVolume(pw)) : (this.levels[Pw] = pw, this.loops[Pw] = ww.playSound(this.localPlayerId, "lavaNear", pw, 1, void 0, !0), this.volumeWatch ??= fw.l.subscribe("appManagerUpdated|soundVolume", this.relevel), this.adWatch ??= fw.l.subscribe("appManagerUpdated|soundOnFromAd", this.relevel))
       }
-      earSq(II, JI, iI) {
-        const pI = JI - this.ear[1];
-        return (II - this.ear[0]) ** 2 + (pI * (pI > 0 ? this.upStretch : this.downStretch)) ** 2 + (iI - this.ear[2]) ** 2
+      earSq(ww, Pw, Uw) {
+        const Fw = Pw - this.ear[1];
+        return (ww - this.ear[0]) ** 2 + (Fw * (Fw > 0 ? this.upStretch : this.downStretch)) ** 2 + (Uw - this.ear[2]) ** 2
       }
-      stopLoop(II) {
-        var JI;
-        null === (JI = this.loops[II]) || void 0 === JI || JI.stop(), this.loops[II] = null
+      stopLoop(ww) {
+        var Pw;
+        null === (Pw = this.loops[ww]) || void 0 === Pw || Pw.stop(), this.loops[ww] = null
       }
     }
-    const jI = {
+    const iw = {
       panningModel: "equalpower",
       refDistance: 2
     };
 
-    function oI() {
+    function kw() {
       return !0
     }
 
-    function fI(II, JI, iI, pI) {
-      return (II - pI[0]) ** 2 + (JI - pI[1]) ** 2 + (iI - pI[2]) ** 2
+    function xw(ww, Pw, Uw, Fw) {
+      return (ww - Fw[0]) ** 2 + (Pw - Fw[1]) ** 2 + (Uw - Fw[2]) ** 2
     }
 
-    function sI(II, JI) {
-      II[0] = JI[0], II[1] = JI[1], II[2] = JI[2]
+    function Gw(ww, Pw) {
+      ww[0] = Pw[0], ww[1] = Pw[1], ww[2] = Pw[2]
     }
 
-    function tI(II, JI, iI, pI) {
-      II[0] = JI, II[1] = iI, II[2] = pI
+    function vw(ww, Pw, Uw, Fw) {
+      ww[0] = Pw, ww[1] = Uw, ww[2] = Fw
     }
 
-    function SI(II) {
-      let [JI, iI] = II;
-      return JI + Math.random() * (iI - JI)
+    function Cw(ww) {
+      let [Pw, Uw] = ww;
+      return Pw + Math.random() * (Uw - Pw)
     }
-    const TI = 17,
-      dI = Math.ceil(4.25),
-      aI = 64,
-      OI = 6 - .3 * Math.SQRT2,
-      YI = {
+    const yw = 17,
+      Rw = Math.ceil(4.25),
+      Ow = 64,
+      Tw = 6 - .3 * Math.SQRT2,
+      Jw = {
         colours: [
           [255, 205, 95],
           [255, 120, 35]
@@ -596,10 +596,10 @@ export const modules = {
         lift: -.1,
         spread: .3,
         count: 1,
-        blendMode: mI.f.Add,
+        blendMode: uw.g.Add,
         soft: !1
       },
-      RI = {
+      Vw = {
         colours: [
           [255, 185, 60],
           [255, 85, 20]
@@ -611,10 +611,10 @@ export const modules = {
         lift: -9,
         spread: .55,
         count: 6,
-        blendMode: mI.f.Add,
+        blendMode: uw.g.Add,
         soft: !1
       },
-      QI = {
+      rw = {
         colours: [
           [72, 66, 64],
           [46, 43, 43]
@@ -626,50 +626,50 @@ export const modules = {
         lift: .1,
         spread: .15,
         count: 1,
-        blendMode: mI.f.Standard,
+        blendMode: uw.g.Standard,
         soft: !1,
         texture: "pixel_puff_6"
       },
-      UI = {
-        ...QI,
+      Iw = {
+        ...rw,
         size: [.165, .3],
         life: [2.2, 3.4],
         power: [.3, .5],
         lift: .08,
         spread: .12
       },
-      lI = [.45, 0, .45],
-      vI = [.04, 0, .04],
-      zI = [.08, 0, .08],
-      BI = [.35, 0, .35];
+      Xw = [.45, 0, .45],
+      Nw = [.04, 0, .04],
+      bw = [.08, 0, .08],
+      wP = [.35, 0, .35];
 
-    function IJ(II, JI) {
-      return Math.ceil((JI * II.life[1] + 1) * II.count)
+    function PP(ww, Pw) {
+      return Math.ceil((Pw * ww.life[1] + 1) * ww.count)
     }
-    const JJ = IJ(YI, 4),
-      iJ = IJ(RI, .5),
-      pJ = IJ(QI, .5),
-      rJ = IJ(UI, .6);
+    const UP = PP(Jw, 4),
+      FP = PP(Vw, .5),
+      DP = PP(rw, .5),
+      uP = PP(Iw, .6);
 
-    function mJ(II, JI, iI, pI, rI, mI, EI) {
-      II.xs[JI] = iI, II.ys[JI] = pI, II.zs[JI] = rI, II.blockIds[JI] = mI, II.surfaceYs[JI] = EI
+    function jP(ww, Pw, Uw, Fw, Dw, uw, jw) {
+      ww.xs[Pw] = Uw, ww.ys[Pw] = Fw, ww.zs[Pw] = Dw, ww.blockIds[Pw] = uw, ww.surfaceYs[Pw] = jw
     }
 
-    function EJ() {
+    function pP() {
       return {
-        xs: new Int32Array(aI),
-        ys: new Int32Array(aI),
-        zs: new Int32Array(aI),
-        blockIds: new Uint16Array(aI),
-        surfaceYs: new Float32Array(aI)
+        xs: new Int32Array(Ow),
+        ys: new Int32Array(Ow),
+        zs: new Int32Array(Ow),
+        blockIds: new Uint16Array(Ow),
+        surfaceYs: new Float32Array(Ow)
       }
     }
-    class gJ {
-      constructor(II) {
-        let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        this.localPlayerId = II, this.sounds = JI, this.lava = new Uint8Array(65536), this.fluidColumn = (0, EI.m)(), this.embers = new gI.e(YI, JJ, lI), this.pops = new gI.e(RI, iJ, vI), this.popSmoke = new gI.e(QI, pJ, zI), this.smoke = new gI.e(UI, rJ, BI), this.drips = new yI(this.lava, this.fluidColumn), this.dripping = !1, this.drawsParticles = !0, this.live = EJ(), this.count = 0, this.next = EJ(), this.seen = 0, this.nearLive = EJ(), this.nearCount = 0, this.nearNext = EJ(), this.nearSeen = 0, this.lavaNear = !1, this.lavaSeen = !1, this.eye = void 0, this.ear = [0, 0, 0], this.feetY = 0, this.band = 4, this.x0 = 0, this.y0 = 0, this.z0 = 0, this.lastSweepMs = -1 / 0, this.ids = new Uint16Array(dI * TI), this.heights = new Int32Array(dI * TI), this.emberBudget = 0, this.popBudget = 0, this.smokeBudget = 0, this.frame = 0, this.centre = [0, 0, 0], this.lights = new MI;
-        for (const iI of (0, EI.e)("lava")) this.lava[iI] = 1;
-        this.eye = JI ? new CI(II, this.lava) : null
+    class oP {
+      constructor(ww) {
+        let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        this.localPlayerId = ww, this.sounds = Pw, this.lava = new Uint8Array(65536), this.fluidColumn = (0, jw.r)(), this.embers = new pw.c(Jw, UP, Xw), this.pops = new pw.c(Vw, FP, Nw), this.popSmoke = new pw.c(rw, DP, bw), this.smoke = new pw.c(Iw, uP, wP), this.drips = new lw(this.lava, this.fluidColumn), this.dripping = !1, this.drawsParticles = !0, this.live = pP(), this.count = 0, this.next = pP(), this.seen = 0, this.nearLive = pP(), this.nearCount = 0, this.nearNext = pP(), this.nearSeen = 0, this.lavaNear = !1, this.lavaSeen = !1, this.eye = void 0, this.ear = [0, 0, 0], this.feetY = 0, this.band = 4, this.x0 = 0, this.y0 = 0, this.z0 = 0, this.lastSweepMs = -1 / 0, this.ids = new Uint16Array(Rw * yw), this.heights = new Int32Array(Rw * yw), this.emberBudget = 0, this.popBudget = 0, this.smokeBudget = 0, this.frame = 0, this.centre = [0, 0, 0], this.lights = new Lw;
+        for (const Uw of (0, jw.i)("lava")) this.lava[Uw] = 1;
+        this.eye = Pw ? new qw(ww, this.lava) : null
       }
       get sourceCount() {
         return this.count
@@ -677,200 +677,200 @@ export const modules = {
       drawNoParticles() {
         this.embers.hide(), this.pops.hide(), this.popSmoke.hide(), this.drawsParticles = !1, this.drips.reset(), this.smoke.hide()
       }
-      onAfterRender(II, JI) {
+      onAfterRender(ww, Pw) {
         this.frame++;
-        const iI = II.particlesEnabled();
-        if (!iI && !this.sounds) return void this.reset(II);
-        const pI = this.eye;
-        pI && (this.lavaNear || pI.busy) && pI.update(II, performance.now()) && (this.lastSweepMs = -1 / 0);
-        const rI = iI && this.drawsParticles;
-        if (this.dripping && !rI && this.drips.reset(), this.dripping = rI, this.band < 4) this.sweepBand(II);
+        const Uw = ww.particlesEnabled();
+        if (!Uw && !this.sounds) return void this.reset(ww);
+        const Fw = this.eye;
+        Fw && (this.lavaNear || Fw.busy) && Fw.update(ww, performance.now()) && (this.lastSweepMs = -1 / 0);
+        const Dw = Uw && this.drawsParticles;
+        if (this.dripping && !Dw && this.drips.reset(), this.dripping = Dw, this.band < 4) this.sweepBand(ww);
         else {
-          const JI = performance.now();
-          if (JI - this.lastSweepMs >= 500) {
-            const iI = II.getPositionView(this.localPlayerId);
-            if (!iI) return void this.reset(II);
-            this.lastSweepMs = JI, this.startSweep(iI), this.sweepBand(II)
+          const Pw = performance.now();
+          if (Pw - this.lastSweepMs >= 500) {
+            const Uw = ww.getPositionView(this.localPlayerId);
+            if (!Uw) return void this.reset(ww);
+            this.lastSweepMs = Pw, this.startSweep(Uw), this.sweepBand(ww)
           }
         }
-        const mI = Math.min(JI, 250) / 1e3;
-        this.emit(II, mI, iI), rI && this.drips.update(II, mI, this.frame)
+        const uw = Math.min(Pw, 250) / 1e3;
+        this.emit(ww, uw, Uw), Dw && this.drips.update(ww, uw, this.frame)
       }
-      dispose(II) {
-        this.embers.dispose(), this.pops.dispose(), this.popSmoke.dispose(), this.smoke.dispose(), this.reset(II)
+      dispose(ww) {
+        this.embers.dispose(), this.pops.dispose(), this.popSmoke.dispose(), this.smoke.dispose(), this.reset(ww)
       }
-      reset(II) {
-        var JI, iI;
-        this.lights.clear(II), this.count = 0, this.nearCount = 0, this.band = 4, this.lastSweepMs = -1 / 0, this.emberBudget = 0, this.popBudget = 0, this.drips.reset(), this.smokeBudget = 0, this.lavaNear = !1, this.lavaSeen = !1, null === (JI = this.eye) || void 0 === JI || JI.reset(II), null === (iI = this.sounds) || void 0 === iI || iI.stop()
+      reset(ww) {
+        var Pw, Uw;
+        this.lights.clear(ww), this.count = 0, this.nearCount = 0, this.band = 4, this.lastSweepMs = -1 / 0, this.emberBudget = 0, this.popBudget = 0, this.drips.reset(), this.smokeBudget = 0, this.lavaNear = !1, this.lavaSeen = !1, null === (Pw = this.eye) || void 0 === Pw || Pw.reset(ww), null === (Uw = this.sounds) || void 0 === Uw || Uw.stop()
       }
-      startSweep(II) {
-        var JI;
-        this.x0 = Math.floor(II[0]) - 8, this.y0 = Math.floor(II[1]) - 5, this.z0 = Math.floor(II[2]) - 8, this.seen = 0, this.nearSeen = 0, this.lavaSeen = !1, this.ear[0] = II[0], this.ear[1] = II[1] + WI, this.ear[2] = II[2], this.feetY = II[1], this.band = 0, this.lights.Ax(this.x0, this.y0, this.z0, TI, 9), this.drips.beginSweep(), null === (JI = this.sounds) || void 0 === JI || JI.beginSweep(II, this.y0, this.y0 + 5 + 3)
+      startSweep(ww) {
+        var Pw;
+        this.x0 = Math.floor(ww[0]) - 8, this.y0 = Math.floor(ww[1]) - 5, this.z0 = Math.floor(ww[2]) - 8, this.seen = 0, this.nearSeen = 0, this.lavaSeen = !1, this.ear[0] = ww[0], this.ear[1] = ww[1] + Yw, this.ear[2] = ww[2], this.feetY = ww[1], this.band = 0, this.lights.zt(this.x0, this.y0, this.z0, yw, 9), this.drips.beginSweep(), null === (Pw = this.sounds) || void 0 === Pw || Pw.beginSweep(ww, this.y0, this.y0 + 5 + 3)
       }
-      sweepBand(II) {
+      sweepBand(ww) {
         const {
-          ids: JI,
-          heights: iI,
-          next: pI,
-          nearNext: rI,
-          ear: mI,
-          x0: gI,
-          y0: wI
-        } = this, MI = this.z0 + this.band * dI, uI = Math.min(MI + dI, this.z0 + TI), xI = (uI - MI) * TI;
-        II.readColumnTops(gI, MI, gI + TI, uI, wI, wI + 9, this.lava, JI, iI);
-        const kI = II.drawsLoweredFluidTops();
-        for (let XI = 0; XI < xI; XI++) {
-          var eI;
-          const uI = JI[XI];
-          if (0 === uI) continue;
+          ids: Pw,
+          heights: Uw,
+          next: Fw,
+          nearNext: Dw,
+          ear: uw,
+          x0: pw,
+          y0: ow
+        } = this, Lw = this.z0 + this.band * Rw, Kw = Math.min(Lw + Rw, this.z0 + yw), tw = (Kw - Lw) * yw;
+        ww.readColumnTops(pw, Lw, pw + yw, Kw, ow, ow + 9, this.lava, Pw, Uw);
+        const ew = ww.drawsLoweredFluidTops();
+        for (let gw = 0; gw < tw; gw++) {
+          var Qw;
+          const Kw = Pw[gw];
+          if (0 === Kw) continue;
           this.lavaSeen = !0;
-          const xI = gI + XI % TI,
-            PI = iI[XI],
-            DI = MI + Math.floor(XI / TI);
-          if (this.lights.add(xI, wI, PI, DI), this.dripping && this.drips.consider(II, xI, PI, DI), !II.isBlockInLoadedChunk(xI, PI + 1, DI) || 0 !== II.getBlockId(xI, PI + 1, DI)) continue;
-          null === (eI = this.sounds) || void 0 === eI || eI.offer(xI, PI, DI, uI), this.seen++;
-          const LI = this.seen <= aI ? this.seen - 1 : Math.floor(Math.random() * this.seen),
-            HI = PI + 1 - (kI ? (this.fluidColumn[uI] & EI.c) / 16 : 0);
-          LI < aI && mJ(pI, LI, xI, PI, DI, uI, HI);
-          const qI = xI + .5 - mI[0],
-            hI = DI + .5 - mI[2],
-            ZI = Math.max(Math.abs(HI - mI[1]), Math.abs(HI - this.feetY));
-          if (qI * qI + ZI * ZI + hI * hI <= OI * OI) {
+          const tw = pw + gw % yw,
+            hw = Uw[gw],
+            Ew = Lw + Math.floor(gw / yw);
+          if (this.lights.add(tw, ow, hw, Ew), this.dripping && this.drips.consider(ww, tw, hw, Ew), !ww.isBlockInLoadedChunk(tw, hw + 1, Ew) || 0 !== ww.getBlockId(tw, hw + 1, Ew)) continue;
+          null === (Qw = this.sounds) || void 0 === Qw || Qw.offer(tw, hw, Ew, Kw), this.seen++;
+          const Zw = this.seen <= Ow ? this.seen - 1 : Math.floor(Math.random() * this.seen),
+            Ww = hw + 1 - (ew ? (this.fluidColumn[Kw] & jw.e) / 16 : 0);
+          Zw < Ow && jP(Fw, Zw, tw, hw, Ew, Kw, Ww);
+          const nw = tw + .5 - uw[0],
+            sw = Ew + .5 - uw[2],
+            aw = Math.max(Math.abs(Ww - uw[1]), Math.abs(Ww - this.feetY));
+          if (nw * nw + aw * aw + sw * sw <= Tw * Tw) {
             this.nearSeen++;
-            const II = this.nearSeen <= aI ? this.nearSeen - 1 : Math.floor(Math.random() * this.nearSeen);
-            II < aI && mJ(rI, II, xI, PI, DI, uI, HI)
+            const ww = this.nearSeen <= Ow ? this.nearSeen - 1 : Math.floor(Math.random() * this.nearSeen);
+            ww < Ow && jP(Dw, ww, tw, hw, Ew, Kw, Ww)
           }
         }
-        var PI, DI, LI;
-        (this.band++, 4 === this.band) && (this.lights.finish(II), this.lavaNear = this.lavaSeen, this.count = Math.min(this.seen, aI), this.next = this.live, this.live = pI, this.nearCount = Math.min(this.nearSeen, aI), this.nearNext = this.nearLive, this.nearLive = rI, this.drips.endSweep(), null === (PI = this.sounds) || void 0 === PI || PI.endSweep(II, pI, this.count, null !== (DI = null === (LI = this.eye) || void 0 === LI ? void 0 : LI.isInside) && void 0 !== DI && DI))
+        var hw, Ew, Zw;
+        (this.band++, 4 === this.band) && (this.lights.finish(ww), this.lavaNear = this.lavaSeen, this.count = Math.min(this.seen, Ow), this.next = this.live, this.live = Fw, this.nearCount = Math.min(this.nearSeen, Ow), this.nearNext = this.nearLive, this.nearLive = Dw, this.drips.endSweep(), null === (hw = this.sounds) || void 0 === hw || hw.endSweep(ww, Fw, this.count, null !== (Ew = null === (Zw = this.eye) || void 0 === Zw ? void 0 : Zw.isInside) && void 0 !== Ew && Ew))
       }
-      emit(II, JI, iI) {
-        const pI = this.count;
-        if (0 === pI) return this.emberBudget = 0, this.popBudget = 0, void(this.smokeBudget = 0);
-        var rI;
-        (this.emberBudget = wJ(this.emberBudget, pI, 3, 4, JI), this.popBudget = wJ(this.popBudget, this.nearCount, 14, .5, JI), this.smokeBudget = wJ(this.smokeBudget, pI, 6, .6, JI), iI && this.emberBudget >= 1 && this.pickCell(II, this.live, pI, 0) && this.embers.emit(II, this.centre, this.frame) && this.emberBudget--, iI && this.smokeBudget >= 1 && this.pickCell(II, this.live, pI, 0) && this.smoke.emit(II, this.centre, this.frame) && this.smokeBudget--, this.popBudget >= 1 && this.nearCount > 0 && this.pickCell(II, this.nearLive, this.nearCount, .3) && (!iI || this.pops.emit(II, this.centre, this.frame))) && (iI && this.popSmoke.emit(II, this.centre, this.frame), null === (rI = this.sounds) || void 0 === rI || rI.pop(II, this.centre), this.popBudget--)
+      emit(ww, Pw, Uw) {
+        const Fw = this.count;
+        if (0 === Fw) return this.emberBudget = 0, this.popBudget = 0, void(this.smokeBudget = 0);
+        var Dw;
+        (this.emberBudget = LP(this.emberBudget, Fw, 3, 4, Pw), this.popBudget = LP(this.popBudget, this.nearCount, 14, .5, Pw), this.smokeBudget = LP(this.smokeBudget, Fw, 6, .6, Pw), Uw && this.emberBudget >= 1 && this.pickCell(ww, this.live, Fw, 0) && this.embers.emit(ww, this.centre, this.frame) && this.emberBudget--, Uw && this.smokeBudget >= 1 && this.pickCell(ww, this.live, Fw, 0) && this.smoke.emit(ww, this.centre, this.frame) && this.smokeBudget--, this.popBudget >= 1 && this.nearCount > 0 && this.pickCell(ww, this.nearLive, this.nearCount, .3) && (!Uw || this.pops.emit(ww, this.centre, this.frame))) && (Uw && this.popSmoke.emit(ww, this.centre, this.frame), null === (Dw = this.sounds) || void 0 === Dw || Dw.pop(ww, this.centre), this.popBudget--)
       }
-      pickCell(II, JI, iI, pI) {
-        const rI = Math.floor(Math.random() * iI),
-          mI = JI.xs[rI],
-          EI = JI.ys[rI],
-          gI = JI.zs[rI];
-        if (II.getBlockId(mI, EI, gI) !== JI.blockIds[rI] || 0 !== II.getBlockId(mI, EI + 1, gI)) return !1;
-        const wI = this.centre;
-        return wI[0] = mI + .5 + pI * (2 * Math.random() - 1), wI[1] = JI.surfaceYs[rI], wI[2] = gI + .5 + pI * (2 * Math.random() - 1), !0
+      pickCell(ww, Pw, Uw, Fw) {
+        const Dw = Math.floor(Math.random() * Uw),
+          uw = Pw.xs[Dw],
+          jw = Pw.ys[Dw],
+          pw = Pw.zs[Dw];
+        if (ww.getBlockId(uw, jw, pw) !== Pw.blockIds[Dw] || 0 !== ww.getBlockId(uw, jw + 1, pw)) return !1;
+        const ow = this.centre;
+        return ow[0] = uw + .5 + Fw * (2 * Math.random() - 1), ow[1] = Pw.surfaceYs[Dw], ow[2] = pw + .5 + Fw * (2 * Math.random() - 1), !0
       }
     }
 
-    function wJ(II, JI, iI, pI, rI) {
-      return Math.min(II + Math.min(JI / iI, pI) * rI, 2)
+    function LP(ww, Pw, Uw, Fw, Dw) {
+      return Math.min(ww + Math.min(Pw / Uw, Fw) * Dw, 2)
     }
 
-    function MJ(II, JI) {
-      let iI;
-      const mI = new gJ(II, new GI(II, JI));
+    function KP(ww, Pw) {
+      let Uw;
+      const uw = new oP(ww, new Sw(ww, Pw));
       return {
-        onCreate(II) {
-          iI = II,
+        onCreate(ww) {
+          Uw = ww,
             function() {
-              return "undefined" !== typeof window && (II = (0, rI.isMobile)(), JI = (0, pI.e)(), II && null !== JI && uJ.has(JI));
-              var II, JI
-            }() && mI.drawNoParticles()
+              return "undefined" !== typeof window && (ww = (0, Dw.isMobile)(), Pw = (0, Fw.b)(), ww && null !== Pw && tP.has(Pw));
+              var ww, Pw
+            }() && uw.drawNoParticles()
         },
-        onAfterRender(II) {
-          mI.onAfterRender(iI, II)
+        onAfterRender(ww) {
+          uw.onAfterRender(Uw, ww)
         },
         onClose() {
-          mI.dispose(iI)
+          uw.dispose(Uw)
         }
       }
     }
-    const uJ = new Set(["mali_midgard", "powervr_rogue", "adreno_3_5"])
+    const tP = new Set(["mali_midgard", "powervr_rogue", "adreno_3_5"])
   },
-  66752: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => pI,
-      e: () => mI
+  66214: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => Fw,
+      c: () => uw
     });
-    const pI = 1 / .6,
-      rI = {
+    const Fw = 1 / .6,
+      Dw = {
         kind: "smokePuff"
       };
-    class mI {
-      constructor(II, JI, iI) {
-        this.style = II, this.capacity = JI, this.half = iI, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
+    class uw {
+      constructor(ww, Pw, Uw) {
+        this.style = ww, this.capacity = Pw, this.half = Uw, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
       }
-      emit(II, JI, iI) {
-        var pI;
-        let rI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        if (iI === this.lastFrame) return !1;
-        if (this.lastFrame = iI, this.hidden) return !0;
+      emit(ww, Pw, Uw) {
+        var Fw;
+        let Dw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        if (Uw === this.lastFrame) return !1;
+        if (this.lastFrame = Uw, this.hidden) return !0;
         this.particles && !this.particles.isLive() && this.dispose();
-        const mI = null !== (pI = this.particles) && void 0 !== pI ? pI : this.make(II, JI, iI);
-        return mI && (mI.moveTo(JI, this.half), mI.emit(rI)), !0
+        const uw = null !== (Fw = this.particles) && void 0 !== Fw ? Fw : this.make(ww, Pw, Uw);
+        return uw && (uw.moveTo(Pw, this.half), uw.emit(Dw)), !0
       }
-      make(II, JI, iI) {
-        if (iI - this.failedFrame < this.retryFrames && iI >= this.failedFrame) return null;
-        const mI = II.createParticles(function(II, JI) {
-          var iI;
+      make(ww, Pw, Uw) {
+        if (Uw - this.failedFrame < this.retryFrames && Uw >= this.failedFrame) return null;
+        const uw = ww.createParticles(function(ww, Pw) {
+          var Uw;
           const [
-            [mI, EI, gI],
-            [wI, MI, uI]
-          ] = II.colours, [xI, kI] = "number" === typeof II.alpha ? [II.alpha, II.alpha] : II.alpha, eI = {
-            minColor: [mI, EI, gI, xI],
-            maxColor: [wI, MI, uI, kI]
-          }, PI = [{
+            [uw, jw, pw],
+            [ow, Lw, Kw]
+          ] = ww.colours, [tw, ew] = "number" === typeof ww.alpha ? [ww.alpha, ww.alpha] : ww.alpha, Qw = {
+            minColor: [uw, jw, pw, tw],
+            maxColor: [ow, Lw, Kw, ew]
+          }, hw = [{
             timeFraction: 0,
-            ...eI
+            ...Qw
           }];
-          return II.hold && PI.push({
-            timeFraction: II.hold,
-            ...eI
-          }), PI.push({
+          return ww.hold && hw.push({
+            timeFraction: ww.hold,
+            ...Qw
+          }), hw.push({
             timeFraction: 1,
-            minColor: [mI, EI, gI, 0],
-            maxColor: [wI, MI, uI, 0]
+            minColor: [uw, jw, pw, 0],
+            maxColor: [ow, Lw, Kw, 0]
           }), {
-            texture: null !== (iI = II.texture) && void 0 !== iI ? iI : II.soft ? rI : "square_particle",
-            capacity: JI,
-            minLifeTime: II.life[0] / pI,
-            maxLifeTime: II.life[1] / pI,
-            minEmitPower: II.power[0] * pI,
-            maxEmitPower: II.power[1] * pI,
-            minSize: II.size[0],
-            maxSize: II.size[1],
+            texture: null !== (Uw = ww.texture) && void 0 !== Uw ? Uw : ww.soft ? Dw : "square_particle",
+            capacity: Pw,
+            minLifeTime: ww.life[0] / Fw,
+            maxLifeTime: ww.life[1] / Fw,
+            minEmitPower: ww.power[0] * Fw,
+            maxEmitPower: ww.power[1] * Fw,
+            minSize: ww.size[0],
+            maxSize: ww.size[1],
             emitRate: 0,
-            gravity: [0, II.lift * pI * pI, 0],
-            dir1: [-II.spread, 1, -II.spread],
-            dir2: [II.spread, 1, II.spread],
-            colorGradients: PI,
-            blendMode: II.blendMode
+            gravity: [0, ww.lift * Fw * Fw, 0],
+            dir1: [-ww.spread, 1, -ww.spread],
+            dir2: [ww.spread, 1, ww.spread],
+            colorGradients: hw,
+            blendMode: ww.blendMode
           }
         }(this.style, this.capacity), {
-          pos: JI,
+          pos: Pw,
           half: this.half
         });
-        return mI.isLive() ? (this.retryFrames = 0, this.particles = mI, mI) : (mI.dispose(), this.failedFrame = iI, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
+        return uw.isLive() ? (this.retryFrames = 0, this.particles = uw, uw) : (uw.dispose(), this.failedFrame = Uw, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
       }
       hide() {
         this.hidden = !0, this.dispose()
       }
       dispose() {
-        var II;
-        null === (II = this.particles) || void 0 === II || II.stop(), this.particles = null, this.retryFrames = 0
+        var ww;
+        null === (ww = this.particles) || void 0 === ww || ww.stop(), this.particles = null, this.retryFrames = 0
       }
     }
   },
-  7921: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => rI,
-      e: () => pI,
-      g: () => mI,
-      i: () => wI,
-      k: () => EI
+  7845: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => Dw,
+      d: () => Fw,
+      h: () => uw,
+      i: () => ow,
+      m: () => jw
     });
-    const pI = ["sine", "triangle", "square", "sawtooth"],
-      rI = 55,
-      mI = {
+    const Fw = ["sine", "triangle", "square", "sawtooth"],
+      Dw = 55,
+      uw = {
         soft: {
           waveform: "sine",
           pitchHz: 300,
@@ -1009,39 +1009,39 @@ export const modules = {
         }
       };
 
-    function EI(II) {
-      return "string" !== typeof II ? II : Object.hasOwn(mI, II) ? mI[II] : null
+    function jw(ww) {
+      return "string" !== typeof ww ? ww : Object.hasOwn(uw, ww) ? uw[ww] : null
     }
 
-    function gI(II, JI, iI) {
-      return Math.min(iI, Math.max(JI, II))
+    function pw(ww, Pw, Uw) {
+      return Math.min(Uw, Math.max(Pw, ww))
     }
 
-    function wI(II) {
-      const JI = gI(II.durationMs, 10, 500),
-        iI = gI(II.attackMs, 0, JI),
+    function ow(ww) {
+      const Pw = pw(ww.durationMs, 10, 500),
+        Uw = pw(ww.attackMs, 0, Pw),
         {
-          intonation: rI
-        } = II;
+          intonation: Dw
+        } = ww;
       return {
-        waveform: pI.includes(II.waveform) ? II.waveform : "sine",
-        pitchHz: gI(II.pitchHz, 20, 4e3),
-        glideSemitones: gI(II.glideSemitones, -24, 24),
-        durationMs: JI,
-        attackMs: iI,
-        releaseMs: gI(II.releaseMs, 0, JI - iI),
-        lowpassHz: null === II.lowpassHz ? null : gI(II.lowpassHz, 20, 2e4),
-        volume: gI(II.volume, 0, 2),
+        waveform: Fw.includes(ww.waveform) ? ww.waveform : "sine",
+        pitchHz: pw(ww.pitchHz, 20, 4e3),
+        glideSemitones: pw(ww.glideSemitones, -24, 24),
+        durationMs: Pw,
+        attackMs: Uw,
+        releaseMs: pw(ww.releaseMs, 0, Pw - Uw),
+        lowpassHz: null === ww.lowpassHz ? null : pw(ww.lowpassHz, 20, 2e4),
+        volume: pw(ww.volume, 0, 2),
         intonation: {
-          variationSemitones: gI(rI.variationSemitones, 0, 6),
-          declineSemitones: gI(rI.declineSemitones, 0, 12),
-          questionRiseSemitones: gI(rI.questionRiseSemitones, 0, 12),
-          exclaimLiftSemitones: gI(rI.exclaimLiftSemitones, 0, 12)
+          variationSemitones: pw(Dw.variationSemitones, 0, 6),
+          declineSemitones: pw(Dw.declineSemitones, 0, 12),
+          questionRiseSemitones: pw(Dw.questionRiseSemitones, 0, 12),
+          exclaimLiftSemitones: pw(Dw.exclaimLiftSemitones, 0, 12)
         },
-        syllableMs: gI(II.syllableMs, 25, 200)
+        syllableMs: pw(ww.syllableMs, 25, 200)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

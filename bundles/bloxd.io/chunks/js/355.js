@@ -1,206 +1,206 @@
 export const id = 355;
 export const ids = [355];
 export const modules = {
-  44962: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      AchievementsMenuBody: () => CI,
-      AchievementsTabLabel: () => hI,
-      AchievementsTabShown: () => cI,
-      default: () => KI
+  44413: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      AchievementsMenuBody: () => qw,
+      AchievementsTabLabel: () => sw,
+      AchievementsTabShown: () => dw,
+      default: () => Aw
     });
-    iI(42060);
-    var pI = iI(66),
-      rI = iI(453),
-      mI = iI(1429),
-      EI = iI(1566),
-      gI = iI(2048),
-      wI = iI(44965),
-      MI = iI(45008),
-      uI = iI(45012),
-      xI = iI(45036),
-      kI = iI(45104),
-      eI = iI(45051),
-      PI = iI(45111),
-      DI = iI(42082),
-      LI = iI(45132),
-      XI = iI(38624),
-      HI = iI(1453);
-    const qI = 9;
+    Uw(41600);
+    var Fw = Uw(76),
+      Dw = Uw(459),
+      uw = Uw(1392),
+      jw = Uw(1527),
+      pw = Uw(1972),
+      ow = Uw(44422),
+      Lw = Uw(44468),
+      Kw = Uw(44475),
+      tw = Uw(44485),
+      ew = Uw(44550),
+      Qw = Uw(44502),
+      hw = Uw(44555),
+      Ew = Uw(41613),
+      Zw = Uw(44570),
+      gw = Uw(38285),
+      Ww = Uw(1428);
+    const nw = 9;
 
-    function hI(II) {
-      var JI, iI;
+    function sw(ww) {
+      var Pw, Uw;
       let {
-        labelled: pI
-      } = II;
+        labelled: Fw
+      } = ww;
       const {
-        t: rI,
-        selectedLanguage: mI
-      } = (0, EI.D)(), {
-        claimable: gI
-      } = (0, MI.f)(), wI = (0, MI.j)(), uI = (0, DI.g)(wI ? null : PI.e), xI = (0, PI.i)("loaded" === uI.status ? uI.response : null, null), kI = wI ? gI.length : null !== (JI = null === (iI = xI.snapshot) || void 0 === iI ? void 0 : iI.claimable.length) && void 0 !== JI ? JI : 0, eI = mI.code;
-      return (0, HI.jsxs)(HI.Fragment, {
-        children: [(0, HI.jsx)("span", {
-          className: pI ? "PauseMenuIconName" : "VisuallyHidden",
-          children: rI("achievements:tab")
-        }), kI > 0 && (0, HI.jsx)("span", {
+        t: Dw,
+        selectedLanguage: uw
+      } = (0, jw.F)(), {
+        claimable: pw
+      } = (0, Lw.e)(), ow = (0, Lw.h)(), Kw = (0, Ew.e)(ow ? null : hw.f), tw = (0, hw.i)("loaded" === Kw.status ? Kw.response : null, null), ew = ow ? pw.length : null !== (Pw = null === (Uw = tw.snapshot) || void 0 === Uw ? void 0 : Uw.claimable.length) && void 0 !== Pw ? Pw : 0, Qw = uw.code;
+      return (0, Ww.jsxs)(Ww.Fragment, {
+        children: [(0, Ww.jsx)("span", {
+          className: Fw ? "PauseMenuIconName" : "VisuallyHidden",
+          children: Dw("achievements:tab")
+        }), ew > 0 && (0, Ww.jsx)("span", {
           className: "AchievementsTabCount",
           role: "img",
-          "aria-label": rI("achievements:toClaim", {
-            count: kI.toLocaleString(eI)
+          "aria-label": Dw("achievements:toClaim", {
+            count: ew.toLocaleString(Qw)
           }),
-          children: kI > qI ? `${qI.toLocaleString(eI)}+` : kI.toLocaleString(eI)
+          children: ew > nw ? `${nw.toLocaleString(Qw)}+` : ew.toLocaleString(Qw)
         })]
       })
     }
-    const ZI = {
-      claim: async II => {
-        if (!wI.achievementClientState.claim(II)) throw new Error("The claim request wasn't sent");
-        (0, DI.f)()
+    const aw = {
+      claim: async ww => {
+        if (!ow.achievementClientState.claim(ww)) throw new Error("The claim request wasn't sent");
+        (0, Ew.c)()
       },
       claimAll: async () => {
-        if (!wI.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
-        (0, DI.f)()
+        if (!ow.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
+        (0, Ew.c)()
       }
     };
 
-    function KI() {
-      const II = (0, MI.f)(),
-        JI = !0 === II.hidden;
-      (0, pI.useEffect)((() => {
-        JI && mI.b.openPage(rI.r.SETTINGS)
-      }), [JI]);
-      const iI = (0, MI.j)(),
-        EI = (0, eI.i)(),
-        [wI] = (0, pI.useState)(LI.g);
-      (0, pI.useEffect)((() => {
-        (0, gI.reportAnalyticsClick)({
+    function Aw() {
+      const ww = (0, Lw.e)(),
+        Pw = !0 === ww.hidden;
+      (0, Fw.useEffect)((() => {
+        Pw && uw.b.openPage(Dw.p.SETTINGS)
+      }), [Pw]);
+      const Uw = (0, Lw.h)(),
+        jw = (0, Qw.f)(),
+        [ow] = (0, Fw.useState)(Zw.d);
+      (0, Fw.useEffect)((() => {
+        (0, pw.reportAnalyticsClick)({
           id: "achievements.open_menu"
-        }), (0, LI.d)()
+        }), (0, Zw.b)()
       }), []);
-      const uI = (0, DI.g)(iI ? null : PI.e),
-        xI = (0, PI.i)("loaded" === uI.status ? uI.response : null, PI.d);
-      return iI || null !== xI.snapshot ? (0, HI.jsx)(CI, {
-        snapshot: iI ? II : xI.snapshot,
-        canChange: iI,
-        saveShowcase: iI ? nI : xI.saveShowcase,
-        claims: iI ? ZI : xI.claims,
-        friends: EI,
-        openOnKey: wI
-      }) : (0, HI.jsx)(yI, {
-        failed: "loading" !== uI.status
+      const Kw = (0, Ew.e)(Uw ? null : hw.f),
+        tw = (0, hw.i)("loaded" === Kw.status ? Kw.response : null, hw.b);
+      return Uw || null !== tw.snapshot ? (0, Ww.jsx)(qw, {
+        snapshot: Uw ? ww : tw.snapshot,
+        canChange: Uw,
+        saveShowcase: Uw ? Hw : tw.saveShowcase,
+        claims: Uw ? aw : tw.claims,
+        friends: jw,
+        openOnKey: ow
+      }) : (0, Ww.jsx)(lw, {
+        failed: "loading" !== Kw.status
       })
     }
 
-    function yI(II) {
+    function lw(ww) {
       let {
-        failed: JI
-      } = II;
+        failed: Pw
+      } = ww;
       const {
-        t: iI
-      } = (0, EI.D)();
-      return (0, HI.jsx)(XI.e, {
+        t: Uw
+      } = (0, jw.F)();
+      return (0, Ww.jsx)(gw.b, {
         className: "AchievementsMenu",
-        children: (0, HI.jsx)("div", {
+        children: (0, Ww.jsx)("div", {
           className: "AchievementsMenuInner",
-          children: (0, HI.jsx)("div", {
+          children: (0, Ww.jsx)("div", {
             className: "AchievementsMenuHeader",
-            children: JI && (0, HI.jsx)("span", {
+            children: Pw && (0, Ww.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: iI("achievements:loadFailed")
+              children: Uw("achievements:loadFailed")
             })
           })
         })
       })
     }
 
-    function cI(II) {
+    function dw(ww) {
       let {
-        children: JI
-      } = II;
+        children: Pw
+      } = ww;
       const {
-        hidden: iI
-      } = (0, MI.f)();
-      return !0 === iI ? null : (0, HI.jsx)(HI.Fragment, {
-        children: JI
+        hidden: Uw
+      } = (0, Lw.e)();
+      return !0 === Uw ? null : (0, Ww.jsx)(Ww.Fragment, {
+        children: Pw
       })
     }
-    async function nI(II) {
-      if (!wI.achievementClientState.setShowcase(II)) throw new Error("The showcase request wasn't sent")
+    async function Hw(ww) {
+      if (!ow.achievementClientState.setShowcase(ww)) throw new Error("The showcase request wasn't sent")
     }
 
-    function CI(II) {
+    function qw(ww) {
       let {
-        snapshot: JI,
-        canChange: iI,
-        saveShowcase: pI = (iI ? nI : null),
-        claims: rI = (iI ? ZI : null),
-        friends: mI,
-        openOnKey: gI = null,
-        tabsInMenuBar: wI = !0
-      } = II;
+        snapshot: Pw,
+        canChange: Uw,
+        saveShowcase: Fw = (Uw ? Hw : null),
+        claims: Dw = (Uw ? aw : null),
+        friends: uw,
+        openOnKey: pw = null,
+        tabsInMenuBar: ow = !0
+      } = ww;
       const {
-        t: eI
-      } = (0, EI.D)(), PI = {
-        claims: rI,
-        saveShowcase: pI,
-        rarities: (0, MI.b)(),
-        friends: mI
+        t: Qw
+      } = (0, jw.F)(), hw = {
+        claims: Dw,
+        saveShowcase: Fw,
+        rarities: (0, Lw.c)(),
+        friends: uw
       };
-      return (0, HI.jsx)(XI.e, {
+      return (0, Ww.jsx)(gw.b, {
         className: "AchievementsMenu",
-        children: (0, HI.jsxs)("div", {
+        children: (0, Ww.jsxs)("div", {
           className: "AchievementsMenuInner",
-          children: [(0, HI.jsxs)("div", {
+          children: [(0, Ww.jsxs)("div", {
             className: "AchievementsMenuHeader",
-            children: [(0, HI.jsx)(kI.d, {
-              level: JI.level,
+            children: [(0, Ww.jsx)(ew.e, {
+              level: Pw.level,
               wide: !0
-            }), rI && (0, HI.jsx)(xI.c, {
-              snapshot: JI,
-              claims: rI,
+            }), Dw && (0, Ww.jsx)(tw.b, {
+              snapshot: Pw,
+              claims: Dw,
               className: "AchievementsMenuClaimAll",
               failedClassName: "AchievementsMenuNotice"
-            }), !JI.hasRecord && (0, HI.jsx)("span", {
+            }), !Pw.hasRecord && (0, Ww.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: eI("achievements:noRecordYet")
-            }), !iI && 0 === JI.claimable.length && JI.unclaimed.length > 0 && (0, HI.jsx)("span", {
+              children: Qw("achievements:noRecordYet")
+            }), !Uw && 0 === Pw.claimable.length && Pw.unclaimed.length > 0 && (0, Ww.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: eI("achievements:readOnly")
+              children: Qw("achievements:readOnly")
             })]
-          }), (0, HI.jsx)(uI.c, {
-            snapshot: JI,
-            context: PI,
-            openOnKey: gI,
-            tabsInMenuBar: wI
+          }), (0, Ww.jsx)(Kw.e, {
+            snapshot: Pw,
+            context: hw,
+            openOnKey: pw,
+            tabsInMenuBar: ow
           })]
         })
       })
     }
   },
-  45132: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => gI,
-      g: () => EI,
-      i: () => mI
+  44570: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => pw,
+      d: () => jw,
+      h: () => uw
     });
-    const pI = 5e3;
-    let rI = null;
+    const Fw = 5e3;
+    let Dw = null;
 
-    function mI(II) {
-      rI = {
-        key: II,
+    function uw(ww) {
+      Dw = {
+        key: ww,
         atMs: performance.now()
       }
     }
 
-    function EI() {
-      return rI && performance.now() - rI.atMs < pI ? rI.key : null
+    function jw() {
+      return Dw && performance.now() - Dw.atMs < Fw ? Dw.key : null
     }
 
-    function gI() {
-      rI = null
+    function pw() {
+      Dw = null
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

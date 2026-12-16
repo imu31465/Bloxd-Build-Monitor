@@ -1,171 +1,171 @@
 export const id = 324;
 export const ids = [324];
 export const modules = {
-  56131: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      PostMatchWinners: () => eI
+  55372: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      PostMatchWinners: () => Qw
     });
-    var pI = iI(66),
-      rI = iI(1427),
-      mI = iI.n(rI),
-      EI = iI(39196),
-      gI = iI(42143),
-      wI = iI(42162),
-      MI = iI(2734),
-      uI = iI(42465),
-      xI = iI(42468),
-      kI = iI(1453);
-    const eI = (0, pI.memo)((function(II) {
-      var JI, iI;
+    var Fw = Uw(76),
+      Dw = Uw(1390),
+      uw = Uw.n(Dw),
+      jw = Uw(38831),
+      pw = Uw(41692),
+      ow = Uw(41712),
+      Lw = Uw(2683),
+      Kw = Uw(41999),
+      tw = Uw(42006),
+      ew = Uw(1428);
+    const Qw = (0, Fw.memo)((function(ww) {
+      var Pw, Uw;
       let {
-        view: rI
-      } = II;
-      const eI = (0, MI.n)("players"),
-        PI = (0, pI.useRef)(null),
-        DI = rI.winners.slice(0, (0, uI.p)(rI)),
-        LI = rI.winners.length - DI.length,
-        XI = (0, pI.useMemo)((() => DI.map((II => ({
-          cosmetics: (0, uI.d)(II, eI.byId),
+        view: Dw
+      } = ww;
+      const Qw = (0, Lw.i)("players"),
+        hw = (0, Fw.useRef)(null),
+        Ew = Dw.winners.slice(0, (0, Kw.u)(Dw)),
+        Zw = Dw.winners.length - Ew.length,
+        gw = (0, Fw.useMemo)((() => Ew.map((ww => ({
+          cosmetics: (0, Kw.e)(ww, Qw.byId),
           size: 1.15,
-          fn: null,
-          animation: gI.j
-        })))), [rI.qx]),
-        HI = (0, pI.useMemo)((() => ({
-          figures: XI,
-          shown: XI.map((() => !0))
-        })), [XI]);
-      return (0, wI.d)(PI, EI.c, HI), (0, kI.jsxs)("div", {
+          YB: null,
+          animation: pw.j
+        })))), [Dw.Wt]),
+        Ww = (0, Fw.useMemo)((() => ({
+          figures: gw,
+          shown: gw.map((() => !0))
+        })), [gw]);
+      return (0, ow.c)(hw, jw.d, Ww), (0, ew.jsxs)("div", {
         className: "PostMatchWinners",
         style: {
-          "--figures": DI.length,
-          "--teamColour": null !== (JI = null === (iI = DI[0]) || void 0 === iI ? void 0 : iI.colour) && void 0 !== JI ? JI : void 0
+          "--figures": Ew.length,
+          "--teamColour": null !== (Pw = null === (Uw = Ew[0]) || void 0 === Uw ? void 0 : Uw.colour) && void 0 !== Pw ? Pw : void 0
         },
-        children: [(0, kI.jsx)("div", {
+        children: [(0, ew.jsx)("div", {
           className: "PostMatchWinnersStage",
-          children: (0, kI.jsx)("div", {
+          children: (0, ew.jsx)("div", {
             className: "PostMatchWinnersFigures MobPreview",
-            ref: PI
+            ref: hw
           })
-        }), (0, kI.jsx)("div", {
+        }), (0, ew.jsx)("div", {
           className: "PostMatchWinnersNames",
-          children: DI.map((II => (0, kI.jsxs)("div", {
-            className: mI()("PostMatchWinnersName", {
-              IsLocal: II.isLocal
+          children: Ew.map((ww => (0, ew.jsxs)("div", {
+            className: uw()("PostMatchWinnersName", {
+              IsLocal: ww.isLocal
             }),
-            children: [(0, kI.jsx)("span", {
+            children: [(0, ew.jsx)("span", {
               className: "PostMatchWinnersNameText SmallTextBold",
-              children: II.name
-            }), (0, kI.jsx)(xI.e, {
-              row: II
+              children: ww.name
+            }), (0, ew.jsx)(tw.b, {
+              row: ww
             })]
-          }, II.index)))
-        }), LI > 0 && (0, kI.jsxs)("div", {
+          }, ww.index)))
+        }), Zw > 0 && (0, ew.jsxs)("div", {
           className: "PostMatchWinnersMore SmallTextBold",
-          children: ["+", LI]
+          children: ["+", Zw]
         })]
       })
     }))
   },
-  42162: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => mI
+  41712: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => uw
     });
-    var pI = iI(66),
-      rI = iI(5779);
+    var Fw = Uw(76),
+      Dw = Uw(5645);
 
-    function mI(II, JI, iI) {
-      const mI = (0, pI.useRef)(null),
+    function uw(ww, Pw, Uw) {
+      const uw = (0, Fw.useRef)(null),
         {
-          width: EI,
-          height: gI
-        } = (0, rI.c)(II);
-      (0, pI.useEffect)((() => {
-        const iI = JI(II.current);
-        return mI.current = iI, () => {
-          iI.close(), mI.current = null
+          width: jw,
+          height: pw
+        } = (0, Dw.b)(ww);
+      (0, Fw.useEffect)((() => {
+        const Uw = Pw(ww.current);
+        return uw.current = Uw, () => {
+          Uw.close(), uw.current = null
         }
-      }), [II, JI]), (0, pI.useEffect)((() => {
-        EI <= 0 || gI <= 0 || mI.current.resize(EI, gI)
-      }), [EI, gI]), (0, pI.useEffect)((() => {
-        mI.current.show(iI)
-      }), [iI])
+      }), [ww, Pw]), (0, Fw.useEffect)((() => {
+        jw <= 0 || pw <= 0 || uw.current.resize(jw, pw)
+      }), [jw, pw]), (0, Fw.useEffect)((() => {
+        uw.current.show(Uw)
+      }), [Uw])
     }
   },
-  42143: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => kI,
-      f: () => xI,
-      j: () => wI
+  41692: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => ew,
+      f: () => tw,
+      j: () => ow
     });
-    var pI = iI(42152),
-      rI = iI(42145);
+    var Fw = Uw(41699),
+      Dw = Uw(41695);
 
-    function mI(II, JI) {
-      let [iI, pI, rI] = II;
-      return [0, .5, 1].map((II => ({
-        timeFraction: II,
+    function uw(ww, Pw) {
+      let [Uw, Fw, Dw] = ww;
+      return [0, .5, 1].map((ww => ({
+        timeFraction: ww,
         rotation: {
-          ci: "catmull-rom-spline",
-          point: [iI, pI, rI + (.5 === II ? JI : 0)]
+          HU: "catmull-rom-spline",
+          point: [Uw, Fw, Dw + (.5 === ww ? Pw : 0)]
         }
       })))
     }
 
-    function EI(II, JI, iI) {
+    function jw(ww, Pw, Uw) {
       return {
-        Hi: 3200,
+        sU: 3200,
         loop: !0,
-        Zi: {
+        AU: {
           Root: {
-            timeline: [0, .5, 1].map((II => ({
-              timeFraction: II,
+            timeline: [0, .5, 1].map((ww => ({
+              timeFraction: ww,
               position: {
-                ci: "catmull-rom-spline",
-                point: [0, .5 === II ? .18 : 0, 0]
+                HU: "catmull-rom-spline",
+                point: [0, .5 === ww ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((II => ({
-              timeFraction: II,
+            timeline: [0, .25, .75, 1].map((ww => ({
+              timeFraction: ww,
               rotation: {
-                ci: "catmull-rom-spline",
-                point: [0, .25 === II ? .12 : .75 === II ? -.12 : 0, 0]
+                HU: "catmull-rom-spline",
+                point: [0, .25 === ww ? .12 : .75 === ww ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: mI(II, iI)
+            timeline: uw(ww, Uw)
           },
           ArmRightMesh: {
-            timeline: mI(JI, -iI)
+            timeline: uw(Pw, -Uw)
           }
         }
       }
     }
-    const gI = EI([0, 0, 0], [0, 0, 0], .07),
-      wI = (0, rI.b)((0, pI.h)(gI), "mobIdle"),
-      MI = EI([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      uI = EI([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      xI = (0, rI.b)((0, pI.h)(MI), "gunReady"),
-      kI = (0, rI.b)((0, pI.h)(uI), "gunAimed")
+    const pw = jw([0, 0, 0], [0, 0, 0], .07),
+      ow = (0, Dw.b)((0, Fw.g)(pw), "mobIdle"),
+      Lw = jw([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      Kw = jw([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      tw = (0, Dw.b)((0, Fw.g)(Lw), "gunReady"),
+      ew = (0, Dw.b)((0, Fw.g)(Kw), "gunAimed")
   },
-  42145: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => rI,
-      e: () => mI
+  41695: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => Dw,
+      d: () => uw
     });
-    const pI = new WeakMap;
+    const Fw = new WeakMap;
 
-    function rI(II, JI) {
-      return pI.set(II, JI), II
+    function Dw(ww, Pw) {
+      return Fw.set(ww, Pw), ww
     }
 
-    function mI(II) {
-      var JI;
-      return null !== (JI = pI.get(II)) && void 0 !== JI ? JI : null
+    function uw(ww) {
+      var Pw;
+      return null !== (Pw = Fw.get(ww)) && void 0 !== Pw ? Pw : null
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

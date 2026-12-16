@@ -1,258 +1,258 @@
 export const id = 66;
 export const ids = [66];
 export const modules = {
-  44588: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => wI,
-      f: () => mI,
-      h: () => rI
+  44082: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => ow,
+      g: () => uw,
+      i: () => Dw
     });
-    const pI = 6e3;
+    const Fw = 6e3;
 
-    function rI(II, JI) {
-      return [Math.floor(II[0] / JI) * JI, Math.floor(II[1] / JI) * JI, Math.floor(II[2] / JI) * JI]
+    function Dw(ww, Pw) {
+      return [Math.floor(ww[0] / Pw) * Pw, Math.floor(ww[1] / Pw) * Pw, Math.floor(ww[2] / Pw) * Pw]
     }
 
-    function mI(II) {
-      const JI = (null !== II && void 0 !== II ? II : "").match(/-?\d+(?:\.\d+)?/g);
-      return JI && JI.length >= 3 ? [Number(JI[0]), Number(JI[1]), Number(JI[2])] : null
+    function uw(ww) {
+      const Pw = (null !== ww && void 0 !== ww ? ww : "").match(/-?\d+(?:\.\d+)?/g);
+      return Pw && Pw.length >= 3 ? [Number(Pw[0]), Number(Pw[1]), Number(Pw[2])] : null
     }
 
-    function EI(II, JI) {
-      return II === JI ? String(II) : `${II}-${JI}`
+    function jw(ww, Pw) {
+      return ww === Pw ? String(ww) : `${ww}-${Pw}`
     }
 
-    function gI(II, JI, iI, pI) {
-      const rI = [];
-      let mI = new Map;
-      for (let EI = II[2]; EI < II[2] + JI; EI++) {
-        const gI = new Map;
-        let wI = II[0];
-        for (; wI < II[0] + JI;) {
-          const rI = pI(wI, iI, EI);
-          let MI = wI;
-          for (; MI + 1 < II[0] + JI && pI(MI + 1, iI, EI) === rI;) MI++;
-          if (null !== rI) {
-            const II = `${wI} ${MI} ${rI}`,
-              JI = mI.get(II);
-            JI ? (JI.z1 = EI, mI.delete(II), gI.set(II, JI)) : gI.set(II, {
-              x0: wI,
-              x1: MI,
-              z0: EI,
-              z1: EI,
-              name: rI
+    function pw(ww, Pw, Uw, Fw) {
+      const Dw = [];
+      let uw = new Map;
+      for (let jw = ww[2]; jw < ww[2] + Pw; jw++) {
+        const pw = new Map;
+        let ow = ww[0];
+        for (; ow < ww[0] + Pw;) {
+          const Dw = Fw(ow, Uw, jw);
+          let Lw = ow;
+          for (; Lw + 1 < ww[0] + Pw && Fw(Lw + 1, Uw, jw) === Dw;) Lw++;
+          if (null !== Dw) {
+            const ww = `${ow} ${Lw} ${Dw}`,
+              Pw = uw.get(ww);
+            Pw ? (Pw.z1 = jw, uw.delete(ww), pw.set(ww, Pw)) : pw.set(ww, {
+              x0: ow,
+              x1: Lw,
+              z0: jw,
+              z1: jw,
+              name: Dw
             })
           }
-          wI = MI + 1
+          ow = Lw + 1
         }
-        rI.push(...mI.values()), mI = gI
+        Dw.push(...uw.values()), uw = pw
       }
-      return rI.push(...mI.values()), rI.sort(((II, JI) => II.z0 - JI.z0 || II.x0 - JI.x0)).map((II => `x${EI(II.x0,II.x1)} z${EI(II.z0,II.z1)} ${II.name}`))
+      return Dw.push(...uw.values()), Dw.sort(((ww, Pw) => ww.z0 - Pw.z0 || ww.x0 - Pw.x0)).map((ww => `x${jw(ww.x0,ww.x1)} z${jw(ww.z0,ww.z1)} ${ww.name}`))
     }
 
-    function wI(II, JI, iI, rI) {
-      let mI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : pI;
-      const wI = [II[0] + JI - 1, II[1] + JI - 1, II[2] + JI - 1],
-        MI = null !== rI && rI.every(((JI, iI) => Math.floor(JI) >= II[iI] && Math.floor(JI) <= wI[iI])),
-        uI = [`The chunk from ${II.join(" ")} to ${wI.join(" ")}. Each line is one layer (y), with boxes of one block: x from-to, z from-to, then the block. Air is left out.`];
-      null !== rI && uI.push(`The player's feet are at ${rI.map(Math.floor).join(" ")}, ${MI?"in this chunk":"outside this chunk"}.`);
-      const xI = [];
-      for (let pI = II[1]; pI <= wI[1]; pI++) {
-        const rI = gI(II, JI, pI, iI).join("; "),
-          mI = xI[xI.length - 1];
-        (null === mI || void 0 === mI ? void 0 : mI.boxes) === rI ? mI.to = pI : xI.push({
-          from: pI,
-          to: pI,
-          boxes: rI
+    function ow(ww, Pw, Uw, Dw) {
+      let uw = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Fw;
+      const ow = [ww[0] + Pw - 1, ww[1] + Pw - 1, ww[2] + Pw - 1],
+        Lw = null !== Dw && Dw.every(((Pw, Uw) => Math.floor(Pw) >= ww[Uw] && Math.floor(Pw) <= ow[Uw])),
+        Kw = [`The chunk from ${ww.join(" ")} to ${ow.join(" ")}. Each line is one layer (y), with boxes of one block: x from-to, z from-to, then the block. Air is left out.`];
+      null !== Dw && Kw.push(`The player's feet are at ${Dw.map(Math.floor).join(" ")}, ${Lw?"in this chunk":"outside this chunk"}.`);
+      const tw = [];
+      for (let Fw = ww[1]; Fw <= ow[1]; Fw++) {
+        const Dw = pw(ww, Pw, Fw, Uw).join("; "),
+          uw = tw[tw.length - 1];
+        (null === uw || void 0 === uw ? void 0 : uw.boxes) === Dw ? uw.to = Fw : tw.push({
+          from: Fw,
+          to: Fw,
+          boxes: Dw
         })
       }
-      const kI = xI.filter((II => "" !== II.boxes));
-      0 === kI.length && uI.push("It is all air.");
-      let eI = uI.join("\n").length;
-      for (const pI of kI) {
-        const II = `y${EI(pI.from,pI.to)}: ${pI.boxes}`;
-        if (eI += II.length + 1, eI > mI) {
-          uI.push(`Cut short: the layers from y${pI.from} up aren't shown, as there are too many blocks.`);
+      const ew = tw.filter((ww => "" !== ww.boxes));
+      0 === ew.length && Kw.push("It is all air.");
+      let Qw = Kw.join("\n").length;
+      for (const Fw of ew) {
+        const ww = `y${jw(Fw.from,Fw.to)}: ${Fw.boxes}`;
+        if (Qw += ww.length + 1, Qw > uw) {
+          Kw.push(`Cut short: the layers from y${Fw.from} up aren't shown, as there are too many blocks.`);
           break
         }
-        uI.push(II)
+        Kw.push(ww)
       }
-      return uI.join("\n")
+      return Kw.join("\n")
     }
   },
-  12250: (II, JI, iI) => {
-    function pI(II) {
-      return !(!II.lobbyLeaderboardInfo && !II.lobbyManage)
+  12047: (ww, Pw, Uw) => {
+    function Fw(ww) {
+      return !(!ww.lobbyLeaderboardInfo && !ww.lobbyManage)
     }
-    iI.d(JI, {
-      b: () => pI
+    Uw.d(Pw, {
+      b: () => Fw
     })
   },
-  12370: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => rI
+  12167: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => Dw
     });
-    var pI = iI(12);
+    var Fw = Uw(18);
 
-    function rI() {
-      return !pI.d.get("isTouchScreen") && null !== document.pointerLockElement
+    function Dw() {
+      return !Fw.d.get("isTouchScreen") && null !== document.pointerLockElement
     }
   },
-  44577: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => rI,
-      i: () => EI
+  44076: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => Dw,
+      g: () => jw
     });
-    var pI = iI(7895);
-    const rI = "particle-",
-      mI = new Set(pI.e);
+    var Fw = Uw(7818);
+    const Dw = "particle-",
+      uw = new Set(Fw.e);
 
-    function EI(II) {
-      return mI.has(II)
+    function jw(ww) {
+      return uw.has(ww)
     }
   },
-  42760: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => EI,
-      g: () => mI,
-      k: () => rI
+  42302: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => jw,
+      c: () => uw,
+      d: () => Dw
     });
-    const pI = [.25, .5, 1, 2, 4, 8, 16];
+    const Fw = [.25, .5, 1, 2, 4, 8, 16];
 
-    function rI(II, JI) {
-      const iI = pI;
-      let rI = iI.indexOf(II);
-      return -1 === rI && (rI = iI.findIndex((JI => JI >= II)), -1 === rI && (rI = iI.length - 1)), "up" === JI ? iI[Math.min(rI + 1, iI.length - 1)] : iI[Math.max(rI - 1, 0)]
+    function Dw(ww, Pw) {
+      const Uw = Fw;
+      let Dw = Uw.indexOf(ww);
+      return -1 === Dw && (Dw = Uw.findIndex((Pw => Pw >= ww)), -1 === Dw && (Dw = Uw.length - 1)), "up" === Pw ? Uw[Math.min(Dw + 1, Uw.length - 1)] : Uw[Math.max(Dw - 1, 0)]
     }
 
-    function mI(II) {
-      return II <= pI[0]
+    function uw(ww) {
+      return ww <= Fw[0]
     }
 
-    function EI(II) {
-      return II >= pI[pI.length - 1]
+    function jw(ww) {
+      return ww >= Fw[Fw.length - 1]
     }
   },
-  12286: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => gI,
-      f: () => mI,
-      j: () => EI,
-      k: () => wI
+  12080: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => pw,
+      f: () => uw,
+      h: () => jw,
+      l: () => ow
     });
-    var pI = iI(2706);
+    var Fw = Uw(2654);
 
-    function rI() {
-      var II, JI;
-      return null !== (II = null === (JI = pI.d.get("_spectatorHud")) || void 0 === JI ? void 0 : JI.watchingId) && void 0 !== II ? II : null
+    function Dw() {
+      var ww, Pw;
+      return null !== (ww = null === (Pw = Fw.b.get("_spectatorHud")) || void 0 === Pw ? void 0 : Pw.watchingId) && void 0 !== ww ? ww : null
     }
 
-    function mI() {
-      return null !== rI()
+    function uw() {
+      return null !== Dw()
     }
 
-    function EI(II) {
+    function jw(ww) {
       return function() {
-        mI() || II(...arguments)
+        uw() || ww(...arguments)
       }
     }
 
-    function gI(II, JI) {
-      if (null === II || void 0 === II) return !1;
-      const iI = rI();
-      return null === iI ? JI(II) : `${II}` === `${iI}`
+    function pw(ww, Pw) {
+      if (null === ww || void 0 === ww) return !1;
+      const Uw = Dw();
+      return null === Uw ? Pw(ww) : `${ww}` === `${Uw}`
     }
 
-    function wI(II) {
-      let JI = rI();
-      return pI.d.subscribe("_spectatorHud", (() => {
-        const iI = rI();
-        iI !== JI && (JI = iI, II(iI))
+    function ow(ww) {
+      let Pw = Dw();
+      return Fw.b.subscribe("_spectatorHud", (() => {
+        const Uw = Dw();
+        Uw !== Pw && (Pw = Uw, ww(Uw))
       }))
     }
   },
-  41769: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => gI,
-      i: () => EI
+  41283: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => pw,
+      g: () => jw
     });
-    var pI = iI(6337);
-    let rI = null,
-      mI = null;
+    var Fw = Uw(6190);
+    let Dw = null,
+      uw = null;
 
-    function EI() {
-      return mI ??= iI.e(311).then((() => iI(41596))).then((II => {
+    function jw() {
+      return uw ??= Uw.e(311).then((() => Uw(41131))).then((ww => {
         let {
-          ITEM_SPRITES: JI,
-          ITEM_SPRITES_WITHOUT_FILE: iI,
-          ITEM_FILES_WITHOUT_SPRITE: mI
-        } = II;
-        rI = function(II, JI, iI) {
-          const rI = new Set,
-            mI = (0, pI.u)(JI);
-          let EI = 0;
-          for (const [pI, gI] of II.entries()) pI === mI[EI] ? EI++ : rI.add(gI);
-          if ("" !== iI)
-            for (const gI of iI.split(pI.r)) rI.add(gI);
-          return rI
-        }(JI.split(pI.r), iI, mI)
-      }), (II => {
-        throw mI = null, II
-      })), mI
+          ITEM_SPRITES: Pw,
+          ITEM_SPRITES_WITHOUT_FILE: Uw,
+          ITEM_FILES_WITHOUT_SPRITE: uw
+        } = ww;
+        Dw = function(ww, Pw, Uw) {
+          const Dw = new Set,
+            uw = (0, Fw.A)(Pw);
+          let jw = 0;
+          for (const [Fw, pw] of ww.entries()) Fw === uw[jw] ? jw++ : Dw.add(pw);
+          if ("" !== Uw)
+            for (const pw of Uw.split(Fw.y)) Dw.add(pw);
+          return Dw
+        }(Pw.split(Fw.y), Uw, uw)
+      }), (ww => {
+        throw uw = null, ww
+      })), uw
     }
 
-    function gI(II) {
-      var JI, iI;
-      return null !== (JI = null === (iI = rI) || void 0 === iI ? void 0 : iI.has(II)) && void 0 !== JI && JI
+    function pw(ww) {
+      var Pw, Uw;
+      return null !== (Pw = null === (Uw = Dw) || void 0 === Uw ? void 0 : Uw.has(ww)) && void 0 !== Pw && Pw
     }
   },
-  7835: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => hI,
-      h: () => XI
+  7755: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => sw,
+      d: () => gw
     });
-    var pI = iI(1813),
-      rI = iI(19);
-    var mI = iI(468);
-    var EI = iI(784);
-    var gI = iI(4343),
-      wI = iI(7844),
-      MI = iI(7869),
-      uI = iI(7724);
-    class xI {
-      constructor(II, JI, iI, pI, rI, mI) {
-        this.id = II, this.type = JI, this.parameters = iI, this.tearDownNotification = pI, this.onDonePromise = rI, this.resolveRequest = mI
+    var Fw = Uw(1759),
+      Dw = Uw(25);
+    var uw = Uw(472);
+    var jw = Uw(797);
+    var pw = Uw(4302),
+      ow = Uw(7761),
+      Lw = Uw(7791),
+      Kw = Uw(7651);
+    class tw {
+      constructor(ww, Pw, Uw, Fw, Dw, uw) {
+        this.id = ww, this.type = Pw, this.parameters = Uw, this.tearDownNotification = Fw, this.onDonePromise = Dw, this.resolveRequest = uw
       }
     }
-    const kI = new Set(["primary-fire", "alt-fire", "TouchDig", "TouchInteract", "TouchBoost"]);
-    class eI {
-      constructor(II, JI, iI, pI, rI, mI) {
-        this.id = II, this.type = JI, this.parameters = iI, this.resolveRequest = pI, this.onDonePromise = rI, this.tearDownNotification = mI, this.mouseSub = null, this.stopInputActions = null, this.stopShellTicks = null, this.tickSub = null, this.implementation = void 0, this.isCompleted = !1;
-        const EI = XI[JI];
-        if (!EI) throw console.error(`No QTE implementation registered for type: ${JI}`), new Error(`No QTE implementation registered for type: ${JI}`);
-        this.implementation = new EI(iI, (II => {
-          this.isCompleted = !0, this.resolveRequest(II)
+    const ew = new Set(["primary-fire", "alt-fire", "TouchDig", "TouchInteract", "TouchBoost"]);
+    class Qw {
+      constructor(ww, Pw, Uw, Fw, Dw, uw) {
+        this.id = ww, this.type = Pw, this.parameters = Uw, this.resolveRequest = Fw, this.onDonePromise = Dw, this.tearDownNotification = uw, this.mouseSub = null, this.stopInputActions = null, this.stopShellTicks = null, this.tickSub = null, this.implementation = void 0, this.isCompleted = !1;
+        const jw = gw[Pw];
+        if (!jw) throw console.error(`No QTE implementation registered for type: ${Pw}`), new Error(`No QTE implementation registered for type: ${Pw}`);
+        this.implementation = new jw(Uw, (ww => {
+          this.isCompleted = !0, this.resolveRequest(ww)
         }), this.tearDownNotification), this.setupInputHandlers()
       }
       setupInputHandlers() {
-        this.mouseSub = rI.p.subscribe("QTEMouseState", (II => {
+        this.mouseSub = Dw.l.subscribe("QTEMouseState", (ww => {
           let {
-            isDown: JI
-          } = II;
-          this.isCompleted || this.implementation.handleMouseInput(JI)
-        })), this.stopInputActions = (0, MI.f)((II => {
-          this.isCompleted || !kI.has(II.action) && !(0, MI.e)(II) || this.implementation.handleMouseInput(II.down)
-        })), this.tickSub = rI.p.subscribe("noaTick", (II => {
+            isDown: Pw
+          } = ww;
+          this.isCompleted || this.implementation.handleMouseInput(Pw)
+        })), this.stopInputActions = (0, Lw.i)((ww => {
+          this.isCompleted || !ew.has(ww.action) && !(0, Lw.f)(ww) || this.implementation.handleMouseInput(ww.down)
+        })), this.tickSub = Dw.l.subscribe("noaTick", (ww => {
           if (this.isCompleted) return;
-          const JI = II / 1e3;
-          this.implementation.handleTick(JI)
-        })), this.stopShellTicks = (0, wI.x)((() => {
-          this.isCompleted || this.implementation.handleTick(gI.n / 1e3)
+          const Pw = ww / 1e3;
+          this.implementation.handleTick(Pw)
+        })), this.stopShellTicks = (0, ow.s)((() => {
+          this.isCompleted || this.implementation.handleTick(pw.u / 1e3)
         }))
       }
       cleanup() {
-        var II, JI;
-        this.mouseSub && (rI.p.unsubscribe(this.mouseSub), this.mouseSub = null), null === (II = this.stopInputActions) || void 0 === II || II.call(this), this.stopInputActions = null, null === (JI = this.stopShellTicks) || void 0 === JI || JI.call(this), this.stopShellTicks = null, this.tickSub && (rI.p.unsubscribe(this.tickSub), this.tickSub = null)
+        var ww, Pw;
+        this.mouseSub && (Dw.l.unsubscribe(this.mouseSub), this.mouseSub = null), null === (ww = this.stopInputActions) || void 0 === ww || ww.call(this), this.stopInputActions = null, null === (Pw = this.stopShellTicks) || void 0 === Pw || Pw.call(this), this.stopShellTicks = null, this.tickSub && (Dw.l.unsubscribe(this.tickSub), this.tickSub = null)
       }
       async waitUntilDone() {
         await this.onDonePromise
@@ -264,28 +264,28 @@ export const modules = {
         this.isCompleted = !0, this.cleanup(), this.implementation.tearDown()
       }
     }
-    const PI = new pI.e,
-      DI = new Map;
-    let LI = null;
-    const XI = {
+    const hw = new Fw.d,
+      Ew = new Map;
+    let Zw = null;
+    const gw = {
       progressBar: class {
-        constructor(II, JI, iI) {
-          var pI, rI, mI, EI;
-          this.resolveRequest = JI, this.tearDownNotification = iI, this.progress = 0, this.Ui = void 0, this.li = void 0, this.zi = void 0, this.isCompleted = !1, this.clickCount = 0, this.parameters = void 0, this.type = "progressBar";
-          const gI = II;
-          this.Ui = null !== (pI = gI.Ui) && void 0 !== pI ? pI : .075, this.li = null !== (rI = gI.li) && void 0 !== rI ? rI : 1, this.progress = null !== (mI = gI.Qi) && void 0 !== mI ? mI : 30, this.zi = null !== (EI = gI.zi) && void 0 !== EI && EI, this.parameters = gI
+        constructor(ww, Pw, Uw) {
+          var Fw, Dw, uw, jw;
+          this.resolveRequest = Pw, this.tearDownNotification = Uw, this.progress = 0, this.rU = void 0, this.IU = void 0, this.XU = void 0, this.isCompleted = !1, this.clickCount = 0, this.parameters = void 0, this.type = "progressBar";
+          const pw = ww;
+          this.rU = null !== (Fw = pw.rU) && void 0 !== Fw ? Fw : .075, this.IU = null !== (Dw = pw.IU) && void 0 !== Dw ? Dw : 1, this.progress = null !== (uw = pw.VU) && void 0 !== uw ? uw : 30, this.XU = null !== (jw = pw.XU) && void 0 !== jw && jw, this.parameters = pw
         }
-        handleMouseInput(II) {
-          II && !this.isCompleted && (this.clickCount++, this.progress += this.li, this.progress >= 100 && this.complete(!0))
+        handleMouseInput(ww) {
+          ww && !this.isCompleted && (this.clickCount++, this.progress += this.IU, this.progress >= 100 && this.complete(!0))
         }
         handleTick() {
           if (!this.isCompleted)
-            if (this.progress -= this.Ui, this.zi && this.progress <= 0) this.complete(!1);
+            if (this.progress -= this.rU, this.XU && this.progress <= 0) this.complete(!1);
             else if (this.progress <= 0) this.progress = 0;
           else if (this.progress >= 100) return void this.complete(!0)
         }
-        complete(II) {
-          this.isCompleted = !0, this.resolveRequest(II)
+        complete(ww) {
+          this.isCompleted = !0, this.resolveRequest(ww)
         }
         getState() {
           return {
@@ -303,30 +303,30 @@ export const modules = {
         }
       },
       timedClick: class {
-        constructor(II, JI, iI) {
-          var pI;
-          this.resolveRequest = JI, this.tearDownNotification = iI, this.startTime = void 0, this.timeWindowMs = void 0, this.isCompleted = !1, this.parameters = void 0, this.type = "timedClick", this.parameters = II, this.timeWindowMs = null !== (pI = this.parameters.Jp) && void 0 !== pI ? pI : 3e3, this.startTime = Date.now()
+        constructor(ww, Pw, Uw) {
+          var Fw;
+          this.resolveRequest = Pw, this.tearDownNotification = Uw, this.startTime = void 0, this.timeWindowMs = void 0, this.isCompleted = !1, this.parameters = void 0, this.type = "timedClick", this.parameters = ww, this.timeWindowMs = null !== (Fw = this.parameters.wF) && void 0 !== Fw ? Fw : 3e3, this.startTime = Date.now()
         }
-        handleMouseInput(II) {
-          if (!II || this.isCompleted) return;
+        handleMouseInput(ww) {
+          if (!ww || this.isCompleted) return;
           Date.now() - this.startTime <= this.timeWindowMs && this.complete(!0)
         }
         handleTick() {
           if (this.isCompleted) return;
           Date.now() - this.startTime > this.timeWindowMs && this.complete(!1)
         }
-        complete(II) {
-          this.isCompleted = !0, this.resolveRequest(II)
+        complete(ww) {
+          this.isCompleted = !0, this.resolveRequest(ww)
         }
         getState() {
-          const II = Date.now() - this.startTime,
-            JI = Math.max(0, this.timeWindowMs - II);
+          const ww = Date.now() - this.startTime,
+            Pw = Math.max(0, this.timeWindowMs - ww);
           return {
             type: this.type,
             parameters: this.parameters,
             state: {
-              timeRemaining: JI,
-              Jp: this.timeWindowMs
+              timeRemaining: Pw,
+              wF: this.timeWindowMs
             },
             isActive: !0
           }
@@ -336,49 +336,49 @@ export const modules = {
         }
       },
       gravityBar: class {
-        constructor(II, JI, iI) {
-          var pI;
-          this.resolveRequest = JI, this.tearDownNotification = iI, this.parameters = void 0, this.type = "gravityBar", this.catchZonePosition = .5, this.catchZoneVelocity = 0, this.isMouseDown = !1, this.moverPosition = .5, this.moverTarget = Math.random(), this.ticksUntilDirectionChange = void 0, this.progress = void 0, this.isCompleted = !1;
-          const rI = II;
+        constructor(ww, Pw, Uw) {
+          var Fw;
+          this.resolveRequest = Pw, this.tearDownNotification = Uw, this.parameters = void 0, this.type = "gravityBar", this.catchZonePosition = .5, this.catchZoneVelocity = 0, this.isMouseDown = !1, this.moverPosition = .5, this.moverTarget = Math.random(), this.ticksUntilDirectionChange = void 0, this.progress = void 0, this.isCompleted = !1;
+          const Dw = ww;
           this.parameters = {
-            ...rI,
-            Ep: mI.d.clamp(rI.Ep, .05, 1)
-          }, this.progress = null !== (pI = rI.Qi) && void 0 !== pI ? pI : 30, this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
+            ...Dw,
+            DF: uw.c.clamp(Dw.DF, .05, 1)
+          }, this.progress = null !== (Fw = Dw.VU) && void 0 !== Fw ? Fw : 30, this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
         }
-        handleMouseInput(II) {
-          this.isMouseDown = II
+        handleMouseInput(ww) {
+          this.isMouseDown = ww
         }
-        handleTick(II) {
-          this.isCompleted || (this.updateMover(), this.updateCatchZone(), this.updateProgress(II))
+        handleTick(ww) {
+          this.isCompleted || (this.updateMover(), this.updateCatchZone(), this.updateProgress(ww))
         }
         updateMover() {
           this.ticksUntilDirectionChange--, (this.ticksUntilDirectionChange <= 0 || Math.abs(this.moverPosition - this.moverTarget) < .02) && this.pickNewMoverTarget();
-          const II = Math.sign(this.moverTarget - this.moverPosition);
-          this.moverPosition += II * this.parameters.gp * .004, this.moverPosition = Math.max(0, Math.min(1, this.moverPosition))
+          const ww = Math.sign(this.moverTarget - this.moverPosition);
+          this.moverPosition += ww * this.parameters.uF * .004, this.moverPosition = Math.max(0, Math.min(1, this.moverPosition))
         }
         pickNewMoverTarget() {
           this.moverTarget = Math.random(), this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
         }
         randomNumTicksUntilDirectionChange() {
-          const II = mI.d.clamp(1 - .7 * this.parameters.wp, 0, 1.4);
-          return Math.floor(60 * II + 40 * Math.random())
+          const ww = uw.c.clamp(1 - .7 * this.parameters.jF, 0, 1.4);
+          return Math.floor(60 * ww + 40 * Math.random())
         }
         updateCatchZone() {
-          this.isMouseDown ? this.catchZoneVelocity += .001 * this.parameters.Mp : this.catchZoneVelocity -= .001 * this.parameters.gravity, this.catchZoneVelocity *= .92, this.catchZoneVelocity = mI.d.clampAbs(this.catchZoneVelocity, .03), this.catchZonePosition += this.catchZoneVelocity;
-          const II = this.parameters.Ep / 2,
-            JI = II,
-            iI = 1 - II;
-          this.catchZonePosition <= JI ? (this.catchZonePosition = JI, this.catchZoneVelocity = 0) : this.catchZonePosition >= iI && (this.catchZonePosition = iI, this.catchZoneVelocity = 0)
+          this.isMouseDown ? this.catchZoneVelocity += .001 * this.parameters.pF : this.catchZoneVelocity -= .001 * this.parameters.gravity, this.catchZoneVelocity *= .92, this.catchZoneVelocity = uw.c.clampAbs(this.catchZoneVelocity, .03), this.catchZonePosition += this.catchZoneVelocity;
+          const ww = this.parameters.DF / 2,
+            Pw = ww,
+            Uw = 1 - ww;
+          this.catchZonePosition <= Pw ? (this.catchZonePosition = Pw, this.catchZoneVelocity = 0) : this.catchZonePosition >= Uw && (this.catchZonePosition = Uw, this.catchZoneVelocity = 0)
         }
         isMoverInCatchZone() {
-          const II = this.parameters.Ep / 2;
-          return this.moverPosition >= this.catchZonePosition - II && this.moverPosition <= this.catchZonePosition + II
+          const ww = this.parameters.DF / 2;
+          return this.moverPosition >= this.catchZonePosition - ww && this.moverPosition <= this.catchZonePosition + ww
         }
-        updateProgress(II) {
-          this.isMoverInCatchZone() ? this.progress += this.parameters.xp * II : this.progress -= this.parameters.kp * II, this.progress >= 100 ? (this.progress = 100, this.complete(!0)) : this.parameters.zi && this.progress <= 0 ? (this.progress = 0, this.complete(!1)) : this.progress < 0 && (this.progress = 0)
+        updateProgress(ww) {
+          this.isMoverInCatchZone() ? this.progress += this.parameters.oF * ww : this.progress -= this.parameters.LF * ww, this.progress >= 100 ? (this.progress = 100, this.complete(!0)) : this.parameters.XU && this.progress <= 0 ? (this.progress = 0, this.complete(!1)) : this.progress < 0 && (this.progress = 0)
         }
-        complete(II) {
-          this.isCompleted = !0, this.resolveRequest(II)
+        complete(ww) {
+          this.isCompleted = !0, this.resolveRequest(ww)
         }
         getState() {
           return {
@@ -386,7 +386,7 @@ export const modules = {
             parameters: this.parameters,
             state: {
               catchZonePosition: this.catchZonePosition,
-              Ep: this.parameters.Ep,
+              DF: this.parameters.DF,
               moverPosition: this.moverPosition,
               progress: this.progress,
               isCatching: this.isMoverInCatchZone()
@@ -399,38 +399,38 @@ export const modules = {
         }
       },
       precisionBar: class {
-        constructor(II, JI, iI) {
-          var pI, rI, EI, gI, wI;
-          this.resolveRequest = JI, this.tearDownNotification = iI, this.startTime = void 0, this.speed = void 0, this.Pp = void 0, this.isCompleted = !1, this.markerPosition = 0, this.parameters = void 0, this.type = "precisionBar";
-          const MI = II;
+        constructor(ww, Pw, Uw) {
+          var Fw, Dw, jw, pw, ow;
+          this.resolveRequest = Pw, this.tearDownNotification = Uw, this.startTime = void 0, this.speed = void 0, this.tF = void 0, this.isCompleted = !1, this.markerPosition = 0, this.parameters = void 0, this.type = "precisionBar";
+          const Lw = ww;
           this.parameters = {
-            ...MI,
-            speed: null !== (pI = MI.speed) && void 0 !== pI ? pI : .5,
-            Pp: mI.d.clamp(MI.Pp, .05, 1),
-            label: null !== (rI = MI.label) && void 0 !== rI ? rI : [{
+            ...Lw,
+            speed: null !== (Fw = Lw.speed) && void 0 !== Fw ? Fw : .5,
+            tF: uw.c.clamp(Lw.tF, .05, 1),
+            label: null !== (Dw = Lw.label) && void 0 !== Dw ? Dw : [{
               str: "Click when the marker is within the green zone."
             }],
-            icon: null !== (EI = MI.icon) && void 0 !== EI ? EI : null,
-            scale: null !== (gI = MI.scale) && void 0 !== gI ? gI : 1,
-            rotation: null !== (wI = MI.rotation) && void 0 !== wI ? wI : 0
-          }, this.speed = this.parameters.speed, this.Pp = this.parameters.Pp, this.startTime = Date.now()
+            icon: null !== (jw = Lw.icon) && void 0 !== jw ? jw : null,
+            scale: null !== (pw = Lw.scale) && void 0 !== pw ? pw : 1,
+            rotation: null !== (ow = Lw.rotation) && void 0 !== ow ? ow : 0
+          }, this.speed = this.parameters.speed, this.tF = this.parameters.tF, this.startTime = Date.now()
         }
-        handleMouseInput(II) {
-          if (II) {
+        handleMouseInput(ww) {
+          if (ww) {
             this.updateMarkerPosition();
-            const II = Math.abs(this.markerPosition - .5) <= this.Pp / 2;
-            this.complete(II)
+            const ww = Math.abs(this.markerPosition - .5) <= this.tF / 2;
+            this.complete(ww)
           }
         }
         handleTick() {
           this.isCompleted || this.updateMarkerPosition()
         }
         updateMarkerPosition() {
-          const II = (Date.now() - this.startTime) / 1e3 * this.speed % 1;
-          this.markerPosition = II <= .5 ? 2 * II : 2 - 2 * II
+          const ww = (Date.now() - this.startTime) / 1e3 * this.speed % 1;
+          this.markerPosition = ww <= .5 ? 2 * ww : 2 - 2 * ww
         }
-        complete(II) {
-          this.isCompleted = !0, this.resolveRequest(II)
+        complete(ww) {
+          this.isCompleted = !0, this.resolveRequest(ww)
         }
         getState() {
           return this.updateMarkerPosition(), {
@@ -447,29 +447,29 @@ export const modules = {
         }
       },
       rhythmClick: class {
-        constructor(II, JI, iI) {
-          this.resolveRequest = JI, this.tearDownNotification = iI, this.parameters = void 0, this.type = "rhythmClick", this.shrinkStartTime = void 0, this.isCompleted = !1, this.successes = 0, this.misses = 0, this.lastClickResult = null, this.parameters = II, this.shrinkStartTime = Date.now()
+        constructor(ww, Pw, Uw) {
+          this.resolveRequest = Pw, this.tearDownNotification = Uw, this.parameters = void 0, this.type = "rhythmClick", this.shrinkStartTime = void 0, this.isCompleted = !1, this.successes = 0, this.misses = 0, this.lastClickResult = null, this.parameters = ww, this.shrinkStartTime = Date.now()
         }
-        handleMouseInput(II) {
-          if (!II || this.isCompleted) return;
-          const JI = this.getOuterCircleProgress();
-          if (JI <= this.parameters.Hp && JI >= -this.parameters.Hp) {
-            if (this.successes++, this.lastClickResult = !0, this.successes >= this.parameters.Lp) return void this.complete(!0)
+        handleMouseInput(ww) {
+          if (!ww || this.isCompleted) return;
+          const Pw = this.getOuterCircleProgress();
+          if (Pw <= this.parameters.EF && Pw >= -this.parameters.EF) {
+            if (this.successes++, this.lastClickResult = !0, this.successes >= this.parameters.QF) return void this.complete(!0)
           } else this.handleMiss();
           this.shrinkStartTime = Date.now()
         }
         handleMiss() {
-          this.misses++, this.lastClickResult = !1, !(0, EI.G)(this.parameters.qp) && this.misses > this.parameters.qp ? this.complete(!1) : this.shrinkStartTime = Date.now()
+          this.misses++, this.lastClickResult = !1, !(0, jw.C)(this.parameters.ZF) && this.misses > this.parameters.ZF ? this.complete(!1) : this.shrinkStartTime = Date.now()
         }
         handleTick() {
           if (this.isCompleted) return;
-          this.getOuterCircleProgress() < -this.parameters.Hp && this.handleMiss()
+          this.getOuterCircleProgress() < -this.parameters.EF && this.handleMiss()
         }
         getOuterCircleProgress() {
-          return 1 - (Date.now() - this.shrinkStartTime) / this.parameters.Xp
+          return 1 - (Date.now() - this.shrinkStartTime) / this.parameters.hF
         }
-        complete(II) {
-          this.isCompleted = !0, this.resolveRequest(II)
+        complete(ww) {
+          this.isCompleted = !0, this.resolveRequest(ww)
         }
         getState() {
           return {
@@ -478,7 +478,7 @@ export const modules = {
             state: {
               outerCircleProgress: this.getOuterCircleProgress(),
               successes: this.successes,
-              Lp: this.parameters.Lp,
+              QF: this.parameters.QF,
               misses: this.misses,
               lastClickResult: this.lastClickResult
             },
@@ -491,61 +491,61 @@ export const modules = {
       }
     };
 
-    function HI() {
-      (0, uI.i)(gI.t.Qte, LI ? gI.t.Qte : 0), LI ? rI.p.Mx("qteStateUpdated", LI.getState()) : rI.p.Mx("qteStateUpdated", {
+    function Ww() {
+      (0, Kw.f)(pw.z.Qte, Zw ? pw.z.Qte : 0), Zw ? Dw.l.Kt("qteStateUpdated", Zw.getState()) : Dw.l.Kt("qteStateUpdated", {
         type: null,
         typeSpecificParameters: null,
         isActive: !1
       })
     }
-    class qI {
-      constructor(II, JI) {
-        this.resultPromise = II, this.tearDownQTE = JI
+    class nw {
+      constructor(ww, Pw) {
+        this.resultPromise = ww, this.tearDownQTE = Pw
       }
-      static create(II, JI, iI) {
-        const pI = Promise.race([II, JI]);
-        return new qI(pI, iI)
+      static create(ww, Pw, Uw) {
+        const Fw = Promise.race([ww, Pw]);
+        return new nw(Fw, Uw)
       }
       async getResult() {
         return await this.resultPromise
       }
     }
-    class hI {
-      static queueQTE(II, JI, iI) {
-        let pI, rI;
-        const mI = new Promise((II => {
-            pI = II
+    class sw {
+      static queueQTE(ww, Pw, Uw) {
+        let Fw, Dw;
+        const uw = new Promise((ww => {
+            Fw = ww
           })),
-          EI = new Promise((II => {
-            rI = () => {
-              II("qteTornDown")
+          jw = new Promise((ww => {
+            Dw = () => {
+              ww("qteTornDown")
             }
           })),
-          gI = Promise.race([mI, EI]).then((() => {})),
-          wI = new xI(II, JI, iI, rI, gI, pI);
-        return DI.set(II, wI), PI.enqueue(wI), LI || this.processNextQTE(), qI.create(mI, EI, rI)
+          pw = Promise.race([uw, jw]).then((() => {})),
+          ow = new tw(ww, Pw, Uw, Dw, pw, Fw);
+        return Ew.set(ww, ow), hw.enqueue(ow), Zw || this.processNextQTE(), nw.create(uw, jw, Dw)
       }
       static async processNextQTE() {
-        if (LI || PI.isEmpty()) return void(PI.isEmpty() && LI && (LI = null, HI()));
-        const II = await PI.dequeue();
-        if (!DI.has(II.id)) return void await this.processNextQTE();
-        DI.delete(II.id);
-        const JI = new eI(II.id, II.type, II.parameters, II.resolveRequest, II.onDonePromise, II.tearDownNotification);
-        LI = JI, HI();
+        if (Zw || hw.isEmpty()) return void(hw.isEmpty() && Zw && (Zw = null, Ww()));
+        const ww = await hw.dequeue();
+        if (!Ew.has(ww.id)) return void await this.processNextQTE();
+        Ew.delete(ww.id);
+        const Pw = new Qw(ww.id, ww.type, ww.parameters, ww.resolveRequest, ww.onDonePromise, ww.tearDownNotification);
+        Zw = Pw, Ww();
         try {
-          await JI.waitUntilDone()
-        } catch (iI) {
-          console.error("Error while waiting for QTE to resolve:", iI.stack)
+          await Pw.waitUntilDone()
+        } catch (Uw) {
+          console.error("Error while waiting for QTE to resolve:", Uw.stack)
         }
-        LI === JI && (LI.cleanup(), LI = null, HI()), await this.processNextQTE()
+        Zw === Pw && (Zw.cleanup(), Zw = null, Ww()), await this.processNextQTE()
       }
-      static cancelQTE(II) {
-        if (LI && LI.id === II) return LI.tearDown(), LI = null, HI(), void this.processNextQTE();
-        const JI = DI.get(II);
-        JI && (DI.delete(II), JI.tearDownNotification())
+      static cancelQTE(ww) {
+        if (Zw && Zw.id === ww) return Zw.tearDown(), Zw = null, Ww(), void this.processNextQTE();
+        const Pw = Ew.get(ww);
+        Pw && (Ew.delete(ww), Pw.tearDownNotification())
       }
       static getCurrentState() {
-        return LI ? LI.getState() : {
+        return Zw ? Zw.getState() : {
           type: null,
           parameters: null,
           state: null,
@@ -553,25 +553,25 @@ export const modules = {
         }
       }
       static reset() {
-        LI && (LI.tearDown(), LI = null), DI.forEach(((II, JI) => {
-          this.cancelQTE(JI)
-        })), PI.emptyQueue(), DI.clear(), HI()
+        Zw && (Zw.tearDown(), Zw = null), Ew.forEach(((ww, Pw) => {
+          this.cancelQTE(Pw)
+        })), hw.emptyQueue(), Ew.clear(), Ww()
       }
     }
   },
-  38549: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => PI,
-      f: () => eI,
-      i: () => uI,
-      j: () => xI,
-      n: () => wI,
-      q: () => MI,
-      r: () => gI
+  38206: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => hw,
+      d: () => Qw,
+      g: () => Kw,
+      h: () => tw,
+      j: () => ow,
+      m: () => Lw,
+      n: () => pw
     });
-    var pI = iI(1746),
-      rI = iI(19);
-    const mI = {
+    var Fw = Uw(1691),
+      Dw = Uw(25);
+    const uw = {
       pageDraws: 0,
       modelPageDraws: 0,
       textureMs: 0,
@@ -584,306 +584,306 @@ export const modules = {
       workerStartedMs: -1
     };
 
-    function EI() {
-      return (0, pI.r)("frame")
+    function jw() {
+      return (0, Fw.l)("frame")
     }
 
-    function gI(II, JI) {
-      if (!EI()) return JI();
-      const iI = performance.now();
+    function pw(ww, Pw) {
+      if (!jw()) return Pw();
+      const Uw = performance.now();
       try {
-        return JI()
+        return Pw()
       } finally {
-        const JI = performance.now() - iI;
-        mI[II] += JI, mI.maxMs = Math.max(mI.maxMs, JI)
+        const Pw = performance.now() - Uw;
+        uw[ww] += Pw, uw.maxMs = Math.max(uw.maxMs, Pw)
       }
     }
 
-    function wI(II) {
-      EI() && (II ? mI.modelPageDraws++ : mI.pageDraws++)
+    function ow(ww) {
+      jw() && (ww ? uw.modelPageDraws++ : uw.pageDraws++)
     }
 
-    function MI() {
-      EI() && mI.workerDraws++
+    function Lw() {
+      jw() && uw.workerDraws++
     }
 
-    function uI() {
-      EI() && mI.workerAskedMs < 0 && (mI.workerAskedMs = performance.now())
+    function Kw() {
+      jw() && uw.workerAskedMs < 0 && (uw.workerAskedMs = performance.now())
     }
 
-    function xI() {
-      EI() && mI.workerStartedMs < 0 && (mI.workerStartedMs = performance.now())
+    function tw() {
+      jw() && uw.workerStartedMs < 0 && (uw.workerStartedMs = performance.now())
     }
-    let kI = null;
+    let ew = null;
 
-    function eI() {
-      return kI
+    function Qw() {
+      return ew
     }
 
-    function PI() {
+    function hw() {
       return {
-        ...mI
+        ...uw
       }
     }
-    rI.p.subscribe("gameJoined", (() => {
-      EI() && (mI.maxMs = 0, kI = {
-        atJoin: PI(),
+    Dw.l.subscribe("gameJoined", (() => {
+      jw() && (uw.maxMs = 0, ew = {
+        atJoin: hw(),
         joinedMs: performance.now()
       })
     }))
   },
-  44564: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => NI,
-      f: () => AI,
-      h: () => KI,
-      l: () => hI,
-      o: () => yI
+  44058: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => mw,
+      f: () => fw,
+      h: () => Aw,
+      j: () => sw,
+      m: () => lw
     });
-    var pI = iI(853),
-      rI = iI(114);
-    const mI = new(iI(41625).d)(new URL(iI.p + iI.u(3), iI.b), {
+    var Fw = Uw(849),
+      Dw = Uw(127);
+    const uw = new(Uw(41160).e)(new URL(Uw.p + Uw.u(3), Uw.b), {
       name: "blockIconWorker",
       type: "module"
     });
-    var EI = iI(1169),
-      gI = iI(3061),
-      wI = iI(38549);
-    const MI = 1e4,
-      uI = 3e4;
-    let xI = null,
-      kI = null,
-      eI = null,
-      PI = !1,
-      DI = 0;
-    const LI = new Map;
-    let XI = null;
-    const HI = new Map,
-      qI = new Map;
+    var jw = Uw(1161),
+      pw = Uw(3028),
+      ow = Uw(38206);
+    const Lw = 1e4,
+      Kw = 3e4;
+    let tw = null,
+      ew = null,
+      Qw = null,
+      hw = !1,
+      Ew = 0;
+    const Zw = new Map;
+    let gw = null;
+    const Ww = new Map,
+      nw = new Map;
 
-    function hI(II) {
-      const JI = new Promise(((JI, iI) => {
-        const pI = new Image;
-        pI.crossOrigin = "anonymous", pI.fetchPriority = "high", pI.onload = () => {
-          JI(pI)
-        }, pI.onerror = () => {
-          iI(new Error(`A block icon's texture did not load: ${II.slice(0,100)}`))
-        }, pI.src = II
+    function sw(ww) {
+      const Pw = new Promise(((Pw, Uw) => {
+        const Fw = new Image;
+        Fw.crossOrigin = "anonymous", Fw.fetchPriority = "high", Fw.onload = () => {
+          Pw(Fw)
+        }, Fw.onerror = () => {
+          Uw(new Error(`A block icon's texture did not load: ${ww.slice(0,100)}`))
+        }, Fw.src = ww
       }));
-      return (0, gI.g)(JI)
+      return (0, pw.d)(Pw)
     }
 
-    function ZI(II) {
-      var JI, iI;
-      PI || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${II}`), PI = !0, null === (JI = xI) || void 0 === JI || JI.terminate(), xI = null, kI = null, HI.clear(), qI.clear();
-      for (const pI of LI.values()) pI(null);
-      LI.clear(), null === (iI = XI) || void 0 === iI || iI()
+    function aw(ww) {
+      var Pw, Uw;
+      hw || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${ww}`), hw = !0, null === (Pw = tw) || void 0 === Pw || Pw.terminate(), tw = null, ew = null, Ww.clear(), nw.clear();
+      for (const Fw of Zw.values()) Fw(null);
+      Zw.clear(), null === (Uw = gw) || void 0 === Uw || Uw()
     }
 
-    function KI() {
-      return null !== kI
+    function Aw() {
+      return null !== ew
     }
 
-    function yI() {
-      return (0, wI.i)(), eI ??= async function() {
+    function lw() {
+      return (0, ow.g)(), Qw ??= async function() {
         if ("undefined" === typeof Worker || "undefined" === typeof OffscreenCanvas || "undefined" === typeof createImageBitmap) return;
-        if ("page" === pI.c.ios_icon_worker_v1 && (0, rI.isWebKit)()) return;
+        if ("page" === Fw.c.ios_icon_worker_v1 && (0, Dw.isWebKit)()) return;
         try {
-          xI = await async function() {
-            return await mI.ready(), mI.start()
+          tw = await async function() {
+            return await uw.ready(), uw.start()
           }()
-        } catch (gI) {
-          return void ZI(`did not start (${String(gI)})`)
+        } catch (pw) {
+          return void aw(`did not start (${String(pw)})`)
         }
-        let II = () => {};
-        const JI = new Promise((JI => {
-          II = JI
+        let ww = () => {};
+        const Pw = new Promise((Pw => {
+          ww = Pw
         }));
-        xI.onmessage = JI => {
+        tw.onmessage = Pw => {
           let {
-            data: iI
-          } = JI;
-          if ("started" === iI.type) kI = xI, (0, wI.j)(), II();
-          else if ("failed" === iI.type) ZI(`failed a draw (${iI.message})`);
+            data: Uw
+          } = Pw;
+          if ("started" === Uw.type) ew = tw, (0, ow.h)(), ww();
+          else if ("failed" === Uw.type) aw(`failed a draw (${Uw.message})`);
           else {
-            var pI;
-            const II = LI.get(iI.id);
-            II && ((0, wI.q)(), II(iI.url), LI.delete(iI.id)), null === (pI = XI) || void 0 === pI || pI()
+            var Fw;
+            const ww = Zw.get(Uw.id);
+            ww && ((0, ow.m)(), ww(Uw.url), Zw.delete(Uw.id)), null === (Fw = gw) || void 0 === Fw || Fw()
           }
-        }, xI.onerror = JI => {
-          JI.preventDefault(), ZI(`stopped (${JI.message||"its script did not load or run"})`), II()
+        }, tw.onerror = Pw => {
+          Pw.preventDefault(), aw(`stopped (${Pw.message||"its script did not load or run"})`), ww()
         };
-        const iI = `did not start in ${uI/1e3} s`;
-        await (0, EI.i)(JI, uI, iI).catch((() => {
-          ZI(iI)
+        const Uw = `did not start in ${Kw/1e3} s`;
+        await (0, jw.n)(Pw, Kw, Uw).catch((() => {
+          aw(Uw)
         }))
-      }(), eI
+      }(), Qw
     }
 
-    function cI() {
-      if (null !== XI || 0 === LI.size) return;
-      const II = new Promise((II => {
-          XI = II
+    function dw() {
+      if (null !== gw || 0 === Zw.size) return;
+      const ww = new Promise((ww => {
+          gw = ww
         })),
-        JI = `did not answer in ${MI/1e3} s`;
-      (0, EI.i)(II, MI, JI).then((() => {
-        XI = null, cI()
+        Pw = `did not answer in ${Lw/1e3} s`;
+      (0, jw.n)(ww, Lw, Pw).then((() => {
+        gw = null, dw()
       }), (() => {
-        XI = null, ZI(JI)
+        gw = null, aw(Pw)
       }))
     }
 
-    function nI(II, JI) {
-      let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      II.postMessage(JI, iI)
+    function Hw(ww, Pw) {
+      let Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      ww.postMessage(Pw, Uw)
     }
 
-    function CI(II, JI, iI, pI) {
-      let rI = JI.get(iI);
-      return void 0 === rI && (rI = pI().then((async JI => {
+    function qw(ww, Pw, Uw, Fw) {
+      let Dw = Pw.get(Uw);
+      return void 0 === Dw && (Dw = Fw().then((async Pw => {
         let {
-          image: iI,
-          request: pI
-        } = JI;
+          image: Uw,
+          request: Fw
+        } = Pw;
         try {
-          const JI = await createImageBitmap(iI);
-          nI(II, pI(JI), [JI])
-        } catch (rI) {
-          ZI(`could not take an image (${String(rI)})`)
+          const Pw = await createImageBitmap(Uw);
+          Hw(ww, Fw(Pw), [Pw])
+        } catch (Dw) {
+          aw(`could not take an image (${String(Dw)})`)
         }
-      })), rI.catch((() => {
-        JI.get(iI) === rI && JI.delete(iI)
-      })), JI.set(iI, rI)), rI
+      })), Dw.catch((() => {
+        Pw.get(Uw) === Dw && Pw.delete(Uw)
+      })), Pw.set(Uw, Dw)), Dw
     }
-    async function FI(II, JI) {
-      yI();
-      const iI = kI;
-      if (null === iI) return null;
-      if (await II(iI), kI !== iI) return null;
-      const pI = ++DI;
-      return new Promise((II => {
-        LI.set(pI, II), nI(iI, JI(pI)), cI()
+    async function Mw(ww, Pw) {
+      lw();
+      const Uw = ew;
+      if (null === Uw) return null;
+      if (await ww(Uw), ew !== Uw) return null;
+      const Fw = ++Ew;
+      return new Promise((ww => {
+        Zw.set(Fw, ww), Hw(Uw, Pw(Fw)), dw()
       }))
     }
 
-    function NI(II, JI, iI) {
-      return FI((JI => Promise.all([II.top, II.left, II.right].map((II => function(II, JI) {
-        return CI(II, HI, JI, (async () => ({
-          image: await hI(JI),
-          request: II => ({
+    function mw(ww, Pw, Uw) {
+      return Mw((Pw => Promise.all([ww.top, ww.left, ww.right].map((ww => function(ww, Pw) {
+        return qw(ww, Ww, Pw, (async () => ({
+          image: await sw(Pw),
+          request: ww => ({
             type: "texture",
-            url: JI,
-            bitmap: II
+            url: Pw,
+            bitmap: ww
           })
         })))
-      }(JI, II))))), (pI => ({
+      }(Pw, ww))))), (Fw => ({
         type: "draw",
-        id: pI,
-        ...II,
-        size: JI,
-        outlineWidth: iI
+        id: Fw,
+        ...ww,
+        size: Pw,
+        outlineWidth: Uw
       })))
     }
 
-    function AI(II, JI, iI, pI) {
-      return FI((iI => function(II, JI, iI) {
-        return CI(II, qI, JI, (async () => {
+    function fw(ww, Pw, Uw, Fw) {
+      return Mw((Uw => function(ww, Pw, Uw) {
+        return qw(ww, nw, Pw, (async () => {
           const {
-            texture: II,
-            ...pI
-          } = await iI();
+            texture: ww,
+            ...Fw
+          } = await Uw();
           return {
-            image: await hI(II),
-            request: II => ({
+            image: await sw(ww),
+            request: ww => ({
               type: "model",
-              name: JI,
-              bitmap: II,
-              geometry: pI
+              name: Pw,
+              bitmap: ww,
+              geometry: Fw
             })
           }
         }))
-      }(iI, II, JI)), (JI => ({
+      }(Uw, ww, Pw)), (Pw => ({
         type: "drawModel",
-        id: JI,
-        name: II,
-        size: iI,
-        outlineWidth: pI
+        id: Pw,
+        name: ww,
+        size: Uw,
+        outlineWidth: Fw
       })))
     }
   },
-  44540: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => pI,
-      h: () => rI
+  44040: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Fw,
+      g: () => Dw
     });
-    const pI = 100;
-    class rI {
+    const Fw = 100;
+    class Dw {
       constructor() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        this.shown = 0, this.lastReadAt = 0, this.breakingSince = 0, this.lastBreakingAt = Number.NEGATIVE_INFINITY, this.settleMs = void 0, this.settleMs = II
+        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        this.shown = 0, this.lastReadAt = 0, this.breakingSince = 0, this.lastBreakingAt = Number.NEGATIVE_INFINITY, this.settleMs = void 0, this.settleMs = ww
       }
-      read(II, JI, iI) {
-        const pI = Math.max(this.lastReadAt, this.lastBreakingAt + 200),
-          rI = Math.max(0, this.shown - Math.max(0, II - pI) / 1500);
-        if (JI) {
-          II - this.lastBreakingAt > 200 && (this.breakingSince = II), this.lastBreakingAt = II;
-          const JI = Math.min(1, Math.max(0, iI));
-          this.shown = II - this.breakingSince < this.settleMs ? Math.min(rI, JI) : JI
-        } else this.shown = rI;
-        return this.lastReadAt = II, this.shown
+      read(ww, Pw, Uw) {
+        const Fw = Math.max(this.lastReadAt, this.lastBreakingAt + 200),
+          Dw = Math.max(0, this.shown - Math.max(0, ww - Fw) / 1500);
+        if (Pw) {
+          ww - this.lastBreakingAt > 200 && (this.breakingSince = ww), this.lastBreakingAt = ww;
+          const Pw = Math.min(1, Math.max(0, Uw));
+          this.shown = ww - this.breakingSince < this.settleMs ? Math.min(Dw, Pw) : Pw
+        } else this.shown = Dw;
+        return this.lastReadAt = ww, this.shown
       }
       reset() {
         this.shown = 0, this.lastBreakingAt = Number.NEGATIVE_INFINITY
       }
     }
   },
-  12275: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => rI
+  12070: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Dw
     });
-    var pI = iI(1614);
+    var Fw = Uw(1580);
 
-    function rI(II, JI) {
-      var iI, rI;
+    function Dw(ww, Pw) {
+      var Uw, Dw;
       try {
-        const iI = (0, pI.c)();
-        if ("function" === typeof iI) {
-          const pI = new iI(II, JI);
-          if (pI.type === II) return pI
+        const Uw = (0, Fw.d)();
+        if ("function" === typeof Uw) {
+          const Fw = new Uw(ww, Pw);
+          if (Fw.type === ww) return Fw
         }
       } catch {}
-      const mI = document.createEvent("Event");
-      return mI.initEvent(II, null !== (iI = null === JI || void 0 === JI ? void 0 : JI.bubbles) && void 0 !== iI && iI, null !== (rI = null === JI || void 0 === JI ? void 0 : JI.cancelable) && void 0 !== rI && rI), mI
+      const uw = document.createEvent("Event");
+      return uw.initEvent(ww, null !== (Uw = null === Pw || void 0 === Pw ? void 0 : Pw.bubbles) && void 0 !== Uw && Uw, null !== (Dw = null === Pw || void 0 === Pw ? void 0 : Pw.cancelable) && void 0 !== Dw && Dw), uw
     }
   },
-  44521: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      attachPlayGameSources: () => nr,
-      playGameSources: () => cr
+  44025: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      attachPlayGameSources: () => lD,
+      playGameSources: () => AD
     });
-    var pI = iI(2679),
-      rI = iI(42936),
-      mI = iI(7844),
-      EI = iI(41948),
-      gI = iI(44489),
-      wI = iI(4389),
-      MI = iI(2706);
+    var Fw = Uw(2629),
+      Dw = Uw(42466),
+      uw = Uw(7761),
+      jw = Uw(41463),
+      pw = Uw(43987),
+      ow = Uw(4332),
+      Lw = Uw(2654);
 
-    function uI(II) {
-      return (0, wI.e)(MI.d.get("_spectatorHud"), II, MI.d.get(II))
+    function Kw(ww) {
+      return (0, ow.f)(Lw.b.get("_spectatorHud"), ww, Lw.b.get(ww))
     }
-    var xI = iI(19),
-      kI = iI(2717);
-    const eI = (0, kI.j)((function() {
-        var II, JI, iI, pI;
+    var tw = Uw(25),
+      ew = Uw(2662);
+    const Qw = (0, ew.l)((function() {
+        var ww, Pw, Uw, Fw;
         return {
-          health: null !== (II = uI("_health")) && void 0 !== II ? II : null,
-          maxHealth: null !== (JI = uI("_totalMaxHealth")) && void 0 !== JI ? JI : null,
-          shield: null !== (iI = uI("_shield")) && void 0 !== iI ? iI : null,
-          maxShield: null !== (pI = uI("maxShield")) && void 0 !== pI ? pI : null
+          health: null !== (ww = Kw("_health")) && void 0 !== ww ? ww : null,
+          maxHealth: null !== (Pw = Kw("_totalMaxHealth")) && void 0 !== Pw ? Pw : null,
+          shield: null !== (Uw = Kw("_shield")) && void 0 !== Uw ? Uw : null,
+          maxShield: null !== (Fw = Kw("maxShield")) && void 0 !== Fw ? Fw : null
         }
-      }), [], (0, kI.h)("_health", "_totalMaxHealth", "_shield", "maxShield", "_spectatorHud")),
-      PI = [{
+      }), [], (0, ew.h)("_health", "_totalMaxHealth", "_shield", "maxShield", "_spectatorHud")),
+      hw = [{
         canFly: !1,
         flying: !1
       }, {
@@ -897,291 +897,291 @@ export const modules = {
         flying: !0
       }];
 
-    function DI(II, JI) {
-      return PI[(II ? 2 : 0) + (JI ? 1 : 0)]
+    function Ew(ww, Pw) {
+      return hw[(ww ? 2 : 0) + (Pw ? 1 : 0)]
     }
-    const LI = (0, kI.j)((function() {
-      var II;
-      return null !== (II = uI("_aura")) && void 0 !== II ? II : null
-    }), [], (0, kI.h)("_aura", "_spectatorHud"));
-    const XI = (0, kI.b)("chatRemoved");
-    class HI {
+    const Zw = (0, ew.l)((function() {
+      var ww;
+      return null !== (ww = Kw("_aura")) && void 0 !== ww ? ww : null
+    }), [], (0, ew.h)("_aura", "_spectatorHud"));
+    const gw = (0, ew.d)("chatRemoved");
+    class Ww {
       constructor() {
         this.shown = null, this.needed = null, this.neededSince = 0
       }
-      update(II) {
-        let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-        const iI = this.shown;
-        return II !== this.needed && (this.needed = II, this.neededSince = JI, null === II && (this.shown = null)), this.shown !== this.needed && JI - this.neededSince > 200 && (this.shown = this.needed), this.shown !== iI
+      update(ww) {
+        let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+        const Uw = this.shown;
+        return ww !== this.needed && (this.needed = ww, this.neededSince = Pw, null === ww && (this.shown = null)), this.shown !== this.needed && Pw - this.neededSince > 200 && (this.shown = this.needed), this.shown !== Uw
       }
     }
 
-    function qI(II) {
+    function nw(ww) {
       return [{
-        translationKey: `touchKeys:${II}`
+        translationKey: `touchKeys:${ww}`
       }]
     }
-    const hI = {
-      open: qI("open"),
-      close: qI("close"),
-      milk: qI("milk"),
-      shear: qI("shear"),
-      tame: qI("tame"),
-      feed: qI("feed"),
-      ride: qI("ride")
+    const sw = {
+      open: nw("open"),
+      close: nw("close"),
+      milk: nw("milk"),
+      shear: nw("shear"),
+      tame: nw("tame"),
+      feed: nw("feed"),
+      ride: nw("ride")
     };
-    var ZI = iI(7864),
-      KI = iI(7856),
-      yI = iI(44212),
-      cI = iI(44237),
-      nI = iI(44530),
-      CI = iI(44227);
-    (0, CI.g)(ZI.lc.Chat, (II => {
-      if (II.payloadKind !== KI.qc.Msgpack) return;
-      const JI = function(II) {
-        if (null === II || "object" !== typeof II || !("content" in II)) return null;
+    var aw = Uw(7782),
+      Aw = Uw(7773),
+      lw = Uw(43701),
+      dw = Uw(43723),
+      Hw = Uw(44029),
+      qw = Uw(43718);
+    (0, qw.l)(aw.xc.Chat, (ww => {
+      if (ww.payloadKind !== Aw.kc.Msgpack) return;
+      const Pw = function(ww) {
+        if (null === ww || "object" !== typeof ww || !("content" in ww)) return null;
         const {
-          chatMsgId: JI,
-          worldCodeLineId: iI,
-          content: pI,
-          chatterEId: rI,
-          chatterObjectsToReplay: mI,
-          worldCodeOutput: EI
-        } = II;
+          chatMsgId: Pw,
+          worldCodeLineId: Uw,
+          content: Fw,
+          chatterEId: Dw,
+          chatterObjectsToReplay: uw,
+          worldCodeOutput: jw
+        } = ww;
         return {
-          serverChatMsgId: null !== JI && void 0 !== JI ? JI : void 0,
-          worldCodeLineId: null !== iI && void 0 !== iI ? iI : void 0,
-          content: pI,
-          chatterEId: void 0 === rI || null === rI ? void 0 : String(rI),
-          chatterObjectsToReplay: mI,
-          worldCodeOutput: null !== EI && void 0 !== EI ? EI : void 0
+          serverChatMsgId: null !== Pw && void 0 !== Pw ? Pw : void 0,
+          worldCodeLineId: null !== Uw && void 0 !== Uw ? Uw : void 0,
+          content: Fw,
+          chatterEId: void 0 === Dw || null === Dw ? void 0 : String(Dw),
+          chatterObjectsToReplay: uw,
+          worldCodeOutput: null !== jw && void 0 !== jw ? jw : void 0
         }
-      }((0, yI.c)(II.payload));
-      null !== JI && xI.p.Mx("chat", JI, !0)
-    })), (0, CI.g)(ZI.lc.ChatRemoved, (II => {
-      if (II.payloadKind === KI.qc.Msgpack) {
+      }((0, lw.b)(ww.payload));
+      null !== Pw && tw.l.Kt("chat", Pw, !0)
+    })), (0, qw.l)(aw.xc.ChatRemoved, (ww => {
+      if (ww.payloadKind === Aw.kc.Msgpack) {
         const {
-          chatMsgId: JI
-        } = (0, yI.c)(II.payload);
-        xI.p.Mx("chatRemoved", JI, !0)
+          chatMsgId: Pw
+        } = (0, lw.b)(ww.payload);
+        tw.l.Kt("chatRemoved", Pw, !0)
       }
     }));
-    const FI = {
-      chatReceived: (NI = function(II) {
-        var JI, iI, pI;
+    const Mw = {
+      chatReceived: (mw = function(ww) {
+        var Pw, Uw, Fw;
         return {
-          id: II,
-          name: null !== (JI = nI.e.getName(II)) && void 0 !== JI ? JI : null,
-          local: (0, cI.f)() === II,
-          profileEffect: null !== (iI = null === (pI = (0, nI.i)(II)) || void 0 === pI ? void 0 : pI.profileEffect) && void 0 !== iI ? iI : null
+          id: ww,
+          name: null !== (Pw = Hw.f.getName(ww)) && void 0 !== Pw ? Pw : null,
+          local: (0, dw.f)() === ww,
+          profileEffect: null !== (Uw = null === (Fw = (0, Hw.i)(ww)) || void 0 === Fw ? void 0 : Fw.profileEffect) && void 0 !== Uw ? Uw : null
         }
       }, {
-        watch: II => (0, xI.r)("chat", (JI => {
+        watch: ww => (0, tw.o)("chat", (Pw => {
           let {
-            serverChatMsgId: iI,
-            worldCodeLineId: pI,
-            content: rI,
-            chatterEId: mI,
-            chatterObjectsToReplay: EI,
-            worldCodeOutput: gI
-          } = JI;
-          null !== gI && void 0 !== gI && gI.consoleOnly || II({
-            serverChatMsgId: null !== iI && void 0 !== iI ? iI : null,
-            worldCodeLineId: null !== pI && void 0 !== pI ? pI : null,
-            content: rI,
-            author: mI ? NI(mI) : null,
-            hiddenFromReplay: !0 === EI
+            serverChatMsgId: Uw,
+            worldCodeLineId: Fw,
+            content: Dw,
+            chatterEId: uw,
+            chatterObjectsToReplay: jw,
+            worldCodeOutput: pw
+          } = Pw;
+          null !== pw && void 0 !== pw && pw.consoleOnly || ww({
+            serverChatMsgId: null !== Uw && void 0 !== Uw ? Uw : null,
+            worldCodeLineId: null !== Fw && void 0 !== Fw ? Fw : null,
+            content: Dw,
+            author: uw ? mw(uw) : null,
+            hiddenFromReplay: !0 === jw
           })
         }))
       }),
-      chatRemoved: XI
+      chatRemoved: gw
     };
-    var NI;
-    const AI = {
-      sendChatMessage(II) {
-        var JI, iI;
+    var mw;
+    const fw = {
+      sendChatMessage(ww) {
+        var Pw, Uw;
         let {
-          ME: pI,
-          channelName: rI
-        } = II;
-        return null !== (JI = null === (iI = (0, EI.i)()) || void 0 === iI ? void 0 : iI.clientApi.sendChat(pI, rI)) && void 0 !== JI && JI
+          Uj: Fw,
+          channelName: Dw
+        } = ww;
+        return null !== (Pw = null === (Uw = (0, jw.k)()) || void 0 === Uw ? void 0 : Uw.clientApi.sendChat(Fw, Dw)) && void 0 !== Pw && Pw
       }
     };
-    var VI = iI(955),
-      bI = iI(44180),
-      WI = iI(2632);
-    const GI = [0, 0, 0],
-      jI = {
-        codeBlockClickable(II) {
-          var JI;
-          const iI = (0, EI.i)();
-          if (null === iI || void 0 === iI || !iI.isSessionLive) return !1;
-          const pI = iI.api;
-          if (0 !== (bI.v.playerFlags(pI.apiView, 0) & bI.Ad.Crouching)) return !1;
-          const rI = pI.queries.directorEntity(pI.localId) >= bI.kb.BYTES ? pI.memoryData(pI.scratch(), bI.kb.BYTES, 8, "the local player's DirectorEntity") : null;
-          if (null === rI) return !1;
-          for (let mI = 0; mI < 3; mI++) GI[mI] = bI.kb.feet(rI, 0, mI);
-          return GI[1] += bI.kb.eyeHeight(rI, 0),
-            function(II, JI, iI) {
-              return (0, WI.m)(II, JI) < iI
-            }(GI, II, null !== (JI = MI.d.get("blockReach")) && void 0 !== JI ? JI : VI.g.ke)
+    var Bw = Uw(958),
+      zw = Uw(43663),
+      Yw = Uw(2577);
+    const Sw = [0, 0, 0],
+      iw = {
+        codeBlockClickable(ww) {
+          var Pw;
+          const Uw = (0, jw.k)();
+          if (null === Uw || void 0 === Uw || !Uw.isSessionLive) return !1;
+          const Fw = Uw.api;
+          if (0 !== (zw.y.playerFlags(Fw.apiView, 0) & zw.pd.Crouching)) return !1;
+          const Dw = Fw.queries.directorEntity(Fw.localId) >= zw.sb.BYTES ? Fw.memoryData(Fw.scratch(), zw.sb.BYTES, 8, "the local player's DirectorEntity") : null;
+          if (null === Dw) return !1;
+          for (let uw = 0; uw < 3; uw++) Sw[uw] = zw.sb.feet(Dw, 0, uw);
+          return Sw[1] += zw.sb.eyeHeight(Dw, 0),
+            function(ww, Pw, Uw) {
+              return (0, Yw.k)(ww, Pw) < Uw
+            }(Sw, ww, null !== (Pw = Lw.b.get("blockReach")) && void 0 !== Pw ? Pw : Bw.h.uQ)
         }
       },
-      oI = {
-        clickCodeBlock(II) {
-          var JI;
-          null === (JI = (0, EI.i)()) || void 0 === JI || JI.clickCodeBlock(II)
+      kw = {
+        clickCodeBlock(ww) {
+          var Pw;
+          null === (Pw = (0, jw.k)()) || void 0 === Pw || Pw.clickCodeBlock(ww)
         }
       };
-    var fI = iI(44195),
-      sI = iI(44538),
-      tI = iI(792);
-    const SI = ["description", "label"];
-    var TI = iI(7835),
-      dI = iI(44199),
-      aI = iI(44191),
-      OI = iI(44207);
+    var xw = Uw(43674),
+      Gw = Uw(44032),
+      vw = Uw(810);
+    const Cw = ["description", "label"];
+    var yw = Uw(7755),
+      Rw = Uw(43685),
+      Ow = Uw(43668),
+      Tw = Uw(43694);
 
-    function YI(II) {
-      if (null === II) return null;
-      const JI = [];
-      for (const iI of II) {
-        const II = Object.keys(iI)[0];
-        if ("JI" === II) {
+    function Jw(ww) {
+      if (null === ww) return null;
+      const Pw = [];
+      for (const Uw of ww) {
+        const ww = Object.keys(Uw)[0];
+        if ("Pw" === ww) {
           const {
-            str: II,
-            style: pI,
-            clickableUrl: rI
-          } = iI.JI, mI = Object.keys(II)[0], EI = II[mI];
-          "string" !== mI && "styledEntityName" !== mI && "styledTranslatedText" !== mI || JI.push({
-            str: EI,
-            style: pI,
-            clickableUrl: rI
+            str: ww,
+            style: Fw,
+            clickableUrl: Dw
+          } = Uw.Pw, uw = Object.keys(ww)[0], jw = ww[uw];
+          "string" !== uw && "styledEntityName" !== uw && "styledTranslatedText" !== uw || Pw.push({
+            str: jw,
+            style: Fw,
+            clickableUrl: Dw
           })
-        } else JI.push(iI[II])
+        } else Pw.push(Uw[ww])
       }
-      return JI
+      return Pw
     }
-    const RI = {
-      screenPos(II) {
-        var JI, iI;
-        return null !== (JI = null === (iI = (0, EI.i)()) || void 0 === iI ? void 0 : iI.renderFrame.projectWorldPosToScreenPos(II)) && void 0 !== JI ? JI : {
+    const Vw = {
+      screenPos(ww) {
+        var Pw, Uw;
+        return null !== (Pw = null === (Uw = (0, jw.k)()) || void 0 === Uw ? void 0 : Uw.renderFrame.projectWorldPosToScreenPos(ww)) && void 0 !== Pw ? Pw : {
           x: 0,
           y: 0
         }
       }
     };
-    let QI = !1;
+    let rw = !1;
 
-    function UI() {
-      QI || (QI = !0, (0, CI.g)(ZI.lc.ProgressBarUpdate, (II => {
-        const JI = (0, OI.g)(II);
-        (0, OI.b)(JI) && xI.p.Mx("progressBarUpdate", JI, !0)
-      })), (0, CI.g)(dI.y, (II => {
-        const JI = (0, OI.f)(dI.y, II);
-        JI && xI.p.Mx("middleScreenBarInitiate", {
-          duration: JI.hp,
-          Zp: JI.Zp,
-          horizBarRemOffset: JI.Kp
+    function Iw() {
+      rw || (rw = !0, (0, qw.l)(aw.xc.ProgressBarUpdate, (ww => {
+        const Pw = (0, Tw.h)(ww);
+        (0, Tw.c)(Pw) && tw.l.Kt("progressBarUpdate", Pw, !0)
+      })), (0, qw.l)(Rw.v, (ww => {
+        const Pw = (0, Tw.e)(Rw.v, ww);
+        Pw && tw.l.Kt("middleScreenBarInitiate", {
+          duration: Pw.gF,
+          WF: Pw.WF,
+          horizBarRemOffset: Pw.nF
         }, !0)
-      })), (0, CI.g)(ZI.lc.RemoveMiddleScreenBar, (() => {
-        xI.p.Mx("middleScreenBarRemove")
-      })), (0, CI.g)(dI.gb, (II => {
-        const JI = (0, OI.f)(dI.gb, II);
-        if (JI) {
-          var iI;
-          const II = JI.gr ? null === (iI = (0, EI.i)()) || void 0 === iI ? void 0 : iI.renderFrame.projectDirectionToScreenPos(JI.gr) : void 0;
-          xI.p.Mx("sendHitmarker", {
-            Er: JI.Er,
-            screenPos: II
+      })), (0, qw.l)(aw.xc.RemoveMiddleScreenBar, (() => {
+        tw.l.Kt("middleScreenBarRemove")
+      })), (0, qw.l)(Rw.Z, (ww => {
+        const Pw = (0, Tw.e)(Rw.Z, ww);
+        if (Pw) {
+          var Uw;
+          const ww = Pw.uD ? null === (Uw = (0, jw.k)()) || void 0 === Uw ? void 0 : Uw.renderFrame.projectDirectionToScreenPos(Pw.uD) : void 0;
+          tw.l.Kt("sendHitmarker", {
+            DD: Pw.DD,
+            screenPos: ww
           }, !0)
         }
-      })), (0, CI.g)(dI.lb, (II => {
-        const JI = (0, OI.f)(dI.lb, II);
-        if (JI) {
+      })), (0, qw.l)(Rw.cb, (ww => {
+        const Pw = (0, Tw.e)(Rw.cb, ww);
+        if (Pw) {
           const {
-            id: II,
-            position: iI,
-            style: pI,
-            sJ: rI,
-            SJ: mI
-          } = JI;
-          xI.p.Mx("setDirectionArrow", {
-            id: II,
-            position: iI,
-            style: pI,
-            text: YI(rI),
-            SJ: mI
+            id: ww,
+            position: Uw,
+            style: Fw,
+            CP: Dw,
+            RP: uw
+          } = Pw;
+          tw.l.Kt("setDirectionArrow", {
+            id: ww,
+            position: Uw,
+            style: Fw,
+            text: Jw(Dw),
+            RP: uw
           }, !0)
         }
-      })), (0, CI.g)(dI.e, (II => {
-        const JI = (0, OI.f)(dI.e, II);
-        JI && xI.p.Mx("clearDirectionArrow", {
-          id: JI.id
+      })), (0, qw.l)(Rw.g, (ww => {
+        const Pw = (0, Tw.e)(Rw.g, ww);
+        Pw && tw.l.Kt("clearDirectionArrow", {
+          id: Pw.id
         }, !0)
-      })), (0, CI.g)(dI.p, (II => {
-        const JI = (0, OI.f)(dI.p, II);
-        JI && xI.p.Mx("flyingMiddleMessage", {
-          content: YI(JI.II),
-          pI: JI.pI,
-          rI: JI.rI
+      })), (0, qw.l)(Rw.n, (ww => {
+        const Pw = (0, Tw.e)(Rw.n, ww);
+        Pw && tw.l.Kt("flyingMiddleMessage", {
+          content: Jw(Pw.ww),
+          Fw: Pw.Fw,
+          Dw: Pw.Dw
         }, !0)
-      })), (0, CI.g)(ZI.lc.WorldVariation, (II => {
-        const JI = (0, OI.g)(II);
-        if ("string" === typeof JI) {
-          const II = JI === tI.d ? null : {
-            message: `Currently loaded as variation: ${JI}`,
+      })), (0, qw.l)(aw.xc.WorldVariation, (ww => {
+        const Pw = (0, Tw.h)(ww);
+        if ("string" === typeof Pw) {
+          const ww = Pw === vw.e ? null : {
+            message: `Currently loaded as variation: ${Pw}`,
             type: "Warning"
           };
-          xI.p.Mx("showPermanentBottomMessage", II, !0)
+          tw.l.Kt("showPermanentBottomMessage", ww, !0)
         }
-      })), (0, CI.g)(dI.N, (II => {
-        const JI = (0, OI.f)(dI.N, II);
-        JI && function(II, JI) {
+      })), (0, qw.l)(Rw.F, (ww => {
+        const Pw = (0, Tw.e)(Rw.F, ww);
+        Pw && function(ww, Pw) {
           const {
-            type: iI,
-            params: pI
-          } = function(II) {
-            const JI = II.type;
+            type: Uw,
+            params: Fw
+          } = function(ww) {
+            const Pw = ww.type;
             return {
-              type: JI,
-              params: II[JI]
+              type: Pw,
+              params: ww[Pw]
             }
-          }(JI), rI = {
-            ...pI
+          }(Pw), Dw = {
+            ...Fw
           };
-          for (const mI of SI) rI[mI] && (rI[mI] = YI(rI[mI]));
-          TI.d.queueQTE(II, iI, rI).getResult().then((JI => {
-            var iI;
-            "boolean" === typeof JI && (null === (iI = (0, EI.i)()) || void 0 === iI || iI.send(aI.c.QteResponse, {
-              qteId: II,
-              qteResponse: JI
+          for (const uw of Cw) Dw[uw] && (Dw[uw] = Jw(Dw[uw]));
+          yw.c.queueQTE(ww, Uw, Dw).getResult().then((Pw => {
+            var Uw;
+            "boolean" === typeof Pw && (null === (Uw = (0, jw.k)()) || void 0 === Uw || Uw.send(Ow.b.QteResponse, {
+              qteId: ww,
+              qteResponse: Pw
             }))
           }))
-        }(JI.id, JI.ai)
-      })), (0, CI.g)(dI.Z, (II => {
-        const JI = (0, OI.f)(dI.Z, II);
-        "number" === typeof JI && TI.d.cancelQTE(JI)
-      })), (0, CI.c)((() => {
-        TI.d.reset()
-      })), (0, CI.d)((() => {
-        TI.d.reset()
-      })), (0, CI.g)(ZI.lc.EditItemCraftingRecipes, (II => {
-        const JI = (0, OI.g)(II);
-        (0, OI.b)(JI) && xI.p.Mx("craftingRecipesEdited", {
-          itemName: JI.craftingRecipeItemName,
-          recipesForItem: JI.recipesForItem
+        }(Pw.id, Pw.OU)
+      })), (0, qw.l)(Rw.S, (ww => {
+        const Pw = (0, Tw.e)(Rw.S, ww);
+        "number" === typeof Pw && yw.c.cancelQTE(Pw)
+      })), (0, qw.g)((() => {
+        yw.c.reset()
+      })), (0, qw.h)((() => {
+        yw.c.reset()
+      })), (0, qw.l)(aw.xc.EditItemCraftingRecipes, (ww => {
+        const Pw = (0, Tw.h)(ww);
+        (0, Tw.c)(Pw) && tw.l.Kt("craftingRecipesEdited", {
+          itemName: Pw.craftingRecipeItemName,
+          recipesForItem: Pw.recipesForItem
         })
-      })), (0, CI.g)(dI.V, (II => {
-        const JI = (0, OI.f)(dI.V, II);
-        JI && xI.p.Mx("craftingRecipesEdited", {
-          itemName: JI.HJ,
+      })), (0, qw.l)(Rw.O, (ww => {
+        const Pw = (0, Tw.e)(Rw.O, ww);
+        Pw && tw.l.Kt("craftingRecipesEdited", {
+          itemName: Pw.sP,
           recipesForItem: []
         })
       })))
     }
-    var lI = iI(12);
-    const vI = [{
+    var Xw = Uw(18);
+    const Nw = [{
       allowed: !1,
       movesFly: !1
     }, {
@@ -1195,1843 +1195,1843 @@ export const modules = {
       movesFly: !0
     }];
 
-    function zI(II) {
-      return bI.v.playerFlags(II.api.apiView, 0)
+    function bw(ww) {
+      return zw.y.playerFlags(ww.api.apiView, 0)
     }
-    const BI = {
-        freeCamera: (0, cI.e)((II => () => {
-          const JI = II.isSessionLive && 0 !== (zI(II) & bI.Ad.FreeCamMoves),
-            iI = II.freeCameraAllowed() && null === lI.d.get("scriptedCameraFacing");
-          return vI[(iI ? 2 : 0) + (JI ? 1 : 0)]
-        }), vI[0], (II => (0, mI.t)(II)))
+    const wP = {
+        freeCamera: (0, dw.c)((ww => () => {
+          const Pw = ww.isSessionLive && 0 !== (bw(ww) & zw.pd.FreeCamMoves),
+            Uw = ww.freeCameraAllowed() && null === Xw.d.get("scriptedCameraFacing");
+          return Nw[(Uw ? 2 : 0) + (Pw ? 1 : 0)]
+        }), Nw[0], (ww => (0, uw.r)(ww)))
       },
-      IJ = {
-        setFreeCameraMovesFly: II => {
-          var JI;
-          null === (JI = (0, EI.i)()) || void 0 === JI || JI.setFreeCameraMovesFly(II)
+      PP = {
+        setFreeCameraMovesFly: ww => {
+          var Pw;
+          null === (Pw = (0, jw.k)()) || void 0 === Pw || Pw.setFreeCameraMovesFly(ww)
         }
       },
-      JJ = {
+      UP = {
         freeCameraPos: () => {
-          const II = (0, EI.i)();
-          return null !== II && void 0 !== II && II.isSessionLive && II.renderFrame.hasView && 0 !== (zI(II) & bI.Ad.FreeCam) ? II.renderFrame.cameraPosition : null
+          const ww = (0, jw.k)();
+          return null !== ww && void 0 !== ww && ww.isSessionLive && ww.renderFrame.hasView && 0 !== (bw(ww) & zw.pd.FreeCam) ? ww.renderFrame.cameraPosition : null
         }
       };
-    var iJ = iI(2651);
-    let pJ = !1,
-      rJ = !1;
+    var FP = Uw(2597);
+    let DP = !1,
+      uP = !1;
 
-    function mJ() {
-      const II = (0, EI.i)();
-      if (null === II || void 0 === II || !II.isSessionLive) return void(pJ = !1);
-      const JI = 0 !== (bI.v.playerFlags(II.api.apiView, 0) & bI.Ad.FreeCam);
-      JI !== pJ && (pJ = JI, function(II) {
-        var JI, iI;
-        const pI = (0, iJ.m)(null !== (JI = null === (iI = iJ.B.toggleFreeCam) || void 0 === iI ? void 0 : iI[0]) && void 0 !== JI ? JI : null);
-        xI.p.Mx("showBottomMessage", {
-          message: `Free Camera ${II?"Enabled":"Disabled"}${pI?` - Press ${pI} to toggle`:""}`,
+    function jP() {
+      const ww = (0, jw.k)();
+      if (null === ww || void 0 === ww || !ww.isSessionLive) return void(DP = !1);
+      const Pw = 0 !== (zw.y.playerFlags(ww.api.apiView, 0) & zw.pd.FreeCam);
+      Pw !== DP && (DP = Pw, function(ww) {
+        var Pw, Uw;
+        const Fw = (0, FP.o)(null !== (Pw = null === (Uw = FP.A.toggleFreeCam) || void 0 === Uw ? void 0 : Uw[0]) && void 0 !== Pw ? Pw : null);
+        tw.l.Kt("showBottomMessage", {
+          message: `Free Camera ${ww?"Enabled":"Disabled"}${Fw?` - Press ${Fw} to toggle`:""}`,
           timeoutLength: 2e3,
           type: "Warning"
         })
-      }(JI))
+      }(Pw))
     }
-    var EJ = iI(468),
-      gJ = iI(43099);
-    var wJ = iI(44540),
-      MJ = iI(44545),
-      uJ = iI(44234);
-    const xJ = {
+    var pP = Uw(472),
+      oP = Uw(42591);
+    var LP = Uw(44040),
+      KP = Uw(44048),
+      tP = Uw(43720);
+    const eP = {
       interactPrompt: null,
       blockText: null,
       neededTool: null
     };
-    let kJ = "off";
+    let QP = "off";
 
-    function eJ(II) {
-      var JI;
-      return null === II ? null : {
-        label: null !== (JI = (0, MJ.d)(II, "interactionPrompt")) && void 0 !== JI ? JI : null
+    function hP(ww) {
+      var Pw;
+      return null === ww ? null : {
+        label: null !== (Pw = (0, KP.d)(ww, "interactionPrompt")) && void 0 !== Pw ? Pw : null
       }
     }
-    const PJ = new Map([
-      [bI.mc.Open, {
-        label: hI.open
+    const EP = new Map([
+      [zw.ec.Open, {
+        label: sw.open
       }],
-      [bI.mc.Close, {
-        label: hI.close
+      [zw.ec.Close, {
+        label: sw.close
       }],
-      [bI.mc.Milk, {
-        label: hI.milk
+      [zw.ec.Milk, {
+        label: sw.milk
       }],
-      [bI.mc.Shear, {
-        label: hI.shear
+      [zw.ec.Shear, {
+        label: sw.shear
       }],
-      [bI.mc.Tame, {
-        label: hI.tame
+      [zw.ec.Tame, {
+        label: sw.tame
       }],
-      [bI.mc.Feed, {
-        label: hI.feed
+      [zw.ec.Feed, {
+        label: sw.feed
       }],
-      [bI.mc.Ride, {
-        label: hI.ride
+      [zw.ec.Ride, {
+        label: sw.ride
       }]
     ]);
-    class DJ {
+    class ZP {
       constructor() {
-        this.target = xJ, this.XE = bI.Sc, this.optionName = null, this.pickaxe = new HI
+        this.target = eP, this.Kj = zw.Mc, this.optionName = null, this.pickaxe = new Ww
       }
-      read(II) {
-        var JI;
-        const iI = bI.v.targetBlockId(II.api.apiView, 0);
-        iI !== this.XE && (this.XE = iI, this.optionName = iI === bI.Sc ? null : `${II.tables.getMetaInfo(iI).rootName}CrosshairText`);
-        const pI = null === this.optionName ? null : null !== (JI = II.tables.getClientOption(this.optionName)) && void 0 !== JI ? JI : null;
-        this.pickaxe.update(function(II, JI) {
-          var iI, pI, rI;
-          if (0 === (bI.v.playerFlags(II.api.apiView, 0) & bI.Ad.Breaking) || JI === bI.Sc || 0 === JI) return null;
+      read(ww) {
+        var Pw;
+        const Uw = zw.y.targetBlockId(ww.api.apiView, 0);
+        Uw !== this.Kj && (this.Kj = Uw, this.optionName = Uw === zw.Mc ? null : `${ww.tables.getMetaInfo(Uw).rootName}CrosshairText`);
+        const Fw = null === this.optionName ? null : null !== (Pw = ww.tables.getClientOption(this.optionName)) && void 0 !== Pw ? Pw : null;
+        this.pickaxe.update(function(ww, Pw) {
+          var Uw, Fw, Dw;
+          if (0 === (zw.y.playerFlags(ww.api.apiView, 0) & zw.pd.Breaking) || Pw === zw.Mc || 0 === Pw) return null;
           const {
-            tables: mI
-          } = II;
-          if (!0 === mI.getClientOption("creative")) return null;
-          const EI = mI.nameOfId(JI),
-            gI = null === (iI = II.items.held()) || void 0 === iI ? void 0 : iI.name,
-            wI = null !== (pI = mI.getItemStat(EI, "harvestLevel")) && void 0 !== pI ? pI : 0;
-          return (0, EJ.Lc)({
-            blockHarvestType: mI.getDefaultItemStat(EI, "harvestType"),
-            blockHarvestLevel: mI.getDefaultItemStat(EI, "harvestLevel"),
-            harvestLevel: wI,
-            heldToolType: void 0 === gI ? void 0 : mI.getDefaultItemStat(gI, "harvests"),
-            heldToolLevel: void 0 === gI ? void 0 : mI.getDefaultItemStat(gI, "level")
-          }) && null !== (rI = gJ.o[wI]) && void 0 !== rI ? rI : null
-        }(II, iI)), II.watchPromptPick(kJ);
-        const rI = "touch" === kJ ? function(II) {
-          var JI;
-          const iI = II.interactLabel;
-          return iI === bI.mc.Entity ? eJ(II.promptEntity) : iI === bI.mc.TameWith ? {
-            label: (pI = II.tables.nameOfId(II.interactIcon), [{
+            tables: uw
+          } = ww;
+          if (!0 === uw.getClientOption("creative")) return null;
+          const jw = uw.nameOfId(Pw),
+            pw = null === (Uw = ww.items.held()) || void 0 === Uw ? void 0 : Uw.name,
+            ow = null !== (Fw = uw.getItemStat(jw, "harvestLevel")) && void 0 !== Fw ? Fw : 0;
+          return (0, pP.Gc)({
+            blockHarvestType: uw.getDefaultItemStat(jw, "harvestType"),
+            blockHarvestLevel: uw.getDefaultItemStat(jw, "harvestLevel"),
+            harvestLevel: ow,
+            heldToolType: void 0 === pw ? void 0 : uw.getDefaultItemStat(pw, "harvests"),
+            heldToolLevel: void 0 === pw ? void 0 : uw.getDefaultItemStat(pw, "level")
+          }) && null !== (Dw = oP.k[ow]) && void 0 !== Dw ? Dw : null
+        }(ww, Uw)), ww.watchPromptPick(QP);
+        const Dw = "touch" === QP ? function(ww) {
+          var Pw;
+          const Uw = ww.interactLabel;
+          return Uw === zw.ec.Entity ? hP(ww.promptEntity) : Uw === zw.ec.TameWith ? {
+            label: (Fw = ww.tables.nameOfId(ww.interactIcon), [{
               translationKey: "touchKeys:tameWith"
             }, " ", {
-              icon: pI
+              icon: Fw
             }])
-          } : null !== (JI = PJ.get(iI)) && void 0 !== JI ? JI : null;
-          var pI
-        }(II) : eJ(II.promptEntity);
-        return this.target = (0, kI.k)(this.target, {
-          interactPrompt: rI,
-          blockText: pI,
+          } : null !== (Pw = EP.get(Uw)) && void 0 !== Pw ? Pw : null;
+          var Fw
+        }(ww) : hP(ww.promptEntity);
+        return this.target = (0, ew.p)(this.target, {
+          interactPrompt: Dw,
+          blockText: Fw,
           neededTool: this.pickaxe.shown
         }), this.target
       }
     }
-    let LJ = null;
-    const XJ = {
+    let gP = null;
+    const WP = {
         current: () => {
-          var II, JI;
-          return null !== (II = null === (JI = LJ) || void 0 === JI ? void 0 : JI.target) && void 0 !== II ? II : xJ
+          var ww, Pw;
+          return null !== (ww = null === (Pw = gP) || void 0 === Pw ? void 0 : Pw.target) && void 0 !== ww ? ww : eP
         },
-        watch: II => {
-          let JI = null;
-          const iI = (0, cI.i)((iI => {
-            const pI = new DJ;
-            JI = pI, LJ = pI;
-            let rI = pI.read(iI);
-            II(rI);
-            const EI = (0, mI.x)((() => {
-              const JI = pI.read(iI);
-              JI !== rI && (rI = JI, II(JI))
+        watch: ww => {
+          let Pw = null;
+          const Uw = (0, dw.j)((Uw => {
+            const Fw = new ZP;
+            Pw = Fw, gP = Fw;
+            let Dw = Fw.read(Uw);
+            ww(Dw);
+            const jw = (0, uw.s)((() => {
+              const Pw = Fw.read(Uw);
+              Pw !== Dw && (Dw = Pw, ww(Pw))
             }));
             return () => {
-              EI(), iI.watchPromptPick("off")
+              jw(), Uw.watchPromptPick("off")
             }
           }));
           return () => {
-            iI(), LJ === JI && (LJ = null)
+            Uw(), gP === Pw && (gP = null)
           }
         }
       },
-      HJ = new wJ.h(wJ.e);
-    const qJ = {
-        health: eI,
-        aura: LI,
-        hotbar: uJ.c.states.hotbar,
-        heldItemAim: uJ.c.states.heldItemAim,
-        crouching: (0, cI.e)((II => function(II) {
-          const JI = () => 0 !== (bI.v.playerFlags(II.apiView, 0) & bI.Ad.Crouching);
+      nP = new LP.g(LP.e);
+    const sP = {
+        health: Qw,
+        aura: Zw,
+        hotbar: tP.d.states.hotbar,
+        heldItemAim: tP.d.states.heldItemAim,
+        crouching: (0, dw.c)((ww => function(ww) {
+          const Pw = () => 0 !== (zw.y.playerFlags(ww.apiView, 0) & zw.pd.Crouching);
           return {
-            current: JI,
-            watch(II) {
-              let iI = JI();
-              return (0, mI.t)((() => {
-                const pI = JI();
-                pI !== iI && (iI = pI, II(pI))
+            current: Pw,
+            watch(ww) {
+              let Uw = Pw();
+              return (0, uw.r)((() => {
+                const Fw = Pw();
+                Fw !== Uw && (Uw = Fw, ww(Fw))
               }))
             }
           }
-        }(II.api).current), !1, (II => (0, mI.t)(II))),
-        flight: (0, cI.e)((II => () => function(II) {
-          const JI = bI.v.playerFlags(II.apiView, 0);
-          return DI(0 !== (JI & bI.Ad.CanFly), 0 !== (JI & bI.Ad.Flying))
-        }(II.api)), DI(!1, !1), (II => (0, mI.t)(II))),
-        gliderBoostFuel: (0, cI.e)((II => () => bI.v.gliderBoostFuel(II.api.apiView, 0)), 0, (II => (0, mI.t)(II))),
-        crosshairTarget: XJ
+        }(ww.api).current), !1, (ww => (0, uw.r)(ww))),
+        flight: (0, dw.c)((ww => () => function(ww) {
+          const Pw = zw.y.playerFlags(ww.apiView, 0);
+          return Ew(0 !== (Pw & zw.pd.CanFly), 0 !== (Pw & zw.pd.Flying))
+        }(ww.api)), Ew(!1, !1), (ww => (0, uw.r)(ww))),
+        gliderBoostFuel: (0, dw.c)((ww => () => zw.y.gliderBoostFuel(ww.api.apiView, 0)), 0, (ww => (0, uw.r)(ww))),
+        crosshairTarget: WP
       },
-      hJ = {
-        hotbarSlotRequested: uJ.c.events.hotbarSlotRequested,
-        hotbarScrolled: uJ.c.events.hotbarScrolled,
-        numberKeyPressed: uJ.c.events.numberKeyPressed,
-        shotDamageToShow: (ZJ = II => !0 === (0, MJ.d)(II, "showDamageAmounts"), {
-          watch: II => (0, xI.r)("shotPlayer", (JI => {
+      aP = {
+        hotbarSlotRequested: tP.d.events.hotbarSlotRequested,
+        hotbarScrolled: tP.d.events.hotbarScrolled,
+        numberKeyPressed: tP.d.events.numberKeyPressed,
+        shotDamageToShow: (AP = ww => !0 === (0, KP.d)(ww, "showDamageAmounts"), {
+          watch: ww => (0, tw.o)("shotPlayer", (Pw => {
             let {
-              playerId: iI,
-              damage: pI,
-              wasCrit: rI,
-              distance: mI
-            } = JI;
-            ZJ(iI) && II({
-              damage: pI,
-              wasCrit: rI,
-              distance: mI
+              playerId: Uw,
+              damage: Fw,
+              wasCrit: Dw,
+              distance: uw
+            } = Pw;
+            AP(Uw) && ww({
+              damage: Fw,
+              wasCrit: Dw,
+              distance: uw
             })
           }))
         })
       };
-    var ZJ;
-    const KJ = {
-        selectHotbarSlot: uJ.c.commands.selectHotbarSlot,
-        setCrosshairInteractPrompt: II => {
-          kJ = II
+    var AP;
+    const lP = {
+        selectHotbarSlot: tP.d.commands.selectHotbarSlot,
+        setCrosshairInteractPrompt: ww => {
+          QP = ww
         }
       },
-      yJ = {
+      dP = {
         momentumFrac: function() {
-          var II, JI, iI;
-          const pI = (0, EI.i)(),
-            rI = null === pI || void 0 === pI || null === (II = pI.items.held()) || void 0 === II || null === (JI = II.attributes) || void 0 === JI || null === (iI = JI.customAttributes) || void 0 === iI ? void 0 : iI.enchantments;
-          if (null === pI || null === rI || void 0 === rI || !rI.Momentum) return HJ.reset(), 0;
-          const mI = pI.api.apiView,
-            gI = 0 !== (bI.v.playerFlags(mI, 0) & bI.Ad.Breaking);
-          return HJ.read(performance.now(), gI, bI.v.momentumFrac(mI, 0))
+          var ww, Pw, Uw;
+          const Fw = (0, jw.k)(),
+            Dw = null === Fw || void 0 === Fw || null === (ww = Fw.items.held()) || void 0 === ww || null === (Pw = ww.attributes) || void 0 === Pw || null === (Uw = Pw.customAttributes) || void 0 === Uw ? void 0 : Uw.enchantments;
+          if (null === Fw || null === Dw || void 0 === Dw || !Dw.Momentum) return nP.reset(), 0;
+          const uw = Fw.api.apiView,
+            pw = 0 !== (zw.y.playerFlags(uw, 0) & zw.pd.Breaking);
+          return nP.read(performance.now(), pw, zw.y.momentumFrac(uw, 0))
         }
       };
-    var cJ = iI(44186);
-    const nJ = {
-      lobbyManage(II) {
-        var JI;
-        null === (JI = (0, EI.i)()) || void 0 === JI || JI.send(aI.c.LobbyManage, II)
+    var HP = Uw(43665);
+    const qP = {
+      lobbyManage(ww) {
+        var Pw;
+        null === (Pw = (0, jw.k)()) || void 0 === Pw || Pw.send(Ow.b.LobbyManage, ww)
       }
     };
-    var CJ = iI(813),
-      FJ = iI(42223),
-      NJ = iI(12370),
-      AJ = iI(2228),
-      VJ = iI(4343),
-      bJ = iI(7869);
-    let WJ = !1;
+    var MP = Uw(824),
+      mP = Uw(41767),
+      fP = Uw(12167),
+      BP = Uw(2162),
+      zP = Uw(4302),
+      YP = Uw(7791);
+    let SP = !1;
 
-    function GJ(II) {
-      WJ = II
+    function iP(ww) {
+      SP = ww
     }
 
-    function jJ() {
-      "inGame" !== lI.d.get("gameState") || (0, AJ.v)() || xI.p.Mx("ctrlCrouchWithoutFullscreen")
+    function kP() {
+      "inGame" !== Xw.d.get("gameState") || (0, BP.q)() || tw.l.Kt("ctrlCrouchWithoutFullscreen")
     }
-    let oJ = !1;
-    const fJ = {
+    let xP = !1;
+    const GP = {
         OpenEmoteWheel: () => {
-          GJ(!0), oJ = !0, queueMicrotask((() => {
-            oJ && (oJ = !1, xI.p.Mx("requestEmoteWheelHoldOpen"))
+          iP(!0), xP = !0, queueMicrotask((() => {
+            xP && (xP = !1, tw.l.Kt("requestEmoteWheelHoldOpen"))
           }))
         },
         ToggleFullCoordinateOverlay: () => {
-          xI.p.Mx("toggleFullCoordinateOverlay")
+          tw.l.Kt("toggleFullCoordinateOverlay")
         },
         KeyYPressed: () => {
-          (0, FJ.e)() || xI.p.Mx("YKeyPressed")
+          (0, mP.b)() || tw.l.Kt("YKeyPressed")
         },
         KeyXPressed: () => {
-          (0, FJ.e)() || xI.p.Mx("XKeyPressed")
+          (0, mP.b)() || tw.l.Kt("XKeyPressed")
         },
-        CtrlCrouch: jJ,
+        CtrlCrouch: kP,
         "primary-fire": () => {
-          xI.p.Mx("mouseState", {
-            Uu: CJ.e.DownFirePrimary,
+          tw.l.Kt("mouseState", {
+            XK: MP.d.DownFirePrimary,
             isDown: !0
           })
         },
         "alt-fire": () => {
-          xI.p.Mx("mouseState", {
-            Uu: CJ.e.DownFireSecondary,
+          tw.l.Kt("mouseState", {
+            XK: MP.d.DownFireSecondary,
             isDown: !0
           })
         },
         TouchHold: () => {
-          xI.p.Mx("mouseState", {
-            Uu: CJ.e.TouchDownLong,
+          tw.l.Kt("mouseState", {
+            XK: MP.d.TouchDownLong,
             isDown: !0
           })
         }
       },
-      sJ = {
+      vP = {
         OpenEmoteWheel: () => {
-          GJ(!1), oJ ? (oJ = !1, (0, NJ.b)() || xI.p.Mx("requestEmoteWheelHoldOpen")) : xI.p.Mx("requestEmoteWheelHoldRelease")
+          iP(!1), xP ? (xP = !1, (0, fP.c)() || tw.l.Kt("requestEmoteWheelHoldOpen")) : tw.l.Kt("requestEmoteWheelHoldRelease")
         },
-        CtrlCrouch: jJ,
+        CtrlCrouch: kP,
         "primary-fire": () => {
-          xI.p.Mx("mouseState", {
-            Uu: CJ.e.UpFirePrimary,
+          tw.l.Kt("mouseState", {
+            XK: MP.d.UpFirePrimary,
             isDown: !1
           })
         },
         "alt-fire": () => {
-          xI.p.Mx("mouseState", {
-            Uu: CJ.e.UpFireSecondary,
+          tw.l.Kt("mouseState", {
+            XK: MP.d.UpFireSecondary,
             isDown: !1
           })
         },
         TouchDig: () => {
-          xI.p.Mx("mouseState", {
-            Uu: CJ.e.UpFirePrimary,
+          tw.l.Kt("mouseState", {
+            XK: MP.d.UpFirePrimary,
             isDown: !1
           })
         }
       };
-    let tJ = !1;
+    let CP = !1;
 
-    function SJ() {
-      tJ || (tJ = !0, (0, bJ.f)((II => {
-        if ((0, rI.b)()) return;
-        const JI = (0, bJ.e)(II) ? "primary-fire" : II.action;
-        var iI;
-        if (II.down) {
-          if (0 === (II.flags & VJ.d.Synthetic)) {
-            var pI;
-            null === (pI = fJ[JI]) || void 0 === pI || pI.call(fJ)
+    function yP() {
+      CP || (CP = !0, (0, YP.i)((ww => {
+        if ((0, Dw.c)()) return;
+        const Pw = (0, YP.f)(ww) ? "primary-fire" : ww.action;
+        var Uw;
+        if (ww.down) {
+          if (0 === (ww.flags & zP.d.Synthetic)) {
+            var Fw;
+            null === (Fw = GP[Pw]) || void 0 === Fw || Fw.call(GP)
           }
-        } else null === (iI = sJ[JI]) || void 0 === iI || iI.call(sJ)
+        } else null === (Uw = vP[Pw]) || void 0 === Uw || Uw.call(vP)
       })))
     }
-    var TJ = iI(453),
-      dJ = iI(1429),
-      aJ = iI(114),
-      OJ = iI(4429),
-      YJ = iI(32),
-      RJ = iI(44377),
-      QJ = iI(44552),
-      UJ = iI(1829),
-      lJ = iI(4370);
-    let vJ = !1;
-    const zJ = {
-      sendCodeCollab(II) {
-        var JI;
-        null === (JI = (0, EI.i)()) || void 0 === JI || JI.send(aI.c.CodeCollab, (0, aI.p)(II), (0, lJ.f)(II))
+    var RP = Uw(459),
+      OP = Uw(1392),
+      cP = Uw(127),
+      TP = Uw(4357),
+      JP = Uw(36),
+      VP = Uw(43840),
+      rP = Uw(44053),
+      IP = Uw(1784),
+      XP = Uw(4321);
+    let NP = !1;
+    const bP = {
+      sendCodeCollab(ww) {
+        var Pw;
+        null === (Pw = (0, jw.k)()) || void 0 === Pw || Pw.send(Ow.b.CodeCollab, (0, Ow.o)(ww), (0, XP.f)(ww))
       }
     };
-    var BJ = iI(12250),
-      Ii = iI(12275);
-    let Ji = null,
-      ii = !1,
-      ri = null;
+    var wU = Uw(12047),
+      PU = Uw(12070);
+    let UU = null,
+      FU = !1,
+      DU = null;
 
-    function mi() {
-      return "inGame" === lI.d.get("gameState") && !(0, FJ.e)()
+    function uU() {
+      return "inGame" === Xw.d.get("gameState") && !(0, mP.b)()
     }
-    const Ei = {
-        OpenInventory: II => {
-          (0, AJ.O)(II, "inventory", (0, cJ.j)())
+    const jU = {
+        OpenInventory: ww => {
+          (0, BP.M)(ww, "inventory", (0, HP.l)())
         },
-        OpenShop: II => {
-          Ji && mi() && (0, AJ.S)(II, TJ.r.SHOP, !Ji.shopIsEmpty(MI.d.get("shopInfo")))
+        OpenShop: ww => {
+          UU && uU() && (0, BP.R)(ww, RP.p.SHOP, !UU.shopIsEmpty(Lw.b.get("shopInfo")))
         },
-        OpenLobbyLeaderboard: II => {
-          var JI, iI;
-          mi() && (0, AJ.T)(II, (0, BJ.b)({
-            lobbyLeaderboardInfo: MI.d.get("lobbyLeaderboardInfo"),
-            lobbyManage: MI.d.get("lobbyManage")
-          }), null !== (JI = null === (iI = Ji) || void 0 === iI ? void 0 : iI.getClientGameLeaderboardKey()) && void 0 !== JI ? JI : null)
+        OpenLobbyLeaderboard: ww => {
+          var Pw, Uw;
+          uU() && (0, BP.S)(ww, (0, wU.b)({
+            lobbyLeaderboardInfo: Lw.b.get("lobbyLeaderboardInfo"),
+            lobbyManage: Lw.b.get("lobbyManage")
+          }), null !== (Pw = null === (Uw = UU) || void 0 === Uw ? void 0 : Uw.getClientGameLeaderboardKey()) && void 0 !== Pw ? Pw : null)
         },
-        OpenTasksAndLeaderboard: II => {
-          var JI;
-          const iI = null === (JI = Ji) || void 0 === JI ? void 0 : JI.getClientGameMapKey();
-          iI ? (0, AJ.V)(II, !0, iI) : (0, AJ.O)(II, "retentionFeatures", !(!MI.d.get("_tasks") && !MI.d.get("_availableLeaderboards")))
+        OpenTasksAndLeaderboard: ww => {
+          var Pw;
+          const Uw = null === (Pw = UU) || void 0 === Pw ? void 0 : Pw.getClientGameMapKey();
+          Uw ? (0, BP.U)(ww, !0, Uw) : (0, BP.M)(ww, "retentionFeatures", !(!Lw.b.get("_tasks") && !Lw.b.get("_availableLeaderboards")))
         },
-        OpenInviteLink: OJ.g,
-        OpenCodeEditor: II => {
-          mi() && function(II) {
-            const JI = (0, EI.i)(),
-              iI = null !== JI && void 0 !== JI && JI.isSessionLive ? JI.api : null,
-              pI = iI ? iI.wZ(iI.localId) : null;
-            (0, AJ.Y)(II, null !== pI && (0, lJ.d)((0, UJ.c)()), (() => {
-              (0, lJ.i)(pI, "key")
+        OpenInviteLink: TP.d,
+        OpenCodeEditor: ww => {
+          uU() && function(ww) {
+            const Pw = (0, jw.k)(),
+              Uw = null !== Pw && void 0 !== Pw && Pw.isSessionLive ? Pw.api : null,
+              Fw = Uw ? Uw.pH(Uw.localId) : null;
+            (0, BP.W)(ww, null !== Fw && (0, XP.c)((0, IP.e)()), (() => {
+              (0, XP.k)(Fw, "key")
             }))
-          }(II)
+          }(ww)
         },
         HideUi: () => {
-          xI.p.Mx("showUi", !1)
+          tw.l.Kt("showUi", !1)
         }
       },
-      gi = {
+      pU = {
         HideUi: () => {
-          xI.p.Mx("showUi", !0)
+          tw.l.Kt("showUi", !0)
         }
       };
 
-    function wi() {
-      ii || (ii = !0, iI.e(218).then((() => iI(66605))).then((II => {
-        Ji = II
-      }), (II => {
-        console.error("[bloxd-wasm-client] the menu keys' checks did not load", II)
-      })), (0, RJ.D)((II => {
-        II || !(0, RJ.j)() || (0, aJ.isMobile)() || !YJ.g.getItem("disableFullscreen") || (0, AJ.v)() || (dJ.b.openEscMenu(), (0, QJ.j)())
-      })), (0, bJ.f)((II => {
+    function oU() {
+      FU || (FU = !0, Uw.e(218).then((() => Uw(66033))).then((ww => {
+        UU = ww
+      }), (ww => {
+        console.error("[bloxd-wasm-client] the menu keys' checks did not load", ww)
+      })), (0, VP.A)((ww => {
+        ww || !(0, VP.h)() || (0, cP.isMobile)() || !JP.h.getItem("disableFullscreen") || (0, BP.q)() || (OP.b.openEscMenu(), (0, rP.j)())
+      })), (0, YP.i)((ww => {
         let {
-          action: JI,
-          down: iI,
-          press: pI
-        } = II;
-        var mI, EI;
-        (0, rI.b)() || (iI ? null === (mI = Ei[JI]) || void 0 === mI || mI.call(Ei, function(II) {
-          var JI;
-          if (0 === II || (null === (JI = ri) || void 0 === JI ? void 0 : JI.press) !== II) {
-            const JI = {
-              press: II,
-              event: (0, Ii.c)("inputAction")
+          action: Pw,
+          down: Uw,
+          press: Fw
+        } = ww;
+        var uw, jw;
+        (0, Dw.c)() || (Uw ? null === (uw = jU[Pw]) || void 0 === uw || uw.call(jU, function(ww) {
+          var Pw;
+          if (0 === ww || (null === (Pw = DU) || void 0 === Pw ? void 0 : Pw.press) !== ww) {
+            const Pw = {
+              press: ww,
+              event: (0, PU.e)("inputAction")
             };
-            ri = JI, queueMicrotask((() => {
-              ri === JI && (ri = null)
+            DU = Pw, queueMicrotask((() => {
+              DU === Pw && (DU = null)
             }))
           }
-          return ri.event
-        }(pI)) : null === (EI = gi[JI]) || void 0 === EI || EI.call(gi))
+          return DU.event
+        }(Fw)) : null === (jw = pU[Pw]) || void 0 === jw || jw.call(pU))
       })))
     }
 
-    function Mi(II) {
+    function LU(ww) {
       let {
-        taskId: JI,
-        progress: iI
-      } = II;
-      const pI = MI.d.get("_tasks");
-      null !== pI && void 0 !== pI && pI[JI] && MI.d.apply({
+        taskId: Pw,
+        progress: Uw
+      } = ww;
+      const Fw = Lw.b.get("_tasks");
+      null !== Fw && void 0 !== Fw && Fw[Pw] && Lw.b.apply({
         _tasks: {
-          ...pI,
-          [JI]: {
-            ...pI[JI],
-            progress: iI
+          ...Fw,
+          [Pw]: {
+            ...Fw[Pw],
+            progress: Uw
           }
         }
       })
     }
-    xI.p.subscribe("clientTaskProgress", (II => {
-      Mi(II)
+    tw.l.subscribe("clientTaskProgress", (ww => {
+      LU(ww)
     }));
-    var ui = iI(441),
-      xi = iI(128),
-      ki = iI(1821),
-      ei = iI(2083),
-      Pi = iI(42197);
-    var Di = iI(1857),
-      Li = iI(1622);
-    const Xi = new Map;
+    var KU = Uw(448),
+      tU = Uw(148),
+      eU = Uw(1768),
+      QU = Uw(2014),
+      hU = Uw(41747);
+    var EU = Uw(1813),
+      ZU = Uw(1587);
+    const gU = new Map;
 
-    function Hi() {
-      xI.p.Mx("clearUiRequests");
-      for (const II of Xi.values()) II.tearDownNotification();
-      Xi.clear()
+    function WU() {
+      tw.l.Kt("clearUiRequests");
+      for (const ww of gU.values()) ww.tearDownNotification();
+      gU.clear()
     }
-    const qi = {
-      completeTask(II) {
-        var JI;
-        null === (JI = (0, EI.i)()) || void 0 === JI || JI.send(aI.c.CompleteTask, (0, aI.r)(II))
+    const nU = {
+      completeTask(ww) {
+        var Pw;
+        null === (Pw = (0, jw.k)()) || void 0 === Pw || Pw.send(Ow.b.CompleteTask, (0, Ow.q)(ww))
       },
-      setServerCookie(II) {
-        var JI;
+      setServerCookie(ww) {
+        var Pw;
         let {
-          key: iI,
-          value: pI
-        } = II;
-        null === (JI = (0, EI.i)()) || void 0 === JI || JI.send(aI.c.GeneralCookieSet, (0, aI.A)({
-          Hg: iI,
-          qg: pI
+          key: Uw,
+          value: Fw
+        } = ww;
+        null === (Pw = (0, jw.k)()) || void 0 === Pw || Pw.send(Ow.b.GeneralCookieSet, (0, Ow.x)({
+          Lp: Uw,
+          Kp: Fw
         }))
       },
-      achievementRequest(II) {
-        var JI;
-        null === (JI = (0, EI.i)()) || void 0 === JI || JI.send(aI.c.AchievementRequest, (0, aI.g)(JSON.stringify(II)))
+      achievementRequest(ww) {
+        var Pw;
+        null === (Pw = (0, jw.k)()) || void 0 === Pw || Pw.send(Ow.b.AchievementRequest, (0, Ow.e)(JSON.stringify(ww)))
       },
-      answerUiRequest(II) {
-        var JI;
+      answerUiRequest(ww) {
+        var Pw;
         let {
-          id: iI,
-          Rg: pI
-        } = II;
-        null === (JI = (0, EI.i)()) || void 0 === JI || JI.send(aI.c.UiRequestResp, (0, aI.V)({
-          Cg: iI,
-          Fg: pI,
-          Ng: 5
+          id: Uw,
+          Gp: Fw
+        } = ww;
+        null === (Pw = (0, jw.k)()) || void 0 === Pw || Pw.send(Ow.b.UiRequestResp, (0, Ow.Y)({
+          gp: Uw,
+          Wp: Fw,
+          np: 5
         }))
       },
-      chooseRewardedAd(II) {
-        var JI;
+      chooseRewardedAd(ww) {
+        var Pw;
         let {
-          id: iI,
-          Rg: pI
-        } = II;
-        null === (JI = (0, EI.i)()) || void 0 === JI || JI.send(aI.c.UiRequestResponded, (0, aI.U)({
-          id: iI,
-          Rg: pI
+          id: Uw,
+          Gp: Fw
+        } = ww;
+        null === (Pw = (0, jw.k)()) || void 0 === Pw || Pw.send(Ow.b.UiRequestResponded, (0, Ow.U)({
+          id: Uw,
+          Gp: Fw
         }))
       },
-      requestLeaderboard(II) {
-        var JI;
+      requestLeaderboard(ww) {
+        var Pw;
         let {
-          category: iI,
-          timeframe: pI,
-          seeTop: rI
-        } = II;
-        null === (JI = (0, EI.i)()) || void 0 === JI || JI.send(aI.c.LeaderboardRequest, {
-          category: iI,
-          timeframe: pI,
-          seeTop: rI
+          category: Uw,
+          timeframe: Fw,
+          seeTop: Dw
+        } = ww;
+        null === (Pw = (0, jw.k)()) || void 0 === Pw || Pw.send(Ow.b.LeaderboardRequest, {
+          category: Uw,
+          timeframe: Fw,
+          seeTop: Dw
         })
       }
     };
-    let Zi = !1;
+    let sU = !1;
 
-    function Ki() {
-      Zi || (Zi = !0, (0, CI.g)(dI.j, (II => {
-        const JI = (0, OI.f)(dI.j, II);
-        "string" === typeof JI && Promise.resolve().then((() => iI(5413))).then((II => {
+    function aU() {
+      sU || (sU = !0, (0, qw.l)(Rw.j, (ww => {
+        const Pw = (0, Tw.e)(Rw.j, ww);
+        "string" === typeof Pw && Promise.resolve().then((() => Uw(5301))).then((ww => {
           let {
-            onCosmeticPackGranted: iI
-          } = II;
-          iI(JI)
+            onCosmeticPackGranted: Uw
+          } = ww;
+          Uw(Pw)
         }))
-      })), (0, CI.g)(dI.jb, (II => {
-        const JI = (0, OI.f)(dI.jb, II);
-        "number" === typeof JI && xI.p.Mx("serverUpdating", Date.now() + JI, !0)
-      })), (0, CI.g)(dI.M, (II => {
-        const JI = (0, OI.f)(dI.M, II);
-        if ((0, OI.b)(JI)) {
+      })), (0, qw.l)(Rw._, (ww => {
+        const Pw = (0, Tw.e)(Rw._, ww);
+        "number" === typeof Pw && tw.l.Kt("serverUpdating", Date.now() + Pw, !0)
+      })), (0, qw.l)(Rw.E, (ww => {
+        const Pw = (0, Tw.e)(Rw.E, ww);
+        if ((0, Tw.c)(Pw)) {
           const {
-            wr: II,
-            Mr: iI
-          } = JI;
-          ! function(II) {
+            jD: ww,
+            pD: Uw
+          } = Pw;
+          ! function(ww) {
             let {
-              wr: JI,
-              Mr: iI
-            } = II;
-            const pI = null !== JI && void 0 !== JI ? JI : (0, UJ.c)().gameNameWithVariation;
-            (0, ui.v)(pI) && ((0, Pi.g)(), (0, ki.db)((() => {
-              console.log("Received matchmaking order from game server to game", JI), (0, lI.k)("inGameReplay"), (0, ei.navigatePreserveSearch)((0, xi.d)(pI, null !== iI && void 0 !== iI ? iI : void 0))
+              jD: Pw,
+              pD: Uw
+            } = ww;
+            const Fw = null !== Pw && void 0 !== Pw ? Pw : (0, IP.e)().gameNameWithVariation;
+            (0, KU.G)(Fw) && ((0, hU.n)(), (0, eU.gb)((() => {
+              console.log("Received matchmaking order from game server to game", Pw), (0, Xw.m)("inGameReplay"), (0, QU.navigatePreserveSearch)((0, tU.b)(Fw, null !== Uw && void 0 !== Uw ? Uw : void 0))
             }), "video_start"))
           }({
-            wr: "string" === typeof II ? II : null,
-            Mr: "string" === typeof iI ? iI : null
+            jD: "string" === typeof ww ? ww : null,
+            pD: "string" === typeof Uw ? Uw : null
           })
         }
-      })), (0, CI.g)(ZI.lc.NewUiRequest, (II => {
-        const JI = (0, OI.g)(II);
-        (0, OI.b)(JI) && "number" === typeof JI.id && (0, OI.b)(JI.clientParameters) && function(II, JI) {
-          xI.p.Mx("newUiRequest", {
-            id: II,
-            clientParameters: JI
+      })), (0, qw.l)(aw.xc.NewUiRequest, (ww => {
+        const Pw = (0, Tw.h)(ww);
+        (0, Tw.c)(Pw) && "number" === typeof Pw.id && (0, Tw.c)(Pw.clientParameters) && function(ww, Pw) {
+          tw.l.Kt("newUiRequest", {
+            id: ww,
+            clientParameters: Pw
           }, !0)
-        }(JI.id, JI.clientParameters)
-      })), (0, CI.g)(dI.ab, (II => {
-        const JI = (0, OI.f)(dI.ab, II);
-        "number" === typeof JI && function(II) {
-          xI.p.Mx("removeUiRequest", II, !0);
-          const JI = Xi.get(II);
-          JI && (JI.tearDownNotification(), Xi.delete(II))
-        }(JI)
-      })), (0, CI.d)(Hi), (0, CI.g)(ZI.lc.UiRequestPopup, (II => {
-        const JI = (0, OI.g)(II);
-        if ((0, OI.b)(JI) && "number" === typeof JI.id && ("string" === typeof JI.text || (0, OI.b)(JI.text) && "string" === typeof JI.text.translationKey)) {
-          const II = JI.id;
-          ! function(II, JI, iI, rI) {
-            const mI = "string" === typeof JI ? {
-                translationKey: JI
-              } : JI,
-              EI = Di.NotificationProvider.showPromptPopup({
-                title: mI.translationKey,
+        }(Pw.id, Pw.clientParameters)
+      })), (0, qw.l)(Rw.T, (ww => {
+        const Pw = (0, Tw.e)(Rw.T, ww);
+        "number" === typeof Pw && function(ww) {
+          tw.l.Kt("removeUiRequest", ww, !0);
+          const Pw = gU.get(ww);
+          Pw && (Pw.tearDownNotification(), gU.delete(ww))
+        }(Pw)
+      })), (0, qw.h)(WU), (0, qw.l)(aw.xc.UiRequestPopup, (ww => {
+        const Pw = (0, Tw.h)(ww);
+        if ((0, Tw.c)(Pw) && "number" === typeof Pw.id && ("string" === typeof Pw.text || (0, Tw.c)(Pw.text) && "string" === typeof Pw.text.translationKey)) {
+          const ww = Pw.id;
+          ! function(ww, Pw, Uw, Dw) {
+            const uw = "string" === typeof Pw ? {
+                translationKey: Pw
+              } : Pw,
+              jw = EU.NotificationProvider.showPromptPopup({
+                title: uw.translationKey,
                 textOpts: {
-                  title: (0, Li.g)(mI.params, pI.gameBridge.latest("hiddenPlayerNames"))
+                  title: (0, ZU.j)(uw.params, Fw.gameBridge.latest("hiddenPlayerNames"))
                 },
                 confirmText: "general:yes",
                 cancelText: "general:no",
-                destructive: iI,
+                destructive: Uw,
                 unlockPointerKey: "uiRequestPopup"
               });
-            Xi.set(II, EI), EI.getResult().then((JI => {
-              Xi.delete(II), "notificationTornDown" !== JI && rI(JI)
+            gU.set(ww, jw), jw.getResult().then((Pw => {
+              gU.delete(ww), "notificationTornDown" !== Pw && Dw(Pw)
             }))
-          }(II, JI.text, !0 === JI.destructive, (JI => {
-            qi.answerUiRequest({
-              id: II,
-              Rg: JI
+          }(ww, Pw.text, !0 === Pw.destructive, (Pw => {
+            nU.answerUiRequest({
+              id: ww,
+              Gp: Pw
             })
           }))
         }
-      })), (0, CI.g)(ZI.lc.TopRightHelper, (II => {
-        const JI = (0, OI.g)(II);
-        void 0 !== JI && xI.p.Mx("TopRightHelper", JI, !0)
-      })), (0, CI.g)(ZI.lc.TaskProgress, (II => {
-        const JI = (0, OI.g)(II);
-        (0, OI.b)(JI) && "string" === typeof JI.taskId && "number" === typeof JI.progress && Mi({
-          taskId: JI.taskId,
-          progress: JI.progress
+      })), (0, qw.l)(aw.xc.TopRightHelper, (ww => {
+        const Pw = (0, Tw.h)(ww);
+        void 0 !== Pw && tw.l.Kt("TopRightHelper", Pw, !0)
+      })), (0, qw.l)(aw.xc.TaskProgress, (ww => {
+        const Pw = (0, Tw.h)(ww);
+        (0, Tw.c)(Pw) && "string" === typeof Pw.taskId && "number" === typeof Pw.progress && LU({
+          taskId: Pw.taskId,
+          progress: Pw.progress
         })
       })))
     }
-    const yi = VI.g.Me / 2,
-      ci = [yi, -yi, -yi, -yi, yi, yi, -yi, yi],
-      ni = [0, 0, 0];
+    const AU = Bw.h.UQ / 2,
+      lU = [AU, -AU, -AU, -AU, AU, AU, -AU, AU],
+      dU = [0, 0, 0];
 
-    function Ci(II, JI, iI) {
-      for (let pI = 0; pI < II.length; pI += 2)
-        if (II[pI] === JI && II[pI + 1] === iI) return !0;
+    function HU(ww, Pw, Uw) {
+      for (let Fw = 0; Fw < ww.length; Fw += 2)
+        if (ww[Fw] === Pw && ww[Fw + 1] === Uw) return !0;
       return !1
     }
-    const Fi = {
+    const qU = {
       blocksStandingOn: function() {
-        const II = (0, EI.i)();
-        if (null === II) return [];
+        const ww = (0, jw.k)();
+        if (null === ww) return [];
         const {
-          api: JI,
-          chunks: iI,
-          tables: pI
-        } = II;
-        if (!JI.readPosition(JI.localId, ni)) return [];
-        const [rI, mI, gI] = ni, wI = Math.ceil(mI) - 1, MI = [], uI = [];
-        for (let EI = 0; EI < ci.length; EI += 2) {
-          const II = rI + ci[EI],
-            JI = gI + ci[EI + 1];
-          if (Number.isInteger(II) || Number.isInteger(JI)) continue;
-          const mI = Math.floor(II),
-            xI = Math.floor(JI);
-          if (Ci(uI, mI, xI)) continue;
-          const kI = iI.XE(mI, wI, xI);
-          pI.isSolidBlockId(kI) && (uI.push(mI, xI), MI.push(pI.nameOfId(kI)))
+          api: Pw,
+          chunks: Uw,
+          tables: Fw
+        } = ww;
+        if (!Pw.readPosition(Pw.localId, dU)) return [];
+        const [Dw, uw, pw] = dU, ow = Math.ceil(uw) - 1, Lw = [], Kw = [];
+        for (let jw = 0; jw < lU.length; jw += 2) {
+          const ww = Dw + lU[jw],
+            Pw = pw + lU[jw + 1];
+          if (Number.isInteger(ww) || Number.isInteger(Pw)) continue;
+          const uw = Math.floor(ww),
+            tw = Math.floor(Pw);
+          if (HU(Kw, uw, tw)) continue;
+          const ew = Uw.Kj(uw, ow, tw);
+          Fw.isSolidBlockId(ew) && (Kw.push(uw, tw), Lw.push(Fw.nameOfId(ew)))
         }
-        return MI
+        return Lw
       },
       dropAhead: function() {
-        const II = (0, EI.i)();
-        return null !== II && 0 !== (bI.v.playerFlags(II.api.apiView, 0) & bI.Ad.DropAhead)
+        const ww = (0, jw.k)();
+        return null !== ww && 0 !== (zw.y.playerFlags(ww.api.apiView, 0) & zw.pd.DropAhead)
       }
     };
-    var Ni = iI(42760),
-      Ai = iI(44341),
-      Vi = iI(39455),
-      bi = iI(44243);
-    const Wi = new Set(["replayLoad", "replaySave", "replaySaveAs", "replayTimelineZoomIn", "replayTimelineZoomOut"]),
-      Gi = new Set(["replaySkipBack", "replaySkipForward", "replaySpeedUp", "replaySpeedDown", "replayRecordKeyframe"]);
+    var MU = Uw(42302),
+      mU = Uw(43805),
+      fU = Uw(39064),
+      BU = Uw(43725);
+    const zU = new Set(["replayLoad", "replaySave", "replaySaveAs", "replayTimelineZoomIn", "replayTimelineZoomOut"]),
+      YU = new Set(["replaySkipBack", "replaySkipForward", "replaySpeedUp", "replaySpeedDown", "replayRecordKeyframe"]);
 
-    function ji() {
-      const II = new Set;
+    function SU() {
+      const ww = new Set;
       return {
-        add: JI => (II.add(JI), () => {
-          II.delete(JI)
+        add: Pw => (ww.add(Pw), () => {
+          ww.delete(Pw)
         }),
         fire() {
-          for (const JI of II) JI()
+          for (const Pw of ww) Pw()
         }
       }
     }
-    const oi = Object.freeze([]);
+    const iU = Object.freeze([]);
 
-    function fi(II, JI) {
-      let iI, {
-        rereads: pI,
-        followLocalId: rI
-      } = JI;
-      const EI = () => (iI = (0, kI.k)(iI, II()), iI);
+    function kU(ww, Pw) {
+      let Uw, {
+        rereads: Fw,
+        followLocalId: Dw
+      } = Pw;
+      const jw = () => (Uw = (0, ew.p)(Uw, ww()), Uw);
       return {
-        current: EI,
-        watch(II) {
-          const JI = (0, nI.b)((JI => {
-            pI(JI) && II(EI())
+        current: jw,
+        watch(ww) {
+          const Pw = (0, Hw.b)((Pw => {
+            Fw(Pw) && ww(jw())
           }));
-          if (!rI) return JI;
-          let iI = (0, cI.f)();
-          const gI = (0, mI.x)((() => {
-            const JI = (0, cI.f)();
-            JI !== iI && (iI = JI, II(EI()))
+          if (!Dw) return Pw;
+          let Uw = (0, dw.f)();
+          const pw = (0, uw.s)((() => {
+            const Pw = (0, dw.f)();
+            Pw !== Uw && (Uw = Pw, ww(jw()))
           }));
           return () => {
-            JI(), gI()
+            Pw(), pw()
           }
         }
       }
     }
-    const si = {
-        players: fi((function() {
-          const II = nI.e.ids(),
-            JI = {};
-          for (const mI of II) {
-            var iI, pI, rI;
-            JI[mI] = {
-              name: null !== (iI = nI.e.getName(mI)) && void 0 !== iI ? iI : null,
-              ranks: null !== (pI = nI.e.getSetting(mI, "ranks")) && void 0 !== pI ? pI : oi,
-              cosmetics: null !== (rI = (0, nI.i)(mI)) && void 0 !== rI ? rI : null
+    const xU = {
+        players: kU((function() {
+          const ww = Hw.f.ids(),
+            Pw = {};
+          for (const uw of ww) {
+            var Uw, Fw, Dw;
+            Pw[uw] = {
+              name: null !== (Uw = Hw.f.getName(uw)) && void 0 !== Uw ? Uw : null,
+              ranks: null !== (Fw = Hw.f.getSetting(uw, "ranks")) && void 0 !== Fw ? Fw : iU,
+              cosmetics: null !== (Dw = (0, Hw.i)(uw)) && void 0 !== Dw ? Dw : null
             }
           }
           return {
-            ids: II,
-            byId: JI,
-            localId: (0, cI.f)()
+            ids: ww,
+            byId: Pw,
+            localId: (0, dw.f)()
           }
         }), {
-          rereads: II => "roster" !== II.kind || II.members || II.settings.has("ranks"),
+          rereads: ww => "roster" !== ww.kind || ww.members || ww.settings.has("ranks"),
           followLocalId: !0
         }),
-        lobbyLeaderboardRows: fi((function() {
-          const II = {};
-          for (const rI of nI.e.ids()) {
-            var JI, iI, pI;
-            II[rI] = {
-              colour: null !== (JI = nI.e.getSetting(rI, "colorInLobbyLeaderboard")) && void 0 !== JI ? JI : null,
-              values: null !== (iI = nI.e.getSetting(rI, "lobbyLeaderboardValues")) && void 0 !== iI ? iI : null,
-              tags: null !== (pI = nI.e.getSetting(rI, "lobbyLeaderboardTags")) && void 0 !== pI ? pI : null
+        lobbyLeaderboardRows: kU((function() {
+          const ww = {};
+          for (const Dw of Hw.f.ids()) {
+            var Pw, Uw, Fw;
+            ww[Dw] = {
+              colour: null !== (Pw = Hw.f.getSetting(Dw, "colorInLobbyLeaderboard")) && void 0 !== Pw ? Pw : null,
+              values: null !== (Uw = Hw.f.getSetting(Dw, "lobbyLeaderboardValues")) && void 0 !== Uw ? Uw : null,
+              tags: null !== (Fw = Hw.f.getSetting(Dw, "lobbyLeaderboardTags")) && void 0 !== Fw ? Fw : null
             }
           }
-          return II
+          return ww
         }), {
-          rereads: function(II) {
-            if ("roster" !== II.kind) return "reset" === II.kind;
+          rereads: function(ww) {
+            if ("roster" !== ww.kind) return "reset" === ww.kind;
             const {
-              members: JI,
-              settings: iI
-            } = II;
-            return JI || iI.has("colorInLobbyLeaderboard") || iI.has("lobbyLeaderboardValues") || iI.has("lobbyLeaderboardTags")
+              members: Pw,
+              settings: Uw
+            } = ww;
+            return Pw || Uw.has("colorInLobbyLeaderboard") || Uw.has("lobbyLeaderboardValues") || Uw.has("lobbyLeaderboardTags")
           },
           followLocalId: !1
         })
       },
-      ti = {
+      GU = {
         cosmeticsUpdated: {
-          watch: II => (0, nI.b)((JI => {
-            if ("cosmetics" !== JI.kind) return;
-            const iI = (0, cI.f)();
-            II(JI.updates.map((II => {
+          watch: ww => (0, Hw.b)((Pw => {
+            if ("cosmetics" !== Pw.kind) return;
+            const Uw = (0, dw.f)();
+            ww(Pw.updates.map((ww => {
               let {
-                mI: JI,
-                EI: pI,
-                gI: rI
-              } = II;
+                uw: Pw,
+                jw: Fw,
+                pw: Dw
+              } = ww;
               return {
-                local: JI === iI,
-                EI: pI,
-                gI: rI
+                local: Pw === Uw,
+                jw: Fw,
+                pw: Dw
               }
             })))
           }))
         }
       };
-    var Si = iI(5944),
-      Ti = iI(2421),
-      di = iI(1259),
-      ai = iI(44418);
-    let Oi = !1,
-      Yi = null;
-    var Ri = iI(39107);
-    const Qi = {
-      setShopOpen(II) {
-        var JI;
-        null === (JI = (0, EI.i)()) || void 0 === JI || JI.send(aI.c.ShopMenuChanged, (0, aI.Q)(II))
+    var vU = Uw(5843),
+      CU = Uw(2360),
+      yU = Uw(1235),
+      RU = Uw(43903);
+    let OU = !1,
+      cU = null;
+    var TU = Uw(38729);
+    const JU = {
+      setShopOpen(ww) {
+        var Pw;
+        null === (Pw = (0, jw.k)()) || void 0 === Pw || Pw.send(Ow.b.ShopMenuChanged, (0, Ow.O)(ww))
       },
-      buyShopItem(II) {
-        var JI;
+      buyShopItem(ww) {
+        var Pw;
         let {
-          categoryKey: iI,
-          itemKey: pI,
-          userInput: rI
-        } = II;
-        null === (JI = (0, EI.i)()) || void 0 === JI || JI.send(aI.c.ItemBought, {
-          categoryKey: iI,
-          itemKey: pI,
-          shopVersion: MI.d.get("_shopVersion"),
-          userInput: rI
+          categoryKey: Uw,
+          itemKey: Fw,
+          userInput: Dw
+        } = ww;
+        null === (Pw = (0, jw.k)()) || void 0 === Pw || Pw.send(Ow.b.ItemBought, {
+          categoryKey: Uw,
+          itemKey: Fw,
+          shopVersion: Lw.b.get("_shopVersion"),
+          userInput: Dw
         })
       },
-      saveBedwarsQuickBuy(II) {
-        var JI;
+      saveBedwarsQuickBuy(ww) {
+        var Pw;
         let {
-          pins: iI
-        } = II;
-        null === (JI = (0, EI.i)()) || void 0 === JI || JI.clientApi.sendMessageToServer(Ri.d, {
-          bedwarsQuickBuyPins: iI
+          pins: Uw
+        } = ww;
+        null === (Pw = (0, jw.k)()) || void 0 === Pw || Pw.clientApi.sendMessageToServer(TU.b, {
+          bedwarsQuickBuyPins: Uw
         })
       }
     };
-    let Ui = !1;
-    var li = iI(7724);
-    const vi = VJ.t.LookFrozen | VJ.t.ClicksSuppressed;
+    let VU = !1;
+    var rU = Uw(7651);
+    const IU = zP.z.LookFrozen | zP.z.ClicksSuppressed;
 
-    function zi(II, JI) {
-      var iI;
-      null !== (iI = (0, EI.i)()) && void 0 !== iI && iI.send(II, JI) || console.warn(`[bloxd-wasm-client] message ${II} not sent: no live game or the core's command ring is full`)
-    }(0, CI.g)(dI.ob, (II => {
-      const JI = (0, OI.f)(dI.ob, II);
-      void 0 !== JI && xI.p.Mx("setDiscordReportKey", JI)
+    function XU(ww, Pw) {
+      var Uw;
+      null !== (Uw = (0, jw.k)()) && void 0 !== Uw && Uw.send(ww, Pw) || console.warn(`[bloxd-wasm-client] message ${ww} not sent: no live game or the core's command ring is full`)
+    }(0, qw.l)(Rw.gb, (ww => {
+      const Pw = (0, Tw.e)(Rw.gb, ww);
+      void 0 !== Pw && tw.l.Kt("setDiscordReportKey", Pw)
     }));
-    const Bi = {
-      ignorePlayer(II) {
-        zi(aI.c.IgnoreUser, (0, aI.E)({
-          Qg: II
+    const NU = {
+      ignorePlayer(ww) {
+        XU(Ow.b.IgnoreUser, (0, Ow.z)({
+          vp: ww
         }))
       },
-      reportPlayer(II) {
+      reportPlayer(ww) {
         let {
-          playerId: JI,
-          chatMsgId: iI,
-          contextChatMsgIds: pI,
-          policy: rI,
-          details: mI
-        } = II;
-        zi(aI.c.UserReport, (0, aI.hb)({
-          xu: JI,
-          ku: iI,
-          policy: rI,
-          SE: mI,
-          eu: pI
+          playerId: Pw,
+          chatMsgId: Uw,
+          contextChatMsgIds: Fw,
+          policy: Dw,
+          details: uw
+        } = ww;
+        XU(Ow.b.UserReport, (0, Ow.db)({
+          QK: Pw,
+          hK: Uw,
+          policy: Dw,
+          zj: uw,
+          EK: Fw
         }))
       },
-      reportWorldCodeChat(II) {
+      reportWorldCodeChat(ww) {
         let {
-          chatMsgId: JI,
-          policy: iI,
-          details: pI
-        } = II;
-        zi(aI.c.UserReport, (0, aI.hb)({
-          xu: "",
-          ku: JI,
-          policy: iI,
-          SE: pI,
-          eu: []
+          chatMsgId: Pw,
+          policy: Uw,
+          details: Fw
+        } = ww;
+        XU(Ow.b.UserReport, (0, Ow.db)({
+          QK: "",
+          hK: Pw,
+          policy: Uw,
+          zj: Fw,
+          EK: []
         }))
       },
-      requestDiscordReportKey(II) {
-        zi(aI.c.ReqDiscordReportKey, (0, aI.N)(II))
+      requestDiscordReportKey(ww) {
+        XU(Ow.b.ReqDiscordReportKey, (0, Ow.K)(ww))
       },
-      reportLobbyOrGame(II) {
+      reportLobbyOrGame(ww) {
         let {
-          target: JI,
-          policy: iI,
-          details: pI
-        } = II;
-        "customGame" === JI ? zi(aI.c.CustomGameReport, (0, aI.u)({
-          policy: iI,
-          SE: pI
-        })) : zi(aI.c.LobbyReport, (0, aI.F)({
-          policy: iI,
-          SE: pI
+          target: Pw,
+          policy: Uw,
+          details: Fw
+        } = ww;
+        "customGame" === Pw ? XU(Ow.b.CustomGameReport, (0, Ow.t)({
+          policy: Uw,
+          zj: Fw
+        })) : XU(Ow.b.LobbyReport, (0, Ow.B)({
+          policy: Uw,
+          zj: Fw
         }))
       },
-      updateMyCosmetic(II) {
-        zi(aI.c.UpdateMyCosmetic, (0, aI.db)(II))
+      updateMyCosmetic(ww) {
+        XU(Ow.b.UpdateMyCosmetic, (0, Ow.bb)(ww))
       },
-      holdEmoteWheel(II) {
-        !II || WJ ? (0, li.i)(vi, II ? vi : 0) : xI.p.Mx("requestEmoteWheelHoldRelease")
+      holdEmoteWheel(ww) {
+        !ww || SP ? (0, rU.f)(IU, ww ? IU : 0) : tw.l.Kt("requestEmoteWheelHoldRelease")
       }
     };
-    var Ip = iI(44556),
-      Jp = iI(12989);
-    const ip = [0, 0, 0],
-      pp = [0, 0, 0],
-      rp = [0, 0, 0],
-      mp = {
-        blockAtViewPoint(II) {
+    var bU = Uw(44055),
+      wF = Uw(12813);
+    const PF = [0, 0, 0],
+      UF = [0, 0, 0],
+      FF = [0, 0, 0],
+      DF = {
+        blockAtViewPoint(ww) {
           let {
-            x: JI,
-            y: iI
-          } = II;
-          const pI = (0, EI.i)();
-          if (null === pI || void 0 === pI || !pI.renderFrame.hasView) return null;
+            x: Pw,
+            y: Uw
+          } = ww;
+          const Fw = (0, jw.k)();
+          if (null === Fw || void 0 === Fw || !Fw.renderFrame.hasView) return null;
           const {
-            renderFrame: rI,
-            clientApi: mI,
-            api: gI
-          } = pI;
-          let wI = 0;
-          return function(II, JI, iI, pI, rI, mI) {
-            const EI = [Math.floor(JI[0]), Math.floor(JI[1]), Math.floor(JI[2])],
-              gI = [0, 0, 0],
-              wI = [1 / 0, 1 / 0, 1 / 0],
-              MI = [1 / 0, 1 / 0, 1 / 0];
-            for (let kI = 0; kI < 3; kI++) gI[kI] = Math.sign(iI[kI]), 0 !== gI[kI] && (MI[kI] = Math.abs(1 / iI[kI]), wI[kI] = (EI[kI] + (gI[kI] > 0 ? 1 : 0) - JI[kI]) / iI[kI]);
-            let uI = 0,
-              xI = Math.abs(iI[0]) > Math.abs(iI[1]) ? 0 : 1;
-            for (Math.abs(iI[2]) > Math.abs(iI[xI]) && (xI = 2); uI <= pI;) {
-              if (II(EI[0], EI[1], EI[2])) return rI[0] = EI[0], rI[1] = EI[1], rI[2] = EI[2], mI[0] = 0, mI[1] = 0, mI[2] = 0, mI[xI] = -gI[xI], !0;
-              xI = wI[0] < wI[1] ? 0 : 1, wI[2] < wI[xI] && (xI = 2), uI = wI[xI], EI[xI] += gI[xI], wI[xI] += MI[xI]
+            renderFrame: Dw,
+            clientApi: uw,
+            api: pw
+          } = Fw;
+          let ow = 0;
+          return function(ww, Pw, Uw, Fw, Dw, uw) {
+            const jw = [Math.floor(Pw[0]), Math.floor(Pw[1]), Math.floor(Pw[2])],
+              pw = [0, 0, 0],
+              ow = [1 / 0, 1 / 0, 1 / 0],
+              Lw = [1 / 0, 1 / 0, 1 / 0];
+            for (let ew = 0; ew < 3; ew++) pw[ew] = Math.sign(Uw[ew]), 0 !== pw[ew] && (Lw[ew] = Math.abs(1 / Uw[ew]), ow[ew] = (jw[ew] + (pw[ew] > 0 ? 1 : 0) - Pw[ew]) / Uw[ew]);
+            let Kw = 0,
+              tw = Math.abs(Uw[0]) > Math.abs(Uw[1]) ? 0 : 1;
+            for (Math.abs(Uw[2]) > Math.abs(Uw[tw]) && (tw = 2); Kw <= Fw;) {
+              if (ww(jw[0], jw[1], jw[2])) return Dw[0] = jw[0], Dw[1] = jw[1], Dw[2] = jw[2], uw[0] = 0, uw[1] = 0, uw[2] = 0, uw[tw] = -pw[tw], !0;
+              tw = ow[0] < ow[1] ? 0 : 1, ow[2] < ow[tw] && (tw = 2), Kw = ow[tw], jw[tw] += pw[tw], ow[tw] += Lw[tw]
             }
             return !1
-          }(((II, JI, iI) => (wI = mI.getBlockId(II, JI, iI), 0 !== wI)), rI.cameraPosition, function(II, JI, iI, pI) {
-            const rI = 2 * JI - 1,
-              mI = 1 - 2 * iI,
-              EI = II(0) - rI * II(3),
-              gI = II(4) - rI * II(7),
-              wI = II(8) - rI * II(11),
-              MI = II(1) - mI * II(3),
-              uI = II(5) - mI * II(7),
-              xI = II(9) - mI * II(11);
-            pI[0] = gI * xI - wI * uI, pI[1] = wI * MI - EI * xI, pI[2] = EI * uI - gI * MI;
-            const kI = pI[0] * II(3) + pI[1] * II(7) + pI[2] * II(11) < 0 ? -1 : 1,
-              eI = Math.hypot(pI[0], pI[1], pI[2]) * kI;
-            return pI[0] /= eI, pI[1] /= eI, pI[2] /= eI, pI
-          }((II => bI.v.viewProj(gI.apiView, 0, II)), JI, iI, ip), 128, pp, rp) ? {
-            pos: [pp[0], pp[1], pp[2]],
-            normal: [rp[0], rp[1], rp[2]],
-            name: (0, Jp.c)(wI)
+          }(((ww, Pw, Uw) => (ow = uw.getBlockId(ww, Pw, Uw), 0 !== ow)), Dw.cameraPosition, function(ww, Pw, Uw, Fw) {
+            const Dw = 2 * Pw - 1,
+              uw = 1 - 2 * Uw,
+              jw = ww(0) - Dw * ww(3),
+              pw = ww(4) - Dw * ww(7),
+              ow = ww(8) - Dw * ww(11),
+              Lw = ww(1) - uw * ww(3),
+              Kw = ww(5) - uw * ww(7),
+              tw = ww(9) - uw * ww(11);
+            Fw[0] = pw * tw - ow * Kw, Fw[1] = ow * Lw - jw * tw, Fw[2] = jw * Kw - pw * Lw;
+            const ew = Fw[0] * ww(3) + Fw[1] * ww(7) + Fw[2] * ww(11) < 0 ? -1 : 1,
+              Qw = Math.hypot(Fw[0], Fw[1], Fw[2]) * ew;
+            return Fw[0] /= Qw, Fw[1] /= Qw, Fw[2] /= Qw, Fw
+          }((ww => zw.y.viewProj(pw.apiView, 0, ww)), Pw, Uw, PF), 128, UF, FF) ? {
+            pos: [UF[0], UF[1], UF[2]],
+            normal: [FF[0], FF[1], FF[2]],
+            name: (0, wF.e)(ow)
           } : null
         }
       },
-      Ep = {
-        setBlockHighlight(II) {
-          var JI;
-          null === (JI = (0, EI.i)()) || void 0 === JI || JI.setBlockHighlight(II)
+      uF = {
+        setBlockHighlight(ww) {
+          var Pw;
+          null === (Pw = (0, jw.k)()) || void 0 === Pw || Pw.setBlockHighlight(ww)
         }
       };
-    var gp = iI(2692),
-      wp = iI(44564),
-      Mp = iI(44398),
-      xp = iI(44568),
-      kp = iI(2830),
-      ep = iI(976);
-    const Pp = {
+    var jF = Uw(2640),
+      pF = Uw(44058),
+      oF = Uw(43885),
+      LF = Uw(44067),
+      KF = Uw(2791),
+      tF = Uw(978);
+    const eF = {
         icon: ".EntireInventoryWrapper .InvenBodyRight .InvenItem .DrawnBlockIcon",
         fallbackRem: 4,
         asked: new Set
       },
-      Dp = {
+      QF = {
         icon: ".EntireInventoryWrapper .LazyLoadedItemWrapper .InvenItem .DrawnBlockIcon",
-        fallbackRem: .9 * Pp.fallbackRem,
+        fallbackRem: .9 * eF.fallbackRem,
         asked: new Set
       },
-      Lp = 2e3,
-      Xp = 4;
-    let Hp = [],
-      qp = !1,
-      hp = !1,
-      Zp = !1;
-    const Kp = new Set,
-      yp = [];
-    let cp = 0,
-      np = null;
+      hF = 2e3,
+      EF = 4;
+    let ZF = [],
+      gF = !1,
+      WF = !1,
+      nF = !1;
+    const sF = new Set,
+      aF = [];
+    let AF = 0,
+      lF = null;
 
-    function Cp() {
-      return qp && (0, wp.h)()
+    function dF() {
+      return gF && (0, pF.h)()
     }
 
-    function Fp() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : pI.gameBridge.latest("inventory");
-      if (Zp && !hp) {
-        for (const iI of II.player) {
-          var JI;
-          if (null !== iI) Np(null !== (JI = iI.icon) && void 0 !== JI ? JI : iI.name, Pp)
+    function HF() {
+      let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Fw.gameBridge.latest("inventory");
+      if (nF && !WF) {
+        for (const Uw of ww.player) {
+          var Pw;
+          if (null !== Uw) qF(null !== (Pw = Uw.icon) && void 0 !== Pw ? Pw : Uw.name, eF)
         }
-        for (const II of [...bI.K, ...Hp]) Np(II, Dp);
-        Vp()
+        for (const ww of [...zw.P, ...ZF]) qF(ww, QF);
+        mF()
       }
     }
 
-    function Np(II, JI) {
-      JI.asked.has(II) || Kp.has(II) || ("model" === pI.gameBridge.lookup("itemIcon", II).kind ? (JI.asked.add(II), yp.push({
-        name: II,
-        slot: JI
-      })) : Kp.add(II))
+    function qF(ww, Pw) {
+      Pw.asked.has(ww) || sF.has(ww) || ("model" === Fw.gameBridge.lookup("itemIcon", ww).kind ? (Pw.asked.add(ww), aF.push({
+        name: ww,
+        slot: Pw
+      })) : sF.add(ww))
     }
 
-    function Ap(II) {
-      Hp = II, Fp()
+    function MF(ww) {
+      ZF = ww, HF()
     }
 
-    function Vp() {
-      !Zp || hp || null !== np || 0 === yp.length || cp >= Xp || (np = (0, ep.b)((() => {
-        np = null;
-        const II = yp.shift();
-        void 0 !== II && Zp && (cp++, async function(II, JI) {
-          var iI, rI;
-          if (await (0, wp.o)(), !Zp) return void JI.asked.delete(II);
-          if (!(0, wp.h)()) return void(hp = !0);
-          const mI = window.devicePixelRatio,
-            EI = null !== (iI = null === (rI = document.querySelector(JI.icon)) || void 0 === rI ? void 0 : rI.getBoundingClientRect().width) && void 0 !== iI ? iI : 0,
-            gI = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
-            wI = Math.round((EI > 0 ? EI : JI.fallbackRem * gI) * mI);
+    function mF() {
+      !nF || WF || null !== lF || 0 === aF.length || AF >= EF || (lF = (0, tF.d)((() => {
+        lF = null;
+        const ww = aF.shift();
+        void 0 !== ww && nF && (AF++, async function(ww, Pw) {
+          var Uw, Dw;
+          if (await (0, pF.m)(), !nF) return void Pw.asked.delete(ww);
+          if (!(0, pF.h)()) return void(WF = !0);
+          const uw = window.devicePixelRatio,
+            jw = null !== (Uw = null === (Dw = document.querySelector(Pw.icon)) || void 0 === Dw ? void 0 : Dw.getBoundingClientRect().width) && void 0 !== Uw ? Uw : 0,
+            pw = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
+            ow = Math.round((jw > 0 ? jw : Pw.fallbackRem * pw) * uw);
           try {
-            await pI.gameBridge.query("blockIcon", {
-              name: II,
-              size: wI,
-              lineWidth: (0, kp.e)(mI)
-            }) || JI.asked.delete(II)
+            await Fw.gameBridge.query("blockIcon", {
+              name: ww,
+              size: ow,
+              lineWidth: (0, KF.c)(uw)
+            }) || Pw.asked.delete(ww)
           } catch {
-            JI.asked.delete(II)
+            Pw.asked.delete(ww)
           }
-        }(II.name, II.slot).finally((() => {
-          cp--, Vp()
-        })), Vp())
+        }(ww.name, ww.slot).finally((() => {
+          AF--, mF()
+        })), mF())
       }), {
-        timeoutMs: Lp
+        timeoutMs: hF
       }))
     }
-    var bp = iI(41777),
-      Wp = iI(44577),
-      Gp = iI(44585),
-      jp = iI(6334),
-      op = iI(6337);
-    let fp = null,
-      sp = null;
+    var fF = Uw(41286),
+      BF = Uw(44076),
+      zF = Uw(44078),
+      YF = Uw(6183),
+      SF = Uw(6190);
+    let iF = null,
+      kF = null;
 
-    function tp(II) {
-      const JI = II.startsWith(op.l),
-        [iI, pI = iI, rI = iI] = (JI ? II.slice(op.l.length) : II).split(op.h);
+    function xF(ww) {
+      const Pw = ww.startsWith(SF.n),
+        [Uw, Fw = Uw, Dw = Uw] = (Pw ? ww.slice(SF.n.length) : ww).split(SF.j);
       return {
-        top: iI,
-        left: pI,
-        right: rI,
-        half: JI
+        top: Uw,
+        left: Fw,
+        right: Dw,
+        half: Pw
       }
     }
 
-    function Sp(II) {
-      const JI = null === fp ? void 0 : (0, jp.e)(II),
-        iI = void 0 === JI ? 0 : fp.codes[JI];
-      return 0 === iI ? void 0 : fp.pool[iI - 1]
+    function GF(ww) {
+      const Pw = null === iF ? void 0 : (0, YF.d)(ww),
+        Uw = void 0 === Pw ? 0 : iF.codes[Pw];
+      return 0 === Uw ? void 0 : iF.pool[Uw - 1]
     }
-    var Tp = iI(6327);
-    let dp = null,
-      ap = null;
-    let Op = null,
-      Yp = null;
+    var vF = Uw(6179);
+    let CF = null,
+      yF = null;
+    let RF = null,
+      OF = null;
 
-    function Rp(II) {
-      var JI, iI;
-      return null !== (JI = null === (iI = Yp) || void 0 === iI ? void 0 : iI.drawnBlockModelIconUrl(II)) && void 0 !== JI ? JI : null
+    function cF(ww) {
+      var Pw, Uw;
+      return null !== (Pw = null === (Uw = OF) || void 0 === Uw ? void 0 : Uw.drawnBlockModelIconUrl(ww)) && void 0 !== Pw ? Pw : null
     }
-    var Qp = iI(41741),
-      Up = iI(41764);
-    const lp = "item:";
-    let vp = null,
-      zp = null,
-      Bp = null,
-      Ir = null,
-      Jr = !1,
-      ir = !1;
+    var TF = Uw(41258),
+      JF = Uw(41278);
+    const VF = "item:";
+    let rF = null,
+      IF = null,
+      XF = null,
+      NF = null,
+      bF = !1,
+      wD = !1;
 
-    function pr() {
-      return ir || (ir = !0, (Op ??= iI.e(4).then((() => iI(66633))).then((II => (Yp = II, !0)), (II => (console.warn("Block model icons failed to load, so model blocks show their flat sprite", II), !1))), Op).then((II => {
-        II && (0, gp.e)()
-      }))), Bp ??= Promise.all([(0, Tp.g)(), (sp ??= iI.e(1).then((() => iI(66620))).then((II => {
+    function PD() {
+      return wD || (wD = !0, (RF ??= Uw.e(4).then((() => Uw(66061))).then((ww => (OF = ww, !0)), (ww => (console.warn("Block model icons failed to load, so model blocks show their flat sprite", ww), !1))), RF).then((ww => {
+        ww && (0, jF.c)()
+      }))), XF ??= Promise.all([(0, vF.f)(), (kF ??= Uw.e(1).then((() => Uw(66048))).then((ww => {
         let {
-          BLOCK_FACE_RUNS: JI,
-          BLOCK_FACES: iI,
-          MAX_FACE_ITEM_ID: pI
-        } = II;
-        fp = {
-          codes: (0, op.w)(JI, pI + 1),
-          pool: iI.split(op.r).map(tp)
+          BLOCK_FACE_RUNS: Pw,
+          BLOCK_FACES: Uw,
+          MAX_FACE_ITEM_ID: Fw
+        } = ww;
+        iF = {
+          codes: (0, SF.B)(Pw, Fw + 1),
+          pool: Uw.split(SF.y).map(xF)
         }
-      }), (II => {
-        throw sp = null, II
-      })), sp), (0, Up.d)(), iI.e(292).then((() => iI(39084)))]).then((II => {
-        let [, , JI, iI] = II;
-        JI.followBundledTextures(), vp = JI, zp = iI, (0, gp.e)()
-      }), (II => {
-        Bp = null, console.warn("[bloxd-wasm-client] the item icon tables did not load, so item icons stay blank", II)
-      })), Bp
+      }), (ww => {
+        throw kF = null, ww
+      })), kF), (0, JF.d)(), Uw.e(292).then((() => Uw(38707)))]).then((ww => {
+        let [, , Pw, Uw] = ww;
+        Pw.followBundledTextures(), rF = Pw, IF = Uw, (0, jF.c)()
+      }), (ww => {
+        XF = null, console.warn("[bloxd-wasm-client] the item icon tables did not load, so item icons stay blank", ww)
+      })), XF
     }
 
-    function rr(II) {
-      var JI, iI;
-      return null !== (JI = null === (iI = (0, Qp.j)()) || void 0 === iI ? void 0 : iI.textureUrl(II)) && void 0 !== JI ? JI : vp.itemSpriteUrl(II)
+    function UD(ww) {
+      var Pw, Uw;
+      return null !== (Pw = null === (Uw = (0, TF.d)()) || void 0 === Uw ? void 0 : Uw.textureUrl(ww)) && void 0 !== Pw ? Pw : rF.itemSpriteUrl(ww)
     }
 
-    function mr(II) {
-      var JI, iI;
-      return null !== (JI = null === (iI = (0, Qp.j)()) || void 0 === iI ? void 0 : iI.textureUrl(II)) && void 0 !== JI ? JI : vp.blockTextureUrl(II)
+    function FD(ww) {
+      var Pw, Uw;
+      return null !== (Pw = null === (Uw = (0, TF.d)()) || void 0 === Uw ? void 0 : Uw.textureUrl(ww)) && void 0 !== Pw ? Pw : rF.blockTextureUrl(ww)
     }
 
-    function Er(II) {
-      var JI;
-      return null !== (JI = (0, Tp.e)(II)) && void 0 !== JI ? JI : II
+    function DD(ww) {
+      var Pw;
+      return null !== (Pw = (0, vF.c)(ww)) && void 0 !== Pw ? Pw : ww
     }
 
-    function gr(II) {
-      const JI = (0, Qp.j)();
-      return null !== JI && (null !== JI.textureUrl(Er(II)) || function(II) {
-        var JI, iI;
-        return null !== (JI = null === (iI = Yp) || void 0 === iI ? void 0 : iI.blockModelIconModels(II)) && void 0 !== JI ? JI : [II]
-      }(II).some((II => null !== JI.modelUrl(II))))
+    function uD(ww) {
+      const Pw = (0, TF.d)();
+      return null !== Pw && (null !== Pw.textureUrl(DD(ww)) || function(ww) {
+        var Pw, Uw;
+        return null !== (Pw = null === (Uw = OF) || void 0 === Uw ? void 0 : Uw.blockModelIconModels(ww)) && void 0 !== Pw ? Pw : [ww]
+      }(ww).some((ww => null !== Pw.modelUrl(ww))))
     }
 
-    function wr(II, JI) {
-      var iI, pI, rI;
-      return null !== (iI = null !== (pI = null !== (rI = mr(II)) && void 0 !== rI ? rI : null === JI || void 0 === JI ? void 0 : JI.rotated[II]) && void 0 !== pI ? pI : null === JI || void 0 === JI ? void 0 : JI.animated[II]) && void 0 !== iI ? iI : vp.notFoundUrl()
+    function jD(ww, Pw) {
+      var Uw, Fw, Dw;
+      return null !== (Uw = null !== (Fw = null !== (Dw = FD(ww)) && void 0 !== Dw ? Dw : null === Pw || void 0 === Pw ? void 0 : Pw.rotated[ww]) && void 0 !== Fw ? Fw : null === Pw || void 0 === Pw ? void 0 : Pw.animated[ww]) && void 0 !== Uw ? Uw : rF.notFoundUrl()
     }
 
-    function Mr(II) {
-      return void 0 !== (0, jp.e)(II) ? II : /^[1-9][0-9]*$/.test(II) ? (0, jp.f)(Number(II)) : void 0
+    function pD(ww) {
+      return void 0 !== (0, YF.d)(ww) ? ww : /^[1-9][0-9]*$/.test(ww) ? (0, YF.f)(Number(ww)) : void 0
     }
 
-    function ur(II) {
-      var JI;
-      if (II.startsWith(lp)) {
-        var iI;
-        const JI = (0, Tp.e)(II.slice(5));
-        return null !== (iI = void 0 === JI ? null : rr(JI)) && void 0 !== iI ? iI : vp.notFoundUrl()
+    function oD(ww) {
+      var Pw;
+      if (ww.startsWith(VF)) {
+        var Uw;
+        const Pw = (0, vF.c)(ww.slice(5));
+        return null !== (Uw = void 0 === Pw ? null : UD(Pw)) && void 0 !== Uw ? Uw : rF.notFoundUrl()
       }
-      return null !== (JI = vp.particleUrl(II)) && void 0 !== JI ? JI : vp.notFoundUrl()
+      return null !== (Pw = rF.particleUrl(ww)) && void 0 !== Pw ? Pw : rF.notFoundUrl()
     }
 
-    function xr(II, JI) {
-      return "StairsBlock" === II ? II : JI ? "SlabBlock" : "CubeBlock"
+    function LD(ww, Pw) {
+      return "StairsBlock" === ww ? ww : Pw ? "SlabBlock" : "CubeBlock"
     }
-    const kr = {
-        async blockIcon(II) {
-          var JI;
+    const KD = {
+        async blockIcon(ww) {
+          var Pw;
           let {
-            name: pI,
-            size: rI,
-            lineWidth: mI
-          } = II;
-          await pr();
-          const EI = null !== (JI = Mr(pI)) && void 0 !== JI ? JI : pI,
-            gI = function(II, JI, iI) {
-              return null !== Yp && Yp.hasBlockModelIcon(II) ? Yp.getBlockModelIconUrl(II, JI, iI) : null
-            }(EI, rI, mI);
-          if (null !== gI) return gI;
-          const wI = Sp(EI),
-            MI = (0, jp.e)(EI),
-            uI = void 0 === MI || null === zp ? void 0 : zp.itemTypeNameOf(MI);
-          if (null === vp || void 0 === wI) return "";
-          const xI = [wI.top, wI.left, wI.right].some((II => null === mr(II))),
-            kI = xI ? await (Ir ??= iI.e(10).then((() => iI(39517))).then((II => (Jr && (Jr = !1, (0, gp.e)()), {
-              rotated: II.rotatedBlockTextures,
-              animated: II.animatedBlockTextures
-            })), (II => (Ir = null, Jr = !0, console.warn("[bloxd-wasm-client] the built block atlas did not load, so some block icons stay blank", II), null))), Ir) : null;
-          if (xI && null === kI) return "";
-          const eI = {
-              top: wr(wI.top, kI),
-              left: wr(wI.left, kI),
-              right: wr(wI.right, kI),
-              itemType: xr(uI, wI.half)
+            name: Fw,
+            size: Dw,
+            lineWidth: uw
+          } = ww;
+          await PD();
+          const jw = null !== (Pw = pD(Fw)) && void 0 !== Pw ? Pw : Fw,
+            pw = function(ww, Pw, Uw) {
+              return null !== OF && OF.hasBlockModelIcon(ww) ? OF.getBlockModelIconUrl(ww, Pw, Uw) : null
+            }(jw, Dw, uw);
+          if (null !== pw) return pw;
+          const ow = GF(jw),
+            Lw = (0, YF.d)(jw),
+            Kw = void 0 === Lw || null === IF ? void 0 : IF.itemTypeNameOf(Lw);
+          if (null === rF || void 0 === ow) return "";
+          const tw = [ow.top, ow.left, ow.right].some((ww => null === FD(ww))),
+            ew = tw ? await (NF ??= Uw.e(10).then((() => Uw(39122))).then((ww => (bF && (bF = !1, (0, jF.c)()), {
+              rotated: ww.rotatedBlockTextures,
+              animated: ww.animatedBlockTextures
+            })), (ww => (NF = null, bF = !0, console.warn("[bloxd-wasm-client] the built block atlas did not load, so some block icons stay blank", ww), null))), NF) : null;
+          if (tw && null === ew) return "";
+          const Qw = {
+              top: jD(ow.top, ew),
+              left: jD(ow.left, ew),
+              right: jD(ow.right, ew),
+              itemType: LD(Kw, ow.half)
             },
-            PI = (0, Qp.f)(),
-            DI = 0 === PI ? EI : `${EI}#${PI}`;
-          return (await (dp ??= iI.e(2).then((() => iI(66628))).then((II => (ap = II, II)), (II => {
-            throw dp = null, II
-          })), dp)).drawBlockIconUrl(DI, rI, mI, (() => eI))
+            hw = (0, TF.c)(),
+            Ew = 0 === hw ? jw : `${jw}#${hw}`;
+          return (await (CF ??= Uw.e(2).then((() => Uw(66056))).then((ww => (yF = ww, ww)), (ww => {
+            throw CF = null, ww
+          })), CF)).drawBlockIconUrl(Ew, Dw, uw, (() => Qw))
         }
       },
-      er = {
-        itemIcon: function(II) {
-          var JI, iI, rI, mI;
-          if (null === vp) return pr(), pI.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(II);
-          if ((0, Wp.i)(II)) return {
+      tD = {
+        itemIcon: function(ww) {
+          var Pw, Uw, Dw, uw;
+          if (null === rF) return PD(), Fw.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(ww);
+          if ((0, BF.g)(ww)) return {
             kind: "icon",
-            url: null !== (iI = null !== (rI = null === (mI = (0, Qp.j)()) || void 0 === mI ? void 0 : mI.textureUrl(II)) && void 0 !== rI ? rI : vp.ingameIconUrl(II)) && void 0 !== iI ? iI : vp.notFoundUrl()
+            url: null !== (Uw = null !== (Dw = null === (uw = (0, TF.d)()) || void 0 === uw ? void 0 : uw.textureUrl(ww)) && void 0 !== Dw ? Dw : rF.ingameIconUrl(ww)) && void 0 !== Uw ? Uw : rF.notFoundUrl()
           };
-          if (II.startsWith(Wp.e)) return {
+          if (ww.startsWith(BF.d)) return {
             kind: "icon",
-            url: ur(II.slice(Wp.e.length))
+            url: oD(ww.slice(BF.d.length))
           };
-          if (0 === (0, jp.h)()) return (0, Gp.b)(), pI.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(II);
-          const EI = null !== (JI = Mr(II)) && void 0 !== JI ? JI : II,
-            gI = (0, jp.e)(EI),
-            wI = void 0 === gI ? void 0 : zp.itemTypeNameOf(gI);
-          if (void 0 !== Sp(EI)) return {
+          if (0 === (0, YF.g)()) return (0, zF.b)(), Fw.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(ww);
+          const jw = null !== (Pw = pD(ww)) && void 0 !== Pw ? Pw : ww,
+            pw = (0, YF.d)(jw),
+            ow = void 0 === pw ? void 0 : IF.itemTypeNameOf(pw);
+          if (void 0 !== GF(jw)) return {
             kind: "drawnBlock"
           };
-          const MI = function(II) {
-            var JI;
-            return null !== (JI = rr(Er(II))) && void 0 !== JI ? JI : vp.notFoundUrl()
-          }(EI);
-          if (function(II) {
-              return null !== Yp && Yp.hasBlockModelIcon(II)
-            }(EI) && !gr(EI)) return {
+          const Lw = function(ww) {
+            var Pw;
+            return null !== (Pw = UD(DD(ww))) && void 0 !== Pw ? Pw : rF.notFoundUrl()
+          }(jw);
+          if (function(ww) {
+              return null !== OF && OF.hasBlockModelIcon(ww)
+            }(jw) && !uD(jw)) return {
             kind: "model",
-            url: MI,
-            drawn: Rp(EI)
+            url: Lw,
+            drawn: cF(jw)
           };
-          if ("Gun" === wI) return {
+          if ("Gun" === ow) return {
             kind: "gun",
-            url: MI
+            url: Lw
           };
-          if (void 0 !== gI && "GrayscaleArmour" === zp.itemTypeOf(gI) || Object.hasOwn(bp.c, EI)) {
-            var uI;
-            const JI = null !== (uI = (0, bp.e)(II)) && void 0 !== uI ? uI : (0, bp.e)(EI);
-            if (JI) return {
+          if (void 0 !== pw && "GrayscaleArmour" === IF.itemTypeOf(pw) || Object.hasOwn(fF.e, jw)) {
+            var Kw;
+            const Pw = null !== (Kw = (0, fF.i)(ww)) && void 0 !== Kw ? Kw : (0, fF.i)(jw);
+            if (Pw) return {
               kind: "item",
-              url: MI,
-              tint: JI
+              url: Lw,
+              tint: Pw
             }
           }
           return {
             kind: "item",
-            url: MI
+            url: Lw
           }
         },
-        hasIcon: function(II) {
-          return void 0 !== Mr(II) || (0, Wp.i)(II) || II.startsWith(Wp.e)
+        hasIcon: function(ww) {
+          return void 0 !== pD(ww) || (0, BF.g)(ww) || ww.startsWith(BF.d)
         },
-        isItemName: function(II) {
-          return void 0 !== Mr(II)
+        isItemName: function(ww) {
+          return void 0 !== pD(ww)
         }
       };
 
-    function Pr() {
-      (0, pI.installPageSources)({
+    function eD() {
+      (0, Fw.installPageSources)({
         commands: {
-          ...pI.DEFAULT_CLIENT_PAGE_SOURCES.commands,
-          setChunkAddDistance: Mp.m,
-          prewarmCreativeIcons: Ap
+          ...Fw.DEFAULT_CLIENT_PAGE_SOURCES.commands,
+          setChunkAddDistance: oF.j,
+          prewarmCreativeIcons: MF
         },
-        queries: kr,
+        queries: KD,
         lookups: {
-          ...pI.DEFAULT_CLIENT_PAGE_SOURCES.lookups,
-          ...er,
-          iK: Mp.e,
-          drawCallStats: xp.h,
-          iconsDrawAhead: Cp
+          ...Fw.DEFAULT_CLIENT_PAGE_SOURCES.lookups,
+          ...tD,
+          iH: oF.d,
+          drawCallStats: LF.j,
+          iconsDrawAhead: dF
         }
-      }), (0, gp.e)(), pr(), (0, aJ.isWebKit)() || (0, wp.o)(), qp || (qp = !0, xI.p.subscribe("gameJoined", (() => {
-        var II;
-        Zp = !1, null === (II = np) || void 0 === II || II(), np = null;
+      }), (0, jF.c)(), PD(), (0, cP.isWebKit)() || (0, pF.m)(), gF || (gF = !0, tw.l.subscribe("gameJoined", (() => {
+        var ww;
+        nF = !1, null === (ww = lF) || void 0 === ww || ww(), lF = null;
         for (const {
-            name: JI,
-            slot: iI
+            name: Pw,
+            slot: Uw
           }
-          of yp.splice(0)) iI.asked.delete(JI)
-      })), xI.p.subscribe("gamePlayable", (() => {
-        Zp = !0, Fp()
-      })), pI.gameBridge.subscribe("inventory", Fp), pI.gameBridge.subscribe("itemIconsVersion", (() => {
-        Kp.clear(), Fp()
+          of aF.splice(0)) Uw.asked.delete(Pw)
+      })), tw.l.subscribe("gamePlayable", (() => {
+        nF = !0, HF()
+      })), Fw.gameBridge.subscribe("inventory", HF), Fw.gameBridge.subscribe("itemIconsVersion", (() => {
+        sF.clear(), HF()
       })))
     }
-    var Dr = iI(773),
-      Lr = iI(44588);
+    var QD = Uw(785),
+      hD = Uw(44082);
 
-    function Xr(II) {
-      return II.map(Math.floor).join(" ")
+    function ED(ww) {
+      return ww.map(Math.floor).join(" ")
     }
 
-    function Hr(II) {
-      return null === II.amount || 1 === II.amount ? II.name : `${II.amount} ${II.name}`
+    function ZD(ww) {
+      return null === ww.amount || 1 === ww.amount ? ww.name : `${ww.amount} ${ww.name}`
     }
-    var qr = iI(44250);
+    var gD = Uw(43727);
 
-    function hr(II) {
-      var JI, iI, pI;
-      if (!II) return qr.d;
-      const rI = II.playerFeet();
-      if (!rI) return "The player isn't in the world yet, so nothing in it can be seen.";
+    function WD(ww) {
+      var Pw, Uw, Fw;
+      if (!ww) return gD.e;
+      const Dw = ww.playerFeet();
+      if (!Dw) return "The player isn't in the world yet, so nothing in it can be seen.";
       const {
-        slots: mI,
-        heldSlot: EI
-      } = II.inventory();
-      return function(II) {
-        const JI = [];
-        null !== II.game && JI.push(`Game: ${II.game}.`);
-        const iI = null === II.health ? "" : `, health ${Math.round(II.health)}${null===II.maxHealth?"":` of ${Math.round(II.maxHealth)}`}`;
-        JI.push(`The player (the creator) stands at ${Xr(II.position)}${iI}, ${II.creative?"in":"not in"} creative mode.`);
-        const pI = II.slots[II.heldSlot];
-        JI.push(pI ? `Holding (slot ${II.heldSlot}): ${Hr(pI)}.` : `Holding nothing (slot ${II.heldSlot} is empty).`);
-        const rI = II.slots.flatMap(((II, JI) => II ? [`slot ${JI}: ${Hr(II)}`] : []));
-        JI.push(rI.length > 0 ? `Inventory: ${rI.join(", ")}.` : "Inventory: empty.");
-        const mI = JI => Math.hypot(JI.position[0] - II.position[0], JI.position[1] - II.position[1], JI.position[2] - II.position[2]),
-          EI = [...II.nearby].sort(((II, JI) => mI(II) - mI(JI)));
-        if (0 === EI.length) JI.push("No other players or mobs are near enough to see.");
+        slots: uw,
+        heldSlot: jw
+      } = ww.inventory();
+      return function(ww) {
+        const Pw = [];
+        null !== ww.game && Pw.push(`Game: ${ww.game}.`);
+        const Uw = null === ww.health ? "" : `, health ${Math.round(ww.health)}${null===ww.maxHealth?"":` of ${Math.round(ww.maxHealth)}`}`;
+        Pw.push(`The player (the creator) stands at ${ED(ww.position)}${Uw}, ${ww.creative?"in":"not in"} creative mode.`);
+        const Fw = ww.slots[ww.heldSlot];
+        Pw.push(Fw ? `Holding (slot ${ww.heldSlot}): ${ZD(Fw)}.` : `Holding nothing (slot ${ww.heldSlot} is empty).`);
+        const Dw = ww.slots.flatMap(((ww, Pw) => ww ? [`slot ${Pw}: ${ZD(ww)}`] : []));
+        Pw.push(Dw.length > 0 ? `Inventory: ${Dw.join(", ")}.` : "Inventory: empty.");
+        const uw = Pw => Math.hypot(Pw.position[0] - ww.position[0], Pw.position[1] - ww.position[1], Pw.position[2] - ww.position[2]),
+          jw = [...ww.nearby].sort(((ww, Pw) => uw(ww) - uw(Pw)));
+        if (0 === jw.length) Pw.push("No other players or mobs are near enough to see.");
         else {
-          JI.push("Near them, nearest first:");
-          for (const II of EI.slice(0, 20)) {
-            const iI = "player" === II.kind ? `player "${II.name||"?"}"` : II.name && II.name !== II.kind ? `${II.kind} "${II.name}"` : II.kind,
-              pI = Math.round(mI(II));
-            JI.push(`- ${iI} at ${Xr(II.position)}, ${pI} block${1===pI?"":"s"} away`)
+          Pw.push("Near them, nearest first:");
+          for (const ww of jw.slice(0, 20)) {
+            const Uw = "player" === ww.kind ? `player "${ww.name||"?"}"` : ww.name && ww.name !== ww.kind ? `${ww.kind} "${ww.name}"` : ww.kind,
+              Fw = Math.round(uw(ww));
+            Pw.push(`- ${Uw} at ${ED(ww.position)}, ${Fw} block${1===Fw?"":"s"} away`)
           }
-          EI.length > 20 && JI.push(`- and ${EI.length-20} more further away`)
+          jw.length > 20 && Pw.push(`- and ${jw.length-20} more further away`)
         }
-        return II.droppedItems > 0 && JI.push(`${II.droppedItems} dropped item${1===II.droppedItems?" is":"s are"} on the ground nearby.`), JI.join("\n")
+        return ww.droppedItems > 0 && Pw.push(`${ww.droppedItems} dropped item${1===ww.droppedItems?" is":"s are"} on the ground nearby.`), Pw.join("\n")
       }({
-        game: null !== (JI = (0, UJ.c)().gameNameWithVariation) && void 0 !== JI ? JI : null,
-        position: rI,
-        health: null !== (iI = MI.d.get("_health")) && void 0 !== iI ? iI : null,
-        maxHealth: null !== (pI = MI.d.get("_totalMaxHealth")) && void 0 !== pI ? pI : null,
-        creative: !0 === MI.d.get("creative"),
-        heldSlot: EI,
-        slots: mI,
-        nearby: II.nearby(),
-        droppedItems: II.droppedItems()
+        game: null !== (Pw = (0, IP.e)().gameNameWithVariation) && void 0 !== Pw ? Pw : null,
+        position: Dw,
+        health: null !== (Uw = Lw.b.get("_health")) && void 0 !== Uw ? Uw : null,
+        maxHealth: null !== (Fw = Lw.b.get("_totalMaxHealth")) && void 0 !== Fw ? Fw : null,
+        creative: !0 === Lw.b.get("creative"),
+        heldSlot: jw,
+        slots: uw,
+        nearby: ww.nearby(),
+        droppedItems: ww.droppedItems()
       })
     }
 
-    function Zr(II) {
-      if (null === II || void 0 === II || !II.isCoreRunning) return null;
+    function nD(ww) {
+      if (null === ww || void 0 === ww || !ww.isCoreRunning) return null;
       const {
-        api: JI,
-        chunks: iI,
-        items: pI,
-        tables: rI
-      } = II;
+        api: Pw,
+        chunks: Uw,
+        items: Fw,
+        tables: Dw
+      } = ww;
       return {
         playerFeet() {
-          const II = JI.wZ(JI.localId);
-          return null !== II && void 0 !== II && II.every(Number.isFinite) ? II : null
+          const ww = Pw.pH(Pw.localId);
+          return null !== ww && void 0 !== ww && ww.every(Number.isFinite) ? ww : null
         },
-        chunkBlocks: II => iI.isLoaded(II[0], II[1], II[2]) ? (II, JI, pI) => iI.XE(II, JI, pI) : null,
-        blockName: II => rI.nameOfId(II),
+        chunkBlocks: ww => Uw.isLoaded(ww[0], ww[1], ww[2]) ? (ww, Pw, Fw) => Uw.Kj(ww, Pw, Fw) : null,
+        blockName: ww => Dw.nameOfId(ww),
         inventory: () => ({
-          slots: pI.playerItems().map((II => II ? {
-            name: II.name,
-            amount: II.amount
+          slots: Fw.playerItems().map((ww => ww ? {
+            name: ww.name,
+            amount: ww.amount
           } : null)),
-          heldSlot: pI.selectedSlot
+          heldSlot: Fw.selectedSlot
         }),
         nearby() {
-          const iI = [];
-          for (let rI = 0; rI < JI.idStr.length; rI++) {
-            var pI;
-            const mI = JI.idStr[rI],
-              EI = JI.serverIds[rI],
-              gI = JI.kinds[rI];
-            if (null === mI || JI.isLocal(EI) || gI >>> bI.d !== bI.t.Lifeform) continue;
-            const wI = JI.wZ(EI),
-              MI = Dr.g[gI & bI.g];
-            wI && void 0 !== MI && iI.push({
-              kind: "Player" === MI ? "player" : MI,
-              name: null !== (pI = II.clientApi.getEntityName(mI)) && void 0 !== pI ? pI : null,
-              position: wI
+          const Uw = [];
+          for (let Dw = 0; Dw < Pw.idStr.length; Dw++) {
+            var Fw;
+            const uw = Pw.idStr[Dw],
+              jw = Pw.serverIds[Dw],
+              pw = Pw.kinds[Dw];
+            if (null === uw || Pw.isLocal(jw) || pw >>> zw.e !== zw.x.Lifeform) continue;
+            const ow = Pw.pH(jw),
+              Lw = QD.d[pw & zw.h];
+            ow && void 0 !== Lw && Uw.push({
+              kind: "Player" === Lw ? "player" : Lw,
+              name: null !== (Fw = ww.clientApi.getEntityName(uw)) && void 0 !== Fw ? Fw : null,
+              position: ow
             })
           }
-          return iI
+          return Uw
         },
         droppedItems() {
-          let II = 0;
-          for (let iI = 0; iI < JI.idStr.length; iI++) null !== JI.idStr[iI] && JI.kinds[iI] >>> bI.d === bI.t.Item && II++;
-          return II
+          let ww = 0;
+          for (let Uw = 0; Uw < Pw.idStr.length; Uw++) null !== Pw.idStr[Uw] && Pw.kinds[Uw] >>> zw.e === zw.x.Item && ww++;
+          return ww
         }
       }
     }
-    const Kr = {
-        worldCodeAiChunk: II => Promise.resolve(function(II, JI) {
-          if (!II) return qr.b;
-          const iI = II.playerFeet();
-          if (!iI) return "The player isn't in the world yet, so no blocks can be seen.";
-          const pI = VI.g.Fx,
-            rI = (0, Lr.h)(null !== JI && void 0 !== JI ? JI : iI, pI),
-            mI = II.chunkBlocks(rI);
-          return mI ? (0, Lr.d)(rI, pI, ((JI, iI, pI) => {
-            const rI = mI(JI, iI, pI);
-            return 0 === rI ? null : II.blockName(rI).split("|")[0]
-          }), iI) : `The chunk from ${rI.join(" ")} isn't loaded: only chunks near the player are. The player's feet are at ${iI.map(Math.floor).join(" ")}.`
-        }(Zr((0, EI.i)()), II)),
-        worldCodeAiGameState: () => Promise.resolve(hr(Zr((0, EI.i)())))
+    const sD = {
+        worldCodeAiChunk: ww => Promise.resolve(function(ww, Pw) {
+          if (!ww) return gD.d;
+          const Uw = ww.playerFeet();
+          if (!Uw) return "The player isn't in the world yet, so no blocks can be seen.";
+          const Fw = Bw.h.ft,
+            Dw = (0, hD.i)(null !== Pw && void 0 !== Pw ? Pw : Uw, Fw),
+            uw = ww.chunkBlocks(Dw);
+          return uw ? (0, hD.c)(Dw, Fw, ((Pw, Uw, Fw) => {
+            const Dw = uw(Pw, Uw, Fw);
+            return 0 === Dw ? null : ww.blockName(Dw).split("|")[0]
+          }), Uw) : `The chunk from ${Dw.join(" ")} isn't loaded: only chunks near the player are. The player's feet are at ${Uw.map(Math.floor).join(" ")}.`
+        }(nD((0, jw.k)()), ww)),
+        worldCodeAiGameState: () => Promise.resolve(WD(nD((0, jw.k)())))
       },
-      yr = function(II) {
-        const JI = ji(),
-          pI = ji(),
-          rI = new Set,
-          mI = new Set,
-          EI = () => {
-            var JI, iI;
-            return null !== (JI = null === (iI = II.runtime()) || void 0 === iI ? void 0 : iI.currentViewer) && void 0 !== JI ? JI : null
+      aD = function(ww) {
+        const Pw = SU(),
+          Fw = SU(),
+          Dw = new Set,
+          uw = new Set,
+          jw = () => {
+            var Pw, Uw;
+            return null !== (Pw = null === (Uw = ww.runtime()) || void 0 === Uw ? void 0 : Uw.currentViewer) && void 0 !== Pw ? Pw : null
           };
-        let gI = null,
-          wI = null;
-        const MI = (II, JI) => ({
-            current: II,
-            watch(iI) {
-              let pI = II();
-              return JI.add((() => {
-                const JI = II();
-                JI !== pI && (pI = JI, iI(JI))
+        let pw = null,
+          ow = null;
+        const Lw = (ww, Pw) => ({
+            current: ww,
+            watch(Uw) {
+              let Fw = ww();
+              return Pw.add((() => {
+                const Pw = ww();
+                Pw !== Fw && (Fw = Pw, Uw(Pw))
               }))
             }
           }),
-          uI = II => ({
-            watch: JI => (II.add(JI), () => {
-              II.delete(JI)
+          Kw = ww => ({
+            watch: Pw => (ww.add(Pw), () => {
+              ww.delete(Pw)
             })
           }),
-          eI = II => {
-            const JI = EI(),
-              iI = null === JI || void 0 === JI ? void 0 : JI.view;
-            JI && iI && JI.seek(Math.max(0, Math.min(iI.totalTicks - 1, iI.Tx + II * KI.Fd)))
+          Qw = ww => {
+            const Pw = jw(),
+              Uw = null === Pw || void 0 === Pw ? void 0 : Pw.view;
+            Pw && Uw && Pw.seek(Math.max(0, Math.min(Uw.totalTicks - 1, Uw.yt + ww * Aw.vd)))
           },
-          PI = {
-            replay: MI((() => {
-              var II;
-              const JI = EI(),
-                iI = null !== (II = null === JI || void 0 === JI ? void 0 : JI.view) && void 0 !== II ? II : null;
-              return null === JI || null === iI || iI.state === KI.vd.None ? (gI = null, null) : (gI = (0, kI.k)(gI, {
-                id: JI.id,
-                Tx: iI.Tx,
-                totalTicks: iI.totalTicks,
-                Zk: KI.Fd,
-                playing: iI.state === KI.vd.Playing,
-                speed: iI.speed,
-                cameraMode: iI.cameraMode,
-                freecam: "freecam" === iI.cameraMode
-              }), gI)
-            }), JI),
-            replayEdits: MI((() => {
-              var II;
-              const JI = EI(),
-                iI = null !== (II = null === JI || void 0 === JI ? void 0 : JI.view) && void 0 !== II ? II : null;
-              return null === JI || null === iI || iI.state === KI.vd.None ? (wI = null, null) : (wI = (0, kI.k)(wI, {
-                cameraKeyframes: [...JI.keyframes],
-                playbackMark: iI.mark,
-                fileName: JI.fileName,
-                unsavedChanges: JI.unsavedChanges,
-                suggestSaveAs: JI.suggestSaveAs
-              }), wI)
-            }), JI),
-            replayRecorder: MI((() => {
-              var JI, iI;
-              return null !== (JI = null === (iI = II.runtime()) || void 0 === iI ? void 0 : iI.recorder.current) && void 0 !== JI ? JI : bi.c.states.replayRecorder.current()
-            }), pI),
+          hw = {
+            replay: Lw((() => {
+              var ww;
+              const Pw = jw(),
+                Uw = null !== (ww = null === Pw || void 0 === Pw ? void 0 : Pw.view) && void 0 !== ww ? ww : null;
+              return null === Pw || null === Uw || Uw.state === Aw.ed.None ? (pw = null, null) : (pw = (0, ew.p)(pw, {
+                id: Pw.id,
+                yt: Uw.yt,
+                totalTicks: Uw.totalTicks,
+                he: Aw.vd,
+                playing: Uw.state === Aw.ed.Playing,
+                speed: Uw.speed,
+                cameraMode: Uw.cameraMode,
+                freecam: "freecam" === Uw.cameraMode
+              }), pw)
+            }), Pw),
+            replayEdits: Lw((() => {
+              var ww;
+              const Pw = jw(),
+                Uw = null !== (ww = null === Pw || void 0 === Pw ? void 0 : Pw.view) && void 0 !== ww ? ww : null;
+              return null === Pw || null === Uw || Uw.state === Aw.ed.None ? (ow = null, null) : (ow = (0, ew.p)(ow, {
+                cameraKeyframes: [...Pw.keyframes],
+                playbackMark: Uw.mark,
+                fileName: Pw.fileName,
+                unsavedChanges: Pw.unsavedChanges,
+                suggestSaveAs: Pw.suggestSaveAs
+              }), ow)
+            }), Pw),
+            replayRecorder: Lw((() => {
+              var Pw, Uw;
+              return null !== (Pw = null === (Uw = ww.runtime()) || void 0 === Uw ? void 0 : Uw.recorder.current) && void 0 !== Pw ? Pw : BU.b.states.replayRecorder.current()
+            }), Fw),
             replayVideoExporting: {
-              current: Ai.d,
-              watch: II => (0, xI.r)("replayViewer|videoExportChanged", (() => {
-                II((0, Ai.d)())
+              current: mU.d,
+              watch: ww => (0, tw.o)("replayViewer|videoExportChanged", (() => {
+                ww((0, mU.d)())
               }))
             }
           },
-          DI = {
-            replayUiActionRequested: uI(mI),
-            replayViewerRequested: uI(rI)
+          Ew = {
+            replayUiActionRequested: Kw(uw),
+            replayViewerRequested: Kw(Dw)
           },
-          LI = II => {
-            for (const JI of rI) JI(II)
+          Zw = ww => {
+            for (const Pw of Dw) Pw(ww)
           },
-          XI = () => {
-            var pI;
-            !0 === (null === (pI = EI()) || void 0 === pI ? void 0 : pI.isOpen) && Promise.all([iI.e(137), iI.e(96)]).then((() => iI(66608))).then((iI => {
+          gw = () => {
+            var Fw;
+            !0 === (null === (Fw = jw()) || void 0 === Fw ? void 0 : Fw.isOpen) && Promise.all([Uw.e(137), Uw.e(96)]).then((() => Uw(66039))).then((Uw => {
               let {
-                startWasmReplayVideoExport: pI
-              } = iI;
-              return pI({
-                viewer: EI,
+                startWasmReplayVideoExport: Fw
+              } = Uw;
+              return Fw({
+                viewer: jw,
                 canvas: () => {
-                  var JI, iI;
-                  return null !== (JI = null === (iI = II.canvas) || void 0 === iI ? void 0 : iI.call(II)) && void 0 !== JI ? JI : null
+                  var Pw, Uw;
+                  return null !== (Pw = null === (Uw = ww.canvas) || void 0 === Uw ? void 0 : Uw.call(ww)) && void 0 !== Pw ? Pw : null
                 },
-                watchViewer: JI.add,
-                requestViewer: LI
+                watchViewer: Pw.add,
+                requestViewer: Zw
               })
-            }), (II => {
-              console.error("Couldn't load the video export", II), Di.NotificationProvider.showAlertPopup({
+            }), (ww => {
+              console.error("Couldn't load the video export", ww), EU.NotificationProvider.showAlertPopup({
                 title: "Video export failed",
                 subtitle: "Check your connection, then try again."
               })
-            })).catch((II => {
-              console.error("The video export failed", II)
+            })).catch((ww => {
+              console.error("The video export failed", ww)
             }))
           },
-          HI = {
-            replayAction(II) {
-              if ((0, Ai.d)()) return;
-              const JI = EI();
-              switch (II) {
+          Ww = {
+            replayAction(ww) {
+              if ((0, mU.d)()) return;
+              const Pw = jw();
+              switch (ww) {
                 case "replaySkipBack":
-                  eI(-1);
+                  Qw(-1);
                   break;
                 case "replaySkipForward":
-                  eI(1);
+                  Qw(1);
                   break;
                 case "replaySpeedUp":
                 case "replaySpeedDown":
-                  null !== JI && void 0 !== JI && JI.view && JI.setSpeed((0, Ni.k)(JI.view.speed, "replaySpeedUp" === II ? "up" : "down"));
+                  null !== Pw && void 0 !== Pw && Pw.view && Pw.setSpeed((0, MU.d)(Pw.view.speed, "replaySpeedUp" === ww ? "up" : "down"));
                   break;
                 case "replayRecordKeyframe":
-                  null === JI || void 0 === JI || JI.addKeyframe()
+                  null === Pw || void 0 === Pw || Pw.addKeyframe()
               }
             },
-            setReplayPlaying(II) {
-              var JI, iI;
-              (0, Ai.d)() || (II ? null === (JI = EI()) || void 0 === JI || JI.play() : null === (iI = EI()) || void 0 === iI || iI.pause())
+            setReplayPlaying(ww) {
+              var Pw, Uw;
+              (0, mU.d)() || (ww ? null === (Pw = jw()) || void 0 === Pw || Pw.play() : null === (Uw = jw()) || void 0 === Uw || Uw.pause())
             },
-            seekReplay(II) {
-              var JI;
+            seekReplay(ww) {
+              var Pw;
               let {
-                Tx: iI,
-                ignorePlaybackMark: pI
-              } = II;
-              null === (JI = EI()) || void 0 === JI || JI.seek(iI, null !== pI && void 0 !== pI && pI)
+                yt: Uw,
+                ignorePlaybackMark: Fw
+              } = ww;
+              null === (Pw = jw()) || void 0 === Pw || Pw.seek(Uw, null !== Fw && void 0 !== Fw && Fw)
             },
-            setReplayCameraMode(II) {
-              var JI;
-              null === (JI = EI()) || void 0 === JI || JI.setCameraMode(II)
+            setReplayCameraMode(ww) {
+              var Pw;
+              null === (Pw = jw()) || void 0 === Pw || Pw.setCameraMode(ww)
             },
             syncReplayCameraMode() {},
-            setReplayCameraKeyframe(II) {
-              var JI;
-              null === (JI = EI()) || void 0 === JI || JI.setKeyframe(II)
+            setReplayCameraKeyframe(ww) {
+              var Pw;
+              null === (Pw = jw()) || void 0 === Pw || Pw.setKeyframe(ww)
             },
-            moveReplayCameraKeyframe(II) {
-              var JI;
+            moveReplayCameraKeyframe(ww) {
+              var Pw;
               let {
-                from: iI,
-                to: pI
-              } = II;
-              null === (JI = EI()) || void 0 === JI || JI.moveKeyframe(iI, pI)
+                from: Uw,
+                to: Fw
+              } = ww;
+              null === (Pw = jw()) || void 0 === Pw || Pw.moveKeyframe(Uw, Fw)
             },
-            deleteReplayCameraKeyframes(II) {
-              var JI;
+            deleteReplayCameraKeyframes(ww) {
+              var Pw;
               let {
-                start: iI,
-                end: pI
-              } = II;
-              null === (JI = EI()) || void 0 === JI || JI.deleteKeyframes(iI, pI)
+                start: Uw,
+                end: Fw
+              } = ww;
+              null === (Pw = jw()) || void 0 === Pw || Pw.deleteKeyframes(Uw, Fw)
             },
-            setReplayPlaybackMark(II) {
-              var JI;
-              null === (JI = EI()) || void 0 === JI || JI.setMark(II)
+            setReplayPlaybackMark(ww) {
+              var Pw;
+              null === (Pw = jw()) || void 0 === Pw || Pw.setMark(ww)
             },
-            cropReplay(II) {
-              var JI, iI;
+            cropReplay(ww) {
+              var Pw, Uw;
               let {
-                start: pI,
-                end: rI
-              } = II;
-              return !(0, Ai.d)() && (null !== (JI = null === (iI = EI()) || void 0 === iI ? void 0 : iI.crop(pI, rI)) && void 0 !== JI && JI)
+                start: Fw,
+                end: Dw
+              } = ww;
+              return !(0, mU.d)() && (null !== (Pw = null === (Uw = jw()) || void 0 === Uw ? void 0 : Uw.crop(Fw, Dw)) && void 0 !== Pw && Pw)
             },
-            holdReplayForShaderPackFailure(II) {
-              const JI = EI();
-              JI && (JI.holdForShaderPackFailure(), function(II) {
-                Promise.resolve().then((() => iI(5802))).then((JI => {
+            holdReplayForShaderPackFailure(ww) {
+              const Pw = jw();
+              Pw && (Pw.holdForShaderPackFailure(), function(ww) {
+                Promise.resolve().then((() => Uw(5685))).then((Pw => {
                   let {
-                    shaderPackPage: iI
-                  } = JI;
-                  iI.block(II)
-                })).catch((II => {
-                  console.warn("[bloxd-wasm-client] the shader pack could not be blocked", II)
+                    shaderPackPage: Uw
+                  } = Pw;
+                  Uw.block(ww)
+                })).catch((ww => {
+                  console.warn("[bloxd-wasm-client] the shader pack could not be blocked", ww)
                 }))
-              }(II))
+              }(ww))
             },
             exportReplayVideo() {
-              XI()
+              gw()
             },
             toggleRecording() {
-              var JI;
-              null === (JI = II.runtime()) || void 0 === JI || JI.recorder.toggleRecording()
+              var Pw;
+              null === (Pw = ww.runtime()) || void 0 === Pw || Pw.recorder.toggleRecording()
             },
             saveClip() {
-              var JI;
-              null === (JI = II.runtime()) || void 0 === JI || JI.recorder.saveClip()
+              var Pw;
+              null === (Pw = ww.runtime()) || void 0 === Pw || Pw.recorder.saveClip()
             },
-            setRecorderPrefs(JI) {
-              var iI;
+            setRecorderPrefs(Pw) {
+              var Uw;
               let {
-                clipping: pI,
-                clipSeconds: rI
-              } = JI;
-              null === (iI = II.runtime()) || void 0 === iI || iI.recorder.setPrefs(pI, rI)
+                clipping: Fw,
+                clipSeconds: Dw
+              } = Pw;
+              null === (Uw = ww.runtime()) || void 0 === Uw || Uw.recorder.setPrefs(Fw, Dw)
             },
-            setReplayViewerOpen(JI) {
-              var iI;
-              (0, FJ.i)(JI) && (null === (iI = II.runtime()) || void 0 === iI || iI.recorder.viewerShown(JI))
+            setReplayViewerOpen(Pw) {
+              var Uw;
+              (0, mP.f)(Pw) && (null === (Uw = ww.runtime()) || void 0 === Uw || Uw.recorder.viewerShown(Pw))
             },
-            recordFlyingMiddleText(JI) {
-              var iI;
+            recordFlyingMiddleText(Pw) {
+              var Uw;
               let {
-                content: pI,
-                pI: rI,
-                angle: mI,
-                rI: EI
-              } = JI;
-              null === (iI = II.runtime()) || void 0 === iI || iI.recorder.recordFlyingText(JSON.stringify(pI), rI, mI, EI)
+                content: Fw,
+                Fw: Dw,
+                angle: uw,
+                Dw: jw
+              } = Pw;
+              null === (Uw = ww.runtime()) || void 0 === Uw || Uw.recorder.recordFlyingText(JSON.stringify(Fw), Dw, uw, jw)
             },
-            dragReplayCamera(JI) {
-              var iI;
+            dragReplayCamera(Pw) {
+              var Uw;
               let {
-                dx: pI,
-                dy: rI
-              } = JI;
-              null === (iI = II.freecam()) || void 0 === iI || iI.drag(pI, rI)
+                dx: Fw,
+                dy: Dw
+              } = Pw;
+              null === (Uw = ww.freecam()) || void 0 === Uw || Uw.drag(Fw, Dw)
             },
-            moveReplayFreecam(JI) {
-              var iI;
-              null === (iI = II.freecam()) || void 0 === iI || iI.move(JI)
+            moveReplayFreecam(Pw) {
+              var Uw;
+              null === (Uw = ww.freecam()) || void 0 === Uw || Uw.move(Pw)
             },
-            holdReplayFreecamVertical(JI) {
-              var iI;
+            holdReplayFreecamVertical(Pw) {
+              var Uw;
               let {
-                action: pI,
-                held: rI
-              } = JI;
-              null === (iI = II.freecam()) || void 0 === iI || iI.holdVertical(pI, rI)
+                action: Fw,
+                held: Dw
+              } = Pw;
+              null === (Uw = ww.freecam()) || void 0 === Uw || Uw.holdVertical(Fw, Dw)
             }
           },
-          qI = II => {
-            var JI;
-            const iI = EI(),
-              pI = null !== (JI = null === iI || void 0 === iI ? void 0 : iI.view) && void 0 !== JI ? JI : null;
-            Wi.has(II) ? (II => {
-              for (const JI of mI) JI(II)
-            })(II) : Gi.has(II) ? HI.replayAction(II) : "replayPlayPause" === II ? iI && pI && pI.state !== KI.vd.None && HI.setReplayPlaying(pI.state !== KI.vd.Playing) : "replayChangeCameraMode" === II ? null === iI || void 0 === iI || iI.cycleCameraMode() : "replayExit" === II ? !0 === (null === iI || void 0 === iI ? void 0 : iI.inPlayback) && (0, UJ.l)((0, Vi.d)()) : "replayExportVideo" === II && XI()
+          nw = ww => {
+            var Pw;
+            const Uw = jw(),
+              Fw = null !== (Pw = null === Uw || void 0 === Uw ? void 0 : Uw.view) && void 0 !== Pw ? Pw : null;
+            zU.has(ww) ? (ww => {
+              for (const Pw of uw) Pw(ww)
+            })(ww) : YU.has(ww) ? Ww.replayAction(ww) : "replayPlayPause" === ww ? Uw && Fw && Fw.state !== Aw.ed.None && Ww.setReplayPlaying(Fw.state !== Aw.ed.Playing) : "replayChangeCameraMode" === ww ? null === Uw || void 0 === Uw || Uw.cycleCameraMode() : "replayExit" === ww ? !0 === (null === Uw || void 0 === Uw ? void 0 : Uw.inPlayback) && (0, IP.o)((0, fU.e)()) : "replayExportVideo" === ww && gw()
           };
-        let hI = !1;
+        let sw = !1;
         return {
-          states: PI,
-          events: DI,
-          commands: HI,
+          states: hw,
+          events: Ew,
+          commands: Ww,
           lookups: {
             replayCamera() {
-              var JI, iI, pI;
-              return !0 !== (null === (JI = EI()) || void 0 === JI ? void 0 : JI.isOpen) ? null : null !== (iI = null === (pI = II.cameraView) || void 0 === pI ? void 0 : pI.call(II)) && void 0 !== iI ? iI : null
+              var Pw, Uw, Fw;
+              return !0 !== (null === (Pw = jw()) || void 0 === Pw ? void 0 : Pw.isOpen) ? null : null !== (Uw = null === (Fw = ww.cameraView) || void 0 === Fw ? void 0 : Fw.call(ww)) && void 0 !== Uw ? Uw : null
             },
             leaveGameReloadsPage() {
-              var II;
-              return !0 === (null === (II = EI()) || void 0 === II ? void 0 : II.inPlayback)
+              var ww;
+              return !0 === (null === (ww = jw()) || void 0 === ww ? void 0 : ww.inPlayback)
             }
           },
           feed: {
             viewerChanged: () => {
-              var II;
-              const iI = !0 === (null === (II = EI()) || void 0 === II ? void 0 : II.inPlayback);
-              iI !== hI && (hI = iI, xI.p.Mx("connectedGameChanged")), JI.fire()
+              var ww;
+              const Uw = !0 === (null === (ww = jw()) || void 0 === ww ? void 0 : ww.inPlayback);
+              Uw !== sw && (sw = Uw, tw.l.Kt("connectedGameChanged")), Pw.fire()
             },
-            recorderChanged: pI.fire,
-            keyDown: II => {
-              var JI;
-              switch (II) {
+            recorderChanged: Fw.fire,
+            keyDown: ww => {
+              var Pw;
+              switch (ww) {
                 case "recordGame":
-                  return void HI.toggleRecording();
+                  return void Ww.toggleRecording();
                 case "recordClip":
-                  return void((0, FJ.e)() || HI.saveClip())
-              }(0, Ai.d)() || ("replayViewerOpen" !== II ? II.startsWith("replay") && ((0, FJ.e)() || !0 === (null === (JI = EI()) || void 0 === JI ? void 0 : JI.inPlayback)) && qI(II) : LI("toggle"))
+                  return void((0, mP.b)() || Ww.saveClip())
+              }(0, mU.d)() || ("replayViewerOpen" !== ww ? ww.startsWith("replay") && ((0, mP.b)() || !0 === (null === (Pw = jw()) || void 0 === Pw ? void 0 : Pw.inPlayback)) && nw(ww) : Zw("toggle"))
             }
           }
         }
       }({
-        runtime: rI.k,
+        runtime: Dw.m,
         cameraView: () => {
-          var II;
-          const JI = null === (II = (0, EI.i)()) || void 0 === II ? void 0 : II.renderFrame;
-          if (!JI) return null;
-          const [iI, pI, rI] = JI.cameraPosition, [mI, gI, wI] = JI.cameraDirection;
+          var ww;
+          const Pw = null === (ww = (0, jw.k)()) || void 0 === ww ? void 0 : ww.renderFrame;
+          if (!Pw) return null;
+          const [Uw, Fw, Dw] = Pw.cameraPosition, [uw, pw, ow] = Pw.cameraDirection;
           return {
-            position: [iI, pI, rI],
-            direction: [mI, gI, wI]
+            position: [Uw, Fw, Dw],
+            direction: [uw, pw, ow]
           }
         },
         canvas: () => {
-          var II, JI, iI;
-          return null !== (II = null === (JI = (iI = (0, mI.J)()).canvas) || void 0 === JI ? void 0 : JI.call(iI)) && void 0 !== II ? II : null
+          var ww, Pw, Uw;
+          return null !== (ww = null === (Pw = (Uw = (0, uw.E)()).canvas) || void 0 === Pw ? void 0 : Pw.call(Uw)) && void 0 !== ww ? ww : null
         },
-        freecam: rI.i
+        freecam: Dw.k
       }),
-      cr = {
+      AD = {
         states: {
-          ...qJ,
-          ...cJ.i,
-          ...yr.states,
-          ...si,
-          ...BI
+          ...sP,
+          ...HP.j,
+          ...aD.states,
+          ...xU,
+          ...wP
         },
         events: {
-          ...hJ,
-          ...FI,
-          ...cJ.e,
-          ...sI.d,
-          ...Ip.j,
-          ...yr.events,
-          ...ti,
-          ...fI.f
+          ...aP,
+          ...Mw,
+          ...HP.f,
+          ...Gw.d,
+          ...bU.e,
+          ...aD.events,
+          ...GU,
+          ...xw.g
         },
         commands: {
-          ...oI,
-          ...KJ,
-          ...AI,
-          ...cJ.d,
-          ...qi,
-          ...Bi,
-          ...fI.c,
-          ...zJ,
-          ...yr.commands,
-          ...Qi,
-          ...IJ,
-          ...Ep,
-          ...nJ
+          ...kw,
+          ...lP,
+          ...fw,
+          ...HP.c,
+          ...nU,
+          ...NU,
+          ...xw.e,
+          ...bP,
+          ...aD.commands,
+          ...JU,
+          ...PP,
+          ...uF,
+          ...qP
         },
         queries: {
-          ...cJ.f,
-          ...Kr
+          ...HP.g,
+          ...sD
         },
         lookups: {
-          ...yJ,
-          ...RI,
-          ...Ip.m,
-          ...yr.lookups,
-          ...jI,
-          ...Fi,
-          ...mp,
-          ...JJ
+          ...dP,
+          ...Vw,
+          ...bU.f,
+          ...aD.lookups,
+          ...iw,
+          ...qU,
+          ...DF,
+          ...UP
         }
       };
 
-    function nr() {
-      (0, gI.f)(CI.j), (0, rI.o)(yr.feed), (0, sI.e)(), Ki(), Ui || (Ui = !0, (0, CI.g)(dI.t, (II => {
-        const JI = (0, OI.f)(dI.t, II);
-        (0, OI.b)(JI) && xI.p.Mx("showShopFromServer", {
-          toggle: JI.rE,
-          mE: JI.mE
+    function lD() {
+      (0, pw.f)(qw.p), (0, Dw.q)(aD.feed), (0, Gw.h)(), aU(), VU || (VU = !0, (0, qw.l)(Rw.r, (ww => {
+        const Pw = (0, Tw.e)(Rw.r, ww);
+        (0, Tw.c)(Pw) && tw.l.Kt("showShopFromServer", {
+          toggle: Pw.Iu,
+          Xu: Pw.Xu
         }, !0)
-      })), (0, CI.g)(ZI.lc.OverShopInfo, (II => {
-        const JI = (0, OI.g)(II);
-        (0, OI.b)(JI) && xI.p.Mx("overShopInfo", JI.info, !0)
-      })), (0, CI.g)(ZI.lc.ShowShopTutorial, (() => {
-        xI.p.Mx("showShopTutorial", null, !0)
-      }))), Oi || (Oi = !0, (0, CI.c)((() => {
-        var II;
-        (0, Si.resetLeaveEvents)(), null === (II = Yi) || void 0 === II || II(), Yi = (0, CI.b)() ? (0, di.onVisitSessionGameServerConnected)(CI.b) : null, (0, CI.b)() || xI.p.IH()
-      })), (0, CI.g)(ZI.lc.SetCookie, (II => {
-        const JI = (0, OI.g)(II),
-          iI = (0, UJ.c)().gameNameWithVariation;
-        (0, OI.b)(JI) && "string" === typeof JI.key && null !== iI && (0, Ti.setCookie)(iI, JI.key, JI.value)
-      })), (0, CI.g)(ZI.lc.LeaveValues, (II => {
-        const JI = (0, OI.g)(II);
-        if ((0, OI.b)(JI) && "string" === typeof JI.leaveEventType) {
+      })), (0, qw.l)(aw.xc.OverShopInfo, (ww => {
+        const Pw = (0, Tw.h)(ww);
+        (0, Tw.c)(Pw) && tw.l.Kt("overShopInfo", Pw.info, !0)
+      })), (0, qw.l)(aw.xc.ShowShopTutorial, (() => {
+        tw.l.Kt("showShopTutorial", null, !0)
+      }))), OU || (OU = !0, (0, qw.g)((() => {
+        var ww;
+        (0, vU.resetLeaveEvents)(), null === (ww = cU) || void 0 === ww || ww(), cU = (0, qw.c)() ? (0, yU.onVisitSessionGameServerConnected)(qw.c) : null, (0, qw.c)() || tw.l.UW()
+      })), (0, qw.l)(aw.xc.SetCookie, (ww => {
+        const Pw = (0, Tw.h)(ww),
+          Uw = (0, IP.e)().gameNameWithVariation;
+        (0, Tw.c)(Pw) && "string" === typeof Pw.key && null !== Uw && (0, CU.setCookie)(Uw, Pw.key, Pw.value)
+      })), (0, qw.l)(aw.xc.LeaveValues, (ww => {
+        const Pw = (0, Tw.h)(ww);
+        if ((0, Tw.c)(Pw) && "string" === typeof Pw.leaveEventType) {
           const {
-            leaveEventType: II,
-            category: iI,
-            subCategory: pI,
-            value: rI
-          } = JI;
-          (0, Si.updateLeaveValue)({
-            leaveEventType: II,
-            category: iI,
-            subCategory: pI,
-            value: rI
+            leaveEventType: ww,
+            category: Uw,
+            subCategory: Fw,
+            value: Dw
+          } = Pw;
+          (0, vU.updateLeaveValue)({
+            leaveEventType: ww,
+            category: Uw,
+            subCategory: Fw,
+            value: Dw
           })
         }
-      })), (0, CI.g)(ZI.lc.CustomAnalyticsEvent, (II => {
-        const JI = (0, OI.g)(II);
-        if ((0, OI.b)(JI) && "string" === typeof JI.cat1) {
+      })), (0, qw.l)(aw.xc.CustomAnalyticsEvent, (ww => {
+        const Pw = (0, Tw.h)(ww);
+        if ((0, Tw.c)(Pw) && "string" === typeof Pw.cat1) {
           const {
-            cat1: II,
-            cat2: iI,
-            cat3: pI,
-            value: rI
-          } = JI;
-          (0, Si.logCustomAnalyticsEvent)({
-            cat1: II,
-            cat2: iI,
-            cat3: pI,
-            value: rI
+            cat1: ww,
+            cat2: Uw,
+            cat3: Fw,
+            value: Dw
+          } = Pw;
+          (0, vU.logCustomAnalyticsEvent)({
+            cat1: ww,
+            cat2: Uw,
+            cat3: Fw,
+            value: Dw
           })
         }
-      })), (0, CI.g)(ZI.lc.ProgressionEvent, (II => {
-        const JI = (0, OI.g)(II);
-        if ((0, OI.b)(JI)) {
+      })), (0, qw.l)(aw.xc.ProgressionEvent, (ww => {
+        const Pw = (0, Tw.h)(ww);
+        if ((0, Tw.c)(Pw)) {
           const {
-            type: II,
-            location1: iI,
-            location2: pI,
-            location3: rI,
-            score: mI
-          } = JI;
-          (0, Si.logProgressionEvent)({
-            type: II,
-            location1: iI,
-            location2: pI,
-            location3: rI,
-            score: mI
+            type: ww,
+            location1: Uw,
+            location2: Fw,
+            location3: Dw,
+            score: uw
+          } = Pw;
+          (0, vU.logProgressionEvent)({
+            type: ww,
+            location1: Uw,
+            location2: Fw,
+            location3: Dw,
+            score: uw
           })
         }
-      })), (0, CI.g)(ZI.lc.ResourceEvent, (II => {
-        const JI = (0, OI.g)(II);
-        if ((0, OI.b)(JI)) {
+      })), (0, qw.l)(aw.xc.ResourceEvent, (ww => {
+        const Pw = (0, Tw.h)(ww);
+        if ((0, Tw.c)(Pw)) {
           const {
-            type: II,
-            resourceType: iI,
-            amount: pI,
-            category: rI,
-            itemName: mI
-          } = JI;
-          (0, Si.logResourceEvent)({
-            type: II,
-            resourceType: iI,
-            amount: pI,
-            category: rI,
-            itemName: mI
+            type: ww,
+            resourceType: Uw,
+            amount: Fw,
+            category: Dw,
+            itemName: uw
+          } = Pw;
+          (0, vU.logResourceEvent)({
+            type: ww,
+            resourceType: Uw,
+            amount: Fw,
+            category: Dw,
+            itemName: uw
           })
         }
-      })), (0, CI.g)(ZI.lc.LeaderboardResponse, (II => {
-        const JI = (0, OI.g)(II);
-        if ((0, OI.b)(JI)) {
+      })), (0, qw.l)(aw.xc.LeaderboardResponse, (ww => {
+        const Pw = (0, Tw.h)(ww);
+        if ((0, Tw.c)(Pw)) {
           const {
-            category: II,
-            timeframe: iI,
-            seeTop: pI,
-            data: rI
-          } = JI;
-          xI.p.Mx("leaderboardResponse", {
-            category: II,
-            timeframe: iI,
-            seeTop: pI,
-            data: rI
+            category: ww,
+            timeframe: Uw,
+            seeTop: Fw,
+            data: Dw
+          } = Pw;
+          tw.l.Kt("leaderboardResponse", {
+            category: ww,
+            timeframe: Uw,
+            seeTop: Fw,
+            data: Dw
           })
         }
-      })), (0, CI.g)(dI.A, (II => {
-        const JI = (0, OI.f)(dI.A, II);
-        "string" === typeof JI && (0, ai.b)(II.conn, JI)
-      })), (0, CI.g)(dI.E, (II => {
-        const JI = (0, OI.f)(dI.E, II);
-        "string" === typeof JI && console.error(`[logErrorToConsole]: ${JI}`)
-      }))), UI(), (0, Ip.e)(), vJ || (vJ = !0, (0, CI.g)(dI.h, (II => {
-        const JI = (0, OI.f)(dI.h, II);
-        void 0 !== JI && (0, lJ.l)(JI)
-      }))), wi(), SJ(), rJ || (rJ = !0, (0, mI.t)(mJ)), pI.gameBridge.attach(cr), Pr()
+      })), (0, qw.l)(Rw.w, (ww => {
+        const Pw = (0, Tw.e)(Rw.w, ww);
+        "string" === typeof Pw && (0, RU.b)(ww.conn, Pw)
+      })), (0, qw.l)(Rw.A, (ww => {
+        const Pw = (0, Tw.e)(Rw.A, ww);
+        "string" === typeof Pw && console.error(`[logErrorToConsole]: ${Pw}`)
+      }))), Iw(), (0, bU.c)(), NP || (NP = !0, (0, qw.l)(Rw.i, (ww => {
+        const Pw = (0, Tw.e)(Rw.i, ww);
+        void 0 !== Pw && (0, XP.n)(Pw)
+      }))), oU(), yP(), uP || (uP = !0, (0, uw.r)(jP)), Fw.gameBridge.attach(AD), eD()
     }
   },
-  41764: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => EI,
-      d: () => gI
+  41278: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => jw,
+      d: () => pw
     });
-    var pI = iI(41769);
-    let rI = null,
-      mI = null;
+    var Fw = Uw(41283);
+    let Dw = null,
+      uw = null;
 
-    function EI() {
-      return rI ??= iI.e(89).then((() => iI(46280))).catch((II => {
-        throw rI = null, II
-      })), rI
+    function jw() {
+      return Dw ??= Uw.e(89).then((() => Uw(45728))).catch((ww => {
+        throw Dw = null, ww
+      })), Dw
     }
 
-    function gI() {
-      return mI ??= Promise.all([EI(), (0, pI.i)()]).then((II => {
-        let [JI] = II;
-        return JI
-      }), (II => {
-        throw mI = null, II
-      })), mI
+    function pw() {
+      return uw ??= Promise.all([jw(), (0, Fw.g)()]).then((ww => {
+        let [Pw] = ww;
+        return Pw
+      }), (ww => {
+        throw uw = null, ww
+      })), uw
     }
   },
-  41625: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => rI
+  41160: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Dw
     });
-    const pI = {
-      wait: function(II) {
-        return new Promise((JI => {
-          setTimeout(JI, II)
+    const Fw = {
+      wait: function(ww) {
+        return new Promise((Pw => {
+          setTimeout(Pw, ww)
         }))
       },
       stallMs: 2e4
     };
-    class rI {
-      constructor(II) {
-        let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : pI;
-        this.url = II, this.options = JI, this.timing = iI, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = II
+    class Dw {
+      constructor(ww) {
+        let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Fw;
+        this.url = ww, this.options = Pw, this.timing = Uw, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = ww
       }
       ready() {
         if (null === this.fetched) {
-          const II = new AbortController;
-          this.fetchAbort = II, this.fetched = this.fetchWithRetries(II.signal).then((JI => (this.fetchAbort === II && (this.fetchAbort = null), JI)))
+          const ww = new AbortController;
+          this.fetchAbort = ww, this.fetched = this.fetchWithRetries(ww.signal).then((Pw => (this.fetchAbort === ww && (this.fetchAbort = null), Pw)))
         }
         return this.fetched
       }
@@ -3047,67 +3047,67 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(II) {
-        for (let JI = 0;; JI++) {
-          const iI = new URL(this.url);
-          if (JI > 0 && iI.searchParams.set("cache-bust", `${Date.now()}-${JI}`), await this.fetchWhole(iI, II)) return this.scriptUrl = iI, !0;
-          if (JI >= 3 || II.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** JI), II.aborted) return !1
+      async fetchWithRetries(ww) {
+        for (let Pw = 0;; Pw++) {
+          const Uw = new URL(this.url);
+          if (Pw > 0 && Uw.searchParams.set("cache-bust", `${Date.now()}-${Pw}`), await this.fetchWhole(Uw, ww)) return this.scriptUrl = Uw, !0;
+          if (Pw >= 3 || ww.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** Pw), ww.aborted) return !1
         }
       }
-      async fetchWhole(II, JI) {
-        const iI = new AbortController;
-        let pI;
-        const rI = () => {
-            clearTimeout(pI), pI = setTimeout((() => {
-              iI.abort()
+      async fetchWhole(ww, Pw) {
+        const Uw = new AbortController;
+        let Fw;
+        const Dw = () => {
+            clearTimeout(Fw), Fw = setTimeout((() => {
+              Uw.abort()
             }), this.timing.stallMs)
           },
-          mI = () => {
-            iI.abort()
+          uw = () => {
+            Uw.abort()
           };
-        JI.addEventListener("abort", mI, {
+        Pw.addEventListener("abort", uw, {
           once: !0
-        }), rI();
+        }), Dw();
         try {
-          var EI;
-          const JI = await fetch(II, {
-            signal: iI.signal
+          var jw;
+          const Pw = await fetch(ww, {
+            signal: Uw.signal
           });
-          if (!JI.ok) return !1;
-          const pI = null === (EI = JI.body) || void 0 === EI ? void 0 : EI.getReader();
-          if (!pI) return !1;
+          if (!Pw.ok) return !1;
+          const Fw = null === (jw = Pw.body) || void 0 === jw ? void 0 : jw.getReader();
+          if (!Fw) return !1;
           for (;;) {
             const {
-              done: II
-            } = await pI.read();
-            if (II) return !0;
-            rI()
+              done: ww
+            } = await Fw.read();
+            if (ww) return !0;
+            Dw()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(pI), JI.removeEventListener("abort", mI)
+          clearTimeout(Fw), Pw.removeEventListener("abort", uw)
         }
       }
     }
   },
-  41777: (II, JI, iI) => {
-    function pI(II) {
-      let JI = mI[II];
-      const iI = II.split(" ");
-      if (iI.splice(iI.length - 2, 2), iI.length > 0) {
-        const II = iI.join(" "),
-          pI = rI[II];
-        pI && (JI = pI)
+  41286: (ww, Pw, Uw) => {
+    function Fw(ww) {
+      let Pw = uw[ww];
+      const Uw = ww.split(" ");
+      if (Uw.splice(Uw.length - 2, 2), Uw.length > 0) {
+        const ww = Uw.join(" "),
+          Fw = Dw[ww];
+        Fw && (Pw = Fw)
       }
-      return JI
+      return Pw
     }
-    iI.d(JI, {
-      c: () => mI,
-      e: () => pI
+    Uw.d(Pw, {
+      e: () => uw,
+      i: () => Fw
     });
-    const rI = {
+    const Dw = {
         Black: [29, 29, 33],
         Red: [176, 46, 38],
         Green: [94, 124, 22],
@@ -3125,7 +3125,7 @@ export const modules = {
         Orange: [249, 128, 29],
         White: [249, 255, 254]
       },
-      mI = {
+      uw = {
         "Wood Helmet": [163, 120, 69],
         "Wood Chestplate": [163, 120, 69],
         "Wood Leggings": [163, 120, 69],
@@ -3133,11 +3133,11 @@ export const modules = {
         "Wood Gauntlets": [163, 120, 69]
       }
   },
-  43125: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => pI
+  42622: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => Fw
     });
-    const pI = {
+    const Fw = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -3297,20 +3297,20 @@ export const modules = {
       }
     }
   },
-  39107: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => pI,
-      g: () => rI
+  38729: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => Fw,
+      f: () => Dw
     });
-    const pI = "bedwarsQuickBuy",
-      rI = ["damage", "protection", "generator"]
+    const Fw = "bedwarsQuickBuy",
+      Dw = ["damage", "protection", "generator"]
   },
-  7895: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => pI
+  7818: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Fw
     });
-    const pI = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
+    const Fw = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

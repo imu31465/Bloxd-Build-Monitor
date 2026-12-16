@@ -1,684 +1,684 @@
 export const id = 148;
 export const ids = [148];
 export const modules = {
-  39471: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => LI,
-      h: () => XI,
-      j: () => wI,
-      m: () => uI,
-      p: () => kI,
-      t: () => DI
+  39079: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => Zw,
+      d: () => gw,
+      g: () => ow,
+      k: () => Kw,
+      n: () => ew,
+      q: () => Ew
     });
-    var pI = iI(66),
-      rI = iI(1683),
-      mI = iI(12);
-    let EI = !1;
-    const gI = new rI.b;
+    var Fw = Uw(76),
+      Dw = Uw(1637),
+      uw = Uw(18);
+    let jw = !1;
+    const pw = new Dw.e;
 
-    function wI() {
-      const [II, JI] = (0, pI.useState)(EI);
-      return (0, pI.useEffect)((() => (JI(EI), gI.add(JI))), []), II
+    function ow() {
+      const [ww, Pw] = (0, Fw.useState)(jw);
+      return (0, Fw.useEffect)((() => (Pw(jw), pw.add(Pw))), []), ww
     }
-    const MI = 800;
+    const Lw = 800;
 
-    function uI(II) {
-      return qI(II + MI)
+    function Kw(ww) {
+      return nw(ww + Lw)
     }
-    const xI = 600;
+    const tw = 600;
 
-    function kI(II) {
-      return qI(II + xI)
+    function ew(ww) {
+      return nw(ww + tw)
     }
-    let eI = 0,
-      PI = 0;
+    let Qw = 0,
+      hw = 0;
 
-    function DI(II) {
-      (0, pI.useEffect)((() => {
-        if (II) return HI(eI + 1, PI), () => {
-          HI(eI - 1, PI)
+    function Ew(ww) {
+      (0, Fw.useEffect)((() => {
+        if (ww) return Ww(Qw + 1, hw), () => {
+          Ww(Qw - 1, hw)
         }
-      }), [II])
+      }), [ww])
     }
 
-    function LI(II) {
-      (0, pI.useEffect)((() => {
-        if (II) return mI.d.set({
+    function Zw(ww) {
+      (0, Fw.useEffect)((() => {
+        if (ww) return uw.d.set({
           isChatFoldedByPostMatch: !0
         }), () => {
-          mI.d.set({
+          uw.d.set({
             isChatFoldedByPostMatch: !1
           })
         }
-      }), [II])
+      }), [ww])
     }
 
-    function XI(II) {
-      (0, pI.useEffect)((() => {
-        if (II) return HI(eI, PI + 1), () => {
-          HI(eI, PI - 1)
+    function gw(ww) {
+      (0, Fw.useEffect)((() => {
+        if (ww) return Ww(Qw, hw + 1), () => {
+          Ww(Qw, hw - 1)
         }
-      }), [II])
+      }), [ww])
     }
 
-    function HI(II, JI) {
-      eI = II, PI = JI, mI.d.set({
-        isUiHiddenByPostMatch: II > 0
+    function Ww(ww, Pw) {
+      Qw = ww, hw = Pw, uw.d.set({
+        isUiHiddenByPostMatch: ww > 0
       });
-      const iI = II + JI > 0;
-      iI !== EI && (EI = iI, gI.forEach((II => {
-        II(iI)
+      const Uw = ww + Pw > 0;
+      Uw !== jw && (jw = Uw, pw.forEach((ww => {
+        ww(Uw)
       })))
     }
 
-    function qI(II) {
-      const [JI, iI] = (0, pI.useState)(null);
-      return (0, pI.useEffect)((() => {
-        const JI = II - performance.now();
-        if (JI <= 0) return void iI(II);
-        const pI = window.setTimeout((() => {
-          iI(II)
-        }), JI);
+    function nw(ww) {
+      const [Pw, Uw] = (0, Fw.useState)(null);
+      return (0, Fw.useEffect)((() => {
+        const Pw = ww - performance.now();
+        if (Pw <= 0) return void Uw(ww);
+        const Fw = window.setTimeout((() => {
+          Uw(ww)
+        }), Pw);
         return () => {
-          window.clearTimeout(pI)
+          window.clearTimeout(Fw)
         }
-      }), [II]), JI === II || performance.now() >= II
+      }), [ww]), Pw === ww || performance.now() >= ww
     }
   },
-  39444: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => rI
+  39055: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => Dw
     });
-    var pI = iI(39451);
+    var Fw = Uw(39059);
 
-    function rI() {
-      return (0, pI.f)("Leave current game and play recording?")
+    function Dw() {
+      return (0, Fw.d)("Leave current game and play recording?")
     }
   },
-  39464: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => mI,
-      d: () => gI,
-      h: () => EI
+  39070: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => uw,
+      g: () => pw,
+      i: () => jw
     });
-    var pI = iI(1857),
-      rI = iI(12644);
-    const mI = "Failed to load recording";
+    var Fw = Uw(1813),
+      Dw = Uw(12450);
+    const uw = "Failed to load recording";
 
-    function EI(II, JI, iI) {
-      var mI;
-      console.error(JI), pI.NotificationProvider.showAlertPopup({
-        title: II,
-        subtitle: null !== (mI = (0, rI.m)(JI)) && void 0 !== mI ? mI : iI,
+    function jw(ww, Pw, Uw) {
+      var uw;
+      console.error(Pw), Fw.NotificationProvider.showAlertPopup({
+        title: ww,
+        subtitle: null !== (uw = (0, Dw.m)(Pw)) && void 0 !== uw ? uw : Uw,
         confirmText: "OK"
       })
     }
 
-    function gI(II) {
-      EI(mI, II, rI.b.cantOpen.text)
+    function pw(ww) {
+      jw(uw, ww, Dw.d.cantOpen.text)
     }
   },
-  39438: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => kI,
-      i: () => xI,
-      j: () => eI
+  39042: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => ew,
+      h: () => tw,
+      k: () => Qw
     });
-    var pI = iI(66),
-      rI = iI(2679),
-      mI = iI(39440),
-      EI = iI(468);
-    const gI = "Someone";
-    class wI {
-      constructor(II, JI) {
-        this.found = II, this.scope = JI, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = II.me, this.myTeam = null === II.me ? void 0 : II.teams.get(II.me), this.subject = II.ownRecording || "me" === JI ? II.me : null
+    var Fw = Uw(76),
+      Dw = Uw(2629),
+      uw = Uw(39051),
+      jw = Uw(472);
+    const pw = "Someone";
+    class ow {
+      constructor(ww, Pw) {
+        this.found = ww, this.scope = Pw, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = ww.me, this.myTeam = null === ww.me ? void 0 : ww.teams.get(ww.me), this.subject = ww.ownRecording || "me" === Pw ? ww.me : null
       }
-      shows(II) {
+      shows(ww) {
         const {
-          me: JI,
-          myTeam: iI
-        } = this, pI = "me" === this.scope;
-        switch (II.kind) {
+          me: Pw,
+          myTeam: Uw
+        } = this, Fw = "me" === this.scope;
+        switch (ww.kind) {
           case "kill":
-            return !pI || II.killer === JI || II.victim === JI;
+            return !Fw || ww.killer === Pw || ww.victim === Pw;
           case "death":
-            return !pI || II.victim === JI;
+            return !Fw || ww.victim === Pw;
           case "bed":
-            return !pI || II.breaker === JI || II.team === iI;
+            return !Fw || ww.breaker === Pw || ww.team === Uw;
           case "feed":
-            return !pI || II.actor === JI || II.targetId === JI;
+            return !Fw || ww.actor === Pw || ww.targetId === Pw;
           case "armour":
-            return !pI && !this.found.ownRecording || II.player === JI;
+            return !Fw && !this.found.ownRecording || ww.player === Pw;
           case "upgrade":
-            return !pI && !this.found.ownRecording || II.team === iI
+            return !Fw && !this.found.ownRecording || ww.team === Uw
         }
       }
-      marker(II) {
+      marker(ww) {
         const {
-          subject: JI
-        } = this, iI = null === JI ? void 0 : this.myTeam;
-        switch (II.kind) {
+          subject: Pw
+        } = this, Uw = null === Pw ? void 0 : this.myTeam;
+        switch (ww.kind) {
           case "kill": {
-            const iI = II.streak > 0 ? ` \xb7 ${II.streak} kill streak` : "",
-              pI = `${II.finalKill?"Final kill: ":""}${this.name(II.killer)} eliminated ${this.name(II.victim,"you")}${iI}`;
-            if (II.victim === JI) return {
-              Tx: II.Tx,
+            const Uw = ww.streak > 0 ? ` \xb7 ${ww.streak} kill streak` : "",
+              Fw = `${ww.finalKill?"Final kill: ":""}${this.name(ww.killer)} eliminated ${this.name(ww.victim,"you")}${Uw}`;
+            if (ww.victim === Pw) return {
+              yt: ww.yt,
               icon: "skull",
               tone: "bad",
-              label: pI
+              label: Fw
             };
-            const rI = II.finalKill ? "star" : II.streak > 0 ? "fire" : "swords";
+            const Dw = ww.finalKill ? "star" : ww.streak > 0 ? "fire" : "swords";
             return {
-              Tx: II.Tx,
-              icon: rI,
-              tone: II.killer === JI ? "good" : "neutral",
-              label: pI
+              yt: ww.yt,
+              icon: Dw,
+              tone: ww.killer === Pw ? "good" : "neutral",
+              label: Fw
             }
           }
           case "death":
             return {
-              Tx: II.Tx, icon: "skull", tone: II.victim === JI ? "bad" : "neutral", label: `${this.name(II.victim)} died`
+              yt: ww.yt, icon: "skull", tone: ww.victim === Pw ? "bad" : "neutral", label: `${this.name(ww.victim)} died`
             };
           case "bed": {
-            var pI;
-            const rI = null === II.breaker ? null !== (pI = II.breakerName) && void 0 !== pI ? pI : "Something" : this.name(II.breaker),
-              mI = II.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,EI.K)(II.team)} bed`,
-              gI = II.team === iI ? "bad" : II.breaker === JI && null !== JI ? "good" : "neutral";
+            var Fw;
+            const Dw = null === ww.breaker ? null !== (Fw = ww.breakerName) && void 0 !== Fw ? Fw : "Something" : this.name(ww.breaker),
+              uw = ww.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,jw.G)(ww.team)} bed`,
+              pw = ww.team === Uw ? "bad" : ww.breaker === Pw && null !== Pw ? "good" : "neutral";
             return {
-              Tx: II.Tx,
+              yt: ww.yt,
               icon: "hammer",
-              tone: gI,
-              label: `${rI} broke ${mI}`
+              tone: pw,
+              label: `${Dw} broke ${uw}`
             }
           }
           case "feed": {
-            const JI = null === II.targetId ? II.targetName : this.name(II.targetId, "you"),
-              iI = null === JI ? "" : ` \u2192 ${JI}`,
-              pI = "" === II.withItem ? "" : ` (${II.withItem})`;
+            const Pw = null === ww.targetId ? ww.targetName : this.name(ww.targetId, "you"),
+              Uw = null === Pw ? "" : ` \u2192 ${Pw}`,
+              Fw = "" === ww.withItem ? "" : ` (${ww.withItem})`;
             return {
-              Tx: II.Tx,
+              yt: ww.yt,
               icon: "flag",
               tone: "neutral",
-              label: `${this.name(II.actor)}${iI}${pI}`
+              label: `${this.name(ww.actor)}${Uw}${Fw}`
             }
           }
           case "armour":
             return {
-              Tx: II.Tx, icon: "shield", tone: II.player === JI ? "good" : "neutral", label: `${this.name(II.player)} got ${II.material} armour`
+              yt: ww.yt, icon: "shield", tone: ww.player === Pw ? "good" : "neutral", label: `${this.name(ww.player)} got ${ww.material} armour`
             };
           case "upgrade": {
-            const JI = II.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,EI.K)(II.team)} team`;
+            const Pw = ww.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,jw.G)(ww.team)} team`;
             return {
-              Tx: II.Tx,
+              yt: ww.yt,
               icon: "angles-up",
-              tone: II.team === iI ? "good" : "neutral",
-              label: `${JI} upgraded armour to ${II.tier}`
+              tone: ww.team === Uw ? "good" : "neutral",
+              label: `${Pw} upgraded armour to ${ww.tier}`
             }
           }
         }
       }
-      name(II) {
-        let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
-        return II === this.me && this.found.ownRecording ? JI : this.found.names.get(II) || gI
+      name(ww) {
+        let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
+        return ww === this.me && this.found.ownRecording ? Pw : this.found.names.get(ww) || pw
       }
     }
-    var MI = iI(1683);
-    const uI = new class {
-      constructor(II, JI, iI) {
-        this.scan = II, this.replayId = JI, this.playbackMark = iI, this.listeners = new MI.b, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
+    var Lw = Uw(1637);
+    const Kw = new class {
+      constructor(ww, Pw, Uw) {
+        this.scan = ww, this.replayId = Pw, this.playbackMark = Uw, this.listeners = new Lw.e, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
       }
-      async open(II, JI) {
-        var iI, pI;
-        const rI = ++this.opens;
-        this.opening.add(rI), this.crop = null;
-        const mI = this.startScan(II, rI);
+      async open(ww, Pw) {
+        var Uw, Fw;
+        const Dw = ++this.opens;
+        this.opening.add(Dw), this.crop = null;
+        const uw = this.startScan(ww, Dw);
         try {
-          await JI()
-        } catch (MI) {
-          var EI;
-          throw this.opening.delete(rI), null === (EI = this.scanning.get(rI)) || void 0 === EI || EI.abort(), this.showSettled(), MI
+          await Pw()
+        } catch (Lw) {
+          var jw;
+          throw this.opening.delete(Dw), null === (jw = this.scanning.get(Dw)) || void 0 === jw || jw.abort(), this.showSettled(), Lw
         }
-        this.opening.delete(rI);
-        const gI = this.replayId(),
-          wI = this.playbackMark();
-        null !== gI && rI > (null !== (iI = null === (pI = this.settled) || void 0 === pI ? void 0 : pI.open) && void 0 !== iI ? iI : this.shownOpen) && (this.settled = {
-          open: rI,
-          replayId: gI,
-          scan: mI,
-          openedMark: wI
+        this.opening.delete(Dw);
+        const pw = this.replayId(),
+          ow = this.playbackMark();
+        null !== pw && Dw > (null !== (Uw = null === (Fw = this.settled) || void 0 === Fw ? void 0 : Fw.open) && void 0 !== Uw ? Uw : this.shownOpen) && (this.settled = {
+          open: Dw,
+          replayId: pw,
+          scan: uw,
+          openedMark: ow
         }), this.showSettled()
       }
-      noteCrop(II, JI, iI) {
-        var pI;
-        const rI = (null === (pI = this.shown) || void 0 === pI ? void 0 : pI.replayId) === II ? this.shown : null;
-        this.crop = rI && {
-          fromId: II,
-          scan: rI.scan,
-          crops: [...rI.crops, {
-            start: JI,
-            end: iI
+      noteCrop(ww, Pw, Uw) {
+        var Fw;
+        const Dw = (null === (Fw = this.shown) || void 0 === Fw ? void 0 : Fw.replayId) === ww ? this.shown : null;
+        this.crop = Dw && {
+          fromId: ww,
+          scan: Dw.scan,
+          crops: [...Dw.crops, {
+            start: Pw,
+            end: Uw
           }]
         }, this.noteReplayId(this.replayId())
       }
-      noteReplayId(II) {
+      noteReplayId(ww) {
         const {
-          crop: JI
+          crop: Pw
         } = this;
-        null !== JI && null !== II && II !== JI.fromId && (this.crop = null, this.show(II, JI.scan, JI.crops, null))
+        null !== Pw && null !== ww && ww !== Pw.fromId && (this.crop = null, this.show(ww, Pw.scan, Pw.crops, null))
       }
-      momentsFor(II) {
-        return null !== this.shown && this.shown.replayId === II ? this.shown.moments : null
+      momentsFor(ww) {
+        return null !== this.shown && this.shown.replayId === ww ? this.shown.moments : null
       }
-      scopeFor(II) {
-        return null !== this.shown && this.shown.replayId === II ? this.shown.scan.scope : null
+      scopeFor(ww) {
+        return null !== this.shown && this.shown.replayId === ww ? this.shown.scan.scope : null
       }
-      openedMarkFor(II) {
-        return null !== this.shown && this.shown.replayId === II ? this.shown.openedMark : null
+      openedMarkFor(ww) {
+        return null !== this.shown && this.shown.replayId === ww ? this.shown.openedMark : null
       }
-      chooseScope(II, JI) {
-        var iI;
-        (null === (iI = this.shown) || void 0 === iI ? void 0 : iI.replayId) === II && (this.shown.scan.scope = JI, this.changed())
+      chooseScope(ww, Pw) {
+        var Uw;
+        (null === (Uw = this.shown) || void 0 === Uw ? void 0 : Uw.replayId) === ww && (this.shown.scan.scope = Pw, this.changed())
       }
-      subscribe(II) {
-        return this.listeners.add(II)
+      subscribe(ww) {
+        return this.listeners.add(ww)
       }
-      startScan(II, JI) {
-        const iI = {
+      startScan(ww, Pw) {
+        const Uw = {
             found: null,
             scope: null
           },
-          pI = new AbortController;
-        return this.scanning.set(JI, pI), this.scan(II, pI.signal).then((II => {
-          var JI;
-          iI.found = II, (null === (JI = this.shown) || void 0 === JI ? void 0 : JI.scan) === iI && this.show(this.shown.replayId, iI, this.shown.crops, this.shown.openedMark)
-        }), (II => {
-          console.error(II)
+          Fw = new AbortController;
+        return this.scanning.set(Pw, Fw), this.scan(ww, Fw.signal).then((ww => {
+          var Pw;
+          Uw.found = ww, (null === (Pw = this.shown) || void 0 === Pw ? void 0 : Pw.scan) === Uw && this.show(this.shown.replayId, Uw, this.shown.crops, this.shown.openedMark)
+        }), (ww => {
+          console.error(ww)
         })).finally((() => {
-          this.scanning.delete(JI)
-        })), iI
+          this.scanning.delete(Pw)
+        })), Uw
       }
       showSettled() {
         const {
-          settled: II
+          settled: ww
         } = this;
-        if (null !== II && ![...this.opening].some((JI => JI > II.open)) && (this.settled = null, this.replayId() === II.replayId)) {
-          for (const [JI, iI] of this.scanning) JI < II.open && iI.abort();
-          this.shownOpen = II.open, this.show(II.replayId, II.scan, [], II.openedMark)
+        if (null !== ww && ![...this.opening].some((Pw => Pw > ww.open)) && (this.settled = null, this.replayId() === ww.replayId)) {
+          for (const [Pw, Uw] of this.scanning) Pw < ww.open && Uw.abort();
+          this.shownOpen = ww.open, this.show(ww.replayId, ww.scan, [], ww.openedMark)
         }
       }
-      show(II, JI, iI, pI) {
-        const rI = JI.found && iI.reduce(((II, JI) => function(II, JI, iI) {
-          const pI = II.moments.filter((II => II.Tx >= JI && II.Tx <= iI)).map((II => ({
-            ...II,
-            Tx: II.Tx - JI
+      show(ww, Pw, Uw, Fw) {
+        const Dw = Pw.found && Uw.reduce(((ww, Pw) => function(ww, Pw, Uw) {
+          const Fw = ww.moments.filter((ww => ww.yt >= Pw && ww.yt <= Uw)).map((ww => ({
+            ...ww,
+            yt: ww.yt - Pw
           })));
           return {
-            ...II,
-            moments: pI
+            ...ww,
+            moments: Fw
           }
-        }(II, JI.start, JI.end)), JI.found);
+        }(ww, Pw.start, Pw.end)), Pw.found);
         this.shown = {
-          replayId: II,
-          scan: JI,
-          crops: iI,
-          moments: rI,
-          openedMark: pI
+          replayId: ww,
+          scan: Pw,
+          crops: Uw,
+          moments: Dw,
+          openedMark: Fw
         }, this.changed()
       }
       changed() {
-        this.listeners.forEach((II => {
-          II()
+        this.listeners.forEach((ww => {
+          ww()
         }))
       }
-    }((async function(II, JI) {
-      var pI;
-      if (II.byteLength > (null !== (pI = (0, mI.e)().maxBytes) && void 0 !== pI ? pI : 1 / 0)) return null;
-      const rI = II.slice(),
-        EI = await iI.e(307).then((() => iI(46250)));
-      if (JI.aborted) return null;
-      const gI = new EI.default;
-      return new Promise(((II, iI) => {
-        JI.addEventListener("abort", (() => {
-          gI.terminate(), II(null)
-        })), gI.onmessage = JI => {
-          gI.terminate(), II(JI.data)
-        }, gI.onerror = II => {
-          gI.terminate(), iI(new Error(`Reading the replay's moments failed: ${II.message}`))
-        }, gI.postMessage(rI, [rI.buffer])
+    }((async function(ww, Pw) {
+      var Fw;
+      if (ww.byteLength > (null !== (Fw = (0, uw.b)().maxBytes) && void 0 !== Fw ? Fw : 1 / 0)) return null;
+      const Dw = ww.slice(),
+        jw = await Uw.e(307).then((() => Uw(45689)));
+      if (Pw.aborted) return null;
+      const pw = new jw.default;
+      return new Promise(((ww, Uw) => {
+        Pw.addEventListener("abort", (() => {
+          pw.terminate(), ww(null)
+        })), pw.onmessage = Pw => {
+          pw.terminate(), ww(Pw.data)
+        }, pw.onerror = ww => {
+          pw.terminate(), Uw(new Error(`Reading the replay's moments failed: ${ww.message}`))
+        }, pw.postMessage(Dw, [Dw.buffer])
       }))
     }), (() => {
-      var II, JI;
-      return null !== (II = null === (JI = rI.gameBridge.latest("replay")) || void 0 === JI ? void 0 : JI.id) && void 0 !== II ? II : null
+      var ww, Pw;
+      return null !== (ww = null === (Pw = Dw.gameBridge.latest("replay")) || void 0 === Pw ? void 0 : Pw.id) && void 0 !== ww ? ww : null
     }), (() => {
-      var II, JI;
-      return null !== (II = null === (JI = rI.gameBridge.latest("replayEdits")) || void 0 === JI ? void 0 : JI.playbackMark) && void 0 !== II ? II : null
+      var ww, Pw;
+      return null !== (ww = null === (Pw = Dw.gameBridge.latest("replayEdits")) || void 0 === Pw ? void 0 : Pw.playbackMark) && void 0 !== ww ? ww : null
     }));
 
-    function xI(II, JI) {
-      return uI.open(II, (() => (0, mI.e)().open(II, JI)))
+    function tw(ww, Pw) {
+      return Kw.open(ww, (() => (0, uw.b)().open(ww, Pw)))
     }
 
-    function kI(II, JI, iI) {
-      uI.noteCrop(II, JI, iI)
+    function ew(ww, Pw, Uw) {
+      Kw.noteCrop(ww, Pw, Uw)
     }
 
-    function eI(II) {
-      const [, JI] = (0, pI.useReducer)((II => II + 1), 0);
-      (0, pI.useEffect)((() => (JI(), uI.subscribe(JI))), []), (0, pI.useEffect)((() => {
-        uI.noteReplayId(II)
-      }), [II]);
-      const iI = uI.momentsFor(II),
-        rI = uI.openedMarkFor(II),
-        mI = uI.scopeFor(II),
-        EI = null === iI || null === iI.me ? "all" : null !== mI && void 0 !== mI ? mI : iI.ownRecording ? "me" : "all",
-        MI = (0, pI.useMemo)((() => null === iI ? [] : function(II, JI) {
-          const iI = new wI(II, null === II.me ? "all" : JI);
-          return II.moments.filter((II => iI.shows(II))).map((II => iI.marker(II)))
-        }(iI, EI)), [iI, EI]),
-        xI = (0, pI.useCallback)((JI => {
-          null !== II && uI.chooseScope(II, JI)
-        }), [II]);
-      return (0, pI.useMemo)((() => {
-        if (null === iI || 0 === iI.moments.length) return null;
-        const II = null === iI.me ? null : iI.ownRecording ? "Me" : iI.names.get(iI.me) || gI,
-          JI = iI.ownRecording ? null : rI;
+    function Qw(ww) {
+      const [, Pw] = (0, Fw.useReducer)((ww => ww + 1), 0);
+      (0, Fw.useEffect)((() => (Pw(), Kw.subscribe(Pw))), []), (0, Fw.useEffect)((() => {
+        Kw.noteReplayId(ww)
+      }), [ww]);
+      const Uw = Kw.momentsFor(ww),
+        Dw = Kw.openedMarkFor(ww),
+        uw = Kw.scopeFor(ww),
+        jw = null === Uw || null === Uw.me ? "all" : null !== uw && void 0 !== uw ? uw : Uw.ownRecording ? "me" : "all",
+        Lw = (0, Fw.useMemo)((() => null === Uw ? [] : function(ww, Pw) {
+          const Uw = new ow(ww, null === ww.me ? "all" : Pw);
+          return ww.moments.filter((ww => Uw.shows(ww))).map((ww => Uw.marker(ww)))
+        }(Uw, jw)), [Uw, jw]),
+        tw = (0, Fw.useCallback)((Pw => {
+          null !== ww && Kw.chooseScope(ww, Pw)
+        }), [ww]);
+      return (0, Fw.useMemo)((() => {
+        if (null === Uw || 0 === Uw.moments.length) return null;
+        const ww = null === Uw.me ? null : Uw.ownRecording ? "Me" : Uw.names.get(Uw.me) || pw,
+          Pw = Uw.ownRecording ? null : Dw;
         return {
-          markers: MI,
-          followed: II,
-          scope: EI,
-          onScopeChange: xI,
-          gameMark: JI
+          markers: Lw,
+          followed: ww,
+          scope: jw,
+          onScopeChange: tw,
+          gameMark: Pw
         }
-      }), [iI, MI, xI, rI, EI])
+      }), [Uw, Lw, tw, Dw, jw])
     }
   },
-  39422: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => mI
+  39027: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => uw
     });
-    var pI = iI(2734),
-      rI = iI(6684);
+    var Fw = Uw(2683),
+      Dw = Uw(6568);
 
-    function mI() {
-      const II = (0, rI.l)(),
-        JI = (0, pI.l)("replay", (II => null !== II));
-      return II || JI
+    function uw() {
+      const ww = (0, Dw.h)(),
+        Pw = (0, Fw.h)("replay", (ww => null !== ww));
+      return ww || Pw
     }
   },
-  39431: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => PI,
-      h: () => DI,
-      i: () => LI
+  39034: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => hw,
+      e: () => Ew,
+      f: () => Zw
     });
-    var pI = iI(2679),
-      rI = iI(2706),
-      mI = iI(12637),
-      EI = iI(12644),
-      gI = iI(6684),
-      wI = iI(39438),
-      MI = iI(39444),
-      uI = iI(39455),
-      xI = iI(2228);
-    let kI = !1;
-    const eI = new Set;
+    var Fw = Uw(2629),
+      Dw = Uw(2654),
+      uw = Uw(12444),
+      jw = Uw(12450),
+      pw = Uw(6568),
+      ow = Uw(39042),
+      Lw = Uw(39055),
+      Kw = Uw(39064),
+      tw = Uw(2162);
+    let ew = !1;
+    const Qw = new Set;
 
-    function PI(II) {
-      return eI.has(II)
+    function hw(ww) {
+      return Qw.has(ww)
     }
-    async function DI(II) {
-      await qI(await (0, mI.e)(II))
+    async function Ew(ww) {
+      await nw(await (0, uw.c)(ww))
     }
-    async function LI(II, JI) {
-      if (!kI && XI(II)) {
-        kI = !0;
+    async function Zw(ww, Pw) {
+      if (!ew && gw(ww)) {
+        ew = !0;
         try {
-          if (!await (0, MI.d)() || !XI(II)) return;
-          const pI = await (0, mI.e)(II).catch((JI => {
-            var iI;
-            JI instanceof Error && JI.message === EI.b.matchNotKept.text && (eI.add(II), (null === (iI = rI.d.values.matchReplay) || void 0 === iI ? void 0 : iI.key) === II && rI.d.apply({
+          if (!await (0, Lw.c)() || !gw(ww)) return;
+          const Fw = await (0, uw.c)(ww).catch((Pw => {
+            var Uw;
+            Pw instanceof Error && Pw.message === jw.d.matchNotKept.text && (Qw.add(ww), (null === (Uw = Dw.b.values.matchReplay) || void 0 === Uw ? void 0 : Uw.key) === ww && Dw.b.apply({
               matchReplay: null
             }));
-            throw JI
+            throw Pw
           }));
-          if (!XI(II)) return;
-          (0, xI.e)();
+          if (!gw(ww)) return;
+          (0, tw.i)();
           const {
-            pathname: gI,
-            search: wI
+            pathname: pw,
+            search: ow
           } = window.location;
-          gI.startsWith("/play/") && (0, uI.g)(gI + wI);
+          pw.startsWith("/play/") && (0, Kw.g)(pw + ow);
           try {
-            await qI({
-              bytes: pI.bytes,
+            await nw({
+              bytes: Fw.bytes,
               source: {
-                ...pI.source,
-                followEntityId: JI
+                ...Fw.source,
+                followEntityId: Pw
               }
             })
-          } catch (iI) {
-            throw HI() && (0, uI.g)("/"), iI
+          } catch (Uw) {
+            throw Ww() && (0, Kw.g)("/"), Uw
           }
         } finally {
-          kI = !1
+          ew = !1
         }
       }
     }
 
-    function XI(II) {
-      var JI;
-      return (null === (JI = rI.d.values.matchReplay) || void 0 === JI ? void 0 : JI.key) === II && HI() && !(0, gI.g)()
+    function gw(ww) {
+      var Pw;
+      return (null === (Pw = Dw.b.values.matchReplay) || void 0 === Pw ? void 0 : Pw.key) === ww && Ww() && !(0, pw.e)()
     }
 
-    function HI() {
+    function Ww() {
       const {
-        websocketUrl: II,
-        replay: JI
-      } = pI.gameBridge.latest("connectedGame");
-      return null !== II && !JI
+        websocketUrl: ww,
+        replay: Pw
+      } = Fw.gameBridge.latest("connectedGame");
+      return null !== ww && !Pw
     }
-    async function qI(II) {
-      (0, gI.k)(!0), await (0, wI.i)(II.bytes, II.source), pI.gameBridge.send("setReplayPlaying", !0)
+    async function nw(ww) {
+      (0, pw.g)(!0), await (0, ow.h)(ww.bytes, ww.source), Fw.gameBridge.send("setReplayPlaying", !0)
     }
   },
-  7969: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => kI
+  7903: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => ew
     });
-    var pI = iI(1427),
-      rI = iI.n(pI),
-      mI = iI(1908),
-      EI = iI(2021),
-      gI = iI(5288),
-      wI = iI(870),
-      MI = iI(5222),
-      uI = iI(6590),
-      xI = iI(1453);
+    var Fw = Uw(1390),
+      Dw = Uw.n(Fw),
+      uw = Uw(1853),
+      jw = Uw(1951),
+      pw = Uw(5190),
+      ow = Uw(868),
+      Lw = Uw(5130),
+      Kw = Uw(6469),
+      tw = Uw(1428);
 
-    function kI(II) {
+    function ew(ww) {
       let {
-        game: JI
-      } = II;
-      const iI = (0, wI.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        pI = (0, MI.e)(JI, iI),
-        kI = (0, gI.c)(pI),
-        eI = void 0 !== kI.blurhash;
-      return (0, xI.jsxs)("div", {
+        game: Pw
+      } = ww;
+      const Uw = (0, ow.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        Fw = (0, Lw.h)(Pw, Uw),
+        ew = (0, pw.h)(Fw),
+        Qw = void 0 !== ew.blurhash;
+      return (0, tw.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [kI.isLoading && !eI && (0, xI.jsx)(EI.d, {
+        children: [ew.isLoading && !Qw && (0, tw.jsx)(jw.d, {
           loaderType: "Secondary"
-        }), !kI.failed && (null !== kI.src || eI) && (0, xI.jsx)("div", {
-          className: rI()("SchematicImage", uI.g, {
-            SchematicImageFadeIn: kI.fadeIn && !eI
+        }), !ew.failed && (null !== ew.src || Qw) && (0, tw.jsx)("div", {
+          className: Dw()("SchematicImage", Kw.g, {
+            SchematicImageFadeIn: ew.fadeIn && !Qw
           }),
-          style: (0, uI.e)(kI),
-          children: (0, xI.jsx)(uI.d, {
-            image: kI
+          style: (0, Kw.f)(ew),
+          children: (0, tw.jsx)(Kw.e, {
+            image: ew
           })
-        }), kI.failed && (0, xI.jsx)("div", {
+        }), ew.failed && (0, tw.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, xI.jsx)(mI.d, {
+          children: (0, tw.jsx)(uw.b, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  39038: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => mI
+  38667: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => uw
     });
-    var pI = iI(7082),
-      rI = iI(7064);
+    var Fw = Uw(6987),
+      Dw = Uw(6968);
 
-    function mI(II) {
+    function uw(ww) {
       let {
-        children: JI,
-        showing: iI,
-        globallyUniqueKey: mI,
-        alwaysMountChildren: EI = !1,
-        doGameplayStartStopOnShow: gI = !0,
-        keepsMovement: wI = !1
-      } = II;
-      return (0, rI.e)(!0, iI, mI, wI), (0, pI.b)(gI, iI), iI || EI ? JI : null
+        children: Pw,
+        showing: Uw,
+        globallyUniqueKey: uw,
+        alwaysMountChildren: jw = !1,
+        doGameplayStartStopOnShow: pw = !0,
+        keepsMovement: ow = !1
+      } = ww;
+      return (0, Dw.d)(!0, Uw, uw, ow), (0, Fw.e)(pw, Uw), Uw || jw ? Pw : null
     }
   },
-  12637: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => DI,
-      g: () => PI,
-      j: () => eI,
-      n: () => kI
+  12444: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => Ew,
+      e: () => hw,
+      g: () => Qw,
+      k: () => ew
     });
-    const pI = {
+    const Fw = {
       reason: "matchNotKept"
     };
-    const rI = "replays/m/",
-      mI = "A-Za-z0-9_",
-      EI = new RegExp(`^${rI.replace(/\//g,"\\/")}\\d{8}\\/[${mI}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
-    var gI = iI(765),
-      wI = iI(2066),
-      MI = iI(121),
-      uI = iI(1488),
-      xI = iI(12644);
+    const Dw = "replays/m/",
+      uw = "A-Za-z0-9_",
+      jw = new RegExp(`^${Dw.replace(/\//g,"\\/")}\\d{8}\\/[${uw}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    var pw = Uw(776),
+      ow = Uw(1998),
+      Lw = Uw(142),
+      Kw = Uw(1462),
+      tw = Uw(12450);
 
-    function kI() {
-      const II = MI.currentUrl.getSearchParam(MI.MATCH_REPLAY_PARAM);
-      return null === II ? null : (MI.currentUrl.removeSearchParam(MI.MATCH_REPLAY_PARAM), function(II) {
-        return "string" === typeof II && EI.test(II)
-      }(II) ? II : null)
+    function ew() {
+      const ww = Lw.currentUrl.getSearchParam(Lw.MATCH_REPLAY_PARAM);
+      return null === ww ? null : (Lw.currentUrl.removeSearchParam(Lw.MATCH_REPLAY_PARAM), function(ww) {
+        return "string" === typeof ww && jw.test(ww)
+      }(ww) ? ww : null)
     }
 
-    function eI() {
-      return MI.currentUrl.getSearchParam(MI.MATCH_REPLAY_PARAM)
+    function Qw() {
+      return Lw.currentUrl.getSearchParam(Lw.MATCH_REPLAY_PARAM)
     }
 
-    function PI(II) {
-      let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eI();
-      if (null === JI) return II;
-      const iI = new URL(II, window.location.origin);
-      return iI.searchParams.set(MI.MATCH_REPLAY_PARAM, JI), iI.pathname + iI.search + iI.hash
+    function hw(ww) {
+      let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Qw();
+      if (null === Pw) return ww;
+      const Uw = new URL(ww, window.location.origin);
+      return Uw.searchParams.set(Lw.MATCH_REPLAY_PARAM, Pw), Uw.pathname + Uw.search + Uw.hash
     }
-    async function DI(II) {
-      (0, xI.i)(xI.b.matchDownloading);
+    async function Ew(ww) {
+      (0, tw.j)(tw.d.matchDownloading);
       try {
         return {
-          bytes: await wI.e.getMatchReplay(await uI.userContextManager.getCurrentUserContext(), II),
+          bytes: await ow.e.getMatchReplay(await Kw.userContextManager.getCurrentUserContext(), ww),
           source: {
-            fileName: II.slice(II.lastIndexOf("/") + 1)
+            fileName: ww.slice(ww.lastIndexOf("/") + 1)
           }
         }
-      } catch (iI) {
-        const II = iI instanceof gI.b && 435 === iI.httpCode && ("object" === typeof(JI = iI.responseBody) && null !== JI && JI.reason === pI.reason) ? xI.b.matchNotKept : xI.b.matchDownloadFailed;
-        throw new Error(II.text, {
-          cause: iI
+      } catch (Uw) {
+        const ww = Uw instanceof pw.d && 435 === Uw.httpCode && ("object" === typeof(Pw = Uw.responseBody) && null !== Pw && Pw.reason === Fw.reason) ? tw.d.matchNotKept : tw.d.matchDownloadFailed;
+        throw new Error(ww.text, {
+          cause: Uw
         })
       } finally {
-        (0, xI.f)(xI.b.matchDownloading)
+        (0, tw.g)(tw.d.matchDownloading)
       }
-      var JI
+      var Pw
     }
   },
-  12451: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => wI
+  12235: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => ow
     });
-    var pI = iI(12),
-      rI = iI(3044),
-      mI = iI(1857),
-      EI = iI(1928),
-      gI = iI(6744);
-    const wI = async () => {
-      if ((0, EI.l)()) {
-        if (!0 !== await mI.NotificationProvider.showPromptPopup({
+    var Fw = Uw(18),
+      Dw = Uw(3018),
+      uw = Uw(1813),
+      jw = Uw(1869),
+      pw = Uw(6648);
+    const ow = async () => {
+      if ((0, jw.j)()) {
+        if (!0 !== await uw.NotificationProvider.showPromptPopup({
             title: "controller:menusLeaveGameTitle",
             confirmText: "controller:menusLeaveGameLeave",
             cancelText: "controller:menusLeaveGameStay",
             destructive: !0
-          }).getResult() || "inGame" !== pI.d.get("gameState")) return
+          }).getResult() || "inGame" !== Fw.d.get("gameState")) return
       }
-      const II = await (0, gI.c)();
-      "stay" !== II && "inGame" === pI.d.get("gameState") && ("save" === II && (0, gI.i)(), (0, rI.e)())
+      const ww = await (0, pw.d)();
+      "stay" !== ww && "inGame" === Fw.d.get("gameState") && ("save" === ww && (0, pw.h)(), (0, Dw.g)())
     }
   },
-  39455: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => gI,
-      d: () => mI,
-      g: () => rI
+  39064: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => pw,
+      e: () => uw,
+      g: () => Dw
     });
-    let pI = "/";
+    let Fw = "/";
 
-    function rI(II) {
-      pI = II
+    function Dw(ww) {
+      Fw = ww
     }
 
-    function mI() {
-      return pI
+    function uw() {
+      return Fw
     }
-    let EI = !1;
-    async function gI(II, JI) {
-      if (!EI) {
-        EI = !0;
+    let jw = !1;
+    async function pw(ww, Pw) {
+      if (!jw) {
+        jw = !0;
         try {
           const [{
-            reloadBloxd: pI
+            reloadBloxd: Fw
           }, {
-            NotificationProvider: rI
-          }] = await Promise.all([Promise.resolve().then((() => iI(2421))), Promise.resolve().then((() => iI(1857)))]);
-          if (!II || !0 === await rI.showPromptPopup({
+            NotificationProvider: Dw
+          }] = await Promise.all([Promise.resolve().then((() => Uw(2360))), Promise.resolve().then((() => Uw(1813)))]);
+          if (!ww || !0 === await Dw.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               destructive: !0,
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void pI(JI)
-        } catch (pI) {
-          console.error("Leaving the replay failed", pI)
+            }).getResult()) return void Fw(Pw)
+        } catch (Fw) {
+          console.error("Leaving the replay failed", Fw)
         }
-        EI = !1
+        jw = !1
       }
     }
   },
-  39451: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => mI,
-      f: () => EI
+  39059: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => uw,
+      d: () => jw
     });
-    var pI = iI(2679),
-      rI = iI(1857);
-    async function mI(II) {
-      return !0 === await rI.NotificationProvider.showPromptPopup({
-        title: II,
+    var Fw = Uw(2629),
+      Dw = Uw(1813);
+    async function uw(ww) {
+      return !0 === await Dw.NotificationProvider.showPromptPopup({
+        title: ww,
         confirmText: "general:yes",
         cancelText: "general:no"
       }).getResult()
     }
-    async function EI(II) {
-      return null === pI.gameBridge.latest("connectedGame").websocketUrl || mI(II)
+    async function jw(ww) {
+      return null === Fw.gameBridge.latest("connectedGame").websocketUrl || uw(ww)
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

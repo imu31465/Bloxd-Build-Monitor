@@ -1,427 +1,427 @@
 export const id = 277;
 export const ids = [277];
 export const modules = {
-  38473: (II, JI, iI) => {
-    iI.d(JI, {
-      encode: () => jI
+  38142: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      encode: () => iw
     });
-    var pI = (II => (II[II.Border = -1] = "Border", II[II.Data = 0] = "Data", II[II.Function = 1] = "Function", II[II.Position = 2] = "Position", II[II.Timing = 3] = "Timing", II[II.Alignment = 4] = "Alignment", II))(pI || {});
-    const rI = [1, 0],
-      mI = [2, 3],
-      EI = [3, 2],
-      gI = {
+    var Fw = (ww => (ww[ww.Border = -1] = "Border", ww[ww.Data = 0] = "Data", ww[ww.Function = 1] = "Function", ww[ww.Position = 2] = "Position", ww[ww.Timing = 3] = "Timing", ww[ww.Alignment = 4] = "Alignment", ww))(Fw || {});
+    const Dw = [1, 0],
+      uw = [2, 3],
+      jw = [3, 2],
+      pw = {
         L: [0, 1],
-        M: rI,
-        Q: mI,
-        H: EI
+        M: Dw,
+        Q: uw,
+        H: jw
       },
-      wI = /^\d*$/,
-      MI = /^[A-Z0-9 $%*+./:-]*$/,
-      uI = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
-      xI = 1,
-      kI = 40,
-      eI = [
+      ow = /^\d*$/,
+      Lw = /^[A-Z0-9 $%*+./:-]*$/,
+      Kw = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
+      tw = 1,
+      ew = 40,
+      Qw = [
         [-1, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28, 28, 28, 30, 30, 26, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
         [-1, 10, 16, 26, 18, 24, 16, 18, 22, 22, 26, 30, 22, 22, 24, 24, 28, 28, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28],
         [-1, 13, 22, 18, 26, 18, 24, 18, 22, 20, 24, 28, 26, 24, 20, 30, 24, 28, 28, 26, 30, 28, 30, 30, 30, 30, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
         [-1, 17, 28, 22, 16, 22, 28, 26, 26, 24, 28, 24, 28, 22, 24, 24, 30, 28, 28, 26, 28, 30, 24, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]
       ],
-      PI = [
+      hw = [
         [-1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8, 8, 9, 9, 10, 12, 12, 12, 13, 14, 15, 16, 17, 18, 19, 19, 20, 21, 22, 24, 25],
         [-1, 1, 1, 1, 2, 2, 4, 4, 4, 5, 5, 5, 8, 9, 9, 10, 10, 11, 13, 14, 16, 17, 17, 18, 20, 21, 23, 25, 26, 28, 29, 31, 33, 35, 37, 38, 40, 43, 45, 47, 49],
         [-1, 1, 1, 2, 2, 4, 4, 6, 6, 8, 8, 8, 10, 12, 16, 12, 17, 16, 18, 21, 20, 23, 23, 25, 27, 29, 34, 34, 35, 38, 40, 43, 45, 48, 51, 53, 56, 59, 62, 65, 68],
         [-1, 1, 1, 2, 4, 4, 4, 5, 6, 8, 8, 11, 11, 16, 16, 18, 16, 19, 21, 25, 25, 25, 34, 30, 32, 35, 37, 40, 42, 45, 48, 51, 54, 57, 60, 63, 66, 70, 74, 77, 81]
       ];
-    class DI {
-      constructor(II, JI, iI, pI) {
-        if (this.version = II, this.ecc = JI, II < xI || II > kI) throw new RangeError("Version value out of range");
-        if (pI < -1 || pI > 7) throw new RangeError("Mask value out of range");
-        this.size = 4 * II + 17;
-        const rI = Array.from({
+    class Ew {
+      constructor(ww, Pw, Uw, Fw) {
+        if (this.version = ww, this.ecc = Pw, ww < tw || ww > ew) throw new RangeError("Version value out of range");
+        if (Fw < -1 || Fw > 7) throw new RangeError("Mask value out of range");
+        this.size = 4 * ww + 17;
+        const Dw = Array.from({
           length: this.size
         }).fill(!1);
-        for (let EI = 0; EI < this.size; EI++) this.modules.push(rI.slice()), this.types.push(rI.map((() => 0)));
+        for (let jw = 0; jw < this.size; jw++) this.modules.push(Dw.slice()), this.types.push(Dw.map((() => 0)));
         this.drawFunctionPatterns();
-        const mI = this.addEccAndInterleave(iI);
-        if (this.drawCodewords(mI), -1 === pI) {
-          let II = 1e9;
-          for (let JI = 0; JI < 8; JI++) {
-            this.applyMask(JI), this.drawFormatBits(JI);
-            const iI = this.getPenaltyScore();
-            iI < II && (pI = JI, II = iI), this.applyMask(JI)
+        const uw = this.addEccAndInterleave(Uw);
+        if (this.drawCodewords(uw), -1 === Fw) {
+          let ww = 1e9;
+          for (let Pw = 0; Pw < 8; Pw++) {
+            this.applyMask(Pw), this.drawFormatBits(Pw);
+            const Uw = this.getPenaltyScore();
+            Uw < ww && (Fw = Pw, ww = Uw), this.applyMask(Pw)
           }
         }
-        this.mask = pI, this.applyMask(pI), this.drawFormatBits(pI)
+        this.mask = Fw, this.applyMask(Fw), this.drawFormatBits(Fw)
       }
       size;
       mask;
       modules = [];
       types = [];
-      getModule(II, JI) {
-        return II >= 0 && II < this.size && JI >= 0 && JI < this.size && this.modules[JI][II]
+      getModule(ww, Pw) {
+        return ww >= 0 && ww < this.size && Pw >= 0 && Pw < this.size && this.modules[Pw][ww]
       }
       drawFunctionPatterns() {
-        for (let iI = 0; iI < this.size; iI++) this.setFunctionModule(6, iI, iI % 2 === 0, pI.Timing), this.setFunctionModule(iI, 6, iI % 2 === 0, pI.Timing);
+        for (let Uw = 0; Uw < this.size; Uw++) this.setFunctionModule(6, Uw, Uw % 2 === 0, Fw.Timing), this.setFunctionModule(Uw, 6, Uw % 2 === 0, Fw.Timing);
         this.drawFinderPattern(3, 3), this.drawFinderPattern(this.size - 4, 3), this.drawFinderPattern(3, this.size - 4);
-        const II = this.getAlignmentPatternPositions(),
-          JI = II.length;
-        for (let iI = 0; iI < JI; iI++)
-          for (let pI = 0; pI < JI; pI++) 0 === iI && 0 === pI || 0 === iI && pI === JI - 1 || iI === JI - 1 && 0 === pI || this.drawAlignmentPattern(II[iI], II[pI]);
+        const ww = this.getAlignmentPatternPositions(),
+          Pw = ww.length;
+        for (let Uw = 0; Uw < Pw; Uw++)
+          for (let Fw = 0; Fw < Pw; Fw++) 0 === Uw && 0 === Fw || 0 === Uw && Fw === Pw - 1 || Uw === Pw - 1 && 0 === Fw || this.drawAlignmentPattern(ww[Uw], ww[Fw]);
         this.drawFormatBits(0), this.drawVersion()
       }
-      drawFormatBits(II) {
-        const JI = this.ecc[1] << 3 | II;
-        let iI = JI;
-        for (let rI = 0; rI < 10; rI++) iI = iI << 1 ^ 1335 * (iI >>> 9);
-        const pI = 21522 ^ (JI << 10 | iI);
-        for (let rI = 0; rI <= 5; rI++) this.setFunctionModule(8, rI, XI(pI, rI));
-        this.setFunctionModule(8, 7, XI(pI, 6)), this.setFunctionModule(8, 8, XI(pI, 7)), this.setFunctionModule(7, 8, XI(pI, 8));
-        for (let rI = 9; rI < 15; rI++) this.setFunctionModule(14 - rI, 8, XI(pI, rI));
-        for (let rI = 0; rI < 8; rI++) this.setFunctionModule(this.size - 1 - rI, 8, XI(pI, rI));
-        for (let rI = 8; rI < 15; rI++) this.setFunctionModule(8, this.size - 15 + rI, XI(pI, rI));
+      drawFormatBits(ww) {
+        const Pw = this.ecc[1] << 3 | ww;
+        let Uw = Pw;
+        for (let Dw = 0; Dw < 10; Dw++) Uw = Uw << 1 ^ 1335 * (Uw >>> 9);
+        const Fw = 21522 ^ (Pw << 10 | Uw);
+        for (let Dw = 0; Dw <= 5; Dw++) this.setFunctionModule(8, Dw, gw(Fw, Dw));
+        this.setFunctionModule(8, 7, gw(Fw, 6)), this.setFunctionModule(8, 8, gw(Fw, 7)), this.setFunctionModule(7, 8, gw(Fw, 8));
+        for (let Dw = 9; Dw < 15; Dw++) this.setFunctionModule(14 - Dw, 8, gw(Fw, Dw));
+        for (let Dw = 0; Dw < 8; Dw++) this.setFunctionModule(this.size - 1 - Dw, 8, gw(Fw, Dw));
+        for (let Dw = 8; Dw < 15; Dw++) this.setFunctionModule(8, this.size - 15 + Dw, gw(Fw, Dw));
         this.setFunctionModule(8, this.size - 8, !0)
       }
       drawVersion() {
         if (this.version < 7) return;
-        let II = this.version;
-        for (let iI = 0; iI < 12; iI++) II = II << 1 ^ 7973 * (II >>> 11);
-        const JI = this.version << 12 | II;
-        for (let iI = 0; iI < 18; iI++) {
-          const II = XI(JI, iI),
-            pI = this.size - 11 + iI % 3,
-            rI = Math.floor(iI / 3);
-          this.setFunctionModule(pI, rI, II), this.setFunctionModule(rI, pI, II)
+        let ww = this.version;
+        for (let Uw = 0; Uw < 12; Uw++) ww = ww << 1 ^ 7973 * (ww >>> 11);
+        const Pw = this.version << 12 | ww;
+        for (let Uw = 0; Uw < 18; Uw++) {
+          const ww = gw(Pw, Uw),
+            Fw = this.size - 11 + Uw % 3,
+            Dw = Math.floor(Uw / 3);
+          this.setFunctionModule(Fw, Dw, ww), this.setFunctionModule(Dw, Fw, ww)
         }
       }
-      drawFinderPattern(II, JI) {
-        for (let iI = -4; iI <= 4; iI++)
-          for (let rI = -4; rI <= 4; rI++) {
-            const mI = Math.max(Math.abs(rI), Math.abs(iI)),
-              EI = II + rI,
-              gI = JI + iI;
-            EI >= 0 && EI < this.size && gI >= 0 && gI < this.size && this.setFunctionModule(EI, gI, 2 !== mI && 4 !== mI, pI.Position)
+      drawFinderPattern(ww, Pw) {
+        for (let Uw = -4; Uw <= 4; Uw++)
+          for (let Dw = -4; Dw <= 4; Dw++) {
+            const uw = Math.max(Math.abs(Dw), Math.abs(Uw)),
+              jw = ww + Dw,
+              pw = Pw + Uw;
+            jw >= 0 && jw < this.size && pw >= 0 && pw < this.size && this.setFunctionModule(jw, pw, 2 !== uw && 4 !== uw, Fw.Position)
           }
       }
-      drawAlignmentPattern(II, JI) {
-        for (let iI = -2; iI <= 2; iI++)
-          for (let rI = -2; rI <= 2; rI++) this.setFunctionModule(II + rI, JI + iI, 1 !== Math.max(Math.abs(rI), Math.abs(iI)), pI.Alignment)
+      drawAlignmentPattern(ww, Pw) {
+        for (let Uw = -2; Uw <= 2; Uw++)
+          for (let Dw = -2; Dw <= 2; Dw++) this.setFunctionModule(ww + Dw, Pw + Uw, 1 !== Math.max(Math.abs(Dw), Math.abs(Uw)), Fw.Alignment)
       }
-      setFunctionModule(II, JI, iI) {
-        let rI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : pI.Function;
-        this.modules[JI][II] = iI, this.types[JI][II] = rI
+      setFunctionModule(ww, Pw, Uw) {
+        let Dw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Fw.Function;
+        this.modules[Pw][ww] = Uw, this.types[Pw][ww] = Dw
       }
-      addEccAndInterleave(II) {
-        const JI = this.version,
-          iI = this.ecc;
-        if (II.length !== bI(JI, iI)) throw new RangeError("Invalid argument");
-        const pI = PI[iI[0]][JI],
-          rI = eI[iI[0]][JI],
-          mI = Math.floor(VI(JI) / 8),
-          EI = pI - mI % pI,
-          gI = Math.floor(mI / pI),
-          wI = [],
-          MI = function(II) {
-            if (II < 1 || II > 255) throw new RangeError("Degree out of range");
-            const JI = [];
-            for (let pI = 0; pI < II - 1; pI++) JI.push(0);
-            JI.push(1);
-            let iI = 1;
-            for (let pI = 0; pI < II; pI++) {
-              for (let II = 0; II < JI.length; II++) JI[II] = GI(JI[II], iI), II + 1 < JI.length && (JI[II] ^= JI[II + 1]);
-              iI = GI(iI, 2)
+      addEccAndInterleave(ww) {
+        const Pw = this.version,
+          Uw = this.ecc;
+        if (ww.length !== zw(Pw, Uw)) throw new RangeError("Invalid argument");
+        const Fw = hw[Uw[0]][Pw],
+          Dw = Qw[Uw[0]][Pw],
+          uw = Math.floor(Bw(Pw) / 8),
+          jw = Fw - uw % Fw,
+          pw = Math.floor(uw / Fw),
+          ow = [],
+          Lw = function(ww) {
+            if (ww < 1 || ww > 255) throw new RangeError("Degree out of range");
+            const Pw = [];
+            for (let Fw = 0; Fw < ww - 1; Fw++) Pw.push(0);
+            Pw.push(1);
+            let Uw = 1;
+            for (let Fw = 0; Fw < ww; Fw++) {
+              for (let ww = 0; ww < Pw.length; ww++) Pw[ww] = Sw(Pw[ww], Uw), ww + 1 < Pw.length && (Pw[ww] ^= Pw[ww + 1]);
+              Uw = Sw(Uw, 2)
             }
-            return JI
-          }(rI);
-        for (let xI = 0, kI = 0; xI < pI; xI++) {
-          const JI = II.slice(kI, kI + gI - rI + (xI < EI ? 0 : 1));
-          kI += JI.length;
-          const iI = WI(JI, MI);
-          xI < EI && JI.push(0), wI.push(JI.concat(iI))
+            return Pw
+          }(Dw);
+        for (let tw = 0, ew = 0; tw < Fw; tw++) {
+          const Pw = ww.slice(ew, ew + pw - Dw + (tw < jw ? 0 : 1));
+          ew += Pw.length;
+          const Uw = Yw(Pw, Lw);
+          tw < jw && Pw.push(0), ow.push(Pw.concat(Uw))
         }
-        const uI = [];
-        for (let xI = 0; xI < wI[0].length; xI++) wI.forEach(((II, JI) => {
-          (xI !== gI - rI || JI >= EI) && uI.push(II[xI])
+        const Kw = [];
+        for (let tw = 0; tw < ow[0].length; tw++) ow.forEach(((ww, Pw) => {
+          (tw !== pw - Dw || Pw >= jw) && Kw.push(ww[tw])
         }));
-        return uI
+        return Kw
       }
-      drawCodewords(II) {
-        if (II.length !== Math.floor(VI(this.version) / 8)) throw new RangeError("Invalid argument");
-        let JI = 0;
-        for (let iI = this.size - 1; iI >= 1; iI -= 2) {
-          6 === iI && (iI = 5);
-          for (let pI = 0; pI < this.size; pI++)
-            for (let rI = 0; rI < 2; rI++) {
-              const mI = iI - rI,
-                EI = 0 === (iI + 1 & 2) ? this.size - 1 - pI : pI;
-              !this.types[EI][mI] && JI < 8 * II.length && (this.modules[EI][mI] = XI(II[JI >>> 3], 7 - (7 & JI)), JI++)
+      drawCodewords(ww) {
+        if (ww.length !== Math.floor(Bw(this.version) / 8)) throw new RangeError("Invalid argument");
+        let Pw = 0;
+        for (let Uw = this.size - 1; Uw >= 1; Uw -= 2) {
+          6 === Uw && (Uw = 5);
+          for (let Fw = 0; Fw < this.size; Fw++)
+            for (let Dw = 0; Dw < 2; Dw++) {
+              const uw = Uw - Dw,
+                jw = 0 === (Uw + 1 & 2) ? this.size - 1 - Fw : Fw;
+              !this.types[jw][uw] && Pw < 8 * ww.length && (this.modules[jw][uw] = gw(ww[Pw >>> 3], 7 - (7 & Pw)), Pw++)
             }
         }
       }
-      applyMask(II) {
-        if (II < 0 || II > 7) throw new RangeError("Mask value out of range");
-        for (let JI = 0; JI < this.size; JI++)
-          for (let iI = 0; iI < this.size; iI++) {
-            let pI;
-            switch (II) {
+      applyMask(ww) {
+        if (ww < 0 || ww > 7) throw new RangeError("Mask value out of range");
+        for (let Pw = 0; Pw < this.size; Pw++)
+          for (let Uw = 0; Uw < this.size; Uw++) {
+            let Fw;
+            switch (ww) {
               case 0:
-                pI = (iI + JI) % 2 === 0;
+                Fw = (Uw + Pw) % 2 === 0;
                 break;
               case 1:
-                pI = JI % 2 === 0;
+                Fw = Pw % 2 === 0;
                 break;
               case 2:
-                pI = iI % 3 === 0;
+                Fw = Uw % 3 === 0;
                 break;
               case 3:
-                pI = (iI + JI) % 3 === 0;
+                Fw = (Uw + Pw) % 3 === 0;
                 break;
               case 4:
-                pI = (Math.floor(iI / 3) + Math.floor(JI / 2)) % 2 === 0;
+                Fw = (Math.floor(Uw / 3) + Math.floor(Pw / 2)) % 2 === 0;
                 break;
               case 5:
-                pI = iI * JI % 2 + iI * JI % 3 === 0;
+                Fw = Uw * Pw % 2 + Uw * Pw % 3 === 0;
                 break;
               case 6:
-                pI = (iI * JI % 2 + iI * JI % 3) % 2 === 0;
+                Fw = (Uw * Pw % 2 + Uw * Pw % 3) % 2 === 0;
                 break;
               case 7:
-                pI = ((iI + JI) % 2 + iI * JI % 3) % 2 === 0;
+                Fw = ((Uw + Pw) % 2 + Uw * Pw % 3) % 2 === 0;
                 break;
               default:
                 throw new Error("Unreachable")
-            }!this.types[JI][iI] && pI && (this.modules[JI][iI] = !this.modules[JI][iI])
+            }!this.types[Pw][Uw] && Fw && (this.modules[Pw][Uw] = !this.modules[Pw][Uw])
           }
       }
       getPenaltyScore() {
-        let II = 0;
-        for (let pI = 0; pI < this.size; pI++) {
-          let JI = !1,
-            iI = 0;
-          const rI = [0, 0, 0, 0, 0, 0, 0];
-          for (let mI = 0; mI < this.size; mI++) this.modules[pI][mI] === JI ? (iI++, 5 === iI ? II += 3 : iI > 5 && II++) : (this.finderPenaltyAddHistory(iI, rI), JI || (II += 40 * this.finderPenaltyCountPatterns(rI)), JI = this.modules[pI][mI], iI = 1);
-          II += 40 * this.finderPenaltyTerminateAndCount(JI, iI, rI)
+        let ww = 0;
+        for (let Fw = 0; Fw < this.size; Fw++) {
+          let Pw = !1,
+            Uw = 0;
+          const Dw = [0, 0, 0, 0, 0, 0, 0];
+          for (let uw = 0; uw < this.size; uw++) this.modules[Fw][uw] === Pw ? (Uw++, 5 === Uw ? ww += 3 : Uw > 5 && ww++) : (this.finderPenaltyAddHistory(Uw, Dw), Pw || (ww += 40 * this.finderPenaltyCountPatterns(Dw)), Pw = this.modules[Fw][uw], Uw = 1);
+          ww += 40 * this.finderPenaltyTerminateAndCount(Pw, Uw, Dw)
         }
-        for (let pI = 0; pI < this.size; pI++) {
-          let JI = !1,
-            iI = 0;
-          const rI = [0, 0, 0, 0, 0, 0, 0];
-          for (let mI = 0; mI < this.size; mI++) this.modules[mI][pI] === JI ? (iI++, 5 === iI ? II += 3 : iI > 5 && II++) : (this.finderPenaltyAddHistory(iI, rI), JI || (II += 40 * this.finderPenaltyCountPatterns(rI)), JI = this.modules[mI][pI], iI = 1);
-          II += 40 * this.finderPenaltyTerminateAndCount(JI, iI, rI)
+        for (let Fw = 0; Fw < this.size; Fw++) {
+          let Pw = !1,
+            Uw = 0;
+          const Dw = [0, 0, 0, 0, 0, 0, 0];
+          for (let uw = 0; uw < this.size; uw++) this.modules[uw][Fw] === Pw ? (Uw++, 5 === Uw ? ww += 3 : Uw > 5 && ww++) : (this.finderPenaltyAddHistory(Uw, Dw), Pw || (ww += 40 * this.finderPenaltyCountPatterns(Dw)), Pw = this.modules[uw][Fw], Uw = 1);
+          ww += 40 * this.finderPenaltyTerminateAndCount(Pw, Uw, Dw)
         }
-        for (let pI = 0; pI < this.size - 1; pI++)
-          for (let JI = 0; JI < this.size - 1; JI++) {
-            const iI = this.modules[pI][JI];
-            iI === this.modules[pI][JI + 1] && iI === this.modules[pI + 1][JI] && iI === this.modules[pI + 1][JI + 1] && (II += 3)
+        for (let Fw = 0; Fw < this.size - 1; Fw++)
+          for (let Pw = 0; Pw < this.size - 1; Pw++) {
+            const Uw = this.modules[Fw][Pw];
+            Uw === this.modules[Fw][Pw + 1] && Uw === this.modules[Fw + 1][Pw] && Uw === this.modules[Fw + 1][Pw + 1] && (ww += 3)
           }
-        let JI = 0;
-        for (const pI of this.modules) JI = pI.reduce(((II, JI) => II + (JI ? 1 : 0)), JI);
-        const iI = this.size * this.size;
-        return II += 10 * (Math.ceil(Math.abs(20 * JI - 10 * iI) / iI) - 1), II
+        let Pw = 0;
+        for (const Fw of this.modules) Pw = Fw.reduce(((ww, Pw) => ww + (Pw ? 1 : 0)), Pw);
+        const Uw = this.size * this.size;
+        return ww += 10 * (Math.ceil(Math.abs(20 * Pw - 10 * Uw) / Uw) - 1), ww
       }
       getAlignmentPatternPositions() {
         if (1 === this.version) return [];
         {
-          const II = Math.floor(this.version / 7) + 2,
-            JI = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * II - 2)),
-            iI = [6];
-          for (let pI = this.size - 7; iI.length < II; pI -= JI) iI.splice(1, 0, pI);
-          return iI
+          const ww = Math.floor(this.version / 7) + 2,
+            Pw = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * ww - 2)),
+            Uw = [6];
+          for (let Fw = this.size - 7; Uw.length < ww; Fw -= Pw) Uw.splice(1, 0, Fw);
+          return Uw
         }
       }
-      finderPenaltyCountPatterns(II) {
-        const JI = II[1],
-          iI = JI > 0 && II[2] === JI && II[3] === 3 * JI && II[4] === JI && II[5] === JI;
-        return (iI && II[0] >= 4 * JI && II[6] >= JI ? 1 : 0) + (iI && II[6] >= 4 * JI && II[0] >= JI ? 1 : 0)
+      finderPenaltyCountPatterns(ww) {
+        const Pw = ww[1],
+          Uw = Pw > 0 && ww[2] === Pw && ww[3] === 3 * Pw && ww[4] === Pw && ww[5] === Pw;
+        return (Uw && ww[0] >= 4 * Pw && ww[6] >= Pw ? 1 : 0) + (Uw && ww[6] >= 4 * Pw && ww[0] >= Pw ? 1 : 0)
       }
-      finderPenaltyTerminateAndCount(II, JI, iI) {
-        return II && (this.finderPenaltyAddHistory(JI, iI), JI = 0), JI += this.size, this.finderPenaltyAddHistory(JI, iI), this.finderPenaltyCountPatterns(iI)
+      finderPenaltyTerminateAndCount(ww, Pw, Uw) {
+        return ww && (this.finderPenaltyAddHistory(Pw, Uw), Pw = 0), Pw += this.size, this.finderPenaltyAddHistory(Pw, Uw), this.finderPenaltyCountPatterns(Uw)
       }
-      finderPenaltyAddHistory(II, JI) {
-        0 === JI[0] && (II += this.size), JI.pop(), JI.unshift(II)
+      finderPenaltyAddHistory(ww, Pw) {
+        0 === Pw[0] && (ww += this.size), Pw.pop(), Pw.unshift(ww)
       }
     }
 
-    function LI(II, JI, iI) {
-      if (JI < 0 || JI > 31 || II >>> JI !== 0) throw new RangeError("Value out of range");
-      for (let pI = JI - 1; pI >= 0; pI--) iI.push(II >>> pI & 1)
+    function Zw(ww, Pw, Uw) {
+      if (Pw < 0 || Pw > 31 || ww >>> Pw !== 0) throw new RangeError("Value out of range");
+      for (let Fw = Pw - 1; Fw >= 0; Fw--) Uw.push(ww >>> Fw & 1)
     }
 
-    function XI(II, JI) {
-      return 0 !== (II >>> JI & 1)
+    function gw(ww, Pw) {
+      return 0 !== (ww >>> Pw & 1)
     }
-    class HI {
-      constructor(II, JI, iI) {
-        if (this.mode = II, this.numChars = JI, this.bitData = iI, JI < 0) throw new RangeError("Invalid argument");
-        this.bitData = iI.slice()
+    class Ww {
+      constructor(ww, Pw, Uw) {
+        if (this.mode = ww, this.numChars = Pw, this.bitData = Uw, Pw < 0) throw new RangeError("Invalid argument");
+        this.bitData = Uw.slice()
       }
       getData() {
         return this.bitData.slice()
       }
     }
-    const qI = [1, 10, 12, 14],
-      hI = [2, 9, 11, 13],
-      ZI = [4, 8, 16, 16];
+    const nw = [1, 10, 12, 14],
+      sw = [2, 9, 11, 13],
+      aw = [4, 8, 16, 16];
 
-    function KI(II, JI) {
-      return II[Math.floor((JI + 7) / 17) + 1]
+    function Aw(ww, Pw) {
+      return ww[Math.floor((Pw + 7) / 17) + 1]
     }
 
-    function yI(II) {
-      const JI = [];
-      for (const iI of II) LI(iI, 8, JI);
-      return new HI(ZI, II.length, JI)
+    function lw(ww) {
+      const Pw = [];
+      for (const Uw of ww) Zw(Uw, 8, Pw);
+      return new Ww(aw, ww.length, Pw)
     }
 
-    function cI(II) {
-      if (!CI(II)) throw new RangeError("String contains non-numeric characters");
-      const JI = [];
-      for (let iI = 0; iI < II.length;) {
-        const pI = Math.min(II.length - iI, 3);
-        LI(Number.parseInt(II.substring(iI, iI + pI), 10), 3 * pI + 1, JI), iI += pI
+    function dw(ww) {
+      if (!qw(ww)) throw new RangeError("String contains non-numeric characters");
+      const Pw = [];
+      for (let Uw = 0; Uw < ww.length;) {
+        const Fw = Math.min(ww.length - Uw, 3);
+        Zw(Number.parseInt(ww.substring(Uw, Uw + Fw), 10), 3 * Fw + 1, Pw), Uw += Fw
       }
-      return new HI(qI, II.length, JI)
+      return new Ww(nw, ww.length, Pw)
     }
 
-    function nI(II) {
-      if (!FI(II)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
-      const JI = [];
-      let iI;
-      for (iI = 0; iI + 2 <= II.length; iI += 2) {
-        let pI = 45 * uI.indexOf(II.charAt(iI));
-        pI += uI.indexOf(II.charAt(iI + 1)), LI(pI, 11, JI)
+    function Hw(ww) {
+      if (!Mw(ww)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
+      const Pw = [];
+      let Uw;
+      for (Uw = 0; Uw + 2 <= ww.length; Uw += 2) {
+        let Fw = 45 * Kw.indexOf(ww.charAt(Uw));
+        Fw += Kw.indexOf(ww.charAt(Uw + 1)), Zw(Fw, 11, Pw)
       }
-      return iI < II.length && LI(uI.indexOf(II.charAt(iI)), 6, JI), new HI(hI, II.length, JI)
+      return Uw < ww.length && Zw(Kw.indexOf(ww.charAt(Uw)), 6, Pw), new Ww(sw, ww.length, Pw)
     }
 
-    function CI(II) {
-      return wI.test(II)
+    function qw(ww) {
+      return ow.test(ww)
     }
 
-    function FI(II) {
-      return MI.test(II)
+    function Mw(ww) {
+      return Lw.test(ww)
     }
 
-    function NI(II, JI) {
-      let iI = 0;
-      for (const pI of II) {
-        const II = KI(pI.mode, JI);
-        if (pI.numChars >= 1 << II) return Number.POSITIVE_INFINITY;
-        iI += 4 + II + pI.bitData.length
+    function mw(ww, Pw) {
+      let Uw = 0;
+      for (const Fw of ww) {
+        const ww = Aw(Fw.mode, Pw);
+        if (Fw.numChars >= 1 << ww) return Number.POSITIVE_INFINITY;
+        Uw += 4 + ww + Fw.bitData.length
       }
-      return iI
+      return Uw
     }
 
-    function AI(II) {
-      II = encodeURI(II);
-      const JI = [];
-      for (let iI = 0; iI < II.length; iI++) "%" !== II.charAt(iI) ? JI.push(II.charCodeAt(iI)) : (JI.push(Number.parseInt(II.substring(iI + 1, iI + 3), 16)), iI += 2);
-      return JI
+    function fw(ww) {
+      ww = encodeURI(ww);
+      const Pw = [];
+      for (let Uw = 0; Uw < ww.length; Uw++) "%" !== ww.charAt(Uw) ? Pw.push(ww.charCodeAt(Uw)) : (Pw.push(Number.parseInt(ww.substring(Uw + 1, Uw + 3), 16)), Uw += 2);
+      return Pw
     }
 
-    function VI(II) {
-      if (II < xI || II > kI) throw new RangeError("Version number out of range");
-      let JI = (16 * II + 128) * II + 64;
-      if (II >= 2) {
-        const iI = Math.floor(II / 7) + 2;
-        JI -= (25 * iI - 10) * iI - 55, II >= 7 && (JI -= 36)
+    function Bw(ww) {
+      if (ww < tw || ww > ew) throw new RangeError("Version number out of range");
+      let Pw = (16 * ww + 128) * ww + 64;
+      if (ww >= 2) {
+        const Uw = Math.floor(ww / 7) + 2;
+        Pw -= (25 * Uw - 10) * Uw - 55, ww >= 7 && (Pw -= 36)
       }
-      return JI
+      return Pw
     }
 
-    function bI(II, JI) {
-      return Math.floor(VI(II) / 8) - eI[JI[0]][II] * PI[JI[0]][II]
+    function zw(ww, Pw) {
+      return Math.floor(Bw(ww) / 8) - Qw[Pw[0]][ww] * hw[Pw[0]][ww]
     }
 
-    function WI(II, JI) {
-      const iI = JI.map((II => 0));
-      for (const pI of II) {
-        const II = pI ^ iI.shift();
-        iI.push(0), JI.forEach(((JI, pI) => iI[pI] ^= GI(JI, II)))
+    function Yw(ww, Pw) {
+      const Uw = Pw.map((ww => 0));
+      for (const Fw of ww) {
+        const ww = Fw ^ Uw.shift();
+        Uw.push(0), Pw.forEach(((Pw, Fw) => Uw[Fw] ^= Sw(Pw, ww)))
       }
-      return iI
+      return Uw
     }
 
-    function GI(II, JI) {
-      if (II >>> 8 !== 0 || JI >>> 8 !== 0) throw new RangeError("Byte out of range");
-      let iI = 0;
-      for (let pI = 7; pI >= 0; pI--) iI = iI << 1 ^ 285 * (iI >>> 7), iI ^= (JI >>> pI & 1) * II;
-      return iI
+    function Sw(ww, Pw) {
+      if (ww >>> 8 !== 0 || Pw >>> 8 !== 0) throw new RangeError("Byte out of range");
+      let Uw = 0;
+      for (let Fw = 7; Fw >= 0; Fw--) Uw = Uw << 1 ^ 285 * (Uw >>> 7), Uw ^= (Pw >>> Fw & 1) * ww;
+      return Uw
     }
 
-    function jI(II, JI) {
+    function iw(ww, Pw) {
       const {
-        ecc: iI = "L",
-        boostEcc: wI = !1,
-        minVersion: MI = 1,
-        maxVersion: uI = 40,
-        maskPattern: eI = -1,
-        border: PI = 1
-      } = JI || {}, XI = "string" === typeof II ? "" === (HI = II) ? [] : CI(HI) ? [cI(HI)] : FI(HI) ? [nI(HI)] : [yI(AI(HI))] : Array.isArray(II) ? [yI(II)] : void 0;
-      var HI;
-      if (!XI) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof II);
-      const qI = function(II, JI) {
-          let iI, pI, gI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-            wI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
-            MI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-            uI = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-          if (!(xI <= gI && gI <= wI && wI <= kI) || MI < -1 || MI > 7) throw new RangeError("Invalid value");
-          for (iI = gI;; iI++) {
-            const rI = 8 * bI(iI, JI),
-              mI = NI(II, iI);
-            if (mI <= rI) {
-              pI = mI;
+        ecc: Uw = "L",
+        boostEcc: ow = !1,
+        minVersion: Lw = 1,
+        maxVersion: Kw = 40,
+        maskPattern: Qw = -1,
+        border: hw = 1
+      } = Pw || {}, gw = "string" === typeof ww ? "" === (Ww = ww) ? [] : qw(Ww) ? [dw(Ww)] : Mw(Ww) ? [Hw(Ww)] : [lw(fw(Ww))] : Array.isArray(ww) ? [lw(ww)] : void 0;
+      var Ww;
+      if (!gw) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof ww);
+      const nw = function(ww, Pw) {
+          let Uw, Fw, pw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+            ow = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
+            Lw = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+            Kw = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+          if (!(tw <= pw && pw <= ow && ow <= ew) || Lw < -1 || Lw > 7) throw new RangeError("Invalid value");
+          for (Uw = pw;; Uw++) {
+            const Dw = 8 * zw(Uw, Pw),
+              uw = mw(ww, Uw);
+            if (uw <= Dw) {
+              Fw = uw;
               break
             }
-            if (iI >= wI) throw new RangeError("Data too long")
+            if (Uw >= ow) throw new RangeError("Data too long")
           }
-          for (const xI of [rI, mI, EI]) uI && pI <= 8 * bI(iI, xI) && (JI = xI);
-          const eI = [];
-          for (const rI of II) {
-            LI(rI.mode[0], 4, eI), LI(rI.numChars, KI(rI.mode, iI), eI);
-            for (const II of rI.getData()) eI.push(II)
+          for (const tw of [Dw, uw, jw]) Kw && Fw <= 8 * zw(Uw, tw) && (Pw = tw);
+          const Qw = [];
+          for (const Dw of ww) {
+            Zw(Dw.mode[0], 4, Qw), Zw(Dw.numChars, Aw(Dw.mode, Uw), Qw);
+            for (const ww of Dw.getData()) Qw.push(ww)
           }
-          const PI = 8 * bI(iI, JI);
-          LI(0, Math.min(4, PI - eI.length), eI), LI(0, (8 - eI.length % 8) % 8, eI);
-          for (let rI = 236; eI.length < PI; rI ^= 253) LI(rI, 8, eI);
-          const XI = Array.from({
-            length: Math.ceil(eI.length / 8)
+          const hw = 8 * zw(Uw, Pw);
+          Zw(0, Math.min(4, hw - Qw.length), Qw), Zw(0, (8 - Qw.length % 8) % 8, Qw);
+          for (let Dw = 236; Qw.length < hw; Dw ^= 253) Zw(Dw, 8, Qw);
+          const gw = Array.from({
+            length: Math.ceil(Qw.length / 8)
           }, (() => 0));
-          return eI.forEach(((II, JI) => XI[JI >>> 3] |= II << 7 - (7 & JI))), new DI(iI, JI, XI, MI)
-        }(XI, gI[iI], MI, uI, eI, wI),
-        hI = function(II) {
-          let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-          if (!JI) return II;
+          return Qw.forEach(((ww, Pw) => gw[Pw >>> 3] |= ww << 7 - (7 & Pw))), new Ew(Uw, Pw, gw, Lw)
+        }(gw, pw[Uw], Lw, Kw, Qw, ow),
+        sw = function(ww) {
+          let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+          if (!Pw) return ww;
           const {
-            size: iI
-          } = II, rI = iI + 2 * JI;
-          II.size = rI, II.data.forEach((II => {
-            for (let iI = 0; iI < JI; iI++) II.unshift(!1), II.push(!1)
+            size: Uw
+          } = ww, Dw = Uw + 2 * Pw;
+          ww.size = Dw, ww.data.forEach((ww => {
+            for (let Uw = 0; Uw < Pw; Uw++) ww.unshift(!1), ww.push(!1)
           }));
-          for (let pI = 0; pI < JI; pI++) II.data.unshift(Array.from({
-            length: rI
-          }, (II => !1))), II.data.push(Array.from({
-            length: rI
-          }, (II => !1)));
-          const mI = pI.Border;
-          II.types.forEach((II => {
-            for (let iI = 0; iI < JI; iI++) II.unshift(mI), II.push(mI)
+          for (let Fw = 0; Fw < Pw; Fw++) ww.data.unshift(Array.from({
+            length: Dw
+          }, (ww => !1))), ww.data.push(Array.from({
+            length: Dw
+          }, (ww => !1)));
+          const uw = Fw.Border;
+          ww.types.forEach((ww => {
+            for (let Uw = 0; Uw < Pw; Uw++) ww.unshift(uw), ww.push(uw)
           }));
-          for (let pI = 0; pI < JI; pI++) II.types.unshift(Array.from({
-            length: rI
-          }, (II => mI))), II.types.push(Array.from({
-            length: rI
-          }, (II => mI)));
-          return II
+          for (let Fw = 0; Fw < Pw; Fw++) ww.types.unshift(Array.from({
+            length: Dw
+          }, (ww => uw))), ww.types.push(Array.from({
+            length: Dw
+          }, (ww => uw)));
+          return ww
         }({
-          version: qI.version,
-          maskPattern: qI.mask,
-          size: qI.size,
-          data: qI.modules,
-          types: qI.types
-        }, PI);
-      return JI?.invert && (hI.data = hI.data.map((II => II.map((II => !II))))), JI?.onEncoded?.(hI), hI
+          version: nw.version,
+          maskPattern: nw.mask,
+          size: nw.size,
+          data: nw.modules,
+          types: nw.types
+        }, hw);
+      return Pw?.invert && (sw.data = sw.data.map((ww => ww.map((ww => !ww))))), Pw?.onEncoded?.(sw), sw
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

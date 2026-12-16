@@ -1,35 +1,35 @@
 export const id = 367;
 export const ids = [367];
 export const modules = {
-  46266: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      LegacyShaderPackCategory: () => AI
+  45711: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      LegacyShaderPackCategory: () => fw
     });
-    var pI = iI(66),
-      rI = iI(2008),
-      mI = iI(1566),
-      EI = iI(114),
-      gI = iI(9864),
-      wI = iI(1042),
-      MI = iI(5828),
-      uI = iI(9895),
-      xI = iI(9885),
-      kI = iI(5850),
-      eI = iI(9891),
-      PI = iI(5853),
-      DI = iI(7938),
-      LI = iI(9932),
-      XI = iI(45150),
-      HI = iI(9853),
-      qI = iI(45160),
-      hI = iI(45154),
-      ZI = iI(45163),
-      KI = iI(2048),
-      yI = iI(1114),
-      cI = iI(45172),
-      nI = iI(38906),
-      CI = iI(1453);
-    const FI = {
+    var Fw = Uw(76),
+      Dw = Uw(1943),
+      uw = Uw(1527),
+      jw = Uw(127),
+      pw = Uw(9641),
+      ow = Uw(1045),
+      Lw = Uw(5724),
+      Kw = Uw(9664),
+      tw = Uw(9657),
+      ew = Uw(5749),
+      Qw = Uw(9659),
+      hw = Uw(5758),
+      Ew = Uw(7875),
+      Zw = Uw(9697),
+      gw = Uw(44599),
+      Ww = Uw(9624),
+      nw = Uw(44609),
+      sw = Uw(44606),
+      aw = Uw(44618),
+      Aw = Uw(1972),
+      lw = Uw(1110),
+      dw = Uw(44621),
+      Hw = Uw(38533),
+      qw = Uw(1428);
+    const Mw = {
       none: "settings.shader_pack_preset.none",
       low: "settings.shader_pack_preset.low",
       high: "settings.shader_pack_preset.high",
@@ -37,173 +37,173 @@ export const modules = {
       custom: "settings.shader_pack_preset.custom"
     };
 
-    function NI(II) {
-      return null !== II && void 0 === II.preset ? II : null
+    function mw(ww) {
+      return null !== ww && void 0 === ww.preset ? ww : null
     }
 
-    function AI(II) {
-      var JI;
+    function fw(ww) {
+      var Pw;
       let {
-        setApplySettingsCallback: iI
-      } = II;
+        setApplySettingsCallback: Uw
+      } = ww;
       const {
-        t: AI
-      } = (0, mI.D)(), VI = (0, qI.h)(), [bI, WI] = (0, pI.useState)(null), [GI, jI] = (0, pI.useState)(null), [oI, fI] = (0, pI.useState)(null), [sI, tI] = (0, pI.useState)(null), [SI] = (0, pI.useState)(wI.m), [TI, dI] = (0, pI.useState)(!1), [aI, OI] = (0, pI.useState)(!0), [YI, RI] = (0, pI.useState)(!1), QI = (0, yI.d)(), [UI, lI] = (0, pI.useState)(null), {
-        loading: vI,
-        error: zI,
-        setError: BI,
-        onFiles: IJ
-      } = (0, HI.f)((async II => {
-        const JI = await (0, gI.loadPageShaderPackCompiler)();
-        if (!JI) return void BI(AI("shaderPack:compilerUnavailable"));
-        fI(JI);
-        const iI = (0, uI.toStoredShaderPack)(II, await (0, xI.i)(JI, II.files));
-        (0, PI.noteShaderPackChosen)(), await (0, uI.saveShaderPack)(iI, JI) ? (jI(null), WI(iI), JJ(bI, iI, JI)) : BI(AI("shaderPack:saveFailed"))
+        t: fw
+      } = (0, uw.F)(), Bw = (0, nw.i)(), [zw, Yw] = (0, Fw.useState)(null), [Sw, iw] = (0, Fw.useState)(null), [kw, xw] = (0, Fw.useState)(null), [Gw, vw] = (0, Fw.useState)(null), [Cw] = (0, Fw.useState)(ow.m), [yw, Rw] = (0, Fw.useState)(!1), [Ow, Tw] = (0, Fw.useState)(!0), [Jw, Vw] = (0, Fw.useState)(!1), rw = (0, lw.e)(), [Iw, Xw] = (0, Fw.useState)(null), {
+        loading: Nw,
+        error: bw,
+        setError: wP,
+        onFiles: PP
+      } = (0, Ww.g)((async ww => {
+        const Pw = await (0, pw.loadPageShaderPackCompiler)();
+        if (!Pw) return void wP(fw("shaderPack:compilerUnavailable"));
+        xw(Pw);
+        const Uw = (0, Kw.toStoredShaderPack)(ww, await (0, tw.k)(Pw, ww.files));
+        (0, hw.noteShaderPackChosen)(), await (0, Kw.saveShaderPack)(Uw, Pw) ? (iw(null), Yw(Uw), UP(zw, Uw, Pw)) : wP(fw("shaderPack:saveFailed"))
       }));
 
-      function JJ(II, JI, pI) {
-        (0, hI.e)(II, JI, (0, MI.b)(), pI) && ((0, MI.c)(), iI((() => LI.l)))
+      function UP(ww, Pw, Fw) {
+        (0, sw.i)(ww, Pw, (0, Lw.e)(), Fw) && ((0, Lw.h)(), Uw((() => Zw.n)))
       }
-      async function iJ(II, JI) {
-        OI(!0), lI(II), BI(null), (0, PI.noteShaderPackChosen)();
+      async function FP(ww, Pw) {
+        Tw(!0), Xw(ww), wP(null), (0, hw.noteShaderPackChosen)();
         try {
-          await JI()
-        } catch (iI) {
-          console.error("Failed to change the shader pack", iI), BI(AI("shaderPack:unexpectedError"))
+          await Pw()
+        } catch (Uw) {
+          console.error("Failed to change the shader pack", Uw), wP(fw("shaderPack:unexpectedError"))
         } finally {
-          OI(!1), lI(null)
+          Tw(!1), Xw(null)
         }
-      }(0, pI.useEffect)((() => {
-        let II = !1;
+      }(0, Fw.useEffect)((() => {
+        let ww = !1;
         return async function() {
-          const JI = (0, EI.hasUsableWebGpuAdapter)(),
-            [iI, pI] = await Promise.all([(0, kI.i)(), (0, uI.loadOwnShaderPack)()]);
-          if (II) return;
-          WI(iI), jI(pI), RI(!0), OI(!1);
-          const rI = null !== iI ? (0, gI.loadPageShaderPackCompiler)() : null,
-            mI = await JI;
-          if (II) return;
-          tI(mI), mI || (0, nI.g)().then((JI => {
-            II || dI(JI)
+          const Pw = (0, jw.hasUsableWebGpuAdapter)(),
+            [Uw, Fw] = await Promise.all([(0, ew.g)(), (0, Kw.loadOwnShaderPack)()]);
+          if (ww) return;
+          Yw(Uw), iw(Fw), Vw(!0), Tw(!1);
+          const Dw = null !== Uw ? (0, pw.loadPageShaderPackCompiler)() : null,
+            uw = await Pw;
+          if (ww) return;
+          vw(uw), uw || (0, Hw.d)().then((Pw => {
+            ww || Rw(Pw)
           }));
-          const wI = await rI;
-          if (II) return;
-          if (fI(wI), null === iI || null === wI) return;
-          const MI = await (0, eI.withCurrentPreset)(iI, wI),
-            PI = mI && !(0, yI.d)() && (0, uI.shaderPackNeedsCheck)(MI, wI) ? await (0, xI.f)(MI, wI) : MI;
-          II || PI === iI || WI((II => II === iI ? PI : II))
-        }().catch((JI => {
-          console.error("Failed to load the stored shader pack", JI), II || BI(AI("shaderPack:unexpectedError"))
+          const ow = await Dw;
+          if (ww) return;
+          if (xw(ow), null === Uw || null === ow) return;
+          const Lw = await (0, Qw.withCurrentPreset)(Uw, ow),
+            hw = uw && !(0, lw.e)() && (0, Kw.shaderPackNeedsCheck)(Lw, ow) ? await (0, tw.i)(Lw, ow) : Lw;
+          ww || hw === Uw || Yw((ww => ww === Uw ? hw : ww))
+        }().catch((Pw => {
+          console.error("Failed to load the stored shader pack", Pw), ww || wP(fw("shaderPack:unexpectedError"))
         })).finally((() => {
-          II || (OI(!1), RI(!1))
+          ww || (Tw(!1), Vw(!1))
         })), () => {
-          II = !0
+          ww = !0
         }
       }), []);
-      const pJ = null !== UI && void 0 !== UI ? UI : aI ? null : (0, hI.i)(bI),
-        rJ = NI(bI),
-        mJ = null !== rJ && void 0 !== rJ ? rJ : GI,
-        EJ = {
-          checking: YI,
-          webGpuUsable: sI,
-          changePending: (0, MI.b)(),
-          compiler: oI,
-          t: AI
+      const DP = null !== Iw && void 0 !== Iw ? Iw : Ow ? null : (0, sw.m)(zw),
+        uP = mw(zw),
+        jP = null !== uP && void 0 !== uP ? uP : Sw,
+        pP = {
+          checking: Jw,
+          webGpuUsable: Gw,
+          changePending: (0, Lw.e)(),
+          compiler: kw,
+          t: fw
         };
-      return (0, CI.jsxs)("div", {
+      return (0, qw.jsxs)("div", {
         className: "ShaderPackCategory SettingsMenuRightInner",
-        children: [(0, CI.jsx)("div", {
+        children: [(0, qw.jsx)("div", {
           className: "ShaderPackIntro",
-          children: AI("shaderPack:intro")
-        }), (0, CI.jsx)(XI.e, {
-          value: pJ,
-          onChange: function(II) {
-            const JI = (0, hI.i)(bI);
-            II !== JI && ("custom" === II && null === GI || (0, KI.reportAnalyticsClick)({
-              id: FI[II],
-              value: JI
-            }), "custom" !== II ? function(II) {
-              iJ(II, (async () => {
-                let JI = oI,
-                  iI = null;
-                if ("none" !== II) {
-                  if (JI = await (0, gI.loadPageShaderPackCompiler)(), !JI) return void BI(AI("shaderPack:compilerUnavailable"));
-                  fI(JI);
-                  const pI = await (0, eI.loadShaderPackPreset)(II);
-                  iI = (0, eI.toStoredPreset)(pI, await (0, xI.i)(JI, pI.files, II), II)
+          children: fw("shaderPack:intro")
+        }), (0, qw.jsx)(gw.b, {
+          value: DP,
+          onChange: function(ww) {
+            const Pw = (0, sw.m)(zw);
+            ww !== Pw && ("custom" === ww && null === Sw || (0, Aw.reportAnalyticsClick)({
+              id: Mw[ww],
+              value: Pw
+            }), "custom" !== ww ? function(ww) {
+              FP(ww, (async () => {
+                let Pw = kw,
+                  Uw = null;
+                if ("none" !== ww) {
+                  if (Pw = await (0, pw.loadPageShaderPackCompiler)(), !Pw) return void wP(fw("shaderPack:compilerUnavailable"));
+                  xw(Pw);
+                  const Fw = await (0, Qw.loadShaderPackPreset)(ww);
+                  Uw = (0, Qw.toStoredPreset)(Fw, await (0, tw.k)(Pw, Fw.files, ww), ww)
                 }
-                if (!await (0, uI.switchShaderPack)(iI, JI)) return void BI(AI("shaderPack:saveFailed"));
-                "low" === II && (0, PI.noteLowPresetChosen)();
-                const pI = NI(bI);
-                null !== pI && jI(pI), WI(iI), JJ(QI ? null : bI, iI, JI)
+                if (!await (0, Kw.switchShaderPack)(Uw, Pw)) return void wP(fw("shaderPack:saveFailed"));
+                "low" === ww && (0, hw.noteLowPresetChosen)();
+                const Fw = mw(zw);
+                null !== Fw && iw(Fw), Yw(Uw), UP(rw ? null : zw, Uw, Pw)
               }))
-            }(II) : null !== GI ? iJ("custom", (async () => {
-              const II = null !== oI && void 0 !== oI ? oI : await (0, gI.loadPageShaderPackCompiler)();
-              fI(II);
-              const JI = await (0, uI.restoreOwnShaderPack)(II);
-              if (null !== JI) {
-                if (jI(null), WI(JI), JJ(bI, JI, II), sI && null !== II && (0, uI.shaderPackNeedsCheck)(JI, II)) {
-                  RI(!0);
+            }(ww) : null !== Sw ? FP("custom", (async () => {
+              const ww = null !== kw && void 0 !== kw ? kw : await (0, pw.loadPageShaderPackCompiler)();
+              xw(ww);
+              const Pw = await (0, Kw.restoreOwnShaderPack)(ww);
+              if (null !== Pw) {
+                if (iw(null), Yw(Pw), UP(zw, Pw, ww), Gw && null !== ww && (0, Kw.shaderPackNeedsCheck)(Pw, ww)) {
+                  Vw(!0);
                   try {
-                    const iI = await (0, xI.f)(JI, II);
-                    WI((II => II === JI ? iI : II))
+                    const Uw = await (0, tw.i)(Pw, ww);
+                    Yw((ww => ww === Pw ? Uw : ww))
                   } finally {
-                    RI(!1)
+                    Vw(!1)
                   }
                 }
-              } else BI(AI("shaderPack:saveFailed"))
-            })) : VI(DI.Y))
+              } else wP(fw("shaderPack:saveFailed"))
+            })) : Bw(Ew.Z))
           },
-          busy: aI || vI,
-          presetsDisabled: YI || !0 !== sI,
-          onlyNone: QI,
-          ownPackName: null !== (JI = null === mJ || void 0 === mJ ? void 0 : mJ.manifest.name) && void 0 !== JI ? JI : null,
-          t: AI
-        }), QI ? (0, CI.jsx)("div", {
+          busy: Ow || Nw,
+          presetsDisabled: Jw || !0 !== Gw,
+          onlyNone: rw,
+          ownPackName: null !== (Pw = null === jP || void 0 === jP ? void 0 : jP.manifest.name) && void 0 !== Pw ? Pw : null,
+          t: fw
+        }), rw ? (0, qw.jsx)("div", {
           className: "SettingsBoxWarning",
-          children: AI(null !== bI ? "shaderPack:pausedOnIosKept" : "shaderPack:pausedOnIos")
-        }) : !1 === sI && (0, CI.jsx)("div", {
+          children: fw(null !== zw ? "shaderPack:pausedOnIosKept" : "shaderPack:pausedOnIos")
+        }) : !1 === Gw && (0, qw.jsx)("div", {
           className: "SettingsBoxWarning",
-          children: AI(SI ? "shaderPack:needsWebGpuDisabledUntilRestart" : TI ? "shaderPack:needsFullWebGpu" : "shaderPack:needsWebGpu")
-        }), null !== zI && (0, CI.jsxs)("div", {
+          children: fw(Cw ? "shaderPack:needsWebGpuDisabledUntilRestart" : yw ? "shaderPack:needsFullWebGpu" : "shaderPack:needsWebGpu")
+        }), null !== bw && (0, qw.jsxs)("div", {
           className: "ShaderPackCategoryError",
-          children: [AI("general:error"), ": ", zI]
-        }), (0, eI.isShaderPackPreset)(pJ) && !QI && (0, CI.jsx)("div", {
+          children: [fw("general:error"), ": ", bw]
+        }), (0, Qw.isShaderPackPreset)(DP) && !rw && (0, qw.jsx)("div", {
           className: "SettingBox ShaderPackSummary",
-          children: (null === bI || void 0 === bI ? void 0 : bI.preset) === pJ && null === UI ? (0, CI.jsx)(ZI.c, {
-            stored: bI,
-            ...EJ
-          }) : (0, CI.jsx)("div", {
+          children: (null === zw || void 0 === zw ? void 0 : zw.preset) === DP && null === Iw ? (0, qw.jsx)(aw.e, {
+            stored: zw,
+            ...pP
+          }) : (0, qw.jsx)("div", {
             className: "ShaderPackStatus",
-            children: AI("shaderPack:statusChecking")
+            children: fw("shaderPack:statusChecking")
           })
-        }), (0, CI.jsx)(qI.d, {
-          to: DI.Y,
+        }), (0, qw.jsx)(nw.e, {
+          to: Ew.Z,
           className: "ShaderPackBrowseLink",
-          children: (0, CI.jsx)(rI.p, {
+          children: (0, qw.jsx)(Dw.n, {
             className: "ShaderPackBrowseButton",
-            children: AI("shaderPackListing:browse")
+            children: fw("shaderPackListing:browse")
           })
-        }), mJ && (0, CI.jsx)(cI.c, {
-          pack: mJ,
-          keptAside: null === rJ,
-          removeDisabled: aI || vI,
-          QV: function() {
-            return iJ(null, (async () => {
-              if (null === NI(bI)) return await (0, uI.forgetOwnShaderPack)(), void jI(null);
-              await (0, uI.removeShaderPack)(), WI(null), JJ(QI ? null : bI, null, oI)
+        }), jP && (0, qw.jsx)(dw.c, {
+          pack: jP,
+          keptAside: null === uP,
+          removeDisabled: Ow || Nw,
+          mG: function() {
+            return FP(null, (async () => {
+              if (null === mw(zw)) return await (0, Kw.forgetOwnShaderPack)(), void iw(null);
+              await (0, Kw.removeShaderPack)(), Yw(null), UP(rw ? null : zw, null, kw)
             }))
           },
-          paused: QI,
-          ...EJ
-        }), (0, CI.jsx)(HI.d, {
-          busy: aI || vI || YI,
-          disabled: aI || vI || YI || !0 !== sI || QI,
-          onFiles: IJ
+          paused: rw,
+          ...pP
+        }), (0, qw.jsx)(Ww.e, {
+          busy: Ow || Nw || Jw,
+          disabled: Ow || Nw || Jw || !0 !== Gw || rw,
+          onFiles: PP
         })]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

@@ -1,131 +1,131 @@
 export const id = 177;
 export const ids = [177];
 export const modules = {
-  9747: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      default: () => hI
+  9519: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      default: () => sw
     });
-    var pI = iI(66),
-      rI = iI(2089),
-      mI = iI(805),
-      EI = iI(2679),
-      gI = iI(1429),
-      wI = iI(9727),
-      MI = iI(1566),
-      uI = iI(1908),
-      xI = iI(2021),
-      kI = iI(2083),
-      eI = iI(2008),
-      PI = iI(7113),
-      DI = iI(1481),
-      LI = iI(9754),
-      XI = iI(9765),
-      HI = iI(1453);
-    const qI = (0, pI.lazy)((() => (0, XI.e)().then((II => ({
-      default: II.FriendsFeedList
+    var Fw = Uw(76),
+      Dw = Uw(2030),
+      uw = Uw(821),
+      jw = Uw(2629),
+      pw = Uw(1392),
+      ow = Uw(9498),
+      Lw = Uw(1527),
+      Kw = Uw(1853),
+      tw = Uw(1951),
+      ew = Uw(2014),
+      Qw = Uw(1943),
+      hw = Uw(7016),
+      Ew = Uw(1455),
+      Zw = Uw(9522),
+      gw = Uw(9538),
+      Ww = Uw(1428);
+    const nw = (0, Fw.lazy)((() => (0, gw.d)().then((ww => ({
+      default: ww.FriendsFeedList
     })))));
 
-    function hI() {
+    function sw() {
       const {
-        t: II
-      } = (0, MI.D)(), JI = (0, kI.useNavigatePreserveSearch)(), iI = (0, rI.r)(), {
-        userContext: LI,
-        isUserContextUpdating: qI
-      } = (0, DI.b)(), {
-        feed: hI,
-        answer: KI,
-        refetch: yI
-      } = (0, XI.l)(LI, qI ? null : XI.i);
-      (0, pI.useEffect)((() => {
-        EI.gameBridge.send("leaveGame", {
+        t: ww
+      } = (0, Lw.F)(), Pw = (0, ew.useNavigatePreserveSearch)(), Uw = (0, Dw.t)(), {
+        userContext: Zw,
+        isUserContextUpdating: nw
+      } = (0, Ew.b)(), {
+        feed: sw,
+        answer: Aw,
+        refetch: lw
+      } = (0, gw.g)(Zw, nw ? null : gw.f);
+      (0, Fw.useEffect)((() => {
+        jw.gameBridge.send("leaveGame", {
           reloadPath: null
-        }), gI.b.close({
+        }), pw.b.close({
           gameState: "landingPage"
         })
-      }), [iI.key]);
-      const cI = (0, mI.i)({
-          name: LI.getPlayerName()
+      }), [Uw.key]);
+      const dw = (0, uw.j)({
+          name: Zw.getPlayerName()
         }),
-        nI = () => {
-          const II = (0, kI.getPreviousLocation)();
-          qI ? (0, kI.navigateToHomePage)() : null === II || II.startsWith("/play") ? JI(cI) : JI(-1)
+        Hw = () => {
+          const ww = (0, ew.getPreviousLocation)();
+          nw ? (0, ew.navigateToHomePage)() : null === ww || ww.startsWith("/play") ? Pw(dw) : Pw(-1)
         };
-      (0, PI.b)(nI);
-      const CI = "answered" === KI && (null === hI || 0 === hI.entries.length);
-      return (0, pI.useEffect)((() => {
-        CI && JI(cI, {
+      (0, hw.e)(Hw);
+      const qw = "answered" === Aw && (null === sw || 0 === sw.entries.length);
+      return (0, Fw.useEffect)((() => {
+        qw && Pw(dw, {
           replace: !0
         })
-      }), [CI, JI, cI]), (0, HI.jsxs)("div", {
+      }), [qw, Pw, dw]), (0, Ww.jsxs)("div", {
         className: "FriendsFeedPage",
-        children: [(0, HI.jsx)("div", {
+        children: [(0, Ww.jsx)("div", {
           className: "FriendsFeedPageBackground",
-          children: (0, HI.jsx)("div", {
+          children: (0, Ww.jsx)("div", {
             className: "FriendsFeedPageBackgroundTexture",
             style: {
-              backgroundImage: `url(${wI})`
+              backgroundImage: `url(${ow})`
             }
           })
-        }), (0, HI.jsx)("div", {
+        }), (0, Ww.jsx)("div", {
           className: "FriendsFeedPageHeader",
-          children: (0, HI.jsx)(eI.e, {
-            onClick: nI,
-            children: II("general:back")
+          children: (0, Ww.jsx)(Qw.e, {
+            onClick: Hw,
+            children: ww("general:back")
           })
-        }), (0, HI.jsxs)("div", {
+        }), (0, Ww.jsxs)("div", {
           className: "FriendsFeedPageBody",
-          children: [(0, HI.jsx)("h1", {
+          children: [(0, Ww.jsx)("h1", {
             className: "FriendsFeedPageTitle FullyFancyText",
-            children: II("friendsFeed:title")
-          }), "failed" === KI && (0, HI.jsxs)("div", {
+            children: ww("friendsFeed:title")
+          }), "failed" === Aw && (0, Ww.jsxs)("div", {
             className: "FriendsFeedPageMessage",
-            children: [(0, HI.jsx)(uI.d, {
+            children: [(0, Ww.jsx)(Kw.b, {
               name: "face-dizzy"
-            }), (0, HI.jsx)("div", {
-              children: II("friendsFeed:loadFailed")
-            }), (0, HI.jsx)(eI.g, {
+            }), (0, Ww.jsx)("div", {
+              children: ww("friendsFeed:loadFailed")
+            }), (0, Ww.jsx)(Qw.g, {
               onClick: () => {
-                yI()
+                lw()
               },
-              children: II("general:tryAgain")
+              children: ww("general:tryAgain")
             })]
-          }), "waiting" === KI && (0, HI.jsx)("div", {
+          }), "waiting" === Aw && (0, Ww.jsx)("div", {
             className: "FriendsFeedPageMessage",
-            children: (0, HI.jsx)(xI.d, {})
-          }), hI && hI.entries.length > 0 && (0, HI.jsx)(ZI, {
-            feed: hI
+            children: (0, Ww.jsx)(tw.d, {})
+          }), sw && sw.entries.length > 0 && (0, Ww.jsx)(aw, {
+            feed: sw
           })]
         })]
       })
     }
 
-    function ZI(II) {
+    function aw(ww) {
       let {
-        feed: JI
-      } = II;
-      const iI = (0, pI.useMemo)((() => (0, LI.k)(JI.entries)), [JI]);
-      return (0, HI.jsx)(pI.Suspense, {
-        fallback: (0, HI.jsx)(xI.d, {}),
-        children: (0, HI.jsx)(qI, {
-          feed: JI,
-          entries: iI,
+        feed: Pw
+      } = ww;
+      const Uw = (0, Fw.useMemo)((() => (0, Zw.o)(Pw.entries)), [Pw]);
+      return (0, Ww.jsx)(Fw.Suspense, {
+        fallback: (0, Ww.jsx)(tw.d, {}),
+        children: (0, Ww.jsx)(nw, {
+          feed: Pw,
+          entries: Uw,
           expanded: !0
         })
       })
     }
   },
-  9754: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => mI,
-      d: () => PI,
-      h: () => EI,
-      i: () => eI,
-      k: () => kI,
-      l: () => wI
+  9522: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => uw,
+      g: () => hw,
+      j: () => jw,
+      k: () => Qw,
+      o: () => ew,
+      s: () => ow
     });
-    var pI = iI(9758),
-      rI = iI(468);
-    const mI = {
+    var Fw = Uw(9530),
+      Dw = Uw(472);
+    const uw = {
       published: "hammer",
       achievements: "trophy",
       played: "gamepad",
@@ -133,372 +133,372 @@ export const modules = {
       streakLost: "heart-crack"
     };
 
-    function EI(II, JI, iI, pI) {
-      switch (JI.ffKind) {
+    function jw(ww, Pw, Uw, Fw) {
+      switch (Pw.ffKind) {
         case "published": {
-          const II = pI.customGamePath({
-            schematicId: JI.ffSchematicId,
-            urlId: JI.ffGameUrlId,
-            name: JI.ffGameName
+          const ww = Fw.customGamePath({
+            schematicId: Pw.ffSchematicId,
+            urlId: Pw.ffGameUrlId,
+            name: Pw.ffGameName
           });
           return {
             key: "friendsFeed:published",
             values: {},
             game: {
-              name: JI.ffGameName,
-              path: II
+              name: Pw.ffGameName,
+              path: ww
             }
           }
         }
         case "achievements": {
-          const II = JI.ffKeys.map(pI.achievementTitle).find((II => null !== II));
-          if (II) {
-            const iI = JI.ffCount - 1;
-            return iI > 0 ? {
+          const ww = Pw.ffKeys.map(Fw.achievementTitle).find((ww => null !== ww));
+          if (ww) {
+            const Uw = Pw.ffCount - 1;
+            return Uw > 0 ? {
               key: "friendsFeed:achievementAndMore",
               values: {
-                achievement: II,
-                count: iI
+                achievement: ww,
+                count: Uw
               },
               game: null
             } : {
               key: "friendsFeed:achievement",
               values: {
-                achievement: II
+                achievement: ww
               },
               game: null
             }
           }
-          return 1 === JI.ffCount ? {
+          return 1 === Pw.ffCount ? {
             key: "friendsFeed:achievementsOne",
             values: {},
             game: null
           } : {
             key: "friendsFeed:achievementsMany",
             values: {
-              count: JI.ffCount
+              count: Pw.ffCount
             },
             game: null
           }
         }
         case "played": {
-          const iI = JI.ffPlayed;
-          let mI;
-          var rI;
-          if ("ffGame" in iI) mI = null !== (rI = pI.bloxdGame(iI.ffGame)) && void 0 !== rI ? rI : {
-            name: II("friendsFeed:aGame"),
+          const Uw = Pw.ffPlayed;
+          let uw;
+          var Dw;
+          if ("ffGame" in Uw) uw = null !== (Dw = Fw.bloxdGame(Uw.ffGame)) && void 0 !== Dw ? Dw : {
+            name: ww("friendsFeed:aGame"),
             path: null
           };
-          else mI = null === iI.ffGameName || null === iI.ffSchematicId ? {
-            name: II("friendsFeed:aWorld"),
+          else uw = null === Uw.ffGameName || null === Uw.ffSchematicId ? {
+            name: ww("friendsFeed:aWorld"),
             path: null
           } : {
-            name: iI.ffGameName,
-            path: pI.customGamePath({
-              schematicId: iI.ffSchematicId,
-              urlId: iI.ffGameUrlId,
-              name: iI.ffGameName
+            name: Uw.ffGameName,
+            path: Fw.customGamePath({
+              schematicId: Uw.ffSchematicId,
+              urlId: Uw.ffGameUrlId,
+              name: Uw.ffGameName
             })
           };
-          return null === JI.ffMinutes ? {
+          return null === Pw.ffMinutes ? {
             key: "friendsFeed:played",
             values: {},
-            game: mI
+            game: uw
           } : {
             key: "friendsFeed:playedFor",
             values: {
-              time: pI.formatMinutes(JI.ffMinutes)
+              time: Fw.formatMinutes(Pw.ffMinutes)
             },
-            game: mI
+            game: uw
           }
         }
         case "streakMilestone":
           return {
             key: "friendsFeed:streakMilestone", values: {
-              count: JI.ffDays
+              count: Pw.ffDays
             }, game: null
           };
         case "streakLost":
           return {
-            key: iI ? "friendsFeed:streakLostYou" : "friendsFeed:streakLost", values: {
-              count: JI.ffDays
+            key: Uw ? "friendsFeed:streakLostYou" : "friendsFeed:streakLost", values: {
+              count: Pw.ffDays
             }, game: null
           }
       }
     }
-    const gI = "\0";
+    const pw = "\0";
 
-    function wI(II, JI) {
-      return II(JI.key, {
-        ...JI.values,
-        player: `${gI}player${gI}`,
-        game: `${gI}game${gI}`,
-        more: `${gI}more${gI}`
-      }).split(gI).map(((II, JI) => JI % 2 === 1 ? {
-        ffSlot: II
+    function ow(ww, Pw) {
+      return ww(Pw.key, {
+        ...Pw.values,
+        player: `${pw}player${pw}`,
+        game: `${pw}game${pw}`,
+        more: `${pw}more${pw}`
+      }).split(pw).map(((ww, Pw) => Pw % 2 === 1 ? {
+        ffSlot: ww
       } : {
-        ffText: II
-      })).filter((II => !("ffText" in II) || "" !== II.ffText))
+        ffText: ww
+      })).filter((ww => !("ffText" in ww) || "" !== ww.ffText))
     }
 
-    function MI(II) {
-      const JI = new Date(II);
-      return JI.setHours(0, 0, 0, 0), JI.getTime()
+    function Lw(ww) {
+      const Pw = new Date(ww);
+      return Pw.setHours(0, 0, 0, 0), Pw.getTime()
     }
 
-    function uI(II) {
-      switch (II.ffKind) {
+    function Kw(ww) {
+      switch (ww.ffKind) {
         case "played": {
-          const JI = II.ffPlayed;
-          if (!("ffGame" in JI) && null === JI.ffSchematicId) return null;
-          const iI = "ffGame" in JI ? `g${JI.ffGame}` : `c${JI.ffSchematicId}`;
-          return `${II.ffPlayer}|played|${iI}|${MI(II.ffAt)}`
+          const Pw = ww.ffPlayed;
+          if (!("ffGame" in Pw) && null === Pw.ffSchematicId) return null;
+          const Uw = "ffGame" in Pw ? `g${Pw.ffGame}` : `c${Pw.ffSchematicId}`;
+          return `${ww.ffPlayer}|played|${Uw}|${Lw(ww.ffAt)}`
         }
         case "achievements":
-          return `${II.ffPlayer}|achievements|${MI(II.ffAt)}`;
+          return `${ww.ffPlayer}|achievements|${Lw(ww.ffAt)}`;
         default:
           return null
       }
     }
 
-    function xI(II, JI) {
-      if ("played" === II.ffKind && "played" === JI.ffKind) {
-        const iI = null === II.ffMinutes || null === JI.ffMinutes ? null : II.ffMinutes + JI.ffMinutes;
+    function tw(ww, Pw) {
+      if ("played" === ww.ffKind && "played" === Pw.ffKind) {
+        const Uw = null === ww.ffMinutes || null === Pw.ffMinutes ? null : ww.ffMinutes + Pw.ffMinutes;
         return {
-          ...II,
-          ffAt: Math.max(II.ffAt, JI.ffAt),
-          ffMinutes: iI
+          ...ww,
+          ffAt: Math.max(ww.ffAt, Pw.ffAt),
+          ffMinutes: Uw
         }
       }
-      if ("achievements" === II.ffKind && "achievements" === JI.ffKind) {
-        const iI = Array.from(new Set([...II.ffKeys, ...JI.ffKeys])).slice(0, pI.d);
+      if ("achievements" === ww.ffKind && "achievements" === Pw.ffKind) {
+        const Uw = Array.from(new Set([...ww.ffKeys, ...Pw.ffKeys])).slice(0, Fw.e);
         return {
-          ...II,
-          ffAt: Math.max(II.ffAt, JI.ffAt),
-          ffKeys: iI,
-          ffCount: II.ffCount + JI.ffCount
+          ...ww,
+          ffAt: Math.max(ww.ffAt, Pw.ffAt),
+          ffKeys: Uw,
+          ffCount: ww.ffCount + Pw.ffCount
         }
       }
-      return II
+      return ww
     }
 
-    function kI(II) {
-      const JI = [],
-        iI = new Map;
-      for (const pI of function(II) {
-          return II.map((II => {
-            if ("streakMilestone" !== II.ffKind && "streakLost" !== II.ffKind || II.ffAt % rI.i !== rI.i - 1) return II;
-            const JI = new Date(II.ffAt),
-              iI = new Date(JI.getUTCFullYear(), JI.getUTCMonth(), JI.getUTCDate(), 12).getTime();
+    function ew(ww) {
+      const Pw = [],
+        Uw = new Map;
+      for (const Fw of function(ww) {
+          return ww.map((ww => {
+            if ("streakMilestone" !== ww.ffKind && "streakLost" !== ww.ffKind || ww.ffAt % Dw.f !== Dw.f - 1) return ww;
+            const Pw = new Date(ww.ffAt),
+              Uw = new Date(Pw.getUTCFullYear(), Pw.getUTCMonth(), Pw.getUTCDate(), 12).getTime();
             return {
-              ...II,
-              ffAt: Math.min(II.ffAt, iI)
+              ...ww,
+              ffAt: Math.min(ww.ffAt, Uw)
             }
-          })).sort(((II, JI) => JI.ffAt - II.ffAt))
-        }(II)) {
-        const II = uI(pI),
-          rI = null === II ? void 0 : iI.get(II);
-        void 0 === rI ? (null !== II && iI.set(II, JI.length), JI.push(pI)) : JI[rI] = xI(JI[rI], pI)
+          })).sort(((ww, Pw) => Pw.ffAt - ww.ffAt))
+        }(ww)) {
+        const ww = Kw(Fw),
+          Dw = null === ww ? void 0 : Uw.get(ww);
+        void 0 === Dw ? (null !== ww && Uw.set(ww, Pw.length), Pw.push(Fw)) : Pw[Dw] = tw(Pw[Dw], Fw)
       }
-      return JI
+      return Pw
     }
 
-    function eI(II) {
-      const JI = [];
-      for (const iI of II) {
-        const II = MI(iI.ffAt),
-          pI = JI[JI.length - 1];
-        (null === pI || void 0 === pI ? void 0 : pI.dayStart) === II ? pI.entries.push(iI) : JI.push({
-          dayStart: II,
-          entries: [iI]
+    function Qw(ww) {
+      const Pw = [];
+      for (const Uw of ww) {
+        const ww = Lw(Uw.ffAt),
+          Fw = Pw[Pw.length - 1];
+        (null === Fw || void 0 === Fw ? void 0 : Fw.dayStart) === ww ? Fw.entries.push(Uw) : Pw.push({
+          dayStart: ww,
+          entries: [Uw]
         })
       }
-      return JI
+      return Pw
     }
 
-    function PI(II, JI, iI, pI) {
-      const rI = MI(pI);
-      if (iI >= rI) return II("friendsFeed:today");
-      const mI = new Date(rI);
-      return mI.setDate(mI.getDate() - 1), iI >= mI.getTime() ? II("friendsFeed:yesterday") : new Date(iI).toLocaleDateString(JI, {
+    function hw(ww, Pw, Uw, Fw) {
+      const Dw = Lw(Fw);
+      if (Uw >= Dw) return ww("friendsFeed:today");
+      const uw = new Date(Dw);
+      return uw.setDate(uw.getDate() - 1), Uw >= uw.getTime() ? ww("friendsFeed:yesterday") : new Date(Uw).toLocaleDateString(Pw, {
         weekday: "short",
         month: "short",
         day: "numeric"
       })
     }
   },
-  9765: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => EI,
-      i: () => gI,
-      l: () => MI
+  9538: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => jw,
+      f: () => pw,
+      g: () => Lw
     });
-    var pI = iI(66),
-      rI = iI(2066),
-      mI = iI(9769);
+    var Fw = Uw(76),
+      Dw = Uw(1998),
+      uw = Uw(9545);
 
-    function EI() {
-      return iI.e(178).then((() => iI(44112)))
+    function jw() {
+      return Uw.e(178).then((() => Uw(43605)))
     }
-    const gI = "own";
+    const pw = "own";
 
-    function wI(II, JI, iI) {
-      return rI.e.setFriendsFeedPrivacy(II, JI, iI)
+    function ow(ww, Pw, Uw) {
+      return Dw.e.setFriendsFeedPrivacy(ww, Pw, Uw)
     }
 
-    function MI(II, JI) {
-      var iI;
-      const [MI, uI] = (0, pI.useState)(null), [xI, kI] = (0, pI.useState)(null), eI = (0, pI.useRef)({
-        userContext: II,
-        target: JI
+    function Lw(ww, Pw) {
+      var Uw;
+      const [Lw, Kw] = (0, Fw.useState)(null), [tw, ew] = (0, Fw.useState)(null), Qw = (0, Fw.useRef)({
+        userContext: ww,
+        target: Pw
       });
-      eI.current = {
-        userContext: II,
-        target: JI
+      Qw.current = {
+        userContext: ww,
+        target: Pw
       };
-      const PI = (0, pI.useRef)(0),
-        DI = (0, pI.useCallback)(((II, JI) => {
-          const iI = () => eI.current.userContext === II && eI.current.target === JI;
-          if (!iI()) return Promise.resolve(!1);
-          const pI = ++PI.current;
-          return kI(null), rI.e.getFriendsFeed(II, JI === gI ? null : JI).then((rI => {
-            if (pI !== PI.current || !iI()) return !1;
-            const mI = null === rI.ffEntries ? null : {
-              entries: rI.ffEntries,
-              players: rI.ffPlayers,
-              isOwn: JI === gI,
-              viewerName: II.getPlayerName(),
+      const hw = (0, Fw.useRef)(0),
+        Ew = (0, Fw.useCallback)(((ww, Pw) => {
+          const Uw = () => Qw.current.userContext === ww && Qw.current.target === Pw;
+          if (!Uw()) return Promise.resolve(!1);
+          const Fw = ++hw.current;
+          return ew(null), Dw.e.getFriendsFeed(ww, Pw === pw ? null : Pw).then((Dw => {
+            if (Fw !== hw.current || !Uw()) return !1;
+            const uw = null === Dw.ffEntries ? null : {
+              entries: Dw.ffEntries,
+              players: Dw.ffPlayers,
+              isOwn: Pw === pw,
+              viewerName: ww.getPlayerName(),
               fetchedAt: Date.now()
             };
-            return uI({
-              userContext: II,
-              target: JI,
-              feed: mI,
-              privacy: rI.ffPrivacy
-            }), kI(null), !0
-          }), (rI => (console.error("Failed to get the friends feed", rI), pI === PI.current && iI() && kI({
-            userContext: II,
-            target: JI
+            return Kw({
+              userContext: ww,
+              target: Pw,
+              feed: uw,
+              privacy: Dw.ffPrivacy
+            }), ew(null), !0
+          }), (Dw => (console.error("Failed to get the friends feed", Dw), Fw === hw.current && Uw() && ew({
+            userContext: ww,
+            target: Pw
           }), !1)))
         }), []),
-        LI = (0, pI.useCallback)((() => {
-          PI.current++
+        Zw = (0, Fw.useCallback)((() => {
+          hw.current++
         }), []),
-        XI = (0, pI.useCallback)((() => null === JI ? Promise.resolve(!1) : DI(II, JI)), [II, JI, DI]),
+        gw = (0, Fw.useCallback)((() => null === Pw ? Promise.resolve(!1) : Ew(ww, Pw)), [ww, Pw, Ew]),
         {
-          picks: HI,
-          setPick: qI
-        } = (0, mI.b)(II, JI, wI, XI, "Failed to set friends feed privacy");
-      (0, pI.useEffect)((() => {
-        if (null !== JI) return EI(), DI(II, JI), LI
-      }), [II, JI, DI, LI]);
-      const hI = (null === MI || void 0 === MI ? void 0 : MI.target) === JI && MI.userContext === II ? MI : null,
-        ZI = (0, pI.useMemo)((() => null !== hI && void 0 !== hI && hI.privacy ? {
-          ...hI.privacy,
-          ...HI
-        } : null), [hI, HI]);
-      let KI = "waiting";
-      return hI ? KI = "answered" : (null === xI || void 0 === xI ? void 0 : xI.target) === JI && xI.userContext === II && (KI = "failed"), {
-        feed: null !== (iI = null === hI || void 0 === hI ? void 0 : hI.feed) && void 0 !== iI ? iI : null,
-        privacy: ZI,
-        answer: KI,
-        setPrivacy: qI,
-        refetch: XI
+          picks: Ww,
+          setPick: nw
+        } = (0, uw.e)(ww, Pw, ow, gw, "Failed to set friends feed privacy");
+      (0, Fw.useEffect)((() => {
+        if (null !== Pw) return jw(), Ew(ww, Pw), Zw
+      }), [ww, Pw, Ew, Zw]);
+      const sw = (null === Lw || void 0 === Lw ? void 0 : Lw.target) === Pw && Lw.userContext === ww ? Lw : null,
+        aw = (0, Fw.useMemo)((() => null !== sw && void 0 !== sw && sw.privacy ? {
+          ...sw.privacy,
+          ...Ww
+        } : null), [sw, Ww]);
+      let Aw = "waiting";
+      return sw ? Aw = "answered" : (null === tw || void 0 === tw ? void 0 : tw.target) === Pw && tw.userContext === ww && (Aw = "failed"), {
+        feed: null !== (Uw = null === sw || void 0 === sw ? void 0 : sw.feed) && void 0 !== Uw ? Uw : null,
+        privacy: aw,
+        answer: Aw,
+        setPrivacy: nw,
+        refetch: gw
       }
     }
   },
-  9769: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => EI
+  9545: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => jw
     });
-    var pI = iI(66),
-      rI = iI(1857);
+    var Fw = Uw(76),
+      Dw = Uw(1813);
 
-    function mI(II, JI, iI) {
-      const pI = {
-        ...II
+    function uw(ww, Pw, Uw) {
+      const Fw = {
+        ...ww
       };
-      return pI[JI] = iI, pI
+      return Fw[Pw] = Uw, Fw
     }
 
-    function EI(II, JI, iI, EI, gI) {
-      const [wI, MI] = (0, pI.useState)(null), [uI, xI] = (0, pI.useState)(JI);
-      uI !== JI && (xI(JI), MI(null));
-      const kI = (0, pI.useRef)({}),
-        eI = (0, pI.useRef)(0),
-        PI = (0, pI.useRef)(null),
-        DI = (0, pI.useRef)({}),
-        LI = (0, pI.useRef)(!0);
-      (0, pI.useEffect)((() => (LI.current = !0, () => {
-        LI.current = !1
+    function jw(ww, Pw, Uw, jw, pw) {
+      const [ow, Lw] = (0, Fw.useState)(null), [Kw, tw] = (0, Fw.useState)(Pw);
+      Kw !== Pw && (tw(Pw), Lw(null));
+      const ew = (0, Fw.useRef)({}),
+        Qw = (0, Fw.useRef)(0),
+        hw = (0, Fw.useRef)(null),
+        Ew = (0, Fw.useRef)({}),
+        Zw = (0, Fw.useRef)(!0);
+      (0, Fw.useEffect)((() => (Zw.current = !0, () => {
+        Zw.current = !1
       })), []);
-      const XI = (0, pI.useCallback)(((II, JI, iI) => {
-          MI((pI => {
-            const rI = (null === pI || void 0 === pI ? void 0 : pI.userContext) === II ? pI.bySection : {};
+      const gw = (0, Fw.useCallback)(((ww, Pw, Uw) => {
+          Lw((Fw => {
+            const Dw = (null === Fw || void 0 === Fw ? void 0 : Fw.userContext) === ww ? Fw.bySection : {};
             return {
-              userContext: II,
-              bySection: mI(rI, JI, iI)
+              userContext: ww,
+              bySection: uw(Dw, Pw, Uw)
             }
           }))
         }), []),
-        HI = (0, pI.useCallback)(((JI, pI) => {
-          var wI;
-          const MI = ++eI.current;
-          kI.current[JI] = MI, XI(II, JI, pI);
-          const uI = () => kI.current[JI] === MI;
-          DI.current[JI] = (null !== (wI = DI.current[JI]) && void 0 !== wI ? wI : Promise.resolve()).then((() => iI(II, JI, pI))).then((() => {
-            var iI;
-            const rI = (null === (iI = PI.current) || void 0 === iI ? void 0 : iI.userContext) === II ? PI.current.bySection : {};
-            PI.current = {
-              userContext: II,
-              bySection: mI(rI, JI, pI)
-            }, uI() && EI(JI)
-          }), (iI => {
-            if (console.error(gI, JI, iI), uI()) {
-              if (LI.current) {
-                XI(II, JI, (() => {
-                  var iI;
-                  return (null === (iI = PI.current) || void 0 === iI ? void 0 : iI.userContext) === II ? PI.current.bySection[JI] : void 0
+        Ww = (0, Fw.useCallback)(((Pw, Fw) => {
+          var ow;
+          const Lw = ++Qw.current;
+          ew.current[Pw] = Lw, gw(ww, Pw, Fw);
+          const Kw = () => ew.current[Pw] === Lw;
+          Ew.current[Pw] = (null !== (ow = Ew.current[Pw]) && void 0 !== ow ? ow : Promise.resolve()).then((() => Uw(ww, Pw, Fw))).then((() => {
+            var Uw;
+            const Dw = (null === (Uw = hw.current) || void 0 === Uw ? void 0 : Uw.userContext) === ww ? hw.current.bySection : {};
+            hw.current = {
+              userContext: ww,
+              bySection: uw(Dw, Pw, Fw)
+            }, Kw() && jw(Pw)
+          }), (Uw => {
+            if (console.error(pw, Pw, Uw), Kw()) {
+              if (Zw.current) {
+                gw(ww, Pw, (() => {
+                  var Uw;
+                  return (null === (Uw = hw.current) || void 0 === Uw ? void 0 : Uw.userContext) === ww ? hw.current.bySection[Pw] : void 0
                 })());
-                const pI = null === iI || void 0 === iI ? void 0 : iI.errorMessageForUser;
-                rI.NotificationProvider.showAlertPopup({
-                  title: null !== pI && void 0 !== pI ? pI : "general:error",
+                const Fw = null === Uw || void 0 === Uw ? void 0 : Uw.errorMessageForUser;
+                Dw.NotificationProvider.showAlertPopup({
+                  title: null !== Fw && void 0 !== Fw ? Fw : "general:error",
                   confirmText: "general:ok"
                 })
               }
-              EI(JI).then((iI => {
-                iI && LI.current && uI() && XI(II, JI, void 0)
+              jw(Pw).then((Uw => {
+                Uw && Zw.current && Kw() && gw(ww, Pw, void 0)
               }))
             }
           }))
-        }), [II, iI, EI, gI, XI]);
+        }), [ww, Uw, jw, pw, gw]);
       return {
-        picks: (0, pI.useMemo)((() => {
-          const JI = {},
-            iI = (null === wI || void 0 === wI ? void 0 : wI.userContext) === II ? wI.bySection : {};
-          for (const II of Object.keys(iI)) {
-            const pI = iI[II];
-            void 0 !== pI && (JI[II] = pI)
+        picks: (0, Fw.useMemo)((() => {
+          const Pw = {},
+            Uw = (null === ow || void 0 === ow ? void 0 : ow.userContext) === ww ? ow.bySection : {};
+          for (const ww of Object.keys(Uw)) {
+            const Fw = Uw[ww];
+            void 0 !== Fw && (Pw[ww] = Fw)
           }
-          return JI
-        }), [wI, II]),
-        setPick: HI
+          return Pw
+        }), [ow, ww]),
+        setPick: Ww
       }
     }
   },
-  9758: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => pI,
-      h: () => rI,
-      j: () => mI
+  9530: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Fw,
+      h: () => Dw,
+      k: () => uw
     });
-    const pI = 3,
-      rI = ["gameAndTime", "gameOnly", "hidden"],
-      mI = ["shown", "hidden"]
+    const Fw = 3,
+      Dw = ["gameAndTime", "gameOnly", "hidden"],
+      uw = ["shown", "hidden"]
   },
-  9727: II => {
-    II.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGOws7P7D8Kmpqb/NTU1wTQymwGbAhANwwzIOmAYxQRkCXNzczBGtgrFBGQFKFZgsxtuAi67YY5HMQGbAgCIxWSBYHJzHAAAAABJRU5ErkJggg=="
+  9498: ww => {
+    ww.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGOws7P7D8Kmpqb/NTU1wTQymwGbAhANwwzIOmAYxQRkCXNzczBGtgrFBGQFKFZgsxtuAi67YY5HMQGbAgCIxWSBYHJzHAAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

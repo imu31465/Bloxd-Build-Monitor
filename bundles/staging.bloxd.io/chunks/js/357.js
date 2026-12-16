@@ -1,55 +1,55 @@
 export const id = 357;
 export const ids = [357];
 export const modules = {
-  45178: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      LobbyManageView: () => WI
+  44629: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      LobbyManageView: () => Yw
     });
-    var pI = iI(66),
-      rI = iI(2048),
-      mI = iI(42792),
-      EI = iI(4398),
-      gI = iI(4405),
-      wI = iI(42649),
-      MI = iI(1427),
-      uI = iI.n(MI),
-      xI = iI(1566),
-      kI = iI(39137),
-      eI = iI(1908),
-      PI = iI(2021),
-      DI = iI(45180),
-      LI = iI(45185),
-      XI = iI(45207),
-      HI = iI(45215),
-      qI = iI(45223),
-      hI = iI(38629),
-      ZI = iI(38624),
-      KI = iI(5605),
-      yI = iI(1453);
+    var Fw = Uw(76),
+      Dw = Uw(1972),
+      uw = Uw(42349),
+      jw = Uw(4341),
+      pw = Uw(4344),
+      ow = Uw(42186),
+      Lw = Uw(1390),
+      Kw = Uw.n(Lw),
+      tw = Uw(1527),
+      ew = Uw(38765),
+      Qw = Uw(1853),
+      hw = Uw(1951),
+      Ew = Uw(44636),
+      Zw = Uw(44643),
+      gw = Uw(44665),
+      Ww = Uw(44672),
+      nw = Uw(44674),
+      sw = Uw(38293),
+      aw = Uw(38285),
+      Aw = Uw(5480),
+      lw = Uw(1428);
 
-    function cI(II) {
+    function dw(ww) {
       let {
-        sectionRef: JI,
-        held: iI,
-        heading: pI,
-        children: rI
-      } = II;
-      return (0, yI.jsxs)("section", {
-        ref: JI,
+        sectionRef: Pw,
+        held: Uw,
+        heading: Fw,
+        children: Dw
+      } = ww;
+      return (0, lw.jsxs)("section", {
+        ref: Pw,
         className: "ScrollSection",
-        "data-pad-initial-area": iI || void 0,
-        children: [pI && (0, yI.jsx)("div", {
+        "data-pad-initial-area": Uw || void 0,
+        children: [Fw && (0, lw.jsx)("div", {
           className: "ScrollSectionHeading",
-          "data-pad-focusable": iI || void 0,
-          "data-pad-unavailable": iI || void 0,
-          children: (0, yI.jsx)(KI.e, {
-            label: pI
+          "data-pad-focusable": Uw || void 0,
+          "data-pad-unavailable": Uw || void 0,
+          children: (0, lw.jsx)(Aw.e, {
+            label: Fw
           })
-        }), rI]
+        }), Dw]
       })
     }
-    var nI = iI(45015);
-    const CI = {
+    var Hw = Uw(44478);
+    const qw = {
         players: {
           icon: "user-group",
           title: "lobbyManage:players"
@@ -67,261 +67,261 @@ export const modules = {
           title: "lobbyManage:leaderboard"
         }
       },
-      FI = 5,
-      NI = (0, pI.memo)((function(II) {
+      Mw = 5,
+      mw = (0, Fw.memo)((function(ww) {
         let {
-          page: JI,
-          manage: iI,
-          leaderboard: rI,
-          focusRequest: mI,
-          onFocused: EI,
-          ruleRowsShown: gI
-        } = II;
-        return "leaderboard" === JI ? (0, yI.jsx)(pI.Suspense, {
-          fallback: (0, yI.jsx)("div", {
+          page: Pw,
+          manage: Uw,
+          leaderboard: Dw,
+          focusRequest: uw,
+          onFocused: jw,
+          ruleRowsShown: pw
+        } = ww;
+        return "leaderboard" === Pw ? (0, lw.jsx)(Fw.Suspense, {
+          fallback: (0, lw.jsx)("div", {
             className: "LobbyManageLoading",
-            children: (0, yI.jsx)(PI.d, {})
+            children: (0, lw.jsx)(hw.d, {})
           }),
-          children: rI
-        }) : "joining" === JI ? (0, yI.jsx)(XI.b, {
-          manage: iI
-        }) : "rules" === JI ? (0, yI.jsx)(HI.b, {
-          manage: iI,
-          rowsShown: gI
-        }) : (0, yI.jsx)(LI.b, {
-          manage: iI,
-          focusRequest: mI,
-          onFocused: EI
+          children: Dw
+        }) : "joining" === Pw ? (0, lw.jsx)(gw.b, {
+          manage: Uw
+        }) : "rules" === Pw ? (0, lw.jsx)(Ww.c, {
+          manage: Uw,
+          rowsShown: pw
+        }) : (0, lw.jsx)(Zw.c, {
+          manage: Uw,
+          focusRequest: uw,
+          onFocused: jw
         })
       }));
 
-    function AI(II) {
+    function fw(ww) {
       let {
-        page: JI
-      } = II;
+        page: Pw
+      } = ww;
       const {
-        t: iI
-      } = (0, xI.D)(), pI = CI[JI];
-      return (0, yI.jsxs)(yI.Fragment, {
-        children: [(0, yI.jsx)(eI.d, {
-          name: pI.icon
-        }), " ", iI(pI.title)]
+        t: Uw
+      } = (0, tw.F)(), Fw = qw[Pw];
+      return (0, lw.jsxs)(lw.Fragment, {
+        children: [(0, lw.jsx)(Qw.b, {
+          name: Fw.icon
+        }), " ", Uw(Fw.title)]
       })
     }
 
-    function VI(II) {
-      var JI;
+    function Bw(ww) {
+      var Pw;
       const {
-        t: iI
-      } = (0, xI.D)(), {
-        pages: mI,
-        landing: EI
-      } = II, gI = (0, pI.useRef)(null), wI = (0, pI.useRef)(null), MI = (0, pI.useRef)(null), [eI] = (0, pI.useState)(null !== (JI = null === EI || void 0 === EI ? void 0 : EI.page) && void 0 !== JI ? JI : null), PI = null !== eI && mI.includes(eI) ? [eI, ...mI.filter((II => II !== eI))] : mI, [LI] = (0, pI.useState)((() => {
-        const JI = (0, qI.b)((0, qI.c)(II.manage.state.rules, (II => II.value)));
-        return Math.max(1, Math.ceil(JI.length / FI))
-      })), XI = PI.flatMap((II => "rules" === II ? Array(LI).fill(II) : [II])), HI = (0, DI.b)(1, XI.length), KI = XI.slice(0, HI), VI = new Set(KI), bI = HI < XI.length, WI = bI ? KI.filter((II => "rules" === II)).length * FI : 1 / 0, GI = (0, pI.useRef)(II.focusRequest);
-      GI.current = II.focusRequest;
-      const jI = (0, nI.c)({
-          pages: mI,
-          bodyRef: gI,
-          innerRef: wI,
-          tabsRef: MI,
-          mountedCount: HI,
-          lastMounted: bI ? XI[HI - 1] : null,
-          placeFocused: II => {
-            const JI = document.activeElement,
-              iI = GI.current,
-              pI = null === iI ? null : II.querySelector(`[data-lobby-manage-row="${CSS.escape(iI.name)}"]`);
-            return !!(JI instanceof HTMLElement && null !== pI && void 0 !== pI && pI.contains(JI)) && (JI.scrollIntoView({
+        t: Uw
+      } = (0, tw.F)(), {
+        pages: uw,
+        landing: jw
+      } = ww, pw = (0, Fw.useRef)(null), ow = (0, Fw.useRef)(null), Lw = (0, Fw.useRef)(null), [Qw] = (0, Fw.useState)(null !== (Pw = null === jw || void 0 === jw ? void 0 : jw.page) && void 0 !== Pw ? Pw : null), hw = null !== Qw && uw.includes(Qw) ? [Qw, ...uw.filter((ww => ww !== Qw))] : uw, [Zw] = (0, Fw.useState)((() => {
+        const Pw = (0, nw.e)((0, nw.h)(ww.manage.state.rules, (ww => ww.value)));
+        return Math.max(1, Math.ceil(Pw.length / Mw))
+      })), gw = hw.flatMap((ww => "rules" === ww ? Array(Zw).fill(ww) : [ww])), Ww = (0, Ew.e)(1, gw.length), Aw = gw.slice(0, Ww), Bw = new Set(Aw), zw = Ww < gw.length, Yw = zw ? Aw.filter((ww => "rules" === ww)).length * Mw : 1 / 0, Sw = (0, Fw.useRef)(ww.focusRequest);
+      Sw.current = ww.focusRequest;
+      const iw = (0, Hw.c)({
+          pages: uw,
+          bodyRef: pw,
+          innerRef: ow,
+          tabsRef: Lw,
+          mountedCount: Ww,
+          lastMounted: zw ? gw[Ww - 1] : null,
+          placeFocused: ww => {
+            const Pw = document.activeElement,
+              Uw = Sw.current,
+              Fw = null === Uw ? null : ww.querySelector(`[data-lobby-manage-row="${CSS.escape(Uw.name)}"]`);
+            return !!(Pw instanceof HTMLElement && null !== Fw && void 0 !== Fw && Fw.contains(Pw)) && (Pw.scrollIntoView({
               block: "center"
             }), !0)
           }
         }),
-        oI = II => {
-          (0, rI.reportAnalyticsClick)({
+        kw = ww => {
+          (0, Dw.reportAnalyticsClick)({
             id: "lobby_manage.page",
-            value: II
-          }), jI.jumpTo(II)
+            value: ww
+          }), iw.jumpTo(ww)
         };
-      (0, pI.useLayoutEffect)((() => {
-        null !== EI && mI.includes(EI.page) && oI(EI.page)
-      }), [null === EI || void 0 === EI ? void 0 : EI.seq]);
+      (0, Fw.useLayoutEffect)((() => {
+        null !== jw && uw.includes(jw.page) && kw(jw.page)
+      }), [null === jw || void 0 === jw ? void 0 : jw.seq]);
       const {
-        onFocused: fI
-      } = II, {
-        placeHeld: sI
-      } = jI, tI = (0, pI.useCallback)((II => {
-        sI(), fI(II)
-      }), [fI]);
-      return (0, yI.jsx)(ZI.e, {
-        children: (0, yI.jsxs)("div", {
-          ref: gI,
+        onFocused: xw
+      } = ww, {
+        placeHeld: Gw
+      } = iw, vw = (0, Fw.useCallback)((ww => {
+        Gw(), xw(ww)
+      }), [xw]);
+      return (0, lw.jsx)(aw.b, {
+        children: (0, lw.jsxs)("div", {
+          ref: pw,
           className: "LobbyManage",
-          ...jI.scrollerProps,
-          children: [mI.length > 1 && (0, yI.jsx)(hI.c, {
-            tabs: mI.map((II => ({
-              value: II,
-              icon: CI[II].icon,
-              label: iI(CI[II].title)
+          ...iw.scrollerProps,
+          children: [uw.length > 1 && (0, lw.jsx)(sw.e, {
+            tabs: uw.map((ww => ({
+              value: ww,
+              icon: qw[ww].icon,
+              label: Uw(qw[ww].title)
             }))),
-            value: jI.lit,
-            ariaLabel: iI("lobbyManageEntry:manageLobby"),
+            value: iw.lit,
+            ariaLabel: Uw("lobbyManageEntry:manageLobby"),
             reselectable: !0,
-            onChange: oI,
-            rowRef: MI
-          }), (0, yI.jsx)(kI.d, {}), (0, yI.jsx)("div", {
-            ref: wI,
-            className: uI()("ScrollSections", {
-              Staging: bI
+            onChange: kw,
+            rowRef: Lw
+          }), (0, lw.jsx)(ew.b, {}), (0, lw.jsx)("div", {
+            ref: ow,
+            className: Kw()("ScrollSections", {
+              Staging: zw
             }),
-            children: mI.filter((II => VI.has(II))).map((JI => (0, yI.jsx)(cI, {
-              sectionRef: jI.sectionRef(JI),
-              held: JI === jI.held,
-              heading: mI.length > 1 && (0, yI.jsx)(AI, {
-                page: JI
+            children: uw.filter((ww => Bw.has(ww))).map((Pw => (0, lw.jsx)(dw, {
+              sectionRef: iw.sectionRef(Pw),
+              held: Pw === iw.held,
+              heading: uw.length > 1 && (0, lw.jsx)(fw, {
+                page: Pw
               }),
-              children: (0, yI.jsx)(NI, {
-                page: JI,
-                manage: II.manage,
-                leaderboard: II.leaderboard,
-                focusRequest: II.focusRequest,
-                onFocused: tI,
-                ruleRowsShown: "rules" === JI ? WI : 1 / 0
+              children: (0, lw.jsx)(mw, {
+                page: Pw,
+                manage: ww.manage,
+                leaderboard: ww.leaderboard,
+                focusRequest: ww.focusRequest,
+                onFocused: vw,
+                ruleRowsShown: "rules" === Pw ? Yw : 1 / 0
               })
-            }, JI)))
+            }, Pw)))
           })]
         })
       })
     }
 
-    function bI(II) {
-      return void 0 === (null === II || void 0 === II ? void 0 : II.page) ? null : {
-        page: II.page,
-        seq: II.seq
+    function zw(ww) {
+      return void 0 === (null === ww || void 0 === ww ? void 0 : ww.page) ? null : {
+        page: ww.page,
+        seq: ww.seq
       }
     }
 
-    function WI(II) {
+    function Yw(ww) {
       let {
-        leaderboard: JI
-      } = II;
-      const iI = (0, wI.b)(),
-        MI = (0, gI.g)((0, mI.d)()),
-        uI = (0, EI.l)(),
-        [xI, kI] = (0, pI.useState)((() => bI(uI))),
-        [eI, PI] = (0, pI.useState)(null);
-      return (0, pI.useEffect)((() => {
-        null === uI && (0, rI.reportAnalyticsClick)({
+        leaderboard: Pw
+      } = ww;
+      const Uw = (0, ow.c)(),
+        Lw = (0, pw.f)((0, uw.b)()),
+        Kw = (0, jw.o)(),
+        [tw, ew] = (0, Fw.useState)((() => zw(Kw))),
+        [Qw, hw] = (0, Fw.useState)(null);
+      return (0, Fw.useEffect)((() => {
+        null === Kw && (0, Dw.reportAnalyticsClick)({
           id: "lobby_manage.open",
           value: "menu_tab"
         })
-      }), []), (0, pI.useEffect)((() => {
-        null !== uI && (kI((II => (null === II || void 0 === II ? void 0 : II.seq) === uI.seq ? II : bI(uI))), void 0 !== uI.focusName && "players" === uI.page ? PI({
-          name: uI.focusName,
-          seq: uI.seq
-        }) : (0, EI.h)(uI.seq))
-      }), [null === uI || void 0 === uI ? void 0 : uI.seq]), null === iI ? null : (0, yI.jsx)(VI, {
-        pages: (0, gI.c)(iI.state, MI),
-        manage: iI,
-        leaderboard: JI,
-        focusRequest: eI,
-        onFocused: EI.h,
-        landing: xI
+      }), []), (0, Fw.useEffect)((() => {
+        null !== Kw && (ew((ww => (null === ww || void 0 === ww ? void 0 : ww.seq) === Kw.seq ? ww : zw(Kw))), void 0 !== Kw.focusName && "players" === Kw.page ? hw({
+          name: Kw.focusName,
+          seq: Kw.seq
+        }) : (0, jw.k)(Kw.seq))
+      }), [null === Kw || void 0 === Kw ? void 0 : Kw.seq]), null === Uw ? null : (0, lw.jsx)(Bw, {
+        pages: (0, pw.e)(Uw.state, Lw),
+        manage: Uw,
+        leaderboard: Pw,
+        focusRequest: Qw,
+        onFocused: jw.k,
+        landing: tw
       })
     }
   },
-  45015: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => rI
+  44478: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => Dw
     });
-    var pI = iI(66);
+    var Fw = Uw(76);
 
-    function rI(II) {
+    function Dw(ww) {
       let {
-        pages: JI,
-        bodyRef: iI,
-        innerRef: rI,
-        tabsRef: mI,
-        mountedCount: EI,
-        lastMounted: gI,
-        placeFocused: wI
-      } = II;
-      const MI = (0, pI.useRef)(new Map),
-        [uI, xI] = (0, pI.useState)(null),
-        kI = (0, pI.useRef)(uI),
-        eI = (0, pI.useRef)(0),
-        [PI, DI] = (0, pI.useState)(JI[0]),
-        LI = null !== uI && void 0 !== uI ? uI : JI.includes(PI) ? PI : JI[0],
-        XI = (0, pI.useRef)(wI);
-      XI.current = wI;
-      const HI = II => {
-          kI.current = II, xI(II)
+        pages: Pw,
+        bodyRef: Uw,
+        innerRef: Dw,
+        tabsRef: uw,
+        mountedCount: jw,
+        lastMounted: pw,
+        placeFocused: ow
+      } = ww;
+      const Lw = (0, Fw.useRef)(new Map),
+        [Kw, tw] = (0, Fw.useState)(null),
+        ew = (0, Fw.useRef)(Kw),
+        Qw = (0, Fw.useRef)(0),
+        [hw, Ew] = (0, Fw.useState)(Pw[0]),
+        Zw = null !== Kw && void 0 !== Kw ? Kw : Pw.includes(hw) ? hw : Pw[0],
+        gw = (0, Fw.useRef)(ow);
+      gw.current = ow;
+      const Ww = ww => {
+          ew.current = ww, tw(ww)
         },
-        qI = II => {
-          var JI;
-          const pI = iI.current,
-            rI = MI.current.get(II);
-          void 0 !== rI && (!0 !== (null === (JI = XI.current) || void 0 === JI ? void 0 : JI.call(XI, rI)) && (null === rI.previousElementSibling ? pI.scrollTop = 0 : rI.scrollIntoView({
+        nw = ww => {
+          var Pw;
+          const Fw = Uw.current,
+            Dw = Lw.current.get(ww);
+          void 0 !== Dw && (!0 !== (null === (Pw = gw.current) || void 0 === Pw ? void 0 : Pw.call(gw, Dw)) && (null === Dw.previousElementSibling ? Fw.scrollTop = 0 : Dw.scrollIntoView({
             block: "start"
-          })), eI.current = pI.scrollTop)
+          })), Qw.current = Fw.scrollTop)
         },
-        hI = () => {
-          null !== kI.current && qI(kI.current)
+        sw = () => {
+          null !== ew.current && nw(ew.current)
         },
-        ZI = () => {
-          const II = iI.current,
-            pI = II.getBoundingClientRect().top,
-            rI = JI.map((II => {
-              var JI, iI;
-              return (null !== (JI = null === (iI = MI.current.get(II)) || void 0 === iI ? void 0 : iI.getBoundingClientRect().top) && void 0 !== JI ? JI : 1 / 0) - pI
+        aw = () => {
+          const ww = Uw.current,
+            Fw = ww.getBoundingClientRect().top,
+            Dw = Pw.map((ww => {
+              var Pw, Uw;
+              return (null !== (Pw = null === (Uw = Lw.current.get(ww)) || void 0 === Uw ? void 0 : Uw.getBoundingClientRect().top) && void 0 !== Pw ? Pw : 1 / 0) - Fw
             })),
-            mI = null === gI && II.scrollTop + II.clientHeight >= II.scrollHeight - 1;
-          DI(JI[function(II, JI) {
-            if (JI) return II.length - 1;
-            const iI = II.findLastIndex((II => II <= 1));
-            return Math.max(0, iI)
-          }(rI, mI)])
+            uw = null === pw && ww.scrollTop + ww.clientHeight >= ww.scrollHeight - 1;
+          Ew(Pw[function(ww, Pw) {
+            if (Pw) return ww.length - 1;
+            const Uw = ww.findLastIndex((ww => ww <= 1));
+            return Math.max(0, Uw)
+          }(Dw, uw)])
         },
-        KI = () => {
-          null !== kI.current && (HI(null), ZI())
+        Aw = () => {
+          null !== ew.current && (Ww(null), aw())
         };
-      (0, pI.useLayoutEffect)((() => {
-        null === kI.current || JI.includes(kI.current) || KI()
-      })), (0, pI.useLayoutEffect)((() => {
-        const II = kI.current;
-        null !== II && (null === gI || JI.indexOf(gI) < JI.indexOf(II)) && qI(II)
-      }), [EI]), (0, pI.useEffect)((() => {
-        const II = new ResizeObserver(hI);
-        return II.observe(iI.current), II.observe(rI.current), () => {
-          II.disconnect()
+      (0, Fw.useLayoutEffect)((() => {
+        null === ew.current || Pw.includes(ew.current) || Aw()
+      })), (0, Fw.useLayoutEffect)((() => {
+        const ww = ew.current;
+        null !== ww && (null === pw || Pw.indexOf(pw) < Pw.indexOf(ww)) && nw(ww)
+      }), [jw]), (0, Fw.useEffect)((() => {
+        const ww = new ResizeObserver(sw);
+        return ww.observe(Uw.current), ww.observe(Dw.current), () => {
+          ww.disconnect()
         }
       }), []);
-      const yI = (0, pI.useRef)(new Map);
+      const lw = (0, Fw.useRef)(new Map);
       return {
-        lit: LI,
-        held: uI,
-        jumpTo: II => {
-          HI(II), qI(II)
+        lit: Zw,
+        held: Kw,
+        jumpTo: ww => {
+          Ww(ww), nw(ww)
         },
-        placeHeld: hI,
-        sectionRef: II => {
-          let JI = yI.current.get(II);
-          return void 0 === JI && (JI = JI => {
-            JI ? MI.current.set(II, JI) : MI.current.delete(II)
-          }, yI.current.set(II, JI)), JI
+        placeHeld: sw,
+        sectionRef: ww => {
+          let Pw = lw.current.get(ww);
+          return void 0 === Pw && (Pw = Pw => {
+            Pw ? Lw.current.set(ww, Pw) : Lw.current.delete(ww)
+          }, lw.current.set(ww, Pw)), Pw
         },
         scrollerProps: {
           onScroll: () => {
-            null === kI.current ? ZI() : Math.abs(iI.current.scrollTop - eI.current) > 1 && KI()
+            null === ew.current ? aw() : Math.abs(Uw.current.scrollTop - Qw.current) > 1 && Aw()
           },
-          onClick: II => {
-            var JI;
-            null !== (JI = mI.current) && void 0 !== JI && JI.contains(II.target) || KI()
+          onClick: ww => {
+            var Pw;
+            null !== (Pw = uw.current) && void 0 !== Pw && Pw.contains(ww.target) || Aw()
           },
-          onFocus: II => {
-            var JI;
-            const iI = null === kI.current ? null : MI.current.get(kI.current);
-            !iI || iI.contains(II.target) || null !== (JI = mI.current) && void 0 !== JI && JI.contains(II.target) || KI()
+          onFocus: ww => {
+            var Pw;
+            const Uw = null === ew.current ? null : Lw.current.get(ew.current);
+            !Uw || Uw.contains(ww.target) || null !== (Pw = uw.current) && void 0 !== Pw && Pw.contains(ww.target) || Aw()
           }
         }
       }
@@ -329,4 +329,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

@@ -1,117 +1,117 @@
 export const id = 144;
 export const ids = [144];
 export const modules = {
-  7969: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => kI
+  7903: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => ew
     });
-    var pI = iI(1427),
-      rI = iI.n(pI),
-      mI = iI(1908),
-      EI = iI(2021),
-      gI = iI(5288),
-      wI = iI(870),
-      MI = iI(5222),
-      uI = iI(6590),
-      xI = iI(1453);
+    var Fw = Uw(1390),
+      Dw = Uw.n(Fw),
+      uw = Uw(1853),
+      jw = Uw(1951),
+      pw = Uw(5190),
+      ow = Uw(868),
+      Lw = Uw(5130),
+      Kw = Uw(6469),
+      tw = Uw(1428);
 
-    function kI(II) {
+    function ew(ww) {
       let {
-        game: JI
-      } = II;
-      const iI = (0, wI.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        pI = (0, MI.e)(JI, iI),
-        kI = (0, gI.c)(pI),
-        eI = void 0 !== kI.blurhash;
-      return (0, xI.jsxs)("div", {
+        game: Pw
+      } = ww;
+      const Uw = (0, ow.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        Fw = (0, Lw.h)(Pw, Uw),
+        ew = (0, pw.h)(Fw),
+        Qw = void 0 !== ew.blurhash;
+      return (0, tw.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [kI.isLoading && !eI && (0, xI.jsx)(EI.d, {
+        children: [ew.isLoading && !Qw && (0, tw.jsx)(jw.d, {
           loaderType: "Secondary"
-        }), !kI.failed && (null !== kI.src || eI) && (0, xI.jsx)("div", {
-          className: rI()("SchematicImage", uI.g, {
-            SchematicImageFadeIn: kI.fadeIn && !eI
+        }), !ew.failed && (null !== ew.src || Qw) && (0, tw.jsx)("div", {
+          className: Dw()("SchematicImage", Kw.g, {
+            SchematicImageFadeIn: ew.fadeIn && !Qw
           }),
-          style: (0, uI.e)(kI),
-          children: (0, xI.jsx)(uI.d, {
-            image: kI
+          style: (0, Kw.f)(ew),
+          children: (0, tw.jsx)(Kw.e, {
+            image: ew
           })
-        }), kI.failed && (0, xI.jsx)("div", {
+        }), ew.failed && (0, tw.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, xI.jsx)(mI.d, {
+          children: (0, tw.jsx)(uw.b, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  7956: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      default: () => nI
+  7890: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      default: () => Hw
     });
-    iI(7961);
-    var pI = iI(66),
-      rI = iI(1427),
-      mI = iI.n(rI),
-      EI = iI(453),
-      gI = iI(1395),
-      wI = iI(441),
-      MI = iI(1566),
-      uI = iI(1481),
-      xI = iI(2066),
-      kI = iI(7969),
-      eI = iI(2008),
-      PI = iI(7976),
-      DI = iI(2021),
-      LI = iI(2083),
-      XI = iI(3128),
-      HI = iI(1908),
-      qI = iI(1390),
-      hI = iI(4601),
-      ZI = iI(7982),
-      KI = iI(2107),
-      yI = iI(1453);
+    Uw(7895);
+    var Fw = Uw(76),
+      Dw = Uw(1390),
+      uw = Uw.n(Dw),
+      jw = Uw(459),
+      pw = Uw(1366),
+      ow = Uw(448),
+      Lw = Uw(1527),
+      Kw = Uw(1455),
+      tw = Uw(1998),
+      ew = Uw(7903),
+      Qw = Uw(1943),
+      hw = Uw(7910),
+      Ew = Uw(1951),
+      Zw = Uw(2014),
+      gw = Uw(3090),
+      Ww = Uw(1853),
+      nw = Uw(1359),
+      sw = Uw(4524),
+      aw = Uw(7915),
+      Aw = Uw(2047),
+      lw = Uw(1428);
 
-    function cI() {
+    function dw() {
       const {
-        t: II
-      } = (0, MI.D)(), JI = (0, LI.useNavigatePreserveSearch)(), iI = (0, hI.m)(), rI = (0, pI.useMemo)((() => [...qI.e].sort(((JI, pI) => {
-        var rI, mI;
-        const EI = (null !== (rI = (0, hI.d)(pI, iI)) && void 0 !== rI ? rI : 0) - (null !== (mI = (0, hI.d)(JI, iI)) && void 0 !== mI ? mI : 0);
-        return 0 !== EI ? EI : (0, KI.q)(JI, II).localeCompare((0, KI.q)(pI, II))
-      }))), [iI, II]);
-      return (0, yI.jsxs)(yI.Fragment, {
-        children: [(0, yI.jsx)("div", {
+        t: ww
+      } = (0, Lw.F)(), Pw = (0, Zw.useNavigatePreserveSearch)(), Uw = (0, sw.k)(), Dw = (0, Fw.useMemo)((() => [...nw.d].sort(((Pw, Fw) => {
+        var Dw, uw;
+        const jw = (null !== (Dw = (0, sw.c)(Fw, Uw)) && void 0 !== Dw ? Dw : 0) - (null !== (uw = (0, sw.c)(Pw, Uw)) && void 0 !== uw ? uw : 0);
+        return 0 !== jw ? jw : (0, Aw.m)(Pw, ww).localeCompare((0, Aw.m)(Fw, ww))
+      }))), [Uw, ww]);
+      return (0, lw.jsxs)(lw.Fragment, {
+        children: [(0, lw.jsx)("div", {
           className: "StudioPageHeader",
-          children: (0, yI.jsx)("h1", {
+          children: (0, lw.jsx)("h1", {
             className: "StudioPageTitle",
-            children: II("studio:firstPartyGames")
+            children: ww("studio:firstPartyGames")
           })
-        }), (0, yI.jsx)(PI.d, {
+        }), (0, lw.jsx)(hw.e, {
           className: "StudioTable AnimFadeIn",
           columns: [{
             key: "game",
-            header: II("general:game")
+            header: ww("general:game")
           }, {
             key: "ccu",
-            header: II("studio:metricCcu")
+            header: ww("studio:metricCcu")
           }],
-          rows: rI,
-          getRowKey: II => II,
-          renderRow: pI => {
-            var rI;
-            return (0, yI.jsxs)("tr", {
+          rows: Dw,
+          getRowKey: ww => ww,
+          renderRow: Fw => {
+            var Dw;
+            return (0, lw.jsxs)("tr", {
               onClick: () => {
-                JI((0, KI.t)((0, gI.g)(pI, !0)))
+                Pw((0, Aw.p)((0, pw.f)(Fw, !0)))
               },
-              children: [(0, yI.jsx)("td", {
-                children: (0, yI.jsx)(ZI.e, {
-                  thumbnail: (0, yI.jsx)(ZI.c, {
-                    game: pI
+              children: [(0, lw.jsx)("td", {
+                children: (0, lw.jsx)(aw.d, {
+                  thumbnail: (0, lw.jsx)(aw.b, {
+                    game: Fw
                   }),
-                  name: (0, KI.q)(pI, II)
+                  name: (0, Aw.m)(Fw, ww)
                 })
-              }), (0, yI.jsx)("td", {
-                children: (0, wI.A)(null !== (rI = (0, hI.d)(pI, iI)) && void 0 !== rI ? rI : 0)
+              }), (0, lw.jsx)("td", {
+                children: (0, ow.O)(null !== (Dw = (0, sw.c)(Fw, Uw)) && void 0 !== Dw ? Dw : 0)
               })]
             })
           }
@@ -119,18 +119,18 @@ export const modules = {
       })
     }
 
-    function nI() {
+    function Hw() {
       const {
-        t: II
-      } = (0, MI.D)(), JI = (0, LI.useNavigatePreserveSearch)(), {
-        userContext: iI,
-        isUserContextUpdating: rI
-      } = (0, uI.b)(), {
-        isCreating: qI,
-        create: hI
-      } = (0, XI.h)(), [nI, CI] = (0, pI.useState)(null), [FI, NI] = (0, pI.useState)(null), [AI, VI] = (0, pI.useState)(!1);
-      (0, pI.useEffect)((() => {
-        rI || (VI(!1), xI.e.getPublishedGamePreviews(iI, {
+        t: ww
+      } = (0, Lw.F)(), Pw = (0, Zw.useNavigatePreserveSearch)(), {
+        userContext: Uw,
+        isUserContextUpdating: Dw
+      } = (0, Kw.b)(), {
+        isCreating: nw,
+        create: sw
+      } = (0, gw.h)(), [Hw, qw] = (0, Fw.useState)(null), [Mw, mw] = (0, Fw.useState)(null), [fw, Bw] = (0, Fw.useState)(!1);
+      (0, Fw.useEffect)((() => {
+        Dw || (Bw(!1), tw.e.getPublishedGamePreviews(Uw, {
           searchQuery: null,
           pageNumber: 1,
           pageSize: 50,
@@ -140,168 +140,168 @@ export const modules = {
           schematicIdsToExclude: [],
           gameCategories: [],
           upAndComing: !1
-        }).then((II => {
-          CI({
-            ...II,
-            results: (0, EI.jb)(II.results)
+        }).then((ww => {
+          qw({
+            ...ww,
+            results: (0, jw.kb)(ww.results)
           })
-        })).catch((II => {
-          console.error("Failed to get owned published games", II), VI(!0)
-        })), xI.e.getOwnedUnpublishedGames(iI).then((II => {
-          NI(II)
-        })).catch((II => {
-          console.error("Failed to get owned unpublished games", II), VI(!0)
+        })).catch((ww => {
+          console.error("Failed to get owned published games", ww), Bw(!0)
+        })), tw.e.getOwnedUnpublishedGames(Uw).then((ww => {
+          mw(ww)
+        })).catch((ww => {
+          console.error("Failed to get owned unpublished games", ww), Bw(!0)
         })))
-      }), [rI, iI]);
-      const bI = null !== nI && null !== FI ? [...nI.results, ...FI] : [],
-        WI = !AI && (null === nI || null === FI),
-        GI = !WI && !AI && 0 === bI.length,
-        jI = !rI && iI.playerHasRank("developer");
-      return (0, yI.jsxs)("div", {
+      }), [Dw, Uw]);
+      const zw = null !== Hw && null !== Mw ? [...Hw.results, ...Mw] : [],
+        Yw = !fw && (null === Hw || null === Mw),
+        Sw = !Yw && !fw && 0 === zw.length,
+        iw = !Dw && Uw.playerHasRank("developer");
+      return (0, lw.jsxs)("div", {
         className: "StudioPage StudioGameList",
-        children: [(0, yI.jsxs)("div", {
+        children: [(0, lw.jsxs)("div", {
           className: "StudioPageHeader",
-          children: [(0, yI.jsx)("h1", {
+          children: [(0, lw.jsx)("h1", {
             className: "StudioPageTitle",
-            children: II("studio:myGames")
-          }), (0, yI.jsxs)(eI.p, {
-            onClick: hI,
-            loading: qI,
-            children: [(0, yI.jsx)(HI.d, {
+            children: ww("studio:myGames")
+          }), (0, lw.jsxs)(Qw.n, {
+            onClick: sw,
+            loading: nw,
+            children: [(0, lw.jsx)(Ww.b, {
               name: "plus"
-            }), " ", II("homePage:createCustomGame")]
+            }), " ", ww("homePage:createCustomGame")]
           })]
-        }), WI && (0, yI.jsx)("div", {
+        }), Yw && (0, lw.jsx)("div", {
           className: "StudioPageLoader AnimFadeIn",
-          children: (0, yI.jsx)(DI.d, {})
-        }), AI && (0, yI.jsx)("div", {
+          children: (0, lw.jsx)(Ew.d, {})
+        }), fw && (0, lw.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: II("studio:failedToLoadGames")
-        }), GI && (0, yI.jsx)("div", {
+          children: ww("studio:failedToLoadGames")
+        }), Sw && (0, lw.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: II("studio:noGamesYet")
-        }), !WI && !AI && !GI && (0, yI.jsx)(PI.d, {
+          children: ww("studio:noGamesYet")
+        }), !Yw && !fw && !Sw && (0, lw.jsx)(hw.e, {
           className: "StudioTable AnimFadeIn",
           columns: [{
             key: "game",
-            header: II("general:game")
+            header: ww("general:game")
           }, {
             key: "status",
-            header: II("general:status")
+            header: ww("general:status")
           }, {
             key: "ccu",
-            header: II("studio:metricCcu")
+            header: ww("studio:metricCcu")
           }, {
             key: "favourites",
-            header: II("general:favourites")
+            header: ww("general:favourites")
           }],
-          rows: bI,
-          getRowKey: II => II.schematicId,
-          renderRow: iI => {
-            const pI = function(II) {
-              return (0, KI.h)(II.gamePublished, "takenDown" in II && II.takenDown)
-            }(iI);
-            return (0, yI.jsxs)("tr", {
+          rows: zw,
+          getRowKey: ww => ww.schematicId,
+          renderRow: Uw => {
+            const Fw = function(ww) {
+              return (0, Aw.f)(ww.gamePublished, "takenDown" in ww && ww.takenDown)
+            }(Uw);
+            return (0, lw.jsxs)("tr", {
               onClick: () => {
-                var II;
-                II = iI.schematicId, JI((0, KI.t)((0, gI.d)(II)))
+                var ww;
+                ww = Uw.schematicId, Pw((0, Aw.p)((0, pw.d)(ww)))
               },
-              children: [(0, yI.jsx)("td", {
-                children: (0, yI.jsx)(ZI.e, {
-                  thumbnail: (0, yI.jsx)(kI.d, {
-                    game: iI
+              children: [(0, lw.jsx)("td", {
+                children: (0, lw.jsx)(aw.d, {
+                  thumbnail: (0, lw.jsx)(ew.e, {
+                    game: Uw
                   }),
-                  name: iI.name
+                  name: Uw.name
                 })
-              }), (0, yI.jsx)("td", {
-                children: (0, yI.jsx)("span", {
-                  className: mI()("StudioGameListStatusChip", {
-                    StudioGameListStatusChipPublished: "published" === pI,
-                    StudioGameListStatusChipTakenDown: "takenDown" === pI
+              }), (0, lw.jsx)("td", {
+                children: (0, lw.jsx)("span", {
+                  className: uw()("StudioGameListStatusChip", {
+                    StudioGameListStatusChipPublished: "published" === Fw,
+                    StudioGameListStatusChipTakenDown: "takenDown" === Fw
                   }),
-                  children: (0, KI.e)(II, pI)
+                  children: (0, Aw.e)(ww, Fw)
                 })
-              }), (0, yI.jsx)("td", {
-                children: (0, wI.A)(iI.ccu)
-              }), (0, yI.jsx)("td", {
-                children: (0, wI.A)(iI.favourites)
+              }), (0, lw.jsx)("td", {
+                children: (0, ow.O)(Uw.ccu)
+              }), (0, lw.jsx)("td", {
+                children: (0, ow.O)(Uw.favourites)
               })]
             })
           }
-        }), jI && (0, yI.jsx)(cI, {})]
+        }), iw && (0, lw.jsx)(dw, {})]
       })
     }
   },
-  7982: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => EI,
-      e: () => mI
+  7915: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => jw,
+      d: () => uw
     });
-    var pI = iI(2107),
-      rI = iI(1453);
+    var Fw = Uw(2047),
+      Dw = Uw(1428);
 
-    function mI(II) {
+    function uw(ww) {
       let {
-        thumbnail: JI,
-        name: iI
-      } = II;
-      return (0, rI.jsxs)("div", {
+        thumbnail: Pw,
+        name: Uw
+      } = ww;
+      return (0, Dw.jsxs)("div", {
         className: "StudioTableGameCell",
-        children: [(0, rI.jsx)("div", {
+        children: [(0, Dw.jsx)("div", {
           className: "StudioTableThumbnail",
-          children: JI
-        }), (0, rI.jsx)("span", {
+          children: Pw
+        }), (0, Dw.jsx)("span", {
           className: "StudioTableGameName",
-          children: iI
+          children: Uw
         })]
       })
     }
 
-    function EI(II) {
+    function jw(ww) {
       let {
-        game: JI
-      } = II;
-      return (0, rI.jsx)("img", {
+        game: Pw
+      } = ww;
+      return (0, Dw.jsx)("img", {
         className: "StudioTableThumbnailImage",
-        src: (0, pI.p)(JI),
+        src: (0, Fw.j)(Pw),
         alt: ""
       })
     }
   },
-  7976: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => gI
+  7910: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => pw
     });
-    var pI = iI(66),
-      rI = iI(1427),
-      mI = iI.n(rI),
-      EI = iI(1453);
+    var Fw = Uw(76),
+      Dw = Uw(1390),
+      uw = Uw.n(Dw),
+      jw = Uw(1428);
 
-    function gI(II) {
+    function pw(ww) {
       let {
-        columns: JI,
-        rows: iI,
-        getRowKey: rI,
-        renderRow: gI,
-        className: wI
-      } = II;
-      return (0, EI.jsxs)("table", {
-        className: mI()("Table", wI),
-        children: [(0, EI.jsx)("thead", {
-          children: (0, EI.jsx)("tr", {
-            children: JI.map((II => (0, EI.jsx)("th", {
-              children: II.header
-            }, II.key)))
+        columns: Pw,
+        rows: Uw,
+        getRowKey: Dw,
+        renderRow: pw,
+        className: ow
+      } = ww;
+      return (0, jw.jsxs)("table", {
+        className: uw()("Table", ow),
+        children: [(0, jw.jsx)("thead", {
+          children: (0, jw.jsx)("tr", {
+            children: Pw.map((ww => (0, jw.jsx)("th", {
+              children: ww.header
+            }, ww.key)))
           })
-        }), (0, EI.jsx)("tbody", {
-          children: iI.map(((II, JI) => (0, EI.jsx)(pI.Fragment, {
-            children: gI(II, JI)
-          }, rI(II))))
+        }), (0, jw.jsx)("tbody", {
+          children: Uw.map(((ww, Pw) => (0, jw.jsx)(Fw.Fragment, {
+            children: pw(ww, Pw)
+          }, Dw(ww))))
         })]
       })
     }
   },
-  7961: () => {}
+  7895: () => {}
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

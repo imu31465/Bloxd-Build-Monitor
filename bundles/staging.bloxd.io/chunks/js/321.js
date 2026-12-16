@@ -1,668 +1,668 @@
 export const id = 321;
 export const ids = [321];
 export const modules = {
-  45045: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => wI,
-      h: () => gI
+  44488: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => ow,
+      d: () => pw
     });
-    var pI = iI(4572),
-      rI = iI(1566),
-      mI = iI(42071),
-      EI = iI(1453);
+    var Fw = Uw(4506),
+      Dw = Uw(1527),
+      uw = Uw(41606),
+      jw = Uw(1428);
 
-    function gI(II) {
-      return `AchievementDifficulty-${II}`
+    function pw(ww) {
+      return `AchievementDifficulty-${ww}`
     }
 
-    function wI(II) {
+    function ow(ww) {
       let {
-        difficulty: JI,
-        labelShown: iI = !0
-      } = II;
+        difficulty: Pw,
+        labelShown: Uw = !0
+      } = ww;
       const {
-        t: wI
-      } = (0, rI.D)(), MI = pI.g.indexOf(JI) + 1;
-      return (0, EI.jsxs)("span", {
-        className: `AchievementDifficultyPips ${gI(JI)}`,
-        children: [(0, EI.jsx)("span", {
+        t: ow
+      } = (0, Dw.F)(), Lw = Fw.h.indexOf(Pw) + 1;
+      return (0, jw.jsxs)("span", {
+        className: `AchievementDifficultyPips ${pw(Pw)}`,
+        children: [(0, jw.jsx)("span", {
           className: "AchievementDifficultyPipRow",
           "aria-hidden": !0,
-          children: pI.g.map(((II, JI) => (0, EI.jsx)("span", {
-            className: JI < MI ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
-          }, II)))
-        }), (0, EI.jsx)("span", {
-          className: iI ? "AchievementDifficultyLabel" : "VisuallyHidden",
-          children: (0, mI.o)(wI, JI)
+          children: Fw.h.map(((ww, Pw) => (0, jw.jsx)("span", {
+            className: Pw < Lw ? "AchievementDifficultyPip Filled" : "AchievementDifficultyPip"
+          }, ww)))
+        }), (0, jw.jsx)("span", {
+          className: Uw ? "AchievementDifficultyLabel" : "VisuallyHidden",
+          children: (0, uw.l)(ow, Pw)
         })]
       })
     }
   },
-  45066: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => gI
+  44524: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => pw
     });
-    var pI = iI(1427),
-      rI = iI.n(pI),
-      mI = iI(1566),
-      EI = iI(1453);
+    var Fw = Uw(1390),
+      Dw = Uw.n(Fw),
+      uw = Uw(1527),
+      jw = Uw(1428);
 
-    function gI(II) {
+    function pw(ww) {
       let {
-        value: JI,
-        target: iI,
-        compact: pI = !1
-      } = II;
+        value: Pw,
+        target: Uw,
+        compact: Fw = !1
+      } = ww;
       const {
-        t: gI,
-        selectedLanguage: wI
-      } = (0, mI.D)(), MI = gI("achievements:progress", {
-        value: JI.toLocaleString(wI.code),
-        target: iI.toLocaleString(wI.code)
+        t: pw,
+        selectedLanguage: ow
+      } = (0, uw.F)(), Lw = pw("achievements:progress", {
+        value: Pw.toLocaleString(ow.code),
+        target: Uw.toLocaleString(ow.code)
       });
-      return (0, EI.jsxs)("div", {
-        className: rI()("AchievementProgress", {
-          Compact: pI
+      return (0, jw.jsxs)("div", {
+        className: Dw()("AchievementProgress", {
+          Compact: Fw
         }),
-        children: [(0, EI.jsx)("div", {
+        children: [(0, jw.jsx)("div", {
           className: "AchievementProgressBar",
           role: "progressbar",
           "aria-valuemin": 0,
-          "aria-valuemax": iI,
-          "aria-valuenow": JI,
-          "aria-valuetext": MI,
-          children: (0, EI.jsx)("div", {
+          "aria-valuemax": Uw,
+          "aria-valuenow": Pw,
+          "aria-valuetext": Lw,
+          children: (0, jw.jsx)("div", {
             className: "AchievementProgressBarFill",
             style: {
-              width: `${Math.min(100,100*JI/iI)}%`
+              width: `${Math.min(100,100*Pw/Uw)}%`
             }
           })
-        }), (0, EI.jsx)("span", {
+        }), (0, jw.jsx)("span", {
           className: "AchievementProgressLabel",
-          children: MI
+          children: Lw
         })]
       })
     }
   },
-  45074: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => MI
+  44528: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => Lw
     });
-    var pI = iI(1427),
-      rI = iI.n(pI),
-      mI = iI(1566),
-      EI = iI(1908),
-      gI = iI(42071),
-      wI = iI(1453);
+    var Fw = Uw(1390),
+      Dw = Uw.n(Fw),
+      uw = Uw(1527),
+      jw = Uw(1853),
+      pw = Uw(41606),
+      ow = Uw(1428);
 
-    function MI(II) {
+    function Lw(ww) {
       let {
-        rarity: JI,
-        className: iI
-      } = II;
+        rarity: Pw,
+        className: Uw
+      } = ww;
       const {
-        t: pI,
-        selectedLanguage: MI
-      } = (0, mI.D)();
-      return (0, wI.jsxs)("span", {
-        className: rI()("AchievementRarityLabel", `AchievementRarity-${JI.tier}`, iI),
-        children: [(0, wI.jsx)(EI.d, {
+        t: Fw,
+        selectedLanguage: Lw
+      } = (0, uw.F)();
+      return (0, ow.jsxs)("span", {
+        className: Dw()("AchievementRarityLabel", `AchievementRarity-${Pw.tier}`, Uw),
+        children: [(0, ow.jsx)(jw.b, {
           name: "gem"
-        }), (0, gI.x)(pI, MI.code, JI)]
+        }), (0, pw.u)(Fw, Lw.code, Pw)]
       })
     }
   },
-  45023: (II, JI, iI) => {
-    iI.d(JI, {
-      C: () => uI,
-      b: () => eI,
-      e: () => xI,
-      h: () => LI,
-      i: () => gI,
-      l: () => kI,
-      n: () => XI,
-      r: () => HI,
-      s: () => DI,
-      w: () => MI,
-      z: () => PI
+  44480: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      C: () => hw,
+      F: () => Kw,
+      b: () => Qw,
+      c: () => tw,
+      f: () => Zw,
+      j: () => pw,
+      m: () => ew,
+      q: () => gw,
+      r: () => Ww,
+      u: () => Ew,
+      y: () => Lw
     });
-    var pI = iI(4572),
-      rI = iI(44968),
-      mI = iI(45028);
+    var Fw = Uw(4506),
+      Dw = Uw(44431),
+      uw = Uw(44483);
 
-    function EI(II) {
-      var JI, iI;
-      const pI = II.filter((II => null !== II.unlockedAt)),
-        rI = null !== (JI = pI.at(-1)) && void 0 !== JI ? JI : II[0],
-        mI = null !== (iI = II.slice(null === rI.unlockedAt ? 0 : II.indexOf(rI) + 1).find((II => null === II.unlockedAt))) && void 0 !== iI ? iI : null,
-        EI = pI.filter((II => II.toClaim));
+    function jw(ww) {
+      var Pw, Uw;
+      const Fw = ww.filter((ww => null !== ww.unlockedAt)),
+        Dw = null !== (Pw = Fw.at(-1)) && void 0 !== Pw ? Pw : ww[0],
+        uw = null !== (Uw = ww.slice(null === Dw.unlockedAt ? 0 : ww.indexOf(Dw) + 1).find((ww => null === ww.unlockedAt))) && void 0 !== Uw ? Uw : null,
+        jw = Fw.filter((ww => ww.toClaim));
       return {
-        key: II[0].key,
-        tiers: II,
-        face: rI,
-        next: mI,
-        toClaim: EI
+        key: ww[0].key,
+        tiers: ww,
+        face: Dw,
+        next: uw,
+        toClaim: jw
       }
     }
 
-    function gI(II) {
-      if (0 === II.toClaim.length) return null;
-      const JI = II.toClaim.filter((II => II.claimableHere)),
-        iI = JI.length > 0 ? JI : II.toClaim;
-      let pI = 0;
-      for (const rI of iI) pI += rI.xp;
+    function pw(ww) {
+      if (0 === ww.toClaim.length) return null;
+      const Pw = ww.toClaim.filter((ww => ww.claimableHere)),
+        Uw = Pw.length > 0 ? Pw : ww.toClaim;
+      let Fw = 0;
+      for (const Dw of Uw) Fw += Dw.xp;
       return {
-        keys: JI.map((II => II.key)),
-        xp: pI,
-        rewards: (0, rI.i)(iI.map((II => II.reward))),
-        here: JI.length > 0
+        keys: Pw.map((ww => ww.key)),
+        xp: Fw,
+        rewards: (0, Dw.g)(Uw.map((ww => ww.reward))),
+        here: Pw.length > 0
       }
     }
 
-    function wI(II) {
-      let JI = null;
-      for (const iI of II.toClaim) iI.claimableHere && (null === JI || iI.unlockedAt > JI) && (JI = iI.unlockedAt);
-      return JI
+    function ow(ww) {
+      let Pw = null;
+      for (const Uw of ww.toClaim) Uw.claimableHere && (null === Pw || Uw.unlockedAt > Pw) && (Pw = Uw.unlockedAt);
+      return Pw
     }
 
-    function MI(II, JI) {
-      let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-      return xI((0, mI.o)(II, JI, iI).filter((II => !(0, pI.nb)(II.definition, iI))), (0, pI.fb)(JI))
+    function Lw(ww, Pw) {
+      let Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+      return tw((0, uw.l)(ww, Pw, Uw).filter((ww => !(0, Fw.fb)(ww.definition, Uw))), (0, Fw.Z)(Pw))
     }
 
-    function uI(II, JI) {
-      return (0, pI.lb)(II, JI).length > 0
+    function Kw(ww, Pw) {
+      return (0, Fw.bb)(ww, Pw).length > 0
     }
 
-    function xI(II, JI) {
-      const iI = new Map(II.map((II => [II.id, II]))),
-        pI = new Map;
-      for (const mI of JI) {
-        const II = mI.ids.flatMap((II => {
-          var JI;
-          return null !== (JI = iI.get(II)) && void 0 !== JI ? JI : []
+    function tw(ww, Pw) {
+      const Uw = new Map(ww.map((ww => [ww.id, ww]))),
+        Fw = new Map;
+      for (const uw of Pw) {
+        const ww = uw.ids.flatMap((ww => {
+          var Pw;
+          return null !== (Pw = Uw.get(ww)) && void 0 !== Pw ? Pw : []
         }));
-        for (const JI of mI.ids) pI.set(JI, II)
+        for (const Pw of uw.ids) Fw.set(Pw, ww)
       }
-      const rI = [];
-      for (const mI of II) {
-        const II = pI.get(mI.id);
-        II ? II[0] === mI && rI.push(EI(II)) : rI.push(EI([mI]))
+      const Dw = [];
+      for (const uw of ww) {
+        const ww = Fw.get(uw.id);
+        ww ? ww[0] === uw && Dw.push(jw(ww)) : Dw.push(jw([uw]))
       }
-      return rI
+      return Dw
     }
 
-    function kI(II) {
-      let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-      const iI = II.scopes.filter((II => II !== pI.mb)),
-        rI = II => {
-          if (II.scope === pI.mb) return iI.length;
-          const JI = iI.indexOf(II.scope);
-          return -1 === JI ? iI.length + 1 : JI
+    function ew(ww) {
+      let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+      const Uw = ww.scopes.filter((ww => ww !== Fw.cb)),
+        Dw = ww => {
+          if (ww.scope === Fw.cb) return Uw.length;
+          const Pw = Uw.indexOf(ww.scope);
+          return -1 === Pw ? Uw.length + 1 : Pw
         };
-      return II.shown.sets.filter((II => uI(II, JI))).sort(((II, JI) => rI(II) - rI(JI)))
+      return ww.shown.sets.filter((ww => Kw(ww, Pw))).sort(((ww, Pw) => Dw(ww) - Dw(Pw)))
     }
 
-    function eI(II, JI) {
-      return II.tiers.some((II => II.key === JI))
+    function Qw(ww, Pw) {
+      return ww.tiers.some((ww => ww.key === Pw))
     }
 
-    function PI(II, JI) {
-      var iI;
-      return null !== (iI = II.tiers.find((II => II.key === JI))) && void 0 !== iI ? iI : II.face
+    function hw(ww, Pw) {
+      var Uw;
+      return null !== (Uw = ww.tiers.find((ww => ww.key === Pw))) && void 0 !== Uw ? Uw : ww.face
     }
 
-    function DI(II, JI) {
-      return II.tiers.filter((II => II !== JI))
+    function Ew(ww, Pw) {
+      return ww.tiers.filter((ww => ww !== Pw))
     }
 
-    function LI(II, JI) {
-      var iI;
-      return null !== (iI = II.find((II => eI(II, JI)))) && void 0 !== iI ? iI : null
+    function Zw(ww, Pw) {
+      var Uw;
+      return null !== (Uw = ww.find((ww => Qw(ww, Pw)))) && void 0 !== Uw ? Uw : null
     }
 
-    function XI(II) {
-      var JI, iI;
-      let pI = null;
-      for (const EI of II) {
-        var rI;
+    function gw(ww) {
+      var Pw, Uw;
+      let Fw = null;
+      for (const jw of ww) {
+        var Dw;
         const {
-          next: II
-        } = EI;
-        if (!II || !(0, mI.t)(II)) continue;
-        const JI = null === (rI = pI) || void 0 === rI ? void 0 : rI.next;
-        (!JI || (0, mI.e)(II, JI) < 0) && (pI = EI)
+          next: ww
+        } = jw;
+        if (!ww || !(0, uw.r)(ww)) continue;
+        const Pw = null === (Dw = Fw) || void 0 === Dw ? void 0 : Dw.next;
+        (!Pw || (0, uw.g)(ww, Pw) < 0) && (Fw = jw)
       }
-      return null !== (JI = null === (iI = pI) || void 0 === iI ? void 0 : iI.key) && void 0 !== JI ? JI : null
+      return null !== (Pw = null === (Uw = Fw) || void 0 === Uw ? void 0 : Uw.key) && void 0 !== Pw ? Pw : null
     }
 
-    function HI(II, JI) {
-      var iI, pI, rI, EI, gI;
-      let MI = null;
-      for (const mI of JI) {
-        const II = wI(mI);
-        null !== II && (null === MI || II > MI.at) && (MI = {
-          key: mI.key,
-          at: II
+    function Ww(ww, Pw) {
+      var Uw, Fw, Dw, jw, pw;
+      let Lw = null;
+      for (const uw of Pw) {
+        const ww = ow(uw);
+        null !== ww && (null === Lw || ww > Lw.at) && (Lw = {
+          key: uw.key,
+          at: ww
         })
       }
-      if (MI) return MI.key;
-      const uI = null === (iI = JI[0]) || void 0 === iI ? void 0 : iI.face.scope,
-        xI = void 0 !== uI && II.scopes.includes(uI) ? XI(JI) : null;
-      if (null !== xI) return xI;
-      const kI = null !== (pI = null !== (rI = null !== (EI = JI.find((II => {
+      if (Lw) return Lw.key;
+      const Kw = null === (Uw = Pw[0]) || void 0 === Uw ? void 0 : Uw.face.scope,
+        tw = void 0 !== Kw && ww.scopes.includes(Kw) ? gw(Pw) : null;
+      if (null !== tw) return tw;
+      const ew = null !== (Fw = null !== (Dw = null !== (jw = Pw.find((ww => {
         let {
-          next: JI
-        } = II;
-        return null !== JI && (0, mI.t)(JI)
-      }))) && void 0 !== EI ? EI : JI.find((II => {
+          next: Pw
+        } = ww;
+        return null !== Pw && (0, uw.r)(Pw)
+      }))) && void 0 !== jw ? jw : Pw.find((ww => {
         let {
-          next: JI
-        } = II;
-        return null !== JI && !JI.hidden
-      }))) && void 0 !== rI ? rI : JI.find((II => {
+          next: Pw
+        } = ww;
+        return null !== Pw && !Pw.hidden
+      }))) && void 0 !== Dw ? Dw : Pw.find((ww => {
         let {
-          next: JI
-        } = II;
-        return null !== JI
-      }))) && void 0 !== pI ? pI : JI[0];
-      return null !== (gI = null === kI || void 0 === kI ? void 0 : kI.key) && void 0 !== gI ? gI : null
+          next: Pw
+        } = ww;
+        return null !== Pw
+      }))) && void 0 !== Fw ? Fw : Pw[0];
+      return null !== (pw = null === ew || void 0 === ew ? void 0 : ew.key) && void 0 !== pw ? pw : null
     }
   },
-  45008: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => xI,
-      f: () => MI,
-      j: () => eI
+  44468: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => tw,
+      e: () => Lw,
+      h: () => Qw
     });
-    var pI = iI(66),
-      rI = iI(44965);
+    var Fw = Uw(76),
+      Dw = Uw(44422);
 
-    function mI(II) {
+    function uw(ww) {
       let {
-        achRarities: JI
-      } = II;
-      return new Map(Object.entries(JI).map((II => {
-        let [JI, {
-          achPercent: iI,
-          achTier: pI
-        }] = II;
-        return [JI, {
-          percent: iI,
-          tier: pI
+        achRarities: Pw
+      } = ww;
+      return new Map(Object.entries(Pw).map((ww => {
+        let [Pw, {
+          achPercent: Uw,
+          achTier: Fw
+        }] = ww;
+        return [Pw, {
+          percent: Uw,
+          tier: Fw
         }]
       })))
     }
-    var EI = iI(2066),
-      gI = iI(1488),
-      wI = iI(12);
+    var jw = Uw(1998),
+      pw = Uw(1462),
+      ow = Uw(18);
 
-    function MI() {
-      const [II, JI] = (0, pI.useState)((() => rI.achievementClientState.getSnapshot()));
-      return (0, pI.useEffect)((() => (JI(rI.achievementClientState.getSnapshot()), rI.achievementClientState.subscribe((() => {
-        JI(rI.achievementClientState.getSnapshot())
-      })))), []), II
+    function Lw() {
+      const [ww, Pw] = (0, Fw.useState)((() => Dw.achievementClientState.getSnapshot()));
+      return (0, Fw.useEffect)((() => (Pw(Dw.achievementClientState.getSnapshot()), Dw.achievementClientState.subscribe((() => {
+        Pw(Dw.achievementClientState.getSnapshot())
+      })))), []), ww
     }
-    const uI = new class {
-      constructor(II) {
-        let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.fetchRarities = II, this.now = JI, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
+    const Kw = new class {
+      constructor(ww) {
+        let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.fetchRarities = ww, this.now = Pw, this.rarities = new Map, this.listeners = new Set, this.fetchedAtMs = null, this.fetching = !1, this.mocked = !1
       }
       get() {
         return this.rarities
       }
-      subscribe(II) {
-        return this.listeners.add(II), () => {
-          this.listeners.delete(II)
+      subscribe(ww) {
+        return this.listeners.add(ww), () => {
+          this.listeners.delete(ww)
         }
       }
       load() {
-        const II = this.now();
-        this.mocked || this.fetching || null !== this.fetchedAtMs && II - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = II, this.fetchRarities().then((II => {
-          this.mocked || this.set(mI(II))
-        }), (II => {
-          console.error("Failed to load achievement rarities", II)
+        const ww = this.now();
+        this.mocked || this.fetching || null !== this.fetchedAtMs && ww - this.fetchedAtMs < 6e5 || (this.fetching = !0, this.fetchedAtMs = ww, this.fetchRarities().then((ww => {
+          this.mocked || this.set(uw(ww))
+        }), (ww => {
+          console.error("Failed to load achievement rarities", ww)
         })).finally((() => {
           this.fetching = !1
         })))
       }
-      setMock(II) {
-        this.mocked = !0, this.set(mI(II))
+      setMock(ww) {
+        this.mocked = !0, this.set(uw(ww))
       }
-      set(II) {
-        this.rarities = II;
-        for (const JI of this.listeners) JI()
+      set(ww) {
+        this.rarities = ww;
+        for (const Pw of this.listeners) Pw()
       }
-    }((async () => EI.e.makeSocialApiRequest("/social/get-achievement-rarity", await gI.userContextManager.getCurrentUserContext())));
+    }((async () => jw.e.makeSocialApiRequest("/social/get-achievement-rarity", await pw.userContextManager.getCurrentUserContext())));
 
-    function xI() {
-      const [II, JI] = (0, pI.useState)((() => uI.get()));
-      return (0, pI.useEffect)((() => (uI.load(), JI(uI.get()), uI.subscribe((() => {
-        JI(uI.get())
-      })))), []), II
+    function tw() {
+      const [ww, Pw] = (0, Fw.useState)((() => Kw.get()));
+      return (0, Fw.useEffect)((() => (Kw.load(), Pw(Kw.get()), Kw.subscribe((() => {
+        Pw(Kw.get())
+      })))), []), ww
     }
-    const kI = (0, pI.createContext)(null);
+    const ew = (0, Fw.createContext)(null);
 
-    function eI() {
-      const II = (0, pI.useContext)(kI),
+    function Qw() {
+      const ww = (0, Fw.useContext)(ew),
         {
-          gameState: JI
-        } = (0, wI.o)(["gameState"]),
+          gameState: Pw
+        } = (0, ow.p)(["gameState"]),
         {
-          hasRecord: iI
-        } = MI();
-      return null !== II && void 0 !== II ? II : "inGame" === JI && iI
+          hasRecord: Uw
+        } = Lw();
+      return null !== ww && void 0 !== ww ? ww : "inGame" === Pw && Uw
     }
   },
-  45060: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => xI,
-      d: () => DI,
-      f: () => hI,
-      i: () => HI,
-      l: () => XI,
-      p: () => LI,
-      r: () => ZI
+  44508: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => tw,
+      g: () => Ew,
+      k: () => sw,
+      m: () => Ww,
+      o: () => gw,
+      q: () => Zw,
+      s: () => aw
     });
-    var pI = iI(66),
-      rI = iI(4572),
-      mI = iI(45023),
-      EI = iI(42071),
-      gI = iI(45028);
-    const wI = 6e4,
-      MI = 60 * wI,
-      uI = 24 * MI;
+    var Fw = Uw(76),
+      Dw = Uw(4506),
+      uw = Uw(44480),
+      jw = Uw(41606),
+      pw = Uw(44483);
+    const ow = 6e4,
+      Lw = 60 * ow,
+      Kw = 24 * Lw;
 
-    function xI(II, JI) {
-      const iI = II - JI;
-      return iI <= 0 ? null : iI >= uI ? {
+    function tw(ww, Pw) {
+      const Uw = ww - Pw;
+      return Uw <= 0 ? null : Uw >= Kw ? {
         unit: "days",
-        count: Math.floor(iI / uI)
-      } : iI >= MI ? {
+        count: Math.floor(Uw / Kw)
+      } : Uw >= Lw ? {
         unit: "hours",
-        count: Math.floor(iI / MI)
+        count: Math.floor(Uw / Lw)
       } : {
         unit: "minutes",
-        count: Math.max(1, Math.floor(iI / wI))
+        count: Math.max(1, Math.floor(Uw / ow))
       }
     }
 
-    function kI(II) {
+    function ew(ww) {
       let {
-        retiresAt: JI
-      } = II;
-      return void 0 === JI ? null : Date.parse(JI)
+        retiresAt: Pw
+      } = ww;
+      return void 0 === Pw ? null : Date.parse(Pw)
     }
 
-    function eI(II) {
-      return II.hidesCountdown ? null : kI(II)
+    function Qw(ww) {
+      return ww.hidesCountdown ? null : ew(ww)
     }
 
-    function PI(II, JI) {
-      return (0, rI.nb)(II, JI) ? null : eI(II)
+    function hw(ww, Pw) {
+      return (0, Dw.fb)(ww, Pw) ? null : Qw(ww)
     }
 
-    function DI(II, JI) {
-      let iI = null;
-      for (const pI of II.tiers) {
-        const II = null === pI.unlockedAt ? PI(pI.definition, JI) : null;
-        null !== II && (null === iI || II < iI) && (iI = II)
+    function Ew(ww, Pw) {
+      let Uw = null;
+      for (const Fw of ww.tiers) {
+        const ww = null === Fw.unlockedAt ? hw(Fw.definition, Pw) : null;
+        null !== ww && (null === Uw || ww < Uw) && (Uw = ww)
       }
-      return iI
+      return Uw
     }
 
-    function LI(II) {
-      const JI = Object.values(II.achievements).map((II => {
-        var JI;
-        return null !== (JI = eI(II)) && void 0 !== JI ? JI : Number.NaN
+    function Zw(ww) {
+      const Pw = Object.values(ww.achievements).map((ww => {
+        var Pw;
+        return null !== (Pw = Qw(ww)) && void 0 !== Pw ? Pw : Number.NaN
       }));
-      return JI.length > 0 && !Number.isNaN(JI[0]) && JI.every((II => II === JI[0])) ? JI[0] : null
+      return Pw.length > 0 && !Number.isNaN(Pw[0]) && Pw.every((ww => ww === Pw[0])) ? Pw[0] : null
     }
 
-    function XI(II) {
-      if (void 0 === II.retiresAt) return null;
-      const JI = void 0 === II.addedAt ? Number.NEGATIVE_INFINITY : Date.parse(II.addedAt);
-      return Math.max(JI, Date.parse(II.retiresAt) - uI)
+    function gw(ww) {
+      if (void 0 === ww.retiresAt) return null;
+      const Pw = void 0 === ww.addedAt ? Number.NEGATIVE_INFINITY : Date.parse(ww.addedAt);
+      return Math.max(Pw, Date.parse(ww.retiresAt) - Kw)
     }
 
-    function HI(II, JI, iI, pI) {
+    function Ww(ww, Pw, Uw, Fw) {
       let {
-        definition: mI,
-        unlockedAt: gI
-      } = iI;
-      const wI = null === gI ? PI(mI, pI) : null,
-        MI = null === wI ? null : xI(wI, pI);
-      if (null !== MI) return (0, EI.r)(II, JI, MI);
-      if (!(0, rI.nb)(mI, pI)) return null;
-      const uI = XI(mI);
-      return null === uI ? II("achievements:limitedTime") : II("achievements:limitedTimeOn", {
-        date: (0, EI.f)(JI, uI)
+        definition: uw,
+        unlockedAt: pw
+      } = Uw;
+      const ow = null === pw ? hw(uw, Fw) : null,
+        Lw = null === ow ? null : tw(ow, Fw);
+      if (null !== Lw) return (0, jw.n)(ww, Pw, Lw);
+      if (!(0, Dw.fb)(uw, Fw)) return null;
+      const Kw = gw(uw);
+      return null === Kw ? ww("achievements:limitedTime") : ww("achievements:limitedTimeOn", {
+        date: (0, jw.f)(Pw, Kw)
       })
     }
 
-    function qI(II, JI, iI) {
-      const pI = Object.keys(JI.achievements).filter((II => (0, rI.nb)(JI.achievements[II], iI))).map((iI => (0, gI.k)(II, JI, iI))).filter((II => null !== II.unlockedAt)),
-        EI = Object.keys(JI.counters).map((II => ({
-          counter: II,
-          ids: (0, rI.S)(JI, II)
+    function nw(ww, Pw, Uw) {
+      const Fw = Object.keys(Pw.achievements).filter((ww => (0, Dw.fb)(Pw.achievements[ww], Uw))).map((Uw => (0, pw.j)(ww, Pw, Uw))).filter((ww => null !== ww.unlockedAt)),
+        jw = Object.keys(Pw.counters).map((ww => ({
+          counter: ww,
+          ids: (0, Dw.L)(Pw, ww)
         })));
-      return (0, mI.e)(pI, EI)
+      return (0, uw.c)(Fw, jw)
     }
 
-    function hI(II, JI) {
-      const iI = [],
-        pI = [];
-      for (const rI of II.shown.sets) {
-        const EI = qI(II, rI, JI);
-        0 !== EI.length && ((0, mI.C)(rI, JI) ? iI.push(...EI) : pI.push({
-          set: rI,
-          badges: EI
+    function sw(ww, Pw) {
+      const Uw = [],
+        Fw = [];
+      for (const Dw of ww.shown.sets) {
+        const jw = nw(ww, Dw, Pw);
+        0 !== jw.length && ((0, uw.F)(Dw, Pw) ? Uw.push(...jw) : Fw.push({
+          set: Dw,
+          badges: jw
         }))
       }
-      return iI.length > 0 ? [{
+      return Uw.length > 0 ? [{
         set: null,
-        badges: iI
-      }, ...pI] : pI
+        badges: Uw
+      }, ...Fw] : Fw
     }
 
-    function ZI(II) {
-      const [JI, iI] = (0, pI.useState)(Date.now);
-      let mI = Number.POSITIVE_INFINITY;
-      for (const pI of II)
-        for (const II of Object.values(pI.achievements)) {
-          const iI = (0, rI.nb)(II, JI) ? null : kI(II);
-          mI = Math.min(mI, null !== iI && void 0 !== iI ? iI : Number.POSITIVE_INFINITY)
+    function aw(ww) {
+      const [Pw, Uw] = (0, Fw.useState)(Date.now);
+      let uw = Number.POSITIVE_INFINITY;
+      for (const Fw of ww)
+        for (const ww of Object.values(Fw.achievements)) {
+          const Uw = (0, Dw.fb)(ww, Pw) ? null : ew(ww);
+          uw = Math.min(uw, null !== Uw && void 0 !== Uw ? Uw : Number.POSITIVE_INFINITY)
         }
-      return (0, pI.useEffect)((() => {
-        if (mI === Number.POSITIVE_INFINITY) return;
-        const II = setTimeout((() => {
-          iI(Date.now())
-        }), Math.min(wI, mI - JI));
+      return (0, Fw.useEffect)((() => {
+        if (uw === Number.POSITIVE_INFINITY) return;
+        const ww = setTimeout((() => {
+          Uw(Date.now())
+        }), Math.min(ow, uw - Pw));
         return () => {
-          clearTimeout(II)
+          clearTimeout(ww)
         }
-      }), [JI, mI]), JI
+      }), [Pw, uw]), Pw
     }
   },
-  45028: (II, JI, iI) => {
-    iI.d(JI, {
-      A: () => nI,
-      d: () => PI,
-      e: () => yI,
-      g: () => XI,
-      k: () => eI,
-      l: () => LI,
-      o: () => qI,
-      r: () => DI,
-      t: () => KI,
-      w: () => hI
+  44483: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => hw,
+      g: () => lw,
+      i: () => gw,
+      j: () => Qw,
+      k: () => Zw,
+      l: () => nw,
+      o: () => Ew,
+      r: () => Aw,
+      t: () => sw,
+      x: () => Hw
     });
-    var pI = iI(139),
-      rI = iI(4572),
-      mI = iI(4566),
-      EI = iI(38357),
-      gI = iI(44991),
-      wI = iI(41661),
-      MI = iI(4548);
-    const uI = new Map;
+    var Fw = Uw(166),
+      Dw = Uw(4506),
+      uw = Uw(4498),
+      jw = Uw(38034),
+      pw = Uw(44447),
+      ow = Uw(41190),
+      Lw = Uw(4482);
+    const Kw = new Map;
 
-    function xI(II) {
-      let JI = uI.get(II);
-      if (!JI) {
-        JI = new Map;
-        for (const iI of (0, rI.fb)(II)) iI.ids.forEach(((II, pI) => {
-          JI.set(II, {
-            index: pI + 1,
-            count: iI.ids.length
+    function tw(ww) {
+      let Pw = Kw.get(ww);
+      if (!Pw) {
+        Pw = new Map;
+        for (const Uw of (0, Dw.Z)(ww)) Uw.ids.forEach(((ww, Fw) => {
+          Pw.set(ww, {
+            index: Fw + 1,
+            count: Uw.ids.length
           })
         }));
-        uI.set(II, JI)
+        Kw.set(ww, Pw)
       }
-      return JI
+      return Pw
     }
 
-    function kI(II, JI) {
-      var iI;
-      const pI = null === (iI = JI.progress) || void 0 === iI ? void 0 : iI.counter;
-      return II.scope === rI.mb && void 0 !== pI && rI.C.includes(pI)
+    function ew(ww, Pw) {
+      var Uw;
+      const Fw = null === (Uw = Pw.progress) || void 0 === Uw ? void 0 : Uw.counter;
+      return ww.scope === Dw.cb && void 0 !== Fw && Dw.z.includes(Fw)
     }
 
-    function eI(II, JI, iI) {
-      var gI, wI, MI, uI;
-      const eI = JI.achievements[iI],
-        PI = (0, mI.e)(JI.scope, iI),
-        DI = Object.hasOwn(II.unlocks, PI) ? II.unlocks[PI] : null,
-        LI = II.unclaimed.includes(PI),
-        XI = null !== (gI = null === (wI = eI.progress) || void 0 === wI ? void 0 : wI.target) && void 0 !== gI ? gI : 0,
-        HI = eI.progress && (0, mI.e)(JI.scope, eI.progress.counter),
-        qI = HI && Object.hasOwn(II.counters, HI) ? II.counters[HI] : 0,
-        hI = void 0 !== II.otherPlayer,
-        ZI = !hI && null === DI && void 0 !== eI.progress && XI > 1;
+    function Qw(ww, Pw, Uw) {
+      var pw, ow, Lw, Kw;
+      const Qw = Pw.achievements[Uw],
+        hw = (0, uw.f)(Pw.scope, Uw),
+        Ew = Object.hasOwn(ww.unlocks, hw) ? ww.unlocks[hw] : null,
+        Zw = ww.unclaimed.includes(hw),
+        gw = null !== (pw = null === (ow = Qw.progress) || void 0 === ow ? void 0 : ow.target) && void 0 !== pw ? pw : 0,
+        Ww = Qw.progress && (0, uw.f)(Pw.scope, Qw.progress.counter),
+        nw = Ww && Object.hasOwn(ww.counters, Ww) ? ww.counters[Ww] : 0,
+        sw = void 0 !== ww.otherPlayer,
+        aw = !sw && null === Ew && void 0 !== Qw.progress && gw > 1;
       return {
-        key: PI,
-        scope: JI.scope,
-        id: iI,
-        definition: eI,
-        difficulty: (0, rI.P)(eI),
-        xp: (0, rI.ib)(eI),
-        unlockedAt: DI,
-        undated: hI && null !== DI,
-        toClaim: LI,
-        claimableHere: LI && EI.d.isClaimableIn(PI, II.rewardScopes),
-        reward: EI.d.getReward(PI),
-        progress: ZI ? {
-          value: Math.min(qI, XI),
-          target: XI
+        key: hw,
+        scope: Pw.scope,
+        id: Uw,
+        definition: Qw,
+        difficulty: (0, Dw.H)(Qw),
+        xp: (0, Dw.$)(Qw),
+        unlockedAt: Ew,
+        undated: sw && null !== Ew,
+        toClaim: Zw,
+        claimableHere: Zw && jw.f.isClaimableIn(hw, ww.rewardScopes),
+        reward: jw.f.getReward(hw),
+        progress: aw ? {
+          value: Math.min(nw, gw),
+          target: gw
         } : null,
-        tier: null !== (MI = xI(JI).get(iI)) && void 0 !== MI ? MI : null,
-        hidden: null === DI && !0 === eI.secret,
-        meta: kI(JI, eI),
-        progressLimit: (0, rI.V)(JI, eI),
-        companion: null === DI ? null : null !== (uI = (0, pI.b)(II.companions, PI)) && void 0 !== uI ? uI : null,
-        countsIn: (0, rI.N)(JI, iI),
-        countsInMaxPerMinute: (0, rI.X)(JI, eI)
+        tier: null !== (Lw = tw(Pw).get(Uw)) && void 0 !== Lw ? Lw : null,
+        hidden: null === Ew && !0 === Qw.secret,
+        meta: ew(Pw, Qw),
+        progressLimit: (0, Dw.P)(Pw, Qw),
+        companion: null === Ew ? null : null !== (Kw = (0, Fw.e)(ww.companions, hw)) && void 0 !== Kw ? Kw : null,
+        countsIn: (0, Dw.F)(Pw, Uw),
+        countsInMaxPerMinute: (0, Dw.T)(Pw, Qw)
       }
     }
 
-    function PI(II, JI, iI) {
-      var rI, mI;
-      const MI = (0, pI.j)();
-      for (const pI of JI.achUnlocked) MI[pI] = 0;
+    function hw(ww, Pw, Uw) {
+      var Dw, uw;
+      const Lw = (0, Fw.m)();
+      for (const Fw of Pw.achUnlocked) Lw[Fw] = 0;
       return {
         hasRecord: !0,
-        releasedScopes: iI,
-        shown: (0, gI.e)(EI.d, iI).shown,
+        releasedScopes: Uw,
+        shown: (0, pw.e)(jw.f, Uw).shown,
         scopes: [],
         rewardScopes: [],
-        unlocks: MI,
-        claims: MI,
-        counters: (0, pI.j)(),
-        xp: null !== (rI = II.achXp) && void 0 !== rI ? rI : 0,
-        level: (0, wI.g)(null !== (mI = II.achXp) && void 0 !== mI ? mI : 0),
+        unlocks: Lw,
+        claims: Lw,
+        counters: (0, Fw.m)(),
+        xp: null !== (Dw = ww.achXp) && void 0 !== Dw ? Dw : 0,
+        level: (0, ow.h)(null !== (uw = ww.achXp) && void 0 !== uw ? uw : 0),
         unclaimed: [],
         claimable: [],
-        showcase: II.achShowcase,
+        showcase: ww.achShowcase,
         creatorGames: [],
         creatorSet: null,
-        companions: (0, pI.j)(),
+        companions: (0, Fw.m)(),
         otherPlayer: {
-          secrets: JI.achSecrets
+          secrets: Pw.achSecrets
         }
       }
     }
 
-    function DI(II, JI) {
-      var iI, rI, mI;
-      return null !== (iI = (0, pI.b)(null !== (rI = null === (mI = II.otherPlayer) || void 0 === mI ? void 0 : mI.secrets) && void 0 !== rI ? rI : {}, JI)) && void 0 !== iI ? iI : 0
+    function Ew(ww, Pw) {
+      var Uw, Dw, uw;
+      return null !== (Uw = (0, Fw.e)(null !== (Dw = null === (uw = ww.otherPlayer) || void 0 === uw ? void 0 : uw.secrets) && void 0 !== Dw ? Dw : {}, Pw)) && void 0 !== Uw ? Uw : 0
     }
 
-    function LI(II) {
-      const JI = new Map;
+    function Zw(ww) {
+      const Pw = new Map;
       for (const {
-          definition: pI
+          definition: Fw
         }
-        of II) {
-        var iI;
-        if (pI.hint) JI.set(pI.hint, (null !== (iI = JI.get(pI.hint)) && void 0 !== iI ? iI : 0) + 1)
+        of ww) {
+        var Uw;
+        if (Fw.hint) Pw.set(Fw.hint, (null !== (Uw = Pw.get(Fw.hint)) && void 0 !== Uw ? Uw : 0) + 1)
       }
-      return [...JI]
+      return [...Pw]
     }
 
-    function XI(II, JI) {
-      const iI = (0, mI.j)(JI),
-        pI = iI && II.shown.getAchievementSet(iI.scope);
-      return pI && Object.hasOwn(pI.achievements, iI.name) ? eI(II, pI, iI.name) : null
+    function gw(ww, Pw) {
+      const Uw = (0, uw.l)(Pw),
+        Fw = Uw && ww.shown.getAchievementSet(Uw.scope);
+      return Fw && Object.hasOwn(Fw.achievements, Uw.name) ? Qw(ww, Fw, Uw.name) : null
     }
 
-    function HI(II, JI) {
-      return (0, MI.f)(JI) || Object.hasOwn(II.unlocks, JI)
+    function Ww(ww, Pw) {
+      return (0, Lw.d)(Pw) || Object.hasOwn(ww.unlocks, Pw)
     }
 
-    function qI(II, JI) {
-      let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-      return Object.keys(JI.achievements).map((iI => eI(II, JI, iI))).filter((JI => HI(II, JI.key) && (!(0, rI.nb)(JI.definition, iI) || null !== JI.unlockedAt)))
+    function nw(ww, Pw) {
+      let Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+      return Object.keys(Pw.achievements).map((Uw => Qw(ww, Pw, Uw))).filter((Pw => Ww(ww, Pw.key) && (!(0, Dw.fb)(Pw.definition, Uw) || null !== Pw.unlockedAt)))
     }
 
-    function hI(II, JI) {
-      let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now(),
-        pI = 0,
-        EI = 0,
-        gI = 0;
-      const wI = [];
-      for (const MI of (0, rI.lb)(JI, iI)) {
-        const iI = (0, mI.e)(JI.scope, MI);
-        if (!HI(II, iI)) continue;
-        wI.push(MI);
-        const uI = (0, rI.ib)(JI.achievements[MI]);
-        gI += uI, Object.hasOwn(II.unlocks, iI) && (pI++, EI += Object.hasOwn(II.claims, iI) ? uI : 0)
+    function sw(ww, Pw) {
+      let Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now(),
+        Fw = 0,
+        jw = 0,
+        pw = 0;
+      const ow = [];
+      for (const Lw of (0, Dw.bb)(Pw, Uw)) {
+        const Uw = (0, uw.f)(Pw.scope, Lw);
+        if (!Ww(ww, Uw)) continue;
+        ow.push(Lw);
+        const Kw = (0, Dw.$)(Pw.achievements[Lw]);
+        pw += Kw, Object.hasOwn(ww.unlocks, Uw) && (Fw++, jw += Object.hasOwn(ww.claims, Uw) ? Kw : 0)
       }
-      return pI = Math.min(wI.length, pI + DI(II, JI.scope)), {
-        scope: JI.scope,
-        unlocked: pI,
-        total: wI.length,
-        toClaim: II.unclaimed.filter((II => {
-          const iI = (0, mI.j)(II);
-          return (null === iI || void 0 === iI ? void 0 : iI.scope) === JI.scope && wI.includes(iI.name)
+      return Fw = Math.min(ow.length, Fw + Ew(ww, Pw.scope)), {
+        scope: Pw.scope,
+        unlocked: Fw,
+        total: ow.length,
+        toClaim: ww.unclaimed.filter((ww => {
+          const Uw = (0, uw.l)(ww);
+          return (null === Uw || void 0 === Uw ? void 0 : Uw.scope) === Pw.scope && ow.includes(Uw.name)
         })).length,
-        earnedXp: EI,
-        totalXp: gI,
-        fraction: 0 === wI.length ? 0 : pI / wI.length,
-        mastered: wI.length > 0 && pI === wI.length
+        earnedXp: jw,
+        totalXp: pw,
+        fraction: 0 === ow.length ? 0 : Fw / ow.length,
+        mastered: ow.length > 0 && Fw === ow.length
       }
     }
 
-    function ZI(II) {
-      return null === II.progress ? 0 : II.progress.value / II.progress.target
+    function aw(ww) {
+      return null === ww.progress ? 0 : ww.progress.value / ww.progress.target
     }
 
-    function KI(II) {
-      return null === II.unlockedAt && !II.hidden && !(0, rI.nb)(II.definition) && null !== II.progress && II.progress.value > 0
+    function Aw(ww) {
+      return null === ww.unlockedAt && !ww.hidden && !(0, Dw.fb)(ww.definition) && null !== ww.progress && ww.progress.value > 0
     }
 
-    function yI(II, JI) {
-      return ZI(JI) - ZI(II) || II.xp - JI.xp
+    function lw(ww, Pw) {
+      return aw(Pw) - aw(ww) || ww.xp - Pw.xp
     }
-    const cI = [
+    const dw = [
       [10, "X"],
       [9, "IX"],
       [5, "V"],
@@ -670,168 +670,168 @@ export const modules = {
       [1, "I"]
     ];
 
-    function nI(II) {
-      let JI = II,
-        iI = "";
-      for (const [pI, rI] of cI)
-        for (; JI >= pI;) iI += rI, JI -= pI;
-      return iI
+    function Hw(ww) {
+      let Pw = ww,
+        Uw = "";
+      for (const [Fw, Dw] of dw)
+        for (; Pw >= Fw;) Uw += Dw, Pw -= Fw;
+      return Uw
     }
   },
-  42082: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => ZI,
-      f: () => DI,
-      g: () => KI
+  41613: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => aw,
+      c: () => Ew,
+      e: () => Aw
     });
-    var pI = iI(66),
-      rI = iI(2285),
-      mI = iI.n(rI),
-      EI = iI(765),
-      gI = iI(784),
-      wI = iI(2462),
-      MI = iI(2066),
-      uI = iI(2308),
-      xI = iI(2300),
-      kI = iI(1481);
-    const eI = new(mI())({
+    var Fw = Uw(76),
+      Dw = Uw(2224),
+      uw = Uw.n(Dw),
+      jw = Uw(776),
+      pw = Uw(797),
+      ow = Uw(2414),
+      Lw = Uw(1998),
+      Kw = Uw(2245),
+      tw = Uw(2238),
+      ew = Uw(1455);
+    const Qw = new(uw())({
         ttl: 6e4,
         max: 100
       }),
-      PI = new Set;
+      hw = new Set;
 
-    function DI() {
-      eI.clear();
-      for (const II of PI) II()
+    function Ew() {
+      Qw.clear();
+      for (const ww of hw) ww()
     }
 
-    function LI(II) {
-      var JI, iI, pI;
-      return `${null!==(JI=II.playerUrlId)&&void 0!==JI?JI:""}|${null!==(iI=II.playerLowerCaseName)&&void 0!==iI?iI:""}|${null!==(pI=II.achScope)&&void 0!==pI?pI:""}|${!0===II.achAll}`
+    function Zw(ww) {
+      var Pw, Uw, Fw;
+      return `${null!==(Pw=ww.playerUrlId)&&void 0!==Pw?Pw:""}|${null!==(Uw=ww.playerLowerCaseName)&&void 0!==Uw?Uw:""}|${null!==(Fw=ww.achScope)&&void 0!==Fw?Fw:""}|${!0===ww.achAll}`
     }
-    const XI = new Set([420, 435]),
-      HI = new WeakSet;
-    const qI = 1500;
+    const gw = new Set([420, 435]),
+      Ww = new WeakSet;
+    const nw = 1500;
 
-    function hI(II, JI) {
-      const iI = LI(JI),
-        pI = eI.get(iI);
-      if ((null === pI || void 0 === pI ? void 0 : pI.userContext) === II) return pI.response;
-      const rI = async function(II, JI) {
+    function sw(ww, Pw) {
+      const Uw = Zw(Pw),
+        Fw = Qw.get(Uw);
+      if ((null === Fw || void 0 === Fw ? void 0 : Fw.userContext) === ww) return Fw.response;
+      const Dw = async function(ww, Pw) {
         try {
-          return await II()
-        } catch (pI) {
-          var iI;
-          if (!(pI instanceof EI.b) || 429 !== pI.httpCode) throw pI;
-          if (await (0, gI.L)((0, uI.h)(Math.max(qI, null !== (iI = pI.retryAfterMs) && void 0 !== iI ? iI : 0))), !JI()) throw HI.add(pI), pI;
-          return II()
+          return await ww()
+        } catch (Fw) {
+          var Uw;
+          if (!(Fw instanceof jw.d) || 429 !== Fw.httpCode) throw Fw;
+          if (await (0, pw.H)((0, Kw.g)(Math.max(nw, null !== (Uw = Fw.retryAfterMs) && void 0 !== Uw ? Uw : 0))), !Pw()) throw Ww.add(Fw), Fw;
+          return ww()
         }
-      }((() => MI.e.makeSocialApiRequest("/social/get-player-achievements", II, JI)), (() => {
-        var II;
-        return (null === (II = eI.get(iI)) || void 0 === II ? void 0 : II.response) === rI
-      })).then((II => function(II) {
-        var JI, iI;
-        return null === II.achView ? II : {
-          ...II,
-          achReleasedScopes: null !== (JI = II.achReleasedScopes) && void 0 !== JI ? JI : [],
-          achOwnAll: null !== (iI = II.achOwnAll) && void 0 !== iI ? iI : null
+      }((() => Lw.e.makeSocialApiRequest("/social/get-player-achievements", ww, Pw)), (() => {
+        var ww;
+        return (null === (ww = Qw.get(Uw)) || void 0 === ww ? void 0 : ww.response) === Dw
+      })).then((ww => function(ww) {
+        var Pw, Uw;
+        return null === ww.achView ? ww : {
+          ...ww,
+          achReleasedScopes: null !== (Pw = ww.achReleasedScopes) && void 0 !== Pw ? Pw : [],
+          achOwnAll: null !== (Uw = ww.achOwnAll) && void 0 !== Uw ? Uw : null
         }
-      }(II)));
-      return eI.set(iI, {
-        userContext: II,
-        response: rI
-      }), rI.catch((II => {
-        var JI;
-        ! function(II) {
-          II instanceof EI.b && XI.has(II.httpCode) || II instanceof Error && HI.has(II) || (0, wI.reportClientError)("uncaught", II, `achievements_${(0,xI.j)(II)}`)
-        }(II), (null === (JI = eI.get(iI)) || void 0 === JI ? void 0 : JI.response) === rI && eI.delete(iI)
-      })), rI
+      }(ww)));
+      return Qw.set(Uw, {
+        userContext: ww,
+        response: Dw
+      }), Dw.catch((ww => {
+        var Pw;
+        ! function(ww) {
+          ww instanceof jw.d && gw.has(ww.httpCode) || ww instanceof Error && Ww.has(ww) || (0, ow.reportClientError)("uncaught", ww, `achievements_${(0,tw.h)(ww)}`)
+        }(ww), (null === (Pw = Qw.get(Uw)) || void 0 === Pw ? void 0 : Pw.response) === Dw && Qw.delete(Uw)
+      })), Dw
     }
 
-    function ZI(II) {
-      return II.urlId ? {
-        playerUrlId: II.urlId
+    function aw(ww) {
+      return ww.urlId ? {
+        playerUrlId: ww.urlId
       } : {
-        playerLowerCaseName: II.name.toLowerCase()
+        playerLowerCaseName: ww.name.toLowerCase()
       }
     }
 
-    function KI(II) {
+    function Aw(ww) {
       const {
-        userContext: JI,
-        isUserContextUpdating: iI
-      } = (0, kI.b)(), rI = null === II || void 0 === II ? void 0 : II.playerUrlId, mI = null === II || void 0 === II ? void 0 : II.playerLowerCaseName, EI = null === II || void 0 === II ? void 0 : II.achScope, gI = null === II || void 0 === II ? void 0 : II.achAll, wI = II && LI(II), [MI, uI] = (0, pI.useState)({
+        userContext: Pw,
+        isUserContextUpdating: Uw
+      } = (0, ew.b)(), Dw = null === ww || void 0 === ww ? void 0 : ww.playerUrlId, uw = null === ww || void 0 === ww ? void 0 : ww.playerLowerCaseName, jw = null === ww || void 0 === ww ? void 0 : ww.achScope, pw = null === ww || void 0 === ww ? void 0 : ww.achAll, ow = ww && Zw(ww), [Lw, Kw] = (0, Fw.useState)({
         key: null,
         userContext: null,
         state: {
           status: "loading"
         }
-      }), [xI, eI] = (0, pI.useState)(0);
-      return (0, pI.useEffect)((() => {
-        const II = () => {
-          eI((II => II + 1))
+      }), [tw, Qw] = (0, Fw.useState)(0);
+      return (0, Fw.useEffect)((() => {
+        const ww = () => {
+          Qw((ww => ww + 1))
         };
-        return PI.add(II), () => {
-          PI.delete(II)
+        return hw.add(ww), () => {
+          hw.delete(ww)
         }
-      }), []), (0, pI.useEffect)((() => {
-        if (null === wI || iI) return;
-        let II = !0;
-        return uI((II => II.key === wI && II.userContext === JI && "loaded" === II.state.status ? II : {
-          key: wI,
-          userContext: JI,
+      }), []), (0, Fw.useEffect)((() => {
+        if (null === ow || Uw) return;
+        let ww = !0;
+        return Kw((ww => ww.key === ow && ww.userContext === Pw && "loaded" === ww.state.status ? ww : {
+          key: ow,
+          userContext: Pw,
           state: {
             status: "loading"
           }
-        })), hI(JI, {
-          playerUrlId: rI,
-          playerLowerCaseName: mI,
-          achScope: EI,
-          achAll: gI
-        }).then((iI => {
-          II && uI({
-            key: wI,
-            userContext: JI,
+        })), sw(Pw, {
+          playerUrlId: Dw,
+          playerLowerCaseName: uw,
+          achScope: jw,
+          achAll: pw
+        }).then((Uw => {
+          ww && Kw({
+            key: ow,
+            userContext: Pw,
             state: {
               status: "loaded",
-              response: iI
+              response: Uw
             }
           })
-        })).catch((iI => {
-          console.error("Failed to load player achievements", iI), II && uI({
-            key: wI,
-            userContext: JI,
+        })).catch((Uw => {
+          console.error("Failed to load player achievements", Uw), ww && Kw({
+            key: ow,
+            userContext: Pw,
             state: {
               status: "failed"
             }
           })
         })), () => {
-          II = !1
+          ww = !1
         }
-      }), [wI, iI, JI, xI]), MI.key === wI ? MI.state : {
+      }), [ow, Uw, Pw, tw]), Lw.key === ow ? Lw.state : {
         status: "loading"
       }
     }
   },
-  42620: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => rI,
-      g: () => pI,
-      k: () => gI
+  42150: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Dw,
+      i: () => Fw,
+      m: () => pw
     });
-    const pI = "Plugin|Achievements",
-      rI = 8,
-      mI = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
+    const Fw = "Plugin|Achievements",
+      Dw = 8,
+      uw = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
 
-    function EI(II) {
-      return "object" === typeof II && null !== II && !Array.isArray(II)
+    function jw(ww) {
+      return "object" === typeof ww && null !== ww && !Array.isArray(ww)
     }
 
-    function gI(II) {
-      return EI(II) && mI.includes(II.achKind) ? II : (console.warn("Ignored a malformed achievements message"), null)
+    function pw(ww) {
+      return jw(ww) && uw.includes(ww.achKind) ? ww : (console.warn("Ignored a malformed achievements message"), null)
     }
   },
-  45089: () => {}
+  44536: () => {}
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

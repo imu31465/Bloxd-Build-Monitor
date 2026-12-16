@@ -1,232 +1,232 @@
 export const id = 55;
 export const ids = [55, 353];
 export const modules = {
-  44601: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      JS_HEAP_CUT_REPORT_AFTER_MS: () => DI,
-      defaultPackChunkKib: () => ZI,
-      sendJsHeapCutReport: () => KI,
-      startJsHeapCutReport: () => qI
+  44092: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      JS_HEAP_CUT_REPORT_AFTER_MS: () => Ew,
+      defaultPackChunkKib: () => aw,
+      sendJsHeapCutReport: () => Aw,
+      startJsHeapCutReport: () => nw
     });
-    var pI = iI(946),
-      rI = iI(2051),
-      mI = iI(2063),
-      EI = iI(2054),
-      gI = iI(1765),
-      wI = iI(1829),
-      MI = iI(3053),
-      uI = iI(6030),
-      xI = iI(19),
-      kI = iI(41565),
-      eI = iI(44487),
-      PI = iI(44597);
-    const DI = 9e4;
-    let LI, XI = !1;
-    const HI = new Map;
+    var Fw = Uw(943),
+      Dw = Uw(1980),
+      uw = Uw(1993),
+      jw = Uw(1987),
+      pw = Uw(1713),
+      ow = Uw(1784),
+      Lw = Uw(3022),
+      Kw = Uw(5926),
+      tw = Uw(25),
+      ew = Uw(41112),
+      Qw = Uw(43983),
+      hw = Uw(44086);
+    const Ew = 9e4;
+    let Zw, gw = !1;
+    const Ww = new Map;
 
-    function qI() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-      XI || (XI = !0, (0, uI.h)() && ((0, gI.d)("resource", (II => {
-        hI(II.name, II.decodedBodySize)
-      })), xI.p.subscribe("gameJoined", (() => {
-        clearTimeout(LI)
-      })), xI.p.subscribe("gamePlayable", (() => {
-        clearTimeout(LI), LI = setTimeout(KI, DI)
-      })), null !== II && (LI = setTimeout(KI, Math.max(0, DI - (performance.now() - II))))))
+    function nw() {
+      let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+      gw || (gw = !0, (0, Kw.e)() && ((0, pw.d)("resource", (ww => {
+        sw(ww.name, ww.decodedBodySize)
+      })), tw.l.subscribe("gameJoined", (() => {
+        clearTimeout(Zw)
+      })), tw.l.subscribe("gamePlayable", (() => {
+        clearTimeout(Zw), Zw = setTimeout(Aw, Ew)
+      })), null !== ww && (Zw = setTimeout(Aw, Math.max(0, Ew - (performance.now() - ww))))))
     }
 
-    function hI(II, JI) {
-      const iI = II.split("?")[0];
-      var pI;
-      iI.endsWith(".js") && void 0 !== JI && Number.isFinite(JI) && HI.set(iI, Math.max(null !== (pI = HI.get(iI)) && void 0 !== pI ? pI : 0, JI))
+    function sw(ww, Pw) {
+      const Uw = ww.split("?")[0];
+      var Fw;
+      Uw.endsWith(".js") && void 0 !== Pw && Number.isFinite(Pw) && Ww.set(Uw, Math.max(null !== (Fw = Ww.get(Uw)) && void 0 !== Fw ? Fw : 0, Pw))
     }
 
-    function ZI() {
-      var II;
-      if (null === (0, MI.p)()) return 0;
-      for (const pI of performance.getEntriesByType("resource")) hI(pI.name, pI.decodedBodySize);
-      const JI = (null !== (II = (0, MI.c)()) && void 0 !== II ? II : []).filter((II => II.endsWith(".js")));
-      let iI = 0;
-      for (const [pI, rI] of HI) {
-        (JI.length > 0 ? JI.some((II => pI.endsWith(II))) : pI.includes("defaultTexturePack")) && (iI += rI)
+    function aw() {
+      var ww;
+      if (null === (0, Lw.r)()) return 0;
+      for (const Fw of performance.getEntriesByType("resource")) sw(Fw.name, Fw.decodedBodySize);
+      const Pw = (null !== (ww = (0, Lw.e)()) && void 0 !== ww ? ww : []).filter((ww => ww.endsWith(".js")));
+      let Uw = 0;
+      for (const [Fw, Dw] of Ww) {
+        (Pw.length > 0 ? Pw.some((ww => Fw.endsWith(ww))) : Fw.includes("defaultTexturePack")) && (Uw += Dw)
       }
-      return 0 === iI ? null : Math.round(iI / 1024)
+      return 0 === Uw ? null : Math.round(Uw / 1024)
     }
 
-    function KI() {
-      const II = (0, eI.c)();
-      if (null === II || null === (0, wI.c)().websocketUrl) return;
-      const JI = (0, rI.d)(),
-        iI = (II, iI) => {
-          (0, mI.reportClientAnalyticsEvent)({
+    function Aw() {
+      const ww = (0, Qw.i)();
+      if (null === ww || null === (0, ow.e)().websocketUrl) return;
+      const Pw = (0, Dw.e)(),
+        Uw = (ww, Uw) => {
+          (0, uw.reportClientAnalyticsEvent)({
             type: "milestone",
-            milestone: II,
-            durationMs: (0, EI.c)(iI, pI.kb),
-            ...JI
+            milestone: ww,
+            durationMs: (0, jw.e)(Uw, Fw.db),
+            ...Pw
           })
         },
-        gI = ZI();
-      null !== gI && iI("default_pack_chunk_kib", gI), iI("icon_pack_kib", (0, PI.iconPackKib)()), iI("footprint_estimate_mib", Math.round(II / kI.f))
+        pw = aw();
+      null !== pw && Uw("default_pack_chunk_kib", pw), Uw("icon_pack_kib", (0, hw.iconPackKib)()), Uw("footprint_estimate_mib", Math.round(ww / ew.f))
     }
   },
-  38902: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => gI,
-      i: () => mI,
-      l: () => EI
+  38527: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => pw,
+      e: () => uw,
+      g: () => jw
     });
-    var pI = iI(38592);
-    let rI = null;
+    var Fw = Uw(38255);
+    let Dw = null;
 
-    function mI(II) {
-      rI = null === II ? null : {
-        ...II
+    function uw(ww) {
+      Dw = null === ww ? null : {
+        ...ww
       }
     }
 
-    function EI(II) {
-      return null === rI ? II : {
-        horizontal: Math.min(II.horizontal, rI.horizontal),
-        vertical: Math.min(II.vertical, rI.vertical)
+    function jw(ww) {
+      return null === Dw ? ww : {
+        horizontal: Math.min(ww.horizontal, Dw.horizontal),
+        vertical: Math.min(ww.vertical, Dw.vertical)
       }
     }
 
-    function gI(II) {
-      const [JI, iI] = (0, pI.e)(II);
-      return null === rI ? [JI, iI] : [Math.max(II[0], Math.min(JI, rI.horizontal)), Math.max(II[1], Math.min(iI, rI.vertical))]
+    function pw(ww) {
+      const [Pw, Uw] = (0, Fw.c)(ww);
+      return null === Dw ? [Pw, Uw] : [Math.max(ww[0], Math.min(Pw, Dw.horizontal)), Math.max(ww[1], Math.min(Uw, Dw.vertical))]
     }
   },
-  41565: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => pI,
-      f: () => rI,
-      j: () => mI
+  41112: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Fw,
+      f: () => Dw,
+      g: () => uw
     });
-    const pI = 1024,
-      rI = 1024 * pI;
+    const Fw = 1024,
+      Dw = 1024 * Fw;
 
-    function mI(II) {
-      return (II / rI).toFixed(1)
+    function uw(ww) {
+      return (ww / Dw).toFixed(1)
     }
   },
-  44398: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => kI,
-      e: () => gI,
-      h: () => uI,
-      l: () => EI,
-      m: () => wI,
-      p: () => xI
+  43885: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => ew,
+      d: () => pw,
+      e: () => Kw,
+      h: () => jw,
+      j: () => ow,
+      n: () => tw
     });
-    var pI = iI(5879);
-    let rI = null,
-      mI = null;
+    var Fw = Uw(5790);
+    let Dw = null,
+      uw = null;
 
-    function EI(II, JI) {
-      return rI = II, mI = null, wI(JI), () => {
-        rI === II && (rI = null, mI = null)
+    function jw(ww, Pw) {
+      return Dw = ww, uw = null, ow(Pw), () => {
+        Dw === ww && (Dw = null, uw = null)
       }
     }
 
-    function gI() {
-      return null === mI ? null : {
-        ...mI
+    function pw() {
+      return null === uw ? null : {
+        ...uw
       }
     }
 
-    function wI(II) {
-      var JI;
-      null !== (JI = rI) && void 0 !== JI && JI(II) && (mI = {
-        ...II
+    function ow(ww) {
+      var Pw;
+      null !== (Pw = Dw) && void 0 !== Pw && Pw(ww) && (uw = {
+        ...ww
       })
     }
-    const MI = 1;
+    const Lw = 1;
 
-    function uI() {
-      return function(II, JI) {
-        return null === II ? JI : null === JI ? II : Math.min(II, JI)
-      }("undefined" === typeof location ? null : function(II) {
-        const JI = new URLSearchParams(II).get("renderDistanceMax");
-        if (null === JI || !/^\d{1,2}$/.test(JI)) return null;
-        const iI = Number(JI);
-        return iI >= 1 && iI <= 64 ? iI : null
-      }(location.search), (0, pI.m)() ? MI : null)
+    function Kw() {
+      return function(ww, Pw) {
+        return null === ww ? Pw : null === Pw ? ww : Math.min(ww, Pw)
+      }("undefined" === typeof location ? null : function(ww) {
+        const Pw = new URLSearchParams(ww).get("renderDistanceMax");
+        if (null === Pw || !/^\d{1,2}$/.test(Pw)) return null;
+        const Uw = Number(Pw);
+        return Uw >= 1 && Uw <= 64 ? Uw : null
+      }(location.search), (0, Fw.i)() ? Lw : null)
     }
 
-    function xI(II, JI) {
-      return null === JI ? II : {
-        horizontal: Math.min(II.horizontal, JI),
-        vertical: II.vertical
+    function tw(ww, Pw) {
+      return null === Pw ? ww : {
+        horizontal: Math.min(ww.horizontal, Pw),
+        vertical: ww.vertical
       }
     }
 
-    function kI(II, JI) {
-      return null === JI ? II : xI(null !== II && void 0 !== II ? II : {
+    function ew(ww, Pw) {
+      return null === Pw ? ww : tw(null !== ww && void 0 !== ww ? ww : {
         horizontal: 1 / 0,
         vertical: 1 / 0
-      }, JI)
+      }, Pw)
     }
   },
-  41991: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => gI,
-      g: () => mI,
-      h: () => EI
+  41525: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => pw,
+      f: () => uw,
+      h: () => jw
     });
-    var pI = iI(41565);
-    const rI = {
+    var Fw = Uw(41112);
+    const Dw = {
       horizontal: 2,
       vertical: 2
     };
 
-    function mI(II) {
-      return II()
+    function uw(ww) {
+      return ww()
     }
 
-    function EI(II, JI) {
-      return null === JI ? II : {
-        horizontal: Math.min(II.horizontal, JI.horizontal),
-        vertical: Math.min(II.vertical, JI.vertical)
+    function jw(ww, Pw) {
+      return null === Pw ? ww : {
+        horizontal: Math.min(ww.horizontal, Pw.horizontal),
+        vertical: Math.min(ww.vertical, Pw.vertical)
       }
     }
-    class gI {
-      constructor(II, JI, iI, pI) {
-        let mI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {};
-        this.on = II, this.signals = JI, this.clock = iI, this.onCeiling = pI, this.log = mI, this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, this.ceiling = void 0, this.target = null, this.lastStepAt = 0, this.lastLogAt = 0, this.stopCheck = null, this.queue = [], this.running = 0, this.generation = 0, this.rings = 0, this.draining = !1, this.held = !1, this.shedsAtJoin = 0, this.shedLogged = !1, this.pressureSince = null, this.stopPump = null, this.pace = II => this.pacing() || this.held ? new Promise(((JI, iI) => {
+    class pw {
+      constructor(ww, Pw, Uw, Fw) {
+        let uw = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {};
+        this.on = ww, this.signals = Pw, this.clock = Uw, this.onCeiling = Fw, this.log = uw, this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, this.ceiling = void 0, this.target = null, this.lastStepAt = 0, this.lastLogAt = 0, this.stopCheck = null, this.queue = [], this.running = 0, this.generation = 0, this.rings = 0, this.draining = !1, this.held = !1, this.shedsAtJoin = 0, this.shedLogged = !1, this.pressureSince = null, this.stopPump = null, this.pace = ww => this.pacing() || this.held ? new Promise(((Pw, Uw) => {
           this.queue.push((() => {
-            let pI;
+            let Fw;
             try {
-              pI = II()
-            } catch (rI) {
-              pI = Promise.reject(rI)
+              Fw = ww()
+            } catch (Dw) {
+              Fw = Promise.reject(Dw)
             }
-            return pI.then(JI, iI)
+            return Fw.then(Pw, Uw)
           })), this.pump()
-        })) : II(), this.ceiling = II ? {
-          ...rI
+        })) : ww(), this.ceiling = ww ? {
+          ...Dw
         } : null
       }
       join() {
         if (!this.on) return;
         this.end(), this.joinedAt = this.clock.now(), this.viewed = !1, this.loadsReleased = !1, this.lastStepAt = this.joinedAt, this.rings = 0, this.lastLogAt = this.joinedAt, this.shedsAtJoin = this.signals.sheds(), this.shedLogged = !1, this.signals.resetBaseline();
-        const II = this.reachableTarget();
-        this.setCeiling(null !== II && wI(rI, II) ? null : {
-          ...rI
+        const ww = this.reachableTarget();
+        this.setCeiling(null !== ww && ow(Dw, ww) ? null : {
+          ...Dw
         }), this.scheduleCheck(), this.log("holding the render distance and pacing loads")
       }
       view() {
         null !== this.joinedAt && (this.viewed = !0)
       }
       leave() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        null !== this.joinedAt && (II ? (this.endPacing(), this.held = !0, this.log(`${this.queue.length} waiting loads held: the core may be recycled`)) : this.end())
+        let ww = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        null !== this.joinedAt && (ww ? (this.endPacing(), this.held = !0, this.log(`${this.queue.length} waiting loads held: the core may be recycled`)) : this.end())
       }
       releaseHeld() {
         this.held && this.drainBacklog()
       }
-      setTarget(II) {
+      setTarget(ww) {
         this.target = {
-          ...II
+          ...ww
         }
       }
       distanceCeiling() {
@@ -245,78 +245,78 @@ export const modules = {
       }
       sessionPace() {
         const {
-          generation: II
+          generation: ww
         } = this;
-        return JI => II !== this.generation ? new Promise((() => {})) : this.pace(JI)
+        return Pw => ww !== this.generation ? new Promise((() => {})) : this.pace(Pw)
       }
       check() {
         if (null === this.joinedAt) return;
-        const II = this.clock.now(),
-          JI = II - this.joinedAt,
-          iI = JI >= 36e4,
-          pI = iI ? !this.gcHigh() : this.calm();
-        JI >= 3e4 && this.signals.markBaseline(), II - this.lastLogAt >= 3e4 && (this.lastLogAt = II, this.logState(JI)), !this.loadsReleased && JI >= 18e4 && pI && (this.loadsReleased = !0, this.log(`loads paced no more, ${Math.round(JI/1e3)} s after the join`), this.drainBacklog());
+        const ww = this.clock.now(),
+          Pw = ww - this.joinedAt,
+          Uw = Pw >= 36e4,
+          Fw = Uw ? !this.gcHigh() : this.calm();
+        Pw >= 3e4 && this.signals.markBaseline(), ww - this.lastLogAt >= 3e4 && (this.lastLogAt = ww, this.logState(Pw)), !this.loadsReleased && Pw >= 18e4 && Fw && (this.loadsReleased = !0, this.log(`loads paced no more, ${Math.round(Pw/1e3)} s after the join`), this.drainBacklog());
         const {
-          ceiling: rI
-        } = this, mI = this.reachableTarget(), EI = this.signals.sheds() > this.shedsAtJoin;
-        if (EI && null !== rI && !this.shedLogged && (this.shedLogged = !0, this.log(`rings held: the memory policy shed load, ${Math.round(JI/1e3)} s after the join`)), null !== rI && null !== mI && !EI && pI && JI >= 9e4 && II - this.lastStepAt >= 3e4) {
-          var gI;
-          const pI = function(II, JI) {
-            return II.horizontal < JI.horizontal ? {
-              horizontal: II.horizontal + 1,
-              vertical: II.vertical
-            } : II.vertical < JI.vertical ? {
-              horizontal: II.horizontal,
-              vertical: II.vertical + 1
+          ceiling: Dw
+        } = this, uw = this.reachableTarget(), jw = this.signals.sheds() > this.shedsAtJoin;
+        if (jw && null !== Dw && !this.shedLogged && (this.shedLogged = !0, this.log(`rings held: the memory policy shed load, ${Math.round(Pw/1e3)} s after the join`)), null !== Dw && null !== uw && !jw && Fw && Pw >= 9e4 && ww - this.lastStepAt >= 3e4) {
+          var pw;
+          const Fw = function(ww, Pw) {
+            return ww.horizontal < Pw.horizontal ? {
+              horizontal: ww.horizontal + 1,
+              vertical: ww.vertical
+            } : ww.vertical < Pw.vertical ? {
+              horizontal: ww.horizontal,
+              vertical: ww.vertical + 1
             } : null
-          }(rI, mI);
-          null === pI ? (this.lastStepAt = II, this.setCeiling(null), this.log(`ceiling lifted, the setting within it, ${Math.round(JI/1e3)} s after the join`)) : (iI || (null !== (gI = this.signals.headroomBytes()) && void 0 !== gI ? gI : 1) > 0) && (this.lastStepAt = II, this.rings++, this.setCeiling(wI(pI, mI) ? null : pI), this.log(`ring ${this.rings} up: render distance [${pI.horizontal}, ${pI.vertical}] of [${mI.horizontal}, ${mI.vertical}], ${Math.round(JI/1e3)} s after the join${iI?" (backstop)":""}`))
+          }(Dw, uw);
+          null === Fw ? (this.lastStepAt = ww, this.setCeiling(null), this.log(`ceiling lifted, the setting within it, ${Math.round(Pw/1e3)} s after the join`)) : (Uw || (null !== (pw = this.signals.headroomBytes()) && void 0 !== pw ? pw : 1) > 0) && (this.lastStepAt = ww, this.rings++, this.setCeiling(ow(Fw, uw) ? null : Fw), this.log(`ring ${this.rings} up: render distance [${Fw.horizontal}, ${Fw.vertical}] of [${uw.horizontal}, ${uw.vertical}], ${Math.round(Pw/1e3)} s after the join${Uw?" (backstop)":""}`))
         }
-        var MI;
-        if (this.loadsReleased && (null === this.ceiling || EI)) return this.log(`done ${Math.round(JI/1e3)} s after the join: rings ${this.rings}`), null === (MI = this.stopCheck) || void 0 === MI || MI.call(this), void(this.stopCheck = null);
+        var Lw;
+        if (this.loadsReleased && (null === this.ceiling || jw)) return this.log(`done ${Math.round(Pw/1e3)} s after the join: rings ${this.rings}`), null === (Lw = this.stopCheck) || void 0 === Lw || Lw.call(this), void(this.stopCheck = null);
         this.scheduleCheck()
       }
       scheduleCheck() {
-        var II;
-        null === (II = this.stopCheck) || void 0 === II || II.call(this), this.stopCheck = this.clock.after(1e3, (() => {
+        var ww;
+        null === (ww = this.stopCheck) || void 0 === ww || ww.call(this), this.stopCheck = this.clock.after(1e3, (() => {
           this.stopCheck = null, this.check()
         }))
       }
-      logState(II) {
-        const JI = this.signals.gc(),
-          iI = this.signals.headroomBytes(),
-          rI = null === this.ceiling ? "none" : `[${this.ceiling.horizontal}, ${this.ceiling.vertical}]`;
-        this.log(`${Math.round(II/1e3)} s: rings ${this.rings}, ceiling ${rI}, loads ${this.loadsReleased?"free":`paced (${this.waiting} waiting)`}, full GCs 30 s ${null===JI?"-":JI.full30s}${!0===(null===JI||void 0===JI?void 0:JI.high)?" high":""}, headroom ` + (null === iI ? "-" : `${Math.round(iI/pI.f)} MiB`))
+      logState(ww) {
+        const Pw = this.signals.gc(),
+          Uw = this.signals.headroomBytes(),
+          Dw = null === this.ceiling ? "none" : `[${this.ceiling.horizontal}, ${this.ceiling.vertical}]`;
+        this.log(`${Math.round(ww/1e3)} s: rings ${this.rings}, ceiling ${Dw}, loads ${this.loadsReleased?"free":`paced (${this.waiting} waiting)`}, full GCs 30 s ${null===Pw?"-":Pw.full30s}${!0===(null===Pw||void 0===Pw?void 0:Pw.high)?" high":""}, headroom ` + (null === Uw ? "-" : `${Math.round(Uw/Fw.f)} MiB`))
       }
       snapshot() {
-        var II, JI;
+        var ww, Pw;
         return null === this.joinedAt ? {} : {
           rampS: Math.round((this.clock.now() - this.joinedAt) / 1e3),
           rampRings: this.rings,
-          rampCeiling: null !== (II = null === (JI = this.ceiling) || void 0 === JI ? void 0 : JI.horizontal) && void 0 !== II ? II : -1,
+          rampCeiling: null !== (ww = null === (Pw = this.ceiling) || void 0 === Pw ? void 0 : Pw.horizontal) && void 0 !== ww ? ww : -1,
           rampPaced: this.pacing()
         }
       }
       calm() {
-        const II = this.signals.gc();
-        return null === II || II.full30s <= 1 && !II.high
+        const ww = this.signals.gc();
+        return null === ww || ww.full30s <= 1 && !ww.high
       }
       gcHigh() {
-        var II;
-        return !0 === (null === (II = this.signals.gc()) || void 0 === II ? void 0 : II.high)
+        var ww;
+        return !0 === (null === (ww = this.signals.gc()) || void 0 === ww ? void 0 : ww.high)
       }
-      setCeiling(II) {
-        this.ceiling = II, this.onCeiling(null === II ? null : {
-          ...II
+      setCeiling(ww) {
+        this.ceiling = ww, this.onCeiling(null === ww ? null : {
+          ...ww
         })
       }
       end() {
         this.endPacing(), this.drainBacklog()
       }
       endPacing() {
-        var II, JI, iI;
-        this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, null === (II = this.stopCheck) || void 0 === II || II.call(this), this.stopCheck = null, null !== this.ceiling && (JI = this.ceiling, iI = rI, JI.horizontal === iI.horizontal && JI.vertical === iI.vertical) || this.setCeiling({
-          ...rI
+        var ww, Pw, Uw;
+        this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, null === (ww = this.stopCheck) || void 0 === ww || ww.call(this), this.stopCheck = null, null !== this.ceiling && (Pw = this.ceiling, Uw = Dw, Pw.horizontal === Uw.horizontal && Pw.vertical === Uw.vertical) || this.setCeiling({
+          ...Dw
         })
       }
       drainBacklog() {
@@ -327,190 +327,190 @@ export const modules = {
       }
       pump() {
         if (this.cancelPump(), this.held) return;
-        const II = this.pacing() || this.draining;
-        for (; this.queue.length > 0 && (!II || 0 === this.running);) {
+        const ww = this.pacing() || this.draining;
+        for (; this.queue.length > 0 && (!ww || 0 === this.running);) {
           if (this.pacing() && !this.calm()) {
-            const II = this.clock.now();
-            if (this.pressureSince ??= II, II - this.pressureSince < 3e3) return void(this.stopPump = this.clock.after(250, (() => {
+            const ww = this.clock.now();
+            if (this.pressureSince ??= ww, ww - this.pressureSince < 3e3) return void(this.stopPump = this.clock.after(250, (() => {
               this.stopPump = null, this.pump()
             })))
           }
           this.pressureSince = null;
-          const II = this.queue.shift();
-          if (void 0 === II) return;
-          this.start(II)
+          const ww = this.queue.shift();
+          if (void 0 === ww) return;
+          this.start(ww)
         }
         0 === this.queue.length && (this.draining = !1)
       }
       cancelPump() {
-        var II;
-        null === (II = this.stopPump) || void 0 === II || II.call(this), this.stopPump = null
+        var ww;
+        null === (ww = this.stopPump) || void 0 === ww || ww.call(this), this.stopPump = null
       }
-      start(II) {
+      start(ww) {
         this.running++;
         const {
-          generation: JI
+          generation: Pw
         } = this;
-        let iI = !1,
-          pI = null;
-        const rI = () => {
-          var II;
-          iI || (iI = !0, null === (II = pI) || void 0 === II || II(), JI === this.generation && (this.running--, this.pump()))
+        let Uw = !1,
+          Fw = null;
+        const Dw = () => {
+          var ww;
+          Uw || (Uw = !0, null === (ww = Fw) || void 0 === ww || ww(), Pw === this.generation && (this.running--, this.pump()))
         };
-        pI = this.clock.after(1e4, rI), II().finally(rI)
+        Fw = this.clock.after(1e4, Dw), ww().finally(Dw)
       }
     }
 
-    function wI(II, JI) {
-      return JI.horizontal <= II.horizontal && JI.vertical <= II.vertical
+    function ow(ww, Pw) {
+      return Pw.horizontal <= ww.horizontal && Pw.vertical <= ww.vertical
     }
   },
-  44487: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => PI,
-      c: () => kI,
-      d: () => xI,
-      h: () => eI
+  43983: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => hw,
+      i: () => ew,
+      j: () => tw,
+      k: () => Qw
     });
-    var pI = iI(6083),
-      rI = iI(38902),
-      mI = iI(6054),
-      EI = iI(44398),
-      gI = iI(41991);
-    let wI = null,
-      MI = null,
-      uI = null;
+    var Fw = Uw(5962),
+      Dw = Uw(38527),
+      uw = Uw(5945),
+      jw = Uw(43885),
+      pw = Uw(41525);
+    let ow = null,
+      Lw = null,
+      Kw = null;
 
-    function xI(II) {
-      wI = II, MI = null
+    function tw(ww) {
+      ow = ww, Lw = null
     }
 
-    function kI() {
-      var II, JI;
-      return null !== (II = null === (JI = wI) || void 0 === JI ? void 0 : JI.footprint()) && void 0 !== II ? II : null
+    function ew() {
+      var ww, Pw;
+      return null !== (ww = null === (Pw = ow) || void 0 === Pw ? void 0 : Pw.footprint()) && void 0 !== ww ? ww : null
     }
 
-    function eI() {
-      var II;
-      wI = null, MI = null, null === (II = uI) || void 0 === II || II.sessionStopped()
+    function Qw() {
+      var ww;
+      ow = null, Lw = null, null === (ww = Kw) || void 0 === ww || ww.sessionStopped()
     }
 
-    function PI() {
-      return uI ??= new gI.e((0, mI.j)(), {
+    function hw() {
+      return Kw ??= new pw.c((0, uw.h)(), {
         gc: () => {
-          const II = (0, pI.b)();
-          return null === II ? null : {
-            full30s: II.fullGcs30s(),
-            high: null !== II.highEpisode()
+          const ww = (0, Fw.b)();
+          return null === ww ? null : {
+            full30s: ww.fullGcs30s(),
+            high: null !== ww.highEpisode()
           }
         },
         resetBaseline: () => {
-          MI = null
+          Lw = null
         },
         markBaseline: () => {
-          MI ??= kI()
+          Lw ??= ew()
         },
         headroomBytes: () => {
-          const II = kI();
-          return null === II || null === MI ? null : MI + (0, mI.g)() - II
+          const ww = ew();
+          return null === ww || null === Lw ? null : Lw + (0, uw.g)() - ww
         },
         sheds: () => {
-          var II, JI;
-          return null !== (II = null === (JI = wI) || void 0 === JI ? void 0 : JI.sheds()) && void 0 !== II ? II : 0
+          var ww, Pw;
+          return null !== (ww = null === (Pw = ow) || void 0 === Pw ? void 0 : Pw.sheds()) && void 0 !== ww ? ww : 0
         },
-        reachable: rI.l
+        reachable: Dw.g
       }, {
         now: () => performance.now(),
-        after: (II, JI) => {
-          const iI = setTimeout(JI, II);
+        after: (ww, Pw) => {
+          const Uw = setTimeout(Pw, ww);
           return () => {
-            clearTimeout(iI)
+            clearTimeout(Uw)
           }
         }
       }, (() => {
-        const II = (0, EI.e)();
-        null !== II && (0, EI.m)(II)
-      }), (II => {
-        console.info(`[bloxd-wasm-client] first-play ramp: ${II}`)
-      })), uI
+        const ww = (0, jw.d)();
+        null !== ww && (0, jw.j)(ww)
+      }), (ww => {
+        console.info(`[bloxd-wasm-client] first-play ramp: ${ww}`)
+      })), Kw
     }
   },
-  44597: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      iconPackKib: () => kI,
-      loadIconPack: () => wI,
-      packedBlockTexture: () => uI,
-      packedItemSprite: () => xI
+  44086: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      iconPackKib: () => ew,
+      loadIconPack: () => ow,
+      packedBlockTexture: () => Kw,
+      packedItemSprite: () => tw
     });
-    let pI = null,
-      rI = null,
-      mI = null;
-    const EI = new Map,
-      gI = new Set;
+    let Fw = null,
+      Dw = null,
+      uw = null;
+    const jw = new Map,
+      pw = new Set;
 
-    function wI() {
-      const II = "static/media/iconpack.d2e34e1b24e7103e.bin";
-      return mI ??= (async () => {
-        const JI = await fetch(`${iI.p}${II}`, {
+    function ow() {
+      const ww = "static/media/iconpack.d2e34e1b24e7103e.bin";
+      return uw ??= (async () => {
+        const Pw = await fetch(`${Uw.p}${ww}`, {
           priority: "low"
         });
-        if (!JI.ok) throw new Error(`HTTP ${JI.status}`);
-        const mI = await JI.blob(),
-          EI = new DataView(await mI.slice(0, 4).arrayBuffer()).getUint32(0, !0),
-          gI = JSON.parse(await mI.slice(4, 4 + EI).text());
-        let wI = 4 + EI;
-        const MI = II => {
-            const JI = new Map;
-            for (const [iI, pI] of II) JI.set(iI, {
-              start: wI,
-              end: wI + pI
-            }), wI += pI;
-            return JI
+        if (!Pw.ok) throw new Error(`HTTP ${Pw.status}`);
+        const uw = await Pw.blob(),
+          jw = new DataView(await uw.slice(0, 4).arrayBuffer()).getUint32(0, !0),
+          pw = JSON.parse(await uw.slice(4, 4 + jw).text());
+        let ow = 4 + jw;
+        const Lw = ww => {
+            const Pw = new Map;
+            for (const [Uw, Fw] of ww) Pw.set(Uw, {
+              start: ow,
+              end: ow + Fw
+            }), ow += Fw;
+            return Pw
           },
-          uI = MI(gI.blocks),
-          xI = MI(gI.items);
-        if (wI !== mI.size) throw new Error(`its header lists ${wI} bytes of its ${mI.size}`);
-        return pI = mI, rI = {
-          blocks: uI,
-          items: xI
+          Kw = Lw(pw.blocks),
+          tw = Lw(pw.items);
+        if (ow !== uw.size) throw new Error(`its header lists ${ow} bytes of its ${uw.size}`);
+        return Fw = uw, Dw = {
+          blocks: Kw,
+          items: tw
         }, !0
-      })().catch((II => (mI = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", II), !1))), mI
+      })().catch((ww => (uw = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", ww), !1))), uw
     }
 
-    function MI(II, JI, iI) {
-      if (null === iI) return null;
-      const mI = `${II}/${JI}`;
-      if (null === pI || null === rI) return gI.add(mI), iI;
-      const wI = EI.get(mI);
-      if (void 0 !== wI) return wI;
-      const MI = rI[II].get(JI);
-      if (void 0 === MI || gI.has(mI)) return iI;
-      const uI = URL.createObjectURL(pI.slice(MI.start, MI.end, "image/png"));
-      return EI.set(mI, uI), uI
+    function Lw(ww, Pw, Uw) {
+      if (null === Uw) return null;
+      const uw = `${ww}/${Pw}`;
+      if (null === Fw || null === Dw) return pw.add(uw), Uw;
+      const ow = jw.get(uw);
+      if (void 0 !== ow) return ow;
+      const Lw = Dw[ww].get(Pw);
+      if (void 0 === Lw || pw.has(uw)) return Uw;
+      const Kw = URL.createObjectURL(Fw.slice(Lw.start, Lw.end, "image/png"));
+      return jw.set(uw, Kw), Kw
     }
 
-    function uI(II, JI) {
-      return MI("blocks", II, JI)
+    function Kw(ww, Pw) {
+      return Lw("blocks", ww, Pw)
     }
 
-    function xI(II, JI) {
-      return MI("items", II, JI)
+    function tw(ww, Pw) {
+      return Lw("items", ww, Pw)
     }
 
-    function kI() {
-      return null === pI ? 0 : Math.round(pI.size / 1024)
+    function ew() {
+      return null === Fw ? 0 : Math.round(Fw.size / 1024)
     }
   },
-  38592: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => rI
+  38255: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => Dw
     });
-    var pI = iI(955);
+    var Fw = Uw(958);
 
-    function rI(II) {
-      return [Math.max(pI.g.maxChunkHorizAddDistance, II[0]), Math.max(pI.g.maxChunkVertAddDistance, II[1])]
+    function Dw(ww) {
+      return [Math.max(Fw.h.maxChunkHorizAddDistance, ww[0]), Math.max(Fw.h.maxChunkVertAddDistance, ww[1])]
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

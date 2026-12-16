@@ -1,338 +1,338 @@
 export const id = 319;
 export const ids = [319];
 export const modules = {
-  44250: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => pI,
-      d: () => rI
+  43727: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => Fw,
+      e: () => Dw
     });
-    const pI = "The world isn't loaded, so no blocks can be seen.",
-      rI = "The world isn't loaded, so nothing in it can be seen."
+    const Fw = "The world isn't loaded, so no blocks can be seen.",
+      Dw = "The world isn't loaded, so nothing in it can be seen."
   },
-  44195: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => DI,
-      c: () => qI,
-      f: () => HI,
-      h: () => LI
+  43674: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => Ew,
+      e: () => nw,
+      g: () => Ww,
+      k: () => Zw
     });
-    var pI = iI(19),
-      rI = iI(44197),
-      mI = iI(41948),
-      EI = iI(44199),
-      gI = iI(44191),
-      wI = iI(44207),
-      MI = iI(44227);
+    var Fw = Uw(25),
+      Dw = Uw(43677),
+      uw = Uw(41463),
+      jw = Uw(43685),
+      pw = Uw(43668),
+      ow = Uw(43694),
+      Lw = Uw(43718);
 
-    function uI(II) {
-      var JI, iI;
-      const pI = (0, mI.i)();
-      return pI ? null === (JI = (0, rI.b)(pI.api, II[0], II[1], II[2])) || void 0 === JI || null === (iI = JI.persisted) || void 0 === iI ? void 0 : iI.shared : void 0
+    function Kw(ww) {
+      var Pw, Uw;
+      const Fw = (0, uw.k)();
+      return Fw ? null === (Pw = (0, Dw.d)(Fw.api, ww[0], ww[1], ww[2])) || void 0 === Pw || null === (Uw = Pw.persisted) || void 0 === Uw ? void 0 : Uw.shared : void 0
     }
 
-    function xI(II) {
-      return `${II[0]},${II[1]},${II[2]}`
+    function tw(ww) {
+      return `${ww[0]},${ww[1]},${ww[2]}`
     }
-    const kI = new Map;
-    let eI = null,
-      PI = 0;
+    const ew = new Map;
+    let Qw = null,
+      hw = 0;
 
-    function DI() {
-      return PI
+    function Ew() {
+      return hw
     }
 
-    function LI(II) {
-      const JI = null !== eI && eI.key === xI(II.pos) ? eI.type : null;
-      if (null === JI) return II;
-      let iI = null;
-      if ("Iron" === JI) {
+    function Zw(ww) {
+      const Pw = null !== Qw && Qw.key === tw(ww.pos) ? Qw.type : null;
+      if (null === Pw) return ww;
+      let Uw = null;
+      if ("Iron" === Pw) {
         const {
-          cachedPasskey: JI,
-          ...pI
-        } = XI(II.pos);
-        iI = {
-          mu: null !== JI && void 0 !== JI ? JI : [0, 0, 0, 0],
-          ...pI
+          cachedPasskey: Pw,
+          ...Fw
+        } = gw(ww.pos);
+        Uw = {
+          pK: null !== Pw && void 0 !== Pw ? Pw : [0, 0, 0, 0],
+          ...Fw
         }
       }
       return {
-        ...II,
-        type: JI,
-        ironChest: iI
+        ...ww,
+        type: Pw,
+        ironChest: Uw
       }
     }
 
-    function XI(II) {
-      const JI = uI(II),
-        iI = null === JI || void 0 === JI ? void 0 : JI.ownerDbId,
-        pI = function(II) {
-          var JI;
-          let iI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : uI(II);
-          const pI = xI(II),
-            rI = kI.get(pI);
-          return rI ? rI.lastOpened < (null !== (JI = null === iI || void 0 === iI ? void 0 : iI.passkeyLastUpdated) && void 0 !== JI ? JI : 0) ? (kI.delete(pI), null) : [...rI.mu] : null
-        }(II, JI);
-      return void 0 === iI ? {
-        cachedPasskey: pI
+    function gw(ww) {
+      const Pw = Kw(ww),
+        Uw = null === Pw || void 0 === Pw ? void 0 : Pw.ownerDbId,
+        Fw = function(ww) {
+          var Pw;
+          let Uw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Kw(ww);
+          const Fw = tw(ww),
+            Dw = ew.get(Fw);
+          return Dw ? Dw.lastOpened < (null !== (Pw = null === Uw || void 0 === Uw ? void 0 : Uw.passkeyLastUpdated) && void 0 !== Pw ? Pw : 0) ? (ew.delete(Fw), null) : [...Dw.pK] : null
+        }(ww, Pw);
+      return void 0 === Uw ? {
+        cachedPasskey: Fw
       } : {
-        ownerDbId: iI,
-        cachedPasskey: pI
+        ownerDbId: Uw,
+        cachedPasskey: Fw
       }
-    }(0, MI.g)(EI.c, (II => {
-      const JI = (0, wI.f)(EI.c, II);
-      if (!(0, wI.b)(JI) || JI.HI) return;
-      if (PI++, !JI.kI || null === JI.LI) return void(eI = null);
-      const iI = xI(JI.LI);
-      eI = {
-        key: iI,
-        type: JI.DI
-      }, null !== JI.XI && kI.set(iI, {
-        mu: [...JI.XI],
+    }(0, Lw.l)(jw.d, (ww => {
+      const Pw = (0, ow.e)(jw.d, ww);
+      if (!(0, ow.c)(Pw) || Pw.gw) return;
+      if (hw++, !Pw.ew || null === Pw.Ew) return void(Qw = null);
+      const Uw = tw(Pw.Ew);
+      Qw = {
+        key: Uw,
+        type: Pw.hw
+      }, null !== Pw.Zw && ew.set(Uw, {
+        pK: [...Pw.Zw],
         lastOpened: Date.now()
       })
-    })), (0, MI.c)((() => {
-      kI.clear(), eI = null, PI++
-    })), (0, MI.d)((() => {
-      pI.p.Mx("gameConnectionResumed"), null !== eI && (eI = null, PI++, pI.p.Mx("chestToggleFromServer", !1, !0))
+    })), (0, Lw.g)((() => {
+      ew.clear(), Qw = null, hw++
+    })), (0, Lw.h)((() => {
+      Fw.l.Kt("gameConnectionResumed"), null !== Qw && (Qw = null, hw++, Fw.l.Kt("chestToggleFromServer", !1, !0))
     }));
-    const HI = {
+    const Ww = {
         boardEditRequested: {
-          watch: II => (0, pI.r)("EditBoard", (JI => {
+          watch: ww => (0, Fw.o)("EditBoard", (Pw => {
             let {
-              pos: iI
-            } = JI;
-            if (null === iI) return void II(null);
-            const pI = (0, mI.i)(),
-              rI = (0, mI.u)();
-            pI && rI && II(rI.readBoardToEdit(pI.api, pI.chunks, iI))
+              pos: Uw
+            } = Pw;
+            if (null === Uw) return void ww(null);
+            const Fw = (0, uw.k)(),
+              Dw = (0, uw.u)();
+            Fw && Dw && ww(Dw.readBoardToEdit(Fw.api, Fw.chunks, Uw))
           }))
         },
         ironChestOpenRequested: {
-          watch: II => (0, pI.r)("OpenIronChest", (JI => {
+          watch: ww => (0, Fw.o)("OpenIronChest", (Pw => {
             let {
-              pos: iI
-            } = JI;
-            II(function(II) {
+              pos: Uw
+            } = Pw;
+            ww(function(ww) {
               return {
-                pos: II,
-                ...XI(II)
+                pos: ww,
+                ...gw(ww)
               }
-            }(iI))
+            }(Uw))
           }))
         }
       },
-      qI = {
-        writeOnBoard(II) {
-          var JI;
+      nw = {
+        writeOnBoard(ww) {
+          var Pw;
           let {
-            pos: iI,
-            text: pI,
-            jE: rI,
-            textSize: EI
-          } = II;
-          null === (JI = (0, mI.i)()) || void 0 === JI || JI.send(gI.c.UpdateBoard, (0, gI.Z)({
-            WE: iI,
-            GE: pI,
-            jE: rI,
-            oE: EI
+            pos: Uw,
+            text: Fw,
+            qj: Dw,
+            textSize: jw
+          } = ww;
+          null === (Pw = (0, uw.k)()) || void 0 === Pw || Pw.send(pw.b.UpdateBoard, (0, pw._)({
+            dj: Uw,
+            Hj: Fw,
+            qj: Dw,
+            Mj: jw
           }))
         },
-        writeBook(II) {
-          var JI;
+        writeBook(ww) {
+          var Pw;
           let {
-            pages: iI,
-            title: pI,
-            published: rI
-          } = II;
-          null === (JI = (0, mI.i)()) || void 0 === JI || JI.send(gI.c.UpdateBook, (0, gI.ab)({
-            EE: iI,
-            gE: pI,
-            wE: rI
+            pages: Uw,
+            title: Fw,
+            published: Dw
+          } = ww;
+          null === (Pw = (0, uw.k)()) || void 0 === Pw || Pw.send(pw.b.UpdateBook, (0, pw.$)({
+            bu: Uw,
+            wj: Fw,
+            Pj: Dw
           }))
         },
-        writeNameTag(II) {
-          var JI;
-          null === (JI = (0, mI.i)()) || void 0 === JI || JI.send(gI.c.UpdateNameTag, II)
+        writeNameTag(ww) {
+          var Pw;
+          null === (Pw = (0, uw.k)()) || void 0 === Pw || Pw.send(pw.b.UpdateNameTag, ww)
         },
-        setCustomLobbyBlock(II) {
+        setCustomLobbyBlock(ww) {
           let {
-            pos: JI,
-            blockName: iI
-          } = II;
-          const pI = (0, mI.u)(),
-            rI = (0, mI.i)();
-          pI && rI && rI.send(gI.c.SetCustomLobbyBlock, (0, gI.O)({
-            XE: pI.blockIdOf(iI),
-            LE: JI
+            pos: Pw,
+            blockName: Uw
+          } = ww;
+          const Fw = (0, uw.u)(),
+            Dw = (0, uw.k)();
+          Fw && Dw && Dw.send(pw.b.SetCustomLobbyBlock, (0, pw.M)({
+            Kj: Fw.blockIdOf(Uw),
+            Lj: Pw
           }))
         }
       }
   },
-  44237: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => xI,
-      f: () => EI,
-      i: () => uI
+  43723: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => tw,
+      f: () => jw,
+      j: () => Kw
     });
-    var pI = iI(44180),
-      rI = iI(7844),
-      mI = iI(41948);
+    var Fw = Uw(43663),
+      Dw = Uw(7761),
+      uw = Uw(41463);
 
-    function EI() {
-      var II;
-      const JI = null === (II = (0, mI.i)()) || void 0 === II ? void 0 : II.api.localId;
-      return void 0 === JI || JI === pI.Qc ? null : String(JI)
+    function jw() {
+      var ww;
+      const Pw = null === (ww = (0, uw.k)()) || void 0 === ww ? void 0 : ww.api.localId;
+      return void 0 === Pw || Pw === Fw.Ic ? null : String(Pw)
     }
-    const gI = new Set;
-    let wI = null;
+    const pw = new Set;
+    let ow = null;
 
-    function MI() {
-      const II = (0, mI.i)();
-      if (null === II) return;
-      let JI = null;
-      for (const pI of gI) try {
-        pI.follow(II)
-      } catch (iI) {
-        JI ??= {
-          error: iI
+    function Lw() {
+      const ww = (0, uw.k)();
+      if (null === ww) return;
+      let Pw = null;
+      for (const Fw of pw) try {
+        Fw.follow(ww)
+      } catch (Uw) {
+        Pw ??= {
+          error: Uw
         }
       }
-      if (null !== JI) throw JI.error
+      if (null !== Pw) throw Pw.error
     }
 
-    function uI(II) {
-      let JI = null,
-        iI = null,
-        pI = !1;
-      const EI = {
-        follow(rI) {
-          if (pI || rI === JI) return;
-          const mI = iI;
-          if (JI = rI, iI = null, null === mI || void 0 === mI || mI(), pI) return;
-          const EI = II(rI);
-          pI ? EI() : iI = EI
+    function Kw(ww) {
+      let Pw = null,
+        Uw = null,
+        Fw = !1;
+      const jw = {
+        follow(Dw) {
+          if (Fw || Dw === Pw) return;
+          const uw = Uw;
+          if (Pw = Dw, Uw = null, null === uw || void 0 === uw || uw(), Fw) return;
+          const jw = ww(Dw);
+          Fw ? jw() : Uw = jw
         }
       };
-      gI.add(EI), wI ??= (0, rI.t)(MI);
-      const uI = () => {
-          var II;
-          (pI = !0, gI.delete(EI), 0 === gI.size) && (null === (II = wI) || void 0 === II || II(), wI = null);
-          const rI = iI;
-          JI = null, iI = null, null === rI || void 0 === rI || rI()
+      pw.add(jw), ow ??= (0, Dw.r)(Lw);
+      const Kw = () => {
+          var ww;
+          (Fw = !0, pw.delete(jw), 0 === pw.size) && (null === (ww = ow) || void 0 === ww || ww(), ow = null);
+          const Dw = Uw;
+          Pw = null, Uw = null, null === Dw || void 0 === Dw || Dw()
         },
-        xI = (0, mI.i)();
-      if (null !== xI) try {
-        EI.follow(xI)
-      } catch (kI) {
-        throw uI(), kI
+        tw = (0, uw.k)();
+      if (null !== tw) try {
+        jw.follow(tw)
+      } catch (ew) {
+        throw Kw(), ew
       }
-      return uI
+      return Kw
     }
 
-    function xI(II, JI, iI) {
+    function tw(ww, Pw, Uw) {
       return {
         current: () => {
-          const iI = (0, mI.i)();
-          return null === iI ? JI : II(iI)()
+          const Uw = (0, uw.k)();
+          return null === Uw ? Pw : ww(Uw)()
         },
-        watch: JI => uI((pI => {
-          const rI = II(pI);
-          let mI = rI();
-          return JI(mI), iI((() => {
-            const II = rI();
-            II !== mI && (mI = II, JI(II))
+        watch: Pw => Kw((Fw => {
+          const Dw = ww(Fw);
+          let uw = Dw();
+          return Pw(uw), Uw((() => {
+            const ww = Dw();
+            ww !== uw && (uw = ww, Pw(ww))
           }))
         }))
       }
     }
   },
-  44234: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => MI
+  43720: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => Lw
     });
-    var pI = iI(41948),
-      rI = iI(44237),
-      mI = iI(44243);
+    var Fw = Uw(41463),
+      Dw = Uw(43723),
+      uw = Uw(43725);
 
-    function EI() {
-      var II, JI;
-      return null !== (II = null === (JI = (0, pI.i)()) || void 0 === JI ? void 0 : JI.itemBridgeSources) && void 0 !== II ? II : mI.c
+    function jw() {
+      var ww, Pw;
+      return null !== (ww = null === (Pw = (0, Fw.k)()) || void 0 === Pw ? void 0 : Pw.itemBridgeSources) && void 0 !== ww ? ww : uw.b
     }
 
-    function gI(II) {
+    function pw(ww) {
       return {
-        current: () => EI().states[II].current(),
-        watch: JI => (0, rI.i)((iI => {
-          const pI = iI.itemBridgeSources.states[II];
-          return JI(pI.current()), pI.watch(JI)
+        current: () => jw().states[ww].current(),
+        watch: Pw => (0, Dw.j)((Uw => {
+          const Fw = Uw.itemBridgeSources.states[ww];
+          return Pw(Fw.current()), Fw.watch(Pw)
         }))
       }
     }
 
-    function wI(II) {
+    function ow(ww) {
       return {
-        watch: JI => (0, rI.i)((iI => iI.itemBridgeSources.events[II].watch(JI)))
+        watch: Pw => (0, Dw.j)((Uw => Uw.itemBridgeSources.events[ww].watch(Pw)))
       }
     }
-    const MI = {
+    const Lw = {
       states: {
-        inventory: gI("inventory"),
-        hotbar: gI("hotbar"),
-        crafting: gI("crafting"),
-        heldItemAim: gI("heldItemAim")
+        inventory: pw("inventory"),
+        hotbar: pw("hotbar"),
+        crafting: pw("crafting"),
+        heldItemAim: pw("heldItemAim")
       },
       events: {
-        hotbarSlotRequested: wI("hotbarSlotRequested"),
-        hotbarScrolled: wI("hotbarScrolled"),
-        numberKeyPressed: wI("numberKeyPressed"),
-        inventoryDropRequested: wI("inventoryDropRequested"),
-        chestToggled: wI("chestToggled"),
-        chestRefreshed: wI("chestRefreshed"),
-        inventorySynced: wI("inventorySynced"),
-        enchantingTableOpened: wI("enchantingTableOpened")
+        hotbarSlotRequested: ow("hotbarSlotRequested"),
+        hotbarScrolled: ow("hotbarScrolled"),
+        numberKeyPressed: ow("numberKeyPressed"),
+        inventoryDropRequested: ow("inventoryDropRequested"),
+        chestToggled: ow("chestToggled"),
+        chestRefreshed: ow("chestRefreshed"),
+        inventorySynced: ow("inventorySynced"),
+        enchantingTableOpened: ow("enchantingTableOpened")
       },
       commands: {
-        selectHotbarSlot: II => EI().commands.selectHotbarSlot(II),
-        removeInventoryItem: II => EI().commands.removeInventoryItem(II),
-        swapInventorySlots: II => EI().commands.swapInventorySlots(II),
-        moveInventoryItem: II => EI().commands.moveInventoryItem(II),
-        quickMoveInventoryItem: II => EI().commands.quickMoveInventoryItem(II),
-        closeChest: II => EI().commands.closeChest(II),
-        focusCrafting: II => EI().commands.focusCrafting(II),
-        craftRecipe: II => EI().commands.craftRecipe(II),
-        salvageItem: II => EI().commands.salvageItem(II),
-        enchantItem: II => EI().commands.enchantItem(II)
+        selectHotbarSlot: ww => jw().commands.selectHotbarSlot(ww),
+        removeInventoryItem: ww => jw().commands.removeInventoryItem(ww),
+        swapInventorySlots: ww => jw().commands.swapInventorySlots(ww),
+        moveInventoryItem: ww => jw().commands.moveInventoryItem(ww),
+        quickMoveInventoryItem: ww => jw().commands.quickMoveInventoryItem(ww),
+        closeChest: ww => jw().commands.closeChest(ww),
+        focusCrafting: ww => jw().commands.focusCrafting(ww),
+        craftRecipe: ww => jw().commands.craftRecipe(ww),
+        salvageItem: ww => jw().commands.salvageItem(ww),
+        enchantItem: ww => jw().commands.enchantItem(ww)
       },
       queries: {
-        enchantingOffer: II => EI().queries.enchantingOffer(II)
+        enchantingOffer: ww => jw().queries.enchantingOffer(ww)
       }
     }
   },
-  44243: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => wI
+  43725: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => ow
     });
-    var pI = iI(44250),
-      rI = iI(42566);
+    var Fw = Uw(43727),
+      Dw = Uw(42097);
 
-    function mI(II) {
+    function uw(ww) {
       return {
-        current: () => II,
+        current: () => ww,
         watch: () => () => {}
       }
     }
 
-    function EI() {}
-    const gI = Object.freeze([0, 0, 0]),
-      wI = {
+    function jw() {}
+    const pw = Object.freeze([0, 0, 0]),
+      ow = {
         states: {
-          health: mI({
+          health: uw({
             health: null,
             maxHealth: null,
             shield: null,
             maxShield: null
           }),
-          inventory: mI({
+          inventory: uw({
             player: [],
             chestOrCreative: [],
             chest: null,
@@ -340,59 +340,59 @@ export const modules = {
             selectedSlot: 0,
             freeSlots: 0
           }),
-          hotbar: mI({
+          hotbar: uw({
             items: [],
             ammo: 0,
             selectedSlot: null
           }),
-          stationItems: mI({
+          stationItems: uw({
             enchantable: {},
             salvageable: {}
           }),
-          itemInfo: mI({}),
-          creativeVisibility: mI({
+          itemInfo: uw({}),
+          creativeVisibility: uw({
             publicLobby: !1,
             shownInGame: {}
           }),
-          aura: mI(null),
-          heldItemAim: mI({
+          aura: uw(null),
+          heldItemAim: uw({
             gun: !1,
             aimable: !1,
             chargeName: null,
             dashName: null
           }),
-          crouching: mI(!1),
-          gliderBoostFuel: mI(0),
-          flight: mI({
+          crouching: uw(!1),
+          gliderBoostFuel: uw(0),
+          flight: uw({
             canFly: !1,
             flying: !1
           }),
-          crafting: mI({
+          crafting: uw({
             focus: null,
             recipes: [],
             detail: null
           }),
-          players: mI({
+          players: uw({
             ids: [],
             byId: {},
             localId: null
           }),
-          lobbyLeaderboardRows: mI({}),
-          fullInventory: mI(!1),
-          crosshairTarget: mI({
+          lobbyLeaderboardRows: uw({}),
+          fullInventory: uw(!1),
+          crosshairTarget: uw({
             interactPrompt: null,
             blockText: null,
             neededTool: null
           }),
-          localPlayerAlive: mI(!0),
-          freeCamera: mI({
+          localPlayerAlive: uw(!0),
+          freeCamera: uw({
             allowed: !1,
             movesFly: !1
           }),
-          replay: mI(null),
-          replayEdits: mI(null),
-          replayRecorder: mI(rI.d),
-          replayVideoExporting: mI(!1)
+          replay: uw(null),
+          replayEdits: uw(null),
+          replayRecorder: uw(Dw.e),
+          replayVideoExporting: uw(!1)
         },
         events: {
           hotbarSlotRequested: {
@@ -457,89 +457,89 @@ export const modules = {
           }
         },
         commands: {
-          selectHotbarSlot: EI,
+          selectHotbarSlot: jw,
           removeInventoryItem: () => !1,
           swapInventorySlots: () => !1,
           moveInventoryItem: () => !1,
           quickMoveInventoryItem: () => null,
-          closeChest: EI,
-          setInventoryOpen: EI,
-          changeIronChestPasskey: EI,
-          dragReplayCamera: EI,
-          applyTemporaryThirdPerson: EI,
-          holdEmoteWheel: EI,
-          recordFlyingMiddleText: EI,
-          focusCrafting: EI,
+          closeChest: jw,
+          setInventoryOpen: jw,
+          changeIronChestPasskey: jw,
+          dragReplayCamera: jw,
+          applyTemporaryThirdPerson: jw,
+          holdEmoteWheel: jw,
+          recordFlyingMiddleText: jw,
+          focusCrafting: jw,
           craftRecipe: () => ({
-            OE: 0,
-            Du: null,
+            kj: 0,
+            gK: null,
             amountAddedToSlot: 0
           }),
           salvageItem: () => !1,
-          enchantItem: EI,
-          setShopOpen: EI,
-          buyShopItem: EI,
-          saveBedwarsQuickBuy: EI,
-          lobbyManage: EI,
+          enchantItem: jw,
+          setShopOpen: jw,
+          buyShopItem: jw,
+          saveBedwarsQuickBuy: jw,
+          lobbyManage: jw,
           sendChatMessage: () => !1,
-          ignorePlayer: EI,
-          reportPlayer: EI,
-          reportWorldCodeChat: EI,
-          requestDiscordReportKey: EI,
-          reportLobbyOrGame: EI,
-          playEmote: EI,
-          updateMyCosmetic: EI,
-          writeOnBoard: EI,
-          writeBook: EI,
-          writeNameTag: EI,
-          setCustomLobbyBlock: EI,
-          openIronChest: EI,
-          sendCodeCollab: EI,
-          clickCodeBlock: EI,
-          bindCustomButtonKeys: EI,
-          pressCustomButton: EI,
-          moveReplayFreecam: EI,
-          holdReplayFreecamVertical: EI,
-          respawn: EI,
-          wakeUp: EI,
-          requestLeaderboard: EI,
-          completeTask: EI,
-          setServerCookie: EI,
-          achievementRequest: EI,
-          answerUiRequest: EI,
-          chooseRewardedAd: EI,
-          setCameraZoom: EI,
-          setFreeCameraMovesFly: EI,
-          setBlockHighlight: EI,
-          setCrosshairInteractPrompt: EI,
-          setLookSensitivity: EI,
-          replayAction: EI,
-          setReplayPlaying: EI,
-          seekReplay: EI,
-          setReplayCameraMode: EI,
-          syncReplayCameraMode: EI,
-          setReplayCameraKeyframe: EI,
-          moveReplayCameraKeyframe: EI,
-          deleteReplayCameraKeyframes: EI,
-          setReplayPlaybackMark: EI,
+          ignorePlayer: jw,
+          reportPlayer: jw,
+          reportWorldCodeChat: jw,
+          requestDiscordReportKey: jw,
+          reportLobbyOrGame: jw,
+          playEmote: jw,
+          updateMyCosmetic: jw,
+          writeOnBoard: jw,
+          writeBook: jw,
+          writeNameTag: jw,
+          setCustomLobbyBlock: jw,
+          openIronChest: jw,
+          sendCodeCollab: jw,
+          clickCodeBlock: jw,
+          bindCustomButtonKeys: jw,
+          pressCustomButton: jw,
+          moveReplayFreecam: jw,
+          holdReplayFreecamVertical: jw,
+          respawn: jw,
+          wakeUp: jw,
+          requestLeaderboard: jw,
+          completeTask: jw,
+          setServerCookie: jw,
+          achievementRequest: jw,
+          answerUiRequest: jw,
+          chooseRewardedAd: jw,
+          setCameraZoom: jw,
+          setFreeCameraMovesFly: jw,
+          setBlockHighlight: jw,
+          setCrosshairInteractPrompt: jw,
+          setLookSensitivity: jw,
+          replayAction: jw,
+          setReplayPlaying: jw,
+          seekReplay: jw,
+          setReplayCameraMode: jw,
+          syncReplayCameraMode: jw,
+          setReplayCameraKeyframe: jw,
+          moveReplayCameraKeyframe: jw,
+          deleteReplayCameraKeyframes: jw,
+          setReplayPlaybackMark: jw,
           cropReplay: () => !1,
-          holdReplayForShaderPackFailure: EI,
-          exportReplayVideo: EI,
-          toggleRecording: EI,
-          saveClip: EI,
-          setRecorderPrefs: EI,
-          setReplayViewerOpen: EI
+          holdReplayForShaderPackFailure: jw,
+          exportReplayVideo: jw,
+          toggleRecording: jw,
+          saveClip: jw,
+          setRecorderPrefs: jw,
+          setReplayViewerOpen: jw
         },
         queries: {
           enchantingOffer: () => ({
             perks: [],
             options: []
           }),
-          worldCodeAiChunk: () => pI.b,
-          worldCodeAiGameState: () => pI.d
+          worldCodeAiChunk: () => Fw.d,
+          worldCodeAiGameState: () => Fw.e
         },
         lookups: {
-          localPos: () => gI,
+          localPos: () => pw,
           targetedBlockPos: () => null,
           blockAtViewPoint: () => null,
           momentumFrac: () => 0,
@@ -557,368 +557,368 @@ export const modules = {
         }
       }
   },
-  44186: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => nI,
-      e: () => cI,
-      f: () => CI,
-      i: () => yI,
-      j: () => ZI
+  43665: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => Hw,
+      f: () => dw,
+      g: () => qw,
+      j: () => lw,
+      l: () => aw
     });
-    var pI = iI(44257),
-      rI = iI(441),
-      mI = iI(2706),
-      EI = iI(2717),
-      gI = iI(6334),
-      wI = iI(42570),
-      MI = iI(1829),
-      uI = iI(41948),
-      xI = iI(7724),
-      kI = iI(4343),
-      eI = iI(44191),
-      PI = iI(44195),
-      DI = iI(44234);
-    let LI = null;
+    var Fw = Uw(43730),
+      Dw = Uw(448),
+      uw = Uw(2654),
+      jw = Uw(2662),
+      pw = Uw(6183),
+      ow = Uw(42102),
+      Lw = Uw(1784),
+      Kw = Uw(41463),
+      tw = Uw(7651),
+      ew = Uw(4302),
+      Qw = Uw(43668),
+      hw = Uw(43674),
+      Ew = Uw(43720);
+    let Zw = null;
 
-    function XI(II) {
-      const JI = new Map,
-        iI = iI => {
-          if ("string" !== typeof iI) return;
-          let pI = JI.get(iI);
-          return void 0 === pI && (pI = II(iI), void 0 !== pI && JI.set(iI, pI)), pI
+    function gw(ww) {
+      const Pw = new Map,
+        Uw = Uw => {
+          if ("string" !== typeof Uw) return;
+          let Fw = Pw.get(Uw);
+          return void 0 === Fw && (Fw = ww(Uw), void 0 !== Fw && Pw.set(Uw, Fw)), Fw
         };
       return new Proxy({}, {
-        get: (II, JI) => iI(JI),
-        has: (II, JI) => void 0 !== iI(JI)
+        get: (ww, Pw) => Uw(Pw),
+        has: (ww, Pw) => void 0 !== Uw(Pw)
       })
     }
 
-    function HI(II) {
-      const JI = (0, gI.e)(II);
-      return void 0 !== JI && (0, gI.f)(JI) === II
+    function Ww(ww) {
+      const Pw = (0, pw.d)(ww);
+      return void 0 !== Pw && (0, pw.f)(Pw) === ww
     }
 
-    function qI(II) {
-      var JI;
-      const iI = null === (JI = (0, uI.i)()) || void 0 === JI ? void 0 : JI.tables;
-      if (void 0 === iI || !HI(II)) return;
-      const pI = {
-          displayName: iI.getDisplayName(II)
+    function nw(ww) {
+      var Pw;
+      const Uw = null === (Pw = (0, Kw.k)()) || void 0 === Pw ? void 0 : Pw.tables;
+      if (void 0 === Uw || !Ww(ww)) return;
+      const Fw = {
+          displayName: Uw.getDisplayName(ww)
         },
-        rI = iI.getItemStat(II, "description");
-      void 0 !== rI && null !== rI && (pI.description = rI);
+        Dw = Uw.getItemStat(ww, "description");
+      void 0 !== Dw && null !== Dw && (Fw.description = Dw);
       const {
-        rootName: mI
-      } = iI.getMetaInfo(II);
-      mI !== II && (pI.rootName = mI);
-      const EI = iI.getItemStat(II, "armourReduction");
-      return void 0 !== EI && null !== EI && (pI.armourReduction = EI), pI
-    }(0, uI.y)((II => {
-      LI = II
+        rootName: uw
+      } = Uw.getMetaInfo(ww);
+      uw !== ww && (Fw.rootName = uw);
+      const jw = Uw.getItemStat(ww, "armourReduction");
+      return void 0 !== jw && null !== jw && (Fw.armourReduction = jw), Fw
+    }(0, Kw.w)((ww => {
+      Zw = ww
     }));
-    const hI = (0, EI.f)("DisplayName", "Description");
+    const sw = (0, jw.g)("DisplayName", "Description");
 
-    function ZI() {
-      return Boolean(mI.d.get("useInventory") && mI.d.get("useFullInventory"))
+    function aw() {
+      return Boolean(uw.b.get("useInventory") && uw.b.get("useFullInventory"))
     }
-    let KI = null;
-    const yI = {
+    let Aw = null;
+    const lw = {
         inventory: function() {
-          const II = DI.c.states.inventory;
-          let JI = null;
-          const iI = II => {
-            var iI;
-            return null === II.chest ? II : ((null === (iI = JI) || void 0 === iI ? void 0 : iI.from) === II && JI.chestVersion === (0, PI.b)() || (JI = {
-              from: II,
-              chestVersion: (0, PI.b)(),
+          const ww = Ew.d.states.inventory;
+          let Pw = null;
+          const Uw = ww => {
+            var Uw;
+            return null === ww.chest ? ww : ((null === (Uw = Pw) || void 0 === Uw ? void 0 : Uw.from) === ww && Pw.chestVersion === (0, hw.b)() || (Pw = {
+              from: ww,
+              chestVersion: (0, hw.b)(),
               view: {
-                ...II,
-                chest: (0, PI.h)(II.chest)
+                ...ww,
+                chest: (0, hw.k)(ww.chest)
               }
-            }), JI.view)
+            }), Pw.view)
           };
           return {
-            current: () => iI(II.current()),
-            watch: JI => II.watch((II => {
-              JI(iI(II))
+            current: () => Uw(ww.current()),
+            watch: Pw => ww.watch((ww => {
+              Pw(Uw(ww))
             }))
           }
         }(),
-        crafting: DI.c.states.crafting,
+        crafting: Ew.d.states.crafting,
         stationItems: {
           current() {
-            var II;
-            return (null === (II = KI) || void 0 === II ? void 0 : II.namesVersion) !== (0, gI.h)() && (KI = {
-              namesVersion: (0, gI.h)(),
+            var ww;
+            return (null === (ww = Aw) || void 0 === ww ? void 0 : ww.namesVersion) !== (0, pw.g)() && (Aw = {
+              namesVersion: (0, pw.g)(),
               items: {
-                enchantable: XI((II => {
-                  const JI = (0, gI.e)(II);
-                  return void 0 !== JI && null !== LI && LI.enchantmentPerksOf(JI).length > 0 || void 0
+                enchantable: gw((ww => {
+                  const Pw = (0, pw.d)(ww);
+                  return void 0 !== Pw && null !== Zw && Zw.enchantmentPerksOf(Pw).length > 0 || void 0
                 })),
-                salvageable: XI((II => !(!HI(II) || null === (0, wI.e)(II)) || void 0))
+                salvageable: gw((ww => !(!Ww(ww) || null === (0, ow.d)(ww)) || void 0))
               }
-            }), KI.items
+            }), Aw.items
           },
           watch: () => () => {}
         },
         itemInfo: function() {
-          let II = null;
-          const JI = () => {
-            var JI;
-            return (null === (JI = II) || void 0 === JI ? void 0 : JI.namesVersion) !== (0, gI.h)() && (II = {
-              namesVersion: (0, gI.h)(),
-              infos: XI(qI)
-            }), II.infos
+          let ww = null;
+          const Pw = () => {
+            var Pw;
+            return (null === (Pw = ww) || void 0 === Pw ? void 0 : Pw.namesVersion) !== (0, pw.g)() && (ww = {
+              namesVersion: (0, pw.g)(),
+              infos: gw(nw)
+            }), ww.infos
           };
           return {
-            current: JI,
-            watch: iI => (0, EI.m)((pI => {
-              pI.some(hI) && (II = null, iI(JI()))
+            current: Pw,
+            watch: Uw => (0, jw.r)((Fw => {
+              Fw.some(sw) && (ww = null, Uw(Pw()))
             }))
           }
         }(),
-        creativeVisibility: (0, EI.j)((function() {
-          const II = {};
-          for (const rI of null !== (JI = null === (iI = LI) || void 0 === iI ? void 0 : iI.creativeItemIds()) && void 0 !== JI ? JI : []) {
-            var JI, iI, EI, wI;
-            const MI = (0, gI.f)(rI);
-            if (void 0 === MI) continue;
-            const uI = null !== (EI = mI.d.get((0, pI.e)(MI, "showInCreativeInven"))) && void 0 !== EI ? EI : null === (wI = LI) || void 0 === wI ? void 0 : wI.showInCreativeInvenOf(rI);
-            "boolean" === typeof uI && (II[MI] = uI)
+        creativeVisibility: (0, jw.l)((function() {
+          const ww = {};
+          for (const Dw of null !== (Pw = null === (Uw = Zw) || void 0 === Uw ? void 0 : Uw.creativeItemIds()) && void 0 !== Pw ? Pw : []) {
+            var Pw, Uw, jw, ow;
+            const Lw = (0, pw.f)(Dw);
+            if (void 0 === Lw) continue;
+            const Kw = null !== (jw = uw.b.get((0, Fw.g)(Lw, "showInCreativeInven"))) && void 0 !== jw ? jw : null === (ow = Zw) || void 0 === ow ? void 0 : ow.showInCreativeInvenOf(Dw);
+            "boolean" === typeof Kw && (ww[Lw] = Kw)
           }
           return {
-            publicLobby: (0, rI.w)((0, MI.c)().lobbyName),
-            shownInGame: II
+            publicLobby: (0, Dw.I)((0, Lw.e)().lobbyName),
+            shownInGame: ww
           }
-        }), ["connectedGameChanged"], (0, EI.f)("ShowInCreativeInven")),
-        fullInventory: (0, EI.j)(ZI, [], (0, EI.h)("useInventory", "useFullInventory"))
+        }), ["connectedGameChanged"], (0, jw.g)("ShowInCreativeInven")),
+        fullInventory: (0, jw.l)(aw, [], (0, jw.h)("useInventory", "useFullInventory"))
       },
-      cI = {
-        inventoryDropRequested: DI.c.events.inventoryDropRequested,
-        chestToggled: DI.c.events.chestToggled,
-        chestRefreshed: DI.c.events.chestRefreshed,
-        inventorySynced: DI.c.events.inventorySynced,
-        enchantingTableOpened: DI.c.events.enchantingTableOpened
+      dw = {
+        inventoryDropRequested: Ew.d.events.inventoryDropRequested,
+        chestToggled: Ew.d.events.chestToggled,
+        chestRefreshed: Ew.d.events.chestRefreshed,
+        inventorySynced: Ew.d.events.inventorySynced,
+        enchantingTableOpened: Ew.d.events.enchantingTableOpened
       },
-      nI = {
-        removeInventoryItem: DI.c.commands.removeInventoryItem,
-        swapInventorySlots: DI.c.commands.swapInventorySlots,
-        moveInventoryItem: DI.c.commands.moveInventoryItem,
-        quickMoveInventoryItem: DI.c.commands.quickMoveInventoryItem,
-        closeChest: DI.c.commands.closeChest,
-        setInventoryOpen(II) {
-          (0, xI.i)(kI.t.InventoryOpen, II ? kI.t.InventoryOpen : 0)
+      Hw = {
+        removeInventoryItem: Ew.d.commands.removeInventoryItem,
+        swapInventorySlots: Ew.d.commands.swapInventorySlots,
+        moveInventoryItem: Ew.d.commands.moveInventoryItem,
+        quickMoveInventoryItem: Ew.d.commands.quickMoveInventoryItem,
+        closeChest: Ew.d.commands.closeChest,
+        setInventoryOpen(ww) {
+          (0, tw.f)(ew.z.InventoryOpen, ww ? ew.z.InventoryOpen : 0)
         },
-        focusCrafting: DI.c.commands.focusCrafting,
-        craftRecipe: DI.c.commands.craftRecipe,
-        salvageItem: DI.c.commands.salvageItem,
-        enchantItem: DI.c.commands.enchantItem,
-        changeIronChestPasskey(II) {
-          var JI;
+        focusCrafting: Ew.d.commands.focusCrafting,
+        craftRecipe: Ew.d.commands.craftRecipe,
+        salvageItem: Ew.d.commands.salvageItem,
+        enchantItem: Ew.d.commands.enchantItem,
+        changeIronChestPasskey(ww) {
+          var Pw;
           let {
-            pos: iI,
-            mu: pI
-          } = II;
-          null === (JI = (0, uI.i)()) || void 0 === JI || JI.send(eI.c.ChangeIronChestPasskey, (0, eI.n)({
-            LI: iI,
-            mu: pI
+            pos: Uw,
+            pK: Fw
+          } = ww;
+          null === (Pw = (0, Kw.k)()) || void 0 === Pw || Pw.send(Qw.b.ChangeIronChestPasskey, (0, Qw.k)({
+            Ew: Uw,
+            pK: Fw
           }))
         },
-        openIronChest(II) {
-          var JI;
+        openIronChest(ww) {
+          var Pw;
           let {
-            pos: iI,
-            mu: pI
-          } = II;
-          null === (JI = (0, uI.i)()) || void 0 === JI || JI.send(eI.c.OpenIronChest, (0, eI.J)({
-            LI: iI,
-            mu: pI
+            pos: Uw,
+            pK: Fw
+          } = ww;
+          null === (Pw = (0, Kw.k)()) || void 0 === Pw || Pw.send(Qw.b.OpenIronChest, (0, Qw.E)({
+            Ew: Uw,
+            pK: Fw
           }))
         }
       },
-      CI = {
-        enchantingOffer: DI.c.queries.enchantingOffer
+      qw = {
+        enchantingOffer: Ew.d.queries.enchantingOffer
       }
   },
-  44197: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => MI,
-      e: () => wI,
-      f: () => gI
+  43677: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => Lw,
+      f: () => ow,
+      h: () => pw
     });
-    var pI = iI(1630),
-      rI = iI(44180);
-    const mI = new TextDecoder,
-      EI = new TextEncoder;
+    var Fw = Uw(1591),
+      Dw = Uw(43663);
+    const uw = new TextDecoder,
+      jw = new TextEncoder;
 
-    function gI(II, JI) {
-      const iI = II.queries.entityName(JI);
-      if (iI === rI.Ac) return;
-      const EI = II.memoryData(II.scratch(), 4 + iI, 4, "entity_name's answer");
-      if (!EI) return;
-      const gI = EI.getUint32(0, !0),
-        wI = mI.decode(new Uint8Array(EI.buffer, EI.byteOffset + 4, iI));
-      return (0, pI.e)(wI, !1, gI === rI.Ld ? null : gI)
+    function pw(ww, Pw) {
+      const Uw = ww.queries.entityName(Pw);
+      if (Uw === Dw.uc) return;
+      const jw = ww.memoryData(ww.scratch(), 4 + Uw, 4, "entity_name's answer");
+      if (!jw) return;
+      const pw = jw.getUint32(0, !0),
+        ow = uw.decode(new Uint8Array(jw.buffer, jw.byteOffset + 4, Uw));
+      return (0, Fw.d)(ow, !1, pw === Dw.wd ? null : pw)
     }
 
-    function wI(II, JI, iI) {
-      const pI = EI.encode(iI);
-      if (pI.length > rI.zb) return !1;
-      const mI = II.memoryView(Uint8Array, II.scratch(), pI.length, "has_effect's name");
-      return !!mI && (mI.set(pI), 1 === II.queries.hasEffect(JI, pI.length))
+    function ow(ww, Pw, Uw) {
+      const Fw = jw.encode(Uw);
+      if (Fw.length > Dw.Cb) return !1;
+      const uw = ww.memoryView(Uint8Array, ww.scratch(), Fw.length, "has_effect's name");
+      return !!uw && (uw.set(Fw), 1 === ww.queries.hasEffect(Pw, Fw.length))
     }
 
-    function MI(II, JI, iI, pI) {
-      const EI = II.queries.blockData(JI, iI, pI);
-      if (EI === rI.Ac) return;
-      const gI = II.memoryView(Uint8Array, II.scratch(), EI, "block_data's answer");
-      return gI ? JSON.parse(mI.decode(gI)) : void 0
+    function Lw(ww, Pw, Uw, Fw) {
+      const jw = ww.queries.blockData(Pw, Uw, Fw);
+      if (jw === Dw.uc) return;
+      const pw = ww.memoryView(Uint8Array, ww.scratch(), jw, "block_data's answer");
+      return pw ? JSON.parse(uw.decode(pw)) : void 0
     }
   },
-  41896: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => pI,
-      g: () => uI,
-      k: () => EI,
-      n: () => rI,
-      r: () => gI,
-      u: () => MI
+  41417: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Fw,
+      f: () => Kw,
+      i: () => jw,
+      l: () => Dw,
+      o: () => pw,
+      p: () => Lw
     });
-    class pI extends Error {
+    class Fw extends Error {
       constructor() {
         super(...arguments), this.name = "CoreCorruption"
       }
     }
 
-    function rI(II) {
-      return II instanceof RangeError && /call stack/i.test(II.message) || II instanceof Error && "InternalError" === II.name && /recursion/i.test(II.message)
+    function Dw(ww) {
+      return ww instanceof RangeError && /call stack/i.test(ww.message) || ww instanceof Error && "InternalError" === ww.name && /recursion/i.test(ww.message)
     }
-    const mI = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
+    const uw = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
 
-    function EI(II) {
-      var JI;
-      return II instanceof WebAssembly.RuntimeError || II instanceof pI || rI(II) && mI.test(null !== (JI = II.stack) && void 0 !== JI ? JI : "")
-    }
-
-    function gI(II, JI) {
-      if (EI(II)) throw II;
-      console.error(JI, II)
+    function jw(ww) {
+      var Pw;
+      return ww instanceof WebAssembly.RuntimeError || ww instanceof Fw || Dw(ww) && uw.test(null !== (Pw = ww.stack) && void 0 !== Pw ? Pw : "")
     }
 
-    function wI(II, JI, iI, rI, mI) {
-      if (JI % rI !== 0 || JI + iI > II.byteLength) throw new pI(`${mI}: ${iI} bytes at ${JI}, ${rI}-aligned, outside ${II.byteLength} bytes of memory`)
+    function pw(ww, Pw) {
+      if (jw(ww)) throw ww;
+      console.error(Pw, ww)
     }
 
-    function MI(II, JI, iI, pI, rI) {
-      return 0 === iI ? null : (wI(JI, iI, pI * II.BYTES_PER_ELEMENT, II.BYTES_PER_ELEMENT, rI), new II(JI, iI, pI))
+    function ow(ww, Pw, Uw, Dw, uw) {
+      if (Pw % Dw !== 0 || Pw + Uw > ww.byteLength) throw new Fw(`${uw}: ${Uw} bytes at ${Pw}, ${Dw}-aligned, outside ${ww.byteLength} bytes of memory`)
     }
 
-    function uI(II, JI, iI, pI, rI) {
-      return 0 === JI ? null : (wI(II, JI, iI, pI, rI), new DataView(II, JI, iI))
+    function Lw(ww, Pw, Uw, Fw, Dw) {
+      return 0 === Uw ? null : (ow(Pw, Uw, Fw * ww.BYTES_PER_ELEMENT, ww.BYTES_PER_ELEMENT, Dw), new ww(Pw, Uw, Fw))
+    }
+
+    function Kw(ww, Pw, Uw, Fw, Dw) {
+      return 0 === Pw ? null : (ow(ww, Pw, Uw, Fw, Dw), new DataView(ww, Pw, Uw))
     }
   },
-  41948: (II, JI, iI) => {
-    iI.d(JI, {
-      A: () => PI,
-      c: () => pI,
-      g: () => XI,
-      i: () => DI,
-      l: () => LI,
-      n: () => kI,
-      q: () => eI,
-      u: () => uI,
-      y: () => xI
+  41463: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Fw,
+      h: () => gw,
+      k: () => Ew,
+      m: () => Zw,
+      o: () => ew,
+      s: () => Qw,
+      u: () => Kw,
+      w: () => tw,
+      z: () => hw
     });
-    class pI extends Error {
-      constructor(II) {
-        super(`the join's code did not load: ${II instanceof Error?II.message:String(II)}`, {
-          cause: II
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === II || void 0 === II ? void 0 : II.request
+    class Fw extends Error {
+      constructor(ww) {
+        super(`the join's code did not load: ${ww instanceof Error?ww.message:String(ww)}`, {
+          cause: ww
+        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === ww || void 0 === ww ? void 0 : ww.request
       }
     }
-    let rI = null,
-      mI = null,
-      EI = null;
-    const gI = [];
-    let wI = null;
+    let Dw = null,
+      uw = null,
+      jw = null;
+    const pw = [];
+    let ow = null;
 
-    function MI(II, JI) {
+    function Lw(ww, Pw) {
       try {
-        II(JI)
-      } catch (iI) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", iI)
+        ww(Pw)
+      } catch (Uw) {
+        console.error("[bloxd-wasm-client] the game chunk's listener failed", Uw)
       }
     }
 
-    function uI() {
-      return wI
+    function Kw() {
+      return ow
     }
 
-    function xI(II) {
-      null === wI ? gI.push(II) : MI(II, wI)
+    function tw(ww) {
+      null === ow ? pw.push(ww) : Lw(ww, ow)
     }
 
-    function kI(II) {
-      return rI ??= Promise.all([iI.e(137), iI.e(103), iI.e(211), iI.e(110), iI.e(253), iI.e(292), iI.e(135), iI.e(310), iI.e(290), iI.e(130), iI.e(349), iI.e(350), iI.e(114), iI.e(115), iI.e(61), iI.e(128), iI.e(220), iI.e(335), iI.e(166), iI.e(329), iI.e(351), iI.e(84)]).then((() => iI(46996))).then((JI => {
-        JI.loadAudio(II), wI = JI;
-        for (const II of gI.splice(0)) MI(II, JI);
-        return JI
-      })).catch((II => {
-        throw rI = null, II
-      })), rI
+    function ew(ww) {
+      return Dw ??= Promise.all([Uw.e(137), Uw.e(103), Uw.e(211), Uw.e(110), Uw.e(253), Uw.e(292), Uw.e(135), Uw.e(310), Uw.e(290), Uw.e(130), Uw.e(349), Uw.e(350), Uw.e(114), Uw.e(115), Uw.e(61), Uw.e(128), Uw.e(220), Uw.e(335), Uw.e(166), Uw.e(329), Uw.e(351), Uw.e(84)]).then((() => Uw(46416))).then((Pw => {
+        Pw.loadAudio(ww), ow = Pw;
+        for (const ww of pw.splice(0)) Lw(ww, Pw);
+        return Pw
+      })).catch((ww => {
+        throw Dw = null, ww
+      })), Dw
     }
-    async function eI(II, JI) {
+    async function Qw(ww, Pw) {
       try {
-        const iI = await kI(II);
-        await iI.loadClientGame(JI)
-      } catch (iI) {
-        throw new pI(iI)
+        const Uw = await ew(ww);
+        await Uw.loadClientGame(Pw)
+      } catch (Uw) {
+        throw new Fw(Uw)
       }
     }
 
-    function PI(II, JI) {
-      mI = {
-        running: II,
-        shell: JI
+    function hw(ww, Pw) {
+      uw = {
+        running: ww,
+        shell: Pw
       }
     }
 
-    function DI() {
-      return EI
+    function Ew() {
+      return jw
     }
-    async function LI(II) {
-      const JI = mI;
-      if ((null === JI || void 0 === JI ? void 0 : JI.running) !== II) throw new Error("the core's session has ended");
-      const iI = await kI(JI.shell.audio).catch((II => {
-        throw new pI(II)
+    async function Zw(ww) {
+      const Pw = uw;
+      if ((null === Pw || void 0 === Pw ? void 0 : Pw.running) !== ww) throw new Error("the core's session has ended");
+      const Uw = await ew(Pw.shell.audio).catch((ww => {
+        throw new Fw(ww)
       }));
-      if (null !== EI) return EI;
-      if (mI !== JI || II.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (EI = iI.startGameHost(II, JI.shell), null === EI) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return EI
+      if (null !== jw) return jw;
+      if (uw !== Pw || ww.isStopped) throw new Error("the core stopped while the game code loaded");
+      if (jw = Uw.startGameHost(ww, Pw.shell), null === jw) throw new Error("the core's shared tables didn't read, so the game can't start");
+      return jw
     }
 
-    function XI() {
-      null !== EI && (null !== wI ? wI.endGameHost(EI) : EI.closeGame()), EI = null, mI = null
+    function gw() {
+      null !== jw && (null !== ow ? ow.endGameHost(jw) : jw.closeGame()), jw = null, uw = null
     }
   },
-  44257: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => mI,
-      e: () => gI
+  43730: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => uw,
+      g: () => pw
     });
-    var pI = iI(468),
-      rI = iI(13073);
-    const mI = new Set(rI.l),
-      EI = new Map;
+    var Fw = Uw(472),
+      Dw = Uw(12889);
+    const uw = new Set(Dw.l),
+      jw = new Map;
 
-    function gI(II, JI) {
-      let iI = EI.get(JI);
-      void 0 === iI && (iI = new Map, EI.set(JI, iI));
-      let rI = iI.get(II);
-      return void 0 === rI && (rI = `${II}${(0,pI.w)(JI)}`, iI.set(II, rI)), rI
+    function pw(ww, Pw) {
+      let Uw = jw.get(Pw);
+      void 0 === Uw && (Uw = new Map, jw.set(Pw, Uw));
+      let Dw = Uw.get(ww);
+      return void 0 === Dw && (Dw = `${ww}${(0,Fw.s)(Pw)}`, Uw.set(ww, Dw)), Dw
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

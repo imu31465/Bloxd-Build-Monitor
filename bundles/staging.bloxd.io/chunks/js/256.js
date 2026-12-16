@@ -1,162 +1,162 @@
 export const id = 256;
 export const ids = [256];
 export const modules = {
-  42299: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => uI,
-      d: () => wI
+  41830: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => Kw,
+      g: () => ow
     });
-    var pI = iI(2048),
-      rI = iI(2706),
-      mI = iI(2679);
-    const EI = 1e4;
-    let gI = 0;
+    var Fw = Uw(1972),
+      Dw = Uw(2654),
+      uw = Uw(2629);
+    const jw = 1e4;
+    let pw = 0;
 
-    function wI(II) {
-      const JI = ++gI;
-      return new Promise((iI => {
-        const gI = JI => {
-            wI(), clearTimeout(MI), !1 === (null === JI || void 0 === JI ? void 0 : JI.ok) && (0, pI.reportAnalyticsClick)({
+    function ow(ww) {
+      const Pw = ++pw;
+      return new Promise((Uw => {
+        const pw = Pw => {
+            ow(), clearTimeout(Lw), !1 === (null === Pw || void 0 === Pw ? void 0 : Pw.ok) && (0, Fw.reportAnalyticsClick)({
               id: "lobby_manage.refused",
-              value: II.type
-            }), iI(JI)
+              value: ww.type
+            }), Uw(Pw)
           },
-          wI = rI.d.subscribe("lobbyManage", (II => {
-            const iI = function(II, JI) {
-              var iI;
-              return null !== (iI = null === II || void 0 === II ? void 0 : II.results.find((II => II.requestId === JI))) && void 0 !== iI ? iI : null
-            }(II, JI);
-            null !== iI && gI(iI)
+          ow = Dw.b.subscribe("lobbyManage", (ww => {
+            const Uw = function(ww, Pw) {
+              var Uw;
+              return null !== (Uw = null === ww || void 0 === ww ? void 0 : ww.results.find((ww => ww.requestId === Pw))) && void 0 !== Uw ? Uw : null
+            }(ww, Pw);
+            null !== Uw && pw(Uw)
           })),
-          MI = setTimeout((() => {
-            gI(null)
-          }), EI);
-        mI.gameBridge.send("lobbyManage", {
-          ...II,
-          requestId: JI
+          Lw = setTimeout((() => {
+            pw(null)
+          }), jw);
+        uw.gameBridge.send("lobbyManage", {
+          ...ww,
+          requestId: Pw
         })
       }))
     }
-    const MI = [{
+    const Lw = [{
       translationKey: "lobbyManageEntry:noAnswer"
     }];
-    class uI {
-      constructor(II) {
-        let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : wI;
-        this.onChange = II, this.sendAction = JI, this.pending = new Map, this.statuses = new Map
+    class Kw {
+      constructor(ww) {
+        let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ow;
+        this.onChange = ww, this.sendAction = Pw, this.pending = new Map, this.statuses = new Map
       }
-      send(II, JI, iI) {
-        var pI;
-        return this.statuses.delete(JI), this.pending.set(JI, (null !== (pI = this.pending.get(JI)) && void 0 !== pI ? pI : 0) + 1), this.sendAction(II).then((II => {
-          var pI;
-          const rI = null !== II && void 0 !== II ? II : {
+      send(ww, Pw, Uw) {
+        var Fw;
+        return this.statuses.delete(Pw), this.pending.set(Pw, (null !== (Fw = this.pending.get(Pw)) && void 0 !== Fw ? Fw : 0) + 1), this.sendAction(ww).then((ww => {
+          var Fw;
+          const Dw = null !== ww && void 0 !== ww ? ww : {
               requestId: -1,
               ok: !1,
-              message: MI
+              message: Lw
             },
-            mI = (null !== (pI = this.pending.get(JI)) && void 0 !== pI ? pI : 1) - 1;
-          mI > 0 ? this.pending.set(JI, mI) : this.pending.delete(JI);
-          const EI = !rI.ok || rI.message.length > 0 ? rI.message : null === iI ? null : [iI];
-          return null !== EI && this.statuses.set(JI, {
-            ok: rI.ok,
-            text: EI,
+            uw = (null !== (Fw = this.pending.get(Pw)) && void 0 !== Fw ? Fw : 1) - 1;
+          uw > 0 ? this.pending.set(Pw, uw) : this.pending.delete(Pw);
+          const jw = !Dw.ok || Dw.message.length > 0 ? Dw.message : null === Uw ? null : [Uw];
+          return null !== jw && this.statuses.set(Pw, {
+            ok: Dw.ok,
+            text: jw,
             until: Date.now() + 4e3
-          }), this.onChange(), rI
+          }), this.onChange(), Dw
         }))
       }
-      show(II, JI) {
-        this.statuses.set(II, {
-          ...JI,
+      show(ww, Pw) {
+        this.statuses.set(ww, {
+          ...Pw,
           until: Date.now() + 4e3
         }), this.onChange()
       }
-      expire(II) {
-        for (const [JI, iI] of this.statuses) iI.until <= II && this.statuses.delete(JI)
+      expire(ww) {
+        for (const [Pw, Uw] of this.statuses) Uw.until <= ww && this.statuses.delete(Pw)
       }
       nextDeadline() {
-        let II = null;
-        for (const iI of this.statuses.values()) {
-          var JI;
-          II = Math.min(null !== (JI = II) && void 0 !== JI ? JI : 1 / 0, iI.until)
+        let ww = null;
+        for (const Uw of this.statuses.values()) {
+          var Pw;
+          ww = Math.min(null !== (Pw = ww) && void 0 !== Pw ? Pw : 1 / 0, Uw.until)
         }
-        return II
+        return ww
       }
-      statusOf(II, JI) {
-        const iI = this.statuses.get(II);
-        return !iI || iI.until <= JI ? null : {
-          ok: iI.ok,
-          text: iI.text
+      statusOf(ww, Pw) {
+        const Uw = this.statuses.get(ww);
+        return !Uw || Uw.until <= Pw ? null : {
+          ok: Uw.ok,
+          text: Uw.text
         }
       }
-      isPending(II) {
-        return this.pending.has(II)
+      isPending(ww) {
+        return this.pending.has(ww)
       }
     }
   },
-  42305: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => gI,
-      d: () => xI,
-      g: () => uI,
-      j: () => MI,
-      m: () => EI,
-      q: () => pI,
-      s: () => mI
+  41836: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => pw,
+      c: () => tw,
+      g: () => Kw,
+      h: () => Lw,
+      j: () => jw,
+      n: () => Fw,
+      p: () => uw
     });
-    const pI = 2;
+    const Fw = 2;
 
-    function rI(II, JI, iI) {
-      const pI = II.filter((II => II.name !== JI)),
-        rI = pI.filter((II => "none" === II.role)).sort(((II, JI) => JI.at - II.at)),
-        mI = pI.filter((II => "none" !== II.role)).sort(((II, JI) => iI.indexOf(II.role) - iI.indexOf(JI.role) || JI.at - II.at));
-      return [...II.some((II => II.name === JI)) && null !== JI ? [JI] : [], ...[...rI, ...mI].map((II => II.name))]
+    function Dw(ww, Pw, Uw) {
+      const Fw = ww.filter((ww => ww.name !== Pw)),
+        Dw = Fw.filter((ww => "none" === ww.role)).sort(((ww, Pw) => Pw.at - ww.at)),
+        uw = Fw.filter((ww => "none" !== ww.role)).sort(((ww, Pw) => Uw.indexOf(ww.role) - Uw.indexOf(Pw.role) || Pw.at - ww.at));
+      return [...ww.some((ww => ww.name === Pw)) && null !== Pw ? [Pw] : [], ...[...Dw, ...uw].map((ww => ww.name))]
     }
 
-    function mI(II, JI) {
-      const iI = II.banned.map((II => II.name)),
-        pI = new Set(iI);
+    function uw(ww, Pw) {
+      const Uw = ww.banned.map((ww => ww.name)),
+        Fw = new Set(Uw);
       return {
-        here: rI(II.here, JI, II.roles.map((II => II.role))),
-        away: II.away.filter((II => !pI.has(II.name))).map((II => II.name)),
-        banned: iI
+        here: Dw(ww.here, Pw, ww.roles.map((ww => ww.role))),
+        away: ww.away.filter((ww => !Fw.has(ww.name))).map((ww => ww.name)),
+        banned: Uw
       }
     }
 
-    function EI(II, JI, iI) {
-      const pI = new Set([...II.here, ...II.away, ...II.banned]),
-        rI = mI(JI, iI),
-        EI = JI => {
-          const iI = rI[JI].filter((II => !pI.has(II)));
-          for (const II of iI) pI.add(II);
-          return [...II[JI], ...iI]
+    function jw(ww, Pw, Uw) {
+      const Fw = new Set([...ww.here, ...ww.away, ...ww.banned]),
+        Dw = uw(Pw, Uw),
+        jw = Pw => {
+          const Uw = Dw[Pw].filter((ww => !Fw.has(ww)));
+          for (const ww of Uw) Fw.add(ww);
+          return [...ww[Pw], ...Uw]
         };
       return {
-        here: EI("here"),
-        away: EI("away"),
-        banned: EI("banned")
+        here: jw("here"),
+        away: jw("away"),
+        banned: jw("banned")
       }
     }
 
-    function gI(II, JI) {
-      const iI = II.here.find((II => II.name === JI));
-      if (iI) return {
+    function pw(ww, Pw) {
+      const Uw = ww.here.find((ww => ww.name === Pw));
+      if (Uw) return {
         section: "here",
-        player: iI
+        player: Uw
       };
-      const pI = II.banned.find((II => II.name === JI));
-      if (pI) return {
+      const Fw = ww.banned.find((ww => ww.name === Pw));
+      if (Fw) return {
         section: "banned",
-        bannedAt: pI.at
+        bannedAt: Fw.at
       };
-      const rI = II.away.find((II => II.name === JI));
-      return rI ? {
+      const Dw = ww.away.find((ww => ww.name === Pw));
+      return Dw ? {
         section: "away",
-        player: rI
+        player: Dw
       } : {
         section: "gone"
       }
     }
-    const wI = {
+    const ow = {
       gamemode: !1,
       roles: [],
       fixedRole: null,
@@ -165,272 +165,272 @@ export const modules = {
       unban: !1
     };
 
-    function MI(II) {
-      const JI = II.can.roles.filter((JI => "none" !== JI || "none" !== II.role));
-      return JI.some((JI => JI !== II.role)) ? JI : []
+    function Lw(ww) {
+      const Pw = ww.can.roles.filter((Pw => "none" !== Pw || "none" !== ww.role));
+      return Pw.some((Pw => Pw !== ww.role)) ? Pw : []
     }
 
-    function uI(II, JI) {
-      if ("banned" === II.section) return {
-        ...wI,
+    function Kw(ww, Pw) {
+      if ("banned" === ww.section) return {
+        ...ow,
         unban: !0
       };
-      if ("gone" === II.section) return wI;
+      if ("gone" === ww.section) return ow;
       const {
-        player: iI
-      } = II, pI = "here" === II.section, rI = MI(iI), mI = pI && JI && null !== iI.gamemode && iI.can.gamemode;
+        player: Uw
+      } = ww, Fw = "here" === ww.section, Dw = Lw(Uw), uw = Fw && Pw && null !== Uw.gamemode && Uw.can.gamemode;
       return {
-        gamemode: mI,
-        roles: rI,
-        fixedRole: 0 !== rI.length || "none" === iI.role && !mI ? null : iI.role,
-        kick: pI && iI.can.kick,
-        ban: iI.can.ban,
+        gamemode: uw,
+        roles: Dw,
+        fixedRole: 0 !== Dw.length || "none" === Uw.role && !uw ? null : Uw.role,
+        kick: Fw && Uw.can.kick,
+        ban: Uw.can.ban,
         unban: !1
       }
     }
 
-    function xI(II, JI) {
-      return II.here.filter((II => II.name !== JI && "none" === II.role && II.can.kick)).length
+    function tw(ww, Pw) {
+      return ww.here.filter((ww => ww.name !== Pw && "none" === ww.role && ww.can.kick)).length
     }
   },
-  42649: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => EI,
-      d: () => gI
+  42186: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => jw,
+      d: () => pw
     });
-    var pI = iI(66),
-      rI = iI(4376),
-      mI = iI(42299);
+    var Fw = Uw(76),
+      Dw = Uw(4325),
+      uw = Uw(41830);
 
-    function EI() {
-      const II = (0, rI.m)("lobbyManage"),
-        [JI, iI] = (0, pI.useReducer)((II => II + 1), 0),
-        [EI] = (0, pI.useState)((() => new mI.b(iI)));
-      return (0, pI.useEffect)((() => {
-        const II = EI.nextDeadline();
-        if (null === II) return;
-        const JI = setTimeout((() => {
-          EI.expire(Date.now()), iI()
-        }), Math.max(0, II - Date.now()));
+    function jw() {
+      const ww = (0, Dw.n)("lobbyManage"),
+        [Pw, Uw] = (0, Fw.useReducer)((ww => ww + 1), 0),
+        [jw] = (0, Fw.useState)((() => new uw.d(Uw)));
+      return (0, Fw.useEffect)((() => {
+        const ww = jw.nextDeadline();
+        if (null === ww) return;
+        const Pw = setTimeout((() => {
+          jw.expire(Date.now()), Uw()
+        }), Math.max(0, ww - Date.now()));
         return () => {
-          clearTimeout(JI)
+          clearTimeout(Pw)
         }
-      })), (0, pI.useMemo)((() => null === II ? null : {
-        state: II,
-        send: (II, JI, pI) => {
-          const rI = EI.send(II, JI, null !== pI && void 0 !== pI ? pI : null);
-          return iI(), rI
+      })), (0, Fw.useMemo)((() => null === ww ? null : {
+        state: ww,
+        send: (ww, Pw, Fw) => {
+          const Dw = jw.send(ww, Pw, null !== Fw && void 0 !== Fw ? Fw : null);
+          return Uw(), Dw
         },
-        statusOf: II => EI.statusOf(II, Date.now()),
-        showStatus: (II, JI) => {
-          EI.show(II, JI)
+        statusOf: ww => jw.statusOf(ww, Date.now()),
+        showStatus: (ww, Pw) => {
+          jw.show(ww, Pw)
         },
-        isPending: II => EI.isPending(II)
-      }), [II, JI, EI])
+        isPending: ww => jw.isPending(ww)
+      }), [ww, Pw, jw])
     }
 
-    function gI() {
-      const [II, JI] = (0, pI.useState)(new Map);
+    function pw() {
+      const [ww, Pw] = (0, Fw.useState)(new Map);
       return {
-        get: JI => II.get(JI),
-        hold: (0, pI.useCallback)(((II, iI, pI) => {
-          JI((JI => new Map(JI).set(II, iI))), pI.then((() => {
-            JI((JI => {
-              const iI = new Map(JI);
-              return iI.delete(II), iI
+        get: Pw => ww.get(Pw),
+        hold: (0, Fw.useCallback)(((ww, Uw, Fw) => {
+          Pw((Pw => new Map(Pw).set(ww, Uw))), Fw.then((() => {
+            Pw((Pw => {
+              const Uw = new Map(Pw);
+              return Uw.delete(ww), Uw
             }))
           }))
         }), [])
       }
     }
   },
-  42609: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => PI,
-      f: () => eI,
-      h: () => xI,
-      k: () => kI
+  42141: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => hw,
+      f: () => Qw,
+      h: () => tw,
+      j: () => ew
     });
-    var pI = iI(42614);
-    const rI = "Plugin|SeasonPass|RewardsCredited",
-      mI = 40;
-    var EI = iI(12971),
-      gI = iI(42620),
-      wI = iI(4581),
-      MI = iI(19);
-    let uI = null;
+    var Fw = Uw(42147);
+    const Dw = "Plugin|SeasonPass|RewardsCredited",
+      uw = 40;
+    var jw = Uw(12797),
+      pw = Uw(42150),
+      ow = Uw(4508),
+      Lw = Uw(25);
+    let Kw = null;
 
-    function xI(II) {
-      uI = II
+    function tw(ww) {
+      Kw = ww
     }
 
-    function kI() {
-      const II = uI;
-      return uI = null, II
+    function ew() {
+      const ww = Kw;
+      return Kw = null, ww
     }
 
-    function eI(II) {
-      return "refetchCode" === II || II === pI.f || II === pI.c || "devDownloadJson" === II || II.startsWith("Plugin")
+    function Qw(ww) {
+      return "refetchCode" === ww || ww === Fw.i || ww === Fw.e || "devDownloadJson" === ww || ww.startsWith("Plugin")
     }
 
-    function PI(II, JI) {
-      if ("refetchCode" !== II)
-        if (II !== pI.f)
-          if (II !== pI.c)
-            if ("Plugin|WorldBuilder|WorldLinked" !== II)
-              if ("Plugin|MobAiPlugin|ShowPetUi" !== II)
-                if (II !== gI.g)
-                  if (II !== rI)
-                    if (II !== EI.j) Promise.all([iI.e(156), iI.e(152), iI.e(147)]).then((() => iI(56505))).then((iI => {
+    function hw(ww, Pw) {
+      if ("refetchCode" !== ww)
+        if (ww !== Fw.i)
+          if (ww !== Fw.e)
+            if ("Plugin|WorldBuilder|WorldLinked" !== ww)
+              if ("Plugin|MobAiPlugin|ShowPetUi" !== ww)
+                if (ww !== pw.i)
+                  if (ww !== Dw)
+                    if (ww !== jw.h) Promise.all([Uw.e(156), Uw.e(152), Uw.e(147)]).then((() => Uw(55781))).then((Uw => {
                       let {
-                        runClientGameMessage: pI
-                      } = iI;
-                      pI(II, JI)
-                    })).catch((JI => {
-                      console.error(`Game message ${II} failed`, JI)
+                        runClientGameMessage: Fw
+                      } = Uw;
+                      Fw(ww, Pw)
+                    })).catch((Pw => {
+                      console.error(`Game message ${ww} failed`, Pw)
                     }));
                     else {
-                      const pI = (0, EI.c)(JI);
-                      if (null === pI) return;
-                      iI.e(255).then((() => iI(12965))).then((II => {
+                      const Fw = (0, jw.c)(Pw);
+                      if (null === Fw) return;
+                      Uw.e(255).then((() => Uw(12789))).then((ww => {
                         let {
-                          openRankBenefitPopup: JI
-                        } = II;
-                        JI(pI)
-                      })).catch((JI => {
-                        console.error(`Game message ${II} failed`, JI)
+                          openRankBenefitPopup: Pw
+                        } = ww;
+                        Pw(Fw)
+                      })).catch((Pw => {
+                        console.error(`Game message ${ww} failed`, Pw)
                       }))
                     }
       else {
-        const pI = function(II) {
-          if (!Array.isArray(II)) return null;
-          const JI = II.filter((II => "string" === typeof(null === II || void 0 === II ? void 0 : II.name) && "number" === typeof(null === II || void 0 === II ? void 0 : II.amount))).slice(0, mI).map((II => {
+        const Fw = function(ww) {
+          if (!Array.isArray(ww)) return null;
+          const Pw = ww.filter((ww => "string" === typeof(null === ww || void 0 === ww ? void 0 : ww.name) && "number" === typeof(null === ww || void 0 === ww ? void 0 : ww.amount))).slice(0, uw).map((ww => {
             let {
-              name: JI,
-              amount: iI
-            } = II;
+              name: Pw,
+              amount: Uw
+            } = ww;
             return {
-              name: JI,
-              amount: iI
+              name: Pw,
+              amount: Uw
             }
           }));
-          return JI.length > 0 ? JI : null
-        }(JI);
-        if (null === pI) return;
-        iI.e(377).then((() => iI(56497))).then((II => {
+          return Pw.length > 0 ? Pw : null
+        }(Pw);
+        if (null === Fw) return;
+        Uw.e(377).then((() => Uw(55775))).then((ww => {
           let {
-            openSeasonPassRewardsCreditedPopup: JI
-          } = II;
-          JI(pI)
-        })).catch((JI => {
-          console.error(`Game message ${II} failed`, JI)
+            openSeasonPassRewardsCreditedPopup: Pw
+          } = ww;
+          Pw(Fw)
+        })).catch((Pw => {
+          console.error(`Game message ${ww} failed`, Pw)
         }))
-      } else(0, wI.c)() && Promise.all([iI.e(271), iI.e(315), iI.e(298)]).then((() => iI(44965))).then((II => {
+      } else(0, ow.b)() && Promise.all([Uw.e(271), Uw.e(315), Uw.e(298)]).then((() => Uw(44422))).then((ww => {
         let {
-          achievementClientState: iI
-        } = II;
-        iI.applyServerMessage(JI)
-      })).catch((II => {
-        console.error("Achievements message failed", II)
+          achievementClientState: Uw
+        } = ww;
+        Uw.applyServerMessage(Pw)
+      })).catch((ww => {
+        console.error("Achievements message failed", ww)
       }));
-      else MI.p.Mx("showPetUi", JI);
-      else MI.p.Mx("WorldLinkedSchematic", JI);
-      else MI.p.Mx("codeBlockRun", JI);
-      else MI.p.Mx("worldCodeCallbackActivity", JI);
-      else MI.p.Mx("refetchCode")
+      else Lw.l.Kt("showPetUi", Pw);
+      else Lw.l.Kt("WorldLinkedSchematic", Pw);
+      else Lw.l.Kt("codeBlockRun", Pw);
+      else Lw.l.Kt("worldCodeCallbackActivity", Pw);
+      else Lw.l.Kt("refetchCode")
     }
   },
-  42620: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => rI,
-      g: () => pI,
-      k: () => gI
+  42150: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Dw,
+      i: () => Fw,
+      m: () => pw
     });
-    const pI = "Plugin|Achievements",
-      rI = 8,
-      mI = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
+    const Fw = "Plugin|Achievements",
+      Dw = 8,
+      uw = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
 
-    function EI(II) {
-      return "object" === typeof II && null !== II && !Array.isArray(II)
+    function jw(ww) {
+      return "object" === typeof ww && null !== ww && !Array.isArray(ww)
     }
 
-    function gI(II) {
-      return EI(II) && mI.includes(II.achKind) ? II : (console.warn("Ignored a malformed achievements message"), null)
+    function pw(ww) {
+      return jw(ww) && uw.includes(ww.achKind) ? ww : (console.warn("Ignored a malformed achievements message"), null)
     }
   },
-  12971: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => wI,
-      g: () => EI,
-      j: () => pI
+  12797: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => ow,
+      f: () => jw,
+      h: () => Fw
     });
-    const pI = "Plugin|RankBenefits|Popup",
-      rI = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
-      mI = 32,
-      EI = 4e3,
-      gI = 200;
+    const Fw = "Plugin|RankBenefits|Popup",
+      Dw = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
+      uw = 32,
+      jw = 4e3,
+      pw = 200;
 
-    function wI(II) {
-      if ("object" !== typeof II || null === II) return null;
+    function ow(ww) {
+      if ("object" !== typeof ww || null === ww) return null;
       const {
-        benefit: JI,
-        titleKey: iI,
-        textKey: pI,
-        params: EI,
-        lapsed: wI,
-        textKeyNoPurchase: MI,
-        details: uI,
-        noteKey: xI,
-        onlyWhereSold: kI,
-        limitLine: eI
-      } = II;
-      if (PI = JI, !rI.includes(PI) || "string" !== typeof iI || "string" !== typeof pI || "boolean" !== typeof wI) return null;
-      var PI;
-      const DI = {};
-      if ("object" === typeof EI && null !== EI)
-        for (const [rI, mI] of Object.entries(EI)) "string" !== typeof mI && "number" !== typeof mI || (DI[rI] = mI);
-      const LI = Array.isArray(uI) ? uI.filter((II => "string" === typeof II)).slice(0, mI) : [];
+        benefit: Pw,
+        titleKey: Uw,
+        textKey: Fw,
+        params: jw,
+        lapsed: ow,
+        textKeyNoPurchase: Lw,
+        details: Kw,
+        noteKey: tw,
+        onlyWhereSold: ew,
+        limitLine: Qw
+      } = ww;
+      if (hw = Pw, !Dw.includes(hw) || "string" !== typeof Uw || "string" !== typeof Fw || "boolean" !== typeof ow) return null;
+      var hw;
+      const Ew = {};
+      if ("object" === typeof jw && null !== jw)
+        for (const [Dw, uw] of Object.entries(jw)) "string" !== typeof uw && "number" !== typeof uw || (Ew[Dw] = uw);
+      const Zw = Array.isArray(Kw) ? Kw.filter((ww => "string" === typeof ww)).slice(0, uw) : [];
       return {
-        benefit: JI,
-        titleKey: iI,
-        textKey: pI,
-        params: DI,
-        lapsed: wI,
-        ..."string" === typeof MI ? {
-          textKeyNoPurchase: MI
+        benefit: Pw,
+        titleKey: Uw,
+        textKey: Fw,
+        params: Ew,
+        lapsed: ow,
+        ..."string" === typeof Lw ? {
+          textKeyNoPurchase: Lw
         } : {},
-        ...LI.length > 0 ? {
-          details: LI
+        ...Zw.length > 0 ? {
+          details: Zw
         } : {},
-        ..."string" === typeof xI ? {
-          noteKey: xI
+        ..."string" === typeof tw ? {
+          noteKey: tw
         } : {},
-        ...!0 === kI ? {
-          onlyWhereSold: kI
+        ...!0 === ew ? {
+          onlyWhereSold: ew
         } : {},
-        ..."string" === typeof eI && "" !== eI ? {
-          limitLine: eI.slice(0, gI)
+        ..."string" === typeof Qw && "" !== Qw ? {
+          limitLine: Qw.slice(0, pw)
         } : {}
       }
     }
   },
-  42614: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => gI,
-      f: () => EI,
-      g: () => rI,
-      h: () => mI,
-      l: () => pI
+  42147: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => pw,
+      i: () => jw,
+      m: () => Dw,
+      q: () => uw,
+      t: () => Fw
     });
-    const pI = {
+    const Fw = {
         logs: "worldCodeLogsInChat",
         errors: "worldCodeErrorsInChat"
       },
-      rI = "init";
-    const mI = /^(?:Logging too many errors\n)?(?:First|Last) error of \d+ errors:\n/,
-      EI = "worldCodeCallbackActivity",
-      gI = "codeBlockRun"
+      Dw = "init";
+    const uw = /^(?:Logging too many errors\n)?(?:First|Last) error of \d+ errors:\n/,
+      jw = "worldCodeCallbackActivity",
+      pw = "codeBlockRun"
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

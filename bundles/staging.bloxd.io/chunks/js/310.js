@@ -1,313 +1,313 @@
 export const id = 310;
 export const ids = [310];
 export const modules = {
-  41645: (II, JI, iI) => {
-    function pI(II, JI, iI) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(II, JI).getContext("2d", iI);
-      const pI = document.createElement("canvas");
-      return pI.width = II, pI.height = JI, pI.getContext("2d", iI)
+  41179: (ww, Pw, Uw) => {
+    function Fw(ww, Pw, Uw) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(ww, Pw).getContext("2d", Uw);
+      const Fw = document.createElement("canvas");
+      return Fw.width = ww, Fw.height = Pw, Fw.getContext("2d", Uw)
     }
 
-    function rI(II, JI) {
-      return II.getContext("2d", JI)
+    function Dw(ww, Pw) {
+      return ww.getContext("2d", Pw)
     }
-    iI.d(JI, {
-      d: () => rI,
-      g: () => pI
+    Uw.d(Pw, {
+      b: () => Dw,
+      c: () => Fw
     })
   },
-  41907: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => gI
+  41429: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => pw
     });
-    const pI = 1 << 20,
-      rI = 1 << 21,
-      mI = 1024,
-      EI = 2048;
+    const Fw = 1 << 20,
+      Dw = 1 << 21,
+      uw = 1024,
+      jw = 2048;
 
-    function gI(II, JI, iI) {
-      const gI = II + pI,
-        wI = JI + mI,
-        MI = iI + pI;
-      return gI < 0 || gI >= rI || MI < 0 || MI >= rI || wI < 0 || wI >= EI ? -1 : (gI * rI + MI) * EI + wI
+    function pw(ww, Pw, Uw) {
+      const pw = ww + Fw,
+        ow = Pw + uw,
+        Lw = Uw + Fw;
+      return pw < 0 || pw >= Dw || Lw < 0 || Lw >= Dw || ow < 0 || ow >= jw ? -1 : (pw * Dw + Lw) * jw + ow
     }
   },
-  41903: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => pI,
-      f: () => EI,
-      i: () => rI,
-      l: () => mI,
-      p: () => uI,
-      s: () => MI,
-      u: () => wI,
-      w: () => gI
+  41421: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => Fw,
+      d: () => jw,
+      e: () => Dw,
+      h: () => uw,
+      k: () => Kw,
+      n: () => Lw,
+      o: () => ow,
+      r: () => pw
     });
-    iI(5807);
-    iI(41907);
+    Uw(5692);
+    Uw(41429);
 
-    function pI(II) {}
+    function Fw(ww) {}
 
-    function rI(II) {}
+    function Dw(ww) {}
 
-    function mI(II) {}
+    function uw(ww) {}
 
-    function EI(II) {}
+    function jw(ww) {}
 
-    function gI(II) {}
+    function pw(ww) {}
 
-    function wI(II, JI, iI) {}
+    function ow(ww, Pw, Uw) {}
 
-    function MI(II) {}
+    function Lw(ww) {}
 
-    function uI(II) {}
+    function Kw(ww) {}
   },
-  41890: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => ZI,
-      d: () => LI,
-      g: () => vI,
-      k: () => AI,
-      m: () => QI,
-      q: () => WI,
-      s: () => GI,
-      w: () => hI,
-      A: () => HI,
-      C: () => qI,
-      G: () => NI,
-      H: () => aI,
-      L: () => cI,
-      P: () => tI,
-      T: () => lI,
-      X: () => jI,
-      _: () => fI
+  41411: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => aw,
+      d: () => Zw,
+      e: () => Nw,
+      h: () => fw,
+      i: () => rw,
+      l: () => Yw,
+      o: () => Sw,
+      q: () => sw,
+      t: () => Ww,
+      u: () => nw,
+      v: () => mw,
+      z: () => Ow,
+      C: () => dw,
+      D: () => vw,
+      E: () => Xw,
+      G: () => iw,
+      J: () => xw
     });
-    var pI = iI(7856),
-      rI = iI(41896),
-      mI = (iI(41903), iI(4));
-    class EI {
-      constructor(II, JI) {
-        this.memory = II, this.access = JI, this.cursor = 0, this.dropped = 0, this.buffer = null, this.ptr = 0, this.capacity = 0, this.u32 = new mI.h(0), this.f32 = new mI.e(0), this.u8 = new mI.d(0), this.dataView = new mI.f(new ArrayBuffer(0)), this.refresh()
+    var Fw = Uw(7773),
+      Dw = Uw(41417),
+      uw = (Uw(41421), Uw(3));
+    class jw {
+      constructor(ww, Pw) {
+        this.memory = ww, this.access = Pw, this.cursor = 0, this.dropped = 0, this.buffer = null, this.ptr = 0, this.capacity = 0, this.u32 = new uw.i(0), this.f32 = new uw.f(0), this.u8 = new uw.d(0), this.dataView = new uw.h(new ArrayBuffer(0)), this.refresh()
       }
       refresh() {
-        this.ptr = this.access.ptr(), this.capacity = this.access.capacity(), this.buffer = (0, mI.I)(this.memory()), this.u32 = new mI.h(this.buffer, this.ptr, this.capacity >>> 2), this.f32 = new mI.e(this.buffer, this.ptr, this.capacity >>> 2), this.u8 = new mI.d(this.buffer, this.ptr, this.capacity), this.dataView = new mI.f(this.buffer, this.ptr, this.capacity)
+        this.ptr = this.access.ptr(), this.capacity = this.access.capacity(), this.buffer = (0, uw.E)(this.memory()), this.u32 = new uw.i(this.buffer, this.ptr, this.capacity >>> 2), this.f32 = new uw.f(this.buffer, this.ptr, this.capacity >>> 2), this.u8 = new uw.d(this.buffer, this.ptr, this.capacity), this.dataView = new uw.h(this.buffer, this.ptr, this.capacity)
       }
       ensureViews() {
-        (0, mI.I)(this.memory()) !== this.buffer && this.refresh()
+        (0, uw.E)(this.memory()) !== this.buffer && this.refresh()
       }
       get view() {
         return this.ensureViews(), this.dataView
       }
-      room(II) {
-        return !!this.fits(II) || (this.dropped++, !1)
+      room(ww) {
+        return !!this.fits(ww) || (this.dropped++, !1)
       }
-      fits(II) {
-        let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.cursor;
+      fits(ww) {
+        let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.cursor;
         this.ensureViews();
-        const iI = JI + II;
-        return iI <= this.capacity || iI <= pI.Sc && 0 !== this.access.reserve(iI) && (this.refresh(), iI <= this.capacity)
+        const Uw = Pw + ww;
+        return Uw <= this.capacity || Uw <= Fw.Gc && 0 !== this.access.reserve(Uw) && (this.refresh(), Uw <= this.capacity)
       }
-      consume(II) {
-        const JI = this.cursor - II;
-        JI > 0 && II > 0 && (this.ensureViews(), this.u8.copyWithin(0, II, this.cursor)), this.cursor = JI > 0 ? JI : 0
+      consume(ww) {
+        const Pw = this.cursor - ww;
+        Pw > 0 && ww > 0 && (this.ensureViews(), this.u8.copyWithin(0, ww, this.cursor)), this.cursor = Pw > 0 ? Pw : 0
       }
-      writeRecord(II, JI, iI, rI, mI) {
-        if (!this.room(pI.sb)) return !1;
-        const EI = this.cursor >>> 2;
-        return this.u32[EI] = 65535 & II | (65535 & JI) << 16, this.f32[EI + 1] = iI, this.f32[EI + 2] = rI, this.u32[EI + 3] = mI >>> 0, this.cursor += pI.sb, !0
+      writeRecord(ww, Pw, Uw, Dw, uw) {
+        if (!this.room(Fw.pb)) return !1;
+        const jw = this.cursor >>> 2;
+        return this.u32[jw] = 65535 & ww | (65535 & Pw) << 16, this.f32[jw + 1] = Uw, this.f32[jw + 2] = Dw, this.u32[jw + 3] = uw >>> 0, this.cursor += Fw.pb, !0
       }
-      writeOptions(II, JI) {
-        const iI = JI.byteLength,
-          rI = pI.sb + (0, pI.De)(iI);
-        if (!this.fits(rI)) return !1;
-        const mI = this.cursor,
-          EI = mI >>> 2;
-        this.u32[EI] = pI.ub.Options, this.u32[EI + 1] = iI, this.u32[EI + 2] = 0, this.u32[EI + 3] = II >>> 0;
-        const gI = mI + pI.sb;
-        return this.u8.set(JI, gI), this.u8.fill(0, gI + iI, mI + rI), this.cursor += rI, !0
+      writeOptions(ww, Pw) {
+        const Uw = Pw.byteLength,
+          Dw = Fw.pb + (0, Fw.we)(Uw);
+        if (!this.fits(Dw)) return !1;
+        const uw = this.cursor,
+          jw = uw >>> 2;
+        this.u32[jw] = Fw.qb.Options, this.u32[jw + 1] = Uw, this.u32[jw + 2] = 0, this.u32[jw + 3] = ww >>> 0;
+        const pw = uw + Fw.pb;
+        return this.u8.set(Pw, pw), this.u8.fill(0, pw + Uw, uw + Dw), this.cursor += Dw, !0
       }
-      writeWorkerRecord(II, JI, iI, rI, mI, EI) {
-        const gI = EI.byteLength,
-          wI = pI.Sd + (0, pI.De)(gI);
-        if (gI > pI.Rd) return this.dropped++, !1;
-        if (!this.room(wI)) return !1;
-        const MI = this.cursor,
-          uI = MI >>> 2;
-        this.u32[uI] = II >>> 0, this.u32[uI + 1] = 65535 & JI | (65535 & iI) << 16, this.u32[uI + 2] = rI >>> 0, this.u32[uI + 3] = mI >>> 0, this.u32[uI + 4] = gI;
-        const xI = MI + pI.Sd;
-        return this.u8.set(EI, xI), this.u8.fill(0, xI + gI, MI + wI), this.cursor += wI, !0
+      writeWorkerRecord(ww, Pw, Uw, Dw, uw, jw) {
+        const pw = jw.byteLength,
+          ow = Fw.Id + (0, Fw.we)(pw);
+        if (pw > Fw.Gd) return this.dropped++, !1;
+        if (!this.room(ow)) return !1;
+        const Lw = this.cursor,
+          Kw = Lw >>> 2;
+        this.u32[Kw] = ww >>> 0, this.u32[Kw + 1] = 65535 & Pw | (65535 & Uw) << 16, this.u32[Kw + 2] = Dw >>> 0, this.u32[Kw + 3] = uw >>> 0, this.u32[Kw + 4] = pw;
+        const tw = Lw + Fw.Id;
+        return this.u8.set(jw, tw), this.u8.fill(0, tw + pw, Lw + ow), this.cursor += ow, !0
       }
       written() {
         return this.ensureViews(), this.u8.subarray(0, this.cursor)
       }
-      writeFrame(II, JI) {
-        return this.writeNet(pI.ec.Frame, II, JI)
+      writeFrame(ww, Pw) {
+        return this.writeNet(Fw.cc.Frame, ww, Pw)
       }
-      writeOpen(II) {
-        let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return this.writeNet(pI.ec.Open, II, wI(JI))
+      writeOpen(ww) {
+        let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return this.writeNet(Fw.cc.Open, ww, ow(Pw))
       }
-      writeClose(II) {
-        let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return this.writeNet(pI.ec.Close, II, wI(JI))
+      writeClose(ww) {
+        let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return this.writeNet(Fw.cc.Close, ww, ow(Pw))
       }
-      writeNet(II, JI, iI) {
-        const rI = iI.byteLength,
-          mI = pI.cc + (0, pI.De)(rI);
-        if (rI > pI.Yb) return this.dropped++, !1;
-        if (!this.room(mI)) return !1;
-        const EI = this.cursor;
-        this.u32[EI >>> 2] = rI, this.u32[1 + (EI >>> 2)] = (0, pI.xe)(II, JI);
-        const gI = EI + pI.cc;
-        return this.u8.set(iI, gI), this.u8.fill(0, gI + rI, EI + mI), this.cursor += mI, !0
+      writeNet(ww, Pw, Uw) {
+        const Dw = Uw.byteLength,
+          uw = Fw.bc + (0, Fw.we)(Dw);
+        if (Dw > Fw.Xb) return this.dropped++, !1;
+        if (!this.room(uw)) return !1;
+        const jw = this.cursor;
+        this.u32[jw >>> 2] = Dw, this.u32[1 + (jw >>> 2)] = (0, Fw.pe)(ww, Pw);
+        const pw = jw + Fw.bc;
+        return this.u8.set(Uw, pw), this.u8.fill(0, pw + Dw, jw + uw), this.cursor += uw, !0
       }
-      Ax(II, JI, iI) {
-        const rI = pI.s + (0, pI.De)(iI);
-        if (!this.room(rI)) return -1;
-        const mI = this.cursor;
-        this.u32[mI >>> 2] = 65535 & II | (65535 & JI) << 16, this.u32[1 + (mI >>> 2)] = iI;
-        const EI = mI + pI.s;
-        return this.u8.fill(0, EI, mI + rI), this.cursor += rI, EI
+      zt(ww, Pw, Uw) {
+        const Dw = Fw.q + (0, Fw.we)(Uw);
+        if (!this.room(Dw)) return -1;
+        const uw = this.cursor;
+        this.u32[uw >>> 2] = 65535 & ww | (65535 & Pw) << 16, this.u32[1 + (uw >>> 2)] = Uw;
+        const jw = uw + Fw.q;
+        return this.u8.fill(0, jw, uw + Dw), this.cursor += Dw, jw
       }
-      growForCmd(II) {
-        return this.fits(pI.s + (0, pI.De)(II), 0)
+      growForCmd(ww) {
+        return this.fits(Fw.q + (0, Fw.we)(ww), 0)
       }
-      writeCmd(II, JI, iI) {
-        const pI = this.Ax(II, JI, iI.byteLength);
-        return !(pI < 0) && (this.u8.set(iI, pI), !0)
+      writeCmd(ww, Pw, Uw) {
+        const Fw = this.zt(ww, Pw, Uw.byteLength);
+        return !(Fw < 0) && (this.u8.set(Uw, Fw), !0)
       }
-      copyWritten(II, JI) {
-        return this.ensureViews(), this.u8.slice(II, II + JI)
+      copyWritten(ww, Pw) {
+        return this.ensureViews(), this.u8.slice(ww, ww + Pw)
       }
     }
-    const gI = new mI.d(0);
+    const pw = new uw.d(0);
 
-    function wI(II) {
-      if (0 === II) return gI;
-      const JI = new mI.d(pI.ac);
-      for (let iI = 0; iI < pI.ac; iI++) JI[iI] = II >>> 8 * iI & 255;
-      return JI
+    function ow(ww) {
+      if (0 === ww) return pw;
+      const Pw = new uw.d(Fw.$b);
+      for (let Uw = 0; Uw < Fw.$b; Uw++) Pw[Uw] = ww >>> 8 * Uw & 255;
+      return Pw
     }
-    class MI {
-      constructor(II, JI) {
-        this.input = void 0, this.net = void 0, this.worker = void 0, this.cmd = void 0, this.input = new EI(JI, {
-          ptr: () => II.Yk(),
-          capacity: () => II.HII(),
-          reserve: JI => II.OII(JI)
-        }), this.net = new EI(JI, {
-          ptr: () => II.NII(),
-          capacity: () => II.FII(),
-          reserve: JI => II.YII(JI)
-        }), this.worker = new EI(JI, {
-          ptr: () => II.XJI(),
-          capacity: () => II.LJI(),
-          reserve: JI => II.RII(JI)
-        }), this.cmd = new EI(JI, {
-          ptr: () => II.JII(),
-          capacity: () => II.H6(),
-          reserve: JI => II.Z2(JI)
+    class Lw {
+      constructor(ww, Pw) {
+        this.input = void 0, this.net = void 0, this.worker = void 0, this.cmd = void 0, this.input = new jw(Pw, {
+          ptr: () => ww.xe(),
+          capacity: () => ww.Kww(),
+          reserve: Pw => ww.iww(Pw)
+        }), this.net = new jw(Pw, {
+          ptr: () => ww.sww(),
+          capacity: () => ww.nww(),
+          reserve: Pw => ww.kww(Pw)
+        }), this.worker = new jw(Pw, {
+          ptr: () => ww.LPw(),
+          capacity: () => ww.oPw(),
+          reserve: Pw => ww.xww(Pw)
+        }), this.cmd = new jw(Pw, {
+          ptr: () => ww.W8(),
+          capacity: () => ww.b_(),
+          reserve: Pw => ww.K8(Pw)
         })
       }
-      reset(II, JI, iI) {
-        this.input.consume(II), this.worker.consume(JI), this.cmd.consume(iI)
+      reset(ww, Pw, Uw) {
+        this.input.consume(ww), this.worker.consume(Pw), this.cmd.consume(Uw)
       }
     }
-    var uI = iI(5994),
-      xI = iI(41570),
-      kI = iI(4349),
-      eI = iI(7850),
-      PI = iI(41913);
-    const DI = 1 << 24,
-      LI = "coreFrame",
-      XI = "fatalStatus",
-      HI = "otherCall",
-      qI = "coreRings",
-      hI = "netIn",
-      ZI = "abi",
-      KI = "netOut",
-      yI = "workerOut",
-      cI = "worldgenHost",
-      nI = "eventWalker",
-      CI = "netEvent",
-      FI = "envEvent",
-      NI = "sharedTables",
-      AI = "inputAction",
-      VI = "frameSends",
-      bI = new Set([nI, CI, FI, VI, AI, NI]),
-      WI = "wasmMemory",
-      GI = "meshHost";
+    var Kw = Uw(5901),
+      tw = Uw(41119),
+      ew = Uw(4308),
+      Qw = Uw(7767),
+      hw = Uw(41437);
+    const Ew = 1 << 24,
+      Zw = "coreFrame",
+      gw = "fatalStatus",
+      Ww = "otherCall",
+      nw = "coreRings",
+      sw = "netIn",
+      aw = "abi",
+      Aw = "netOut",
+      lw = "workerOut",
+      dw = "worldgenHost",
+      Hw = "eventWalker",
+      qw = "netEvent",
+      Mw = "envEvent",
+      mw = "sharedTables",
+      fw = "inputAction",
+      Bw = "frameSends",
+      zw = new Set([Hw, qw, Mw, Bw, fw, mw]),
+      Yw = "wasmMemory",
+      Sw = "meshHost";
 
-    function jI(II, JI) {
-      II.forEachWorkerOut(((iI, rI, mI) => {
-        if ((0, pI.pe)(iI)) try {
-          var EI;
-          null === (EI = JI.worldgen) || void 0 === EI || EI.take(iI, mI)
-        } catch (wI) {
-          II.crash(cI, wI)
+    function iw(ww, Pw) {
+      ww.forEachWorkerOut(((Uw, Dw, uw) => {
+        if ((0, Fw.ge)(Uw)) try {
+          var jw;
+          null === (jw = Pw.worldgen) || void 0 === jw || jw.take(Uw, uw)
+        } catch (ow) {
+          ww.crash(dw, ow)
         } else try {
-          var gI;
-          null === (gI = JI.mesh) || void 0 === gI || gI.take(iI, rI, mI)
-        } catch (wI) {
-          II.crash(GI, wI)
+          var pw;
+          null === (pw = Pw.mesh) || void 0 === pw || pw.take(Uw, Dw, uw)
+        } catch (ow) {
+          ww.crash(Sw, ow)
         }
       }))
     }
-    const oI = 1048576;
+    const kw = 1048576;
 
-    function fI(II, JI) {
-      let iI = !1;
-      const pI = () => {
-        iI = !1, JI()
+    function xw(ww, Pw) {
+      let Uw = !1;
+      const Fw = () => {
+        Uw = !1, Pw()
       };
       return () => {
-        !iI && II.cursor >= oI && (iI = !0, queueMicrotask(pI))
+        !Uw && ww.cursor >= kw && (Uw = !0, queueMicrotask(Fw))
       }
     }
-    const sI = new Set([XI, HI, cI, GI]);
+    const Gw = new Set([gw, Ww, dw, Sw]);
 
-    function tI(II) {
-      return bI.has(II.site) ? II.error instanceof WebAssembly.RuntimeError || (0, rI.n)(II.error) : !sI.has(II.site) && II.error instanceof Error
+    function vw(ww) {
+      return zw.has(ww.site) ? ww.error instanceof WebAssembly.RuntimeError || (0, Dw.l)(ww.error) : !Gw.has(ww.site) && ww.error instanceof Error
     }
-    const SI = "events",
-      TI = [],
-      dI = "debugLog",
-      aI = "terrainTextures",
-      OI = "setShaderPack",
-      YI = "sunShadowTextures",
-      RI = "joinWarm",
-      QI = {
+    const Cw = "events",
+      yw = [],
+      Rw = "debugLog",
+      Ow = "terrainTextures",
+      Tw = "setShaderPack",
+      Jw = "sunShadowTextures",
+      Vw = "joinWarm",
+      rw = {
         Home: 0,
         Play: 1,
         Joined: 2
       },
-      UI = new TextDecoder;
+      Iw = new TextDecoder;
 
-    function lI(II, JI) {
+    function Xw(ww, Pw) {
       const {
-        site: iI,
-        error: rI,
-        header: mI
-      } = II, EI = mI ? (0, pI.ie)(mI.lastError) : "noFrame", gI = `CORE-${iI===XI?EI:iI}`, wI = null === rI || void 0 === rI ? "" : ` ${(0,xI.j)(rI)}`, MI = {
-        site: iI,
-        wasmBuild: JI.wasm,
-        clientVersion: JI.client
+        site: Uw,
+        error: Dw,
+        header: uw
+      } = ww, jw = uw ? (0, Fw.$d)(uw.lastError) : "noFrame", pw = `CORE-${Uw===gw?jw:Uw}`, ow = null === Dw || void 0 === Dw ? "" : ` ${(0,tw.j)(Dw)}`, Lw = {
+        site: Uw,
+        wasmBuild: Pw.wasm,
+        clientVersion: Pw.client
       };
-      return mI && (MI.status = String(mI.status), MI.lastError = EI, MI.lastErrorCode = String(mI.lastError), MI.lastErrorDetail = String(mI.lastErrorDetail), MI.errorCount = String(mI.errorCount), MI.frameIndex = String(mI.frameIndex), MI.tickIndex = String(mI.tickIndex)), {
-        code: gI,
-        message: `core ${iI}, last error ${EI};${wI}`,
-        details: MI
+      return uw && (Lw.status = String(uw.status), Lw.lastError = jw, Lw.lastErrorCode = String(uw.lastError), Lw.lastErrorDetail = String(uw.lastErrorDetail), Lw.errorCount = String(uw.errorCount), Lw.frameIndex = String(uw.frameIndex), Lw.tickIndex = String(uw.tickIndex)), {
+        code: pw,
+        message: `core ${Uw}, last error ${jw};${ow}`,
+        details: Lw
       }
     }
-    class vI {
-      constructor(II, JI, iI) {
-        let pI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        this.core = II, this.memory = JI, this.handlers = iI, this.webGpu = pI, this.rings = void 0, this.lastHeader = null, this.lastFrameKind = "none", this.coreReturnedMs = 0, this.stopped = !1, this.netKept = 0, this.keptFrames = 0, this.headerBuffer = null, this.header = new Uint32Array(0), this.loadCountsBuffer = null, this.loadCounts = new Uint32Array(0), this.unsentUiPrefs = null, this.eventWalker = null, this.netOffsets = [], this.frameEvents = {
+    class Nw {
+      constructor(ww, Pw, Uw) {
+        let Fw = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        this.core = ww, this.memory = Pw, this.handlers = Uw, this.webGpu = Fw, this.rings = void 0, this.lastHeader = null, this.lastFrameKind = "none", this.coreReturnedMs = 0, this.stopped = !1, this.netKept = 0, this.keptFrames = 0, this.headerBuffer = null, this.header = new Uint32Array(0), this.loadCountsBuffer = null, this.loadCounts = new Uint32Array(0), this.unsentUiPrefs = null, this.eventWalker = null, this.netOffsets = [], this.frameEvents = {
           ptr: 0,
           len: 0,
-          net: TI,
+          net: yw,
           netOffsets: this.netOffsets,
           kind: "none"
-        }, this.unsentEnvPrefs = null, this.unsentLookPrefs = null, this.envEvents = [], this.graceEvents = [], this.unsentOptions = [], this.optionsDropped = 0, this.drawsHeld = !1, this.gameHost = null, this.atSendsStop = !1, this.rings = new MI(II, JI)
+        }, this.unsentEnvPrefs = null, this.unsentLookPrefs = null, this.envEvents = [], this.graceEvents = [], this.unsentOptions = [], this.optionsDropped = 0, this.drawsHeld = !1, this.gameHost = null, this.atSendsStop = !1, this.rings = new Lw(ww, Pw)
       }
       get netKeptFrames() {
         return this.keptFrames
@@ -318,659 +318,659 @@ export const modules = {
       hasPendingCommands() {
         return this.rings.cmd.cursor > 0
       }
-      framePaces(II) {
+      framePaces(ww) {
         if (this.stopped || this.drawsHeld) return !1;
         try {
-          return this.core.DII(II)
-        } catch (JI) {
-          return this.crash(LI, JI), !1
+          return this.core.pww(ww)
+        } catch (Pw) {
+          return this.crash(Zw, Pw), !1
         }
       }
-      renderMid(II) {
-        if (this.stopped || this.drawsHeld || !this.writePendingInput()) return pI.Ub.Refused;
+      renderMid(ww) {
+        if (this.stopped || this.drawsHeld || !this.writePendingInput()) return Fw.Lb.Refused;
         try {
-          return this.core.vk(II, this.rings.input.cursor)
-        } catch (JI) {
-          return this.crash(LI, JI), pI.Ub.Refused
+          return this.core.Re(ww, this.rings.input.cursor)
+        } catch (Pw) {
+          return this.crash(Zw, Pw), Fw.Lb.Refused
         }
       }
-      midRefusal(II) {
-        if (this.stopped || this.drawsHeld || void 0 === this.core.CII) return DI;
+      midRefusal(ww) {
+        if (this.stopped || this.drawsHeld || void 0 === this.core.Www) return Ew;
         try {
-          return this.core.CII(II)
-        } catch (JI) {
-          return this.crash(LI, JI), DI
+          return this.core.Www(ww)
+        } catch (Pw) {
+          return this.crash(Zw, Pw), Ew
         }
       }
       get isStopped() {
         return this.stopped
       }
-      frame(II, JI) {
-        var iI;
-        let mI = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      frame(ww, Pw) {
+        var Uw;
+        let uw = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
         if (this.stopped) return !1;
         if (!this.writePendingInput()) return !1;
         const {
-          input: EI,
-          net: gI,
-          worker: wI,
-          cmd: MI
-        } = this.rings, uI = gI.cursor, xI = JI && !this.drawsHeld;
-        let kI = pI.H.Fatal;
-        const DI = EI.cursor,
-          HI = wI.cursor,
-          qI = MI.cursor;
-        let ZI, KI = null;
-        const yI = this.handlers.onSends;
+          input: jw,
+          net: pw,
+          worker: ow,
+          cmd: Lw
+        } = this.rings, Kw = pw.cursor, tw = Pw && !this.drawsHeld;
+        let ew = Fw.J.Fatal;
+        const Ew = jw.cursor,
+          Ww = ow.cursor,
+          nw = Lw.cursor;
+        let aw, Aw = null;
+        const lw = this.handlers.onSends;
         try {
-          const JI = (xI ? pI.X.Draws : 0) | (mI ? pI.X.NetAll : 0) | (yI ? pI.X.StopForSends : 0);
-          kI = (0, PI.f)((() => {
-            let iI = this.core.frame(II, DI, gI.cursor, HI, JI, qI);
-            for (; iI === pI.wd && yI;) {
-              var rI;
-              if (ZI ??= null === (rI = this.gameHost) || void 0 === rI ? void 0 : rI.takeFault(), void 0 === ZI && !this.takeSends(yI)) return pI.H.Fatal;
-              iI = this.core.me()
+          const Pw = (tw ? Fw._.Draws : 0) | (uw ? Fw._.NetAll : 0) | (lw ? Fw._.StopForSends : 0);
+          ew = (0, hw.g)((() => {
+            let Uw = this.core.frame(ww, Ew, pw.cursor, Ww, Pw, nw);
+            for (; Uw === Fw.id && lw;) {
+              var Dw;
+              if (aw ??= null === (Dw = this.gameHost) || void 0 === Dw ? void 0 : Dw.takeFault(), void 0 === aw && !this.takeSends(lw)) return Fw.J.Fatal;
+              Uw = this.core.Xe()
             }
-            return iI
+            return Uw
           }))
-        } catch (aI) {
-          KI = {
-            error: aI
+        } catch (Ow) {
+          Aw = {
+            error: Ow
           }
         }
-        this.coreReturnedMs = performance.now(), ZI ??= null === (iI = this.gameHost) || void 0 === iI ? void 0 : iI.takeFault();
-        const cI = this.stopped || null !== KI || void 0 !== ZI;
-        this.rings.reset(cI ? EI.cursor : DI, cI ? wI.cursor : HI, cI ? MI.cursor : qI);
-        const FI = null === KI && void 0 === ZI,
-          NI = FI && !this.stopped && kI === pI.H.Fatal && 0 === this.core.FD(),
-          AI = FI && !NI ? this.headerView() : null,
-          VI = NI ? {
-            ...null !== (bI = this.lastHeader) && void 0 !== bI ? bI : (0, pI.Ee)(new Uint32Array(pI.db)),
-            status: pI.H.Fatal,
-            lastError: pI.G.CoreBusy,
+        this.coreReturnedMs = performance.now(), aw ??= null === (Uw = this.gameHost) || void 0 === Uw ? void 0 : Uw.takeFault();
+        const dw = this.stopped || null !== Aw || void 0 !== aw;
+        this.rings.reset(dw ? jw.cursor : Ew, dw ? ow.cursor : Ww, dw ? Lw.cursor : nw);
+        const Mw = null === Aw && void 0 === aw,
+          mw = Mw && !this.stopped && ew === Fw.J.Fatal && 0 === this.core.sE(),
+          fw = Mw && !mw ? this.headerView() : null,
+          Bw = mw ? {
+            ...null !== (zw = this.lastHeader) && void 0 !== zw ? zw : (0, Fw.xe)(new Uint32Array(Fw.db)),
+            status: Fw.J.Fatal,
+            lastError: Fw.H.CoreBusy,
             lastErrorDetail: 0
-          } : null === AI ? null : (0, pI.Ee)(AI);
-        var bI;
-        null !== VI && (this.lastHeader = VI);
-        const WI = null !== VI && kI !== pI.H.Fatal,
-          GI = WI && null !== AI ? AI[pI.hb.NetInKept] : 0,
-          jI = WI && GI <= uI && GI % 4 === 0 ? GI : null;
-        var oI, fI;
-        null !== VI && null !== jI && kI === pI.H.Errors && (null === (oI = (fI = this.handlers).onErrors) || void 0 === oI || oI.call(fI, VI));
-        const sI = null === jI ? TI : this.readEvents(uI);
-        if (gI.consume(uI - (null !== jI && void 0 !== jI ? jI : 0)), this.netKept = null !== jI && void 0 !== jI ? jI : 0, this.keptFrames = this.netKept > 0 ? this.keptFrames + 1 : 0, null !== KI) return this.crash(LI, void 0 === ZI || ZI instanceof rI.d ? KI.error : ZI), !1;
-        if (void 0 !== ZI || null === VI) return this.crashOn(LI, ZI), !1;
-        if (NI) return this.crash(XI, null), !1;
-        const tI = this.headerView()[pI.hb.FrameDraw];
-        if (this.lastFrameKind = (0, eI.h)(xI, tI), kI === pI.H.Fatal) return this.crash(XI, null), !1;
-        if (null === jI) return this.crash(hI, `the core kept ${GI} of ${uI} net-in bytes`), !1;
+          } : null === fw ? null : (0, Fw.xe)(fw);
+        var zw;
+        null !== Bw && (this.lastHeader = Bw);
+        const Yw = null !== Bw && ew !== Fw.J.Fatal,
+          Sw = Yw && null !== fw ? fw[Fw.hb.NetInKept] : 0,
+          iw = Yw && Sw <= Kw && Sw % 4 === 0 ? Sw : null;
+        var kw, xw;
+        null !== Bw && null !== iw && ew === Fw.J.Errors && (null === (kw = (xw = this.handlers).onErrors) || void 0 === kw || kw.call(xw, Bw));
+        const Gw = null === iw ? yw : this.readEvents(Kw);
+        if (pw.consume(Kw - (null !== iw && void 0 !== iw ? iw : 0)), this.netKept = null !== iw && void 0 !== iw ? iw : 0, this.keptFrames = this.netKept > 0 ? this.keptFrames + 1 : 0, null !== Aw) return this.crash(Zw, void 0 === aw || aw instanceof Dw.e ? Aw.error : aw), !1;
+        if (void 0 !== aw || null === Bw) return this.crashOn(Zw, aw), !1;
+        if (mw) return this.crash(gw, null), !1;
+        const vw = this.headerView()[Fw.hb.FrameDraw];
+        if (this.lastFrameKind = (0, Qw.g)(tw, vw), ew === Fw.J.Fatal) return this.crash(gw, null), !1;
+        if (null === iw) return this.crash(sw, `the core kept ${Sw} of ${Kw} net-in bytes`), !1;
         if (this.eventWalker) {
           if (this.stopped) return !1;
-          const II = this.frameEvents,
-            JI = this.headerView();
-          II.ptr = JI[pI.hb.EventsPtr], II.len = JI[pI.hb.EventsLen], II.net = sI, II.kind = this.lastFrameKind;
+          const ww = this.frameEvents,
+            Pw = this.headerView();
+          ww.ptr = Pw[Fw.hb.EventsPtr], ww.len = Pw[Fw.hb.EventsLen], ww.net = Gw, ww.kind = this.lastFrameKind;
           try {
-            this.eventWalker(II)
-          } catch (aI) {
-            return this.crashOn(nI, aI), !1
+            this.eventWalker(ww)
+          } catch (Ow) {
+            return this.crashOn(Hw, Ow), !1
           }
           return this.handEnvEvents()
         }
-        for (const pI of sI) {
+        for (const Fw of Gw) {
           if (this.stopped) return !1;
           try {
-            var SI, dI;
-            null === (SI = (dI = this.handlers).onNetEvent) || void 0 === SI || SI.call(dI, pI)
-          } catch (aI) {
-            return this.crashOn(CI, aI), !1
+            var Cw, Rw;
+            null === (Cw = (Rw = this.handlers).onNetEvent) || void 0 === Cw || Cw.call(Rw, Fw)
+          } catch (Ow) {
+            return this.crashOn(qw, Ow), !1
           }
         }
         return this.handEnvEvents()
       }
       handEnvEvents() {
-        for (const mI of this.graceEvents) {
+        for (const uw of this.graceEvents) {
           if (this.stopped) return !1;
           try {
-            var II, JI;
-            null === (II = (JI = this.handlers).onReconnectGrace) || void 0 === II || II.call(JI, mI)
-          } catch (rI) {
-            return this.crashOn(CI, rI), !1
+            var ww, Pw;
+            null === (ww = (Pw = this.handlers).onReconnectGrace) || void 0 === ww || ww.call(Pw, uw)
+          } catch (Dw) {
+            return this.crashOn(qw, Dw), !1
           }
         }
-        for (const mI of this.envEvents) {
+        for (const uw of this.envEvents) {
           if (this.stopped) return !1;
           try {
-            var iI, pI;
-            null === (iI = (pI = this.handlers).onEnvEvent) || void 0 === iI || iI.call(pI, mI)
-          } catch (rI) {
-            return this.crashOn(FI, rI), !1
+            var Uw, Fw;
+            null === (Uw = (Fw = this.handlers).onEnvEvent) || void 0 === Uw || Uw.call(Fw, uw)
+          } catch (Dw) {
+            return this.crashOn(Mw, Dw), !1
           }
         }
         return !this.stopped
       }
-      setEventWalker(II) {
-        this.eventWalker = II
+      setEventWalker(ww) {
+        this.eventWalker = ww
       }
       writePendingInput() {
         if (this.stopped) return !1;
         const {
-          input: II
+          input: ww
         } = this.rings;
         try {
-          const JI = this.unsentUiPrefs;
-          JI && II.writeRecord(pI.ub.UiPrefs, 0, JI.nametagCutDistance, 0, (0, pI.Ge)(JI)) && (this.unsentUiPrefs = null);
-          const iI = this.unsentEnvPrefs;
-          iI && II.writeRecord(pI.ub.EnvPrefs, (0, pI.le)(iI), iI.fogChunks, 0, 0) && (this.unsentEnvPrefs = null);
-          const rI = this.unsentLookPrefs;
-          rI && II.writeRecord(pI.ub.Sensitivity, 0, rI.mouse, rI.touch, (0, kI.k)(rI.fovPercent)) && (this.unsentLookPrefs = null);
-          let mI = 0;
+          const Pw = this.unsentUiPrefs;
+          Pw && ww.writeRecord(Fw.qb.UiPrefs, 0, Pw.nametagCutDistance, 0, (0, Fw.Be)(Pw)) && (this.unsentUiPrefs = null);
+          const Uw = this.unsentEnvPrefs;
+          Uw && ww.writeRecord(Fw.qb.EnvPrefs, (0, Fw.de)(Uw), Uw.fogChunks, 0, 0) && (this.unsentEnvPrefs = null);
+          const Dw = this.unsentLookPrefs;
+          Dw && ww.writeRecord(Fw.qb.Sensitivity, 0, Dw.mouse, Dw.touch, (0, ew.g)(Dw.fovPercent)) && (this.unsentLookPrefs = null);
+          let uw = 0;
           for (const {
-              aux: pI,
-              payload: EI
+              aux: Fw,
+              payload: jw
             }
             of this.unsentOptions) {
-            if (!II.writeOptions(pI, EI)) {
-              if (II.cursor > 0) break;
+            if (!ww.writeOptions(Fw, jw)) {
+              if (ww.cursor > 0) break;
               this.optionsDropped++
             }
-            mI++
+            uw++
           }
-          mI > 0 && this.unsentOptions.splice(0, mI)
-        } catch (JI) {
-          return this.crash(qI, JI), !1
+          uw > 0 && this.unsentOptions.splice(0, uw)
+        } catch (Pw) {
+          return this.crash(nw, Pw), !1
         }
         return !0
       }
-      setHoldDraws(II) {
-        this.drawsHeld = II
+      setHoldDraws(ww) {
+        this.drawsHeld = ww
       }
-      setUiPrefs(II) {
+      setUiPrefs(ww) {
         this.unsentUiPrefs = {
-          ...II
+          ...ww
         }
       }
-      setEnvPrefs(II) {
+      setEnvPrefs(ww) {
         this.unsentEnvPrefs = {
-          ...II
+          ...ww
         }
       }
-      setLookPrefs(II) {
+      setLookPrefs(ww) {
         this.unsentLookPrefs = {
-          ...II
+          ...ww
         }
       }
-      queueOptions(II, JI) {
-        return !this.isStopped && (JI.byteLength > pI.ic.PayloadMaxBytes ? (this.optionsDropped++, !1) : (this.unsentOptions.push({
-          aux: II,
-          payload: JI
+      queueOptions(ww, Pw) {
+        return !this.isStopped && (Pw.byteLength > Fw.ec.PayloadMaxBytes ? (this.optionsDropped++, !1) : (this.unsentOptions.push({
+          aux: ww,
+          payload: Pw
         }), !0))
       }
-      setChunkCap(II) {
-        return this.callCore("setChunkCap", null, (JI => JI.JJI(II)))
+      setChunkCap(ww) {
+        return this.callCore("setChunkCap", null, (Pw => Pw.Tww(ww)))
       }
-      shedMemory(II) {
-        const JI = this.callCore("shedMemory", null, (JI => JI.uJI(II)));
-        return 0 === JI ? null : JI
+      shedMemory(ww) {
+        const Pw = this.callCore("shedMemory", null, (Pw => Pw.UPw(ww)));
+        return 0 === Pw ? null : Pw
       }
       releaseLeftGame() {
-        this.callCore("releaseLeftGame", void 0, (II => {
-          II.sII()
+        this.callCore("releaseLeftGame", void 0, (ww => {
+          ww.Mww()
         }))
       }
       addDistanceInUse() {
-        const II = this.callCore("addDistanceInUse", null, (II => II.o5()));
-        return 0 === II ? null : II
+        const ww = this.callCore("addDistanceInUse", null, (ww => ww.k_()));
+        return 0 === ww ? null : ww
       }
-      setChunkAddDistance(II, JI) {
-        return this.callCore("setChunkAddDistance", !1, (iI => iI.IJI(II, JI)))
+      setChunkAddDistance(ww, Pw) {
+        return this.callCore("setChunkAddDistance", !1, (Uw => Uw.cww(ww, Pw)))
       }
-      setGameHost(II) {
-        return this.callCore("setGameHost", !1, (JI => (JI.PII(II), this.gameHost = II, !0)))
+      setGameHost(ww) {
+        return this.callCore("setGameHost", !1, (Pw => (Pw.jww(ww), this.gameHost = ww, !0)))
       }
-      setAntiCheatProbes(II) {
-        return this.callCore("setAntiCheatProbes", !1, (JI => JI.zII(II)))
+      setAntiCheatProbes(ww) {
+        return this.callCore("setAntiCheatProbes", !1, (Pw => Pw.Rww(ww)))
       }
-      setAmbientOcclusion(II) {
-        this.callCore("setAmbientOcclusion", void 0, (JI => {
-          JI.vII(II)
+      setAmbientOcclusion(ww) {
+        this.callCore("setAmbientOcclusion", void 0, (Pw => {
+          Pw.yww(ww)
         }))
       }
-      setPoseLod(II) {
-        this.callCore("setPoseLod", void 0, (JI => {
-          JI.mJI(II)
+      setPoseLod(ww) {
+        this.callCore("setPoseLod", void 0, (Pw => {
+          Pw.Iww(ww)
         }))
       }
-      setReleaseHiddenDayNight(II) {
-        this.callCore("setReleaseHiddenDayNight", void 0, (JI => {
-          JI.kR(II)
+      setReleaseHiddenDayNight(ww) {
+        this.callCore("setReleaseHiddenDayNight", void 0, (Pw => {
+          Pw.HJ(ww)
         }))
       }
-      setDebugLog(II, JI) {
-        this.callCore(dI, void 0, (iI => {
-          iI.Bk(II, JI)
+      setDebugLog(ww, Pw) {
+        this.callCore(Rw, void 0, (Uw => {
+          Uw.ce(ww, Pw)
         }))
       }
-      takeDebugLog(II) {
-        return this.callCore(dI, [], (JI => JI.Ie(II)))
+      takeDebugLog(ww) {
+        return this.callCore(Rw, [], (Pw => Pw.Te(ww)))
       }
-      setTextureLayers(II) {
-        return this.callCore("setTextureLayers", !1, (JI => JI.wJI(II)))
+      setTextureLayers(ww) {
+        return this.callCore("setTextureLayers", !1, (Pw => Pw.bww(ww)))
       }
-      setBlockColours(II) {
+      setBlockColours(ww) {
         let {
-          blocks: JI,
-          counts: iI,
-          values: pI
-        } = II;
-        return this.callCore("setBlockColours", !1, (II => II.rR(JI, iI, pI)))
+          blocks: Pw,
+          counts: Uw,
+          values: Fw
+        } = ww;
+        return this.callCore("setBlockColours", !1, (ww => ww.LJ(Pw, Uw, Fw)))
       }
       terrainTextureNames() {
-        return this.callCore(aI, [], (II => II.DJI()))
+        return this.callCore(Ow, [], (ww => ww.pPw()))
       }
-      setTerrainTextures(II, JI, iI, pI) {
-        return this.callCore(aI, !1, (rI => rI.JQ(II, iI, JI, pI)))
+      setTerrainTextures(ww, Pw, Uw, Fw) {
+        return this.callCore(Ow, !1, (Dw => Dw.oV(ww, Uw, Pw, Fw)))
       }
-      setShaderPack(II, JI, iI, pI, rI, mI) {
-        return this.callCore(OI, !1, (EI => {
-          var gI, wI;
-          return null !== (gI = null === (wI = EI.IU) || void 0 === wI ? void 0 : wI.call(EI, II, JI, iI, pI, rI, mI)) && void 0 !== gI && gI
+      setShaderPack(ww, Pw, Uw, Fw, Dw, uw) {
+        return this.callCore(Tw, !1, (jw => {
+          var pw, ow;
+          return null !== (pw = null === (ow = jw.QV) || void 0 === ow ? void 0 : ow.call(jw, ww, Pw, Uw, Fw, Dw, uw)) && void 0 !== pw && pw
         }))
       }
-      setShaderPackPreset(II, JI) {
-        return this.callCore(OI, !1, (iI => {
-          var pI, rI;
-          return null !== (pI = null === (rI = iI.vF) || void 0 === rI ? void 0 : rI.call(iI, II, JI)) && void 0 !== pI && pI
+      setShaderPackPreset(ww, Pw) {
+        return this.callCore(Tw, !1, (Uw => {
+          var Fw, Dw;
+          return null !== (Fw = null === (Dw = Uw.zk) || void 0 === Dw ? void 0 : Dw.call(Uw, ww, Pw)) && void 0 !== Fw && Fw
         }))
       }
-      warmBeforeJoin(II, JI) {
-        JI !== QI.Joined && (0, uI.f)(this.webGpu) || this.callCore(RI, void 0, (iI => {
-          var pI;
-          null === (pI = iI.eII) || void 0 === pI || pI.call(iI, II, JI)
+      warmBeforeJoin(ww, Pw) {
+        Pw !== rw.Joined && (0, Kw.f)(this.webGpu) || this.callCore(Vw, void 0, (Uw => {
+          var Fw;
+          null === (Fw = Uw.uww) || void 0 === Fw || Fw.call(Uw, ww, Pw)
         }))
       }
       firstViewTerrainCodes() {
-        return this.callCore(RI, null, (II => {
-          var JI, iI;
-          return null !== (JI = null === (iI = II.lR) || void 0 === iI ? void 0 : iI.call(II)) && void 0 !== JI ? JI : null
+        return this.callCore(Vw, null, (ww => {
+          var Pw, Uw;
+          return null !== (Pw = null === (Uw = ww.bJ) || void 0 === Uw ? void 0 : Uw.call(ww)) && void 0 !== Pw ? Pw : null
         }))
       }
       sunShadowWantedTextures() {
-        return this.callCore(YI, null, (II => {
-          var JI, iI;
-          return null !== (JI = null === (iI = II.xJI) || void 0 === iI ? void 0 : iI.call(II)) && void 0 !== JI ? JI : null
+        return this.callCore(Jw, null, (ww => {
+          var Pw, Uw;
+          return null !== (Pw = null === (Uw = ww.FPw) || void 0 === Uw ? void 0 : Uw.call(ww)) && void 0 !== Pw ? Pw : null
         }))
       }
-      setSunShadowTexture(II, JI, iI, pI, rI) {
-        this.callCore(YI, void 0, (mI => {
-          var EI;
-          null === (EI = mI.gJI) || void 0 === EI || EI.call(mI, II, JI, iI, pI, rI)
+      setSunShadowTexture(ww, Pw, Uw, Fw, Dw) {
+        this.callCore(Jw, void 0, (uw => {
+          var jw;
+          null === (jw = uw.Nww) || void 0 === jw || jw.call(uw, ww, Pw, Uw, Fw, Dw)
         }))
       }
       takeSunShadowWarnings() {
-        return this.callCore(YI, [], (II => {
-          var JI, iI;
-          return null !== (JI = null === (iI = II.eJI) || void 0 === iI ? void 0 : iI.call(II)) && void 0 !== JI ? JI : []
+        return this.callCore(Jw, [], (ww => {
+          var Pw, Uw;
+          return null !== (Pw = null === (Uw = ww.uPw) || void 0 === Uw ? void 0 : Uw.call(ww)) && void 0 !== Pw ? Pw : []
         }))
       }
       sunShadowsHeld() {
-        return this.callCore(YI, null, (II => {
-          var JI, iI;
-          return null !== (JI = null === (iI = II.kJI) || void 0 === iI ? void 0 : iI.call(II)) && void 0 !== JI ? JI : null
+        return this.callCore(Jw, null, (ww => {
+          var Pw, Uw;
+          return null !== (Pw = null === (Uw = ww.DPw) || void 0 === Uw ? void 0 : Uw.call(ww)) && void 0 !== Pw ? Pw : null
         }))
       }
       shaderPackSpotFrames() {
-        return this.callCore(HI, null, (II => {
-          var JI, iI;
-          return null !== (JI = null === (iI = II.MJI) || void 0 === iI ? void 0 : iI.call(II)) && void 0 !== JI ? JI : null
+        return this.callCore(Ww, null, (ww => {
+          var Pw, Uw;
+          return null !== (Pw = null === (Uw = ww.PPw) || void 0 === Uw ? void 0 : Uw.call(ww)) && void 0 !== Pw ? Pw : null
         }))
       }
-      callCore(II, JI, iI) {
-        if (this.stopped) return JI;
+      callCore(ww, Pw, Uw) {
+        if (this.stopped) return Pw;
         try {
-          return iI(this.core)
-        } catch (pI) {
-          return this.crash(II, pI), JI
+          return Uw(this.core)
+        } catch (Fw) {
+          return this.crash(ww, Fw), Pw
         }
       }
-      readEvents(II) {
+      readEvents(ww) {
         this.netOffsets.length = 0;
-        const JI = this.headerView(),
-          iI = JI[pI.hb.EventsPtr],
-          rI = JI[pI.hb.EventsLen];
-        if (this.envEvents.length = 0, this.graceEvents.length = 0, 0 === rI) return TI;
-        const mI = [],
-          EI = this.memory().buffer;
-        if (iI % 4 !== 0 || iI + rI > EI.byteLength) return this.crash(SI, `events of ${rI} bytes at ${iI} outside ${EI.byteLength} bytes of memory`), TI;
-        const gI = new DataView(EI, iI, rI),
-          wI = this.rings.net,
-          MI = (JI, iI) => JI + iI <= II ? wI.copyWritten(JI, iI) : null;
-        let uI = 0;
-        for (; uI < rI;) {
-          const II = uI + pI.O,
-            JI = II <= rI ? gI.getUint32(uI, !0) : -1,
-            wI = JI >>> 16;
-          if (JI < 0 || wI > rI - II) return this.crash(SI, `event record at ${uI} overruns its ${rI} bytes`), TI;
-          const FI = 65535 & JI,
-            NI = JI => gI.getUint32(II + 4 * JI, !0);
-          if (FI === pI.Q.RawMessage) {
-            const II = wI >= pI.Wc.BYTES ? 65535 & NI(1) : -1,
-              JI = II === pI.Wc.STRING_TYPE,
-              iI = wI === (JI ? pI.Wc.STRING_TYPE_BYTES : pI.Wc.BYTES) ? MI(NI(2), NI(3)) : null,
-              rI = JI && iI ? MI(NI(4), NI(5)) : null;
-            if (!iI || JI && !rI) return this.crash(SI, `RawMessage at ${uI} of ${wI} bytes names bytes outside net-in`), TI;
-            this.netOffsets.push(uI), mI.push({
+        const Pw = this.headerView(),
+          Uw = Pw[Fw.hb.EventsPtr],
+          Dw = Pw[Fw.hb.EventsLen];
+        if (this.envEvents.length = 0, this.graceEvents.length = 0, 0 === Dw) return yw;
+        const uw = [],
+          jw = this.memory().buffer;
+        if (Uw % 4 !== 0 || Uw + Dw > jw.byteLength) return this.crash(Cw, `events of ${Dw} bytes at ${Uw} outside ${jw.byteLength} bytes of memory`), yw;
+        const pw = new DataView(jw, Uw, Dw),
+          ow = this.rings.net,
+          Lw = (Pw, Uw) => Pw + Uw <= ww ? ow.copyWritten(Pw, Uw) : null;
+        let Kw = 0;
+        for (; Kw < Dw;) {
+          const ww = Kw + Fw.T,
+            Pw = ww <= Dw ? pw.getUint32(Kw, !0) : -1,
+            ow = Pw >>> 16;
+          if (Pw < 0 || ow > Dw - ww) return this.crash(Cw, `event record at ${Kw} overruns its ${Dw} bytes`), yw;
+          const Mw = 65535 & Pw,
+            mw = Pw => pw.getUint32(ww + 4 * Pw, !0);
+          if (Mw === Fw.U.RawMessage) {
+            const ww = ow >= Fw.Hc.BYTES ? 65535 & mw(1) : -1,
+              Pw = ww === Fw.Hc.STRING_TYPE,
+              Uw = ow === (Pw ? Fw.Hc.STRING_TYPE_BYTES : Fw.Hc.BYTES) ? Lw(mw(2), mw(3)) : null,
+              Dw = Pw && Uw ? Lw(mw(4), mw(5)) : null;
+            if (!Uw || Pw && !Dw) return this.crash(Cw, `RawMessage at ${Kw} of ${ow} bytes names bytes outside net-in`), yw;
+            this.netOffsets.push(Kw), uw.push({
               type: "message",
-              conn: NI(0),
-              ME: II,
-              payloadKind: NI(1) >>> 16,
-              payload: iI,
-              stringType: rI ? UI.decode(rI) : null
+              conn: mw(0),
+              Uj: ww,
+              payloadKind: mw(1) >>> 16,
+              payload: Uw,
+              stringType: Dw ? Iw.decode(Dw) : null
             })
-          } else if (FI === pI.Q.CoreErrors) {
-            var xI, kI;
-            const II = wI >= 4 ? NI(0) : -1;
-            if (II < 0 || II > pI.F.PAIRS_MAX || wI !== 4 * (pI.F.FIXED_WORDS + pI.F.PAIR_WORDS * II)) return this.crash(SI, `CoreErrors at ${uI} of ${wI} bytes`), TI;
-            const JI = [];
-            for (let iI = 0; iI < II; iI++) JI.push({
-              code: NI(1 + 2 * iI),
-              detail: NI(2 + 2 * iI)
+          } else if (Mw === Fw.U.CoreErrors) {
+            var tw, ew;
+            const ww = ow >= 4 ? mw(0) : -1;
+            if (ww < 0 || ww > Fw.E.PAIRS_MAX || ow !== 4 * (Fw.E.FIXED_WORDS + Fw.E.PAIR_WORDS * ww)) return this.crash(Cw, `CoreErrors at ${Kw} of ${ow} bytes`), yw;
+            const Pw = [];
+            for (let Uw = 0; Uw < ww; Uw++) Pw.push({
+              code: mw(1 + 2 * Uw),
+              detail: mw(2 + 2 * Uw)
             });
-            null === (xI = (kI = this.handlers).onCoreErrors) || void 0 === xI || xI.call(kI, JI, NI(1 + 2 * II))
-          } else if (FI === pI.Q.RenderReload) {
-            var eI, PI;
-            if (wI !== pI.jd.BYTES) return this.crash(SI, `RenderReload at ${uI} of ${wI} bytes`), TI;
-            null === (eI = (PI = this.handlers).onRenderReload) || void 0 === eI || eI.call(PI, NI(0), NI(1), NI(2))
-          } else if (FI === pI.Q.JoinPreloadEnded) {
-            var DI, LI;
-            if (wI !== pI.Cb.BYTES) return this.crash(SI, `JoinPreloadEnded at ${uI} of ${wI} bytes`), TI;
-            null === (DI = (LI = this.handlers).onJoinPreloadEnded) || void 0 === DI || DI.call(LI, {
-              chunks: NI(pI.Cb.CHUNKS),
-              bytes: NI(pI.Cb.BYTES_HELD),
-              asked: NI(pI.Cb.ASKED),
-              replaced: NI(pI.Cb.REPLACED),
-              dropped: NI(pI.Cb.DROPPED)
+            null === (tw = (ew = this.handlers).onCoreErrors) || void 0 === tw || tw.call(ew, Pw, mw(1 + 2 * ww))
+          } else if (Mw === Fw.U.RenderReload) {
+            var Qw, hw;
+            if (ow !== Fw.Sc.BYTES) return this.crash(Cw, `RenderReload at ${Kw} of ${ow} bytes`), yw;
+            null === (Qw = (hw = this.handlers).onRenderReload) || void 0 === Qw || Qw.call(hw, mw(0), mw(1), mw(2))
+          } else if (Mw === Fw.U.JoinPreloadEnded) {
+            var Ew, Zw;
+            if (ow !== Fw.vb.BYTES) return this.crash(Cw, `JoinPreloadEnded at ${Kw} of ${ow} bytes`), yw;
+            null === (Ew = (Zw = this.handlers).onJoinPreloadEnded) || void 0 === Ew || Ew.call(Zw, {
+              chunks: mw(Fw.vb.CHUNKS),
+              bytes: mw(Fw.vb.BYTES_HELD),
+              asked: mw(Fw.vb.ASKED),
+              replaced: mw(Fw.vb.REPLACED),
+              dropped: mw(Fw.vb.DROPPED)
             })
-          } else if (FI === pI.Q.Images) {
-            var XI, HI;
-            null === (XI = (HI = this.handlers).onImages) || void 0 === XI || XI.call(HI, new Uint8Array(EI.slice(iI + II, iI + II + wI)))
-          } else if (FI === pI.Q.ModelRequests)
-            for (let iI = 0; iI < wI >>> 2; iI++) {
-              var qI, hI;
-              null === (qI = (hI = this.handlers).onModelRequest) || void 0 === qI || qI.call(hI, NI(iI))
-            } else if (FI === pI.Q.ModelTaken) {
-              var ZI, KI;
-              if (wI < 4) return this.crash(SI, `ModelTaken at ${uI} of ${wI} bytes`), TI;
-              const II = new Uint32Array((wI >>> 2) - 1);
-              for (let JI = 0; JI < II.length; JI++) II[JI] = NI(1 + JI);
-              null === (ZI = (KI = this.handlers).onModelTaken) || void 0 === ZI || ZI.call(KI, NI(0), II)
-            } else if (FI === pI.Q.TerrainTexturesWanted) {
-            var yI, cI;
-            if (0 !== wI) return this.crash(SI, `TerrainTexturesWanted at ${uI} of ${wI} bytes`), TI;
-            null === (yI = (cI = this.handlers).onTerrainTexturesWanted) || void 0 === yI || yI.call(cI)
-          } else if (FI === pI.Q.KeepAliveDue) {
-            var nI, CI;
-            if (wI > pI.Eb) return this.crash(SI, `KeepAliveDue at ${uI} of ${wI} bytes`), TI;
-            null === (nI = (CI = this.handlers).onKeepAlive) || void 0 === nI || nI.call(CI, new Uint8Array(EI, iI + II, wI).slice())
-          } else if (FI === pI.Q.ConnectionState) {
-            if (wI !== pI.t) return this.crash(SI, `ConnectionState at ${uI} of ${wI} bytes`), TI;
-            this.netOffsets.push(uI), mI.push({
+          } else if (Mw === Fw.U.Images) {
+            var gw, Ww;
+            null === (gw = (Ww = this.handlers).onImages) || void 0 === gw || gw.call(Ww, new Uint8Array(jw.slice(Uw + ww, Uw + ww + ow)))
+          } else if (Mw === Fw.U.ModelRequests)
+            for (let Uw = 0; Uw < ow >>> 2; Uw++) {
+              var nw, sw;
+              null === (nw = (sw = this.handlers).onModelRequest) || void 0 === nw || nw.call(sw, mw(Uw))
+            } else if (Mw === Fw.U.ModelTaken) {
+              var aw, Aw;
+              if (ow < 4) return this.crash(Cw, `ModelTaken at ${Kw} of ${ow} bytes`), yw;
+              const ww = new Uint32Array((ow >>> 2) - 1);
+              for (let Pw = 0; Pw < ww.length; Pw++) ww[Pw] = mw(1 + Pw);
+              null === (aw = (Aw = this.handlers).onModelTaken) || void 0 === aw || aw.call(Aw, mw(0), ww)
+            } else if (Mw === Fw.U.TerrainTexturesWanted) {
+            var lw, dw;
+            if (0 !== ow) return this.crash(Cw, `TerrainTexturesWanted at ${Kw} of ${ow} bytes`), yw;
+            null === (lw = (dw = this.handlers).onTerrainTexturesWanted) || void 0 === lw || lw.call(dw)
+          } else if (Mw === Fw.U.KeepAliveDue) {
+            var Hw, qw;
+            if (ow > Fw.wb) return this.crash(Cw, `KeepAliveDue at ${Kw} of ${ow} bytes`), yw;
+            null === (Hw = (qw = this.handlers).onKeepAlive) || void 0 === Hw || Hw.call(qw, new Uint8Array(jw, Uw + ww, ow).slice())
+          } else if (Mw === Fw.U.ConnectionState) {
+            if (ow !== Fw.u) return this.crash(Cw, `ConnectionState at ${Kw} of ${ow} bytes`), yw;
+            this.netOffsets.push(Kw), uw.push({
               type: "connection",
-              conn: NI(0),
-              phase: NI(1),
-              code: 0 | NI(2)
+              conn: mw(0),
+              phase: mw(1),
+              code: 0 | mw(2)
             })
-          } else if (FI === pI.Q.EnvLighting || FI === pI.Q.SkyImages) {
-            if (wI !== (FI === pI.Q.EnvLighting ? pI.N : pI.zd)) return this.crash(SI, `event ${FI} at ${uI} of ${wI} bytes`), TI;
+          } else if (Mw === Fw.U.EnvLighting || Mw === Fw.U.SkyImages) {
+            if (ow !== (Mw === Fw.U.EnvLighting ? Fw.R : Fw.nd)) return this.crash(Cw, `event ${Mw} at ${Kw} of ${ow} bytes`), yw;
             this.envEvents.push({
-              kind: FI,
-              payload: new Uint8Array(EI.slice(iI + II, iI + II + wI))
+              kind: Mw,
+              payload: new Uint8Array(jw.slice(Uw + ww, Uw + ww + ow))
             })
-          } else if (FI === pI.Q.ReconnectGrace) {
-            if (wI !== pI.Bc) return this.crash(SI, `ReconnectGrace at ${uI} of ${wI} bytes`), TI;
-            const II = NI(2);
+          } else if (Mw === Fw.U.ReconnectGrace) {
+            if (ow !== Fw.oc) return this.crash(Cw, `ReconnectGrace at ${Kw} of ${ow} bytes`), yw;
+            const ww = mw(2);
             this.graceEvents.push({
-              conn: NI(0),
-              graceMs: NI(1),
-              sessionBased: 0 !== (II & pI._c.SessionBased),
-              replayOffer: 0 !== (II & pI._c.ReplayOffer)
+              conn: mw(0),
+              graceMs: mw(1),
+              sessionBased: 0 !== (ww & Fw.Kc.SessionBased),
+              replayOffer: 0 !== (ww & Fw.Kc.ReplayOffer)
             })
           }
-          uI = II + (0, pI.De)(wI)
+          Kw = ww + (0, Fw.we)(ow)
         }
-        return mI
+        return uw
       }
-      takeSends(II) {
+      takeSends(ww) {
         this.atSendsStop = !0;
         try {
-          II()
-        } catch (JI) {
-          this.crashOn(VI, JI)
+          ww()
+        } catch (Pw) {
+          this.crashOn(Bw, Pw)
         } finally {
           this.atSendsStop = !1
         }
         return !this.stopped
       }
-      forEachNetOut(II) {
-        this.forEachOut(KI, "net-out", pI.hb.NetOutPtr, pI.hb.NetOutLen, pI.cc, 0, ((JI, iI, rI, mI) => {
-          const EI = (0, pI.te)(iI);
-          EI === pI.ec.Frame ? II((0, pI.re)(iI), rI) : this.crash(KI, `net-out record at ${mI} is kind ${EI}, not a frame`)
+      forEachNetOut(ww) {
+        this.forEachOut(Aw, "net-out", Fw.hb.NetOutPtr, Fw.hb.NetOutLen, Fw.bc, 0, ((Pw, Uw, Dw, uw) => {
+          const jw = (0, Fw.le)(Uw);
+          jw === Fw.cc.Frame ? ww((0, Fw.ie)(Uw), Dw) : this.crash(Aw, `net-out record at ${uw} is kind ${jw}, not a frame`)
         }))
       }
-      forEachWorkerOut(II) {
-        this.forEachOut(yI, "worker-out", pI.hb.WorkerOutPtr, pI.hb.WorkerOutLen, pI.Pd, 4, ((JI, iI, rI, mI) => {
-          const EI = 255 & JI,
-            gI = EI === pI.de.Init ? this.initOf(rI, mI) : rI;
-          null !== gI && II(EI, JI >>> 8 & 16777215, gI)
+      forEachWorkerOut(ww) {
+        this.forEachOut(lw, "worker-out", Fw.hb.WorkerOutPtr, Fw.hb.WorkerOutLen, Fw.Ed, 4, ((Pw, Uw, Dw, uw) => {
+          const jw = 255 & Pw,
+            pw = jw === Fw.Sd.Init ? this.initOf(Dw, uw) : Dw;
+          null !== pw && ww(jw, Pw >>> 8 & 16777215, pw)
         }))
       }
-      initOf(II, JI) {
-        const iI = this.memory().buffer;
-        if (II.byteLength !== pI.lb) return this.crash(yI, `worker-out Init record at ${JI} is ${II.byteLength} bytes, not a view`), null;
-        const rI = new DataView(II.buffer, II.byteOffset, pI.lb),
-          mI = rI.getUint32(0, !0),
-          EI = rI.getUint32(4, !0);
-        return mI + EI > iI.byteLength ? (this.crash(yI, `worker-out Init record at ${JI} names ${EI} bytes at ${mI} outside ${iI.byteLength} bytes of memory`), null) : new Uint8Array(iI, mI, EI)
+      initOf(ww, Pw) {
+        const Uw = this.memory().buffer;
+        if (ww.byteLength !== Fw.jb) return this.crash(lw, `worker-out Init record at ${Pw} is ${ww.byteLength} bytes, not a view`), null;
+        const Dw = new DataView(ww.buffer, ww.byteOffset, Fw.jb),
+          uw = Dw.getUint32(0, !0),
+          jw = Dw.getUint32(4, !0);
+        return uw + jw > Uw.byteLength ? (this.crash(lw, `worker-out Init record at ${Pw} names ${jw} bytes at ${uw} outside ${Uw.byteLength} bytes of memory`), null) : new Uint8Array(Uw, uw, jw)
       }
-      forEachOut(II, JI, iI, rI, mI, EI, gI) {
+      forEachOut(ww, Pw, Uw, Dw, uw, jw, pw) {
         if (!this.headerReadable()) return;
-        const wI = this.headerView(),
-          MI = wI[iI],
-          uI = wI[rI];
-        if (0 === uI) return;
-        const xI = this.memory().buffer;
-        if (MI % 4 !== 0 || MI + uI > xI.byteLength) return void this.crash(II, `${JI} of ${uI} bytes at ${MI} outside ${xI.byteLength} bytes of memory`);
-        const kI = new DataView(xI, MI, uI);
-        let eI = 0;
-        for (; eI < uI;) {
-          const iI = eI + mI,
-            rI = iI <= uI ? kI.getUint32(eI + EI, !0) : -1;
-          if (rI < 0 || rI > uI - iI) return void this.crash(II, `${JI} record at ${eI} overruns its ${uI} bytes`);
-          if (gI(kI.getUint32(eI, !0), kI.getUint32(eI + 4, !0), new Uint8Array(xI, MI + iI, rI), eI), this.stopped) return;
-          eI = iI + (0, pI.De)(rI)
+        const ow = this.headerView(),
+          Lw = ow[Uw],
+          Kw = ow[Dw];
+        if (0 === Kw) return;
+        const tw = this.memory().buffer;
+        if (Lw % 4 !== 0 || Lw + Kw > tw.byteLength) return void this.crash(ww, `${Pw} of ${Kw} bytes at ${Lw} outside ${tw.byteLength} bytes of memory`);
+        const ew = new DataView(tw, Lw, Kw);
+        let Qw = 0;
+        for (; Qw < Kw;) {
+          const Uw = Qw + uw,
+            Dw = Uw <= Kw ? ew.getUint32(Qw + jw, !0) : -1;
+          if (Dw < 0 || Dw > Kw - Uw) return void this.crash(ww, `${Pw} record at ${Qw} overruns its ${Kw} bytes`);
+          if (pw(ew.getUint32(Qw, !0), ew.getUint32(Qw + 4, !0), new Uint8Array(tw, Lw + Uw, Dw), Qw), this.stopped) return;
+          Qw = Uw + (0, Fw.we)(Dw)
         }
       }
-      forEachEvent(II) {
+      forEachEvent(ww) {
         if (this.stopped || null === this.lastHeader) return;
-        const JI = this.headerView(),
-          iI = JI[pI.hb.EventsPtr],
-          rI = JI[pI.hb.EventsLen];
-        if (0 === rI) return;
-        const mI = this.memory().buffer;
-        if (iI % 4 !== 0 || iI + rI > mI.byteLength) return void this.crash(SI, `events of ${rI} bytes at ${iI} outside ${mI.byteLength} bytes of memory`);
-        const EI = new DataView(mI, iI, rI);
-        let gI = 0;
-        for (; gI < rI;) {
-          const JI = gI + pI.O,
-            iI = JI <= rI ? EI.getUint32(gI, !0) : -1,
-            mI = iI >>> 16;
-          if (iI < 0 || mI > rI - JI) return void this.crash(SI, `event record at ${gI} overruns its ${rI} bytes`);
-          II(65535 & iI, EI, JI, mI), gI = JI + (0, pI.De)(mI)
+        const Pw = this.headerView(),
+          Uw = Pw[Fw.hb.EventsPtr],
+          Dw = Pw[Fw.hb.EventsLen];
+        if (0 === Dw) return;
+        const uw = this.memory().buffer;
+        if (Uw % 4 !== 0 || Uw + Dw > uw.byteLength) return void this.crash(Cw, `events of ${Dw} bytes at ${Uw} outside ${uw.byteLength} bytes of memory`);
+        const jw = new DataView(uw, Uw, Dw);
+        let pw = 0;
+        for (; pw < Dw;) {
+          const Pw = pw + Fw.T,
+            Uw = Pw <= Dw ? jw.getUint32(pw, !0) : -1,
+            uw = Uw >>> 16;
+          if (Uw < 0 || uw > Dw - Pw) return void this.crash(Cw, `event record at ${pw} overruns its ${Dw} bytes`);
+          ww(65535 & Uw, jw, Pw, uw), pw = Pw + (0, Fw.we)(uw)
         }
       }
-      crashOn(II, JI) {
-        JI instanceof rI.d ? this.crash(SI, JI.message) : this.crash(II, JI)
+      crashOn(ww, Pw) {
+        Pw instanceof Dw.e ? this.crash(Cw, Pw.message) : this.crash(ww, Pw)
       }
       retire() {
         this.stopped = !0
       }
-      crash(II, JI) {
+      crash(ww, Pw) {
         this.stopped || (this.stopped = !0, this.handlers.onCrash({
-          site: II,
-          error: JI,
+          site: ww,
+          error: Pw,
           header: this.lastHeader
         }))
       }
-      headerWord(II) {
-        return this.headerReadable() ? this.headerView()[II] : 0
+      headerWord(ww) {
+        return this.headerReadable() ? this.headerView()[ww] : 0
       }
       headerReadable() {
         return !this.stopped && (null !== this.lastHeader || this.atSendsStop)
       }
-      readLoadCounts(II) {
-        const JI = this.loadCountWords();
-        return null !== JI && (II.chunksReceived = JI[pI.Qb.ChunksReceived], II.chunksCancelled = this.headerView()[pI.hb.ChunksCancelled], II.chunksStored = JI[pI.Qb.ChunksStored], II.jobsSent = JI[pI.Qb.JobsSent], II.jobsDone = JI[pI.Qb.JobsDone], II.jobsInFlight = JI[pI.Qb.JobsInFlight], II.workersLive = JI[pI.Qb.WorkersLive], II.workersRetired = JI[pI.Qb.WorkersRetired], !0)
+      readLoadCounts(ww) {
+        const Pw = this.loadCountWords();
+        return null !== Pw && (ww.chunksReceived = Pw[Fw.Eb.ChunksReceived], ww.chunksCancelled = this.headerView()[Fw.hb.ChunksCancelled], ww.chunksStored = Pw[Fw.Eb.ChunksStored], ww.jobsSent = Pw[Fw.Eb.JobsSent], ww.jobsDone = Pw[Fw.Eb.JobsDone], ww.jobsInFlight = Pw[Fw.Eb.JobsInFlight], ww.workersLive = Pw[Fw.Eb.WorkersLive], ww.workersRetired = Pw[Fw.Eb.WorkersRetired], !0)
       }
       readViewQueuedPrograms() {
-        var II, JI;
-        const iI = null !== (II = null === (JI = this.loadCountWords()) || void 0 === JI ? void 0 : JI[pI.Qb.ViewQueuedPrograms]) && void 0 !== II ? II : 0;
-        return 0 === iI ? null : iI - 1
+        var ww, Pw;
+        const Uw = null !== (ww = null === (Pw = this.loadCountWords()) || void 0 === Pw ? void 0 : Pw[Fw.Eb.ViewQueuedPrograms]) && void 0 !== ww ? ww : 0;
+        return 0 === Uw ? null : Uw - 1
       }
-      readFirstViewWait(II, JI) {
-        const iI = this.loadCountWords();
-        return null === iI ? null : [iI[pI.Qb.FirstViewLinkMs], iI[pI.Qb.FirstViewTerrainMs], iI[pI.Qb.FirstViewHeldMs], iI[pI.Qb.FirstViewOtherMs], iI[pI.Qb.FirstViewGaps], iI[pI.Qb.FirstViewGapMs], II, JI]
+      readFirstViewWait(ww, Pw) {
+        const Uw = this.loadCountWords();
+        return null === Uw ? null : [Uw[Fw.Eb.FirstViewLinkMs], Uw[Fw.Eb.FirstViewTerrainMs], Uw[Fw.Eb.FirstViewHeldMs], Uw[Fw.Eb.FirstViewOtherMs], Uw[Fw.Eb.FirstViewGaps], Uw[Fw.Eb.FirstViewGapMs], ww, Pw]
       }
       loadCountWords() {
         if (this.stopped || null === this.lastHeader) return null;
-        const II = this.core.zk();
-        if (0 === II) return null;
-        const JI = this.memory().buffer;
-        return JI !== this.loadCountsBuffer && (this.loadCountsBuffer = JI, this.loadCounts = new Uint32Array(JI, II, pI.Gb)), this.loadCounts
+        const ww = this.core.Oe();
+        if (0 === ww) return null;
+        const Pw = this.memory().buffer;
+        return Pw !== this.loadCountsBuffer && (this.loadCountsBuffer = Pw, this.loadCounts = new Uint32Array(Pw, ww, Fw.yb)), this.loadCounts
       }
       headerView() {
-        const II = this.memory().buffer;
-        return II !== this.headerBuffer && (this.headerBuffer = II, this.header = new Uint32Array(II, this.core.FD(), pI.db)), this.header
+        const ww = this.memory().buffer;
+        return ww !== this.headerBuffer && (this.headerBuffer = ww, this.header = new Uint32Array(ww, this.core.sE(), Fw.db)), this.header
       }
     }
   },
-  41913: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => EI,
-      f: () => mI
+  41437: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => jw,
+      g: () => uw
     });
-    var pI = iI(7672);
-    let rI = null;
+    var Fw = Uw(7592);
+    let Dw = null;
 
-    function mI(II) {
-      rI = {
+    function uw(ww) {
+      Dw = {
         scanned: !1
       };
       try {
-        return II()
+        return ww()
       } finally {
-        rI = null
+        Dw = null
       }
     }
 
-    function EI() {
-      const II = rI;
-      if (null === II) return (0, pI.c)();
-      const JI = (0, pI.c)(!II.scanned);
-      return II.scanned = !0, JI
+    function jw() {
+      const ww = Dw;
+      if (null === ww) return (0, Fw.c)();
+      const Pw = (0, Fw.c)(!ww.scanned);
+      return ww.scanned = !0, Pw
     }
   },
-  42033: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => pI
+  41570: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => Fw
     });
-    const pI = {
+    const Fw = {
       webgpu: "rust_webgpu",
       webgl: "rust_webgl2",
       webgl1: "rust_webgl1"
     }
   },
-  41977: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => wI,
-      f: () => mI,
-      g: () => EI
+  41510: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => ow,
+      c: () => uw,
+      g: () => jw
     });
-    var pI = iI(5819),
-      rI = iI(5817);
+    var Fw = Uw(5715),
+      Dw = Uw(5708);
 
-    function mI(II, JI) {
-      if (void 0 === II.builtIn) return function(II, JI) {
-        const iI = II.filter((II => (0, pI.s)([II], JI))),
-          rI = II => iI.some((JI => JI[II]));
+    function uw(ww, Pw) {
+      if (void 0 === ww.builtIn) return function(ww, Pw) {
+        const Uw = ww.filter((ww => (0, Fw.q)([ww], Pw))),
+          Dw = ww => Uw.some((Pw => Pw[ww]));
         return {
-          sceneDepth: rI("sceneDepth"),
-          sunShadow: rI("sunShadow"),
-          airShadow: rI("airShadow")
+          sceneDepth: Dw("sceneDepth"),
+          sunShadow: Dw("sunShadow"),
+          airShadow: Dw("airShadow")
         }
-      }(II.variants, JI);
+      }(ww.variants, Pw);
       return {
-        sceneDepth: (0, rI.n)(JI) && rI.e[II.builtIn].sceneDepth,
+        sceneDepth: (0, Dw.o)(Pw) && Dw.e[ww.builtIn].sceneDepth,
         sunShadow: !1,
         airShadow: !1
       }
     }
 
-    function EI(II, JI) {
-      return JI && function(II) {
-        return gI.test(II)
-      }(II) ? `${II}_spot` : II
+    function jw(ww, Pw) {
+      return Pw && function(ww) {
+        return pw.test(ww)
+      }(ww) ? `${ww}_spot` : ww
     }
-    const gI = new RegExp(`^(${["builtin","builtin_plantless"].join("|")})_levers\\d+$`);
+    const pw = new RegExp(`^(${["builtin","builtin_plantless"].join("|")})_levers\\d+$`);
 
-    function wI(II) {
-      if (void 0 === II.builtIn) return "compiled";
-      const JI = II.plantless ? "builtin_plantless" : "builtin",
-        iI = (0, rI.k)(II.builtIn);
-      return 0 === iI ? JI : `${JI}_levers${iI}`
+    function ow(ww) {
+      if (void 0 === ww.builtIn) return "compiled";
+      const Pw = ww.plantless ? "builtin_plantless" : "builtin",
+        Uw = (0, Dw.k)(ww.builtIn);
+      return 0 === Uw ? Pw : `${Pw}_levers${Uw}`
     }
   },
-  41570: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => gI,
-      h: () => mI,
-      j: () => MI
+  41119: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => pw,
+      i: () => uw,
+      j: () => Lw
     });
-    var pI = iI(4);
-    const rI = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
+    var Fw = Uw(3);
+    const Dw = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
 
-    function mI(II) {
-      if (II instanceof WebAssembly.RuntimeError) return !0;
-      const JI = II instanceof Error ? II.stack : void 0;
-      return "string" === typeof JI && rI.test(JI)
+    function uw(ww) {
+      if (ww instanceof WebAssembly.RuntimeError) return !0;
+      const Pw = ww instanceof Error ? ww.stack : void 0;
+      return "string" === typeof Pw && Dw.test(Pw)
     }
-    const EI = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
+    const jw = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
 
-    function gI(II) {
-      var JI;
-      let iI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
-      if (!(II instanceof Error) || !EI.test(II.message)) return {};
-      if (!("detached" in iI)) return {
+    function pw(ww) {
+      var Pw;
+      let Uw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
+      if (!(ww instanceof Error) || !jw.test(ww.message)) return {};
+      if (!("detached" in Uw)) return {
         arrayBufferDetached: "absent"
       };
       return {
-        arrayBufferDetached: (0, pI.X)(null === (JI = (0, pI.P)(iI, "detached")) || void 0 === JI ? void 0 : JI.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
+        arrayBufferDetached: (0, Fw.P)(null === (Pw = (0, Fw.I)(Uw, "detached")) || void 0 === Pw ? void 0 : Pw.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
       }
     }
-    const wI = 500;
+    const ow = 500;
 
-    function MI(II) {
-      let JI = "[object Object]";
+    function Lw(ww) {
+      let Pw = "[object Object]";
       try {
-        JI = String(II)
+        Pw = String(ww)
       } catch {}
-      if ("[object Object]" !== JI) return JI;
+      if ("[object Object]" !== Pw) return Pw;
       try {
-        var iI, pI;
-        return null !== (iI = null === (pI = JSON.stringify(II)) || void 0 === pI ? void 0 : pI.slice(0, wI)) && void 0 !== iI ? iI : JI
+        var Uw, Fw;
+        return null !== (Uw = null === (Fw = JSON.stringify(ww)) || void 0 === Fw ? void 0 : Fw.slice(0, ow)) && void 0 !== Uw ? Uw : Pw
       } catch {
-        return JI
+        return Pw
       }
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

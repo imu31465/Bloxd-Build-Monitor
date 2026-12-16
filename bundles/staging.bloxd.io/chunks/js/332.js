@@ -1,259 +1,259 @@
 export const id = 332;
 export const ids = [332];
 export const modules = {
-  43426: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      default: () => MJ
+  42893: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      default: () => KP
     });
-    iI(9594);
-    var pI = iI(66),
-      rI = iI(43428),
-      mI = iI(43726),
-      EI = iI(43857),
-      gI = iI(43910),
-      wI = iI(43918),
-      MI = iI(44014),
-      uI = iI(44021),
-      xI = iI(43596),
-      kI = iI(43672),
-      eI = iI(44028),
-      PI = iI(44034),
-      DI = iI(44053);
+    Uw(9353);
+    var Fw = Uw(76),
+      Dw = Uw(42901),
+      uw = Uw(43190),
+      jw = Uw(43328),
+      pw = Uw(43383),
+      ow = Uw(43395),
+      Lw = Uw(43503),
+      Kw = Uw(43508),
+      tw = Uw(43082),
+      ew = Uw(43146),
+      Qw = Uw(43517),
+      hw = Uw(43528),
+      Ew = Uw(43547);
 
-    function LI(II) {
-      let JI = [0, 1, 2, 0, 2, 3, 4, 5, 6, 4, 6, 7, 8, 9, 10, 8, 10, 11, 12, 13, 14, 12, 14, 15, 16, 17, 18, 16, 18, 19, 20, 21, 22, 20, 22, 23];
-      const iI = [0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0],
-        pI = [],
-        rI = II.width || II.size || 1,
-        mI = II.height || II.size || 1,
-        EI = II.depth || II.size || 1,
-        gI = II.wrap || !1;
-      let wI = void 0 === II.topBaseAt ? 1 : II.topBaseAt,
-        MI = void 0 === II.bottomBaseAt ? 0 : II.bottomBaseAt;
-      wI = (wI + 4) % 4, MI = (MI + 4) % 4;
-      let uI = [2, 0, 3, 1][wI],
-        eI = [2, 0, 1, 3][MI],
-        LI = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1];
-      if (gI) {
-        JI = [2, 3, 0, 2, 0, 1, 4, 5, 6, 4, 6, 7, 9, 10, 11, 9, 11, 8, 12, 14, 15, 12, 13, 14], LI = [-1, 1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, -1, 1, -1, 1, -1, -1, 1, 1, -1, -1, 1, -1, -1, -1];
-        let II = [
+    function Zw(ww) {
+      let Pw = [0, 1, 2, 0, 2, 3, 4, 5, 6, 4, 6, 7, 8, 9, 10, 8, 10, 11, 12, 13, 14, 12, 14, 15, 16, 17, 18, 16, 18, 19, 20, 21, 22, 20, 22, 23];
+      const Uw = [0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0],
+        Fw = [],
+        Dw = ww.width || ww.size || 1,
+        uw = ww.height || ww.size || 1,
+        jw = ww.depth || ww.size || 1,
+        pw = ww.wrap || !1;
+      let ow = void 0 === ww.topBaseAt ? 1 : ww.topBaseAt,
+        Lw = void 0 === ww.bottomBaseAt ? 0 : ww.bottomBaseAt;
+      ow = (ow + 4) % 4, Lw = (Lw + 4) % 4;
+      let Kw = [2, 0, 3, 1][ow],
+        Qw = [2, 0, 1, 3][Lw],
+        Zw = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1];
+      if (pw) {
+        Pw = [2, 3, 0, 2, 0, 1, 4, 5, 6, 4, 6, 7, 9, 10, 11, 9, 11, 8, 12, 14, 15, 12, 13, 14], Zw = [-1, 1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, -1, 1, -1, 1, -1, -1, 1, 1, -1, -1, 1, -1, -1, -1];
+        let ww = [
             [1, 1, 1],
             [-1, 1, 1],
             [-1, 1, -1],
             [1, 1, -1]
           ],
-          iI = [
+          Uw = [
             [-1, -1, 1],
             [1, -1, 1],
             [1, -1, -1],
             [-1, -1, -1]
           ];
-        const pI = [17, 18, 19, 16],
-          rI = [22, 23, 20, 21];
-        for (; uI > 0;) II.unshift(II.pop()), pI.unshift(pI.pop()), uI--;
-        for (; eI > 0;) iI.unshift(iI.pop()), rI.unshift(rI.pop()), eI--;
-        II = II.flat(), iI = iI.flat(), LI = LI.concat(II).concat(iI), JI.push(pI[0], pI[2], pI[3], pI[0], pI[1], pI[2]), JI.push(rI[0], rI[2], rI[3], rI[0], rI[1], rI[2])
+        const Fw = [17, 18, 19, 16],
+          Dw = [22, 23, 20, 21];
+        for (; Kw > 0;) ww.unshift(ww.pop()), Fw.unshift(Fw.pop()), Kw--;
+        for (; Qw > 0;) Uw.unshift(Uw.pop()), Dw.unshift(Dw.pop()), Qw--;
+        ww = ww.flat(), Uw = Uw.flat(), Zw = Zw.concat(ww).concat(Uw), Pw.push(Fw[0], Fw[2], Fw[3], Fw[0], Fw[1], Fw[2]), Pw.push(Dw[0], Dw[2], Dw[3], Dw[0], Dw[1], Dw[2])
       }
-      const XI = [rI / 2, mI / 2, EI / 2],
-        HI = LI.reduce(((II, JI, iI) => II.concat(JI * XI[iI % 3])), []),
-        qI = 0 === II.sideOrientation ? 0 : II.sideOrientation || PI.d.DEFAULTSIDE,
-        hI = II.faceUV || new Array(6),
-        ZI = II.faceColors,
-        KI = [];
-      for (let PI = 0; PI < 6; PI++) void 0 === hI[PI] && (hI[PI] = new xI.x(0, 0, 1, 1)), ZI && void 0 === ZI[PI] && (ZI[PI] = new kI.e(1, 1, 1, 1));
-      for (let xI = 0; xI < 6; xI++)
-        if (pI.push(hI[xI].z, DI.d ? 1 - hI[xI].w : hI[xI].w), pI.push(hI[xI].x, DI.d ? 1 - hI[xI].w : hI[xI].w), pI.push(hI[xI].x, DI.d ? 1 - hI[xI].y : hI[xI].y), pI.push(hI[xI].z, DI.d ? 1 - hI[xI].y : hI[xI].y), ZI)
-          for (let II = 0; II < 4; II++) KI.push(ZI[xI].r, ZI[xI].g, ZI[xI].b, ZI[xI].a);
-      PI.d._ComputeSides(qI, HI, JI, iI, pI, II.frontUVs, II.backUVs);
-      const yI = new PI.d;
-      if (yI.indices = JI, yI.positions = HI, yI.normals = iI, yI.uvs = pI, ZI) {
-        const II = qI === PI.d.DOUBLESIDE ? KI.concat(KI) : KI;
-        yI.colors = II
+      const gw = [Dw / 2, uw / 2, jw / 2],
+        Ww = Zw.reduce(((ww, Pw, Uw) => ww.concat(Pw * gw[Uw % 3])), []),
+        nw = 0 === ww.sideOrientation ? 0 : ww.sideOrientation || hw.b.DEFAULTSIDE,
+        sw = ww.faceUV || new Array(6),
+        aw = ww.faceColors,
+        Aw = [];
+      for (let hw = 0; hw < 6; hw++) void 0 === sw[hw] && (sw[hw] = new tw.s(0, 0, 1, 1)), aw && void 0 === aw[hw] && (aw[hw] = new ew.h(1, 1, 1, 1));
+      for (let tw = 0; tw < 6; tw++)
+        if (Fw.push(sw[tw].z, Ew.d ? 1 - sw[tw].w : sw[tw].w), Fw.push(sw[tw].x, Ew.d ? 1 - sw[tw].w : sw[tw].w), Fw.push(sw[tw].x, Ew.d ? 1 - sw[tw].y : sw[tw].y), Fw.push(sw[tw].z, Ew.d ? 1 - sw[tw].y : sw[tw].y), aw)
+          for (let ww = 0; ww < 4; ww++) Aw.push(aw[tw].r, aw[tw].g, aw[tw].b, aw[tw].a);
+      hw.b._ComputeSides(nw, Ww, Pw, Uw, Fw, ww.frontUVs, ww.backUVs);
+      const lw = new hw.b;
+      if (lw.indices = Pw, lw.positions = Ww, lw.normals = Uw, lw.uvs = Fw, aw) {
+        const ww = nw === hw.b.DOUBLESIDE ? Aw.concat(Aw) : Aw;
+        lw.colors = ww
       }
-      return yI
+      return lw
     }
 
-    function XI(II) {
-      let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const pI = new eI.b(II, iI);
-      JI.sideOrientation = eI.b._GetDefaultSideOrientation(JI.sideOrientation), pI._originalBuilderSideOrientation = JI.sideOrientation;
-      return LI(JI).applyToMesh(pI, JI.updatable), pI
+    function gw(ww) {
+      let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const Fw = new Qw.c(ww, Uw);
+      Pw.sideOrientation = Qw.c._GetDefaultSideOrientation(Pw.sideOrientation), Fw._originalBuilderSideOrientation = Pw.sideOrientation;
+      return Zw(Pw).applyToMesh(Fw, Pw.updatable), Fw
     }
-    let HI = !1;
-    HI || (HI = !0, PI.d.CreateBox = LI, eI.b.CreateBox = function(II, JI) {
-      return XI(II, {
-        size: JI,
+    let Ww = !1;
+    Ww || (Ww = !0, hw.b.CreateBox = Zw, Qw.c.CreateBox = function(ww, Pw) {
+      return gw(ww, {
+        size: Pw,
         sideOrientation: arguments.length > 4 ? arguments[4] : void 0,
         updatable: arguments.length > 3 ? arguments[3] : void 0
       }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
     });
-    var qI = iI(44070),
-      hI = iI(43780),
-      ZI = iI(43461);
+    var nw = Uw(43568),
+      sw = Uw(43259),
+      aw = Uw(42929);
 
-    function KI(II) {
-      const JI = [],
-        iI = [],
-        pI = II.lines,
-        rI = II.colors,
-        mI = [];
-      let EI = 0;
-      for (let wI = 0; wI < pI.length; wI++) {
-        const II = pI[wI];
-        for (let pI = 0; pI < II.length; pI++) {
+    function Aw(ww) {
+      const Pw = [],
+        Uw = [],
+        Fw = ww.lines,
+        Dw = ww.colors,
+        uw = [];
+      let jw = 0;
+      for (let ow = 0; ow < Fw.length; ow++) {
+        const ww = Fw[ow];
+        for (let Fw = 0; Fw < ww.length; Fw++) {
           const {
-            x: gI,
-            y: MI,
-            z: uI
-          } = II[pI];
-          if (iI.push(gI, MI, uI), rI) {
-            const II = rI[wI],
+            x: pw,
+            y: Lw,
+            z: Kw
+          } = ww[Fw];
+          if (Uw.push(pw, Lw, Kw), Dw) {
+            const ww = Dw[ow],
               {
-                r: JI,
-                g: iI,
-                b: EI,
-                a: gI
-              } = II[pI];
-            mI.push(JI, iI, EI, gI)
+                r: Pw,
+                g: Uw,
+                b: jw,
+                a: pw
+              } = ww[Fw];
+            uw.push(Pw, Uw, jw, pw)
           }
-          pI > 0 && (JI.push(EI - 1), JI.push(EI)), EI++
+          Fw > 0 && (Pw.push(jw - 1), Pw.push(jw)), jw++
         }
       }
-      const gI = new PI.d;
-      return gI.indices = JI, gI.positions = iI, rI && (gI.colors = mI), gI
+      const pw = new hw.b;
+      return pw.indices = Pw, pw.positions = Uw, Dw && (pw.colors = uw), pw
     }
 
-    function yI(II) {
-      const JI = II.dashSize || 3,
-        iI = II.gapSize || 1,
-        pI = II.dashNb || 200,
-        rI = II.points,
-        mI = [],
-        EI = [],
-        gI = xI.v.Zero();
-      let wI, MI, uI, kI = 0,
-        eI = 0;
-      for (uI = 0; uI < rI.length - 1; uI++) rI[uI + 1].subtractToRef(rI[uI], gI), kI += gI.length();
-      const DI = kI / pI,
-        LI = JI * DI / (JI + iI);
-      for (uI = 0; uI < rI.length - 1; uI++) {
-        rI[uI + 1].subtractToRef(rI[uI], gI), wI = Math.floor(gI.length() / DI), gI.normalize();
-        for (let II = 0; II < wI; II++) MI = DI * II, mI.push(rI[uI].x + MI * gI.x, rI[uI].y + MI * gI.y, rI[uI].z + MI * gI.z), mI.push(rI[uI].x + (MI + LI) * gI.x, rI[uI].y + (MI + LI) * gI.y, rI[uI].z + (MI + LI) * gI.z), EI.push(eI, eI + 1), eI += 2
+    function lw(ww) {
+      const Pw = ww.dashSize || 3,
+        Uw = ww.gapSize || 1,
+        Fw = ww.dashNb || 200,
+        Dw = ww.points,
+        uw = [],
+        jw = [],
+        pw = tw.o.Zero();
+      let ow, Lw, Kw, ew = 0,
+        Qw = 0;
+      for (Kw = 0; Kw < Dw.length - 1; Kw++) Dw[Kw + 1].subtractToRef(Dw[Kw], pw), ew += pw.length();
+      const Ew = ew / Fw,
+        Zw = Pw * Ew / (Pw + Uw);
+      for (Kw = 0; Kw < Dw.length - 1; Kw++) {
+        Dw[Kw + 1].subtractToRef(Dw[Kw], pw), ow = Math.floor(pw.length() / Ew), pw.normalize();
+        for (let ww = 0; ww < ow; ww++) Lw = Ew * ww, uw.push(Dw[Kw].x + Lw * pw.x, Dw[Kw].y + Lw * pw.y, Dw[Kw].z + Lw * pw.z), uw.push(Dw[Kw].x + (Lw + Zw) * pw.x, Dw[Kw].y + (Lw + Zw) * pw.y, Dw[Kw].z + (Lw + Zw) * pw.z), jw.push(Qw, Qw + 1), Qw += 2
       }
-      const XI = new PI.d;
-      return XI.positions = mI, XI.indices = EI, XI
+      const gw = new hw.b;
+      return gw.positions = uw, gw.indices = jw, gw
     }
 
-    function cI(II, JI) {
-      let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const pI = JI.instance,
-        rI = JI.lines,
-        mI = JI.colors;
-      if (pI) {
-        const II = pI.getVerticesData(hI.l.PositionKind);
-        let JI, iI;
-        mI && (JI = pI.getVerticesData(hI.l.ColorKind));
-        let EI = 0,
-          gI = 0;
-        for (let pI = 0; pI < rI.length; pI++) {
-          const wI = rI[pI];
-          for (let rI = 0; rI < wI.length; rI++) II[EI] = wI[rI].x, II[EI + 1] = wI[rI].y, II[EI + 2] = wI[rI].z, mI && JI && (iI = mI[pI], JI[gI] = iI[rI].r, JI[gI + 1] = iI[rI].g, JI[gI + 2] = iI[rI].b, JI[gI + 3] = iI[rI].a, gI += 4), EI += 3
+    function dw(ww, Pw) {
+      let Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const Fw = Pw.instance,
+        Dw = Pw.lines,
+        uw = Pw.colors;
+      if (Fw) {
+        const ww = Fw.getVerticesData(sw.l.PositionKind);
+        let Pw, Uw;
+        uw && (Pw = Fw.getVerticesData(sw.l.ColorKind));
+        let jw = 0,
+          pw = 0;
+        for (let Fw = 0; Fw < Dw.length; Fw++) {
+          const ow = Dw[Fw];
+          for (let Dw = 0; Dw < ow.length; Dw++) ww[jw] = ow[Dw].x, ww[jw + 1] = ow[Dw].y, ww[jw + 2] = ow[Dw].z, uw && Pw && (Uw = uw[Fw], Pw[pw] = Uw[Dw].r, Pw[pw + 1] = Uw[Dw].g, Pw[pw + 2] = Uw[Dw].b, Pw[pw + 3] = Uw[Dw].a, pw += 4), jw += 3
         }
-        return pI.updateVerticesData(hI.l.PositionKind, II, !1, !1), mI && JI && pI.updateVerticesData(hI.l.ColorKind, JI, !1, !1), pI.refreshBoundingInfo(), pI
+        return Fw.updateVerticesData(sw.l.PositionKind, ww, !1, !1), uw && Pw && Fw.updateVerticesData(sw.l.ColorKind, Pw, !1, !1), Fw.refreshBoundingInfo(), Fw
       }
-      const EI = !!mI,
-        gI = new qI.d(II, iI, null, void 0, void 0, EI, JI.useVertexAlpha, JI.material);
-      return KI(JI).applyToMesh(gI, JI.updatable), gI
+      const jw = !!uw,
+        pw = new nw.d(ww, Uw, null, void 0, void 0, jw, Pw.useVertexAlpha, Pw.material);
+      return Aw(Pw).applyToMesh(pw, Pw.updatable), pw
     }
 
-    function nI(II, JI) {
-      let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const pI = JI.colors ? [JI.colors] : null;
-      return cI(II, {
-        lines: [JI.points],
-        updatable: JI.updatable,
-        instance: JI.instance,
-        colors: pI,
-        useVertexAlpha: JI.useVertexAlpha,
-        material: JI.material
-      }, iI)
+    function Hw(ww, Pw) {
+      let Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const Fw = Pw.colors ? [Pw.colors] : null;
+      return dw(ww, {
+        lines: [Pw.points],
+        updatable: Pw.updatable,
+        instance: Pw.instance,
+        colors: Fw,
+        useVertexAlpha: Pw.useVertexAlpha,
+        material: Pw.material
+      }, Uw)
     }
 
-    function CI(II, JI) {
-      let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const pI = JI.points,
-        rI = JI.instance,
-        mI = JI.gapSize || 1,
-        EI = JI.dashSize || 3;
-      if (rI) {
-        const II = II => {
-          const JI = xI.v.Zero(),
-            iI = II.length / 6;
-          let mI, EI, gI, wI, MI = 0,
-            uI = 0;
-          for (gI = 0; gI < pI.length - 1; gI++) pI[gI + 1].subtractToRef(pI[gI], JI), MI += JI.length();
-          const kI = MI / iI,
-            eI = rI._creationDataStorage.dashSize,
-            PI = eI * kI / (eI + rI._creationDataStorage.gapSize);
-          for (gI = 0; gI < pI.length - 1; gI++)
-            for (pI[gI + 1].subtractToRef(pI[gI], JI), mI = Math.floor(JI.length() / kI), JI.normalize(), wI = 0; wI < mI && uI < II.length;) EI = kI * wI, II[uI] = pI[gI].x + EI * JI.x, II[uI + 1] = pI[gI].y + EI * JI.y, II[uI + 2] = pI[gI].z + EI * JI.z, II[uI + 3] = pI[gI].x + (EI + PI) * JI.x, II[uI + 4] = pI[gI].y + (EI + PI) * JI.y, II[uI + 5] = pI[gI].z + (EI + PI) * JI.z, uI += 6, wI++;
-          for (; uI < II.length;) II[uI] = pI[gI].x, II[uI + 1] = pI[gI].y, II[uI + 2] = pI[gI].z, uI += 3
+    function qw(ww, Pw) {
+      let Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const Fw = Pw.points,
+        Dw = Pw.instance,
+        uw = Pw.gapSize || 1,
+        jw = Pw.dashSize || 3;
+      if (Dw) {
+        const ww = ww => {
+          const Pw = tw.o.Zero(),
+            Uw = ww.length / 6;
+          let uw, jw, pw, ow, Lw = 0,
+            Kw = 0;
+          for (pw = 0; pw < Fw.length - 1; pw++) Fw[pw + 1].subtractToRef(Fw[pw], Pw), Lw += Pw.length();
+          const ew = Lw / Uw,
+            Qw = Dw._creationDataStorage.dashSize,
+            hw = Qw * ew / (Qw + Dw._creationDataStorage.gapSize);
+          for (pw = 0; pw < Fw.length - 1; pw++)
+            for (Fw[pw + 1].subtractToRef(Fw[pw], Pw), uw = Math.floor(Pw.length() / ew), Pw.normalize(), ow = 0; ow < uw && Kw < ww.length;) jw = ew * ow, ww[Kw] = Fw[pw].x + jw * Pw.x, ww[Kw + 1] = Fw[pw].y + jw * Pw.y, ww[Kw + 2] = Fw[pw].z + jw * Pw.z, ww[Kw + 3] = Fw[pw].x + (jw + hw) * Pw.x, ww[Kw + 4] = Fw[pw].y + (jw + hw) * Pw.y, ww[Kw + 5] = Fw[pw].z + (jw + hw) * Pw.z, Kw += 6, ow++;
+          for (; Kw < ww.length;) ww[Kw] = Fw[pw].x, ww[Kw + 1] = Fw[pw].y, ww[Kw + 2] = Fw[pw].z, Kw += 3
         };
-        return (JI.dashNb || JI.dashSize || JI.gapSize || JI.useVertexAlpha || JI.material) && ZI.e.Warn("You have used an option other than points with the instance option. Please be aware that these other options will be ignored."), rI.updateMeshPositions(II, !1), rI
+        return (Pw.dashNb || Pw.dashSize || Pw.gapSize || Pw.useVertexAlpha || Pw.material) && aw.b.Warn("You have used an option other than points with the instance option. Please be aware that these other options will be ignored."), Dw.updateMeshPositions(ww, !1), Dw
       }
-      const gI = new qI.d(II, iI, null, void 0, void 0, void 0, JI.useVertexAlpha, JI.material);
-      return yI(JI).applyToMesh(gI, JI.updatable), gI._creationDataStorage = new eI.d, gI._creationDataStorage.dashSize = EI, gI._creationDataStorage.gapSize = mI, gI
+      const pw = new nw.d(ww, Uw, null, void 0, void 0, void 0, Pw.useVertexAlpha, Pw.material);
+      return lw(Pw).applyToMesh(pw, Pw.updatable), pw._creationDataStorage = new Qw.f, pw._creationDataStorage.dashSize = jw, pw._creationDataStorage.gapSize = uw, pw
     }
-    let FI = !1;
-    FI || (FI = !0, PI.d.CreateLineSystem = KI, PI.d.CreateDashedLines = yI, eI.b.CreateLines = function(II, JI) {
-      return nI(II, {
-        points: JI,
+    let Mw = !1;
+    Mw || (Mw = !0, hw.b.CreateLineSystem = Aw, hw.b.CreateDashedLines = lw, Qw.c.CreateLines = function(ww, Pw) {
+      return Hw(ww, {
+        points: Pw,
         updatable: arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
         instance: arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null
       }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
-    }, eI.b.CreateDashedLines = function(II, JI, iI, pI, rI) {
-      return CI(II, {
-        points: JI,
-        dashSize: iI,
-        gapSize: pI,
-        dashNb: rI,
+    }, Qw.c.CreateDashedLines = function(ww, Pw, Uw, Fw, Dw) {
+      return qw(ww, {
+        points: Pw,
+        dashSize: Uw,
+        gapSize: Fw,
+        dashNb: Dw,
         updatable: arguments.length > 6 ? arguments[6] : void 0,
         instance: arguments.length > 7 ? arguments[7] : void 0
       }, arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null)
     });
-    iI(44086);
-    var NI = iI(441),
-      AI = iI(955),
-      VI = iI(1566),
-      bI = iI(12),
-      WI = iI(5779),
-      GI = iI(2008),
-      jI = iI(1908),
-      oI = iI(9586),
-      fI = iI(9599),
-      sI = iI(44094),
-      tI = iI(42509),
-      SI = iI(1453);
-    const TI = 1.2,
-      dI = .2,
-      aI = new Set(["Escape", "KeyG"]),
-      OI = {
+    Uw(43580);
+    var mw = Uw(448),
+      fw = Uw(958),
+      Bw = Uw(1527),
+      zw = Uw(18),
+      Yw = Uw(5645),
+      Sw = Uw(1943),
+      iw = Uw(1853),
+      kw = Uw(9351),
+      xw = Uw(9360),
+      Gw = Uw(43583),
+      vw = Uw(42044),
+      Cw = Uw(1428);
+    const yw = 1.2,
+      Rw = .2,
+      Ow = new Set(["Escape", "KeyG"]),
+      Tw = {
         ArrowLeft: -1,
         ArrowRight: 1
       },
-      YI = "ArrowUp",
-      RI = new Set([...Object.keys(OI), YI, "ArrowDown"]),
-      QI = 32,
-      UI = 1,
-      lI = 10,
-      vI = "F4",
-      zI = "Period",
-      BI = Math.PI / 2 - .001,
-      IJ = Math.PI / 6,
-      JJ = Math.PI / 6,
-      iJ = 1.08,
-      pJ = [{
+      Jw = "ArrowUp",
+      Vw = new Set([...Object.keys(Tw), Jw, "ArrowDown"]),
+      rw = 32,
+      Iw = 1,
+      Xw = 10,
+      Nw = "F4",
+      bw = "Period",
+      wP = Math.PI / 2 - .001,
+      PP = Math.PI / 6,
+      UP = Math.PI / 6,
+      FP = 1.08,
+      DP = [{
         name: "X",
         direction: [1, 0, 0],
         colour: "#e5534b"
@@ -266,387 +266,387 @@ export const modules = {
         direction: [0, 0, 1],
         colour: "#539bf5"
       }],
-      rJ = 24,
-      mJ = 7,
-      EJ = 4,
-      gJ = .01,
-      wJ = 4;
+      uP = 24,
+      jP = 7,
+      pP = 4,
+      oP = .01,
+      LP = 4;
 
-    function MJ(II) {
+    function KP(ww) {
       let {
-        heatmap: JI,
-        scale: iI,
-        fullyOpaqueFrom: xI,
-        bounds: kI,
-        fitBounds: eI,
-        schematic: PI,
-        controls: DI,
-        onStepTime: LI,
-        onShowAllTime: HI,
-        onTogglePlaying: qI,
-        getReadout: hI = null
-      } = II;
+        heatmap: Pw,
+        scale: Uw,
+        fullyOpaqueFrom: tw,
+        bounds: ew,
+        fitBounds: Qw,
+        schematic: hw,
+        controls: Ew,
+        onStepTime: Zw,
+        onShowAllTime: Ww,
+        onTogglePlaying: nw,
+        getReadout: sw = null
+      } = ww;
       const {
-        t: ZI
-      } = (0, VI.D)(), {
-        clientEscMenuOptions: KI
-      } = (0, bI.o)(["clientEscMenuOptions"]), yI = (0, pI.useRef)(null), nI = (0, pI.useRef)(null), CI = (0, pI.useRef)(null), FI = (0, WI.c)(yI), [UI, IJ] = (0, pI.useState)(!1), [JJ, iJ] = (0, pI.useState)(!1), [pJ, rJ] = (0, pI.useState)(!0), mJ = (0, pI.useRef)(!1), [EJ, wJ] = (0, pI.useState)(!1), MJ = JJ || !pJ && EJ, [hJ, yJ] = (0, pI.useState)(!1), [cJ, nJ] = (0, pI.useState)(!0), [CJ, FJ] = (0, pI.useState)(null), NJ = kI.min, [AJ, VJ] = (0, pI.useState)(NJ);
-      AJ[0] === NJ[0] && AJ[1] === NJ[1] && AJ[2] === NJ[2] || (VJ(NJ), null !== CJ && FJ({
-        ...CJ,
-        position: ZJ(CJ.position, ZJ(AJ, KJ(NJ, -1)))
+        t: aw
+      } = (0, Bw.F)(), {
+        clientEscMenuOptions: Aw
+      } = (0, zw.p)(["clientEscMenuOptions"]), lw = (0, Fw.useRef)(null), Hw = (0, Fw.useRef)(null), qw = (0, Fw.useRef)(null), Mw = (0, Yw.b)(lw), [Iw, PP] = (0, Fw.useState)(!1), [UP, FP] = (0, Fw.useState)(!1), [DP, uP] = (0, Fw.useState)(!0), jP = (0, Fw.useRef)(!1), [pP, LP] = (0, Fw.useState)(!1), KP = UP || !DP && pP, [aP, dP] = (0, Fw.useState)(!1), [HP, qP] = (0, Fw.useState)(!0), [MP, mP] = (0, Fw.useState)(null), fP = ew.min, [BP, zP] = (0, Fw.useState)(fP);
+      BP[0] === fP[0] && BP[1] === fP[1] && BP[2] === fP[2] || (zP(fP), null !== MP && mP({
+        ...MP,
+        position: AP(MP.position, AP(BP, lP(fP, -1)))
       }));
-      const bJ = (0, pI.useMemo)((() => function(II) {
-          return [II.max[0] - II.min[0] + 1, II.max[1] - II.min[1] + 1, II.max[2] - II.min[2] + 1]
-        }(kI)), [kI]),
-        WJ = (0, pI.useMemo)((() => function(II, JI) {
-          const iI = [],
-            pI = [];
-          for (const [rI, mI] of Object.entries(II.frequencies)) {
-            const II = Number(rI);
-            for (const [rI, EI] of Object.entries(mI)) {
-              const mI = Number(rI);
-              for (const [rI, gI] of Object.entries(EI)) gI <= 0 || (iI.push(II - JI[0], mI - JI[1], Number(rI) - JI[2]), pI.push(gI))
+      const YP = (0, Fw.useMemo)((() => function(ww) {
+          return [ww.max[0] - ww.min[0] + 1, ww.max[1] - ww.min[1] + 1, ww.max[2] - ww.min[2] + 1]
+        }(ew)), [ew]),
+        SP = (0, Fw.useMemo)((() => function(ww, Pw) {
+          const Uw = [],
+            Fw = [];
+          for (const [Dw, uw] of Object.entries(ww.frequencies)) {
+            const ww = Number(Dw);
+            for (const [Dw, jw] of Object.entries(uw)) {
+              const uw = Number(Dw);
+              for (const [Dw, pw] of Object.entries(jw)) pw <= 0 || (Uw.push(ww - Pw[0], uw - Pw[1], Number(Dw) - Pw[2]), Fw.push(pw))
             }
           }
           return {
-            positions: Int32Array.from(iI),
-            values: Float64Array.from(pI),
-            count: pI.length
+            positions: Int32Array.from(Uw),
+            values: Float64Array.from(Fw),
+            count: Fw.length
           }
-        }(JI, NJ)), [JI, NJ]),
-        GJ = TI * KI.cameraFOV / 100,
-        jJ = FI.height > 0 ? FI.width / FI.height : 1,
-        oJ = (0, pI.useMemo)((() => function(II, JI) {
+        }(Pw, fP)), [Pw, fP]),
+        iP = yw * Aw.cameraFOV / 100,
+        kP = Mw.height > 0 ? Mw.width / Mw.height : 1,
+        xP = (0, Fw.useMemo)((() => function(ww, Pw) {
           return {
-            min: [II.min[0] - JI[0], II.min[1] - JI[1], II.min[2] - JI[2]],
-            max: [II.max[0] - JI[0] + 1, II.max[1] - JI[1] + 1, II.max[2] - JI[2] + 1]
+            min: [ww.min[0] - Pw[0], ww.min[1] - Pw[1], ww.min[2] - Pw[2]],
+            max: [ww.max[0] - Pw[0] + 1, ww.max[1] - Pw[1] + 1, ww.max[2] - Pw[2] + 1]
           }
-        }(eI, NJ)), [eI, NJ]),
-        fJ = XJ(oJ, jJ, GJ),
-        sJ = null !== CJ && void 0 !== CJ ? CJ : fJ,
-        tJ = (0, pI.useRef)({
-          fittedView: fJ,
-          fieldOfView: GJ,
-          mouseSensitivity: KI.mouseSensitivity,
-          canLock: pJ
+        }(Qw, fP)), [Qw, fP]),
+        GP = WP(xP, kP, iP),
+        vP = null !== MP && void 0 !== MP ? MP : GP,
+        CP = (0, Fw.useRef)({
+          fittedView: GP,
+          fieldOfView: iP,
+          mouseSensitivity: Aw.mouseSensitivity,
+          canLock: DP
         });
-      tJ.current = {
-        fittedView: fJ,
-        fieldOfView: GJ,
-        mouseSensitivity: KI.mouseSensitivity,
-        canLock: pJ
+      CP.current = {
+        fittedView: GP,
+        fieldOfView: iP,
+        mouseSensitivity: Aw.mouseSensitivity,
+        canLock: DP
       };
-      const SJ = (0, pI.useMemo)((() => {
-          if (!MJ) return null;
-          const II = (II, iI, pI) => {
-              var rI, mI, EI;
-              return null !== (rI = null === (mI = JI.frequencies[II + NJ[0]]) || void 0 === mI || null === (EI = mI[iI + NJ[1]]) || void 0 === EI ? void 0 : EI[pI + NJ[2]]) && void 0 !== rI ? rI : 0
+      const yP = (0, Fw.useMemo)((() => {
+          if (!KP) return null;
+          const ww = (ww, Uw, Fw) => {
+              var Dw, uw, jw;
+              return null !== (Dw = null === (uw = Pw.frequencies[ww + fP[0]]) || void 0 === uw || null === (jw = uw[Uw + fP[1]]) || void 0 === jw ? void 0 : jw[Fw + fP[2]]) && void 0 !== Dw ? Dw : 0
             },
-            pI = function(II, JI, iI, pI) {
-              let rI = 0,
-                mI = 1 / 0;
-              for (const xI of [0, 1, 2]) {
-                if (0 === JI[xI]) {
-                  if (II[xI] < 0 || II[xI] > iI[xI]) return null;
+            Fw = function(ww, Pw, Uw, Fw) {
+              let Dw = 0,
+                uw = 1 / 0;
+              for (const tw of [0, 1, 2]) {
+                if (0 === Pw[tw]) {
+                  if (ww[tw] < 0 || ww[tw] > Uw[tw]) return null;
                   continue
                 }
-                const pI = (0 - II[xI]) / JI[xI],
-                  EI = (iI[xI] - II[xI]) / JI[xI];
-                rI = Math.max(rI, Math.min(pI, EI)), mI = Math.min(mI, Math.max(pI, EI))
+                const Fw = (0 - ww[tw]) / Pw[tw],
+                  jw = (Uw[tw] - ww[tw]) / Pw[tw];
+                Dw = Math.max(Dw, Math.min(Fw, jw)), uw = Math.min(uw, Math.max(Fw, jw))
               }
-              if (rI > mI) return null;
-              const EI = [0, 1, 2].map((pI => Math.min(iI[pI] - 1, Math.max(0, Math.floor(II[pI] + JI[pI] * rI))))),
-                gI = [0, 1, 2].map((II => Math.sign(JI[II]))),
-                wI = [0, 1, 2].map((iI => {
-                  if (0 === gI[iI]) return 1 / 0;
-                  return ((gI[iI] > 0 ? EI[iI] + 1 : EI[iI]) - II[iI]) / JI[iI]
+              if (Dw > uw) return null;
+              const jw = [0, 1, 2].map((Fw => Math.min(Uw[Fw] - 1, Math.max(0, Math.floor(ww[Fw] + Pw[Fw] * Dw))))),
+                pw = [0, 1, 2].map((ww => Math.sign(Pw[ww]))),
+                ow = [0, 1, 2].map((Uw => {
+                  if (0 === pw[Uw]) return 1 / 0;
+                  return ((pw[Uw] > 0 ? jw[Uw] + 1 : jw[Uw]) - ww[Uw]) / Pw[Uw]
                 })),
-                MI = [0, 1, 2].map((II => 0 === gI[II] ? 1 / 0 : Math.abs(1 / JI[II])));
-              let uI = null;
+                Lw = [0, 1, 2].map((ww => 0 === pw[ww] ? 1 / 0 : Math.abs(1 / Pw[ww])));
+              let Kw = null;
               for (;;) {
-                const II = pI(EI[0], EI[1], EI[2]);
-                if (II >= 1) return EI;
-                II > 0 && (uI = [EI[0], EI[1], EI[2]]);
-                const JI = wI[0] < wI[1] ? wI[0] < wI[2] ? 0 : 2 : wI[1] < wI[2] ? 1 : 2;
-                if (wI[JI] > mI) return uI;
-                if (EI[JI] += gI[JI], wI[JI] += MI[JI], EI[JI] < 0 || EI[JI] >= iI[JI]) return uI
+                const ww = Fw(jw[0], jw[1], jw[2]);
+                if (ww >= 1) return jw;
+                ww > 0 && (Kw = [jw[0], jw[1], jw[2]]);
+                const Pw = ow[0] < ow[1] ? ow[0] < ow[2] ? 0 : 2 : ow[1] < ow[2] ? 1 : 2;
+                if (ow[Pw] > uw) return Kw;
+                if (jw[Pw] += pw[Pw], ow[Pw] += Lw[Pw], jw[Pw] < 0 || jw[Pw] >= Uw[Pw]) return Kw
               }
-            }(sJ.position, DJ(sJ), bJ, ((JI, pI, rI) => (0, oI.t)(II(JI, pI, rI), iI, xI)));
-          return null === pI ? null : {
-            x: pI[0] + NJ[0],
-            y: pI[1] + NJ[1],
-            z: pI[2] + NJ[2],
-            value: II(pI[0], pI[1], pI[2])
+            }(vP.position, ZP(vP), YP, ((Pw, Fw, Dw) => (0, kw.w)(ww(Pw, Fw, Dw), Uw, tw)));
+          return null === Fw ? null : {
+            x: Fw[0] + fP[0],
+            y: Fw[1] + fP[1],
+            z: Fw[2] + fP[2],
+            value: ww(Fw[0], Fw[1], Fw[2])
           }
-        }), [MJ, JI, NJ, sJ, bJ, iI, xI]),
+        }), [KP, Pw, fP, vP, YP, Uw, tw]),
         {
-          keyHandlers: TJ
-        } = (0, fI.i)({
-          isEnabled: MJ,
-          claimedKeyCodes: RI,
-          WP: II => {
-            FJ((JI => function(II, JI) {
-              const iI = [Math.sin(II.heading), 0, Math.cos(II.heading)],
-                pI = ZJ(ZJ(KJ(iI, JI.forward), KJ(LJ(II.heading), JI.right)), [0, JI.up, 0]);
+          keyHandlers: RP
+        } = (0, xw.f)({
+          isEnabled: KP,
+          claimedKeyCodes: Vw,
+          Hh: ww => {
+            mP((Pw => function(ww, Pw) {
+              const Uw = [Math.sin(ww.heading), 0, Math.cos(ww.heading)],
+                Fw = AP(AP(lP(Uw, Pw.forward), lP(gP(ww.heading), Pw.right)), [0, Pw.up, 0]);
               return {
-                ...II,
-                position: ZJ(II.position, pI)
+                ...ww,
+                position: AP(ww.position, Fw)
               }
-            }(null !== JI && void 0 !== JI ? JI : tJ.current.fittedView, II)))
+            }(null !== Pw && void 0 !== Pw ? Pw : CP.current.fittedView, ww)))
           },
-          onZoomChange: yJ
+          onZoomChange: dP
         });
-      (0, pI.useEffect)((() => {
-        const II = nI.current;
-        if (!II) return;
-        let JI;
+      (0, Fw.useEffect)((() => {
+        const ww = Hw.current;
+        if (!ww) return;
+        let Pw;
         try {
-          JI = function(II, JI) {
-            const iI = new rI.e(II, !0, {
+          Pw = function(ww, Pw) {
+            const Uw = new Dw.d(ww, !0, {
                 stencil: !1
               }, !0),
-              pI = new mI.e(iI),
-              [xI, kI, eI] = oI.M;
-            pI.clearColor = new MI.e(xI / 255, kI / 255, eI / 255, 1);
-            const PI = new EI.c("Heatmap3DCamera", uI.j.Zero(), pI);
-            PI.fov = JI, PI.minZ = .05;
-            const DI = new gI.e("Heatmap3DLight", new uI.j(.4, 1, -.6), pI);
-            DI.diffuse = MI.c.White(), DI.groundColor = MI.c.Black(), DI.specular = MI.c.Black();
-            const LI = new wI.d("Heatmap3DCellMaterial", pI);
-            LI.diffuseColor = new MI.c(.4, .4, .4), LI.emissiveColor = new MI.c(.62, .62, .62), LI.specularColor = MI.c.Black();
-            const HI = XI("Heatmap3DCells", {
+              Fw = new uw.c(Uw),
+              [tw, ew, Qw] = kw.N;
+            Fw.clearColor = new Lw.i(tw / 255, ew / 255, Qw / 255, 1);
+            const hw = new jw.c("Heatmap3DCamera", Kw.m.Zero(), Fw);
+            hw.fov = Pw, hw.minZ = .05;
+            const Ew = new pw.c("Heatmap3DLight", new Kw.m(.4, 1, -.6), Fw);
+            Ew.diffuse = Lw.e.White(), Ew.groundColor = Lw.e.Black(), Ew.specular = Lw.e.Black();
+            const Zw = new ow.c("Heatmap3DCellMaterial", Fw);
+            Zw.diffuseColor = new Lw.e(.4, .4, .4), Zw.emissiveColor = new Lw.e(.62, .62, .62), Zw.specularColor = Lw.e.Black();
+            const Ww = gw("Heatmap3DCells", {
               size: 1
-            }, pI);
-            HI.material = LI, HI.QG = !1, HI.lG = !0, HI.isVisible = !1;
-            const qI = XI("Heatmap3DTranslucentCells", {
+            }, Fw);
+            Ww.material = Zw, Ww.Sy = !1, Ww.Gy = !0, Ww.isVisible = !1;
+            const nw = gw("Heatmap3DTranslucentCells", {
               size: 1
-            }, pI);
-            qI.material = LI, qI.hasVertexAlpha = !0, qI.QG = !1, qI.lG = !0, qI.isVisible = !1;
-            const hI = new wI.d("Heatmap3DSchematicMaterial", pI);
-            hI.diffuseColor = new MI.c(.6, .6, .6), hI.emissiveColor = new MI.c(.4, .4, .4), hI.specularColor = MI.c.Black();
-            const ZI = XI("Heatmap3DSchematicBlocks", {
+            }, Fw);
+            nw.material = Zw, nw.hasVertexAlpha = !0, nw.Sy = !1, nw.Gy = !0, nw.isVisible = !1;
+            const sw = new ow.c("Heatmap3DSchematicMaterial", Fw);
+            sw.diffuseColor = new Lw.e(.6, .6, .6), sw.emissiveColor = new Lw.e(.4, .4, .4), sw.specularColor = Lw.e.Black();
+            const aw = gw("Heatmap3DSchematicBlocks", {
               size: 1
-            }, pI);
-            ZI.material = hI, ZI.QG = !1, ZI.lG = !0, ZI.isVisible = !1;
-            const KI = cI("Heatmap3DTarget", {
-              lines: PJ([-.52, -.52, -.52], [.52, .52, .52])
-            }, pI);
-            return KI.color = new MI.c(.06, .14, .23), KI.renderingGroupId = 1, KI.QG = !1, KI.isVisible = !1, {
-              engine: iI,
-              ip: pI,
-              camera: PI,
-              cells: HI,
-              translucentCells: qI,
+            }, Fw);
+            aw.material = sw, aw.Sy = !1, aw.Gy = !0, aw.isVisible = !1;
+            const Aw = dw("Heatmap3DTarget", {
+              lines: EP([-.52, -.52, -.52], [.52, .52, .52])
+            }, Fw);
+            return Aw.color = new Lw.e(.06, .14, .23), Aw.renderingGroupId = 1, Aw.Sy = !1, Aw.isVisible = !1, {
+              engine: Uw,
+              OF: Fw,
+              camera: hw,
+              cells: Ww,
+              translucentCells: nw,
               translucent: {
-                ne: new Float32Array(0),
+                nQ: new Float32Array(0),
                 colours: new Float32Array(0),
                 count: 0
               },
               translucentSortedFrom: null,
-              schematicBlocks: ZI,
-              targetOutline: KI,
+              schematicBlocks: aw,
+              targetOutline: Aw,
               chunkGrid: null,
               chunkGridCentre: null,
               chunkGridOrigin: null,
-              targetFieldOfView: JI,
+              targetFieldOfView: Pw,
               needsRender: !0
             }
-          }(II, tJ.current.fieldOfView)
-        } catch (iI) {
-          return console.error("Failed to start the 3D heatmap", iI), void IJ(!0)
+          }(ww, CP.current.fieldOfView)
+        } catch (Uw) {
+          return console.error("Failed to start the 3D heatmap", Uw), void PP(!0)
         }
-        return CI.current = JI, JI.engine.runRenderLoop((() => {
-          const II = JI.camera;
-          II.fov !== JI.targetFieldOfView && (II.fov += (JI.targetFieldOfView - II.fov) * (II.fov > JI.targetFieldOfView ? .3 : .2), Math.abs(JI.targetFieldOfView - II.fov) < 5e-4 && (II.fov = JI.targetFieldOfView), JI.needsRender = !0), JI.needsRender && (JI.ip.render(), JI.needsRender = !JI.ip.isReady() || !JI.engine.areAllEffectsReady())
+        return qw.current = Pw, Pw.engine.runRenderLoop((() => {
+          const ww = Pw.camera;
+          ww.fov !== Pw.targetFieldOfView && (ww.fov += (Pw.targetFieldOfView - ww.fov) * (ww.fov > Pw.targetFieldOfView ? .3 : .2), Math.abs(Pw.targetFieldOfView - ww.fov) < 5e-4 && (ww.fov = Pw.targetFieldOfView), Pw.needsRender = !0), Pw.needsRender && (Pw.OF.render(), Pw.needsRender = !Pw.OF.isReady() || !Pw.engine.areAllEffectsReady())
         })), () => {
-          CI.current = null, JI.engine.dispose()
+          qw.current = null, Pw.engine.dispose()
         }
-      }), []), (0, pI.useEffect)((() => {
-        const II = nI.current;
-        if (!II) return;
-        const JI = () => {
-            mJ.current = !1, iJ(document.pointerLockElement === II)
+      }), []), (0, Fw.useEffect)((() => {
+        const ww = Hw.current;
+        if (!ww) return;
+        const Pw = () => {
+            jP.current = !1, FP(document.pointerLockElement === ww)
           },
-          iI = () => {
-            mJ.current && (mJ.current = !1, rJ(!1))
+          Uw = () => {
+            jP.current && (jP.current = !1, uP(!1))
           },
-          pI = JI => {
-            const iI = !tJ.current.canLock && document.activeElement === II && 0 !== (1 & JI.buttons);
-            if (document.pointerLockElement !== II && !iI) return;
-            const pI = tJ.current.mouseSensitivity * tI.d;
-            FJ((II => function(II, JI, iI) {
-              const pI = 2 * Math.PI;
+          Fw = Pw => {
+            const Uw = !CP.current.canLock && document.activeElement === ww && 0 !== (1 & Pw.buttons);
+            if (document.pointerLockElement !== ww && !Uw) return;
+            const Fw = CP.current.mouseSensitivity * vw.f;
+            mP((ww => function(ww, Pw, Uw) {
+              const Fw = 2 * Math.PI;
               return {
-                ...II,
-                heading: ((II.heading + JI) % pI + pI) % pI,
-                pitch: Math.max(-BI, Math.min(BI, II.pitch + iI))
+                ...ww,
+                heading: ((ww.heading + Pw) % Fw + Fw) % Fw,
+                pitch: Math.max(-wP, Math.min(wP, ww.pitch + Uw))
               }
-            }(null !== II && void 0 !== II ? II : tJ.current.fittedView, JI.movementX * pI, JI.movementY * pI)))
+            }(null !== ww && void 0 !== ww ? ww : CP.current.fittedView, Pw.movementX * Fw, Pw.movementY * Fw)))
           };
-        return document.addEventListener("pointerlockchange", JI), document.addEventListener("pointerlockerror", iI), document.addEventListener("pointermove", pI), () => {
-          document.removeEventListener("pointerlockchange", JI), document.removeEventListener("pointerlockerror", iI), document.removeEventListener("pointermove", pI), document.pointerLockElement === II && (0, sI.c)()
+        return document.addEventListener("pointerlockchange", Pw), document.addEventListener("pointerlockerror", Uw), document.addEventListener("pointermove", Fw), () => {
+          document.removeEventListener("pointerlockchange", Pw), document.removeEventListener("pointerlockerror", Uw), document.removeEventListener("pointermove", Fw), document.pointerLockElement === ww && (0, Gw.e)()
         }
-      }), []), (0, pI.useEffect)((() => {
-        const II = CI.current;
-        null !== II && 0 !== FI.width && 0 !== FI.height && (II.engine.resize(), II.needsRender = !0)
-      }), [FI.width, FI.height]), (0, pI.useEffect)((() => {
-        const II = CI.current;
-        null !== II && (II.targetFieldOfView = GJ * (hJ ? dI : 1))
-      }), [GJ, hJ]), (0, pI.useEffect)((() => {
-        const II = CI.current;
-        null !== II && function(II, JI, iI, pI) {
-          const rI = [],
-            mI = [],
-            EI = [],
-            gI = [];
-          for (let wI = 0; wI < JI.count; wI++) {
-            const II = JI.values[wI],
-              MI = (0, oI.t)(II, iI, pI);
-            if (MI <= 0) continue;
-            const [uI, xI, kI] = (0, oI.l)((0, oI.G)(II, iI)), eI = MI >= 1;
-            (eI ? rI : EI).push(JI.positions[3 * wI] + .5, JI.positions[3 * wI + 1] + .5, JI.positions[3 * wI + 2] + .5), (eI ? mI : gI).push(uI / 255, xI / 255, kI / 255, MI)
+      }), []), (0, Fw.useEffect)((() => {
+        const ww = qw.current;
+        null !== ww && 0 !== Mw.width && 0 !== Mw.height && (ww.engine.resize(), ww.needsRender = !0)
+      }), [Mw.width, Mw.height]), (0, Fw.useEffect)((() => {
+        const ww = qw.current;
+        null !== ww && (ww.targetFieldOfView = iP * (aP ? Rw : 1))
+      }), [iP, aP]), (0, Fw.useEffect)((() => {
+        const ww = qw.current;
+        null !== ww && function(ww, Pw, Uw, Fw) {
+          const Dw = [],
+            uw = [],
+            jw = [],
+            pw = [];
+          for (let ow = 0; ow < Pw.count; ow++) {
+            const ww = Pw.values[ow],
+              Lw = (0, kw.w)(ww, Uw, Fw);
+            if (Lw <= 0) continue;
+            const [Kw, tw, ew] = (0, kw.q)((0, kw.G)(ww, Uw)), Qw = Lw >= 1;
+            (Qw ? Dw : jw).push(Pw.positions[3 * ow] + .5, Pw.positions[3 * ow + 1] + .5, Pw.positions[3 * ow + 2] + .5), (Qw ? uw : pw).push(Kw / 255, tw / 255, ew / 255, Lw)
           }
-          kJ(II.cells, Float32Array.from(rI), Float32Array.from(mI), mI.length / 4), II.translucent = {
-            ne: Float32Array.from(EI),
-            colours: Float32Array.from(gI),
-            count: gI.length / 4
-          }, II.translucentSortedFrom = null, eJ(II), II.needsRender = !0
-        }(II, WJ, iI, xI)
-      }), [WJ, iI, xI]), (0, pI.useEffect)((() => {
-        const II = CI.current;
-        null !== II && function(II, JI) {
-          II.chunkGridOrigin = JI, II.chunkGridCentre = null, xJ(II)
-        }(II, kI.min)
-      }), [kI]), (0, pI.useEffect)((() => {
-        const II = CI.current;
-        null !== II && function(II, JI, iI) {
-          const pI = [],
-            rI = [];
-          if (null !== JI) {
+          QP(ww.cells, Float32Array.from(Dw), Float32Array.from(uw), uw.length / 4), ww.translucent = {
+            nQ: Float32Array.from(jw),
+            colours: Float32Array.from(pw),
+            count: pw.length / 4
+          }, ww.translucentSortedFrom = null, hP(ww), ww.needsRender = !0
+        }(ww, SP, Uw, tw)
+      }), [SP, Uw, tw]), (0, Fw.useEffect)((() => {
+        const ww = qw.current;
+        null !== ww && function(ww, Pw) {
+          ww.chunkGridOrigin = Pw, ww.chunkGridCentre = null, eP(ww)
+        }(ww, ew.min)
+      }), [ew]), (0, Fw.useEffect)((() => {
+        const ww = qw.current;
+        null !== ww && function(ww, Pw, Uw) {
+          const Fw = [],
+            Dw = [];
+          if (null !== Pw) {
             const {
-              positions: II,
-              colours: mI,
-              count: EI
-            } = JI.surface;
-            for (let JI = 0; JI < EI; JI++) {
-              const EI = [II[3 * JI], II[3 * JI + 1], II[3 * JI + 2]];
-              [0, 1, 2].every((II => EI[II] >= iI.min[II] - QI && EI[II] <= iI.max[II] + QI)) && (pI.push(EI[0] - iI.min[0] + .5, EI[1] - iI.min[1] + .5, EI[2] - iI.min[2] + .5), rI.push(mI[3 * JI] / 255, mI[3 * JI + 1] / 255, mI[3 * JI + 2] / 255, 1))
+              positions: ww,
+              colours: uw,
+              count: jw
+            } = Pw.surface;
+            for (let Pw = 0; Pw < jw; Pw++) {
+              const jw = [ww[3 * Pw], ww[3 * Pw + 1], ww[3 * Pw + 2]];
+              [0, 1, 2].every((ww => jw[ww] >= Uw.min[ww] - rw && jw[ww] <= Uw.max[ww] + rw)) && (Fw.push(jw[0] - Uw.min[0] + .5, jw[1] - Uw.min[1] + .5, jw[2] - Uw.min[2] + .5), Dw.push(uw[3 * Pw] / 255, uw[3 * Pw + 1] / 255, uw[3 * Pw + 2] / 255, 1))
             }
           }
-          kJ(II.schematicBlocks, Float32Array.from(pI), Float32Array.from(rI), rI.length / 4), II.needsRender = !0
-        }(II, PI, kI)
-      }), [PI, kI]), (0, pI.useEffect)((() => {
-        const II = CI.current;
-        null !== II && null !== II.chunkGrid && (II.chunkGrid.isVisible = cJ, II.needsRender = !0)
-      }), [cJ, kI]), (0, pI.useEffect)((() => {
-        const II = CI.current;
-        null !== II && function(II, JI, iI) {
+          QP(ww.schematicBlocks, Float32Array.from(Fw), Float32Array.from(Dw), Dw.length / 4), ww.needsRender = !0
+        }(ww, hw, ew)
+      }), [hw, ew]), (0, Fw.useEffect)((() => {
+        const ww = qw.current;
+        null !== ww && null !== ww.chunkGrid && (ww.chunkGrid.isVisible = HP, ww.needsRender = !0)
+      }), [HP, ew]), (0, Fw.useEffect)((() => {
+        const ww = qw.current;
+        null !== ww && function(ww, Pw, Uw) {
           const {
-            camera: pI
-          } = II;
-          pI.position.set(JI.position[0], JI.position[1], JI.position[2]), pI.rotation.set(JI.pitch, JI.heading, 0);
-          const rI = (lI + 1) * AI.g.Fx * Math.sqrt(3);
-          pI.maxZ = Math.max(rI, Math.hypot(...ZJ(JI.position, KJ(qJ({
+            camera: Fw
+          } = ww;
+          Fw.position.set(Pw.position[0], Pw.position[1], Pw.position[2]), Fw.rotation.set(Pw.pitch, Pw.heading, 0);
+          const Dw = (Xw + 1) * fw.h.ft * Math.sqrt(3);
+          Fw.maxZ = Math.max(Dw, Math.hypot(...AP(Pw.position, lP(sP({
             min: [0, 0, 0],
-            max: iI
-          }), -1))) + 2 * Math.hypot(...iI)), xJ(II), eJ(II), II.needsRender = !0
-        }(II, sJ, bJ)
-      }), [sJ, bJ]), (0, pI.useEffect)((() => {
-        const II = CI.current;
-        null !== II && (II.targetOutline.isVisible = null !== SJ, null !== SJ && II.targetOutline.position.set(SJ.x - NJ[0] + .5, SJ.y - NJ[1] + .5, SJ.z - NJ[2] + .5), II.needsRender = !0)
-      }), [SJ, NJ]);
-      return (0, SI.jsxs)("div", {
+            max: Uw
+          }), -1))) + 2 * Math.hypot(...Uw)), eP(ww), hP(ww), ww.needsRender = !0
+        }(ww, vP, YP)
+      }), [vP, YP]), (0, Fw.useEffect)((() => {
+        const ww = qw.current;
+        null !== ww && (ww.targetOutline.isVisible = null !== yP, null !== yP && ww.targetOutline.position.set(yP.x - fP[0] + .5, yP.y - fP[1] + .5, yP.z - fP[2] + .5), ww.needsRender = !0)
+      }), [yP, fP]);
+      return (0, Cw.jsxs)("div", {
         className: "StudioHeatmapMap StudioHeatmap3D",
-        ref: yI,
-        children: [(0, SI.jsx)("canvas", {
+        ref: lw,
+        children: [(0, Cw.jsx)("canvas", {
           className: "StudioHeatmapMapCanvas",
-          ref: nI,
+          ref: Hw,
           style: {
-            width: `${FI.width}px`,
-            height: `${FI.height}px`
+            width: `${Mw.width}px`,
+            height: `${Mw.height}px`
           },
           tabIndex: 0,
-          "aria-label": ZI("3D heatmap"),
+          "aria-label": aw("3D heatmap"),
           onClick: () => {
-            const II = nI.current;
-            if (null === II) return;
-            if (II.focus({
+            const ww = Hw.current;
+            if (null === ww) return;
+            if (ww.focus({
                 preventScroll: !0
-              }), JJ || !pJ) return;
-            const JI = II.requestPointerLock();
-            JI instanceof Promise ? JI.catch((II => {
-              II instanceof DOMException && ("WrongDocumentError" === II.name || "NotSupportedError" === II.name) && rJ(!1)
-            })) : mJ.current = !0
+              }), UP || !DP) return;
+            const Pw = ww.requestPointerLock();
+            Pw instanceof Promise ? Pw.catch((ww => {
+              ww instanceof DOMException && ("WrongDocumentError" === ww.name || "NotSupportedError" === ww.name) && uP(!1)
+            })) : jP.current = !0
           },
-          ...TJ,
-          onKeyDown: II => {
-            if (MJ && aI.has(II.code)) return II.preventDefault(), void(() => {
-              const II = nI.current;
-              null !== II && document.pointerLockElement === II ? (0, sI.c)() : null === II || void 0 === II || II.blur()
+          ...RP,
+          onKeyDown: ww => {
+            if (KP && Ow.has(ww.code)) return ww.preventDefault(), void(() => {
+              const ww = Hw.current;
+              null !== ww && document.pointerLockElement === ww ? (0, Gw.e)() : null === ww || void 0 === ww || ww.blur()
             })();
-            const JI = OI[II.code];
-            return MJ && void 0 !== JI ? (II.preventDefault(), void LI(JI)) : MJ && (0, fI.e)("replayPlayPause", II.code) && !(0, fI.e)("Zoom", II.code) ? (II.preventDefault(), void(II.repeat || qI())) : MJ && II.code === YI ? (II.preventDefault(), void HI()) : MJ && II.code === zI ? (II.preventDefault(), void FJ(null)) : MJ && II.code === vI ? (II.preventDefault(), void nJ((II => !II))) : void TJ.onKeyDown(II)
+            const Pw = Tw[ww.code];
+            return KP && void 0 !== Pw ? (ww.preventDefault(), void Zw(Pw)) : KP && (0, xw.c)("replayPlayPause", ww.code) && !(0, xw.c)("Zoom", ww.code) ? (ww.preventDefault(), void(ww.repeat || nw())) : KP && ww.code === Jw ? (ww.preventDefault(), void Ww()) : KP && ww.code === bw ? (ww.preventDefault(), void mP(null)) : KP && ww.code === Nw ? (ww.preventDefault(), void qP((ww => !ww))) : void RP.onKeyDown(ww)
           },
           onFocus: () => {
-            wJ(!0)
+            LP(!0)
           },
           onBlur: () => {
-            wJ(!1), TJ.onBlur()
+            LP(!1), RP.onBlur()
           }
-        }), UI && (0, SI.jsx)("div", {
+        }), Iw && (0, Cw.jsx)("div", {
           className: "StudioHeatmap3DUnavailable SmallTextLight",
-          children: ZI("3D view isn't available in this browser.")
-        }), MJ && (0, SI.jsx)("div", {
+          children: aw("3D view isn't available in this browser.")
+        }), KP && (0, Cw.jsx)("div", {
           className: "StudioHeatmap3DCrosshair"
-        }), (0, SI.jsx)("div", {
+        }), (0, Cw.jsx)("div", {
           className: "StudioHeatmap3DCoordinates SmallTextLight",
-          children: sJ.position.map(((II, JI) => (II + NJ[JI]).toFixed(2))).join(" ")
-        }), cJ && (0, SI.jsx)(uJ, {
-          heading: sJ.heading,
-          pitch: sJ.pitch,
-          onViewFrom: II => {
-            const JI = KJ(II, -1),
-              iI = 0 === JI[1] ? {
-                heading: Math.atan2(JI[0], JI[2]),
+          children: vP.position.map(((ww, Pw) => (ww + fP[Pw]).toFixed(2))).join(" ")
+        }), HP && (0, Cw.jsx)(tP, {
+          heading: vP.heading,
+          pitch: vP.pitch,
+          onViewFrom: ww => {
+            const Pw = lP(ww, -1),
+              Uw = 0 === Pw[1] ? {
+                heading: Math.atan2(Pw[0], Pw[2]),
                 pitch: 0
               } : {
-                heading: sJ.heading,
-                pitch: JI[1] < 0 ? BI : -BI
+                heading: vP.heading,
+                pitch: Pw[1] < 0 ? wP : -wP
               };
-            FJ(XJ(oJ, jJ, GJ, iI))
+            mP(WP(xP, kP, iP, Uw))
           },
-          onTurn: (II, JI) => {
-            FJ((iI => function(II, JI, iI, pI) {
-              return HJ(II, JI, {
-                heading: II.heading + iI * gJ,
-                pitch: Math.max(-BI, Math.min(BI, II.pitch + pI * gJ))
+          onTurn: (ww, Pw) => {
+            mP((Uw => function(ww, Pw, Uw, Fw) {
+              return nP(ww, Pw, {
+                heading: ww.heading + Uw * oP,
+                pitch: Math.max(-wP, Math.min(wP, ww.pitch + Fw * oP))
               })
-            }(null !== iI && void 0 !== iI ? iI : tJ.current.fittedView, qJ(oJ), II, JI)))
+            }(null !== Uw && void 0 !== Uw ? Uw : CP.current.fittedView, sP(xP), ww, Pw)))
           },
           onFlip: () => {
-            FJ((II => function(II, JI) {
-              return HJ(II, JI, {
-                heading: II.heading + Math.PI,
-                pitch: -II.pitch
+            mP((ww => function(ww, Pw) {
+              return nP(ww, Pw, {
+                heading: ww.heading + Math.PI,
+                pitch: -ww.pitch
               })
-            }(null !== II && void 0 !== II ? II : tJ.current.fittedView, qJ(oJ))))
+            }(null !== ww && void 0 !== ww ? ww : CP.current.fittedView, sP(xP))))
           }
-        }), null !== SJ && (0, SI.jsx)("div", {
+        }), null !== yP && (0, Cw.jsx)("div", {
           className: "StudioHeatmapMapReadout SmallTextLight",
-          children: null === hI ? ZI("studio:heatmapBlockReadout", {
-            x: SJ.x,
-            y: SJ.y,
-            z: SJ.z,
-            count: (0, NI.A)(SJ.value)
-          }) : hI(SJ.x, SJ.y, SJ.z, SJ.value)
-        }), (0, SI.jsxs)("div", {
+          children: null === sw ? aw("studio:heatmapBlockReadout", {
+            x: yP.x,
+            y: yP.y,
+            z: yP.z,
+            count: (0, mw.O)(yP.value)
+          }) : sw(yP.x, yP.y, yP.z, yP.value)
+        }), (0, Cw.jsxs)("div", {
           className: "StudioHeatmapMapControls",
-          children: [DI, (0, SI.jsx)(GI.V, {
-            active: null === CJ,
+          children: [Ew, (0, Cw.jsx)(Sw.W, {
+            active: null === MP,
             onClick: () => {
-              FJ(null)
+              mP(null)
             },
-            children: (0, SI.jsx)(jI.d, {
+            children: (0, Cw.jsx)(iw.b, {
               name: "eye"
             })
           })]
@@ -654,330 +654,330 @@ export const modules = {
       })
     }
 
-    function uJ(II) {
+    function tP(ww) {
       let {
-        heading: JI,
-        pitch: iI,
-        onViewFrom: rI,
-        onTurn: mI,
-        onFlip: EI
-      } = II;
+        heading: Pw,
+        pitch: Uw,
+        onViewFrom: Dw,
+        onTurn: uw,
+        onFlip: jw
+      } = ww;
       const {
-        t: gI
-      } = (0, VI.D)(), wI = (0, pI.useRef)(null), MI = DJ({
-        heading: JI,
-        pitch: iI
-      }), uI = LJ(JI), xI = cJ(MI, uI), kI = rJ + mJ + 2, eI = pJ.flatMap((II => [1, -1].map((JI => {
-        const iI = KJ(II.direction, JI);
+        t: pw
+      } = (0, Bw.F)(), ow = (0, Fw.useRef)(null), Lw = ZP({
+        heading: Pw,
+        pitch: Uw
+      }), Kw = gP(Pw), tw = HP(Lw, Kw), ew = uP + jP + 2, Qw = DP.flatMap((ww => [1, -1].map((Pw => {
+        const Uw = lP(ww.direction, Pw);
         return {
-          ...II,
-          sign: JI,
-          direction: iI,
-          endX: kI + yJ(iI, uI) * rJ,
-          endY: kI - yJ(iI, xI) * rJ,
-          depth: yJ(iI, MI)
+          ...ww,
+          sign: Pw,
+          direction: Uw,
+          endX: ew + dP(Uw, Kw) * uP,
+          endY: ew - dP(Uw, tw) * uP,
+          depth: dP(Uw, Lw)
         }
-      })))).sort(((II, JI) => JI.depth - II.depth));
-      return (0, SI.jsxs)("svg", {
+      })))).sort(((ww, Pw) => Pw.depth - ww.depth));
+      return (0, Cw.jsxs)("svg", {
         className: "StudioHeatmap3DGizmo",
-        width: 2 * kI,
-        height: 2 * kI,
+        width: 2 * ew,
+        height: 2 * ew,
         "aria-hidden": !0,
-        onPointerDown: II => {
-          var JI, iI;
-          II.currentTarget.setPointerCapture(II.pointerId);
-          const pI = II.target,
-            rI = pI.getAttribute("data-end");
-          wI.current = {
-            pointerId: II.pointerId,
-            x: II.clientX,
-            y: II.clientY,
+        onPointerDown: ww => {
+          var Pw, Uw;
+          ww.currentTarget.setPointerCapture(ww.pointerId);
+          const Fw = ww.target,
+            Dw = Fw.getAttribute("data-end");
+          ow.current = {
+            pointerId: ww.pointerId,
+            x: ww.clientX,
+            y: ww.clientY,
             travel: 0,
-            side: null === rI ? null : null !== (JI = null === (iI = eI[Number(rI)]) || void 0 === iI ? void 0 : iI.direction) && void 0 !== JI ? JI : null,
-            isOnMiddle: pI.hasAttribute("data-middle")
+            side: null === Dw ? null : null !== (Pw = null === (Uw = Qw[Number(Dw)]) || void 0 === Uw ? void 0 : Uw.direction) && void 0 !== Pw ? Pw : null,
+            isOnMiddle: Fw.hasAttribute("data-middle")
           }
         },
-        onPointerMove: II => {
-          const JI = wI.current;
-          if (null === JI || JI.pointerId !== II.pointerId) return;
-          const iI = II.clientX - JI.x,
-            pI = II.clientY - JI.y;
-          JI.x = II.clientX, JI.y = II.clientY, JI.travel += Math.abs(iI) + Math.abs(pI), JI.travel >= wJ && mI(iI, pI)
+        onPointerMove: ww => {
+          const Pw = ow.current;
+          if (null === Pw || Pw.pointerId !== ww.pointerId) return;
+          const Uw = ww.clientX - Pw.x,
+            Fw = ww.clientY - Pw.y;
+          Pw.x = ww.clientX, Pw.y = ww.clientY, Pw.travel += Math.abs(Uw) + Math.abs(Fw), Pw.travel >= LP && uw(Uw, Fw)
         },
-        onPointerUp: II => {
-          const JI = wI.current;
-          wI.current = null, null === JI || JI.pointerId !== II.pointerId || JI.travel >= wJ || (null !== JI.side ? rI(JI.side) : JI.isOnMiddle && EI())
+        onPointerUp: ww => {
+          const Pw = ow.current;
+          ow.current = null, null === Pw || Pw.pointerId !== ww.pointerId || Pw.travel >= LP || (null !== Pw.side ? Dw(Pw.side) : Pw.isOnMiddle && jw())
         },
         onPointerCancel: () => {
-          wI.current = null
+          ow.current = null
         },
-        children: [eI.map(((II, JI) => {
-          const iI = II.sign > 0;
-          return (0, SI.jsxs)("g", {
-            children: [(0, SI.jsx)("line", {
-              x1: kI,
-              y1: kI,
-              x2: II.endX,
-              y2: II.endY,
-              stroke: II.colour,
-              strokeOpacity: iI ? 1 : .5,
+        children: [Qw.map(((ww, Pw) => {
+          const Uw = ww.sign > 0;
+          return (0, Cw.jsxs)("g", {
+            children: [(0, Cw.jsx)("line", {
+              x1: ew,
+              y1: ew,
+              x2: ww.endX,
+              y2: ww.endY,
+              stroke: ww.colour,
+              strokeOpacity: Uw ? 1 : .5,
               strokeWidth: 2,
               strokeLinecap: "round"
-            }), (0, SI.jsx)("circle", {
+            }), (0, Cw.jsx)("circle", {
               className: "StudioHeatmap3DGizmoEnd",
-              "data-end": JI,
-              cx: II.endX,
-              cy: II.endY,
-              r: iI ? mJ : mJ - 1,
-              fill: II.colour,
-              fillOpacity: iI ? 1 : .3,
-              stroke: II.colour,
-              strokeWidth: iI ? 0 : 1.5,
-              children: (0, SI.jsx)("title", {
-                children: `${gI("View from")} ${iI?"+":"\u2212"}${II.name}`
+              "data-end": Pw,
+              cx: ww.endX,
+              cy: ww.endY,
+              r: Uw ? jP : jP - 1,
+              fill: ww.colour,
+              fillOpacity: Uw ? 1 : .3,
+              stroke: ww.colour,
+              strokeWidth: Uw ? 0 : 1.5,
+              children: (0, Cw.jsx)("title", {
+                children: `${pw("View from")} ${Uw?"+":"\u2212"}${ww.name}`
               })
-            }), iI && (0, SI.jsx)("text", {
+            }), Uw && (0, Cw.jsx)("text", {
               pointerEvents: "none",
-              x: II.endX,
-              y: II.endY,
+              x: ww.endX,
+              y: ww.endY,
               fill: "#151515",
               fontSize: 9,
               fontWeight: "bold",
               textAnchor: "middle",
               dominantBaseline: "central",
-              children: II.name
+              children: ww.name
             })]
-          }, `${iI?"+":"-"}${II.name}`)
-        })), (0, SI.jsx)("circle", {
+          }, `${Uw?"+":"-"}${ww.name}`)
+        })), (0, Cw.jsx)("circle", {
           className: "StudioHeatmap3DGizmoEnd",
           "data-middle": !0,
-          cx: kI,
-          cy: kI,
-          r: EJ,
+          cx: ew,
+          cy: ew,
+          r: pP,
           fill: "#d0d0d0",
           fillOpacity: .85,
-          children: (0, SI.jsx)("title", {
-            children: gI("View from the opposite side")
+          children: (0, Cw.jsx)("title", {
+            children: pw("View from the opposite side")
           })
         })]
       })
     }
 
-    function xJ(II) {
-      var JI, iI, pI;
+    function eP(ww) {
+      var Pw, Uw, Fw;
       const {
-        chunkGridOrigin: rI,
-        camera: mI
-      } = II;
-      if (null === rI) return;
-      const EI = [mI.position.x, mI.position.y, mI.position.z],
-        gI = [0, 2].map((II => Math.floor((EI[II] + rI[II]) / AI.g.Fx))),
-        wI = II.chunkGridCentre;
-      if (null !== wI && wI.every(((II, JI) => II === gI[JI]))) return;
-      const xI = null === (JI = null === (iI = II.chunkGrid) || void 0 === iI ? void 0 : iI.isVisible) || void 0 === JI || JI;
-      null === (pI = II.chunkGrid) || void 0 === pI || pI.dispose();
-      const [kI, eI] = [0, 2].map(((II, JI) => {
-        const iI = [];
-        for (let pI = gI[JI] - lI; pI <= gI[JI] + lI + 1; pI++) iI.push(pI * AI.g.Fx - rI[II]);
-        return iI
-      })), PI = -rI[1], DI = [];
-      for (const MI of eI) DI.push([new uI.j(kI[0], PI, MI), new uI.j(kI[kI.length - 1], PI, MI)]);
-      for (const MI of kI) DI.push([new uI.j(MI, PI, eI[0]), new uI.j(MI, PI, eI[eI.length - 1])]);
-      const LI = cI("Heatmap3DChunkGrid", {
-        lines: DI
-      }, II.ip);
-      LI.color = new MI.c(.45, .6, .78), LI.QG = !1, LI.isVisible = xI, II.chunkGrid = LI, II.chunkGridCentre = gI, II.needsRender = !0
+        chunkGridOrigin: Dw,
+        camera: uw
+      } = ww;
+      if (null === Dw) return;
+      const jw = [uw.position.x, uw.position.y, uw.position.z],
+        pw = [0, 2].map((ww => Math.floor((jw[ww] + Dw[ww]) / fw.h.ft))),
+        ow = ww.chunkGridCentre;
+      if (null !== ow && ow.every(((ww, Pw) => ww === pw[Pw]))) return;
+      const tw = null === (Pw = null === (Uw = ww.chunkGrid) || void 0 === Uw ? void 0 : Uw.isVisible) || void 0 === Pw || Pw;
+      null === (Fw = ww.chunkGrid) || void 0 === Fw || Fw.dispose();
+      const [ew, Qw] = [0, 2].map(((ww, Pw) => {
+        const Uw = [];
+        for (let Fw = pw[Pw] - Xw; Fw <= pw[Pw] + Xw + 1; Fw++) Uw.push(Fw * fw.h.ft - Dw[ww]);
+        return Uw
+      })), hw = -Dw[1], Ew = [];
+      for (const Lw of Qw) Ew.push([new Kw.m(ew[0], hw, Lw), new Kw.m(ew[ew.length - 1], hw, Lw)]);
+      for (const Lw of ew) Ew.push([new Kw.m(Lw, hw, Qw[0]), new Kw.m(Lw, hw, Qw[Qw.length - 1])]);
+      const Zw = dw("Heatmap3DChunkGrid", {
+        lines: Ew
+      }, ww.OF);
+      Zw.color = new Lw.e(.45, .6, .78), Zw.Sy = !1, Zw.isVisible = tw, ww.chunkGrid = Zw, ww.chunkGridCentre = pw, ww.needsRender = !0
     }
 
-    function kJ(II, JI, iI, pI) {
-      II.vG("matrix", function(II, JI) {
-        const iI = new Float32Array(16 * JI);
-        for (let pI = 0; pI < JI; pI++) {
-          const JI = 16 * pI;
-          iI[JI] = 1, iI[JI + 5] = 1, iI[JI + 10] = 1, iI[JI + 12] = II[3 * pI], iI[JI + 13] = II[3 * pI + 1], iI[JI + 14] = II[3 * pI + 2], iI[JI + 15] = 1
+    function QP(ww, Pw, Uw, Fw) {
+      ww.vy("matrix", function(ww, Pw) {
+        const Uw = new Float32Array(16 * Pw);
+        for (let Fw = 0; Fw < Pw; Fw++) {
+          const Pw = 16 * Fw;
+          Uw[Pw] = 1, Uw[Pw + 5] = 1, Uw[Pw + 10] = 1, Uw[Pw + 12] = ww[3 * Fw], Uw[Pw + 13] = ww[3 * Fw + 1], Uw[Pw + 14] = ww[3 * Fw + 2], Uw[Pw + 15] = 1
         }
-        return iI
-      }(JI, pI), 16, !0), II.vG("color", iI, 4, !0), II.isVisible = pI > 0
+        return Uw
+      }(Pw, Fw), 16, !0), ww.vy("color", Uw, 4, !0), ww.isVisible = Fw > 0
     }
 
-    function eJ(II) {
+    function hP(ww) {
       const {
-        camera: JI,
-        translucent: iI
-      } = II, pI = [JI.position.x, JI.position.y, JI.position.z], rI = II.translucentSortedFrom;
-      if (null !== rI && Math.hypot(pI[0] - rI[0], pI[1] - rI[1], pI[2] - rI[2]) < UI) return;
-      II.translucentSortedFrom = pI;
-      const mI = new Float64Array(iI.count),
-        EI = new Uint32Array(iI.count);
-      for (let MI = 0; MI < iI.count; MI++) {
-        const II = iI.ne[3 * MI] - pI[0],
-          JI = iI.ne[3 * MI + 1] - pI[1],
-          rI = iI.ne[3 * MI + 2] - pI[2];
-        mI[MI] = II * II + JI * JI + rI * rI, EI[MI] = MI
+        camera: Pw,
+        translucent: Uw
+      } = ww, Fw = [Pw.position.x, Pw.position.y, Pw.position.z], Dw = ww.translucentSortedFrom;
+      if (null !== Dw && Math.hypot(Fw[0] - Dw[0], Fw[1] - Dw[1], Fw[2] - Dw[2]) < Iw) return;
+      ww.translucentSortedFrom = Fw;
+      const uw = new Float64Array(Uw.count),
+        jw = new Uint32Array(Uw.count);
+      for (let Lw = 0; Lw < Uw.count; Lw++) {
+        const ww = Uw.nQ[3 * Lw] - Fw[0],
+          Pw = Uw.nQ[3 * Lw + 1] - Fw[1],
+          Dw = Uw.nQ[3 * Lw + 2] - Fw[2];
+        uw[Lw] = ww * ww + Pw * Pw + Dw * Dw, jw[Lw] = Lw
       }
-      EI.sort(((II, JI) => mI[JI] - mI[II]));
-      const gI = new Float32Array(3 * iI.count),
-        wI = new Float32Array(4 * iI.count);
-      EI.forEach(((II, JI) => {
-        gI.set(iI.ne.subarray(3 * II, 3 * II + 3), 3 * JI), wI.set(iI.colours.subarray(4 * II, 4 * II + 4), 4 * JI)
-      })), kJ(II.translucentCells, gI, wI, iI.count), II.needsRender = !0
+      jw.sort(((ww, Pw) => uw[Pw] - uw[ww]));
+      const pw = new Float32Array(3 * Uw.count),
+        ow = new Float32Array(4 * Uw.count);
+      jw.forEach(((ww, Pw) => {
+        pw.set(Uw.nQ.subarray(3 * ww, 3 * ww + 3), 3 * Pw), ow.set(Uw.colours.subarray(4 * ww, 4 * ww + 4), 4 * Pw)
+      })), QP(ww.translucentCells, pw, ow, Uw.count), ww.needsRender = !0
     }
 
-    function PJ(II, JI) {
-      const iI = (iI, pI, rI) => new uI.j(0 === iI ? II[0] : JI[0], 0 === pI ? II[1] : JI[1], 0 === rI ? II[2] : JI[2]),
-        pI = [];
-      for (const rI of [0, 1])
-        for (const II of [0, 1]) pI.push([iI(0, rI, II), iI(1, rI, II)], [iI(rI, 0, II), iI(rI, 1, II)], [iI(rI, II, 0), iI(rI, II, 1)]);
-      return pI
+    function EP(ww, Pw) {
+      const Uw = (Uw, Fw, Dw) => new Kw.m(0 === Uw ? ww[0] : Pw[0], 0 === Fw ? ww[1] : Pw[1], 0 === Dw ? ww[2] : Pw[2]),
+        Fw = [];
+      for (const Dw of [0, 1])
+        for (const ww of [0, 1]) Fw.push([Uw(0, Dw, ww), Uw(1, Dw, ww)], [Uw(Dw, 0, ww), Uw(Dw, 1, ww)], [Uw(Dw, ww, 0), Uw(Dw, ww, 1)]);
+      return Fw
     }
 
-    function DJ(II) {
-      return [Math.sin(II.heading) * Math.cos(II.pitch), -Math.sin(II.pitch), Math.cos(II.heading) * Math.cos(II.pitch)]
+    function ZP(ww) {
+      return [Math.sin(ww.heading) * Math.cos(ww.pitch), -Math.sin(ww.pitch), Math.cos(ww.heading) * Math.cos(ww.pitch)]
     }
 
-    function LJ(II) {
-      return [Math.cos(II), 0, -Math.sin(II)]
+    function gP(ww) {
+      return [Math.cos(ww), 0, -Math.sin(ww)]
     }
 
-    function XJ(II, JI, iI) {
-      let pI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
-        heading: IJ,
-        pitch: JJ
+    function WP(ww, Pw, Uw) {
+      let Fw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
+        heading: PP,
+        pitch: UP
       };
-      const rI = [II.max[0] - II.min[0], II.max[1] - II.min[1], II.max[2] - II.min[2]],
-        mI = DJ(pI),
-        EI = LJ(pI.heading),
-        gI = cJ(mI, EI),
-        wI = Math.tan(iI / 2),
-        MI = wI * JI;
-      let uI = 1;
-      for (const xI of [-rI[0] / 2, rI[0] / 2])
-        for (const II of [-rI[1] / 2, rI[1] / 2])
-          for (const JI of [-rI[2] / 2, rI[2] / 2]) {
-            const iI = [xI, II, JI],
-              pI = yJ(iI, mI);
-            uI = Math.max(uI, Math.abs(yJ(iI, EI)) / MI - pI, Math.abs(yJ(iI, gI)) / wI - pI)
+      const Dw = [ww.max[0] - ww.min[0], ww.max[1] - ww.min[1], ww.max[2] - ww.min[2]],
+        uw = ZP(Fw),
+        jw = gP(Fw.heading),
+        pw = HP(uw, jw),
+        ow = Math.tan(Uw / 2),
+        Lw = ow * Pw;
+      let Kw = 1;
+      for (const tw of [-Dw[0] / 2, Dw[0] / 2])
+        for (const ww of [-Dw[1] / 2, Dw[1] / 2])
+          for (const Pw of [-Dw[2] / 2, Dw[2] / 2]) {
+            const Uw = [tw, ww, Pw],
+              Fw = dP(Uw, uw);
+            Kw = Math.max(Kw, Math.abs(dP(Uw, jw)) / Lw - Fw, Math.abs(dP(Uw, pw)) / ow - Fw)
           }
       return {
-        position: ZJ([II.min[0] + rI[0] / 2, II.min[1] + rI[1] / 2, II.min[2] + rI[2] / 2], KJ(mI, -uI * iJ)),
-        heading: pI.heading,
-        pitch: pI.pitch
+        position: AP([ww.min[0] + Dw[0] / 2, ww.min[1] + Dw[1] / 2, ww.min[2] + Dw[2] / 2], lP(uw, -Kw * FP)),
+        heading: Fw.heading,
+        pitch: Fw.pitch
       }
     }
 
-    function HJ(II, JI, iI) {
-      const pI = hJ(II),
-        rI = hJ(iI),
-        mI = ZJ(II.position, KJ(JI, -1)),
-        EI = [0, 1, 2].reduce(((II, JI) => ZJ(II, KJ(rI[JI], yJ(mI, pI[JI])))), [0, 0, 0]);
+    function nP(ww, Pw, Uw) {
+      const Fw = aP(ww),
+        Dw = aP(Uw),
+        uw = AP(ww.position, lP(Pw, -1)),
+        jw = [0, 1, 2].reduce(((ww, Pw) => AP(ww, lP(Dw[Pw], dP(uw, Fw[Pw])))), [0, 0, 0]);
       return {
-        position: ZJ(JI, EI),
-        heading: iI.heading,
-        pitch: iI.pitch
+        position: AP(Pw, jw),
+        heading: Uw.heading,
+        pitch: Uw.pitch
       }
     }
 
-    function qJ(II) {
-      return KJ(ZJ(II.min, II.max), .5)
+    function sP(ww) {
+      return lP(AP(ww.min, ww.max), .5)
     }
 
-    function hJ(II) {
-      const JI = DJ(II),
-        iI = LJ(II.heading);
-      return [JI, iI, cJ(JI, iI)]
+    function aP(ww) {
+      const Pw = ZP(ww),
+        Uw = gP(ww.heading);
+      return [Pw, Uw, HP(Pw, Uw)]
     }
 
-    function ZJ(II, JI) {
-      return [II[0] + JI[0], II[1] + JI[1], II[2] + JI[2]]
+    function AP(ww, Pw) {
+      return [ww[0] + Pw[0], ww[1] + Pw[1], ww[2] + Pw[2]]
     }
 
-    function KJ(II, JI) {
-      return [II[0] * JI, II[1] * JI, II[2] * JI]
+    function lP(ww, Pw) {
+      return [ww[0] * Pw, ww[1] * Pw, ww[2] * Pw]
     }
 
-    function yJ(II, JI) {
-      return II[0] * JI[0] + II[1] * JI[1] + II[2] * JI[2]
+    function dP(ww, Pw) {
+      return ww[0] * Pw[0] + ww[1] * Pw[1] + ww[2] * Pw[2]
     }
 
-    function cJ(II, JI) {
-      return [II[1] * JI[2] - II[2] * JI[1], II[2] * JI[0] - II[0] * JI[2], II[0] * JI[1] - II[1] * JI[0]]
-    }
-  },
-  42509: (II, JI, iI) => {
-    iI.d(JI, {
-      B: () => uI,
-      b: () => pI,
-      d: () => rI,
-      e: () => kI,
-      h: () => xI,
-      k: () => gI,
-      n: () => PI,
-      r: () => DI,
-      u: () => MI,
-      y: () => wI
-    });
-    const pI = Math.PI / 2 - .001,
-      rI = .0066 * Math.PI / 180,
-      mI = 2 * Math.PI,
-      EI = 1e-9;
-
-    function gI(II, JI) {
-      JI.heading = II.heading, JI.pitch = II.pitch
-    }
-
-    function wI(II, JI) {
-      const iI = JI - II;
-      return iI - mI * Math.floor((iI + Math.PI) / mI)
-    }
-
-    function MI(II) {
-      if (!Number.isFinite(II)) return II;
-      const JI = II - mI * Math.floor(II / mI);
-      return JI < mI ? JI : 0
-    }
-
-    function uI(II, JI) {
-      return II + wI(II, JI)
-    }
-
-    function xI(II) {
-      return Math.max(-pI, Math.min(pI, II))
-    }
-
-    function kI(II, JI, iI) {
-      const pI = Math.cos(JI);
-      return iI[0] = pI * Math.sin(II), iI[1] = -Math.sin(JI), iI[2] = pI * Math.cos(II), iI
-    }
-
-    function eI(II, JI, iI, pI) {
-      const rI = Math.sqrt(II * II + iI * iI);
-      return rI < EI && Math.abs(JI) < EI || (rI >= EI && (pI.heading = Math.atan2(II, iI)), pI.pitch = xI(Math.atan2(-JI, rI) + 0)), pI
-    }
-
-    function PI(II, JI) {
-      return eI(II[0], II[1], II[2], JI)
-    }
-
-    function DI(II, JI, iI) {
-      return eI(JI[0] - II[0], JI[1] - II[1], JI[2] - II[2], iI)
+    function HP(ww, Pw) {
+      return [ww[1] * Pw[2] - ww[2] * Pw[1], ww[2] * Pw[0] - ww[0] * Pw[2], ww[0] * Pw[1] - ww[1] * Pw[0]]
     }
   },
-  44094: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => EI
+  42044: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Fw,
+      f: () => Dw,
+      i: () => ew,
+      j: () => tw,
+      l: () => pw,
+      m: () => hw,
+      q: () => Ew,
+      r: () => Lw,
+      s: () => ow,
+      t: () => Kw
     });
-    var pI = iI(4343),
-      rI = iI(4349);
+    const Fw = Math.PI / 2 - .001,
+      Dw = .0066 * Math.PI / 180,
+      uw = 2 * Math.PI,
+      jw = 1e-9;
 
-    function mI() {
+    function pw(ww, Pw) {
+      Pw.heading = ww.heading, Pw.pitch = ww.pitch
+    }
+
+    function ow(ww, Pw) {
+      const Uw = Pw - ww;
+      return Uw - uw * Math.floor((Uw + Math.PI) / uw)
+    }
+
+    function Lw(ww) {
+      if (!Number.isFinite(ww)) return ww;
+      const Pw = ww - uw * Math.floor(ww / uw);
+      return Pw < uw ? Pw : 0
+    }
+
+    function Kw(ww, Pw) {
+      return ww + ow(ww, Pw)
+    }
+
+    function tw(ww) {
+      return Math.max(-Fw, Math.min(Fw, ww))
+    }
+
+    function ew(ww, Pw, Uw) {
+      const Fw = Math.cos(Pw);
+      return Uw[0] = Fw * Math.sin(ww), Uw[1] = -Math.sin(Pw), Uw[2] = Fw * Math.cos(ww), Uw
+    }
+
+    function Qw(ww, Pw, Uw, Fw) {
+      const Dw = Math.sqrt(ww * ww + Uw * Uw);
+      return Dw < jw && Math.abs(Pw) < jw || (Dw >= jw && (Fw.heading = Math.atan2(ww, Uw)), Fw.pitch = tw(Math.atan2(-Pw, Dw) + 0)), Fw
+    }
+
+    function hw(ww, Pw) {
+      return Qw(ww[0], ww[1], ww[2], Pw)
+    }
+
+    function Ew(ww, Pw, Uw) {
+      return Qw(Pw[0] - ww[0], Pw[1] - ww[1], Pw[2] - ww[2], Uw)
+    }
+  },
+  43583: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => jw
+    });
+    var Fw = Uw(4302),
+      Dw = Uw(4308);
+
+    function uw() {
       document.pointerLockElement && document.exitPointerLock()
     }
 
-    function EI() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : mI;
-      (0, rI.w)(pI.f.PointerLock, pI.i.Releasing, 0, 0, 0), II()
+    function jw() {
+      let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uw;
+      (0, Dw.k)(Fw.k.PointerLock, Fw.m.Releasing, 0, 0, 0), ww()
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

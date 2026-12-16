@@ -1,29 +1,29 @@
 export const id = 138;
 export const ids = [138];
 export const modules = {
-  56236: II => {
-    function JI(II) {
-      var JI = new Error("Cannot find module '" + II + "'");
-      throw JI.code = "MODULE_NOT_FOUND", JI
+  55487: ww => {
+    function Pw(ww) {
+      var Pw = new Error("Cannot find module '" + ww + "'");
+      throw Pw.code = "MODULE_NOT_FOUND", Pw
     }
-    JI.keys = () => [], JI.resolve = JI, JI.id = 56236, II.exports = JI
+    Pw.keys = () => [], Pw.resolve = Pw, Pw.id = 55487, ww.exports = Pw
   },
-  56304: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => pI,
-      f: () => rI
+  55558: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Fw,
+      g: () => Dw
     });
-    const pI = "Sends one question to the AI",
-      rI = {
-        title: pI,
+    const Fw = "Sends one question to the AI",
+      Dw = {
+        title: Fw,
         "data-asks-ai": !0
       }
   },
-  56206: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => pI
+  55453: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => Fw
     });
-    const pI = String.raw`
+    const Fw = String.raw`
 	/** The ID of the player running the code.
 	 *
 	 * Lobby code usually has nobody running it, so this is null.
@@ -4350,106 +4350,106 @@ type OtherEntitySettings = {
 		nameColour: "default" | "yellow" | "lime" | "green" | "aqua" | "cyan" | "blue" | "purple" | "pink" | "red" | "orange"
 	}`
   },
-  7935: (II, JI, iI) => {
-    function pI(II) {
+  7866: (ww, Pw, Uw) => {
+    function Fw(ww) {
       return {
-        notAfter: II
+        notAfter: ww
       }
     }
-    iI.d(JI, {
-      c: () => wI,
-      f: () => MI,
-      g: () => gI,
-      i: () => pI,
-      j: () => rI,
-      l: () => mI,
-      n: () => EI,
-      p: () => uI,
-      r: () => xI
+    Uw.d(Pw, {
+      b: () => ow,
+      e: () => Lw,
+      i: () => pw,
+      m: () => Fw,
+      n: () => Dw,
+      p: () => uw,
+      r: () => jw,
+      v: () => Kw,
+      w: () => tw
     });
-    const rI = pI("\\w$."),
-      mI = pI("\\w.,");
+    const Dw = Fw("\\w$."),
+      uw = Fw("\\w.,");
 
-    function EI(II) {
-      return JI => wI(JI, II)
+    function jw(ww) {
+      return Pw => ow(Pw, ww)
     }
 
-    function gI(II) {
-      return JI => !II.test(JI.input.slice(0, JI.index))
+    function pw(ww) {
+      return Pw => !ww.test(Pw.input.slice(0, Pw.index))
     }
 
-    function wI(II, JI) {
-      return II.index > 0 && new RegExp(`[${JI}]`).test(II.input[II.index - 1])
+    function ow(ww, Pw) {
+      return ww.index > 0 && new RegExp(`[${Pw}]`).test(ww.input[ww.index - 1])
     }
 
-    function MI(II, JI, iI) {
-      return function(II) {
-        return void 0 !== II && "function" !== typeof II
-      }(iI) ? function(II, JI, iI) {
-        const pI = JI.flags.replace(/[gy]/g, ""),
-          rI = new RegExp(`[^${iI}](?:${JI.source})`, `${pI}g`),
-          mI = [],
-          EI = iI => {
-            const pI = iI.index + iI[0].length;
-            return ("" === iI[0] ? kI(II, JI, pI) : pI) - 1
+    function Lw(ww, Pw, Uw) {
+      return function(ww) {
+        return void 0 !== ww && "function" !== typeof ww
+      }(Uw) ? function(ww, Pw, Uw) {
+        const Fw = Pw.flags.replace(/[gy]/g, ""),
+          Dw = new RegExp(`[^${Uw}](?:${Pw.source})`, `${Fw}g`),
+          uw = [],
+          jw = Uw => {
+            const Fw = Uw.index + Uw[0].length;
+            return ("" === Uw[0] ? ew(ww, Pw, Fw) : Fw) - 1
           },
-          gI = new RegExp(`(?:${JI.source})`, `${pI}y`).exec(II);
-        if (gI) {
-          if (mI.push(gI), !JI.global) return mI;
-          rI.lastIndex = EI(gI)
+          pw = new RegExp(`(?:${Pw.source})`, `${Fw}y`).exec(ww);
+        if (pw) {
+          if (uw.push(pw), !Pw.global) return uw;
+          Dw.lastIndex = jw(pw)
         }
-        for (let wI = rI.exec(II); wI; wI = rI.exec(II)) {
-          const iI = kI(II, JI, wI.index) - wI.index;
-          if (wI[0] = wI[0].slice(iI), wI.index += iI, mI.push(wI), !JI.global) break;
-          rI.lastIndex = EI(wI)
+        for (let ow = Dw.exec(ww); ow; ow = Dw.exec(ww)) {
+          const Uw = ew(ww, Pw, ow.index) - ow.index;
+          if (ow[0] = ow[0].slice(Uw), ow.index += Uw, uw.push(ow), !Pw.global) break;
+          Dw.lastIndex = jw(ow)
         }
-        return mI
-      }(II, JI, iI.notAfter) : function(II, JI, iI) {
-        const pI = new RegExp(JI.source, `${JI.flags.replace(/[gy]/g,"")}g`),
-          rI = [];
-        for (let mI = pI.exec(II); mI; mI = pI.exec(II))
-          if (!iI || iI(mI)) {
-            if (rI.push(mI), !JI.global) break;
-            "" === mI[0] && (pI.lastIndex = kI(II, JI, pI.lastIndex))
-          } else pI.lastIndex = kI(II, JI, mI.index);
-        return rI
-      }(II, JI, iI)
+        return uw
+      }(ww, Pw, Uw.notAfter) : function(ww, Pw, Uw) {
+        const Fw = new RegExp(Pw.source, `${Pw.flags.replace(/[gy]/g,"")}g`),
+          Dw = [];
+        for (let uw = Fw.exec(ww); uw; uw = Fw.exec(ww))
+          if (!Uw || Uw(uw)) {
+            if (Dw.push(uw), !Pw.global) break;
+            "" === uw[0] && (Fw.lastIndex = ew(ww, Pw, Fw.lastIndex))
+          } else Fw.lastIndex = ew(ww, Pw, uw.index);
+        return Dw
+      }(ww, Pw, Uw)
     }
 
-    function uI(II, JI, iI, pI) {
-      let rI = "",
-        mI = 0;
-      for (const EI of MI(II, JI, iI)) rI += II.slice(mI, EI.index) + pI(EI), mI = EI.index + EI[0].length;
-      return rI + II.slice(mI)
+    function Kw(ww, Pw, Uw, Fw) {
+      let Dw = "",
+        uw = 0;
+      for (const jw of Lw(ww, Pw, Uw)) Dw += ww.slice(uw, jw.index) + Fw(jw), uw = jw.index + jw[0].length;
+      return Dw + ww.slice(uw)
     }
 
-    function xI(II, JI, iI) {
-      const pI = [];
-      let rI = 0;
-      for (const mI of MI(II, JI, iI)) pI.push(II.slice(rI, mI.index)), rI = mI.index + mI[0].length;
-      return [...pI, II.slice(rI)]
+    function tw(ww, Pw, Uw) {
+      const Fw = [];
+      let Dw = 0;
+      for (const uw of Lw(ww, Pw, Uw)) Fw.push(ww.slice(Dw, uw.index)), Dw = uw.index + uw[0].length;
+      return [...Fw, ww.slice(Dw)]
     }
 
-    function kI(II, JI, iI) {
-      var pI;
-      return iI + (JI.unicode && (null !== (pI = II.codePointAt(iI)) && void 0 !== pI ? pI : 0) > 65535 ? 2 : 1)
+    function ew(ww, Pw, Uw) {
+      var Fw;
+      return Uw + (Pw.unicode && (null !== (Fw = ww.codePointAt(Uw)) && void 0 !== Fw ? Fw : 0) > 65535 ? 2 : 1)
     }
   },
-  56284: II => {
-    function JI(II) {
-      var JI = new Error("Cannot find module '" + II + "'");
-      throw JI.code = "MODULE_NOT_FOUND", JI
+  55541: ww => {
+    function Pw(ww) {
+      var Pw = new Error("Cannot find module '" + ww + "'");
+      throw Pw.code = "MODULE_NOT_FOUND", Pw
     }
-    JI.keys = () => [], JI.resolve = JI, JI.id = 56284, II.exports = JI
+    Pw.keys = () => [], Pw.resolve = Pw, Pw.id = 55541, ww.exports = Pw
   },
-  56231: () => {},
-  56271: () => {},
-  56249: () => {},
-  56289: () => {},
-  56263: () => {},
-  56256: () => {},
-  56247: () => {},
-  56279: () => {}
+  55483: () => {},
+  55528: () => {},
+  55508: () => {},
+  55548: () => {},
+  55521: () => {},
+  55516: () => {},
+  55502: () => {},
+  55536: () => {}
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

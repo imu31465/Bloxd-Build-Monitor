@@ -1,291 +1,291 @@
 export const id = 279;
 export const ids = [279];
 export const modules = {
-  38475: function(II) {
-    var JI;
-    "undefined" !== typeof self && self, JI = function() {
-      return function(II) {
-        var JI = {};
+  38151: function(ww) {
+    var Pw;
+    "undefined" !== typeof self && self, Pw = function() {
+      return function(ww) {
+        var Pw = {};
 
-        function iI(pI) {
-          if (JI[pI]) return JI[pI].exports;
-          var rI = JI[pI] = {
-            i: pI,
+        function Uw(Fw) {
+          if (Pw[Fw]) return Pw[Fw].exports;
+          var Dw = Pw[Fw] = {
+            i: Fw,
             l: !1,
             exports: {}
           };
-          return II[pI].call(rI.exports, rI, rI.exports, iI), rI.l = !0, rI.exports
+          return ww[Fw].call(Dw.exports, Dw, Dw.exports, Uw), Dw.l = !0, Dw.exports
         }
-        return iI.m = II, iI.c = JI, iI.d = function(II, JI, pI) {
-          iI.o(II, JI) || Object.defineProperty(II, JI, {
+        return Uw.m = ww, Uw.c = Pw, Uw.d = function(ww, Pw, Fw) {
+          Uw.o(ww, Pw) || Object.defineProperty(ww, Pw, {
             configurable: !1,
             enumerable: !0,
-            get: pI
+            get: Fw
           })
-        }, iI.n = function(II) {
-          var JI = II && II.__esModule ? function() {
-            return II.default
+        }, Uw.n = function(ww) {
+          var Pw = ww && ww.__esModule ? function() {
+            return ww.default
           } : function() {
-            return II
+            return ww
           };
-          return iI.d(JI, "a", JI), JI
-        }, iI.o = function(II, JI) {
-          return Object.prototype.hasOwnProperty.call(II, JI)
-        }, iI.p = "", iI(iI.s = 3)
-      }([function(II, JI, iI) {
-        Object.defineProperty(JI, "__esModule", {
+          return Uw.d(Pw, "a", Pw), Pw
+        }, Uw.o = function(ww, Pw) {
+          return Object.prototype.hasOwnProperty.call(ww, Pw)
+        }, Uw.p = "", Uw(Uw.s = 3)
+      }([function(ww, Pw, Uw) {
+        Object.defineProperty(Pw, "__esModule", {
           value: !0
         });
-        var pI = function() {
-          function II(II, JI) {
-            this.width = JI, this.height = II.length / JI, this.data = II
+        var Fw = function() {
+          function ww(ww, Pw) {
+            this.width = Pw, this.height = ww.length / Pw, this.data = ww
           }
-          return II.createEmpty = function(JI, iI) {
-            return new II(new Uint8ClampedArray(JI * iI), JI)
-          }, II.prototype.get = function(II, JI) {
-            return !(II < 0 || II >= this.width || JI < 0 || JI >= this.height) && !!this.data[JI * this.width + II]
-          }, II.prototype.set = function(II, JI, iI) {
-            this.data[JI * this.width + II] = iI ? 1 : 0
-          }, II.prototype.setRegion = function(II, JI, iI, pI, rI) {
-            for (var mI = JI; mI < JI + pI; mI++)
-              for (var EI = II; EI < II + iI; EI++) this.set(EI, mI, !!rI)
-          }, II
+          return ww.createEmpty = function(Pw, Uw) {
+            return new ww(new Uint8ClampedArray(Pw * Uw), Pw)
+          }, ww.prototype.get = function(ww, Pw) {
+            return !(ww < 0 || ww >= this.width || Pw < 0 || Pw >= this.height) && !!this.data[Pw * this.width + ww]
+          }, ww.prototype.set = function(ww, Pw, Uw) {
+            this.data[Pw * this.width + ww] = Uw ? 1 : 0
+          }, ww.prototype.setRegion = function(ww, Pw, Uw, Fw, Dw) {
+            for (var uw = Pw; uw < Pw + Fw; uw++)
+              for (var jw = ww; jw < ww + Uw; jw++) this.set(jw, uw, !!Dw)
+          }, ww
         }();
-        JI.BitMatrix = pI
-      }, function(II, JI, iI) {
-        Object.defineProperty(JI, "__esModule", {
+        Pw.BitMatrix = Fw
+      }, function(ww, Pw, Uw) {
+        Object.defineProperty(Pw, "__esModule", {
           value: !0
         });
-        var pI = iI(2);
-        JI.addOrSubtractGF = function(II, JI) {
-          return II ^ JI
+        var Fw = Uw(2);
+        Pw.addOrSubtractGF = function(ww, Pw) {
+          return ww ^ Pw
         };
-        var rI = function() {
-          function II(II, JI, iI) {
-            this.primitive = II, this.size = JI, this.generatorBase = iI, this.expTable = new Array(this.size), this.logTable = new Array(this.size);
-            for (var rI = 1, mI = 0; mI < this.size; mI++) this.expTable[mI] = rI, (rI *= 2) >= this.size && (rI = (rI ^ this.primitive) & this.size - 1);
-            for (mI = 0; mI < this.size - 1; mI++) this.logTable[this.expTable[mI]] = mI;
-            this.zero = new pI.default(this, Uint8ClampedArray.from([0])), this.one = new pI.default(this, Uint8ClampedArray.from([1]))
+        var Dw = function() {
+          function ww(ww, Pw, Uw) {
+            this.primitive = ww, this.size = Pw, this.generatorBase = Uw, this.expTable = new Array(this.size), this.logTable = new Array(this.size);
+            for (var Dw = 1, uw = 0; uw < this.size; uw++) this.expTable[uw] = Dw, (Dw *= 2) >= this.size && (Dw = (Dw ^ this.primitive) & this.size - 1);
+            for (uw = 0; uw < this.size - 1; uw++) this.logTable[this.expTable[uw]] = uw;
+            this.zero = new Fw.default(this, Uint8ClampedArray.from([0])), this.one = new Fw.default(this, Uint8ClampedArray.from([1]))
           }
-          return II.prototype.multiply = function(II, JI) {
-            return 0 === II || 0 === JI ? 0 : this.expTable[(this.logTable[II] + this.logTable[JI]) % (this.size - 1)]
-          }, II.prototype.inverse = function(II) {
-            if (0 === II) throw new Error("Can't invert 0");
-            return this.expTable[this.size - this.logTable[II] - 1]
-          }, II.prototype.buildMonomial = function(II, JI) {
-            if (II < 0) throw new Error("Invalid monomial degree less than 0");
-            if (0 === JI) return this.zero;
-            var iI = new Uint8ClampedArray(II + 1);
-            return iI[0] = JI, new pI.default(this, iI)
-          }, II.prototype.log = function(II) {
-            if (0 === II) throw new Error("Can't take log(0)");
-            return this.logTable[II]
-          }, II.prototype.exp = function(II) {
-            return this.expTable[II]
-          }, II
+          return ww.prototype.multiply = function(ww, Pw) {
+            return 0 === ww || 0 === Pw ? 0 : this.expTable[(this.logTable[ww] + this.logTable[Pw]) % (this.size - 1)]
+          }, ww.prototype.inverse = function(ww) {
+            if (0 === ww) throw new Error("Can't invert 0");
+            return this.expTable[this.size - this.logTable[ww] - 1]
+          }, ww.prototype.buildMonomial = function(ww, Pw) {
+            if (ww < 0) throw new Error("Invalid monomial degree less than 0");
+            if (0 === Pw) return this.zero;
+            var Uw = new Uint8ClampedArray(ww + 1);
+            return Uw[0] = Pw, new Fw.default(this, Uw)
+          }, ww.prototype.log = function(ww) {
+            if (0 === ww) throw new Error("Can't take log(0)");
+            return this.logTable[ww]
+          }, ww.prototype.exp = function(ww) {
+            return this.expTable[ww]
+          }, ww
         }();
-        JI.default = rI
-      }, function(II, JI, iI) {
-        Object.defineProperty(JI, "__esModule", {
+        Pw.default = Dw
+      }, function(ww, Pw, Uw) {
+        Object.defineProperty(Pw, "__esModule", {
           value: !0
         });
-        var pI = iI(1),
-          rI = function() {
-            function II(II, JI) {
-              if (0 === JI.length) throw new Error("No coefficients.");
-              this.field = II;
-              var iI = JI.length;
-              if (iI > 1 && 0 === JI[0]) {
-                for (var pI = 1; pI < iI && 0 === JI[pI];) pI++;
-                if (pI === iI) this.coefficients = II.zero.coefficients;
+        var Fw = Uw(1),
+          Dw = function() {
+            function ww(ww, Pw) {
+              if (0 === Pw.length) throw new Error("No coefficients.");
+              this.field = ww;
+              var Uw = Pw.length;
+              if (Uw > 1 && 0 === Pw[0]) {
+                for (var Fw = 1; Fw < Uw && 0 === Pw[Fw];) Fw++;
+                if (Fw === Uw) this.coefficients = ww.zero.coefficients;
                 else {
-                  this.coefficients = new Uint8ClampedArray(iI - pI);
-                  for (var rI = 0; rI < this.coefficients.length; rI++) this.coefficients[rI] = JI[pI + rI]
+                  this.coefficients = new Uint8ClampedArray(Uw - Fw);
+                  for (var Dw = 0; Dw < this.coefficients.length; Dw++) this.coefficients[Dw] = Pw[Fw + Dw]
                 }
-              } else this.coefficients = JI
+              } else this.coefficients = Pw
             }
-            return II.prototype.degree = function() {
+            return ww.prototype.degree = function() {
               return this.coefficients.length - 1
-            }, II.prototype.isZero = function() {
+            }, ww.prototype.isZero = function() {
               return 0 === this.coefficients[0]
-            }, II.prototype.getCoefficient = function(II) {
-              return this.coefficients[this.coefficients.length - 1 - II]
-            }, II.prototype.addOrSubtract = function(JI) {
-              var iI;
-              if (this.isZero()) return JI;
-              if (JI.isZero()) return this;
-              var rI = this.coefficients,
-                mI = JI.coefficients;
-              rI.length > mI.length && (rI = (iI = [mI, rI])[0], mI = iI[1]);
-              for (var EI = new Uint8ClampedArray(mI.length), gI = mI.length - rI.length, wI = 0; wI < gI; wI++) EI[wI] = mI[wI];
-              for (wI = gI; wI < mI.length; wI++) EI[wI] = pI.addOrSubtractGF(rI[wI - gI], mI[wI]);
-              return new II(this.field, EI)
-            }, II.prototype.multiply = function(JI) {
-              if (0 === JI) return this.field.zero;
-              if (1 === JI) return this;
-              for (var iI = this.coefficients.length, pI = new Uint8ClampedArray(iI), rI = 0; rI < iI; rI++) pI[rI] = this.field.multiply(this.coefficients[rI], JI);
-              return new II(this.field, pI)
-            }, II.prototype.multiplyPoly = function(JI) {
-              if (this.isZero() || JI.isZero()) return this.field.zero;
-              for (var iI = this.coefficients, rI = iI.length, mI = JI.coefficients, EI = mI.length, gI = new Uint8ClampedArray(rI + EI - 1), wI = 0; wI < rI; wI++)
-                for (var MI = iI[wI], uI = 0; uI < EI; uI++) gI[wI + uI] = pI.addOrSubtractGF(gI[wI + uI], this.field.multiply(MI, mI[uI]));
-              return new II(this.field, gI)
-            }, II.prototype.multiplyByMonomial = function(JI, iI) {
-              if (JI < 0) throw new Error("Invalid degree less than 0");
-              if (0 === iI) return this.field.zero;
-              for (var pI = this.coefficients.length, rI = new Uint8ClampedArray(pI + JI), mI = 0; mI < pI; mI++) rI[mI] = this.field.multiply(this.coefficients[mI], iI);
-              return new II(this.field, rI)
-            }, II.prototype.evaluateAt = function(II) {
-              var JI = 0;
-              if (0 === II) return this.getCoefficient(0);
-              var iI = this.coefficients.length;
-              if (1 === II) return this.coefficients.forEach((function(II) {
-                JI = pI.addOrSubtractGF(JI, II)
-              })), JI;
-              JI = this.coefficients[0];
-              for (var rI = 1; rI < iI; rI++) JI = pI.addOrSubtractGF(this.field.multiply(II, JI), this.coefficients[rI]);
-              return JI
-            }, II
+            }, ww.prototype.getCoefficient = function(ww) {
+              return this.coefficients[this.coefficients.length - 1 - ww]
+            }, ww.prototype.addOrSubtract = function(Pw) {
+              var Uw;
+              if (this.isZero()) return Pw;
+              if (Pw.isZero()) return this;
+              var Dw = this.coefficients,
+                uw = Pw.coefficients;
+              Dw.length > uw.length && (Dw = (Uw = [uw, Dw])[0], uw = Uw[1]);
+              for (var jw = new Uint8ClampedArray(uw.length), pw = uw.length - Dw.length, ow = 0; ow < pw; ow++) jw[ow] = uw[ow];
+              for (ow = pw; ow < uw.length; ow++) jw[ow] = Fw.addOrSubtractGF(Dw[ow - pw], uw[ow]);
+              return new ww(this.field, jw)
+            }, ww.prototype.multiply = function(Pw) {
+              if (0 === Pw) return this.field.zero;
+              if (1 === Pw) return this;
+              for (var Uw = this.coefficients.length, Fw = new Uint8ClampedArray(Uw), Dw = 0; Dw < Uw; Dw++) Fw[Dw] = this.field.multiply(this.coefficients[Dw], Pw);
+              return new ww(this.field, Fw)
+            }, ww.prototype.multiplyPoly = function(Pw) {
+              if (this.isZero() || Pw.isZero()) return this.field.zero;
+              for (var Uw = this.coefficients, Dw = Uw.length, uw = Pw.coefficients, jw = uw.length, pw = new Uint8ClampedArray(Dw + jw - 1), ow = 0; ow < Dw; ow++)
+                for (var Lw = Uw[ow], Kw = 0; Kw < jw; Kw++) pw[ow + Kw] = Fw.addOrSubtractGF(pw[ow + Kw], this.field.multiply(Lw, uw[Kw]));
+              return new ww(this.field, pw)
+            }, ww.prototype.multiplyByMonomial = function(Pw, Uw) {
+              if (Pw < 0) throw new Error("Invalid degree less than 0");
+              if (0 === Uw) return this.field.zero;
+              for (var Fw = this.coefficients.length, Dw = new Uint8ClampedArray(Fw + Pw), uw = 0; uw < Fw; uw++) Dw[uw] = this.field.multiply(this.coefficients[uw], Uw);
+              return new ww(this.field, Dw)
+            }, ww.prototype.evaluateAt = function(ww) {
+              var Pw = 0;
+              if (0 === ww) return this.getCoefficient(0);
+              var Uw = this.coefficients.length;
+              if (1 === ww) return this.coefficients.forEach((function(ww) {
+                Pw = Fw.addOrSubtractGF(Pw, ww)
+              })), Pw;
+              Pw = this.coefficients[0];
+              for (var Dw = 1; Dw < Uw; Dw++) Pw = Fw.addOrSubtractGF(this.field.multiply(ww, Pw), this.coefficients[Dw]);
+              return Pw
+            }, ww
           }();
-        JI.default = rI
-      }, function(II, JI, iI) {
-        Object.defineProperty(JI, "__esModule", {
+        Pw.default = Dw
+      }, function(ww, Pw, Uw) {
+        Object.defineProperty(Pw, "__esModule", {
           value: !0
         });
-        var pI = iI(4),
-          rI = iI(5),
-          mI = iI(11),
-          EI = iI(12);
+        var Fw = Uw(4),
+          Dw = Uw(5),
+          uw = Uw(11),
+          jw = Uw(12);
 
-        function gI(II) {
-          var JI = EI.locate(II);
-          if (!JI) return null;
-          for (var iI = 0, pI = JI; iI < pI.length; iI++) {
-            var gI = pI[iI],
-              wI = mI.extract(II, gI),
-              MI = rI.decode(wI.matrix);
-            if (MI) return {
-              binaryData: MI.bytes,
-              data: MI.text,
-              chunks: MI.chunks,
-              version: MI.version,
+        function pw(ww) {
+          var Pw = jw.locate(ww);
+          if (!Pw) return null;
+          for (var Uw = 0, Fw = Pw; Uw < Fw.length; Uw++) {
+            var pw = Fw[Uw],
+              ow = uw.extract(ww, pw),
+              Lw = Dw.decode(ow.matrix);
+            if (Lw) return {
+              binaryData: Lw.bytes,
+              data: Lw.text,
+              chunks: Lw.chunks,
+              version: Lw.version,
               location: {
-                topRightCorner: wI.mappingFunction(gI.dimension, 0),
-                topLeftCorner: wI.mappingFunction(0, 0),
-                bottomRightCorner: wI.mappingFunction(gI.dimension, gI.dimension),
-                bottomLeftCorner: wI.mappingFunction(0, gI.dimension),
-                topRightFinderPattern: gI.topRight,
-                topLeftFinderPattern: gI.topLeft,
-                bottomLeftFinderPattern: gI.bottomLeft,
-                bottomRightAlignmentPattern: gI.alignmentPattern
+                topRightCorner: ow.mappingFunction(pw.dimension, 0),
+                topLeftCorner: ow.mappingFunction(0, 0),
+                bottomRightCorner: ow.mappingFunction(pw.dimension, pw.dimension),
+                bottomLeftCorner: ow.mappingFunction(0, pw.dimension),
+                topRightFinderPattern: pw.topRight,
+                topLeftFinderPattern: pw.topLeft,
+                bottomLeftFinderPattern: pw.bottomLeft,
+                bottomRightAlignmentPattern: pw.alignmentPattern
               }
             }
           }
           return null
         }
-        var wI = {
+        var ow = {
           inversionAttempts: "attemptBoth"
         };
 
-        function MI(II, JI, iI, rI) {
-          void 0 === rI && (rI = {});
-          var mI = wI;
-          Object.keys(mI || {}).forEach((function(II) {
-            mI[II] = rI[II] || mI[II]
+        function Lw(ww, Pw, Uw, Dw) {
+          void 0 === Dw && (Dw = {});
+          var uw = ow;
+          Object.keys(uw || {}).forEach((function(ww) {
+            uw[ww] = Dw[ww] || uw[ww]
           }));
-          var EI = "attemptBoth" === mI.inversionAttempts || "invertFirst" === mI.inversionAttempts,
-            MI = "onlyInvert" === mI.inversionAttempts || "invertFirst" === mI.inversionAttempts,
-            uI = pI.binarize(II, JI, iI, EI),
-            xI = uI.binarized,
-            kI = uI.inverted,
-            eI = gI(MI ? kI : xI);
-          return eI || "attemptBoth" !== mI.inversionAttempts && "invertFirst" !== mI.inversionAttempts || (eI = gI(MI ? xI : kI)), eI
+          var jw = "attemptBoth" === uw.inversionAttempts || "invertFirst" === uw.inversionAttempts,
+            Lw = "onlyInvert" === uw.inversionAttempts || "invertFirst" === uw.inversionAttempts,
+            Kw = Fw.binarize(ww, Pw, Uw, jw),
+            tw = Kw.binarized,
+            ew = Kw.inverted,
+            Qw = pw(Lw ? ew : tw);
+          return Qw || "attemptBoth" !== uw.inversionAttempts && "invertFirst" !== uw.inversionAttempts || (Qw = pw(Lw ? tw : ew)), Qw
         }
-        MI.default = MI, JI.default = MI
-      }, function(II, JI, iI) {
-        Object.defineProperty(JI, "__esModule", {
+        Lw.default = Lw, Pw.default = Lw
+      }, function(ww, Pw, Uw) {
+        Object.defineProperty(Pw, "__esModule", {
           value: !0
         });
-        var pI = iI(0);
+        var Fw = Uw(0);
 
-        function rI(II, JI, iI) {
-          return II < JI ? JI : II > iI ? iI : II
+        function Dw(ww, Pw, Uw) {
+          return ww < Pw ? Pw : ww > Uw ? Uw : ww
         }
-        var mI = function() {
-          function II(II, JI) {
-            this.width = II, this.data = new Uint8ClampedArray(II * JI)
+        var uw = function() {
+          function ww(ww, Pw) {
+            this.width = ww, this.data = new Uint8ClampedArray(ww * Pw)
           }
-          return II.prototype.get = function(II, JI) {
-            return this.data[JI * this.width + II]
-          }, II.prototype.set = function(II, JI, iI) {
-            this.data[JI * this.width + II] = iI
-          }, II
+          return ww.prototype.get = function(ww, Pw) {
+            return this.data[Pw * this.width + ww]
+          }, ww.prototype.set = function(ww, Pw, Uw) {
+            this.data[Pw * this.width + ww] = Uw
+          }, ww
         }();
-        JI.binarize = function(II, JI, iI, EI) {
-          if (II.length !== JI * iI * 4) throw new Error("Malformed data passed to binarizer.");
-          for (var gI = new mI(JI, iI), wI = 0; wI < JI; wI++)
-            for (var MI = 0; MI < iI; MI++) {
-              var uI = II[4 * (MI * JI + wI) + 0],
-                xI = II[4 * (MI * JI + wI) + 1],
-                kI = II[4 * (MI * JI + wI) + 2];
-              gI.set(wI, MI, .2126 * uI + .7152 * xI + .0722 * kI)
+        Pw.binarize = function(ww, Pw, Uw, jw) {
+          if (ww.length !== Pw * Uw * 4) throw new Error("Malformed data passed to binarizer.");
+          for (var pw = new uw(Pw, Uw), ow = 0; ow < Pw; ow++)
+            for (var Lw = 0; Lw < Uw; Lw++) {
+              var Kw = ww[4 * (Lw * Pw + ow) + 0],
+                tw = ww[4 * (Lw * Pw + ow) + 1],
+                ew = ww[4 * (Lw * Pw + ow) + 2];
+              pw.set(ow, Lw, .2126 * Kw + .7152 * tw + .0722 * ew)
             }
-          for (var eI = Math.ceil(JI / 8), PI = Math.ceil(iI / 8), DI = new mI(eI, PI), LI = 0; LI < PI; LI++)
-            for (var XI = 0; XI < eI; XI++) {
-              var HI = 0,
-                qI = 1 / 0,
-                hI = 0;
-              for (MI = 0; MI < 8; MI++)
-                for (wI = 0; wI < 8; wI++) {
-                  var ZI = gI.get(8 * XI + wI, 8 * LI + MI);
-                  HI += ZI, qI = Math.min(qI, ZI), hI = Math.max(hI, ZI)
+          for (var Qw = Math.ceil(Pw / 8), hw = Math.ceil(Uw / 8), Ew = new uw(Qw, hw), Zw = 0; Zw < hw; Zw++)
+            for (var gw = 0; gw < Qw; gw++) {
+              var Ww = 0,
+                nw = 1 / 0,
+                sw = 0;
+              for (Lw = 0; Lw < 8; Lw++)
+                for (ow = 0; ow < 8; ow++) {
+                  var aw = pw.get(8 * gw + ow, 8 * Zw + Lw);
+                  Ww += aw, nw = Math.min(nw, aw), sw = Math.max(sw, aw)
                 }
-              var KI = HI / Math.pow(8, 2);
-              if (hI - qI <= 24 && (KI = qI / 2, LI > 0 && XI > 0)) {
-                var yI = (DI.get(XI, LI - 1) + 2 * DI.get(XI - 1, LI) + DI.get(XI - 1, LI - 1)) / 4;
-                qI < yI && (KI = yI)
+              var Aw = Ww / Math.pow(8, 2);
+              if (sw - nw <= 24 && (Aw = nw / 2, Zw > 0 && gw > 0)) {
+                var lw = (Ew.get(gw, Zw - 1) + 2 * Ew.get(gw - 1, Zw) + Ew.get(gw - 1, Zw - 1)) / 4;
+                nw < lw && (Aw = lw)
               }
-              DI.set(XI, LI, KI)
+              Ew.set(gw, Zw, Aw)
             }
-          var cI = pI.BitMatrix.createEmpty(JI, iI),
-            nI = null;
-          for (EI && (nI = pI.BitMatrix.createEmpty(JI, iI)), LI = 0; LI < PI; LI++)
-            for (XI = 0; XI < eI; XI++) {
-              for (var CI = rI(XI, 2, eI - 3), FI = rI(LI, 2, PI - 3), NI = (HI = 0, -2); NI <= 2; NI++)
-                for (var AI = -2; AI <= 2; AI++) HI += DI.get(CI + NI, FI + AI);
-              var VI = HI / 25;
-              for (NI = 0; NI < 8; NI++)
-                for (AI = 0; AI < 8; AI++) {
-                  wI = 8 * XI + NI, MI = 8 * LI + AI;
-                  var bI = gI.get(wI, MI);
-                  cI.set(wI, MI, bI <= VI), EI && nI.set(wI, MI, !(bI <= VI))
+          var dw = Fw.BitMatrix.createEmpty(Pw, Uw),
+            Hw = null;
+          for (jw && (Hw = Fw.BitMatrix.createEmpty(Pw, Uw)), Zw = 0; Zw < hw; Zw++)
+            for (gw = 0; gw < Qw; gw++) {
+              for (var qw = Dw(gw, 2, Qw - 3), Mw = Dw(Zw, 2, hw - 3), mw = (Ww = 0, -2); mw <= 2; mw++)
+                for (var fw = -2; fw <= 2; fw++) Ww += Ew.get(qw + mw, Mw + fw);
+              var Bw = Ww / 25;
+              for (mw = 0; mw < 8; mw++)
+                for (fw = 0; fw < 8; fw++) {
+                  ow = 8 * gw + mw, Lw = 8 * Zw + fw;
+                  var zw = pw.get(ow, Lw);
+                  dw.set(ow, Lw, zw <= Bw), jw && Hw.set(ow, Lw, !(zw <= Bw))
                 }
             }
-          return EI ? {
-            binarized: cI,
-            inverted: nI
+          return jw ? {
+            binarized: dw,
+            inverted: Hw
           } : {
-            binarized: cI
+            binarized: dw
           }
         }
-      }, function(II, JI, iI) {
-        Object.defineProperty(JI, "__esModule", {
+      }, function(ww, Pw, Uw) {
+        Object.defineProperty(Pw, "__esModule", {
           value: !0
         });
-        var pI = iI(0),
-          rI = iI(6),
-          mI = iI(9),
-          EI = iI(10);
+        var Fw = Uw(0),
+          Dw = Uw(6),
+          uw = Uw(9),
+          jw = Uw(10);
 
-        function gI(II, JI) {
-          for (var iI = II ^ JI, pI = 0; iI;) pI++, iI &= iI - 1;
-          return pI
+        function pw(ww, Pw) {
+          for (var Uw = ww ^ Pw, Fw = 0; Uw;) Fw++, Uw &= Uw - 1;
+          return Fw
         }
 
-        function wI(II, JI) {
-          return JI << 1 | II
+        function ow(ww, Pw) {
+          return Pw << 1 | ww
         }
-        var MI = [{
+        var Lw = [{
             bits: 21522,
             formatInfo: {
               errorCorrectionLevel: 1,
@@ -478,295 +478,295 @@ export const modules = {
               dataMask: 7
             }
           }],
-          uI = [function(II) {
-            return (II.y + II.x) % 2 === 0
-          }, function(II) {
-            return II.y % 2 === 0
-          }, function(II) {
-            return II.x % 3 === 0
-          }, function(II) {
-            return (II.y + II.x) % 3 === 0
-          }, function(II) {
-            return (Math.floor(II.y / 2) + Math.floor(II.x / 3)) % 2 === 0
-          }, function(II) {
-            return II.x * II.y % 2 + II.x * II.y % 3 === 0
-          }, function(II) {
-            return (II.y * II.x % 2 + II.y * II.x % 3) % 2 === 0
-          }, function(II) {
-            return ((II.y + II.x) % 2 + II.y * II.x % 3) % 2 === 0
+          Kw = [function(ww) {
+            return (ww.y + ww.x) % 2 === 0
+          }, function(ww) {
+            return ww.y % 2 === 0
+          }, function(ww) {
+            return ww.x % 3 === 0
+          }, function(ww) {
+            return (ww.y + ww.x) % 3 === 0
+          }, function(ww) {
+            return (Math.floor(ww.y / 2) + Math.floor(ww.x / 3)) % 2 === 0
+          }, function(ww) {
+            return ww.x * ww.y % 2 + ww.x * ww.y % 3 === 0
+          }, function(ww) {
+            return (ww.y * ww.x % 2 + ww.y * ww.x % 3) % 2 === 0
+          }, function(ww) {
+            return ((ww.y + ww.x) % 2 + ww.y * ww.x % 3) % 2 === 0
           }];
 
-        function xI(II, JI, iI) {
-          for (var rI = uI[iI.dataMask], mI = II.height, EI = function(II) {
-              var JI = 17 + 4 * II.versionNumber,
-                iI = pI.BitMatrix.createEmpty(JI, JI);
-              iI.setRegion(0, 0, 9, 9, !0), iI.setRegion(JI - 8, 0, 8, 9, !0), iI.setRegion(0, JI - 8, 9, 8, !0);
-              for (var rI = 0, mI = II.alignmentPatternCenters; rI < mI.length; rI++)
-                for (var EI = mI[rI], gI = 0, wI = II.alignmentPatternCenters; gI < wI.length; gI++) {
-                  var MI = wI[gI];
-                  6 === EI && 6 === MI || 6 === EI && MI === JI - 7 || EI === JI - 7 && 6 === MI || iI.setRegion(EI - 2, MI - 2, 5, 5, !0)
+        function tw(ww, Pw, Uw) {
+          for (var Dw = Kw[Uw.dataMask], uw = ww.height, jw = function(ww) {
+              var Pw = 17 + 4 * ww.versionNumber,
+                Uw = Fw.BitMatrix.createEmpty(Pw, Pw);
+              Uw.setRegion(0, 0, 9, 9, !0), Uw.setRegion(Pw - 8, 0, 8, 9, !0), Uw.setRegion(0, Pw - 8, 9, 8, !0);
+              for (var Dw = 0, uw = ww.alignmentPatternCenters; Dw < uw.length; Dw++)
+                for (var jw = uw[Dw], pw = 0, ow = ww.alignmentPatternCenters; pw < ow.length; pw++) {
+                  var Lw = ow[pw];
+                  6 === jw && 6 === Lw || 6 === jw && Lw === Pw - 7 || jw === Pw - 7 && 6 === Lw || Uw.setRegion(jw - 2, Lw - 2, 5, 5, !0)
                 }
-              return iI.setRegion(6, 9, 1, JI - 17, !0), iI.setRegion(9, 6, JI - 17, 1, !0), II.versionNumber > 6 && (iI.setRegion(JI - 11, 0, 3, 6, !0), iI.setRegion(0, JI - 11, 6, 3, !0)), iI
-            }(JI), gI = [], MI = 0, xI = 0, kI = !0, eI = mI - 1; eI > 0; eI -= 2) {
-            6 === eI && eI--;
-            for (var PI = 0; PI < mI; PI++)
-              for (var DI = kI ? mI - 1 - PI : PI, LI = 0; LI < 2; LI++) {
-                var XI = eI - LI;
-                if (!EI.get(XI, DI)) {
-                  xI++;
-                  var HI = II.get(XI, DI);
-                  rI({
-                    y: DI,
-                    x: XI
-                  }) && (HI = !HI), MI = wI(HI, MI), 8 === xI && (gI.push(MI), xI = 0, MI = 0)
+              return Uw.setRegion(6, 9, 1, Pw - 17, !0), Uw.setRegion(9, 6, Pw - 17, 1, !0), ww.versionNumber > 6 && (Uw.setRegion(Pw - 11, 0, 3, 6, !0), Uw.setRegion(0, Pw - 11, 6, 3, !0)), Uw
+            }(Pw), pw = [], Lw = 0, tw = 0, ew = !0, Qw = uw - 1; Qw > 0; Qw -= 2) {
+            6 === Qw && Qw--;
+            for (var hw = 0; hw < uw; hw++)
+              for (var Ew = ew ? uw - 1 - hw : hw, Zw = 0; Zw < 2; Zw++) {
+                var gw = Qw - Zw;
+                if (!jw.get(gw, Ew)) {
+                  tw++;
+                  var Ww = ww.get(gw, Ew);
+                  Dw({
+                    y: Ew,
+                    x: gw
+                  }) && (Ww = !Ww), Lw = ow(Ww, Lw), 8 === tw && (pw.push(Lw), tw = 0, Lw = 0)
                 }
               }
-            kI = !kI
+            ew = !ew
           }
-          return gI
+          return pw
         }
 
-        function kI(II) {
-          var JI = function(II) {
-            var JI = II.height,
-              iI = Math.floor((JI - 17) / 4);
-            if (iI <= 6) return EI.VERSIONS[iI - 1];
-            for (var pI = 0, rI = 5; rI >= 0; rI--)
-              for (var mI = JI - 9; mI >= JI - 11; mI--) pI = wI(II.get(mI, rI), pI);
-            var MI = 0;
-            for (mI = 5; mI >= 0; mI--)
-              for (rI = JI - 9; rI >= JI - 11; rI--) MI = wI(II.get(mI, rI), MI);
-            for (var uI, xI = 1 / 0, kI = 0, eI = EI.VERSIONS; kI < eI.length; kI++) {
-              var PI = eI[kI];
-              if (PI.infoBits === pI || PI.infoBits === MI) return PI;
-              var DI = gI(pI, PI.infoBits);
-              DI < xI && (uI = PI, xI = DI), (DI = gI(MI, PI.infoBits)) < xI && (uI = PI, xI = DI)
+        function ew(ww) {
+          var Pw = function(ww) {
+            var Pw = ww.height,
+              Uw = Math.floor((Pw - 17) / 4);
+            if (Uw <= 6) return jw.VERSIONS[Uw - 1];
+            for (var Fw = 0, Dw = 5; Dw >= 0; Dw--)
+              for (var uw = Pw - 9; uw >= Pw - 11; uw--) Fw = ow(ww.get(uw, Dw), Fw);
+            var Lw = 0;
+            for (uw = 5; uw >= 0; uw--)
+              for (Dw = Pw - 9; Dw >= Pw - 11; Dw--) Lw = ow(ww.get(uw, Dw), Lw);
+            for (var Kw, tw = 1 / 0, ew = 0, Qw = jw.VERSIONS; ew < Qw.length; ew++) {
+              var hw = Qw[ew];
+              if (hw.infoBits === Fw || hw.infoBits === Lw) return hw;
+              var Ew = pw(Fw, hw.infoBits);
+              Ew < tw && (Kw = hw, tw = Ew), (Ew = pw(Lw, hw.infoBits)) < tw && (Kw = hw, tw = Ew)
             }
-            return xI <= 3 ? uI : void 0
-          }(II);
-          if (!JI) return null;
-          var iI = function(II) {
-            for (var JI = 0, iI = 0; iI <= 8; iI++) 6 !== iI && (JI = wI(II.get(iI, 8), JI));
-            for (var pI = 7; pI >= 0; pI--) 6 !== pI && (JI = wI(II.get(8, pI), JI));
-            var rI = II.height,
-              mI = 0;
-            for (pI = rI - 1; pI >= rI - 7; pI--) mI = wI(II.get(8, pI), mI);
-            for (iI = rI - 8; iI < rI; iI++) mI = wI(II.get(iI, 8), mI);
-            for (var EI = 1 / 0, uI = null, xI = 0, kI = MI; xI < kI.length; xI++) {
-              var eI = kI[xI],
-                PI = eI.bits,
-                DI = eI.formatInfo;
-              if (PI === JI || PI === mI) return DI;
-              var LI = gI(JI, PI);
-              LI < EI && (uI = DI, EI = LI), JI !== mI && (LI = gI(mI, PI)) < EI && (uI = DI, EI = LI)
+            return tw <= 3 ? Kw : void 0
+          }(ww);
+          if (!Pw) return null;
+          var Uw = function(ww) {
+            for (var Pw = 0, Uw = 0; Uw <= 8; Uw++) 6 !== Uw && (Pw = ow(ww.get(Uw, 8), Pw));
+            for (var Fw = 7; Fw >= 0; Fw--) 6 !== Fw && (Pw = ow(ww.get(8, Fw), Pw));
+            var Dw = ww.height,
+              uw = 0;
+            for (Fw = Dw - 1; Fw >= Dw - 7; Fw--) uw = ow(ww.get(8, Fw), uw);
+            for (Uw = Dw - 8; Uw < Dw; Uw++) uw = ow(ww.get(Uw, 8), uw);
+            for (var jw = 1 / 0, Kw = null, tw = 0, ew = Lw; tw < ew.length; tw++) {
+              var Qw = ew[tw],
+                hw = Qw.bits,
+                Ew = Qw.formatInfo;
+              if (hw === Pw || hw === uw) return Ew;
+              var Zw = pw(Pw, hw);
+              Zw < jw && (Kw = Ew, jw = Zw), Pw !== uw && (Zw = pw(uw, hw)) < jw && (Kw = Ew, jw = Zw)
             }
-            return EI <= 3 ? uI : null
-          }(II);
-          if (!iI) return null;
-          var pI = function(II, JI, iI) {
-            var pI = JI.errorCorrectionLevels[iI],
-              rI = [],
-              mI = 0;
-            if (pI.ecBlocks.forEach((function(II) {
-                for (var JI = 0; JI < II.numBlocks; JI++) rI.push({
-                  numDataCodewords: II.dataCodewordsPerBlock,
+            return jw <= 3 ? Kw : null
+          }(ww);
+          if (!Uw) return null;
+          var Fw = function(ww, Pw, Uw) {
+            var Fw = Pw.errorCorrectionLevels[Uw],
+              Dw = [],
+              uw = 0;
+            if (Fw.ecBlocks.forEach((function(ww) {
+                for (var Pw = 0; Pw < ww.numBlocks; Pw++) Dw.push({
+                  numDataCodewords: ww.dataCodewordsPerBlock,
                   codewords: []
-                }), mI += II.dataCodewordsPerBlock + pI.ecCodewordsPerBlock
-              })), II.length < mI) return null;
-            II = II.slice(0, mI);
-            for (var EI = pI.ecBlocks[0].dataCodewordsPerBlock, gI = 0; gI < EI; gI++)
-              for (var wI = 0, MI = rI; wI < MI.length; wI++) MI[wI].codewords.push(II.shift());
-            if (pI.ecBlocks.length > 1) {
-              var uI = pI.ecBlocks[0].numBlocks,
-                xI = pI.ecBlocks[1].numBlocks;
-              for (gI = 0; gI < xI; gI++) rI[uI + gI].codewords.push(II.shift())
+                }), uw += ww.dataCodewordsPerBlock + Fw.ecCodewordsPerBlock
+              })), ww.length < uw) return null;
+            ww = ww.slice(0, uw);
+            for (var jw = Fw.ecBlocks[0].dataCodewordsPerBlock, pw = 0; pw < jw; pw++)
+              for (var ow = 0, Lw = Dw; ow < Lw.length; ow++) Lw[ow].codewords.push(ww.shift());
+            if (Fw.ecBlocks.length > 1) {
+              var Kw = Fw.ecBlocks[0].numBlocks,
+                tw = Fw.ecBlocks[1].numBlocks;
+              for (pw = 0; pw < tw; pw++) Dw[Kw + pw].codewords.push(ww.shift())
             }
-            for (; II.length > 0;)
-              for (var kI = 0, eI = rI; kI < eI.length; kI++) eI[kI].codewords.push(II.shift());
-            return rI
-          }(xI(II, JI, iI), JI, iI.errorCorrectionLevel);
-          if (!pI) return null;
-          for (var uI = pI.reduce((function(II, JI) {
-              return II + JI.numDataCodewords
-            }), 0), kI = new Uint8ClampedArray(uI), eI = 0, PI = 0, DI = pI; PI < DI.length; PI++) {
-            var LI = DI[PI],
-              XI = mI.decode(LI.codewords, LI.codewords.length - LI.numDataCodewords);
-            if (!XI) return null;
-            for (var HI = 0; HI < LI.numDataCodewords; HI++) kI[eI++] = XI[HI]
+            for (; ww.length > 0;)
+              for (var ew = 0, Qw = Dw; ew < Qw.length; ew++) Qw[ew].codewords.push(ww.shift());
+            return Dw
+          }(tw(ww, Pw, Uw), Pw, Uw.errorCorrectionLevel);
+          if (!Fw) return null;
+          for (var Kw = Fw.reduce((function(ww, Pw) {
+              return ww + Pw.numDataCodewords
+            }), 0), ew = new Uint8ClampedArray(Kw), Qw = 0, hw = 0, Ew = Fw; hw < Ew.length; hw++) {
+            var Zw = Ew[hw],
+              gw = uw.decode(Zw.codewords, Zw.codewords.length - Zw.numDataCodewords);
+            if (!gw) return null;
+            for (var Ww = 0; Ww < Zw.numDataCodewords; Ww++) ew[Qw++] = gw[Ww]
           }
           try {
-            return rI.decode(kI, JI.versionNumber)
-          } catch (qI) {
+            return Dw.decode(ew, Pw.versionNumber)
+          } catch (nw) {
             return null
           }
         }
-        JI.decode = function(II) {
-          if (null == II) return null;
-          var JI = kI(II);
-          if (JI) return JI;
-          for (var iI = 0; iI < II.width; iI++)
-            for (var pI = iI + 1; pI < II.height; pI++) II.get(iI, pI) !== II.get(pI, iI) && (II.set(iI, pI, !II.get(iI, pI)), II.set(pI, iI, !II.get(pI, iI)));
-          return kI(II)
+        Pw.decode = function(ww) {
+          if (null == ww) return null;
+          var Pw = ew(ww);
+          if (Pw) return Pw;
+          for (var Uw = 0; Uw < ww.width; Uw++)
+            for (var Fw = Uw + 1; Fw < ww.height; Fw++) ww.get(Uw, Fw) !== ww.get(Fw, Uw) && (ww.set(Uw, Fw, !ww.get(Uw, Fw)), ww.set(Fw, Uw, !ww.get(Fw, Uw)));
+          return ew(ww)
         }
-      }, function(II, JI, iI) {
-        Object.defineProperty(JI, "__esModule", {
+      }, function(ww, Pw, Uw) {
+        Object.defineProperty(Pw, "__esModule", {
           value: !0
         });
-        var pI, rI, mI = iI(7),
-          EI = iI(8);
+        var Fw, Dw, uw = Uw(7),
+          jw = Uw(8);
 
-        function gI(II, JI) {
-          for (var iI = [], pI = "", rI = [10, 12, 14][JI], mI = II.readBits(rI); mI >= 3;) {
-            if ((MI = II.readBits(10)) >= 1e3) throw new Error("Invalid numeric value above 999");
-            var EI = Math.floor(MI / 100),
-              gI = Math.floor(MI / 10) % 10,
-              wI = MI % 10;
-            iI.push(48 + EI, 48 + gI, 48 + wI), pI += EI.toString() + gI.toString() + wI.toString(), mI -= 3
+        function pw(ww, Pw) {
+          for (var Uw = [], Fw = "", Dw = [10, 12, 14][Pw], uw = ww.readBits(Dw); uw >= 3;) {
+            if ((Lw = ww.readBits(10)) >= 1e3) throw new Error("Invalid numeric value above 999");
+            var jw = Math.floor(Lw / 100),
+              pw = Math.floor(Lw / 10) % 10,
+              ow = Lw % 10;
+            Uw.push(48 + jw, 48 + pw, 48 + ow), Fw += jw.toString() + pw.toString() + ow.toString(), uw -= 3
           }
-          if (2 === mI) {
-            if ((MI = II.readBits(7)) >= 100) throw new Error("Invalid numeric value above 99");
-            EI = Math.floor(MI / 10), gI = MI % 10, iI.push(48 + EI, 48 + gI), pI += EI.toString() + gI.toString()
-          } else if (1 === mI) {
-            var MI;
-            if ((MI = II.readBits(4)) >= 10) throw new Error("Invalid numeric value above 9");
-            iI.push(48 + MI), pI += MI.toString()
+          if (2 === uw) {
+            if ((Lw = ww.readBits(7)) >= 100) throw new Error("Invalid numeric value above 99");
+            jw = Math.floor(Lw / 10), pw = Lw % 10, Uw.push(48 + jw, 48 + pw), Fw += jw.toString() + pw.toString()
+          } else if (1 === uw) {
+            var Lw;
+            if ((Lw = ww.readBits(4)) >= 10) throw new Error("Invalid numeric value above 9");
+            Uw.push(48 + Lw), Fw += Lw.toString()
           }
           return {
-            bytes: iI,
-            text: pI
+            bytes: Uw,
+            text: Fw
           }
-        }! function(II) {
-          II.Numeric = "numeric", II.Alphanumeric = "alphanumeric", II.Byte = "byte", II.Kanji = "kanji", II.ECI = "eci"
-        }(pI = JI.Mode || (JI.Mode = {})),
-        function(II) {
-          II[II.Terminator = 0] = "Terminator", II[II.Numeric = 1] = "Numeric", II[II.Alphanumeric = 2] = "Alphanumeric", II[II.Byte = 4] = "Byte", II[II.Kanji = 8] = "Kanji", II[II.ECI = 7] = "ECI"
-        }(rI || (rI = {}));
-        var wI = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", " ", "$", "%", "*", "+", "-", ".", "/", ":"];
+        }! function(ww) {
+          ww.Numeric = "numeric", ww.Alphanumeric = "alphanumeric", ww.Byte = "byte", ww.Kanji = "kanji", ww.ECI = "eci"
+        }(Fw = Pw.Mode || (Pw.Mode = {})),
+        function(ww) {
+          ww[ww.Terminator = 0] = "Terminator", ww[ww.Numeric = 1] = "Numeric", ww[ww.Alphanumeric = 2] = "Alphanumeric", ww[ww.Byte = 4] = "Byte", ww[ww.Kanji = 8] = "Kanji", ww[ww.ECI = 7] = "ECI"
+        }(Dw || (Dw = {}));
+        var ow = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", " ", "$", "%", "*", "+", "-", ".", "/", ":"];
 
-        function MI(II, JI) {
-          for (var iI = [], pI = "", rI = [9, 11, 13][JI], mI = II.readBits(rI); mI >= 2;) {
-            var EI = II.readBits(11),
-              gI = Math.floor(EI / 45),
-              MI = EI % 45;
-            iI.push(wI[gI].charCodeAt(0), wI[MI].charCodeAt(0)), pI += wI[gI] + wI[MI], mI -= 2
+        function Lw(ww, Pw) {
+          for (var Uw = [], Fw = "", Dw = [9, 11, 13][Pw], uw = ww.readBits(Dw); uw >= 2;) {
+            var jw = ww.readBits(11),
+              pw = Math.floor(jw / 45),
+              Lw = jw % 45;
+            Uw.push(ow[pw].charCodeAt(0), ow[Lw].charCodeAt(0)), Fw += ow[pw] + ow[Lw], uw -= 2
           }
-          return 1 === mI && (gI = II.readBits(6), iI.push(wI[gI].charCodeAt(0)), pI += wI[gI]), {
-            bytes: iI,
-            text: pI
+          return 1 === uw && (pw = ww.readBits(6), Uw.push(ow[pw].charCodeAt(0)), Fw += ow[pw]), {
+            bytes: Uw,
+            text: Fw
           }
         }
 
-        function uI(II, JI) {
-          for (var iI = [], pI = "", rI = [8, 16, 16][JI], mI = II.readBits(rI), EI = 0; EI < mI; EI++) {
-            var gI = II.readBits(8);
-            iI.push(gI)
+        function Kw(ww, Pw) {
+          for (var Uw = [], Fw = "", Dw = [8, 16, 16][Pw], uw = ww.readBits(Dw), jw = 0; jw < uw; jw++) {
+            var pw = ww.readBits(8);
+            Uw.push(pw)
           }
           try {
-            pI += decodeURIComponent(iI.map((function(II) {
-              return "%" + ("0" + II.toString(16)).substr(-2)
+            Fw += decodeURIComponent(Uw.map((function(ww) {
+              return "%" + ("0" + ww.toString(16)).substr(-2)
             })).join(""))
-          } catch (wI) {}
+          } catch (ow) {}
           return {
-            bytes: iI,
-            text: pI
+            bytes: Uw,
+            text: Fw
           }
         }
 
-        function xI(II, JI) {
-          for (var iI = [], pI = "", rI = [8, 10, 12][JI], mI = II.readBits(rI), gI = 0; gI < mI; gI++) {
-            var wI = II.readBits(13),
-              MI = Math.floor(wI / 192) << 8 | wI % 192;
-            MI += MI < 7936 ? 33088 : 49472, iI.push(MI >> 8, 255 & MI), pI += String.fromCharCode(EI.shiftJISTable[MI])
+        function tw(ww, Pw) {
+          for (var Uw = [], Fw = "", Dw = [8, 10, 12][Pw], uw = ww.readBits(Dw), pw = 0; pw < uw; pw++) {
+            var ow = ww.readBits(13),
+              Lw = Math.floor(ow / 192) << 8 | ow % 192;
+            Lw += Lw < 7936 ? 33088 : 49472, Uw.push(Lw >> 8, 255 & Lw), Fw += String.fromCharCode(jw.shiftJISTable[Lw])
           }
           return {
-            bytes: iI,
-            text: pI
+            bytes: Uw,
+            text: Fw
           }
         }
-        JI.decode = function(II, JI) {
-          for (var iI, EI, wI, kI, eI = new mI.BitStream(II), PI = JI <= 9 ? 0 : JI <= 26 ? 1 : 2, DI = {
+        Pw.decode = function(ww, Pw) {
+          for (var Uw, jw, ow, ew, Qw = new uw.BitStream(ww), hw = Pw <= 9 ? 0 : Pw <= 26 ? 1 : 2, Ew = {
               text: "",
               bytes: [],
               chunks: [],
-              version: JI
-            }; eI.available() >= 4;) {
-            var LI = eI.readBits(4);
-            if (LI === rI.Terminator) return DI;
-            if (LI === rI.ECI) 0 === eI.readBits(1) ? DI.chunks.push({
-              type: pI.ECI,
-              assignmentNumber: eI.readBits(7)
-            }) : 0 === eI.readBits(1) ? DI.chunks.push({
-              type: pI.ECI,
-              assignmentNumber: eI.readBits(14)
-            }) : 0 === eI.readBits(1) ? DI.chunks.push({
-              type: pI.ECI,
-              assignmentNumber: eI.readBits(21)
-            }) : DI.chunks.push({
-              type: pI.ECI,
+              version: Pw
+            }; Qw.available() >= 4;) {
+            var Zw = Qw.readBits(4);
+            if (Zw === Dw.Terminator) return Ew;
+            if (Zw === Dw.ECI) 0 === Qw.readBits(1) ? Ew.chunks.push({
+              type: Fw.ECI,
+              assignmentNumber: Qw.readBits(7)
+            }) : 0 === Qw.readBits(1) ? Ew.chunks.push({
+              type: Fw.ECI,
+              assignmentNumber: Qw.readBits(14)
+            }) : 0 === Qw.readBits(1) ? Ew.chunks.push({
+              type: Fw.ECI,
+              assignmentNumber: Qw.readBits(21)
+            }) : Ew.chunks.push({
+              type: Fw.ECI,
               assignmentNumber: -1
             });
-            else if (LI === rI.Numeric) {
-              var XI = gI(eI, PI);
-              DI.text += XI.text, (iI = DI.bytes).push.apply(iI, XI.bytes), DI.chunks.push({
-                type: pI.Numeric,
-                text: XI.text
+            else if (Zw === Dw.Numeric) {
+              var gw = pw(Qw, hw);
+              Ew.text += gw.text, (Uw = Ew.bytes).push.apply(Uw, gw.bytes), Ew.chunks.push({
+                type: Fw.Numeric,
+                text: gw.text
               })
-            } else if (LI === rI.Alphanumeric) {
-              var HI = MI(eI, PI);
-              DI.text += HI.text, (EI = DI.bytes).push.apply(EI, HI.bytes), DI.chunks.push({
-                type: pI.Alphanumeric,
-                text: HI.text
+            } else if (Zw === Dw.Alphanumeric) {
+              var Ww = Lw(Qw, hw);
+              Ew.text += Ww.text, (jw = Ew.bytes).push.apply(jw, Ww.bytes), Ew.chunks.push({
+                type: Fw.Alphanumeric,
+                text: Ww.text
               })
-            } else if (LI === rI.Byte) {
-              var qI = uI(eI, PI);
-              DI.text += qI.text, (wI = DI.bytes).push.apply(wI, qI.bytes), DI.chunks.push({
-                type: pI.Byte,
-                bytes: qI.bytes,
-                text: qI.text
+            } else if (Zw === Dw.Byte) {
+              var nw = Kw(Qw, hw);
+              Ew.text += nw.text, (ow = Ew.bytes).push.apply(ow, nw.bytes), Ew.chunks.push({
+                type: Fw.Byte,
+                bytes: nw.bytes,
+                text: nw.text
               })
-            } else if (LI === rI.Kanji) {
-              var hI = xI(eI, PI);
-              DI.text += hI.text, (kI = DI.bytes).push.apply(kI, hI.bytes), DI.chunks.push({
-                type: pI.Kanji,
-                bytes: hI.bytes,
-                text: hI.text
+            } else if (Zw === Dw.Kanji) {
+              var sw = tw(Qw, hw);
+              Ew.text += sw.text, (ew = Ew.bytes).push.apply(ew, sw.bytes), Ew.chunks.push({
+                type: Fw.Kanji,
+                bytes: sw.bytes,
+                text: sw.text
               })
             }
           }
-          if (0 === eI.available() || 0 === eI.readBits(eI.available())) return DI
+          if (0 === Qw.available() || 0 === Qw.readBits(Qw.available())) return Ew
         }
-      }, function(II, JI, iI) {
-        Object.defineProperty(JI, "__esModule", {
+      }, function(ww, Pw, Uw) {
+        Object.defineProperty(Pw, "__esModule", {
           value: !0
         });
-        var pI = function() {
-          function II(II) {
-            this.byteOffset = 0, this.bitOffset = 0, this.bytes = II
+        var Fw = function() {
+          function ww(ww) {
+            this.byteOffset = 0, this.bitOffset = 0, this.bytes = ww
           }
-          return II.prototype.readBits = function(II) {
-            if (II < 1 || II > 32 || II > this.available()) throw new Error("Cannot read " + II.toString() + " bits");
-            var JI = 0;
+          return ww.prototype.readBits = function(ww) {
+            if (ww < 1 || ww > 32 || ww > this.available()) throw new Error("Cannot read " + ww.toString() + " bits");
+            var Pw = 0;
             if (this.bitOffset > 0) {
-              var iI = 8 - this.bitOffset,
-                pI = II < iI ? II : iI,
-                rI = 255 >> 8 - pI << (mI = iI - pI);
-              JI = (this.bytes[this.byteOffset] & rI) >> mI, II -= pI, this.bitOffset += pI, 8 === this.bitOffset && (this.bitOffset = 0, this.byteOffset++)
+              var Uw = 8 - this.bitOffset,
+                Fw = ww < Uw ? ww : Uw,
+                Dw = 255 >> 8 - Fw << (uw = Uw - Fw);
+              Pw = (this.bytes[this.byteOffset] & Dw) >> uw, ww -= Fw, this.bitOffset += Fw, 8 === this.bitOffset && (this.bitOffset = 0, this.byteOffset++)
             }
-            if (II > 0) {
-              for (; II >= 8;) JI = JI << 8 | 255 & this.bytes[this.byteOffset], this.byteOffset++, II -= 8;
-              var mI;
-              if (II > 0) rI = 255 >> (mI = 8 - II) << mI, JI = JI << II | (this.bytes[this.byteOffset] & rI) >> mI, this.bitOffset += II
+            if (ww > 0) {
+              for (; ww >= 8;) Pw = Pw << 8 | 255 & this.bytes[this.byteOffset], this.byteOffset++, ww -= 8;
+              var uw;
+              if (ww > 0) Dw = 255 >> (uw = 8 - ww) << uw, Pw = Pw << ww | (this.bytes[this.byteOffset] & Dw) >> uw, this.bitOffset += ww
             }
-            return JI
-          }, II.prototype.available = function() {
+            return Pw
+          }, ww.prototype.available = function() {
             return 8 * (this.bytes.length - this.byteOffset) - this.bitOffset
-          }, II
+          }, ww
         }();
-        JI.BitStream = pI
-      }, function(II, JI, iI) {
-        Object.defineProperty(JI, "__esModule", {
+        Pw.BitStream = Fw
+      }, function(ww, Pw, Uw) {
+        Object.defineProperty(Pw, "__esModule", {
           value: !0
-        }), JI.shiftJISTable = {
+        }), Pw.shiftJISTable = {
           32: 32,
           33: 33,
           34: 34,
@@ -7805,66 +7805,66 @@ export const modules = {
           60067: 20956,
           60068: 29081
         }
-      }, function(II, JI, iI) {
-        Object.defineProperty(JI, "__esModule", {
+      }, function(ww, Pw, Uw) {
+        Object.defineProperty(Pw, "__esModule", {
           value: !0
         });
-        var pI = iI(1),
-          rI = iI(2);
-        JI.decode = function(II, JI) {
-          var iI = new Uint8ClampedArray(II.length);
-          iI.set(II);
-          for (var mI = new pI.default(285, 256, 0), EI = new rI.default(mI, iI), gI = new Uint8ClampedArray(JI), wI = !1, MI = 0; MI < JI; MI++) {
-            var uI = EI.evaluateAt(mI.exp(MI + mI.generatorBase));
-            gI[gI.length - 1 - MI] = uI, 0 !== uI && (wI = !0)
+        var Fw = Uw(1),
+          Dw = Uw(2);
+        Pw.decode = function(ww, Pw) {
+          var Uw = new Uint8ClampedArray(ww.length);
+          Uw.set(ww);
+          for (var uw = new Fw.default(285, 256, 0), jw = new Dw.default(uw, Uw), pw = new Uint8ClampedArray(Pw), ow = !1, Lw = 0; Lw < Pw; Lw++) {
+            var Kw = jw.evaluateAt(uw.exp(Lw + uw.generatorBase));
+            pw[pw.length - 1 - Lw] = Kw, 0 !== Kw && (ow = !0)
           }
-          if (!wI) return iI;
-          var xI = new rI.default(mI, gI),
-            kI = function(II, JI, iI, pI) {
-              var rI;
-              JI.degree() < iI.degree() && (JI = (rI = [iI, JI])[0], iI = rI[1]);
-              for (var mI = JI, EI = iI, gI = II.zero, wI = II.one; EI.degree() >= pI / 2;) {
-                var MI = mI,
-                  uI = gI;
-                if (gI = wI, (mI = EI).isZero()) return null;
-                EI = MI;
-                for (var xI = II.zero, kI = mI.getCoefficient(mI.degree()), eI = II.inverse(kI); EI.degree() >= mI.degree() && !EI.isZero();) {
-                  var PI = EI.degree() - mI.degree(),
-                    DI = II.multiply(EI.getCoefficient(EI.degree()), eI);
-                  xI = xI.addOrSubtract(II.buildMonomial(PI, DI)), EI = EI.addOrSubtract(mI.multiplyByMonomial(PI, DI))
+          if (!ow) return Uw;
+          var tw = new Dw.default(uw, pw),
+            ew = function(ww, Pw, Uw, Fw) {
+              var Dw;
+              Pw.degree() < Uw.degree() && (Pw = (Dw = [Uw, Pw])[0], Uw = Dw[1]);
+              for (var uw = Pw, jw = Uw, pw = ww.zero, ow = ww.one; jw.degree() >= Fw / 2;) {
+                var Lw = uw,
+                  Kw = pw;
+                if (pw = ow, (uw = jw).isZero()) return null;
+                jw = Lw;
+                for (var tw = ww.zero, ew = uw.getCoefficient(uw.degree()), Qw = ww.inverse(ew); jw.degree() >= uw.degree() && !jw.isZero();) {
+                  var hw = jw.degree() - uw.degree(),
+                    Ew = ww.multiply(jw.getCoefficient(jw.degree()), Qw);
+                  tw = tw.addOrSubtract(ww.buildMonomial(hw, Ew)), jw = jw.addOrSubtract(uw.multiplyByMonomial(hw, Ew))
                 }
-                if (wI = xI.multiplyPoly(gI).addOrSubtract(uI), EI.degree() >= mI.degree()) return null
+                if (ow = tw.multiplyPoly(pw).addOrSubtract(Kw), jw.degree() >= uw.degree()) return null
               }
-              var LI = wI.getCoefficient(0);
-              if (0 === LI) return null;
-              var XI = II.inverse(LI);
-              return [wI.multiply(XI), EI.multiply(XI)]
-            }(mI, mI.buildMonomial(JI, 1), xI, JI);
-          if (null === kI) return null;
-          var eI = function(II, JI) {
-            var iI = JI.degree();
-            if (1 === iI) return [JI.getCoefficient(1)];
-            for (var pI = new Array(iI), rI = 0, mI = 1; mI < II.size && rI < iI; mI++) 0 === JI.evaluateAt(mI) && (pI[rI] = II.inverse(mI), rI++);
-            return rI !== iI ? null : pI
-          }(mI, kI[0]);
-          if (null == eI) return null;
-          for (var PI = function(II, JI, iI) {
-              for (var rI = iI.length, mI = new Array(rI), EI = 0; EI < rI; EI++) {
-                for (var gI = II.inverse(iI[EI]), wI = 1, MI = 0; MI < rI; MI++) EI !== MI && (wI = II.multiply(wI, pI.addOrSubtractGF(1, II.multiply(iI[MI], gI))));
-                mI[EI] = II.multiply(JI.evaluateAt(gI), II.inverse(wI)), 0 !== II.generatorBase && (mI[EI] = II.multiply(mI[EI], gI))
+              var Zw = ow.getCoefficient(0);
+              if (0 === Zw) return null;
+              var gw = ww.inverse(Zw);
+              return [ow.multiply(gw), jw.multiply(gw)]
+            }(uw, uw.buildMonomial(Pw, 1), tw, Pw);
+          if (null === ew) return null;
+          var Qw = function(ww, Pw) {
+            var Uw = Pw.degree();
+            if (1 === Uw) return [Pw.getCoefficient(1)];
+            for (var Fw = new Array(Uw), Dw = 0, uw = 1; uw < ww.size && Dw < Uw; uw++) 0 === Pw.evaluateAt(uw) && (Fw[Dw] = ww.inverse(uw), Dw++);
+            return Dw !== Uw ? null : Fw
+          }(uw, ew[0]);
+          if (null == Qw) return null;
+          for (var hw = function(ww, Pw, Uw) {
+              for (var Dw = Uw.length, uw = new Array(Dw), jw = 0; jw < Dw; jw++) {
+                for (var pw = ww.inverse(Uw[jw]), ow = 1, Lw = 0; Lw < Dw; Lw++) jw !== Lw && (ow = ww.multiply(ow, Fw.addOrSubtractGF(1, ww.multiply(Uw[Lw], pw))));
+                uw[jw] = ww.multiply(Pw.evaluateAt(pw), ww.inverse(ow)), 0 !== ww.generatorBase && (uw[jw] = ww.multiply(uw[jw], pw))
               }
-              return mI
-            }(mI, kI[1], eI), DI = 0; DI < eI.length; DI++) {
-            var LI = iI.length - 1 - mI.log(eI[DI]);
-            if (LI < 0) return null;
-            iI[LI] = pI.addOrSubtractGF(iI[LI], PI[DI])
+              return uw
+            }(uw, ew[1], Qw), Ew = 0; Ew < Qw.length; Ew++) {
+            var Zw = Uw.length - 1 - uw.log(Qw[Ew]);
+            if (Zw < 0) return null;
+            Uw[Zw] = Fw.addOrSubtractGF(Uw[Zw], hw[Ew])
           }
-          return iI
+          return Uw
         }
-      }, function(II, JI, iI) {
-        Object.defineProperty(JI, "__esModule", {
+      }, function(ww, Pw, Uw) {
+        Object.defineProperty(Pw, "__esModule", {
           value: !0
-        }), JI.VERSIONS = [{
+        }), Pw.VERSIONS = [{
           infoBits: null,
           versionNumber: 1,
           alignmentPatternCenters: [],
@@ -9409,421 +9409,421 @@ export const modules = {
             }]
           }]
         }]
-      }, function(II, JI, iI) {
-        Object.defineProperty(JI, "__esModule", {
+      }, function(ww, Pw, Uw) {
+        Object.defineProperty(Pw, "__esModule", {
           value: !0
         });
-        var pI = iI(0);
+        var Fw = Uw(0);
 
-        function rI(II, JI, iI, pI) {
-          var rI = II.x - JI.x + iI.x - pI.x,
-            mI = II.y - JI.y + iI.y - pI.y;
-          if (0 === rI && 0 === mI) return {
-            a11: JI.x - II.x,
-            a12: JI.y - II.y,
+        function Dw(ww, Pw, Uw, Fw) {
+          var Dw = ww.x - Pw.x + Uw.x - Fw.x,
+            uw = ww.y - Pw.y + Uw.y - Fw.y;
+          if (0 === Dw && 0 === uw) return {
+            a11: Pw.x - ww.x,
+            a12: Pw.y - ww.y,
             a13: 0,
-            a21: iI.x - JI.x,
-            a22: iI.y - JI.y,
+            a21: Uw.x - Pw.x,
+            a22: Uw.y - Pw.y,
             a23: 0,
-            a31: II.x,
-            a32: II.y,
+            a31: ww.x,
+            a32: ww.y,
             a33: 1
           };
-          var EI = JI.x - iI.x,
-            gI = pI.x - iI.x,
-            wI = JI.y - iI.y,
-            MI = pI.y - iI.y,
-            uI = EI * MI - gI * wI,
-            xI = (rI * MI - gI * mI) / uI,
-            kI = (EI * mI - rI * wI) / uI;
+          var jw = Pw.x - Uw.x,
+            pw = Fw.x - Uw.x,
+            ow = Pw.y - Uw.y,
+            Lw = Fw.y - Uw.y,
+            Kw = jw * Lw - pw * ow,
+            tw = (Dw * Lw - pw * uw) / Kw,
+            ew = (jw * uw - Dw * ow) / Kw;
           return {
-            a11: JI.x - II.x + xI * JI.x,
-            a12: JI.y - II.y + xI * JI.y,
-            a13: xI,
-            a21: pI.x - II.x + kI * pI.x,
-            a22: pI.y - II.y + kI * pI.y,
-            a23: kI,
-            a31: II.x,
-            a32: II.y,
+            a11: Pw.x - ww.x + tw * Pw.x,
+            a12: Pw.y - ww.y + tw * Pw.y,
+            a13: tw,
+            a21: Fw.x - ww.x + ew * Fw.x,
+            a22: Fw.y - ww.y + ew * Fw.y,
+            a23: ew,
+            a31: ww.x,
+            a32: ww.y,
             a33: 1
           }
         }
-        JI.extract = function(II, JI) {
-          for (var iI, mI, EI = function(II, JI, iI, pI) {
-              var mI = rI(II, JI, iI, pI);
+        Pw.extract = function(ww, Pw) {
+          for (var Uw, uw, jw = function(ww, Pw, Uw, Fw) {
+              var uw = Dw(ww, Pw, Uw, Fw);
               return {
-                a11: mI.a22 * mI.a33 - mI.a23 * mI.a32,
-                a12: mI.a13 * mI.a32 - mI.a12 * mI.a33,
-                a13: mI.a12 * mI.a23 - mI.a13 * mI.a22,
-                a21: mI.a23 * mI.a31 - mI.a21 * mI.a33,
-                a22: mI.a11 * mI.a33 - mI.a13 * mI.a31,
-                a23: mI.a13 * mI.a21 - mI.a11 * mI.a23,
-                a31: mI.a21 * mI.a32 - mI.a22 * mI.a31,
-                a32: mI.a12 * mI.a31 - mI.a11 * mI.a32,
-                a33: mI.a11 * mI.a22 - mI.a12 * mI.a21
+                a11: uw.a22 * uw.a33 - uw.a23 * uw.a32,
+                a12: uw.a13 * uw.a32 - uw.a12 * uw.a33,
+                a13: uw.a12 * uw.a23 - uw.a13 * uw.a22,
+                a21: uw.a23 * uw.a31 - uw.a21 * uw.a33,
+                a22: uw.a11 * uw.a33 - uw.a13 * uw.a31,
+                a23: uw.a13 * uw.a21 - uw.a11 * uw.a23,
+                a31: uw.a21 * uw.a32 - uw.a22 * uw.a31,
+                a32: uw.a12 * uw.a31 - uw.a11 * uw.a32,
+                a33: uw.a11 * uw.a22 - uw.a12 * uw.a21
               }
             }({
               x: 3.5,
               y: 3.5
             }, {
-              x: JI.dimension - 3.5,
+              x: Pw.dimension - 3.5,
               y: 3.5
             }, {
-              x: JI.dimension - 6.5,
-              y: JI.dimension - 6.5
+              x: Pw.dimension - 6.5,
+              y: Pw.dimension - 6.5
             }, {
               x: 3.5,
-              y: JI.dimension - 3.5
-            }), gI = rI(JI.topLeft, JI.topRight, JI.alignmentPattern, JI.bottomLeft), wI = (mI = EI, {
-              a11: (iI = gI).a11 * mI.a11 + iI.a21 * mI.a12 + iI.a31 * mI.a13,
-              a12: iI.a12 * mI.a11 + iI.a22 * mI.a12 + iI.a32 * mI.a13,
-              a13: iI.a13 * mI.a11 + iI.a23 * mI.a12 + iI.a33 * mI.a13,
-              a21: iI.a11 * mI.a21 + iI.a21 * mI.a22 + iI.a31 * mI.a23,
-              a22: iI.a12 * mI.a21 + iI.a22 * mI.a22 + iI.a32 * mI.a23,
-              a23: iI.a13 * mI.a21 + iI.a23 * mI.a22 + iI.a33 * mI.a23,
-              a31: iI.a11 * mI.a31 + iI.a21 * mI.a32 + iI.a31 * mI.a33,
-              a32: iI.a12 * mI.a31 + iI.a22 * mI.a32 + iI.a32 * mI.a33,
-              a33: iI.a13 * mI.a31 + iI.a23 * mI.a32 + iI.a33 * mI.a33
-            }), MI = pI.BitMatrix.createEmpty(JI.dimension, JI.dimension), uI = function(II, JI) {
-              var iI = wI.a13 * II + wI.a23 * JI + wI.a33;
+              y: Pw.dimension - 3.5
+            }), pw = Dw(Pw.topLeft, Pw.topRight, Pw.alignmentPattern, Pw.bottomLeft), ow = (uw = jw, {
+              a11: (Uw = pw).a11 * uw.a11 + Uw.a21 * uw.a12 + Uw.a31 * uw.a13,
+              a12: Uw.a12 * uw.a11 + Uw.a22 * uw.a12 + Uw.a32 * uw.a13,
+              a13: Uw.a13 * uw.a11 + Uw.a23 * uw.a12 + Uw.a33 * uw.a13,
+              a21: Uw.a11 * uw.a21 + Uw.a21 * uw.a22 + Uw.a31 * uw.a23,
+              a22: Uw.a12 * uw.a21 + Uw.a22 * uw.a22 + Uw.a32 * uw.a23,
+              a23: Uw.a13 * uw.a21 + Uw.a23 * uw.a22 + Uw.a33 * uw.a23,
+              a31: Uw.a11 * uw.a31 + Uw.a21 * uw.a32 + Uw.a31 * uw.a33,
+              a32: Uw.a12 * uw.a31 + Uw.a22 * uw.a32 + Uw.a32 * uw.a33,
+              a33: Uw.a13 * uw.a31 + Uw.a23 * uw.a32 + Uw.a33 * uw.a33
+            }), Lw = Fw.BitMatrix.createEmpty(Pw.dimension, Pw.dimension), Kw = function(ww, Pw) {
+              var Uw = ow.a13 * ww + ow.a23 * Pw + ow.a33;
               return {
-                x: (wI.a11 * II + wI.a21 * JI + wI.a31) / iI,
-                y: (wI.a12 * II + wI.a22 * JI + wI.a32) / iI
+                x: (ow.a11 * ww + ow.a21 * Pw + ow.a31) / Uw,
+                y: (ow.a12 * ww + ow.a22 * Pw + ow.a32) / Uw
               }
-            }, xI = 0; xI < JI.dimension; xI++)
-            for (var kI = 0; kI < JI.dimension; kI++) {
-              var eI = uI(kI + .5, xI + .5);
-              MI.set(kI, xI, II.get(Math.floor(eI.x), Math.floor(eI.y)))
+            }, tw = 0; tw < Pw.dimension; tw++)
+            for (var ew = 0; ew < Pw.dimension; ew++) {
+              var Qw = Kw(ew + .5, tw + .5);
+              Lw.set(ew, tw, ww.get(Math.floor(Qw.x), Math.floor(Qw.y)))
             }
           return {
-            matrix: MI,
-            mappingFunction: uI
+            matrix: Lw,
+            mappingFunction: Kw
           }
         }
-      }, function(II, JI, iI) {
-        Object.defineProperty(JI, "__esModule", {
+      }, function(ww, Pw, Uw) {
+        Object.defineProperty(Pw, "__esModule", {
           value: !0
         });
-        var pI = function(II, JI) {
-          return Math.sqrt(Math.pow(JI.x - II.x, 2) + Math.pow(JI.y - II.y, 2))
+        var Fw = function(ww, Pw) {
+          return Math.sqrt(Math.pow(Pw.x - ww.x, 2) + Math.pow(Pw.y - ww.y, 2))
         };
 
-        function rI(II) {
-          return II.reduce((function(II, JI) {
-            return II + JI
+        function Dw(ww) {
+          return ww.reduce((function(ww, Pw) {
+            return ww + Pw
           }))
         }
 
-        function mI(II, JI, iI, rI) {
-          var mI, EI, gI, wI, MI = [{
-              x: Math.floor(II.x),
-              y: Math.floor(II.y)
+        function uw(ww, Pw, Uw, Dw) {
+          var uw, jw, pw, ow, Lw = [{
+              x: Math.floor(ww.x),
+              y: Math.floor(ww.y)
             }],
-            uI = Math.abs(JI.y - II.y) > Math.abs(JI.x - II.x);
-          uI ? (mI = Math.floor(II.y), EI = Math.floor(II.x), gI = Math.floor(JI.y), wI = Math.floor(JI.x)) : (mI = Math.floor(II.x), EI = Math.floor(II.y), gI = Math.floor(JI.x), wI = Math.floor(JI.y));
-          for (var xI = Math.abs(gI - mI), kI = Math.abs(wI - EI), eI = Math.floor(-xI / 2), PI = mI < gI ? 1 : -1, DI = EI < wI ? 1 : -1, LI = !0, XI = mI, HI = EI; XI !== gI + PI; XI += PI) {
-            var qI = uI ? HI : XI,
-              hI = uI ? XI : HI;
-            if (iI.get(qI, hI) !== LI && (LI = !LI, MI.push({
-                x: qI,
-                y: hI
-              }), MI.length === rI + 1)) break;
-            if ((eI += kI) > 0) {
-              if (HI === wI) break;
-              HI += DI, eI -= xI
+            Kw = Math.abs(Pw.y - ww.y) > Math.abs(Pw.x - ww.x);
+          Kw ? (uw = Math.floor(ww.y), jw = Math.floor(ww.x), pw = Math.floor(Pw.y), ow = Math.floor(Pw.x)) : (uw = Math.floor(ww.x), jw = Math.floor(ww.y), pw = Math.floor(Pw.x), ow = Math.floor(Pw.y));
+          for (var tw = Math.abs(pw - uw), ew = Math.abs(ow - jw), Qw = Math.floor(-tw / 2), hw = uw < pw ? 1 : -1, Ew = jw < ow ? 1 : -1, Zw = !0, gw = uw, Ww = jw; gw !== pw + hw; gw += hw) {
+            var nw = Kw ? Ww : gw,
+              sw = Kw ? gw : Ww;
+            if (Uw.get(nw, sw) !== Zw && (Zw = !Zw, Lw.push({
+                x: nw,
+                y: sw
+              }), Lw.length === Dw + 1)) break;
+            if ((Qw += ew) > 0) {
+              if (Ww === ow) break;
+              Ww += Ew, Qw -= tw
             }
           }
-          for (var ZI = [], KI = 0; KI < rI; KI++) MI[KI] && MI[KI + 1] ? ZI.push(pI(MI[KI], MI[KI + 1])) : ZI.push(0);
-          return ZI
+          for (var aw = [], Aw = 0; Aw < Dw; Aw++) Lw[Aw] && Lw[Aw + 1] ? aw.push(Fw(Lw[Aw], Lw[Aw + 1])) : aw.push(0);
+          return aw
         }
 
-        function EI(II, JI, iI, pI) {
-          var rI, EI = JI.y - II.y,
-            gI = JI.x - II.x,
-            wI = mI(II, JI, iI, Math.ceil(pI / 2)),
-            MI = mI(II, {
-              x: II.x - gI,
-              y: II.y - EI
-            }, iI, Math.ceil(pI / 2)),
-            uI = wI.shift() + MI.shift() - 1;
-          return (rI = MI.concat(uI)).concat.apply(rI, wI)
+        function jw(ww, Pw, Uw, Fw) {
+          var Dw, jw = Pw.y - ww.y,
+            pw = Pw.x - ww.x,
+            ow = uw(ww, Pw, Uw, Math.ceil(Fw / 2)),
+            Lw = uw(ww, {
+              x: ww.x - pw,
+              y: ww.y - jw
+            }, Uw, Math.ceil(Fw / 2)),
+            Kw = ow.shift() + Lw.shift() - 1;
+          return (Dw = Lw.concat(Kw)).concat.apply(Dw, ow)
         }
 
-        function gI(II, JI) {
-          var iI = rI(II) / rI(JI),
-            pI = 0;
-          return JI.forEach((function(JI, rI) {
-            pI += Math.pow(II[rI] - JI * iI, 2)
+        function pw(ww, Pw) {
+          var Uw = Dw(ww) / Dw(Pw),
+            Fw = 0;
+          return Pw.forEach((function(Pw, Dw) {
+            Fw += Math.pow(ww[Dw] - Pw * Uw, 2)
           })), {
-            averageSize: iI,
-            error: pI
+            averageSize: Uw,
+            error: Fw
           }
         }
 
-        function wI(II, JI, iI) {
+        function ow(ww, Pw, Uw) {
           try {
-            var pI = EI(II, {
+            var Fw = jw(ww, {
                 x: -1,
-                y: II.y
-              }, iI, JI.length),
-              rI = EI(II, {
-                x: II.x,
+                y: ww.y
+              }, Uw, Pw.length),
+              Dw = jw(ww, {
+                x: ww.x,
                 y: -1
-              }, iI, JI.length),
-              mI = EI(II, {
-                x: Math.max(0, II.x - II.y) - 1,
-                y: Math.max(0, II.y - II.x) - 1
-              }, iI, JI.length),
-              wI = EI(II, {
-                x: Math.min(iI.width, II.x + II.y) + 1,
-                y: Math.min(iI.height, II.y + II.x) + 1
-              }, iI, JI.length),
-              MI = gI(pI, JI),
-              uI = gI(rI, JI),
-              xI = gI(mI, JI),
-              kI = gI(wI, JI),
-              eI = Math.sqrt(MI.error * MI.error + uI.error * uI.error + xI.error * xI.error + kI.error * kI.error),
-              PI = (MI.averageSize + uI.averageSize + xI.averageSize + kI.averageSize) / 4;
-            return eI + (Math.pow(MI.averageSize - PI, 2) + Math.pow(uI.averageSize - PI, 2) + Math.pow(xI.averageSize - PI, 2) + Math.pow(kI.averageSize - PI, 2)) / PI
-          } catch (DI) {
+              }, Uw, Pw.length),
+              uw = jw(ww, {
+                x: Math.max(0, ww.x - ww.y) - 1,
+                y: Math.max(0, ww.y - ww.x) - 1
+              }, Uw, Pw.length),
+              ow = jw(ww, {
+                x: Math.min(Uw.width, ww.x + ww.y) + 1,
+                y: Math.min(Uw.height, ww.y + ww.x) + 1
+              }, Uw, Pw.length),
+              Lw = pw(Fw, Pw),
+              Kw = pw(Dw, Pw),
+              tw = pw(uw, Pw),
+              ew = pw(ow, Pw),
+              Qw = Math.sqrt(Lw.error * Lw.error + Kw.error * Kw.error + tw.error * tw.error + ew.error * ew.error),
+              hw = (Lw.averageSize + Kw.averageSize + tw.averageSize + ew.averageSize) / 4;
+            return Qw + (Math.pow(Lw.averageSize - hw, 2) + Math.pow(Kw.averageSize - hw, 2) + Math.pow(tw.averageSize - hw, 2) + Math.pow(ew.averageSize - hw, 2)) / hw
+          } catch (Ew) {
             return 1 / 0
           }
         }
 
-        function MI(II, JI) {
-          for (var iI = Math.round(JI.x); II.get(iI, Math.round(JI.y));) iI--;
-          for (var pI = Math.round(JI.x); II.get(pI, Math.round(JI.y));) pI++;
-          for (var rI = (iI + pI) / 2, mI = Math.round(JI.y); II.get(Math.round(rI), mI);) mI--;
-          for (var EI = Math.round(JI.y); II.get(Math.round(rI), EI);) EI++;
+        function Lw(ww, Pw) {
+          for (var Uw = Math.round(Pw.x); ww.get(Uw, Math.round(Pw.y));) Uw--;
+          for (var Fw = Math.round(Pw.x); ww.get(Fw, Math.round(Pw.y));) Fw++;
+          for (var Dw = (Uw + Fw) / 2, uw = Math.round(Pw.y); ww.get(Math.round(Dw), uw);) uw--;
+          for (var jw = Math.round(Pw.y); ww.get(Math.round(Dw), jw);) jw++;
           return {
-            x: rI,
-            y: (mI + EI) / 2
+            x: Dw,
+            y: (uw + jw) / 2
           }
         }
 
-        function uI(II, JI, iI, mI, gI) {
-          var MI, uI, xI;
+        function Kw(ww, Pw, Uw, uw, pw) {
+          var Lw, Kw, tw;
           try {
-            MI = function(II, JI, iI, mI) {
-              var gI = (rI(EI(II, iI, mI, 5)) / 7 + rI(EI(II, JI, mI, 5)) / 7 + rI(EI(iI, II, mI, 5)) / 7 + rI(EI(JI, II, mI, 5)) / 7) / 4;
-              if (gI < 1) throw new Error("Invalid module size");
-              var wI = Math.round(pI(II, JI) / gI),
-                MI = Math.round(pI(II, iI) / gI),
-                uI = Math.floor((wI + MI) / 2) + 7;
-              switch (uI % 4) {
+            Lw = function(ww, Pw, Uw, uw) {
+              var pw = (Dw(jw(ww, Uw, uw, 5)) / 7 + Dw(jw(ww, Pw, uw, 5)) / 7 + Dw(jw(Uw, ww, uw, 5)) / 7 + Dw(jw(Pw, ww, uw, 5)) / 7) / 4;
+              if (pw < 1) throw new Error("Invalid module size");
+              var ow = Math.round(Fw(ww, Pw) / pw),
+                Lw = Math.round(Fw(ww, Uw) / pw),
+                Kw = Math.floor((ow + Lw) / 2) + 7;
+              switch (Kw % 4) {
                 case 0:
-                  uI++;
+                  Kw++;
                   break;
                 case 2:
-                  uI--
+                  Kw--
               }
               return {
-                dimension: uI,
-                moduleSize: gI
+                dimension: Kw,
+                moduleSize: pw
               }
-            }(mI, iI, gI, II), uI = MI.dimension, xI = MI.moduleSize
-          } catch (HI) {
+            }(uw, Uw, pw, ww), Kw = Lw.dimension, tw = Lw.moduleSize
+          } catch (Ww) {
             return null
           }
-          var kI = iI.x - mI.x + gI.x,
-            eI = iI.y - mI.y + gI.y,
-            PI = (pI(mI, gI) + pI(mI, iI)) / 2 / xI,
-            DI = 1 - 3 / PI,
-            LI = {
-              x: mI.x + DI * (kI - mI.x),
-              y: mI.y + DI * (eI - mI.y)
+          var ew = Uw.x - uw.x + pw.x,
+            Qw = Uw.y - uw.y + pw.y,
+            hw = (Fw(uw, pw) + Fw(uw, Uw)) / 2 / tw,
+            Ew = 1 - 3 / hw,
+            Zw = {
+              x: uw.x + Ew * (ew - uw.x),
+              y: uw.y + Ew * (Qw - uw.y)
             },
-            XI = JI.map((function(JI) {
-              var iI = (JI.top.startX + JI.top.endX + JI.bottom.startX + JI.bottom.endX) / 4,
-                mI = (JI.top.y + JI.bottom.y + 1) / 2;
-              if (II.get(Math.floor(iI), Math.floor(mI))) {
-                var EI = [JI.top.endX - JI.top.startX, JI.bottom.endX - JI.bottom.startX, JI.bottom.y - JI.top.y + 1];
-                return rI(EI), {
-                  x: iI,
-                  y: mI,
-                  score: wI({
-                    x: Math.floor(iI),
-                    y: Math.floor(mI)
-                  }, [1, 1, 1], II) + pI({
-                    x: iI,
-                    y: mI
-                  }, LI)
+            gw = Pw.map((function(Pw) {
+              var Uw = (Pw.top.startX + Pw.top.endX + Pw.bottom.startX + Pw.bottom.endX) / 4,
+                uw = (Pw.top.y + Pw.bottom.y + 1) / 2;
+              if (ww.get(Math.floor(Uw), Math.floor(uw))) {
+                var jw = [Pw.top.endX - Pw.top.startX, Pw.bottom.endX - Pw.bottom.startX, Pw.bottom.y - Pw.top.y + 1];
+                return Dw(jw), {
+                  x: Uw,
+                  y: uw,
+                  score: ow({
+                    x: Math.floor(Uw),
+                    y: Math.floor(uw)
+                  }, [1, 1, 1], ww) + Fw({
+                    x: Uw,
+                    y: uw
+                  }, Zw)
                 }
               }
-            })).filter((function(II) {
-              return !!II
-            })).sort((function(II, JI) {
-              return II.score - JI.score
+            })).filter((function(ww) {
+              return !!ww
+            })).sort((function(ww, Pw) {
+              return ww.score - Pw.score
             }));
           return {
-            alignmentPattern: PI >= 15 && XI.length ? XI[0] : LI,
-            dimension: uI
+            alignmentPattern: hw >= 15 && gw.length ? gw[0] : Zw,
+            dimension: Kw
           }
         }
-        JI.locate = function(II) {
-          for (var JI = [], iI = [], mI = [], EI = [], gI = function(pI) {
-              for (var gI = 0, wI = !1, MI = [0, 0, 0, 0, 0], uI = function(JI) {
-                  var mI = II.get(JI, pI);
-                  if (mI === wI) gI++;
+        Pw.locate = function(ww) {
+          for (var Pw = [], Uw = [], uw = [], jw = [], pw = function(Fw) {
+              for (var pw = 0, ow = !1, Lw = [0, 0, 0, 0, 0], Kw = function(Pw) {
+                  var uw = ww.get(Pw, Fw);
+                  if (uw === ow) pw++;
                   else {
-                    MI = [MI[1], MI[2], MI[3], MI[4], gI], gI = 1, wI = mI;
-                    var uI = rI(MI) / 7,
-                      xI = Math.abs(MI[0] - uI) < uI && Math.abs(MI[1] - uI) < uI && Math.abs(MI[2] - 3 * uI) < 3 * uI && Math.abs(MI[3] - uI) < uI && Math.abs(MI[4] - uI) < uI && !mI,
-                      kI = rI(MI.slice(-3)) / 3,
-                      eI = Math.abs(MI[2] - kI) < kI && Math.abs(MI[3] - kI) < kI && Math.abs(MI[4] - kI) < kI && mI;
-                    if (xI) {
-                      var PI = JI - MI[3] - MI[4],
-                        DI = PI - MI[2],
-                        LI = {
-                          startX: DI,
-                          endX: PI,
-                          y: pI
+                    Lw = [Lw[1], Lw[2], Lw[3], Lw[4], pw], pw = 1, ow = uw;
+                    var Kw = Dw(Lw) / 7,
+                      tw = Math.abs(Lw[0] - Kw) < Kw && Math.abs(Lw[1] - Kw) < Kw && Math.abs(Lw[2] - 3 * Kw) < 3 * Kw && Math.abs(Lw[3] - Kw) < Kw && Math.abs(Lw[4] - Kw) < Kw && !uw,
+                      ew = Dw(Lw.slice(-3)) / 3,
+                      Qw = Math.abs(Lw[2] - ew) < ew && Math.abs(Lw[3] - ew) < ew && Math.abs(Lw[4] - ew) < ew && uw;
+                    if (tw) {
+                      var hw = Pw - Lw[3] - Lw[4],
+                        Ew = hw - Lw[2],
+                        Zw = {
+                          startX: Ew,
+                          endX: hw,
+                          y: Fw
                         };
-                      (XI = iI.filter((function(II) {
-                        return DI >= II.bottom.startX && DI <= II.bottom.endX || PI >= II.bottom.startX && DI <= II.bottom.endX || DI <= II.bottom.startX && PI >= II.bottom.endX && MI[2] / (II.bottom.endX - II.bottom.startX) < 1.5 && MI[2] / (II.bottom.endX - II.bottom.startX) > .5
-                      }))).length > 0 ? XI[0].bottom = LI : iI.push({
-                        top: LI,
-                        bottom: LI
+                      (gw = Uw.filter((function(ww) {
+                        return Ew >= ww.bottom.startX && Ew <= ww.bottom.endX || hw >= ww.bottom.startX && Ew <= ww.bottom.endX || Ew <= ww.bottom.startX && hw >= ww.bottom.endX && Lw[2] / (ww.bottom.endX - ww.bottom.startX) < 1.5 && Lw[2] / (ww.bottom.endX - ww.bottom.startX) > .5
+                      }))).length > 0 ? gw[0].bottom = Zw : Uw.push({
+                        top: Zw,
+                        bottom: Zw
                       })
                     }
-                    if (eI) {
-                      var XI, HI = JI - MI[4],
-                        qI = HI - MI[3];
-                      LI = {
-                        startX: qI,
-                        y: pI,
-                        endX: HI
-                      }, (XI = EI.filter((function(II) {
-                        return qI >= II.bottom.startX && qI <= II.bottom.endX || HI >= II.bottom.startX && qI <= II.bottom.endX || qI <= II.bottom.startX && HI >= II.bottom.endX && MI[2] / (II.bottom.endX - II.bottom.startX) < 1.5 && MI[2] / (II.bottom.endX - II.bottom.startX) > .5
-                      }))).length > 0 ? XI[0].bottom = LI : EI.push({
-                        top: LI,
-                        bottom: LI
+                    if (Qw) {
+                      var gw, Ww = Pw - Lw[4],
+                        nw = Ww - Lw[3];
+                      Zw = {
+                        startX: nw,
+                        y: Fw,
+                        endX: Ww
+                      }, (gw = jw.filter((function(ww) {
+                        return nw >= ww.bottom.startX && nw <= ww.bottom.endX || Ww >= ww.bottom.startX && nw <= ww.bottom.endX || nw <= ww.bottom.startX && Ww >= ww.bottom.endX && Lw[2] / (ww.bottom.endX - ww.bottom.startX) < 1.5 && Lw[2] / (ww.bottom.endX - ww.bottom.startX) > .5
+                      }))).length > 0 ? gw[0].bottom = Zw : jw.push({
+                        top: Zw,
+                        bottom: Zw
                       })
                     }
                   }
-                }, xI = -1; xI <= II.width; xI++) uI(xI);
-              JI.push.apply(JI, iI.filter((function(II) {
-                return II.bottom.y !== pI && II.bottom.y - II.top.y >= 2
-              }))), iI = iI.filter((function(II) {
-                return II.bottom.y === pI
-              })), mI.push.apply(mI, EI.filter((function(II) {
-                return II.bottom.y !== pI
-              }))), EI = EI.filter((function(II) {
-                return II.bottom.y === pI
+                }, tw = -1; tw <= ww.width; tw++) Kw(tw);
+              Pw.push.apply(Pw, Uw.filter((function(ww) {
+                return ww.bottom.y !== Fw && ww.bottom.y - ww.top.y >= 2
+              }))), Uw = Uw.filter((function(ww) {
+                return ww.bottom.y === Fw
+              })), uw.push.apply(uw, jw.filter((function(ww) {
+                return ww.bottom.y !== Fw
+              }))), jw = jw.filter((function(ww) {
+                return ww.bottom.y === Fw
               }))
-            }, xI = 0; xI <= II.height; xI++) gI(xI);
-          JI.push.apply(JI, iI.filter((function(II) {
-            return II.bottom.y - II.top.y >= 2
-          }))), mI.push.apply(mI, EI);
-          var kI = JI.filter((function(II) {
-            return II.bottom.y - II.top.y >= 2
-          })).map((function(JI) {
-            var iI = (JI.top.startX + JI.top.endX + JI.bottom.startX + JI.bottom.endX) / 4,
-              pI = (JI.top.y + JI.bottom.y + 1) / 2;
-            if (II.get(Math.round(iI), Math.round(pI))) {
-              var mI = [JI.top.endX - JI.top.startX, JI.bottom.endX - JI.bottom.startX, JI.bottom.y - JI.top.y + 1],
-                EI = rI(mI) / mI.length;
+            }, tw = 0; tw <= ww.height; tw++) pw(tw);
+          Pw.push.apply(Pw, Uw.filter((function(ww) {
+            return ww.bottom.y - ww.top.y >= 2
+          }))), uw.push.apply(uw, jw);
+          var ew = Pw.filter((function(ww) {
+            return ww.bottom.y - ww.top.y >= 2
+          })).map((function(Pw) {
+            var Uw = (Pw.top.startX + Pw.top.endX + Pw.bottom.startX + Pw.bottom.endX) / 4,
+              Fw = (Pw.top.y + Pw.bottom.y + 1) / 2;
+            if (ww.get(Math.round(Uw), Math.round(Fw))) {
+              var uw = [Pw.top.endX - Pw.top.startX, Pw.bottom.endX - Pw.bottom.startX, Pw.bottom.y - Pw.top.y + 1],
+                jw = Dw(uw) / uw.length;
               return {
-                score: wI({
-                  x: Math.round(iI),
-                  y: Math.round(pI)
-                }, [1, 1, 3, 1, 1], II),
-                x: iI,
-                y: pI,
-                size: EI
+                score: ow({
+                  x: Math.round(Uw),
+                  y: Math.round(Fw)
+                }, [1, 1, 3, 1, 1], ww),
+                x: Uw,
+                y: Fw,
+                size: jw
               }
             }
-          })).filter((function(II) {
-            return !!II
-          })).sort((function(II, JI) {
-            return II.score - JI.score
-          })).map((function(II, JI, iI) {
-            if (JI > 4) return null;
-            var pI = iI.filter((function(II, iI) {
-              return JI !== iI
-            })).map((function(JI) {
+          })).filter((function(ww) {
+            return !!ww
+          })).sort((function(ww, Pw) {
+            return ww.score - Pw.score
+          })).map((function(ww, Pw, Uw) {
+            if (Pw > 4) return null;
+            var Fw = Uw.filter((function(ww, Uw) {
+              return Pw !== Uw
+            })).map((function(Pw) {
               return {
-                x: JI.x,
-                y: JI.y,
-                score: JI.score + Math.pow(JI.size - II.size, 2) / II.size,
-                size: JI.size
+                x: Pw.x,
+                y: Pw.y,
+                score: Pw.score + Math.pow(Pw.size - ww.size, 2) / ww.size,
+                size: Pw.size
               }
-            })).sort((function(II, JI) {
-              return II.score - JI.score
+            })).sort((function(ww, Pw) {
+              return ww.score - Pw.score
             }));
-            if (pI.length < 2) return null;
-            var rI = II.score + pI[0].score + pI[1].score;
+            if (Fw.length < 2) return null;
+            var Dw = ww.score + Fw[0].score + Fw[1].score;
             return {
-              points: [II].concat(pI.slice(0, 2)),
-              score: rI
+              points: [ww].concat(Fw.slice(0, 2)),
+              score: Dw
             }
-          })).filter((function(II) {
-            return !!II
-          })).sort((function(II, JI) {
-            return II.score - JI.score
+          })).filter((function(ww) {
+            return !!ww
+          })).sort((function(ww, Pw) {
+            return ww.score - Pw.score
           }));
-          if (0 === kI.length) return null;
-          var eI = function(II, JI, iI) {
-              var rI, mI, EI, gI, wI, MI, uI, xI = pI(II, JI),
-                kI = pI(JI, iI),
-                eI = pI(II, iI);
-              return kI >= xI && kI >= eI ? (wI = (rI = [JI, II, iI])[0], MI = rI[1], uI = rI[2]) : eI >= kI && eI >= xI ? (wI = (mI = [II, JI, iI])[0], MI = mI[1], uI = mI[2]) : (wI = (EI = [II, iI, JI])[0], MI = EI[1], uI = EI[2]), (uI.x - MI.x) * (wI.y - MI.y) - (uI.y - MI.y) * (wI.x - MI.x) < 0 && (wI = (gI = [uI, wI])[0], uI = gI[1]), {
-                bottomLeft: wI,
-                topLeft: MI,
-                topRight: uI
+          if (0 === ew.length) return null;
+          var Qw = function(ww, Pw, Uw) {
+              var Dw, uw, jw, pw, ow, Lw, Kw, tw = Fw(ww, Pw),
+                ew = Fw(Pw, Uw),
+                Qw = Fw(ww, Uw);
+              return ew >= tw && ew >= Qw ? (ow = (Dw = [Pw, ww, Uw])[0], Lw = Dw[1], Kw = Dw[2]) : Qw >= ew && Qw >= tw ? (ow = (uw = [ww, Pw, Uw])[0], Lw = uw[1], Kw = uw[2]) : (ow = (jw = [ww, Uw, Pw])[0], Lw = jw[1], Kw = jw[2]), (Kw.x - Lw.x) * (ow.y - Lw.y) - (Kw.y - Lw.y) * (ow.x - Lw.x) < 0 && (ow = (pw = [Kw, ow])[0], Kw = pw[1]), {
+                bottomLeft: ow,
+                topLeft: Lw,
+                topRight: Kw
               }
-            }(kI[0].points[0], kI[0].points[1], kI[0].points[2]),
-            PI = eI.topRight,
-            DI = eI.topLeft,
-            LI = eI.bottomLeft,
-            XI = uI(II, mI, PI, DI, LI),
-            HI = [];
-          XI && HI.push({
+            }(ew[0].points[0], ew[0].points[1], ew[0].points[2]),
+            hw = Qw.topRight,
+            Ew = Qw.topLeft,
+            Zw = Qw.bottomLeft,
+            gw = Kw(ww, uw, hw, Ew, Zw),
+            Ww = [];
+          gw && Ww.push({
             alignmentPattern: {
-              x: XI.alignmentPattern.x,
-              y: XI.alignmentPattern.y
+              x: gw.alignmentPattern.x,
+              y: gw.alignmentPattern.y
             },
             bottomLeft: {
-              x: LI.x,
-              y: LI.y
+              x: Zw.x,
+              y: Zw.y
             },
-            dimension: XI.dimension,
+            dimension: gw.dimension,
             topLeft: {
-              x: DI.x,
-              y: DI.y
+              x: Ew.x,
+              y: Ew.y
             },
             topRight: {
-              x: PI.x,
-              y: PI.y
+              x: hw.x,
+              y: hw.y
             }
           });
-          var qI = MI(II, PI),
-            hI = MI(II, DI),
-            ZI = MI(II, LI),
-            KI = uI(II, mI, qI, hI, ZI);
-          return KI && HI.push({
+          var nw = Lw(ww, hw),
+            sw = Lw(ww, Ew),
+            aw = Lw(ww, Zw),
+            Aw = Kw(ww, uw, nw, sw, aw);
+          return Aw && Ww.push({
             alignmentPattern: {
-              x: KI.alignmentPattern.x,
-              y: KI.alignmentPattern.y
+              x: Aw.alignmentPattern.x,
+              y: Aw.alignmentPattern.y
             },
             bottomLeft: {
-              x: ZI.x,
-              y: ZI.y
+              x: aw.x,
+              y: aw.y
             },
             topLeft: {
-              x: hI.x,
-              y: hI.y
+              x: sw.x,
+              y: sw.y
             },
             topRight: {
-              x: qI.x,
-              y: qI.y
+              x: nw.x,
+              y: nw.y
             },
-            dimension: KI.dimension
-          }), 0 === HI.length ? null : HI
+            dimension: Aw.dimension
+          }), 0 === Ww.length ? null : Ww
         }
       }]).default
-    }, II.exports = JI()
+    }, ww.exports = Pw()
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

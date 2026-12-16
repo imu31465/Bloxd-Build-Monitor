@@ -1,163 +1,163 @@
 export const id = 67;
 export const ids = [67];
 export const modules = {
-  57164: (II, JI, iI) => {
-    iI.d(JI, {
-      startPlayerCountDebug: () => gI
+  56411: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      startPlayerCountDebug: () => pw
     });
-    var pI = iI(44530),
-      rI = iI(1746);
-    let mI = 0,
-      EI = !1;
+    var Fw = Uw(44029),
+      Dw = Uw(1691);
+    let uw = 0,
+      jw = !1;
 
-    function gI() {
-      EI || (EI = !0, (0, pI.b)((II => {
-        "reset" !== II.kind || II.resume || (mI = 0), wI()
-      })), wI())
+    function pw() {
+      jw || (jw = !0, (0, Fw.b)((ww => {
+        "reset" !== ww.kind || ww.resume || (uw = 0), ow()
+      })), ow())
     }
 
-    function wI() {
-      const II = pI.e.ids().length;
-      0 !== II && II !== mI && (mI = II, (0, rI.k)("playercount", `players ${II}`))
+    function ow() {
+      const ww = Fw.f.ids().length;
+      0 !== ww && ww !== uw && (uw = ww, (0, Dw.i)("playercount", `players ${ww}`))
     }
   },
-  44530: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => kI,
-      e: () => wI,
-      i: () => uI
+  44029: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => ew,
+      f: () => ow,
+      i: () => Kw
     });
-    var pI = iI(2687),
-      rI = iI(1683),
-      mI = iI(44199),
-      EI = iI(44207),
-      gI = iI(44227);
-    const wI = new class {
+    var Fw = Uw(2634),
+      Dw = Uw(1637),
+      uw = Uw(43685),
+      jw = Uw(43694),
+      pw = Uw(43718);
+    const ow = new class {
       constructor() {
         this.members = new Map
       }
-      apply(II) {
-        const JI = {
+      apply(ww) {
+        const Pw = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const pI of II.xJ) {
-          let II = this.members.get(pI.kJ);
-          if (II || (II = {
+        for (const Fw of ww.QP) {
+          let ww = this.members.get(Fw.hP);
+          if (ww || (ww = {
               name: null,
               settings: {}
-            }, this.members.set(pI.kJ, II), JI.added.push(pI.kJ)), null !== pI.eJ && (II.name = pI.eJ), null !== pI.PJ || pI.DJ.length > 0) {
-            const iI = null === pI.PJ ? {} : JSON.parse(pI.PJ);
-            Object.assign(II.settings, iI);
-            for (const JI of pI.DJ) delete II.settings[JI], iI[JI] = void 0;
-            JI.settingChanges.push({
-              playerId: pI.kJ,
-              settings: iI
+            }, this.members.set(Fw.hP, ww), Pw.added.push(Fw.hP)), null !== Fw.EP && (ww.name = Fw.EP), null !== Fw.ZP || Fw.gP.length > 0) {
+            const Uw = null === Fw.ZP ? {} : JSON.parse(Fw.ZP);
+            Object.assign(ww.settings, Uw);
+            for (const Pw of Fw.gP) delete ww.settings[Pw], Uw[Pw] = void 0;
+            Pw.settingChanges.push({
+              playerId: Fw.hP,
+              settings: Uw
             })
           }
         }
-        for (const pI of II.LJ) {
-          const II = this.members.get(pI);
-          var iI;
-          if (II) this.members.delete(pI), JI.removed.push({
-            playerId: pI,
-            name: null !== (iI = II.name) && void 0 !== iI ? iI : void 0
+        for (const Fw of ww.WP) {
+          const ww = this.members.get(Fw);
+          var Uw;
+          if (ww) this.members.delete(Fw), Pw.removed.push({
+            playerId: Fw,
+            name: null !== (Uw = ww.name) && void 0 !== Uw ? Uw : void 0
           })
         }
-        return JI
+        return Pw
       }
-      has(II) {
-        return this.members.has(II)
+      has(ww) {
+        return this.members.has(ww)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(II) {
-        var JI, iI;
-        return null !== (JI = null === (iI = this.members.get(II)) || void 0 === iI ? void 0 : iI.name) && void 0 !== JI ? JI : void 0
+      getName(ww) {
+        var Pw, Uw;
+        return null !== (Pw = null === (Uw = this.members.get(ww)) || void 0 === Uw ? void 0 : Uw.name) && void 0 !== Pw ? Pw : void 0
       }
-      getSettings(II) {
-        var JI;
-        return null === (JI = this.members.get(II)) || void 0 === JI ? void 0 : JI.settings
+      getSettings(ww) {
+        var Pw;
+        return null === (Pw = this.members.get(ww)) || void 0 === Pw ? void 0 : Pw.settings
       }
-      getSetting(II, JI) {
-        var iI;
-        return null === (iI = this.members.get(II)) || void 0 === iI ? void 0 : iI.settings[JI]
+      getSetting(ww, Pw) {
+        var Uw;
+        return null === (Uw = this.members.get(ww)) || void 0 === Uw ? void 0 : Uw.settings[Pw]
       }
       clear() {
         this.members.clear()
       }
     };
-    let MI = {};
+    let Lw = {};
 
-    function uI(II) {
-      return MI[II]
+    function Kw(ww) {
+      return Lw[ww]
     }
-    const xI = new rI.b;
+    const tw = new Dw.e;
 
-    function kI(II) {
-      return xI.add(II)
+    function ew(ww) {
+      return tw.add(ww)
     }
 
-    function eI(II) {
-      xI.callEach(II, "a roster listener")
-    }(0, gI.g)(mI.cb, (II => {
-      const JI = (0, EI.f)(mI.cb, II);
-      if (void 0 === JI) return;
-      const iI = JI.xJ.some((II => {
+    function Qw(ww) {
+      tw.callEach(ww, "a roster listener")
+    }(0, pw.l)(uw.X, (ww => {
+      const Pw = (0, jw.e)(uw.X, ww);
+      if (void 0 === Pw) return;
+      const Uw = Pw.QP.some((ww => {
           let {
-            kJ: JI,
-            eJ: iI
-          } = II;
-          return null !== iI && wI.has(JI) && wI.getName(JI) !== iI
+            hP: Pw,
+            EP: Uw
+          } = ww;
+          return null !== Uw && ow.has(Pw) && ow.getName(Pw) !== Uw
         })),
         {
-          added: rI,
-          removed: gI,
-          settingChanges: MI
-        } = wI.apply(JI),
-        uI = new Set;
-      for (const pI of MI)
-        for (const II in pI.settings) uI.add(II);
-      const xI = iI || rI.length > 0 || gI.length > 0;
-      (xI || uI.has("hideNameSeed")) && function() {
-        const II = new Map;
-        for (const JI of wI.ids()) {
-          const iI = wI.getName(JI),
-            pI = wI.getSetting(JI, "hideNameSeed");
-          void 0 !== iI && void 0 !== pI && null !== pI && II.set(iI, pI)
+          added: Dw,
+          removed: pw,
+          settingChanges: Lw
+        } = ow.apply(Pw),
+        Kw = new Set;
+      for (const Fw of Lw)
+        for (const ww in Fw.settings) Kw.add(ww);
+      const tw = Uw || Dw.length > 0 || pw.length > 0;
+      (tw || Kw.has("hideNameSeed")) && function() {
+        const ww = new Map;
+        for (const Pw of ow.ids()) {
+          const Uw = ow.getName(Pw),
+            Fw = ow.getSetting(Pw, "hideNameSeed");
+          void 0 !== Uw && void 0 !== Fw && null !== Fw && ww.set(Uw, Fw)
         }
-        pI.b.replaceAll(II)
-      }(), eI({
+        Fw.b.replaceAll(ww)
+      }(), Qw({
         kind: "roster",
-        members: xI,
-        settings: uI
+        members: tw,
+        settings: Kw
       })
-    })), (0, gI.g)(mI.Q, (II => {
-      const JI = (0, EI.f)(mI.Q, II);
-      if (void 0 !== JI) {
+    })), (0, pw.l)(uw.K, (ww => {
+      const Pw = (0, jw.e)(uw.K, ww);
+      if (void 0 !== Pw) {
         for (const {
-            mI: II,
-            EI: iI,
-            gI: pI
+            uw: ww,
+            jw: Uw,
+            pw: Fw
           }
-          of JI) MI[II] = {
-          ...MI[II],
-          [iI]: pI
+          of Pw) Lw[ww] = {
+          ...Lw[ww],
+          [Uw]: Fw
         };
-        eI({
+        Qw({
           kind: "cosmetics",
-          updates: JI
+          updates: Pw
         })
       }
-    })), (0, gI.c)((() => {
-      wI.clear(), MI = {}, pI.b.clear(), eI({
+    })), (0, pw.g)((() => {
+      ow.clear(), Lw = {}, Fw.b.clear(), Qw({
         kind: "reset",
         resume: !1
       })
-    })), (0, gI.d)((() => {
-      wI.clear(), eI({
+    })), (0, pw.h)((() => {
+      ow.clear(), Qw({
         kind: "reset",
         resume: !0
       })
@@ -165,4 +165,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

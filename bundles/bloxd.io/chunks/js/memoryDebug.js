@@ -1,166 +1,166 @@
 export const id = 58;
 export const ids = [58];
 export const modules = {
-  7743: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      startMemoryDebug: () => yI
+  7671: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      startMemoryDebug: () => lw
     });
-    var pI = iI(3453),
-      rI = iI(1746);
-    const mI = 6e4,
-      EI = 5,
-      gI = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
-    const wI = 900,
-      MI = 30;
-    const uI = 2e3,
-      xI = 20,
-      kI = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "decodedAudioMiB", "storedChunks"];
-    class eI {
-      constructor(II) {
-        this.startMs = II, this.peak = new Map, this.samples = 0, this.inGameMs = null, this.inGameFootprintMiB = null, this.inGameGpuMiB = null
+    var Fw = Uw(3392),
+      Dw = Uw(1691);
+    const uw = 6e4,
+      jw = 5,
+      pw = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
+    const ow = 900,
+      Lw = 30;
+    const Kw = 2e3,
+      tw = 20,
+      ew = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "decodedAudioMiB", "storedChunks"];
+    class Qw {
+      constructor(ww) {
+        this.startMs = ww, this.peak = new Map, this.samples = 0, this.inGameMs = null, this.inGameFootprintMiB = null, this.inGameGpuMiB = null
       }
-      sample(II) {
+      sample(ww) {
         this.samples++;
-        for (const iI of kI) {
-          const pI = PI(II[iI]);
-          var JI;
-          if (null !== pI) this.peak.set(iI, Math.max(null !== (JI = this.peak.get(iI)) && void 0 !== JI ? JI : pI, pI))
+        for (const Uw of ew) {
+          const Fw = hw(ww[Uw]);
+          var Pw;
+          if (null !== Fw) this.peak.set(Uw, Math.max(null !== (Pw = this.peak.get(Uw)) && void 0 !== Pw ? Pw : Fw, Fw))
         }
       }
-      inGame(II, JI) {
-        this.sample(JI), null === this.inGameMs && (this.inGameMs = II, this.inGameFootprintMiB = PI(JI.footprintMiB), this.inGameGpuMiB = PI(JI.gpuMiB))
+      inGame(ww, Pw) {
+        this.sample(Pw), null === this.inGameMs && (this.inGameMs = ww, this.inGameFootprintMiB = hw(Pw.footprintMiB), this.inGameGpuMiB = hw(Pw.gpuMiB))
       }
-      due(II) {
-        return null !== this.inGameMs ? II - this.inGameMs >= 6e4 ? "settled" : null : II - this.startMs >= 3e5 ? "unplayable" : null
+      due(ww) {
+        return null !== this.inGameMs ? ww - this.inGameMs >= 6e4 ? "settled" : null : ww - this.startMs >= 3e5 ? "unplayable" : null
       }
-      line(II, JI) {
-        const iI = [`join peak (${II}): joinS=${DI(JI-this.startMs)}`];
-        null !== this.inGameMs && iI.push(`inGameS=${DI(this.inGameMs-this.startMs)}`), null !== this.inGameFootprintMiB && iI.push(`inGameFootprintMiB=${this.inGameFootprintMiB}`), null !== this.inGameGpuMiB && iI.push(`inGameGpuMiB=${this.inGameGpuMiB}`), iI.push(`samples=${this.samples}`);
-        for (const pI of kI) {
-          const II = this.peak.get(pI);
-          void 0 !== II && iI.push(`${pI}=${II}`)
+      line(ww, Pw) {
+        const Uw = [`join peak (${ww}): joinS=${Ew(Pw-this.startMs)}`];
+        null !== this.inGameMs && Uw.push(`inGameS=${Ew(this.inGameMs-this.startMs)}`), null !== this.inGameFootprintMiB && Uw.push(`inGameFootprintMiB=${this.inGameFootprintMiB}`), null !== this.inGameGpuMiB && Uw.push(`inGameGpuMiB=${this.inGameGpuMiB}`), Uw.push(`samples=${this.samples}`);
+        for (const Fw of ew) {
+          const ww = this.peak.get(Fw);
+          void 0 !== ww && Uw.push(`${Fw}=${ww}`)
         }
-        return iI.join(" ")
+        return Uw.join(" ")
       }
     }
 
-    function PI(II) {
-      return "number" === typeof II && Number.isFinite(II) ? II : null
+    function hw(ww) {
+      return "number" === typeof ww && Number.isFinite(ww) ? ww : null
     }
 
-    function DI(II) {
-      return Math.round(II / 100) / 10
+    function Ew(ww) {
+      return Math.round(ww / 100) / 10
     }
-    var LI = iI(12),
-      XI = iI(1257),
-      HI = iI(19);
-    const qI = [];
-    let hI = 0,
-      ZI = null,
-      KI = 0;
+    var Zw = Uw(18),
+      gw = Uw(1227),
+      Ww = Uw(25);
+    const nw = [];
+    let sw = 0,
+      aw = null,
+      Aw = 0;
 
-    function yI() {
-      (0, rI.u)() && (0, rI.A)(CI), nI(), setInterval(nI, mI),
+    function lw() {
+      (0, Dw.n)() && (0, Dw.x)(qw), Hw(), setInterval(Hw, uw),
         function() {
-          let II = LI.d.get("gameState");
-          (0, LI.i)(II) && NI();
-          HI.p.subscribe("appManagerUpdated|gameState", (JI => {
-            const iI = function(II, JI, iI, pI) {
-              return pI.loading(JI) && !pI.loading(II) ? iI ? "restart" : "start" : iI ? pI.inGame(JI) ? "inGame" : pI.loading(JI) ? null : "end" : null
-            }(II, JI, null !== ZI, FI);
-            if (II = JI, "restart" !== iI && "end" !== iI || AI("left"), "start" === iI || "restart" === iI) NI();
-            else if ("inGame" === iI) {
-              var pI;
-              null === (pI = ZI) || void 0 === pI || pI.peak.inGame(performance.now(), cI().snapshot)
+          let ww = Zw.d.get("gameState");
+          (0, Zw.i)(ww) && mw();
+          Ww.l.subscribe("appManagerUpdated|gameState", (Pw => {
+            const Uw = function(ww, Pw, Uw, Fw) {
+              return Fw.loading(Pw) && !Fw.loading(ww) ? Uw ? "restart" : "start" : Uw ? Fw.inGame(Pw) ? "inGame" : Fw.loading(Pw) ? null : "end" : null
+            }(ww, Pw, null !== aw, Mw);
+            if (ww = Pw, "restart" !== Uw && "end" !== Uw || fw("left"), "start" === Uw || "restart" === Uw) mw();
+            else if ("inGame" === Uw) {
+              var Fw;
+              null === (Fw = aw) || void 0 === Fw || Fw.peak.inGame(performance.now(), dw().snapshot)
             }
           }))
         }()
     }
 
-    function cI() {
-      var II;
+    function dw() {
+      var ww;
       const {
-        client: JI,
-        playedS: iI,
-        snapshot: rI
-      } = (0, XI.o)(), mI = null !== (II = rI.wasmMainMiB) && void 0 !== II ? II : function() {
+        client: Pw,
+        playedS: Uw,
+        snapshot: Dw
+      } = (0, gw.u)(), uw = null !== (ww = Dw.wasmMainMiB) && void 0 !== ww ? ww : function() {
         try {
-          return (0, XI.Z)((0, pI.t)().buffer.byteLength)
+          return (0, gw.X)((0, Fw.r)().buffer.byteLength)
         } catch {
           return null
         }
       }();
       return {
-        client: JI,
-        playedS: iI,
+        client: Pw,
+        playedS: Uw,
         hidden: document.hidden,
         snapshot: {
-          ...rI,
-          wasmMainMiB: mI
+          ...Dw,
+          wasmMainMiB: uw
         }
       }
     }
 
-    function nI() {
-      const II = cI(),
-        JI = function(II) {
+    function Hw() {
+      const ww = dw(),
+        Pw = function(ww) {
           let {
-            client: JI,
-            playedS: iI,
-            hidden: pI,
-            snapshot: rI
-          } = II;
-          const mI = [`client=${null!==JI&&void 0!==JI?JI:"none"}`];
-          null !== iI && mI.push(`playedS=${iI}`);
-          const EI = rI.pageAgeS;
-          "number" === typeof EI && mI.push(`pageAgeS=${EI}`), mI.push("hidden=" + (pI ? 1 : 0));
-          for (const wI of gI) {
-            const II = rI[wI];
-            "number" === typeof II && Number.isFinite(II) && mI.push(`${wI}=${II}`)
+            client: Pw,
+            playedS: Uw,
+            hidden: Fw,
+            snapshot: Dw
+          } = ww;
+          const uw = [`client=${null!==Pw&&void 0!==Pw?Pw:"none"}`];
+          null !== Uw && uw.push(`playedS=${Uw}`);
+          const jw = Dw.pageAgeS;
+          "number" === typeof jw && uw.push(`pageAgeS=${jw}`), uw.push("hidden=" + (Fw ? 1 : 0));
+          for (const ow of pw) {
+            const ww = Dw[ow];
+            "number" === typeof ww && Number.isFinite(ww) && uw.push(`${ow}=${ww}`)
           }
-          return mI.join(" ")
-        }(II);
-      if (!(0, rI.u)()) return void(0, rI.k)("memory", JI);
-      qI.push(JI);
-      const iI = hI < MI && function(II) {
+          return uw.join(" ")
+        }(ww);
+      if (!(0, Dw.n)()) return void(0, Dw.i)("memory", Pw);
+      nw.push(Pw);
+      const Uw = sw < Lw && function(ww) {
         let {
-          client: JI,
-          playedS: iI,
-          hidden: pI,
-          snapshot: rI
-        } = II;
-        return "home" === JI && !0 === rI.afterJoin && !pI && null !== iI && iI < wI
-      }(II);
-      iI && hI++, (iI || qI.length >= EI) && CI()
+          client: Pw,
+          playedS: Uw,
+          hidden: Fw,
+          snapshot: Dw
+        } = ww;
+        return "home" === Pw && !0 === Dw.afterJoin && !Fw && null !== Uw && Uw < ow
+      }(ww);
+      Uw && sw++, (Uw || nw.length >= jw) && qw()
     }
 
-    function CI() {
-      for (const II of qI.splice(0))(0, rI.k)("memory", II)
+    function qw() {
+      for (const ww of nw.splice(0))(0, Dw.i)("memory", ww)
     }
-    const FI = {
-      loading: LI.i,
-      inGame: II => "inGame" === II
+    const Mw = {
+      loading: Zw.i,
+      inGame: ww => "inGame" === ww
     };
 
-    function NI() {
-      if (KI >= xI) return;
-      const II = new eI(performance.now());
-      II.sample(cI().snapshot);
-      const JI = setInterval((() => {
-        II.sample(cI().snapshot);
-        const JI = II.due(performance.now());
-        null !== JI && AI(JI)
-      }), uI);
-      ZI = {
-        peak: II,
-        timer: JI
+    function mw() {
+      if (Aw >= tw) return;
+      const ww = new Qw(performance.now());
+      ww.sample(dw().snapshot);
+      const Pw = setInterval((() => {
+        ww.sample(dw().snapshot);
+        const Pw = ww.due(performance.now());
+        null !== Pw && fw(Pw)
+      }), Kw);
+      aw = {
+        peak: ww,
+        timer: Pw
       }
     }
 
-    function AI(II) {
-      null !== ZI && (clearInterval(ZI.timer), KI++, (0, rI.k)("memory", ZI.peak.line(II, performance.now())), ZI = null)
+    function fw(ww) {
+      null !== aw && (clearInterval(aw.timer), Aw++, (0, Dw.i)("memory", aw.peak.line(ww, performance.now())), aw = null)
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

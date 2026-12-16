@@ -1,16 +1,16 @@
 export const id = 282;
 export const ids = [282];
 export const modules = {
-  38496: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      RENDERER_STORAGE_KEY: () => wI,
-      checkShaderPackPreset: () => PI,
-      parseHarnessParams: () => uI,
-      parseShaderPack: () => LI,
-      sceneWithWorldParams: () => qI
+  38165: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      RENDERER_STORAGE_KEY: () => ow,
+      checkShaderPackPreset: () => hw,
+      parseHarnessParams: () => Kw,
+      parseShaderPack: () => Zw,
+      sceneWithWorldParams: () => nw
     });
-    const pI = 72e4,
-      rI = {
+    const Fw = 72e4,
+      Dw = {
         dawn: 675,
         sunrise: 697.5,
         day: 0,
@@ -23,177 +23,177 @@ export const modules = {
         midnight: 555
       };
 
-    function mI(II) {
-      if (null === II) return null;
-      const JI = II.trim().toLowerCase();
-      if (Object.hasOwn(rI, JI)) return rI[JI];
-      const iI = Number(JI);
-      if ("" === JI || !Number.isFinite(iI)) throw new Error(`Expected skyTime= as seconds from the start of day or one of ${Object.keys(rI).join(", ")}, got "${II}"`);
-      const mI = pI / 1e3;
-      return (iI % mI + mI) % mI
+    function uw(ww) {
+      if (null === ww) return null;
+      const Pw = ww.trim().toLowerCase();
+      if (Object.hasOwn(Dw, Pw)) return Dw[Pw];
+      const Uw = Number(Pw);
+      if ("" === Pw || !Number.isFinite(Uw)) throw new Error(`Expected skyTime= as seconds from the start of day or one of ${Object.keys(Dw).join(", ")}, got "${ww}"`);
+      const uw = Fw / 1e3;
+      return (Uw % uw + uw) % uw
     }
 
-    function EI(II) {
-      const JI = II.get("skyTimePerFrame");
-      if (null === JI) return null;
-      const iI = Number(JI);
-      if ("" === JI || !Number.isFinite(iI) || iI <= 0) throw new Error(`Expected skyTimePerFrame= in seconds, above 0, got "${JI}"`);
-      if (!II.has("skyTime")) throw new Error("skyTimePerFrame= needs skyTime=, the time it starts from");
-      if (II.has("sunDegreesPerFrame")) throw new Error("skyTimePerFrame= and sunDegreesPerFrame= both move the sky: use one");
-      return iI
+    function jw(ww) {
+      const Pw = ww.get("skyTimePerFrame");
+      if (null === Pw) return null;
+      const Uw = Number(Pw);
+      if ("" === Pw || !Number.isFinite(Uw) || Uw <= 0) throw new Error(`Expected skyTimePerFrame= in seconds, above 0, got "${Pw}"`);
+      if (!ww.has("skyTime")) throw new Error("skyTimePerFrame= needs skyTime=, the time it starts from");
+      if (ww.has("sunDegreesPerFrame")) throw new Error("skyTimePerFrame= and sunDegreesPerFrame= both move the sky: use one");
+      return Uw
     }
-    var gI = iI(5807);
-    const wI = "bloxdRenderer";
+    var pw = Uw(5692);
+    const ow = "bloxdRenderer";
 
-    function MI(II) {
-      return "babylon" !== II
+    function Lw(ww) {
+      return "babylon" !== ww
     }
 
-    function uI(II) {
-      var JI, iI, pI, rI, gI, uI;
-      const PI = new URLSearchParams(II);
-      if (PI.has("layers")) throw new Error("layers= is not supported: this build has no render-layer mask");
-      const DI = PI.get("renderer"),
-        XI = null !== DI && void 0 !== DI ? DI : "babylon";
-      if ("babylon" !== XI && "lite" !== XI) throw new Error(`Unknown renderer "${XI}" - use babylon or lite`);
-      const HI = null !== (JI = PI.get("backend")) && void 0 !== JI ? JI : MI(XI) ? "webgpu" : "webgl";
-      if ("webgl" !== HI && "webgpu" !== HI) throw new Error(`Unknown backend "${HI}" - use webgl or webgpu`);
-      if (MI(XI) && "webgpu" !== HI) throw new Error(`renderer=${XI} is WebGPU only: drop backend=${HI} or use backend=webgpu`);
-      if ("babylon" === XI && "webgl" !== HI) throw new Error(`Babylon draws only on WebGL: drop backend=${HI}, or use renderer=lite for WebGPU`);
-      const qI = {};
-      for (const [mI, EI] of PI)
-        if (mI.startsWith("ls.")) {
-          if (mI.slice(3) === wI) throw new Error(`ls.${wI} is not allowed: use renderer=babylon|lite`);
+    function Kw(ww) {
+      var Pw, Uw, Fw, Dw, pw, Kw;
+      const hw = new URLSearchParams(ww);
+      if (hw.has("layers")) throw new Error("layers= is not supported: this build has no render-layer mask");
+      const Ew = hw.get("renderer"),
+        gw = null !== Ew && void 0 !== Ew ? Ew : "babylon";
+      if ("babylon" !== gw && "lite" !== gw) throw new Error(`Unknown renderer "${gw}" - use babylon or lite`);
+      const Ww = null !== (Pw = hw.get("backend")) && void 0 !== Pw ? Pw : Lw(gw) ? "webgpu" : "webgl";
+      if ("webgl" !== Ww && "webgpu" !== Ww) throw new Error(`Unknown backend "${Ww}" - use webgl or webgpu`);
+      if (Lw(gw) && "webgpu" !== Ww) throw new Error(`renderer=${gw} is WebGPU only: drop backend=${Ww} or use backend=webgpu`);
+      if ("babylon" === gw && "webgl" !== Ww) throw new Error(`Babylon draws only on WebGL: drop backend=${Ww}, or use renderer=lite for WebGPU`);
+      const nw = {};
+      for (const [uw, jw] of hw)
+        if (uw.startsWith("ls.")) {
+          if (uw.slice(3) === ow) throw new Error(`ls.${ow} is not allowed: use renderer=babylon|lite`);
           try {
-            qI[mI.slice(3)] = JSON.parse(EI)
+            nw[uw.slice(3)] = JSON.parse(jw)
           } catch {
-            qI[mI.slice(3)] = EI
+            nw[uw.slice(3)] = jw
           }
         } return {
-        ip: null !== (iI = PI.get("ip")) && void 0 !== iI ? iI : "smoke",
-        backend: HI,
-        renderer: XI,
-        width: hI(PI.get("w")),
-        height: hI(PI.get("h")),
-        xG: yI(PI.get("aa")),
-        freeRun: null !== (pI = yI(PI.get("freeRun"))) && void 0 !== pI && pI,
-        rigOverlay: null !== (rI = yI(PI.get("rigOverlay"))) && void 0 !== rI && rI,
-        meshWorkers: null !== (gI = hI(PI.get("meshWorkers"))) && void 0 !== gI ? gI : 1,
-        worldSeed: PI.get("worldSeed"),
-        worldCenter: ZI(PI.get("worldCenter")),
-        worldDistance: KI(PI.get("worldDistance")),
-        storageOverrides: qI,
-        jk: LI(PI),
-        packSeconds: kI(PI, "packSeconds", XI),
-        packSecondsPerFrame: eI(PI, XI),
-        sunDegreesPerFrame: xI(PI.get("sunDegreesPerFrame")),
-        skyTime: mI(PI.get("skyTime")),
-        skyTimePerFrame: EI(PI),
-        skyCellsBench: null !== (uI = yI(PI.get("skyCellsBench"))) && void 0 !== uI && uI
+        OF: null !== (Uw = hw.get("OF")) && void 0 !== Uw ? Uw : "smoke",
+        backend: Ww,
+        renderer: gw,
+        width: sw(hw.get("w")),
+        height: sw(hw.get("h")),
+        Py: lw(hw.get("aa")),
+        freeRun: null !== (Fw = lw(hw.get("freeRun"))) && void 0 !== Fw && Fw,
+        rigOverlay: null !== (Dw = lw(hw.get("rigOverlay"))) && void 0 !== Dw && Dw,
+        meshWorkers: null !== (pw = sw(hw.get("meshWorkers"))) && void 0 !== pw ? pw : 1,
+        worldSeed: hw.get("worldSeed"),
+        worldCenter: aw(hw.get("worldCenter")),
+        worldDistance: Aw(hw.get("worldDistance")),
+        storageOverrides: nw,
+        me: Zw(hw),
+        packSeconds: ew(hw, "packSeconds", gw),
+        packSecondsPerFrame: Qw(hw, gw),
+        sunDegreesPerFrame: tw(hw.get("sunDegreesPerFrame")),
+        skyTime: uw(hw.get("skyTime")),
+        skyTimePerFrame: jw(hw),
+        skyCellsBench: null !== (Kw = lw(hw.get("skyCellsBench"))) && void 0 !== Kw && Kw
       }
     }
 
-    function xI(II) {
-      if (null === II) return null;
-      const JI = Number(II);
-      if ("" === II || !Number.isFinite(JI) || JI <= 0 || JI > 90) throw new Error(`Expected sunDegreesPerFrame= in degrees, above 0 and at most 90, got "${II}"`);
-      return JI
+    function tw(ww) {
+      if (null === ww) return null;
+      const Pw = Number(ww);
+      if ("" === ww || !Number.isFinite(Pw) || Pw <= 0 || Pw > 90) throw new Error(`Expected sunDegreesPerFrame= in degrees, above 0 and at most 90, got "${ww}"`);
+      return Pw
     }
 
-    function kI(II, JI, iI) {
-      const pI = II.get(JI);
-      if (null === pI) return null;
-      if ("lite" !== iI) throw new Error(`${JI}= needs renderer=lite: shader packs run on Lite only`);
-      const rI = Number(pI);
-      if ("" === pI || !Number.isFinite(rI) || rI < 0) throw new Error(`Expected ${JI}= in seconds, 0 or more, got "${pI}"`);
-      return rI
+    function ew(ww, Pw, Uw) {
+      const Fw = ww.get(Pw);
+      if (null === Fw) return null;
+      if ("lite" !== Uw) throw new Error(`${Pw}= needs renderer=lite: shader packs run on Lite only`);
+      const Dw = Number(Fw);
+      if ("" === Fw || !Number.isFinite(Dw) || Dw < 0) throw new Error(`Expected ${Pw}= in seconds, 0 or more, got "${Fw}"`);
+      return Dw
     }
 
-    function eI(II, JI) {
-      const iI = kI(II, "packSecondsPerFrame", JI);
-      if (null !== iI && !II.has("packSeconds")) throw new Error("packSecondsPerFrame= needs packSeconds=, the time it starts from");
-      return iI
+    function Qw(ww, Pw) {
+      const Uw = ew(ww, "packSecondsPerFrame", Pw);
+      if (null !== Uw && !ww.has("packSeconds")) throw new Error("packSecondsPerFrame= needs packSeconds=, the time it starts from");
+      return Uw
     }
 
-    function PI(II) {
-      if (!II.has("shaderPackPreset")) return;
-      if (null === (0, gI.m)(II)) throw new Error(`Unknown shaderPackPreset "${II.get("shaderPackPreset")}" - use ${gI.c.join(", ")}`);
-      const JI = DI(II);
-      if (II.has("shaderPackUrl") || void 0 !== JI) throw new Error("shaderPackPreset= runs its own pack: drop " + (void 0 === JI ? "shaderPackUrl=" : `variants=${JI.trim()}`))
+    function hw(ww) {
+      if (!ww.has("shaderPackPreset")) return;
+      if (null === (0, pw.n)(ww)) throw new Error(`Unknown shaderPackPreset "${ww.get("shaderPackPreset")}" - use ${pw.e.join(", ")}`);
+      const Pw = Ew(ww);
+      if (ww.has("shaderPackUrl") || void 0 !== Pw) throw new Error("shaderPackPreset= runs its own pack: drop " + (void 0 === Pw ? "shaderPackUrl=" : `variants=${Pw.trim()}`))
     }
 
-    function DI(II) {
-      var JI;
-      return (null !== (JI = II.get("variants")) && void 0 !== JI ? JI : "").split(",").find((II => II.trim().startsWith("liteShaderPack")))
+    function Ew(ww) {
+      var Pw;
+      return (null !== (Pw = ww.get("variants")) && void 0 !== Pw ? Pw : "").split(",").find((ww => ww.trim().startsWith("liteShaderPack")))
     }
 
-    function LI(II) {
-      var JI;
-      const iI = II.get("shaderPackUrl"),
-        pI = null !== (JI = II.get("shaderPackMode")) && void 0 !== JI ? JI : "strict";
-      if (null === iI) {
-        if (II.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
+    function Zw(ww) {
+      var Pw;
+      const Uw = ww.get("shaderPackUrl"),
+        Fw = null !== (Pw = ww.get("shaderPackMode")) && void 0 !== Pw ? Pw : "strict";
+      if (null === Uw) {
+        if (ww.has("shaderPackMode")) throw new Error("shaderPackMode= needs shaderPackUrl=");
         return null
       }
-      if ("lite" !== II.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on Lite only");
-      if (! function(II) {
-          return "strict" === II || "allow" === II
-        }(pI)) throw new Error(`Unknown shaderPackMode "${pI}" - use strict or allow`);
-      const rI = DI(II);
-      if (void 0 !== rI) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${rI.trim()}`);
+      if ("lite" !== ww.get("renderer")) throw new Error("shaderPackUrl= needs renderer=lite: shader packs run on Lite only");
+      if (! function(ww) {
+          return "strict" === ww || "allow" === ww
+        }(Fw)) throw new Error(`Unknown shaderPackMode "${Fw}" - use strict or allow`);
+      const Dw = Ew(ww);
+      if (void 0 !== Dw) throw new Error(`shaderPackUrl= runs its own pack: drop variants=${Dw.trim()}`);
       return {
-        url: iI,
-        mode: pI
+        url: Uw,
+        mode: Fw
       }
     }
-    const XI = [2, 10],
-      HI = [2, 3];
+    const gw = [2, 10],
+      Ww = [2, 3];
 
-    function qI(II, JI) {
-      var iI, pI, rI, mI;
-      const EI = JI.worldDistance;
-      if (null !== EI) {
-        if ("worldgen" !== II.Qx.type) throw new Error(`worldDistance= needs a worldgen scene (groundTruth): ${II.name}'s world is ${II.Qx.type}`);
-        const [JI, iI] = EI, [pI, rI] = XI, [mI, gI] = HI;
-        if (JI < pI || JI > rI || iI < mI || iI > gI) throw new Error(`worldDistance=${JI},${iI} is outside the client's clamp (horizontal ${pI}-${rI}, vertical ${mI}-${gI})`)
+    function nw(ww, Pw) {
+      var Uw, Fw, Dw, uw;
+      const jw = Pw.worldDistance;
+      if (null !== jw) {
+        if ("worldgen" !== ww.Tt.type) throw new Error(`worldDistance= needs a worldgen scene (groundTruth): ${ww.name}'s world is ${ww.Tt.type}`);
+        const [Pw, Uw] = jw, [Fw, Dw] = gw, [uw, pw] = Ww;
+        if (Pw < Fw || Pw > Dw || Uw < uw || Uw > pw) throw new Error(`worldDistance=${Pw},${Uw} is outside the client's clamp (horizontal ${Fw}-${Dw}, vertical ${uw}-${pw})`)
       }
-      return "worldgen" !== II.Qx.type || null === JI.worldSeed && null === JI.worldCenter && null === EI ? II : {
-        ...II,
-        Qx: {
-          ...II.Qx,
-          seed: null !== (iI = JI.worldSeed) && void 0 !== iI ? iI : II.Qx.seed,
-          center: null !== (pI = JI.worldCenter) && void 0 !== pI ? pI : II.Qx.center,
-          horizontalDistance: null !== (rI = null === EI || void 0 === EI ? void 0 : EI[0]) && void 0 !== rI ? rI : II.Qx.horizontalDistance,
-          verticalDistance: null !== (mI = null === EI || void 0 === EI ? void 0 : EI[1]) && void 0 !== mI ? mI : II.Qx.verticalDistance
+      return "worldgen" !== ww.Tt.type || null === Pw.worldSeed && null === Pw.worldCenter && null === jw ? ww : {
+        ...ww,
+        Tt: {
+          ...ww.Tt,
+          seed: null !== (Uw = Pw.worldSeed) && void 0 !== Uw ? Uw : ww.Tt.seed,
+          center: null !== (Fw = Pw.worldCenter) && void 0 !== Fw ? Fw : ww.Tt.center,
+          horizontalDistance: null !== (Dw = null === jw || void 0 === jw ? void 0 : jw[0]) && void 0 !== Dw ? Dw : ww.Tt.horizontalDistance,
+          verticalDistance: null !== (uw = null === jw || void 0 === jw ? void 0 : jw[1]) && void 0 !== uw ? uw : ww.Tt.verticalDistance
         }
       }
     }
 
-    function hI(II) {
-      if (null === II) return null;
-      const JI = Number(II);
-      if (!Number.isInteger(JI) || JI <= 0) throw new Error(`Expected a positive integer, got "${II}"`);
-      return JI
+    function sw(ww) {
+      if (null === ww) return null;
+      const Pw = Number(ww);
+      if (!Number.isInteger(Pw) || Pw <= 0) throw new Error(`Expected a positive integer, got "${ww}"`);
+      return Pw
     }
 
-    function ZI(II) {
-      if (null === II) return null;
-      const JI = II.split(",").map(Number);
-      if (3 !== JI.length || JI.some((II => !Number.isFinite(II)))) throw new Error(`Expected x,y,z, got "${II}"`);
-      return [JI[0], JI[1], JI[2]]
+    function aw(ww) {
+      if (null === ww) return null;
+      const Pw = ww.split(",").map(Number);
+      if (3 !== Pw.length || Pw.some((ww => !Number.isFinite(ww)))) throw new Error(`Expected x,y,z, got "${ww}"`);
+      return [Pw[0], Pw[1], Pw[2]]
     }
 
-    function KI(II) {
-      if (null === II) return null;
-      const JI = II.split(",").map(Number);
-      if (2 !== JI.length || JI.some((II => !Number.isInteger(II) || II <= 0))) throw new Error(`Expected worldDistance=horizontal,vertical in whole chunks, got "${II}"`);
-      return [JI[0], JI[1]]
+    function Aw(ww) {
+      if (null === ww) return null;
+      const Pw = ww.split(",").map(Number);
+      if (2 !== Pw.length || Pw.some((ww => !Number.isInteger(ww) || ww <= 0))) throw new Error(`Expected worldDistance=horizontal,vertical in whole chunks, got "${ww}"`);
+      return [Pw[0], Pw[1]]
     }
 
-    function yI(II) {
-      return null === II || "" === II ? null : "0" !== II && "false" !== II
+    function lw(ww) {
+      return null === ww || "" === ww ? null : "0" !== ww && "false" !== ww
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

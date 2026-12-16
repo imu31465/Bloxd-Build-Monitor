@@ -1,394 +1,394 @@
 export const id = 325;
 export const ids = [325];
 export const modules = {
-  42155: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => gI,
-      h: () => EI,
-      j: () => rI
+  41703: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => pw,
+      i: () => jw,
+      k: () => Dw
     });
-    const pI = 1024,
-      rI = 16,
-      mI = 36e4;
-    class EI {
-      constructor(II) {
-        this.boneCount = II, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * II), this.position = new Float64Array(3 * II), this.scale = new Float64Array(3 * II).fill(1), this.touched = new Uint8Array(II)
+    const Fw = 1024,
+      Dw = 16,
+      uw = 36e4;
+    class jw {
+      constructor(ww) {
+        this.boneCount = ww, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * ww), this.position = new Float64Array(3 * ww), this.scale = new Float64Array(3 * ww).fill(1), this.touched = new Uint8Array(ww)
       }
       clampToLimits() {
-        for (let II = 0; II < this.boneCount; II++)
-          if (0 !== this.touched[II])
-            for (let JI = 3 * II; JI < 3 * II + 3; JI++) {
-              const II = this.rotation[JI],
-                iI = this.position[JI],
-                EI = this.scale[JI];
-              II >= -36e4 && II <= mI || (this.rotation[JI] = wI(II, mI)), iI >= -1024 && iI <= pI || (this.position[JI] = wI(iI, pI)), EI >= -rI && EI <= rI || (this.scale[JI] = wI(EI, rI, 1))
+        for (let ww = 0; ww < this.boneCount; ww++)
+          if (0 !== this.touched[ww])
+            for (let Pw = 3 * ww; Pw < 3 * ww + 3; Pw++) {
+              const ww = this.rotation[Pw],
+                Uw = this.position[Pw],
+                jw = this.scale[Pw];
+              ww >= -36e4 && ww <= uw || (this.rotation[Pw] = ow(ww, uw)), Uw >= -1024 && Uw <= Fw || (this.position[Pw] = ow(Uw, Fw)), jw >= -Dw && jw <= Dw || (this.scale[Pw] = ow(jw, Dw, 1))
             }
       }
       reset() {
-        for (let II = 0; II < this.boneCount; II++)
-          if (0 !== this.touched[II]) {
-            this.touched[II] = 0;
-            for (let JI = 3 * II; JI < 3 * II + 3; JI++) this.rotation[JI] = 0, this.position[JI] = 0, this.scale[JI] = 1
+        for (let ww = 0; ww < this.boneCount; ww++)
+          if (0 !== this.touched[ww]) {
+            this.touched[ww] = 0;
+            for (let Pw = 3 * ww; Pw < 3 * ww + 3; Pw++) this.rotation[Pw] = 0, this.position[Pw] = 0, this.scale[Pw] = 1
           }
       }
     }
-    class gI {
-      constructor(II) {
-        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * II), this.position = new Float64Array(3 * II), this.scaleDelta = new Float64Array(3 * II), this.boneWeight = new Float64Array(II), this.touched = new Uint8Array(II), this.overrides = new Uint8Array(II), this.touchedBones = new Int32Array(II)
+    class pw {
+      constructor(ww) {
+        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * ww), this.position = new Float64Array(3 * ww), this.scaleDelta = new Float64Array(3 * ww), this.boneWeight = new Float64Array(ww), this.touched = new Uint8Array(ww), this.overrides = new Uint8Array(ww), this.touchedBones = new Int32Array(ww)
       }
-      touch(II, JI, iI) {
-        0 === this.touched[II] && (this.touched[II] = 1, this.touchedBones[this.touchedCount++] = II), this.boneWeight[II] += JI, iI && (this.overrides[II] = 1)
+      touch(ww, Pw, Uw) {
+        0 === this.touched[ww] && (this.touched[ww] = 1, this.touchedBones[this.touchedCount++] = ww), this.boneWeight[ww] += Pw, Uw && (this.overrides[ww] = 1)
       }
-      applyTo(II, JI, iI) {
-        let pI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        for (let rI = 0; rI < this.touchedCount; rI++) {
-          const mI = this.touchedBones[rI],
-            EI = this.boneWeight[mI];
-          if (iI || 1 === this.overrides[mI]) {
-            const iI = JI * Math.min(1, EI);
-            for (let JI = 3 * mI; JI < 3 * mI + 3; JI++) II.rotation[JI] += (this.rotation[JI] / EI - II.rotation[JI]) * iI, II.position[JI] += (this.position[JI] / EI - II.position[JI]) * iI, II.scale[JI] += (1 + this.scaleDelta[JI] / EI - II.scale[JI]) * iI
+      applyTo(ww, Pw, Uw) {
+        let Fw = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        for (let Dw = 0; Dw < this.touchedCount; Dw++) {
+          const uw = this.touchedBones[Dw],
+            jw = this.boneWeight[uw];
+          if (Uw || 1 === this.overrides[uw]) {
+            const Uw = Pw * Math.min(1, jw);
+            for (let Pw = 3 * uw; Pw < 3 * uw + 3; Pw++) ww.rotation[Pw] += (this.rotation[Pw] / jw - ww.rotation[Pw]) * Uw, ww.position[Pw] += (this.position[Pw] / jw - ww.position[Pw]) * Uw, ww.scale[Pw] += (1 + this.scaleDelta[Pw] / jw - ww.scale[Pw]) * Uw
           } else {
-            const iI = pI && EI > 1 ? JI / EI : JI;
-            for (let JI = 3 * mI; JI < 3 * mI + 3; JI++) II.rotation[JI] += this.rotation[JI] * iI, II.position[JI] += this.position[JI] * iI, II.scale[JI] *= 1 + this.scaleDelta[JI] * iI
+            const Uw = Fw && jw > 1 ? Pw / jw : Pw;
+            for (let Pw = 3 * uw; Pw < 3 * uw + 3; Pw++) ww.rotation[Pw] += this.rotation[Pw] * Uw, ww.position[Pw] += this.position[Pw] * Uw, ww.scale[Pw] *= 1 + this.scaleDelta[Pw] * Uw
           }
-          II.touched[mI] = 1
+          ww.touched[uw] = 1
         }
       }
       clear() {
-        for (let II = 0; II < this.touchedCount; II++) {
-          const JI = this.touchedBones[II];
-          this.touched[JI] = 0, this.overrides[JI] = 0, this.boneWeight[JI] = 0;
-          for (let II = 3 * JI; II < 3 * JI + 3; II++) this.rotation[II] = 0, this.position[II] = 0, this.scaleDelta[II] = 0
+        for (let ww = 0; ww < this.touchedCount; ww++) {
+          const Pw = this.touchedBones[ww];
+          this.touched[Pw] = 0, this.overrides[Pw] = 0, this.boneWeight[Pw] = 0;
+          for (let ww = 3 * Pw; ww < 3 * Pw + 3; ww++) this.rotation[ww] = 0, this.position[ww] = 0, this.scaleDelta[ww] = 0
         }
         this.touchedCount = 0
       }
     }
 
-    function wI(II, JI) {
-      let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      return Number.isNaN(II) ? iI : Math.min(JI, Math.max(-JI, II))
+    function ow(ww, Pw) {
+      let Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      return Number.isNaN(ww) ? Uw : Math.min(Pw, Math.max(-Pw, ww))
     }
   },
-  42152: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => wI,
-      h: () => gI
+  41699: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => ow,
+      g: () => pw
     });
-    var pI = iI(42159),
-      rI = iI(468),
-      mI = iI(2632),
-      EI = iI(42155);
+    var Fw = Uw(41705),
+      Dw = Uw(472),
+      uw = Uw(2577),
+      jw = Uw(41703);
 
-    function gI(II) {
-      if ("Hi" in II) return nI.createAnimationScript(II);
-      return new uI(II).createAnimationScript()
+    function pw(ww) {
+      if ("sU" in ww) return Hw.createAnimationScript(ww);
+      return new Kw(ww).createAnimationScript()
     }
 
-    function wI(II, JI, iI, rI) {
-      const mI = II.Hi <= 0 ? 1 : JI + iI * Math.max(0, rI) / II.Hi;
-      return II.qi === pI.j.LoopOnLastFrame ? mI % 1 : II.qi === pI.j.NoLoop && mI >= 1 ? null : Math.min(1, mI)
+    function ow(ww, Pw, Uw, Dw) {
+      const uw = ww.sU <= 0 ? 1 : Pw + Uw * Math.max(0, Dw) / ww.sU;
+      return ww.aU === Fw.m.LoopOnLastFrame ? uw % 1 : ww.aU === Fw.m.NoLoop && uw >= 1 ? null : Math.min(1, uw)
     }
-    class MI {
-      createAnimationScript(II) {
+    class Lw {
+      createAnimationScript(ww) {
         const {
-          Hi: JI,
-          loop: iI,
-          Zi: pI
-        } = II;
+          sU: Pw,
+          loop: Uw,
+          AU: Fw
+        } = ww;
         return {
-          Hi: Math.round(JI),
-          qi: this.createLoopMode(null !== iI && void 0 !== iI && iI),
-          Zi: this.createNodeSkeletonAnimationScript(null !== pI && void 0 !== pI ? pI : null)
+          sU: Math.round(Pw),
+          aU: this.createLoopMode(null !== Uw && void 0 !== Uw && Uw),
+          AU: this.createNodeSkeletonAnimationScript(null !== Fw && void 0 !== Fw ? Fw : null)
         }
       }
-      createLoopMode(II) {
-        switch (II) {
+      createLoopMode(ww) {
+        switch (ww) {
           case !1:
-            return pI.j.NoLoop;
+            return Fw.m.NoLoop;
           case !0:
-            return pI.j.LoopOnLastFrame;
+            return Fw.m.LoopOnLastFrame;
           case "hold-on-last-frame":
-            return pI.j.HoldOnLastFrame
+            return Fw.m.HoldOnLastFrame
         }
-        throw new Error(`Invalid loop mode schema: ${II}`)
+        throw new Error(`Invalid loop mode schema: ${ww}`)
       }
-      createNodeSkeletonAnimationScript(II) {
-        if (null === II) return null;
-        const JI = {};
-        for (const iI in II) {
-          const pI = II[iI];
-          JI[iI] = this.createNodeAnimationScript(pI)
+      createNodeSkeletonAnimationScript(ww) {
+        if (null === ww) return null;
+        const Pw = {};
+        for (const Uw in ww) {
+          const Fw = ww[Uw];
+          Pw[Uw] = this.createNodeAnimationScript(Fw)
         }
-        return JI
+        return Pw
       }
-      createNodeAnimationScript(II) {
+      createNodeAnimationScript(ww) {
         const {
-          timeline: JI
-        } = II, iI = JI.filter((II => Number.isFinite(II.timeFraction)));
-        return iI.sort(((II, JI) => II.timeFraction - JI.timeFraction)), {
-          rotation: this.createTimelineFromKeyframes(iI, "rotation", eI),
-          position: this.createTimelineFromKeyframes(iI, "position", DI),
-          scale: this.createTimelineFromKeyframes(iI, "scale", DI, XI)
+          timeline: Pw
+        } = ww, Uw = Pw.filter((ww => Number.isFinite(ww.timeFraction)));
+        return Uw.sort(((ww, Pw) => ww.timeFraction - Pw.timeFraction)), {
+          rotation: this.createTimelineFromKeyframes(Uw, "rotation", Qw),
+          position: this.createTimelineFromKeyframes(Uw, "position", Ew),
+          scale: this.createTimelineFromKeyframes(Uw, "scale", Ew, gw)
         }
       }
-      createTimelineFromKeyframes(II, JI, iI) {
-        let pI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : II => II;
-        const rI = [];
-        for (const MI of II) {
-          const II = MI[JI];
-          if (II) {
-            const JI = this.createAnimationFrameWithoutPrecomputes(MI.timeFraction, II, pI);
-            xI(JI) && rI.push(JI)
+      createTimelineFromKeyframes(ww, Pw, Uw) {
+        let Fw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ww => ww;
+        const Dw = [];
+        for (const Lw of ww) {
+          const ww = Lw[Pw];
+          if (ww) {
+            const Pw = this.createAnimationFrameWithoutPrecomputes(Lw.timeFraction, ww, Fw);
+            tw(Pw) && Dw.push(Pw)
           }
         }
-        const mI = [];
-        for (let MI = 0; MI < rI.length; MI++) {
-          var EI, gI, wI;
-          const II = rI[MI],
-            JI = null !== (EI = rI[MI - 1]) && void 0 !== EI ? EI : II,
-            pI = null !== (gI = rI[MI + 1]) && void 0 !== gI ? gI : II,
-            uI = null !== (wI = rI[MI + 2]) && void 0 !== wI ? wI : pI;
-          mI.push({
-            ...II,
-            ...iI(JI.post, JI.timeFraction, II.post, II.timeFraction, pI.pre, pI.timeFraction, uI.pre, uI.timeFraction)
+        const uw = [];
+        for (let Lw = 0; Lw < Dw.length; Lw++) {
+          var jw, pw, ow;
+          const ww = Dw[Lw],
+            Pw = null !== (jw = Dw[Lw - 1]) && void 0 !== jw ? jw : ww,
+            Fw = null !== (pw = Dw[Lw + 1]) && void 0 !== pw ? pw : ww,
+            Kw = null !== (ow = Dw[Lw + 2]) && void 0 !== ow ? ow : Fw;
+          uw.push({
+            ...ww,
+            ...Uw(Pw.post, Pw.timeFraction, ww.post, ww.timeFraction, Fw.pre, Fw.timeFraction, Kw.pre, Kw.timeFraction)
           })
         }
-        return mI
+        return uw
       }
-      createAnimationFrameWithoutPrecomputes(II, JI, iI) {
-        let pI, rI, mI = null;
-        var EI;
-        if ("object" === typeof JI && "point" in JI) mI = null !== (EI = JI.ci) && void 0 !== EI ? EI : null, pI = JI.point, rI = JI.point;
-        else if ("object" === typeof JI && "pre" in JI) {
-          var gI;
-          mI = null !== (gI = JI.ci) && void 0 !== gI ? gI : null, pI = JI.pre, rI = JI.post
-        } else pI = JI, rI = JI;
+      createAnimationFrameWithoutPrecomputes(ww, Pw, Uw) {
+        let Fw, Dw, uw = null;
+        var jw;
+        if ("object" === typeof Pw && "point" in Pw) uw = null !== (jw = Pw.HU) && void 0 !== jw ? jw : null, Fw = Pw.point, Dw = Pw.point;
+        else if ("object" === typeof Pw && "pre" in Pw) {
+          var pw;
+          uw = null !== (pw = Pw.HU) && void 0 !== pw ? pw : null, Fw = Pw.pre, Dw = Pw.post
+        } else Fw = Pw, Dw = Pw;
         return {
-          timeFraction: II,
-          ci: this.createLerpMode(mI),
-          pre: iI(pI),
-          post: iI(rI)
+          timeFraction: ww,
+          HU: this.createLerpMode(uw),
+          pre: Uw(Fw),
+          post: Uw(Dw)
         }
       }
-      createLerpMode(II) {
-        return null === II ? pI.i.Linear : MI.LERP_MODE_SCHEMA_MAPPING[II]
+      createLerpMode(ww) {
+        return null === ww ? Fw.l.Linear : Lw.LERP_MODE_SCHEMA_MAPPING[ww]
       }
     }
-    MI.LERP_MODE_SCHEMA_MAPPING = {
-      linear: pI.i.Linear,
-      "catmull-rom-spline": pI.i.CatmullRomSpline
+    Lw.LERP_MODE_SCHEMA_MAPPING = {
+      linear: Fw.l.Linear,
+      "catmull-rom-spline": Fw.l.CatmullRomSpline
     };
-    class uI {
-      constructor(II) {
-        this.animationSchema = II
+    class Kw {
+      constructor(ww) {
+        this.animationSchema = ww
       }
       createAnimationScript() {
         const {
-          animation_length: II,
-          loop: JI,
-          bones: iI
+          animation_length: ww,
+          loop: Pw,
+          bones: Uw
         } = this.animationSchema;
         return {
-          Hi: Math.round(1e3 * II),
-          qi: this.createLoopMode(null !== JI && void 0 !== JI && JI),
-          Zi: this.createNodeSkeletonAnimationScript(null !== iI && void 0 !== iI ? iI : null)
+          sU: Math.round(1e3 * ww),
+          aU: this.createLoopMode(null !== Pw && void 0 !== Pw && Pw),
+          AU: this.createNodeSkeletonAnimationScript(null !== Uw && void 0 !== Uw ? Uw : null)
         }
       }
-      createLoopMode(II) {
-        switch (II) {
+      createLoopMode(ww) {
+        switch (ww) {
           case !1:
-            return pI.j.NoLoop;
+            return Fw.m.NoLoop;
           case !0:
-            return pI.j.LoopOnLastFrame;
+            return Fw.m.LoopOnLastFrame;
           case "hold_on_last_frame":
-            return pI.j.HoldOnLastFrame
+            return Fw.m.HoldOnLastFrame
         }
-        throw new Error(`Invalid Blockbench loop mode schema: ${II}`)
+        throw new Error(`Invalid Blockbench loop mode schema: ${ww}`)
       }
-      createNodeSkeletonAnimationScript(II) {
-        if (null === II) return null;
-        const JI = {};
-        for (const iI in II) {
-          const pI = II[iI];
-          JI[iI] = this.createNodeAnimationScript(pI)
+      createNodeSkeletonAnimationScript(ww) {
+        if (null === ww) return null;
+        const Pw = {};
+        for (const Uw in ww) {
+          const Fw = ww[Uw];
+          Pw[Uw] = this.createNodeAnimationScript(Fw)
         }
-        return JI
+        return Pw
       }
-      createNodeAnimationScript(II) {
+      createNodeAnimationScript(ww) {
         const {
-          rotation: JI,
-          position: iI,
-          scale: pI
-        } = II;
+          rotation: Pw,
+          position: Uw,
+          scale: Fw
+        } = ww;
         return {
-          rotation: this.createAnimationTimeline(null !== JI && void 0 !== JI ? JI : null, qI, eI, !0),
-          position: this.createAnimationTimeline(null !== iI && void 0 !== iI ? iI : null, ZI, DI, !1),
-          scale: this.createAnimationTimeline(null !== pI && void 0 !== pI ? pI : null, LI, DI, !1)
+          rotation: this.createAnimationTimeline(null !== Pw && void 0 !== Pw ? Pw : null, nw, Qw, !0),
+          position: this.createAnimationTimeline(null !== Uw && void 0 !== Uw ? Uw : null, aw, Ew, !1),
+          scale: this.createAnimationTimeline(null !== Fw && void 0 !== Fw ? Fw : null, Zw, Ew, !1)
         }
       }
-      createAnimationTimeline(II, JI, iI, pI) {
-        if (null === II) return [];
-        (Array.isArray(II) || "number" === typeof II) && (II = {
-          "0.0": II
+      createAnimationTimeline(ww, Pw, Uw, Fw) {
+        if (null === ww) return [];
+        (Array.isArray(ww) || "number" === typeof ww) && (ww = {
+          "0.0": ww
         });
-        const rI = Object.entries(II).map((II => {
-          let [iI, pI] = II;
-          const rI = Number(iI) / this.animationSchema.animation_length;
-          return this.createAnimationFrameWithoutPrecomputes(rI, pI, JI)
-        })).filter(xI);
-        rI.sort(((II, JI) => II.timeFraction - JI.timeFraction)), pI && function(II) {
-          for (let JI = 1; JI < II.length; JI++) {
-            const iI = II[JI - 1].post,
-              pI = II[JI],
-              rI = KI(pI.pre),
-              mI = KI(pI.post),
-              EI = cI(iI, pI.pre);
-            cI(iI, rI) < EI && (II[JI] = {
-              ...pI,
-              pre: rI,
-              post: mI
+        const Dw = Object.entries(ww).map((ww => {
+          let [Uw, Fw] = ww;
+          const Dw = Number(Uw) / this.animationSchema.animation_length;
+          return this.createAnimationFrameWithoutPrecomputes(Dw, Fw, Pw)
+        })).filter(tw);
+        Dw.sort(((ww, Pw) => ww.timeFraction - Pw.timeFraction)), Fw && function(ww) {
+          for (let Pw = 1; Pw < ww.length; Pw++) {
+            const Uw = ww[Pw - 1].post,
+              Fw = ww[Pw],
+              Dw = Aw(Fw.pre),
+              uw = Aw(Fw.post),
+              jw = dw(Uw, Fw.pre);
+            dw(Uw, Dw) < jw && (ww[Pw] = {
+              ...Fw,
+              pre: Dw,
+              post: uw
             })
           }
-        }(rI);
-        const mI = [];
-        for (let MI = 0; MI < rI.length; MI++) {
-          var EI, gI, wI;
-          const II = rI[MI],
-            JI = null !== (EI = rI[MI - 1]) && void 0 !== EI ? EI : II,
-            pI = null !== (gI = rI[MI + 1]) && void 0 !== gI ? gI : II,
-            uI = null !== (wI = rI[MI + 2]) && void 0 !== wI ? wI : pI;
-          mI.push({
-            ...II,
-            ...iI(JI.post, JI.timeFraction, II.post, II.timeFraction, pI.pre, pI.timeFraction, uI.pre, uI.timeFraction)
+        }(Dw);
+        const uw = [];
+        for (let Lw = 0; Lw < Dw.length; Lw++) {
+          var jw, pw, ow;
+          const ww = Dw[Lw],
+            Pw = null !== (jw = Dw[Lw - 1]) && void 0 !== jw ? jw : ww,
+            Fw = null !== (pw = Dw[Lw + 1]) && void 0 !== pw ? pw : ww,
+            Kw = null !== (ow = Dw[Lw + 2]) && void 0 !== ow ? ow : Fw;
+          uw.push({
+            ...ww,
+            ...Uw(Pw.post, Pw.timeFraction, ww.post, ww.timeFraction, Fw.pre, Fw.timeFraction, Kw.pre, Kw.timeFraction)
           })
         }
-        return mI
+        return uw
       }
-      createAnimationFrameWithoutPrecomputes(II, JI, iI) {
-        let pI, rI, mI = null;
-        if ("object" === typeof JI && "post" in JI) {
-          var EI;
-          mI = null !== (EI = JI.lerp_mode) && void 0 !== EI ? EI : null, rI = iI(JI.post), pI = void 0 !== JI.pre ? iI(JI.pre) : rI
+      createAnimationFrameWithoutPrecomputes(ww, Pw, Uw) {
+        let Fw, Dw, uw = null;
+        if ("object" === typeof Pw && "post" in Pw) {
+          var jw;
+          uw = null !== (jw = Pw.lerp_mode) && void 0 !== jw ? jw : null, Dw = Uw(Pw.post), Fw = void 0 !== Pw.pre ? Uw(Pw.pre) : Dw
         } else {
-          const II = iI(JI);
-          rI = II, pI = II
+          const ww = Uw(Pw);
+          Dw = ww, Fw = ww
         }
         return {
-          timeFraction: II,
-          ci: this.createLerpMode(mI),
-          pre: pI,
-          post: rI
+          timeFraction: ww,
+          HU: this.createLerpMode(uw),
+          pre: Fw,
+          post: Dw
         }
       }
-      createLerpMode(II) {
-        return null === II ? pI.i.Linear : uI.LERP_MODE_SCHEMA_MAPPING[II]
+      createLerpMode(ww) {
+        return null === ww ? Fw.l.Linear : Kw.LERP_MODE_SCHEMA_MAPPING[ww]
       }
     }
 
-    function xI(II) {
-      return Number.isFinite(II.timeFraction) && kI(II.pre) && kI(II.post)
+    function tw(ww) {
+      return Number.isFinite(ww.timeFraction) && ew(ww.pre) && ew(ww.post)
     }
 
-    function kI(II) {
-      return Number.isFinite(II[0]) && Number.isFinite(II[1]) && Number.isFinite(II[2])
+    function ew(ww) {
+      return Number.isFinite(ww[0]) && Number.isFinite(ww[1]) && Number.isFinite(ww[2])
     }
 
-    function eI(II, JI, iI, pI, rI, mI, EI, gI) {
-      const wI = mI - JI,
-        MI = mI - pI,
-        uI = gI - pI,
-        xI = [null, null, null];
-      for (let kI = 0; kI < xI.length; kI++) xI[kI] = PI(II[kI], iI[kI], rI[kI], EI[kI], wI, uI);
+    function Qw(ww, Pw, Uw, Fw, Dw, uw, jw, pw) {
+      const ow = uw - Pw,
+        Lw = uw - Fw,
+        Kw = pw - Fw,
+        tw = [null, null, null];
+      for (let ew = 0; ew < tw.length; ew++) tw[ew] = hw(ww[ew], Uw[ew], Dw[ew], jw[ew], ow, Kw);
       return {
-        ni: MI,
-        Ci: xI
+        qU: Lw,
+        MU: tw
       }
     }
 
-    function PI(II, JI, iI, pI, mI, EI) {
+    function hw(ww, Pw, Uw, Fw, uw, jw) {
       return {
-        Ni: rI.d.computeShortestRotation(II, iI) / mI,
-        Ai: rI.d.computeShortestRotation(JI, pI) / EI,
-        delta: rI.d.computeShortestRotation(JI, iI)
+        fU: Dw.c.computeShortestRotation(ww, Uw) / uw,
+        BU: Dw.c.computeShortestRotation(Pw, Fw) / jw,
+        delta: Dw.c.computeShortestRotation(Pw, Uw)
       }
     }
 
-    function DI(II, JI, iI, pI, rI, mI, EI, gI) {
-      const wI = mI - JI,
-        MI = mI - pI,
-        uI = gI - pI,
-        xI = [null, null, null];
-      for (let kI = 0; kI < xI.length; kI++) xI[kI] = {
-        Ni: (rI[kI] - II[kI]) / wI,
-        Ai: (EI[kI] - iI[kI]) / uI,
-        delta: rI[kI] - iI[kI]
+    function Ew(ww, Pw, Uw, Fw, Dw, uw, jw, pw) {
+      const ow = uw - Pw,
+        Lw = uw - Fw,
+        Kw = pw - Fw,
+        tw = [null, null, null];
+      for (let ew = 0; ew < tw.length; ew++) tw[ew] = {
+        fU: (Dw[ew] - ww[ew]) / ow,
+        BU: (jw[ew] - Uw[ew]) / Kw,
+        delta: Dw[ew] - Uw[ew]
       };
       return {
-        ni: MI,
-        Ci: xI
+        qU: Lw,
+        MU: tw
       }
     }
 
-    function LI(II) {
-      return XI("number" === typeof II ? [II, II, II] : II)
+    function Zw(ww) {
+      return gw("number" === typeof ww ? [ww, ww, ww] : ww)
     }
 
-    function XI(II) {
-      return [HI(II[0]), HI(II[1]), HI(II[2])]
+    function gw(ww) {
+      return [Ww(ww[0]), Ww(ww[1]), Ww(ww[2])]
     }
 
-    function HI(II) {
-      return Number.isFinite(II) ? Math.min(EI.j, Math.max(-EI.j, II)) : II
+    function Ww(ww) {
+      return Number.isFinite(ww) ? Math.min(jw.k, Math.max(-jw.k, ww)) : ww
     }
 
-    function qI(II) {
-      const [JI, iI, pI] = II, EI = -(0, mI.l)(JI), gI = -(0, mI.l)(iI), wI = (0, mI.l)(pI), MI = rI.d.quaternionFromEulerZYX(EI, gI, wI);
-      return rI.d.eulerYXZFromQuaternion(MI)
+    function nw(ww) {
+      const [Pw, Uw, Fw] = ww, jw = -(0, uw.j)(Pw), pw = -(0, uw.j)(Uw), ow = (0, uw.j)(Fw), Lw = Dw.c.quaternionFromEulerZYX(jw, pw, ow);
+      return Dw.c.eulerYXZFromQuaternion(Lw)
     }
-    uI.LERP_MODE_SCHEMA_MAPPING = {
-      linear: pI.i.Linear,
-      catmullrom: pI.i.CatmullRomSpline
+    Kw.LERP_MODE_SCHEMA_MAPPING = {
+      linear: Fw.l.Linear,
+      catmullrom: Fw.l.CatmullRomSpline
     };
-    const hI = 1 / 16;
+    const sw = 1 / 16;
 
-    function ZI(II) {
-      return [-II[0] * hI, II[1] * hI, II[2] * hI]
+    function aw(ww) {
+      return [-ww[0] * sw, ww[1] * sw, ww[2] * sw]
     }
 
-    function KI(II) {
-      const [JI, iI, pI] = II;
-      return [JI >= 0 ? Math.PI - JI : -Math.PI - JI, yI(iI + Math.PI), yI(pI + Math.PI)]
+    function Aw(ww) {
+      const [Pw, Uw, Fw] = ww;
+      return [Pw >= 0 ? Math.PI - Pw : -Math.PI - Pw, lw(Uw + Math.PI), lw(Fw + Math.PI)]
     }
 
-    function yI(II) {
-      return rI.d.mod(II + Math.PI, 2 * Math.PI) - Math.PI
+    function lw(ww) {
+      return Dw.c.mod(ww + Math.PI, 2 * Math.PI) - Math.PI
     }
 
-    function cI(II, JI) {
-      return Math.abs(rI.d.computeShortestRotation(II[0], JI[0])) + Math.abs(rI.d.computeShortestRotation(II[1], JI[1])) + Math.abs(rI.d.computeShortestRotation(II[2], JI[2]))
+    function dw(ww, Pw) {
+      return Math.abs(Dw.c.computeShortestRotation(ww[0], Pw[0])) + Math.abs(Dw.c.computeShortestRotation(ww[1], Pw[1])) + Math.abs(Dw.c.computeShortestRotation(ww[2], Pw[2]))
     }
-    const nI = new MI
+    const Hw = new Lw
   },
-  42159: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => EI,
-      h: () => mI,
-      i: () => pI,
-      j: () => rI
+  41705: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => jw,
+      i: () => uw,
+      l: () => Fw,
+      m: () => Dw
     });
-    let pI = function(II) {
-        return II[II.Linear = 0] = "Linear", II[II.CatmullRomSpline = 1] = "CatmullRomSpline", II
+    let Fw = function(ww) {
+        return ww[ww.Linear = 0] = "Linear", ww[ww.CatmullRomSpline = 1] = "CatmullRomSpline", ww
       }({}),
-      rI = function(II) {
-        return II[II.NoLoop = 0] = "NoLoop", II[II.LoopOnLastFrame = 1] = "LoopOnLastFrame", II[II.HoldOnLastFrame = 2] = "HoldOnLastFrame", II
+      Dw = function(ww) {
+        return ww[ww.NoLoop = 0] = "NoLoop", ww[ww.LoopOnLastFrame = 1] = "LoopOnLastFrame", ww[ww.HoldOnLastFrame = 2] = "HoldOnLastFrame", ww
       }({}),
-      mI = function(II) {
-        return II[II.Movement = 0] = "Movement", II[II.Action = 1] = "Action", II[II.Emote = 2] = "Emote", II[II.Custom = 3] = "Custom", II
+      uw = function(ww) {
+        return ww[ww.Movement = 0] = "Movement", ww[ww.Action = 1] = "Action", ww[ww.Emote = 2] = "Emote", ww[ww.Custom = 3] = "Custom", ww
       }({}),
-      EI = function(II) {
-        return II[II.Start = 0] = "Start", II[II.Stop = 1] = "Stop", II
+      jw = function(ww) {
+        return ww[ww.Start = 0] = "Start", ww[ww.Stop = 1] = "Stop", ww
       }({})
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

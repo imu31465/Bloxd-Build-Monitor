@@ -1,146 +1,146 @@
 export const id = 313;
 export const ids = [313];
 export const modules = {
-  44482: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => EI,
-      g: () => mI
+  43979: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => jw,
+      f: () => uw
     });
-    var pI = iI(3070),
-      rI = iI(792);
+    var Fw = Uw(3040),
+      Dw = Uw(810);
 
-    function mI(II, JI) {
-      return null !== II.gameSource && (0, pI.l)(JI, II.gameSource)
+    function uw(ww, Pw) {
+      return null !== ww.gameSource && (0, Fw.k)(Pw, ww.gameSource)
     }
 
-    function EI(II, JI) {
-      if (null === II.gameSource || "" === II.gameSource || null === JI) return !0;
-      const iI = (0, rI.k)(JI) ? (0, rI.y)(JI) : null;
-      return null !== iI && mI(II, iI)
+    function jw(ww, Pw) {
+      if (null === ww.gameSource || "" === ww.gameSource || null === Pw) return !0;
+      const Uw = (0, Dw.j)(Pw) ? (0, Dw.s)(Pw) : null;
+      return null !== Uw && uw(ww, Uw)
     }
   },
-  44431: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => gI
+  43923: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => pw
     });
-    var pI = iI(773),
-      rI = iI(44437),
-      mI = iI(42008);
-    async function EI(II) {
-      const JI = await (0, rI.f)({
-        Helmet: iI(44443),
-        Chestplate: iI(44446),
-        Gauntlets: iI(44453),
-        Leggings: iI(44457),
-        Boots: iI(44462)
-      } [pI.b[II]]);
+    var Fw = Uw(785),
+      Dw = Uw(43931),
+      uw = Uw(41545);
+    async function jw(ww) {
+      const Pw = await (0, Dw.g)({
+        Helmet: Uw(43934),
+        Chestplate: Uw(43940),
+        Gauntlets: Uw(43948),
+        Leggings: Uw(43956),
+        Boots: Uw(43962)
+      } [Fw.b[ww]]);
       try {
-        return (0, mI.l)(JI)
+        return (0, uw.q)(Pw)
       } finally {
-        JI.close()
+        Pw.close()
       }
     }
-    const gI = new class {
+    const pw = new class {
       constructor() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : EI,
-          JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rI.j;
-        this.decode = II, this.register = JI, this.decoded = new Map
+        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : jw,
+          Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Dw.q;
+        this.decode = ww, this.register = Pw, this.decoded = new Map
       }
       warm() {
-        for (let II = 0; II < pI.b.length; II++) this.part(II).catch((JI => {
-          console.warn(`The grayscale armour ${pI.b[II]} image didn't decode ahead of use`, JI)
+        for (let ww = 0; ww < Fw.b.length; ww++) this.part(ww).catch((Pw => {
+          console.warn(`The grayscale armour ${Fw.b[ww]} image didn't decode ahead of use`, Pw)
         }))
       }
-      async load(II, JI) {
+      async load(ww, Pw) {
         const {
-          width: iI,
-          height: mI,
-          pixels: EI
-        } = await this.part(II), gI = new ImageData(function(II, JI) {
-          const iI = new Uint8ClampedArray(II.length);
-          for (let pI = 0; pI < II.length; pI += 4) iI[pI] = Math.round(II[pI] * JI[0] / 255), iI[pI + 1] = Math.round(II[pI + 1] * JI[1] / 255), iI[pI + 2] = Math.round(II[pI + 2] * JI[2] / 255), iI[pI + 3] = II[pI + 3];
-          return iI
-        }(EI, function(II) {
-          return [II >>> 16 & 255, II >>> 8 & 255, 255 & II]
-        }(JI)), iI, mI);
-        let wI;
+          width: Uw,
+          height: uw,
+          pixels: jw
+        } = await this.part(ww), pw = new ImageData(function(ww, Pw) {
+          const Uw = new Uint8ClampedArray(ww.length);
+          for (let Fw = 0; Fw < ww.length; Fw += 4) Uw[Fw] = Math.round(ww[Fw] * Pw[0] / 255), Uw[Fw + 1] = Math.round(ww[Fw + 1] * Pw[1] / 255), Uw[Fw + 2] = Math.round(ww[Fw + 2] * Pw[2] / 255), Uw[Fw + 3] = ww[Fw + 3];
+          return Uw
+        }(jw, function(ww) {
+          return [ww >>> 16 & 255, ww >>> 8 & 255, 255 & ww]
+        }(Pw)), Uw, uw);
+        let ow;
         try {
-          wI = await createImageBitmap(gI, {
+          ow = await createImageBitmap(pw, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none"
           })
-        } catch (MI) {
-          throw new rI.c("decode", `grayscale armour ${pI.b[II]}`, {
-            cause: MI
+        } catch (Lw) {
+          throw new Dw.e("decode", `grayscale armour ${Fw.b[ww]}`, {
+            cause: Lw
           })
         }
         return {
-          id: this.register(wI),
-          width: iI,
-          height: mI
+          id: this.register(ow),
+          width: Uw,
+          height: uw
         }
       }
-      part(II) {
-        const JI = this.decoded.get(II);
-        if (void 0 !== JI) return JI;
-        const iI = this.decode(II).catch((JI => {
-          throw this.decoded.delete(II), JI instanceof rI.c ? JI : new rI.c("decode", `grayscale armour ${pI.b[II]}`, {
-            cause: JI
+      part(ww) {
+        const Pw = this.decoded.get(ww);
+        if (void 0 !== Pw) return Pw;
+        const Uw = this.decode(ww).catch((Pw => {
+          throw this.decoded.delete(ww), Pw instanceof Dw.e ? Pw : new Dw.e("decode", `grayscale armour ${Fw.b[ww]}`, {
+            cause: Pw
           })
         }));
-        return this.decoded.set(II, iI), iI
+        return this.decoded.set(ww, Uw), Uw
       }
     }
   },
-  44379: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => EI
+  43848: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => jw
     });
-    var pI = iI(1051),
-      rI = iI(1042),
-      mI = iI(5996);
-    const EI = new class {
-      constructor(II) {
-        this.deps = II, this.enabled = void 0, this.restoredCount = 0
+    var Fw = Uw(1051),
+      Dw = Uw(1045),
+      uw = Uw(5903);
+    const jw = new class {
+      constructor(ww) {
+        this.deps = ww, this.enabled = void 0, this.restoredCount = 0
       }
-      beforeFrame(II, JI) {
+      beforeFrame(ww, Pw) {
         this.enabled ??= this.deps.on();
-        const iI = this.enabled && this.restoredCount < 3 && this.deps.hidden(JI),
+        const Uw = this.enabled && this.restoredCount < 3 && this.deps.hidden(Pw),
           {
-            J3: pI
-          } = II;
-        null === pI || void 0 === pI || pI(iI)
+            m_: Fw
+          } = ww;
+        null === Fw || void 0 === Fw || Fw(Uw)
       }
-      lost(II) {
-        var JI, iI;
-        const pI = !0 === this.enabled && !0 === (null === II || void 0 === II || null === (JI = (iI = II).I5) || void 0 === JI ? void 0 : JI.call(iI));
-        return pI && this.restoredCount++, pI
+      lost(ww) {
+        var Pw, Uw;
+        const Fw = !0 === this.enabled && !0 === (null === ww || void 0 === ww || null === (Pw = (Uw = ww).i_) || void 0 === Pw ? void 0 : Pw.call(Uw));
+        return Fw && this.restoredCount++, Fw
       }
       get restored() {
         return this.restoredCount
       }
     }({
-      on: mI.b,
-      hidden: II => "hidden" === (0, rI.n)((0, pI.i)(), II)
+      on: uw.e,
+      hidden: ww => "hidden" === (0, Dw.o)((0, Fw.i)(), ww)
     })
   },
-  44429: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => gI,
-      h: () => XI,
-      i: () => xI,
-      l: () => kI,
-      o: () => LI
+  43915: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => pw,
+      g: () => gw,
+      j: () => tw,
+      l: () => ew,
+      m: () => Zw
     });
-    var pI = iI(41994),
-      rI = iI(41991),
-      mI = iI(44431),
-      EI = iI(44437);
-    const gI = 396,
-      wI = 1,
-      MI = 2,
-      uI = 3,
-      xI = {
+    var Fw = Uw(41530),
+      Dw = Uw(41525),
+      uw = Uw(43923),
+      jw = Uw(43931);
+    const pw = 396,
+      ow = 1,
+      Lw = 2,
+      Kw = 3,
+      tw = {
         Glb: 1,
         LifeformAtlas: 2,
         ArmourAtlas: 3,
@@ -151,42 +151,42 @@ export const modules = {
         BlockImage: 8,
         GreyscaleArmour: 9
       },
-      kI = {
+      ew = {
         File: 0,
         Item: 1
       },
-      eI = 0,
-      PI = 1,
-      DI = 2;
+      Qw = 0,
+      hw = 1,
+      Ew = 2;
 
-    function LI(II) {
-      const JI = (0, pI.l)();
-      JI.catch((() => {}));
-      let rI = null;
+    function Zw(ww) {
+      const Pw = (0, Fw.l)();
+      Pw.catch((() => {}));
+      let Dw = null;
       return {
-        glbUrl: II,
-        lifeformAtlasUrl: async II => (await JI).lifeformAtlasUrl(II),
-        armourAtlasUrl: async () => (await iI.e(10).then((() => iI(39517)))).armourAtlasUrl,
-        capeUrl: async II => (await JI).capeUrl(II),
-        attachmentImageUrl: async II => (await JI).attachmentImageUrl(II),
-        blockImageUrl: async II => (await JI).blockImageUrl(II),
-        groupAtlasUrl: async II => (await JI).groupAtlasUrl(II),
-        particleTextureUrl: async II => (await JI).particleTextureUrl(II),
-        particleItemUrl: async II => (rI ??= iI.e(54).then((() => iI(57243))).catch((II => {
-          throw rI = null, II
-        })), (await rI).particleItemUrl(II))
+        glbUrl: ww,
+        lifeformAtlasUrl: async ww => (await Pw).lifeformAtlasUrl(ww),
+        armourAtlasUrl: async () => (await Uw.e(10).then((() => Uw(39122)))).armourAtlasUrl,
+        capeUrl: async ww => (await Pw).capeUrl(ww),
+        attachmentImageUrl: async ww => (await Pw).attachmentImageUrl(ww),
+        blockImageUrl: async ww => (await Pw).blockImageUrl(ww),
+        groupAtlasUrl: async ww => (await Pw).groupAtlasUrl(ww),
+        particleTextureUrl: async ww => (await Pw).particleTextureUrl(ww),
+        particleItemUrl: async ww => (Dw ??= Uw.e(54).then((() => Uw(56502))).catch((ww => {
+          throw Dw = null, ww
+        })), (await Dw).particleItemUrl(ww))
       }
     }
-    class XI {
-      constructor(II, JI) {
-        var iI, gI, wI, MI, uI;
-        let xI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.sources = II, this.onFailure = JI, this.loading = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.De = !1;
-        const kI = null !== (iI = xI.pace) && void 0 !== iI ? iI : rI.g,
-          eI = null !== (gI = xI.load) && void 0 !== gI ? gI : (II, JI, iI) => (0, EI.h)(this, II, xI.fetchImage, JI, iI);
-        this.load = (II, JI, iI) => kI((() => eI(II, JI, iI))), this.release = null !== (wI = xI.release) && void 0 !== wI ? wI : II => {
-          (0, EI.o)(this, II)
-        }, this.fetchFile = null !== (MI = xI.fetchFile) && void 0 !== MI ? MI : II => (0, pI.h)(II), this.greyscaleArmour = null !== (uI = xI.greyscaleArmour) && void 0 !== uI ? uI : mI.b
+    class gw {
+      constructor(ww, Pw) {
+        var Uw, pw, ow, Lw, Kw;
+        let tw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        this.sources = ww, this.onFailure = Pw, this.loading = new Map, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.oQ = !1;
+        const ew = null !== (Uw = tw.pace) && void 0 !== Uw ? Uw : Dw.f,
+          Qw = null !== (pw = tw.load) && void 0 !== pw ? pw : (ww, Pw, Uw) => (0, jw.k)(this, ww, tw.fetchImage, Pw, Uw);
+        this.load = (ww, Pw, Uw) => ew((() => Qw(ww, Pw, Uw))), this.release = null !== (ow = tw.release) && void 0 !== ow ? ow : ww => {
+          (0, jw.v)(this, ww)
+        }, this.fetchFile = null !== (Lw = tw.fetchFile) && void 0 !== Lw ? Lw : ww => (0, Fw.i)(ww), this.greyscaleArmour = null !== (Kw = tw.greyscaleArmour) && void 0 !== Kw ? Kw : uw.d
       }
       get waiting() {
         return this.ready.length
@@ -194,807 +194,807 @@ export const modules = {
       get inFlight() {
         return this.loading.size
       }
-      glbWritten(II, JI) {
-        this.glbWrittenImages.set(II, cI(JI))
+      glbWritten(ww, Pw) {
+        this.glbWrittenImages.set(ww, dw(Pw))
       }
-      glbTaken(II, JI) {
-        const iI = this.glbWrittenImages.get(II);
-        this.glbWrittenImages.delete(II), JI && this.setGlbImages(II, void 0 !== iI && iI.length > 0 ? iI : void 0)
+      glbTaken(ww, Pw) {
+        const Uw = this.glbWrittenImages.get(ww);
+        this.glbWrittenImages.delete(ww), Pw && this.setGlbImages(ww, void 0 !== Uw && Uw.length > 0 ? Uw : void 0)
       }
-      setGlbImages(II, JI) {
-        var iI;
-        this.glbTakenCount.set(II, (null !== (iI = this.glbTakenCount.get(II)) && void 0 !== iI ? iI : 0) + 1), void 0 === JI ? this.glbImages.delete(II) : this.glbImages.set(II, JI);
-        const pI = [];
+      setGlbImages(ww, Pw) {
+        var Uw;
+        this.glbTakenCount.set(ww, (null !== (Uw = this.glbTakenCount.get(ww)) && void 0 !== Uw ? Uw : 0) + 1), void 0 === Pw ? this.glbImages.delete(ww) : this.glbImages.set(ww, Pw);
+        const Fw = [];
         for (const {
-            key: rI
+            key: Dw
           }
-          of this.loading.values()) rI.kind === xI.Glb && rI.word === II && pI.push(rI);
-        for (let rI = this.ready.length - 1; rI >= 0; rI--) {
+          of this.loading.values()) Dw.kind === tw.Glb && Dw.word === ww && Fw.push(Dw);
+        for (let Dw = this.ready.length - 1; Dw >= 0; Dw--) {
           const {
-            key: JI,
-            id: iI
-          } = this.ready[rI];
-          JI.kind === xI.Glb && JI.word === II && (this.ready.splice(rI, 1), null !== iI && (this.answered.delete(iI), this.release(iI)), pI.push(JI))
+            key: Pw,
+            id: Uw
+          } = this.ready[Dw];
+          Pw.kind === tw.Glb && Pw.word === ww && (this.ready.splice(Dw, 1), null !== Uw && (this.answered.delete(Uw), this.release(Uw)), Fw.push(Pw))
         }
-        this.loadAgain(pI)
+        this.loadAgain(Fw)
       }
-      onEvent(II) {
-        if (this.De) return;
-        const JI = new DataView(II.buffer, II.byteOffset, II.byteLength);
-        for (let iI = 0; iI + 8 <= II.byteLength; iI += 8) {
-          const II = JI.getUint8(iI),
-            pI = JI.getUint32(iI + 4, !0);
-          if (II === uI) {
-            this.answered.delete(pI), this.release(pI);
+      onEvent(ww) {
+        if (this.oQ) return;
+        const Pw = new DataView(ww.buffer, ww.byteOffset, ww.byteLength);
+        for (let Uw = 0; Uw + 8 <= ww.byteLength; Uw += 8) {
+          const ww = Pw.getUint8(Uw),
+            Fw = Pw.getUint32(Uw + 4, !0);
+          if (ww === Kw) {
+            this.answered.delete(Fw), this.release(Fw);
             continue
           }
-          const rI = {
-            kind: JI.getUint8(iI + 1),
-            index: JI.getUint8(iI + 2),
-            word: pI
+          const Dw = {
+            kind: Pw.getUint8(Uw + 1),
+            index: Pw.getUint8(Uw + 2),
+            word: Fw
           };
-          II === wI ? this.want(rI) : II === MI && this.loading.delete(HI(rI))
+          ww === ow ? this.want(Dw) : ww === Lw && this.loading.delete(Ww(Dw))
         }
       }
-      reload(II, JI) {
-        const iI = iI => II.includes(iI.kind) && (void 0 === JI || JI(iI)),
-          pI = new Map;
-        for (const rI of this.answered.values()) iI(rI) && pI.set(HI(rI), rI);
-        for (const [rI, {
-            key: mI
-          }] of this.loading) iI(mI) && pI.set(rI, mI);
-        this.loadAgain(pI.values())
+      reload(ww, Pw) {
+        const Uw = Uw => ww.includes(Uw.kind) && (void 0 === Pw || Pw(Uw)),
+          Fw = new Map;
+        for (const Dw of this.answered.values()) Uw(Dw) && Fw.set(Ww(Dw), Dw);
+        for (const [Dw, {
+            key: uw
+          }] of this.loading) Uw(uw) && Fw.set(Dw, uw);
+        this.loadAgain(Fw.values())
       }
-      loadAgain(II) {
-        for (const JI of II) this.loading.delete(HI(JI)), this.want(JI)
+      loadAgain(ww) {
+        for (const Pw of ww) this.loading.delete(Ww(Pw)), this.want(Pw)
       }
-      drain(II) {
-        if (null !== II)
+      drain(ww) {
+        if (null !== ww)
           for (; this.ready.length > 0;) {
-            if (!II(gI, 0, this.ready[0].record)) return;
+            if (!ww(pw, 0, this.ready[0].record)) return;
             this.ready.shift()
           }
       }
       dispose() {
-        this.De = !0, this.loading.clear(), this.ready.length = 0;
-        for (const II of this.answered.keys()) this.release(II);
+        this.oQ = !0, this.loading.clear(), this.ready.length = 0;
+        for (const ww of this.answered.keys()) this.release(ww);
         this.answered.clear()
       }
-      want(II) {
-        const JI = HI(II);
-        if (this.loading.has(JI)) return;
-        const iI = {
-          key: II
+      want(ww) {
+        const Pw = Ww(ww);
+        if (this.loading.has(Pw)) return;
+        const Uw = {
+          key: ww
         };
-        this.loading.set(JI, iI), this.loadKey(II).then((pI => {
-          this.De || this.loading.get(JI) !== iI ? this.release(pI.id) : (this.loading.delete(JI), this.answered.set(pI.id, II), this.ready.push({
-            record: hI(II, eI, pI),
-            key: II,
-            id: pI.id
+        this.loading.set(Pw, Uw), this.loadKey(ww).then((Fw => {
+          this.oQ || this.loading.get(Pw) !== Uw ? this.release(Fw.id) : (this.loading.delete(Pw), this.answered.set(Fw.id, ww), this.ready.push({
+            record: sw(ww, Qw, Fw),
+            key: ww,
+            id: Fw.id
           }))
-        }), (pI => {
-          if (this.De || this.loading.get(JI) !== iI) return;
-          this.loading.delete(JI), this.onFailure({
-            key: II,
-            error: pI
+        }), (Fw => {
+          if (this.oQ || this.loading.get(Pw) !== Uw) return;
+          this.loading.delete(Pw), this.onFailure({
+            key: ww,
+            error: Fw
           });
-          const rI = pI instanceof EI.c && "decode" === pI.stage ? PI : DI;
+          const Dw = Fw instanceof jw.e && "decode" === Fw.stage ? hw : Ew;
           this.ready.push({
-            record: hI(II, rI, null),
-            key: II,
+            record: sw(ww, Dw, null),
+            key: ww,
             id: null
           })
         }))
       }
-      async loadKey(II) {
-        switch (II.kind) {
-          case xI.Glb:
-            return this.load(await this.glbImage(II), "none");
-          case xI.LifeformAtlas:
-            return this.load(qI(await this.sources.lifeformAtlasUrl(II.word), II), "none", !0);
-          case xI.ArmourAtlas:
-            return this.load(qI(await this.sources.armourAtlasUrl(), II), "none");
-          case xI.Cape:
-            return this.load(qI(await this.sources.capeUrl(II.word), II), "none");
-          case xI.AttachmentImage:
-            return this.load(qI(await this.sources.attachmentImageUrl(II.word), II), "none");
-          case xI.GroupAtlas:
-            return this.load(qI(await this.sources.groupAtlasUrl(II.word), II), "none");
-          case xI.BlockImage:
-            return this.load(qI(await this.sources.blockImageUrl(II.word), II), "none");
-          case xI.Particle: {
-            const JI = await (II.index === kI.Item ? this.sources.particleItemUrl(II.word) : this.sources.particleTextureUrl(II.word));
-            return this.load(qI(JI, II), "flipY")
+      async loadKey(ww) {
+        switch (ww.kind) {
+          case tw.Glb:
+            return this.load(await this.glbImage(ww), "none");
+          case tw.LifeformAtlas:
+            return this.load(nw(await this.sources.lifeformAtlasUrl(ww.word), ww), "none", !0);
+          case tw.ArmourAtlas:
+            return this.load(nw(await this.sources.armourAtlasUrl(), ww), "none");
+          case tw.Cape:
+            return this.load(nw(await this.sources.capeUrl(ww.word), ww), "none");
+          case tw.AttachmentImage:
+            return this.load(nw(await this.sources.attachmentImageUrl(ww.word), ww), "none");
+          case tw.GroupAtlas:
+            return this.load(nw(await this.sources.groupAtlasUrl(ww.word), ww), "none");
+          case tw.BlockImage:
+            return this.load(nw(await this.sources.blockImageUrl(ww.word), ww), "none");
+          case tw.Particle: {
+            const Pw = await (ww.index === ew.Item ? this.sources.particleItemUrl(ww.word) : this.sources.particleTextureUrl(ww.word));
+            return this.load(nw(Pw, ww), "flipY")
           }
-          case xI.GreyscaleArmour:
-            return this.greyscaleArmour.load(II.index, II.word);
+          case tw.GreyscaleArmour:
+            return this.greyscaleArmour.load(ww.index, ww.word);
           default:
-            throw new EI.c("fetch", `image kind ${II.kind}`, {
+            throw new jw.e("fetch", `image kind ${ww.kind}`, {
               cause: null
             })
         }
       }
-      async glbImage(II) {
-        var JI;
-        let iI = this.glbImages.get(II.word);
-        if (void 0 === iI) {
-          const JI = this.glbTakenCount.get(II.word),
-            pI = qI(await this.sources.glbUrl(II.word), II);
+      async glbImage(ww) {
+        var Pw;
+        let Uw = this.glbImages.get(ww.word);
+        if (void 0 === Uw) {
+          const Pw = this.glbTakenCount.get(ww.word),
+            Fw = nw(await this.sources.glbUrl(ww.word), ww);
           try {
-            iI = cI(await this.fetchFile(pI))
-          } catch (rI) {
-            throw new EI.c("fetch", pI, {
-              cause: rI
+            Uw = dw(await this.fetchFile(Fw))
+          } catch (Dw) {
+            throw new jw.e("fetch", Fw, {
+              cause: Dw
             })
           }
-          this.glbTakenCount.get(II.word) === JI && this.glbImages.set(II.word, iI)
+          this.glbTakenCount.get(ww.word) === Pw && this.glbImages.set(ww.word, Uw)
         }
-        const pI = null === (JI = iI) || void 0 === JI ? void 0 : JI[II.index];
-        if (!pI) throw new EI.c("decode", `image ${II.index} of file ${2147483647&II.word}`, {
+        const Fw = null === (Pw = Uw) || void 0 === Pw ? void 0 : Pw[ww.index];
+        if (!Fw) throw new jw.e("decode", `image ${ww.index} of file ${2147483647&ww.word}`, {
           cause: null
         });
-        return pI
+        return Fw
       }
     }
 
-    function HI(II) {
+    function Ww(ww) {
       let {
-        kind: JI,
-        index: iI,
-        word: pI
-      } = II;
-      return `${JI}:${iI}:${pI}`
+        kind: Pw,
+        index: Uw,
+        word: Fw
+      } = ww;
+      return `${Pw}:${Uw}:${Fw}`
     }
 
-    function qI(II, JI) {
-      if (null === II) throw new EI.c("fetch", `no URL for image ${HI(JI)}`, {
+    function nw(ww, Pw) {
+      if (null === ww) throw new jw.e("fetch", `no URL for image ${Ww(Pw)}`, {
         cause: null
       });
-      return II
+      return ww
     }
 
-    function hI(II, JI, iI) {
-      var pI, rI, mI;
-      const EI = new Uint8Array(16),
-        gI = new DataView(EI.buffer);
-      return gI.setUint8(0, II.kind), gI.setUint8(1, II.index), gI.setUint8(2, JI), gI.setUint32(4, II.word, !0), gI.setUint32(8, null !== (pI = null === iI || void 0 === iI ? void 0 : iI.id) && void 0 !== pI ? pI : 0, !0), gI.setUint16(12, Math.min(null !== (rI = null === iI || void 0 === iI ? void 0 : iI.width) && void 0 !== rI ? rI : 0, 65535), !0), gI.setUint16(14, Math.min(null !== (mI = null === iI || void 0 === iI ? void 0 : iI.height) && void 0 !== mI ? mI : 0, 65535), !0), EI
+    function sw(ww, Pw, Uw) {
+      var Fw, Dw, uw;
+      const jw = new Uint8Array(16),
+        pw = new DataView(jw.buffer);
+      return pw.setUint8(0, ww.kind), pw.setUint8(1, ww.index), pw.setUint8(2, Pw), pw.setUint32(4, ww.word, !0), pw.setUint32(8, null !== (Fw = null === Uw || void 0 === Uw ? void 0 : Uw.id) && void 0 !== Fw ? Fw : 0, !0), pw.setUint16(12, Math.min(null !== (Dw = null === Uw || void 0 === Uw ? void 0 : Uw.width) && void 0 !== Dw ? Dw : 0, 65535), !0), pw.setUint16(14, Math.min(null !== (uw = null === Uw || void 0 === Uw ? void 0 : Uw.height) && void 0 !== uw ? uw : 0, 65535), !0), jw
     }
-    const ZI = 1179937895,
-      KI = 1313821514,
-      yI = 5130562;
+    const aw = 1179937895,
+      Aw = 1313821514,
+      lw = 5130562;
 
-    function cI(II) {
-      var JI;
-      const iI = new DataView(II.buffer, II.byteOffset, II.byteLength);
-      if (II.byteLength < 20 || iI.getUint32(0, !0) !== ZI || iI.getUint32(16, !0) !== KI) return [];
-      let pI, rI = 20 + iI.getUint32(12, !0);
+    function dw(ww) {
+      var Pw;
+      const Uw = new DataView(ww.buffer, ww.byteOffset, ww.byteLength);
+      if (ww.byteLength < 20 || Uw.getUint32(0, !0) !== aw || Uw.getUint32(16, !0) !== Aw) return [];
+      let Fw, Dw = 20 + Uw.getUint32(12, !0);
       try {
-        pI = JSON.parse((new TextDecoder).decode(II.subarray(20, rI)))
+        Fw = JSON.parse((new TextDecoder).decode(ww.subarray(20, Dw)))
       } catch {
         return []
       }
-      for (; rI + 8 <= II.byteLength && iI.getUint32(rI + 4, !0) !== yI;) rI += 8 + iI.getUint32(rI, !0);
-      const mI = null !== (JI = pI.images) && void 0 !== JI ? JI : [];
-      if (0 === mI.length || rI + 8 > II.byteLength) return mI.map((() => null));
-      const EI = II.subarray(rI + 8, Math.min(II.byteLength, rI + 8 + iI.getUint32(rI, !0)));
-      return mI.map((II => {
-        var JI, iI, rI;
-        const mI = void 0 === II.bufferView || null === (JI = pI.bufferViews) || void 0 === JI ? void 0 : JI[II.bufferView];
-        if (!mI || 0 !== (null !== (iI = mI.buffer) && void 0 !== iI ? iI : 0) || void 0 === mI.byteLength) return null;
-        const gI = null !== (rI = mI.byteOffset) && void 0 !== rI ? rI : 0,
-          wI = gI + mI.byteLength;
-        return wI <= EI.byteLength ? EI.slice(gI, wI) : null
+      for (; Dw + 8 <= ww.byteLength && Uw.getUint32(Dw + 4, !0) !== lw;) Dw += 8 + Uw.getUint32(Dw, !0);
+      const uw = null !== (Pw = Fw.images) && void 0 !== Pw ? Pw : [];
+      if (0 === uw.length || Dw + 8 > ww.byteLength) return uw.map((() => null));
+      const jw = ww.subarray(Dw + 8, Math.min(ww.byteLength, Dw + 8 + Uw.getUint32(Dw, !0)));
+      return uw.map((ww => {
+        var Pw, Uw, Dw;
+        const uw = void 0 === ww.bufferView || null === (Pw = Fw.bufferViews) || void 0 === Pw ? void 0 : Pw[ww.bufferView];
+        if (!uw || 0 !== (null !== (Uw = uw.buffer) && void 0 !== Uw ? Uw : 0) || void 0 === uw.byteLength) return null;
+        const pw = null !== (Dw = uw.byteOffset) && void 0 !== Dw ? Dw : 0,
+          ow = pw + uw.byteLength;
+        return ow <= jw.byteLength ? jw.slice(pw, ow) : null
       }))
     }
   },
-  44471: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => uI,
-      e: () => mI,
-      f: () => xI,
-      g: () => EI
+  43969: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Kw,
+      g: () => uw,
+      h: () => tw,
+      k: () => jw
     });
-    var pI = iI(44429),
-      rI = iI(41994);
-    const mI = new class {
+    var Fw = Uw(43915),
+      Dw = Uw(41530);
+    const uw = new class {
       constructor() {
         this.page = null, this.session = void 0, this.follower = null, this.isWanted = !1, this.listeners = new Set, this.pageListeners = new Set, this.wantedListeners = new Set
       }
       get current() {
         return void 0 === this.session ? this.page : this.session
       }
-      setPageFiles(II) {
+      setPageFiles(ww) {
         this.change((() => {
-          this.page = II
+          this.page = ww
         }))
       }
-      setSessionFiles(II) {
-        const JI = void 0 !== this.session && void 0 === II;
+      setSessionFiles(ww) {
+        const Pw = void 0 !== this.session && void 0 === ww;
         if (this.change((() => {
-            this.session = II
-          })), JI)
-          for (const iI of [...this.pageListeners]) iI()
+            this.session = ww
+          })), Pw)
+          for (const Uw of [...this.pageListeners]) Uw()
       }
       showsPage() {
         return void 0 === this.session
       }
-      onPageShown(II) {
-        return this.pageListeners.add(II), () => {
-          this.pageListeners.delete(II)
+      onPageShown(ww) {
+        return this.pageListeners.add(ww), () => {
+          this.pageListeners.delete(ww)
         }
       }
-      setFollower(II) {
-        this.follower = II, this.startFollower()
+      setFollower(ww) {
+        this.follower = ww, this.startFollower()
       }
       wanted() {
         this.isWanted = !0;
-        for (const II of [...this.wantedListeners]) II();
+        for (const ww of [...this.wantedListeners]) ww();
         this.startFollower()
       }
-      onWanted(II) {
-        return this.wantedListeners.add(II), () => {
-          this.wantedListeners.delete(II)
+      onWanted(ww) {
+        return this.wantedListeners.add(ww), () => {
+          this.wantedListeners.delete(ww)
         }
       }
-      onChange(II) {
-        return this.listeners.add(II), () => {
-          this.listeners.delete(II)
+      onChange(ww) {
+        return this.listeners.add(ww), () => {
+          this.listeners.delete(ww)
         }
       }
       startFollower() {
-        const II = this.follower;
-        this.isWanted && null !== II && (this.follower = null, II((() => {
-          this.follower = II
+        const ww = this.follower;
+        this.isWanted && null !== ww && (this.follower = null, ww((() => {
+          this.follower = ww
         })))
       }
-      change(II) {
-        const JI = this.current;
-        if (II(), this.current !== JI)
-          for (const iI of this.listeners) iI()
+      change(ww) {
+        const Pw = this.current;
+        if (ww(), this.current !== Pw)
+          for (const Uw of this.listeners) Uw()
       }
     };
 
-    function EI(II, JI) {
+    function jw(ww, Pw) {
       return {
-        ...II,
+        ...ww,
         armourAtlasUrl: () => {
-          var iI, pI;
-          return null !== (iI = null === (pI = JI()) || void 0 === pI ? void 0 : pI.armourAtlasUrl()) && void 0 !== iI ? iI : II.armourAtlasUrl()
+          var Uw, Fw;
+          return null !== (Uw = null === (Fw = Pw()) || void 0 === Fw ? void 0 : Fw.armourAtlasUrl()) && void 0 !== Uw ? Uw : ww.armourAtlasUrl()
         },
-        lifeformAtlasUrl: iI => wI(JI(), (II => II.LIFEFORM_ATLAS_PATHS[iI]), (() => II.lifeformAtlasUrl(iI))),
-        groupAtlasUrl: iI => wI(JI(), (II => II.GROUP_ATLAS_PATHS[iI]), (() => II.groupAtlasUrl(iI))),
-        particleItemUrl: pI => MI(JI(), (async () => {
-          const II = await iI.e(54).then((() => iI(57243))).catch((() => null));
-          return (null === II || void 0 === II ? void 0 : II.particleItemSprite(pI)) || null
-        }), (() => II.particleItemUrl(pI))),
-        blockImageUrl: iI => MI(JI(), (async () => {
-          var II, JI;
-          return null !== (II = null === (JI = await gI()) || void 0 === JI ? void 0 : JI.blockImageName(iI)) && void 0 !== II ? II : null
-        }), (() => II.blockImageUrl(iI)))
+        lifeformAtlasUrl: Uw => ow(Pw(), (ww => ww.LIFEFORM_ATLAS_PATHS[Uw]), (() => ww.lifeformAtlasUrl(Uw))),
+        groupAtlasUrl: Uw => ow(Pw(), (ww => ww.GROUP_ATLAS_PATHS[Uw]), (() => ww.groupAtlasUrl(Uw))),
+        particleItemUrl: Fw => Lw(Pw(), (async () => {
+          const ww = await Uw.e(54).then((() => Uw(56502))).catch((() => null));
+          return (null === ww || void 0 === ww ? void 0 : ww.particleItemSprite(Fw)) || null
+        }), (() => ww.particleItemUrl(Fw))),
+        blockImageUrl: Uw => Lw(Pw(), (async () => {
+          var ww, Pw;
+          return null !== (ww = null === (Pw = await pw()) || void 0 === Pw ? void 0 : Pw.blockImageName(Uw)) && void 0 !== ww ? ww : null
+        }), (() => ww.blockImageUrl(Uw)))
       }
     }
 
-    function gI() {
-      return (0, rI.l)().catch((() => null))
+    function pw() {
+      return (0, Dw.l)().catch((() => null))
     }
 
-    function wI(II, JI, iI) {
-      return MI(II, (async () => {
-        var II;
-        const iI = await gI(),
-          pI = null === iI ? null : JI(iI),
-          rI = null !== (II = null === pI || void 0 === pI ? void 0 : pI.slice(pI.lastIndexOf("/") + 1)) && void 0 !== II ? II : null;
-        return "Player_Atlas" === rI ? null : rI
-      }), iI)
+    function ow(ww, Pw, Uw) {
+      return Lw(ww, (async () => {
+        var ww;
+        const Uw = await pw(),
+          Fw = null === Uw ? null : Pw(Uw),
+          Dw = null !== (ww = null === Fw || void 0 === Fw ? void 0 : Fw.slice(Fw.lastIndexOf("/") + 1)) && void 0 !== ww ? ww : null;
+        return "Player_Atlas" === Dw ? null : Dw
+      }), Uw)
     }
-    async function MI(II, JI, iI) {
-      if (null !== II) {
-        const iI = await JI(),
-          pI = null === iI ? null : II.textureUrl(iI);
-        if (null !== pI) return pI
+    async function Lw(ww, Pw, Uw) {
+      if (null !== ww) {
+        const Uw = await Pw(),
+          Fw = null === Uw ? null : ww.textureUrl(Uw);
+        if (null !== Fw) return Fw
       }
-      return iI()
+      return Uw()
     }
-    const uI = 0;
+    const Kw = 0;
 
-    function xI(II) {
-      const JI = [pI.i.ArmourAtlas, pI.i.LifeformAtlas, pI.i.GroupAtlas, pI.i.BlockImage, pI.i.Particle];
-      II.reload(JI, (II => {
-        switch (II.kind) {
-          case pI.i.Particle:
-            return II.index === pI.l.Item;
-          case pI.i.LifeformAtlas:
-            return II.word !== uI;
+    function tw(ww) {
+      const Pw = [Fw.j.ArmourAtlas, Fw.j.LifeformAtlas, Fw.j.GroupAtlas, Fw.j.BlockImage, Fw.j.Particle];
+      ww.reload(Pw, (ww => {
+        switch (ww.kind) {
+          case Fw.j.Particle:
+            return ww.index === Fw.l.Item;
+          case Fw.j.LifeformAtlas:
+            return ww.word !== Kw;
           default:
             return !0
         }
       }))
     }
   },
-  44370: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => pI,
-      h: () => gI,
-      l: () => rI,
-      p: () => mI
+  43835: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => Fw,
+      d: () => pw,
+      h: () => Dw,
+      l: () => uw
     });
-    const pI = 1e3;
+    const Fw = 1e3;
 
-    function rI() {
-      wI((() => {
+    function Dw() {
+      ow((() => {
         window.location.reload()
       }))
     }
 
-    function mI() {
+    function uw() {
       return new Promise((() => {}))
     }
 
-    function EI(II) {
-      wI((() => {
-        window.location.replace(II(window.location.href))
+    function jw(ww) {
+      ow((() => {
+        window.location.replace(ww(window.location.href))
       }))
     }
 
-    function gI(II) {
-      Promise.resolve().then((() => iI(121))).then((JI => {
+    function pw(ww) {
+      Promise.resolve().then((() => Uw(142))).then((Pw => {
         let {
-          currentUrl: iI
-        } = JI;
-        EI((() => iI.mergeSearchParamsInto(II)))
+          currentUrl: Uw
+        } = Pw;
+        jw((() => Uw.mergeSearchParamsInto(ww)))
       }), (() => {
-        EI((() => II))
+        jw((() => ww))
       }))
     }
 
-    function wI(II) {
-      null !== window.onbeforeunload ? Promise.resolve().then((() => iI(2421))).then((JI => {
+    function ow(ww) {
+      null !== window.onbeforeunload ? Promise.resolve().then((() => Uw(2360))).then((Pw => {
         let {
-          prepareForUnloadWithoutConfirmation: iI
-        } = JI;
+          prepareForUnloadWithoutConfirmation: Uw
+        } = Pw;
         try {
-          iI()
-        } catch (pI) {
-          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", pI), window.onbeforeunload = null
+          Uw()
+        } catch (Fw) {
+          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", Fw), window.onbeforeunload = null
         }
-        II()
+        ww()
       }), (() => {
-        window.onbeforeunload = null, II()
-      })) : II()
+        window.onbeforeunload = null, ww()
+      })) : ww()
     }
   },
-  41604: (II, JI, iI) => {
-    iI.d(JI, {
-      A: () => KI,
-      B: () => XI,
-      C: () => qI,
-      e: () => yI,
-      h: () => PI,
-      j: () => hI,
-      n: () => LI,
-      r: () => HI,
-      t: () => DI,
-      u: () => cI,
-      w: () => ZI
+  41143: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      A: () => nw,
+      e: () => lw,
+      h: () => hw,
+      l: () => sw,
+      m: () => Zw,
+      q: () => Ww,
+      r: () => Ew,
+      u: () => dw,
+      v: () => aw,
+      x: () => Aw,
+      y: () => gw
     });
-    var pI = iI(7244);
-    const rI = 30,
-      mI = 4;
-    let EI = 0,
-      gI = [],
-      wI = !1,
-      MI = !1,
-      uI = null,
-      xI = !1,
-      kI = Number.NEGATIVE_INFINITY,
-      eI = [];
+    var Fw = Uw(7176);
+    const Dw = 30,
+      uw = 4;
+    let jw = 0,
+      pw = [],
+      ow = !1,
+      Lw = !1,
+      Kw = null,
+      tw = !1,
+      ew = Number.NEGATIVE_INFINITY,
+      Qw = [];
 
-    function PI() {
-      0 === EI && (wI = !1, MI = !1, uI = null, xI = !1), EI++;
-      let II = !1;
+    function hw() {
+      0 === jw && (ow = !1, Lw = !1, Kw = null, tw = !1), jw++;
+      let ww = !1;
       return () => {
-        II || (II = !0, EI--)
+        ww || (ww = !0, jw--)
       }
     }
 
-    function DI() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : rI;
-      EI + gI.length === 0 && (wI = !1);
-      const JI = {
-        fps: II
+    function Ew() {
+      let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Dw;
+      jw + pw.length === 0 && (ow = !1);
+      const Pw = {
+        fps: ww
       };
-      return gI.push(JI), () => {
-        const II = gI.indexOf(JI);
-        II >= 0 && gI.splice(II, 1)
+      return pw.push(Pw), () => {
+        const ww = pw.indexOf(Pw);
+        ww >= 0 && pw.splice(ww, 1)
       }
     }
 
-    function LI(II) {
-      II && !MI && (MI = !0, uI = performance.now())
+    function Zw(ww) {
+      ww && !Lw && (Lw = !0, Kw = performance.now())
     }
 
-    function XI() {
-      return uI
+    function gw() {
+      return Kw
     }
 
-    function HI(II) {
-      xI = II
+    function Ww(ww) {
+      tw = ww
     }
 
-    function qI() {
-      return xI
+    function nw() {
+      return tw
     }
 
-    function hI(II) {
-      wI = II
+    function sw(ww) {
+      ow = ww
     }
 
-    function ZI() {
-      return EI > 0
+    function aw() {
+      return jw > 0
     }
 
-    function KI(II) {
-      return (0, pI.d)(II), !(EI + gI.length > 0 && (wI || II - kI < 1e3 / Math.min(EI > 0 ? rI : 1 / 0, ...gI.map((II => II.fps))) - mI)) && (kI = II, !0)
+    function Aw(ww) {
+      return (0, Fw.e)(ww), !(jw + pw.length > 0 && (ow || ww - ew < 1e3 / Math.min(jw > 0 ? Dw : 1 / 0, ...pw.map((ww => ww.fps))) - uw)) && (ew = ww, !0)
     }
 
-    function yI(II) {
-      return eI.push(II), () => {
-        eI = eI.filter((JI => JI !== II))
+    function lw(ww) {
+      return Qw.push(ww), () => {
+        Qw = Qw.filter((Pw => Pw !== ww))
       }
     }
 
-    function cI() {
-      if (0 === eI.length) return;
-      const II = eI;
-      eI = [];
-      for (const iI of II) try {
-        iI()
-      } catch (JI) {
-        console.warn("[bloxd-previews] an after-draw callback threw", JI)
+    function dw() {
+      if (0 === Qw.length) return;
+      const ww = Qw;
+      Qw = [];
+      for (const Uw of ww) try {
+        Uw()
+      } catch (Pw) {
+        console.warn("[bloxd-previews] an after-draw callback threw", Pw)
       }
     }
   },
-  44381: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => KI,
-      g: () => kI,
-      j: () => qI,
-      m: () => ZI,
-      q: () => hI,
-      s: () => yI
+  43851: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => Aw,
+      e: () => ew,
+      h: () => nw,
+      k: () => aw,
+      n: () => sw,
+      q: () => lw
     });
-    var pI = iI(933),
-      rI = iI(12),
-      mI = iI(19),
-      EI = iI(5931),
-      gI = iI(1689),
-      wI = iI(38882),
-      MI = iI(1005),
-      uI = iI(114),
-      xI = iI(926);
+    var Fw = Uw(929),
+      Dw = Uw(18),
+      uw = Uw(25),
+      jw = Uw(5836),
+      pw = Uw(1644),
+      ow = Uw(38512),
+      Lw = Uw(1004),
+      Kw = Uw(127),
+      tw = Uw(922);
 
-    function kI() {
-      var II;
-      const JI = (0, EI.C)(),
-        iI = function(II, JI) {
+    function ew() {
+      var ww;
+      const Pw = (0, jw.B)(),
+        Uw = function(ww, Pw) {
           return {
-            sampleCount: II.antiAliasing ? 4 : 1,
-            n: (0, EI.w)(II.pixelScale, JI),
-            pixelated: (0, EI.t)(II.pixelSmoothing)
+            sampleCount: ww.antiAliasing ? 4 : 1,
+            n: (0, jw.r)(ww.pixelScale, Pw),
+            pixelated: (0, jw.o)(ww.pixelSmoothing)
           }
-        }(rI.d.get("clientEscMenuOptions"), JI);
-      return iI.sampleCount > 1 && (0, wI.c)() && (iI.sampleCount = 1), iI.n = null !== (II = (0, wI.r)()) && void 0 !== II ? II : iI.n, pI.e.includes((0, uI.getSoftwareRenderer)()) && (iI.sampleCount = 1, iI.n = Math.max(iI.n, (0, EI.w)(xI.v.pixelScale, JI))), iI
+        }(Dw.d.get("clientEscMenuOptions"), Pw);
+      return Uw.sampleCount > 1 && (0, ow.e)() && (Uw.sampleCount = 1), Uw.n = null !== (ww = (0, ow.o)()) && void 0 !== ww ? ww : Uw.n, Fw.k.includes((0, Kw.getSoftwareRenderer)()) && (Uw.sampleCount = 1, Uw.n = Math.max(Uw.n, (0, jw.r)(tw.q.pixelScale, Pw))), Uw
     }
-    let eI = null,
-      PI = null;
-    const DI = new Set;
-    let LI = null;
+    let Qw = null,
+      hw = null;
+    const Ew = new Set;
+    let Zw = null;
 
-    function XI() {
-      for (const II of DI) II()
+    function gw() {
+      for (const ww of Ew) ww()
     }
 
-    function HI() {
-      if (null === eI) {
-        const II = document.createElement("div");
-        II.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", II.setAttribute("aria-hidden", "true"), document.body.append(II), PI = II, eI = new EI.e(II, XI)
+    function Ww() {
+      if (null === Qw) {
+        const ww = document.createElement("div");
+        ww.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", ww.setAttribute("aria-hidden", "true"), document.body.append(ww), hw = ww, Qw = new jw.e(ww, gw)
       }
-      return eI
+      return Qw
     }
 
-    function qI(II) {
-      const JI = (0, EI.m)(),
-        [iI, pI] = HI().size(JI);
-      return (0, EI.i)(iI, pI, JI, II.n)
+    function nw(ww) {
+      const Pw = (0, jw.k)(),
+        [Uw, Fw] = Ww().size(Pw);
+      return (0, jw.g)(Uw, Fw, Pw, ww.n)
     }
 
-    function hI(II) {
-      var JI, iI, pI, rI;
-      const mI = (0, EI.m)(),
-        [wI, MI] = HI().size(mI);
-      if (wI <= 0 || MI <= 0) return null;
-      const uI = (0, EI.i)(wI, MI, mI, kI().n);
-      return (0, EI.g)(II, uI), II.style.left = `${null!==(JI=null===(iI=LI)||void 0===iI?void 0:iI.rect.left)&&void 0!==JI?JI:0}px`, II.style.top = `${null!==(pI=null===(rI=LI)||void 0===rI?void 0:rI.rect.top)&&void 0!==pI?pI:0}px`, (0, gI.ib)(II.style, LI), uI
+    function sw(ww) {
+      var Pw, Uw, Fw, Dw;
+      const uw = (0, jw.k)(),
+        [ow, Lw] = Ww().size(uw);
+      if (ow <= 0 || Lw <= 0) return null;
+      const Kw = (0, jw.g)(ow, Lw, uw, ew().n);
+      return (0, jw.f)(ww, Kw), ww.style.left = `${null!==(Pw=null===(Uw=Zw)||void 0===Uw?void 0:Uw.rect.left)&&void 0!==Pw?Pw:0}px`, ww.style.top = `${null!==(Fw=null===(Dw=Zw)||void 0===Dw?void 0:Dw.rect.top)&&void 0!==Fw?Fw:0}px`, (0, pw.qb)(ww.style, Zw), Kw
     }
 
-    function ZI(II) {
-      LI = II, HI(), (0, gI.db)(PI.style, II, ""), XI()
+    function aw(ww) {
+      Zw = ww, Ww(), (0, pw.hb)(hw.style, ww, ""), gw()
     }
 
-    function KI(II, JI) {
-      II.style.imageRendering = (0, EI.F)(JI.pixelated)
+    function Aw(ww, Pw) {
+      ww.style.imageRendering = (0, jw.D)(Pw.pixelated)
     }
 
-    function yI(II, JI) {
-      const iI = (0, mI.r)("appManagerUpdated|clientEscMenuOptions", (() => {
-          KI(II, kI()), JI()
+    function lw(ww, Pw) {
+      const Uw = (0, uw.o)("appManagerUpdated|clientEscMenuOptions", (() => {
+          Aw(ww, ew()), Pw()
         })),
-        pI = (0, wI.D)(JI),
-        rI = (0, MI.u)(JI);
-      return HI(), DI.add(JI), () => {
-        iI(), pI(), rI(), DI.delete(JI)
+        Fw = (0, ow.E)(Pw),
+        Dw = (0, Lw.r)(Pw);
+      return Ww(), Ew.add(Pw), () => {
+        Uw(), Fw(), Dw(), Ew.delete(Pw)
       }
     }
   },
-  44474: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => mI
+  43973: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => uw
     });
-    var pI = iI(44482),
-      rI = iI(44471);
-    const mI = new class {
-      constructor(II) {
-        this.pack = II, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, II.onWanted((() => {
+    var Fw = Uw(43979),
+      Dw = Uw(43969);
+    const uw = new class {
+      constructor(ww) {
+        this.pack = ww, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, ww.onWanted((() => {
           this.release()
         }))
       }
-      setGame(II) {
-        if (void 0 === II && null !== this.hold) return void(this.endedWhileHeld = !0);
+      setGame(ww) {
+        if (void 0 === ww && null !== this.hold) return void(this.endedWhileHeld = !0);
         this.hold = null, this.endedWhileHeld = !1;
-        const JI = this.inGame();
-        if (this.game = II, this.update(), this.inGame() !== JI)
-          for (const iI of this.gameListeners) iI()
+        const Pw = this.inGame();
+        if (this.game = ww, this.update(), this.inGame() !== Pw)
+          for (const Uw of this.gameListeners) Uw()
       }
       inGame() {
         return void 0 !== this.game
       }
-      onGameChange(II) {
-        return this.gameListeners.add(II), () => {
-          this.gameListeners.delete(II)
+      onGameChange(ww) {
+        return this.gameListeners.add(ww), () => {
+          this.gameListeners.delete(ww)
         }
       }
-      unwantedLeave(II) {
-        II && void 0 !== this.game ? this.hold = {
+      unwantedLeave(ww) {
+        ww && void 0 !== this.game ? this.hold = {
           game: this.game
         } : this.release()
       }
       rejoinHold() {
         return this.hold
       }
-      releaseHold(II) {
-        null !== II && II === this.hold && this.release()
+      releaseHold(ww) {
+        null !== ww && ww === this.hold && this.release()
       }
       release() {
         if (null === this.hold) return;
-        const II = this.endedWhileHeld;
-        this.hold = null, this.endedWhileHeld = !1, II && this.setGame(void 0)
+        const ww = this.endedWhileHeld;
+        this.hold = null, this.endedWhileHeld = !1, ww && this.setGame(void 0)
       }
-      setSettled(II) {
-        this.settle = II, this.update()
+      setSettled(ww) {
+        this.settle = ww, this.update()
       }
       update() {
-        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, pI.d)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
+        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, Fw.c)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
       }
-    }(rI.e)
+    }(Dw.g)
   },
-  44437: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => MI,
-      e: () => KI,
-      f: () => uI,
-      h: () => AI,
-      i: () => eI,
-      j: () => NI,
-      l: () => FI,
-      o: () => bI,
-      q: () => WI,
-      u: () => CI
+  43931: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      A: () => qw,
+      e: () => Lw,
+      f: () => Aw,
+      g: () => Kw,
+      k: () => fw,
+      n: () => Qw,
+      q: () => mw,
+      s: () => Mw,
+      v: () => zw,
+      w: () => Yw
     });
-    var pI = iI(3461),
-      rI = iI(5879);
-    const mI = 8388608,
-      EI = 65536;
-    const gI = 1e3,
-      wI = 3e4;
-    class MI extends Error {
-      constructor(II, JI, iI) {
-        super(`${"fetch"===II?"fetching":"decoding"} ${JI} failed`, iI), this.stage = II, this.source = JI, this.name = "ShellImageError"
+    var Fw = Uw(3395),
+      Dw = Uw(5790);
+    const uw = 8388608,
+      jw = 65536;
+    const pw = 1e3,
+      ow = 3e4;
+    class Lw extends Error {
+      constructor(ww, Pw, Uw) {
+        super(`${"fetch"===ww?"fetching":"decoding"} ${Pw} failed`, Uw), this.stage = ww, this.source = Pw, this.name = "ShellImageError"
       }
     }
-    async function uI(II) {
-      let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pI.z,
-        iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
-      return PI(await xI(II, JI), "string" === typeof II ? II : null, iI)
+    async function Kw(ww) {
+      let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Fw.z,
+        Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
+      return hw(await tw(ww, Pw), "string" === typeof ww ? ww : null, Uw)
     }
-    async function xI(II, JI) {
-      if ("string" !== typeof II) return II;
+    async function tw(ww, Pw) {
+      if ("string" !== typeof ww) return ww;
       try {
-        return await JI(II)
-      } catch (iI) {
-        throw new MI("fetch", II, {
-          cause: iI
+        return await Pw(ww)
+      } catch (Uw) {
+        throw new Lw("fetch", ww, {
+          cause: Uw
         })
       }
     }
-    let kI = null;
+    let ew = null;
 
-    function eI(II) {
-      kI = II
+    function Qw(ww) {
+      ew = ww
     }
-    async function PI(II, JI, iI) {
-      const pI = kI,
-        rI = null === pI ? 0 : performance.now();
-      let mI, EI = 0;
+    async function hw(ww, Pw, Uw) {
+      const Fw = ew,
+        Dw = null === Fw ? 0 : performance.now();
+      let uw, jw = 0;
       try {
-        const JI = new Blob([II.slice()], {
+        const Pw = new Blob([ww.slice()], {
             type: "image/png"
           }),
-          rI = createImageBitmap(JI, {
+          Dw = createImageBitmap(Pw, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none",
-            imageOrientation: iI
+            imageOrientation: Uw
           });
-        EI = null === pI ? 0 : performance.now(), mI = await rI
-      } catch (gI) {
-        throw new MI("decode", null !== JI && void 0 !== JI ? JI : `${II.byteLength} bytes`, {
-          cause: gI
+        jw = null === Fw ? 0 : performance.now(), uw = await Dw
+      } catch (pw) {
+        throw new Lw("decode", null !== Pw && void 0 !== Pw ? Pw : `${ww.byteLength} bytes`, {
+          cause: pw
         })
       }
-      if (null !== pI) try {
-        pI({
-          url: JI,
-          bytes: II.byteLength,
-          width: mI.width,
-          height: mI.height,
-          startMs: rI,
-          returnedMs: EI,
+      if (null !== Fw) try {
+        Fw({
+          url: Pw,
+          bytes: ww.byteLength,
+          width: uw.width,
+          height: uw.height,
+          startMs: Dw,
+          returnedMs: jw,
           resolvedMs: performance.now()
         })
-      } catch (wI) {
-        console.warn("an image decode listener threw", wI)
+      } catch (ow) {
+        console.warn("an image decode listener threw", ow)
       }
-      return mI
+      return uw
     }
-    let DI = null;
-    const LI = new Map;
-    let XI = 1;
-    const HI = new Map,
-      qI = new Map,
-      hI = new Map;
-    let ZI = null;
+    let Ew = null;
+    const Zw = new Map;
+    let gw = 1;
+    const Ww = new Map,
+      nw = new Map,
+      sw = new Map;
+    let aw = null;
 
-    function KI(II) {
-      var JI;
-      if (DI = II, null !== II) {
-        null === (JI = II.N7) || void 0 === JI || JI.call(II, nI);
-        for (const [JI, iI] of LI) yI(II, JI, iI);
-        LI.clear()
+    function Aw(ww) {
+      var Pw;
+      if (Ew = ww, null !== ww) {
+        null === (Pw = ww.Q_) || void 0 === Pw || Pw.call(ww, Hw);
+        for (const [Pw, Uw] of Zw) lw(ww, Pw, Uw);
+        Zw.clear()
       }
     }
 
-    function yI(II, JI, iI) {
-      HI.has(JI) && void 0 !== II.Y1 ? II.Y1(JI, iI) : II.R7(JI, iI)
+    function lw(ww, Pw, Uw) {
+      Ww.has(Pw) && void 0 !== ww.n_ ? ww.n_(Pw, Uw) : ww.h_(Pw, Uw)
     }
 
-    function cI(II, JI) {
-      DI ? yI(DI, II, JI) : LI.set(II, JI)
+    function dw(ww, Pw) {
+      Ew ? lw(Ew, ww, Pw) : Zw.set(ww, Pw)
     }
 
-    function nI(II) {
-      const JI = HI.get(II);
-      void 0 === JI || JI.decoding || (JI.decoding = !0, PI(JI.bytes, JI.url, JI.orientation).then((iI => {
-        JI.decoding = !1, HI.get(II) === JI ? (JI.failures = 0, cI(II, iI)) : iI.close()
-      }), (iI => {
-        JI.decoding = !1, JI.failures++, 1 === JI.failures && console.warn(`shellImages: decoding image ${II} again failed; trying again until it decodes`, iI), setTimeout((() => {
-          nI(II)
-        }), Math.min(gI * 2 ** (JI.failures - 1), wI))
+    function Hw(ww) {
+      const Pw = Ww.get(ww);
+      void 0 === Pw || Pw.decoding || (Pw.decoding = !0, hw(Pw.bytes, Pw.url, Pw.orientation).then((Uw => {
+        Pw.decoding = !1, Ww.get(ww) === Pw ? (Pw.failures = 0, dw(ww, Uw)) : Uw.close()
+      }), (Uw => {
+        Pw.decoding = !1, Pw.failures++, 1 === Pw.failures && console.warn(`shellImages: decoding image ${ww} again failed; trying again until it decodes`, Uw), setTimeout((() => {
+          Hw(ww)
+        }), Math.min(pw * 2 ** (Pw.failures - 1), ow))
       })))
     }
 
-    function CI() {
-      var II;
-      return "function" === typeof(null === (II = DI) || void 0 === II ? void 0 : II.tJI)
+    function qw() {
+      var ww;
+      return "function" === typeof(null === (ww = Ew) || void 0 === ww ? void 0 : ww.zPw)
     }
 
-    function FI(II, JI, iI) {
-      const pI = DI;
-      if (void 0 === (null === pI || void 0 === pI ? void 0 : pI.tJI)) return null;
-      const rI = XI++;
-      return pI.tJI(rI, JI, iI, II), rI
+    function Mw(ww, Pw, Uw) {
+      const Fw = Ew;
+      if (void 0 === (null === Fw || void 0 === Fw ? void 0 : Fw.zPw)) return null;
+      const Dw = gw++;
+      return Fw.zPw(Dw, Pw, Uw, ww), Dw
     }
 
-    function NI(II) {
-      const JI = XI++;
-      return cI(JI, II), JI
+    function mw(ww) {
+      const Pw = gw++;
+      return dw(Pw, ww), Pw
     }
-    async function AI(II, JI) {
-      let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : pI.z,
-        rI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
-        mI = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-      if (mI && "string" === typeof JI && function() {
-          if (null === ZI) {
+    async function fw(ww, Pw) {
+      let Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Fw.z,
+        Dw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
+        uw = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+      if (uw && "string" === typeof Pw && function() {
+          if (null === aw) {
             if ("undefined" === typeof window) return !1;
-            let II = new URLSearchParams(window.location.search).get("labAtlasReuse");
-            if (null === II) try {
-              II = window.localStorage.getItem("labAtlasReuse")
+            let ww = new URLSearchParams(window.location.search).get("labAtlasReuse");
+            if (null === ww) try {
+              ww = window.localStorage.getItem("labAtlasReuse")
             } catch {}
-            ZI = "off" !== II
+            aw = "off" !== ww
           }
-          return ZI
+          return aw
         }()) {
-        const pI = function(II, JI, iI, pI) {
-          const rI = `${iI} ${II}`,
-            mI = qI.get(rI);
-          if (void 0 === mI) {
-            const mI = {
-              key: rI,
-              holders: new Set([pI]),
-              loaded: VI(II, JI, iI, !0)
+        const Fw = function(ww, Pw, Uw, Fw) {
+          const Dw = `${Uw} ${ww}`,
+            uw = nw.get(Dw);
+          if (void 0 === uw) {
+            const uw = {
+              key: Dw,
+              holders: new Set([Fw]),
+              loaded: Bw(ww, Pw, Uw, !0)
             };
-            return qI.set(rI, mI), mI.loaded.then((II => {
-              hI.set(II.id, mI)
+            return nw.set(Dw, uw), uw.loaded.then((ww => {
+              sw.set(ww.id, uw)
             }), (() => {
-              qI.get(rI) === mI && qI.delete(rI)
-            })), mI.loaded
+              nw.get(Dw) === uw && nw.delete(Dw)
+            })), uw.loaded
           }
-          if (mI.holders.has(pI)) return null;
-          return mI.holders.add(pI), mI.loaded.catch((() => VI(II, JI, iI, !0)))
-        }(JI, iI, rI, II);
-        if (null !== pI) return pI
+          if (uw.holders.has(Fw)) return null;
+          return uw.holders.add(Fw), uw.loaded.catch((() => Bw(ww, Pw, Uw, !0)))
+        }(Pw, Uw, Dw, ww);
+        if (null !== Fw) return Fw
       }
-      return VI(JI, iI, rI, mI)
+      return Bw(Pw, Uw, Dw, uw)
     }
-    async function VI(II, JI, iI, pI) {
-      const gI = "string" === typeof II ? II : null,
-        wI = await xI(II, JI),
-        MI = await PI(wI, gI, iI),
+    async function Bw(ww, Pw, Uw, Fw) {
+      const pw = "string" === typeof ww ? ww : null,
+        ow = await tw(ww, Pw),
+        Lw = await hw(ow, pw, Uw),
         {
-          width: uI,
-          height: kI
-        } = MI,
-        eI = XI++;
-      return pI && uI * kI * 4 >= ((0, rI.l)() ? EI : mI) && HI.set(eI, {
-        bytes: wI.slice(),
-        url: gI,
-        orientation: iI,
+          width: Kw,
+          height: ew
+        } = Lw,
+        Qw = gw++;
+      return Fw && Kw * ew * 4 >= ((0, Dw.g)() ? jw : uw) && Ww.set(Qw, {
+        bytes: ow.slice(),
+        url: pw,
+        orientation: Uw,
         decoding: !1,
         failures: 0
-      }), cI(eI, MI), {
-        id: eI,
-        width: uI,
-        height: kI
+      }), dw(Qw, Lw), {
+        id: Qw,
+        width: Kw,
+        height: ew
       }
     }
 
-    function bI(II, JI) {
-      const iI = hI.get(JI);
-      void 0 !== iI && (!iI.holders.delete(II) || iI.holders.size > 0) || GI(JI)
+    function zw(ww, Pw) {
+      const Uw = sw.get(Pw);
+      void 0 !== Uw && (!Uw.holders.delete(ww) || Uw.holders.size > 0) || Sw(Pw)
     }
 
-    function WI(II) {
-      const JI = hI.get(II);
-      void 0 !== JI && JI.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${II} is shared: releaseHeldImage releases it once its last holder does`) : GI(II)
+    function Yw(ww) {
+      const Pw = sw.get(ww);
+      void 0 !== Pw && Pw.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${ww} is shared: releaseHeldImage releases it once its last holder does`) : Sw(ww)
     }
 
-    function GI(II) {
-      var JI;
-      const iI = hI.get(II);
-      void 0 !== iI && (hI.delete(II), qI.get(iI.key) === iI && qI.delete(iI.key)), HI.delete(II);
-      const pI = LI.get(II);
-      if (pI) return pI.close(), void LI.delete(II);
-      null === (JI = DI) || void 0 === JI || JI.J9(II)
+    function Sw(ww) {
+      var Pw;
+      const Uw = sw.get(ww);
+      void 0 !== Uw && (sw.delete(ww), nw.get(Uw.key) === Uw && nw.delete(Uw.key)), Ww.delete(ww);
+      const Fw = Zw.get(ww);
+      if (Fw) return Fw.close(), void Zw.delete(ww);
+      null === (Pw = Ew) || void 0 === Pw || Pw.A_(ww)
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

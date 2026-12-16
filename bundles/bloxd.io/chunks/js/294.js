@@ -1,284 +1,284 @@
 export const id = 294;
 export const ids = [294];
 export const modules = {
-  41613: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => yI,
-      d: () => cI,
-      f: () => CI
+  41149: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => lw,
+      h: () => dw,
+      j: () => qw
     });
-    var pI = iI(41604),
-      rI = iI(6500),
-      mI = iI(41619),
-      EI = iI(6513);
-    const gI = new(iI(41625).d)(new URL(iI.p + iI.u(44), iI.b), {
+    var Fw = Uw(41143),
+      Dw = Uw(6376),
+      uw = Uw(41157),
+      jw = Uw(6389);
+    const pw = new(Uw(41160).e)(new URL(Uw.p + Uw.u(44), Uw.b), {
       name: "figurePictureWorker",
       type: "module"
     });
-    var wI = iI(1169),
-      MI = iI(114);
-    const uI = 3e4,
-      xI = 1e4;
-    let kI = null,
-      eI = !1,
-      PI = 0;
-    const DI = new Map;
-    const LI = !1;
+    var ow = Uw(1161),
+      Lw = Uw(127);
+    const Kw = 3e4,
+      tw = 1e4;
+    let ew = null,
+      Qw = !1,
+      hw = 0;
+    const Ew = new Map;
+    const Zw = !1;
 
-    function XI() {
-      return !eI && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, MI.isWebKit)()
+    function gw() {
+      return !Qw && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, Lw.isWebKit)()
     }
 
-    function HI(II) {
-      var JI;
-      eI || console.warn(`[loading-character] pictures are taken on the page, as their worker ${II}`), eI = !0, null === (JI = kI) || void 0 === JI || JI.then((II => {
-        II.terminate()
-      }), (() => {})), kI = null;
-      for (const iI of DI.values()) iI("failed");
-      DI.clear()
+    function Ww(ww) {
+      var Pw;
+      Qw || console.warn(`[loading-character] pictures are taken on the page, as their worker ${ww}`), Qw = !0, null === (Pw = ew) || void 0 === Pw || Pw.then((ww => {
+        ww.terminate()
+      }), (() => {})), ew = null;
+      for (const Uw of Ew.values()) Uw("failed");
+      Ew.clear()
     }
 
-    function qI() {
-      return kI ??= (async () => {
-        const II = await async function() {
-          return await gI.ready(), gI.start()
-        }(), JI = new Promise(((JI, iI) => {
-          II.onmessage = iI => {
-            var pI;
+    function nw() {
+      return ew ??= (async () => {
+        const ww = await async function() {
+          return await pw.ready(), pw.start()
+        }(), Pw = new Promise(((Pw, Uw) => {
+          ww.onmessage = Uw => {
+            var Fw;
             let {
-              data: rI
-            } = iI;
-            "started" !== rI.type ? "failed" !== rI.type ? (null === (pI = DI.get(rI.id)) || void 0 === pI || pI(rI.url), DI.delete(rI.id)) : HI(`failed a picture (${rI.message})`) : JI(II)
-          }, II.onerror = II => {
-            II.preventDefault();
-            const JI = II.message || "its script did not load or run";
-            HI(`stopped (${JI})`), iI(new Error(JI))
+              data: Dw
+            } = Uw;
+            "started" !== Dw.type ? "failed" !== Dw.type ? (null === (Fw = Ew.get(Dw.id)) || void 0 === Fw || Fw(Dw.url), Ew.delete(Dw.id)) : Ww(`failed a picture (${Dw.message})`) : Pw(ww)
+          }, ww.onerror = ww => {
+            ww.preventDefault();
+            const Pw = ww.message || "its script did not load or run";
+            Ww(`stopped (${Pw})`), Uw(new Error(Pw))
           }
         }));
-        return (0, wI.i)(JI, uI, `did not start in ${uI/1e3} s`).catch((JI => {
-          throw II.terminate(), JI
+        return (0, ow.n)(Pw, Kw, `did not start in ${Kw/1e3} s`).catch((Pw => {
+          throw ww.terminate(), Pw
         }))
-      })(), kI
+      })(), ew
     }
-    const hI = 480,
-      ZI = {
+    const sw = 480,
+      aw = {
         page: "bloxd-figure-picture-page",
         snapshot: "bloxd-figure-picture-snapshot",
         worker: "bloxd-figure-picture-worker",
         keep: "bloxd-figure-picture-keep"
       };
 
-    function KI(II, JI) {
+    function Aw(ww, Pw) {
       try {
-        performance.measure(II, {
-          start: JI,
+        performance.measure(ww, {
+          start: Pw,
           end: performance.now()
         })
       } catch {}
     }
 
-    function yI(II) {
-      const JI = Math.min(II.width, Math.round(II.height * rI.g));
+    function lw(ww) {
+      const Pw = Math.min(ww.width, Math.round(ww.height * Dw.e));
       return {
-        canvas: II,
-        x: Math.round((II.width - JI) / 2),
-        width: JI,
+        canvas: ww,
+        x: Math.round((ww.width - Pw) / 2),
+        width: Pw,
         y: 0,
-        height: II.height
+        height: ww.height
       }
     }
 
-    function cI(II, JI, iI, rI) {
-      return new Promise((mI => {
-        let gI = !1;
-        const uI = rI => {
-          (0, pI.e)((() => {
-            if (!JI() || !II.isConnected) return void mI();
-            const pI = yI(II),
-              kI = nI(pI);
-            if (null === kI) return void mI();
-            if ("Px" === iI.wanted(kI.height)) return iI.Px(), void mI();
-            const hI = (0, EI.k)(),
-              cI = () => {
-                rI > 1 && JI() ? uI(rI - 1) : mI()
+    function dw(ww, Pw, Uw, Dw) {
+      return new Promise((uw => {
+        let pw = !1;
+        const Kw = Dw => {
+          (0, Fw.e)((() => {
+            if (!Pw() || !ww.isConnected) return void uw();
+            const Fw = lw(ww),
+              ew = Hw(Fw);
+            if (null === ew) return void uw();
+            if ("Qt" === Uw.wanted(ew.height)) return Uw.Qt(), void uw();
+            const sw = (0, jw.r)(),
+              dw = () => {
+                Dw > 1 && Pw() ? Kw(Dw - 1) : uw()
               },
-              FI = II => {
-                const JI = performance.now();
-                iI.taken(II, kI.height, hI), KI(ZI.keep, JI)
+              Mw = ww => {
+                const Pw = performance.now();
+                Uw.taken(ww, ew.height, sw), Aw(aw.keep, Pw)
               },
-              NI = performance.now(),
-              AI = !gI && LI && XI() ? function(II, JI) {
+              mw = performance.now(),
+              fw = !pw && Zw && gw() ? function(ww, Pw) {
                 const {
-                  canvas: iI,
-                  x: pI,
-                  width: rI
-                } = II;
+                  canvas: Uw,
+                  x: Fw,
+                  width: Dw
+                } = ww;
                 try {
-                  if ((0, MI.isBlink)()) {
-                    const II = {
-                      resizeWidth: JI.width,
-                      resizeHeight: JI.height,
+                  if ((0, Lw.isBlink)()) {
+                    const ww = {
+                      resizeWidth: Pw.width,
+                      resizeHeight: Pw.height,
                       resizeQuality: "low"
                     };
-                    return createImageBitmap(iI, pI, 0, rI, iI.height, II).then((II => ({
-                      bitmap: II,
+                    return createImageBitmap(Uw, Fw, 0, Dw, Uw.height, ww).then((ww => ({
+                      bitmap: ww,
                       crop: {
                         x: 0,
-                        width: II.width
+                        width: ww.width
                       }
                     })))
                   }
-                  return createImageBitmap(iI).then((II => ({
-                    bitmap: II,
+                  return createImageBitmap(Uw).then((ww => ({
+                    bitmap: ww,
                     crop: {
-                      x: pI,
-                      width: rI
+                      x: Fw,
+                      width: Dw
                     }
                   })))
                 } catch {
                   return null
                 }
-              }(pI, kI) : null;
-            if (null === AI) {
-              const II = CI(pI);
-              return KI(ZI.page, NI), null === II ? void cI() : (FI(II), void mI())
+              }(Fw, ew) : null;
+            if (null === fw) {
+              const ww = qw(Fw);
+              return Aw(aw.page, mw), null === ww ? void dw() : (Mw(ww), void uw())
             }
-            KI(ZI.snapshot, NI);
+            Aw(aw.snapshot, mw);
             (async () => {
-              let II;
+              let ww;
               try {
-                II = await AI
+                ww = await fw
               } catch {
-                return gI = !0, void cI()
+                return pw = !0, void dw()
               }
-              const JI = await async function(II, JI, iI, pI) {
-                let rI = null;
-                if (!eI) try {
-                  rI = await qI()
-                } catch (uI) {
-                  HI(`did not start (${String(uI)})`)
+              const Pw = await async function(ww, Pw, Uw, Fw) {
+                let Dw = null;
+                if (!Qw) try {
+                  Dw = await nw()
+                } catch (Kw) {
+                  Ww(`did not start (${String(Kw)})`)
                 }
-                if (null === rI || eI) return II.close(), "failed";
-                const mI = ++PI,
-                  EI = new Promise((II => {
-                    DI.set(mI, II)
+                if (null === Dw || Qw) return ww.close(), "failed";
+                const uw = ++hw,
+                  jw = new Promise((ww => {
+                    Ew.set(uw, ww)
                   })),
-                  gI = {
+                  pw = {
                     type: "picture",
-                    id: mI,
-                    bitmap: II,
-                    crop: JI,
-                    width: iI,
-                    height: pI
+                    id: uw,
+                    bitmap: ww,
+                    crop: Pw,
+                    width: Uw,
+                    height: Fw
                   };
                 try {
-                  rI.postMessage(gI, [II])
-                } catch (uI) {
-                  return DI.delete(mI), II.close(), HI(`refused a picture (${String(uI)})`), "failed"
+                  Dw.postMessage(pw, [ww])
+                } catch (Kw) {
+                  return Ew.delete(uw), ww.close(), Ww(`refused a picture (${String(Kw)})`), "failed"
                 }
-                const MI = `did not answer in ${xI/1e3} s`;
-                return (0, wI.i)(EI, xI, MI).catch((() => (HI(MI), "failed")))
-              }(II.bitmap, II.crop, kI.width, kI.height).catch((() => "failed"));
-              KI(ZI.worker, NI), null !== JI && "failed" !== JI ? (FI(JI), mI()) : cI()
+                const Lw = `did not answer in ${tw/1e3} s`;
+                return (0, ow.n)(jw, tw, Lw).catch((() => (Ww(Lw), "failed")))
+              }(ww.bitmap, ww.crop, ew.width, ew.height).catch((() => "failed"));
+              Aw(aw.worker, mw), null !== Pw && "failed" !== Pw ? (Mw(Pw), uw()) : dw()
             })()
           }))
         };
-        uI(rI)
+        Kw(Dw)
       }))
     }
 
-    function nI(II) {
+    function Hw(ww) {
       let {
-        width: JI,
-        height: iI
-      } = II;
-      if (JI <= 0 || iI <= 0) return null;
-      const pI = Math.min(1, hI / iI);
+        width: Pw,
+        height: Uw
+      } = ww;
+      if (Pw <= 0 || Uw <= 0) return null;
+      const Fw = Math.min(1, sw / Uw);
       return {
-        width: Math.max(1, Math.round(JI * pI)),
-        height: Math.max(1, Math.round(iI * pI))
+        width: Math.max(1, Math.round(Pw * Fw)),
+        height: Math.max(1, Math.round(Uw * Fw))
       }
     }
 
-    function CI(II) {
-      const JI = nI(II);
-      if (null === JI) return null;
+    function qw(ww) {
+      const Pw = Hw(ww);
+      if (null === Pw) return null;
       const {
-        canvas: iI,
-        x: pI,
-        width: rI,
-        y: EI,
-        height: gI
-      } = II, wI = document.createElement("canvas");
-      wI.width = JI.width, wI.height = JI.height;
-      const MI = wI.getContext("2d", {
+        canvas: Uw,
+        x: Fw,
+        width: Dw,
+        y: jw,
+        height: pw
+      } = ww, ow = document.createElement("canvas");
+      ow.width = Pw.width, ow.height = Pw.height;
+      const Lw = ow.getContext("2d", {
         willReadFrequently: !0
       });
-      return MI ? (MI.drawImage(iI, pI, EI, rI, gI, 0, 0, wI.width, wI.height), (0, mI.e)(MI.getImageData(0, 0, wI.width, wI.height).data) ? wI.toDataURL("image/webp", .85) : null) : null
+      return Lw ? (Lw.drawImage(Uw, Fw, jw, Dw, pw, 0, 0, ow.width, ow.height), (0, uw.b)(Lw.getImageData(0, 0, ow.width, ow.height).data) ? ow.toDataURL("image/webp", .85) : null) : null
     }
   },
-  41619: (II, JI, iI) => {
-    function pI(II) {
-      for (let JI = 3; JI < II.length; JI += 4)
-        if (0 !== II[JI]) return !0;
+  41157: (ww, Pw, Uw) => {
+    function Fw(ww) {
+      for (let Pw = 3; Pw < ww.length; Pw += 4)
+        if (0 !== ww[Pw]) return !0;
       return !1
     }
-    iI.d(JI, {
-      e: () => pI
+    Uw.d(Pw, {
+      b: () => Fw
     })
   },
-  39205: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => EI,
-      f: () => uI
+  38838: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => jw,
+      f: () => Kw
     });
-    var pI = iI(2129),
-      rI = iI(4984),
-      mI = iI(5007);
+    var Fw = Uw(2069),
+      Dw = Uw(4905),
+      uw = Uw(4920);
 
-    function EI(II) {
-      var JI;
+    function jw(ww) {
+      var Pw;
       return {
-        ...rI.e.store,
-        yaw: rI.e.store.yaw + (null !== (JI = pI.d[II].previewYaw) && void 0 !== JI ? JI : 0)
+        ...Dw.c.store,
+        yaw: Dw.c.store.yaw + (null !== (Pw = Fw.c[ww].previewYaw) && void 0 !== Pw ? Pw : 0)
       }
     }
 
-    function gI(II, JI) {
-      II instanceof Promise ? II.then(JI).catch((II => {
-        console.error("Couldn't open the preview", II)
-      })) : JI(II)
+    function pw(ww, Pw) {
+      ww instanceof Promise ? ww.then(Pw).catch((ww => {
+        console.error("Couldn't open the preview", ww)
+      })) : Pw(ww)
     }
-    class wI {
-      constructor(II) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, gI(II, (II => {
-          this.closed ? II.close() : (this.opened = II, null !== this.size && II.resize(this.size.width, this.size.height), null !== this.view && II.show(this.view))
+    class ow {
+      constructor(ww) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, pw(ww, (ww => {
+          this.closed ? ww.close() : (this.opened = ww, null !== this.size && ww.resize(this.size.width, this.size.height), null !== this.view && ww.show(this.view))
         }))
       }
-      show(II) {
-        var JI;
-        this.view = II, null === (JI = this.opened) || void 0 === JI || JI.show(II)
+      show(ww) {
+        var Pw;
+        this.view = ww, null === (Pw = this.opened) || void 0 === Pw || Pw.show(ww)
       }
-      resize(II, JI) {
-        var iI;
+      resize(ww, Pw) {
+        var Uw;
         this.size = {
-          width: II,
-          height: JI
-        }, null === (iI = this.opened) || void 0 === iI || iI.resize(II, JI)
+          width: ww,
+          height: Pw
+        }, null === (Uw = this.opened) || void 0 === Uw || Uw.resize(ww, Pw)
       }
       close() {
-        var II;
-        this.closed = !0, null === (II = this.opened) || void 0 === II || II.close(), this.opened = null
+        var ww;
+        this.closed = !0, null === (ww = this.opened) || void 0 === ww || ww.close(), this.opened = null
       }
     }
-    class MI {
-      constructor(II) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(II).then((II => II.ready)), gI(II, (II => {
-          if (this.closed) II.close();
+    class Lw {
+      constructor(ww) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(ww).then((ww => ww.ready)), pw(ww, (ww => {
+          if (this.closed) ww.close();
           else {
-            this.opened = II, null !== this.size && II.resize(...this.size);
-            for (const [JI, iI] of this.cosmetics) II.setCosmetic(JI, iI);
-            null !== this.armour && II.setArmour(this.armour), this.still && II.setStill(!0), this.parked && II.setParked(!0)
+            this.opened = ww, null !== this.size && ww.resize(...this.size);
+            for (const [Pw, Uw] of this.cosmetics) ww.setCosmetic(Pw, Uw);
+            null !== this.armour && ww.setArmour(this.armour), this.still && ww.setStill(!0), this.parked && ww.setParked(!0)
           }
         }))
       }
@@ -286,77 +286,77 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var II, JI;
-        return null !== (II = null === (JI = this.opened) || void 0 === JI ? void 0 : JI.isReady()) && void 0 !== II && II
+        var ww, Pw;
+        return null !== (ww = null === (Pw = this.opened) || void 0 === Pw ? void 0 : Pw.isReady()) && void 0 !== ww && ww
       }
-      setCosmetic(II, JI) {
-        var iI;
-        this.cosmetics.set(II, JI), null === (iI = this.opened) || void 0 === iI || iI.setCosmetic(II, JI)
+      setCosmetic(ww, Pw) {
+        var Uw;
+        this.cosmetics.set(ww, Pw), null === (Uw = this.opened) || void 0 === Uw || Uw.setCosmetic(ww, Pw)
       }
-      setNametag(II) {
-        var JI;
-        null === (JI = this.opened) || void 0 === JI || JI.setNametag(II)
+      setNametag(ww) {
+        var Pw;
+        null === (Pw = this.opened) || void 0 === Pw || Pw.setNametag(ww)
       }
-      playEmote(II) {
-        var JI;
-        null === (JI = this.opened) || void 0 === JI || JI.playEmote(II)
+      playEmote(ww) {
+        var Pw;
+        null === (Pw = this.opened) || void 0 === Pw || Pw.playEmote(ww)
       }
-      setArmour(II) {
-        var JI;
-        this.armour = II, null === (JI = this.opened) || void 0 === JI || JI.setArmour(II)
+      setArmour(ww) {
+        var Pw;
+        this.armour = ww, null === (Pw = this.opened) || void 0 === Pw || Pw.setArmour(ww)
       }
-      setParked(II) {
-        var JI;
-        this.parked = II, null === (JI = this.opened) || void 0 === JI || JI.setParked(II)
+      setParked(ww) {
+        var Pw;
+        this.parked = ww, null === (Pw = this.opened) || void 0 === Pw || Pw.setParked(ww)
       }
-      setStill(II) {
-        var JI;
-        this.still = II, null === (JI = this.opened) || void 0 === JI || JI.setStill(II)
+      setStill(ww) {
+        var Pw;
+        this.still = ww, null === (Pw = this.opened) || void 0 === Pw || Pw.setStill(ww)
       }
-      setOrbit(II) {
-        var JI;
-        null === (JI = this.opened) || void 0 === JI || JI.setOrbit(II)
+      setOrbit(ww) {
+        var Pw;
+        null === (Pw = this.opened) || void 0 === Pw || Pw.setOrbit(ww)
       }
       resetCamera() {
-        var II;
-        null === (II = this.opened) || void 0 === II || II.resetCamera()
+        var ww;
+        null === (ww = this.opened) || void 0 === ww || ww.resetCamera()
       }
-      setZoom(II) {
-        var JI;
-        null === (JI = this.opened) || void 0 === JI || JI.setZoom(II)
+      setZoom(ww) {
+        var Pw;
+        null === (Pw = this.opened) || void 0 === Pw || Pw.setZoom(ww)
       }
-      async untilDrawn(II) {
-        var JI;
-        await this.ready, await (null === (JI = this.opened) || void 0 === JI ? void 0 : JI.untilDrawn(II))
+      async untilDrawn(ww) {
+        var Pw;
+        await this.ready, await (null === (Pw = this.opened) || void 0 === Pw ? void 0 : Pw.untilDrawn(ww))
       }
       drawWaitState() {
-        var II, JI, iI;
+        var ww, Pw, Uw;
         return null === this.opened ? {
           opened: "false"
-        } : null !== (II = null === (JI = (iI = this.opened).drawWaitState) || void 0 === JI ? void 0 : JI.call(iI)) && void 0 !== II ? II : {}
+        } : null !== (ww = null === (Pw = (Uw = this.opened).drawWaitState) || void 0 === Pw ? void 0 : Pw.call(Uw)) && void 0 !== ww ? ww : {}
       }
       cantDraw() {
-        var II, JI, iI;
-        return null !== (II = null === (JI = this.opened) || void 0 === JI || null === (iI = JI.cantDraw) || void 0 === iI ? void 0 : iI.call(JI)) && void 0 !== II && II
+        var ww, Pw, Uw;
+        return null !== (ww = null === (Pw = this.opened) || void 0 === Pw || null === (Uw = Pw.cantDraw) || void 0 === Uw ? void 0 : Uw.call(Pw)) && void 0 !== ww && ww
       }
       resize() {
-        for (var II, JI = arguments.length, iI = new Array(JI), pI = 0; pI < JI; pI++) iI[pI] = arguments[pI];
-        this.size = iI, null === (II = this.opened) || void 0 === II || II.resize(...iI)
+        for (var ww, Pw = arguments.length, Uw = new Array(Pw), Fw = 0; Fw < Pw; Fw++) Uw[Fw] = arguments[Fw];
+        this.size = Uw, null === (ww = this.opened) || void 0 === ww || ww.resize(...Uw)
       }
       close() {
-        var II;
-        this.closed = !0, null === (II = this.opened) || void 0 === II || II.close(), this.opened = null
+        var ww;
+        this.closed = !0, null === (ww = this.opened) || void 0 === ww || ww.close(), this.opened = null
       }
     }
-    const uI = new class {
+    const Kw = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(II) {
-        this.host = II
+      setHost(ww) {
+        this.host = ww
       }
-      setDefaultHost(II) {
-        this.makeDefault = II
+      setDefaultHost(ww) {
+        this.makeDefault = ww
       }
       current() {
         if (null === this.host) {
@@ -365,14 +365,14 @@ export const modules = {
         }
         return this.host
       }
-      openMob(II) {
-        return new wI(this.current().openMob(II))
+      openMob(ww) {
+        return new ow(this.current().openMob(ww))
       }
-      openPet(II) {
-        return new wI(this.current().openPet(II))
+      openPet(ww) {
+        return new ow(this.current().openPet(ww))
       }
-      openMobLineup(II) {
-        return new wI(this.current().openMobLineup(II))
+      openMobLineup(ww) {
+        return new ow(this.current().openMobLineup(ww))
       }
       client() {
         return this.current().client
@@ -380,165 +380,165 @@ export const modules = {
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(II, JI) {
-        return new MI(this.current().openCharacter(II, JI))
+      openCharacter(ww, Pw) {
+        return new Lw(this.current().openCharacter(ww, Pw))
       }
     };
-    (0, mI.e)((() => uI.client()))
+    (0, uw.e)((() => Kw.client()))
   },
-  39196: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => pI.c,
-      c: () => EI,
-      g: () => pI.f
+  38831: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => Fw.e,
+      d: () => jw,
+      e: () => Fw.f
     });
-    var pI = iI(39205);
-    class rI {
-      constructor(II) {
-        this.load = II, this.loaded = null, this.loading = null
+    var Fw = Uw(38838);
+    class Dw {
+      constructor(ww) {
+        this.load = ww, this.loaded = null, this.loading = null
       }
-      run(II) {
-        return null !== this.loaded ? II(this.loaded) : (this.loading ??= this.load().then((II => (this.loaded = II, II)), (II => {
-          throw this.loading = null, II
-        })), this.loading.then(II))
+      run(ww) {
+        return null !== this.loaded ? ww(this.loaded) : (this.loading ??= this.load().then((ww => (this.loaded = ww, ww)), (ww => {
+          throw this.loading = null, ww
+        })), this.loading.then(ww))
       }
     }
-    class mI {
+    class uw {
       constructor() {
-        this.client = "js", this.sharesCharacter = !0, this.mobScene = new rI((() => Promise.all([iI.e(137), iI.e(103), iI.e(104), iI.e(107), iI.e(106), iI.e(108), iI.e(105), iI.e(365), iI.e(340), iI.e(339), iI.e(110), iI.e(253), iI.e(135), iI.e(325), iI.e(259), iI.e(167), iI.e(364), iI.e(220), iI.e(109), iI.e(363), iI.e(127), iI.e(317)]).then((() => iI(45225))))), this.characterScene = new rI((() => Promise.all([iI.e(137), iI.e(103), iI.e(104), iI.e(107), iI.e(106), iI.e(108), iI.e(105), iI.e(211), iI.e(365), iI.e(340), iI.e(339), iI.e(110), iI.e(253), iI.e(292), iI.e(135), iI.e(325), iI.e(130), iI.e(259), iI.e(167), iI.e(364), iI.e(220), iI.e(109), iI.e(363), iI.e(127), iI.e(219)]).then((() => iI(46239)))))
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new Dw((() => Promise.all([Uw.e(137), Uw.e(103), Uw.e(104), Uw.e(107), Uw.e(106), Uw.e(108), Uw.e(105), Uw.e(365), Uw.e(340), Uw.e(339), Uw.e(110), Uw.e(253), Uw.e(135), Uw.e(325), Uw.e(259), Uw.e(167), Uw.e(364), Uw.e(220), Uw.e(109), Uw.e(363), Uw.e(127), Uw.e(317)]).then((() => Uw(44683))))), this.characterScene = new Dw((() => Promise.all([Uw.e(137), Uw.e(103), Uw.e(104), Uw.e(107), Uw.e(106), Uw.e(108), Uw.e(105), Uw.e(211), Uw.e(365), Uw.e(340), Uw.e(339), Uw.e(110), Uw.e(253), Uw.e(292), Uw.e(135), Uw.e(325), Uw.e(130), Uw.e(259), Uw.e(167), Uw.e(364), Uw.e(220), Uw.e(109), Uw.e(363), Uw.e(127), Uw.e(219)]).then((() => Uw(45661)))))
       }
-      openMob(II) {
-        return this.mobScene.run((JI => JI.openMobPreview(II)))
+      openMob(ww) {
+        return this.mobScene.run((Pw => Pw.openMobPreview(ww)))
       }
-      openPet(II) {
-        return this.mobScene.run((JI => JI.openPetPreview(II)))
+      openPet(ww) {
+        return this.mobScene.run((Pw => Pw.openPetPreview(ww)))
       }
-      openMobLineup(II) {
-        return this.mobScene.run((JI => JI.openMobLineupPreview(II)))
+      openMobLineup(ww) {
+        return this.mobScene.run((Pw => Pw.openMobLineupPreview(ww)))
       }
-      openCharacter(II, JI) {
-        return this.characterScene.run((iI => iI.openCharacterPreview(II, JI)))
+      openCharacter(ww, Pw) {
+        return this.characterScene.run((Uw => Uw.openCharacterPreview(ww, Pw)))
       }
     }
 
-    function EI(II) {
-      return pI.f.openMobLineup(II)
+    function jw(ww) {
+      return Fw.f.openMobLineup(ww)
     }
-    pI.f.setDefaultHost((() => new mI))
+    Fw.f.setDefaultHost((() => new uw))
   },
-  41604: (II, JI, iI) => {
-    iI.d(JI, {
-      A: () => KI,
-      B: () => XI,
-      C: () => qI,
-      e: () => yI,
-      h: () => PI,
-      j: () => hI,
-      n: () => LI,
-      r: () => HI,
-      t: () => DI,
-      u: () => cI,
-      w: () => ZI
+  41143: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      A: () => nw,
+      e: () => lw,
+      h: () => hw,
+      l: () => sw,
+      m: () => Zw,
+      q: () => Ww,
+      r: () => Ew,
+      u: () => dw,
+      v: () => aw,
+      x: () => Aw,
+      y: () => gw
     });
-    var pI = iI(7244);
-    const rI = 30,
-      mI = 4;
-    let EI = 0,
-      gI = [],
-      wI = !1,
-      MI = !1,
-      uI = null,
-      xI = !1,
-      kI = Number.NEGATIVE_INFINITY,
-      eI = [];
+    var Fw = Uw(7176);
+    const Dw = 30,
+      uw = 4;
+    let jw = 0,
+      pw = [],
+      ow = !1,
+      Lw = !1,
+      Kw = null,
+      tw = !1,
+      ew = Number.NEGATIVE_INFINITY,
+      Qw = [];
 
-    function PI() {
-      0 === EI && (wI = !1, MI = !1, uI = null, xI = !1), EI++;
-      let II = !1;
+    function hw() {
+      0 === jw && (ow = !1, Lw = !1, Kw = null, tw = !1), jw++;
+      let ww = !1;
       return () => {
-        II || (II = !0, EI--)
+        ww || (ww = !0, jw--)
       }
     }
 
-    function DI() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : rI;
-      EI + gI.length === 0 && (wI = !1);
-      const JI = {
-        fps: II
+    function Ew() {
+      let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Dw;
+      jw + pw.length === 0 && (ow = !1);
+      const Pw = {
+        fps: ww
       };
-      return gI.push(JI), () => {
-        const II = gI.indexOf(JI);
-        II >= 0 && gI.splice(II, 1)
+      return pw.push(Pw), () => {
+        const ww = pw.indexOf(Pw);
+        ww >= 0 && pw.splice(ww, 1)
       }
     }
 
-    function LI(II) {
-      II && !MI && (MI = !0, uI = performance.now())
+    function Zw(ww) {
+      ww && !Lw && (Lw = !0, Kw = performance.now())
     }
 
-    function XI() {
-      return uI
+    function gw() {
+      return Kw
     }
 
-    function HI(II) {
-      xI = II
+    function Ww(ww) {
+      tw = ww
     }
 
-    function qI() {
-      return xI
+    function nw() {
+      return tw
     }
 
-    function hI(II) {
-      wI = II
+    function sw(ww) {
+      ow = ww
     }
 
-    function ZI() {
-      return EI > 0
+    function aw() {
+      return jw > 0
     }
 
-    function KI(II) {
-      return (0, pI.d)(II), !(EI + gI.length > 0 && (wI || II - kI < 1e3 / Math.min(EI > 0 ? rI : 1 / 0, ...gI.map((II => II.fps))) - mI)) && (kI = II, !0)
+    function Aw(ww) {
+      return (0, Fw.e)(ww), !(jw + pw.length > 0 && (ow || ww - ew < 1e3 / Math.min(jw > 0 ? Dw : 1 / 0, ...pw.map((ww => ww.fps))) - uw)) && (ew = ww, !0)
     }
 
-    function yI(II) {
-      return eI.push(II), () => {
-        eI = eI.filter((JI => JI !== II))
+    function lw(ww) {
+      return Qw.push(ww), () => {
+        Qw = Qw.filter((Pw => Pw !== ww))
       }
     }
 
-    function cI() {
-      if (0 === eI.length) return;
-      const II = eI;
-      eI = [];
-      for (const iI of II) try {
-        iI()
-      } catch (JI) {
-        console.warn("[bloxd-previews] an after-draw callback threw", JI)
+    function dw() {
+      if (0 === Qw.length) return;
+      const ww = Qw;
+      Qw = [];
+      for (const Uw of ww) try {
+        Uw()
+      } catch (Pw) {
+        console.warn("[bloxd-previews] an after-draw callback threw", Pw)
       }
     }
   },
-  41625: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => rI
+  41160: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Dw
     });
-    const pI = {
-      wait: function(II) {
-        return new Promise((JI => {
-          setTimeout(JI, II)
+    const Fw = {
+      wait: function(ww) {
+        return new Promise((Pw => {
+          setTimeout(Pw, ww)
         }))
       },
       stallMs: 2e4
     };
-    class rI {
-      constructor(II) {
-        let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : pI;
-        this.url = II, this.options = JI, this.timing = iI, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = II
+    class Dw {
+      constructor(ww) {
+        let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Fw;
+        this.url = ww, this.options = Pw, this.timing = Uw, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = ww
       }
       ready() {
         if (null === this.fetched) {
-          const II = new AbortController;
-          this.fetchAbort = II, this.fetched = this.fetchWithRetries(II.signal).then((JI => (this.fetchAbort === II && (this.fetchAbort = null), JI)))
+          const ww = new AbortController;
+          this.fetchAbort = ww, this.fetched = this.fetchWithRetries(ww.signal).then((Pw => (this.fetchAbort === ww && (this.fetchAbort = null), Pw)))
         }
         return this.fetched
       }
@@ -554,51 +554,51 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(II) {
-        for (let JI = 0;; JI++) {
-          const iI = new URL(this.url);
-          if (JI > 0 && iI.searchParams.set("cache-bust", `${Date.now()}-${JI}`), await this.fetchWhole(iI, II)) return this.scriptUrl = iI, !0;
-          if (JI >= 3 || II.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** JI), II.aborted) return !1
+      async fetchWithRetries(ww) {
+        for (let Pw = 0;; Pw++) {
+          const Uw = new URL(this.url);
+          if (Pw > 0 && Uw.searchParams.set("cache-bust", `${Date.now()}-${Pw}`), await this.fetchWhole(Uw, ww)) return this.scriptUrl = Uw, !0;
+          if (Pw >= 3 || ww.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** Pw), ww.aborted) return !1
         }
       }
-      async fetchWhole(II, JI) {
-        const iI = new AbortController;
-        let pI;
-        const rI = () => {
-            clearTimeout(pI), pI = setTimeout((() => {
-              iI.abort()
+      async fetchWhole(ww, Pw) {
+        const Uw = new AbortController;
+        let Fw;
+        const Dw = () => {
+            clearTimeout(Fw), Fw = setTimeout((() => {
+              Uw.abort()
             }), this.timing.stallMs)
           },
-          mI = () => {
-            iI.abort()
+          uw = () => {
+            Uw.abort()
           };
-        JI.addEventListener("abort", mI, {
+        Pw.addEventListener("abort", uw, {
           once: !0
-        }), rI();
+        }), Dw();
         try {
-          var EI;
-          const JI = await fetch(II, {
-            signal: iI.signal
+          var jw;
+          const Pw = await fetch(ww, {
+            signal: Uw.signal
           });
-          if (!JI.ok) return !1;
-          const pI = null === (EI = JI.body) || void 0 === EI ? void 0 : EI.getReader();
-          if (!pI) return !1;
+          if (!Pw.ok) return !1;
+          const Fw = null === (jw = Pw.body) || void 0 === jw ? void 0 : jw.getReader();
+          if (!Fw) return !1;
           for (;;) {
             const {
-              done: II
-            } = await pI.read();
-            if (II) return !0;
-            rI()
+              done: ww
+            } = await Fw.read();
+            if (ww) return !0;
+            Dw()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(pI), JI.removeEventListener("abort", mI)
+          clearTimeout(Fw), Pw.removeEventListener("abort", uw)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

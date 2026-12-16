@@ -1,40 +1,40 @@
 export const id = 183;
 export const ids = [183];
 export const modules = {
-  9805: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      default: () => kI
+  9570: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      default: () => ew
     });
-    var pI = iI(2021),
-      rI = iI(66),
-      mI = iI(121),
-      EI = iI(2089),
-      gI = iI(448),
-      wI = iI(453),
-      MI = iI(2513);
-    const uI = new URL(gI.k[wI.e.PRODUCTION]).origin;
-    var xI = iI(1453);
+    var Fw = Uw(1951),
+      Dw = Uw(76),
+      uw = Uw(142),
+      jw = Uw(2030),
+      pw = Uw(457),
+      ow = Uw(459),
+      Lw = Uw(2464);
+    const Kw = new URL(pw.n[ow.c.PRODUCTION]).origin;
+    var tw = Uw(1428);
 
-    function kI() {
-      const II = (0, EI.A)();
-      return (0, rI.useEffect)((() => {
-        const JI = mI.currentUrl.getSearchParam("code");
-        mI.currentUrl.removeSearchParam("code"), null === JI && (console.error("No authorization code found in the URL"), window.close());
-        const iI = {
-          type: `oauth_authentication_${II.providerName}`,
-          code: JI
+    function ew() {
+      const ww = (0, jw.A)();
+      return (0, Dw.useEffect)((() => {
+        const Pw = uw.currentUrl.getSearchParam("code");
+        uw.currentUrl.removeSearchParam("code"), null === Pw && (console.error("No authorization code found in the URL"), window.close());
+        const Uw = {
+          type: `oauth_authentication_${ww.providerName}`,
+          code: Pw
         };
-        for (const II of (rI = window.location.origin) === uI ? [rI, `https://${MI.d}`] : [rI]) {
-          var pI;
-          null === (pI = window.opener) || void 0 === pI || pI.postMessage(iI, II)
+        for (const ww of (Dw = window.location.origin) === Kw ? [Dw, `https://${Lw.e}`] : [Dw]) {
+          var Fw;
+          null === (Fw = window.opener) || void 0 === Fw || Fw.postMessage(Uw, ww)
         }
-        var rI;
+        var Dw;
         setTimeout((() => {
           window.close()
         }), 1e3)
-      })), (0, xI.jsx)("div", {
+      })), (0, tw.jsx)("div", {
         className: "AuthCallback",
-        children: (0, xI.jsx)(pI.d, {
+        children: (0, tw.jsx)(Fw.d, {
           showFace: !0,
           loading: !0
         })
@@ -43,4 +43,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

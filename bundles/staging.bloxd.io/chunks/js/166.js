@@ -1,11 +1,11 @@
 export const id = 166;
 export const ids = [166];
 export const modules = {
-  9612: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => pI
+  9380: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => Fw
     });
-    const pI = {
+    const Fw = {
       canChange: !0,
       blockReach: 6,
       ezBridging: !0,
@@ -168,7 +168,7 @@ export const modules = {
       _health: null,
       _tasks: null,
       _availableLeaderboards: null,
-      _shopVersion: iI(2710).e,
+      _shopVersion: Uw(2658).d,
       _canSeeWorldCode: !1,
       _pendingSpawn: null,
       _totalMaxHealth: null,
@@ -178,39 +178,39 @@ export const modules = {
       customButtons: null
     }
   },
-  9606: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => EI,
-      e: () => rI,
-      f: () => wI,
-      i: () => mI,
-      k: () => MI,
-      o: () => pI,
-      s: () => gI
+  9371: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => jw,
+      e: () => Dw,
+      g: () => ow,
+      h: () => uw,
+      j: () => Lw,
+      k: () => Fw,
+      o: () => pw
     });
-    let pI = function(II) {
-        return II[II.DEFAULT = 0] = "DEFAULT", II[II.BOAT = 1] = "BOAT", II[II.GLIDER = 2] = "GLIDER", II[II.BALLOON = 3] = "BALLOON", II[II.SLEEPING = 4] = "SLEEPING", II[II.RIDING_MOB = 5] = "RIDING_MOB", II[II.CAR = 6] = "CAR", II[II.HOVERCRAFT = 7] = "HOVERCRAFT", II
+    let Fw = function(ww) {
+        return ww[ww.DEFAULT = 0] = "DEFAULT", ww[ww.BOAT = 1] = "BOAT", ww[ww.GLIDER = 2] = "GLIDER", ww[ww.BALLOON = 3] = "BALLOON", ww[ww.SLEEPING = 4] = "SLEEPING", ww[ww.RIDING_MOB = 5] = "RIDING_MOB", ww[ww.CAR = 6] = "CAR", ww[ww.HOVERCRAFT = 7] = "HOVERCRAFT", ww
       }({}),
-      rI = function(II) {
-        return II[II.WOOD = 0] = "WOOD", II[II.OBSIDIAN = 1] = "OBSIDIAN", II[II.SPEED = 2] = "SPEED", II
+      Dw = function(ww) {
+        return ww[ww.WOOD = 0] = "WOOD", ww[ww.OBSIDIAN = 1] = "OBSIDIAN", ww[ww.SPEED = 2] = "SPEED", ww
       }({}),
-      mI = function(II) {
-        return II[II.WOOD = 0] = "WOOD", II[II.IRON = 1] = "IRON", II[II.GOLD = 2] = "GOLD", II[II.DIAMOND = 3] = "DIAMOND", II
+      uw = function(ww) {
+        return ww[ww.WOOD = 0] = "WOOD", ww[ww.IRON = 1] = "IRON", ww[ww.GOLD = 2] = "GOLD", ww[ww.DIAMOND = 3] = "DIAMOND", ww
       }({}),
-      EI = function(II) {
-        return II[II.YELLOW = 0] = "YELLOW", II[II.WHITE = 1] = "WHITE", II[II.RED = 2] = "RED", II[II.PURPLE = 3] = "PURPLE", II[II.PINK = 4] = "PINK", II[II.ORANGE = 5] = "ORANGE", II[II.MAGENTA = 6] = "MAGENTA", II[II.LIME = 7] = "LIME", II[II.LIGHT_GRAY = 8] = "LIGHT_GRAY", II[II.LIGHT_BLUE = 9] = "LIGHT_BLUE", II[II.GREEN = 10] = "GREEN", II[II.GRAY = 11] = "GRAY", II[II.CYAN = 12] = "CYAN", II[II.BROWN = 13] = "BROWN", II[II.BLUE = 14] = "BLUE", II[II.BLACK = 15] = "BLACK", II
+      jw = function(ww) {
+        return ww[ww.YELLOW = 0] = "YELLOW", ww[ww.WHITE = 1] = "WHITE", ww[ww.RED = 2] = "RED", ww[ww.PURPLE = 3] = "PURPLE", ww[ww.PINK = 4] = "PINK", ww[ww.ORANGE = 5] = "ORANGE", ww[ww.MAGENTA = 6] = "MAGENTA", ww[ww.LIME = 7] = "LIME", ww[ww.LIGHT_GRAY = 8] = "LIGHT_GRAY", ww[ww.LIGHT_BLUE = 9] = "LIGHT_BLUE", ww[ww.GREEN = 10] = "GREEN", ww[ww.GRAY = 11] = "GRAY", ww[ww.CYAN = 12] = "CYAN", ww[ww.BROWN = 13] = "BROWN", ww[ww.BLUE = 14] = "BLUE", ww[ww.BLACK = 15] = "BLACK", ww
       }({}),
-      gI = function(II) {
-        return II[II.ROTATION_1 = 0] = "ROTATION_1", II[II.ROTATION_2 = 1] = "ROTATION_2", II[II.ROTATION_3 = 2] = "ROTATION_3", II[II.ROTATION_4 = 3] = "ROTATION_4", II
+      pw = function(ww) {
+        return ww[ww.ROTATION_1 = 0] = "ROTATION_1", ww[ww.ROTATION_2 = 1] = "ROTATION_2", ww[ww.ROTATION_3 = 2] = "ROTATION_3", ww[ww.ROTATION_4 = 3] = "ROTATION_4", ww
       }({}),
-      wI = function(II) {
-        return II[II.KART = 0] = "KART", II[II.OFF_ROADER = 1] = "OFF_ROADER", II[II.CAR = 2] = "CAR", II[II.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", II[II.ARMORED_CAR = 4] = "ARMORED_CAR", II[II.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", II[II.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", II[II.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", II
+      ow = function(ww) {
+        return ww[ww.KART = 0] = "KART", ww[ww.OFF_ROADER = 1] = "OFF_ROADER", ww[ww.CAR = 2] = "CAR", ww[ww.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", ww[ww.ARMORED_CAR = 4] = "ARMORED_CAR", ww[ww.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", ww[ww.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", ww[ww.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", ww
       }({});
-    pI.DEFAULT, pI.BOAT, rI.SPEED, pI.GLIDER, mI.DIAMOND, pI.BALLOON, EI.BLACK, pI.SLEEPING, gI.ROTATION_4, pI.RIDING_MOB, pI.CAR, wI.MOONSTONE_MINING_DRILL, pI.HOVERCRAFT;
-    let MI = function(II) {
-      return II[II.NORMAL = 0] = "NORMAL", II[II.GLIDING = 1] = "GLIDING", II[II.FLOATING = 2] = "FLOATING", II
+    Fw.DEFAULT, Fw.BOAT, Dw.SPEED, Fw.GLIDER, uw.DIAMOND, Fw.BALLOON, jw.BLACK, Fw.SLEEPING, pw.ROTATION_4, Fw.RIDING_MOB, Fw.CAR, ow.MOONSTONE_MINING_DRILL, Fw.HOVERCRAFT;
+    let Lw = function(ww) {
+      return ww[ww.NORMAL = 0] = "NORMAL", ww[ww.GLIDING = 1] = "GLIDING", ww[ww.FLOATING = 2] = "FLOATING", ww
     }({})
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

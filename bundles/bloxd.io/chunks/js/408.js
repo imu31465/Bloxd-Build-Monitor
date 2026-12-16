@@ -1,68 +1,68 @@
 export const id = 408;
 export const ids = [408];
 export const modules = {
-  57107: (II, JI, iI) => {
-    function pI(II) {
-      return Math.floor(II / 8)
+  56343: (ww, Pw, Uw) => {
+    function Fw(ww) {
+      return Math.floor(ww / 8)
     }
 
-    function rI(II) {
-      return 1 << II % 8
+    function Dw(ww) {
+      return 1 << ww % 8
     }
-    iI.d(JI, {
-      OptimizeIndices: () => EI
+    Uw.d(Pw, {
+      OptimizeIndices: () => jw
     });
-    class mI {
-      constructor(II) {
-        this.size = II, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
+    class uw {
+      constructor(ww) {
+        this.size = ww, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
       }
-      get(II) {
-        if (II >= this.size) throw new RangeError("Bit index out of range");
-        const JI = pI(II),
-          iI = rI(II);
-        return 0 !== (this._byteArray[JI] & iI)
+      get(ww) {
+        if (ww >= this.size) throw new RangeError("Bit index out of range");
+        const Pw = Fw(ww),
+          Uw = Dw(ww);
+        return 0 !== (this._byteArray[Pw] & Uw)
       }
-      set(II, JI) {
-        if (II >= this.size) throw new RangeError("Bit index out of range");
-        const iI = pI(II),
-          mI = rI(II);
-        JI ? this._byteArray[iI] |= mI : this._byteArray[iI] &= ~mI
+      set(ww, Pw) {
+        if (ww >= this.size) throw new RangeError("Bit index out of range");
+        const Uw = Fw(ww),
+          uw = Dw(ww);
+        Pw ? this._byteArray[Uw] |= uw : this._byteArray[Uw] &= ~uw
       }
     }
 
-    function EI(II) {
-      const JI = [],
-        iI = II.length / 3;
-      for (let mI = 0; mI < iI; mI++) JI.push([II[3 * mI], II[3 * mI + 1], II[3 * mI + 2]]);
-      const pI = new Map;
-      for (let mI = 0; mI < JI.length; mI++) {
-        const II = JI[mI];
-        for (const JI of II) {
-          let II = pI.get(JI);
-          II || pI.set(JI, II = []), II.push(mI)
+    function jw(ww) {
+      const Pw = [],
+        Uw = ww.length / 3;
+      for (let uw = 0; uw < Uw; uw++) Pw.push([ww[3 * uw], ww[3 * uw + 1], ww[3 * uw + 2]]);
+      const Fw = new Map;
+      for (let uw = 0; uw < Pw.length; uw++) {
+        const ww = Pw[uw];
+        for (const Pw of ww) {
+          let ww = Fw.get(Pw);
+          ww || Fw.set(Pw, ww = []), ww.push(uw)
         }
       }
-      const rI = new mI(iI),
-        EI = [],
-        gI = II => {
-          const iI = [II];
-          for (; iI.length > 0;) {
-            const II = iI.pop();
-            if (!rI.get(II)) {
-              rI.set(II, !0), EI.push(JI[II]);
-              for (const mI of JI[II]) {
-                const II = pI.get(mI);
-                if (!II) return;
-                for (const JI of II) rI.get(JI) || iI.push(JI)
+      const Dw = new uw(Uw),
+        jw = [],
+        pw = ww => {
+          const Uw = [ww];
+          for (; Uw.length > 0;) {
+            const ww = Uw.pop();
+            if (!Dw.get(ww)) {
+              Dw.set(ww, !0), jw.push(Pw[ww]);
+              for (const uw of Pw[ww]) {
+                const ww = Fw.get(uw);
+                if (!ww) return;
+                for (const Pw of ww) Dw.get(Pw) || Uw.push(Pw)
               }
             }
           }
         };
-      for (let mI = 0; mI < iI; mI++) rI.get(mI) || gI(mI);
-      let wI = 0;
-      for (const mI of EI) II[wI++] = mI[0], II[wI++] = mI[1], II[wI++] = mI[2]
+      for (let uw = 0; uw < Uw; uw++) Dw.get(uw) || pw(uw);
+      let ow = 0;
+      for (const uw of jw) ww[ow++] = uw[0], ww[ow++] = uw[1], ww[ow++] = uw[2]
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

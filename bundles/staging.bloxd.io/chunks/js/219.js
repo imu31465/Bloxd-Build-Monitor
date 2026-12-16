@@ -1,80 +1,48 @@
 export const id = 219;
 export const ids = [219];
 export const modules = {
-  46247: (II, JI, iI) => {
-    var pI = {
-      "./cape_cow_cream.png": 31724,
-      "./cape_cow_normal.png": 31733,
-      "./cape_creator_level1.png": 31742,
-      "./cape_creator_level2.png": 31749,
-      "./cape_creator_level3.png": 31758,
-      "./cape_gift.png": 31763,
-      "./cape_none.png": 31772,
-      "./cape_pig.png": 31780,
-      "./cape_sheep.png": 31782,
-      "./cape_super.png": 31784,
-      "./cape_super_inverted.png": 31791,
-      "./cape_youtuber.png": 31794
-    };
-
-    function rI(II) {
-      var JI = mI(II);
-      return iI(JI)
+  45667: (ww, Pw, Uw) => {
+    function Fw(ww) {
+      return void 0 === ww ? void 0 : [ww[0], ww[1], ww[2]]
     }
 
-    function mI(II) {
-      if (!iI.o(pI, II)) {
-        var JI = new Error("Cannot find module '" + II + "'");
-        throw JI.code = "MODULE_NOT_FOUND", JI
-      }
-      return pI[II]
-    }
-    rI.keys = function() {
-      return Object.keys(pI)
-    }, rI.resolve = mI, II.exports = rI, rI.id = 46247
-  },
-  46243: (II, JI, iI) => {
-    function pI(II) {
-      return void 0 === II ? void 0 : [II[0], II[1], II[2]]
-    }
-
-    function rI(II) {
-      const JI = II.particles;
+    function Dw(ww) {
+      const Pw = ww.particles;
       return {
         opts: {
-          texture: JI.texture,
-          capacity: JI.capacity,
-          minLifeTime: JI.minLifeTime,
-          maxLifeTime: JI.maxLifeTime,
-          minSize: JI.minSize,
-          maxSize: JI.maxSize,
-          minEmitPower: JI.minEmitPower,
-          maxEmitPower: JI.maxEmitPower,
-          emitRate: JI.emitRate,
-          gravity: pI(JI.gravity),
-          dir1: pI(JI.dir1),
-          dir2: pI(JI.dir2),
-          colorGradients: JI.colorGradients,
-          blendMode: JI.blendMode
+          texture: Pw.texture,
+          capacity: Pw.capacity,
+          minLifeTime: Pw.minLifeTime,
+          maxLifeTime: Pw.maxLifeTime,
+          minSize: Pw.minSize,
+          maxSize: Pw.maxSize,
+          minEmitPower: Pw.minEmitPower,
+          maxEmitPower: Pw.maxEmitPower,
+          emitRate: Pw.emitRate,
+          gravity: Fw(Pw.gravity),
+          dir1: Fw(Pw.dir1),
+          dir2: Fw(Pw.dir2),
+          colorGradients: Pw.colorGradients,
+          blendMode: Pw.blendMode
         },
-        half: [JI.width / 2, JI.height / 2, JI.depth / 2]
+        half: [Pw.width / 2, Pw.height / 2, Pw.depth / 2]
       }
     }
-    iI.d(JI, {
-      e: () => rI
+    Uw.d(Pw, {
+      e: () => Dw
     })
   },
-  46241: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => wI,
-      f: () => uI,
-      i: () => MI,
-      m: () => kI
+  45664: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => ow,
+      g: () => Kw,
+      k: () => Lw,
+      m: () => ew
     });
-    var pI = iI(139),
-      rI = iI(3366),
-      mI = iI(5e3);
-    const EI = {
+    var Fw = Uw(166),
+      Dw = Uw(3313),
+      uw = Uw(4918);
+    const jw = {
         hat: {
           hat_0_0: 132,
           hat_0_1: 132,
@@ -198,666 +166,698 @@ export const modules = {
           head_21_4: 131
         }
       },
-      gI = ["hat", "head"];
-    class wI {
+      pw = ["hat", "head"];
+    class ow {
       constructor() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = II, this.pose = {
+        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        this.random = ww, this.pose = {
           pos: [0, 0, 0],
           yaw: 0,
           mode: "flying",
           seated: !1,
           moving: !1,
           clip: void 0
-        }, this.xL = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
+        }, this.jZ = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
       }
-      step(II) {
-        var JI;
+      step(ww) {
+        var Pw;
         const {
-          feet: iI,
-          heading: pI,
-          tuning: rI
-        } = II, mI = Math.min(Math.max(II.dt, 0), .1), {
-          pose: EI,
-          xL: gI,
-          target: wI
+          feet: Uw,
+          heading: Fw,
+          tuning: Dw
+        } = ww, uw = Math.min(Math.max(ww.dt, 0), .1), {
+          pose: jw,
+          jZ: pw,
+          target: ow
         } = this;
-        if (this.started && mI > 0) {
-          const II = Math.hypot(iI[0] - this.lastFeet[0], iI[1] - this.lastFeet[1], iI[2] - this.lastFeet[2]);
-          this.speed += (II / mI - this.speed) * Math.min(mI / .15, 1)
+        if (this.started && uw > 0) {
+          const ww = Math.hypot(Uw[0] - this.lastFeet[0], Uw[1] - this.lastFeet[1], Uw[2] - this.lastFeet[2]);
+          this.speed += (ww / uw - this.speed) * Math.min(uw / .15, 1)
         }
-        this.lastFeet[0] = iI[0], this.lastFeet[1] = iI[1], this.lastFeet[2] = iI[2];
-        const uI = this.speed > .3;
-        this.stillS = uI ? 0 : this.stillS + mI;
-        const xI = this.stillS >= .6 && !this.tricking(rI) ? "perched" : "flying";
-        "flying" === xI && "perched" === EI.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += mI, this.stepTrick(rI, "flying" === xI && uI && this.sinceTakeOffS >= .4, mI), EI.mode = xI, EI.moving = uI;
-        const eI = Math.sin(pI),
-          PI = Math.cos(pI);
-        "perched" === xI ? (kI(wI, iI, rI.perchOffset, eI, PI), wI[1] += II.headTopY - iI[1]) : (kI(wI, iI, rI.followOffset, eI, PI), wI[1] += MI(rI, II.timeS));
+        this.lastFeet[0] = Uw[0], this.lastFeet[1] = Uw[1], this.lastFeet[2] = Uw[2];
+        const Kw = this.speed > .3;
+        this.stillS = Kw ? 0 : this.stillS + uw;
+        const tw = this.stillS >= .6 && !this.tricking(Dw) ? "perched" : "flying";
+        "flying" === tw && "perched" === jw.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += uw, this.stepTrick(Dw, "flying" === tw && Kw && this.sinceTakeOffS >= .4, uw), jw.mode = tw, jw.moving = Kw;
+        const Qw = Math.sin(Fw),
+          hw = Math.cos(Fw);
+        "perched" === tw ? (ew(ow, Uw, Dw.perchOffset, Qw, hw), ow[1] += ww.headTopY - Uw[1]) : (ew(ow, Uw, Dw.followOffset, Qw, hw), ow[1] += Lw(Dw, ww.timeS));
         const {
-          pos: DI
-        } = EI, LI = Math.hypot(wI[0] - DI[0], wI[1] - DI[1], wI[2] - DI[2]);
-        if (!this.started || LI > 8 || "perched" === xI && (this.perchLocked || LI < .05)) this.perchLocked = this.started && "perched" === xI, DI[0] = wI[0], DI[1] = wI[1], DI[2] = wI[2], gI[0] = gI[1] = gI[2] = 0;
+          pos: Ew
+        } = jw, Zw = Math.hypot(ow[0] - Ew[0], ow[1] - Ew[1], ow[2] - Ew[2]);
+        if (!this.started || Zw > 8 || "perched" === tw && (this.perchLocked || Zw < .05)) this.perchLocked = this.started && "perched" === tw, Ew[0] = ow[0], Ew[1] = ow[1], Ew[2] = ow[2], pw[0] = pw[1] = pw[2] = 0;
         else {
-          const II = rI.followStiffness;
-          for (let JI = 0; JI < 3; JI++) gI[JI] += (II * II * (wI[JI] - DI[JI]) - 2 * II * gI[JI]) * mI, DI[JI] += gI[JI] * mI
+          const ww = Dw.followStiffness;
+          for (let Pw = 0; Pw < 3; Pw++) pw[Pw] += (ww * ww * (ow[Pw] - Ew[Pw]) - 2 * ww * pw[Pw]) * uw, Ew[Pw] += pw[Pw] * uw
         }
-        const XI = pI + rI.yawOffset;
-        var HI;
-        return this.started ? EI.yaw += ((HI = XI - EI.yaw) - 2 * Math.PI * Math.round(HI / (2 * Math.PI))) * Math.min(8 * mI, 1) : EI.yaw = XI, this.started = !0, EI.seated = "perched" === xI && this.perchLocked, EI.clip = null === (JI = rI.clips) || void 0 === JI ? void 0 : JI[this.Di(xI, rI)], EI
+        const gw = Fw + Dw.yawOffset;
+        var Ww;
+        return this.started ? jw.yaw += ((Ww = gw - jw.yaw) - 2 * Math.PI * Math.round(Ww / (2 * Math.PI))) * Math.min(8 * uw, 1) : jw.yaw = gw, this.started = !0, jw.seated = "perched" === tw && this.perchLocked, jw.clip = null === (Pw = Dw.clips) || void 0 === Pw ? void 0 : Pw[this.gU(tw, Dw)], jw
       }
       reset() {
         this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
       }
-      tricking(II) {
-        return void 0 !== II.trick && this.trickS < II.trick.lengthS
+      tricking(ww) {
+        return void 0 !== ww.trick && this.trickS < ww.trick.lengthS
       }
-      stepTrick(II, JI, iI) {
-        var pI;
-        this.trickS += iI;
+      stepTrick(ww, Pw, Uw) {
+        var Fw;
+        this.trickS += Uw;
         const {
-          trick: rI
-        } = II;
-        rI && void 0 !== (null === (pI = II.clips) || void 0 === pI ? void 0 : pI.trick) && JI && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(rI)), this.untilTrickS -= iI, this.untilTrickS <= 0 && !this.tricking(II) && (this.trickS = 0, this.untilTrickS = this.trickGap(rI)))
+          trick: Dw
+        } = ww;
+        Dw && void 0 !== (null === (Fw = ww.clips) || void 0 === Fw ? void 0 : Fw.trick) && Pw && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(Dw)), this.untilTrickS -= Uw, this.untilTrickS <= 0 && !this.tricking(ww) && (this.trickS = 0, this.untilTrickS = this.trickGap(Dw)))
       }
-      trickGap(II) {
+      trickGap(ww) {
         let {
-          minGapS: JI,
-          maxGapS: iI
-        } = II;
-        return JI + (iI - JI) * this.random()
+          minGapS: Pw,
+          maxGapS: Uw
+        } = ww;
+        return Pw + (Uw - Pw) * this.random()
       }
-      Di(II, JI) {
-        return "perched" === II ? this.perchLocked ? "perch" : "land" : this.tricking(JI) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      gU(ww, Pw) {
+        return "perched" === ww ? this.perchLocked ? "perch" : "land" : this.tricking(Pw) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function MI(II, JI) {
-      return II.bobAmplitude * Math.sin(2 * Math.PI * II.bobHz * JI)
+    function Lw(ww, Pw) {
+      return ww.bobAmplitude * Math.sin(2 * Math.PI * ww.bobHz * Pw)
     }
 
-    function uI(II, JI) {
-      let iI = mI.f;
-      for (const mI of gI) {
-        const gI = II[mI];
-        if (void 0 === gI) continue;
-        const wI = (0, pI.b)(EI[mI], gI);
-        void 0 !== wI && wI > iI && !xI((0, pI.b)(rI.e[mI], gI), JI) && (iI = wI)
+    function Kw(ww, Pw) {
+      let Uw = uw.h;
+      for (const uw of pw) {
+        const pw = ww[uw];
+        if (void 0 === pw) continue;
+        const ow = (0, Fw.e)(jw[uw], pw);
+        void 0 !== ow && ow > Uw && !tw((0, Fw.e)(Dw.i[uw], pw), Pw) && (Uw = ow)
       }
-      return (iI - mI.f) / 64
+      return (Uw - uw.h) / 64
     }
 
-    function xI(II, JI) {
-      var iI;
-      const pI = null !== (iI = null === II || void 0 === II ? void 0 : II.attachments) && void 0 !== iI ? iI : [];
-      return pI.length > 0 && pI.every((II => {
-        var iI, pI;
-        return null !== (iI = null === (pI = II.hideOnArmourPartsEquip) || void 0 === pI ? void 0 : pI.some(JI)) && void 0 !== iI && iI
+    function tw(ww, Pw) {
+      var Uw;
+      const Fw = null !== (Uw = null === ww || void 0 === ww ? void 0 : ww.attachments) && void 0 !== Uw ? Uw : [];
+      return Fw.length > 0 && Fw.every((ww => {
+        var Uw, Fw;
+        return null !== (Uw = null === (Fw = ww.hideOnArmourPartsEquip) || void 0 === Fw ? void 0 : Fw.some(Pw)) && void 0 !== Uw && Uw
       }))
     }
 
-    function kI(II, JI, iI, pI, rI) {
-      const [mI, EI, gI] = iI;
-      II[0] = JI[0] + mI * rI + gI * pI, II[1] = JI[1] + EI, II[2] = JI[2] - mI * pI + gI * rI
+    function ew(ww, Pw, Uw, Fw, Dw) {
+      const [uw, jw, pw] = Uw;
+      ww[0] = Pw[0] + uw * Dw + pw * Fw, ww[1] = Pw[1] + jw, ww[2] = Pw[2] - uw * Fw + pw * Dw
     }
   },
-  44577: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => rI,
-      i: () => EI
+  44076: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => Dw,
+      g: () => jw
     });
-    var pI = iI(7895);
-    const rI = "particle-",
-      mI = new Set(pI.e);
+    var Fw = Uw(7818);
+    const Dw = "particle-",
+      uw = new Set(Fw.e);
 
-    function EI(II) {
-      return mI.has(II)
+    function jw(ww) {
+      return uw.has(ww)
     }
   },
-  12428: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => EI,
-      g: () => wI,
-      i: () => gI
+  12218: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => jw,
+      e: () => ow,
+      f: () => pw
     });
-    iI(19);
-    var pI = iI(2670),
-      rI = iI(1946),
-      mI = iI(1928);
-    const EI = II => {
-        var JI, iI;
-        return (0, mI.l)() && null !== (JI = null === (iI = (0, rI.g)()) || void 0 === iI ? void 0 : iI.getGlyphForNoaAction(II)) && void 0 !== JI ? JI : null
+    Uw(25);
+    var Fw = Uw(2621),
+      Dw = Uw(1885),
+      uw = Uw(1869);
+    const jw = ww => {
+        var Pw, Uw;
+        return (0, uw.j)() && null !== (Pw = null === (Uw = (0, Dw.h)()) || void 0 === Uw ? void 0 : Uw.getGlyphForNoaAction(ww)) && void 0 !== Pw ? Pw : null
       },
-      gI = "controllerGlyph:",
-      wI = II => II.startsWith(gI);
-    mI.b, pI.h, pI.e
+      pw = "controllerGlyph:",
+      ow = ww => ww.startsWith(pw);
+    uw.e, Fw.e, Fw.c
   },
-  46239: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      openCharacterPreview: () => NJ
+  45661: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      openCharacterPreview: () => fP
     });
-    var pI = iI(45286),
-      rI = iI(3445),
-      mI = iI(756),
-      EI = iI(42152),
-      gI = iI(3371),
-      wI = iI(42159),
-      MI = iI(43428),
-      uI = iI(43726),
-      xI = iI(45233),
-      kI = iI(44021),
-      eI = iI(43910),
-      PI = iI(44014),
-      DI = iI(43918),
-      LI = iI(46182),
-      XI = iI(45254),
-      HI = iI(46142),
-      qI = iI(45246),
-      hI = iI(45381);
-    iI(5795), iI(5797);
+    var Fw = Uw(44733),
+      Dw = Uw(3381),
+      uw = Uw(769),
+      jw = Uw(41699),
+      pw = Uw(3322),
+      ow = Uw(41705),
+      Lw = Uw(42901),
+      Kw = Uw(43190),
+      tw = Uw(44686),
+      ew = Uw(43508),
+      Qw = Uw(43383),
+      hw = Uw(43503),
+      Ew = Uw(43395),
+      Zw = Uw(45619),
+      gw = Uw(44698),
+      Ww = Uw(45577),
+      nw = Uw(44694),
+      sw = Uw(44828);
+    Uw(5669), Uw(5676);
     new Set;
-    iI(12), iI(6964), iI(5931);
-    iI(121), iI(114), iI(32), iI(1029), iI(828);
+    Uw(18), Uw(6890), Uw(5836);
+    Uw(142), Uw(127), Uw(36), Uw(1037), Uw(836);
 
-    function ZI() {
-      return Promise.all([iI.e(341), iI.e(409), iI.e(0)]).then((() => iI(66672)))
+    function aw() {
+      return Promise.all([Uw.e(341), Uw.e(409), Uw.e(0)]).then((() => Uw(66100)))
     }
-    var KI = iI(45392),
-      yI = iI(46241),
-      cI = iI(46243),
-      nI = iI(45731);
-    var CI = iI(6171),
-      FI = iI(45602);
-    const NI = [0, 1, 0];
-    class AI {
-      constructor(II) {
-        this.node = II, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
-        for (const JI of II.getChildTransformNodes()) this.nodesByName.set(JI.name, JI), this.rests.set(JI.name, (0, FI.f)(JI))
+    var Aw = Uw(44838),
+      lw = Uw(45664),
+      dw = Uw(45667),
+      Hw = Uw(45157);
+    var qw = Uw(6061),
+      Mw = Uw(45041);
+    const mw = [0, 1, 0];
+    class fw {
+      constructor(ww) {
+        this.node = ww, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
+        for (const Pw of ww.getChildTransformNodes()) this.nodesByName.set(Pw.name, Pw), this.rests.set(Pw.name, (0, Mw.f)(Pw))
       }
-      play(II, JI) {
-        const iI = this.clip(II);
-        iI && (iI.pose.pose(JI), (0, FI.n)(iI.pose, iI.nodes))
+      play(ww, Pw) {
+        const Uw = this.clip(ww);
+        Uw && (Uw.pose.pose(Pw), (0, Mw.l)(Uw.pose, Uw.nodes))
       }
-      clip(II) {
-        let JI = this.clips.get(II);
-        if (void 0 === JI) {
-          const iI = (0, FI.j)(II, (II => {
-            var JI;
-            return null !== (JI = this.rests.get(II)) && void 0 !== JI ? JI : null
+      clip(ww) {
+        let Pw = this.clips.get(ww);
+        if (void 0 === Pw) {
+          const Uw = (0, Mw.g)(ww, (ww => {
+            var Pw;
+            return null !== (Pw = this.rests.get(ww)) && void 0 !== Pw ? Pw : null
           }));
-          JI = iI && {
-            pose: iI,
-            nodes: iI.boneNames.map((II => this.nodesByName.get(II)))
-          }, this.clips.set(II, JI)
+          Pw = Uw && {
+            pose: Uw,
+            nodes: Uw.boneNames.map((ww => this.nodesByName.get(ww)))
+          }, this.clips.set(ww, Pw)
         }
-        return JI
+        return Pw
       }
     }
 
-    function VI(II) {
-      let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      return new kI.j(II[0] * JI, II[1] * JI, II[2] * JI)
+    function Bw(ww) {
+      let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      return new ew.m(ww[0] * Pw, ww[1] * Pw, ww[2] * Pw)
     }
-    class bI {
-      constructor(II, JI) {
-        this.ip = II, this.scale = JI, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
+    class zw {
+      constructor(ww, Pw) {
+        this.OF = ww, this.scale = Pw, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
       }
-      async setPet(II) {
-        var JI;
-        this.petName = II, null === (JI = this.shownPet) || void 0 === JI || JI.node.Iy(!1), this.shownPet = null;
-        const iI = (0, KI.k)(II);
-        if (!iI) return;
-        let pI;
+      async setPet(ww) {
+        var Pw;
+        this.petName = ww, null === (Pw = this.shownPet) || void 0 === Pw || Pw.node.XM(!1), this.shownPet = null;
+        const Uw = (0, Aw.i)(ww);
+        if (!Uw) return;
+        let Fw;
         try {
-          pI = await this.petNode(iI.model)
+          Fw = await this.petNode(Uw.model)
         } catch {
           return
         }
-        this.petName === II && (pI.node.Iy(!0), this.shownPet = pI)
+        this.petName === ww && (Fw.node.XM(!0), this.shownPet = Fw)
       }
-      setAura(II) {
-        const JI = (0, KI.h)(II);
-        return II === this.auraName && JI === this.auraTuning || (this.auraName = II, this.auraTuning = JI, this.auraDrawn = this.showAura(II, JI)), this.auraDrawn
+      setAura(ww) {
+        const Pw = (0, Aw.f)(ww);
+        return ww === this.auraName && Pw === this.auraTuning || (this.auraName = ww, this.auraTuning = Pw, this.auraDrawn = this.showAura(ww, Pw)), this.auraDrawn
       }
-      async showAura(II, JI) {
-        var iI, pI, rI;
-        const mI = ++this.auraSeq;
-        if (null === (iI = this.aura) || void 0 === iI || iI.dispose(!1), this.aura = null, !JI) return;
-        const EI = await async function() {
-          return (await ZI()).createSceneParticleSystem
-        }().catch((JI => (console.error(`Couldn't load the preview's particles for ${II}:`, JI), null)));
-        if (!EI || mI !== this.auraSeq) return;
+      async showAura(ww, Pw) {
+        var Uw, Fw, Dw;
+        const uw = ++this.auraSeq;
+        if (null === (Uw = this.aura) || void 0 === Uw || Uw.dispose(!1), this.aura = null, !Pw) return;
+        const jw = await async function() {
+          return (await aw()).createSceneParticleSystem
+        }().catch((Pw => (console.error(`Couldn't load the preview's particles for ${ww}:`, Pw), null)));
+        if (!jw || uw !== this.auraSeq) return;
         const {
-          scale: gI
+          scale: pw
         } = this, {
-          opts: wI,
-          half: MI
-        } = (0, cI.e)(JI), uI = EI(this.ip, `aura|${II}`, wI.capacity), xI = this.particleTexture(JI.particles.texture);
-        uI.texture = xI,
-          function(II, JI) {
-            var iI;
-            II.blendMode = JI.blendMode, II.minLifeTime = JI.minLifeTime, II.maxLifeTime = JI.maxLifeTime, II.minSize = JI.minSize, II.maxSize = JI.maxSize, II.minEmitPower = JI.minEmitPower, II.maxEmitPower = JI.maxEmitPower;
-            const pI = null !== (iI = JI.gravity) && void 0 !== iI ? iI : [0, 0, 0];
-            II.gravity = new kI.j(pI[0], pI[1], pI[2]);
-            for (const rI of JI.colorGradients) II.addColorGradient(rI.timeFraction, (0, nI.d)(rI.minColor), rI.maxColor ? (0, nI.d)(rI.maxColor) : void 0)
-          }(uI, {
-            ...wI,
-            minSize: wI.minSize * gI,
-            maxSize: wI.maxSize * gI,
-            minEmitPower: wI.minEmitPower * gI,
-            maxEmitPower: wI.maxEmitPower * gI,
-            gravity: wI.gravity && [wI.gravity[0] * gI, wI.gravity[1] * gI, wI.gravity[2] * gI]
-          }), uI.emitRate = wI.emitRate, uI.createBoxEmitter(VI(null !== (pI = wI.dir1) && void 0 !== pI ? pI : NI), VI(null !== (rI = wI.dir2) && void 0 !== rI ? rI : NI), VI(MI, -gI), VI(MI, gI));
-        const [eI, PI, DI] = JI.offset;
-        uI.emitter = new kI.j(eI * gI, (PI - 1) * gI, DI * gI), uI.start(), this.aura = uI;
-        const LI = xI.mirror;
-        LI.isReady() || LI.loadingError || await new Promise((JI => {
-          LI.onLoadObservable.addOnce((() => {
-            JI()
-          })), LI.getInternalTexture().onErrorObservable.addOnce((iI => {
+          opts: ow,
+          half: Lw
+        } = (0, dw.e)(Pw), Kw = jw(this.OF, `aura|${ww}`, ow.capacity), tw = this.particleTexture(Pw.particles.texture);
+        Kw.texture = tw,
+          function(ww, Pw) {
+            var Uw;
+            ww.blendMode = Pw.blendMode, ww.minLifeTime = Pw.minLifeTime, ww.maxLifeTime = Pw.maxLifeTime, ww.minSize = Pw.minSize, ww.maxSize = Pw.maxSize, ww.minEmitPower = Pw.minEmitPower, ww.maxEmitPower = Pw.maxEmitPower;
+            const Fw = null !== (Uw = Pw.gravity) && void 0 !== Uw ? Uw : [0, 0, 0];
+            ww.gravity = new ew.m(Fw[0], Fw[1], Fw[2]);
+            for (const Dw of Pw.colorGradients) ww.addColorGradient(Dw.timeFraction, (0, Hw.h)(Dw.minColor), Dw.maxColor ? (0, Hw.h)(Dw.maxColor) : void 0)
+          }(Kw, {
+            ...ow,
+            minSize: ow.minSize * pw,
+            maxSize: ow.maxSize * pw,
+            minEmitPower: ow.minEmitPower * pw,
+            maxEmitPower: ow.maxEmitPower * pw,
+            gravity: ow.gravity && [ow.gravity[0] * pw, ow.gravity[1] * pw, ow.gravity[2] * pw]
+          }), Kw.emitRate = ow.emitRate, Kw.createBoxEmitter(Bw(null !== (Fw = ow.dir1) && void 0 !== Fw ? Fw : mw), Bw(null !== (Dw = ow.dir2) && void 0 !== Dw ? Dw : mw), Bw(Lw, -pw), Bw(Lw, pw));
+        const [Qw, hw, Ew] = Pw.offset;
+        Kw.emitter = new ew.m(Qw * pw, (hw - 1) * pw, Ew * pw), Kw.start(), this.aura = Kw;
+        const Zw = tw.mirror;
+        Zw.isReady() || Zw.loadingError || await new Promise((Pw => {
+          Zw.onLoadObservable.addOnce((() => {
+            Pw()
+          })), Zw.getInternalTexture().onErrorObservable.addOnce((Uw => {
             let {
-              message: pI
-            } = iI;
-            console.error(`Preview aura ${II}'s texture failed to load: ${pI}`), JI()
+              message: Fw
+            } = Uw;
+            console.error(`Preview aura ${ww}'s texture failed to load: ${Fw}`), Pw()
           }))
         }))
       }
-      writePose(II) {
-        var JI;
+      writePose(ww) {
+        var Pw;
         if (!this.shownPet) return;
-        const iI = (0, KI.k)(this.petName),
+        const Uw = (0, Aw.i)(this.petName),
           {
-            scale: pI
+            scale: Fw
           } = this;
-        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, iI);
-        const [rI, mI, EI] = iI.followOffset, {
-          node: gI
+        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, Uw);
+        const [Dw, uw, jw] = Uw.followOffset, {
+          node: pw
         } = this.shownPet;
-        gI.position.set(rI * pI, (mI + (0, yI.i)(iI, II) - 1) * pI, EI * pI), gI.rotation.y = iI.yawOffset, gI.Gx.PB(iI.scale * pI), null !== (JI = iI.clips) && void 0 !== JI && JI.fly && this.shownPet.play(iI.clips.fly, II)
+        pw.position.set(Dw * Fw, (uw + (0, lw.k)(Uw, ww) - 1) * Fw, jw * Fw), pw.rotation.y = Uw.yawOffset, pw.xt.BX(Uw.scale * Fw), null !== (Pw = Uw.clips) && void 0 !== Pw && Pw.fly && this.shownPet.play(Uw.clips.fly, ww)
       }
       isolatePet() {
         this.petIsolated = !0
       }
-      writeIsolatedPose(II, JI) {
-        var iI, pI, rI;
+      writeIsolatedPose(ww, Pw) {
+        var Uw, Fw, Dw;
         const {
-          node: mI
-        } = II;
-        mI.position.PB(0), mI.rotation.y = JI.yawOffset, mI.Gx.PB(1);
-        const EI = null !== (iI = null === (pI = JI.clips) || void 0 === pI ? void 0 : pI.perch) && void 0 !== iI ? iI : null === (rI = JI.clips) || void 0 === rI ? void 0 : rI.fly;
-        EI && II.play(EI, 0);
+          node: uw
+        } = ww;
+        uw.position.BX(0), uw.rotation.y = Pw.yawOffset, uw.xt.BX(1);
+        const jw = null !== (Uw = null === (Fw = Pw.clips) || void 0 === Fw ? void 0 : Fw.perch) && void 0 !== Uw ? Uw : null === (Dw = Pw.clips) || void 0 === Dw ? void 0 : Dw.fly;
+        jw && ww.play(jw, 0);
         const {
-          min: gI,
-          max: wI
-        } = mI.getHierarchyBoundingVectors(!0), MI = 2 * this.scale / (wI.y - gI.y);
-        mI.Gx.PB(MI), mI.position.set(-(gI.x + wI.x) / 2 * MI, -(gI.y + wI.y) / 2 * MI, -(gI.z + wI.z) / 2 * MI)
+          min: pw,
+          max: ow
+        } = uw.getHierarchyBoundingVectors(!0), Lw = 2 * this.scale / (ow.y - pw.y);
+        uw.xt.BX(Lw), uw.position.set(-(pw.x + ow.x) / 2 * Lw, -(pw.y + ow.y) / 2 * Lw, -(pw.z + ow.z) / 2 * Lw)
       }
-      petNode(II) {
-        let JI = this.petNodes.get(II);
-        return JI || (JI = (0, HI.h)(this.ip, II, void 0, {
+      petNode(ww) {
+        let Pw = this.petNodes.get(ww);
+        return Pw || (Pw = (0, Ww.h)(this.OF, ww, void 0, {
           keepTransforms: !0,
           backFaceCulling: !0
-        }).then((JI => {
-          const iI = new qI.b(`pet|${II}`, this.ip);
-          iI.Iy(!1);
-          for (const II of JI.rootNodes) II.parent = iI, (0, HI.n)(II, !0);
-          return new AI(iI)
-        }), (JI => {
-          throw this.petNodes.delete(II), console.error(`Failed to load preview pet ${II}:`, JI), JI
-        })), this.petNodes.set(II, JI)), JI
+        }).then((Pw => {
+          const Uw = new nw.e(`pet|${ww}`, this.OF);
+          Uw.XM(!1);
+          for (const ww of Pw.rootNodes) ww.parent = Uw, (0, Ww.k)(ww, !0);
+          return new fw(Uw)
+        }), (Pw => {
+          throw this.petNodes.delete(ww), console.error(`Failed to load preview pet ${ww}:`, Pw), Pw
+        })), this.petNodes.set(ww, Pw)), Pw
       }
-      particleTexture(II) {
-        let JI = this.particleTextures.get(II);
-        return JI || (JI = (0, hI.l)(this.ip, (0, CI.g)(II)), this.particleTextures.set(II, JI)), JI
+      particleTexture(ww) {
+        let Pw = this.particleTextures.get(ww);
+        return Pw || (Pw = (0, sw.k)(this.OF, (0, qw.f)(ww)), this.particleTextures.set(ww, Pw)), Pw
       }
     }
-    var WI = iI(44028),
-      GI = iI(44034),
-      jI = iI(44053);
+    var Yw = Uw(43517),
+      Sw = Uw(43528),
+      iw = Uw(43547);
 
-    function oI(II) {
-      const JI = [],
-        iI = [],
-        pI = [],
-        rI = [],
-        mI = void 0 !== II.width ? II.width : void 0 !== II.size ? II.size : 1,
-        EI = void 0 !== II.height ? II.height : void 0 !== II.size ? II.size : 1,
-        gI = 0 === II.sideOrientation ? 0 : II.sideOrientation || GI.d.DEFAULTSIDE,
-        wI = mI / 2,
-        MI = EI / 2;
-      iI.push(-wI, -MI, 0), pI.push(0, 0, -1), rI.push(0, jI.d ? 1 : 0), iI.push(wI, -MI, 0), pI.push(0, 0, -1), rI.push(1, jI.d ? 1 : 0), iI.push(wI, MI, 0), pI.push(0, 0, -1), rI.push(1, jI.d ? 0 : 1), iI.push(-wI, MI, 0), pI.push(0, 0, -1), rI.push(0, jI.d ? 0 : 1), JI.push(0), JI.push(1), JI.push(2), JI.push(0), JI.push(2), JI.push(3), GI.d._ComputeSides(gI, iI, JI, pI, rI, II.frontUVs, II.backUVs);
-      const uI = new GI.d;
-      return uI.indices = JI, uI.positions = iI, uI.normals = pI, uI.uvs = rI, uI
+    function kw(ww) {
+      const Pw = [],
+        Uw = [],
+        Fw = [],
+        Dw = [],
+        uw = void 0 !== ww.width ? ww.width : void 0 !== ww.size ? ww.size : 1,
+        jw = void 0 !== ww.height ? ww.height : void 0 !== ww.size ? ww.size : 1,
+        pw = 0 === ww.sideOrientation ? 0 : ww.sideOrientation || Sw.b.DEFAULTSIDE,
+        ow = uw / 2,
+        Lw = jw / 2;
+      Uw.push(-ow, -Lw, 0), Fw.push(0, 0, -1), Dw.push(0, iw.d ? 1 : 0), Uw.push(ow, -Lw, 0), Fw.push(0, 0, -1), Dw.push(1, iw.d ? 1 : 0), Uw.push(ow, Lw, 0), Fw.push(0, 0, -1), Dw.push(1, iw.d ? 0 : 1), Uw.push(-ow, Lw, 0), Fw.push(0, 0, -1), Dw.push(0, iw.d ? 0 : 1), Pw.push(0), Pw.push(1), Pw.push(2), Pw.push(0), Pw.push(2), Pw.push(3), Sw.b._ComputeSides(pw, Uw, Pw, Fw, Dw, ww.frontUVs, ww.backUVs);
+      const Kw = new Sw.b;
+      return Kw.indices = Pw, Kw.positions = Uw, Kw.normals = Fw, Kw.uvs = Dw, Kw
     }
 
-    function fI(II) {
-      let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const pI = new WI.b(II, iI);
-      JI.sideOrientation = WI.b._GetDefaultSideOrientation(JI.sideOrientation), pI._originalBuilderSideOrientation = JI.sideOrientation;
-      return oI(JI).applyToMesh(pI, JI.updatable), JI.sourcePlane && (pI.translate(JI.sourcePlane.normal, -JI.sourcePlane.d), pI.setDirection(JI.sourcePlane.normal.scale(-1))), pI
+    function xw(ww) {
+      let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const Fw = new Yw.c(ww, Uw);
+      Pw.sideOrientation = Yw.c._GetDefaultSideOrientation(Pw.sideOrientation), Fw._originalBuilderSideOrientation = Pw.sideOrientation;
+      return kw(Pw).applyToMesh(Fw, Pw.updatable), Pw.sourcePlane && (Fw.translate(Pw.sourcePlane.normal, -Pw.sourcePlane.d), Fw.setDirection(Pw.sourcePlane.normal.scale(-1))), Fw
     }
-    let sI = !1;
-    sI || (sI = !0, GI.d.CreatePlane = oI, WI.b.CreatePlane = (II, JI, iI, pI, rI) => fI(II, {
-      size: JI,
-      width: JI,
-      height: JI,
-      sideOrientation: rI,
-      updatable: pI
-    }, iI));
-    var tI = iI(46225),
-      SI = iI(46211),
-      TI = iI(41645),
-      dI = iI(41664),
-      aI = iI(41732);
-    iI(1566), iI(1612), iI(2849), iI(2858), iI(485);
+    let Gw = !1;
+    Gw || (Gw = !0, Sw.b.CreatePlane = kw, Yw.c.CreatePlane = (ww, Pw, Uw, Fw, Dw) => xw(ww, {
+      size: Pw,
+      width: Pw,
+      height: Pw,
+      sideOrientation: Dw,
+      updatable: Fw
+    }, Uw));
+    var vw = Uw(45652),
+      Cw = Uw(45646),
+      yw = Uw(41179),
+      Rw = Uw(41199),
+      Ow = Uw(41250);
+    Uw(1527), Uw(1577), Uw(2814), Uw(2820), Uw(478);
     new WeakMap;
-    iI(45877), iI(46232);
-    iI(45356), iI(1622), iI(2687), iI(6179), iI(2651), iI(12428);
-    iI(44577);
-    iI(41658), iI(41669);
+    Uw(45298), Uw(45654);
+    Uw(44798), Uw(1587), Uw(2634), Uw(6063), Uw(2597), Uw(12218);
+    Uw(44076);
+    Uw(41185), Uw(41202);
     Object.create(null), Object.create(null);
-    const OI = .2 / 64;
-    var YI = iI(6529);
-    class RI {
-      constructor(II, JI) {
-        this.scale = JI, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new tI.c("previewNametag", this.canvas, II, !1, LI.e.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0, this.texture.update(), this.texture.isBlocking = !1;
-        const iI = new DI.d("previewNametag", II);
-        iI.diffuseTexture = this.texture, iI.useAlphaFromDiffuseTexture = !0, iI.emissiveColor = PI.c.White(), iI.disableLighting = !0, this.plane = fI("previewNametag", {
+    const Tw = .2 / 64;
+    var Jw = Uw(6410);
+    class Vw {
+      constructor(ww, Pw) {
+        this.scale = Pw, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new vw.c("previewNametag", this.canvas, ww, !1, Zw.b.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0, this.texture.update(), this.texture.isBlocking = !1;
+        const Uw = new Ew.c("previewNametag", ww);
+        Uw.diffuseTexture = this.texture, Uw.useAlphaFromDiffuseTexture = !0, Uw.emissiveColor = hw.e.White(), Uw.disableLighting = !0, this.plane = xw("previewNametag", {
           size: 1
-        }, II), this.plane.material = iI, this.plane.billboardMode = SI.b.BILLBOARDMODE_ALL, this.plane.renderingGroupId = 1, this.plane.QG = !1, this.plane.Iy(!1)
+        }, ww), this.plane.material = Uw, this.plane.billboardMode = Cw.e.BILLBOARDMODE_ALL, this.plane.renderingGroupId = 1, this.plane.Sy = !1, this.plane.XM(!1)
       }
-      set(II) {
-        var JI;
-        if (II !== this.shown) {
-          if (this.shown = II, null === (JI = this.stopRedrawing) || void 0 === JI || JI.call(this), this.stopRedrawing = null, null === II || void 0 === II || !II.name) return this.heightPx = 0, void this.plane.Iy(!1);
-          aI.l.untilLoadedFor(II.name).then((() => {
-            this.shown === II && (this.draw(II), this.stopRedrawing = (0, aI.h)((() => {
-              this.draw(II)
+      set(ww) {
+        var Pw;
+        if (ww !== this.shown) {
+          if (this.shown = ww, null === (Pw = this.stopRedrawing) || void 0 === Pw || Pw.call(this), this.stopRedrawing = null, null === ww || void 0 === ww || !ww.name) return this.heightPx = 0, void this.plane.XM(!1);
+          Ow.k.untilLoadedFor(ww.name).then((() => {
+            this.shown === ww && (this.draw(ww), this.stopRedrawing = (0, Ow.i)((() => {
+              this.draw(ww)
             })))
           }))
         }
       }
-      update(II, JI) {
+      update(ww, Pw) {
         if (0 === this.heightPx) return;
-        const iI = -this.scale,
-          pI = YI.b + JI,
-          rI = pI * this.scale + iI,
-          mI = II.position,
-          EI = Math.hypot(mI.x, mI.y - rI, mI.z) / this.scale,
-          gI = 2 * EI * Math.tan(II.fov / 2) * II.DH().getAspectRatio(II),
-          wI = Math.min((0, YI.d)(EI), .9 * gI / (OI * this.widthPx)),
-          MI = wI * OI * this.heightPx;
-        this.plane.position.set(0, iI + (pI + .5 * MI - .05) * this.scale, 0);
-        const uI = wI * OI * this.scale;
-        this.plane.Gx.set(uI * this.widthPx, uI * this.heightPx, 1)
+        const Uw = -this.scale,
+          Fw = Jw.e + Pw,
+          Dw = Fw * this.scale + Uw,
+          uw = ww.position,
+          jw = Math.hypot(uw.x, uw.y - Dw, uw.z) / this.scale,
+          pw = 2 * jw * Math.tan(ww.fov / 2) * ww.jW().getAspectRatio(ww),
+          ow = Math.min((0, Jw.g)(jw), .9 * pw / (Tw * this.widthPx)),
+          Lw = ow * Tw * this.heightPx;
+        this.plane.position.set(0, Uw + (Fw + .5 * Lw - .05) * this.scale, 0);
+        const Kw = ow * Tw * this.scale;
+        this.plane.xt.set(Kw * this.widthPx, Kw * this.heightPx, 1)
       }
-      draw(II) {
-        const JI = (0, TI.d)(this.canvas),
-          iI = (0, dI.b)({
-            name: II.name,
-            ranks: II.ranks,
-            colour: II.nameColour,
+      draw(ww) {
+        const Pw = (0, yw.b)(this.canvas),
+          Uw = (0, Rw.d)({
+            name: ww.name,
+            ranks: ww.ranks,
+            colour: ww.nameColour,
             mesh: !0
-          }, JI, aI.s);
-        if (null === iI) return this.heightPx = 0, void this.plane.Iy(!1);
-        this.texture.scaleTo(Math.ceil(2 * iI.width), Math.ceil(2 * iI.height)), JI.scale(2, 2), iI.draw(JI), this.texture.update(), this.widthPx = iI.width, this.heightPx = iI.height, this.plane.Iy(!0)
+          }, Pw, Ow.s);
+        if (null === Uw) return this.heightPx = 0, void this.plane.XM(!1);
+        this.texture.scaleTo(Math.ceil(2 * Uw.width), Math.ceil(2 * Uw.height)), Pw.scale(2, 2), Uw.draw(Pw), this.texture.update(), this.widthPx = Uw.width, this.heightPx = Uw.height, this.plane.XM(!0)
       }
     }
-    var QI = iI(6524),
-      UI = iI(46132);
-    const lI = (vI = 4, zI = UI.s, vI / (8 * zI));
-    var vI, zI;
-    class BI {
-      constructor(II, JI) {
-        this.animator = II, this.attachments = JI, this.walk = null, this.cycle = 0, this.shown = !1
+    var rw = Uw(6403),
+      Iw = Uw(45558);
+    const Xw = (Nw = 4, bw = Iw.p, Nw / (8 * bw));
+    var Nw, bw;
+    class wP {
+      constructor(ww, Pw) {
+        this.animator = ww, this.attachments = Pw, this.walk = null, this.cycle = 0, this.shown = !1
       }
-      set(II) {
-        II !== this.walk && (this.release(), this.walk = II, this.cycle = 0)
+      set(ww) {
+        ww !== this.walk && (this.release(), this.walk = ww, this.cycle = 0)
       }
-      write(II) {
+      write(ww) {
         const {
-          walk: JI,
-          animator: iI
+          walk: Pw,
+          animator: Uw
         } = this;
-        null !== JI && (iI.isAnimationPlaying(wI.h.Emote) ? this.release() : (this.cycle = (this.cycle + II * lI) % 1, JI.bodyPose(iI).apply(iI, JI.clipTime(this.cycle), 1, !0), this.attachments.writeWalk(JI, this.cycle, 1), this.shown = !0))
+        null !== Pw && (Uw.isAnimationPlaying(ow.i.Emote) ? this.release() : (this.cycle = (this.cycle + ww * Xw) % 1, Pw.bodyPose(Uw).apply(Uw, Pw.clipTime(this.cycle), 1, !0), this.attachments.writeWalk(Pw, this.cycle, 1), this.shown = !0))
       }
       release() {
         null !== this.walk && this.shown && (this.walk.bodyPose(this.animator).release(this.animator, !0), this.attachments.writeWalk(this.walk, 0, 0), this.shown = !1)
       }
     }
-    var IJ = iI(45751),
-      JJ = iI(46139),
-      iJ = (iI(46145), iI(44086), iI(46153), iI(4984)),
-      pJ = iI(41606),
-      rJ = iI(46245);
-    let mJ, EJ, gJ, wJ, MJ, uJ, xJ, kJ, eJ, PJ, DJ, LJ, XJ, HJ;
-    const qJ = 8.33,
-      hJ = document.createElement("canvas");
-    async function ZJ() {
-      await new Promise((II => {
+    var PP = Uw(45184),
+      UP = Uw(45570),
+      FP = (Uw(45584), Uw(43580), Uw(45591), Uw(4905)),
+      DP = Uw(41146),
+      uP = Uw(45673);
+    let jP, pP, oP, LP, KP, tP, eP, QP, hP, EP, ZP, gP, WP, nP;
+    const sP = 8.33,
+      aP = document.createElement("canvas");
+    async function AP() {
+      await new Promise((ww => {
         setTimeout((() => {
-          II()
+          ww()
         }), 100)
       }))
     }
-    hJ.classList.add("CharCustomisationPreviewCanvas");
-    const KJ = {};
+    aP.classList.add("CharCustomisationPreviewCanvas");
+    const lP = {};
 
-    function yJ(II, JI) {
-      if (!wJ) return;
-      const EI = (0, rI.h)();
-      if (EI.RV(!1), pI.b.Player.meshApi.updatePlayerCosmetic(EI.rG, xJ, II, JI, !0), LJ.wear(II, JI), "cape" === II)
-        if (JI === mI.i) MJ.Iy(!1);
+    function dP(ww, Pw) {
+      if (!LP) return;
+      const jw = (0, Dw.f)();
+      if (jw.sG(!1), Fw.c.Player.meshApi.updatePlayerCosmetic(jw.nC, eP, ww, Pw, !0), gP.wear(ww, Pw), "cape" === ww)
+        if (Pw === uw.e) KP.XM(!1);
         else {
-          MJ.Iy(!0);
-          MJ.material.diffuseTexture = new LI.e(iI(46247)(`./cape_${JI}.png`), MJ.k_(), {
+          KP.XM(!0);
+          KP.material.diffuseTexture = new Zw.b(Uw(45682)(`./cape_${Pw}.png`), KP.K4(), {
             invertY: !1,
-            samplingMode: LI.e.NEAREST_NEAREST_MIPLINEAR
+            samplingMode: Zw.b.NEAREST_NEAREST_MIPLINEAR
           })
         }
-      "walk" !== II ? "pet" === II ? KJ.pet = PJ.setPet(JI) : "aura" === II ? KJ.aura = PJ.setAura(JI) : KJ[II] = eJ.update(II, JI) : HJ.set((0, IJ.c)(JI))
+      "walk" !== ww ? "pet" === ww ? lP.pet = EP.setPet(Pw) : "aura" === ww ? lP.aura = EP.setAura(Pw) : lP[ww] = hP.update(ww, Pw) : nP.set((0, PP.c)(Pw))
     }
 
-    function cJ(II, JI) {
-      const [iI, pI] = (0, pJ.h)(II, JI, window.devicePixelRatio);
-      mJ.setSize(Math.max(iI, Math.floor(II)), Math.max(pI, Math.floor(JI)))
+    function HP(ww, Pw) {
+      const [Uw, Fw] = (0, DP.e)(ww, Pw, window.devicePixelRatio);
+      jP.setSize(Math.max(Uw, Math.floor(ww)), Math.max(Fw, Math.floor(Pw)))
     }
-    let nJ = 0;
-    class CJ {
-      constructor(II, JI) {
-        var iI;
-        this.framing = JI, this.ready = XJ, this.dev = {
-          canvas: () => hJ,
-          captureFrame: II => (0, rJ.c)((() => this.closed ? null : hJ), (II => {
-            const JI = gJ.onAfterRenderObservable.addOnce(II);
+    let qP = 0;
+    class MP {
+      constructor(ww, Pw) {
+        var Uw;
+        this.framing = Pw, this.ready = WP, this.dev = {
+          canvas: () => aP,
+          captureFrame: ww => (0, uP.e)((() => this.closed ? null : aP), (ww => {
+            const Pw = oP.onAfterRenderObservable.addOnce(ww);
             return () => {
-              gJ.onAfterRenderObservable.remove(JI)
+              oP.onAfterRenderObservable.remove(Pw)
             }
-          }), II),
-          isolateHead(II) {
-            const JI = uJ.getNodeNames(xJ);
-            for (let iI = 0; iI < JI.length; iI++) "HeadMesh" !== JI[iI] && "__root__" !== JI[iI] && "TorsoNode" !== JI[iI] && uJ.setNodeEnabled(xJ, iI, !1);
-            if (II) {
-              const II = uJ.getNamedNode(xJ, "HeadMesh");
-              uJ.setNodeDisableColorWrite(xJ, II, !0, (II => {
-                const JI = new DI.d(`${II.name}_depthOnly`, II.k_());
-                return JI.disableColorWrite = !0, JI
+          }), ww),
+          isolateHead(ww) {
+            const Pw = tP.getNodeNames(eP);
+            for (let Uw = 0; Uw < Pw.length; Uw++) "HeadMesh" !== Pw[Uw] && "__root__" !== Pw[Uw] && "TorsoNode" !== Pw[Uw] && tP.setNodeEnabled(eP, Uw, !1);
+            if (ww) {
+              const ww = tP.getNamedNode(eP, "HeadMesh");
+              tP.setNodeDisableColorWrite(eP, ww, !0, (ww => {
+                const Pw = new Ew.c(`${ww.name}_depthOnly`, ww.K4());
+                return Pw.disableColorWrite = !0, Pw
               }))
             }
-            uJ.setPosition(xJ, 0, -12, 0), DJ.set(null), yJ("pet", "pet_none"), yJ("aura", "aura_none"), yJ("walk", "walk_none")
+            tP.setPosition(eP, 0, -12, 0), ZP.set(null), dP("pet", "pet_none"), dP("aura", "aura_none"), dP("walk", "walk_none")
           },
-          fitOutfit: II => {
-            LJ.setFits(II && "player" === this.framing)
+          fitOutfit: ww => {
+            gP.setFits(ww && "player" === this.framing)
           },
           drawAt() {
             console.warn("drawAt: the wasm client's character preview only")
           },
           isolatePet() {
-            const II = uJ.getNodeNames(xJ).length;
-            for (let JI = 0; JI < II; JI++) uJ.setNodeEnabled(xJ, JI, !1);
-            MJ.Iy(!1), yJ("aura", "aura_none"), DJ.set(null), PJ.isolatePet()
+            const ww = tP.getNodeNames(eP).length;
+            for (let Pw = 0; Pw < ww; Pw++) tP.setNodeEnabled(eP, Pw, !1);
+            KP.XM(!1), dP("aura", "aura_none"), ZP.set(null), EP.isolatePet()
           }
-        }, this.closed = !1, this.resetCamera(), null === (iI = DJ) || void 0 === iI || iI.set(null);
-        const pI = II.getBoundingClientRect();
-        cJ(pI.width, pI.height), nJ++, mJ.stopRenderLoop(), mJ.runRenderLoop((() => {
-          var II, JI, iI, pI, rI;
-          const mI = mJ.getDeltaTime();
-          null === (II = HJ) || void 0 === II || II.write(mI), null === (JI = kJ) || void 0 === JI || JI.render(mI);
-          const EI = performance.now() / 1e3;
-          null === (iI = eJ) || void 0 === iI || iI.writePoses(EI), null === (pI = PJ) || void 0 === pI || pI.writePose(EI), null === (rI = DJ) || void 0 === rI || rI.update(EJ, LJ.rise), gJ.render()
+        }, this.closed = !1, this.resetCamera(), null === (Uw = ZP) || void 0 === Uw || Uw.set(null);
+        const Fw = ww.getBoundingClientRect();
+        HP(Fw.width, Fw.height), qP++, jP.stopRenderLoop(), jP.runRenderLoop((() => {
+          var ww, Pw, Uw, Fw, Dw;
+          const uw = jP.getDeltaTime();
+          null === (ww = nP) || void 0 === ww || ww.write(uw), null === (Pw = QP) || void 0 === Pw || Pw.render(uw);
+          const jw = performance.now() / 1e3;
+          null === (Uw = hP) || void 0 === Uw || Uw.writePoses(jw), null === (Fw = EP) || void 0 === Fw || Fw.writePose(jw), null === (Dw = ZP) || void 0 === Dw || Dw.update(pP, gP.rise), oP.render()
         }))
       }
       isReady() {
-        return !!wJ
+        return !!LP
       }
-      setCosmetic(II, JI) {
-        yJ(II, JI)
+      setCosmetic(ww, Pw) {
+        dP(ww, Pw)
       }
-      setArmour(II) {}
-      setParked(II) {}
-      setStill(II) {}
-      setNametag(II) {
-        var JI;
-        null === (JI = DJ) || void 0 === JI || JI.set(II)
+      setArmour(ww) {}
+      setParked(ww) {}
+      setStill(ww) {}
+      setNametag(ww) {
+        var Pw;
+        null === (Pw = ZP) || void 0 === Pw || Pw.set(ww)
       }
-      playEmote(II) {
-        if (!kJ) return;
-        if (!II) return void kJ.stopAnimation(wI.h.Emote);
-        const JI = (0, EI.h)((0, gI.f)(II).animation);
-        kJ.startAnimation(JI, wI.h.Emote, 0, gI.d)
+      playEmote(ww) {
+        if (!QP) return;
+        if (!ww) return void QP.stopAnimation(ow.i.Emote);
+        const Pw = (0, jw.g)((0, pw.h)(ww).animation);
+        QP.startAnimation(Pw, ow.i.Emote, 0, pw.d)
       }
-      async untilDrawn(II) {
-        if (await ZJ(), "cape" === II && MJ) {
-          const II = MJ.material,
-            JI = null === II || void 0 === II ? void 0 : II.diffuseTexture;
-          JI && !JI.isReady() && (await new Promise((II => {
-            JI.onLoadObservable.addOnce((() => {
-              II()
+      async untilDrawn(ww) {
+        if (await AP(), "cape" === ww && KP) {
+          const ww = KP.material,
+            Pw = null === ww || void 0 === ww ? void 0 : ww.diffuseTexture;
+          Pw && !Pw.isReady() && (await new Promise((ww => {
+            Pw.onLoadObservable.addOnce((() => {
+              ww()
             }))
-          })), await ZJ())
+          })), await AP())
         }
-        KJ[II] && (await KJ[II], await ZJ()), await gJ.whenReadyAsync(), await new Promise((II => {
-          gJ.onAfterRenderObservable.addOnce((() => {
-            II()
+        lP[ww] && (await lP[ww], await AP()), await oP.whenReadyAsync(), await new Promise((ww => {
+          oP.onAfterRenderObservable.addOnce((() => {
+            ww()
           }))
         }))
       }
-      setOrbit(II) {
-        FJ(II)
+      setOrbit(ww) {
+        mP(ww)
       }
       resetCamera() {
-        EJ.inertialAlphaOffset = 0, EJ.inertialBetaOffset = 0, EJ.inertialRadiusOffset = 0, this.setZoom(null), LJ.setFits("player" === this.framing), FJ(iJ.e[this.framing])
+        pP.inertialAlphaOffset = 0, pP.inertialBetaOffset = 0, pP.inertialRadiusOffset = 0, this.setZoom(null), gP.setFits("player" === this.framing), mP(FP.c[this.framing])
       }
-      setZoom(II) {
-        var JI, iI;
-        EJ.lowerRadiusLimit = null !== (JI = null === II || void 0 === II ? void 0 : II.min) && void 0 !== JI ? JI : null, EJ.upperRadiusLimit = null !== (iI = null === II || void 0 === II ? void 0 : II.max) && void 0 !== iI ? iI : null, null !== II && FJ({
-          yaw: EJ.alpha,
-          pitch: EJ.beta,
-          radius: II.radius
+      setZoom(ww) {
+        var Pw, Uw;
+        pP.lowerRadiusLimit = null !== (Pw = null === ww || void 0 === ww ? void 0 : ww.min) && void 0 !== Pw ? Pw : null, pP.upperRadiusLimit = null !== (Uw = null === ww || void 0 === ww ? void 0 : ww.max) && void 0 !== Uw ? Uw : null, null !== ww && mP({
+          yaw: pP.alpha,
+          pitch: pP.beta,
+          radius: ww.radius
         })
       }
-      resize(II, JI) {
-        cJ(II, JI)
+      resize(ww, Pw) {
+        HP(ww, Pw)
       }
       close() {
-        var II;
-        this.closed || (this.closed = !0, nJ--, 0 === nJ && (mJ.stopRenderLoop(), null === (II = DJ) || void 0 === II || II.set(null)))
+        var ww;
+        this.closed || (this.closed = !0, qP--, 0 === qP && (jP.stopRenderLoop(), null === (ww = ZP) || void 0 === ww || ww.set(null)))
       }
     }
 
-    function FJ(II) {
+    function mP(ww) {
       let {
-        yaw: JI,
-        pitch: iI,
-        radius: pI,
-        target: rI
-      } = II;
-      LJ.orbit((() => {
-        EJ.alpha = JI, EJ.beta = iI, pI && (EJ.radius = pI), rI && EJ.target.set(rI[0], rI[1], rI[2])
+        yaw: Pw,
+        pitch: Uw,
+        radius: Fw,
+        target: Dw
+      } = ww;
+      gP.orbit((() => {
+        pP.alpha = Pw, pP.beta = Uw, Fw && (pP.radius = Fw), Dw && pP.target.set(Dw[0], Dw[1], Dw[2])
       }))
     }
 
-    function NJ(II, JI) {
-      return II.appendChild(hJ), mJ || function() {
-        mJ = new MI.e(hJ, !0, {
+    function fP(ww, Pw) {
+      return ww.appendChild(aP), jP || function() {
+        jP = new Lw.d(aP, !0, {
           preserveDrawingBuffer: !0
         });
-        const II = (0, rI.h)();
-        mJ.KU = II.ox.engine.KU, gJ = new uI.e(mJ), gJ.clearColor = new PI.e(0, 0, 0, 0), gJ.ambientColor = new PI.c(1, 1, 1), EJ = new xI.c("ie", 0, 0, 1, kI.j.Zero(), gJ), EJ.attachControl(hJ, !0), EJ.panningSensibility = 0, LJ = new QI.c(EJ, qJ, iJ.e.player.pitch), XJ = (0, pI.n)("Player", gJ, !0).then((JI => {
-          wJ = JI.meshApi, MJ = JI.capeMesh, uJ = II.ox.PU, xJ = (0, pI.d)("Player", qJ, !0, !0), uJ.setPosition(xJ, 0, -qJ, 0);
-          const iI = uJ.getNamedNode(xJ, "BodyMesh");
-          uJ.attachTransformNode(MJ, xJ, iI), uJ.set(xJ, "aOpacity", 1), uJ.F_(xJ, "aOpacity", 1), eJ = new HI.d(gJ, uJ, xJ), PJ = new bI(gJ, qJ), DJ = new RI(gJ, qJ), kJ = new XI.b, kJ.lk = II, kJ.thinInstMgr = uJ, kJ.kU = xJ, kJ.aU = uJ.YG(xJ, 0), kJ.modelLifeformType = "Player", kJ.nodeNameAliases = (0, JJ.d)("Player").nodeNameAliases, HJ = new BI(kJ, eJ);
-          const rI = MJ.e_().boundingBox;
-          MJ.position.y = ((24 - rI.maximum.y + rI.minimum.y) / 2 - 1 / 32) / qJ, MJ.position.z = -1 / qJ, MJ.rotationQuaternion = null;
-          const mI = Math.PI / 18,
-            EI = rI.maximum.y / qJ;
-          MJ.rotation.x = mI;
-          const gI = Math.cos(mI),
-            wI = Math.sin(mI);
-          MJ.position.y += EI * (1 - gI) + 0 * wI, MJ.position.z -= EI * wI + 0 * (1 - gI);
-          const MI = new DI.d("capeMaterial", MJ.k_());
-          MJ.material = MI;
-          const uI = new PI.c(1, 1, 1);
-          MI.diffuseColor = new PI.c, MI.specularColor = new PI.c, MI.emissiveColor = new PI.c, MI.ambientColor = new PI.c, uI.scaleToRef(.43, MI.diffuseColor), uI.scaleToRef(1.75, MI.ambientColor), MI.freeze();
-          const xI = new eI.e("light", new kI.j(-.1, 1, -.3), gJ);
-          xI.diffuse = new PI.c(1, 1, 1), xI.specular = new PI.c(1, 1, 1), xI.groundColor = new PI.c(.5, .5, .5)
+        const ww = (0, Dw.f)();
+        jP.RV = ww.vt.engine.RV, oP = new Kw.c(jP), oP.clearColor = new hw.i(0, 0, 0, 0), oP.ambientColor = new hw.e(1, 1, 1), pP = new tw.e("Ve", 0, 0, 1, ew.m.Zero(), oP), pP.attachControl(aP, !0), pP.panningSensibility = 0, gP = new rw.b(pP, sP, FP.c.player.pitch), WP = (0, Fw.o)("Player", oP, !0).then((Pw => {
+          LP = Pw.meshApi, KP = Pw.capeMesh, tP = ww.vt.yV, eP = (0, Fw.g)("Player", sP, !0, !0), tP.setPosition(eP, 0, -sP, 0);
+          const Uw = tP.getNamedNode(eP, "BodyMesh");
+          tP.attachTransformNode(KP, eP, Uw), tP.set(eP, "aOpacity", 1), tP.H6(eP, "aOpacity", 1), hP = new Ww.e(oP, tP, eP), EP = new zw(oP, sP), ZP = new Vw(oP, sP), QP = new gw.c, QP.ye = ww, QP.thinInstMgr = tP, QP.GV = eP, QP.rV = tP.Qy(eP, 0), QP.modelLifeformType = "Player", QP.nodeNameAliases = (0, UP.e)("Player").nodeNameAliases, nP = new wP(QP, hP);
+          const Dw = KP.W4().boundingBox;
+          KP.position.y = ((24 - Dw.maximum.y + Dw.minimum.y) / 2 - 1 / 32) / sP, KP.position.z = -1 / sP, KP.rotationQuaternion = null;
+          const uw = Math.PI / 18,
+            jw = Dw.maximum.y / sP;
+          KP.rotation.x = uw;
+          const pw = Math.cos(uw),
+            ow = Math.sin(uw);
+          KP.position.y += jw * (1 - pw) + 0 * ow, KP.position.z -= jw * ow + 0 * (1 - pw);
+          const Lw = new Ew.c("capeMaterial", KP.K4());
+          KP.material = Lw;
+          const Kw = new hw.e(1, 1, 1);
+          Lw.diffuseColor = new hw.e, Lw.specularColor = new hw.e, Lw.emissiveColor = new hw.e, Lw.ambientColor = new hw.e, Kw.scaleToRef(.43, Lw.diffuseColor), Kw.scaleToRef(1.75, Lw.ambientColor), Lw.freeze();
+          const tw = new Qw.c("light", new ew.m(-.1, 1, -.3), oP);
+          tw.diffuse = new hw.e(1, 1, 1), tw.specular = new hw.e(1, 1, 1), tw.groundColor = new hw.e(.5, .5, .5)
         }))
-      }(), new CJ(II, JI)
+      }(), new MP(ww, Pw)
     }
   },
-  41645: (II, JI, iI) => {
-    function pI(II, JI, iI) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(II, JI).getContext("2d", iI);
-      const pI = document.createElement("canvas");
-      return pI.width = II, pI.height = JI, pI.getContext("2d", iI)
+  41179: (ww, Pw, Uw) => {
+    function Fw(ww, Pw, Uw) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(ww, Pw).getContext("2d", Uw);
+      const Fw = document.createElement("canvas");
+      return Fw.width = ww, Fw.height = Pw, Fw.getContext("2d", Uw)
     }
 
-    function rI(II, JI) {
-      return II.getContext("2d", JI)
+    function Dw(ww, Pw) {
+      return ww.getContext("2d", Pw)
     }
-    iI.d(JI, {
-      d: () => rI,
-      g: () => pI
+    Uw.d(Pw, {
+      b: () => Dw,
+      c: () => Fw
     })
   },
-  46245: (II, JI, iI) => {
-    function pI(II, JI, iI) {
-      return new Promise((pI => {
-        const rI = setTimeout((() => {
-            mI(), pI(null)
-          }), iI),
-          mI = JI((() => {
-            clearTimeout(rI);
-            const JI = II();
-            pI(null === JI ? null : function(II) {
-              if (0 === II.width || 0 === II.height) return null;
-              const JI = document.createElement("canvas");
-              JI.width = II.width, JI.height = II.height;
-              const iI = JI.getContext("2d");
-              return iI ? (iI.drawImage(II, 0, 0), JI) : null
-            }(JI))
+  45673: (ww, Pw, Uw) => {
+    function Fw(ww, Pw, Uw) {
+      return new Promise((Fw => {
+        const Dw = setTimeout((() => {
+            uw(), Fw(null)
+          }), Uw),
+          uw = Pw((() => {
+            clearTimeout(Dw);
+            const Pw = ww();
+            Fw(null === Pw ? null : function(ww) {
+              if (0 === ww.width || 0 === ww.height) return null;
+              const Pw = document.createElement("canvas");
+              Pw.width = ww.width, Pw.height = ww.height;
+              const Uw = Pw.getContext("2d");
+              return Uw ? (Uw.drawImage(ww, 0, 0), Pw) : null
+            }(Pw))
           }))
       }))
     }
-    iI.d(JI, {
-      c: () => pI
+    Uw.d(Pw, {
+      e: () => Fw
     })
   },
-  41606: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => pI,
-      h: () => mI
+  41146: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => Fw,
+      e: () => uw
     });
-    const pI = 4e5,
-      rI = 2;
+    const Fw = 4e5,
+      Dw = 2;
 
-    function mI(II, JI, iI) {
-      let [mI, EI] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [II, JI], gI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : pI, wI = Math.min(Number.isFinite(iI) && iI > 0 ? iI : 1, rI);
-      const MI = Math.max(0, mI, II) * Math.max(0, EI, JI) * wI * wI;
-      return MI > gI && (wI *= Math.sqrt(gI / MI)), [Math.max(1, Math.floor(Math.max(0, II) * wI)), Math.max(1, Math.floor(Math.max(0, JI) * wI))]
+    function uw(ww, Pw, Uw) {
+      let [uw, jw] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [ww, Pw], pw = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Fw, ow = Math.min(Number.isFinite(Uw) && Uw > 0 ? Uw : 1, Dw);
+      const Lw = Math.max(0, uw, ww) * Math.max(0, jw, Pw) * ow * ow;
+      return Lw > pw && (ow *= Math.sqrt(pw / Lw)), [Math.max(1, Math.floor(Math.max(0, ww) * ow)), Math.max(1, Math.floor(Math.max(0, Pw) * ow))]
     }
+  },
+  45682: (ww, Pw, Uw) => {
+    var Fw = {
+      "./cape_cow_cream.png": 31353,
+      "./cape_cow_normal.png": 31361,
+      "./cape_creator_level1.png": 31364,
+      "./cape_creator_level2.png": 31368,
+      "./cape_creator_level3.png": 31371,
+      "./cape_gift.png": 31380,
+      "./cape_none.png": 31382,
+      "./cape_pig.png": 31390,
+      "./cape_sheep.png": 31396,
+      "./cape_super.png": 31401,
+      "./cape_super_inverted.png": 31405,
+      "./cape_youtuber.png": 31412
+    };
+
+    function Dw(ww) {
+      var Pw = uw(ww);
+      return Uw(Pw)
+    }
+
+    function uw(ww) {
+      if (!Uw.o(Fw, ww)) {
+        var Pw = new Error("Cannot find module '" + ww + "'");
+        throw Pw.code = "MODULE_NOT_FOUND", Pw
+      }
+      return Fw[ww]
+    }
+    Dw.keys = function() {
+      return Object.keys(Fw)
+    }, Dw.resolve = uw, ww.exports = Dw, Dw.id = 45682
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

@@ -1,25 +1,25 @@
 export const id = 9;
 export const ids = [9];
 export const modules = {
-  7734: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => gI,
-      e: () => wI,
-      f: () => kI,
-      i: () => EI,
-      m: () => eI,
-      p: () => PI
+  7661: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => pw,
+      g: () => ow,
+      i: () => ew,
+      l: () => jw,
+      m: () => Qw,
+      o: () => hw
     });
-    var pI = iI(1829),
-      rI = iI(7736);
-    const mI = "skyblock_hub";
+    var Fw = Uw(1784),
+      Dw = Uw(7665);
+    const uw = "skyblock_hub";
 
-    function EI() {
-      var II;
-      const JI = (0, pI.c)();
-      return JI.gameNameWithVariation !== mI || null === JI.websocketUrl ? null : `${JI.websocketUrl} ${null!==(II=JI.lobbyName)&&void 0!==II?II:""}`
+    function jw() {
+      var ww;
+      const Pw = (0, Fw.e)();
+      return Pw.gameNameWithVariation !== uw || null === Pw.websocketUrl ? null : `${Pw.websocketUrl} ${null!==(ww=Pw.lobbyName)&&void 0!==ww?ww:""}`
     }
-    const gI = new Map([
+    const pw = new Map([
         ["richest", "rich"],
         ["skill_level_v2_foraging", "forag"],
         ["skill_level_v2_combat", "combat"],
@@ -27,32 +27,32 @@ export const modules = {
         ["skill_level_v2_farming", "farm"],
         ["skill_level_v2_fishing", "fish"]
       ]),
-      wI = "other",
-      MI = new Map;
-    let uI = null,
-      xI = new Map;
+      ow = "other",
+      Lw = new Map;
+    let Kw = null,
+      tw = new Map;
 
-    function kI() {
-      MI.clear(), uI = null
+    function ew() {
+      Lw.clear(), Kw = null
     }
 
-    function eI(II, JI, iI, pI) {
-      var mI, kI;
-      const eI = EI();
-      if (null === eI) return;
-      eI !== uI && (MI.clear(), uI = eI);
-      const PI = (0, rI.k)(II, {}),
-        DI = "string" === typeof PI.opts ? PI.opts : null,
-        LI = "string" === typeof PI.top ? PI.top : null,
-        XI = JSON.stringify(null !== (mI = PI.around) && void 0 !== mI ? mI : null),
-        HI = function(II) {
-          var JI;
-          const iI = null === (JI = (0, rI.k)(II, null)) || void 0 === JI ? void 0 : JI.leaderboard;
-          return "string" === typeof iI ? iI : ""
-        }(DI),
-        qI = null !== (kI = gI.get(HI)) && void 0 !== kI ? kI : wI;
-      let hI = xI.get(qI);
-      void 0 === hI && (hI = {
+    function Qw(ww, Pw, Uw, Fw) {
+      var uw, ew;
+      const Qw = jw();
+      if (null === Qw) return;
+      Qw !== Kw && (Lw.clear(), Kw = Qw);
+      const hw = (0, Dw.l)(ww, {}),
+        Ew = "string" === typeof hw.opts ? hw.opts : null,
+        Zw = "string" === typeof hw.top ? hw.top : null,
+        gw = JSON.stringify(null !== (uw = hw.around) && void 0 !== uw ? uw : null),
+        Ww = function(ww) {
+          var Pw;
+          const Uw = null === (Pw = (0, Dw.l)(ww, null)) || void 0 === Pw ? void 0 : Pw.leaderboard;
+          return "string" === typeof Uw ? Uw : ""
+        }(Ew),
+        nw = null !== (ew = pw.get(Ww)) && void 0 !== ew ? ew : ow;
+      let sw = tw.get(nw);
+      void 0 === sw && (sw = {
         rasters: 0,
         first: 0,
         same: 0,
@@ -61,258 +61,258 @@ export const modules = {
         opts: 0,
         pixels: 0,
         ms: 0
-      }, xI.set(qI, hI)), hI.rasters++, hI.pixels += JI * iI, hI.ms += pI;
-      const ZI = MI.get(HI);
-      void 0 === ZI ? hI.first++ : ZI.text === II ? hI.same++ : ZI.top !== LI ? hI.top++ : ZI.around !== XI ? hI.around++ : hI.opts++, MI.set(HI, {
-        text: II,
-        top: LI,
-        around: XI
+      }, tw.set(nw, sw)), sw.rasters++, sw.pixels += Pw * Uw, sw.ms += Fw;
+      const aw = Lw.get(Ww);
+      void 0 === aw ? sw.first++ : aw.text === ww ? sw.same++ : aw.top !== Zw ? sw.top++ : aw.around !== gw ? sw.around++ : sw.opts++, Lw.set(Ww, {
+        text: ww,
+        top: Zw,
+        around: gw
       })
     }
 
-    function PI() {
-      const II = xI;
-      return xI = new Map, II
+    function hw() {
+      const ww = tw;
+      return tw = new Map, ww
     }
   },
-  7731: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      startBoardRasterDebug: () => DI
+  7659: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      startBoardRasterDebug: () => Ew
     });
-    var pI = iI(7734);
-    const rI = 6e4,
-      mI = 5,
-      EI = [...pI.d.values(), pI.e];
-    var gI = iI(1746);
-    const wI = 1e3,
-      MI = [];
-    let uI = 0,
-      xI = 0,
-      kI = 0,
-      eI = 0,
-      PI = !1;
+    var Fw = Uw(7661);
+    const Dw = 6e4,
+      uw = 5,
+      jw = [...Fw.c.values(), Fw.g];
+    var pw = Uw(1691);
+    const ow = 1e3,
+      Lw = [];
+    let Kw = 0,
+      tw = 0,
+      ew = 0,
+      Qw = 0,
+      hw = !1;
 
-    function DI() {
-      (0, gI.u)() && (0, gI.A)((() => {
-        XI(), HI()
-      })), eI = Date.now(), document.addEventListener("visibilitychange", (() => {
-        PI ||= document.hidden
-      })), setInterval(LI, wI)
+    function Ew() {
+      (0, pw.n)() && (0, pw.x)((() => {
+        gw(), Ww()
+      })), Qw = Date.now(), document.addEventListener("visibilitychange", (() => {
+        hw ||= document.hidden
+      })), setInterval(Zw, ow)
     }
 
-    function LI() {
-      const II = Date.now(),
-        JI = Math.max(0, II - eI);
-      eI = II;
-      const iI = PI || document.hidden;
-      if (PI = document.hidden, null === (0, pI.i)()) return XI(), void(0, pI.f)();
-      xI += JI, iI && (kI += JI), xI >= rI && XI()
+    function Zw() {
+      const ww = Date.now(),
+        Pw = Math.max(0, ww - Qw);
+      Qw = ww;
+      const Uw = hw || document.hidden;
+      if (hw = document.hidden, null === (0, Fw.l)()) return gw(), void(0, Fw.i)();
+      tw += Pw, Uw && (ew += Pw), tw >= Dw && gw()
     }
 
-    function XI() {
-      const II = (0, pI.p)();
-      if (0 === II.size && (0 === xI || kI >= xI)) return xI = 0, void(kI = 0);
-      const JI = function(II) {
+    function gw() {
+      const ww = (0, Fw.o)();
+      if (0 === ww.size && (0 === tw || ew >= tw)) return tw = 0, void(ew = 0);
+      const Pw = function(ww) {
         let {
-          minute: JI,
-          hubMs: iI,
-          hiddenMs: pI,
-          counts: rI
-        } = II;
-        const mI = [`boards v1 min=${JI} hubS=${Math.round(iI/1e3)} hidS=${Math.round(pI/1e3)}`];
-        for (const gI of EI) {
-          const II = rI.get(gI);
-          if (void 0 === II || 0 === II.rasters) continue;
-          const JI = (II.pixels / 1e6).toFixed(1);
-          mI.push(`${gI}=${II.rasters}/${II.first}/${II.same}/${II.top}/${II.around}/${II.opts}/${JI}/${Math.round(II.ms)}`)
+          minute: Pw,
+          hubMs: Uw,
+          hiddenMs: Fw,
+          counts: Dw
+        } = ww;
+        const uw = [`boards v1 min=${Pw} hubS=${Math.round(Uw/1e3)} hidS=${Math.round(Fw/1e3)}`];
+        for (const pw of jw) {
+          const ww = Dw.get(pw);
+          if (void 0 === ww || 0 === ww.rasters) continue;
+          const Pw = (ww.pixels / 1e6).toFixed(1);
+          uw.push(`${pw}=${ww.rasters}/${ww.first}/${ww.same}/${ww.top}/${ww.around}/${ww.opts}/${Pw}/${Math.round(ww.ms)}`)
         }
-        return 1 === mI.length && mI.push("none"), mI.join(" ")
+        return 1 === uw.length && uw.push("none"), uw.join(" ")
       }({
-        minute: uI,
-        hubMs: xI,
-        hiddenMs: kI,
-        counts: II
+        minute: Kw,
+        hubMs: tw,
+        hiddenMs: ew,
+        counts: ww
       });
-      uI++, xI = 0, kI = 0, (0, gI.u)() ? (MI.push(JI), MI.length >= mI && HI()) : (0, gI.k)("boards", JI)
+      Kw++, tw = 0, ew = 0, (0, pw.n)() ? (Lw.push(Pw), Lw.length >= uw && Ww()) : (0, pw.i)("boards", Pw)
     }
 
-    function HI() {
-      for (const II of MI.splice(0))(0, gI.k)("boards", II)
+    function Ww() {
+      for (const ww of Lw.splice(0))(0, pw.i)("boards", ww)
     }
   },
-  7736: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => DI,
-      e: () => PI,
-      h: () => kI,
-      k: () => uI,
-      o: () => xI
+  7665: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Ew,
+      h: () => hw,
+      k: () => ew,
+      l: () => Kw,
+      o: () => tw
     });
-    var pI = iI(4034),
-      rI = iI(468);
-    const mI = 1024,
-      EI = 1536,
-      gI = 2 * pI.n + 1,
-      wI = new Intl.NumberFormat("en", {
+    var Fw = Uw(4014),
+      Dw = Uw(472);
+    const uw = 1024,
+      jw = 1536,
+      pw = 2 * Fw.j + 1,
+      ow = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      MI = 1.5;
+      Lw = 1.5;
 
-    function uI(II, JI, iI) {
-      if ("string" !== typeof II) return JI;
+    function Kw(ww, Pw, Uw) {
+      if ("string" !== typeof ww) return Pw;
       try {
-        const iI = JSON.parse(II);
-        return iI && "object" === typeof iI ? iI : JI
-      } catch (pI) {
-        return void 0 !== iI && console.error(`Couldn't parse ${iI}`, pI), JI
+        const Uw = JSON.parse(ww);
+        return Uw && "object" === typeof Uw ? Uw : Pw
+      } catch (Fw) {
+        return void 0 !== Uw && console.error(`Couldn't parse ${Uw}`, Fw), Pw
       }
     }
 
-    function xI(II) {
-      return uI(II, null, "a leaderboard's rows")
+    function tw(ww) {
+      return Kw(ww, null, "a leaderboard's rows")
     }
 
-    function kI(II, JI) {
-      var iI, pI;
-      return null !== JI && void 0 !== JI ? JI : {
-        status: null !== (iI = II.status) && void 0 !== iI ? iI : "loading",
-        entries: null !== (pI = II.entries) && void 0 !== pI ? pI : []
+    function ew(ww, Pw) {
+      var Uw, Fw;
+      return null !== Pw && void 0 !== Pw ? Pw : {
+        status: null !== (Uw = ww.status) && void 0 !== Uw ? Uw : "loading",
+        entries: null !== (Fw = ww.entries) && void 0 !== Fw ? Fw : []
       }
     }
 
-    function eI(II, JI) {
-      return "number" === typeof II && Number.isFinite(II) && II > 0 ? II : JI
+    function Qw(ww, Pw) {
+      return "number" === typeof ww && Number.isFinite(ww) && ww > 0 ? ww : Pw
     }
 
-    function PI(II, JI) {
-      const iI = eI(II.size, 1);
-      let pI = eI(II.width, eI(2.5 * iI, 2.5)),
-        rI = eI(II.height, eI(3.75 * iI, 3.75));
-      Number.isFinite(mI * rI / pI) && Number.isFinite(EI * pI / rI) || (pI = 2.5, rI = 3.75);
-      const gI = rI / pI,
-        wI = Math.max(1, Math.min(mI, JI / gI));
+    function hw(ww, Pw) {
+      const Uw = Qw(ww.size, 1);
+      let Fw = Qw(ww.width, Qw(2.5 * Uw, 2.5)),
+        Dw = Qw(ww.height, Qw(3.75 * Uw, 3.75));
+      Number.isFinite(uw * Dw / Fw) && Number.isFinite(jw * Fw / Dw) || (Fw = 2.5, Dw = 3.75);
+      const pw = Dw / Fw,
+        ow = Math.max(1, Math.min(uw, Pw / pw));
       return {
-        width: pI,
-        height: rI,
-        layoutWidth: Math.max(mI, EI / gI),
-        layoutHeight: Math.max(EI, mI * gI),
-        pixelWidth: Math.round(wI),
-        pixelHeight: Math.round(Math.max(1, Math.min(JI, wI * gI)))
+        width: Fw,
+        height: Dw,
+        layoutWidth: Math.max(uw, jw / pw),
+        layoutHeight: Math.max(jw, uw * pw),
+        pixelWidth: Math.round(ow),
+        pixelHeight: Math.round(Math.max(1, Math.min(Pw, ow * pw)))
       }
     }
 
-    function DI(II, JI, iI, EI, uI, xI) {
-      II.setTransform(1, 0, 0, 1, 0, 0), II.fillStyle = rI.D.defaultNameTagBackground, II.fillRect(0, 0, JI, iI), II.scale(JI / EI.layoutWidth, iI / EI.layoutHeight), II.translate((EI.layoutWidth - mI) / 2, 0),
-        function(II, JI, iI, mI) {
-          var EI, uI, xI, kI;
+    function Ew(ww, Pw, Uw, jw, Kw, tw) {
+      ww.setTransform(1, 0, 0, 1, 0, 0), ww.fillStyle = Dw.z.defaultNameTagBackground, ww.fillRect(0, 0, Pw, Uw), ww.scale(Pw / jw.layoutWidth, Uw / jw.layoutHeight), ww.translate((jw.layoutWidth - uw) / 2, 0),
+        function(ww, Pw, Uw, uw) {
+          var jw, Kw, tw, ew;
           const {
-            top: eI,
-            around: PI,
-            showPlayerText: DI,
-            localPlayerDbId: HI
-          } = iI, {
-            whiteUiText: qI,
-            grayUiText: hI,
-            yellowUiText: ZI
-          } = rI.D;
-          II.textBaseline = "middle";
-          const KI = function(JI, iI, pI, rI, mI, EI) {
-              let gI = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              II.font = `bold ${rI}px 'Jetbrains Mono', monospace`, II.fillStyle = mI, II.textAlign = gI;
-              let wI = JI.replace(/[\r\n\t]/g, " ");
-              if (II.measureText(wI).width > EI) {
-                for (; wI.length > 0 && II.measureText(`${wI}\u2026`).width > EI;) wI = wI.slice(0, -1);
-                wI += "\u2026"
+            top: Qw,
+            around: hw,
+            showPlayerText: Ew,
+            localPlayerDbId: Ww
+          } = Uw, {
+            whiteUiText: nw,
+            grayUiText: sw,
+            yellowUiText: aw
+          } = Dw.z;
+          ww.textBaseline = "middle";
+          const Aw = function(Pw, Uw, Fw, Dw, uw, jw) {
+              let pw = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              ww.font = `bold ${Dw}px 'Jetbrains Mono', monospace`, ww.fillStyle = uw, ww.textAlign = pw;
+              let ow = Pw.replace(/[\r\n\t]/g, " ");
+              if (ww.measureText(ow).width > jw) {
+                for (; ow.length > 0 && ww.measureText(`${ow}\u2026`).width > jw;) ow = ow.slice(0, -1);
+                ow += "\u2026"
               }
-              II.fillText(wI, iI, pI)
+              ww.fillText(ow, Uw, Fw)
             },
-            yI = JI => {
-              II.fillStyle = qI, II.globalAlpha = .15, II.fillRect(24, JI, 976, 2), II.globalAlpha = 1
+            lw = Pw => {
+              ww.fillStyle = nw, ww.globalAlpha = .15, ww.fillRect(24, Pw, 976, 2), ww.globalAlpha = 1
             },
-            cI = null === HI ? null : (0, rI.zc)(HI),
-            nI = II => null !== cI && II.playerHash === cI,
-            CI = LI(eI.entries, pI.o),
-            FI = "ready" === eI.status && CI.length > 0,
-            NI = null === PI ? [] : LI(PI.entries, gI),
-            AI = CI.some(nI),
-            VI = null === PI ? null : function(II) {
-              const JI = II;
-              if (!JI || !Number.isFinite(JI.rank) || !Number.isFinite(JI.tied) || !Number.isFinite(JI.total)) return null;
-              return JI
-            }(PI.standing),
-            bI = NI.find(nI),
-            WI = CI.find(nI),
-            GI = null === VI || void 0 === bI ? null : {
-              value: bI.value,
-              rank: VI.rank
+            dw = null === Ww ? null : (0, Dw.tc)(Ww),
+            Hw = ww => null !== dw && ww.playerHash === dw,
+            qw = Zw(Qw.entries, Fw.m),
+            Mw = "ready" === Qw.status && qw.length > 0,
+            mw = null === hw ? [] : Zw(hw.entries, pw),
+            fw = qw.some(Hw),
+            Bw = null === hw ? null : function(ww) {
+              const Pw = ww;
+              if (!Pw || !Number.isFinite(Pw.rank) || !Number.isFinite(Pw.tied) || !Number.isFinite(Pw.total)) return null;
+              return Pw
+            }(hw.standing),
+            zw = mw.find(Hw),
+            Yw = qw.find(Hw),
+            Sw = null === Bw || void 0 === zw ? null : {
+              value: zw.value,
+              rank: Bw.rank
             },
-            jI = XI(CI, void 0 === WI || WI.value === (null === GI || void 0 === GI ? void 0 : GI.value) ? GI : null),
-            oI = XI(NI, GI),
-            fI = (II, JI) => {
-              const iI = II.findIndex(nI);
-              return iI >= 0 ? JI[iI] : null
+            iw = gw(qw, void 0 === Yw || Yw.value === (null === Sw || void 0 === Sw ? void 0 : Sw.value) ? Sw : null),
+            kw = gw(mw, Sw),
+            xw = (ww, Pw) => {
+              const Uw = ww.findIndex(Hw);
+              return Uw >= 0 ? Pw[Uw] : null
             },
-            sI = null !== (EI = null !== (uI = null === VI || void 0 === VI ? void 0 : VI.rank) && void 0 !== uI ? uI : fI(NI, oI)) && void 0 !== EI ? EI : fI(CI, jI);
-          II.font = "bold 34px 'Jetbrains Mono', monospace";
-          const tI = [...FI ? jI : [], ...AI ? [] : oI],
-            SI = Math.min(280, Math.max(0, ...tI.map((JI => II.measureText(wI.format(JI)).width)))),
-            TI = SI <= 80,
-            dI = TI ? 80 : 32 + SI,
-            aI = TI ? 148 : dI + 28,
-            OI = 660 - aI;
-          KI(`TOP ${pI.o}  /  ALL TIME`, 24, 52, 28, hI, 976), KI(DI ? String(null !== (xI = JI.title) && void 0 !== xI ? xI : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, qI, 976), KI("RANK", 32, 174, 28, hI, aI - 40), KI("PLAYER", aI, 174, 28, hI, OI), KI(DI ? String(null !== (kI = JI.scoreLabel) && void 0 !== kI ? kI : "Score").slice(0, 24) : "Score", 992, 174, 28, hI, 304, "right"), yI(202);
-          const YI = (mI - 232) / (pI.o + MI + gI),
-            RI = 208 + pI.o * YI,
-            QI = RI + MI * YI,
-            UI = (JI, iI, pI, rI) => {
-              const mI = nI(JI);
-              II.fillStyle = mI ? ZI : qI, II.globalAlpha = mI ? .15 : rI ? .035 : 0, II.fillRect(24, pI - YI / 2 + 1, 976, YI - 2), II.globalAlpha = 1;
-              const EI = mI ? ZI : qI;
-              KI(wI.format(iI), dI, pI, 34, EI, TI ? 80 : SI, TI ? "center" : "right"), KI(DI ? String(JI.name).slice(0, 64) : "Player", aI, pI, 34, EI, OI);
-              const gI = wI.format(JI.value);
-              KI(II.measureText(gI).width > 304 ? JI.value.toExponential(6) : gI, 992, pI, 34, EI, 304, "right")
+            Gw = null !== (jw = null !== (Kw = null === Bw || void 0 === Bw ? void 0 : Bw.rank) && void 0 !== Kw ? Kw : xw(mw, kw)) && void 0 !== jw ? jw : xw(qw, iw);
+          ww.font = "bold 34px 'Jetbrains Mono', monospace";
+          const vw = [...Mw ? iw : [], ...fw ? [] : kw],
+            Cw = Math.min(280, Math.max(0, ...vw.map((Pw => ww.measureText(ow.format(Pw)).width)))),
+            yw = Cw <= 80,
+            Rw = yw ? 80 : 32 + Cw,
+            Ow = yw ? 148 : Rw + 28,
+            Tw = 660 - Ow;
+          Aw(`TOP ${Fw.m}  /  ALL TIME`, 24, 52, 28, sw, 976), Aw(Ew ? String(null !== (tw = Pw.title) && void 0 !== tw ? tw : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, nw, 976), Aw("RANK", 32, 174, 28, sw, Ow - 40), Aw("PLAYER", Ow, 174, 28, sw, Tw), Aw(Ew ? String(null !== (ew = Pw.scoreLabel) && void 0 !== ew ? ew : "Score").slice(0, 24) : "Score", 992, 174, 28, sw, 304, "right"), lw(202);
+          const Jw = (uw - 232) / (Fw.m + Lw + pw),
+            Vw = 208 + Fw.m * Jw,
+            rw = Vw + Lw * Jw,
+            Iw = (Pw, Uw, Fw, Dw) => {
+              const uw = Hw(Pw);
+              ww.fillStyle = uw ? aw : nw, ww.globalAlpha = uw ? .15 : Dw ? .035 : 0, ww.fillRect(24, Fw - Jw / 2 + 1, 976, Jw - 2), ww.globalAlpha = 1;
+              const jw = uw ? aw : nw;
+              Aw(ow.format(Uw), Rw, Fw, 34, jw, yw ? 80 : Cw, yw ? "center" : "right"), Aw(Ew ? String(Pw.name).slice(0, 64) : "Player", Ow, Fw, 34, jw, Tw);
+              const pw = ow.format(Pw.value);
+              Aw(ww.measureText(pw).width > 304 ? Pw.value.toExponential(6) : pw, 992, Fw, 34, jw, 304, "right")
             };
-          if (FI)
-            for (const [pI, rI] of CI.entries()) UI(rI, jI[pI], 208 + (pI + .5) * YI, pI % 2 === 0);
+          if (Mw)
+            for (const [Fw, Dw] of qw.entries()) Iw(Dw, iw[Fw], 208 + (Fw + .5) * Jw, Fw % 2 === 0);
           else {
-            const II = "error" === eI.status,
-              JI = II ? "Couldn't load leaderboard" : "ready" === eI.status ? "No scores yet" : "Loading leaderboard\u2026",
-              iI = II ? "Trying again shortly" : "ready" === eI.status ? "Be the first on the board!" : "Fetching the top players",
-              pI = (208 + RI) / 2;
-            KI(JI, 512, pI - 28, 40, II ? rI.D.redUiText : qI, 960, "center"), KI(iI, 512, pI + 27, 30, hI, 960, "center")
+            const ww = "error" === Qw.status,
+              Pw = ww ? "Couldn't load leaderboard" : "ready" === Qw.status ? "No scores yet" : "Loading leaderboard\u2026",
+              Uw = ww ? "Trying again shortly" : "ready" === Qw.status ? "Be the first on the board!" : "Fetching the top players",
+              Fw = (208 + Vw) / 2;
+            Aw(Pw, 512, Fw - 28, 40, ww ? Dw.z.redUiText : nw, 960, "center"), Aw(Uw, 512, Fw + 27, 30, sw, 960, "center")
           }
-          const lI = RI + MI * YI / 2;
-          if (null === sI) yI(lI);
+          const Xw = Vw + Lw * Jw / 2;
+          if (null === Gw) lw(Xw);
           else {
-            const JI = null === VI ? 0 : VI.tied - 1,
-              iI = `YOUR RANK #${wI.format(sI)}${null===VI?"":` of ${wI.format(VI.total)}`}`;
-            II.font = "bold 36px 'Jetbrains Mono', monospace";
-            const pI = Math.max(20, Math.min(36, Math.floor(34560 / II.measureText(iI).width)));
-            KI(iI, 512, lI - (JI > 0 ? 15 : 0), pI, ZI, 960, "center"), JI > 0 && KI(`Tied with ${wI.format(JI)} other${1===JI?"":"s"}`, 512, lI + 24, 24, hI, 960, "center")
+            const Pw = null === Bw ? 0 : Bw.tied - 1,
+              Uw = `YOUR RANK #${ow.format(Gw)}${null===Bw?"":` of ${ow.format(Bw.total)}`}`;
+            ww.font = "bold 36px 'Jetbrains Mono', monospace";
+            const Fw = Math.max(20, Math.min(36, Math.floor(34560 / ww.measureText(Uw).width)));
+            Aw(Uw, 512, Xw - (Pw > 0 ? 15 : 0), Fw, aw, 960, "center"), Pw > 0 && Aw(`Tied with ${ow.format(Pw)} other${1===Pw?"":"s"}`, 512, Xw + 24, 24, sw, 960, "center")
           }
-          if (null === PI) return;
-          const vI = QI + gI * YI / 2;
-          if (AI) KI(`You're in the top ${pI.o}!`, 512, vI, 40, ZI, 960, "center");
-          else if (0 === NI.length) KI("You're not on this board yet", 512, vI, 34, hI, 960, "center");
+          if (null === hw) return;
+          const Nw = rw + pw * Jw / 2;
+          if (fw) Aw(`You're in the top ${Fw.m}!`, 512, Nw, 40, aw, 960, "center");
+          else if (0 === mw.length) Aw("You're not on this board yet", 512, Nw, 34, sw, 960, "center");
           else
-            for (const [pI, rI] of NI.entries()) UI(rI, oI[pI], QI + (pI + .5) * YI, pI % 2 === 0)
-        }(II, uI, xI, EI.layoutHeight)
+            for (const [Fw, Dw] of mw.entries()) Iw(Dw, kw[Fw], rw + (Fw + .5) * Jw, Fw % 2 === 0)
+        }(ww, Kw, tw, jw.layoutHeight)
     }
 
-    function LI(II, JI) {
-      return Array.isArray(II) ? II.slice(0, JI).filter((II => II && Number.isFinite(II.rank) && Number.isFinite(II.value))) : []
+    function Zw(ww, Pw) {
+      return Array.isArray(ww) ? ww.slice(0, Pw).filter((ww => ww && Number.isFinite(ww.rank) && Number.isFinite(ww.value))) : []
     }
 
-    function XI(II, JI) {
-      const iI = [];
-      let pI = !1;
-      return II.forEach(((rI, mI) => {
-        if (null !== JI && rI.value === JI.value) return void iI.push(JI.rank);
-        const EI = mI > 0 && rI.value === II[mI - 1].value;
-        EI || (pI = 0 === mI && 1 !== rI.rank), iI.push(EI && !pI ? iI[mI - 1] : rI.rank)
-      })), iI
+    function gw(ww, Pw) {
+      const Uw = [];
+      let Fw = !1;
+      return ww.forEach(((Dw, uw) => {
+        if (null !== Pw && Dw.value === Pw.value) return void Uw.push(Pw.rank);
+        const jw = uw > 0 && Dw.value === ww[uw - 1].value;
+        jw || (Fw = 0 === uw && 1 !== Dw.rank), Uw.push(jw && !Fw ? Uw[uw - 1] : Dw.rank)
+      })), Uw
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

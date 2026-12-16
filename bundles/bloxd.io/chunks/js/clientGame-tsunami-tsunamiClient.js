@@ -1,116 +1,116 @@
 export const id = 36;
 export const ids = [36];
 export const modules = {
-  67505: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      default: () => gI
+  67e3: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      default: () => pw
     });
-    var pI = iI(39130);
-    const rI = 1e3 / 3;
+    var Fw = Uw(38754);
+    const Dw = 1e3 / 3;
 
-    function mI(II, JI, iI) {
-      if ("parenthetical-seconds" === JI) return ` (${II}s)`;
-      const pI = `${Math.floor(II/60)}:${(II%60).toString().padStart(2,"0")}`;
-      return iI ? `${iI}${pI}` : pI
+    function uw(ww, Pw, Uw) {
+      if ("parenthetical-seconds" === Pw) return ` (${ww}s)`;
+      const Fw = `${Math.floor(ww/60)}:${(ww%60).toString().padStart(2,"0")}`;
+      return Uw ? `${Uw}${Fw}` : Fw
     }
 
-    function EI(II, JI, iI, rI, mI) {
-      var EI;
-      const gI = {
-        ...rI.baseNametag
+    function jw(ww, Pw, Uw, Dw, uw) {
+      var jw;
+      const pw = {
+        ...Dw.baseNametag
       };
-      gI.content = [...null !== (EI = rI.baseNametag.content) && void 0 !== EI ? EI : [], {
+      pw.content = [...null !== (jw = Dw.baseNametag.content) && void 0 !== jw ? jw : [], {
         str: " "
       }, {
         icon: "Gold Coin"
       }, {
-        str: `: ${(0,pI.d)(mI)}`
-      }], II.setOtherEntitySetting(JI, iI, "nameTagInfo", gI)
+        str: `: ${(0,Fw.d)(uw)}`
+      }], ww.setOtherEntitySetting(Pw, Uw, "nameTagInfo", pw)
     }
-    const gI = function(II, JI, iI, pI) {
-      let gI, {
-        localPlayerId: wI
-      } = pI;
-      const MI = new Map,
-        uI = new Map;
-      let xI = 0,
-        kI = 0;
+    const pw = function(ww, Pw, Uw, Fw) {
+      let pw, {
+        localPlayerId: ow
+      } = Fw;
+      const Lw = new Map,
+        Kw = new Map;
+      let tw = 0,
+        ew = 0;
       return {
-        onCreate: II => {
-          gI = II
+        onCreate: ww => {
+          pw = ww
         },
-        Tx: II => {
-          const JI = Date.now();
-          for (const [pI, rI] of MI) {
-            const II = Math.floor((JI - rI.startTime) / 1e3),
-              EI = Math.max(0, rI.remainingSeconds - II);
-            if (EI === rI.lastRenderedSecond) continue;
-            rI.lastRenderedSecond = EI;
-            const uI = {
-                str: mI(EI, rI.format, rI.prefix),
-                style: rI.style
+        yt: ww => {
+          const Pw = Date.now();
+          for (const [Fw, Dw] of Lw) {
+            const ww = Math.floor((Pw - Dw.startTime) / 1e3),
+              jw = Math.max(0, Dw.remainingSeconds - ww);
+            if (jw === Dw.lastRenderedSecond) continue;
+            Dw.lastRenderedSecond = jw;
+            const Kw = {
+                str: uw(jw, Dw.format, Dw.prefix),
+                style: Dw.style
               },
-              xI = {
-                ...rI.baseNametag
+              tw = {
+                ...Dw.baseNametag
               };
-            var iI;
-            if ("content" === rI.location) xI.content = [...null !== (iI = rI.baseNametag.content) && void 0 !== iI ? iI : [], uI];
-            else xI.subtitle = [uI];
-            gI.setOtherEntitySetting(wI, pI, "nameTagInfo", xI), EI <= 0 && MI.delete(pI)
+            var Uw;
+            if ("content" === Dw.location) tw.content = [...null !== (Uw = Dw.baseNametag.content) && void 0 !== Uw ? Uw : [], Kw];
+            else tw.subtitle = [Kw];
+            pw.setOtherEntitySetting(ow, Fw, "nameTagInfo", tw), jw <= 0 && Lw.delete(Fw)
           }
-          if (uI.size > 0 && JI - xI >= rI) {
-            xI = JI, kI = (kI + 1) % 3;
-            let II = 0;
-            for (const [iI, pI] of uI) {
-              if (II++ % 3 !== kI) continue;
-              const rI = Math.floor((JI - pI.startTime) / 1e3);
-              if (rI === pI.lastRenderedSecond) continue;
-              pI.lastRenderedSecond = rI;
-              const mI = pI.accumulatedIncome + pI.incomePerSecond * BigInt(rI);
-              EI(gI, wI, iI, pI, mI)
+          if (Kw.size > 0 && Pw - tw >= Dw) {
+            tw = Pw, ew = (ew + 1) % 3;
+            let ww = 0;
+            for (const [Uw, Fw] of Kw) {
+              if (ww++ % 3 !== ew) continue;
+              const Dw = Math.floor((Pw - Fw.startTime) / 1e3);
+              if (Dw === Fw.lastRenderedSecond) continue;
+              Fw.lastRenderedSecond = Dw;
+              const uw = Fw.accumulatedIncome + Fw.incomePerSecond * BigInt(Dw);
+              jw(pw, ow, Uw, Fw, uw)
             }
           }
         },
-        onReceivedMessageFromServer: (II, JI) => {
-          if ("startCountdown" === II) MI.set(JI.eId, {
-            baseNametag: JI.baseNametag,
-            remainingSeconds: JI.remainingSeconds,
+        onReceivedMessageFromServer: (ww, Pw) => {
+          if ("startCountdown" === ww) Lw.set(Pw.eId, {
+            baseNametag: Pw.baseNametag,
+            remainingSeconds: Pw.remainingSeconds,
             startTime: Date.now(),
-            format: JI.format,
-            location: JI.location,
-            prefix: JI.prefix,
-            style: JI.style,
+            format: Pw.format,
+            location: Pw.location,
+            prefix: Pw.prefix,
+            style: Pw.style,
             lastRenderedSecond: -1
           });
-          else if ("stopCountdown" === II) MI.delete(JI.eId);
-          else if ("startIncomeTicking" === II) {
-            const II = {
-              baseNametag: JI.baseNametag,
-              accumulatedIncome: BigInt(JI.accumulatedIncome),
-              incomePerSecond: BigInt(JI.incomePerSecond),
+          else if ("stopCountdown" === ww) Lw.delete(Pw.eId);
+          else if ("startIncomeTicking" === ww) {
+            const ww = {
+              baseNametag: Pw.baseNametag,
+              accumulatedIncome: BigInt(Pw.accumulatedIncome),
+              incomePerSecond: BigInt(Pw.incomePerSecond),
               startTime: Date.now(),
               lastRenderedSecond: -1
             };
-            uI.set(JI.eId, II), EI(gI, wI, JI.eId, II, II.accumulatedIncome)
-          } else "stopIncomeTicking" === II && uI.delete(JI.eId) && gI.setOtherEntitySetting(wI, JI.eId, "nameTagInfo", {
+            Kw.set(Pw.eId, ww), jw(pw, ow, Pw.eId, ww, ww.accumulatedIncome)
+          } else "stopIncomeTicking" === ww && Kw.delete(Pw.eId) && pw.setOtherEntitySetting(ow, Pw.eId, "nameTagInfo", {
             content: []
           })
         },
-        onPlayerAltAction: (II, JI, iI, pI, rI, mI) => {
-          if (mI && "Mesh" === gI.getEntityType(mI)) {
-            const JI = gI.getEntityName(mI);
-            "Upgrades" === JI ? gI.openShop(II, !1, "Upgrades") : "Items" === JI ? gI.openShop(II, !1, "Items") : "Prestige" === JI ? gI.openShop(II, !1, "Prestige") : "Collections" === JI ? gI.openShop(II, !1, "Collections") : "Base Skins" === JI ? gI.openShop(II, !1, "Base Skins") : "Gauntlet" === JI ? gI.openShop(II, !1, "Gauntlet") : "Diamond Shop" === JI && gI.openShop(II, !1, "Diamond Shop")
+        onPlayerAltAction: (ww, Pw, Uw, Fw, Dw, uw) => {
+          if (uw && "Mesh" === pw.getEntityType(uw)) {
+            const Pw = pw.getEntityName(uw);
+            "Upgrades" === Pw ? pw.openShop(ww, !1, "Upgrades") : "Items" === Pw ? pw.openShop(ww, !1, "Items") : "Prestige" === Pw ? pw.openShop(ww, !1, "Prestige") : "Collections" === Pw ? pw.openShop(ww, !1, "Collections") : "Base Skins" === Pw ? pw.openShop(ww, !1, "Base Skins") : "Gauntlet" === Pw ? pw.openShop(ww, !1, "Gauntlet") : "Diamond Shop" === Pw && pw.openShop(ww, !1, "Diamond Shop")
           }
         }
       }
     }
   },
-  39130: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => rI,
-      e: () => EI
+  38754: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => Dw,
+      h: () => jw
     });
-    const pI = [{
+    const Fw = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -292,67 +292,67 @@ export const modules = {
       suffix: "K"
     }];
 
-    function rI(II) {
-      let JI, iI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof II) {
-        if (!Number.isFinite(II)) return "0";
-        if (Math.abs(II) < 100) {
-          const JI = II < 0 ? "-" : "",
-            iI = Math.abs(II);
-          return iI >= 10 ? `${JI}${iI.toFixed(1).replace(/\.0$/,"")}` : `${JI}${iI.toFixed(2).replace(/\.?0+$/,"")}`
+    function Dw(ww) {
+      let Pw, Uw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof ww) {
+        if (!Number.isFinite(ww)) return "0";
+        if (Math.abs(ww) < 100) {
+          const Pw = ww < 0 ? "-" : "",
+            Uw = Math.abs(ww);
+          return Uw >= 10 ? `${Pw}${Uw.toFixed(1).replace(/\.0$/,"")}` : `${Pw}${Uw.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        JI = BigInt(Math.floor(II))
-      } else JI = II;
-      const rI = JI < 0n ? -JI : JI,
-        mI = JI < 0n ? "-" : "",
-        EI = rI.toString();
-      if (EI.length <= iI) return `${mI}${EI}`;
-      const gI = 3 * Math.floor((EI.length - 1) / 3);
-      if (gI < 3) return `${mI}${EI}`;
-      if (gI > 3 * pI.length) {
-        const II = EI[0],
-          JI = EI.slice(1, 3).replace(/0+$/, "");
-        return `${mI}${JI?`${II}.${JI}`:II}e${EI.length-1}`
+        Pw = BigInt(Math.floor(ww))
+      } else Pw = ww;
+      const Dw = Pw < 0n ? -Pw : Pw,
+        uw = Pw < 0n ? "-" : "",
+        jw = Dw.toString();
+      if (jw.length <= Uw) return `${uw}${jw}`;
+      const pw = 3 * Math.floor((jw.length - 1) / 3);
+      if (pw < 3) return `${uw}${jw}`;
+      if (pw > 3 * Fw.length) {
+        const ww = jw[0],
+          Pw = jw.slice(1, 3).replace(/0+$/, "");
+        return `${uw}${Pw?`${ww}.${Pw}`:ww}e${jw.length-1}`
       }
       const {
-        threshold: wI,
-        suffix: MI
-      } = pI[pI.length - gI / 3], uI = rI / wI, xI = Number(1000n * (rI % wI) / wI), kI = Number(uI) + xI / 1e3;
-      let eI;
-      return eI = kI >= 100 ? Math.floor(kI).toString() : kI >= 10 ? kI.toFixed(1).replace(/\.0$/, "") : kI.toFixed(2).replace(/\.?0+$/, ""), `${mI}${eI}${MI}`
+        threshold: ow,
+        suffix: Lw
+      } = Fw[Fw.length - pw / 3], Kw = Dw / ow, tw = Number(1000n * (Dw % ow) / ow), ew = Number(Kw) + tw / 1e3;
+      let Qw;
+      return Qw = ew >= 100 ? Math.floor(ew).toString() : ew >= 10 ? ew.toFixed(1).replace(/\.0$/, "") : ew.toFixed(2).replace(/\.?0+$/, ""), `${uw}${Qw}${Lw}`
     }
-    const mI = pI.map((II => {
+    const uw = Fw.map((ww => {
       let {
-        threshold: JI,
-        suffix: iI
-      } = II;
+        threshold: Pw,
+        suffix: Uw
+      } = ww;
       return {
-        threshold: Number(JI),
-        suffix: iI
+        threshold: Number(Pw),
+        suffix: Uw
       }
-    })).filter((II => {
+    })).filter((ww => {
       let {
-        threshold: JI
-      } = II;
-      return Number.isFinite(JI)
+        threshold: Pw
+      } = ww;
+      return Number.isFinite(Pw)
     }));
 
-    function EI(II) {
-      const JI = Math.abs(II),
-        iI = II < 0 ? "-" : "";
+    function jw(ww) {
+      const Pw = Math.abs(ww),
+        Uw = ww < 0 ? "-" : "";
       for (const {
-          threshold: pI,
-          suffix: rI
+          threshold: Fw,
+          suffix: Dw
         }
-        of mI)
-        if (JI >= pI) {
-          const II = JI / pI;
-          if (II >= 1e3) return `${iI}${JI.toExponential(2).replace("e+","e")}`;
-          let mI;
-          return mI = II >= 100 ? Math.floor(II).toString() : II >= 10 ? II.toFixed(1).replace(/\.0$/, "") : II.toFixed(2).replace(/\.?0+$/, ""), `${iI}${mI}${rI}`
-        } return `${iI}${JI}`
+        of uw)
+        if (Pw >= Fw) {
+          const ww = Pw / Fw;
+          if (ww >= 1e3) return `${Uw}${Pw.toExponential(2).replace("e+","e")}`;
+          let uw;
+          return uw = ww >= 100 ? Math.floor(ww).toString() : ww >= 10 ? ww.toFixed(1).replace(/\.0$/, "") : ww.toFixed(2).replace(/\.?0+$/, ""), `${Uw}${uw}${Dw}`
+        } return `${Uw}${Pw}`
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

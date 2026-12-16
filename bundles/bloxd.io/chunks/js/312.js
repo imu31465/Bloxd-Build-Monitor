@@ -1,229 +1,229 @@
 export const id = 312;
 export const ids = [312];
 export const modules = {
-  41627: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      rasterNametag: () => EI
+  41167: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      rasterNametag: () => jw
     });
-    var pI = iI(41634),
-      rI = iI(41638),
-      mI = iI(41732);
-    async function EI(II) {
-      var JI;
-      await mI.l.load();
-      const iI = {
-          name: II.name,
+    var Fw = Uw(41169),
+      Dw = Uw(41175),
+      uw = Uw(41250);
+    async function jw(ww) {
+      var Pw;
+      await uw.k.load();
+      const Uw = {
+          name: ww.name,
           info: null,
-          colour: null !== (JI = II.nameColour) && void 0 !== JI ? JI : "default",
-          ranks: II.ranks,
+          colour: null !== (Pw = ww.nameColour) && void 0 !== Pw ? Pw : "default",
+          ranks: ww.ranks,
           effects: [],
           health: null,
-          Ru: null,
+          rK: null,
           hideNameSeed: null,
-          player: !II.isYou && void 0 === II.relation
+          player: !ww.isYou && void 0 === ww.relation
         },
-        EI = document.createElement("canvas");
-      EI.getContext("2d", {
+        jw = document.createElement("canvas");
+      jw.getContext("2d", {
         willReadFrequently: !0
       });
-      const [gI, wI] = (0, rI.d)((0, rI.e)(pI.d.Nametag, iI), EI, !0);
-      return 0 === gI || 0 === wI ? null : {
-        src: EI.toDataURL("image/png"),
-        width: gI,
-        height: wI
+      const [pw, ow] = (0, Dw.d)((0, Dw.e)(Fw.d.Nametag, Uw), jw, !0);
+      return 0 === pw || 0 === ow ? null : {
+        src: jw.toDataURL("image/png"),
+        width: pw,
+        height: ow
       }
     }
   },
-  41598: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      capturePreviewPicture: () => FI,
-      holdPreviewsLow: () => mI.h,
-      openLiveFigure: () => CI,
-      pageRenderBackend: () => hI.A,
-      rasterNametag: () => qI.rasterNametag,
-      yoursOnly: () => ZI
+  41138: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      capturePreviewPicture: () => Mw,
+      holdPreviewsLow: () => uw.h,
+      openLiveFigure: () => qw,
+      pageRenderBackend: () => sw.H,
+      rasterNametag: () => nw.rasterNametag,
+      yoursOnly: () => aw
     });
-    var pI = iI(4984),
-      rI = iI(39196),
-      mI = iI(41604),
-      EI = iI(41606),
-      gI = iI(5729),
-      wI = iI(6500);
-    var MI = iI(41613),
-      uI = iI(41619);
-    const xI = 16,
-      kI = 40;
-    let eI = null;
+    var Fw = Uw(4905),
+      Dw = Uw(38831),
+      uw = Uw(41143),
+      jw = Uw(41146),
+      pw = Uw(5593),
+      ow = Uw(6376);
+    var Lw = Uw(41149),
+      Kw = Uw(41157);
+    const tw = 16,
+      ew = 40;
+    let Qw = null;
 
-    function PI(II, JI) {
+    function hw(ww, Pw) {
       let {
-        canvas: iI,
-        x: pI,
-        width: rI
-      } = II;
-      if (0 === rI || 0 === iI.height) return null;
-      if (eI ??= document.createElement("canvas").getContext("2d", {
+        canvas: Uw,
+        x: Fw,
+        width: Dw
+      } = ww;
+      if (0 === Dw || 0 === Uw.height) return null;
+      if (Qw ??= document.createElement("canvas").getContext("2d", {
           willReadFrequently: !0
-        }), null === eI) return null;
-      const mI = eI.canvas;
-      mI.height = Math.min(iI.height, JI), mI.width = Math.max(1, Math.round(rI * mI.height / iI.height));
-      const EI = eI;
-      return EI.imageSmoothingQuality = "high", EI.drawImage(iI, pI, 0, rI, iI.height, 0, 0, mI.width, mI.height), {
-        cols: mI.width,
-        rows: mI.height,
-        pixels: EI.getImageData(0, 0, mI.width, mI.height).data
+        }), null === Qw) return null;
+      const uw = Qw.canvas;
+      uw.height = Math.min(Uw.height, Pw), uw.width = Math.max(1, Math.round(Dw * uw.height / Uw.height));
+      const jw = Qw;
+      return jw.imageSmoothingQuality = "high", jw.drawImage(Uw, Fw, 0, Dw, Uw.height, 0, 0, uw.width, uw.height), {
+        cols: uw.width,
+        rows: uw.height,
+        pixels: jw.getImageData(0, 0, uw.width, uw.height).data
       }
     }
-    var DI = iI(813),
-      LI = iI(4702);
-    const XI = 30,
-      HI = 1e4;
-    var qI = iI(41627),
-      hI = iI(41784);
-    const ZI = !1,
-      KI = (yI = {
-        joinedAt: mI.B,
-        playable: mI.C
+    var Ew = Uw(824),
+      Zw = Uw(4619);
+    const gw = 30,
+      Ww = 1e4;
+    var nw = Uw(41167),
+      sw = Uw(41293);
+    const aw = !1,
+      Aw = (lw = {
+        joinedAt: uw.y,
+        playable: uw.A
       }, {
         minGapMs: () => {
-          const II = yI.joinedAt();
-          return null !== II && cI() - II >= 1500 && !yI.playable() ? 1e3 : 250
+          const ww = lw.joinedAt();
+          return null !== ww && dw() - ww >= 1500 && !lw.playable() ? 1e3 : 250
         },
-        now: cI = () => performance.now()
+        now: dw = () => performance.now()
       });
-    var yI, cI;
-    const nI = EI.e * wI.g / wI.d;
+    var lw, dw;
+    const Hw = jw.c * ow.e / ow.b;
 
-    function CI(II, JI, iI, wI) {
-      const eI = rI.g.openCharacter(II, "player");
-      let qI = !1,
-        hI = !1,
-        ZI = null,
-        yI = {
-          alpha: pI.e.player.yaw,
-          beta: pI.e.player.pitch
+    function qw(ww, Pw, Uw, ow) {
+      const Qw = Dw.e.openCharacter(ww, "player");
+      let nw = !1,
+        sw = !1,
+        aw = null,
+        lw = {
+          alpha: Fw.c.player.yaw,
+          beta: Fw.c.player.pitch
         };
-      let cI = null,
-        CI = null;
-      const FI = async () => {
-        const II = eI.dev.canvas(),
-          JI = await (pI = () => II.isConnected && function(II) {
-            const JI = PI((0, MI.c)(II), xI);
-            return null !== JI && (0, uI.e)(JI.pixels)
-          }(II), rI = mI.e, EI = () => !qI && eI.isReady(), gI = KI, new Promise((II => {
-            let JI = Number.NEGATIVE_INFINITY;
-            const iI = () => {
-              rI((() => {
+      let dw = null,
+        qw = null;
+      const Mw = async () => {
+        const ww = Qw.dev.canvas(),
+          Pw = await (Fw = () => ww.isConnected && function(ww) {
+            const Pw = hw((0, Lw.d)(ww), tw);
+            return null !== Pw && (0, Kw.b)(Pw.pixels)
+          }(ww), Dw = uw.e, jw = () => !nw && Qw.isReady(), pw = Aw, new Promise((ww => {
+            let Pw = Number.NEGATIVE_INFINITY;
+            const Uw = () => {
+              Dw((() => {
                 try {
-                  if (!EI()) return void II(!1);
-                  const rI = gI.now(),
-                    mI = "function" === typeof gI.minGapMs ? gI.minGapMs() : gI.minGapMs;
-                  if (rI - JI >= mI && (JI = rI, pI())) return void II(!0);
-                  iI()
-                } catch (rI) {
-                  console.warn("[loading-character] couldn't read a figure's frame", rI), II(!1)
+                  if (!jw()) return void ww(!1);
+                  const Dw = pw.now(),
+                    uw = "function" === typeof pw.minGapMs ? pw.minGapMs() : pw.minGapMs;
+                  if (Dw - Pw >= uw && (Pw = Dw, Fw())) return void ww(!0);
+                  Uw()
+                } catch (Dw) {
+                  console.warn("[loading-character] couldn't read a figure's frame", Dw), ww(!1)
                 }
               }))
             };
-            iI()
+            Uw()
           })));
-        var pI, rI, EI, gI;
-        return !JI || qI || hI || (hI = !0, iI(!0)), JI
+        var Fw, Dw, jw, pw;
+        return !Pw || nw || sw || (sw = !0, Uw(!0)), Pw
       };
-      return eI.ready.then((() => !qI && function(II, JI, iI) {
-        for (const EI of DI.s) {
-          var pI;
-          II.setCosmetic(EI, null !== (pI = JI.cosmetics[EI]) && void 0 !== pI ? pI : (0, LI.e)(EI))
+      return Qw.ready.then((() => !nw && function(ww, Pw, Uw) {
+        for (const jw of Ew.o) {
+          var Fw;
+          ww.setCosmetic(jw, null !== (Fw = Pw.cosmetics[jw]) && void 0 !== Fw ? Fw : (0, Zw.e)(jw))
         }
-        const rI = Promise.all(DI.s.map((JI => II.untilDrawn(JI)))).then((() => !0)),
-          mI = new Promise((II => {
+        const Dw = Promise.all(Ew.o.map((Pw => ww.untilDrawn(Pw)))).then((() => !0)),
+          uw = new Promise((ww => {
             setTimeout((() => {
-              iI((() => {
-                II(!1)
+              Uw((() => {
+                ww(!1)
               }))
-            }), HI)
+            }), Ww)
           }));
-        return Promise.race([rI, mI])
-      }(eI, JI, mI.e))).then((async II => {
-        if (!qI && eI.isReady() && await FI() && II) return (0, MI.d)(eI.dev.canvas(), (() => !qI && eI.isReady()), wI, XI)
-      })).catch((II => {
-        console.warn("[loading-character] a figure couldn't draw", II)
+        return Promise.race([Dw, uw])
+      }(Qw, Pw, uw.e))).then((async ww => {
+        if (!nw && Qw.isReady() && await Mw() && ww) return (0, Lw.h)(Qw.dev.canvas(), (() => !nw && Qw.isReady()), ow, gw)
+      })).catch((ww => {
+        console.warn("[loading-character] a figure couldn't draw", ww)
       })), {
-        resize: (II, JI) => {
-          const pI = (0, EI.h)(II, JI, window.devicePixelRatio, void 0, nI),
-            rI = null !== ZI && (ZI[0] !== pI[0] || ZI[1] !== pI[1]);
-          ZI = pI, eI.resize(II, JI, nI), rI && hI && (hI = !1, iI(!1), FI())
+        resize: (ww, Pw) => {
+          const Fw = (0, jw.e)(ww, Pw, window.devicePixelRatio, void 0, Hw),
+            Dw = null !== aw && (aw[0] !== Fw[0] || aw[1] !== Fw[1]);
+          aw = Fw, Qw.resize(ww, Pw, Hw), Dw && sw && (sw = !1, Uw(!1), Mw())
         },
-        turn: (II, JI) => {
-          !qI && eI.isReady() && ((II, JI) => {
-            yI = (0, gI.l)(yI, II, JI), eI.setOrbit({
-              yaw: yI.alpha,
-              pitch: yI.beta
+        turn: (ww, Pw) => {
+          !nw && Qw.isReady() && ((ww, Pw) => {
+            lw = (0, pw.n)(lw, ww, Pw), Qw.setOrbit({
+              yaw: lw.alpha,
+              pitch: lw.beta
             })
-          })(II, JI)
+          })(ww, Pw)
         },
         readHitMask: () => {
-          var II;
-          null === (II = CI) || void 0 === II || II();
-          const JI = II => {
-            CI = (0, mI.e)((() => {
-              CI = null;
-              const iI = eI.dev.canvas(),
-                pI = !qI && eI.isReady() && iI.isConnected ? function(II) {
-                  const JI = PI({
-                    canvas: II,
+          var ww;
+          null === (ww = qw) || void 0 === ww || ww();
+          const Pw = ww => {
+            qw = (0, uw.e)((() => {
+              qw = null;
+              const Uw = Qw.dev.canvas(),
+                Fw = !nw && Qw.isReady() && Uw.isConnected ? function(ww) {
+                  const Pw = hw({
+                    canvas: ww,
                     x: 0,
-                    width: II.width
-                  }, kI);
-                  if (null === JI || !(0, uI.e)(JI.pixels)) return null;
-                  const iI = new Uint8Array(JI.cols * JI.rows);
-                  for (let pI = 0; pI < iI.length; pI++) iI[pI] = 0 !== JI.pixels[4 * pI + 3] ? 1 : 0;
+                    width: ww.width
+                  }, ew);
+                  if (null === Pw || !(0, Kw.b)(Pw.pixels)) return null;
+                  const Uw = new Uint8Array(Pw.cols * Pw.rows);
+                  for (let Fw = 0; Fw < Uw.length; Fw++) Uw[Fw] = 0 !== Pw.pixels[4 * Fw + 3] ? 1 : 0;
                   return {
-                    cols: JI.cols,
-                    rows: JI.rows,
-                    drawn: iI
+                    cols: Pw.cols,
+                    rows: Pw.rows,
+                    drawn: Uw
                   }
-                }(iI) : null;
-              null !== pI ? cI = pI : II > 1 && !qI && JI(II - 1)
+                }(Uw) : null;
+              null !== Fw ? dw = Fw : ww > 1 && !nw && Pw(ww - 1)
             }))
           };
-          JI(XI)
+          Pw(gw)
         },
-        hitMask: () => cI,
+        hitMask: () => dw,
         close: () => {
-          var II;
-          qI = !0, null === (II = CI) || void 0 === II || II(), eI.close()
+          var ww;
+          nw = !0, null === (ww = qw) || void 0 === ww || ww(), Qw.close()
         }
       }
     }
 
-    function FI(II, JI) {
-      return new Promise((iI => {
-        const pI = rI => {
-          (0, mI.e)((() => {
-            if (!JI()) return void iI(null);
-            const mI = II.isConnected ? (0, MI.f)((0, MI.c)(II)) : null;
-            null !== mI || rI <= 1 || !II.isConnected ? iI(mI) : pI(rI - 1)
+    function Mw(ww, Pw) {
+      return new Promise((Uw => {
+        const Fw = Dw => {
+          (0, uw.e)((() => {
+            if (!Pw()) return void Uw(null);
+            const uw = ww.isConnected ? (0, Lw.j)((0, Lw.d)(ww)) : null;
+            null !== uw || Dw <= 1 || !ww.isConnected ? Uw(uw) : Fw(Dw - 1)
           }))
         };
-        pI(XI)
+        Fw(gw)
       }))
     }
   },
-  41606: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => pI,
-      h: () => mI
+  41146: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => Fw,
+      e: () => uw
     });
-    const pI = 4e5,
-      rI = 2;
+    const Fw = 4e5,
+      Dw = 2;
 
-    function mI(II, JI, iI) {
-      let [mI, EI] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [II, JI], gI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : pI, wI = Math.min(Number.isFinite(iI) && iI > 0 ? iI : 1, rI);
-      const MI = Math.max(0, mI, II) * Math.max(0, EI, JI) * wI * wI;
-      return MI > gI && (wI *= Math.sqrt(gI / MI)), [Math.max(1, Math.floor(Math.max(0, II) * wI)), Math.max(1, Math.floor(Math.max(0, JI) * wI))]
+    function uw(ww, Pw, Uw) {
+      let [uw, jw] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [ww, Pw], pw = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Fw, ow = Math.min(Number.isFinite(Uw) && Uw > 0 ? Uw : 1, Dw);
+      const Lw = Math.max(0, uw, ww) * Math.max(0, jw, Pw) * ow * ow;
+      return Lw > pw && (ow *= Math.sqrt(pw / Lw)), [Math.max(1, Math.floor(Math.max(0, ww) * ow)), Math.max(1, Math.floor(Math.max(0, Pw) * ow))]
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

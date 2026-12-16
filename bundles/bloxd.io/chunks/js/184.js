@@ -1,512 +1,512 @@
 export const id = 184;
 export const ids = [184];
 export const modules = {
-  9814: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      default: () => sI
+  9572: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      default: () => Gw
     });
-    var pI = iI(66),
-      rI = iI(2089),
-      mI = iI(1427),
-      EI = iI.n(mI),
-      gI = iI(453),
-      wI = iI(7943),
-      MI = iI(1908),
-      uI = iI(2083),
-      xI = iI(7121),
-      kI = iI(2008),
-      eI = iI(6638),
-      PI = iI(5349),
-      DI = iI(7125),
-      LI = iI(2346),
-      XI = iI(7113),
-      HI = iI(1481),
-      qI = iI(1429),
-      hI = iI(2066),
-      ZI = iI(1574),
-      KI = iI(114),
-      yI = iI(1566),
-      cI = iI(2021),
-      nI = iI(441),
-      CI = iI(7938),
-      FI = iI(9819),
-      NI = iI(1639),
-      AI = iI(1453);
+    var Fw = Uw(76),
+      Dw = Uw(2030),
+      uw = Uw(1390),
+      jw = Uw.n(uw),
+      pw = Uw(459),
+      ow = Uw(7877),
+      Lw = Uw(1853),
+      Kw = Uw(2014),
+      tw = Uw(7023),
+      ew = Uw(1943),
+      Qw = Uw(6524),
+      hw = Uw(5241),
+      Ew = Uw(7027),
+      Zw = Uw(2289),
+      gw = Uw(7016),
+      Ww = Uw(1455),
+      nw = Uw(1392),
+      sw = Uw(1998),
+      aw = Uw(1538),
+      Aw = Uw(127),
+      lw = Uw(1527),
+      dw = Uw(1951),
+      Hw = Uw(448),
+      qw = Uw(7875),
+      Mw = Uw(9579),
+      mw = Uw(1597),
+      fw = Uw(1428);
 
-    function VI(II) {
+    function Bw(ww) {
       let {
-        pack: JI,
-        view: iI,
-        favourite: pI,
-        notice: rI
-      } = II;
+        pack: Pw,
+        view: Uw,
+        favourite: Fw,
+        notice: Dw
+      } = ww;
       const {
-        width: mI,
-        height: gI
-      } = wI.u.thumb, {
-        live: xI
-      } = JI;
-      return (0, AI.jsx)("div", {
+        width: uw,
+        height: pw
+      } = ow.y.thumb, {
+        live: tw
+      } = Pw;
+      return (0, fw.jsx)("div", {
         className: "ShaderPackCard",
-        children: (0, AI.jsx)(NI.d, {
+        children: (0, fw.jsx)(mw.d, {
           level: 3,
           size: "medium",
           interactive: !0,
           surface: "raised",
           className: "ShaderPackCardTile",
-          children: (0, AI.jsxs)("div", {
+          children: (0, fw.jsxs)("div", {
             className: "ShaderPackCardClip",
-            children: [(0, AI.jsxs)(uI.LinkPreserveSearch, {
-              to: (0, CI.bb)(JI.packId),
+            children: [(0, fw.jsxs)(Kw.LinkPreserveSearch, {
+              to: (0, qw.eb)(Pw.packId),
               className: "ShaderPackCardLink",
-              children: [xI && (0, AI.jsx)("img", {
+              children: [tw && (0, fw.jsx)("img", {
                 className: "ShaderPackCardImage",
-                src: (0, wI.y)(ZI.clientSideServerUrls.s3Url, xI, iI, "thumb"),
-                width: mI,
-                height: gI,
+                src: (0, ow.z)(aw.clientSideServerUrls.s3Url, tw, Uw, "thumb"),
+                width: uw,
+                height: pw,
                 loading: "lazy",
                 alt: "",
                 draggable: !1
-              }), xI && (0, AI.jsx)(FI.e, {
-                item: xI
-              }), !xI && (0, AI.jsx)("div", {
+              }), tw && (0, fw.jsx)(Mw.b, {
+                item: tw
+              }), !tw && (0, fw.jsx)("div", {
                 className: "ShaderPackCardImage ShaderPackCardImagePending",
-                children: (0, AI.jsx)(MI.d, {
+                children: (0, fw.jsx)(Lw.b, {
                   name: "hourglass"
                 })
-              }), (0, AI.jsxs)("div", {
+              }), (0, fw.jsxs)("div", {
                 className: "ShaderPackCardText",
-                children: [rI && (0, AI.jsx)("div", {
-                  className: EI()("ShaderPackCardNotice", {
-                    Warning: "warning" === rI.tone
+                children: [Dw && (0, fw.jsx)("div", {
+                  className: jw()("ShaderPackCardNotice", {
+                    Warning: "warning" === Dw.tone
                   }),
-                  children: rI.text
-                }), (0, AI.jsx)("div", {
+                  children: Dw.text
+                }), (0, fw.jsx)("div", {
                   className: "ShaderPackCardName SmallTextBold",
-                  children: JI.name
+                  children: Pw.name
                 })]
               })]
-            }), xI && (0, AI.jsxs)("div", {
+            }), tw && (0, fw.jsxs)("div", {
               className: "ShaderPackCardStats",
-              children: [(0, AI.jsxs)("div", {
+              children: [(0, fw.jsxs)("div", {
                 className: "ShaderPackCardUses SmallTextBold",
-                children: [(0, AI.jsx)(MI.d, {
+                children: [(0, fw.jsx)(Lw.b, {
                   name: "download"
-                }), (0, nI.A)(xI.downloads)]
-              }), pI && (0, AI.jsx)(kI.B, {
-                onClick: pI.onToggle,
-                isLiked: !0 === pI.isFavourite,
-                isLoading: null === pI.isFavourite
+                }), (0, Hw.O)(tw.downloads)]
+              }), Fw && (0, fw.jsx)(ew.A, {
+                onClick: Fw.onToggle,
+                isLiked: !0 === Fw.isFavourite,
+                isLoading: null === Fw.isFavourite
               })]
             })]
           })
         })
       })
     }
-    var bI = iI(9824);
+    var zw = Uw(9587);
 
-    function WI(II) {
+    function Yw(ww) {
       let {
-        results: JI,
-        loading: iI,
-        failed: pI,
-        onRetry: rI,
-        view: mI,
-        previewView: gI
-      } = II;
+        results: Pw,
+        loading: Uw,
+        failed: Fw,
+        onRetry: Dw,
+        view: uw,
+        previewView: pw
+      } = ww;
       const {
-        t: wI
-      } = (0, yI.D)(), MI = (0, bI.n)(), uI = Date.now(), xI = null === JI ? 0 : "owned" === JI.kind ? JI.packs.length : JI.page.results.length;
-      return (0, AI.jsxs)("div", {
-        className: EI()("ShaderPackBrowseResults", {
-          Loading: iI && null !== JI
+        t: ow
+      } = (0, lw.F)(), Lw = (0, zw.k)(), Kw = Date.now(), tw = null === Pw ? 0 : "owned" === Pw.kind ? Pw.packs.length : Pw.page.results.length;
+      return (0, fw.jsxs)("div", {
+        className: jw()("ShaderPackBrowseResults", {
+          Loading: Uw && null !== Pw
         }),
-        children: [iI && null === JI && (0, AI.jsx)("div", {
+        children: [Uw && null === Pw && (0, fw.jsx)("div", {
           className: "ShaderPackBrowseMessage",
-          children: (0, AI.jsx)(cI.d, {})
-        }), pI && (0, AI.jsxs)("div", {
+          children: (0, fw.jsx)(dw.d, {})
+        }), Fw && (0, fw.jsxs)("div", {
           className: "ShaderPackBrowseMessage",
-          children: [wI("shaderPackListing:loadFailed"), (0, AI.jsx)(kI.g, {
-            onClick: rI,
-            children: wI("general:tryAgain")
+          children: [ow("shaderPackListing:loadFailed"), (0, fw.jsx)(ew.g, {
+            onClick: Dw,
+            children: ow("general:tryAgain")
           })]
-        }), "listing" === (null === JI || void 0 === JI ? void 0 : JI.kind) && xI > 0 && (0, AI.jsx)("div", {
+        }), "listing" === (null === Pw || void 0 === Pw ? void 0 : Pw.kind) && tw > 0 && (0, fw.jsx)("div", {
           className: "ShaderPackBrowseGrid",
-          children: JI.page.results.map((II => (0, AI.jsx)(VI, {
+          children: Pw.page.results.map((ww => (0, fw.jsx)(Bw, {
             pack: {
-              packId: II.packId,
-              name: II.name,
-              live: II
+              packId: ww.packId,
+              name: ww.name,
+              live: ww
             },
-            view: gI,
+            view: pw,
             favourite: {
-              isFavourite: MI.isFavourite(II.packId),
+              isFavourite: Lw.isFavourite(ww.packId),
               onToggle: () => {
-                MI.toggle(II.packId)
+                Lw.toggle(ww.packId)
               }
             }
-          }, II.packId)))
-        }), "owned" === (null === JI || void 0 === JI ? void 0 : JI.kind) && xI > 0 && (0, AI.jsx)("div", {
+          }, ww.packId)))
+        }), "owned" === (null === Pw || void 0 === Pw ? void 0 : Pw.kind) && tw > 0 && (0, fw.jsx)("div", {
           className: "ShaderPackBrowseGrid",
-          children: JI.packs.map((II => {
-            var JI;
-            return (0, AI.jsx)(VI, {
-              pack: II,
-              view: gI,
-              notice: II.owner ? (0, CI._)(II.owner, !(null === (JI = II.live) || void 0 === JI || !JI.renderId), uI, wI)[0] : void 0
-            }, II.packId)
+          children: Pw.packs.map((ww => {
+            var Pw;
+            return (0, fw.jsx)(Bw, {
+              pack: ww,
+              view: pw,
+              notice: ww.owner ? (0, qw.ab)(ww.owner, !(null === (Pw = ww.live) || void 0 === Pw || !Pw.renderId), Kw, ow)[0] : void 0
+            }, ww.packId)
           }))
-        }), null !== JI && 0 === xI && (0, AI.jsx)("div", {
+        }), null !== Pw && 0 === tw && (0, fw.jsx)("div", {
           className: "ShaderPackBrowseMessage",
-          children: wI(GI(mI))
+          children: ow(Sw(uw))
         })]
       })
     }
 
-    function GI(II) {
-      return "mine" === II.section ? "shaderPackListing:noOwnPacks" : (0, CI.A)(II) ? "general:noResults" : "favourites" === II.section ? "shaderPackListing:noFavourites" : "general:noResults"
+    function Sw(ww) {
+      return "mine" === ww.section ? "shaderPackListing:noOwnPacks" : (0, qw.y)(ww) ? "general:noResults" : "favourites" === ww.section ? "shaderPackListing:noFavourites" : "general:noResults"
     }
-    var jI = iI(9830);
-    const oI = 24,
-      fI = {
+    var iw = Uw(9599);
+    const kw = 24,
+      xw = {
         favourites: "general:favourites",
         mine: "shaderPackListing:mine"
       };
 
-    function sI() {
-      var II, JI, iI, mI;
+    function Gw() {
+      var ww, Pw, Uw, uw;
       const {
-        t: cI
-      } = (0, yI.D)(), nI = (0, uI.useNavigatePreserveSearch)(), FI = (0, rI.r)(), {
-        userContext: NI,
-        isUserContextUpdating: VI
-      } = (0, HI.b)(), [GI, sI] = (0, bI.l)(), [tI, SI] = (0, bI.i)(), TI = (0, pI.useRef)(!1), [dI, aI] = (0, xI.m)(), OI = (0, CI.H)(dI), [YI, RI] = (0, pI.useState)(null !== (II = OI.searchQuery) && void 0 !== II ? II : ""), QI = (0, pI.useRef)(null), {
-        searchQuery: UI
-      } = OI;
-      (0, pI.useEffect)((() => {
-        RI(null !== UI && void 0 !== UI ? UI : ""), QI.current && (QI.current.value = null !== UI && void 0 !== UI ? UI : "")
-      }), [UI]);
-      const [lI, vI] = (0, pI.useState)(null), [zI, BI] = (0, pI.useState)(!1), [IJ, JJ] = (0, pI.useState)(!1), [iJ, pJ] = (0, pI.useState)(0), rJ = (0, pI.useRef)(0), mJ = JSON.stringify(OI), EJ = (0, CI.p)();
+        t: dw
+      } = (0, lw.F)(), Hw = (0, Kw.useNavigatePreserveSearch)(), Mw = (0, Dw.t)(), {
+        userContext: mw,
+        isUserContextUpdating: Bw
+      } = (0, Ww.b)(), [Sw, Gw] = (0, zw.g)(), [vw, Cw] = (0, zw.e)(), yw = (0, Fw.useRef)(!1), [Rw, Ow] = (0, tw.o)(), Tw = (0, qw.J)(Rw), [Jw, Vw] = (0, Fw.useState)(null !== (ww = Tw.searchQuery) && void 0 !== ww ? ww : ""), rw = (0, Fw.useRef)(null), {
+        searchQuery: Iw
+      } = Tw;
+      (0, Fw.useEffect)((() => {
+        Vw(null !== Iw && void 0 !== Iw ? Iw : ""), rw.current && (rw.current.value = null !== Iw && void 0 !== Iw ? Iw : "")
+      }), [Iw]);
+      const [Xw, Nw] = (0, Fw.useState)(null), [bw, wP] = (0, Fw.useState)(!1), [PP, UP] = (0, Fw.useState)(!1), [FP, DP] = (0, Fw.useState)(0), uP = (0, Fw.useRef)(0), jP = JSON.stringify(Tw), pP = (0, qw.q)();
 
-      function gJ() {
-        null !== EJ ? (nI(EJ), qI.b.openPage(gI.r.SETTINGS, {
-          openSettingsCategory: "jk"
-        })) : nI("/")
+      function oP() {
+        null !== pP ? (Hw(pP), nw.b.openPage(pw.p.SETTINGS, {
+          openSettingsCategory: "me"
+        })) : Hw("/")
       }
 
-      function wJ(II) {
-        aI((JI => {
-          (0, CI.kb)(JI, {
-            ...OI,
+      function LP(ww) {
+        Ow((Pw => {
+          (0, qw.pb)(Pw, {
+            ...Tw,
             pageNumber: 1,
-            ...II
+            ...ww
           })
         }))
       }
 
-      function MJ() {
-        const II = YI.trim() || null;
-        wJ({
-          searchQuery: II,
-          ...null !== II && !TI.current && (0, CI.t)(OI) && {
+      function KP() {
+        const ww = Jw.trim() || null;
+        LP({
+          searchQuery: ww,
+          ...null !== ww && !yw.current && (0, qw.r)(Tw) && {
             withFeatures: [],
             withoutFeatures: []
           }
         })
-      }(0, XI.b)(gJ), (0, bI.e)(), (0, pI.useEffect)((() => {
-        if (VI) return;
-        const II = ++rJ.current,
-          JI = JSON.parse(mJ);
-        BI(!0), JJ(!1), async function(II) {
-          if ("mine" === II.section) return {
+      }(0, gw.e)(oP), (0, zw.c)(), (0, Fw.useEffect)((() => {
+        if (Bw) return;
+        const ww = ++uP.current,
+          Pw = JSON.parse(jP);
+        wP(!0), UP(!1), async function(ww) {
+          if ("mine" === ww.section) return {
             kind: "owned",
-            packs: await hI.e.getOwnedShaderPacks(NI)
+            packs: await sw.e.getOwnedShaderPacks(mw)
           };
-          const JI = "favourites" === II.section,
-            iI = JI && (0, CI.t)(II),
-            pI = await hI.e.getShaderPacks(NI, {
-              sort: JI ? CI.h : II.sort,
-              features: iI ? [] : II.withFeatures,
-              withoutFeatures: iI ? [] : II.withoutFeatures,
-              searchQuery: II.searchQuery,
-              pageNumber: II.pageNumber,
-              pageSize: oI,
-              onlyFavourites: JI,
-              banned: (0, CI.w)(NI) ? (0, CI.d)(II.banned) : void 0
+          const Pw = "favourites" === ww.section,
+            Uw = Pw && (0, qw.r)(ww),
+            Fw = await sw.e.getShaderPacks(mw, {
+              sort: Pw ? qw.h : ww.sort,
+              features: Uw ? [] : ww.withFeatures,
+              withoutFeatures: Uw ? [] : ww.withoutFeatures,
+              searchQuery: ww.searchQuery,
+              pageNumber: ww.pageNumber,
+              pageSize: kw,
+              onlyFavourites: Pw,
+              banned: (0, qw.v)(mw) ? (0, qw.f)(ww.banned) : void 0
             });
           return {
             kind: "listing",
-            page: pI
+            page: Fw
           }
-        }(JI).then((JI => {
-          rJ.current === II && vI(JI)
-        })).catch((JI => {
-          rJ.current === II && (console.error("Failed to get shader packs", JI), vI(null), JJ(!0))
+        }(Pw).then((Pw => {
+          uP.current === ww && Nw(Pw)
+        })).catch((Pw => {
+          uP.current === ww && (console.error("Failed to get shader packs", Pw), Nw(null), UP(!0))
         })).finally((() => {
-          rJ.current === II && BI(!1)
+          uP.current === ww && wP(!1)
         }))
-      }), [mJ, NI, VI, iJ]);
-      const [uJ, xJ] = (0, pI.useState)(null), kJ = null !== (iI = null === (mI = ("listing" === (null === lI || void 0 === lI ? void 0 : lI.kind) ? lI.page.results : (null !== (JI = null === lI || void 0 === lI ? void 0 : lI.packs) && void 0 !== JI ? JI : []).flatMap((II => II.live ? [II.live] : [])))[0]) || void 0 === mI ? void 0 : mI.baselineVersion) && void 0 !== iI ? iI : null;
-      (0, pI.useEffect)((() => {
-        null !== kJ && xJ(kJ)
-      }), [kJ]);
-      const eJ = "mine" === OI.section,
-        PJ = (0, CI.w)(NI),
-        DJ = II => {
-          "explore" !== OI.section && (II.stopPropagation(), II.preventDefault(), wJ({
+      }), [jP, mw, Bw, FP]);
+      const [tP, eP] = (0, Fw.useState)(null), QP = null !== (Uw = null === (uw = ("listing" === (null === Xw || void 0 === Xw ? void 0 : Xw.kind) ? Xw.page.results : (null !== (Pw = null === Xw || void 0 === Xw ? void 0 : Xw.packs) && void 0 !== Pw ? Pw : []).flatMap((ww => ww.live ? [ww.live] : [])))[0]) || void 0 === uw ? void 0 : uw.baselineVersion) && void 0 !== Uw ? Uw : null;
+      (0, Fw.useEffect)((() => {
+        null !== QP && eP(QP)
+      }), [QP]);
+      const hP = "mine" === Tw.section,
+        EP = (0, qw.v)(mw),
+        ZP = ww => {
+          "explore" !== Tw.section && (ww.stopPropagation(), ww.preventDefault(), LP({
             section: "explore"
           }))
         };
-      return (0, AI.jsxs)("div", {
+      return (0, fw.jsxs)("div", {
         className: "ShaderPackBrowse AnimFadeIn",
-        children: [(0, AI.jsx)(eI.d, {
-          onClick: gJ,
-          children: cI(null === EJ ? "homePage:backToGames" : "shaderPackListing:backToSettings")
-        }), (0, AI.jsxs)("div", {
+        children: [(0, fw.jsx)(Qw.b, {
+          onClick: oP,
+          children: dw(null === pP ? "homePage:backToGames" : "shaderPackListing:backToSettings")
+        }), (0, fw.jsxs)("div", {
           className: "ShaderPackBrowseHeader",
-          children: [(0, AI.jsxs)("div", {
+          children: [(0, fw.jsxs)("div", {
             className: "ShaderPackBrowseHeaderRow",
-            children: [(0, AI.jsx)("h1", {
+            children: [(0, fw.jsx)("h1", {
               className: "VisuallyHidden",
-              children: cI("shaderPackListing:title")
-            }), (0, AI.jsxs)("div", {
+              children: dw("shaderPackListing:title")
+            }), (0, fw.jsxs)("div", {
               className: "ShaderPackBrowseTabs",
-              children: [(0, AI.jsx)("div", {
-                className: EI()("ShaderPackBrowseSort", {
-                  Active: "explore" === OI.section
+              children: [(0, fw.jsx)("div", {
+                className: jw()("ShaderPackBrowseSort", {
+                  Active: "explore" === Tw.section
                 }),
-                onMouseDownCapture: DJ,
-                onTouchEndCapture: DJ,
-                children: (0, AI.jsx)(PI.e, {
-                  options: wI.B.map((II => ({
-                    value: II,
-                    label: cI(CI.fb[II])
+                onMouseDownCapture: ZP,
+                onTouchEndCapture: ZP,
+                children: (0, fw.jsx)(hw.b, {
+                  options: ow.A.map((ww => ({
+                    value: ww,
+                    label: dw(qw.jb[ww])
                   }))),
-                  value: OI.sort,
-                  onChange: II => {
-                    wJ({
+                  value: Tw.sort,
+                  onChange: ww => {
+                    LP({
                       section: "explore",
-                      sort: II.value
+                      sort: ww.value
                     })
                   }
                 })
-              }), Object.keys(fI).map((II => (0, AI.jsx)(kI.V, {
-                active: OI.section === II,
+              }), Object.keys(xw).map((ww => (0, fw.jsx)(ew.W, {
+                active: Tw.section === ww,
                 onClick: () => {
-                  wJ({
-                    section: II
+                  LP({
+                    section: ww
                   })
                 },
-                children: cI(fI[II])
-              }, II)))]
-            }), !eJ && (0, AI.jsx)("div", {
+                children: dw(xw[ww])
+              }, ww)))]
+            }), !hP && (0, fw.jsx)("div", {
               className: "ShaderPackBrowseDivider"
-            }), !eJ && (0, AI.jsxs)("div", {
+            }), !hP && (0, fw.jsxs)("div", {
               className: "ShaderPackBrowseSearch",
-              children: [(0, AI.jsx)("div", {
+              children: [(0, fw.jsx)("div", {
                 className: "ShaderPackBrowseSearchIcon",
-                children: (0, AI.jsx)(MI.d, {
+                children: (0, fw.jsx)(Lw.b, {
                   name: "magnifying-glass"
                 })
-              }), (0, AI.jsx)(LI.e, {
+              }), (0, fw.jsx)(Zw.e, {
                 className: "ShaderPackBrowseSearchInput",
-                placeholderText: cI("shaderPackListing:searchPlaceholder"),
-                maxLength: wI.K,
-                defaultValue: YI,
-                domRef: QI,
-                onValueChange: RI,
-                onEnter: MJ
-              }), (0, AI.jsx)(kI.g, {
-                onClick: MJ,
-                children: cI("general:search")
+                placeholderText: dw("shaderPackListing:searchPlaceholder"),
+                maxLength: ow.J,
+                defaultValue: Jw,
+                domRef: rw,
+                onValueChange: Vw,
+                onEnter: KP
+              }), (0, fw.jsx)(ew.g, {
+                onClick: KP,
+                children: dw("general:search")
               })]
-            }), !eJ && (0, AI.jsxs)(kI.V, {
-              className: EI()("ShaderPackBrowseFilterToggle", {
-                Open: tI
+            }), !hP && (0, fw.jsxs)(ew.W, {
+              className: jw()("ShaderPackBrowseFilterToggle", {
+                Open: vw
               }),
-              pressed: tI,
+              pressed: vw,
               onClick: () => {
-                SI(!tI)
+                Cw(!vw)
               },
-              children: [cI("shaderPackListing:filter"), " ", (0, AI.jsx)(MI.d, {
-                name: tI ? "angle-up" : "angle-down"
+              children: [dw("shaderPackListing:filter"), " ", (0, fw.jsx)(Lw.b, {
+                name: vw ? "angle-up" : "angle-down"
               })]
-            }), (0, AI.jsx)("div", {
+            }), (0, fw.jsx)("div", {
               className: "ShaderPackBrowseSpace"
-            }), KI.featureFlags.settings.canUseShaderPacks && (0, AI.jsxs)(kI.p, {
+            }), Aw.featureFlags.settings.canUseShaderPacks && (0, fw.jsxs)(ew.n, {
               onClick: () => {
-                nI(CI.db)
+                Hw(qw.ib)
               },
-              children: [(0, AI.jsx)(MI.d, {
+              children: [(0, fw.jsx)(Lw.b, {
                 name: "upload"
-              }), " ", cI("shaderPackListing:publish")]
+              }), " ", dw("shaderPackListing:publish")]
             })]
-          }), !eJ && tI && (0, AI.jsxs)("div", {
+          }), !hP && vw && (0, fw.jsxs)("div", {
             className: "ShaderPackBrowseFeatures",
-            children: [CI.C.map((II => {
-              const JI = (0, CI.j)(OI, II),
-                iI = cI(CI.S[II]);
-              return (0, AI.jsx)(kI.V, {
-                className: EI()("ShaderPackBrowseFeature", {
-                  Without: "without" === JI
+            children: [qw.E.map((ww => {
+              const Pw = (0, qw.l)(Tw, ww),
+                Uw = dw(qw.Q[ww]);
+              return (0, fw.jsx)(ew.W, {
+                className: jw()("ShaderPackBrowseFeature", {
+                  Without: "without" === Pw
                 }),
-                active: "with" === JI,
-                pressed: null !== JI,
+                active: "with" === Pw,
+                pressed: null !== Pw,
                 onClick: () => {
-                  TI.current = !0, wJ((0, CI.jb)(OI, II))
+                  yw.current = !0, LP((0, qw.mb)(Tw, ww))
                 },
-                children: (0, AI.jsxs)("span", {
+                children: (0, fw.jsxs)("span", {
                   className: "ShaderPackBrowseFeatureLabel",
-                  children: [(0, AI.jsxs)("span", {
+                  children: [(0, fw.jsxs)("span", {
                     className: "ShaderPackBrowseFeatureReserve",
-                    children: [(0, AI.jsx)(MI.d, {
+                    children: [(0, fw.jsx)(Lw.b, {
                       name: "check"
-                    }), " ", iI]
-                  }), (0, AI.jsxs)("span", {
-                    children: [null !== JI && (0, AI.jsx)(MI.d, {
-                      name: "with" === JI ? "check" : "xmark"
-                    }), " ", iI]
+                    }), " ", Uw]
+                  }), (0, fw.jsxs)("span", {
+                    children: [null !== Pw && (0, fw.jsx)(Lw.b, {
+                      name: "with" === Pw ? "check" : "xmark"
+                    }), " ", Uw]
                   })]
                 })
-              }, II)
-            })), PJ && (0, AI.jsx)(kI.V, {
-              className: EI()("ShaderPackBrowseFeature", {
-                Without: "without" === OI.banned
+              }, ww)
+            })), EP && (0, fw.jsx)(ew.W, {
+              className: jw()("ShaderPackBrowseFeature", {
+                Without: "without" === Tw.banned
               }),
-              active: "with" === OI.banned,
-              pressed: null !== OI.banned,
+              active: "with" === Tw.banned,
+              pressed: null !== Tw.banned,
               onClick: () => {
-                const II = "without" === OI.banned && !TI.current && (0, CI.t)(OI);
-                wJ({
-                  banned: (0, CI.E)(OI.banned),
-                  ...II && {
+                const ww = "without" === Tw.banned && !yw.current && (0, qw.r)(Tw);
+                LP({
+                  banned: (0, qw.F)(Tw.banned),
+                  ...ww && {
                     withFeatures: [],
                     withoutFeatures: []
                   }
                 })
               },
-              children: (0, AI.jsxs)("span", {
+              children: (0, fw.jsxs)("span", {
                 className: "ShaderPackBrowseFeatureLabel",
-                children: [(0, AI.jsxs)("span", {
+                children: [(0, fw.jsxs)("span", {
                   className: "ShaderPackBrowseFeatureReserve",
-                  children: [(0, AI.jsx)(MI.d, {
+                  children: [(0, fw.jsx)(Lw.b, {
                     name: "check"
                   }), " BANNED"]
-                }), (0, AI.jsxs)("span", {
-                  children: [null !== OI.banned && (0, AI.jsx)(MI.d, {
-                    name: "with" === OI.banned ? "check" : "xmark"
+                }), (0, fw.jsxs)("span", {
+                  children: [null !== Tw.banned && (0, fw.jsx)(Lw.b, {
+                    name: "with" === Tw.banned ? "check" : "xmark"
                   }), " BANNED"]
                 })]
               })
             })]
           })]
-        }), (!eJ || null !== uJ) && (0, AI.jsx)("div", {
+        }), (!hP || null !== tP) && (0, fw.jsx)("div", {
           className: "ShaderPackBrowseScenes",
-          children: (0, AI.jsx)(jI.e, {
-            selected: GI,
-            onSelect: sI,
-            imageUrl: II => null === uJ ? null : (0, wI.n)(ZI.clientSideServerUrls.s3Url, uJ, II, "thumb")
+          children: (0, fw.jsx)(iw.d, {
+            selected: Sw,
+            onSelect: Gw,
+            imageUrl: ww => null === tP ? null : (0, ow.t)(aw.clientSideServerUrls.s3Url, tP, ww, "thumb")
           })
-        }), (0, AI.jsx)(WI, {
-          results: lI,
-          loading: zI,
-          failed: IJ,
+        }), (0, fw.jsx)(Yw, {
+          results: Xw,
+          loading: bw,
+          failed: PP,
           onRetry: () => {
-            pJ((II => II + 1))
+            DP((ww => ww + 1))
           },
-          view: OI,
-          previewView: GI
-        }), "listing" === (null === lI || void 0 === lI ? void 0 : lI.kind) && (0, AI.jsx)(DI.d, {
+          view: Tw,
+          previewView: Sw
+        }), "listing" === (null === Xw || void 0 === Xw ? void 0 : Xw.kind) && (0, fw.jsx)(Ew.b, {
           className: "ShaderPackBrowsePagination",
-          page: lI.page.pageNumber,
-          totalPages: lI.page.totalPages,
-          onSetPage: II => {
-            aI((JI => {
-              (0, xI.j)(JI, II)
+          page: Xw.page.pageNumber,
+          totalPages: Xw.page.totalPages,
+          onSetPage: ww => {
+            Ow((Pw => {
+              (0, tw.k)(Pw, ww)
             }))
           },
-          getPageHref: function(II) {
-            const JI = new URLSearchParams(dI);
-            (0, xI.j)(JI, II);
-            const iI = JI.toString();
-            return iI ? `${FI.pathname}?${iI}` : FI.pathname
+          getPageHref: function(ww) {
+            const Pw = new URLSearchParams(Rw);
+            (0, tw.k)(Pw, ww);
+            const Uw = Pw.toString();
+            return Uw ? `${Mw.pathname}?${Uw}` : Mw.pathname
           }
         })]
       })
     }
   },
-  9819: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => gI
+  9579: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => pw
     });
-    var pI = iI(1427),
-      rI = iI.n(pI),
-      mI = iI(1566),
-      EI = iI(1453);
+    var Fw = Uw(1390),
+      Dw = Uw.n(Fw),
+      uw = Uw(1527),
+      jw = Uw(1428);
 
-    function gI(II) {
+    function pw(ww) {
       let {
-        item: JI,
-        className: iI
-      } = II;
+        item: Pw,
+        className: Uw
+      } = ww;
       const {
-        t: pI
-      } = (0, mI.D)();
-      return null === JI.renderId || JI.previewsOutdated ? (0, EI.jsx)("div", {
-        className: rI()("ShaderPackPreviewsNotice", iI),
-        children: (0, EI.jsx)("span", {
-          children: pI(null === JI.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
+        t: Fw
+      } = (0, uw.F)();
+      return null === Pw.renderId || Pw.previewsOutdated ? (0, jw.jsx)("div", {
+        className: Dw()("ShaderPackPreviewsNotice", Uw),
+        children: (0, jw.jsx)("span", {
+          children: Fw(null === Pw.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
         })
       }) : null
     }
   },
-  9830: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => MI
+  9599: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => Lw
     });
-    var pI = iI(1427),
-      rI = iI.n(pI),
-      mI = iI(7943),
-      EI = iI(1566),
-      gI = iI(7938),
-      wI = iI(1453);
+    var Fw = Uw(1390),
+      Dw = Uw.n(Fw),
+      uw = Uw(7877),
+      jw = Uw(1527),
+      pw = Uw(7875),
+      ow = Uw(1428);
 
-    function MI(II) {
+    function Lw(ww) {
       let {
-        selected: JI,
-        onSelect: iI,
-        imageUrl: pI
-      } = II;
+        selected: Pw,
+        onSelect: Uw,
+        imageUrl: Fw
+      } = ww;
       const {
-        t: MI
-      } = (0, EI.D)();
-      return (0, wI.jsx)("div", {
+        t: Lw
+      } = (0, jw.F)();
+      return (0, ow.jsx)("div", {
         className: "ShaderPackViewPicker",
-        children: mI.G.map((II => {
-          const mI = pI(II);
-          return (0, wI.jsxs)("button", {
+        children: uw.G.map((ww => {
+          const uw = Fw(ww);
+          return (0, ow.jsxs)("button", {
             type: "button",
-            "aria-pressed": II === JI,
-            className: rI()("ShaderPackViewOption", {
-              Selected: II === JI
+            "aria-pressed": ww === Pw,
+            className: Dw()("ShaderPackViewOption", {
+              Selected: ww === Pw
             }),
             onClick: () => {
-              iI(II)
+              Uw(ww)
             },
-            children: [null !== mI && (0, wI.jsx)("img", {
-              src: mI,
+            children: [null !== uw && (0, ow.jsx)("img", {
+              src: uw,
               alt: "",
               loading: "lazy",
               draggable: !1
-            }), (0, wI.jsx)("span", {
+            }), (0, ow.jsx)("span", {
               className: "SmallTextBold",
-              children: MI(gI.ib[II])
+              children: Lw(pw.kb[ww])
             })]
-          }, II)
+          }, ww)
         }))
       })
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

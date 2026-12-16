@@ -1,183 +1,183 @@
 export const id = 173;
 export const ids = [173];
 export const modules = {
-  38552: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => wI,
-      e: () => kI,
-      f: () => uI,
-      h: () => gI,
-      i: () => xI,
-      k: () => EI
+  38212: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => ow,
+      i: () => ew,
+      l: () => Kw,
+      p: () => pw,
+      q: () => tw,
+      u: () => jw
     });
-    var pI = iI(2421);
-    let rI = !1;
-    const mI = [];
+    var Fw = Uw(2360);
+    let Dw = !1;
+    const uw = [];
 
-    function EI(II) {
-      if (II !== rI) {
-        rI = II;
-        for (const II of mI) II()
+    function jw(ww) {
+      if (ww !== Dw) {
+        Dw = ww;
+        for (const ww of uw) ww()
       }
     }
 
-    function gI(II) {
-      mI.push(II)
+    function pw(ww) {
+      uw.push(ww)
     }
 
-    function wI() {
-      return rI
+    function ow() {
+      return Dw
     }
-    const MI = [];
+    const Lw = [];
 
-    function uI() {
-      for (const II of MI) II()
-    }
-
-    function xI(II) {
-      MI.push(II)
+    function Kw() {
+      for (const ww of Lw) ww()
     }
 
-    function kI() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
-      return rI || (0, pI.isTextEntry)(II)
+    function tw(ww) {
+      Lw.push(ww)
+    }
+
+    function ew() {
+      let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
+      return Dw || (0, Fw.isTextEntry)(ww)
     }
   },
-  12309: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => EI,
-      d: () => mI
+  12105: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => jw,
+      h: () => uw
     });
-    var pI = iI(2658);
-    const rI = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
-      mI = II => "string" === typeof II.icon && "" !== II.icon && "string" === typeof II.keycode && rI.test(II.keycode),
-      EI = II => "Space" === II ? "_" : pI.g[II]
+    var Fw = Uw(2605);
+    const Dw = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
+      uw = ww => "string" === typeof ww.icon && "" !== ww.icon && "string" === typeof ww.keycode && Dw.test(ww.keycode),
+      jw = ww => "Space" === ww ? "_" : Fw.j[ww]
   },
-  42223: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => mI,
-      i: () => EI,
-      m: () => gI
+  41767: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => uw,
+      f: () => jw,
+      g: () => pw
     });
-    let pI = !1;
-    const rI = [];
+    let Fw = !1;
+    const Dw = [];
 
-    function mI() {
-      return pI
+    function uw() {
+      return Fw
     }
 
-    function EI(II) {
-      if (pI === II) return !1;
-      pI = II;
-      for (const JI of rI) JI();
+    function jw(ww) {
+      if (Fw === ww) return !1;
+      Fw = ww;
+      for (const Pw of Dw) Pw();
       return !0
     }
 
-    function gI(II) {
-      rI.push(II)
+    function pw(ww) {
+      Dw.push(ww)
     }
   },
-  42950: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => pI
+  42476: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => Fw
     });
-    class pI {
-      constructor(II) {
-        this.events = II, this.recent = [], this.episode = null, this.sampleSum = 0, this.sampleCount = 0, this.minWindowAvg = null
+    class Fw {
+      constructor(ww) {
+        this.events = ww, this.recent = [], this.episode = null, this.sampleSum = 0, this.sampleCount = 0, this.minWindowAvg = null
       }
-      addSample(II, JI) {
-        if (null === II) return this.recent.length = 0, void this.endEpisode(JI);
-        if (this.sampleSum += II, this.sampleCount++, this.recent.push(II), this.recent.length > 5 && this.recent.shift(), null !== this.episode && (this.episode.minFps = Math.min(this.episode.minFps, II), this.episode.sum += II, this.episode.count++), this.recent.length < 5) return;
-        const iI = function(II) {
-          let JI = 0;
-          for (const iI of II) JI += iI;
-          return JI / II.length
+      addSample(ww, Pw) {
+        if (null === ww) return this.recent.length = 0, void this.endEpisode(Pw);
+        if (this.sampleSum += ww, this.sampleCount++, this.recent.push(ww), this.recent.length > 5 && this.recent.shift(), null !== this.episode && (this.episode.minFps = Math.min(this.episode.minFps, ww), this.episode.sum += ww, this.episode.count++), this.recent.length < 5) return;
+        const Uw = function(ww) {
+          let Pw = 0;
+          for (const Uw of ww) Pw += Uw;
+          return Pw / ww.length
         }(this.recent);
-        this.minWindowAvg = null === this.minWindowAvg ? iI : Math.min(this.minWindowAvg, iI), null === this.episode && iI < 20 ? (this.episode = {
-          startedAtMs: JI - 5e3,
+        this.minWindowAvg = null === this.minWindowAvg ? Uw : Math.min(this.minWindowAvg, Uw), null === this.episode && Uw < 20 ? (this.episode = {
+          startedAtMs: Pw - 5e3,
           minFps: Math.min(...this.recent),
-          sum: 5 * iI,
+          sum: 5 * Uw,
           count: 5
-        }, this.events.onEpisodeStarted(iI)) : null !== this.episode && iI >= 25 && this.endEpisode(JI)
+        }, this.events.onEpisodeStarted(Uw)) : null !== this.episode && Uw >= 25 && this.endEpisode(Pw)
       }
-      endEpisode(II) {
+      endEpisode(ww) {
         if (null === this.episode) return;
         const {
-          startedAtMs: JI,
-          minFps: iI,
-          sum: pI,
-          count: rI
+          startedAtMs: Pw,
+          minFps: Uw,
+          sum: Fw,
+          count: Dw
         } = this.episode;
         this.episode = null, this.events.onEpisodeEnded({
-          startedAtMs: JI,
-          durationMs: II - JI,
-          minFps: mI(iI),
-          avgFps: mI(pI / rI)
+          startedAtMs: Pw,
+          durationMs: ww - Pw,
+          minFps: uw(Uw),
+          avgFps: uw(Fw / Dw)
         })
       }
       getTags() {
         return null === this.minWindowAvg ? null : {
-          fps_min_bucket: rI(this.minWindowAvg),
-          fps_avg_bucket: rI(this.sampleSum / this.sampleCount)
+          fps_min_bucket: Dw(this.minWindowAvg),
+          fps_avg_bucket: Dw(this.sampleSum / this.sampleCount)
         }
       }
     }
 
-    function rI(II) {
-      return II < 15 ? "<15" : II < 30 ? "15-30" : II < 50 ? "30-50" : "50+"
+    function Dw(ww) {
+      return ww < 15 ? "<15" : ww < 30 ? "15-30" : ww < 50 ? "30-50" : "50+"
     }
 
-    function mI(II) {
-      return Math.round(10 * II) / 10
+    function uw(ww) {
+      return Math.round(10 * ww) / 10
     }
   },
-  42910: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => rI
+  42458: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => Dw
     });
-    var pI = iI(1722);
+    var Fw = Uw(1674);
 
-    function rI(II) {
-      if ("error" === II.type) {
+    function Dw(ww) {
+      if ("error" === ww.type) {
         const {
-          error: JI,
-          filename: iI
-        } = II;
-        return JI instanceof Error && (iI.startsWith(window.location.origin) || iI.startsWith("wasm://"))
+          error: Pw,
+          filename: Uw
+        } = ww;
+        return Pw instanceof Error && (Uw.startsWith(window.location.origin) || Uw.startsWith("wasm://"))
       }
-      const JI = II.reason;
-      if (JI instanceof Error) {
-        var iI;
-        const II = `${JI.name}: ${JI.message}`;
-        return !(0, pI.j)(null !== (iI = JI.stack) && void 0 !== iI ? iI : "") && !(0, pI.h)(II) && !(0, pI.i)(II)
+      const Pw = ww.reason;
+      if (Pw instanceof Error) {
+        var Uw;
+        const ww = `${Pw.name}: ${Pw.message}`;
+        return !(0, Fw.o)(null !== (Uw = Pw.stack) && void 0 !== Uw ? Uw : "") && !(0, Fw.j)(ww) && !(0, Fw.k)(ww)
       }
-      return "string" === typeof JI && !(0, pI.h)(JI)
+      return "string" === typeof Pw && !(0, Fw.j)(Pw)
     }
   },
-  42918: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => bI
+  42460: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => zw
     });
-    var pI = iI(12),
-      rI = iI(2706),
-      mI = iI(42223),
-      EI = iI(19),
-      gI = iI(2228),
-      wI = iI(42927),
-      MI = iI(38552),
-      uI = iI(12309),
-      xI = iI(2327),
-      kI = iI(42316),
-      eI = iI(3445),
-      PI = iI(42936),
-      DI = iI(2651),
-      LI = iI(32),
-      XI = iI(42865),
-      HI = iI(9704),
-      qI = iI(5765),
-      hI = iI(55);
-    const ZI = [...Object.values(hI.i).flat(), "ShiftLeft", "ShiftRight", "Enter", "KeyT", "Slash", "Escape", "Tab", "MetaLeft", "MetaRight", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", "F1", "F5", "F6", "F7", "F11", "F12", "Mouse4", "Mouse5"],
-      KI = {
+    var Fw = Uw(18),
+      Dw = Uw(2654),
+      uw = Uw(41767),
+      jw = Uw(25),
+      pw = Uw(2162),
+      ow = Uw(42462),
+      Lw = Uw(38212),
+      Kw = Uw(12105),
+      tw = Uw(2274),
+      ew = Uw(41848),
+      Qw = Uw(3381),
+      hw = Uw(42466),
+      Ew = Uw(2597),
+      Zw = Uw(36),
+      gw = Uw(42399),
+      Ww = Uw(9469),
+      nw = Uw(5631),
+      sw = Uw(63);
+    const aw = [...Object.values(sw.g).flat(), "ShiftLeft", "ShiftRight", "Enter", "KeyT", "Slash", "Escape", "Tab", "MetaLeft", "MetaRight", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", "F1", "F5", "F6", "F7", "F11", "F12", "Mouse4", "Mouse5"],
+      Aw = {
         forward: "forward",
         backward: "backward",
         left: "left",
@@ -189,34 +189,34 @@ export const modules = {
         "alt-fire": "secondary",
         "mid-fire": "middle"
       };
-    const yI = [
+    const lw = [
       [1, "Mouse1"],
       [4, "Mouse2"],
       [2, "Mouse3"],
       [8, "Mouse4"],
       [16, "Mouse5"]
     ];
-    class cI {
-      constructor(II) {
-        this.source = II, this.keyListeners = [], this.actionsListeners = [], this.pointerLockListeners = [], this.held = new Uint8Array(HI.c.length), this.heldCount = 0, this.actionBits = 0, this.typing = !1, this.typingTarget = null, this.pointerLocked = !1, this.mouseButtons = 0, this.mouseShortcut = !1, this.gameButtons = 0, this.doc = null, this.playStateChangedAtMs = null, this.lastRecordMs = -1 / 0, this.pointersDown = new Map, this.keyTable = null, II.onBindingsChanged((() => {
+    class dw {
+      constructor(ww) {
+        this.source = ww, this.keyListeners = [], this.actionsListeners = [], this.pointerLockListeners = [], this.held = new Uint8Array(Ww.e.length), this.heldCount = 0, this.actionBits = 0, this.typing = !1, this.typingTarget = null, this.pointerLocked = !1, this.mouseButtons = 0, this.mouseShortcut = !1, this.gameButtons = 0, this.doc = null, this.playStateChangedAtMs = null, this.lastRecordMs = -1 / 0, this.pointersDown = new Map, this.keyTable = null, ww.onBindingsChanged((() => {
           this.keyTable = null
-        })), II.onPlayStateChanged((() => {
+        })), ww.onPlayStateChanged((() => {
           this.playStateChanged()
         }))
       }
-      onKey(II) {
-        return CI(this.keyListeners, II)
+      onKey(ww) {
+        return qw(this.keyListeners, ww)
       }
-      onUnboundKey(II) {
-        return this.onKey(((JI, iI, pI, rI, mI, EI) => {
-          iI && rI && !pI && II(JI, EI)
+      onUnboundKey(ww) {
+        return this.onKey(((Pw, Uw, Fw, Dw, uw, jw) => {
+          Uw && Dw && !Fw && ww(Pw, jw)
         }))
       }
-      onActions(II) {
-        return CI(this.actionsListeners, II)
+      onActions(ww) {
+        return qw(this.actionsListeners, ww)
       }
-      onPointerLock(II) {
-        return CI(this.pointerLockListeners, II)
+      onPointerLock(ww) {
+        return qw(this.pointerLockListeners, ww)
       }
       getActionBits() {
         return this.actionBits
@@ -226,448 +226,448 @@ export const modules = {
       }
       isHeld() {
         if (0 !== this.actionBits) return !0;
-        const II = this.source.now();
-        for (const [JI, iI] of this.pointersDown) {
-          if (II - iI < qI.m) return !0;
-          this.pointersDown.delete(JI)
+        const ww = this.source.now();
+        for (const [Pw, Uw] of this.pointersDown) {
+          if (ww - Uw < nw.k) return !0;
+          this.pointersDown.delete(Pw)
         }
         return !1
       }
-      listen(II, JI) {
-        this.doc = JI, this.typingTarget = JI.activeElement, this.typing = this.source.isTyping(JI.activeElement), this.pointerLocked = null !== JI.pointerLockElement;
-        const iI = {
+      listen(ww, Pw) {
+        this.doc = Pw, this.typingTarget = Pw.activeElement, this.typing = this.source.isTyping(Pw.activeElement), this.pointerLocked = null !== Pw.pointerLockElement;
+        const Uw = {
           capture: !0,
           passive: !0
         };
-        II.addEventListener("keydown", (II => {
-          this.updateTyping(nI(II)), II.isComposing || this.typing || this.keyDown(II.code, II.altKey || II.ctrlKey || II.metaKey)
-        }), iI), II.addEventListener("keyup", (II => {
-          this.typing || ("MetaLeft" === II.code || "MetaRight" === II.code ? this.releaseAll() : this.keyUp((0, HI.d)(II.code)))
-        }), iI);
-        const pI = II => {
-          if ("pointerdown" === II.type ? this.pointersDown.set(II.pointerId, this.source.now()) : "pointerup" === II.type && this.pointersDown.delete(II.pointerId), "mouse" === II.pointerType && II.isTrusted) {
-            const JI = ("pointerdown" === II.type || 0 !== this.gameButtons) && this.source.isOnGame(nI(II));
-            this.setMouseButtons(II.buttons, II.altKey || II.ctrlKey || II.metaKey, JI)
+        ww.addEventListener("keydown", (ww => {
+          this.updateTyping(Hw(ww)), ww.isComposing || this.typing || this.keyDown(ww.code, ww.altKey || ww.ctrlKey || ww.metaKey)
+        }), Uw), ww.addEventListener("keyup", (ww => {
+          this.typing || ("MetaLeft" === ww.code || "MetaRight" === ww.code ? this.releaseAll() : this.keyUp((0, Ww.i)(ww.code)))
+        }), Uw);
+        const Fw = ww => {
+          if ("pointerdown" === ww.type ? this.pointersDown.set(ww.pointerId, this.source.now()) : "pointerup" === ww.type && this.pointersDown.delete(ww.pointerId), "mouse" === ww.pointerType && ww.isTrusted) {
+            const Pw = ("pointerdown" === ww.type || 0 !== this.gameButtons) && this.source.isOnGame(Hw(ww));
+            this.setMouseButtons(ww.buttons, ww.altKey || ww.ctrlKey || ww.metaKey, Pw)
           }
         };
-        II.addEventListener("pointerdown", pI, iI), II.addEventListener("pointermove", pI, iI), II.addEventListener("pointerup", pI, iI), II.addEventListener("pointercancel", (II => {
-          this.pointersDown.delete(II.pointerId)
-        }), iI), II.addEventListener("focusin", (II => {
-          this.updateTyping(nI(II))
-        }), iI), II.addEventListener("focusout", (II => {
-          this.updateTyping(II.relatedTarget)
-        }), iI), II.addEventListener("blur", (JI => {
-          JI.target === II && this.releaseAll()
-        }), iI), JI.addEventListener("visibilitychange", (() => {
-          JI.hidden && this.releaseAll()
-        })), JI.addEventListener("pointerlockchange", (() => {
-          const II = null !== JI.pointerLockElement;
-          if (II !== this.pointerLocked) {
-            this.pointerLocked = II;
-            const JI = this.source.now();
-            for (const iI of this.pointerLockListeners) iI(II, JI)
+        ww.addEventListener("pointerdown", Fw, Uw), ww.addEventListener("pointermove", Fw, Uw), ww.addEventListener("pointerup", Fw, Uw), ww.addEventListener("pointercancel", (ww => {
+          this.pointersDown.delete(ww.pointerId)
+        }), Uw), ww.addEventListener("focusin", (ww => {
+          this.updateTyping(Hw(ww))
+        }), Uw), ww.addEventListener("focusout", (ww => {
+          this.updateTyping(ww.relatedTarget)
+        }), Uw), ww.addEventListener("blur", (Pw => {
+          Pw.target === ww && this.releaseAll()
+        }), Uw), Pw.addEventListener("visibilitychange", (() => {
+          Pw.hidden && this.releaseAll()
+        })), Pw.addEventListener("pointerlockchange", (() => {
+          const ww = null !== Pw.pointerLockElement;
+          if (ww !== this.pointerLocked) {
+            this.pointerLocked = ww;
+            const Pw = this.source.now();
+            for (const Uw of this.pointerLockListeners) Uw(ww, Pw)
           }
         }))
       }
-      keyDown(II, JI) {
-        const iI = (0, HI.d)(II);
-        if (0 === this.held[iI]) {
-          const II = this.source.now();
-          this.press(iI, JI, II) && this.updateActionBits(II)
+      keyDown(ww, Pw) {
+        const Uw = (0, Ww.i)(ww);
+        if (0 === this.held[Uw]) {
+          const ww = this.source.now();
+          this.press(Uw, Pw, ww) && this.updateActionBits(ww)
         }
       }
-      keyUp(II) {
-        const JI = this.source.now();
-        this.release(II, JI) && this.updateActionBits(JI)
+      keyUp(ww) {
+        const Pw = this.source.now();
+        this.release(ww, Pw) && this.updateActionBits(Pw)
       }
-      setMouseButtons(II, JI, iI) {
-        const pI = II ^ this.mouseButtons;
-        if (0 === pI) return;
-        const rI = pI & II;
-        this.gameButtons = this.gameButtons & ~rI & II | (iI ? rI : 0), this.mouseButtons = II, this.mouseShortcut = JI;
-        for (const [mI, EI] of yI) 0 !== (pI & mI) && (0 === (II & mI) ? this.keyUp((0, HI.d)(EI)) : !this.typing && this.source.isInPlay() && this.keyDown(EI, JI))
+      setMouseButtons(ww, Pw, Uw) {
+        const Fw = ww ^ this.mouseButtons;
+        if (0 === Fw) return;
+        const Dw = Fw & ww;
+        this.gameButtons = this.gameButtons & ~Dw & ww | (Uw ? Dw : 0), this.mouseButtons = ww, this.mouseShortcut = Pw;
+        for (const [uw, jw] of lw) 0 !== (Fw & uw) && (0 === (ww & uw) ? this.keyUp((0, Ww.i)(jw)) : !this.typing && this.source.isInPlay() && this.keyDown(jw, Pw))
       }
       reconcile() {
-        const II = this.playStateChangedAtMs,
-          JI = this.typingTarget;
-        if (this.updateTyping(function(II) {
-            return !1 === (null === II || void 0 === II ? void 0 : II.isConnected)
-          }(JI) && null !== this.doc ? this.doc.activeElement : JI), this.playStateChangedAtMs = null, this.typing || !this.source.isInPlay()) return;
-        const iI = Math.max(II, this.lastRecordMs);
-        for (let pI = 0; pI < this.held.length; pI++) {
-          const II = this.held[pI] - 1;
-          II >= 0 && 0 === (2 & II) && (this.held[pI] = 1 + (8 | II))
+        const ww = this.playStateChangedAtMs,
+          Pw = this.typingTarget;
+        if (this.updateTyping(function(ww) {
+            return !1 === (null === ww || void 0 === ww ? void 0 : ww.isConnected)
+          }(Pw) && null !== this.doc ? this.doc.activeElement : Pw), this.playStateChangedAtMs = null, this.typing || !this.source.isInPlay()) return;
+        const Uw = Math.max(ww, this.lastRecordMs);
+        for (let Fw = 0; Fw < this.held.length; Fw++) {
+          const ww = this.held[Fw] - 1;
+          ww >= 0 && 0 === (2 & ww) && (this.held[Fw] = 1 + (8 | ww))
         }
-        for (const [pI, rI] of yI) {
-          const II = (0, HI.d)(rI);
-          0 !== (this.gameButtons & pI) && 0 === this.held[II] && this.press(II, this.mouseShortcut, iI)
+        for (const [Fw, Dw] of lw) {
+          const ww = (0, Ww.i)(Dw);
+          0 !== (this.gameButtons & Fw) && 0 === this.held[ww] && this.press(ww, this.mouseShortcut, Uw)
         }
-        this.updateActionBits(iI)
+        this.updateActionBits(Uw)
       }
       releaseAll() {
         this.pointersDown.clear();
-        const II = this.source.now();
-        let JI = !1;
-        for (let iI = 0; this.heldCount > 0 && iI < this.held.length; iI++) JI = this.release(iI, II) || JI;
-        this.mouseButtons = 0, this.gameButtons = 0, JI && this.updateActionBits(II)
+        const ww = this.source.now();
+        let Pw = !1;
+        for (let Uw = 0; this.heldCount > 0 && Uw < this.held.length; Uw++) Pw = this.release(Uw, ww) || Pw;
+        this.mouseButtons = 0, this.gameButtons = 0, Pw && this.updateActionBits(ww)
       }
-      press(II, JI, iI) {
-        const pI = this.source.isInPlay(),
-          rI = pI ? this.getKeyTable() : null,
-          mI = null === rI || JI || 1 === rI.bound[II],
-          EI = null !== rI && 0 !== rI.actionBits[II];
-        return this.held[II] = 1 + (mI ? 1 : 0) + (pI ? 2 : 0) + (EI ? 4 : 0), this.heldCount++, this.emit(II, !0, mI, pI, EI, iI), EI
+      press(ww, Pw, Uw) {
+        const Fw = this.source.isInPlay(),
+          Dw = Fw ? this.getKeyTable() : null,
+          uw = null === Dw || Pw || 1 === Dw.bound[ww],
+          jw = null !== Dw && 0 !== Dw.actionBits[ww];
+        return this.held[ww] = 1 + (uw ? 1 : 0) + (Fw ? 2 : 0) + (jw ? 4 : 0), this.heldCount++, this.emit(ww, !0, uw, Fw, jw, Uw), jw
       }
       playStateChanged() {
         null === this.playStateChangedAtMs && setTimeout((() => {
           this.reconcile()
         }), 0), this.playStateChangedAtMs = this.source.now()
       }
-      release(II, JI) {
-        const iI = this.held[II];
-        return 0 !== iI && (this.held[II] = 0, this.heldCount--, this.emit(II, !1, 0 !== (iI - 1 & 1), 0 !== (iI - 1 & 2), 0 !== (iI - 1 & 4), JI), 0 !== (iI - 1 & 10))
+      release(ww, Pw) {
+        const Uw = this.held[ww];
+        return 0 !== Uw && (this.held[ww] = 0, this.heldCount--, this.emit(ww, !1, 0 !== (Uw - 1 & 1), 0 !== (Uw - 1 & 2), 0 !== (Uw - 1 & 4), Pw), 0 !== (Uw - 1 & 10))
       }
-      updateActionBits(II) {
-        let JI = 0;
+      updateActionBits(ww) {
+        let Pw = 0;
         if (this.heldCount > 0) {
-          const II = this.getKeyTable().actionBits;
-          for (let iI = 0; iI < this.held.length; iI++) {
-            const pI = this.held[iI];
-            0 !== pI && 0 !== (pI - 1 & 10) && (JI |= II[iI])
+          const ww = this.getKeyTable().actionBits;
+          for (let Uw = 0; Uw < this.held.length; Uw++) {
+            const Fw = this.held[Uw];
+            0 !== Fw && 0 !== (Fw - 1 & 10) && (Pw |= ww[Uw])
           }
         }
-        if (JI !== this.actionBits) {
-          this.actionBits = JI, this.lastRecordMs = Math.max(this.lastRecordMs, II);
-          for (const iI of this.actionsListeners) iI(JI, II)
+        if (Pw !== this.actionBits) {
+          this.actionBits = Pw, this.lastRecordMs = Math.max(this.lastRecordMs, ww);
+          for (const Uw of this.actionsListeners) Uw(Pw, ww)
         }
       }
       getKeyTable() {
-        return this.keyTable ??= function(II, JI) {
-          const iI = new Uint8Array(HI.c.length),
-            pI = new Uint16Array(HI.c.length);
-          iI[0] = 1;
-          for (const rI of ZI) iI[(0, HI.d)(rI)] = 1;
-          for (const [rI, mI] of Object.entries(II)) {
-            if (JI.has(rI)) continue;
-            const II = KI[rI],
-              EI = void 0 === II ? 0 : (0, HI.h)(II);
-            for (const JI of mI) {
-              const II = (0, HI.d)(JI);
-              iI[II] = 1, 0 !== II && (pI[II] |= EI)
+        return this.keyTable ??= function(ww, Pw) {
+          const Uw = new Uint8Array(Ww.e.length),
+            Fw = new Uint16Array(Ww.e.length);
+          Uw[0] = 1;
+          for (const Dw of aw) Uw[(0, Ww.i)(Dw)] = 1;
+          for (const [Dw, uw] of Object.entries(ww)) {
+            if (Pw.has(Dw)) continue;
+            const ww = Aw[Dw],
+              jw = void 0 === ww ? 0 : (0, Ww.m)(ww);
+            for (const Pw of uw) {
+              const ww = (0, Ww.i)(Pw);
+              Uw[ww] = 1, 0 !== ww && (Fw[ww] |= jw)
             }
           }
           return {
-            bound: iI,
-            actionBits: pI
+            bound: Uw,
+            actionBits: Fw
           }
         }(this.source.getBindings(), this.source.ignoredActions), this.keyTable
       }
-      updateTyping(II) {
-        this.typingTarget = II, this.setTyping(this.source.isTyping(II))
+      updateTyping(ww) {
+        this.typingTarget = ww, this.setTyping(this.source.isTyping(ww))
       }
-      setTyping(II) {
-        II && !this.typing ? (this.typing = !0, this.releaseAll()) : !II && this.typing && this.playStateChanged(), this.typing = II
+      setTyping(ww) {
+        ww && !this.typing ? (this.typing = !0, this.releaseAll()) : !ww && this.typing && this.playStateChanged(), this.typing = ww
       }
-      emit(II, JI, iI, pI, rI, mI) {
-        const EI = HI.c[II];
-        this.lastRecordMs = Math.max(this.lastRecordMs, mI);
-        for (const gI of this.keyListeners) gI(EI, JI, iI, pI, rI, mI)
+      emit(ww, Pw, Uw, Fw, Dw, uw) {
+        const jw = Ww.e[ww];
+        this.lastRecordMs = Math.max(this.lastRecordMs, uw);
+        for (const pw of this.keyListeners) pw(jw, Pw, Uw, Fw, Dw, uw)
       }
     }
 
-    function nI(II) {
-      var JI;
-      return null !== (JI = II.composedPath()[0]) && void 0 !== JI ? JI : II.target
+    function Hw(ww) {
+      var Pw;
+      return null !== (Pw = ww.composedPath()[0]) && void 0 !== Pw ? Pw : ww.target
     }
 
-    function CI(II, JI) {
-      return II.push(JI), () => {
-        const iI = II.indexOf(JI); - 1 !== iI && II.splice(iI, 1)
+    function qw(ww, Pw) {
+      return ww.push(Pw), () => {
+        const Uw = ww.indexOf(Pw); - 1 !== Uw && ww.splice(Uw, 1)
       }
     }
-    const FI = "replayInput",
-      NI = new Set([...DI.F, ...DI.j].filter((II => "replayViewerOpen" !== II && "toggleFreeCam" !== II)));
-    let AI = null;
+    const Mw = "replayInput",
+      mw = new Set([...Ew.I, ...Ew.l].filter((ww => "replayViewerOpen" !== ww && "toggleFreeCam" !== ww)));
+    let fw = null;
 
-    function VI() {
-      var II;
-      return (null !== (II = rI.d.get("customButtons")) && void 0 !== II ? II : []).filter(uI.d).map((II => II.keycode))
+    function Bw() {
+      var ww;
+      return (null !== (ww = Dw.b.get("customButtons")) && void 0 !== ww ? ww : []).filter(Kw.h).map((ww => ww.keycode))
     }
 
-    function bI() {
-      return null === AI && "0" !== String(LI.g.getItem(FI)) && (AI = new cI({
-        isInPlay: () => "inGame" === pI.d.get("gameState") && !(0, gI.v)() && !(0, mI.e)() && ! function() {
-          var II, JI;
-          return !0 === (null === (II = (0, eI.e)()) || void 0 === II || null === (JI = II.client) || void 0 === JI ? void 0 : JI.isReplayMode()) || (0, PI.b)()
+    function zw() {
+      return null === fw && "0" !== String(Zw.h.getItem(Mw)) && (fw = new dw({
+        isInPlay: () => "inGame" === Fw.d.get("gameState") && !(0, pw.q)() && !(0, uw.b)() && ! function() {
+          var ww, Pw;
+          return !0 === (null === (ww = (0, Qw.e)()) || void 0 === ww || null === (Pw = ww.client) || void 0 === Pw ? void 0 : Pw.isReplayMode()) || (0, hw.c)()
         }(),
-        isTyping: MI.e,
+        isTyping: Lw.i,
         getBindings: () => ({
-          ...DI.B,
-          customButtons: VI(),
-          pageKeys: (0, wI.h)()
+          ...Ew.A,
+          customButtons: Bw(),
+          pageKeys: (0, ow.c)()
         }),
-        ignoredActions: NI,
-        onBindingsChanged: II => {
-          EI.p.subscribe("customBindingsChanged", II), rI.d.subscribe("customButtons", II), rI.d.subscribeReset(II), (0, wI.j)(II)
+        ignoredActions: mw,
+        onBindingsChanged: ww => {
+          jw.l.subscribe("customBindingsChanged", ww), Dw.b.subscribe("customButtons", ww), Dw.b.subscribeReset(ww), (0, ow.e)(ww)
         },
-        onPlayStateChanged: II => {
-          (0, MI.h)(II), (0, mI.m)(II), (0, gI.G)(II), EI.p.subscribe("appManagerUpdated|gameState", II)
+        onPlayStateChanged: ww => {
+          (0, Lw.p)(ww), (0, uw.g)(ww), (0, pw.E)(ww), jw.l.subscribe("appManagerUpdated|gameState", ww)
         },
-        isOnGame: II => II instanceof Element && (0, xI.p)(II) && !(0, kI.k)(II),
-        now: XI.b
-      }), AI.listen(window, document)), AI
+        isOnGame: ww => ww instanceof Element && (0, tw.p)(ww) && !(0, ew.i)(ww),
+        now: gw.b
+      }), fw.listen(window, document)), fw
     }
   },
-  42316: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => EI,
-      g: () => DI,
-      h: () => rI,
-      k: () => gI,
-      l: () => MI,
-      n: () => kI
+  41848: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => jw,
+      d: () => Ew,
+      g: () => Dw,
+      i: () => pw,
+      l: () => Lw,
+      p: () => ew
     });
-    var pI = iI(42324);
-    const rI = "data-camera-fade",
-      mI = "data-catches-game-presses",
-      EI = "data-camera-fade-layer";
+    var Fw = Uw(41853);
+    const Dw = "data-camera-fade",
+      uw = "data-catches-game-presses",
+      jw = "data-camera-fade-layer";
 
-    function gI(II) {
-      return II instanceof Element && II.hasAttribute(mI)
+    function pw(ww) {
+      return ww instanceof Element && ww.hasAttribute(uw)
     }
-    let wI = null;
+    let ow = null;
 
-    function MI(II) {
-      wI = II
+    function Lw(ww) {
+      ow = ww
     }
 
-    function uI() {
-      const II = document.createElement("div"),
+    function Kw() {
+      const ww = document.createElement("div"),
         {
-          style: JI
-        } = II;
-      return JI.position = "absolute", JI.left = "0", JI.right = "0", JI.pointerEvents = "none", II
+          style: Pw
+        } = ww;
+      return Pw.position = "absolute", Pw.left = "0", Pw.right = "0", Pw.pointerEvents = "none", ww
     }
 
-    function xI(II) {
-      const JI = uI();
-      return JI.style[II] = "0", JI.style.height = 100 * pI.d + "%", JI.style.background = "#000000", JI.style.pointerEvents = "auto", kI(JI), JI
+    function tw(ww) {
+      const Pw = Kw();
+      return Pw.style[ww] = "0", Pw.style.height = 100 * Fw.c + "%", Pw.style.background = "#000000", Pw.style.pointerEvents = "auto", ew(Pw), Pw
     }
 
-    function kI(II) {
-      II.setAttribute(mI, "");
-      const JI = ["touchstart", "touchmove", "touchend", "touchcancel"];
-      II.addEventListener("mousedown", PI), II.addEventListener("contextmenu", eI);
-      for (const iI of JI) II.addEventListener(iI, eI);
+    function ew(ww) {
+      ww.setAttribute(uw, "");
+      const Pw = ["touchstart", "touchmove", "touchend", "touchcancel"];
+      ww.addEventListener("mousedown", hw), ww.addEventListener("contextmenu", Qw);
+      for (const Uw of Pw) ww.addEventListener(Uw, Qw);
       return () => {
-        II.removeAttribute(mI), II.removeEventListener("mousedown", PI), II.removeEventListener("contextmenu", eI);
-        for (const iI of JI) II.removeEventListener(iI, eI)
+        ww.removeAttribute(uw), ww.removeEventListener("mousedown", hw), ww.removeEventListener("contextmenu", Qw);
+        for (const Uw of Pw) ww.removeEventListener(Uw, Qw)
       }
     }
 
-    function eI(II) {
-      II.preventDefault(), II.stopPropagation()
+    function Qw(ww) {
+      ww.preventDefault(), ww.stopPropagation()
     }
 
-    function PI(II) {
-      eI(II);
-      const JI = document.activeElement;
-      JI instanceof HTMLElement && JI !== document.body && JI.blur()
+    function hw(ww) {
+      Qw(ww);
+      const Pw = document.activeElement;
+      Pw instanceof HTMLElement && Pw !== document.body && Pw.blur()
     }
-    class DI {
-      constructor(II) {
-        this.getContainer = II, this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1, this.markedHost = null, this.markedCovered = !1
+    class Ew {
+      constructor(ww) {
+        this.getContainer = ww, this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1, this.markedHost = null, this.markedCovered = !1
       }
-      setFade(II, JI) {
-        var iI;
-        if (!this.elements && JI <= 0) return;
+      setFade(ww, Pw) {
+        var Uw;
+        if (!this.elements && Pw <= 0) return;
         const {
-          fade: pI
-        } = this.getElements(), rI = null !== (iI = wI) && void 0 !== iI ? iI : this.getContainer();
-        pI.parentElement !== rI && rI.appendChild(pI);
-        const mI = this.markHost(JI > 0 ? wI : null, JI >= 1);
-        (II !== this.colour || JI !== this.alpha || mI) && (II !== this.colour && (pI.style.background = II), pI.style.opacity = String(JI), pI.style.display = JI > 0 ? "" : "none", this.fadeKeeperHosts(JI), this.colour = II, this.alpha = JI)
+          fade: Fw
+        } = this.getElements(), Dw = null !== (Uw = ow) && void 0 !== Uw ? Uw : this.getContainer();
+        Fw.parentElement !== Dw && Dw.appendChild(Fw);
+        const uw = this.markHost(Pw > 0 ? ow : null, Pw >= 1);
+        (ww !== this.colour || Pw !== this.alpha || uw) && (ww !== this.colour && (Fw.style.background = ww), Fw.style.opacity = String(Pw), Fw.style.display = Pw > 0 ? "" : "none", this.fadeKeeperHosts(Pw), this.colour = ww, this.alpha = Pw)
       }
-      fadeKeeperHosts(II) {
-        var JI;
-        const iI = null === (JI = this.markedHost) || void 0 === JI ? void 0 : JI.parentElement;
-        if (iI)
-          for (const pI of iI.querySelectorAll("[data-camera-keeper-host]")) pI.style.setProperty("--camera-fade-alpha", String(II))
+      fadeKeeperHosts(ww) {
+        var Pw;
+        const Uw = null === (Pw = this.markedHost) || void 0 === Pw ? void 0 : Pw.parentElement;
+        if (Uw)
+          for (const Fw of Uw.querySelectorAll("[data-camera-keeper-host]")) Fw.style.setProperty("--camera-fade-alpha", String(ww))
       }
-      setLetterbox(II, JI) {
-        if (II === this.letterbox) return;
-        if (!this.elements && !II) return;
+      setLetterbox(ww, Pw) {
+        if (ww === this.letterbox) return;
+        if (!this.elements && !ww) return;
         const {
-          top: iI,
-          bottom: pI
+          top: Uw,
+          bottom: Fw
         } = this.getElements();
-        this.letterbox = II;
-        const rI = !JI || "function" === typeof window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "none" : "transform 400ms ease-in-out";
-        iI.style.transition = rI, pI.style.transition = rI, iI.style.transform = II ? "translateY(0)" : "translateY(-100%)", pI.style.transform = II ? "translateY(0)" : "translateY(100%)"
+        this.letterbox = ww;
+        const Dw = !Pw || "function" === typeof window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "none" : "transform 400ms ease-in-out";
+        Uw.style.transition = Dw, Fw.style.transition = Dw, Uw.style.transform = ww ? "translateY(0)" : "translateY(-100%)", Fw.style.transform = ww ? "translateY(0)" : "translateY(100%)"
       }
       clear() {
         const {
-          elements: II
+          elements: ww
         } = this;
-        II && (this.markHost(null, !1), II.fade.remove(), II.top.remove(), II.bottom.remove(), this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1)
+        ww && (this.markHost(null, !1), ww.fade.remove(), ww.top.remove(), ww.bottom.remove(), this.elements = null, this.colour = "", this.alpha = 0, this.letterbox = !1)
       }
-      markHost(II, JI) {
-        var iI;
-        const pI = II !== this.markedHost;
-        if (!pI && JI === this.markedCovered) return !1;
-        var mI, EI;
-        pI && (null === (mI = this.markedHost) || void 0 === mI || null === (EI = mI.parentElement) || void 0 === EI || EI.removeAttribute(rI));
-        return null === II || void 0 === II || null === (iI = II.parentElement) || void 0 === iI || iI.setAttribute(rI, JI ? "covered" : ""), this.markedHost = II, this.markedCovered = JI, pI
+      markHost(ww, Pw) {
+        var Uw;
+        const Fw = ww !== this.markedHost;
+        if (!Fw && Pw === this.markedCovered) return !1;
+        var uw, jw;
+        Fw && (null === (uw = this.markedHost) || void 0 === uw || null === (jw = uw.parentElement) || void 0 === jw || jw.removeAttribute(Dw));
+        return null === ww || void 0 === ww || null === (Uw = ww.parentElement) || void 0 === Uw || Uw.setAttribute(Dw, Pw ? "covered" : ""), this.markedHost = ww, this.markedCovered = Pw, Fw
       }
       getElements() {
         if (this.elements) return this.elements;
-        const II = xI("top"),
-          JI = xI("bottom");
-        II.style.transform = "translateY(-100%)", JI.style.transform = "translateY(100%)";
-        const iI = uI();
-        iI.style.top = "0", iI.style.bottom = "0", iI.style.display = "none", iI.setAttribute(EI, "");
-        const pI = this.getContainer();
-        return pI.appendChild(II), pI.appendChild(JI), II.getBoundingClientRect(), this.elements = {
-          fade: iI,
-          top: II,
-          bottom: JI
+        const ww = tw("top"),
+          Pw = tw("bottom");
+        ww.style.transform = "translateY(-100%)", Pw.style.transform = "translateY(100%)";
+        const Uw = Kw();
+        Uw.style.top = "0", Uw.style.bottom = "0", Uw.style.display = "none", Uw.setAttribute(jw, "");
+        const Fw = this.getContainer();
+        return Fw.appendChild(ww), Fw.appendChild(Pw), ww.getBoundingClientRect(), this.elements = {
+          fade: Uw,
+          top: ww,
+          bottom: Pw
         }, this.elements
       }
     }
   },
-  42324: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => pI,
-      f: () => rI
+  41853: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => Fw,
+      e: () => Dw
     });
-    const pI = .12,
-      rI = 1 - 2 * pI
+    const Fw = .12,
+      Dw = 1 - 2 * Fw
   },
-  42927: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => EI,
-      h: () => gI,
-      j: () => wI
+  42462: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => jw,
+      c: () => pw,
+      e: () => ow
     });
-    const pI = new Map,
-      rI = [];
+    const Fw = new Map,
+      Dw = [];
 
-    function mI() {
-      for (const II of rI) II()
+    function uw() {
+      for (const ww of Dw) ww()
     }
 
-    function EI(II) {
-      var JI;
-      return pI.set(II, (null !== (JI = pI.get(II)) && void 0 !== JI ? JI : 0) + 1), mI(), () => {
-        const JI = pI.get(II) - 1;
-        0 === JI ? pI.delete(II) : pI.set(II, JI), mI()
+    function jw(ww) {
+      var Pw;
+      return Fw.set(ww, (null !== (Pw = Fw.get(ww)) && void 0 !== Pw ? Pw : 0) + 1), uw(), () => {
+        const Pw = Fw.get(ww) - 1;
+        0 === Pw ? Fw.delete(ww) : Fw.set(ww, Pw), uw()
       }
     }
 
-    function gI() {
-      return [...pI.keys()]
+    function pw() {
+      return [...Fw.keys()]
     }
 
-    function wI(II) {
-      rI.push(II)
+    function ow(ww) {
+      Dw.push(ww)
     }
   },
-  42936: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => kI,
-      f: () => gI,
-      i: () => xI,
-      k: () => MI,
-      o: () => EI,
-      q: () => uI,
-      u: () => wI
+  42466: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => ew,
+      g: () => pw,
+      k: () => tw,
+      m: () => Lw,
+      q: () => jw,
+      r: () => Kw,
+      u: () => ow
     });
-    let pI = null,
-      rI = null,
-      mI = null;
+    let Fw = null,
+      Dw = null,
+      uw = null;
 
-    function EI(II) {
-      pI = II
+    function jw(ww) {
+      Fw = ww
     }
 
-    function gI() {
-      return pI
+    function pw() {
+      return Fw
     }
 
-    function wI(II) {
-      rI = II
+    function ow(ww) {
+      Dw = ww
     }
 
-    function MI() {
-      return rI
+    function Lw() {
+      return Dw
     }
 
-    function uI(II) {
-      mI = II
+    function Kw(ww) {
+      uw = ww
     }
 
-    function xI() {
-      return mI
+    function tw() {
+      return uw
     }
 
-    function kI() {
-      var II, JI;
-      return !0 === (null === (II = rI) || void 0 === II || null === (JI = II.currentViewer) || void 0 === JI ? void 0 : JI.inPlayback)
+    function ew() {
+      var ww, Pw;
+      return !0 === (null === (ww = Dw) || void 0 === ww || null === (Pw = ww.currentViewer) || void 0 === Pw ? void 0 : Pw.inPlayback)
     }
   },
-  9698: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => pI,
-      d: () => mI,
-      e: () => rI,
-      i: () => EI,
-      j: () => wI,
-      n: () => gI
+  9457: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Fw,
+      i: () => uw,
+      j: () => Dw,
+      k: () => jw,
+      l: () => ow,
+      p: () => pw
     });
-    const pI = ["page_loaded", "game_loading", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s", "second_game"],
-      rI = ["joined", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s"],
-      mI = ["unbound_key_burst", "idle_pointer_locked", "menu_toggling", "block_change_refused", "pointer_lock_failed", "rage_quit"],
-      EI = 3;
+    const Fw = ["page_loaded", "game_loading", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s", "second_game"],
+      Dw = ["joined", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s"],
+      uw = ["unbound_key_burst", "idle_pointer_locked", "menu_toggling", "block_change_refused", "pointer_lock_failed", "rage_quit"],
+      jw = 3;
 
-    function gI(II) {
-      return void 0 === II ? -1 : rI.indexOf(II)
+    function pw(ww) {
+      return void 0 === ww ? -1 : Dw.indexOf(ww)
     }
 
-    function wI(II, JI) {
-      return gI(JI) > gI(II) ? JI : II
+    function ow(ww, Pw) {
+      return pw(Pw) > pw(ww) ? Pw : ww
     }
   },
-  9704: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => pI,
-      d: () => mI,
-      f: () => gI,
-      h: () => MI
+  9469: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Fw,
+      i: () => uw,
+      k: () => pw,
+      m: () => Lw
     });
-    const pI = ["Unidentified", ...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((II => `Key${II}`)), ...Array.from({
+    const Fw = ["Unidentified", ...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((ww => `Key${ww}`)), ...Array.from({
         length: 10
-      }, ((II, JI) => `Digit${JI}`)), ...Array.from({
+      }, ((ww, Pw) => `Digit${Pw}`)), ...Array.from({
         length: 12
-      }, ((II, JI) => `F${JI+1}`)), "Escape", "Tab", "CapsLock", "ShiftLeft", "ShiftRight", "ControlLeft", "ControlRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight", "Space", "Enter", "Backspace", "Delete", "Insert", "Home", "End", "PageUp", "PageDown", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", ...Array.from({
+      }, ((ww, Pw) => `F${Pw+1}`)), "Escape", "Tab", "CapsLock", "ShiftLeft", "ShiftRight", "ControlLeft", "ControlRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight", "Space", "Enter", "Backspace", "Delete", "Insert", "Home", "End", "PageUp", "PageDown", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", ...Array.from({
         length: 10
-      }, ((II, JI) => `Numpad${JI}`)), "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal", "NumpadEnter", "Mouse1", "Mouse2", "Mouse3", "Mouse4", "Mouse5"],
-      rI = new Map(pI.map(((II, JI) => [II, JI])));
+      }, ((ww, Pw) => `Numpad${Pw}`)), "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal", "NumpadEnter", "Mouse1", "Mouse2", "Mouse3", "Mouse4", "Mouse5"],
+      Dw = new Map(Fw.map(((ww, Pw) => [ww, Pw])));
 
-    function mI(II) {
-      var JI;
-      return null !== (JI = rI.get(II)) && void 0 !== JI ? JI : 0
+    function uw(ww) {
+      var Pw;
+      return null !== (Pw = Dw.get(ww)) && void 0 !== Pw ? Pw : 0
     }
-    const EI = new Set(["Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal"]);
+    const jw = new Set(["Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal"]);
 
-    function gI(II) {
-      return /^Key[A-Z]$/.test(II) ? "letter" : /^(Digit|Numpad)\d$/.test(II) ? "digit" : EI.has(II) ? "symbol" : null
+    function pw(ww) {
+      return /^Key[A-Z]$/.test(ww) ? "letter" : /^(Digit|Numpad)\d$/.test(ww) ? "digit" : jw.has(ww) ? "symbol" : null
     }
-    const wI = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"];
+    const ow = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"];
 
-    function MI(II) {
-      return 1 << wI.indexOf(II)
+    function Lw(ww) {
+      return 1 << ow.indexOf(ww)
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

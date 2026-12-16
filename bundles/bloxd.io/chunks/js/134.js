@@ -1,256 +1,256 @@
 export const id = 134;
 export const ids = [132, 134];
 export const modules = {
-  38402: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      countDecodesAs: () => xI,
-      decodedAudio: () => kI
+  38075: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      countDecodesAs: () => tw,
+      decodedAudio: () => ew
     });
-    var pI = iI(6074),
-      rI = iI(7927);
-    const mI = rI.Howler,
-      EI = new Map;
-    let gI = 0;
-    const wI = {
+    var Fw = Uw(5956),
+      Dw = Uw(7858);
+    const uw = Dw.Howler,
+      jw = new Map;
+    let pw = 0;
+    const ow = {
         song: 0,
         sound: 0
       },
-      MI = new WeakMap,
-      uI = new WeakSet;
+      Lw = new WeakMap,
+      Kw = new WeakSet;
 
-    function xI(II, JI) {
-      return MI.set(II, JI), II
+    function tw(ww, Pw) {
+      return Lw.set(ww, Pw), ww
     }
 
-    function kI() {
+    function ew() {
       return {
-        bytes: gI,
-        songsDecoded: wI.song,
-        soundsDecoded: wI.sound
+        bytes: pw,
+        songsDecoded: ow.song,
+        soundsDecoded: ow.sound
       }
     }
 
-    function eI(II) {
-      if (uI.has(II)) return;
-      uI.add(II);
-      const JI = 1 === II.decodeAudioData.length,
-        iI = II.decodeAudioData.bind(II);
-      II.decodeAudioData = (II, pI, rI) => {
-        const uI = II => {
-          const JI = mI._howls.filter((II => "loaded" !== II._state));
+    function Qw(ww) {
+      if (Kw.has(ww)) return;
+      Kw.add(ww);
+      const Pw = 1 === ww.decodeAudioData.length,
+        Uw = ww.decodeAudioData.bind(ww);
+      ww.decodeAudioData = (ww, Fw, Dw) => {
+        const Kw = ww => {
+          const Pw = uw._howls.filter((ww => "loaded" !== ww._state));
           try {
-            null === pI || void 0 === pI || pI(II)
+            null === Fw || void 0 === Fw || Fw(ww)
           } finally {
-            const iI = JI.find((II => "loaded" === II._state));
-            void 0 !== iI && "string" === typeof iI._src && function(II, JI, iI) {
-              var pI;
-              gI += iI - (null !== (pI = EI.get(JI)) && void 0 !== pI ? pI : 0), EI.set(JI, iI);
-              const rI = MI.get(II);
-              void 0 !== rI && wI[rI]++
-            }(iI, iI._src, II.length * II.numberOfChannels * Float32Array.BYTES_PER_ELEMENT)
+            const Uw = Pw.find((ww => "loaded" === ww._state));
+            void 0 !== Uw && "string" === typeof Uw._src && function(ww, Pw, Uw) {
+              var Fw;
+              pw += Uw - (null !== (Fw = jw.get(Pw)) && void 0 !== Fw ? Fw : 0), jw.set(Pw, Uw);
+              const Dw = Lw.get(ww);
+              void 0 !== Dw && ow[Dw]++
+            }(Uw, Uw._src, ww.length * ww.numberOfChannels * Float32Array.BYTES_PER_ELEMENT)
           }
-          return II
+          return ww
         };
-        if (!JI) return iI(II, uI, rI);
-        const xI = iI(II).then(uI);
-        return xI.catch((II => {
-          null === rI || void 0 === rI || rI(II)
-        })), xI
+        if (!Pw) return Uw(ww, Kw, Dw);
+        const tw = Uw(ww).then(Kw);
+        return tw.catch((ww => {
+          null === Dw || void 0 === Dw || Dw(ww)
+        })), tw
       }
-    }(0, pI.f)(kI);
-    const PI = rI.Howl.prototype,
-      DI = PI.init;
-    PI.init = function(II) {
-      return rI.Howler.volume(), mI.ctx && eI(mI.ctx), DI.call(this, II)
+    }(0, Fw.f)(ew);
+    const hw = Dw.Howl.prototype,
+      Ew = hw.init;
+    hw.init = function(ww) {
+      return Dw.Howler.volume(), uw.ctx && Qw(uw.ctx), Ew.call(this, ww)
     };
-    const LI = PI.unload;
-    PI.unload = function() {
-      const II = this._src,
-        JI = LI.call(this);
-      if ("string" !== typeof II) return JI;
-      const iI = EI.get(II);
-      return void 0 !== iI && function(II) {
-        return !mI._howls.some((JI => JI._src === II || "string" === typeof JI._src && II.indexOf(JI._src) >= 0))
-      }(II) && (EI.delete(II), gI -= iI), JI
+    const Zw = hw.unload;
+    hw.unload = function() {
+      const ww = this._src,
+        Pw = Zw.call(this);
+      if ("string" !== typeof ww) return Pw;
+      const Uw = jw.get(ww);
+      return void 0 !== Uw && function(ww) {
+        return !uw._howls.some((Pw => Pw._src === ww || "string" === typeof Pw._src && ww.indexOf(Pw._src) >= 0))
+      }(ww) && (jw.delete(ww), pw -= Uw), Pw
     }
   },
-  7927: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      Howl: () => rI.Howl,
-      Howler: () => rI.Howler,
-      howlerOutput: () => wI,
-      howlerResumed: () => yI,
-      musicOutput: () => hI,
-      readyAudioContext: () => nI,
-      resumeHowler: () => KI,
-      whenAudioOutput: () => LI
+  7858: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      Howl: () => Dw.Howl,
+      Howler: () => Dw.Howler,
+      howlerOutput: () => ow,
+      howlerResumed: () => lw,
+      musicOutput: () => sw,
+      readyAudioContext: () => Hw,
+      resumeHowler: () => Aw,
+      whenAudioOutput: () => Zw
     });
-    var pI, rI = iI(7931),
-      mI = iI(6468),
-      EI = iI(7280);
-    const gI = rI.Howler,
-      wI = gI;
+    var Fw, Dw = Uw(7863),
+      uw = Uw(6345),
+      jw = Uw(7206);
+    const pw = Dw.Howler,
+      ow = pw;
 
-    function MI() {
-      var II, JI;
-      if (gI.ctx || !gI.usingWebAudio || "undefined" === typeof AudioContext || !(0, EI.k)()) return;
-      const iI = navigator.audioSession;
-      let pI;
-      "auto" === (null === iI || void 0 === iI ? void 0 : iI.type) && (iI.type = "ambient");
+    function Lw() {
+      var ww, Pw;
+      if (pw.ctx || !pw.usingWebAudio || "undefined" === typeof AudioContext || !(0, jw.k)()) return;
+      const Uw = navigator.audioSession;
+      let Fw;
+      "auto" === (null === Uw || void 0 === Uw ? void 0 : Uw.type) && (Uw.type = "ambient");
       try {
-        pI = new AudioContext({
+        Fw = new AudioContext({
           sampleRate: 44100
         })
       } catch {
         return
       }
-      const rI = pI.createGain();
-      rI.gain.setValueAtTime(gI._muted ? 0 : null !== (II = gI._volume) && void 0 !== II ? II : 1, pI.currentTime), rI.connect(pI.destination), gI.ctx = pI, gI.masterGain = rI, null === (JI = gI._setup) || void 0 === JI || JI.call(gI)
+      const Dw = Fw.createGain();
+      Dw.gain.setValueAtTime(pw._muted ? 0 : null !== (ww = pw._volume) && void 0 !== ww ? ww : 1, Fw.currentTime), Dw.connect(Fw.destination), pw.ctx = Fw, pw.masterGain = Dw, null === (Pw = pw._setup) || void 0 === Pw || Pw.call(pw)
     }
-    gI._mobileUnloaded = !0;
-    const uI = gI.volume.bind(rI.Howler);
-    gI.volume = function() {
-      return MI(), uI(...arguments)
+    pw._mobileUnloaded = !0;
+    const Kw = pw.volume.bind(Dw.Howler);
+    pw.volume = function() {
+      return Lw(), Kw(...arguments)
     };
-    const xI = gI.mute.bind(rI.Howler);
-    gI.mute = II => (MI(), xI(II));
-    const kI = rI.Howl.prototype,
-      eI = kI.init;
-    kI.init = function(II) {
-      return MI(), eI.call(this, II)
+    const tw = pw.mute.bind(Dw.Howler);
+    pw.mute = ww => (Lw(), tw(ww));
+    const ew = Dw.Howl.prototype,
+      Qw = ew.init;
+    ew.init = function(ww) {
+      return Lw(), Qw.call(this, ww)
     };
-    let PI = [];
-    const DI = gI._setup;
+    let hw = [];
+    const Ew = pw._setup;
 
-    function LI(II) {
-      gI.ctx && gI.masterGain ? II() : PI.push(II)
+    function Zw(ww) {
+      pw.ctx && pw.masterGain ? ww() : hw.push(ww)
     }
 
-    function XI() {
-      for (; gI._html5AudioPool.length < gI.html5PoolSize;) {
-        const II = new Audio;
-        II._unlocked = !0, gI._releaseHtml5Audio(II)
+    function gw() {
+      for (; pw._html5AudioPool.length < pw.html5PoolSize;) {
+        const ww = new Audio;
+        ww._unlocked = !0, pw._releaseHtml5Audio(ww)
       }
-      for (const JI of gI._howls)
-        if (!JI._webAudio)
-          for (const iI of JI._getSoundIds()) {
-            var II;
-            const pI = null === (II = JI._soundById(iI)) || void 0 === II ? void 0 : II._node;
-            pI && !pI._unlocked && (pI._unlocked = !0, pI.load())
+      for (const Pw of pw._howls)
+        if (!Pw._webAudio)
+          for (const Uw of Pw._getSoundIds()) {
+            var ww;
+            const Fw = null === (ww = Pw._soundById(Uw)) || void 0 === ww ? void 0 : ww._node;
+            Fw && !Fw._unlocked && (Fw._unlocked = !0, Fw.load())
           }
     }
-    gI._setup = function() {
-      if (null === DI || void 0 === DI || DI.call(this), gI.ctx && gI.masterGain && PI.length > 0) {
-        const JI = PI;
-        PI = [];
-        for (const iI of JI) try {
-          iI()
-        } catch (II) {
-          console.error("Audio output waiter failed", II)
+    pw._setup = function() {
+      if (null === Ew || void 0 === Ew || Ew.call(this), pw.ctx && pw.masterGain && hw.length > 0) {
+        const Pw = hw;
+        hw = [];
+        for (const Uw of Pw) try {
+          Uw()
+        } catch (ww) {
+          console.error("Audio output waiter failed", ww)
         }
       }
-    }, (0, EI.k)() && (gI._unlockAudio = () => {
-      const II = gI.ctx;
-      if (gI._audioUnlocked || !II) return;
-      gI.autoUnlock = !1;
-      const JI = II.createBuffer(1, 1, 22050);
-      gI._scratchBuffer = JI;
-      const iI = new AbortController;
-      let pI = "afterPaint";
-      const rI = () => {
-          var pI;
-          if (gI._audioUnlocked) return;
-          null === (pI = gI._autoResume) || void 0 === pI || pI.call(gI);
-          const rI = II.createBufferSource();
-          rI.buffer = JI, rI.connect(II.destination), rI.start(0), II.resume().catch((() => {})), rI.onended = () => {
-            rI.disconnect(0), gI._audioUnlocked = !0, iI.abort();
-            for (const II of gI._howls) II._emit("unlock")
+    }, (0, jw.k)() && (pw._unlockAudio = () => {
+      const ww = pw.ctx;
+      if (pw._audioUnlocked || !ww) return;
+      pw.autoUnlock = !1;
+      const Pw = ww.createBuffer(1, 1, 22050);
+      pw._scratchBuffer = Pw;
+      const Uw = new AbortController;
+      let Fw = "afterPaint";
+      const Dw = () => {
+          var Fw;
+          if (pw._audioUnlocked) return;
+          null === (Fw = pw._autoResume) || void 0 === Fw || Fw.call(pw);
+          const Dw = ww.createBufferSource();
+          Dw.buffer = Pw, Dw.connect(ww.destination), Dw.start(0), ww.resume().catch((() => {})), Dw.onended = () => {
+            Dw.disconnect(0), pw._audioUnlocked = !0, Uw.abort();
+            for (const ww of pw._howls) ww._emit("unlock")
           }
         },
-        wI = () => {
-          XI(), rI()
+        ow = () => {
+          gw(), Dw()
         },
-        MI = JI => {
-          if (XI(), "inTap" === pI) {
-            if ("running" === II.state) return;
-            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), rI()
-          } else "afterPaint" === pI && (pI = "queued", (0, mI.e)(JI.timeStamp, (() => {
-            pI = "inTap", rI()
+        Lw = Pw => {
+          if (gw(), "inTap" === Fw) {
+            if ("running" === ww.state) return;
+            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), Dw()
+          } else "afterPaint" === Fw && (Fw = "queued", (0, uw.b)(Pw.timeStamp, (() => {
+            Fw = "inTap", Dw()
           })))
         };
-      for (const mI of ["touchstart", "touchend"]) document.addEventListener(mI, wI, {
+      for (const uw of ["touchstart", "touchend"]) document.addEventListener(uw, ow, {
         capture: !0,
-        signal: iI.signal
+        signal: Uw.signal
       });
-      for (const mI of EI.c) document.addEventListener(mI, MI, {
+      for (const uw of jw.b) document.addEventListener(uw, Lw, {
         capture: !0,
-        signal: iI.signal
+        signal: Uw.signal
       })
     });
-    let HI = 0;
-    const qI = null === (pI = gI._autoSuspend) || void 0 === pI ? void 0 : pI.bind(rI.Howler);
+    let Ww = 0;
+    const nw = null === (Fw = pw._autoSuspend) || void 0 === Fw ? void 0 : Fw.bind(Dw.Howler);
 
-    function hI() {
-      nI();
+    function sw() {
+      Hw();
       const {
-        ctx: II,
-        masterGain: JI
-      } = gI;
-      return II && JI ? {
-        ctx: II,
-        destination: JI,
-        holdAwake: II => {
-          var JI, iI;
-          (HI += II ? 1 : -1, II) ? null === (JI = gI._autoResume) || void 0 === JI || JI.call(gI): null === (iI = gI._autoSuspend) || void 0 === iI || iI.call(gI)
+        ctx: ww,
+        masterGain: Pw
+      } = pw;
+      return ww && Pw ? {
+        ctx: ww,
+        destination: Pw,
+        holdAwake: ww => {
+          var Pw, Uw;
+          (Ww += ww ? 1 : -1, ww) ? null === (Pw = pw._autoResume) || void 0 === Pw || Pw.call(pw): null === (Uw = pw._autoSuspend) || void 0 === Uw || Uw.call(pw)
         },
         sleep: () => {
-          var JI;
-          if (HI > 0 || "suspending" === gI.state || "running" !== II.state) return;
-          ZI(), null === (JI = gI._autoSuspend) || void 0 === JI || JI.call(gI);
-          const iI = gI._suspendTimer;
-          if (null === iI || void 0 === iI) return;
-          clearTimeout(iI), gI._suspendTimer = null, gI.state = "suspending";
-          const pI = () => {
-            var II, JI;
-            (gI.state = "suspended", gI._resumeAfterSuspend) && (delete gI._resumeAfterSuspend, null === (II = gI._autoResume) || void 0 === II || II.call(gI), null === (JI = gI._autoSuspend) || void 0 === JI || JI.call(gI))
+          var Pw;
+          if (Ww > 0 || "suspending" === pw.state || "running" !== ww.state) return;
+          aw(), null === (Pw = pw._autoSuspend) || void 0 === Pw || Pw.call(pw);
+          const Uw = pw._suspendTimer;
+          if (null === Uw || void 0 === Uw) return;
+          clearTimeout(Uw), pw._suspendTimer = null, pw.state = "suspending";
+          const Fw = () => {
+            var ww, Pw;
+            (pw.state = "suspended", pw._resumeAfterSuspend) && (delete pw._resumeAfterSuspend, null === (ww = pw._autoResume) || void 0 === ww || ww.call(pw), null === (Pw = pw._autoSuspend) || void 0 === Pw || Pw.call(pw))
           };
-          II.suspend().then(pI, pI)
+          ww.suspend().then(Fw, Fw)
         },
-        wake: KI
+        wake: Aw
       } : null
     }
 
-    function ZI() {
-      gI._suspendTimer && (clearTimeout(gI._suspendTimer), gI._suspendTimer = null)
+    function aw() {
+      pw._suspendTimer && (clearTimeout(pw._suspendTimer), pw._suspendTimer = null)
     }
 
-    function KI() {
-      const II = gI.ctx;
-      if (II && "running" !== II.state) {
-        if ("suspending" === gI.state) return gI._resumeAfterSuspend = !0, void II.resume().catch((() => {}));
-        ZI(), II.resume().then(cI, (() => {}))
+    function Aw() {
+      const ww = pw.ctx;
+      if (ww && "running" !== ww.state) {
+        if ("suspending" === pw.state) return pw._resumeAfterSuspend = !0, void ww.resume().catch((() => {}));
+        aw(), ww.resume().then(dw, (() => {}))
       }
     }
 
-    function yI() {
-      "suspending" !== gI.state ? cI() : gI._resumeAfterSuspend = !0
+    function lw() {
+      "suspending" !== pw.state ? dw() : pw._resumeAfterSuspend = !0
     }
 
-    function cI() {
-      var II;
-      gI.state = "running";
-      for (const JI of gI._howls) JI._emit("resume");
-      null === (II = gI._autoSuspend) || void 0 === II || II.call(gI)
+    function dw() {
+      var ww;
+      pw.state = "running";
+      for (const Pw of pw._howls) Pw._emit("resume");
+      null === (ww = pw._autoSuspend) || void 0 === ww || ww.call(pw)
     }
 
-    function nI() {
-      var II;
-      (gI.volume(), gI.ctx && gI.autoUnlock) && (null === (II = gI._unlockAudio) || void 0 === II || II.call(gI))
+    function Hw() {
+      var ww;
+      (pw.volume(), pw.ctx && pw.autoUnlock) && (null === (ww = pw._unlockAudio) || void 0 === ww || ww.call(pw))
     }
-    qI && (gI._autoSuspend = () => HI > 0 ? rI.Howler : qI()), Promise.all([iI.e(253), iI.e(252)]).then((() => iI(12950))).catch((II => {
-      console.error("Button click sound failed to load", II)
+    nw && (pw._autoSuspend = () => Ww > 0 ? Dw.Howler : nw()), Promise.all([Uw.e(253), Uw.e(252)]).then((() => Uw(12765))).catch((ww => {
+      console.error("Button click sound failed to load", ww)
     }))
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

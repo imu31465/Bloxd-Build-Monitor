@@ -1,85 +1,85 @@
 export const id = 37;
 export const ids = [37];
 export const modules = {
-  46072: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => xI,
-      g: () => pI,
-      k: () => MI,
-      m: () => rI,
-      p: () => EI,
-      s: () => gI,
-      w: () => wI
+  45500: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => tw,
+      e: () => Fw,
+      h: () => Lw,
+      k: () => Dw,
+      m: () => jw,
+      n: () => pw,
+      p: () => ow
     });
-    const pI = 1.001,
-      rI = .501,
-      mI = .025,
-      EI = .75,
-      gI = .375,
-      wI = 1 - (1 - EI) / (1 - gI);
-    const MI = .08,
-      uI = 4;
+    const Fw = 1.001,
+      Dw = .501,
+      uw = .025,
+      jw = .75,
+      pw = .375,
+      ow = 1 - (1 - jw) / (1 - pw);
+    const Lw = .08,
+      Kw = 4;
 
-    function xI() {
-      const II = rI,
-        JI = mI,
-        iI = II - JI / 2,
-        pI = (2 * II - 2 * JI) / (2 * uI - 1),
-        EI = [];
-      for (const rI of [-iI, iI])
-        for (const mI of [-iI, iI])
-          for (let iI = 0; iI < uI; iI++) {
-            const gI = -II + JI + pI * (2 * iI + .5);
-            EI.push([pI, JI, JI, gI, rI, mI]), EI.push([JI, pI, JI, rI, gI, mI]), EI.push([JI, JI, pI, rI, mI, gI])
+    function tw() {
+      const ww = Dw,
+        Pw = uw,
+        Uw = ww - Pw / 2,
+        Fw = (2 * ww - 2 * Pw) / (2 * Kw - 1),
+        jw = [];
+      for (const Dw of [-Uw, Uw])
+        for (const uw of [-Uw, Uw])
+          for (let Uw = 0; Uw < Kw; Uw++) {
+            const pw = -ww + Pw + Fw * (2 * Uw + .5);
+            jw.push([Fw, Pw, Pw, pw, Dw, uw]), jw.push([Pw, Fw, Pw, Dw, pw, uw]), jw.push([Pw, Pw, Fw, Dw, uw, pw])
           }
-      for (const rI of [-iI, iI])
-        for (const II of [-iI, iI])
-          for (const pI of [-iI, iI]) EI.push([JI, JI, JI, rI, II, pI]);
-      return EI
+      for (const Dw of [-Uw, Uw])
+        for (const ww of [-Uw, Uw])
+          for (const Fw of [-Uw, Uw]) jw.push([Pw, Pw, Pw, Dw, ww, Fw]);
+      return jw
     }
   },
-  46243: (II, JI, iI) => {
-    function pI(II) {
-      return void 0 === II ? void 0 : [II[0], II[1], II[2]]
+  45667: (ww, Pw, Uw) => {
+    function Fw(ww) {
+      return void 0 === ww ? void 0 : [ww[0], ww[1], ww[2]]
     }
 
-    function rI(II) {
-      const JI = II.particles;
+    function Dw(ww) {
+      const Pw = ww.particles;
       return {
         opts: {
-          texture: JI.texture,
-          capacity: JI.capacity,
-          minLifeTime: JI.minLifeTime,
-          maxLifeTime: JI.maxLifeTime,
-          minSize: JI.minSize,
-          maxSize: JI.maxSize,
-          minEmitPower: JI.minEmitPower,
-          maxEmitPower: JI.maxEmitPower,
-          emitRate: JI.emitRate,
-          gravity: pI(JI.gravity),
-          dir1: pI(JI.dir1),
-          dir2: pI(JI.dir2),
-          colorGradients: JI.colorGradients,
-          blendMode: JI.blendMode
+          texture: Pw.texture,
+          capacity: Pw.capacity,
+          minLifeTime: Pw.minLifeTime,
+          maxLifeTime: Pw.maxLifeTime,
+          minSize: Pw.minSize,
+          maxSize: Pw.maxSize,
+          minEmitPower: Pw.minEmitPower,
+          maxEmitPower: Pw.maxEmitPower,
+          emitRate: Pw.emitRate,
+          gravity: Fw(Pw.gravity),
+          dir1: Fw(Pw.dir1),
+          dir2: Fw(Pw.dir2),
+          colorGradients: Pw.colorGradients,
+          blendMode: Pw.blendMode
         },
-        half: [JI.width / 2, JI.height / 2, JI.depth / 2]
+        half: [Pw.width / 2, Pw.height / 2, Pw.depth / 2]
       }
     }
-    iI.d(JI, {
-      e: () => rI
+    Uw.d(Pw, {
+      e: () => Dw
     })
   },
-  46241: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => wI,
-      f: () => uI,
-      i: () => MI,
-      m: () => kI
+  45664: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => ow,
+      g: () => Kw,
+      k: () => Lw,
+      m: () => ew
     });
-    var pI = iI(139),
-      rI = iI(3366),
-      mI = iI(5e3);
-    const EI = {
+    var Fw = Uw(166),
+      Dw = Uw(3313),
+      uw = Uw(4918);
+    const jw = {
         hat: {
           hat_0_0: 132,
           hat_0_1: 132,
@@ -203,224 +203,224 @@ export const modules = {
           head_21_4: 131
         }
       },
-      gI = ["hat", "head"];
-    class wI {
+      pw = ["hat", "head"];
+    class ow {
       constructor() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = II, this.pose = {
+        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        this.random = ww, this.pose = {
           pos: [0, 0, 0],
           yaw: 0,
           mode: "flying",
           seated: !1,
           moving: !1,
           clip: void 0
-        }, this.xL = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
+        }, this.jZ = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
       }
-      step(II) {
-        var JI;
+      step(ww) {
+        var Pw;
         const {
-          feet: iI,
-          heading: pI,
-          tuning: rI
-        } = II, mI = Math.min(Math.max(II.dt, 0), .1), {
-          pose: EI,
-          xL: gI,
-          target: wI
+          feet: Uw,
+          heading: Fw,
+          tuning: Dw
+        } = ww, uw = Math.min(Math.max(ww.dt, 0), .1), {
+          pose: jw,
+          jZ: pw,
+          target: ow
         } = this;
-        if (this.started && mI > 0) {
-          const II = Math.hypot(iI[0] - this.lastFeet[0], iI[1] - this.lastFeet[1], iI[2] - this.lastFeet[2]);
-          this.speed += (II / mI - this.speed) * Math.min(mI / .15, 1)
+        if (this.started && uw > 0) {
+          const ww = Math.hypot(Uw[0] - this.lastFeet[0], Uw[1] - this.lastFeet[1], Uw[2] - this.lastFeet[2]);
+          this.speed += (ww / uw - this.speed) * Math.min(uw / .15, 1)
         }
-        this.lastFeet[0] = iI[0], this.lastFeet[1] = iI[1], this.lastFeet[2] = iI[2];
-        const uI = this.speed > .3;
-        this.stillS = uI ? 0 : this.stillS + mI;
-        const xI = this.stillS >= .6 && !this.tricking(rI) ? "perched" : "flying";
-        "flying" === xI && "perched" === EI.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += mI, this.stepTrick(rI, "flying" === xI && uI && this.sinceTakeOffS >= .4, mI), EI.mode = xI, EI.moving = uI;
-        const eI = Math.sin(pI),
-          PI = Math.cos(pI);
-        "perched" === xI ? (kI(wI, iI, rI.perchOffset, eI, PI), wI[1] += II.headTopY - iI[1]) : (kI(wI, iI, rI.followOffset, eI, PI), wI[1] += MI(rI, II.timeS));
+        this.lastFeet[0] = Uw[0], this.lastFeet[1] = Uw[1], this.lastFeet[2] = Uw[2];
+        const Kw = this.speed > .3;
+        this.stillS = Kw ? 0 : this.stillS + uw;
+        const tw = this.stillS >= .6 && !this.tricking(Dw) ? "perched" : "flying";
+        "flying" === tw && "perched" === jw.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += uw, this.stepTrick(Dw, "flying" === tw && Kw && this.sinceTakeOffS >= .4, uw), jw.mode = tw, jw.moving = Kw;
+        const Qw = Math.sin(Fw),
+          hw = Math.cos(Fw);
+        "perched" === tw ? (ew(ow, Uw, Dw.perchOffset, Qw, hw), ow[1] += ww.headTopY - Uw[1]) : (ew(ow, Uw, Dw.followOffset, Qw, hw), ow[1] += Lw(Dw, ww.timeS));
         const {
-          pos: DI
-        } = EI, LI = Math.hypot(wI[0] - DI[0], wI[1] - DI[1], wI[2] - DI[2]);
-        if (!this.started || LI > 8 || "perched" === xI && (this.perchLocked || LI < .05)) this.perchLocked = this.started && "perched" === xI, DI[0] = wI[0], DI[1] = wI[1], DI[2] = wI[2], gI[0] = gI[1] = gI[2] = 0;
+          pos: Ew
+        } = jw, Zw = Math.hypot(ow[0] - Ew[0], ow[1] - Ew[1], ow[2] - Ew[2]);
+        if (!this.started || Zw > 8 || "perched" === tw && (this.perchLocked || Zw < .05)) this.perchLocked = this.started && "perched" === tw, Ew[0] = ow[0], Ew[1] = ow[1], Ew[2] = ow[2], pw[0] = pw[1] = pw[2] = 0;
         else {
-          const II = rI.followStiffness;
-          for (let JI = 0; JI < 3; JI++) gI[JI] += (II * II * (wI[JI] - DI[JI]) - 2 * II * gI[JI]) * mI, DI[JI] += gI[JI] * mI
+          const ww = Dw.followStiffness;
+          for (let Pw = 0; Pw < 3; Pw++) pw[Pw] += (ww * ww * (ow[Pw] - Ew[Pw]) - 2 * ww * pw[Pw]) * uw, Ew[Pw] += pw[Pw] * uw
         }
-        const XI = pI + rI.yawOffset;
-        var HI;
-        return this.started ? EI.yaw += ((HI = XI - EI.yaw) - 2 * Math.PI * Math.round(HI / (2 * Math.PI))) * Math.min(8 * mI, 1) : EI.yaw = XI, this.started = !0, EI.seated = "perched" === xI && this.perchLocked, EI.clip = null === (JI = rI.clips) || void 0 === JI ? void 0 : JI[this.Di(xI, rI)], EI
+        const gw = Fw + Dw.yawOffset;
+        var Ww;
+        return this.started ? jw.yaw += ((Ww = gw - jw.yaw) - 2 * Math.PI * Math.round(Ww / (2 * Math.PI))) * Math.min(8 * uw, 1) : jw.yaw = gw, this.started = !0, jw.seated = "perched" === tw && this.perchLocked, jw.clip = null === (Pw = Dw.clips) || void 0 === Pw ? void 0 : Pw[this.gU(tw, Dw)], jw
       }
       reset() {
         this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
       }
-      tricking(II) {
-        return void 0 !== II.trick && this.trickS < II.trick.lengthS
+      tricking(ww) {
+        return void 0 !== ww.trick && this.trickS < ww.trick.lengthS
       }
-      stepTrick(II, JI, iI) {
-        var pI;
-        this.trickS += iI;
+      stepTrick(ww, Pw, Uw) {
+        var Fw;
+        this.trickS += Uw;
         const {
-          trick: rI
-        } = II;
-        rI && void 0 !== (null === (pI = II.clips) || void 0 === pI ? void 0 : pI.trick) && JI && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(rI)), this.untilTrickS -= iI, this.untilTrickS <= 0 && !this.tricking(II) && (this.trickS = 0, this.untilTrickS = this.trickGap(rI)))
+          trick: Dw
+        } = ww;
+        Dw && void 0 !== (null === (Fw = ww.clips) || void 0 === Fw ? void 0 : Fw.trick) && Pw && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(Dw)), this.untilTrickS -= Uw, this.untilTrickS <= 0 && !this.tricking(ww) && (this.trickS = 0, this.untilTrickS = this.trickGap(Dw)))
       }
-      trickGap(II) {
+      trickGap(ww) {
         let {
-          minGapS: JI,
-          maxGapS: iI
-        } = II;
-        return JI + (iI - JI) * this.random()
+          minGapS: Pw,
+          maxGapS: Uw
+        } = ww;
+        return Pw + (Uw - Pw) * this.random()
       }
-      Di(II, JI) {
-        return "perched" === II ? this.perchLocked ? "perch" : "land" : this.tricking(JI) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      gU(ww, Pw) {
+        return "perched" === ww ? this.perchLocked ? "perch" : "land" : this.tricking(Pw) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function MI(II, JI) {
-      return II.bobAmplitude * Math.sin(2 * Math.PI * II.bobHz * JI)
+    function Lw(ww, Pw) {
+      return ww.bobAmplitude * Math.sin(2 * Math.PI * ww.bobHz * Pw)
     }
 
-    function uI(II, JI) {
-      let iI = mI.f;
-      for (const mI of gI) {
-        const gI = II[mI];
-        if (void 0 === gI) continue;
-        const wI = (0, pI.b)(EI[mI], gI);
-        void 0 !== wI && wI > iI && !xI((0, pI.b)(rI.e[mI], gI), JI) && (iI = wI)
+    function Kw(ww, Pw) {
+      let Uw = uw.h;
+      for (const uw of pw) {
+        const pw = ww[uw];
+        if (void 0 === pw) continue;
+        const ow = (0, Fw.e)(jw[uw], pw);
+        void 0 !== ow && ow > Uw && !tw((0, Fw.e)(Dw.i[uw], pw), Pw) && (Uw = ow)
       }
-      return (iI - mI.f) / 64
+      return (Uw - uw.h) / 64
     }
 
-    function xI(II, JI) {
-      var iI;
-      const pI = null !== (iI = null === II || void 0 === II ? void 0 : II.attachments) && void 0 !== iI ? iI : [];
-      return pI.length > 0 && pI.every((II => {
-        var iI, pI;
-        return null !== (iI = null === (pI = II.hideOnArmourPartsEquip) || void 0 === pI ? void 0 : pI.some(JI)) && void 0 !== iI && iI
+    function tw(ww, Pw) {
+      var Uw;
+      const Fw = null !== (Uw = null === ww || void 0 === ww ? void 0 : ww.attachments) && void 0 !== Uw ? Uw : [];
+      return Fw.length > 0 && Fw.every((ww => {
+        var Uw, Fw;
+        return null !== (Uw = null === (Fw = ww.hideOnArmourPartsEquip) || void 0 === Fw ? void 0 : Fw.some(Pw)) && void 0 !== Uw && Uw
       }))
     }
 
-    function kI(II, JI, iI, pI, rI) {
-      const [mI, EI, gI] = iI;
-      II[0] = JI[0] + mI * rI + gI * pI, II[1] = JI[1] + EI, II[2] = JI[2] - mI * pI + gI * rI
+    function ew(ww, Pw, Uw, Fw, Dw) {
+      const [uw, jw, pw] = Uw;
+      ww[0] = Pw[0] + uw * Dw + pw * Fw, ww[1] = Pw[1] + jw, ww[2] = Pw[2] - uw * Fw + pw * Dw
     }
   },
-  7923: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => uI,
-      e: () => xI
+  7850: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => Kw,
+      e: () => tw
     });
-    var pI = iI(7927),
-      rI = iI(12);
-    const mI = .25,
-      EI = .85,
-      gI = .02,
-      wI = .01;
+    var Fw = Uw(7858),
+      Dw = Uw(18);
+    const uw = .25,
+      jw = .85,
+      pw = .02,
+      ow = .01;
 
-    function MI(II, JI, iI, pI, rI, mI, gI) {
+    function Lw(ww, Pw, Uw, Fw, Dw, uw, pw) {
       const {
-        waveform: wI,
-        pitchHz: MI,
-        attackMs: uI,
-        releaseMs: xI,
-        lowpassHz: kI
-      } = iI, eI = rI + pI.durationMs / 1e3, PI = MI * 2 ** (pI.semitones / 12), DI = II.createOscillator();
-      DI.type = wI, DI.frequency.setValueAtTime(PI, rI), DI.frequency.exponentialRampToValueAtTime(PI * 2 ** (pI.glideSemitones / 12), eI);
-      const LI = rI + Math.min(uI, pI.durationMs) / 1e3,
-        XI = II.createGain();
-      XI.gain.setValueAtTime(0, rI), XI.gain.linearRampToValueAtTime(mI, LI), XI.gain.linearRampToValueAtTime(mI * EI, Math.max(LI, eI - xI / 1e3)), XI.gain.linearRampToValueAtTime(0, eI);
-      const HI = [DI];
-      if (null !== kI) {
-        const JI = II.createBiquadFilter();
-        JI.type = "lowpass", JI.frequency.value = kI, HI.push(JI)
+        waveform: ow,
+        pitchHz: Lw,
+        attackMs: Kw,
+        releaseMs: tw,
+        lowpassHz: ew
+      } = Uw, Qw = Dw + Fw.durationMs / 1e3, hw = Lw * 2 ** (Fw.semitones / 12), Ew = ww.createOscillator();
+      Ew.type = ow, Ew.frequency.setValueAtTime(hw, Dw), Ew.frequency.exponentialRampToValueAtTime(hw * 2 ** (Fw.glideSemitones / 12), Qw);
+      const Zw = Dw + Math.min(Kw, Fw.durationMs) / 1e3,
+        gw = ww.createGain();
+      gw.gain.setValueAtTime(0, Dw), gw.gain.linearRampToValueAtTime(uw, Zw), gw.gain.linearRampToValueAtTime(uw * jw, Math.max(Zw, Qw - tw / 1e3)), gw.gain.linearRampToValueAtTime(0, Qw);
+      const Ww = [Ew];
+      if (null !== ew) {
+        const Pw = ww.createBiquadFilter();
+        Pw.type = "lowpass", Pw.frequency.value = ew, Ww.push(Pw)
       }
-      HI.push(XI, JI);
-      for (let EI = 1; EI < HI.length; EI++) HI[EI - 1].connect(HI[EI]);
-      return DI.onended = () => {
-        for (const II of HI.slice(0, -1)) II.disconnect();
-        gI()
-      }, DI.start(rI), DI.stop(eI), DI
+      Ww.push(gw, Pw);
+      for (let jw = 1; jw < Ww.length; jw++) Ww[jw - 1].connect(Ww[jw]);
+      return Ew.onended = () => {
+        for (const ww of Ww.slice(0, -1)) ww.disconnect();
+        pw()
+      }, Ew.start(Dw), Ew.stop(Qw), Ew
     }
 
-    function uI(II, JI, iI, pI, rI, EI) {
-      if (0 === pI.length) return EI(), () => {};
-      const uI = mI * iI.volume * rI,
-        xI = II.createGain();
-      xI.connect(JI);
-      const kI = II.currentTime + gI,
-        eI = new Set;
-      for (const mI of pI) {
-        const JI = MI(II, xI, iI, mI, kI + mI.atMs / 1e3, uI * mI.level, (() => {
-          eI.delete(JI), 0 === eI.size && (xI.disconnect(), EI())
+    function Kw(ww, Pw, Uw, Fw, Dw, jw) {
+      if (0 === Fw.length) return jw(), () => {};
+      const Kw = uw * Uw.volume * Dw,
+        tw = ww.createGain();
+      tw.connect(Pw);
+      const ew = ww.currentTime + pw,
+        Qw = new Set;
+      for (const uw of Fw) {
+        const Pw = Lw(ww, tw, Uw, uw, ew + uw.atMs / 1e3, Kw * uw.level, (() => {
+          Qw.delete(Pw), 0 === Qw.size && (tw.disconnect(), jw())
         }));
-        eI.add(JI)
+        Qw.add(Pw)
       }
       return () => {
-        const JI = II.currentTime;
-        xI.gain.setTargetAtTime(0, JI, wI);
-        for (const II of eI) try {
-          II.stop(JI + 5 * wI)
+        const Pw = ww.currentTime;
+        tw.gain.setTargetAtTime(0, Pw, ow);
+        for (const ww of Qw) try {
+          ww.stop(Pw + 5 * ow)
         } catch {}
       }
     }
 
-    function xI(II, JI) {
-      var iI;
-      const mI = pI.Howler.ctx,
-        EI = pI.Howler.masterGain;
-      if (!mI || !EI || !rI.d.get("soundOnFromAd")) return () => {};
-      const gI = pI.Howler;
-      return null === (iI = gI._autoResume) || void 0 === iI || iI.call(gI), uI(mI, EI, II, JI, rI.d.get("soundVolume"), (() => {
-        var II;
-        null === (II = gI._autoSuspend) || void 0 === II || II.call(gI)
+    function tw(ww, Pw) {
+      var Uw;
+      const uw = Fw.Howler.ctx,
+        jw = Fw.Howler.masterGain;
+      if (!uw || !jw || !Dw.d.get("soundOnFromAd")) return () => {};
+      const pw = Fw.Howler;
+      return null === (Uw = pw._autoResume) || void 0 === Uw || Uw.call(pw), Kw(uw, jw, ww, Pw, Dw.d.get("soundVolume"), (() => {
+        var ww;
+        null === (ww = pw._autoSuspend) || void 0 === ww || ww.call(pw)
       }))
     }
   },
-  66745: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      closeClientGame: () => FJ,
-      createDefaultClientPlugins: () => CJ
+  66210: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      closeClientGame: () => mP,
+      createDefaultClientPlugins: () => MP
     });
-    var pI = iI(468);
+    var Fw = Uw(472);
 
-    function rI() {
-      let II;
+    function Dw() {
+      let ww;
       return {
-        onCreate(JI) {
-          II = JI
+        onCreate(Pw) {
+          ww = Pw
         },
         altVetoBlocks: ["Iron Chest"],
-        onPlayerAttemptAltAction(JI, iI, rI, mI, EI, gI) {
-          var wI, MI;
-          if ("Iron Chest" !== II.getMetaInfo(EI).rootName) return;
-          if (!II.hasEffect(JI, "Thief")) return;
-          const uI = II.getBlockData(iI, rI, mI);
-          return II.getPlayerDbId(JI) !== (null === uI || void 0 === uI || null === (wI = uI.persisted) || void 0 === wI || null === (MI = wI.shared) || void 0 === MI ? void 0 : MI.ownerDbId) ? (II.sendMessage(JI, [{
+        onPlayerAttemptAltAction(Pw, Uw, Dw, uw, jw, pw) {
+          var ow, Lw;
+          if ("Iron Chest" !== ww.getMetaInfo(jw).rootName) return;
+          if (!ww.hasEffect(Pw, "Thief")) return;
+          const Kw = ww.getBlockData(Uw, Dw, uw);
+          return ww.getPlayerDbId(Pw) !== (null === Kw || void 0 === Kw || null === (ow = Kw.persisted) || void 0 === ow || null === (Lw = ow.shared) || void 0 === Lw ? void 0 : Lw.ownerDbId) ? (ww.sendMessage(Pw, [{
             str: {
               translationKey: "ironChest:thievesCannotOpen"
             },
             style: {
-              color: pI.D.redUiText
+              color: Fw.z.redUiText
             }
           }]), "preventAction") : void 0
         }
       }
     }
-    var mI = iI(4034),
-      EI = iI(813);
-    const gI = 8.4,
-      wI = 1e-4,
-      MI = .15,
-      uI = .04,
-      xI = [.12, .04, .12],
-      kI = 26,
-      eI = {
+    var uw = Uw(4014),
+      jw = Uw(824);
+    const pw = 8.4,
+      ow = 1e-4,
+      Lw = .15,
+      Kw = .04,
+      tw = [.12, .04, .12],
+      ew = 26,
+      Qw = {
         texture: "fishingFishSilhouette",
         mipmaps: !1,
         capacity: 1,
-        minLifeTime: wI,
-        maxLifeTime: wI,
+        minLifeTime: ow,
+        maxLifeTime: ow,
         minSize: .55,
         maxSize: .55,
         minEmitPower: 0,
@@ -433,9 +433,9 @@ export const modules = {
           timeFraction: 1,
           minColor: [0, 0, 0, 1]
         }],
-        blendMode: mI.f.Standard
+        blendMode: uw.g.Standard
       },
-      PI = {
+      hw = {
         texture: "bubble",
         mipmaps: !1,
         capacity: 96,
@@ -445,7 +445,7 @@ export const modules = {
         maxSize: .19,
         minEmitPower: .2,
         maxEmitPower: .55,
-        emitRate: kI,
+        emitRate: ew,
         gravity: [0, .3, 0],
         dir1: [-.3, .3, -.3],
         dir2: [.3, .7, .3],
@@ -459,159 +459,159 @@ export const modules = {
           timeFraction: 1,
           minColor: [178.5, 229.5, 255, 0]
         }],
-        blendMode: mI.f.Standard
+        blendMode: uw.g.Standard
       },
-      DI = [0, 0, 0],
-      LI = [0, 0, 0];
+      Ew = [0, 0, 0],
+      Zw = [0, 0, 0];
 
-    function XI(II) {
-      const JI = new Map;
-      let iI = null;
+    function gw(ww) {
+      const Pw = new Map;
+      let Uw = null;
 
-      function pI(II) {
-        var JI, iI;
-        null === (JI = II.bubbles) || void 0 === JI || JI.stop(), null === (iI = II.fish) || void 0 === iI || iI.stop()
+      function Fw(ww) {
+        var Pw, Uw;
+        null === (Pw = ww.bubbles) || void 0 === Pw || Pw.stop(), null === (Uw = ww.fish) || void 0 === Uw || Uw.stop()
       }
 
-      function rI(iI) {
-        if (!iI.readDrawnPosition(II, LI)) {
-          for (const II of JI.values()) {
-            var pI;
-            null === (pI = II.bubbles) || void 0 === pI || pI.setEmitRate(0)
+      function Dw(Uw) {
+        if (!Uw.readDrawnPosition(ww, Zw)) {
+          for (const ww of Pw.values()) {
+            var Fw;
+            null === (Fw = ww.bubbles) || void 0 === Fw || Fw.setEmitRate(0)
           }
           return
         }
-        const rI = performance.now();
-        for (const [II, EI] of JI) {
-          var mI;
-          if (null === (mI = EI.bubbles) || void 0 === mI || mI.setEmitRate(0), !iI.readDrawnPosition(II, DI)) continue;
-          if (!((DI[0] - LI[0]) ** 2 + (DI[1] - LI[1]) ** 2 + (DI[2] - LI[2]) ** 2 < 900)) continue;
-          const JI = Math.max(0, EI.biteAt - rI),
-            pI = EI.approachDurationMs > 0 ? Math.min(1, 1 - JI / EI.approachDurationMs) : 1,
-            wI = (EI.approachDurationMs - JI) / 1e3,
-            XI = EI.phase + .25 * Math.sin(1.7 * wI + EI.phase),
-            HI = Math.min(EI.approachDurationMs / 3e3 * 2.8, gI) * (1 - pI) * (1 + .15 * Math.sin(2.1 * wI + EI.phase)),
-            qI = Math.min(1, 4 * (1 - pI)),
-            hI = (.45 * Math.sin(4.1 * wI + EI.phase) + .18 * Math.sin(9.7 * wI + 2 * EI.phase)) * qI,
-            ZI = DI[0] + Math.cos(XI) * HI - Math.sin(XI) * hI,
-            KI = Math.ceil(EI.surfaceY),
-            yI = DI[2] + Math.sin(XI) * HI + Math.cos(XI) * hI,
+        const Dw = performance.now();
+        for (const [ww, jw] of Pw) {
+          var uw;
+          if (null === (uw = jw.bubbles) || void 0 === uw || uw.setEmitRate(0), !Uw.readDrawnPosition(ww, Ew)) continue;
+          if (!((Ew[0] - Zw[0]) ** 2 + (Ew[1] - Zw[1]) ** 2 + (Ew[2] - Zw[2]) ** 2 < 900)) continue;
+          const Pw = Math.max(0, jw.biteAt - Dw),
+            Fw = jw.approachDurationMs > 0 ? Math.min(1, 1 - Pw / jw.approachDurationMs) : 1,
+            ow = (jw.approachDurationMs - Pw) / 1e3,
+            gw = jw.phase + .25 * Math.sin(1.7 * ow + jw.phase),
+            Ww = Math.min(jw.approachDurationMs / 3e3 * 2.8, pw) * (1 - Fw) * (1 + .15 * Math.sin(2.1 * ow + jw.phase)),
+            nw = Math.min(1, 4 * (1 - Fw)),
+            sw = (.45 * Math.sin(4.1 * ow + jw.phase) + .18 * Math.sin(9.7 * ow + 2 * jw.phase)) * nw,
+            aw = Ew[0] + Math.cos(gw) * Ww - Math.sin(gw) * sw,
+            Aw = Math.ceil(jw.surfaceY),
+            lw = Ew[2] + Math.sin(gw) * Ww + Math.cos(gw) * sw,
             {
-              fishAt: cI,
-              bubblesAt: nI
-            } = EI;
-          cI[0] = nI[0] = ZI, cI[1] = KI + MI, nI[1] = KI + uI, cI[2] = nI[2] = yI, EI.fish ??= iI.createParticles(eI, {
-            pos: cI
-          }), EI.fish.moveTo(cI), EI.fish.emit(1), EI.bubbles ??= iI.createParticles(PI, {
-            pos: nI,
-            half: xI
-          }), EI.bubbles.moveTo(nI), EI.bubbles.setEmitRate(kI + 32 * (.5 + .5 * Math.sin(9 * wI + EI.phase)) ** 4 + 13 * pI)
+              fishAt: dw,
+              bubblesAt: Hw
+            } = jw;
+          dw[0] = Hw[0] = aw, dw[1] = Aw + Lw, Hw[1] = Aw + Kw, dw[2] = Hw[2] = lw, jw.fish ??= Uw.createParticles(Qw, {
+            pos: dw
+          }), jw.fish.moveTo(dw), jw.fish.emit(1), jw.bubbles ??= Uw.createParticles(hw, {
+            pos: Hw,
+            half: tw
+          }), jw.bubbles.moveTo(Hw), jw.bubbles.setEmitRate(ew + 32 * (.5 + .5 * Math.sin(9 * ow + jw.phase)) ** 4 + 13 * Fw)
         }
       }
       return {
-        onCreate(II) {
-          iI = II
+        onCreate(ww) {
+          Uw = ww
         },
         onAfterRender() {
-          iI && rI(iI)
+          Uw && Dw(Uw)
         },
         onClose() {
-          for (const II of JI.values()) pI(II);
-          JI.clear(), iI = null
+          for (const ww of Pw.values()) Fw(ww);
+          Pw.clear(), Uw = null
         },
-        onReceivedMessageFromServer(II, iI) {
-          if (II !== EI.z) return;
+        onReceivedMessageFromServer(ww, Uw) {
+          if (ww !== jw.s) return;
           const {
-            hookId: rI,
-            waiting: mI
-          } = iI;
-          if (mI) JI.has(rI) || JI.set(rI, {
+            hookId: Dw,
+            waiting: uw
+          } = Uw;
+          if (uw) Pw.has(Dw) || Pw.set(Dw, {
             bubbles: null,
             fish: null,
             fishAt: [0, 0, 0],
             bubblesAt: [0, 0, 0],
-            biteAt: performance.now() + mI.remainingMs,
-            approachDurationMs: mI.durationMs,
-            surfaceY: mI.surfaceY,
+            biteAt: performance.now() + uw.remainingMs,
+            approachDurationMs: uw.durationMs,
+            surfaceY: uw.surfaceY,
             phase: Math.random() * Math.PI * 2
           });
           else {
-            const II = JI.get(rI);
-            II && pI(II), JI.delete(rI)
+            const ww = Pw.get(Dw);
+            ww && Fw(ww), Pw.delete(Dw)
           }
         }
       }
     }
-    var HI = iI(7923),
-      qI = iI(7915);
+    var Ww = Uw(7850),
+      nw = Uw(7836);
 
-    function hI(II) {
-      let JI, iI = null,
-        pI = null;
-      const rI = () => {
-        var II;
-        null === (II = pI) || void 0 === II || II(), pI = null
+    function sw(ww) {
+      let Pw, Uw = null,
+        Fw = null;
+      const Dw = () => {
+        var ww;
+        null === (ww = Fw) || void 0 === ww || ww(), Fw = null
       };
       return {
-        onCreate(pI) {
-          JI = pI, iI = JI.getClientOption(II, "dialogue")
+        onCreate(Fw) {
+          Pw = Fw, Uw = Pw.getClientOption(ww, "dialogue")
         },
         onAfterRender() {
-          if (!JI) return;
-          const mI = JI.getClientOption(II, "dialogue");
-          if (mI === iI) return;
-          if (iI = mI, rI(), !mI || !1 === mI.animateIn) return;
+          if (!Pw) return;
+          const uw = Pw.getClientOption(ww, "dialogue");
+          if (uw === Uw) return;
+          if (Uw = uw, Dw(), !uw || !1 === uw.animateIn) return;
           const {
-            plan: EI,
-            synth: gI
-          } = (0, qI.e)(mI);
-          gI && (pI = (0, HI.e)(gI, EI.blips))
+            plan: jw,
+            synth: pw
+          } = (0, nw.f)(uw);
+          pw && (Fw = (0, Ww.e)(pw, jw.blips))
         },
-        onClose: rI
+        onClose: Dw
       }
     }
-    var ZI = iI(66752);
-    const KI = [
+    var aw = Uw(66214);
+    const Aw = [
         [-.3125, -.25],
         [.3125, -.25],
         [.3125, .25],
         [-.3125, .25]
       ],
-      yI = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
-      cI = [0, 1, 2, 0, 2, 3];
+      lw = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
+      dw = [0, 1, 2, 0, 2, 3];
 
-    function nI(II, JI, iI) {
-      var pI;
-      let [rI, mI, EI] = JI;
-      if (II.hasPackModel("Furnace")) return null;
-      const gI = ((null !== (pI = II.getMetaInfo(iI).rot) && void 0 !== pI ? pI : 1) - 1) * Math.PI / 2,
-        wI = Math.PI + gI,
-        MI = Math.cos(wI),
-        uI = Math.sin(wI),
-        xI = [];
-      for (const [PI, DI] of KI) xI.push(PI * MI, DI, -PI * uI);
-      const kI = {
-          positions: xI,
-          indices: cI,
-          uvs: yI
+    function Hw(ww, Pw, Uw) {
+      var Fw;
+      let [Dw, uw, jw] = Pw;
+      if (ww.hasPackModel("Furnace")) return null;
+      const pw = ((null !== (Fw = ww.getMetaInfo(Uw).rot) && void 0 !== Fw ? Fw : 1) - 1) * Math.PI / 2,
+        ow = Math.PI + pw,
+        Lw = Math.cos(ow),
+        Kw = Math.sin(ow),
+        tw = [];
+      for (const [hw, Ew] of Aw) tw.push(hw * Lw, Ew, -hw * Kw);
+      const ew = {
+          positions: tw,
+          indices: dw,
+          uvs: lw
         },
-        eI = [rI + .5 + .51 * Math.sin(gI), mI + .375, EI + .5 + .51 * Math.cos(gI)];
-      return II.createGameMesh(kI, {
+        Qw = [Dw + .5 + .51 * Math.sin(pw), uw + .375, jw + .5 + .51 * Math.cos(pw)];
+      return ww.createGameMesh(ew, {
         kind: "furnaceFire"
-      }, eI)
+      }, Qw)
     }
 
-    function CI(II) {
-      return Math.floor(II / 200) % 3
+    function qw(ww) {
+      return Math.floor(ww / 200) % 3
     }
 
-    function FI(II, JI, iI) {
-      II.setGameMesh(JI, {
-        uvOffset: [0, iI / 3]
+    function Mw(ww, Pw, Uw) {
+      ww.setGameMesh(Pw, {
+        uvOffset: [0, Uw / 3]
       })
     }
-    const NI = [.12, .025, .12],
-      AI = [{
+    const mw = [.12, .025, .12],
+      fw = [{
         style: {
           colours: [
             [176, 176, 182],
@@ -624,7 +624,7 @@ export const modules = {
           lift: .12,
           spread: .12,
           count: 6,
-          blendMode: mI.f.Standard,
+          blendMode: uw.g.Standard,
           soft: !0
         },
         perSecond: 7
@@ -641,145 +641,145 @@ export const modules = {
           lift: -.6,
           spread: .35,
           count: 10,
-          blendMode: mI.f.Add,
+          blendMode: uw.g.Add,
           soft: !1
         },
         perSecond: 6
       }];
-    class VI {
+    class Bw {
       constructor() {
         this.puffers = null, this.smokes = [], this.renderFrame = 0, this.shownFireFrame = -1, this.centre = [0, 0, 0]
       }
-      start(II, JI) {
-        const iI = II.getBlockId(JI[0], JI[1], JI[2]);
-        if ("Furnace" !== II.getMetaInfo(iI).rootName) return;
-        const pI = performance.now();
-        let rI = this.smokes.find((II => II.pos[0] === JI[0] && II.pos[1] === JI[1] && II.pos[2] === JI[2] && II.XE === iI));
-        if (rI || (rI = {
-            pos: [JI[0], JI[1], JI[2]],
-            XE: iI,
-            endMs: pI,
+      start(ww, Pw) {
+        const Uw = ww.getBlockId(Pw[0], Pw[1], Pw[2]);
+        if ("Furnace" !== ww.getMetaInfo(Uw).rootName) return;
+        const Fw = performance.now();
+        let Dw = this.smokes.find((ww => ww.pos[0] === Pw[0] && ww.pos[1] === Pw[1] && ww.pos[2] === Pw[2] && ww.Kj === Uw));
+        if (Dw || (Dw = {
+            pos: [Pw[0], Pw[1], Pw[2]],
+            Kj: Uw,
+            endMs: Fw,
             lastBurstMs: -1 / 0,
-            pending: new Array(AI.length).fill(0),
-            fire: nI(II, JI, iI)
-          }, this.smokes.push(rI), null !== rI.fire && (FI(II, rI.fire, CI(pI)), this.shownFireFrame = -1)), rI.endMs = pI + 6e3, this.smokes.length > 4) {
-          const JI = this.smokes.reduce(((II, JI) => JI.endMs < II.endMs ? JI : II));
-          bI(II, JI), this.smokes.splice(this.smokes.indexOf(JI), 1)
+            pending: new Array(fw.length).fill(0),
+            fire: Hw(ww, Pw, Uw)
+          }, this.smokes.push(Dw), null !== Dw.fire && (Mw(ww, Dw.fire, qw(Fw)), this.shownFireFrame = -1)), Dw.endMs = Fw + 6e3, this.smokes.length > 4) {
+          const Pw = this.smokes.reduce(((ww, Pw) => Pw.endMs < ww.endMs ? Pw : ww));
+          zw(ww, Pw), this.smokes.splice(this.smokes.indexOf(Pw), 1)
         }
-        pI - rI.lastBurstMs >= 300 && (rI.lastBurstMs = pI, AI.forEach(((II, JI) => {
-          rI.pending[JI] += II.style.count
+        Fw - Dw.lastBurstMs >= 300 && (Dw.lastBurstMs = Fw, fw.forEach(((ww, Pw) => {
+          Dw.pending[Pw] += ww.style.count
         })))
       }
-      onAfterRender(II, JI) {
+      onAfterRender(ww, Pw) {
         if (0 === this.smokes.length) return;
         this.renderFrame++;
-        const iI = performance.now();
-        this.smokes = this.smokes.filter((JI => {
-          const [pI, rI, mI] = JI.pos, EI = iI < JI.endMs && II.getBlockId(pI, rI, mI) === JI.XE;
-          return EI || bI(II, JI), EI
+        const Uw = performance.now();
+        this.smokes = this.smokes.filter((Pw => {
+          const [Fw, Dw, uw] = Pw.pos, jw = Uw < Pw.endMs && ww.getBlockId(Fw, Dw, uw) === Pw.Kj;
+          return jw || zw(ww, Pw), jw
         }));
-        const pI = CI(iI);
-        if (pI !== this.shownFireFrame) {
-          this.shownFireFrame = pI;
-          for (const JI of this.smokes) null !== JI.fire && FI(II, JI.fire, pI)
+        const Fw = qw(Uw);
+        if (Fw !== this.shownFireFrame) {
+          this.shownFireFrame = Fw;
+          for (const Pw of this.smokes) null !== Pw.fire && Mw(ww, Pw.fire, Fw)
         }
-        if (!II.particlesEnabled()) {
-          for (const II of this.smokes) II.pending.fill(0);
+        if (!ww.particlesEnabled()) {
+          for (const ww of this.smokes) ww.pending.fill(0);
           return
         }
-        const rI = Math.min(JI, 250) / 1e3;
-        for (const mI of this.smokes) {
-          const [JI, pI, EI] = mI.pos;
-          if (0 !== II.getBlockId(JI, pI + 1, EI)) {
-            mI.pending.fill(0);
+        const Dw = Math.min(Pw, 250) / 1e3;
+        for (const uw of this.smokes) {
+          const [Pw, Fw, jw] = uw.pos;
+          if (0 !== ww.getBlockId(Pw, Fw + 1, jw)) {
+            uw.pending.fill(0);
             continue
           }
-          const gI = (mI.endMs - iI) / 6e3,
-            wI = this.centre;
-          wI[0] = JI + .5, wI[1] = pI + 1.275, wI[2] = EI + .5, AI.forEach(((JI, iI) => {
-            mI.pending[iI] += JI.perSecond * gI * rI;
-            const pI = Math.floor(mI.pending[iI]);
-            pI > 0 && this.emit(II, iI, wI, pI) && (mI.pending[iI] -= pI)
+          const pw = (uw.endMs - Uw) / 6e3,
+            ow = this.centre;
+          ow[0] = Pw + .5, ow[1] = Fw + 1.275, ow[2] = jw + .5, fw.forEach(((Pw, Uw) => {
+            uw.pending[Uw] += Pw.perSecond * pw * Dw;
+            const Fw = Math.floor(uw.pending[Uw]);
+            Fw > 0 && this.emit(ww, Uw, ow, Fw) && (uw.pending[Uw] -= Fw)
           }))
         }
       }
-      dispose(II) {
-        for (const iI of this.smokes) bI(II, iI);
+      dispose(ww) {
+        for (const Uw of this.smokes) zw(ww, Uw);
         this.smokes = [];
-        for (const iI of null !== (JI = this.puffers) && void 0 !== JI ? JI : []) {
-          var JI;
-          iI.dispose()
+        for (const Uw of null !== (Pw = this.puffers) && void 0 !== Pw ? Pw : []) {
+          var Pw;
+          Uw.dispose()
         }
         this.puffers = null
       }
-      emit(II, JI, iI, pI) {
-        return this.puffers ??= AI.map((II => {
+      emit(ww, Pw, Uw, Fw) {
+        return this.puffers ??= fw.map((ww => {
           let {
-            style: JI,
-            perSecond: iI
-          } = II;
-          const pI = (JI.count / .3 + iI) * JI.life[1];
-          return new ZI.e(JI, Math.ceil(4 * pI), NI)
-        })), this.puffers[JI].emit(II, iI, this.renderFrame, pI)
+            style: Pw,
+            perSecond: Uw
+          } = ww;
+          const Fw = (Pw.count / .3 + Uw) * Pw.life[1];
+          return new aw.c(Pw, Math.ceil(4 * Fw), mw)
+        })), this.puffers[Pw].emit(ww, Uw, this.renderFrame, Fw)
       }
     }
 
-    function bI(II, JI) {
-      null !== JI.fire && (II.disposeGameMesh(JI.fire), JI.fire = null)
+    function zw(ww, Pw) {
+      null !== Pw.fire && (ww.disposeGameMesh(Pw.fire), Pw.fire = null)
     }
 
-    function WI() {
-      let II;
-      const JI = new VI;
+    function Yw() {
+      let ww;
+      const Pw = new Bw;
       return {
-        onCreate(JI) {
-          II = JI
+        onCreate(Pw) {
+          ww = Pw
         },
-        onReceivedMessageFromServer(iI, pI) {
-          iI === EI.D && JI.start(II, pI)
+        onReceivedMessageFromServer(Uw, Fw) {
+          Uw === jw.u && Pw.start(ww, Fw)
         },
-        onAfterRender(iI) {
-          JI.onAfterRender(II, iI)
+        onAfterRender(Uw) {
+          Pw.onAfterRender(ww, Uw)
         },
         onClose() {
-          JI.dispose(II)
+          Pw.dispose(ww)
         }
       }
     }
-    var GI = iI(955),
-      jI = iI(5867),
-      oI = iI(45392),
-      fI = iI(46241),
-      sI = iI(46243);
-    class tI {
-      constructor(II, JI, iI) {
-        this.api = II, this.wearer = JI, this.name = iI, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new fI.c, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new SI(II, {
+    var Sw = Uw(958),
+      iw = Uw(5775),
+      kw = Uw(44838),
+      xw = Uw(45664),
+      Gw = Uw(45667);
+    class vw {
+      constructor(ww, Pw, Uw) {
+        this.api = ww, this.wearer = Pw, this.name = Uw, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new xw.c, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new Cw(ww, {
           local: !1
         })
       }
-      update(II) {
-        var JI;
-        const iI = (0, oI.k)(this.name);
-        if (!iI) return void this.dispose();
-        if (!this.madeFrom || this.madeFrom.model === iI.model && this.madeFrom.scale === iI.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(iI.model, iI.scale), this.madeFrom = iI, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
-        if (!II.petShown) return this.trail.update(this.trailOf(iI), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
-        const pI = this.motion.step({
-          dt: II.dt,
-          feet: II.feet,
-          heading: II.heading,
-          headTopY: II.headTopY + this.rise,
-          tuning: iI,
-          timeS: II.timeS
+      update(ww) {
+        var Pw;
+        const Uw = (0, kw.i)(this.name);
+        if (!Uw) return void this.dispose();
+        if (!this.madeFrom || this.madeFrom.model === Uw.model && this.madeFrom.scale === Uw.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(Uw.model, Uw.scale), this.madeFrom = Uw, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
+        if (!ww.petShown) return this.trail.update(this.trailOf(Uw), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
+        const Fw = this.motion.step({
+          dt: ww.dt,
+          feet: ww.feet,
+          heading: ww.heading,
+          headTopY: ww.headTopY + this.rise,
+          tuning: Uw,
+          timeS: ww.timeS
         });
-        this.model.setPose(pI.pos, pI.yaw + Math.PI), this.model.setClip(null !== (JI = pI.clip) && void 0 !== JI ? JI : null);
-        const rI = pI.seated && II.onDrawnHead ? iI : null;
-        rI !== this.perchedWith && (this.perchedWith = rI, this.setPerch()), this.setShown(!0), this.raiseNametag(iI.nametagRaise + this.rise), this.trail.update(this.trailOf(iI), "flying" === pI.mode && pI.moving ? pI.pos : null, pI.yaw)
+        this.model.setPose(Fw.pos, Fw.yaw + Math.PI), this.model.setClip(null !== (Pw = Fw.clip) && void 0 !== Pw ? Pw : null);
+        const Dw = Fw.seated && ww.onDrawnHead ? Uw : null;
+        Dw !== this.perchedWith && (this.perchedWith = Dw, this.setPerch()), this.setShown(!0), this.raiseNametag(Uw.nametagRaise + this.rise), this.trail.update(this.trailOf(Uw), "flying" === Fw.mode && Fw.moving ? Fw.pos : null, Fw.yaw)
       }
-      allowTrail(II) {
-        this.trailAllowed = II
+      allowTrail(ww) {
+        this.trailAllowed = ww
       }
-      wearOver(II) {
-        II !== this.rise && (this.rise = II, this.setPerch())
+      wearOver(ww) {
+        ww !== this.rise && (this.rise = ww, this.setPerch())
       }
       refreshNametag() {
         0 !== this.raised && this.api.setNametagOffset(this.wearer, this.raised)
@@ -787,104 +787,104 @@ export const modules = {
       dispose() {
         this.freeModel(), this.trail.stop(), this.raiseNametag(0)
       }
-      trailOf(II) {
-        var JI;
-        return this.trailAllowed && null !== (JI = II.trail) && void 0 !== JI ? JI : null
+      trailOf(ww) {
+        var Pw;
+        return this.trailAllowed && null !== (Pw = ww.trail) && void 0 !== Pw ? Pw : null
       }
-      raiseNametag(II) {
-        II !== this.raised && (this.raised = II, this.api.setNametagOffset(this.wearer, II))
+      raiseNametag(ww) {
+        ww !== this.raised && (this.raised = ww, this.api.setNametagOffset(this.wearer, ww))
       }
       freeModel() {
-        var II;
-        null === (II = this.model) || void 0 === II || II.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
+        var ww;
+        null === (ww = this.model) || void 0 === ww || ww.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
       }
       setPerch() {
-        var II;
-        const JI = this.perchedWith;
-        var iI;
-        if (!JI) return void(null === (iI = this.model) || void 0 === iI || iI.setPerch(null));
-        const [pI, rI, mI] = JI.perchOffset;
-        null === (II = this.model) || void 0 === II || II.setPerch({
-          xi: this.wearer,
-          offset: [pI, rI + this.rise, mI],
-          yaw: JI.yawOffset
+        var ww;
+        const Pw = this.perchedWith;
+        var Uw;
+        if (!Pw) return void(null === (Uw = this.model) || void 0 === Uw || Uw.setPerch(null));
+        const [Fw, Dw, uw] = Pw.perchOffset;
+        null === (ww = this.model) || void 0 === ww || ww.setPerch({
+          QU: this.wearer,
+          offset: [Fw, Dw + this.rise, uw],
+          yaw: Pw.yawOffset
         })
       }
-      setShown(II) {
-        this.model && II !== this.shown && (this.shown = II, this.model.setVisible(II))
+      setShown(ww) {
+        this.model && ww !== this.shown && (this.shown = ww, this.model.setVisible(ww))
       }
     }
-    class SI {
-      constructor(II, JI) {
-        this.api = II, this.opts = JI, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
+    class Cw {
+      constructor(ww, Pw) {
+        this.api = ww, this.opts = Pw, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
       }
-      update(II, JI, iI) {
-        let pI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== JI;
-        if (II !== this.madeFrom && this.stop(), !II) return;
-        const rI = pI && null !== JI;
-        if (JI) {
+      update(ww, Pw, Uw) {
+        let Fw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== Pw;
+        if (ww !== this.madeFrom && this.stop(), !ww) return;
+        const Dw = Fw && null !== Pw;
+        if (Pw) {
           const {
-            centre: pI
+            centre: Fw
           } = this;
-          if ((0, fI.m)(pI, JI, II.offset, Math.sin(iI), Math.cos(iI)), this.particles) this.particles.moveTo(pI, this.half);
-          else if (rI) {
-            const JI = (0, sI.e)(II);
-            this.half = JI.half, this.particles = this.api.createParticles({
-              ...JI.opts,
+          if ((0, xw.m)(Fw, Pw, ww.offset, Math.sin(Uw), Math.cos(Uw)), this.particles) this.particles.moveTo(Fw, this.half);
+          else if (Dw) {
+            const Pw = (0, Gw.e)(ww);
+            this.half = Pw.half, this.particles = this.api.createParticles({
+              ...Pw.opts,
               isLocal: this.opts.local
             }, {
-              pos: pI,
-              half: JI.half
-            }), this.madeFrom = II, this.emitting = !0
+              pos: Fw,
+              half: Pw.half
+            }), this.madeFrom = ww, this.emitting = !0
           }
         }
-        this.particles && rI !== this.emitting && (this.emitting = rI, this.particles.setEmitRate(rI ? II.particles.emitRate : 0))
+        this.particles && Dw !== this.emitting && (this.emitting = Dw, this.particles.setEmitRate(Dw ? ww.particles.emitRate : 0))
       }
       stop() {
-        var II;
-        null === (II = this.particles) || void 0 === II || II.stop(), this.particles = null, this.madeFrom = null
+        var ww;
+        null === (ww = this.particles) || void 0 === ww || ww.stop(), this.particles = null, this.madeFrom = null
       }
     }
-    class TI {
-      constructor(II, JI) {
-        this.name = JI, this.particles = void 0, this.particles = new SI(II, {
+    class yw {
+      constructor(ww, Pw) {
+        this.name = Pw, this.particles = void 0, this.particles = new Cw(ww, {
           local: !0
         })
       }
-      update(II) {
-        const JI = (0, oI.h)(this.name),
-          iI = null !== JI && II.auraShown;
-        this.particles.update(JI, II.placed ? II.feet : null, II.heading, iI)
+      update(ww) {
+        const Pw = (0, kw.f)(this.name),
+          Uw = null !== Pw && ww.auraShown;
+        this.particles.update(Pw, ww.placed ? ww.feet : null, ww.heading, Uw)
       }
       stop() {
         this.particles.stop()
       }
     }
-    const dI = .25,
-      aI = 48,
-      OI = 4,
-      YI = 24,
-      RI = 12,
-      QI = 12,
-      UI = .6,
-      lI = 1 / GI.g.playerEyeToHeightRatio;
+    const Rw = .25,
+      Ow = 48,
+      Tw = 4,
+      Jw = 24,
+      Vw = 12,
+      rw = 12,
+      Iw = .6,
+      Xw = 1 / Sw.h.playerEyeToHeightRatio;
 
-    function vI(II, JI, iI) {
-      const pI = II.filter((II => II[JI] <= aI));
-      return pI.sort(((II, iI) => II[JI] - iI[JI])), new Set(pI.slice(0, iI).map((II => II.id)))
+    function Nw(ww, Pw, Uw) {
+      const Fw = ww.filter((ww => ww[Pw] <= Ow));
+      return Fw.sort(((ww, Uw) => ww[Pw] - Uw[Pw])), new Set(Fw.slice(0, Uw).map((ww => ww.id)))
     }
 
-    function zI() {
-      let II;
-      const JI = new Map;
-      let iI = 0,
-        pI = 0;
-      const rI = [0, 0, 0],
-        mI = (0, jI.f)();
-      let EI = !1,
-        gI = 0;
-      const wI = {
-        feet: rI,
+    function bw() {
+      let ww;
+      const Pw = new Map;
+      let Uw = 0,
+        Fw = 0;
+      const Dw = [0, 0, 0],
+        uw = (0, iw.d)();
+      let jw = !1,
+        pw = 0;
+      const ow = {
+        feet: Dw,
         placed: !1,
         heading: 0,
         headTopY: 0,
@@ -895,106 +895,106 @@ export const modules = {
         timeS: 0
       };
 
-      function MI(II) {
-        var JI, iI;
-        null === (JI = II.pet) || void 0 === JI || JI.dispose(), null === (iI = II.aura) || void 0 === iI || iI.stop()
+      function Lw(ww) {
+        var Pw, Uw;
+        null === (Pw = ww.pet) || void 0 === Pw || Pw.dispose(), null === (Uw = ww.aura) || void 0 === Uw || Uw.stop()
       }
 
-      function uI(JI, iI) {
-        var pI, mI;
+      function Kw(Pw, Uw) {
+        var Fw, uw;
         const {
-          id: EI
-        } = JI, MI = II.readDrawnPosition(EI, rI) ? II.getDrawnHeading(EI) : null, uI = null === MI ? null : II.getDrawnEyeHeight(EI);
-        if (wI.placed = null !== MI && null !== uI, wI.petShown = !1, wI.auraShown = !1, null !== MI && null !== uI) {
-          const pI = iI.cameraPosition;
-          wI.heading = MI, wI.headTopY = rI[1] + uI * lI;
-          const mI = II.isAlive(EI),
-            gI = mI && II.isLocalPlayer(EI) && Math.hypot(pI[0] - rI[0], pI[1] - rI[1] - uI, pI[2] - rI[2]) < UI;
-          wI.onDrawnHead = !gI, gI ? (wI.heading = iI.cameraHeading, wI.petShown = null !== JI.pet && II.showOwnInFirstPerson(JI.pet.name), wI.auraShown = null !== JI.aura && II.showOwnInFirstPerson(JI.aura.name)) : wI.petShown = wI.auraShown = mI && II.isEntityDrawn(EI)
+          id: jw
+        } = Pw, Lw = ww.readDrawnPosition(jw, Dw) ? ww.getDrawnHeading(jw) : null, Kw = null === Lw ? null : ww.getDrawnEyeHeight(jw);
+        if (ow.placed = null !== Lw && null !== Kw, ow.petShown = !1, ow.auraShown = !1, null !== Lw && null !== Kw) {
+          const Fw = Uw.cameraPosition;
+          ow.heading = Lw, ow.headTopY = Dw[1] + Kw * Xw;
+          const uw = ww.isAlive(jw),
+            pw = uw && ww.isLocalPlayer(jw) && Math.hypot(Fw[0] - Dw[0], Fw[1] - Dw[1] - Kw, Fw[2] - Dw[2]) < Iw;
+          ow.onDrawnHead = !pw, pw ? (ow.heading = Uw.cameraHeading, ow.petShown = null !== Pw.pet && ww.showOwnInFirstPerson(Pw.pet.name), ow.auraShown = null !== Pw.aura && ww.showOwnInFirstPerson(Pw.aura.name)) : ow.petShown = ow.auraShown = uw && ww.isEntityDrawn(jw)
         }
-        null === (pI = JI.pet) || void 0 === pI || pI.update(wI), null === (mI = JI.aura) || void 0 === mI || mI.update(wI), gI += (JI.pet && wI.petShown ? 1 : 0) + (JI.aura && wI.auraShown ? 1 : 0)
+        null === (Fw = Pw.pet) || void 0 === Fw || Fw.update(ow), null === (uw = Pw.aura) || void 0 === uw || uw.update(ow), pw += (Pw.pet && ow.petShown ? 1 : 0) + (Pw.aura && ow.auraShown ? 1 : 0)
       }
       return {
-        onCreate(JI) {
-          II = JI
+        onCreate(Pw) {
+          ww = Pw
         },
-        onAfterRender(xI, kI) {
-          const eI = xI / 1e3;
-          pI += eI, iI -= eI, iI <= 0 && (iI = dI, function(iI) {
-            const pI = [];
-            (0, jI.e)(mI);
-            for (const EI of II.getPlayerIds()) {
-              const gI = II.getPlayerCosmetics(EI);
-              if (!gI || !II.readDrawnPosition(EI, rI)) continue;
-              const wI = (0, oI.d)(gI, "pet"),
-                MI = (0, oI.d)(gI, "aura"),
-                uI = Math.hypot(rI[0] - iI[0], rI[1] - iI[1], rI[2] - iI[2]);
-              if (uI <= aI && II.isAlive(EI) && (II.isLocalPlayer(EI) || II.isEntityDrawn(EI)) && (0, jI.p)(mI, gI, null !== MI, null !== wI), null === wI && null === MI) continue;
-              const xI = JI.get(EI);
-              pI.push({
-                id: EI,
-                pet: wI,
-                aura: MI,
-                rise: null === wI ? 0 : (0, fI.f)(gI, (JI => II.isArmourPartWorn(EI, JI))),
-                petDist: null === wI ? 1 / 0 : uI - (null !== xI && void 0 !== xI && xI.pet ? OI : 0),
-                auraDist: null === MI ? 1 / 0 : uI - (null !== xI && void 0 !== xI && xI.aura ? OI : 0)
+        onAfterRender(tw, ew) {
+          const Qw = tw / 1e3;
+          Fw += Qw, Uw -= Qw, Uw <= 0 && (Uw = Rw, function(Uw) {
+            const Fw = [];
+            (0, iw.b)(uw);
+            for (const jw of ww.getPlayerIds()) {
+              const pw = ww.getPlayerCosmetics(jw);
+              if (!pw || !ww.readDrawnPosition(jw, Dw)) continue;
+              const ow = (0, kw.d)(pw, "pet"),
+                Lw = (0, kw.d)(pw, "aura"),
+                Kw = Math.hypot(Dw[0] - Uw[0], Dw[1] - Uw[1], Dw[2] - Uw[2]);
+              if (Kw <= Ow && ww.isAlive(jw) && (ww.isLocalPlayer(jw) || ww.isEntityDrawn(jw)) && (0, iw.o)(uw, pw, null !== Lw, null !== ow), null === ow && null === Lw) continue;
+              const tw = Pw.get(jw);
+              Fw.push({
+                id: jw,
+                pet: ow,
+                aura: Lw,
+                rise: null === ow ? 0 : (0, xw.g)(pw, (Pw => ww.isArmourPartWorn(jw, Pw))),
+                petDist: null === ow ? 1 / 0 : Kw - (null !== tw && void 0 !== tw && tw.pet ? Tw : 0),
+                auraDist: null === Lw ? 1 / 0 : Kw - (null !== tw && void 0 !== tw && tw.aura ? Tw : 0)
               })
             }
-            const gI = vI(pI, "petDist", YI),
-              wI = II.particlesEnabled(),
-              uI = wI ? vI(pI, "auraDist", RI) : new Set,
-              xI = wI ? vI(pI.filter((II => {
-                var JI;
-                return null !== II.pet && gI.has(II.id) && void 0 !== (null === (JI = (0, oI.k)(II.pet)) || void 0 === JI ? void 0 : JI.trail)
-              })), "petDist", QI) : new Set,
-              kI = new Set;
+            const pw = Nw(Fw, "petDist", Jw),
+              ow = ww.particlesEnabled(),
+              Kw = ow ? Nw(Fw, "auraDist", Vw) : new Set,
+              tw = ow ? Nw(Fw.filter((ww => {
+                var Pw;
+                return null !== ww.pet && pw.has(ww.id) && void 0 !== (null === (Pw = (0, kw.i)(ww.pet)) || void 0 === Pw ? void 0 : Pw.trail)
+              })), "petDist", rw) : new Set,
+              ew = new Set;
             for (const {
-                id: rI,
-                pet: mI,
-                aura: EI,
-                rise: MI
+                id: Dw,
+                pet: uw,
+                aura: jw,
+                rise: Lw
               }
-              of pI) {
-              var eI, PI, DI, LI, XI;
-              const iI = null !== (eI = JI.get(rI)) && void 0 !== eI ? eI : {
-                  id: rI,
+              of Fw) {
+              var Qw, hw, Ew, Zw, gw;
+              const Uw = null !== (Qw = Pw.get(Dw)) && void 0 !== Qw ? Qw : {
+                  id: Dw,
                   pet: null,
                   aura: null
                 },
-                pI = gI.has(rI) ? mI : null,
-                wI = uI.has(rI) ? EI : null;
-              var HI, qI, hI;
-              (null === (PI = iI.pet) || void 0 === PI ? void 0 : PI.name) !== pI ? (null === (HI = iI.pet) || void 0 === HI || HI.dispose(), iI.pet = null === pI ? null : new tI(II, rI, pI)) : null === (qI = iI.pet) || void 0 === qI || qI.refreshNametag(), null === (DI = iI.pet) || void 0 === DI || DI.wearOver(MI), null === (LI = iI.pet) || void 0 === LI || LI.allowTrail(xI.has(rI)), (null === (XI = iI.aura) || void 0 === XI ? void 0 : XI.name) !== wI && (null === (hI = iI.aura) || void 0 === hI || hI.stop(), iI.aura = null === wI ? null : new TI(II, wI)), (iI.pet || iI.aura) && (JI.set(rI, iI), kI.add(rI))
+                Fw = pw.has(Dw) ? uw : null,
+                ow = Kw.has(Dw) ? jw : null;
+              var Ww, nw, sw;
+              (null === (hw = Uw.pet) || void 0 === hw ? void 0 : hw.name) !== Fw ? (null === (Ww = Uw.pet) || void 0 === Ww || Ww.dispose(), Uw.pet = null === Fw ? null : new vw(ww, Dw, Fw)) : null === (nw = Uw.pet) || void 0 === nw || nw.refreshNametag(), null === (Ew = Uw.pet) || void 0 === Ew || Ew.wearOver(Lw), null === (Zw = Uw.pet) || void 0 === Zw || Zw.allowTrail(tw.has(Dw)), (null === (gw = Uw.aura) || void 0 === gw ? void 0 : gw.name) !== ow && (null === (sw = Uw.aura) || void 0 === sw || sw.stop(), Uw.aura = null === ow ? null : new yw(ww, ow)), (Uw.pet || Uw.aura) && (Pw.set(Dw, Uw), ew.add(Dw))
             }
-            for (const [II, rI] of JI) kI.has(II) || (MI(rI), JI.delete(II));
-            EI = !0
-          }(kI.cameraPosition)), wI.dt = eI, wI.timeS = pI, gI = 0;
-          for (const II of JI.values()) uI(II, kI);
-          EI && (EI = !1, (0, jI.k)(mI, gI))
+            for (const [ww, Dw] of Pw) ew.has(ww) || (Lw(Dw), Pw.delete(ww));
+            jw = !0
+          }(ew.cameraPosition)), ow.dt = Qw, ow.timeS = Fw, pw = 0;
+          for (const ww of Pw.values()) Kw(ww, ew);
+          jw && (jw = !1, (0, iw.h)(uw, pw))
         },
         onClose() {
-          for (const II of JI.values()) MI(II);
-          JI.clear()
+          for (const ww of Pw.values()) Lw(ww);
+          Pw.clear()
         }
       }
     }
-    var BI = iI(12294);
-    const IJ = "skyblockLoot",
-      JJ = "autoPickupClick";
-    var iJ = iI(2322);
+    var wP = Uw(12084);
+    const PP = "skyblockLoot",
+      UP = "autoPickupClick";
+    var FP = Uw(2265);
 
-    function pJ(II, JI) {
+    function DP(ww, Pw) {
       return [{
         timeFraction: 0,
-        minColor: [255 * II[0], 255 * II[1], 255 * II[2], 1],
-        maxColor: [255 * JI[0], 255 * JI[1], 255 * JI[2], 1]
+        minColor: [255 * ww[0], 255 * ww[1], 255 * ww[2], 1],
+        maxColor: [255 * Pw[0], 255 * Pw[1], 255 * Pw[2], 1]
       }, {
         timeFraction: 1,
         minColor: [0, 0, 0, 1]
       }]
     }
-    const rJ = [0, 0, 0],
-      mJ = {
+    const uP = [0, 0, 0],
+      jP = {
         texture: "glint",
         mipmaps: !1,
         capacity: 24,
@@ -1005,20 +1005,20 @@ export const modules = {
         minEmitPower: 0,
         maxEmitPower: 0,
         emitRate: 12,
-        dir1: rJ,
-        dir2: rJ,
-        blendMode: mI.f.OneOne
+        dir1: uP,
+        dir2: uP,
+        blendMode: uw.g.OneOne
       },
-      EJ = {
-        ...mJ,
-        colorGradients: pJ([1, .88, .38], [1, .65, .15])
+      pP = {
+        ...jP,
+        colorGradients: DP([1, .88, .38], [1, .65, .15])
       },
-      gJ = {
-        ...mJ,
-        colorGradients: pJ([.55, .95, 1], [.9, 1, 1])
+      oP = {
+        ...jP,
+        colorGradients: DP([.55, .95, 1], [.9, 1, 1])
       },
-      wJ = [.5, .5, .5],
-      MJ = {
+      LP = [.5, .5, .5],
+      KP = {
         texture: "glint",
         mipmaps: !1,
         capacity: 24,
@@ -1029,24 +1029,24 @@ export const modules = {
         minEmitPower: .5,
         maxEmitPower: 1.5,
         emitRate: 0,
-        colorGradients: pJ([1, .12, .12], [1, .35, .2]),
-        blendMode: mI.f.OneOne
+        colorGradients: DP([1, .12, .12], [1, .35, .2]),
+        blendMode: uw.g.OneOne
       };
-    class uJ {
+    class tP {
       constructor() {
         this.drops = new Map
       }
-      jx(II, JI) {
-        if ("overflowFlash" === JI.kind) {
-          const [iI, pI, rI] = JI.position, mI = II.createParticles(MJ, {
-            pos: [iI, pI, rI],
-            half: wJ
+      Gt(ww, Pw) {
+        if ("overflowFlash" === Pw.kind) {
+          const [Uw, Fw, Dw] = Pw.position, uw = ww.createParticles(KP, {
+            pos: [Uw, Fw, Dw],
+            half: LP
           });
-          return mI.emit(18), void mI.stop()
+          return uw.emit(18), void uw.stop()
         }
-        this.drops.has(JI.itemId) || this.drops.set(JI.itemId, {
-          owner: JI.owner,
-          cosmetic: JI.cosmetic,
+        this.drops.has(Pw.itemId) || this.drops.set(Pw.itemId, {
+          owner: Pw.owner,
+          cosmetic: Pw.cosmetic,
           pickupDelayCleared: !1,
           seen: !1,
           markedAt: performance.now(),
@@ -1055,280 +1055,280 @@ export const modules = {
           particles: null
         })
       }
-      Tx(II) {
+      yt(ww) {
         if (0 === this.drops.size) return;
-        const JI = performance.now(),
-          iI = II.getCameraPosition();
-        let pI = 0;
-        for (const mI of this.drops.values()) null !== mI.particles && pI++;
-        for (const [mI, EI] of this.drops) {
-          const gI = II.getPositionView(mI);
-          if (null === gI) {
-            var rI;
-            if (EI.seen || JI - EI.markedAt > 5e3) null !== EI.particles && pI--, null === (rI = EI.particles) || void 0 === rI || rI.stop(), this.drops.delete(mI);
+        const Pw = performance.now(),
+          Uw = ww.getCameraPosition();
+        let Fw = 0;
+        for (const uw of this.drops.values()) null !== uw.particles && Fw++;
+        for (const [uw, jw] of this.drops) {
+          const pw = ww.getPositionView(uw);
+          if (null === pw) {
+            var Dw;
+            if (jw.seen || Pw - jw.markedAt > 5e3) null !== jw.particles && Fw--, null === (Dw = jw.particles) || void 0 === Dw || Dw.stop(), this.drops.delete(uw);
             continue
           }
-          EI.cosmetic || !II.isLocalPlayer(EI.owner) || EI.pickupDelayCleared || (II.clearPickupDelay(mI), EI.pickupDelayCleared = !0);
-          const wI = EI.lastPosition,
-            MI = EI.seen && (gI[0] - wI[0]) ** 2 + (gI[1] - wI[1]) ** 2 + (gI[2] - wI[2]) ** 2 > 4e-4,
-            uI = (gI[0] - iI[0]) ** 2 + (gI[1] - iI[1]) ** 2 + (gI[2] - iI[2]) ** 2 < 2025;
-          EI.seen = !0, wI[0] = gI[0], wI[1] = gI[1], wI[2] = gI[2], MI && (EI.lastMovingAt = JI), null !== EI.particles && (!uI || JI - EI.lastMovingAt > 500) && (EI.particles.stop(), EI.particles = null, pI--), MI && uI && null === EI.particles && pI < 32 && (EI.particles = II.createParticles(EI.cosmetic ? gJ : EJ, {
-            pos: gI
-          }), pI++), null !== EI.particles && (EI.particles.moveTo(gI), EI.particles.setEmitRate(MI ? 12 : 0)), !MI && null === EI.particles && JI - Math.max(EI.lastMovingAt, EI.markedAt) > 2e3 && this.drops.delete(mI)
+          jw.cosmetic || !ww.isLocalPlayer(jw.owner) || jw.pickupDelayCleared || (ww.clearPickupDelay(uw), jw.pickupDelayCleared = !0);
+          const ow = jw.lastPosition,
+            Lw = jw.seen && (pw[0] - ow[0]) ** 2 + (pw[1] - ow[1]) ** 2 + (pw[2] - ow[2]) ** 2 > 4e-4,
+            Kw = (pw[0] - Uw[0]) ** 2 + (pw[1] - Uw[1]) ** 2 + (pw[2] - Uw[2]) ** 2 < 2025;
+          jw.seen = !0, ow[0] = pw[0], ow[1] = pw[1], ow[2] = pw[2], Lw && (jw.lastMovingAt = Pw), null !== jw.particles && (!Kw || Pw - jw.lastMovingAt > 500) && (jw.particles.stop(), jw.particles = null, Fw--), Lw && Kw && null === jw.particles && Fw < 32 && (jw.particles = ww.createParticles(jw.cosmetic ? oP : pP, {
+            pos: pw
+          }), Fw++), null !== jw.particles && (jw.particles.moveTo(pw), jw.particles.setEmitRate(Lw ? 12 : 0)), !Lw && null === jw.particles && Pw - Math.max(jw.lastMovingAt, jw.markedAt) > 2e3 && this.drops.delete(uw)
         }
       }
       dispose() {
-        for (const JI of this.drops.values()) {
-          var II;
-          null === (II = JI.particles) || void 0 === II || II.stop()
+        for (const Pw of this.drops.values()) {
+          var ww;
+          null === (ww = Pw.particles) || void 0 === ww || ww.stop()
         }
         this.drops.clear()
       }
     }
-    const xJ = new Set;
+    const eP = new Set;
 
-    function kJ() {
-      let II;
-      const JI = new uJ;
+    function QP() {
+      let ww;
+      const Pw = new tP;
       return {
-        onCreate(JI) {
-          II = JI
+        onCreate(Pw) {
+          ww = Pw
         },
-        onReceivedMessageFromServer(iI, pI) {
-          if (iI === IJ) JI.jx(II, pI);
-          else if (iI === JJ) {
-            const II = pI,
-              JI = `${II.id}|${II.value}`;
-            xJ.has(JI) || (xJ.add(JI), (0, iJ.c)({
-              id: II.id,
-              value: II.value
+        onReceivedMessageFromServer(Uw, Fw) {
+          if (Uw === PP) Pw.Gt(ww, Fw);
+          else if (Uw === UP) {
+            const ww = Fw,
+              Pw = `${ww.id}|${ww.value}`;
+            eP.has(Pw) || (eP.add(Pw), (0, FP.g)({
+              id: ww.id,
+              value: ww.value
             }))
           }
         },
-        Tx() {
-          JI.Tx(II)
+        yt() {
+          Pw.yt(ww)
         },
         onClose() {
-          JI.dispose()
+          Pw.dispose()
         }
       }
     }
-    var eJ = iI(66761),
-      PJ = iI(42691);
-    const DJ = "worldBuilderSelection";
-    var LJ = iI(46072),
-      XJ = iI(66766);
-    const HJ = .06,
-      qJ = .02,
-      hJ = {
+    var hP = Uw(66221),
+      EP = Uw(42225);
+    const ZP = "worldBuilderSelection";
+    var gP = Uw(45500),
+      WP = Uw(66223);
+    const nP = .06,
+      sP = .02,
+      aP = {
         rgb: [1, 1, 1],
         alpha: .8,
         onTop: !0
       },
-      ZJ = {
+      AP = {
         rgb: [1, 1, 1],
         alpha: .06
       },
-      KJ = (LJ.m + qJ) / LJ.m,
-      yJ = (0, LJ.c)().map((II => {
-        let [JI, iI, pI, rI, mI, EI] = II;
-        return [JI * KJ, iI * KJ, pI * KJ, rI * KJ, mI * KJ, EI * KJ]
+      lP = (gP.k + sP) / gP.k,
+      dP = (0, gP.d)().map((ww => {
+        let [Pw, Uw, Fw, Dw, uw, jw] = ww;
+        return [Pw * lP, Uw * lP, Fw * lP, Dw * lP, uw * lP, jw * lP]
       })),
-      cJ = [{
+      HP = [{
         rgb: [1, .45, .35],
-        alpha: LJ.p
+        alpha: gP.m
       }, {
         rgb: [.35, .65, 1],
-        alpha: LJ.p
+        alpha: gP.m
       }];
 
-    function nJ() {
-      let II, JI = [];
-      const iI = [null, null];
+    function qP() {
+      let ww, Pw = [];
+      const Uw = [null, null];
 
-      function rI(JI, pI) {
-        const rI = iI[JI];
-        null !== rI ? II.setGameMesh(rI, pI ? {
-          anchor: pI,
+      function Dw(Pw, Fw) {
+        const Dw = Uw[Pw];
+        null !== Dw ? ww.setGameMesh(Dw, Fw ? {
+          anchor: Fw,
           visible: !0
         } : {
           visible: !1
-        }) : pI && (iI[JI] = (0, XJ.p)(II, yJ, cJ[JI], pI))
+        }) : Fw && (Uw[Pw] = (0, WP.q)(ww, dP, HP[Pw], Fw))
       }
       return {
-        onCreate(JI) {
-          II = JI
+        onCreate(Pw) {
+          ww = Pw
         },
-        onReceivedMessageFromServer(iI, mI) {
-          iI === DJ && function(iI) {
-            let [mI, EI] = iI;
-            for (const pI of JI) II.disposeGameMesh(pI);
-            if (JI = [], mI && EI) {
+        onReceivedMessageFromServer(Uw, uw) {
+          Uw === ZP && function(Uw) {
+            let [uw, jw] = Uw;
+            for (const Fw of Pw) ww.disposeGameMesh(Fw);
+            if (Pw = [], uw && jw) {
               const {
-                low: iI,
-                high: rI
-              } = (0, pI.dc)(mI, EI), gI = [rI[0] + 1, rI[1] + 1, rI[2] + 1], wI = [(iI[0] + gI[0]) / 2, (iI[1] + gI[1]) / 2, (iI[2] + gI[2]) / 2], MI = [gI[0] - iI[0] + 2 * qJ, gI[1] - iI[1] + 2 * qJ, gI[2] - iI[2] + 2 * qJ];
-              JI = [(0, XJ.l)(II, [
-                [wI, MI]
-              ], ZJ), (0, XJ.l)(II, (0, XJ.q)(iI, gI, HJ), hJ)]
+                low: Uw,
+                high: Dw
+              } = (0, Fw._b)(uw, jw), pw = [Dw[0] + 1, Dw[1] + 1, Dw[2] + 1], ow = [(Uw[0] + pw[0]) / 2, (Uw[1] + pw[1]) / 2, (Uw[2] + pw[2]) / 2], Lw = [pw[0] - Uw[0] + 2 * sP, pw[1] - Uw[1] + 2 * sP, pw[2] - Uw[2] + 2 * sP];
+              Pw = [(0, WP.n)(ww, [
+                [ow, Lw]
+              ], AP), (0, WP.n)(ww, (0, WP.r)(Uw, pw, nP), aP)]
             }
-            rI(0, mI), rI(1, (0, PJ.i)(mI, EI) ? null : EI)
-          }(mI)
+            Dw(0, uw), Dw(1, (0, EP.i)(uw, jw) ? null : jw)
+          }(uw)
         }
       }
     }
 
-    function CJ(II, JI, iI, pI) {
+    function MP(ww, Pw, Uw, Fw) {
       return {
-        cosmeticCompanions: zI(),
-        dialogue: hI(pI.localPlayerId),
-        fishing: XI(pI.localPlayerId),
-        furnaceSmoke: WI(),
-        ironChest: rI(),
-        lavaParticles: (0, eJ.c)(pI.localPlayerId),
-        localBlockBroken: (0, BI.b)(),
-        magnetLoot: kJ(),
-        worldBuilderSelection: nJ()
+        cosmeticCompanions: bw(),
+        dialogue: sw(Fw.localPlayerId),
+        fishing: gw(Fw.localPlayerId),
+        furnaceSmoke: Yw(),
+        ironChest: Dw(),
+        lavaParticles: (0, hP.c)(Fw.localPlayerId),
+        localBlockBroken: (0, wP.b)(),
+        magnetLoot: QP(),
+        worldBuilderSelection: qP()
       }
     }
 
-    function FJ(II, JI) {
-      for (const rI of [II, ...null !== JI && void 0 !== JI ? JI : []]) try {
-        var iI;
-        null === rI || void 0 === rI || null === (iI = rI.onClose) || void 0 === iI || iI.call(rI)
-      } catch (pI) {
-        console.error("Error in client onClose callback", pI)
+    function mP(ww, Pw) {
+      for (const Dw of [ww, ...null !== Pw && void 0 !== Pw ? Pw : []]) try {
+        var Uw;
+        null === Dw || void 0 === Dw || null === (Uw = Dw.onClose) || void 0 === Uw || Uw.call(Dw)
+      } catch (Fw) {
+        console.error("Error in client onClose callback", Fw)
       }
     }
   },
-  66766: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => wI,
-      c: () => EI,
-      g: () => gI,
-      k: () => MI,
-      l: () => xI,
-      p: () => kI,
-      q: () => uI
+  66223: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => ow,
+      e: () => jw,
+      i: () => pw,
+      j: () => Lw,
+      n: () => tw,
+      q: () => ew,
+      r: () => Kw
     });
-    const pI = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      rI = [0, 1, 2, 0, 2, 3],
-      mI = [4, 5];
+    const Fw = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      Dw = [0, 1, 2, 0, 2, 3],
+      uw = [4, 5];
 
-    function EI(II, JI, iI, pI, rI) {
-      for (let EI = 0; EI < 6; EI++) mI.includes(EI) === rI && eI(II, JI, iI, pI, EI)
+    function jw(ww, Pw, Uw, Fw, Dw) {
+      for (let jw = 0; jw < 6; jw++) uw.includes(jw) === Dw && Qw(ww, Pw, Uw, Fw, jw)
     }
 
-    function gI(II, JI, iI, pI) {
-      for (let rI = 0; rI < 6; rI++) eI(II, JI, iI, pI, rI)
+    function pw(ww, Pw, Uw, Fw) {
+      for (let Dw = 0; Dw < 6; Dw++) Qw(ww, Pw, Uw, Fw, Dw)
     }
 
-    function wI(II, JI, iI, pI, rI) {
-      for (let mI = 0; mI < 3; mI++) {
-        const [EI, wI] = [(mI + 1) % 3, (mI + 2) % 3];
-        for (const MI of [-1, 1])
-          for (const uI of [-1, 1]) {
-            const xI = [iI[0], iI[1], iI[2]];
-            xI[EI] += MI * pI[EI] / 2, xI[wI] += uI * pI[wI] / 2;
-            const kI = [rI, rI, rI];
-            kI[mI] = pI[mI] + rI, gI(II, JI, xI, kI)
+    function ow(ww, Pw, Uw, Fw, Dw) {
+      for (let uw = 0; uw < 3; uw++) {
+        const [jw, ow] = [(uw + 1) % 3, (uw + 2) % 3];
+        for (const Lw of [-1, 1])
+          for (const Kw of [-1, 1]) {
+            const tw = [Uw[0], Uw[1], Uw[2]];
+            tw[jw] += Lw * Fw[jw] / 2, tw[ow] += Kw * Fw[ow] / 2;
+            const ew = [Dw, Dw, Dw];
+            ew[uw] = Fw[uw] + Dw, pw(ww, Pw, tw, ew)
           }
       }
     }
 
-    function MI(II, JI, iI, mI, EI) {
-      for (let gI = 0; gI < 6; gI++)
-        for (const wI of [0, 1]) {
-          const [MI, uI, xI] = [wI + 2, wI + 1, (wI + 3) % 4], kI = II.length / 3;
-          for (const [JI, rI] of [
-              [wI, uI],
-              [MI, uI],
-              [MI, xI],
-              [wI, xI]
+    function Lw(ww, Pw, Uw, uw, jw) {
+      for (let pw = 0; pw < 6; pw++)
+        for (const ow of [0, 1]) {
+          const [Lw, Kw, tw] = [ow + 2, ow + 1, (ow + 3) % 4], ew = ww.length / 3;
+          for (const [Pw, Dw] of [
+              [ow, Kw],
+              [Lw, Kw],
+              [Lw, tw],
+              [ow, tw]
             ])
-            for (let wI = 0; wI < 3; wI++) {
-              const MI = pI[3 * (4 * gI + JI) + wI],
-                uI = pI[3 * (4 * gI + rI) + wI];
-              II.push((MI + (uI - MI) * EI) * mI / 2 + iI[wI])
+            for (let ow = 0; ow < 3; ow++) {
+              const Lw = Fw[3 * (4 * pw + Pw) + ow],
+                Kw = Fw[3 * (4 * pw + Dw) + ow];
+              ww.push((Lw + (Kw - Lw) * jw) * uw / 2 + Uw[ow])
             }
-          for (const II of rI) JI.push(kI + II)
+          for (const ww of Dw) Pw.push(ew + ww)
         }
     }
 
-    function uI(II, JI, iI) {
-      const pI = [JI[0] - II[0], JI[1] - II[1], JI[2] - II[2]],
-        rI = [(II[0] + JI[0]) / 2, (II[1] + JI[1]) / 2, (II[2] + JI[2]) / 2],
-        mI = [];
-      for (let EI = 0; EI < 3; EI++) {
-        const gI = (EI + 1) % 3,
-          wI = (EI + 2) % 3;
-        for (const MI of [II[gI], JI[gI]])
-          for (const uI of [II[wI], JI[wI]]) {
-            const II = [0, 0, 0],
-              JI = [iI, iI, iI];
-            II[EI] = rI[EI], JI[EI] = pI[EI] + iI, II[gI] = MI, II[wI] = uI, mI.push([II, JI])
+    function Kw(ww, Pw, Uw) {
+      const Fw = [Pw[0] - ww[0], Pw[1] - ww[1], Pw[2] - ww[2]],
+        Dw = [(ww[0] + Pw[0]) / 2, (ww[1] + Pw[1]) / 2, (ww[2] + Pw[2]) / 2],
+        uw = [];
+      for (let jw = 0; jw < 3; jw++) {
+        const pw = (jw + 1) % 3,
+          ow = (jw + 2) % 3;
+        for (const Lw of [ww[pw], Pw[pw]])
+          for (const Kw of [ww[ow], Pw[ow]]) {
+            const ww = [0, 0, 0],
+              Pw = [Uw, Uw, Uw];
+            ww[jw] = Dw[jw], Pw[jw] = Fw[jw] + Uw, ww[pw] = Lw, ww[ow] = Kw, uw.push([ww, Pw])
           }
       }
-      return mI
+      return uw
     }
 
-    function xI(II, JI, iI) {
-      const pI = JI[0][0],
-        rI = [],
-        mI = [];
-      for (const [EI, wI] of JI) gI(rI, mI, [EI[0] - pI[0], EI[1] - pI[1], EI[2] - pI[2]], wI);
-      return II.createGameMesh({
-        positions: rI,
-        indices: mI
-      }, iI, pI)
+    function tw(ww, Pw, Uw) {
+      const Fw = Pw[0][0],
+        Dw = [],
+        uw = [];
+      for (const [jw, ow] of Pw) pw(Dw, uw, [jw[0] - Fw[0], jw[1] - Fw[1], jw[2] - Fw[2]], ow);
+      return ww.createGameMesh({
+        positions: Dw,
+        indices: uw
+      }, Uw, Fw)
     }
 
-    function kI(II, JI, iI, pI) {
-      const rI = [],
-        mI = [];
-      for (const [EI, wI, MI, uI, xI, kI] of JI) gI(rI, mI, [uI + .5, xI + .5, kI + .5], [EI, wI, MI]);
-      return II.createGameMesh({
-        positions: rI,
-        indices: mI
-      }, iI, pI)
+    function ew(ww, Pw, Uw, Fw) {
+      const Dw = [],
+        uw = [];
+      for (const [jw, ow, Lw, Kw, tw, ew] of Pw) pw(Dw, uw, [Kw + .5, tw + .5, ew + .5], [jw, ow, Lw]);
+      return ww.createGameMesh({
+        positions: Dw,
+        indices: uw
+      }, Uw, Fw)
     }
 
-    function eI(II, JI, iI, mI, EI) {
-      let [gI, wI, MI] = iI, [uI, xI, kI] = mI;
-      const eI = II.length / 3;
-      for (let rI = 4 * EI; rI < 4 * EI + 4; rI++) II.push(pI[3 * rI] * uI / 2 + gI, pI[3 * rI + 1] * xI / 2 + wI, pI[3 * rI + 2] * kI / 2 + MI);
-      for (const pI of rI) JI.push(eI + pI)
+    function Qw(ww, Pw, Uw, uw, jw) {
+      let [pw, ow, Lw] = Uw, [Kw, tw, ew] = uw;
+      const Qw = ww.length / 3;
+      for (let Dw = 4 * jw; Dw < 4 * jw + 4; Dw++) ww.push(Fw[3 * Dw] * Kw / 2 + pw, Fw[3 * Dw + 1] * tw / 2 + ow, Fw[3 * Dw + 2] * ew / 2 + Lw);
+      for (const Fw of Dw) Pw.push(Qw + Fw)
     }
   },
-  12294: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => mI,
-      f: () => rI
+  12084: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => uw,
+      f: () => Dw
     });
-    var pI = iI(19);
-    const rI = "localBlockBroken";
+    var Fw = Uw(25);
+    const Dw = "localBlockBroken";
 
-    function mI() {
+    function uw() {
       return {
-        onPlayerChangeBlock(II, JI, iI, mI, EI, gI) {
-          "Air" === gI && pI.p.Mx(rI)
+        onPlayerChangeBlock(ww, Pw, Uw, uw, jw, pw) {
+          "Air" === pw && Fw.l.Kt(Dw)
         }
       }
     }
   },
-  42691: (II, JI, iI) => {
-    function pI(II, JI) {
-      return null === II || null === JI ? II === JI : II[0] === JI[0] && II[1] === JI[1] && II[2] === JI[2]
+  42225: (ww, Pw, Uw) => {
+    function Fw(ww, Pw) {
+      return null === ww || null === Pw ? ww === Pw : ww[0] === Pw[0] && ww[1] === Pw[1] && ww[2] === Pw[2]
     }
 
-    function rI(II) {
-      return [II[0] + .5, II[1] + .5, II[2] + .5]
+    function Dw(ww) {
+      return [ww[0] + .5, ww[1] + .5, ww[2] + .5]
     }
-    iI.d(JI, {
-      e: () => rI,
-      i: () => pI
+    Uw.d(Pw, {
+      e: () => Dw,
+      i: () => Fw
     })
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

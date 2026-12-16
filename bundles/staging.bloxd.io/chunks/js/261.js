@@ -1,107 +1,107 @@
 export const id = 261;
 export const ids = [261];
 export const modules = {
-  43403: (II, JI, iI) => {
-    var pI = iI(43405);
+  42870: (ww, Pw, Uw) => {
+    var Fw = Uw(42874);
 
-    function rI(II) {
-      for (var JI, iI, rI = 0, mI = II.length, EI = 0; EI < II.length;) {
-        for (JI = II[EI], iI = 0; EI < mI && II[EI] === JI;) ++EI, ++iI;
-        rI += pI.log2(iI) / 7 | 0, rI += pI.log2(JI >>> 0) / 7 | 0, rI += 2
+    function Dw(ww) {
+      for (var Pw, Uw, Dw = 0, uw = ww.length, jw = 0; jw < ww.length;) {
+        for (Pw = ww[jw], Uw = 0; jw < uw && ww[jw] === Pw;) ++jw, ++Uw;
+        Dw += Fw.log2(Uw) / 7 | 0, Dw += Fw.log2(Pw >>> 0) / 7 | 0, Dw += 2
       }
-      return rI
+      return Dw
     }
-    JI.size = rI, JI.encode = function(II, JI) {
-      JI || (JI = new Uint8Array(rI(II)));
-      for (var iI, pI, mI = 0, EI = JI.length, gI = 0; gI < II.length;) {
-        for (iI = II[gI], pI = 0; gI < II.length && II[gI] === iI;) ++gI, ++pI;
-        for (; mI < EI && pI >= 128;) JI[mI++] = 128 + (127 & pI), pI >>>= 7;
-        if (mI >= EI) throw new Error("RLE buffer overflow");
-        for (JI[mI++] = pI, iI >>>= 0; mI < EI && iI >= 128;) JI[mI++] = 128 + (127 & iI), iI >>>= 7;
-        if (mI >= EI) throw new Error("RLE buffer overflow");
-        JI[mI++] = iI
+    Pw.size = Dw, Pw.encode = function(ww, Pw) {
+      Pw || (Pw = new Uint8Array(Dw(ww)));
+      for (var Uw, Fw, uw = 0, jw = Pw.length, pw = 0; pw < ww.length;) {
+        for (Uw = ww[pw], Fw = 0; pw < ww.length && ww[pw] === Uw;) ++pw, ++Fw;
+        for (; uw < jw && Fw >= 128;) Pw[uw++] = 128 + (127 & Fw), Fw >>>= 7;
+        if (uw >= jw) throw new Error("RLE buffer overflow");
+        for (Pw[uw++] = Fw, Uw >>>= 0; uw < jw && Uw >= 128;) Pw[uw++] = 128 + (127 & Uw), Uw >>>= 7;
+        if (uw >= jw) throw new Error("RLE buffer overflow");
+        Pw[uw++] = Uw
       }
-      return JI
-    }, JI.decode = function(II, JI) {
-      for (var iI, pI, rI, mI, EI = JI.length, gI = II.length, wI = 0, MI = 0; MI < gI;) {
-        for (iI = 0, pI = 0; MI < gI && II[MI] >= 128;) iI += (127 & II[MI++]) << pI, pI += 7;
-        if (iI += II[MI++] << pI, MI >= gI) throw new Error("RLE buffer underrun");
-        if (wI + iI > EI) throw new Error("Chunk buffer overflow");
-        for (rI = 0, pI = 0; MI < gI && II[MI] >= 128;) rI += (127 & II[MI++]) << pI, pI += 7;
-        if (MI >= gI) throw new Error("RLE buffer underrun");
-        for (rI += II[MI++] << pI, mI = 0; mI < iI; ++mI) JI[wI++] = rI
+      return Pw
+    }, Pw.decode = function(ww, Pw) {
+      for (var Uw, Fw, Dw, uw, jw = Pw.length, pw = ww.length, ow = 0, Lw = 0; Lw < pw;) {
+        for (Uw = 0, Fw = 0; Lw < pw && ww[Lw] >= 128;) Uw += (127 & ww[Lw++]) << Fw, Fw += 7;
+        if (Uw += ww[Lw++] << Fw, Lw >= pw) throw new Error("RLE buffer underrun");
+        if (ow + Uw > jw) throw new Error("Chunk buffer overflow");
+        for (Dw = 0, Fw = 0; Lw < pw && ww[Lw] >= 128;) Dw += (127 & ww[Lw++]) << Fw, Fw += 7;
+        if (Lw >= pw) throw new Error("RLE buffer underrun");
+        for (Dw += ww[Lw++] << Fw, uw = 0; uw < Uw; ++uw) Pw[ow++] = Dw
       }
-      return JI
+      return Pw
     }
   },
-  43405: (II, JI) => {
-    function iI(II) {
-      var JI = 32;
-      return (II &= -II) && JI--, 65535 & II && (JI -= 16), 16711935 & II && (JI -= 8), 252645135 & II && (JI -= 4), 858993459 & II && (JI -= 2), 1431655765 & II && (JI -= 1), JI
+  42874: (ww, Pw) => {
+    function Uw(ww) {
+      var Pw = 32;
+      return (ww &= -ww) && Pw--, 65535 & ww && (Pw -= 16), 16711935 & ww && (Pw -= 8), 252645135 & ww && (Pw -= 4), 858993459 & ww && (Pw -= 2), 1431655765 & ww && (Pw -= 1), Pw
     }
-    JI.INT_BITS = 32, JI.INT_MAX = 2147483647, JI.INT_MIN = -1 << 31, JI.sign = function(II) {
-      return (II > 0) - (II < 0)
-    }, JI.abs = function(II) {
-      var JI = II >> 31;
-      return (II ^ JI) - JI
-    }, JI.min = function(II, JI) {
-      return JI ^ (II ^ JI) & -(II < JI)
-    }, JI.max = function(II, JI) {
-      return II ^ (II ^ JI) & -(II < JI)
-    }, JI.isPow2 = function(II) {
-      return !(II & II - 1) && !!II
-    }, JI.log2 = function(II) {
-      var JI, iI;
-      return JI = (II > 65535) << 4, JI |= iI = ((II >>>= JI) > 255) << 3, JI |= iI = ((II >>>= iI) > 15) << 2, (JI |= iI = ((II >>>= iI) > 3) << 1) | (II >>>= iI) >> 1
-    }, JI.log10 = function(II) {
-      return II >= 1e9 ? 9 : II >= 1e8 ? 8 : II >= 1e7 ? 7 : II >= 1e6 ? 6 : II >= 1e5 ? 5 : II >= 1e4 ? 4 : II >= 1e3 ? 3 : II >= 100 ? 2 : II >= 10 ? 1 : 0
-    }, JI.popCount = function(II) {
-      return 16843009 * ((II = (858993459 & (II -= II >>> 1 & 1431655765)) + (II >>> 2 & 858993459)) + (II >>> 4) & 252645135) >>> 24
-    }, JI.countTrailingZeros = iI, JI.nextPow2 = function(II) {
-      return II += 0 === II, --II, II |= II >>> 1, II |= II >>> 2, II |= II >>> 4, II |= II >>> 8, (II |= II >>> 16) + 1
-    }, JI.prevPow2 = function(II) {
-      return II |= II >>> 1, II |= II >>> 2, II |= II >>> 4, II |= II >>> 8, (II |= II >>> 16) - (II >>> 1)
-    }, JI.parity = function(II) {
-      return II ^= II >>> 16, II ^= II >>> 8, II ^= II >>> 4, 27030 >>> (II &= 15) & 1
+    Pw.INT_BITS = 32, Pw.INT_MAX = 2147483647, Pw.INT_MIN = -1 << 31, Pw.sign = function(ww) {
+      return (ww > 0) - (ww < 0)
+    }, Pw.abs = function(ww) {
+      var Pw = ww >> 31;
+      return (ww ^ Pw) - Pw
+    }, Pw.min = function(ww, Pw) {
+      return Pw ^ (ww ^ Pw) & -(ww < Pw)
+    }, Pw.max = function(ww, Pw) {
+      return ww ^ (ww ^ Pw) & -(ww < Pw)
+    }, Pw.isPow2 = function(ww) {
+      return !(ww & ww - 1) && !!ww
+    }, Pw.log2 = function(ww) {
+      var Pw, Uw;
+      return Pw = (ww > 65535) << 4, Pw |= Uw = ((ww >>>= Pw) > 255) << 3, Pw |= Uw = ((ww >>>= Uw) > 15) << 2, (Pw |= Uw = ((ww >>>= Uw) > 3) << 1) | (ww >>>= Uw) >> 1
+    }, Pw.log10 = function(ww) {
+      return ww >= 1e9 ? 9 : ww >= 1e8 ? 8 : ww >= 1e7 ? 7 : ww >= 1e6 ? 6 : ww >= 1e5 ? 5 : ww >= 1e4 ? 4 : ww >= 1e3 ? 3 : ww >= 100 ? 2 : ww >= 10 ? 1 : 0
+    }, Pw.popCount = function(ww) {
+      return 16843009 * ((ww = (858993459 & (ww -= ww >>> 1 & 1431655765)) + (ww >>> 2 & 858993459)) + (ww >>> 4) & 252645135) >>> 24
+    }, Pw.countTrailingZeros = Uw, Pw.nextPow2 = function(ww) {
+      return ww += 0 === ww, --ww, ww |= ww >>> 1, ww |= ww >>> 2, ww |= ww >>> 4, ww |= ww >>> 8, (ww |= ww >>> 16) + 1
+    }, Pw.prevPow2 = function(ww) {
+      return ww |= ww >>> 1, ww |= ww >>> 2, ww |= ww >>> 4, ww |= ww >>> 8, (ww |= ww >>> 16) - (ww >>> 1)
+    }, Pw.parity = function(ww) {
+      return ww ^= ww >>> 16, ww ^= ww >>> 8, ww ^= ww >>> 4, 27030 >>> (ww &= 15) & 1
     };
-    var pI = new Array(256);
-    ! function(II) {
-      for (var JI = 0; JI < 256; ++JI) {
-        var iI = JI,
-          pI = JI,
-          rI = 7;
-        for (iI >>>= 1; iI; iI >>>= 1) pI <<= 1, pI |= 1 & iI, --rI;
-        II[JI] = pI << rI & 255
+    var Fw = new Array(256);
+    ! function(ww) {
+      for (var Pw = 0; Pw < 256; ++Pw) {
+        var Uw = Pw,
+          Fw = Pw,
+          Dw = 7;
+        for (Uw >>>= 1; Uw; Uw >>>= 1) Fw <<= 1, Fw |= 1 & Uw, --Dw;
+        ww[Pw] = Fw << Dw & 255
       }
-    }(pI), JI.reverse = function(II) {
-      return pI[255 & II] << 24 | pI[II >>> 8 & 255] << 16 | pI[II >>> 16 & 255] << 8 | pI[II >>> 24 & 255]
-    }, JI.interleave2 = function(II, JI) {
-      return (II = 1431655765 & ((II = 858993459 & ((II = 252645135 & ((II = 16711935 & ((II &= 65535) | II << 8)) | II << 4)) | II << 2)) | II << 1)) | (JI = 1431655765 & ((JI = 858993459 & ((JI = 252645135 & ((JI = 16711935 & ((JI &= 65535) | JI << 8)) | JI << 4)) | JI << 2)) | JI << 1)) << 1
-    }, JI.deinterleave2 = function(II, JI) {
-      return (II = 65535 & ((II = 16711935 & ((II = 252645135 & ((II = 858993459 & ((II = II >>> JI & 1431655765) | II >>> 1)) | II >>> 2)) | II >>> 4)) | II >>> 16)) << 16 >> 16
-    }, JI.interleave3 = function(II, JI, iI) {
-      return II = 1227133513 & ((II = 3272356035 & ((II = 251719695 & ((II = 4278190335 & ((II &= 1023) | II << 16)) | II << 8)) | II << 4)) | II << 2), (II |= (JI = 1227133513 & ((JI = 3272356035 & ((JI = 251719695 & ((JI = 4278190335 & ((JI &= 1023) | JI << 16)) | JI << 8)) | JI << 4)) | JI << 2)) << 1) | (iI = 1227133513 & ((iI = 3272356035 & ((iI = 251719695 & ((iI = 4278190335 & ((iI &= 1023) | iI << 16)) | iI << 8)) | iI << 4)) | iI << 2)) << 2
-    }, JI.deinterleave3 = function(II, JI) {
-      return (II = 1023 & ((II = 4278190335 & ((II = 251719695 & ((II = 3272356035 & ((II = II >>> JI & 1227133513) | II >>> 2)) | II >>> 4)) | II >>> 8)) | II >>> 16)) << 22 >> 22
-    }, JI.nextCombination = function(II) {
-      var JI = II | II - 1;
-      return JI + 1 | (~JI & -~JI) - 1 >>> iI(II) + 1
+    }(Fw), Pw.reverse = function(ww) {
+      return Fw[255 & ww] << 24 | Fw[ww >>> 8 & 255] << 16 | Fw[ww >>> 16 & 255] << 8 | Fw[ww >>> 24 & 255]
+    }, Pw.interleave2 = function(ww, Pw) {
+      return (ww = 1431655765 & ((ww = 858993459 & ((ww = 252645135 & ((ww = 16711935 & ((ww &= 65535) | ww << 8)) | ww << 4)) | ww << 2)) | ww << 1)) | (Pw = 1431655765 & ((Pw = 858993459 & ((Pw = 252645135 & ((Pw = 16711935 & ((Pw &= 65535) | Pw << 8)) | Pw << 4)) | Pw << 2)) | Pw << 1)) << 1
+    }, Pw.deinterleave2 = function(ww, Pw) {
+      return (ww = 65535 & ((ww = 16711935 & ((ww = 252645135 & ((ww = 858993459 & ((ww = ww >>> Pw & 1431655765) | ww >>> 1)) | ww >>> 2)) | ww >>> 4)) | ww >>> 16)) << 16 >> 16
+    }, Pw.interleave3 = function(ww, Pw, Uw) {
+      return ww = 1227133513 & ((ww = 3272356035 & ((ww = 251719695 & ((ww = 4278190335 & ((ww &= 1023) | ww << 16)) | ww << 8)) | ww << 4)) | ww << 2), (ww |= (Pw = 1227133513 & ((Pw = 3272356035 & ((Pw = 251719695 & ((Pw = 4278190335 & ((Pw &= 1023) | Pw << 16)) | Pw << 8)) | Pw << 4)) | Pw << 2)) << 1) | (Uw = 1227133513 & ((Uw = 3272356035 & ((Uw = 251719695 & ((Uw = 4278190335 & ((Uw &= 1023) | Uw << 16)) | Uw << 8)) | Uw << 4)) | Uw << 2)) << 2
+    }, Pw.deinterleave3 = function(ww, Pw) {
+      return (ww = 1023 & ((ww = 4278190335 & ((ww = 251719695 & ((ww = 3272356035 & ((ww = ww >>> Pw & 1227133513) | ww >>> 2)) | ww >>> 4)) | ww >>> 8)) | ww >>> 16)) << 22 >> 22
+    }, Pw.nextCombination = function(ww) {
+      var Pw = ww | ww - 1;
+      return Pw + 1 | (~Pw & -~Pw) - 1 >>> Uw(ww) + 1
     }
   },
-  43398: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      emptyColumnHeight: () => qI,
-      loadHeatmapSchematic: () => hI,
-      readSchematicBlocks: () => ZI
+  42868: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      emptyColumnHeight: () => nw,
+      loadHeatmapSchematic: () => sw,
+      readSchematicBlocks: () => aw
     });
-    var pI = iI(3527),
-      rI = iI.n(pI),
-      mI = iI(3492),
-      EI = iI(43403),
-      gI = iI(955),
-      wI = iI(12989),
-      MI = iI(43413);
-    const uI = [{
+    var Fw = Uw(3480),
+      Dw = Uw.n(Fw),
+      uw = Uw(3440),
+      jw = Uw(42870),
+      pw = Uw(958),
+      ow = Uw(12813),
+      Lw = Uw(42882);
+    const Kw = [{
         name: "x",
         type: "int"
       }, {
@@ -111,20 +111,20 @@ export const modules = {
         name: "z",
         type: "int"
       }],
-      xI = [{
+      tw = [{
         name: "name",
         type: "string"
       }, {
         name: "startOffset",
         type: {
           type: "record",
-          fields: uI
+          fields: Kw
         }
       }, {
         name: "dimensions",
         type: {
           type: "record",
-          fields: uI
+          fields: Kw
         }
       }, {
         name: "chunkData",
@@ -132,26 +132,26 @@ export const modules = {
           type: "array",
           items: {
             type: "record",
-            fields: [...uI, {
+            fields: [...Kw, {
               name: "rle",
               type: "bytes"
             }]
           }
         }
       }],
-      kI = rI().Type.forSchema({
+      ew = Dw().Type.forSchema({
         type: "record",
-        fields: xI
+        fields: tw
       }),
-      eI = rI().Type.forSchema({
+      Qw = Dw().Type.forSchema({
         type: "record",
-        fields: [...xI, {
+        fields: [...tw, {
           name: "blockData",
           type: {
             type: "array",
             items: {
               type: "record",
-              fields: [...uI, {
+              fields: [...Kw, {
                 name: "data",
                 type: "bytes"
               }]
@@ -161,222 +161,222 @@ export const modules = {
           name: "pasteOffset",
           type: {
             type: "record",
-            fields: uI
+            fields: Kw
           }
         }]
       }),
-      PI = 2,
-      DI = 6,
-      LI = 16,
-      XI = 4096,
-      HI = gI.g.Fx,
-      qI = -2147483648;
-    async function hI(II) {
-      const JI = await (0, MI.d)(),
-        iI = await ZI(new Uint8Array(await II.arrayBuffer()), (II => JI.get(II)));
+      hw = 2,
+      Ew = 6,
+      Zw = 16,
+      gw = 4096,
+      Ww = pw.h.ft,
+      nw = -2147483648;
+    async function sw(ww) {
+      const Pw = await (0, Lw.d)(),
+        Uw = await aw(new Uint8Array(await ww.arrayBuffer()), (ww => Pw.get(ww)));
       return {
-        surface: iI.surface,
-        topDown: yI(iI.columnTops)
+        surface: Uw.surface,
+        topDown: lw(Uw.columnTops)
       }
     }
-    async function ZI(II, JI) {
-      var iI;
-      if (II.byteLength < 4) throw new Error("The file is too short to be a schematic.");
-      const pI = new DataView(II.buffer, II.byteOffset, II.byteLength).getUint32(0, !0);
-      if (pI > DI) throw new Error("The file isn't a schematic this version of Bloxd can read.");
-      const rI = (pI >= PI ? eI : kI).decode(mI.ux.from(II.subarray(4)), 0).value;
-      if (!rI) throw new Error("The file isn't a schematic.");
-      if (0 === rI.chunkData.length) throw new Error("The schematic has no blocks in it.");
-      const gI = null !== (iI = rI.pasteOffset) && void 0 !== iI ? iI : {
+    async function aw(ww, Pw) {
+      var Uw;
+      if (ww.byteLength < 4) throw new Error("The file is too short to be a schematic.");
+      const Fw = new DataView(ww.buffer, ww.byteOffset, ww.byteLength).getUint32(0, !0);
+      if (Fw > Ew) throw new Error("The file isn't a schematic this version of Bloxd can read.");
+      const Dw = (Fw >= hw ? Qw : ew).decode(uw.tt.from(ww.subarray(4)), 0).value;
+      if (!Dw) throw new Error("The file isn't a schematic.");
+      if (0 === Dw.chunkData.length) throw new Error("The schematic has no blocks in it.");
+      const pw = null !== (Uw = Dw.pasteOffset) && void 0 !== Uw ? Uw : {
           x: 0,
           y: 0,
           z: 0
         },
-        wI = [gI.x, gI.y, gI.z].map((II => Math.floor(II / HI))),
-        MI = rI.chunkData.map((II => ({
-          x: II.x + wI[0],
-          y: II.y + wI[1],
-          z: II.z + wI[2],
-          rle: II.rle
+        ow = [pw.x, pw.y, pw.z].map((ww => Math.floor(ww / Ww))),
+        Lw = Dw.chunkData.map((ww => ({
+          x: ww.x + ow[0],
+          y: ww.y + ow[1],
+          z: ww.z + ow[2],
+          rle: ww.rle
         }))),
-        uI = new Map;
-      for (const [mI, kI] of MI.entries()) {
-        const II = new Uint16Array(HI ** 3);
-        EI.decode(kI.rle, II), uI.set(`${kI.x},${kI.y},${kI.z}`, II), mI % LI === LI - 1 && await cI()
+        Kw = new Map;
+      for (const [uw, ew] of Lw.entries()) {
+        const ww = new Uint16Array(Ww ** 3);
+        jw.decode(ew.rle, ww), Kw.set(`${ew.x},${ew.y},${ew.z}`, ww), uw % Zw === Zw - 1 && await dw()
       }
-      const xI = (II, JI, iI) => II * HI * HI + JI * HI + iI,
-        XI = (II, JI, iI) => {
-          var pI, rI;
-          const mI = Math.floor(II / HI),
-            EI = Math.floor(JI / HI),
-            gI = Math.floor(iI / HI);
-          return null !== (pI = null === (rI = uI.get(`${mI},${EI},${gI}`)) || void 0 === rI ? void 0 : rI[xI(II - mI * HI, JI - EI * HI, iI - gI * HI)]) && void 0 !== pI ? pI : 0
+      const tw = (ww, Pw, Uw) => ww * Ww * Ww + Pw * Ww + Uw,
+        gw = (ww, Pw, Uw) => {
+          var Fw, Dw;
+          const uw = Math.floor(ww / Ww),
+            jw = Math.floor(Pw / Ww),
+            pw = Math.floor(Uw / Ww);
+          return null !== (Fw = null === (Dw = Kw.get(`${uw},${jw},${pw}`)) || void 0 === Dw ? void 0 : Dw[tw(ww - uw * Ww, Pw - jw * Ww, Uw - pw * Ww)]) && void 0 !== Fw ? Fw : 0
         },
-        hI = new Map,
-        ZI = [],
-        yI = [];
-      for (const [mI, EI] of MI.entries()) {
-        const II = uI.get(`${EI.x},${EI.y},${EI.z}`),
-          iI = [EI.x * HI, EI.y * HI, EI.z * HI],
-          pI = (JI, pI, rI) => JI < 0 || pI < 0 || rI < 0 || JI >= HI || pI >= HI || rI >= HI ? XI(iI[0] + JI, iI[1] + pI, iI[2] + rI) : II[xI(JI, pI, rI)],
-          rI = `${EI.x},${EI.z}`;
-        let gI = hI.get(rI);
-        void 0 === gI && (gI = {
-          chunkX: EI.x,
-          chunkZ: EI.z,
-          heights: new Int32Array(HI * HI).fill(qI),
-          colours: new Uint8Array(HI * HI * 3)
-        }, hI.set(rI, gI));
-        for (let mI = 0; mI < HI; mI++)
-          for (let rI = 0; rI < HI; rI++)
-            for (let EI = 0; EI < HI; EI++) {
-              const wI = II[xI(mI, rI, EI)];
-              if (0 === wI) continue;
-              const MI = iI[0] + mI,
-                uI = iI[1] + rI,
-                kI = iI[2] + EI,
-                eI = JI(wI);
-              if (null === eI) continue;
-              const PI = EI * HI + mI;
-              uI > gI.heights[PI] && (gI.heights[PI] = uI, gI.colours.set(eI, 3 * PI));
-              !KI(wI) && (KI(pI(mI + 1, rI, EI)) || KI(pI(mI - 1, rI, EI)) || KI(pI(mI, rI + 1, EI)) || KI(pI(mI, rI - 1, EI)) || KI(pI(mI, rI, EI + 1)) || KI(pI(mI, rI, EI - 1))) && (ZI.push(MI, uI, kI), yI.push(eI[0], eI[1], eI[2]))
+        sw = new Map,
+        aw = [],
+        lw = [];
+      for (const [uw, jw] of Lw.entries()) {
+        const ww = Kw.get(`${jw.x},${jw.y},${jw.z}`),
+          Uw = [jw.x * Ww, jw.y * Ww, jw.z * Ww],
+          Fw = (Pw, Fw, Dw) => Pw < 0 || Fw < 0 || Dw < 0 || Pw >= Ww || Fw >= Ww || Dw >= Ww ? gw(Uw[0] + Pw, Uw[1] + Fw, Uw[2] + Dw) : ww[tw(Pw, Fw, Dw)],
+          Dw = `${jw.x},${jw.z}`;
+        let pw = sw.get(Dw);
+        void 0 === pw && (pw = {
+          chunkX: jw.x,
+          chunkZ: jw.z,
+          heights: new Int32Array(Ww * Ww).fill(nw),
+          colours: new Uint8Array(Ww * Ww * 3)
+        }, sw.set(Dw, pw));
+        for (let uw = 0; uw < Ww; uw++)
+          for (let Dw = 0; Dw < Ww; Dw++)
+            for (let jw = 0; jw < Ww; jw++) {
+              const ow = ww[tw(uw, Dw, jw)];
+              if (0 === ow) continue;
+              const Lw = Uw[0] + uw,
+                Kw = Uw[1] + Dw,
+                ew = Uw[2] + jw,
+                Qw = Pw(ow);
+              if (null === Qw) continue;
+              const hw = jw * Ww + uw;
+              Kw > pw.heights[hw] && (pw.heights[hw] = Kw, pw.colours.set(Qw, 3 * hw));
+              !Aw(ow) && (Aw(Fw(uw + 1, Dw, jw)) || Aw(Fw(uw - 1, Dw, jw)) || Aw(Fw(uw, Dw + 1, jw)) || Aw(Fw(uw, Dw - 1, jw)) || Aw(Fw(uw, Dw, jw + 1)) || Aw(Fw(uw, Dw, jw - 1))) && (aw.push(Lw, Kw, ew), lw.push(Qw[0], Qw[1], Qw[2]))
             }
-        mI % LI === LI - 1 && await cI()
+        uw % Zw === Zw - 1 && await dw()
       }
-      if (0 === ZI.length) throw new Error("The schematic has no blocks in it.");
+      if (0 === aw.length) throw new Error("The schematic has no blocks in it.");
       return {
-        name: rI.name,
+        name: Dw.name,
         surface: {
-          positions: Int32Array.from(ZI),
-          colours: Uint8Array.from(yI),
-          count: ZI.length / 3
+          positions: Int32Array.from(aw),
+          colours: Uint8Array.from(lw),
+          count: aw.length / 3
         },
-        columnTops: [...hI.values()]
+        columnTops: [...sw.values()]
       }
     }
 
-    function KI(II) {
-      if (0 === II) return !0;
-      const JI = wI.e[II];
-      return void 0 === JI || JI.Pk || JI.transTex || !1 === JI.solid
+    function Aw(ww) {
+      if (0 === ww) return !0;
+      const Pw = ow.h[ww];
+      return void 0 === Pw || Pw.pe || Pw.transTex || !1 === Pw.solid
     }
 
-    function yI(II) {
-      let JI = 1 / 0,
-        iI = -1 / 0,
-        pI = 1 / 0,
-        rI = -1 / 0;
+    function lw(ww) {
+      let Pw = 1 / 0,
+        Uw = -1 / 0,
+        Fw = 1 / 0,
+        Dw = -1 / 0;
       for (const {
-          chunkX: PI,
-          chunkZ: DI,
-          heights: LI
+          chunkX: hw,
+          chunkZ: Ew,
+          heights: Zw
         }
-        of II) LI.forEach(((II, mI) => {
-        if (II === qI) return;
-        const EI = PI * HI + mI % HI,
-          gI = DI * HI + Math.floor(mI / HI);
-        JI = Math.min(JI, EI), iI = Math.max(iI, EI), pI = Math.min(pI, gI), rI = Math.max(rI, gI)
+        of ww) Zw.forEach(((ww, uw) => {
+        if (ww === nw) return;
+        const jw = hw * Ww + uw % Ww,
+          pw = Ew * Ww + Math.floor(uw / Ww);
+        Pw = Math.min(Pw, jw), Uw = Math.max(Uw, jw), Fw = Math.min(Fw, pw), Dw = Math.max(Dw, pw)
       }));
-      const mI = iI - JI + 1,
-        EI = rI - pI + 1,
-        gI = Math.max(1, Math.ceil(mI / XI), Math.ceil(EI / XI)),
-        wI = Math.ceil(mI / gI),
-        MI = Math.ceil(EI / gI),
-        uI = document.createElement("canvas");
-      uI.width = wI, uI.height = MI;
-      const xI = uI.getContext("2d");
-      if (!xI) throw new Error("Couldn't draw the schematic from above.");
-      const kI = xI.createImageData(wI, MI),
-        eI = new Int32Array(wI * MI).fill(qI);
+      const uw = Uw - Pw + 1,
+        jw = Dw - Fw + 1,
+        pw = Math.max(1, Math.ceil(uw / gw), Math.ceil(jw / gw)),
+        ow = Math.ceil(uw / pw),
+        Lw = Math.ceil(jw / pw),
+        Kw = document.createElement("canvas");
+      Kw.width = ow, Kw.height = Lw;
+      const tw = Kw.getContext("2d");
+      if (!tw) throw new Error("Couldn't draw the schematic from above.");
+      const ew = tw.createImageData(ow, Lw),
+        Qw = new Int32Array(ow * Lw).fill(nw);
       for (const {
-          chunkX: PI,
-          chunkZ: DI,
-          heights: LI,
-          colours: XI
+          chunkX: hw,
+          chunkZ: Ew,
+          heights: Zw,
+          colours: gw
         }
-        of II) LI.forEach(((II, JI) => {
-        const rI = PI * HI + JI % HI,
-          mI = DI * HI + Math.floor(JI / HI),
-          EI = Math.floor((mI - pI) / gI) * wI + Math.floor((iI - rI) / gI);
-        II === qI || II <= eI[EI] || (eI[EI] = II, kI.data.set(XI.subarray(3 * JI, 3 * JI + 3), 4 * EI), kI.data[4 * EI + 3] = 255)
+        of ww) Zw.forEach(((ww, Pw) => {
+        const Dw = hw * Ww + Pw % Ww,
+          uw = Ew * Ww + Math.floor(Pw / Ww),
+          jw = Math.floor((uw - Fw) / pw) * ow + Math.floor((Uw - Dw) / pw);
+        ww === nw || ww <= Qw[jw] || (Qw[jw] = ww, ew.data.set(gw.subarray(3 * Pw, 3 * Pw + 3), 4 * jw), ew.data[4 * jw + 3] = 255)
       }));
-      return xI.putImageData(kI, 0, 0), {
-        maxX: iI,
-        minZ: pI,
-        width: wI * gI,
-        depth: MI * gI,
-        canvas: uI
+      return tw.putImageData(ew, 0, 0), {
+        maxX: Uw,
+        minZ: Fw,
+        width: ow * pw,
+        depth: Lw * pw,
+        canvas: Kw
       }
     }
 
-    function cI() {
-      return new Promise((II => {
-        setTimeout(II, 0)
+    function dw() {
+      return new Promise((ww => {
+        setTimeout(ww, 0)
       }))
     }
   },
-  43413: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => rI
+  42882: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => Dw
     });
-    var pI = iI(43417);
-    async function rI() {
+    var Fw = Uw(42890);
+    async function Dw() {
       const {
-        averageColors: II
-      } = await iI.e(10).then((() => iI(39517)));
-      return new pI.b(II)
+        averageColors: ww
+      } = await Uw.e(10).then((() => Uw(39122)));
+      return new Fw.b(ww)
     }
   },
-  43417: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => gI,
-      d: () => EI
+  42890: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => pw,
+      d: () => jw
     });
-    var pI = iI(12989);
-    const rI = {
+    var Fw = Uw(12813);
+    const Dw = {
         Water: [63, 118, 228],
         Lava: [232, 110, 30]
       },
-      mI = [150, 150, 150],
-      EI = -2147483648;
-    class gI {
-      constructor(II) {
-        this.averages = II, this.byId = new Map
+      uw = [150, 150, 150],
+      jw = -2147483648;
+    class pw {
+      constructor(ww) {
+        this.averages = ww, this.byId = new Map
       }
-      get(II) {
-        var JI, iI, EI, gI, wI;
-        const MI = this.byId.get(II);
-        if (void 0 !== MI) return MI;
-        const uI = null !== (JI = null === (iI = pI.e[II]) || void 0 === iI ? void 0 : iI.name) && void 0 !== JI ? JI : "",
-          xI = uI.split("|")[0],
-          kI = null !== (EI = this.averages[uI]) && void 0 !== EI ? EI : this.averages[xI],
-          eI = null !== (gI = null !== (wI = null === kI || void 0 === kI ? void 0 : kI[0]) && void 0 !== wI ? wI : rI[xI]) && void 0 !== gI ? gI : 0 === (null === kI || void 0 === kI ? void 0 : kI.length) ? null : mI;
-        return this.byId.set(II, eI), eI
+      get(ww) {
+        var Pw, Uw, jw, pw, ow;
+        const Lw = this.byId.get(ww);
+        if (void 0 !== Lw) return Lw;
+        const Kw = null !== (Pw = null === (Uw = Fw.h[ww]) || void 0 === Uw ? void 0 : Uw.name) && void 0 !== Pw ? Pw : "",
+          tw = Kw.split("|")[0],
+          ew = null !== (jw = this.averages[Kw]) && void 0 !== jw ? jw : this.averages[tw],
+          Qw = null !== (pw = null !== (ow = null === ew || void 0 === ew ? void 0 : ew[0]) && void 0 !== ow ? ow : Dw[tw]) && void 0 !== pw ? pw : 0 === (null === ew || void 0 === ew ? void 0 : ew.length) ? null : uw;
+        return this.byId.set(ww, Qw), Qw
       }
       getDrawnIds() {
-        const II = new Uint8Array(65536);
-        for (let JI = 1; JI < 65536; JI++) void 0 !== pI.e[JI] && null !== this.get(JI) && (II[JI] = 1);
-        return II
+        const ww = new Uint8Array(65536);
+        for (let Pw = 1; Pw < 65536; Pw++) void 0 !== Fw.h[Pw] && null !== this.get(Pw) && (ww[Pw] = 1);
+        return ww
       }
-      drawPixel(II, JI, iI, pI, rI, mI) {
-        const gI = function(II, JI, iI) {
-            const pI = II - JI + (II - iI);
-            return Math.max(.65, Math.min(1.2, .97 + .055 * pI))
-          }(pI, rI === EI ? pI : rI, mI === EI ? pI : mI),
-          wI = this.get(iI);
-        II[JI] = wI[0] * gI, II[JI + 1] = wI[1] * gI, II[JI + 2] = wI[2] * gI, II[JI + 3] = 255
+      drawPixel(ww, Pw, Uw, Fw, Dw, uw) {
+        const pw = function(ww, Pw, Uw) {
+            const Fw = ww - Pw + (ww - Uw);
+            return Math.max(.65, Math.min(1.2, .97 + .055 * Fw))
+          }(Fw, Dw === jw ? Fw : Dw, uw === jw ? Fw : uw),
+          ow = this.get(Uw);
+        ww[Pw] = ow[0] * pw, ww[Pw + 1] = ow[1] * pw, ww[Pw + 2] = ow[2] * pw, ww[Pw + 3] = 255
       }
     }
   },
-  13119: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => rI,
-      f: () => mI
+  12933: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => Dw,
+      c: () => uw
     });
-    var pI = iI(13038);
-    const rI = "Air",
-      mI = Object.freeze(new pI.g(rI, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var Fw = Uw(12857);
+    const Dw = "Air",
+      uw = Object.freeze(new Fw.g(Dw, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

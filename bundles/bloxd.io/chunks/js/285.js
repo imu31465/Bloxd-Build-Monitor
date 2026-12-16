@@ -1,517 +1,517 @@
 export const id = 285;
 export const ids = [285, 298];
 export const modules = {
-  39272: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => uI
+  38900: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Kw
     });
-    var pI = iI(1015),
-      rI = iI(2358),
-      mI = iI(2771),
-      EI = iI(1566),
-      gI = iI(4936),
-      wI = iI(1453);
+    var Fw = Uw(1020),
+      Dw = Uw(2308),
+      uw = Uw(2725),
+      jw = Uw(1527),
+      pw = Uw(4860),
+      ow = Uw(1428);
 
-    function MI() {
-      return (0, gI.b)(pI.L, null !== rI.appBridge.appHello && null === (0, mI.appHelloStore)())
+    function Lw() {
+      return (0, pw.c)(Fw.N, null !== Dw.appBridge.appHello && null === (0, uw.appHelloStore)())
     }
 
-    function uI() {
+    function Kw() {
       const {
-        t: II
-      } = (0, EI.D)();
-      return MI() ? (0, wI.jsx)("div", {
+        t: ww
+      } = (0, jw.F)();
+      return Lw() ? (0, ow.jsx)("div", {
         className: "StoreAppUpdateLine SmallTextLight",
-        children: II("dailyDrop:updateAppToBuy")
+        children: ww("dailyDrop:updateAppToBuy")
       }) : null
     }
   },
-  39033: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => MI
+  38664: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Lw
     });
-    var pI = iI(66),
-      rI = iI(1427),
-      mI = iI.n(rI),
-      EI = iI(4977),
-      gI = iI(1481),
-      wI = iI(1453);
+    var Fw = Uw(76),
+      Dw = Uw(1390),
+      uw = Uw.n(Dw),
+      jw = Uw(4898),
+      pw = Uw(1455),
+      ow = Uw(1428);
 
-    function MI() {
+    function Lw() {
       const {
-        userContext: II
-      } = (0, gI.b)(), [JI] = (0, pI.useState)(EI.g);
-      return (0, wI.jsxs)("div", {
+        userContext: ww
+      } = (0, pw.b)(), [Pw] = (0, Fw.useState)(jw.h);
+      return (0, ow.jsxs)("div", {
         className: "CharacterCustomisationLoading",
-        children: [(0, wI.jsx)("div", {
+        children: [(0, ow.jsx)("div", {
           className: "CharacterCustomisationLoadingItems"
-        }), (0, wI.jsx)("div", {
-          className: mI()("CharacterCustomisationLoadingFigure", {
-            CharacterCustomisationLoadingJsCanvas: JI
+        }), (0, ow.jsx)("div", {
+          className: uw()("CharacterCustomisationLoadingFigure", {
+            CharacterCustomisationLoadingJsCanvas: Pw
           }),
-          children: (0, wI.jsx)(EI.c, {
-            outfit: II.getPlayerCosmetics()
+          children: (0, ow.jsx)(jw.d, {
+            outfit: ww.getPlayerCosmetics()
           })
         })]
       })
     }
   },
-  39023: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => NI,
-      f: () => CI
+  38659: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => mw,
+      g: () => qw
     });
-    iI(39027);
-    var pI = iI(66),
-      rI = iI(39033),
-      mI = iI(38624),
-      EI = iI(38617),
-      gI = iI(1908),
-      wI = iI(1481),
-      MI = iI(2771),
-      uI = iI(5016),
-      xI = iI(1488),
-      kI = iI(453),
-      eI = iI(805),
-      PI = iI(3360),
-      DI = iI(749),
-      LI = iI(1429),
-      XI = iI(19),
-      HI = iI(2002),
-      qI = iI(5426),
-      hI = iI(1566),
-      ZI = iI(2083),
-      KI = iI(4646),
-      yI = iI(1453);
-    const cI = (0, pI.lazy)((() => (0, uI.c)((II => II.loadCharacterCustomisationUI()), (II => II.CharacterCustomisationUI)))),
-      nI = "openCustomisationTab";
+    Uw(38662);
+    var Fw = Uw(76),
+      Dw = Uw(38664),
+      uw = Uw(38285),
+      jw = Uw(38281),
+      pw = Uw(1853),
+      ow = Uw(1455),
+      Lw = Uw(2725),
+      Kw = Uw(4926),
+      tw = Uw(1462),
+      ew = Uw(459),
+      Qw = Uw(821),
+      hw = Uw(3304),
+      Ew = Uw(756),
+      Zw = Uw(1392),
+      gw = Uw(25),
+      Ww = Uw(1938),
+      nw = Uw(5321),
+      sw = Uw(1527),
+      aw = Uw(2014),
+      Aw = Uw(4564),
+      lw = Uw(1428);
+    const dw = (0, Fw.lazy)((() => (0, Kw.c)((ww => ww.loadCharacterCustomisationUI()), (ww => ww.CharacterCustomisationUI)))),
+      Hw = "openCustomisationTab";
 
-    function CI(II) {
-      XI.p.Mx(nI, II), LI.b.openPage(kI.r.CUSTOMISATION)
+    function qw(ww) {
+      gw.l.Kt(Hw, ww), Zw.b.openPage(ew.p.CUSTOMISATION)
     }
 
-    function FI() {
+    function Mw() {
       const {
-        t: II
-      } = (0, hI.D)(), {
-        userContext: JI
-      } = (0, wI.b)(), iI = (0, mI.g)(), pI = (0, yI.jsxs)(ZI.LinkPreserveSearch, {
+        t: ww
+      } = (0, sw.F)(), {
+        userContext: Pw
+      } = (0, ow.b)(), Uw = (0, uw.g)(), Fw = (0, lw.jsxs)(aw.LinkPreserveSearch, {
         className: "CharCustomisationViewProfile",
-        to: (0, eI.i)({
-          name: JI.getPlayerName()
+        to: (0, Qw.j)({
+          name: Pw.getPlayerName()
         }),
         onClick: () => {
-          LI.b.close()
+          Zw.b.close()
         },
-        children: [(0, yI.jsx)(gI.d, {
+        children: [(0, lw.jsx)(pw.b, {
           name: "arrow-up-right-from-square"
-        }), " ", II("profileCard:viewProfile")]
+        }), " ", ww("profileCard:viewProfile")]
       });
-      return "sideways" === iI ? (0, yI.jsx)(EI.e, {
-        children: pI
-      }) : pI
+      return "sideways" === Uw ? (0, lw.jsx)(jw.g, {
+        children: Fw
+      }) : Fw
     }
 
-    function NI(II) {
-      var JI, iI, EI;
+    function mw(ww) {
+      var Pw, Uw, jw;
       let {
-        show: gI
-      } = II;
+        show: pw
+      } = ww;
       const {
-        t: uI
-      } = (0, hI.D)(), {
-        userContext: eI
-      } = (0, wI.b)(), LI = (0, MI.usePurchasesAllowed)(), XI = (0, pI.useRef)(null);
-      var ZI, CI;
-      eI !== xI.NULL_USER_CONTEXT && (null === (JI = XI.current) || void 0 === JI ? void 0 : JI.whamm) !== eI.whamm && (XI.current = {
-        whamm: eI.whamm,
-        mountKey: (null !== (ZI = null === (CI = XI.current) || void 0 === CI ? void 0 : CI.mountKey) && void 0 !== ZI ? ZI : -1) + 1
+        t: Kw
+      } = (0, sw.F)(), {
+        userContext: Qw
+      } = (0, ow.b)(), Zw = (0, Lw.usePurchasesAllowed)(), gw = (0, Fw.useRef)(null);
+      var aw, qw;
+      Qw !== tw.NULL_USER_CONTEXT && (null === (Pw = gw.current) || void 0 === Pw ? void 0 : Pw.whamm) !== Qw.whamm && (gw.current = {
+        whamm: Qw.whamm,
+        mountKey: (null !== (aw = null === (qw = gw.current) || void 0 === qw ? void 0 : qw.mountKey) && void 0 !== aw ? aw : -1) + 1
       });
-      const [NI, AI] = (0, pI.useState)("characters"), [VI, bI] = (0, pI.useState)({
+      const [mw, fw] = (0, Fw.useState)("characters"), [Bw, zw] = (0, Fw.useState)({
         tab: "characters",
         seq: 0
-      }), WI = II => {
-        bI((JI => ({
-          tab: II,
-          seq: JI.seq + 1
+      }), Yw = ww => {
+        zw((Pw => ({
+          tab: ww,
+          seq: Pw.seq + 1
         })))
       };
-      (0, HI.d)(nI, WI);
-      const GI = null !== (0, qI.e)(),
-        jI = eI.getOwnedCosmeticPacks(),
-        oI = kI.qc.filter((II => "pet" === II || "aura" === II || "hands" === II || "walk" === II ? GI || (0, PI.k)(II).some((JI => JI !== `${II}_none` && (0, PI.E)(II, JI, jI))) : "cape" !== II && "nameColour" !== II || ((0, DI.c)(eI.getPlayerRanks()) || LI || "cape" === II && (0, PI.k)(II).some((JI => !(0, PI.r)(II, JI) && (0, PI.E)(II, JI, jI)))))).join(),
-        fI = (0, pI.useMemo)((() => oI.split(",")), [oI]);
-      return gI ? (0, yI.jsx)(mI.f, {
-        tabs: fI.map((II => ({
-          value: II,
-          icon: kI.K[II],
-          label: uI(kI.O[II])
+      (0, Ww.i)(Hw, Yw);
+      const Sw = null !== (0, nw.g)(),
+        iw = Qw.getOwnedCosmeticPacks(),
+        kw = ew.gc.filter((ww => "pet" === ww || "aura" === ww || "hands" === ww || "walk" === ww ? Sw || (0, hw.r)(ww).some((Pw => Pw !== `${ww}_none` && (0, hw.D)(ww, Pw, iw))) : "cape" !== ww && "nameColour" !== ww || ((0, Ew.c)(Qw.getPlayerRanks()) || Zw || "cape" === ww && (0, hw.r)(ww).some((Pw => !(0, hw.w)(ww, Pw) && (0, hw.D)(ww, Pw, iw)))))).join(),
+        xw = (0, Fw.useMemo)((() => kw.split(",")), [kw]);
+      return pw ? (0, lw.jsx)(uw.e, {
+        tabs: xw.map((ww => ({
+          value: ww,
+          icon: ew.M[ww],
+          label: Kw(ew.N[ww])
         }))),
-        value: NI,
-        ariaLabel: uI("general:customize"),
+        value: mw,
+        ariaLabel: Kw("general:customize"),
         reselectable: !0,
-        onChange: WI,
-        children: (0, yI.jsx)("div", {
+        onChange: Yw,
+        children: (0, lw.jsx)("div", {
           className: "Menu CharCustomisation",
-          children: (0, yI.jsxs)("div", {
+          children: (0, lw.jsxs)("div", {
             className: "CharCustomisationMain",
-            children: [(0, KI.j)() && (0, yI.jsx)(FI, {}), (0, yI.jsx)(pI.Suspense, {
-              fallback: (0, yI.jsx)(rI.e, {}),
-              children: (0, yI.jsx)(cI, {
-                sections: fI,
-                jump: VI,
-                onSectionShown: AI
-              }, null !== (iI = null === (EI = XI.current) || void 0 === EI ? void 0 : EI.mountKey) && void 0 !== iI ? iI : 0)
+            children: [(0, Aw.f)() && (0, lw.jsx)(Mw, {}), (0, lw.jsx)(Fw.Suspense, {
+              fallback: (0, lw.jsx)(Dw.e, {}),
+              children: (0, lw.jsx)(dw, {
+                sections: xw,
+                jump: Bw,
+                onSectionShown: fw
+              }, null !== (Uw = null === (jw = gw.current) || void 0 === jw ? void 0 : jw.mountKey) && void 0 !== Uw ? Uw : 0)
             })]
           })
         })
       }) : null
     }
   },
-  39266: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => JJ,
-      f: () => IJ
+  38892: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => UP,
+      f: () => PP
     });
-    iI(4802);
-    var pI = iI(1566),
-      rI = iI(3274),
-      mI = iI(4667),
-      EI = iI(66),
-      gI = iI(453),
-      wI = iI(1429);
-    var MI = iI(1427),
-      uI = iI.n(MI),
-      xI = iI(1639),
-      kI = iI(2008),
-      eI = iI(2904),
-      PI = iI(2028),
-      DI = iI(4711),
-      LI = iI(1453);
+    Uw(4701);
+    var Fw = Uw(1527),
+      Dw = Uw(3239),
+      uw = Uw(4584),
+      jw = Uw(76),
+      pw = Uw(459),
+      ow = Uw(1392);
+    var Lw = Uw(1390),
+      Kw = Uw.n(Lw),
+      tw = Uw(1597),
+      ew = Uw(1943),
+      Qw = Uw(2873),
+      hw = Uw(1955),
+      Ew = Uw(4628),
+      Zw = Uw(1428);
 
-    function XI(II) {
+    function gw(ww) {
       let {
-        state: JI,
-        view: iI,
-        claiming: rI,
-        onOpen: mI
-      } = II;
+        state: Pw,
+        view: Uw,
+        claiming: Dw,
+        onOpen: uw
+      } = ww;
       const {
-        t: gI
-      } = (0, pI.D)(), wI = (0, EI.useRef)(null), MI = "ready" === iI.kind;
-      return (0, PI.d)(wI, MI), (0, LI.jsxs)(xI.d, {
+        t: pw
+      } = (0, Fw.F)(), ow = (0, jw.useRef)(null), Lw = "ready" === Uw.kind;
+      return (0, hw.c)(ow, Lw), (0, Zw.jsxs)(tw.d, {
         level: 3,
-        ref: wI,
-        className: uI()("DailyDropTile", {
-          DailyDropTileReady: MI
+        ref: ow,
+        className: Kw()("DailyDropTile", {
+          DailyDropTileReady: Lw
         }),
-        children: [MI && (0, LI.jsx)(eI.e, {
+        children: [Lw && (0, Zw.jsx)(Qw.b, {
           top: "0.25rem",
           right: "0.25rem"
-        }), (0, LI.jsx)("div", {
+        }), (0, Zw.jsx)("div", {
           className: "DailyDropTileTitle",
-          children: gI("dailyDrop:name")
-        }), (0, LI.jsxs)("div", {
+          children: pw("dailyDrop:name")
+        }), (0, Zw.jsxs)("div", {
           className: "DailyDropTileArt",
-          children: [(0, LI.jsx)(DI.e, {
+          children: [(0, Zw.jsx)(Ew.c, {
             className: "DailyDropTileBlock"
-          }), (0, LI.jsxs)("div", {
+          }), (0, Zw.jsxs)("div", {
             className: "DailyDropTileInfo SmallTextLight",
-            children: [(0, LI.jsx)("span", {
-              children: gI("dailyDrop:basicItems")
-            }), " ", (0, LI.jsx)("span", {
-              children: gI("dailyDrop:collected", {
-                count: JI.collected.length,
-                total: JI.total
+            children: [(0, Zw.jsx)("span", {
+              children: pw("dailyDrop:basicItems")
+            }), " ", (0, Zw.jsx)("span", {
+              children: pw("dailyDrop:collected", {
+                count: Pw.collected.length,
+                total: Pw.total
               })
             })]
           })]
-        }), "ready" === iI.kind && (0, LI.jsx)(kI.p, {
+        }), "ready" === Uw.kind && (0, Zw.jsx)(ew.n, {
           className: "DailyDropTileOpen",
-          onClick: mI,
-          loading: rI,
-          children: gI("dailyDrop:open")
-        }), "waiting" === iI.kind && (0, LI.jsx)("div", {
+          onClick: uw,
+          loading: Dw,
+          children: pw("dailyDrop:open")
+        }), "waiting" === Uw.kind && (0, Zw.jsx)("div", {
           className: "DailyDropTileWait SmallTextBold",
-          children: gI("dailyDrop:nextIn", {
-            count: iI.hours
+          children: pw("dailyDrop:nextIn", {
+            count: Uw.hours
           })
         })]
       })
     }
-    var HI = iI(3366),
-      qI = iI(39023),
-      hI = iI(1481),
-      ZI = iI(3028),
-      KI = iI(12),
-      yI = iI(7080),
-      cI = iI(2987),
-      nI = iI(1908),
-      CI = iI(4975),
-      FI = iI(4977);
-    const NI = 24,
-      AI = Math.PI / 180;
+    var Ww = Uw(3313),
+      nw = Uw(38659),
+      sw = Uw(1455),
+      aw = Uw(3002),
+      Aw = Uw(18),
+      lw = Uw(6985),
+      dw = Uw(2960),
+      Hw = Uw(1853),
+      qw = Uw(4891),
+      Mw = Uw(4898);
+    const mw = 24,
+      fw = Math.PI / 180;
 
-    function VI(II) {
-      return II / (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : NI) * 2 * Math.PI
+    function Bw(ww) {
+      return ww / (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mw) * 2 * Math.PI
     }
 
-    function bI(II, JI) {
-      let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : NI;
-      const pI = (II / (2 * Math.PI / iI) % iI + iI) % iI;
-      let rI = null,
-        mI = 1 / 0;
-      for (let EI = 0; EI < iI; EI++) {
-        if (!JI[EI]) continue;
-        const II = Math.abs(EI - pI),
-          gI = Math.min(II, iI - II);
-        gI < mI && (rI = EI, mI = gI)
+    function zw(ww, Pw) {
+      let Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : mw;
+      const Fw = (ww / (2 * Math.PI / Uw) % Uw + Uw) % Uw;
+      let Dw = null,
+        uw = 1 / 0;
+      for (let jw = 0; jw < Uw; jw++) {
+        if (!Pw[jw]) continue;
+        const ww = Math.abs(jw - Fw),
+          pw = Math.min(ww, Uw - ww);
+        pw < uw && (Dw = jw, uw = pw)
       }
-      return rI
+      return Dw
     }
 
-    function WI(II, JI) {
-      let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : NI;
-      const pI = bI(II, JI, iI);
-      if (null === pI) return II;
-      const rI = VI(pI, iI) - II;
-      return II + rI - 2 * Math.PI * Math.round(rI / (2 * Math.PI))
+    function Yw(ww, Pw) {
+      let Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : mw;
+      const Fw = zw(ww, Pw, Uw);
+      if (null === Fw) return ww;
+      const Dw = Bw(Fw, Uw) - ww;
+      return ww + Dw - 2 * Math.PI * Math.round(Dw / (2 * Math.PI))
     }
-    const GI = 32,
-      jI = 1e3,
-      oI = 3e3;
+    const Sw = 32,
+      iw = 1e3,
+      kw = 3e3;
 
-    function fI(II) {
-      if (0 === II.width || 0 === II.height) return !0;
-      const JI = document.createElement("canvas");
-      JI.width = GI, JI.height = GI;
-      const iI = JI.getContext("2d", {
+    function xw(ww) {
+      if (0 === ww.width || 0 === ww.height) return !0;
+      const Pw = document.createElement("canvas");
+      Pw.width = Sw, Pw.height = Sw;
+      const Uw = Pw.getContext("2d", {
         willReadFrequently: !0
       });
-      if (!iI) return !0;
-      iI.drawImage(II, 0, 0, GI, GI);
+      if (!Uw) return !0;
+      Uw.drawImage(ww, 0, 0, Sw, Sw);
       const {
-        data: pI
-      } = iI.getImageData(0, 0, GI, GI);
-      for (let rI = 3; rI < pI.length; rI += 4)
-        if (pI[rI] > 0) return !1;
+        data: Fw
+      } = Uw.getImageData(0, 0, Sw, Sw);
+      for (let Dw = 3; Dw < Fw.length; Dw += 4)
+        if (Fw[Dw] > 0) return !1;
       return !0
     }
 
-    function sI(II) {
-      II.width = 0, II.height = 0
+    function Gw(ww) {
+      ww.width = 0, ww.height = 0
     }
 
-    function tI() {
+    function vw() {
       return "hidden" === document.visibilityState
     }
-    async function SI(II) {
-      let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => jI;
+    async function Cw(ww) {
+      let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => iw;
       for (;;) {
-        await (tI() ? new Promise((II => {
-          const JI = () => {
-            tI() || (document.removeEventListener("visibilitychange", JI), II())
+        await (vw() ? new Promise((ww => {
+          const Pw = () => {
+            vw() || (document.removeEventListener("visibilitychange", Pw), ww())
           };
-          document.addEventListener("visibilitychange", JI)
+          document.addEventListener("visibilitychange", Pw)
         })) : Promise.resolve());
-        const iI = Math.min(JI(), jI);
-        if (iI <= 0) return null;
-        const pI = await II.captureFrame(iI);
-        if (null !== pI || !tI()) return null !== pI && fI(pI) ? (sI(pI), null) : pI
+        const Uw = Math.min(Pw(), iw);
+        if (Uw <= 0) return null;
+        const Fw = await ww.captureFrame(Uw);
+        if (null !== Fw || !vw()) return null !== Fw && xw(Fw) ? (Gw(Fw), null) : Fw
       }
     }
-    async function TI(II, JI) {
-      const iI = performance.now();
-      let pI = 0,
-        rI = tI() ? iI : null;
-      const mI = () => {
-          tI() ? rI ??= performance.now() : null !== rI && (pI += performance.now() - rI, rI = null)
+    async function yw(ww, Pw) {
+      const Uw = performance.now();
+      let Fw = 0,
+        Dw = vw() ? Uw : null;
+      const uw = () => {
+          vw() ? Dw ??= performance.now() : null !== Dw && (Fw += performance.now() - Dw, Dw = null)
         },
-        EI = () => {
-          const II = performance.now();
-          return oI - (II - iI - pI - (null === rI ? 0 : II - rI))
+        jw = () => {
+          const ww = performance.now();
+          return kw - (ww - Uw - Fw - (null === Dw ? 0 : ww - Dw))
         };
-      document.addEventListener("visibilitychange", mI);
+      document.addEventListener("visibilitychange", uw);
       try {
-        let iI = await SI(II);
-        for (; null === iI && JI() && EI() > 0;) iI = await SI(II, EI);
-        return iI
+        let Uw = await Cw(ww);
+        for (; null === Uw && Pw() && jw() > 0;) Uw = await Cw(ww, jw);
+        return Uw
       } finally {
-        document.removeEventListener("visibilitychange", mI)
+        document.removeEventListener("visibilitychange", uw)
       }
     }
-    var dI = iI(4325);
-    const aI = 1e4;
+    var Rw = Uw(4290);
+    const Ow = 1e4;
 
-    function OI(II) {
+    function Tw(ww) {
       let {
-        cosmetics: JI
-      } = II;
-      return (0, LI.jsx)("div", {
+        cosmetics: Pw
+      } = ww;
+      return (0, Zw.jsx)("div", {
         className: "DailyDropRevealHead",
-        children: (0, LI.jsx)(dI.b, {
-          cosmetics: JI
+        children: (0, Zw.jsx)(Rw.d, {
+          cosmetics: Pw
         })
       })
     }
 
-    function YI(II) {
+    function Jw(ww) {
       let {
-        worn: JI,
-        EI: iI,
-        gI: rI,
-        prompting: gI,
-        className: wI
-      } = II;
+        worn: Pw,
+        jw: Uw,
+        pw: Dw,
+        prompting: pw,
+        className: ow
+      } = ww;
       const {
-        t: MI
-      } = (0, pI.D)(), kI = (0, EI.useRef)(null), [eI, PI] = (0, EI.useState)(null), [DI, XI] = (0, EI.useState)(!1), HI = (0, EI.useMemo)((() => ({
-        ...JI,
-        [iI]: rI
-      })), [JI, iI, rI]), qI = (0, EI.useRef)([]), hI = (0, EI.useRef)(null), ZI = (0, EI.useRef)(0), KI = (0, EI.useRef)(null), yI = (0, EI.useRef)(!0), cI = (0, EI.useCallback)((() => {
-        const II = hI.current,
-          JI = qI.current,
-          iI = bI(ZI.current, JI),
-          pI = null === iI ? null : JI[iI],
-          rI = null === II || void 0 === II ? void 0 : II.getContext("2d");
-        II && pI && rI && (II.width === pI.width && II.height === pI.height || (II.width = pI.width, II.height = pI.height), rI.clearRect(0, 0, II.width, II.height), rI.drawImage(pI, 0, 0))
+        t: Lw
+      } = (0, Fw.F)(), ew = (0, jw.useRef)(null), [Qw, hw] = (0, jw.useState)(null), [Ew, gw] = (0, jw.useState)(!1), Ww = (0, jw.useMemo)((() => ({
+        ...Pw,
+        [Uw]: Dw
+      })), [Pw, Uw, Dw]), nw = (0, jw.useRef)([]), sw = (0, jw.useRef)(null), aw = (0, jw.useRef)(0), Aw = (0, jw.useRef)(null), lw = (0, jw.useRef)(!0), dw = (0, jw.useCallback)((() => {
+        const ww = sw.current,
+          Pw = nw.current,
+          Uw = zw(aw.current, Pw),
+          Fw = null === Uw ? null : Pw[Uw],
+          Dw = null === ww || void 0 === ww ? void 0 : ww.getContext("2d");
+        ww && Fw && Dw && (ww.width === Fw.width && ww.height === Fw.height || (ww.width = Fw.width, ww.height = Fw.height), Dw.clearRect(0, 0, ww.width, ww.height), Dw.drawImage(Fw, 0, 0))
       }), []);
-      async function GI(II, JI) {
-        const iI = performance.now(),
-          pI = () => kI.current === II;
-        let rI = 0;
-        for (const mI of function() {
-            let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : NI;
-            const JI = [],
-              iI = new Set;
-            for (let pI = II / 2; pI >= 1 && Number.isInteger(pI); pI /= 2)
-              for (let rI = 0; rI < II; rI += pI) iI.has(rI) || (iI.add(rI), JI.push(rI));
-            for (let pI = 0; pI < II; pI++) iI.has(pI) || JI.push(pI);
-            return JI
+      async function Sw(ww, Pw) {
+        const Uw = performance.now(),
+          Fw = () => ew.current === ww;
+        let Dw = 0;
+        for (const uw of function() {
+            let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : mw;
+            const Pw = [],
+              Uw = new Set;
+            for (let Fw = ww / 2; Fw >= 1 && Number.isInteger(Fw); Fw /= 2)
+              for (let Dw = 0; Dw < ww; Dw += Fw) Uw.has(Dw) || (Uw.add(Dw), Pw.push(Dw));
+            for (let Fw = 0; Fw < ww; Fw++) Uw.has(Fw) || Pw.push(Fw);
+            return Pw
           }()) {
-          if (!pI()) break;
-          II.turnCamera(VI(mI));
-          const iI = 0 === mI ? await TI(JI, pI) : await SI(JI);
-          if (!pI()) {
-            null !== iI && sI(iI);
+          if (!Fw()) break;
+          ww.turnCamera(Bw(uw));
+          const Uw = 0 === uw ? await yw(Pw, Fw) : await Cw(Pw);
+          if (!Fw()) {
+            null !== Uw && Gw(Uw);
             break
           }
-          if (null !== iI) qI.current[mI] = iI, rI++, 0 === mI && PI("stills");
-          else if (0 === mI) break
+          if (null !== Uw) nw.current[uw] = Uw, Dw++, 0 === uw && hw("stills");
+          else if (0 === uw) break
         }
-        rI > 0 && console.info(`Lucky Skin Block's Before: ${rI} stills in ${Math.round(performance.now()-iI)} ms`)
+        Dw > 0 && console.info(`Lucky Skin Block's Before: ${Dw} stills in ${Math.round(performance.now()-Uw)} ms`)
       }
 
-      function jI(II) {
-        var JI, iI;
-        (null === (JI = KI.current) || void 0 === JI ? void 0 : JI.pointerId) === II.pointerId && (KI.current = null, yI.current || (ZI.current = WI(ZI.current, qI.current), cI(), null === (iI = kI.current) || void 0 === iI || iI.turnCamera(ZI.current)))
-      }(0, EI.useEffect)((() => {
-        "stills" === eI && cI()
-      }), [eI, cI]), (0, EI.useEffect)((() => () => {
-        for (const II of qI.current) II && sI(II);
-        qI.current = []
+      function iw(ww) {
+        var Pw, Uw;
+        (null === (Pw = Aw.current) || void 0 === Pw ? void 0 : Pw.pointerId) === ww.pointerId && (Aw.current = null, lw.current || (aw.current = Yw(aw.current, nw.current), dw(), null === (Uw = ew.current) || void 0 === Uw || Uw.turnCamera(aw.current)))
+      }(0, jw.useEffect)((() => {
+        "stills" === Qw && dw()
+      }), [Qw, dw]), (0, jw.useEffect)((() => () => {
+        for (const ww of nw.current) ww && Gw(ww);
+        nw.current = []
       }), []);
-      const oI = gI,
-        fI = oI ? {
-          onPointerDown: II => {
-            null === KI.current && (II.currentTarget.setPointerCapture(II.pointerId), KI.current = {
-              pointerId: II.pointerId,
-              startX: II.clientX,
-              startTurn: ZI.current
+      const kw = pw,
+        xw = kw ? {
+          onPointerDown: ww => {
+            null === Aw.current && (ww.currentTarget.setPointerCapture(ww.pointerId), Aw.current = {
+              pointerId: ww.pointerId,
+              startX: ww.clientX,
+              startTurn: aw.current
             })
           },
-          onPointerMove: II => {
-            const JI = KI.current;
-            var iI;
-            null !== JI && JI.pointerId === II.pointerId && (ZI.current = JI.startTurn - (II.clientX - JI.startX) * AI, cI(), yI.current || null === (iI = kI.current) || void 0 === iI || iI.turnCamera(ZI.current))
+          onPointerMove: ww => {
+            const Pw = Aw.current;
+            var Uw;
+            null !== Pw && Pw.pointerId === ww.pointerId && (aw.current = Pw.startTurn - (ww.clientX - Pw.startX) * fw, dw(), lw.current || null === (Uw = ew.current) || void 0 === Uw || Uw.turnCamera(aw.current))
           },
-          onPointerUp: jI,
-          onPointerCancel: jI
+          onPointerUp: iw,
+          onPointerCancel: iw
         } : {};
-      return (0, LI.jsxs)("div", {
-        className: uI()("DailyDropRevealFigures", {
-          DailyDropRevealFiguresTurnable: oI
-        }, wI),
-        children: [(0, LI.jsxs)("div", {
+      return (0, Zw.jsxs)("div", {
+        className: Kw()("DailyDropRevealFigures", {
+          DailyDropRevealFiguresTurnable: kw
+        }, ow),
+        children: [(0, Zw.jsxs)("div", {
           className: "DailyDropRevealFigure",
-          children: [(0, LI.jsxs)(xI.d, {
+          children: [(0, Zw.jsxs)(tw.d, {
             level: 2,
             surface: "card",
             className: "DailyDropRevealFigureArt",
-            ...fI,
-            children: ["stills" === eI && (0, LI.jsx)("canvas", {
-              ref: hI,
+            ...xw,
+            children: ["stills" === Qw && (0, Zw.jsx)("canvas", {
+              ref: sw,
               className: "DailyDropRevealBeforeStill"
-            }), "head" === eI && (0, LI.jsx)(OI, {
-              cosmetics: JI
-            }), null === eI && (0, LI.jsx)(FI.e, {
-              outfit: JI
+            }), "head" === Qw && (0, Zw.jsx)(Tw, {
+              cosmetics: Pw
+            }), null === Qw && (0, Zw.jsx)(Mw.g, {
+              outfit: Pw
             })]
-          }), (0, LI.jsx)("span", {
+          }), (0, Zw.jsx)("span", {
             className: "DailyDropRevealFigureLabel SmallTextBold",
-            children: MI("dailyDrop:before")
+            children: Lw("dailyDrop:before")
           })]
-        }), (0, LI.jsx)(nI.d, {
+        }), (0, Zw.jsx)(Hw.b, {
           name: "arrow-right",
           className: "DailyDropRevealArrow"
-        }), (0, LI.jsxs)("div", {
+        }), (0, Zw.jsxs)("div", {
           className: "DailyDropRevealFigure DailyDropRevealAfter",
-          children: [(0, LI.jsxs)(xI.d, {
+          children: [(0, Zw.jsxs)(tw.d, {
             level: 2,
             surface: "card",
             className: "DailyDropRevealFigureArt",
-            children: [(0, LI.jsx)("div", {
-              className: uI()("DailyDropRevealLive", {
-                DailyDropRevealLiveDrawn: DI
+            children: [(0, Zw.jsx)("div", {
+              className: Kw()("DailyDropRevealLive", {
+                DailyDropRevealLiveDrawn: Ew
               }),
-              children: (0, LI.jsx)(CI.d, {
-                ref: kI,
+              children: (0, Zw.jsx)(qw.c, {
+                ref: ew,
                 loadingCover: !1,
                 onReady: () => {
-                  var II, iI;
-                  null === (II = kI.current) || void 0 === II || II.resetCamera(), null === (iI = kI.current) || void 0 === iI || iI.setAllCosmetics(JI)
+                  var ww, Uw;
+                  null === (ww = ew.current) || void 0 === ww || ww.resetCamera(), null === (Uw = ew.current) || void 0 === Uw || Uw.setAllCosmetics(Pw)
                 },
                 onDrawn: () => {
                   requestAnimationFrame((() => {
                     !async function() {
-                      const II = kI.current;
-                      if (!II) return;
-                      const JI = II.getDevTools();
+                      const ww = ew.current;
+                      if (!ww) return;
+                      const Pw = ww.getDevTools();
                       try {
-                        JI && await GI(II, JI)
-                      } catch (EI) {
-                        console.warn("Couldn't read the character preview for the Lucky Skin Block's Before", EI)
+                        Pw && await Sw(ww, Pw)
+                      } catch (jw) {
+                        console.warn("Couldn't read the character preview for the Lucky Skin Block's Before", jw)
                       } finally {
-                        yI.current = !1
+                        lw.current = !1
                       }
-                      if (kI.current !== II) return;
-                      qI.current[0] || (console.warn("The character preview gave no front still: the Lucky Skin Block's Before shows the head"), (0, mI.r)("daily_drop.before_head", "no_front_still"), PI("head")), null === KI.current && (ZI.current = WI(ZI.current, qI.current)), II.turnCamera(ZI.current), cI(), II.updateCosmetic(iI, rI);
-                      const pI = new Promise((II => {
-                        setTimeout(II, aI)
+                      if (ew.current !== ww) return;
+                      nw.current[0] || (console.warn("The character preview gave no front still: the Lucky Skin Block's Before shows the head"), (0, uw.u)("daily_drop.before_head", "no_front_still"), hw("head")), null === Aw.current && (aw.current = Yw(aw.current, nw.current)), ww.turnCamera(aw.current), dw(), ww.updateCosmetic(Uw, Dw);
+                      const Fw = new Promise((ww => {
+                        setTimeout(ww, Ow)
                       }));
-                      await Promise.race([II.ensureReadyForCapture(iI), pI]).catch((II => {
-                        console.error("Failed to draw the Lucky Skin Block's piece on the character preview", II)
-                      })), kI.current === II && XI(!0)
+                      await Promise.race([ww.ensureReadyForCapture(Uw), Fw]).catch((ww => {
+                        console.error("Failed to draw the Lucky Skin Block's piece on the character preview", ww)
+                      })), ew.current === ww && gw(!0)
                     }()
                   }))
                 }
               })
-            }), !DI && (0, LI.jsx)(FI.e, {
-              outfit: HI
-            }), (0, LI.jsx)("div", {
+            }), !Ew && (0, Zw.jsx)(Mw.g, {
+              outfit: Ww
+            }), (0, Zw.jsx)("div", {
               className: "DailyDropRevealTurn",
-              ...fI
+              ...xw
             })]
-          }), (0, LI.jsx)("span", {
+          }), (0, Zw.jsx)("span", {
             className: "DailyDropRevealFigureLabel SmallTextBold",
-            children: MI("dailyDrop:after")
+            children: Lw("dailyDrop:after")
           })]
         })]
       })
     }
-    var RI = iI(38857),
-      QI = iI(3218);
-    const UI = {
+    var Vw = Uw(38485),
+      rw = Uw(3177);
+    const Iw = {
         closed: "opening",
         opening: "revealed",
         revealed: "shrinking",
@@ -519,390 +519,390 @@ export const modules = {
         equip: "equip",
         remind: "remind"
       },
-      lI = {
+      Xw = {
         opening: 900,
         shrinking: 700
       };
 
-    function vI(II) {
+    function Nw(ww) {
       let {
-        drop: JI,
-        onClose: iI
-      } = II;
+        drop: Pw,
+        onClose: Uw
+      } = ww;
       const {
-        t: rI
-      } = (0, pI.D)(), {
-        userContext: gI
-      } = (0, hI.b)(), {
-        state: wI,
-        view: MI
-      } = (0, mI.w)(), [eI, PI] = (0, EI.useState)("closed"), [XI] = (0, EI.useState)((() => ({
-        ...gI.getPlayerCosmetics()
-      }))), [CI] = (0, EI.useState)((() => (0, mI.h)(JI, XI))), [FI, NI] = (0, EI.useState)(!1), [AI, VI] = (0, EI.useState)(!1), [bI] = (0, EI.useState)((() => null === wI ? Promise.resolve(null) : (0, RI.i)(wI))), [WI, GI] = (0, EI.useState)(null), jI = (0, ZI.b)(), {
-        gameState: oI
-      } = (0, KI.o)(["gameState"]);
-      async function fI() {
-        const II = await bI;
-        jI.current && (null === II ? (iI(), (0, RI.n)(wI)) : ((0, QI.e)(), GI(II), PI("remind")))
+        t: Dw
+      } = (0, Fw.F)(), {
+        userContext: pw
+      } = (0, sw.b)(), {
+        state: ow,
+        view: Lw
+      } = (0, uw.y)(), [Qw, hw] = (0, jw.useState)("closed"), [gw] = (0, jw.useState)((() => ({
+        ...pw.getPlayerCosmetics()
+      }))), [qw] = (0, jw.useState)((() => (0, uw.h)(Pw, gw))), [Mw, mw] = (0, jw.useState)(!1), [fw, Bw] = (0, jw.useState)(!1), [zw] = (0, jw.useState)((() => null === ow ? Promise.resolve(null) : (0, Vw.f)(ow))), [Yw, Sw] = (0, jw.useState)(null), iw = (0, aw.b)(), {
+        gameState: kw
+      } = (0, Aw.p)(["gameState"]);
+      async function xw() {
+        const ww = await zw;
+        iw.current && (null === ww ? (Uw(), (0, Vw.l)(ow)) : ((0, rw.g)(), Sw(ww), hw("remind")))
       }
 
-      function sI(II) {
-        null !== WI && (0, RI.e)(WI, II), iI()
-      }(0, EI.useEffect)((() => {
-        (0, mI.r)("daily_drop.reveal_step", eI)
-      }), [eI]), (0, EI.useEffect)((() => {
-        const II = lI[eI];
-        if (void 0 === II) return;
-        const JI = setTimeout((() => {
-          PI(UI[eI])
-        }), II);
+      function Gw(ww) {
+        null !== Yw && (0, Vw.c)(Yw, ww), Uw()
+      }(0, jw.useEffect)((() => {
+        (0, uw.u)("daily_drop.reveal_step", Qw)
+      }), [Qw]), (0, jw.useEffect)((() => {
+        const ww = Xw[Qw];
+        if (void 0 === ww) return;
+        const Pw = setTimeout((() => {
+          hw(Iw[Qw])
+        }), ww);
         return () => {
-          clearTimeout(JI)
+          clearTimeout(Pw)
         }
-      }), [eI]);
-      const tI = rI(`dailyDrop:kind_${CI.EI}`),
-        SI = wI && rI("dailyDrop:collected", {
-          count: wI.collected.length,
-          total: wI.total
+      }), [Qw]);
+      const vw = Dw(`dailyDrop:kind_${qw.jw}`),
+        Cw = ow && Dw("dailyDrop:collected", {
+          count: ow.collected.length,
+          total: ow.total
         }),
-        TI = "revealed" === eI || "shrinking" === eI,
-        dI = "equip" !== eI && "remind" !== eI;
-      return (0, LI.jsx)(yI.c, {
+        yw = "revealed" === Qw || "shrinking" === Qw,
+        Rw = "equip" !== Qw && "remind" !== Qw;
+      return (0, Zw.jsx)(lw.e, {
         className: "DailyDropRevealScreen",
-        close: "remind" === eI ? () => {
-          sI(!1)
-        } : iI,
+        close: "remind" === Qw ? () => {
+          Gw(!1)
+        } : Uw,
         togglePointerLock: !1,
         closeOnPressBackground: !1,
-        children: (0, LI.jsxs)(xI.d, {
+        children: (0, Zw.jsxs)(tw.d, {
           level: 3,
           size: "large",
           surface: "panel",
-          className: uI()("DailyDropReveal", {
-            DailyDropRevealOpening: "opening" === eI,
-            DailyDropRevealShrinking: "shrinking" === eI,
-            DailyDropRevealFiguresShown: "shrinking" === eI || "equip" === eI || "remind" === eI
+          className: Kw()("DailyDropReveal", {
+            DailyDropRevealOpening: "opening" === Qw,
+            DailyDropRevealShrinking: "shrinking" === Qw,
+            DailyDropRevealFiguresShown: "shrinking" === Qw || "equip" === Qw || "remind" === Qw
           }),
-          children: [(0, LI.jsxs)("div", {
+          children: [(0, Zw.jsxs)("div", {
             className: "DailyDropRevealStage",
-            children: [(0, LI.jsx)(YI, {
+            children: [(0, Zw.jsx)(Jw, {
               className: "DailyDropRevealStageFigures",
-              worn: XI,
-              EI: CI.EI,
-              gI: CI.gI,
-              prompting: !dI
-            }), ("closed" === eI || "opening" === eI) && (0, LI.jsx)(DI.e, {
+              worn: gw,
+              jw: qw.jw,
+              pw: qw.pw,
+              prompting: !Rw
+            }), ("closed" === Qw || "opening" === Qw) && (0, Zw.jsx)(Ew.c, {
               className: "DailyDropRevealBlock",
-              open: "opening" === eI
-            }), TI && (0, LI.jsx)("div", {
+              open: "opening" === Qw
+            }), yw && (0, Zw.jsx)("div", {
               className: "DailyDropRevealPiece",
-              children: (0, LI.jsx)("img", {
-                src: `/textures/charSkins/previews/${(0,HI.k)(CI.EI,CI.gI).previewTex}.png`,
-                alt: tI,
+              children: (0, Zw.jsx)("img", {
+                src: `/textures/charSkins/previews/${(0,Ww.n)(qw.jw,qw.pw).previewTex}.png`,
+                alt: vw,
                 draggable: !1
               })
             })]
-          }), dI && (0, LI.jsxs)(LI.Fragment, {
-            children: [(0, LI.jsxs)("div", {
+          }), Rw && (0, Zw.jsxs)(Zw.Fragment, {
+            children: [(0, Zw.jsxs)("div", {
               className: "DailyDropRevealCaption",
-              children: [(0, LI.jsx)("div", {
+              children: [(0, Zw.jsx)("div", {
                 className: "DailyDropRevealTitle SmallTextBold",
-                children: TI ? tI : rI("dailyDrop:name")
-              }), "closed" === eI && (0, LI.jsx)("div", {
+                children: yw ? vw : Dw("dailyDrop:name")
+              }), "closed" === Qw && (0, Zw.jsx)("div", {
                 className: "DailyDropRevealHint SmallTextLight",
-                children: rI("dailyDrop:tapToOpen")
-              }), "revealed" === eI && (0, LI.jsx)("div", {
+                children: Dw("dailyDrop:tapToOpen")
+              }), "revealed" === Qw && (0, Zw.jsx)("div", {
                 className: "DailyDropRevealHint SmallTextLight",
-                children: rI("dailyDrop:tapToContinue")
+                children: Dw("dailyDrop:tapToContinue")
               })]
-            }), (0, LI.jsx)("button", {
+            }), (0, Zw.jsx)("button", {
               type: "button",
               className: "DailyDropRevealTap",
               "data-pad-default-focus": !0,
-              "aria-label": rI("closed" === eI ? "dailyDrop:tapToOpen" : "dailyDrop:tapToContinue"),
+              "aria-label": Dw("closed" === Qw ? "dailyDrop:tapToOpen" : "dailyDrop:tapToContinue"),
               onClick: () => {
-                PI(UI[eI])
+                hw(Iw[Qw])
               }
             })]
-          }), "equip" === eI && (0, LI.jsxs)("div", {
+          }), "equip" === Qw && (0, Zw.jsxs)("div", {
             className: "DailyDropRevealEquip",
-            children: [(0, LI.jsx)("div", {
+            children: [(0, Zw.jsx)("div", {
               className: "DailyDropRevealKind SmallTextLight",
-              children: tI
-            }), (0, LI.jsx)("div", {
+              children: vw
+            }), (0, Zw.jsx)("div", {
               className: "DailyDropRevealQuestion SmallTextBold",
-              children: rI("dailyDrop:equipQuestion")
-            }), (0, LI.jsxs)("div", {
+              children: Dw("dailyDrop:equipQuestion")
+            }), (0, Zw.jsxs)("div", {
               className: "DailyDropRevealButtons",
-              children: [(0, LI.jsx)(kI.g, {
+              children: [(0, Zw.jsx)(ew.g, {
                 className: "DailyDropRevealButton",
-                disabled: FI,
+                disabled: Mw,
                 touchPressOn: "pointerup",
                 onClick: () => {
-                  (0, mI.r)("daily_drop.not_now", JI), fI()
+                  (0, uw.u)("daily_drop.not_now", Pw), xw()
                 },
-                children: rI("dailyDrop:notNow")
-              }), (0, LI.jsx)(kI.g, {
+                children: Dw("dailyDrop:notNow")
+              }), (0, Zw.jsx)(ew.g, {
                 className: "DailyDropRevealButton",
-                loading: FI,
+                loading: Mw,
                 padDefaultFocus: !0,
                 touchPressOn: "pointerup",
                 onClick: () => {
                   !async function() {
-                    (0, mI.r)("daily_drop.equip", JI), NI(!0), VI(!1);
+                    (0, uw.u)("daily_drop.equip", Pw), mw(!0), Bw(!1);
                     try {
-                      await (0, mI.g)(gI, CI.EI, CI.gI)
-                    } catch (II) {
-                      return console.error("Failed to equip the Lucky Skin Block's piece", II), NI(!1), void VI(!0)
+                      await (0, uw.f)(pw, qw.jw, qw.pw)
+                    } catch (ww) {
+                      return console.error("Failed to equip the Lucky Skin Block's piece", ww), mw(!1), void Bw(!0)
                     }
-                    await fI()
+                    await xw()
                   }()
                 },
-                children: rI("dailyDrop:equip")
+                children: Dw("dailyDrop:equip")
               })]
-            }), AI && (0, LI.jsx)("div", {
+            }), fw && (0, Zw.jsx)("div", {
               className: "DailyDropRevealError SmallTextBold",
-              children: rI("dailyDrop:equipFailed")
-            }), !(0, KI.e)(oI) && (0, LI.jsxs)(cI.c, {
-              disabled: FI,
+              children: Dw("dailyDrop:equipFailed")
+            }), !(0, Aw.g)(kw) && (0, Zw.jsxs)(dw.c, {
+              disabled: Mw,
               onClick: () => {
-                (0, mI.r)("daily_drop.customise", JI), (0, qI.f)(CI.EI), iI()
+                (0, uw.u)("daily_drop.customise", Pw), (0, nw.g)(qw.jw), Uw()
               },
-              children: [rI("dailyDrop:customise"), " ", (0, LI.jsx)(nI.d, {
+              children: [Dw("dailyDrop:customise"), " ", (0, Zw.jsx)(Hw.b, {
                 name: "arrow-right",
                 className: "DailyDropRevealCustomiseArrow"
               })]
-            }), SI && (0, LI.jsxs)("div", {
+            }), Cw && (0, Zw.jsxs)("div", {
               className: "DailyDropRevealProgress SmallTextLight",
-              children: [SI, "waiting" === (null === MI || void 0 === MI ? void 0 : MI.kind) && ` \xb7 ${rI("dailyDrop:nextInInline",{count:MI.hours})}`]
+              children: [Cw, "waiting" === (null === Lw || void 0 === Lw ? void 0 : Lw.kind) && ` \xb7 ${Dw("dailyDrop:nextInInline",{count:Lw.hours})}`]
             })]
-          }), "remind" === eI && (0, LI.jsxs)("div", {
+          }), "remind" === Qw && (0, Zw.jsxs)("div", {
             className: "DailyDropRevealEquip",
-            children: [(0, LI.jsx)("div", {
+            children: [(0, Zw.jsx)("div", {
               className: "DailyDropRevealQuestion SmallTextBold",
-              children: rI("dailyDrop:remindTitle")
-            }), (0, LI.jsx)("div", {
+              children: Dw("dailyDrop:remindTitle")
+            }), (0, Zw.jsx)("div", {
               className: "DailyDropRevealKind SmallTextLight",
-              children: rI("dailyDrop:remindSubtitle")
-            }), (0, LI.jsxs)("div", {
+              children: Dw("dailyDrop:remindSubtitle")
+            }), (0, Zw.jsxs)("div", {
               className: "DailyDropRevealButtons",
-              children: [(0, LI.jsx)(kI.g, {
+              children: [(0, Zw.jsx)(ew.g, {
                 className: "DailyDropRevealButton",
                 padDefaultFocus: !0,
                 touchPressOn: "pointerup",
                 onClick: () => {
-                  sI(!1)
+                  Gw(!1)
                 },
-                children: rI("dailyDrop:remindNo")
-              }), (0, LI.jsx)(kI.p, {
+                children: Dw("dailyDrop:remindNo")
+              }), (0, Zw.jsx)(ew.n, {
                 className: "DailyDropRevealButton",
                 touchPressOn: "pointerup",
                 onClick: () => {
-                  sI(!0)
+                  Gw(!0)
                 },
-                children: rI("dailyDrop:remindYes")
+                children: Dw("dailyDrop:remindYes")
               })]
             })]
           })]
         })
       })
     }
-    var zI = iI(39272),
-      BI = iI(38624);
+    var bw = Uw(38900),
+      wP = Uw(38285);
 
-    function IJ(II, JI) {
+    function PP(ww, Pw) {
       const {
-        t: iI
-      } = (0, pI.D)(), rI = function(II, JI) {
+        t: Uw
+      } = (0, Fw.F)(), Dw = function(ww, Pw) {
         const {
-          state: iI,
-          view: pI
-        } = (0, mI.w)(), [rI, MI] = (0, EI.useState)(!1), [uI, xI] = (0, EI.useState)(!1), [kI, eI] = (0, EI.useState)(null), PI = (0, EI.useRef)(null), DI = (0, EI.useRef)(!1), LI = JI && "ready" === (null === pI || void 0 === pI ? void 0 : pI.kind);
-        (0, EI.useEffect)((() => {
-          II ? LI && !DI.current && (DI.current = !0, (0, mI.r)("daily_drop.shown", "tile")) : DI.current = !1
-        }), [II, LI]), (0, EI.useEffect)((() => {
-          II || (hI(), xI(!1))
-        }), [II]);
-        const XI = II && null === kI && !(0, mI.o)(pI);
-        (0, EI.useEffect)((() => {
-          XI && wI.b.openPage(gI.r.CUSTOMISATION)
-        }), [XI]);
-        const HI = (0, EI.useRef)(!1),
-          qI = (0, EI.useRef)(II);
+          state: Uw,
+          view: Fw
+        } = (0, uw.y)(), [Dw, Lw] = (0, jw.useState)(!1), [Kw, tw] = (0, jw.useState)(!1), [ew, Qw] = (0, jw.useState)(null), hw = (0, jw.useRef)(null), Ew = (0, jw.useRef)(!1), Zw = Pw && "ready" === (null === Fw || void 0 === Fw ? void 0 : Fw.kind);
+        (0, jw.useEffect)((() => {
+          ww ? Zw && !Ew.current && (Ew.current = !0, (0, uw.u)("daily_drop.shown", "tile")) : Ew.current = !1
+        }), [ww, Zw]), (0, jw.useEffect)((() => {
+          ww || (sw(), tw(!1))
+        }), [ww]);
+        const gw = ww && null === ew && !(0, uw.q)(Fw);
+        (0, jw.useEffect)((() => {
+          gw && ow.b.openPage(pw.p.CUSTOMISATION)
+        }), [gw]);
+        const Ww = (0, jw.useRef)(!1),
+          nw = (0, jw.useRef)(ww);
 
-        function hI() {
-          null !== PI.current && (PI.current = null, eI(null))
+        function sw() {
+          null !== hw.current && (hw.current = null, Qw(null))
         }
-        return qI.current = II, {
-          state: iI,
-          view: pI,
-          claiming: rI,
-          claimFailed: uI,
-          reveal: kI,
+        return nw.current = ww, {
+          state: Uw,
+          view: Fw,
+          claiming: Dw,
+          claimFailed: Kw,
+          reveal: ew,
           open: async function() {
-            if (!HI.current) {
-              HI.current = !0, MI(!0), xI(!1);
+            if (!Ww.current) {
+              Ww.current = !0, Lw(!0), tw(!1);
               try {
                 const {
-                  state: II,
-                  drop: JI
-                } = await (0, mI.e)();
-                if (null === II || null === JI) return;
-                if (!qI.current) return;
-                (0, mI.r)("daily_drop.open", JI), PI.current = {
-                  state: II,
-                  drop: JI
-                }, eI(PI.current)
-              } catch (II) {
-                console.error("Failed to claim the Lucky Skin Block", II), qI.current && xI(!0)
+                  state: ww,
+                  drop: Pw
+                } = await (0, uw.c)();
+                if (null === ww || null === Pw) return;
+                if (!nw.current) return;
+                (0, uw.u)("daily_drop.open", Pw), hw.current = {
+                  state: ww,
+                  drop: Pw
+                }, Qw(hw.current)
+              } catch (ww) {
+                console.error("Failed to claim the Lucky Skin Block", ww), nw.current && tw(!0)
               } finally {
-                HI.current = !1, MI(!1)
+                Ww.current = !1, Lw(!1)
               }
             }
           },
-          closeReveal: hI
+          closeReveal: sw
         }
-      }(II, JI);
+      }(ww, Pw);
       return {
-        shown: (0, mI.o)(rI.view) || null !== rI.reveal,
-        tile: rI.state && rI.view && (0, LI.jsx)(XI, {
-          state: rI.state,
-          view: rI.view,
-          claiming: rI.claiming,
-          onOpen: rI.open
+        shown: (0, uw.q)(Dw.view) || null !== Dw.reveal,
+        tile: Dw.state && Dw.view && (0, Zw.jsx)(gw, {
+          state: Dw.state,
+          view: Dw.view,
+          claiming: Dw.claiming,
+          onOpen: Dw.open
         }),
-        claimFailed: rI.claimFailed && (0, LI.jsx)("div", {
+        claimFailed: Dw.claimFailed && (0, Zw.jsx)("div", {
           className: "StoreNotice StoreNoticeError",
-          children: iI("dailyDrop:claimFailed")
+          children: Uw("dailyDrop:claimFailed")
         }),
-        reveal: rI.reveal && (0, LI.jsx)(vI, {
-          drop: rI.reveal.drop,
-          onClose: rI.closeReveal
+        reveal: Dw.reveal && (0, Zw.jsx)(Nw, {
+          drop: Dw.reveal.drop,
+          onClose: Dw.closeReveal
         })
       }
     }
 
-    function JJ(II) {
+    function UP(ww) {
       let {
-        show: JI
-      } = II;
-      const iI = IJ(JI, JI);
-      return (0, rI.z)(JI && iI.shown, (0, rI.B)(), (II => {
-        (0, mI.r)("daily_drop.store_only_open", II)
-      })), JI && iI.shown ? (0, LI.jsx)(BI.e, {
+        show: Pw
+      } = ww;
+      const Uw = PP(Pw, Pw);
+      return (0, Dw.H)(Pw && Uw.shown, (0, Dw.I)(), (ww => {
+        (0, uw.u)("daily_drop.store_only_open", ww)
+      })), Pw && Uw.shown ? (0, Zw.jsx)(wP.b, {
         className: "Store",
-        children: (0, LI.jsxs)("div", {
+        children: (0, Zw.jsxs)("div", {
           className: "StoreScroller StoreDailyDropOnly",
-          children: [iI.claimFailed, iI.tile && (0, LI.jsxs)("div", {
+          children: [Uw.claimFailed, Uw.tile && (0, Zw.jsxs)("div", {
             className: "StoreDailyDropOnlyTile",
-            children: [iI.tile, (0, LI.jsx)(zI.c, {})]
-          }), iI.reveal]
+            children: [Uw.tile, (0, Zw.jsx)(bw.e, {})]
+          }), Uw.reveal]
         })
       }) : null
     }
   },
-  38857: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => PI,
-      i: () => eI,
-      k: () => XI,
-      n: () => HI
+  38485: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => hw,
+      f: () => Qw,
+      h: () => gw,
+      l: () => Ww
     });
-    var pI = iI(12),
-      rI = iI(3218),
-      mI = iI(3229),
-      EI = iI(2253),
-      gI = iI(3241),
-      wI = iI(32),
-      MI = iI(1488),
-      uI = iI(4667);
-    const xI = "dailyDropReminderAsked_";
-    async function kI() {
-      const II = await MI.userContextManager.getCurrentUserContext();
-      return xI + II.whamm
+    var Fw = Uw(18),
+      Dw = Uw(3177),
+      uw = Uw(3188),
+      jw = Uw(2191),
+      pw = Uw(3199),
+      ow = Uw(36),
+      Lw = Uw(1462),
+      Kw = Uw(4584);
+    const tw = "dailyDropReminderAsked_";
+    async function ew() {
+      const ww = await Lw.userContextManager.getCurrentUserContext();
+      return tw + ww.whamm
     }
 
-    function eI(II) {
-      return async function(II) {
-        if (II.remindersOn || (0, pI.e)(pI.d.get("gameState"))) return null;
-        const JI = await kI();
-        if (null !== wI.g.getItem(JI)) return null;
-        const [iI, EI] = await Promise.all([(0, mI.h)().catch((II => (console.error("Couldn't tell whether this device can take push notifications:", II), null))), DI()]);
-        if (null === iI && !EI) return null;
-        if (null !== iI && ((0, rI.d)() || (0, mI.i)())) return null;
+    function Qw(ww) {
+      return async function(ww) {
+        if (ww.remindersOn || (0, Fw.g)(Fw.d.get("gameState"))) return null;
+        const Pw = await ew();
+        if (null !== ow.h.getItem(Pw)) return null;
+        const [Uw, jw] = await Promise.all([(0, uw.g)().catch((ww => (console.error("Couldn't tell whether this device can take push notifications:", ww), null))), Ew()]);
+        if (null === Uw && !jw) return null;
+        if (null !== Uw && ((0, Dw.c)() || (0, uw.i)())) return null;
         return {
-          askedKey: JI,
-          requester: iI
+          askedKey: Pw,
+          requester: Uw
         }
-      }(II).catch((II => (console.error("Failed to tell whether to ask about Lucky Skin Block reminders:", II), null)))
+      }(ww).catch((ww => (console.error("Failed to tell whether to ask about Lucky Skin Block reminders:", ww), null)))
     }
 
-    function PI(II, JI) {
-      wI.g.setItem(II.askedKey, !0), (0, mI.k)(), (0, uI.r)("daily_drop.remind", JI ? "yes" : "no"), JI && LI(II.requester)
+    function hw(ww, Pw) {
+      ow.h.setItem(ww.askedKey, !0), (0, uw.m)(), (0, Kw.u)("daily_drop.remind", Pw ? "yes" : "no"), Pw && Zw(ww.requester)
     }
 
-    function DI() {
-      return (0, gI.d)().then((II => II.app + II.browser + II.msnPlay > 0), (II => (console.error("Couldn't tell where push notifications reach this account:", II), !0)))
+    function Ew() {
+      return (0, pw.c)().then((ww => ww.app + ww.browser + ww.msnPlay > 0), (ww => (console.error("Couldn't tell where push notifications reach this account:", ww), !0)))
     }
-    async function LI(II) {
-      const JI = (0, uI.t)({
+    async function Zw(ww) {
+      const Pw = (0, Kw.x)({
           remindersOn: !0
         }),
-        iI = null === II ? Promise.resolve() : II(),
-        [pI, rI] = await Promise.allSettled([JI, iI]);
-      "rejected" === pI.status && console.error("Failed to turn on Lucky Skin Block reminders:", pI.reason), "rejected" === rI.status && console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", rI.reason), "rejected" !== pI.status && "rejected" !== rI.status || EI.k.showMessage({
+        Uw = null === ww ? Promise.resolve() : ww(),
+        [Fw, Dw] = await Promise.allSettled([Pw, Uw]);
+      "rejected" === Fw.status && console.error("Failed to turn on Lucky Skin Block reminders:", Fw.reason), "rejected" === Dw.status && console.error("Failed to ask for push notifications for Lucky Skin Block reminders:", Dw.reason), "rejected" !== Fw.status && "rejected" !== Dw.status || jw.d.showMessage({
         translationKey: "dailyDrop:remindFailed"
       })
     }
 
-    function XI() {
-      kI().then((II => {
-        wI.g.setItem(II, !0)
-      }), (II => {
-        console.error("Failed to keep the Lucky Skin Block reminders choice:", II)
+    function gw() {
+      ew().then((ww => {
+        ow.h.setItem(ww, !0)
+      }), (ww => {
+        console.error("Failed to keep the Lucky Skin Block reminders choice:", ww)
       }))
     }
-    async function HI(II) {
-      let JI = null;
+    async function Ww(ww) {
+      let Pw = null;
       try {
-        const iI = await kI();
-        null === II || II.remindersOn || null !== wI.g.getItem(iI) || (JI = iI)
-      } catch (pI) {
-        console.error("Failed to tell whether Lucky Skin Block reminders were ever chosen:", pI)
+        const Uw = await ew();
+        null === ww || ww.remindersOn || null !== ow.h.getItem(Uw) || (Pw = Uw)
+      } catch (Fw) {
+        console.error("Failed to tell whether Lucky Skin Block reminders were ever chosen:", Fw)
       }
-      if (null === JI) return void await (0, rI.j)("dailyDrop");
-      const iI = JI;
-      await (0, rI.j)("dailyDrop", {
+      if (null === Pw) return void await (0, Dw.j)("dailyDrop");
+      const Uw = Pw;
+      await (0, Dw.j)("dailyDrop", {
         copy: {
           title: "mobilePushNotifications:optInTitle",
           subtitle: "mobilePushNotifications:offerSubtitleDailyDrop"
         },
         onAllow: () => {
-          wI.g.setItem(iI, !0), LI(null)
+          ow.h.setItem(Uw, !0), Zw(null)
         }
       })
     }
   },
-  39014: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => XI,
-      d: () => eI
+  38643: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => gw,
+      g: () => Qw
     });
-    var pI = iI(66),
-      rI = iI(114),
-      mI = iI(6138),
-      EI = iI(1566),
-      gI = iI(1908),
-      wI = iI(1639),
-      MI = iI(2008),
-      uI = iI(39011),
-      xI = iI(1453);
-    const kI = 1024;
+    var Fw = Uw(76),
+      Dw = Uw(127),
+      uw = Uw(6022),
+      jw = Uw(1527),
+      pw = Uw(1853),
+      ow = Uw(1597),
+      Lw = Uw(1943),
+      Kw = Uw(38634),
+      tw = Uw(1428);
+    const ew = 1024;
 
-    function eI() {
-      return !(0, rI.isMobileApp)()
+    function Qw() {
+      return !(0, Dw.isMobileApp)()
     }
-    const PI = {
+    const hw = {
       png: "image/png",
       jpg: "image/jpeg",
       jpeg: "image/jpeg",
@@ -911,120 +911,120 @@ export const modules = {
       webm: "video/webm"
     };
 
-    function DI(II) {
-      var JI;
-      const iI = null === (JI = /\.([a-z0-9]+)$/i.exec(II.name)) || void 0 === JI ? void 0 : JI[1].toLowerCase(),
-        pI = "" === II.type && void 0 !== iI ? PI[iI] : void 0;
-      return void 0 === pI ? II : new File([II], II.name, {
-        type: pI,
-        lastModified: II.lastModified
+    function Ew(ww) {
+      var Pw;
+      const Uw = null === (Pw = /\.([a-z0-9]+)$/i.exec(ww.name)) || void 0 === Pw ? void 0 : Pw[1].toLowerCase(),
+        Fw = "" === ww.type && void 0 !== Uw ? hw[Uw] : void 0;
+      return void 0 === Fw ? ww : new File([ww], ww.name, {
+        type: Fw,
+        lastModified: ww.lastModified
       })
     }
 
-    function LI(II, JI) {
-      return II.contentTypes.some((II => II === JI))
+    function Zw(ww, Pw) {
+      return ww.contentTypes.some((ww => ww === Pw))
     }
 
-    function XI(II) {
+    function gw(ww) {
       let {
-        files: JI,
-        onChange: iI,
-        limits: rI,
-        disabled: eI
-      } = II;
+        files: Pw,
+        onChange: Uw,
+        limits: Dw,
+        disabled: Qw
+      } = ww;
       const {
-        t: PI
-      } = (0, EI.D)(), XI = (0, pI.useRef)(null), [HI, qI] = (0, pI.useState)(null), hI = (0, uI.t)(rI);
-      return (0, xI.jsxs)("div", {
+        t: hw
+      } = (0, jw.F)(), gw = (0, Fw.useRef)(null), [Ww, nw] = (0, Fw.useState)(null), sw = (0, Kw.o)(Dw);
+      return (0, tw.jsxs)("div", {
         className: "PlayerFeedbackAttachments",
-        children: [(0, xI.jsxs)("div", {
+        children: [(0, tw.jsxs)("div", {
           className: "PlayerFeedbackAttachRow",
-          children: [(0, xI.jsxs)("div", {
+          children: [(0, tw.jsxs)("div", {
             className: "PlayerFeedbackHint",
-            children: [(0, uI.G)(rI) && PI("feedback:attachHintClips", hI), !(0, uI.G)(rI) && PI("feedback:attachHintImages", hI)]
-          }), (0, xI.jsx)("input", {
-            ref: XI,
+            children: [(0, Kw.B)(Dw) && hw("feedback:attachHintClips", sw), !(0, Kw.B)(Dw) && hw("feedback:attachHintImages", sw)]
+          }), (0, tw.jsx)("input", {
+            ref: gw,
             type: "file",
-            accept: rI.contentTypes.join(","),
+            accept: Dw.contentTypes.join(","),
             multiple: !0,
             hidden: !0,
-            onChange: II => {
-              var pI;
-              const mI = Array.from(null !== (pI = II.target.files) && void 0 !== pI ? pI : []);
-              II.target.value = "";
-              const EI = function(II, JI, iI) {
-                const pI = [...II];
-                let rI = null;
-                for (const mI of JI.map(DI)) {
-                  let II = null;
-                  LI(iI, mI.type) ? 0 === mI.size ? II = "invalid" : mI.size > iI.maxFileBytes ? II = "attachmentTooLarge" : pI.length >= iI.maxFiles && (II = "tooManyAttachments") : II = "attachmentTypeNotAllowed", null === II ? pI.push(mI) : rI ??= II
+            onChange: ww => {
+              var Fw;
+              const uw = Array.from(null !== (Fw = ww.target.files) && void 0 !== Fw ? Fw : []);
+              ww.target.value = "";
+              const jw = function(ww, Pw, Uw) {
+                const Fw = [...ww];
+                let Dw = null;
+                for (const uw of Pw.map(Ew)) {
+                  let ww = null;
+                  Zw(Uw, uw.type) ? 0 === uw.size ? ww = "invalid" : uw.size > Uw.maxFileBytes ? ww = "attachmentTooLarge" : Fw.length >= Uw.maxFiles && (ww = "tooManyAttachments") : ww = "attachmentTypeNotAllowed", null === ww ? Fw.push(uw) : Dw ??= ww
                 }
                 return {
-                  files: pI,
-                  refusal: rI
+                  files: Fw,
+                  refusal: Dw
                 }
-              }(JI, mI, rI);
-              qI(EI.refusal), iI(EI.files)
+              }(Pw, uw, Dw);
+              nw(jw.refusal), Uw(jw.files)
             }
-          }), (0, xI.jsx)(MI.g, {
+          }), (0, tw.jsx)(Lw.g, {
             className: "PlayerFeedbackAttachButton",
-            disabled: eI || JI.length >= rI.maxFiles,
+            disabled: Qw || Pw.length >= Dw.maxFiles,
             padMouseOnly: !0,
             onClick: () => {
-              (0, mI.f)(XI.current)
+              (0, uw.f)(gw.current)
             },
-            children: PI("feedback:attach")
+            children: hw("feedback:attach")
           })]
-        }), JI.length > 0 && (0, xI.jsx)("ul", {
+        }), Pw.length > 0 && (0, tw.jsx)("ul", {
           className: "PlayerFeedbackFiles",
           "data-replay-redact": !0,
-          children: JI.map(((II, pI) => {
-            return (0, xI.jsxs)(wI.d, {
+          children: Pw.map(((ww, Fw) => {
+            return (0, tw.jsxs)(ow.d, {
               level: 2,
               surface: "card",
               as: "li",
               className: "PlayerFeedbackFile",
-              children: [(0, xI.jsx)("span", {
+              children: [(0, tw.jsx)("span", {
                 className: "PlayerFeedbackFileName",
-                children: II.name
-              }), (0, xI.jsx)("span", {
+                children: ww.name
+              }), (0, tw.jsx)("span", {
                 className: "PlayerFeedbackFileSize",
-                children: (rI = II.size, rI >= uI.d ? `${(rI/uI.d).toFixed(1)} MB` : `${Math.max(1,Math.round(rI/kI))} KB`)
-              }), (0, xI.jsx)("button", {
+                children: (Dw = ww.size, Dw >= Kw.c ? `${(Dw/Kw.c).toFixed(1)} MB` : `${Math.max(1,Math.round(Dw/ew))} KB`)
+              }), (0, tw.jsx)("button", {
                 type: "button",
                 className: "PlayerFeedbackFileRemove",
-                "aria-label": PI("feedback:removeFile", {
-                  name: II.name
+                "aria-label": hw("feedback:removeFile", {
+                  name: ww.name
                 }),
                 onClick: () => {
-                  qI(null), iI(JI.filter(((II, JI) => JI !== pI)))
+                  nw(null), Uw(Pw.filter(((ww, Pw) => Pw !== Fw)))
                 },
-                children: (0, xI.jsx)(gI.d, {
+                children: (0, tw.jsx)(pw.b, {
                   name: "xmark"
                 })
               })]
-            }, `${pI}:${II.name}`);
-            var rI
+            }, `${Fw}:${ww.name}`);
+            var Dw
           }))
-        }), null !== HI && (0, xI.jsx)("div", {
+        }), null !== Ww && (0, tw.jsx)("div", {
           className: "PlayerFeedbackFileRefusal",
           role: "alert",
-          children: PI((0, uI.x)(HI, rI), hI)
+          children: hw((0, Kw.r)(Ww, Dw), sw)
         })]
       })
     }
   },
-  39004: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => PI,
-      f: () => DI,
-      i: () => xI,
-      l: () => eI,
-      p: () => kI
+  38631: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => hw,
+      g: () => Ew,
+      j: () => tw,
+      n: () => Qw,
+      q: () => ew
     });
-    var pI = iI(1488);
-    const rI = "guest",
-      mI = {
+    var Fw = Uw(1462);
+    const Dw = "guest",
+      uw = {
         kind: "bug",
         categories: {
           bug: null,
@@ -1037,76 +1037,76 @@ export const modules = {
         text: "",
         game: ""
       };
-    let EI = mI,
-      gI = null,
-      wI = 0;
+    let jw = uw,
+      pw = null,
+      ow = 0;
 
-    function MI() {
-      var II;
-      const JI = pI.userContextManager.peekCurrentUserContextOwner();
-      return null === JI ? null : null !== (II = JI.signedInAccountId()) && void 0 !== II ? II : rI
+    function Lw() {
+      var ww;
+      const Pw = Fw.userContextManager.peekCurrentUserContextOwner();
+      return null === Pw ? null : null !== (ww = Pw.signedInAccountId()) && void 0 !== ww ? ww : Dw
     }
 
-    function uI(II, JI) {
-      return II.kind === JI.kind && II.categories.bug === JI.categories.bug && II.categories.feedback === JI.categories.feedback && II.severities.bug === JI.severities.bug && II.severities.feedback === JI.severities.feedback && II.text === JI.text && II.game === JI.game
+    function Kw(ww, Pw) {
+      return ww.kind === Pw.kind && ww.categories.bug === Pw.categories.bug && ww.categories.feedback === Pw.categories.feedback && ww.severities.bug === Pw.severities.bug && ww.severities.feedback === Pw.severities.feedback && ww.text === Pw.text && ww.game === Pw.game
     }
 
-    function xI() {
-      const II = MI();
-      return null !== II && null !== gI && II !== gI && LI(), {
-        opened: EI,
-        owner: null !== II && void 0 !== II ? II : gI,
-        confirmedSends: wI
+    function tw() {
+      const ww = Lw();
+      return null !== ww && null !== pw && ww !== pw && Zw(), {
+        opened: jw,
+        owner: null !== ww && void 0 !== ww ? ww : pw,
+        confirmedSends: ow
       }
     }
 
-    function kI(II, JI) {
-      EI = function(II) {
+    function ew(ww, Pw) {
+      jw = function(ww) {
         let {
-          categories: JI,
-          text: iI,
-          game: pI
-        } = II;
-        return null === JI.bug && null === JI.feedback && "" === iI && "" === pI
-      }(II) ? mI : II, gI = null !== JI && void 0 !== JI ? JI : MI()
+          categories: Pw,
+          text: Uw,
+          game: Fw
+        } = ww;
+        return null === Pw.bug && null === Pw.feedback && "" === Uw && "" === Fw
+      }(ww) ? uw : ww, pw = null !== Pw && void 0 !== Pw ? Pw : Lw()
     }
 
-    function eI(II, JI) {
-      JI.confirmedSends !== wI && uI(II, JI.opened) || kI(II, JI.owner)
+    function Qw(ww, Pw) {
+      Pw.confirmedSends !== ow && Kw(ww, Pw.opened) || ew(ww, Pw.owner)
     }
 
-    function PI(II) {
-      wI++, uI(EI, II) && LI()
+    function hw(ww) {
+      ow++, Kw(jw, ww) && Zw()
     }
 
-    function DI(II) {
-      const JI = MI();
-      return uI(EI, II) && (null === JI || null === gI || JI === gI)
+    function Ew(ww) {
+      const Pw = Lw();
+      return Kw(jw, ww) && (null === Pw || null === pw || Pw === pw)
     }
 
-    function LI() {
-      EI = mI, gI = null
+    function Zw() {
+      jw = uw, pw = null
     }
   },
-  39011: (II, JI, iI) => {
-    iI.d(JI, {
-      B: () => gI,
-      E: () => EI,
-      G: () => xI,
-      d: () => uI,
-      h: () => rI,
-      l: () => wI,
-      n: () => mI,
-      q: () => pI,
-      t: () => kI,
-      x: () => PI,
-      y: () => MI
+  38634: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      B: () => tw,
+      c: () => Kw,
+      e: () => Dw,
+      i: () => ow,
+      j: () => uw,
+      k: () => Fw,
+      o: () => ew,
+      r: () => hw,
+      t: () => Lw,
+      w: () => pw,
+      z: () => jw
     });
-    const pI = {
+    const Fw = {
         bug: "feedback:kindBug",
         feedback: "feedback:kindFeedback"
       },
-      rI = {
+      Dw = {
         performance: "feedback:bugPerformance",
         connection: "feedback:bugConnection",
         gameplay: "feedback:bugGameplay",
@@ -1120,18 +1120,18 @@ export const modules = {
         social: "feedback:bugSocial",
         other: "feedback:other"
       },
-      mI = {
+      uw = {
         idea: "feedback:feedbackIdea",
         balance: "feedback:feedbackBalance",
         like: "feedback:feedbackLike",
         dislike: "feedback:feedbackDislike",
         other: "feedback:other"
       },
-      EI = {
+      jw = {
         bug: "feedback:howBad",
         feedback: "feedback:howImportant"
       },
-      gI = {
+      pw = {
         bug: {
           minor: "feedback:severityMinor",
           moderate: "feedback:severityModerate",
@@ -1143,28 +1143,28 @@ export const modules = {
           urgent: "feedback:importanceHigh"
         }
       },
-      wI = {
+      ow = {
         bug: "feedback:describeBug",
         feedback: "feedback:describeFeedback"
       },
-      MI = {
+      Lw = {
         bug: "feedback:sent",
         feedback: "feedback:sentFeedback"
       },
-      uI = 1048576;
+      Kw = 1048576;
 
-    function xI(II) {
-      return II.contentTypes.some((II => II.startsWith("video/")))
+    function tw(ww) {
+      return ww.contentTypes.some((ww => ww.startsWith("video/")))
     }
 
-    function kI(II) {
+    function ew(ww) {
       return {
-        min: String(II.minTextLength),
-        max: String(II.maxFiles),
-        size: String(Math.floor(II.maxFileBytes / uI))
+        min: String(ww.minTextLength),
+        max: String(ww.maxFiles),
+        size: String(Math.floor(ww.maxFileBytes / Kw))
       }
     }
-    const eI = {
+    const Qw = {
       textTooShort: "feedback:tooShort",
       textTooLong: "feedback:invalid",
       badCategory: "feedback:invalid",
@@ -1175,216 +1175,216 @@ export const modules = {
       invalid: "feedback:invalid"
     };
 
-    function PI(II, JI) {
-      return "attachmentTypeNotAllowed" !== II || xI(JI) ? eI[II] : "feedback:fileTypeImages"
+    function hw(ww, Pw) {
+      return "attachmentTypeNotAllowed" !== ww || tw(Pw) ? Qw[ww] : "feedback:fileTypeImages"
     }
   },
-  39016: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => gI
+  38652: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => pw
     });
-    var pI = iI(453),
-      rI = iI(1429),
-      mI = iI(114),
-      EI = iI(2253);
+    var Fw = Uw(459),
+      Dw = Uw(1392),
+      uw = Uw(127),
+      jw = Uw(2191);
 
-    function gI(II) {
-      "inGame" === II ? (rI.b.openPage(pI.r.LOBBY_LEADERBOARD), EI.k.showMessage({
+    function pw(ww) {
+      "inGame" === ww ? (Dw.b.openPage(Fw.p.LOBBY_LEADERBOARD), jw.d.showMessage({
         translationKey: "feedback:reportPlayerInGame"
-      })) : mI.featureFlags.useSocialFeatures ? (rI.b.openPage(pI.r.SOCIAL), EI.k.showMessage({
+      })) : uw.featureFlags.useSocialFeatures ? (Dw.b.openPage(Fw.p.SOCIAL), jw.d.showMessage({
         translationKey: "feedback:reportPlayerOutOfGame"
-      })) : EI.k.showMessage({
+      })) : jw.d.showMessage({
         translationKey: "general:reportFromGame"
       })
     }
   },
-  38596: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => mI
+  38259: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => uw
     });
-    var pI = iI(66),
-      rI = iI(38601);
+    var Fw = Uw(76),
+      Dw = Uw(38262);
 
-    function mI() {
-      const [II, JI] = (0, pI.useState)(rI.q);
-      return (0, pI.useEffect)((() => {
-        const II = () => {
-          JI((0, rI.q)())
+    function uw() {
+      const [ww, Pw] = (0, Fw.useState)(Dw.p);
+      return (0, Fw.useEffect)((() => {
+        const ww = () => {
+          Pw((0, Dw.p)())
         };
-        return II(), (0, rI.c)(II)
-      }), []), II
+        return ww(), (0, Dw.c)(ww)
+      }), []), ww
     }
   },
-  39279: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => hI
+  38907: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => sw
     });
-    var pI = iI(66),
-      rI = iI(2184),
-      mI = iI(12),
-      EI = iI(1441),
-      gI = iI(1566),
-      wI = iI(1857),
-      MI = iI(1908),
-      uI = iI(5518),
-      xI = iI(2008),
-      kI = iI(6857),
-      eI = iI(1674),
-      PI = iI(3274),
-      DI = iI(4291),
-      LI = iI(4308),
-      XI = iI(4283),
-      HI = iI(1453);
+    var Fw = Uw(76),
+      Dw = Uw(2122),
+      uw = Uw(18),
+      jw = Uw(1409),
+      pw = Uw(1527),
+      ow = Uw(1813),
+      Lw = Uw(1853),
+      Kw = Uw(5391),
+      tw = Uw(1943),
+      ew = Uw(6783),
+      Qw = Uw(1629),
+      hw = Uw(3239),
+      Ew = Uw(4255),
+      Zw = Uw(4271),
+      gw = Uw(4243),
+      Ww = Uw(1428);
 
-    function qI(II) {
+    function nw(ww) {
       let {
-        close: JI
-      } = II;
+        close: Pw
+      } = ww;
       const {
-        t: iI
-      } = (0, gI.D)(), [mI, EI] = (0, pI.useState)(!1), wI = (PI = window.location.origin, LI = iI("giftCard:heading"), {
-        link: `${PI}${rI.e}`,
-        text: LI
+        t: Uw
+      } = (0, pw.F)(), [uw, jw] = (0, Fw.useState)(!1), ow = (hw = window.location.origin, Zw = Uw("giftCard:heading"), {
+        link: `${hw}${Dw.h}`,
+        text: Zw
       });
-      var PI, LI;
-      return (0, HI.jsxs)("div", {
+      var hw, Zw;
+      return (0, Ww.jsxs)("div", {
         className: "GiftCardExitPrompt",
-        children: [(0, HI.jsx)(eI.b, {
-          children: iI("giftCardExitPrompt:title")
-        }), (0, HI.jsx)("div", {
+        children: [(0, Ww.jsx)(Qw.c, {
+          children: Uw("giftCardExitPrompt:title")
+        }), (0, Ww.jsx)("div", {
           className: "GiftCardExitPromptText",
-          children: iI("giftCardExitPrompt:text")
-        }), (0, HI.jsxs)("div", {
+          children: Uw("giftCardExitPrompt:text")
+        }), (0, Ww.jsxs)("div", {
           className: "GiftCardExitPromptActions",
-          children: [(0, HI.jsxs)(xI.p, {
+          children: [(0, Ww.jsxs)(tw.n, {
             className: "GiftCardExitPromptView",
             padDefaultFocus: !0,
             onClick: () => {
-              (0, XI.d)(), JI()
+              (0, gw.d)(), Pw()
             },
-            children: [iI("giftCardExitPrompt:view"), " ", (0, HI.jsx)(MI.d, {
+            children: [Uw("giftCardExitPrompt:view"), " ", (0, Ww.jsx)(Lw.b, {
               name: "arrow-up-right-from-square"
             })]
-          }), (0, HI.jsx)(uI.b, {
-            getLink: () => wI.link,
-            shareText: wI.text,
-            label: II => II ? (0, HI.jsxs)(HI.Fragment, {
-              children: [(0, HI.jsx)(MI.d, {
+          }), (0, Ww.jsx)(Kw.e, {
+            getLink: () => ow.link,
+            shareText: ow.text,
+            label: ww => ww ? (0, Ww.jsxs)(Ww.Fragment, {
+              children: [(0, Ww.jsx)(Lw.b, {
                 name: "up-from-bracket"
-              }), " ", iI("giftCardExitPrompt:share")]
-            }) : (0, HI.jsxs)(HI.Fragment, {
-              children: [(0, HI.jsx)(MI.d, {
+              }), " ", Uw("giftCardExitPrompt:share")]
+            }) : (0, Ww.jsxs)(Ww.Fragment, {
+              children: [(0, Ww.jsx)(Lw.b, {
                 name: "copy"
-              }), " ", iI("giftCardExitPrompt:copyLink")]
+              }), " ", Uw("giftCardExitPrompt:copyLink")]
             })
           })]
-        }), (0, HI.jsxs)("label", {
+        }), (0, Ww.jsxs)("label", {
           className: "GiftCardExitPromptNever SmallTextLight",
-          children: [(0, HI.jsx)(kI.b, {
-            checked: mI,
-            onChange: II => {
-              var JI;
-              JI = II.target.checked, EI(JI), (0, DI.l)(JI)
+          children: [(0, Ww.jsx)(ew.b, {
+            checked: uw,
+            onChange: ww => {
+              var Pw;
+              Pw = ww.target.checked, jw(Pw), (0, Ew.m)(Pw)
             }
-          }), iI("giftCardExitPrompt:neverAgain")]
-        }), (0, HI.jsx)(xI.Q, {
+          }), Uw("giftCardExitPrompt:neverAgain")]
+        }), (0, Ww.jsx)(tw.P, {
           className: "GiftCardExitPromptCancel",
-          onClick: JI,
-          children: iI("general:cancel")
+          onClick: Pw,
+          children: Uw("general:cancel")
         })]
       })
     }
 
-    function hI(II) {
-      const JI = (0, LI.k)(),
-        iI = (0, pI.useRef)(null);
-      (0, pI.useEffect)((() => {
-        var pI, rI;
-        if (II) return void(iI.current = (0, DI.e)());
-        const gI = iI.current;
-        if (null === gI) return;
-        iI.current = null;
-        const MI = (0, DI.r)(Date.now());
-        (0, DI.b)({
-          giftCardsInStore: JI,
-          menuClosed: "pause" === (null !== (pI = null === (rI = (0, EI.D)(mI.d.get("menuStack"))) || void 0 === rI ? void 0 : rI.kind) && void 0 !== pI ? pI : "pause"),
-          inGame: (0, mI.e)(mI.d.get("gameState")),
-          idleVisit: (0, DI.u)(gI) && "giftCardRedeem" !== (0, PI.f)(),
-          ...(0, DI.i)(),
-          today: MI
-        }) && ((0, DI.o)(MI), wI.NotificationProvider.showCustomPopup({
-          body: II => (0, HI.jsx)(qI, {
-            close: II
+    function sw(ww) {
+      const Pw = (0, Zw.p)(),
+        Uw = (0, Fw.useRef)(null);
+      (0, Fw.useEffect)((() => {
+        var Fw, Dw;
+        if (ww) return void(Uw.current = (0, Ew.g)());
+        const pw = Uw.current;
+        if (null === pw) return;
+        Uw.current = null;
+        const Lw = (0, Ew.p)(Date.now());
+        (0, Ew.d)({
+          giftCardsInStore: Pw,
+          menuClosed: "pause" === (null !== (Fw = null === (Dw = (0, jw.z)(uw.d.get("menuStack"))) || void 0 === Dw ? void 0 : Dw.kind) && void 0 !== Fw ? Fw : "pause"),
+          inGame: (0, uw.g)(uw.d.get("gameState")),
+          idleVisit: (0, Ew.t)(pw) && "giftCardRedeem" !== (0, hw.l)(),
+          ...(0, Ew.k)(),
+          today: Lw
+        }) && ((0, Ew.n)(Lw), ow.NotificationProvider.showCustomPopup({
+          body: ww => (0, Ww.jsx)(nw, {
+            close: ww
           }),
           disableExitButton: !0,
           unlockPointerKey: "GiftCardExitPrompt"
         }))
-      }), [II])
+      }), [ww])
     }
   },
-  38748: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => wI
+  38381: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => ow
     });
-    var pI = iI(1566),
-      rI = iI(2987),
-      mI = iI(38750),
-      EI = iI(38756),
-      gI = iI(1453);
+    var Fw = Uw(1527),
+      Dw = Uw(2960),
+      uw = Uw(38387),
+      jw = Uw(38394),
+      pw = Uw(1428);
 
-    function wI() {
+    function ow() {
       const {
-        t: II
-      } = (0, pI.D)();
-      return (0, mI.f)() ? (0, gI.jsxs)("div", {
+        t: ww
+      } = (0, Fw.F)();
+      return (0, uw.i)() ? (0, pw.jsxs)("div", {
         className: "SettingBox",
-        children: [(0, gI.jsx)("div", {
+        children: [(0, pw.jsx)("div", {
           className: "AccountSettingsLabel",
-          children: II("giftCardRedeem:settingsLabel")
-        }), (0, gI.jsx)(rI.c, {
-          onClick: EI.e,
-          children: II("giftCardRedeem:link")
+          children: ww("giftCardRedeem:settingsLabel")
+        }), (0, pw.jsx)(Dw.c, {
+          onClick: jw.d,
+          children: ww("giftCardRedeem:link")
         })]
       }) : null
     }
   },
-  39225: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => MI,
-      i: () => uI
+  38857: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => Lw,
+      e: () => Kw
     });
-    const pI = iI.p + "static/media/giftCard2100.1e9900c2f585fe0ff91c.webp",
-      rI = iI.p + "static/media/giftCard2100_small.163477753d762e232e88.webp",
-      mI = iI.p + "static/media/giftCard5250.2ed4e9ee30146af0e587.webp",
-      EI = iI.p + "static/media/giftCard11000.3e5f7d5784d8e615234e.webp",
-      gI = iI.p + "static/media/giftCard22000.df0ce854936817fd62f1.webp",
-      wI = new Map([
-        [2100, pI],
-        [5250, mI],
-        [11e3, EI],
-        [22e3, gI]
+    const Fw = Uw.p + "static/media/giftCard2100.1e9900c2f585fe0ff91c.webp",
+      Dw = Uw.p + "static/media/giftCard2100_small.163477753d762e232e88.webp",
+      uw = Uw.p + "static/media/giftCard5250.2ed4e9ee30146af0e587.webp",
+      jw = Uw.p + "static/media/giftCard11000.3e5f7d5784d8e615234e.webp",
+      pw = Uw.p + "static/media/giftCard22000.df0ce854936817fd62f1.webp",
+      ow = new Map([
+        [2100, Fw],
+        [5250, uw],
+        [11e3, jw],
+        [22e3, pw]
       ]);
 
-    function MI(II) {
-      return wI.get(II)
+    function Lw(ww) {
+      return ow.get(ww)
     }
-    const uI = rI
+    const Kw = Dw
   },
-  38756: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => gI
+  38394: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => pw
     });
-    var pI = iI(1857),
-      rI = iI(3274),
-      mI = iI(38759),
-      EI = iI(1453);
+    var Fw = Uw(1813),
+      Dw = Uw(3239),
+      uw = Uw(38396),
+      jw = Uw(1428);
 
-    function gI() {
-      pI.NotificationProvider.showCustomPopup({
-        body: II => (0, EI.jsx)(mI.e, {
+    function pw() {
+      Fw.NotificationProvider.showCustomPopup({
+        body: ww => (0, jw.jsx)(uw.e, {
           initialCode: null,
           onSpend: () => {
-            II(), (0, rI.j)({
+            ww(), (0, Dw.t)({
               mode: "self",
               source: "giftCardRedeem"
             })
@@ -1396,410 +1396,410 @@ export const modules = {
       })
     }
   },
-  39283: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => xI
+  38910: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => tw
     });
-    var pI = iI(66),
-      rI = iI(1566),
-      mI = iI(5139),
-      EI = iI(1639),
-      gI = iI(4724),
-      wI = iI(39291),
-      MI = iI(39306),
-      uI = iI(1453);
+    var Fw = Uw(76),
+      Dw = Uw(1527),
+      uw = Uw(5064),
+      jw = Uw(1597),
+      pw = Uw(4636),
+      ow = Uw(38914),
+      Lw = Uw(38921),
+      Kw = Uw(1428);
 
-    function xI(II) {
+    function tw(ww) {
       let {
-        view: JI,
-        highlight: iI,
-        scrollSignal: xI,
-        onScrolledIntoView: kI
-      } = II;
+        view: Pw,
+        highlight: Uw,
+        scrollSignal: tw,
+        onScrolledIntoView: ew
+      } = ww;
       const {
-        t: eI
-      } = (0, rI.D)(), {
-        purchaseUnderWay: PI,
-        notice: DI,
-        needsLogin: LI,
-        buyPack: XI
-      } = (0, MI.g)("banner");
-      (0, gI.N)(JI.arm, "banner");
-      const HI = (0, pI.useRef)(null);
-      return (0, pI.useEffect)((() => {
-        var II;
-        xI > 0 && (null === (II = HI.current) || void 0 === II || II.scrollIntoView({
+        t: Qw
+      } = (0, Dw.F)(), {
+        purchaseUnderWay: hw,
+        notice: Ew,
+        needsLogin: Zw,
+        buyPack: gw
+      } = (0, Lw.f)("banner");
+      (0, pw.N)(Pw.arm, "banner");
+      const Ww = (0, Fw.useRef)(null);
+      return (0, Fw.useEffect)((() => {
+        var ww;
+        tw > 0 && (null === (ww = Ww.current) || void 0 === ww || ww.scrollIntoView({
           block: "nearest"
-        }), kI())
-      }), [xI]), (0, uI.jsxs)(EI.d, {
+        }), ew())
+      }), [tw]), (0, Kw.jsxs)(jw.d, {
         level: 3,
         size: "medium",
-        ref: HI,
+        ref: Ww,
         className: "NewPlayerDealBanner",
-        children: [(0, uI.jsxs)("div", {
+        children: [(0, Kw.jsxs)("div", {
           className: "NewPlayerDealBannerHead",
-          children: [(0, uI.jsx)("div", {
+          children: [(0, Kw.jsx)("div", {
             className: "NewPlayerDealBannerTitle",
-            children: eI("newPlayerDeal:title")
-          }), (0, uI.jsx)(wI.e, {
-            endsAt: JI.endsAt
+            children: Qw("newPlayerDeal:title")
+          }), (0, Kw.jsx)(ow.b, {
+            endsAt: Pw.endsAt
           })]
-        }), (0, uI.jsx)(wI.f, {
-          view: JI,
-          needsLogin: LI,
-          busy: PI,
-          highlight: iI,
-          onBuy: II => {
-            XI(JI, II)
+        }), (0, Kw.jsx)(ow.c, {
+          view: Pw,
+          needsLogin: Zw,
+          busy: hw,
+          highlight: Uw,
+          onBuy: ww => {
+            gw(Pw, ww)
           }
-        }), (0, uI.jsx)(mI.d, {
-          notice: DI,
+        }), (0, Kw.jsx)(uw.d, {
+          notice: Ew,
           className: "SmallTextBold NewPlayerDealNotice",
           boxed: !0
         })]
       })
     }
   },
-  39291: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => DI,
-      f: () => XI
+  38914: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => Ew,
+      c: () => gw
     });
-    iI(39300);
-    var pI = iI(66),
-      rI = iI(1427),
-      mI = iI.n(rI),
-      EI = iI(1566),
-      gI = iI(1639),
-      wI = iI(2008),
-      MI = iI(4742),
-      uI = iI(1908),
-      xI = iI(4334),
-      kI = iI(5112),
-      eI = iI(3281),
-      PI = iI(1453);
+    Uw(38916);
+    var Fw = Uw(76),
+      Dw = Uw(1390),
+      uw = Uw.n(Dw),
+      jw = Uw(1527),
+      pw = Uw(1597),
+      ow = Uw(1943),
+      Lw = Uw(4665),
+      Kw = Uw(1853),
+      tw = Uw(4297),
+      ew = Uw(5037),
+      Qw = Uw(3248),
+      hw = Uw(1428);
 
-    function DI(II) {
+    function Ew(ww) {
       let {
-        endsAt: JI,
-        className: iI,
-        children: pI
-      } = II;
-      return (0, PI.jsxs)(gI.d, {
+        endsAt: Pw,
+        className: Uw,
+        children: Fw
+      } = ww;
+      return (0, hw.jsxs)(pw.d, {
         level: 2,
         as: "span",
-        className: mI()("NewPlayerDealClock", iI),
-        children: [(0, PI.jsx)(uI.d, {
+        className: uw()("NewPlayerDealClock", Uw),
+        children: [(0, hw.jsx)(Kw.b, {
           name: "hourglass"
-        }), (0, PI.jsx)(MI.i, {
-          toTime: JI
-        }), pI]
+        }), (0, hw.jsx)(Lw.e, {
+          toTime: Pw
+        }), Fw]
       })
     }
 
-    function LI(II) {
+    function Zw(ww) {
       let {
-        offered: JI,
-        needsLogin: iI,
-        busy: pI,
-        highlight: rI,
-        lit: MI,
-        onBuy: uI
-      } = II;
+        offered: Pw,
+        needsLogin: Uw,
+        busy: Fw,
+        highlight: Dw,
+        lit: Lw,
+        onBuy: Kw
+      } = ww;
       const {
-        t: DI
-      } = (0, EI.D)(), {
-        pack: LI
-      } = JI, XI = (0, kI.e)(JI.package), HI = DI("newPlayerDeal:split", {
-        usual: LI.usualGems.toLocaleString(),
-        bonus: (LI.gems - LI.usualGems).toLocaleString()
+        t: Ew
+      } = (0, jw.F)(), {
+        pack: Zw
+      } = Pw, gw = (0, ew.f)(Pw.package), Ww = Ew("newPlayerDeal:split", {
+        usual: Zw.usualGems.toLocaleString(),
+        bonus: (Zw.gems - Zw.usualGems).toLocaleString()
       });
-      return (0, PI.jsxs)(gI.d, {
+      return (0, hw.jsxs)(pw.d, {
         level: 2,
-        className: mI()("NewPlayerDealPack", {
-          NewPlayerDealPackHighlight: rI
+        className: uw()("NewPlayerDealPack", {
+          NewPlayerDealPackHighlight: Dw
         }),
-        children: [(0, PI.jsxs)("div", {
+        children: [(0, hw.jsxs)("div", {
           className: "NewPlayerDealPackArt",
-          children: [MI && (0, PI.jsxs)("span", {
+          children: [Lw && (0, hw.jsxs)("span", {
             className: "NewPlayerDealPackLight",
             "aria-hidden": !0,
-            children: [(0, PI.jsx)("span", {
+            children: [(0, hw.jsx)("span", {
               className: "NewPlayerDealPackRays"
-            }), (0, PI.jsx)("i", {
+            }), (0, hw.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
-            }), (0, PI.jsx)("i", {
+            }), (0, hw.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
-            }), (0, PI.jsx)("i", {
+            }), (0, hw.jsx)("i", {
               className: "NewPlayerDealPackSparkle"
             })]
-          }), (0, PI.jsx)("img", {
-            src: eI.b[JI.tier],
+          }), (0, hw.jsx)("img", {
+            src: Qw.b[Pw.tier],
             alt: "",
             draggable: !1
-          }), (0, PI.jsx)(gI.d, {
+          }), (0, hw.jsx)(pw.d, {
             level: 3,
             as: "span",
             className: "NewPlayerDealTag",
-            children: DI("newPlayerDeal:tag")
+            children: Ew("newPlayerDeal:tag")
           })]
-        }), (0, PI.jsxs)("div", {
+        }), (0, hw.jsxs)("div", {
           className: "NewPlayerDealPackText",
-          children: [(0, PI.jsx)(xI.b, {
+          children: [(0, hw.jsx)(tw.e, {
             className: "NewPlayerDealPackAmount",
-            amount: LI.gems
-          }), MI && (0, PI.jsx)(gI.d, {
+            amount: Zw.gems
+          }), Lw && (0, hw.jsx)(pw.d, {
             level: 2,
             as: "span",
             className: "NewPlayerDealSplit",
-            children: HI
-          }), !MI && (0, PI.jsx)("span", {
+            children: Ww
+          }), !Lw && (0, hw.jsx)("span", {
             className: "NewPlayerDealSplit",
-            children: HI
+            children: Ww
           })]
-        }), (0, PI.jsx)(wI.p, {
+        }), (0, hw.jsx)(ow.n, {
           className: "NewPlayerDealBuy",
-          loading: pI,
-          onClick: uI,
-          ariaLabel: DI("newPlayerDeal:buyLabel", {
-            amount: LI.gems.toLocaleString(),
-            price: XI
+          loading: Fw,
+          onClick: Kw,
+          ariaLabel: Ew("newPlayerDeal:buyLabel", {
+            amount: Zw.gems.toLocaleString(),
+            price: gw
           }),
-          children: DI(iI ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
-            price: XI
+          children: Ew(Uw ? "newPlayerDeal:logInToBuy" : "newPlayerDeal:buy", {
+            price: gw
           })
         })]
       })
     }
 
-    function XI(II) {
+    function gw(ww) {
       let {
-        view: JI,
-        needsLogin: iI,
-        busy: rI,
-        highlight: wI,
-        lit: MI = !1,
-        limitBelow: uI = !0,
-        onBuy: xI
-      } = II;
+        view: Pw,
+        needsLogin: Uw,
+        busy: Dw,
+        highlight: ow,
+        lit: Lw = !1,
+        limitBelow: Kw = !0,
+        onBuy: tw
+      } = ww;
       const {
-        t: kI
-      } = (0, EI.D)();
-      return (0, PI.jsxs)("div", {
-        className: mI()("NewPlayerDealPacks", JI.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
-        children: [JI.packs.map(((II, JI) => (0, PI.jsxs)(pI.Fragment, {
-          children: [JI > 0 && (0, PI.jsx)("div", {
+        t: ew
+      } = (0, jw.F)();
+      return (0, hw.jsxs)("div", {
+        className: uw()("NewPlayerDealPacks", Pw.packs.length > 1 ? "NewPlayerDealPacksTwo" : "NewPlayerDealPacksOne"),
+        children: [Pw.packs.map(((ww, Pw) => (0, hw.jsxs)(Fw.Fragment, {
+          children: [Pw > 0 && (0, hw.jsx)("div", {
             className: "NewPlayerDealDivider",
             "aria-hidden": !0,
-            children: (0, PI.jsx)("i", {})
-          }), (0, PI.jsx)(LI, {
-            offered: II,
-            needsLogin: iI,
-            busy: rI,
-            highlight: wI === II.pack.packageId,
-            lit: MI,
+            children: (0, hw.jsx)("i", {})
+          }), (0, hw.jsx)(Zw, {
+            offered: ww,
+            needsLogin: Uw,
+            busy: Dw,
+            highlight: ow === ww.pack.packageId,
+            lit: Lw,
             onBuy: () => {
-              xI(II)
+              tw(ww)
             }
           })]
-        }, II.pack.packageId))), uI && (0, PI.jsx)("div", {
+        }, ww.pack.packageId))), Kw && (0, hw.jsx)("div", {
           className: "NewPlayerDealUnder",
-          children: (0, PI.jsx)(gI.d, {
+          children: (0, hw.jsx)(pw.d, {
             level: 2,
             as: "span",
             className: "NewPlayerDealLimit",
-            children: kI("newPlayerDeal:limit")
+            children: ew("newPlayerDeal:limit")
           })
         })]
       })
     }
   },
-  39315: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => kI
+  38927: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => ew
     });
-    iI(39300);
-    var pI = iI(1566),
-      rI = iI(1857),
-      mI = iI(4752),
-      EI = iI(2008),
-      gI = iI(4334),
-      wI = iI(4727),
-      MI = iI(1453);
+    Uw(38916);
+    var Fw = Uw(1527),
+      Dw = Uw(1813),
+      uw = Uw(4670),
+      jw = Uw(1943),
+      pw = Uw(4297),
+      ow = Uw(4644),
+      Lw = Uw(1428);
 
-    function uI(II) {
+    function Kw(ww) {
       let {
-        wallet: JI,
-        close: iI
-      } = II;
+        wallet: Pw,
+        close: Uw
+      } = ww;
       const {
-        t: rI
-      } = (0, pI.D)();
-      return (0, MI.jsxs)("div", {
+        t: Dw
+      } = (0, Fw.F)();
+      return (0, Lw.jsxs)("div", {
         className: "NewPlayerDealGiftNotice",
-        children: [(0, MI.jsxs)("div", {
+        children: [(0, Lw.jsxs)("div", {
           className: "NewPlayerDealGiftNoticeRows",
-          children: [(0, MI.jsx)("span", {
-            children: rI("newPlayerDeal:giftable")
-          }), (0, MI.jsx)(gI.b, {
-            amount: (0, mI.getGiftableBalance)(JI)
-          }), (0, MI.jsx)("span", {
-            children: rI("newPlayerDeal:ungiftable")
-          }), (0, MI.jsx)(gI.b, {
-            amount: JI.ungiftable
+          children: [(0, Lw.jsx)("span", {
+            children: Dw("newPlayerDeal:giftable")
+          }), (0, Lw.jsx)(pw.e, {
+            amount: (0, uw.getGiftableBalance)(Pw)
+          }), (0, Lw.jsx)("span", {
+            children: Dw("newPlayerDeal:ungiftable")
+          }), (0, Lw.jsx)(pw.e, {
+            amount: Pw.ungiftable
           })]
-        }), (0, MI.jsx)("div", {
+        }), (0, Lw.jsx)("div", {
           className: "NewPlayerDealGiftNoticeWhy",
-          children: rI("newPlayerDeal:ungiftableWhy")
-        }), (0, MI.jsx)(EI.p, {
+          children: Dw("newPlayerDeal:ungiftableWhy")
+        }), (0, Lw.jsx)(jw.n, {
           className: "NewPlayerDealGiftNoticeOk",
-          onClick: iI,
-          children: rI("general:ok")
+          onClick: Uw,
+          children: Dw("general:ok")
         })]
       })
     }
 
-    function xI(II) {
-      rI.NotificationProvider.showCustomPopup({
-        body: JI => (0, MI.jsx)(uI, {
-          wallet: II,
-          close: JI
+    function tw(ww) {
+      Dw.NotificationProvider.showCustomPopup({
+        body: Pw => (0, Lw.jsx)(Kw, {
+          wallet: ww,
+          close: Pw
         }),
         middleScreenPopupClassName: "NewPlayerDealGiftNoticePopup",
         disableExitButton: !0
       })
     }
-    async function kI(II) {
-      var JI;
-      if ("gift" === (null === (JI = (0, wI.h)()) || void 0 === JI ? void 0 : JI.show)) return void xI(wI.c);
-      const iI = await (0, mI.getPremiumCurrencyWallet)();
-      null !== iI && iI.ungiftable > 0 && II() && xI(iI)
+    async function ew(ww) {
+      var Pw;
+      if ("gift" === (null === (Pw = (0, ow.i)()) || void 0 === Pw ? void 0 : Pw.show)) return void tw(ow.c);
+      const Uw = await (0, uw.getPremiumCurrencyWallet)();
+      null !== Uw && Uw.ungiftable > 0 && ww() && tw(Uw)
     }
   },
-  39306: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => yI,
-      g: () => nI
+  38921: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => lw,
+      f: () => Hw
     });
-    iI(39300);
-    var pI = iI(4824),
-      rI = iI(2048),
-      mI = iI(4811),
-      EI = iI(4861),
-      gI = iI(4897),
-      wI = iI(4841),
-      MI = iI(1566),
-      uI = iI(1857),
-      xI = iI(1481),
-      kI = iI(2008),
-      eI = iI(1908),
-      PI = iI(4334),
-      DI = iI(4752),
-      LI = iI(4878),
-      XI = iI(4724),
-      HI = iI(4727),
-      qI = iI(4729),
-      hI = iI(1453);
-    const ZI = new gI.e(wI.getBillingClient, wI.addPurchaseRecordListener);
+    Uw(38916);
+    var Fw = Uw(4733),
+      Dw = Uw(1972),
+      uw = Uw(4724),
+      jw = Uw(4779),
+      pw = Uw(4828),
+      ow = Uw(4753),
+      Lw = Uw(1527),
+      Kw = Uw(1813),
+      tw = Uw(1455),
+      ew = Uw(1943),
+      Qw = Uw(1853),
+      hw = Uw(4297),
+      Ew = Uw(4670),
+      Zw = Uw(4802),
+      gw = Uw(4636),
+      Ww = Uw(4644),
+      nw = Uw(4652),
+      sw = Uw(1428);
+    const aw = new pw.e(ow.getBillingClient, ow.addPurchaseRecordListener);
 
-    function KI(II, JI) {
-      return (null === II || !(0, XI.n)(II)) && ((0, rI.reportAnalyticsClick)({
+    function Aw(ww, Pw) {
+      return (null === ww || !(0, gw.p)(ww)) && ((0, Dw.reportAnalyticsClick)({
         id: "store.purchase_done",
-        value: `self:${JI.pack.packageId}`
-      }), null !== II && (0, XI.s)(II), (0, LI.w)() || yI(JI.pack.gems), !0)
+        value: `self:${Pw.pack.packageId}`
+      }), null !== ww && (0, gw.t)(ww), (0, Zw.m)() || lw(Pw.pack.gems), !0)
     }
 
-    function yI(II) {
-      uI.NotificationProvider.showCustomPopup({
-        body: JI => (0, hI.jsx)(cI, {
-          gems: II,
-          close: JI
+    function lw(ww) {
+      Kw.NotificationProvider.showCustomPopup({
+        body: Pw => (0, sw.jsx)(dw, {
+          gems: ww,
+          close: Pw
         }),
         middleScreenPopupClassName: "NewPlayerDealAddedPopup",
         disableExitButton: !0
       })
     }
 
-    function cI(II) {
+    function dw(ww) {
       let {
-        gems: JI,
-        close: iI
-      } = II;
+        gems: Pw,
+        close: Uw
+      } = ww;
       const {
-        t: pI
-      } = (0, MI.D)();
-      return (0, hI.jsxs)("div", {
+        t: Fw
+      } = (0, Lw.F)();
+      return (0, sw.jsxs)("div", {
         className: "NewPlayerDealAdded",
-        children: [(0, hI.jsxs)("div", {
+        children: [(0, sw.jsxs)("div", {
           className: "NewPlayerDealAddedHead",
-          children: [(0, hI.jsx)(eI.d, {
+          children: [(0, sw.jsx)(Qw.b, {
             name: "circle-check"
-          }), (0, hI.jsx)(PI.b, {
-            amount: JI
-          }), (0, hI.jsx)("span", {
-            children: pI("newPlayerDeal:added")
+          }), (0, sw.jsx)(hw.e, {
+            amount: Pw
+          }), (0, sw.jsx)("span", {
+            children: Fw("newPlayerDeal:added")
           })]
-        }), (0, hI.jsx)(kI.p, {
+        }), (0, sw.jsx)(ew.n, {
           className: "NewPlayerDealAddedOk",
-          onClick: iI,
-          children: pI("general:ok")
+          onClick: Uw,
+          children: Fw("general:ok")
         })]
       })
     }
 
-    function nI(II) {
-      let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
+    function Hw(ww) {
+      let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => {};
       const {
-        userContext: iI
-      } = (0, xI.b)(), rI = (II, iI) => {
-        JI(), (0, mI.d)(II, iI, {
+        userContext: Uw
+      } = (0, tw.b)(), Dw = (ww, Uw) => {
+        Pw(), (0, uw.c)(ww, Uw, {
           newPlayerDeal: !0
         })
       }, {
-        purchaseUnderWay: gI,
-        notice: MI,
-        buy: uI
-      } = (0, EI.o)(rI), kI = (0, wI.usePageBillingEligible)(iI), eI = (0, HI.h)(), PI = null === eI ? !kI : eI.guest && !iI.isLoggedIn();
+        purchaseUnderWay: pw,
+        notice: Lw,
+        buy: Kw
+      } = (0, jw.s)(Dw), ew = (0, ow.usePageBillingEligible)(Uw), Qw = (0, Ww.i)(), hw = null === Qw ? !ew : Qw.guest && !Uw.isLoggedIn();
       return {
-        purchaseUnderWay: gI,
-        notice: MI,
-        needsLogin: PI,
-        buyPack: function(JI, mI) {
-          (0, XI.z)("new_player_deal.buy", (0, qI.e)(JI.arm, II, mI.pack.packageId)), null === eI ? uI(function(II) {
+        purchaseUnderWay: pw,
+        notice: Lw,
+        needsLogin: hw,
+        buyPack: function(Pw, uw) {
+          (0, gw.z)("new_player_deal.buy", (0, nw.c)(Pw.arm, ww, uw.pack.packageId)), null === Qw ? Kw(function(ww) {
             return {
-              sku: II.pack.packageId,
-              tier: II.tier,
-              amount: II.pack.gems,
+              sku: ww.pack.packageId,
+              tier: ww.tier,
+              amount: ww.pack.gems,
               bonusPercent: 0,
-              package: II.package
+              package: ww.package
             }
-          }(mI), null, "newPlayerDeal", {
+          }(uw), null, "newPlayerDeal", {
             followPending: !1
-          }).then((II => {
-            ! function(II, JI, iI) {
-              const rI = (0, XI.b)(JI);
-              switch (II.kind) {
+          }).then((ww => {
+            ! function(ww, Pw, Uw) {
+              const Dw = (0, gw.b)(Pw);
+              switch (ww.kind) {
                 case "completed":
-                  KI(rI, iI);
+                  Aw(Dw, Uw);
                   break;
                 case "pending":
                 case "blocked":
-                  ZI.followForPage(II.intentId, (() => {
-                    DI.premiumCurrencyWalletStore.refresh(), KI(rI, iI)
+                  aw.followForPage(ww.intentId, (() => {
+                    Ew.premiumCurrencyWalletStore.refresh(), Aw(Dw, Uw)
                   }));
                   break;
                 case "unknownPackage":
-                  (0, XI.F)(JI, null);
+                  (0, gw.F)(Pw, null);
                   break;
                 case "failed":
-                  II.errorKey === pI.h.newPlayerDealUnavailable && (0, XI.F)(JI, null)
+                  ww.errorKey === Fw.f.newPlayerDealUnavailable && (0, gw.F)(Pw, null)
               }
-            }(II, iI, mI)
-          })) : PI ? rI(mI.pack.packageId, null) : KI((0, XI.b)(iI), mI) && (0, LI.w)() && (0, LI.F)({
-            amount: mI.pack.gems,
+            }(ww, Uw, uw)
+          })) : hw ? Dw(uw.pack.packageId, null) : Aw((0, gw.b)(Uw), uw) && (0, Zw.m)() && (0, Zw.y)({
+            amount: uw.pack.gems,
             bonus: 0,
             bonusTrack: null,
-            tier: mI.tier,
+            tier: uw.tier,
             key: null,
             heldInWallet: 0
           })
@@ -1807,968 +1807,968 @@ export const modules = {
       }
     }
   },
-  39416: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => KI,
-      e: () => cI,
-      f: () => yI
+  39025: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => Aw,
+      e: () => dw,
+      i: () => lw
     });
-    var pI = iI(66),
-      rI = iI(453),
-      mI = iI(4376),
-      EI = iI(1639),
-      gI = iI(2008),
-      wI = iI(1908),
-      MI = iI(1566),
-      uI = iI(12),
-      xI = iI(1441),
-      kI = iI(39422),
-      eI = iI(39431),
-      PI = iI(39464);
-    const DI = ["", "postMatch:potgKill", "postMatch:potgDoubleKill", "postMatch:potgTripleKill", "postMatch:potgQuadKill"];
+    var Fw = Uw(76),
+      Dw = Uw(459),
+      uw = Uw(4325),
+      jw = Uw(1597),
+      pw = Uw(1943),
+      ow = Uw(1853),
+      Lw = Uw(1527),
+      Kw = Uw(18),
+      tw = Uw(1409),
+      ew = Uw(39027),
+      Qw = Uw(39034),
+      hw = Uw(39070);
+    const Ew = ["", "postMatch:potgKill", "postMatch:potgDoubleKill", "postMatch:potgTripleKill", "postMatch:potgQuadKill"];
 
-    function LI(II, JI) {
-      const iI = 0 === II.kills ? null : JI(1 === II.kills && II.finalKill ? "postMatch:potgFinalKill" : DI[Math.min(II.kills, DI.length - 1)]);
-      if (0 === II.beds) return null !== iI && void 0 !== iI ? iI : "";
-      if (null === iI) return 1 === II.beds ? JI("postMatch:potgBedBreak") : JI("postMatch:potgBedBreaks", {
-        count: String(II.beds)
+    function Zw(ww, Pw) {
+      const Uw = 0 === ww.kills ? null : Pw(1 === ww.kills && ww.finalKill ? "postMatch:potgFinalKill" : Ew[Math.min(ww.kills, Ew.length - 1)]);
+      if (0 === ww.beds) return null !== Uw && void 0 !== Uw ? Uw : "";
+      if (null === Uw) return 1 === ww.beds ? Pw("postMatch:potgBedBreak") : Pw("postMatch:potgBedBreaks", {
+        count: String(ww.beds)
       });
-      const pI = 1 === II.beds ? JI("postMatch:potgBedBreakJoined") : JI("postMatch:potgBedBreaks", {
-        count: String(II.beds)
+      const Fw = 1 === ww.beds ? Pw("postMatch:potgBedBreakJoined") : Pw("postMatch:potgBedBreaks", {
+        count: String(ww.beds)
       });
-      return JI("postMatch:potgKillsAndBeds", {
-        kills: iI,
-        beds: pI
+      return Pw("postMatch:potgKillsAndBeds", {
+        kills: Uw,
+        beds: Fw
       })
     }
-    var XI = iI(39471),
-      HI = iI(1453);
-    let qI = null;
-    const hI = new Set;
+    var gw = Uw(39079),
+      Ww = Uw(1428);
+    let nw = null;
+    const sw = new Set;
 
-    function ZI() {
-      const II = yI(),
-        JI = function() {
-          const [II, JI] = (0, pI.useState)(qI);
-          return (0, pI.useEffect)((() => {
-            const II = () => {
-              JI(qI)
+    function aw() {
+      const ww = lw(),
+        Pw = function() {
+          const [ww, Pw] = (0, Fw.useState)(nw);
+          return (0, Fw.useEffect)((() => {
+            const ww = () => {
+              Pw(nw)
             };
-            return hI.add(II), II(), () => {
-              hI.delete(II)
+            return sw.add(ww), ww(), () => {
+              sw.delete(ww)
             }
-          }), []), II
+          }), []), ww
         }(),
-        iI = (0, XI.j)(),
-        rI = (0, kI.c)(),
+        Uw = (0, gw.g)(),
+        Dw = (0, ew.c)(),
         {
-          isUiHidden: mI
-        } = (0, uI.o)(["isUiHidden"]);
-      return null === II || JI === II.key || iI || rI || mI ? null : II
+          isUiHidden: uw
+        } = (0, Kw.p)(["isUiHidden"]);
+      return null === ww || Pw === ww.key || Uw || Dw || uw ? null : ww
     }
 
-    function KI() {
-      const II = ZI(),
-        JI = function() {
+    function Aw() {
+      const ww = aw(),
+        Pw = function() {
           const {
-            isTouchScreen: II,
-            menuStack: JI
-          } = (0, uI.o)(["isTouchScreen", "menuStack"]);
-          return !II && (0, xI.g)(JI) && !(0, xI.h)(JI, rI.r.SHOP) && !(0, xI.h)(JI, rI.r.WORLD_CODE)
+            isTouchScreen: ww,
+            menuStack: Pw
+          } = (0, Kw.p)(["isTouchScreen", "menuStack"]);
+          return !ww && (0, tw.f)(Pw) && !(0, tw.i)(Pw, Dw.p.SHOP) && !(0, tw.i)(Pw, Dw.p.WORLD_CODE)
         }(),
         {
-          crosshairGameView: iI
-        } = (0, uI.o)(["crosshairGameView"]);
-      return null === II || !JI || iI ? null : (0, HI.jsx)("div", {
+          crosshairGameView: Uw
+        } = (0, Kw.p)(["crosshairGameView"]);
+      return null === ww || !Pw || Uw ? null : (0, Ww.jsx)("div", {
         className: "MatchReplayMenuRow",
-        children: (0, HI.jsx)(cI, {
-          offer: II,
+        children: (0, Ww.jsx)(dw, {
+          offer: ww,
           close: () => {
-            ! function(II) {
-              qI = II;
-              for (const JI of hI) JI()
-            }(II.key)
+            ! function(ww) {
+              nw = ww;
+              for (const Pw of sw) Pw()
+            }(ww.key)
           }
         })
       })
     }
 
-    function yI() {
-      const II = (0, mI.m)("matchReplay");
-      return null !== II && (0, eI.d)(II.key) ? null : II
+    function lw() {
+      const ww = (0, uw.n)("matchReplay");
+      return null !== ww && (0, Qw.c)(ww.key) ? null : ww
     }
 
-    function cI(II) {
+    function dw(ww) {
       let {
-        offer: JI,
-        close: iI
-      } = II;
+        offer: Pw,
+        close: Uw
+      } = ww;
       const {
-        t: pI
-      } = (0, MI.D)();
-      return (0, HI.jsxs)(EI.d, {
+        t: Fw
+      } = (0, Lw.F)();
+      return (0, Ww.jsxs)(jw.d, {
         level: 2,
         surface: "hud",
         className: "MatchReplayCard",
-        children: [null !== JI.play && (0, HI.jsxs)("div", {
+        children: [null !== Pw.play && (0, Ww.jsxs)("div", {
           className: "MatchReplayCardText",
-          children: [(0, HI.jsx)("div", {
+          children: [(0, Ww.jsx)("div", {
             className: "MatchReplayCardTitle SmallTextBold",
-            children: pI("postMatch:playOfTheGame", {
-              name: JI.play.name
+            children: Fw("postMatch:playOfTheGame", {
+              name: Pw.play.name
             })
-          }), (0, HI.jsx)("div", {
+          }), (0, Ww.jsx)("div", {
             className: "MatchReplayCardPlay SmallTextLight",
-            children: LI(JI.play, pI)
+            children: Zw(Pw.play, Fw)
           })]
-        }), (0, HI.jsxs)(gI.k, {
+        }), (0, Ww.jsxs)(pw.k, {
           className: "MatchReplayCardWatch",
           onClick: () => {
-            var II, iI;
-            (0, eI.i)(JI.key, null !== (II = null === (iI = JI.play) || void 0 === iI ? void 0 : iI.playerEntityId) && void 0 !== II ? II : null).catch(PI.d)
+            var ww, Uw;
+            (0, Qw.f)(Pw.key, null !== (ww = null === (Uw = Pw.play) || void 0 === Uw ? void 0 : Uw.playerEntityId) && void 0 !== ww ? ww : null).catch(hw.g)
           },
           analyticsClick: {
             id: "post_match.watch_replay"
           },
           touchPressOn: "pointerup",
-          children: [(0, HI.jsx)(wI.d, {
+          children: [(0, Ww.jsx)(ow.b, {
             name: "play"
-          }), " ", null !== JI.play ? pI("postMatch:watch") : pI("postMatch:watchMatch")]
-        }), void 0 !== iI && (0, HI.jsx)(gI.l, {
+          }), " ", null !== Pw.play ? Fw("postMatch:watch") : Fw("postMatch:watchMatch")]
+        }), void 0 !== Uw && (0, Ww.jsx)(pw.l, {
           className: "MatchReplayCardClose",
-          onClick: iI,
+          onClick: Uw,
           touchPressOn: "pointerup"
         })]
       })
     }
   },
-  39388: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => YI
+  38991: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => Jw
     });
-    iI(39393);
-    var pI = iI(1566),
-      rI = iI(7202),
-      mI = iI(2021),
-      EI = iI(1481),
-      gI = iI(1427),
-      wI = iI.n(gI),
-      MI = iI(1639),
-      uI = iI(1908),
-      xI = iI(1868),
-      kI = iI(2123),
-      eI = iI(5093);
+    Uw(38995);
+    var Fw = Uw(1527),
+      Dw = Uw(7116),
+      uw = Uw(1951),
+      jw = Uw(1455),
+      pw = Uw(1390),
+      ow = Uw.n(pw),
+      Lw = Uw(1597),
+      Kw = Uw(1853),
+      tw = Uw(1825),
+      ew = Uw(2067),
+      Qw = Uw(5028);
 
-    function PI(II, JI) {
-      return null === II ? {
-        name: JI("seasonPass:giftingUltraCharacter"),
+    function hw(ww, Pw) {
+      return null === ww ? {
+        name: Pw("seasonPass:giftingUltraCharacter"),
         previewUrl: null
-      } : DI(II)
+      } : Ew(ww)
     }
 
-    function DI(II) {
-      var JI;
+    function Ew(ww) {
+      var Pw;
       return {
-        name: null !== (JI = kI.d[II].displayName) && void 0 !== JI ? JI : II,
-        previewUrl: (0, eI.e)(II)
+        name: null !== (Pw = ew.c[ww].displayName) && void 0 !== Pw ? Pw : ww,
+        previewUrl: (0, Qw.b)(ww)
       }
     }
-    var LI = iI(66),
-      XI = iI(5218),
-      HI = iI(1674),
-      qI = iI(4334),
-      hI = iI(5081),
-      ZI = iI(2771),
-      KI = iI(3274),
-      yI = iI(2008),
-      cI = iI(1453);
+    var Zw = Uw(76),
+      gw = Uw(5124),
+      Ww = Uw(1629),
+      nw = Uw(4297),
+      sw = Uw(5007),
+      aw = Uw(2725),
+      Aw = Uw(3239),
+      lw = Uw(1943),
+      dw = Uw(1428);
 
-    function nI(II) {
+    function Hw(ww) {
       let {
-        className: JI,
-        onBeforeOpen: iI
-      } = II;
+        className: Pw,
+        onBeforeOpen: Uw
+      } = ww;
       const {
-        t: rI
-      } = (0, pI.D)();
-      return (0, ZI.usePurchasesAllowed)() ? (0, cI.jsxs)(yI.p, {
-        className: JI,
+        t: Dw
+      } = (0, Fw.F)();
+      return (0, aw.usePurchasesAllowed)() ? (0, dw.jsxs)(lw.n, {
+        className: Pw,
         onClick: () => {
-          null === iI || void 0 === iI || iI(), (0, KI.j)({
+          null === Uw || void 0 === Uw || Uw(), (0, Aw.t)({
             mode: "gift",
             source: "seasonPass"
           })
         },
-        children: [(0, cI.jsx)(uI.d, {
+        children: [(0, dw.jsx)(Kw.b, {
           name: "gift"
-        }), " ", rI("store:sendGift")]
+        }), " ", Dw("store:sendGift")]
       }) : null
     }
-    var CI = iI(39336);
+    var qw = Uw(38953);
 
-    function FI(II, JI, iI) {
-      let pI = null;
-      return null !== iI && (pI = iI.unlocked[JI] ? 0 : II.superGems - iI.superGems), {
-        pack: II.pack,
-        earnedBy: (0, cI.jsx)(qI.b, {
-          amount: II.superGems
+    function Mw(ww, Pw, Uw) {
+      let Fw = null;
+      return null !== Uw && (Fw = Uw.unlocked[Pw] ? 0 : ww.superGems - Uw.superGems), {
+        pack: ww.pack,
+        earnedBy: (0, dw.jsx)(nw.e, {
+          amount: ww.superGems
         }),
-        toGo: pI
+        toGo: Fw
       }
     }
 
-    function NI(II, JI) {
-      (0, CI.j)((0, cI.jsx)(AI, {
-        prize: II,
-        accruing: JI
+    function mw(ww, Pw) {
+      (0, qw.g)((0, dw.jsx)(fw, {
+        prize: ww,
+        accruing: Pw
       }))
     }
 
-    function AI(II) {
+    function fw(ww) {
       let {
         prize: {
-          pack: JI,
-          earnedBy: iI,
-          toGo: rI,
-          topPlaces: mI
+          pack: Pw,
+          earnedBy: Uw,
+          toGo: Dw,
+          topPlaces: uw
         },
-        accruing: EI
-      } = II;
+        accruing: jw
+      } = ww;
       const {
-        t: gI
-      } = (0, pI.D)(), MI = PI(JI, gI), xI = (0, LI.useMemo)((() => null === JI ? null : (0, XI.m)(JI)), [JI]), eI = function(II, JI, iI) {
-        if (null === JI) return null;
-        if (0 === JI) return II("seasonPass:giftingUnlocked");
-        return iI ? II("seasonPass:giftingPreviewLocked", {
-          superGems: JI.toLocaleString()
-        }) : II("seasonPass:seasonOver")
-      }(gI, rI, EI);
-      return (0, cI.jsxs)("div", {
+        t: pw
+      } = (0, Fw.F)(), Lw = hw(Pw, pw), tw = (0, Zw.useMemo)((() => null === Pw ? null : (0, gw.k)(Pw)), [Pw]), Qw = function(ww, Pw, Uw) {
+        if (null === Pw) return null;
+        if (0 === Pw) return ww("seasonPass:giftingUnlocked");
+        return Uw ? ww("seasonPass:giftingPreviewLocked", {
+          superGems: Pw.toLocaleString()
+        }) : ww("seasonPass:seasonOver")
+      }(pw, Dw, jw);
+      return (0, dw.jsxs)("div", {
         className: "PromptGenericPopup SeasonPassRewardPreview",
-        children: [(0, cI.jsx)(HI.b, {
-          children: MI.name
-        }), (0, cI.jsxs)("div", {
+        children: [(0, dw.jsx)(Ww.c, {
+          children: Lw.name
+        }), (0, dw.jsxs)("div", {
           className: "SeasonPassRewardPreviewHeader",
-          children: [(0, cI.jsx)("span", {
+          children: [(0, dw.jsx)("span", {
             className: "SeasonPassRewardPreviewTier SmallTextBold",
-            children: iI
-          }), (0, cI.jsxs)("span", {
+            children: Uw
+          }), (0, dw.jsxs)("span", {
             className: "SeasonPassRewardPreviewTrack SmallTextBold",
-            children: [(0, cI.jsx)(uI.d, {
+            children: [(0, dw.jsx)(Kw.b, {
               name: "gift"
-            }), gI("seasonPass:giftingTab")]
+            }), pw("seasonPass:giftingTab")]
           })]
-        }), (0, cI.jsxs)("div", {
+        }), (0, dw.jsxs)("div", {
           className: "SeasonPassRewardPreviewStage",
-          children: [null !== xI && (0, cI.jsx)(CI.d, {
-            outfit: xI
-          }), null === xI && (0, cI.jsx)("div", {
+          children: [null !== tw && (0, dw.jsx)(qw.c, {
+            outfit: tw
+          }), null === tw && (0, dw.jsx)("div", {
             className: "SeasonPassRewardPreviewIcon",
-            children: (0, cI.jsxs)("span", {
+            children: (0, dw.jsxs)("span", {
               className: "SeasonPassRewardIcon",
-              children: [null !== MI.previewUrl && (0, cI.jsx)("img", {
+              children: [null !== Lw.previewUrl && (0, dw.jsx)("img", {
                 className: "SeasonPassRewardIconPreview",
-                src: MI.previewUrl,
+                src: Lw.previewUrl,
                 alt: "",
                 draggable: !1
-              }), null === MI.previewUrl && (0, cI.jsx)(uI.d, {
+              }), null === Lw.previewUrl && (0, dw.jsx)(Kw.b, {
                 name: "crown"
               })]
             })
           })]
-        }), null === JI && (0, cI.jsx)("p", {
+        }), null === Pw && (0, dw.jsx)("p", {
           className: "SeasonPassRewardPreviewDescription",
-          children: gI("seasonPass:giftingUltraCharacterText")
-        }), null !== JI && void 0 !== mI && (0, cI.jsxs)("p", {
+          children: pw("seasonPass:giftingUltraCharacterText")
+        }), null !== Pw && void 0 !== uw && (0, dw.jsxs)("p", {
           className: "SeasonPassRewardPreviewDescription SeasonGiftingPrizeTopPlaces",
-          children: [(0, cI.jsx)(hI.e, {
-            tier: kI.d[JI].tier
-          }), gI("seasonPass:giftingTopPrizeText", {
-            places: mI
+          children: [(0, dw.jsx)(sw.b, {
+            tier: ew.c[Pw].tier
+          }), pw("seasonPass:giftingTopPrizeText", {
+            places: uw
           })]
-        }), null !== eI && (0, cI.jsxs)("div", {
-          className: wI()("SeasonPassRewardPreviewState SmallTextBold", {
-            "SeasonPassRewardPreviewState-claimed": 0 === rI
+        }), null !== Qw && (0, dw.jsxs)("div", {
+          className: ow()("SeasonPassRewardPreviewState SmallTextBold", {
+            "SeasonPassRewardPreviewState-claimed": 0 === Dw
           }),
-          children: [(0, cI.jsx)(uI.d, {
-            name: 0 === rI ? "check" : "lock"
-          }), eI]
-        }), 0 !== rI && EI && (0, cI.jsx)("div", {
+          children: [(0, dw.jsx)(Kw.b, {
+            name: 0 === Dw ? "check" : "lock"
+          }), Qw]
+        }), 0 !== Dw && jw && (0, dw.jsx)("div", {
           className: "SeasonPassRewardPreviewActions",
-          children: (0, cI.jsx)(nI, {
-            onBeforeOpen: CI.h
+          children: (0, dw.jsx)(Hw, {
+            onBeforeOpen: qw.e
           })
         })]
       })
     }
-    var VI = iI(5396);
+    var Bw = Uw(5286);
 
-    function bI(II) {
+    function zw(ww) {
       let {
-        config: JI,
-        own: iI,
-        accruing: rI
-      } = II;
+        config: Pw,
+        own: Uw,
+        accruing: Dw
+      } = ww;
       const {
-        t: mI
-      } = (0, pI.D)(), EI = (0, ZI.usePurchasesAllowed)(), gI = (0, VI.c)(rI && EI);
-      return (0, cI.jsxs)(MI.d, {
+        t: uw
+      } = (0, Fw.F)(), jw = (0, aw.usePurchasesAllowed)(), pw = (0, Bw.f)(Dw && jw);
+      return (0, dw.jsxs)(Lw.d, {
         level: 3,
         size: "medium",
         surface: "panel",
         as: "aside",
         className: "SeasonGiftingCard SeasonGiftingExplainer",
-        children: [(0, cI.jsxs)("div", {
-          children: [(0, cI.jsxs)("div", {
+        children: [(0, dw.jsxs)("div", {
+          children: [(0, dw.jsxs)("div", {
             className: "SeasonGiftingExplainerTitleRow",
-            children: [(0, cI.jsx)("h2", {
+            children: [(0, dw.jsx)("h2", {
               className: "SeasonGiftingCardTitle",
-              children: mI("seasonPass:giftingExplainerTitle")
-            }), (0, cI.jsx)(xI.c, {
+              children: uw("seasonPass:giftingExplainerTitle")
+            }), (0, dw.jsx)(tw.b, {
               className: "SeasonGiftingExplainerInfo",
               icon: "circle-question",
-              hoverInfo: (0, cI.jsxs)("ul", {
+              hoverInfo: (0, dw.jsxs)("ul", {
                 className: "SeasonPassInfoTooltip",
-                children: [(0, cI.jsx)("li", {
-                  children: mI("seasonPass:giftingUltraCharacterText")
-                }), (0, cI.jsx)("li", {
-                  children: mI("seasonPass:giftingFootnote")
+                children: [(0, dw.jsx)("li", {
+                  children: uw("seasonPass:giftingUltraCharacterText")
+                }), (0, dw.jsx)("li", {
+                  children: uw("seasonPass:giftingFootnote")
                 })]
               })
             })]
-          }), (0, cI.jsx)("p", {
+          }), (0, dw.jsx)("p", {
             className: "SeasonGiftingExplainerText",
-            children: mI("seasonPass:giftingExplainerText")
+            children: uw("seasonPass:giftingExplainerText")
           })]
-        }), (0, cI.jsxs)("div", {
+        }), (0, dw.jsxs)("div", {
           className: "SeasonGiftingExplainerPrizes",
-          children: [JI.tiers.map(((II, JI) => (0, cI.jsx)(WI, {
-            prize: FI(II, JI, iI),
-            accruing: rI
-          }, II.pack))), (0, cI.jsx)("hr", {
+          children: [Pw.tiers.map(((ww, Pw) => (0, dw.jsx)(Yw, {
+            prize: Mw(ww, Pw, Uw),
+            accruing: Dw
+          }, ww.pack))), (0, dw.jsx)("hr", {
             className: "SeasonGiftingExplainerDivider"
-          }), JI.topPacks.map(((II, JI) => {
+          }), Pw.topPacks.map(((ww, Pw) => {
             let {
-              pack: pI,
-              places: EI
-            } = II;
-            return (0, cI.jsx)(WI, {
+              pack: Fw,
+              places: jw
+            } = ww;
+            return (0, dw.jsx)(Yw, {
               prize: {
-                pack: pI,
-                earnedBy: mI("seasonPass:giftingTopPlaces", {
-                  places: EI
+                pack: Fw,
+                earnedBy: uw("seasonPass:giftingTopPlaces", {
+                  places: jw
                 }),
-                toGo: null !== iI && void 0 !== iI && iI.topPacksOwned[JI] ? 0 : null,
-                topPlaces: EI
+                toGo: null !== Uw && void 0 !== Uw && Uw.topPacksOwned[Pw] ? 0 : null,
+                topPlaces: jw
               },
-              accruing: rI
-            }, pI)
-          })), (0, cI.jsx)(WI, {
+              accruing: Dw
+            }, Fw)
+          })), (0, dw.jsx)(Yw, {
             prize: {
               pack: null,
-              earnedBy: mI("seasonPass:giftingFirstPlace"),
+              earnedBy: uw("seasonPass:giftingFirstPlace"),
               toGo: null
             },
-            accruing: rI
+            accruing: Dw
           })]
-        }), rI && (0, cI.jsx)(nI, {
+        }), Dw && (0, dw.jsx)(Hw, {
           className: "SeasonGiftingExplainerCta"
-        }), gI && (0, cI.jsx)(VI.b, {
+        }), pw && (0, dw.jsx)(Bw.b, {
           className: "SeasonGiftingExplainerCta SeasonGiftingExplainerTierGift",
           source: "seasonGiftingTierGift"
         })]
       })
     }
 
-    function WI(II) {
+    function Yw(ww) {
       let {
-        prize: JI,
-        accruing: iI
-      } = II;
+        prize: Pw,
+        accruing: Uw
+      } = ww;
       const {
-        t: rI
-      } = (0, pI.D)(), mI = PI(JI.pack, rI);
-      return (0, cI.jsxs)("button", {
+        t: Dw
+      } = (0, Fw.F)(), uw = hw(Pw.pack, Dw);
+      return (0, dw.jsxs)("button", {
         type: "button",
-        className: wI()("SeasonGiftingExplainerPrize", {
-          SeasonGiftingExplainerPrizeUltra: null === JI.pack
+        className: ow()("SeasonGiftingExplainerPrize", {
+          SeasonGiftingExplainerPrizeUltra: null === Pw.pack
         }),
         onClick: () => {
-          NI(JI, iI)
+          mw(Pw, Uw)
         },
-        children: [(0, cI.jsxs)("span", {
+        children: [(0, dw.jsxs)("span", {
           className: "SeasonGiftingExplainerThumb",
-          children: [null !== mI.previewUrl && (0, cI.jsx)("img", {
-            src: mI.previewUrl,
+          children: [null !== uw.previewUrl && (0, dw.jsx)("img", {
+            src: uw.previewUrl,
             alt: "",
             draggable: !1
-          }), null === mI.previewUrl && (0, cI.jsx)(uI.d, {
+          }), null === uw.previewUrl && (0, dw.jsx)(Kw.b, {
             name: "crown"
           })]
-        }), (0, cI.jsx)("span", {
+        }), (0, dw.jsx)("span", {
           className: "SeasonGiftingExplainerPrizeName",
-          children: mI.name
-        }), (0, cI.jsx)("span", {
+          children: uw.name
+        }), (0, dw.jsx)("span", {
           className: "SeasonGiftingExplainerEarnedBy",
-          children: JI.earnedBy
+          children: Pw.earnedBy
         })]
       })
     }
-    iI(39401);
-    var GI = iI(7208),
-      jI = iI(5246),
-      oI = iI(5030);
+    Uw(39004);
+    var Sw = Uw(7125),
+      iw = Uw(5156),
+      kw = Uw(4950);
 
-    function fI(II) {
-      var JI, iI;
+    function xw(ww) {
+      var Pw, Uw;
       let {
-        leaderboard: mI,
-        config: gI,
-        accruing: xI
-      } = II;
+        leaderboard: uw,
+        config: pw,
+        accruing: tw
+      } = ww;
       const {
-        t: kI
-      } = (0, pI.D)(), PI = (0, rI.e)(mI), DI = (0, eI.e)((0, GI.f)(gI).pack), {
-        userContext: LI
-      } = (0, EI.b)(), XI = (0, GI.h)(gI.tiers, mI.own.superGems, LI.playerHasRank("developer"), !0 === mI.totalsForAll) ? mI.own.superGems : null, HI = gI.tiers.length, qI = void 0 !== mI.around && mI.around.length > 0 ? mI.around : null, hI = null !== qI && qI[0].rank > (null !== (JI = null === (iI = mI.entries.at(-1)) || void 0 === iI ? void 0 : iI.rank) && void 0 !== JI ? JI : 0) + 1;
-      return (0, cI.jsxs)(MI.d, {
+        t: ew
+      } = (0, Fw.F)(), hw = (0, Dw.f)(uw), Ew = (0, Qw.b)((0, Sw.c)(pw).pack), {
+        userContext: Zw
+      } = (0, jw.b)(), gw = (0, Sw.g)(pw.tiers, uw.own.superGems, Zw.playerHasRank("developer"), !0 === uw.totalsForAll) ? uw.own.superGems : null, Ww = pw.tiers.length, nw = void 0 !== uw.around && uw.around.length > 0 ? uw.around : null, sw = null !== nw && nw[0].rank > (null !== (Pw = null === (Uw = uw.entries.at(-1)) || void 0 === Uw ? void 0 : Uw.rank) && void 0 !== Pw ? Pw : 0) + 1;
+      return (0, dw.jsxs)(Lw.d, {
         level: 3,
         size: "medium",
         surface: "panel",
         as: "section",
         className: "SeasonGiftingCard SeasonGiftingLeaderboard",
-        children: [(0, cI.jsx)("h2", {
+        children: [(0, dw.jsx)("h2", {
           className: "SeasonGiftingCardTitle",
-          children: kI("seasonPass:giftingLeaderboard")
-        }), 0 === mI.entries.length && (0, cI.jsx)("p", {
+          children: ew("seasonPass:giftingLeaderboard")
+        }), 0 === uw.entries.length && (0, dw.jsx)("p", {
           className: "SeasonGiftingLeaderboardEmpty",
-          children: kI("seasonPass:giftingEmpty")
-        }), mI.entries.length > 0 && (0, cI.jsx)("ol", {
+          children: ew("seasonPass:giftingEmpty")
+        }), uw.entries.length > 0 && (0, dw.jsx)("ol", {
           className: "SeasonGiftingRows",
-          children: mI.entries.map((II => (0, cI.jsx)(sI, {
-            entry: II,
-            totalsForAll: !0 === mI.totalsForAll,
-            config: gI,
-            accruing: xI,
-            topPackUrl: DI,
-            lastTier: HI
-          }, II.player.name)))
-        }), null !== qI && (0, cI.jsxs)("div", {
-          className: wI()("SeasonGiftingAround", {
-            SeasonGiftingAroundPinned: !0 === mI.totalsForAll
+          children: uw.entries.map((ww => (0, dw.jsx)(Gw, {
+            entry: ww,
+            totalsForAll: !0 === uw.totalsForAll,
+            config: pw,
+            accruing: tw,
+            topPackUrl: Ew,
+            lastTier: Ww
+          }, ww.player.name)))
+        }), null !== nw && (0, dw.jsxs)("div", {
+          className: ow()("SeasonGiftingAround", {
+            SeasonGiftingAroundPinned: !0 === uw.totalsForAll
           }),
-          children: [hI && (0, cI.jsx)("span", {
+          children: [sw && (0, dw.jsx)("span", {
             className: "SeasonGiftingAroundGap",
             "aria-hidden": "true",
-            children: (0, cI.jsx)(uI.d, {
+            children: (0, dw.jsx)(Kw.b, {
               name: "ellipsis"
             })
-          }), (0, cI.jsx)("ol", {
-            className: wI()("SeasonGiftingAroundRows", {
-              SeasonGiftingAroundRowsFirst: !hI
+          }), (0, dw.jsx)("ol", {
+            className: ow()("SeasonGiftingAroundRows", {
+              SeasonGiftingAroundRowsFirst: !sw
             }),
             role: "list",
-            children: qI.map((II => (0, cI.jsx)(sI, {
-              entry: II,
-              totalsForAll: !0 === mI.totalsForAll,
-              config: gI,
-              accruing: xI,
-              topPackUrl: DI,
-              lastTier: HI
-            }, II.player.name)))
+            children: nw.map((ww => (0, dw.jsx)(Gw, {
+              entry: ww,
+              totalsForAll: !0 === uw.totalsForAll,
+              config: pw,
+              accruing: tw,
+              topPackUrl: Ew,
+              lastTier: Ww
+            }, ww.player.name)))
           })]
-        }), null === qI && null !== PI && (0, cI.jsxs)("div", {
-          className: wI()("SeasonGiftingRow SeasonGiftingRowOwn SeasonGiftingOwnRow", {
-            SeasonGiftingOwnRowPinned: !0 === mI.totalsForAll
+        }), null === nw && null !== hw && (0, dw.jsxs)("div", {
+          className: ow()("SeasonGiftingRow SeasonGiftingRowOwn SeasonGiftingOwnRow", {
+            SeasonGiftingOwnRowPinned: !0 === uw.totalsForAll
           }),
-          children: ["number" === typeof PI && (0, cI.jsxs)(cI.Fragment, {
-            children: [(0, cI.jsx)("span", {
+          children: ["number" === typeof hw && (0, dw.jsxs)(dw.Fragment, {
+            children: [(0, dw.jsx)("span", {
               className: "SeasonGiftingRank",
-              children: PI.toLocaleString()
-            }), (0, cI.jsx)("span", {
+              children: hw.toLocaleString()
+            }), (0, dw.jsx)("span", {
               className: "SeasonGiftingPlayer",
-              children: kI("seasonPass:giftingYou")
+              children: ew("seasonPass:giftingYou")
             })]
-          }), "unnumbered" === PI && (0, cI.jsx)("span", {
+          }), "unnumbered" === hw && (0, dw.jsx)("span", {
             className: "SeasonGiftingPlayer",
-            children: kI("seasonPass:giftingYou")
-          }), "unranked" === PI && (0, cI.jsx)("span", {
+            children: ew("seasonPass:giftingYou")
+          }), "unranked" === hw && (0, dw.jsx)("span", {
             className: "SeasonGiftingPlayer",
-            children: kI("seasonPass:giftingNotRanked", {
-              places: jI.h.toLocaleString()
+            children: ew("seasonPass:giftingNotRanked", {
+              places: iw.e.toLocaleString()
             })
-          }), (0, cI.jsx)(TI, {
-            superGems: XI,
-            lastTier: HI
+          }), (0, dw.jsx)(yw, {
+            superGems: gw,
+            lastTier: Ww
           })]
         })]
       })
     }
 
-    function sI(II) {
+    function Gw(ww) {
       let {
-        entry: JI,
-        totalsForAll: iI,
-        config: rI,
-        accruing: mI,
-        topPackUrl: EI,
-        lastTier: gI
-      } = II;
+        entry: Pw,
+        totalsForAll: Uw,
+        config: Dw,
+        accruing: uw,
+        topPackUrl: jw,
+        lastTier: pw
+      } = ww;
       const {
-        t: MI
-      } = (0, pI.D)();
-      return (0, cI.jsxs)("li", {
-        className: wI()("SeasonGiftingRow", {
-          SeasonGiftingRowOwn: JI.isOwn,
-          SeasonGiftingRowTop: null !== JI.topPlace
+        t: Lw
+      } = (0, Fw.F)();
+      return (0, dw.jsxs)("li", {
+        className: ow()("SeasonGiftingRow", {
+          SeasonGiftingRowOwn: Pw.isOwn,
+          SeasonGiftingRowTop: null !== Pw.topPlace
         }),
-        children: [(0, cI.jsx)("span", {
+        children: [(0, dw.jsx)("span", {
           className: "SeasonGiftingRank",
-          children: JI.rank.toLocaleString()
-        }), (0, cI.jsx)("div", {
+          children: Pw.rank.toLocaleString()
+        }), (0, dw.jsx)("div", {
           className: "SeasonGiftingPlayer",
-          children: (0, cI.jsx)(oI.e, {
+          children: (0, dw.jsx)(kw.c, {
             playerSocialPreview: {
-              ...JI.player,
+              ...Pw.player,
               location: {
                 status: "offline"
               }
             },
             showLocation: !1
           })
-        }), iI && (0, cI.jsx)(SI, {
-          topPlace: JI.topPlace,
-          config: rI,
-          accruing: mI
-        }), !iI && (0, cI.jsxs)(cI.Fragment, {
-          children: [1 === JI.topPlace && (0, cI.jsx)("span", {
+        }), Uw && (0, dw.jsx)(Cw, {
+          topPlace: Pw.topPlace,
+          config: Dw,
+          accruing: uw
+        }), !Uw && (0, dw.jsxs)(dw.Fragment, {
+          children: [1 === Pw.topPlace && (0, dw.jsx)("span", {
             className: "SeasonGiftingRowCrown",
-            title: MI("seasonPass:giftingWinsCharacter"),
-            "aria-label": MI("seasonPass:giftingWinsCharacter"),
+            title: Lw("seasonPass:giftingWinsCharacter"),
+            "aria-label": Lw("seasonPass:giftingWinsCharacter"),
             role: "img",
-            children: (0, cI.jsx)(uI.d, {
+            children: (0, dw.jsx)(Kw.b, {
               name: "crown"
             })
-          }), null !== JI.topPlace && null !== EI && (0, cI.jsx)("img", {
+          }), null !== Pw.topPlace && null !== jw && (0, dw.jsx)("img", {
             className: "SeasonGiftingRowCape",
-            src: EI,
-            alt: MI("seasonPass:giftingWinsCape"),
-            title: MI("seasonPass:giftingWinsCape"),
+            src: jw,
+            alt: Lw("seasonPass:giftingWinsCape"),
+            title: Lw("seasonPass:giftingWinsCape"),
             draggable: !1
           })]
-        }), (0, cI.jsx)(TI, {
-          superGems: JI.superGems,
-          lastTier: gI
+        }), (0, dw.jsx)(yw, {
+          superGems: Pw.superGems,
+          lastTier: pw
         })]
       })
     }
-    const tI = {
+    const vw = {
       seasonGifting1GiftBot: "robot"
     };
 
-    function SI(II) {
+    function Cw(ww) {
       let {
-        topPlace: JI,
-        config: iI,
-        accruing: rI
-      } = II;
+        topPlace: Pw,
+        config: Uw,
+        accruing: Dw
+      } = ww;
       const {
-        t: mI
-      } = (0, pI.D)(), gI = (0, EI.b)().userContext.getOwnedCosmeticPacks();
-      if (null === JI) return null;
-      const MI = [];
-      1 === JI && MI.push({
+        t: uw
+      } = (0, Fw.F)(), pw = (0, jw.b)().userContext.getOwnedCosmeticPacks();
+      if (null === Pw) return null;
+      const Lw = [];
+      1 === Pw && Lw.push({
         key: "ultra",
-        name: mI("seasonPass:giftingUltraCharacter"),
+        name: uw("seasonPass:giftingUltraCharacter"),
         previewUrl: null,
         icon: "crown",
         prize: {
           pack: null,
-          earnedBy: mI("seasonPass:giftingFirstPlace"),
+          earnedBy: uw("seasonPass:giftingFirstPlace"),
           toGo: null
         }
       });
-      const xI = [...iI.topPacks].sort(((II, JI) => II.places - JI.places));
+      const tw = [...Uw.topPacks].sort(((ww, Pw) => ww.places - Pw.places));
       for (const {
-          pack: pI,
-          places: EI
+          pack: Fw,
+          places: jw
         }
-        of xI)
-        if (JI <= EI) {
-          var kI;
-          const II = DI(pI);
-          MI.push({
-            key: pI,
-            name: II.name,
-            previewUrl: II.previewUrl,
-            icon: null !== (kI = tI[pI]) && void 0 !== kI ? kI : null,
+        of tw)
+        if (Pw <= jw) {
+          var ew;
+          const ww = Ew(Fw);
+          Lw.push({
+            key: Fw,
+            name: ww.name,
+            previewUrl: ww.previewUrl,
+            icon: null !== (ew = vw[Fw]) && void 0 !== ew ? ew : null,
             prize: {
-              pack: pI,
-              earnedBy: mI("seasonPass:giftingTopPlaces", {
-                places: EI
+              pack: Fw,
+              earnedBy: uw("seasonPass:giftingTopPlaces", {
+                places: jw
               }),
-              toGo: gI.includes(pI) ? 0 : null,
-              topPlaces: EI
+              toGo: pw.includes(Fw) ? 0 : null,
+              topPlaces: jw
             }
           })
-        } return (0, cI.jsx)(cI.Fragment, {
-        children: MI.map((II => {
+        } return (0, dw.jsx)(dw.Fragment, {
+        children: Lw.map((ww => {
           let {
-            key: JI,
-            name: iI,
-            previewUrl: pI,
-            icon: mI,
-            prize: EI
-          } = II;
-          return (0, cI.jsxs)("button", {
+            key: Pw,
+            name: Uw,
+            previewUrl: Fw,
+            icon: uw,
+            prize: jw
+          } = ww;
+          return (0, dw.jsxs)("button", {
             type: "button",
-            className: wI()("SeasonGiftingRowPrize", {
-              SeasonGiftingRowCrown: "crown" === mI
+            className: ow()("SeasonGiftingRowPrize", {
+              SeasonGiftingRowCrown: "crown" === uw
             }),
-            title: iI,
-            "aria-label": iI,
+            title: Uw,
+            "aria-label": Uw,
             onClick: () => {
-              NI(EI, rI)
+              mw(jw, Dw)
             },
-            children: [null !== mI && (0, cI.jsx)(uI.d, {
-              name: mI
-            }), null === mI && null !== pI && (0, cI.jsx)("img", {
+            children: [null !== uw && (0, dw.jsx)(Kw.b, {
+              name: uw
+            }), null === uw && null !== Fw && (0, dw.jsx)("img", {
               className: "SeasonGiftingRowCape",
-              src: pI,
+              src: Fw,
               alt: "",
               draggable: !1
             })]
-          }, JI)
+          }, Pw)
         }))
       })
     }
 
-    function TI(II) {
+    function yw(ww) {
       let {
-        superGems: JI,
-        lastTier: iI
-      } = II;
+        superGems: Pw,
+        lastTier: Uw
+      } = ww;
       const {
-        t: rI
-      } = (0, pI.D)();
-      return null === JI ? (0, cI.jsx)(xI.c, {
+        t: Dw
+      } = (0, Fw.F)();
+      return null === Pw ? (0, dw.jsx)(tw.b, {
         className: "SeasonGiftingRowGemsHidden",
         icon: "circle-question",
-        hoverInfo: rI("seasonPass:giftingTotalsHidden", {
-          tier: iI
+        hoverInfo: Dw("seasonPass:giftingTotalsHidden", {
+          tier: Uw
         })
-      }) : (0, cI.jsx)(qI.b, {
+      }) : (0, dw.jsx)(nw.e, {
         className: "SeasonGiftingRowGems SmallTextBold",
-        amount: JI
+        amount: Pw
       })
     }
 
-    function dI(II) {
-      var JI, iI;
+    function Rw(ww) {
+      var Pw, Uw;
       let {
-        config: mI,
-        own: EI,
-        accruing: gI
-      } = II;
+        config: uw,
+        own: jw,
+        accruing: pw
+      } = ww;
       const {
-        t: xI
-      } = (0, pI.D)(), kI = null !== (JI = null === EI || void 0 === EI ? void 0 : EI.superGems) && void 0 !== JI ? JI : 0, eI = null !== (iI = null === EI || void 0 === EI ? void 0 : EI.unlocked) && void 0 !== iI ? iI : [], PI = mI.tiers[mI.tiers.length - 1], XI = null !== EI && eI.every(Boolean), HI = Math.min((0, GI.b)(mI.tiers, kI), mI.tiers.length - 1);
-      return (0, cI.jsxs)(MI.d, {
+        t: tw
+      } = (0, Fw.F)(), ew = null !== (Pw = null === jw || void 0 === jw ? void 0 : jw.superGems) && void 0 !== Pw ? Pw : 0, Qw = null !== (Uw = null === jw || void 0 === jw ? void 0 : jw.unlocked) && void 0 !== Uw ? Uw : [], hw = uw.tiers[uw.tiers.length - 1], gw = null !== jw && Qw.every(Boolean), Ww = Math.min((0, Sw.b)(uw.tiers, ew), uw.tiers.length - 1);
+      return (0, dw.jsxs)(Lw.d, {
         level: 3,
         size: "medium",
         surface: "panel",
         as: "section",
         className: "SeasonGiftingCard SeasonGiftingRoad",
-        children: [(0, cI.jsxs)("div", {
+        children: [(0, dw.jsxs)("div", {
           className: "SeasonGiftingRoadHeader",
-          children: [(0, cI.jsx)("h2", {
+          children: [(0, dw.jsx)("h2", {
             className: "SeasonGiftingCardTitle",
-            children: xI("seasonPass:giftingYourGifts")
-          }), XI && gI && (0, cI.jsx)("span", {
+            children: tw("seasonPass:giftingYourGifts")
+          }), gw && pw && (0, dw.jsx)("span", {
             className: "SeasonGiftingRoadStatus",
-            children: xI("seasonPass:giftingAllUnlocked")
-          }), !gI && (0, cI.jsx)("span", {
+            children: tw("seasonPass:giftingAllUnlocked")
+          }), !pw && (0, dw.jsx)("span", {
             className: "SeasonGiftingRoadStatus",
-            children: xI("seasonPass:seasonOver")
+            children: tw("seasonPass:seasonOver")
           })]
-        }), null !== EI && (0, cI.jsx)("div", {
+        }), null !== jw && (0, dw.jsx)("div", {
           className: "VisuallyHidden",
           role: "progressbar",
-          "aria-label": xI("seasonPass:giftingYourGifts"),
+          "aria-label": tw("seasonPass:giftingYourGifts"),
           "aria-valuemin": 0,
-          "aria-valuemax": PI.superGems,
-          "aria-valuenow": Math.min(kI, PI.superGems),
-          "aria-valuetext": xI("seasonPass:giftingTotalA11y", {
-            superGems: kI.toLocaleString()
+          "aria-valuemax": hw.superGems,
+          "aria-valuenow": Math.min(ew, hw.superGems),
+          "aria-valuetext": tw("seasonPass:giftingTotalA11y", {
+            superGems: ew.toLocaleString()
           })
-        }), (0, cI.jsx)("div", {
+        }), (0, dw.jsx)("div", {
           className: "SeasonGiftingRoadStops",
-          children: mI.tiers.map(((II, JI) => {
-            const iI = DI(II.pack),
-              pI = (0, rI.c)(mI.tiers, JI, kI);
-            return (0, cI.jsxs)(LI.Fragment, {
-              children: [(0, cI.jsxs)("div", {
+          children: uw.tiers.map(((ww, Pw) => {
+            const Uw = Ew(ww.pack),
+              Fw = (0, Dw.d)(uw.tiers, Pw, ew);
+            return (0, dw.jsxs)(Zw.Fragment, {
+              children: [(0, dw.jsxs)("div", {
                 className: "SeasonGiftingRoadSegment",
-                children: [(0, cI.jsx)("div", {
+                children: [(0, dw.jsx)("div", {
                   "aria-hidden": !0,
                   className: "SeasonGiftingRoadFill",
                   style: {
-                    width: 100 * pI + "%"
+                    width: 100 * Fw + "%"
                   }
-                }), null !== EI && JI === HI && (0, cI.jsx)(MI.d, {
+                }), null !== jw && Pw === Ww && (0, dw.jsx)(Lw.d, {
                   level: 3,
                   surface: "raised",
                   as: "span",
                   "aria-hidden": !0,
                   className: "SeasonGiftingRoadTotal SmallTextBold",
                   style: {
-                    "--gifting-fill": pI
+                    "--gifting-fill": Fw
                   },
-                  children: (0, cI.jsx)(qI.b, {
-                    amount: kI
+                  children: (0, dw.jsx)(nw.e, {
+                    amount: ew
                   })
                 })]
-              }), (0, cI.jsxs)("button", {
+              }), (0, dw.jsxs)("button", {
                 type: "button",
-                className: wI()("SeasonGiftingRoadPrize", {
-                  SeasonGiftingRoadPrizeUnlocked: eI[JI]
+                className: ow()("SeasonGiftingRoadPrize", {
+                  SeasonGiftingRoadPrizeUnlocked: Qw[Pw]
                 }),
                 onClick: () => {
-                  NI(FI(II, JI, EI), gI)
+                  mw(Mw(ww, Pw, jw), pw)
                 },
-                children: [(0, cI.jsxs)("span", {
+                children: [(0, dw.jsxs)("span", {
                   className: "SeasonGiftingRoadCard",
-                  children: [(0, cI.jsx)("span", {
+                  children: [(0, dw.jsx)("span", {
                     className: "SeasonGiftingRoadTier SmallTextBold",
-                    children: xI("seasonPass:previewTier", {
-                      tier: JI + 1
+                    children: tw("seasonPass:previewTier", {
+                      tier: Pw + 1
                     })
-                  }), null !== iI.previewUrl && (0, cI.jsx)("img", {
-                    src: iI.previewUrl,
+                  }), null !== Uw.previewUrl && (0, dw.jsx)("img", {
+                    src: Uw.previewUrl,
                     alt: "",
                     draggable: !1
-                  }), eI[JI] && (0, cI.jsx)("span", {
+                  }), Qw[Pw] && (0, dw.jsx)("span", {
                     className: "SeasonGiftingRoadCheck",
-                    title: xI("seasonPass:giftingUnlocked"),
-                    children: (0, cI.jsx)(uI.d, {
+                    title: tw("seasonPass:giftingUnlocked"),
+                    children: (0, dw.jsx)(Kw.b, {
                       name: "check"
                     })
                   })]
-                }), (0, cI.jsx)("span", {
+                }), (0, dw.jsx)("span", {
                   className: "SeasonGiftingRoadName SmallTextBold",
-                  children: iI.name
-                }), (0, cI.jsx)(qI.b, {
+                  children: Uw.name
+                }), (0, dw.jsx)(nw.e, {
                   className: "SeasonGiftingRoadAmount",
-                  amount: II.superGems
+                  amount: ww.superGems
                 })]
               })]
-            }, II.pack)
+            }, ww.pack)
           }))
         })]
       })
     }
-    var aI = iI(39403),
-      OI = iI(7211);
+    var Ow = Uw(39009),
+      Tw = Uw(7128);
 
-    function YI(II) {
+    function Jw(ww) {
       let {
-        seasonId: JI,
-        config: iI,
-        accruing: gI
-      } = II;
+        seasonId: Pw,
+        config: Uw,
+        accruing: pw
+      } = ww;
       const {
-        t: wI
-      } = (0, pI.D)(), {
-        state: MI,
-        retry: uI
-      } = (0, OI.c)(JI, !0), xI = (0, EI.b)().userContext.getOwnedCosmeticPacks(), kI = "loaded" === MI.status ? {
-        superGems: MI.leaderboard.own.superGems,
-        unlocked: (0, rI.i)(iI.tiers, MI.leaderboard.own.superGems, xI),
-        topPacksOwned: iI.topPacks.map((II => {
+        t: ow
+      } = (0, Fw.F)(), {
+        state: Lw,
+        retry: Kw
+      } = (0, Tw.e)(Pw, !0), tw = (0, jw.b)().userContext.getOwnedCosmeticPacks(), ew = "loaded" === Lw.status ? {
+        superGems: Lw.leaderboard.own.superGems,
+        unlocked: (0, Dw.j)(Uw.tiers, Lw.leaderboard.own.superGems, tw),
+        topPacksOwned: Uw.topPacks.map((ww => {
           let {
-            pack: JI
-          } = II;
-          return xI.includes(JI)
+            pack: Pw
+          } = ww;
+          return tw.includes(Pw)
         }))
       } : null;
-      return (0, cI.jsxs)("div", {
+      return (0, dw.jsxs)("div", {
         className: "SeasonGifting",
-        children: [(0, cI.jsxs)("div", {
+        children: [(0, dw.jsxs)("div", {
           className: "SeasonGiftingMain",
-          children: ["loading" === MI.status && (0, cI.jsxs)(cI.Fragment, {
-            children: [(0, cI.jsx)(dI, {
-              config: iI,
+          children: ["loading" === Lw.status && (0, dw.jsxs)(dw.Fragment, {
+            children: [(0, dw.jsx)(Rw, {
+              config: Uw,
               own: null,
-              accruing: gI
-            }), (0, cI.jsx)("div", {
+              accruing: pw
+            }), (0, dw.jsx)("div", {
               className: "SeasonGiftingStatus",
-              children: (0, cI.jsx)(mI.d, {})
+              children: (0, dw.jsx)(uw.d, {})
             })]
-          }), "error" === MI.status && (0, cI.jsx)("div", {
+          }), "error" === Lw.status && (0, dw.jsx)("div", {
             className: "SeasonGiftingStatus",
-            children: (0, cI.jsx)(aI.d, {
-              message: wI("seasonPass:errorLoadGifting"),
-              onRetry: uI
+            children: (0, dw.jsx)(Ow.e, {
+              message: ow("seasonPass:errorLoadGifting"),
+              onRetry: Kw
             })
-          }), "loaded" === MI.status && null !== kI && (0, cI.jsxs)(cI.Fragment, {
-            children: [(0, cI.jsx)(dI, {
-              config: iI,
-              own: kI,
-              accruing: gI
-            }), (0, cI.jsx)(fI, {
-              leaderboard: MI.leaderboard,
-              config: iI,
-              accruing: gI
+          }), "loaded" === Lw.status && null !== ew && (0, dw.jsxs)(dw.Fragment, {
+            children: [(0, dw.jsx)(Rw, {
+              config: Uw,
+              own: ew,
+              accruing: pw
+            }), (0, dw.jsx)(xw, {
+              leaderboard: Lw.leaderboard,
+              config: Uw,
+              accruing: pw
             })]
           })]
-        }), (0, cI.jsx)(bI, {
-          config: iI,
-          own: kI,
-          accruing: gI
+        }), (0, dw.jsx)(zw, {
+          config: Uw,
+          own: ew,
+          accruing: pw
         })]
       })
     }
   },
-  39326: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => gI
+  38938: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => pw
     });
-    var pI = iI(1566),
-      rI = iI(5426),
-      mI = iI(2008),
-      EI = iI(1453);
+    var Fw = Uw(1527),
+      Dw = Uw(5321),
+      uw = Uw(1943),
+      jw = Uw(1428);
 
-    function gI(II) {
+    function pw(ww) {
       let {
-        count: JI,
-        claiming: iI
-      } = II;
+        count: Pw,
+        claiming: Uw
+      } = ww;
       const {
-        t: gI
-      } = (0, pI.D)();
-      return 0 === JI ? null : (0, EI.jsx)(mI.p, {
+        t: pw
+      } = (0, Fw.F)();
+      return 0 === Pw ? null : (0, jw.jsx)(uw.n, {
         className: "SeasonPassClaimAllButton",
-        loading: iI,
+        loading: Uw,
         onClick: () => {
-          rI.c.claimAll().catch((II => {
-            console.error("Failed to claim all season pass rewards", II)
+          Dw.d.claimAll().catch((ww => {
+            console.error("Failed to claim all season pass rewards", ww)
           }))
         },
-        children: gI("seasonPass:claimAll", {
-          count: JI
+        children: pw("seasonPass:claimAll", {
+          count: Pw
         })
       })
     }
   },
-  39403: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => EI
+  39009: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => jw
     });
-    var pI = iI(1566),
-      rI = iI(2008),
-      mI = iI(1453);
+    var Fw = Uw(1527),
+      Dw = Uw(1943),
+      uw = Uw(1428);
 
-    function EI(II) {
+    function jw(ww) {
       let {
-        message: JI,
-        onRetry: iI
-      } = II;
+        message: Pw,
+        onRetry: Uw
+      } = ww;
       const {
-        t: EI
-      } = (0, pI.D)();
-      return (0, mI.jsxs)("div", {
+        t: jw
+      } = (0, Fw.F)();
+      return (0, uw.jsxs)("div", {
         className: "SeasonPassScreenNotice",
-        children: [(0, mI.jsx)("p", {
+        children: [(0, uw.jsx)("p", {
           className: "SeasonPassScreenMessage",
-          children: JI
-        }), (0, mI.jsx)(rI.g, {
+          children: Pw
+        }), (0, uw.jsx)(Dw.g, {
           className: "SeasonPassScreenRetry",
-          onClick: iI,
-          children: EI("seasonPass:retry")
+          onClick: Uw,
+          children: jw("seasonPass:retry")
         })]
       })
     }
   },
-  39379: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => mI
+  38987: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => uw
     });
-    const pI = {
+    const Fw = {
         left: 1,
         right: 1
       },
-      rI = {
+      Dw = {
         left: 0,
         right: 0
       };
 
-    function mI(II, JI, iI, mI, EI) {
-      const gI = Math.max(0, Math.min(1, EI));
-      if (II < JI) return pI;
-      const wI = mI && JI < iI;
-      return II === JI ? wI ? {
+    function uw(ww, Pw, Uw, uw, jw) {
+      const pw = Math.max(0, Math.min(1, jw));
+      if (ww < Pw) return Fw;
+      const ow = uw && Pw < Uw;
+      return ww === Pw ? ow ? {
         left: 1,
-        right: Math.min(1, 2 * gI)
-      } : pI : wI && II === JI + 1 ? {
-        left: 0 === JI ? gI : Math.max(0, 2 * gI - 1),
+        right: Math.min(1, 2 * pw)
+      } : Fw : ow && ww === Pw + 1 ? {
+        left: 0 === Pw ? pw : Math.max(0, 2 * pw - 1),
         right: 0
-      } : rI
+      } : Dw
     }
   },
-  38779: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => uI,
-      f: () => MI
+  38416: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Kw,
+      h: () => Lw
     });
-    var pI = iI(453),
-      rI = iI(38725),
-      mI = iI(1566),
-      EI = iI(4534),
-      gI = iI(1453);
-    const wI = {
+    var Fw = Uw(459),
+      Dw = Uw(38358),
+      uw = Uw(1527),
+      jw = Uw(4461),
+      pw = Uw(1428);
+    const ow = {
       appStore: {
-        name: rI.h.appStore,
-        ...pI.Ac.appStore
+        name: Dw.m.appStore,
+        ...Fw.kc.appStore
       },
       googlePlay: {
-        name: rI.h.googlePlay,
-        ...pI.Ac.googlePlay
+        name: Dw.m.googlePlay,
+        ...Fw.kc.googlePlay
       },
       discord: {
-        name: rI.h.discord,
-        ...pI.Ac.discord
+        name: Dw.m.discord,
+        ...Fw.kc.discord
       }
     };
 
-    function MI(II) {
+    function Lw(ww) {
       let {
-        warning: JI,
-        subscriptions: iI
-      } = II;
+        warning: Pw,
+        subscriptions: Uw
+      } = ww;
       const {
-        t: pI
-      } = (0, mI.D)();
-      return null !== iI && 0 === iI.length ? (0, gI.jsx)(gI.Fragment, {
-        children: pI(JI)
-      }) : (0, gI.jsxs)("div", {
+        t: Fw
+      } = (0, uw.F)();
+      return null !== Uw && 0 === Uw.length ? (0, pw.jsx)(pw.Fragment, {
+        children: Fw(Pw)
+      }) : (0, pw.jsxs)("div", {
         className: "DeleteAccountSubtitle",
-        children: [pI(JI), null === iI && (0, gI.jsx)("div", {
+        children: [Fw(Pw), null === Uw && (0, pw.jsx)("div", {
           className: "DeleteAccountSubtitleNote",
-          children: pI("auth:deleteAccountSubscriptionsLoadFailed")
-        }), null !== iI && (0, gI.jsxs)(gI.Fragment, {
-          children: [(0, gI.jsx)("div", {
+          children: Fw("auth:deleteAccountSubscriptionsLoadFailed")
+        }), null !== Uw && (0, pw.jsxs)(pw.Fragment, {
+          children: [(0, pw.jsx)("div", {
             className: "DeleteAccountSubtitleNote",
-            children: pI("auth:deleteAccountStoreSubscriptions")
-          }), (0, gI.jsx)(EI.d, {
+            children: Fw("auth:deleteAccountStoreSubscriptions")
+          }), (0, pw.jsx)(jw.c, {
             className: "DeleteAccountSubtitleLinks",
-            links: iI.map((II => {
+            links: Uw.map((ww => {
               let {
-                store: JI,
-                managementUrl: iI
-              } = II;
+                store: Pw,
+                managementUrl: Uw
+              } = ww;
               return {
-                ...wI[JI],
-                url: iI
+                ...ow[Pw],
+                url: Uw
               }
             }))
           })]
@@ -2776,721 +2776,721 @@ export const modules = {
       })
     }
 
-    function uI(II) {
+    function Kw(ww) {
       let {
-        deletion: JI
-      } = II;
+        deletion: Pw
+      } = ww;
       const {
-        t: iI,
-        selectedLanguage: pI
-      } = (0, mI.D)(), rI = II => null === II ? "" : (0, mI.e)(pI.code, JI.message, II, {
+        t: Uw,
+        selectedLanguage: Fw
+      } = (0, uw.F)(), Dw = ww => null === ww ? "" : (0, uw.g)(Fw.code, Pw.message, ww, {
         dateStyle: "medium"
       });
-      return (0, gI.jsxs)("div", {
+      return (0, pw.jsxs)("div", {
         className: "DeleteAccountSubtitle",
-        children: [iI(JI.message, {
-          date: rI(JI.erasesAt),
-          until: rI(JI.keptUntil),
-          reviewDate: rI(JI.reviewAt)
-        }), (0, gI.jsx)("div", {
+        children: [Uw(Pw.message, {
+          date: Dw(Pw.erasesAt),
+          until: Dw(Pw.keptUntil),
+          reviewDate: Dw(Pw.reviewAt)
+        }), (0, pw.jsx)("div", {
           className: "DeleteAccountSubtitleNote",
-          children: iI("auth:accountDeletionFooter")
+          children: Uw("auth:accountDeletionFooter")
         })]
       })
     }
   },
-  38860: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => xI
+  38493: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => tw
     });
-    var pI = iI(66),
-      rI = iI(12),
-      mI = iI(1177),
-      EI = iI(1566),
-      gI = iI(1195),
-      wI = iI(1182);
-    var MI = iI(9932),
-      uI = iI(1453);
+    var Fw = Uw(76),
+      Dw = Uw(18),
+      uw = Uw(1177),
+      jw = Uw(1527),
+      pw = Uw(1188),
+      ow = Uw(1182);
+    var Lw = Uw(9697),
+      Kw = Uw(1428);
 
-    function xI() {
+    function tw() {
       const {
-        t: II
-      } = (0, EI.D)(), {
-        clientEscMenuOptions: JI
-      } = (0, rI.o)(["clientEscMenuOptions"]), iI = (0, wI.n)(mI.p), xI = (0, pI.useRef)({
+        t: ww
+      } = (0, jw.F)(), {
+        clientEscMenuOptions: Pw
+      } = (0, Dw.p)(["clientEscMenuOptions"]), Uw = (0, ow.k)(uw.o), tw = (0, Fw.useRef)({
         landscape: !1,
         portrait: !1
       });
-      xI.current.landscape ||= (0, gI.c)(), xI.current.portrait ||= (0, gI.f)();
-      const kI = function(II, JI, iI) {
-        return II ? JI ? ["portrait", "landscape"] : ["portrait"] : iI ? ["landscape", "portrait"] : ["landscape"]
-      }(iI, xI.current.landscape, xI.current.portrait);
-      return (0, uI.jsx)(uI.Fragment, {
-        children: kI.map((iI => {
-          const pI = function(II) {
-              return "portrait" === II ? "cameraFOVPortrait" : "cameraFOV"
-            }(iI),
-            EI = "portrait" === iI || kI.length > 1,
-            gI = II("portrait" === iI ? "fovSettings:portrait" : "fovSettings:landscape");
-          return (0, uI.jsx)(MI.j, {
-            name: EI ? `${II("settingsMenu:fieldOfView")} (${gI})` : II("settingsMenu:fieldOfView"),
-            min: mI.j,
-            max: mI.f,
+      tw.current.landscape ||= (0, pw.c)(), tw.current.portrait ||= (0, pw.g)();
+      const ew = function(ww, Pw, Uw) {
+        return ww ? Pw ? ["portrait", "landscape"] : ["portrait"] : Uw ? ["landscape", "portrait"] : ["landscape"]
+      }(Uw, tw.current.landscape, tw.current.portrait);
+      return (0, Kw.jsx)(Kw.Fragment, {
+        children: ew.map((Uw => {
+          const Fw = function(ww) {
+              return "portrait" === ww ? "cameraFOVPortrait" : "cameraFOV"
+            }(Uw),
+            jw = "portrait" === Uw || ew.length > 1,
+            pw = ww("portrait" === Uw ? "fovSettings:portrait" : "fovSettings:landscape");
+          return (0, Kw.jsx)(Lw.j, {
+            name: jw ? `${ww("settingsMenu:fieldOfView")} (${pw})` : ww("settingsMenu:fieldOfView"),
+            min: uw.i,
+            max: uw.g,
             step: 1,
-            initValue: JI[pI],
-            onChange: II => {
-              rI.d.setClientEscMenuOptions("cameraFOVPortrait" === pI ? {
-                cameraFOVPortrait: II
+            initValue: Pw[Fw],
+            onChange: ww => {
+              Dw.d.setClientEscMenuOptions("cameraFOVPortrait" === Fw ? {
+                cameraFOVPortrait: ww
               } : {
-                cameraFOV: II
+                cameraFOV: ww
               })
             }
-          }, iI)
+          }, Uw)
         }))
       })
     }
   },
-  38795: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => cI,
-      g: () => yI
+  38428: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => dw,
+      e: () => lw
     });
-    iI(38804);
-    var pI = iI(66),
-      rI = iI(1566),
-      mI = iI(12),
-      EI = iI(114),
-      gI = iI(38810),
-      wI = iI(5349),
-      MI = iI(1612),
-      uI = iI(1991),
-      xI = iI(38822),
-      kI = iI(9932),
-      eI = iI(4376),
-      PI = iI(38826),
-      DI = iI(38844),
-      LI = iI(1429),
-      XI = iI(6787),
-      HI = iI(4646),
-      qI = iI(2008),
-      hI = iI(1453);
+    Uw(38431);
+    var Fw = Uw(76),
+      Dw = Uw(1527),
+      uw = Uw(18),
+      jw = Uw(127),
+      pw = Uw(38438),
+      ow = Uw(5241),
+      Lw = Uw(1577),
+      Kw = Uw(1927),
+      tw = Uw(38447),
+      ew = Uw(9697),
+      Qw = Uw(4325),
+      hw = Uw(38454),
+      Ew = Uw(38470),
+      Zw = Uw(1392),
+      gw = Uw(6695),
+      Ww = Uw(4564),
+      nw = Uw(1943),
+      sw = Uw(1428);
 
-    function ZI() {
+    function aw() {
       const {
-        state: II
-      } = (0, XI.C)();
-      return (0, HI.j)() && (0, XI.j)(II) ? (0, hI.jsxs)("div", {
+        state: ww
+      } = (0, gw.C)();
+      return (0, Ww.f)() && (0, gw.k)(ww) ? (0, sw.jsxs)("div", {
         className: "SettingBox SettingsGamePicks",
-        children: [(0, hI.jsx)("span", {
+        children: [(0, sw.jsx)("span", {
           className: "SliderText",
           children: "Your game picks"
-        }), (0, hI.jsx)(qI.g, {
+        }), (0, sw.jsx)(nw.g, {
           onClick: () => {
-            var II, JI;
-            LI.b.close();
-            (null !== (II = null === (JI = (0, HI.r)()) || void 0 === JI ? void 0 : JI.changePicks) && void 0 !== II ? II : XI.k)()
+            var ww, Pw;
+            Zw.b.close();
+            (null !== (ww = null === (Pw = (0, Ww.k)()) || void 0 === Pw ? void 0 : Pw.changePicks) && void 0 !== ww ? ww : gw.l)()
           },
           children: "Change"
         })]
       }) : null
     }
-    const KI = [.8, .9, 1, 1.1, 1.25];
+    const Aw = [.8, .9, 1, 1.1, 1.25];
 
-    function yI(II, JI) {
-      if (null !== II && "site" !== II) return JI("disableChat" === II ? "settingsMenu:chatOffOnCrazyGames" : "settingsMenu:chatUnavailable")
+    function lw(ww, Pw) {
+      if (null !== ww && "site" !== ww) return Pw("disableChat" === ww ? "settingsMenu:chatOffOnCrazyGames" : "settingsMenu:chatUnavailable")
     }
-    const cI = (0, pI.memo)((function(II) {
+    const dw = (0, Fw.memo)((function(ww) {
       let {
-        inGame: JI
-      } = II;
+        inGame: Pw
+      } = ww;
       const {
-        t: iI,
-        selectedLanguage: pI
-      } = (0, rI.D)(), {
-        clientEscMenuOptions: LI,
-        showDebugOverlay: XI,
-        isTouchScreen: HI
-      } = (0, mI.o)(["clientEscMenuOptions", "showDebugOverlay", "isTouchScreen"]), qI = (0, eI.m)("hideCoordinates"), cI = (0, xI.g)();
-      let nI = "settingsMenu:showCoordinates",
-        CI = "settingsMenu:showChunkCoordinates";
+        t: Uw,
+        selectedLanguage: Fw
+      } = (0, Dw.F)(), {
+        clientEscMenuOptions: Zw,
+        showDebugOverlay: gw,
+        isTouchScreen: Ww
+      } = (0, uw.p)(["clientEscMenuOptions", "showDebugOverlay", "isTouchScreen"]), nw = (0, Qw.n)("hideCoordinates"), dw = (0, tw.e)();
+      let Hw = "settingsMenu:showCoordinates",
+        qw = "settingsMenu:showChunkCoordinates";
 
-      function FI(II) {
-        const JI = new Intl.DisplayNames([II], {
+      function Mw(ww) {
+        const Pw = new Intl.DisplayNames([ww], {
           type: "language"
-        }).of(II);
-        return JI.charAt(0).toUpperCase() + JI.slice(1)
+        }).of(ww);
+        return Pw.charAt(0).toUpperCase() + Pw.slice(1)
       }
-      return qI && (nI = "settingsMenu:showCoordinatesHidden", CI = "settingsMenu:showChunkCoordinatesHidden"), (0, hI.jsxs)("div", {
+      return nw && (Hw = "settingsMenu:showCoordinatesHidden", qw = "settingsMenu:showChunkCoordinatesHidden"), (0, sw.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [(0, hI.jsx)(ZI, {}), JI && EI.featureFlags.canUseInviteLinks && (0, hI.jsxs)("div", {
+        children: [(0, sw.jsx)(aw, {}), Pw && jw.featureFlags.canUseInviteLinks && (0, sw.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, hI.jsx)("div", {
+          children: [(0, sw.jsx)("div", {
             className: "SettingsMenuInviteHeader",
-            children: iI("settingsMenu:inviteLink")
-          }), (0, hI.jsx)(gI.f, {})]
-        }), (0, hI.jsxs)("div", {
+            children: Uw("settingsMenu:inviteLink")
+          }), (0, sw.jsx)(pw.d, {})]
+        }), (0, sw.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, hI.jsx)("div", {
+          children: [(0, sw.jsx)("div", {
             className: "SliderText SettingsMenuLanguageLabel",
-            children: iI("settingsMenu:language")
-          }), (0, hI.jsx)(wI.e, {
-            options: Object.entries(rI.k).map((II => {
-              let [JI, iI] = II;
+            children: Uw("settingsMenu:language")
+          }), (0, sw.jsx)(ow.b, {
+            options: Object.entries(Dw.o).map((ww => {
+              let [Pw, Uw] = ww;
               return {
-                label: (0, hI.jsxs)("div", {
+                label: (0, sw.jsxs)("div", {
                   className: "SettingsMenuLanguageOption",
-                  children: [(0, hI.jsx)("img", {
-                    src: iI.flagImg,
+                  children: [(0, sw.jsx)("img", {
+                    src: Uw.flagImg,
                     alt: "flag"
-                  }), (0, hI.jsxs)("span", {
-                    children: [FI(JI), " ", (0, hI.jsxs)("span", {
+                  }), (0, sw.jsxs)("span", {
+                    children: [Mw(Pw), " ", (0, sw.jsxs)("span", {
                       className: "SettingsMenuLanguageOptionCode",
-                      children: ["(", JI, ")"]
+                      children: ["(", Pw, ")"]
                     })]
                   })]
                 }),
-                value: JI
+                value: Pw
               }
             })),
-            value: pI.code,
-            onChange: II => {
-              MI.i.get().setCurrentLanguage(II.value)
+            value: Fw.code,
+            onChange: ww => {
+              Lw.i.get().setCurrentLanguage(ww.value)
             }
           })]
-        }), (0, hI.jsx)(kI.i, {
-          label: iI("settingsMenu:uiSize"),
-          options: KI.map((II => ({
-            value: String(II),
-            label: `${Math.round(100*II)}%`
+        }), (0, sw.jsx)(ew.f, {
+          label: Uw("settingsMenu:uiSize"),
+          options: Aw.map((ww => ({
+            value: String(ww),
+            label: `${Math.round(100*ww)}%`
           }))),
-          value: String(LI.uiSize),
-          onChange: II => {
-            mI.d.setClientEscMenuOptions({
-              uiSize: Number(II)
+          value: String(Zw.uiSize),
+          onChange: ww => {
+            uw.d.setClientEscMenuOptions({
+              uiSize: Number(ww)
             })
           },
-          circleInfoText: iI("settingsMenu:uiSizeInfo")
-        }), JI && HI && (0, DI.b)() && (0, hI.jsx)(PI.b, {}), !(0, EI.isMobileApp)() && (0, uI.j)() && EI.featureFlags.useForceRotateForceFullscreenOverlay && (0, hI.jsx)(kI.e, {
-          label: iI("settingsMenu:disableFullscreenMode"),
-          checked: LI.disableFullscreen,
-          onClick: II => {
-            mI.d.setClientEscMenuOptions({
-              disableFullscreen: II
+          circleInfoText: Uw("settingsMenu:uiSizeInfo")
+        }), Pw && Ww && (0, Ew.e)() && (0, sw.jsx)(hw.d, {}), !(0, jw.isMobileApp)() && (0, Kw.j)() && jw.featureFlags.useForceRotateForceFullscreenOverlay && (0, sw.jsx)(ew.e, {
+          label: Uw("settingsMenu:disableFullscreenMode"),
+          checked: Zw.disableFullscreen,
+          onClick: ww => {
+            uw.d.setClientEscMenuOptions({
+              disableFullscreen: ww
             })
           }
-        }), (0, hI.jsxs)("div", {
+        }), (0, sw.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, hI.jsx)(kI.e, {
-            label: iI(nI),
-            checked: LI.showCoordinates,
-            onClick: II => {
-              mI.d.setClientEscMenuOptions({
-                showCoordinates: II
+          children: [(0, sw.jsx)(ew.e, {
+            label: Uw(Hw),
+            checked: Zw.showCoordinates,
+            onClick: ww => {
+              uw.d.setClientEscMenuOptions({
+                showCoordinates: ww
               })
             },
-            disabled: qI
-          }), (0, hI.jsx)(kI.e, {
-            label: iI(CI),
-            checked: LI.showChunkCoordinates,
-            onClick: II => {
-              mI.d.setClientEscMenuOptions({
-                showChunkCoordinates: II
+            disabled: nw
+          }), (0, sw.jsx)(ew.e, {
+            label: Uw(qw),
+            checked: Zw.showChunkCoordinates,
+            onClick: ww => {
+              uw.d.setClientEscMenuOptions({
+                showChunkCoordinates: ww
               })
             },
-            disabled: qI
-          }), (0, hI.jsx)(kI.e, {
-            label: iI("settingsMenu:showFps"),
-            checked: LI.showFPS,
-            onClick: II => {
-              mI.d.setClientEscMenuOptions({
-                showFPS: II
+            disabled: nw
+          }), (0, sw.jsx)(ew.e, {
+            label: Uw("settingsMenu:showFps"),
+            checked: Zw.showFPS,
+            onClick: ww => {
+              uw.d.setClientEscMenuOptions({
+                showFPS: ww
               })
             }
-          }), "site" !== cI && (0, hI.jsx)(kI.e, {
-            label: iI("settingsMenu:showChat"),
-            checked: null === cI && LI.showChat,
-            onClick: II => {
-              mI.d.setClientEscMenuOptions({
-                showChat: II
+          }), "site" !== dw && (0, sw.jsx)(ew.e, {
+            label: Uw("settingsMenu:showChat"),
+            checked: null === dw && Zw.showChat,
+            onClick: ww => {
+              uw.d.setClientEscMenuOptions({
+                showChat: ww
               })
             },
-            disabled: null !== cI,
-            note: yI(cI, iI)
-          }), (0, hI.jsx)(kI.e, {
-            label: iI("settingsMenu:showDebugOverlay"),
-            checked: XI,
-            onClick: II => {
-              mI.d.set({
-                showDebugOverlay: II
+            disabled: null !== dw,
+            note: lw(dw, Uw)
+          }), (0, sw.jsx)(ew.e, {
+            label: Uw("settingsMenu:showDebugOverlay"),
+            checked: gw,
+            onClick: ww => {
+              uw.d.set({
+                showDebugOverlay: ww
               })
             }
-          }), (0, hI.jsx)(kI.e, {
-            label: iI("settingsMenu:showNewItemIndicator"),
-            checked: LI.showNewItemIndicator,
-            onClick: II => {
-              mI.d.setClientEscMenuOptions({
-                showNewItemIndicator: II
+          }), (0, sw.jsx)(ew.e, {
+            label: Uw("settingsMenu:showNewItemIndicator"),
+            checked: Zw.showNewItemIndicator,
+            onClick: ww => {
+              uw.d.setClientEscMenuOptions({
+                showNewItemIndicator: ww
               })
             }
-          }), (0, hI.jsx)(kI.e, {
-            label: iI("settingsMenu:showTeamSymbols"),
-            checked: LI.showTeamSymbols,
-            onClick: II => {
-              mI.d.setClientEscMenuOptions({
-                showTeamSymbols: II
+          }), (0, sw.jsx)(ew.e, {
+            label: Uw("settingsMenu:showTeamSymbols"),
+            checked: Zw.showTeamSymbols,
+            onClick: ww => {
+              uw.d.setClientEscMenuOptions({
+                showTeamSymbols: ww
               })
             },
-            circleInfoText: iI("settingsMenu:showTeamSymbolsInfo")
+            circleInfoText: Uw("settingsMenu:showTeamSymbolsInfo")
           })]
         })]
       })
     }))
   },
-  38877: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => eI
+  38510: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => Qw
     });
-    var pI = iI(66),
-      rI = iI(12),
-      mI = iI(114),
-      EI = iI(6994),
-      gI = iI(1566),
-      wI = iI(38882),
-      MI = iI(2008),
-      uI = iI(2002),
-      xI = iI(9932),
-      kI = iI(1453);
+    var Fw = Uw(76),
+      Dw = Uw(18),
+      uw = Uw(127),
+      jw = Uw(6915),
+      pw = Uw(1527),
+      ow = Uw(38512),
+      Lw = Uw(1943),
+      Kw = Uw(1938),
+      tw = Uw(9697),
+      ew = Uw(1428);
 
-    function eI() {
-      var II;
+    function Qw() {
+      var ww;
       const {
-        t: JI
-      } = (0, gI.D)(), {
-        clientEscMenuOptions: iI
-      } = (0, rI.o)(["clientEscMenuOptions"]), [mI, MI] = (0, pI.useState)(!1), [eI, DI] = (0, pI.useState)(!1), LI = () => {
-        MI((0, wI.v)()), DI((0, EI.g)("pixelScale"))
+        t: Pw
+      } = (0, pw.F)(), {
+        clientEscMenuOptions: Uw
+      } = (0, Dw.p)(["clientEscMenuOptions"]), [uw, Lw] = (0, Fw.useState)(!1), [Qw, Ew] = (0, Fw.useState)(!1), Zw = () => {
+        Lw((0, ow.t)()), Ew((0, jw.f)("pixelScale"))
       };
-      (0, pI.useEffect)((() => (LI(), (0, wI.D)(LI))), []), (0, uI.d)("appManagerUpdated|clientEscMenuOptions", LI);
-      const XI = iI.pixelSmoothing && (eI || mI) ? (0, kI.jsx)(PI, {
-        on: !eI
+      (0, Fw.useEffect)((() => (Zw(), (0, ow.E)(Zw))), []), (0, Kw.i)("appManagerUpdated|clientEscMenuOptions", Zw);
+      const gw = Uw.pixelSmoothing && (Qw || uw) ? (0, ew.jsx)(hw, {
+        on: !Qw
       }) : null;
-      return (0, kI.jsx)(xI.j, {
-        name: JI("settingsMenu:pixelScale"),
+      return (0, ew.jsx)(tw.j, {
+        name: Pw("settingsMenu:pixelScale"),
         min: 1,
         max: 8,
         step: 1,
-        initValue: null !== (II = iI.pixelScale) && void 0 !== II ? II : 1,
-        onChange: II => {
-          const JI = II !== rI.d.get("clientEscMenuOptions").pixelScale || (0, wI.s)();
-          JI && (0, EI.h)("pixelScale"), rI.d.setClientEscMenuOptions({
-            pixelScale: II
-          }), JI && (0, wI.e)()
+        initValue: null !== (ww = Uw.pixelScale) && void 0 !== ww ? ww : 1,
+        onChange: ww => {
+          const Pw = ww !== Dw.d.get("clientEscMenuOptions").pixelScale || (0, ow.p)();
+          Pw && (0, jw.i)("pixelScale"), Dw.d.setClientEscMenuOptions({
+            pixelScale: ww
+          }), Pw && (0, ow.f)()
         },
-        circleInfoText: JI("settingsMenu:pixelScaleInfo"),
-        note: mI ? JI("settingsMenu:pixelScaleLowered") : void 0,
-        format: II => `${II}x`,
-        labelAction: XI
+        circleInfoText: Pw("settingsMenu:pixelScaleInfo"),
+        note: uw ? Pw("settingsMenu:pixelScaleLowered") : void 0,
+        format: ww => `${ww}x`,
+        labelAction: gw
       })
     }
 
-    function PI(II) {
+    function hw(ww) {
       let {
-        on: JI
-      } = II;
+        on: Pw
+      } = ww;
       const {
-        t: iI
-      } = (0, gI.D)();
-      return (0, kI.jsx)(MI.V, {
-        ariaLabel: iI("settingsMenu:pixelScaleAutoLabel"),
-        active: JI,
-        pressed: JI,
+        t: Uw
+      } = (0, pw.F)();
+      return (0, ew.jsx)(Lw.W, {
+        ariaLabel: Uw("settingsMenu:pixelScaleAutoLabel"),
+        active: Pw,
+        pressed: Pw,
         onClick: () => {
-          JI ? (0, EI.h)("pixelScale") : ((0, EI.e)("pixelScale"), rI.d.setClientEscMenuOptions({
-            pixelScale: (0, mI.getDeviceDefaultPixelScale)()
-          })), (0, wI.e)()
+          Pw ? (0, jw.i)("pixelScale") : ((0, jw.e)("pixelScale"), Dw.d.setClientEscMenuOptions({
+            pixelScale: (0, uw.getDeviceDefaultPixelScale)()
+          })), (0, ow.f)()
         },
-        children: iI("settingsMenu:pixelScaleAuto")
+        children: Uw("settingsMenu:pixelScaleAuto")
       })
     }
   },
-  38690: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => eI
+  38331: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => Qw
     });
-    var pI = iI(66),
-      rI = iI(1630),
-      mI = iI(1566),
-      EI = iI(114),
-      gI = iI(38698),
-      wI = iI(1481),
-      MI = iI(2008),
-      uI = iI(2346),
-      xI = iI(1908),
-      kI = iI(1453);
+    var Fw = Uw(76),
+      Dw = Uw(1591),
+      uw = Uw(1527),
+      jw = Uw(127),
+      pw = Uw(38339),
+      ow = Uw(1455),
+      Lw = Uw(1943),
+      Kw = Uw(2289),
+      tw = Uw(1853),
+      ew = Uw(1428);
 
-    function eI(II) {
-      var JI;
+    function Qw(ww) {
+      var Pw;
       let {
-        onRenamed: iI,
-        passEscape: eI = !1,
-        autoFocus: PI = !1
-      } = II;
+        onRenamed: Uw,
+        passEscape: Qw = !1,
+        autoFocus: hw = !1
+      } = ww;
       const {
-        t: DI
-      } = (0, mI.D)(), {
-        userContext: LI
-      } = (0, wI.b)(), [XI, HI] = (0, pI.useState)(null !== (JI = LI.getPlayerName()) && void 0 !== JI ? JI : ""), [qI, hI] = (0, pI.useState)(null), [ZI, KI] = (0, pI.useState)(!1), yI = (0, pI.useRef)(null), cI = (0, pI.useRef)(iI);
-      cI.current = iI;
-      const nI = (0, pI.useRef)(!0);
+        t: Ew
+      } = (0, uw.F)(), {
+        userContext: Zw
+      } = (0, ow.b)(), [gw, Ww] = (0, Fw.useState)(null !== (Pw = Zw.getPlayerName()) && void 0 !== Pw ? Pw : ""), [nw, sw] = (0, Fw.useState)(null), [aw, Aw] = (0, Fw.useState)(!1), lw = (0, Fw.useRef)(null), dw = (0, Fw.useRef)(Uw);
+      dw.current = Uw;
+      const Hw = (0, Fw.useRef)(!0);
 
-      function CI(II) {
-        II !== XI && ((0, rI.n)(II) ? (II = (0, rI.o)(II), hI(DI("homePage:nameCharacters"))) : hI(null), yI.current && (yI.current.value = II), HI(II))
+      function qw(ww) {
+        ww !== gw && ((0, Dw.l)(ww) ? (ww = (0, Dw.p)(ww), sw(Ew("homePage:nameCharacters"))) : sw(null), lw.current && (lw.current.value = ww), Ww(ww))
       }
-      return (0, pI.useEffect)((() => (nI.current = !0, () => {
-        nI.current = !1
-      })), []), (0, pI.useEffect)((() => {
-        var II;
-        HI(null !== (II = LI.getPlayerName()) && void 0 !== II ? II : "")
-      }), [LI]), (0, pI.useEffect)((() => {
-        var II;
-        PI && (null === (II = yI.current) || void 0 === II || II.focus())
-      }), []), (0, kI.jsxs)(kI.Fragment, {
-        children: [(0, kI.jsxs)("div", {
+      return (0, Fw.useEffect)((() => (Hw.current = !0, () => {
+        Hw.current = !1
+      })), []), (0, Fw.useEffect)((() => {
+        var ww;
+        Ww(null !== (ww = Zw.getPlayerName()) && void 0 !== ww ? ww : "")
+      }), [Zw]), (0, Fw.useEffect)((() => {
+        var ww;
+        hw && (null === (ww = lw.current) || void 0 === ww || ww.focus())
+      }), []), (0, ew.jsxs)(ew.Fragment, {
+        children: [(0, ew.jsxs)("div", {
           className: "EnterAccNameDivWrapper",
           "data-pad-initial-area": !0,
-          children: [(0, kI.jsxs)("div", {
+          children: [(0, ew.jsxs)("div", {
             className: "EnterAccNameInputRow",
-            children: [EI.featureFlags.canChangeName && (0, kI.jsx)(uI.e, {
+            children: [jw.featureFlags.canChangeName && (0, ew.jsx)(Kw.e, {
               className: "EnterName",
-              placeholderText: DI("homePage:enterName"),
-              maxLength: rI.j,
-              defaultValue: XI,
-              onValueChange: II => {
-                CI(II)
+              placeholderText: Ew("homePage:enterName"),
+              maxLength: Dw.h,
+              defaultValue: gw,
+              onValueChange: ww => {
+                qw(ww)
               },
-              forcedText: ZI || !EI.featureFlags.canChangeName ? XI : null,
+              forcedText: aw || !jw.featureFlags.canChangeName ? gw : null,
               blurOnEnter: !0,
-              passEscape: eI,
-              domRef: yI
-            }), (0, kI.jsx)(MI.g, {
+              passEscape: Qw,
+              domRef: lw
+            }), (0, ew.jsx)(Lw.g, {
               className: "ChooseRandomNameButton",
               onClick: () => {
-                CI((0, rI.h)())
+                qw((0, Dw.e)())
               },
-              children: (0, kI.jsx)(xI.d, {
+              children: (0, ew.jsx)(tw.b, {
                 name: "dice",
                 className: "ChooseRandomNameIcon"
               })
-            }), !EI.featureFlags.canChangeName && (0, kI.jsx)("div", {
+            }), !jw.featureFlags.canChangeName && (0, ew.jsx)("div", {
               className: "EnterName NoInput",
-              children: (0, rI.e)(XI, !EI.featureFlags.canSeeRealPlayerNames)
+              children: (0, Dw.d)(gw, !jw.featureFlags.canSeeRealPlayerNames)
             })]
-          }), (0, kI.jsx)(MI.g, {
+          }), (0, ew.jsx)(Lw.g, {
             className: "ChooseNameButton",
-            disabled: ZI || XI === LI.getPlayerName(),
+            disabled: aw || gw === Zw.getPlayerName(),
             onClick: () => {
-              XI.length < rI.l ? hI(DI("homePage:changeNameMinLengthError", {
-                length: rI.l
-              })) : XI.length > rI.j ? hI(DI("homePage:changeNameMaxLengthError", {
-                length: rI.j
-              })) : (KI(!0), hI(null), (0, gI.j)(LI, XI).then((II => {
-                var JI;
-                "changed" === II.outcome && (null === (JI = cI.current) || void 0 === JI || JI.call(cI, II.name));
-                nI.current && (KI(!1), "taken" === II.outcome ? hI(DI("homePage:nameTaken")) : "refused" === II.outcome ? hI(II.message) : "failed" === II.outcome && hI(DI((0, gI.f)(II.failure))))
+              gw.length < Dw.i ? sw(Ew("homePage:changeNameMinLengthError", {
+                length: Dw.i
+              })) : gw.length > Dw.h ? sw(Ew("homePage:changeNameMaxLengthError", {
+                length: Dw.h
+              })) : (Aw(!0), sw(null), (0, pw.m)(Zw, gw).then((ww => {
+                var Pw;
+                "changed" === ww.outcome && (null === (Pw = dw.current) || void 0 === Pw || Pw.call(dw, ww.name));
+                Hw.current && (Aw(!1), "taken" === ww.outcome ? sw(Ew("homePage:nameTaken")) : "refused" === ww.outcome ? sw(ww.message) : "failed" === ww.outcome && sw(Ew((0, pw.i)(ww.failure))))
               })))
             },
-            children: DI("general:choose")
+            children: Ew("general:choose")
           })]
-        }), qI && (0, kI.jsx)("div", {
+        }), nw && (0, ew.jsx)("div", {
           className: "ChooseAccNameError",
-          children: qI
+          children: nw
         })]
       })
     }
   },
-  38852: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => eI
+  38476: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => Qw
     });
-    var pI = iI(66),
-      rI = iI(1566),
-      mI = iI(12),
-      EI = iI(2002),
-      gI = iI(3241),
-      wI = iI(3229),
-      MI = iI(3028),
-      uI = iI(2008),
-      xI = iI(1453);
-    const kI = {
+    var Fw = Uw(76),
+      Dw = Uw(1527),
+      uw = Uw(18),
+      jw = Uw(1938),
+      pw = Uw(3199),
+      ow = Uw(3188),
+      Lw = Uw(3002),
+      Kw = Uw(1943),
+      tw = Uw(1428);
+    const ew = {
       app: "notificationSettings:pushTargetsApp",
       browser: "notificationSettings:pushTargetsBrowser",
       msnPlay: "notificationSettings:pushTargetsMsnPlay"
     };
 
-    function eI() {
+    function Qw() {
       const {
-        t: II
-      } = (0, rI.D)(), JI = (0, MI.b)(), {
-        mobilePushNotificationsCanAsk: iI
-      } = (0, mI.o)(["mobilePushNotificationsCanAsk"]), [eI, PI] = (0, pI.useState)(null), [DI, LI] = (0, pI.useState)(!1), [XI, HI] = (0, pI.useState)(null), [qI, hI] = (0, pI.useState)(!1), ZI = (0, pI.useCallback)((() => {
-        (0, gI.d)().then((II => {
-          JI.current && (PI(II), LI(!1))
-        })).catch((II => {
-          console.error("Failed to load push notification targets:", II), JI.current && LI(!0)
+        t: ww
+      } = (0, Dw.F)(), Pw = (0, Lw.b)(), {
+        mobilePushNotificationsCanAsk: Uw
+      } = (0, uw.p)(["mobilePushNotificationsCanAsk"]), [Qw, hw] = (0, Fw.useState)(null), [Ew, Zw] = (0, Fw.useState)(!1), [gw, Ww] = (0, Fw.useState)(null), [nw, sw] = (0, Fw.useState)(!1), aw = (0, Fw.useCallback)((() => {
+        (0, pw.c)().then((ww => {
+          Pw.current && (hw(ww), Zw(!1))
+        })).catch((ww => {
+          console.error("Failed to load push notification targets:", ww), Pw.current && Zw(!0)
         }))
-      }), [JI]), KI = (0, pI.useCallback)((() => {
-        (0, wI.h)().then((II => {
-          JI.current && HI((() => II))
+      }), [Pw]), Aw = (0, Fw.useCallback)((() => {
+        (0, ow.g)().then((ww => {
+          Pw.current && Ww((() => ww))
         }))
-      }), [JI]);
-      (0, pI.useEffect)((() => {
-        ZI()
-      }), [ZI]), (0, pI.useEffect)((() => {
-        KI()
-      }), [KI, iI]), (0, EI.d)(gI.h, ZI);
-      const yI = null === eI ? [] : Object.keys(kI).filter((II => eI[II] > 0));
-      return (0, xI.jsxs)("div", {
+      }), [Pw]);
+      (0, Fw.useEffect)((() => {
+        aw()
+      }), [aw]), (0, Fw.useEffect)((() => {
+        Aw()
+      }), [Aw, Uw]), (0, jw.i)(pw.e, aw);
+      const lw = null === Qw ? [] : Object.keys(ew).filter((ww => Qw[ww] > 0));
+      return (0, tw.jsxs)("div", {
         className: "SettingBox PushNotificationSettings",
-        children: [(0, xI.jsx)("div", {
+        children: [(0, tw.jsx)("div", {
           className: "SliderText",
-          children: II("notificationSettings:pushNotifications")
-        }), null === eI && DI && (0, xI.jsx)("div", {
+          children: ww("notificationSettings:pushNotifications")
+        }), null === Qw && Ew && (0, tw.jsx)("div", {
           className: "PushNotificationSettingsText",
-          children: II("notificationSettings:pushTargetsLoadFailed")
-        }), null !== eI && 0 === yI.length && (0, xI.jsx)("div", {
+          children: ww("notificationSettings:pushTargetsLoadFailed")
+        }), null !== Qw && 0 === lw.length && (0, tw.jsx)("div", {
           className: "PushNotificationSettingsText",
-          children: II("notificationSettings:pushTargetsNone")
-        }), yI.length > 0 && (0, xI.jsx)("ul", {
+          children: ww("notificationSettings:pushTargetsNone")
+        }), lw.length > 0 && (0, tw.jsx)("ul", {
           className: "PushNotificationSettingsTargets",
-          children: yI.map((JI => {
-            var iI;
-            return (0, xI.jsx)("li", {
-              children: II(kI[JI], {
-                count: null !== (iI = null === eI || void 0 === eI ? void 0 : eI[JI]) && void 0 !== iI ? iI : 0
+          children: lw.map((Pw => {
+            var Uw;
+            return (0, tw.jsx)("li", {
+              children: ww(ew[Pw], {
+                count: null !== (Uw = null === Qw || void 0 === Qw ? void 0 : Qw[Pw]) && void 0 !== Uw ? Uw : 0
               })
-            }, JI)
+            }, Pw)
           }))
-        }), null !== XI && (0, xI.jsx)(uI.g, {
+        }), null !== gw && (0, tw.jsx)(Kw.g, {
           className: "PushNotificationSettingsButton",
-          loading: qI,
+          loading: nw,
           onClick: () => {
-            hI(!0), XI().catch((II => {
-              console.error("Failed to turn on push notifications:", II)
+            sw(!0), gw().catch((ww => {
+              console.error("Failed to turn on push notifications:", ww)
             })).finally((() => {
-              JI.current && (hI(!1), KI())
+              Pw.current && (sw(!1), Aw())
             }))
           },
-          children: II("notificationSettings:pushTurnOn")
+          children: ww("notificationSettings:pushTurnOn")
         })]
       })
     }
   },
-  38740: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => eI
+  38368: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Qw
     });
-    var pI = iI(66),
-      rI = iI(2771),
-      mI = iI(1566),
-      EI = iI(5309),
-      gI = iI(5375),
-      wI = iI(4260),
-      MI = iI(2008),
-      uI = iI(1427),
-      xI = iI.n(uI),
-      kI = iI(1453);
+    var Fw = Uw(76),
+      Dw = Uw(2725),
+      uw = Uw(1527),
+      jw = Uw(5203),
+      pw = Uw(5263),
+      ow = Uw(4232),
+      Lw = Uw(1943),
+      Kw = Uw(1390),
+      tw = Uw.n(Kw),
+      ew = Uw(1428);
 
-    function eI(II) {
+    function Qw(ww) {
       let {
-        subscribable: JI,
-        days: iI,
-        price: uI,
-        buying: eI,
-        onBuyDays: PI
-      } = II;
+        subscribable: Pw,
+        days: Uw,
+        price: Kw,
+        buying: Qw,
+        onBuyDays: hw
+      } = ww;
       const {
-        t: DI
-      } = (0, mI.D)(), [LI, XI] = (0, pI.useState)(rI.subscriptionsSold), HI = (0, EI.i)(JI && LI), qI = JI && LI && !HI;
-      return (0, kI.jsxs)(kI.Fragment, {
-        children: [JI && (0, kI.jsx)("div", {
+        t: Ew
+      } = (0, uw.F)(), [Zw, gw] = (0, Fw.useState)(Dw.subscriptionsSold), Ww = (0, jw.g)(Pw && Zw), nw = Pw && Zw && !Ww;
+      return (0, ew.jsxs)(ew.Fragment, {
+        children: [Pw && (0, ew.jsx)("div", {
           className: "AccountSettingsHyperRankSubscribe",
-          children: (0, kI.jsx)(gI.d, {
-            onOfferedChange: XI,
+          children: (0, ew.jsx)(pw.d, {
+            onOfferedChange: gw,
             source: "accountSettings"
           })
-        }), qI && (0, kI.jsx)(EI.e, {
-          days: iI,
-          price: uI,
-          disabled: eI,
-          onClick: PI
-        }), !qI && (0, kI.jsxs)(MI.p, {
-          className: xI()("AccountSettingsHyperRankProlong", {
-            GemSalientB: HI
+        }), nw && (0, ew.jsx)(jw.c, {
+          days: Uw,
+          price: Kw,
+          disabled: Qw,
+          onClick: hw
+        }), !nw && (0, ew.jsxs)(Lw.n, {
+          className: tw()("AccountSettingsHyperRankProlong", {
+            GemSalientB: Ww
           }),
-          loading: eI,
-          onClick: PI,
-          children: [(0, kI.jsx)(wI.h, {}), DI("settingsMenu:getSuperRankAdditionalDaysPremiumCurrency", {
-            days: iI,
-            price: uI
+          loading: Qw,
+          onClick: hw,
+          children: [(0, ew.jsx)(ow.h, {}), Ew("settingsMenu:getSuperRankAdditionalDaysPremiumCurrency", {
+            days: Uw,
+            price: Kw
           })]
         })]
       })
     }
   },
-  38974: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => hI
+  38610: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => sw
     });
-    var pI = iI(66),
-      rI = iI(1427),
-      mI = iI.n(rI),
-      EI = iI(2008),
-      gI = iI(38983),
-      wI = iI(2679),
-      MI = iI(2734),
-      uI = iI(6684),
-      xI = iI(12),
-      kI = iI(1429),
-      eI = iI(2648),
-      PI = iI(9932),
-      DI = iI(4376),
-      LI = iI(38988),
-      XI = iI(12644),
-      HI = iI(1145),
-      qI = iI(1453);
-    const hI = (0, pI.memo)((function() {
+    var Fw = Uw(76),
+      Dw = Uw(1390),
+      uw = Uw.n(Dw),
+      jw = Uw(1943),
+      pw = Uw(38612),
+      ow = Uw(2629),
+      Lw = Uw(2683),
+      Kw = Uw(6568),
+      tw = Uw(18),
+      ew = Uw(1392),
+      Qw = Uw(2590),
+      hw = Uw(9697),
+      Ew = Uw(4325),
+      Zw = Uw(38617),
+      gw = Uw(12450),
+      Ww = Uw(1142),
+      nw = Uw(1428);
+    const sw = (0, Fw.memo)((function() {
       const {
-        clientEscMenuOptions: II
-      } = (0, xI.o)(["clientEscMenuOptions"]), {
-        recording: JI,
-        clipping: iI,
-        hasClipBuffer: rI
-      } = (0, MI.n)("replayRecorder"), hI = (0, MI.l)("connectedGame", (II => II.replay)), ZI = (0, uI.l)(), KI = !1 === (0, DI.m)("canRecordReplays"), yI = !(0, LI.l)();
-      (0, pI.useEffect)((() => {
-        wI.gameBridge.send("setRecorderPrefs", {
-          clipping: II.enableClipping,
-          clipSeconds: II.clipDurationSeconds
+        clientEscMenuOptions: ww
+      } = (0, tw.p)(["clientEscMenuOptions"]), {
+        recording: Pw,
+        clipping: Uw,
+        hasClipBuffer: Dw
+      } = (0, Lw.i)("replayRecorder"), sw = (0, Lw.h)("connectedGame", (ww => ww.replay)), aw = (0, Kw.h)(), Aw = !1 === (0, Ew.n)("canRecordReplays"), lw = !(0, Zw.g)();
+      (0, Fw.useEffect)((() => {
+        ow.gameBridge.send("setRecorderPrefs", {
+          clipping: ww.enableClipping,
+          clipSeconds: ww.clipDurationSeconds
         })
-      }), [II.enableClipping, II.clipDurationSeconds]);
-      const cI = ZI || hI,
-        nI = !cI && !KI && !yI,
-        CI = JI || nI,
-        FI = nI,
-        NI = FI && iI && !JI;
+      }), [ww.enableClipping, ww.clipDurationSeconds]);
+      const dw = aw || sw,
+        Hw = !dw && !Aw && !lw,
+        qw = Pw || Hw,
+        Mw = Hw,
+        mw = Mw && Uw && !Pw;
 
-      function AI() {
-        CI && wI.gameBridge.send("toggleRecording", null)
+      function fw() {
+        qw && ow.gameBridge.send("toggleRecording", null)
       }
-      return (0, qI.jsxs)("div", {
+      return (0, nw.jsxs)("div", {
         className: "SettingsMenuRightInner ReplayViewerCategory",
-        children: [(0, qI.jsxs)("div", {
+        children: [(0, nw.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, qI.jsx)("div", {
+          children: [(0, nw.jsx)("div", {
             className: "ReplayViewerCategoryRecordingRow",
-            children: JI ? (0, qI.jsxs)(qI.Fragment, {
-              children: [(0, qI.jsxs)(EI.Q, {
+            children: Pw ? (0, nw.jsxs)(nw.Fragment, {
+              children: [(0, nw.jsxs)(jw.P, {
                 className: "ReplayViewerCategoryButton",
-                onClick: AI,
-                disabled: !CI,
-                children: [(0, qI.jsx)("span", {
+                onClick: fw,
+                disabled: !qw,
+                children: [(0, nw.jsx)("span", {
                   children: "Stop Recording"
-                }), (0, qI.jsx)(eI.d, {
+                }), (0, nw.jsx)(Qw.e, {
                   noaAction: "recordGame"
                 })]
-              }), (0, qI.jsx)(gI.c, {
+              }), (0, nw.jsx)(pw.e, {
                 className: "ReplayViewerCategoryRecordingIndicator"
               })]
-            }) : (0, qI.jsxs)(EI.g, {
+            }) : (0, nw.jsxs)(jw.g, {
               className: "ReplayViewerCategoryButton",
-              onClick: AI,
-              disabled: !CI,
-              children: [(0, qI.jsx)("span", {
+              onClick: fw,
+              disabled: !qw,
+              children: [(0, nw.jsx)("span", {
                 children: "Start Recording"
-              }), (0, qI.jsx)(eI.d, {
+              }), (0, nw.jsx)(Qw.e, {
                 noaAction: "recordGame"
               })]
             })
-          }), yI && (0, qI.jsx)("div", {
+          }), lw && (0, nw.jsx)("div", {
             className: "ReplayViewerCategoryHint",
-            children: XI.b.appCantSave.text
-          }), KI && !yI && (0, qI.jsx)("div", {
+            children: gw.d.appCantSave.text
+          }), Aw && !lw && (0, nw.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Recording is turned off in this game."
-          }), cI && !JI && !yI && (0, qI.jsx)("div", {
+          }), dw && !Pw && !lw && (0, nw.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Close Replay Mode to start recording."
           })]
-        }), (0, qI.jsxs)("div", {
+        }), (0, nw.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, qI.jsx)(PI.e, {
+          children: [(0, nw.jsx)(hw.e, {
             label: "Enable clipping",
-            checked: II.enableClipping,
-            disabled: !FI,
-            onClick: function(II) {
-              FI && xI.d.setClientEscMenuOptions({
-                enableClipping: II
+            checked: ww.enableClipping,
+            disabled: !Mw,
+            onClick: function(ww) {
+              Mw && tw.d.setClientEscMenuOptions({
+                enableClipping: ww
               })
             },
-            className: mI()({
-              SettingBoxDisabled: !FI
+            className: uw()({
+              SettingBoxDisabled: !Mw
             })
-          }), (0, qI.jsx)(PI.j, {
+          }), (0, nw.jsx)(hw.j, {
             name: "Clip duration (seconds)",
-            min: HI.m,
-            max: HI.j,
-            step: HI.c,
-            initValue: II.clipDurationSeconds,
-            onChange: function(II) {
-              xI.d.setClientEscMenuOptions({
-                clipDurationSeconds: II
+            min: Ww.k,
+            max: Ww.j,
+            step: Ww.d,
+            initValue: ww.clipDurationSeconds,
+            onChange: function(ww) {
+              tw.d.setClientEscMenuOptions({
+                clipDurationSeconds: ww
               })
             },
             circleInfoText: "Longer clip durations use more memory and may affect performance.",
-            disabled: !FI || !II.enableClipping
+            disabled: !Mw || !ww.enableClipping
           })]
-        }), (0, qI.jsxs)("div", {
+        }), (0, nw.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, qI.jsxs)(EI.g, {
+          children: [(0, nw.jsxs)(jw.g, {
             className: "ReplayViewerCategoryButton",
             onClick: function() {
-              NI && wI.gameBridge.send("saveClip", null)
+              mw && ow.gameBridge.send("saveClip", null)
             },
-            disabled: !NI,
-            children: [(0, qI.jsx)("span", {
+            disabled: !mw,
+            children: [(0, nw.jsx)("span", {
               children: "Record clip"
-            }), (0, qI.jsx)(eI.d, {
+            }), (0, nw.jsx)(Qw.e, {
               noaAction: "recordClip"
             })]
-          }), II.enableClipping && !rI && FI && !JI && (0, qI.jsx)("div", {
+          }), ww.enableClipping && !Dw && Mw && !Pw && (0, nw.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Clip buffer is filling \u2014 play for a moment, then save."
-          }), JI && (0, qI.jsx)("div", {
+          }), Pw && (0, nw.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Clipping pauses while a full recording is active."
           })]
-        }), (0, qI.jsxs)("div", {
+        }), (0, nw.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, qI.jsxs)(EI.g, {
+          children: [(0, nw.jsxs)(jw.g, {
             className: "ReplayViewerCategoryButton",
             onClick: function() {
-              (0, uI.k)(!0), kI.b.close()
+              (0, Kw.g)(!0), ew.b.close()
             },
-            disabled: ZI,
-            children: [(0, qI.jsx)("span", {
+            disabled: aw,
+            children: [(0, nw.jsx)("span", {
               children: "Open Replay Mode"
-            }), (0, qI.jsx)(eI.d, {
+            }), (0, nw.jsx)(Qw.e, {
               noaAction: "replayViewerOpen"
             })]
-          }), ZI && (0, qI.jsx)("div", {
+          }), aw && (0, nw.jsx)("div", {
             className: "ReplayViewerCategoryHint",
             children: "Replay Mode is already open."
           })]
-        }), (0, qI.jsxs)("div", {
+        }), (0, nw.jsxs)("div", {
           className: "SettingBox",
-          children: [(0, qI.jsx)("div", {
+          children: [(0, nw.jsx)("div", {
             className: "ReplayViewerCategoryTutorialTitle",
             children: "How to use Replay Mode"
-          }), (0, qI.jsx)("iframe", {
+          }), (0, nw.jsx)("iframe", {
             className: "ReplayViewerCategoryTutorial",
             src: "https://www.youtube.com/embed/-FsT0rNSuYA?playsinline=1&rel=0",
             title: "How to use Replay Mode",
@@ -3502,226 +3502,226 @@ export const modules = {
       })
     }))
   },
-  38586: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => XI,
-      f: () => eI,
-      i: () => LI,
-      l: () => DI,
-      p: () => HI
+  38251: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => gw,
+      d: () => Qw,
+      e: () => Zw,
+      i: () => Ew,
+      k: () => Ww
     });
-    var pI = iI(2632),
-      rI = iI(38592),
-      mI = iI(784),
-      EI = iI(12),
-      gI = iI(2679),
-      wI = iI(6986),
-      MI = iI(32),
-      uI = iI(6863);
-    const xI = new Map([
+    var Fw = Uw(2577),
+      Dw = Uw(38255),
+      uw = Uw(797),
+      jw = Uw(18),
+      pw = Uw(2629),
+      ow = Uw(6907),
+      Lw = Uw(36),
+      Kw = Uw(6788);
+    const tw = new Map([
       ["chunkHorizAddDist", "horizontal"],
       ["chunkVertAddDist", "vertical"]
     ]);
 
-    function kI(II) {
-      return xI.has(II) ? gI.gameBridge.lookup("iK", null) : null
+    function ew(ww) {
+      return tw.has(ww) ? pw.gameBridge.lookup("iH", null) : null
     }
 
-    function eI(II) {
-      if (!(0, mI.G)(EI.d.get("clientEscMenuOptions")[II])) return EI.d.get("clientEscMenuOptions")[II];
-      const JI = kI(II);
-      return null !== JI ? JI[xI.get(II)] : MI.g.getItem(II)
+    function Qw(ww) {
+      if (!(0, uw.C)(jw.d.get("clientEscMenuOptions")[ww])) return jw.d.get("clientEscMenuOptions")[ww];
+      const Pw = ew(ww);
+      return null !== Pw ? Pw[tw.get(ww)] : Lw.h.getItem(ww)
     }
 
-    function PI(II, JI, iI) {
-      return null !== iI && II >= JI && iI > II
+    function hw(ww, Pw, Uw) {
+      return null !== Uw && ww >= Pw && Uw > ww
     }
 
-    function DI(II) {
-      let JI, iI = null;
-      const EI = {
-        own(EI) {
-          const gI = function(II, JI) {
-            if ((0, mI.G)(MI.g.getItem(II))) return null;
-            const iI = "vertical" === xI.get(II) ? 1 : 0;
-            return (0, pI.f)((0, wI.d)()[iI], JI[iI], (0, rI.e)(JI)[iI])
-          }(II, EI);
-          return void 0 !== JI && gI === JI || (iI = gI), iI
+    function Ew(ww) {
+      let Pw, Uw = null;
+      const jw = {
+        own(jw) {
+          const pw = function(ww, Pw) {
+            if ((0, uw.C)(Lw.h.getItem(ww))) return null;
+            const Uw = "vertical" === tw.get(ww) ? 1 : 0;
+            return (0, Fw.d)((0, ow.e)()[Uw], Pw[Uw], (0, Dw.c)(Pw)[Uw])
+          }(ww, jw);
+          return void 0 !== Pw && pw === Pw || (Uw = pw), Uw
         },
-        toSave(II, iI, pI) {
-          const rI = EI.own(pI);
-          return JI = PI(II, iI, rI) ? rI : II, JI
+        toSave(ww, Uw, Fw) {
+          const Dw = jw.own(Fw);
+          return Pw = hw(ww, Uw, Dw) ? Dw : ww, Pw
         }
       };
-      return EI
+      return jw
     }
 
-    function LI(II, JI, iI) {
-      return pI => {
-        const rI = JI.own(iI);
-        return PI(pI, II, rI) ? `\u2066${`${rI}\xa0\u2192\xa0${pI}`}\u2069` : String(pI)
+    function Zw(ww, Pw, Uw) {
+      return Fw => {
+        const Dw = Pw.own(Uw);
+        return hw(Fw, ww, Dw) ? `\u2066${`${Dw}\xa0\u2192\xa0${Fw}`}\u2069` : String(Fw)
       }
     }
 
-    function XI(II, JI) {
-      return !0 === II.showFog && II.fogChunkDistance > JI
+    function gw(ww, Pw) {
+      return !0 === ww.showFog && ww.fogChunkDistance > Pw
     }
 
-    function HI(II, JI) {
-      let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : JI;
-      if ("useTouchControls" === II) return void(0, uI.c)(JI);
-      II in EI.d.get("clientEscMenuOptions") && EI.d.setClientEscMenuOptions({
-        [II]: JI
+    function Ww(ww, Pw) {
+      let Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Pw;
+      if ("useTouchControls" === ww) return void(0, Kw.d)(Pw);
+      ww in jw.d.get("clientEscMenuOptions") && jw.d.setClientEscMenuOptions({
+        [ww]: Pw
       });
-      const pI = kI(II);
-      null !== pI && gI.gameBridge.send("setChunkAddDistance", {
-        ...pI,
-        [xI.get(II)]: JI
-      }), MI.g.setItem(II, iI)
+      const Fw = ew(ww);
+      null !== Fw && pw.gameBridge.send("setChunkAddDistance", {
+        ...Fw,
+        [tw.get(ww)]: Pw
+      }), Lw.h.setItem(ww, Uw)
     }
   },
-  38869: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => rI
+  38497: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Dw
     });
-    var pI = iI(38871);
+    var Fw = Uw(38503);
 
-    function rI(II, JI, iI, rI, mI, EI) {
-      return EI ? {
+    function Dw(ww, Pw, Uw, Dw, uw, jw) {
+      return jw ? {
         translationKey: "ios27WebGpuPause:graphicsLabel",
         checked: !1,
         disabled: !0
-      } : (0, pI.d)(iI, rI) && !0 === JI ? {
+      } : (0, Fw.c)(Uw, Dw) && !0 === Pw ? {
         translationKey: "settingsMenu:newWebGpuForcedOnByShaderPack",
         checked: !0,
         disabled: !0
       } : {
-        translationKey: !1 !== JI ? "settingsMenu:newWebGpu" : mI ? "settingsMenu:newWebGpuDisabledUntilRestart" : "settingsMenu:newWebGpuUnsupported",
-        checked: II && !1 !== JI,
-        disabled: !0 !== JI
+        translationKey: !1 !== Pw ? "settingsMenu:newWebGpu" : uw ? "settingsMenu:newWebGpuDisabledUntilRestart" : "settingsMenu:newWebGpuUnsupported",
+        checked: ww && !1 !== Pw,
+        disabled: !0 !== Pw
       }
     }
   },
-  39043: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => Wp
+  38672: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => BF
     });
-    var pI = iI(1639),
-      rI = iI(1427),
-      mI = iI.n(rI),
-      EI = iI(1429),
-      gI = iI(2008),
-      wI = iI(453),
-      MI = iI(5349),
-      uI = iI(114),
-      xI = iI(12343),
-      kI = iI(2679),
-      eI = iI(2734),
-      PI = iI(39048),
-      DI = iI(468),
-      LI = iI(39059),
-      XI = iI(1821),
-      HI = iI(6452),
-      qI = iI(784),
-      hI = iI(1908),
-      ZI = iI(2821),
-      KI = iI(7969),
-      yI = iI(1453);
+    var Fw = Uw(1597),
+      Dw = Uw(1390),
+      uw = Uw.n(Dw),
+      jw = Uw(1392),
+      pw = Uw(1943),
+      ow = Uw(459),
+      Lw = Uw(5241),
+      Kw = Uw(127),
+      tw = Uw(12138),
+      ew = Uw(2629),
+      Qw = Uw(2683),
+      hw = Uw(38678),
+      Ew = Uw(472),
+      Zw = Uw(38692),
+      gw = Uw(1768),
+      Ww = Uw(6326),
+      nw = Uw(797),
+      sw = Uw(1853),
+      aw = Uw(2780),
+      Aw = Uw(7903),
+      lw = Uw(1428);
 
-    function cI(II) {
+    function dw(ww) {
       let {
-        item: JI,
-        size: iI
-      } = II;
+        item: Pw,
+        size: Uw
+      } = ww;
       const {
-        image: pI,
-        schematicId: rI,
-        imageColour: mI
-      } = JI;
-      if (rI) return (0, yI.jsx)("div", {
+        image: Fw,
+        schematicId: Dw,
+        imageColour: uw
+      } = Pw;
+      if (Dw) return (0, lw.jsx)("div", {
         className: "ShopSchematic",
-        style: iI && {
-          width: `${iI.width}rem`,
-          height: `${iI.height}rem`
+        style: Uw && {
+          width: `${Uw.width}rem`,
+          height: `${Uw.height}rem`
         },
-        children: (0, yI.jsx)(KI.d, {
+        children: (0, lw.jsx)(Aw.e, {
           game: {
-            schematicId: rI
+            schematicId: Dw
           }
         })
       });
-      var EI, gI, wI;
-      if ((0, ZI.f)(pI)) return iI ? (0, yI.jsx)("div", {
+      var jw, pw, ow;
+      if ((0, aw.i)(Fw)) return Uw ? (0, lw.jsx)("div", {
         className: "ShopBlock",
         style: {
-          minWidth: `${iI.width}rem`,
+          minWidth: `${Uw.width}rem`,
           height: "0",
-          minHeight: `${iI.height}rem`
+          minHeight: `${Uw.height}rem`
         },
-        children: (0, yI.jsx)(ZI.e, {
-          itemName: pI,
-          amount: null !== (EI = JI.amount) && void 0 !== EI ? EI : 0,
-          amountFontSize: iI.height / 4 + "rem",
-          enchantmentTier: null === (gI = JI.enchant) || void 0 === gI ? void 0 : gI.tier
+        children: (0, lw.jsx)(aw.e, {
+          itemName: Fw,
+          amount: null !== (jw = Pw.amount) && void 0 !== jw ? jw : 0,
+          amountFontSize: Uw.height / 4 + "rem",
+          enchantmentTier: null === (pw = Pw.enchant) || void 0 === pw ? void 0 : pw.tier
         })
-      }) : (0, yI.jsx)(ZI.e, {
-        itemName: pI,
+      }) : (0, lw.jsx)(aw.e, {
+        itemName: Fw,
         amount: 0,
-        enchantmentTier: null === (wI = JI.enchant) || void 0 === wI ? void 0 : wI.tier
+        enchantmentTier: null === (ow = Pw.enchant) || void 0 === ow ? void 0 : ow.tier
       });
-      const MI = pI.slice(-4);
-      return ".jpg" === MI || ".png" === MI ? (0, yI.jsx)(nI, {
-        image: pI,
-        width: null === iI || void 0 === iI ? void 0 : iI.width
-      }) : (0, yI.jsx)(hI.d, {
-        name: pI,
+      const Lw = Fw.slice(-4);
+      return ".jpg" === Lw || ".png" === Lw ? (0, lw.jsx)(Hw, {
+        image: Fw,
+        width: null === Uw || void 0 === Uw ? void 0 : Uw.width
+      }) : (0, lw.jsx)(sw.b, {
+        name: Fw,
         className: "SelectedItemImage",
         style: {
-          color: mI
+          color: uw
         }
       })
     }
 
-    function nI(II) {
+    function Hw(ww) {
       let {
-        image: JI,
-        width: iI
-      } = II;
+        image: Pw,
+        width: Uw
+      } = ww;
       const {
-        gameNameWithVariation: pI
-      } = (0, eI.n)("connectedGame"), rI = JI.endsWith(".jpg");
-      return (0, yI.jsx)("img", {
-        className: mI()({
-          ShopPixelImage: !rI
+        gameNameWithVariation: Fw
+      } = (0, Qw.i)("connectedGame"), Dw = Pw.endsWith(".jpg");
+      return (0, lw.jsx)("img", {
+        className: uw()({
+          ShopPixelImage: !Dw
         }),
-        style: void 0 === iI ? void 0 : {
-          width: `${rI?1.6*iI:iI}rem`,
+        style: void 0 === Uw ? void 0 : {
+          width: `${Dw?1.6*Uw:Uw}rem`,
           height: "auto",
           fontSize: "1.25rem"
         },
-        src: `/textures/games/${(0,DI.Xb)(pI)}/${JI}`,
-        alt: JI,
+        src: `/textures/games/${(0,Ew.Wb)(Fw)}/${Pw}`,
+        alt: Pw,
         draggable: !1
       })
     }
-    var CI = iI(19),
-      FI = iI(2002),
-      NI = iI(4376),
-      AI = iI(2904),
-      VI = iI(38661),
-      bI = iI(2640),
-      WI = iI(39070),
-      GI = iI(2346),
-      jI = iI(66),
-      oI = iI(1566),
-      fI = iI(1622),
-      sI = iI(441),
-      tI = iI(2327),
-      SI = iI(12454),
-      TI = iI(4394),
-      dI = iI(4398),
-      aI = iI(39075);
-    const OI = [{
+    var qw = Uw(25),
+      Mw = Uw(1938),
+      mw = Uw(4325),
+      fw = Uw(2873),
+      Bw = Uw(38311),
+      zw = Uw(2581),
+      Yw = Uw(38699),
+      Sw = Uw(2289),
+      iw = Uw(76),
+      kw = Uw(1527),
+      xw = Uw(1587),
+      Gw = Uw(448),
+      vw = Uw(2274),
+      Cw = Uw(12243),
+      yw = Uw(4334),
+      Rw = Uw(4341),
+      Ow = Uw(38704);
+    const Tw = [{
       threshold: 1e12,
       suffix: "T"
     }, {
@@ -3735,295 +3735,295 @@ export const modules = {
       suffix: "K"
     }];
 
-    function YI(II) {
+    function Jw(ww) {
       for (const {
-          threshold: JI,
-          suffix: iI
+          threshold: Pw,
+          suffix: Uw
         }
-        of OI)
-        if (II >= JI) {
-          const pI = II / JI;
-          return pI >= 100 ? `${Math.floor(pI)}${iI}` : pI >= 10 ? `${pI.toFixed(1).replace(/\.0$/,"")}${iI}` : `${pI.toFixed(2).replace(/\.?0+$/,"")}${iI}`
-        } return String(II)
+        of Tw)
+        if (ww >= Pw) {
+          const Fw = ww / Pw;
+          return Fw >= 100 ? `${Math.floor(Fw)}${Uw}` : Fw >= 10 ? `${Fw.toFixed(1).replace(/\.0$/,"")}${Uw}` : `${Fw.toFixed(2).replace(/\.?0+$/,"")}${Uw}`
+        } return String(ww)
     }
-    var RI = iI(2021),
-      QI = iI(5158);
-    const UI = {
+    var Vw = Uw(1951),
+      rw = Uw(5074);
+    const Iw = {
         normal: "0.8em",
         big: "1em"
       },
-      lI = (0, jI.memo)((function(II) {
+      Xw = (0, iw.memo)((function(ww) {
         let {
-          item: JI,
-          amount: iI = 0,
-          size: pI = "normal",
-          tier: rI = null
-        } = II;
-        return (0, yI.jsx)("div", {
-          className: mI()("SmpSlot", `SmpSlot-${pI}`),
-          children: JI && (0, yI.jsx)(ZI.e, {
-            itemName: JI,
-            amount: iI > 1 ? iI : 0,
-            amountFontSize: UI[pI],
-            enchantmentTier: rI
+          item: Pw,
+          amount: Uw = 0,
+          size: Fw = "normal",
+          tier: Dw = null
+        } = ww;
+        return (0, lw.jsx)("div", {
+          className: uw()("SmpSlot", `SmpSlot-${Fw}`),
+          children: Pw && (0, lw.jsx)(aw.e, {
+            itemName: Pw,
+            amount: Uw > 1 ? Uw : 0,
+            amountFontSize: Iw[Fw],
+            enchantmentTier: Dw
           })
         })
       }));
 
-    function vI(II) {
+    function Nw(ww) {
       let {
-        enchant: JI
-      } = II;
-      const iI = JI ? (0, PI.n)(JI.enchantments) : [];
-      return 0 === iI.length ? null : (0, yI.jsx)("small", {
+        enchant: Pw
+      } = ww;
+      const Uw = Pw ? (0, hw.m)(Pw.enchantments) : [];
+      return 0 === Uw.length ? null : (0, lw.jsx)("small", {
         className: "SmpEnchantments",
-        children: iI.map((II => {
-          let [iI, pI] = II;
-          return (0, yI.jsxs)("span", {
-            children: [(0, yI.jsx)(bI.c, {
+        children: Uw.map((ww => {
+          let [Uw, Fw] = ww;
+          return (0, lw.jsxs)("span", {
+            children: [(0, lw.jsx)(zw.d, {
               text: [{
-                icon: (0, PI.g)(iI, null === JI || void 0 === JI ? void 0 : JI.enchantmentData)
+                icon: (0, hw.i)(Uw, null === Pw || void 0 === Pw ? void 0 : Pw.enchantmentData)
               }]
-            }), (0, PI.k)(iI, pI)]
-          }, iI)
+            }), (0, hw.l)(Uw, Fw)]
+          }, Uw)
         }))
       })
     }
 
-    function zI(II) {
+    function bw(ww) {
       let {
-        amount: JI,
-        exact: iI = !1,
-        className: pI
-      } = II;
-      return (0, yI.jsxs)("span", {
-        className: mI()("SmpGold", pI),
-        children: [(0, yI.jsx)("span", {
+        amount: Pw,
+        exact: Uw = !1,
+        className: Fw
+      } = ww;
+      return (0, lw.jsxs)("span", {
+        className: uw()("SmpGold", Fw),
+        children: [(0, lw.jsx)("span", {
           className: "SmpCoin",
-          children: (0, yI.jsx)(ZI.e, {
+          children: (0, lw.jsx)(aw.e, {
             itemName: "Gold Coin",
             amount: 0
           })
-        }), iI ? JI.toLocaleString("en-US") : YI(JI)]
+        }), Uw ? Pw.toLocaleString("en-US") : Jw(Pw)]
       })
     }
 
-    function BI(II) {
+    function wP(ww) {
       let {
-        className: JI,
-        children: iI
-      } = II;
-      return (0, yI.jsx)(pI.d, {
+        className: Pw,
+        children: Uw
+      } = ww;
+      return (0, lw.jsx)(Fw.d, {
         level: 3,
         size: "medium",
         surface: "raised",
-        className: JI,
-        children: iI
+        className: Pw,
+        children: Uw
       })
     }
 
-    function IJ(II) {
+    function PP(ww) {
       let {
-        className: JI,
-        children: iI,
-        ...rI
-      } = II;
-      return (0, yI.jsx)(pI.d, {
-        ...rI,
+        className: Pw,
+        children: Uw,
+        ...Dw
+      } = ww;
+      return (0, lw.jsx)(Fw.d, {
+        ...Dw,
         as: "button",
         level: 3,
         interactive: !0,
         type: "button",
-        className: JI,
-        children: iI
+        className: Pw,
+        children: Uw
       })
     }
 
-    function JJ(II) {
+    function UP(ww) {
       let {
-        count: JI = 5,
-        grid: iI = !1
-      } = II;
-      return (0, yI.jsx)("div", {
-        className: iI ? "SmpCardGrid" : "SmpList",
+        count: Pw = 5,
+        grid: Uw = !1
+      } = ww;
+      return (0, lw.jsx)("div", {
+        className: Uw ? "SmpCardGrid" : "SmpList",
         "aria-hidden": "true",
         children: Array.from({
-          length: JI
-        }, ((II, JI) => (0, yI.jsxs)(BI, {
-          className: mI()(iI ? "SmpListingCard" : "SmpRow", "SmpSkeleton"),
-          children: [(0, yI.jsx)("div", {
-            className: mI()("SmpSlot", iI ? "SmpSlot-big" : "SmpSlot-normal")
-          }), (0, yI.jsxs)("div", {
+          length: Pw
+        }, ((ww, Pw) => (0, lw.jsxs)(wP, {
+          className: uw()(Uw ? "SmpListingCard" : "SmpRow", "SmpSkeleton"),
+          children: [(0, lw.jsx)("div", {
+            className: uw()("SmpSlot", Uw ? "SmpSlot-big" : "SmpSlot-normal")
+          }), (0, lw.jsxs)("div", {
             className: "SmpRowText",
-            children: [(0, yI.jsx)("b", {}), (0, yI.jsx)("small", {})]
-          }), (0, yI.jsx)("div", {
+            children: [(0, lw.jsx)("b", {}), (0, lw.jsx)("small", {})]
+          }), (0, lw.jsx)("div", {
             className: "SmpSkeletonButton"
           })]
-        }, JI)))
+        }, Pw)))
       })
     }
 
-    function iJ(II) {
+    function FP(ww) {
       let {
-        title: JI,
-        children: iI
-      } = II;
-      return (0, yI.jsxs)(pI.d, {
+        title: Pw,
+        children: Uw
+      } = ww;
+      return (0, lw.jsxs)(Fw.d, {
         level: 2,
         surface: "raised",
         className: "SmpEmpty",
-        children: [(0, yI.jsx)("b", {
-          children: JI
-        }), iI && (0, yI.jsx)("small", {
-          children: iI
+        children: [(0, lw.jsx)("b", {
+          children: Pw
+        }), Uw && (0, lw.jsx)("small", {
+          children: Uw
         })]
       })
     }
 
-    function pJ(II) {
+    function DP(ww) {
       let {
-        entry: JI
-      } = II;
-      return (0, yI.jsx)(iJ, {
-        title: (0, yI.jsx)(bI.c, {
-          text: JI.item.customTitle
+        entry: Pw
+      } = ww;
+      return (0, lw.jsx)(FP, {
+        title: (0, lw.jsx)(zw.d, {
+          text: Pw.item.customTitle
         }),
-        children: (0, yI.jsx)(bI.c, {
-          text: JI.item.description
+        children: (0, lw.jsx)(zw.d, {
+          text: Pw.item.description
         })
       })
     }
 
-    function rJ(II) {
-      return 0 === II.options.length ? null : (0, yI.jsx)(QI.c, {
-        ...II,
-        className: mI()("SmpChoice", II.className),
+    function uP(ww) {
+      return 0 === ww.options.length ? null : (0, lw.jsx)(rw.c, {
+        ...ww,
+        className: uw()("SmpChoice", ww.className),
         reselectable: !0
       })
     }
 
-    function mJ() {
-      return (0, yI.jsx)("span", {
+    function jP() {
+      return (0, lw.jsx)("span", {
         className: "SmpLoader",
-        children: (0, yI.jsx)(RI.d, {})
+        children: (0, lw.jsx)(Vw.d, {})
       })
     }
 
-    function EJ(II) {
+    function pP(ww) {
       let {
-        value: JI,
-        onChange: iI,
-        min: pI = 1,
-        max: rI,
-        step: mI = 1,
-        label: EI
-      } = II;
-      const gI = (0, jI.useRef)(null),
-        wI = (0, jI.useRef)(JI);
-      wI.current = JI;
-      const [MI, uI] = (0, jI.useState)(null), xI = II => Math.max(pI, Math.min(rI, Math.floor(II))), kI = II => {
-        const JI = wI.current,
-          pI = "function" === typeof mI ? mI(JI, II) : mI,
-          rI = xI(JI + pI * II);
-        wI.current = rI, iI(rI)
+        value: Pw,
+        onChange: Uw,
+        min: Fw = 1,
+        max: Dw,
+        step: uw = 1,
+        label: jw
+      } = ww;
+      const pw = (0, iw.useRef)(null),
+        ow = (0, iw.useRef)(Pw);
+      ow.current = Pw;
+      const [Lw, Kw] = (0, iw.useState)(null), tw = ww => Math.max(Fw, Math.min(Dw, Math.floor(ww))), ew = ww => {
+        const Pw = ow.current,
+          Fw = "function" === typeof uw ? uw(Pw, ww) : uw,
+          Dw = tw(Pw + Fw * ww);
+        ow.current = Dw, Uw(Dw)
       };
-      (0, jI.useEffect)((() => {
-        if (null === MI) return;
-        let II;
-        const JI = () => {
-            uI(null)
+      (0, iw.useEffect)((() => {
+        if (null === Lw) return;
+        let ww;
+        const Pw = () => {
+            Kw(null)
           },
-          iI = setTimeout((() => {
-            II = setInterval((() => {
-              kI(MI);
-              const II = wI.current;
-              (MI > 0 ? II >= rI : II <= pI) && JI()
+          Uw = setTimeout((() => {
+            ww = setInterval((() => {
+              ew(Lw);
+              const ww = ow.current;
+              (Lw > 0 ? ww >= Dw : ww <= Fw) && Pw()
             }), 70)
           }), 380);
-        return window.addEventListener("pointerup", JI), window.addEventListener("pointercancel", JI), window.addEventListener("blur", JI), () => {
-          clearTimeout(iI), clearInterval(II), window.removeEventListener("pointerup", JI), window.removeEventListener("pointercancel", JI), window.removeEventListener("blur", JI)
+        return window.addEventListener("pointerup", Pw), window.addEventListener("pointercancel", Pw), window.addEventListener("blur", Pw), () => {
+          clearTimeout(Uw), clearInterval(ww), window.removeEventListener("pointerup", Pw), window.removeEventListener("pointercancel", Pw), window.removeEventListener("blur", Pw)
         }
-      }), [MI]), (0, jI.useEffect)((() => {
-        const II = gI.current;
-        II && document.activeElement !== II && II.value !== String(JI) && (II.value = String(JI))
-      }), [JI]), (0, jI.useEffect)((() => {
-        const II = gI.current;
-        if (!II) return;
-        const JI = () => {
-          II.value = String(wI.current)
+      }), [Lw]), (0, iw.useEffect)((() => {
+        const ww = pw.current;
+        ww && document.activeElement !== ww && ww.value !== String(Pw) && (ww.value = String(Pw))
+      }), [Pw]), (0, iw.useEffect)((() => {
+        const ww = pw.current;
+        if (!ww) return;
+        const Pw = () => {
+          ww.value = String(ow.current)
         };
-        return II.addEventListener("blur", JI), () => {
-          II.removeEventListener("blur", JI)
+        return ww.addEventListener("blur", Pw), () => {
+          ww.removeEventListener("blur", Pw)
         }
       }), []);
-      const eI = II => (0, yI.jsx)("button", {
+      const Qw = ww => (0, lw.jsx)("button", {
         type: "button",
         className: "SmpStepButton",
-        "aria-label": `${II>0?"More":"Less"} ${EI}`,
-        disabled: II > 0 ? JI >= rI : JI <= pI,
-        onPointerDown: JI => {
-          0 === JI.button && (kI(II), uI(II))
+        "aria-label": `${ww>0?"More":"Less"} ${jw}`,
+        disabled: ww > 0 ? Pw >= Dw : Pw <= Fw,
+        onPointerDown: Pw => {
+          0 === Pw.button && (ew(ww), Kw(ww))
         },
-        onKeyDown: JI => {
-          "Enter" !== JI.key && " " !== JI.key || kI(II)
+        onKeyDown: Pw => {
+          "Enter" !== Pw.key && " " !== Pw.key || ew(ww)
         },
-        onContextMenu: II => {
-          II.preventDefault()
+        onContextMenu: ww => {
+          ww.preventDefault()
         },
-        children: II > 0 ? "+" : "\u2212"
+        children: ww > 0 ? "+" : "\u2212"
       });
-      return (0, yI.jsxs)("div", {
+      return (0, lw.jsxs)("div", {
         className: "SmpStepper",
-        children: [eI(-1), (0, yI.jsx)(GI.e, {
+        children: [Qw(-1), (0, lw.jsx)(Sw.e, {
           className: "SmpStepperInput",
-          domRef: gI,
-          defaultValue: String(JI),
-          ariaLabel: EI,
+          domRef: pw,
+          defaultValue: String(Pw),
+          ariaLabel: jw,
           type: "text",
           blurOnEnter: !0,
-          onValueChange: II => {
-            const JI = II.replace(/[^\d]/g, "");
-            gI.current && JI !== II && (gI.current.value = JI), "" !== JI && iI(xI(Number(JI)))
+          onValueChange: ww => {
+            const Pw = ww.replace(/[^\d]/g, "");
+            pw.current && Pw !== ww && (pw.current.value = Pw), "" !== Pw && Uw(tw(Number(Pw)))
           }
-        }), eI(1)]
+        }), Qw(1)]
       })
     }
 
-    function gJ(II) {
-      return Math.max(1, 10 ** Math.max(0, Math.floor(Math.log10(Math.max(1, II))) - 1))
+    function oP(ww) {
+      return Math.max(1, 10 ** Math.max(0, Math.floor(Math.log10(Math.max(1, ww))) - 1))
     }
-    var wJ = iI(39084),
-      MJ = iI(813);
-    const uJ = ["building", "colours", "nature", "decoration", "utility", "tools", "combat", "food", "mobs", "materials", "worldTools"];
-    MJ.v, DI.Qc.length;
+    var LP = Uw(38707),
+      KP = Uw(824);
+    const tP = ["building", "colours", "nature", "decoration", "utility", "tools", "combat", "food", "mobs", "materials", "worldTools"];
+    KP.p, Ew.Mc.length;
     new Map;
-    var xJ = iI(6334);
+    var eP = Uw(6183);
 
-    function kJ(II, JI) {
-      var iI;
-      return JI && (null === (iI = II[JI]) || void 0 === iI ? void 0 : iI.smp) || null
+    function QP(ww, Pw) {
+      var Uw;
+      return Pw && (null === (Uw = ww[Pw]) || void 0 === Uw ? void 0 : Uw.smp) || null
     }
 
-    function eJ(II, JI) {
-      const iI = [];
-      for (const rI of (0, aI.m)(II)) {
-        var pI;
-        const mI = II[rI];
-        (null === (pI = mI.smp) || void 0 === pI ? void 0 : pI.kind) === JI && iI.push({
-          key: rI,
-          item: mI,
-          meta: mI.smp
+    function hP(ww, Pw) {
+      const Uw = [];
+      for (const Dw of (0, Ow.j)(ww)) {
+        var Fw;
+        const uw = ww[Dw];
+        (null === (Fw = uw.smp) || void 0 === Fw ? void 0 : Fw.kind) === Pw && Uw.push({
+          key: Dw,
+          item: uw,
+          meta: uw.smp
         })
       }
-      return iI
+      return Uw
     }
 
-    function PJ(II, JI) {
-      var iI;
-      return null !== (iI = eJ(II, JI)[0]) && void 0 !== iI ? iI : null
+    function EP(ww, Pw) {
+      var Uw;
+      return null !== (Uw = hP(ww, Pw)[0]) && void 0 !== Uw ? Uw : null
     }
-    const DJ = "50% 0% 50% 0%",
-      LJ = [{
+    const ZP = "50% 0% 50% 0%",
+      gP = [{
         divisor: 864e5,
         suffix: "d"
       }, {
@@ -4037,745 +4037,745 @@ export const modules = {
         suffix: "s"
       }];
 
-    function XJ(II) {
-      const JI = II - (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now());
+    function WP(ww) {
+      const Pw = ww - (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now());
       for (const {
-          divisor: iI,
-          suffix: pI
+          divisor: Uw,
+          suffix: Fw
         }
-        of LJ)
-        if (JI >= iI) return `${Math.floor(JI/iI)}${pI}`;
+        of gP)
+        if (Pw >= Uw) return `${Math.floor(Pw/Uw)}${Fw}`;
       return "<1s"
     }
 
-    function HJ(II) {
-      const JI = II.map(xI.f),
-        iI = [];
-      return JI.forEach(((II, pI) => {
-        const rI = function(II) {
-            const JI = II.match(/\d+/);
-            return JI ? Number(JI[0]) : 0
-          }(II),
-          mI = pI === JI.length - 1;
-        (mI || 1 === rI || 10 === rI || 100 === rI) && iI.push({
-          label: II,
-          quantity: rI,
-          isAll: mI
+    function nP(ww) {
+      const Pw = ww.map(tw.d),
+        Uw = [];
+      return Pw.forEach(((ww, Fw) => {
+        const Dw = function(ww) {
+            const Pw = ww.match(/\d+/);
+            return Pw ? Number(Pw[0]) : 0
+          }(ww),
+          uw = Fw === Pw.length - 1;
+        (uw || 1 === Dw || 10 === Dw || 100 === Dw) && Uw.push({
+          label: ww,
+          quantity: Dw,
+          isAll: uw
         })
-      })), iI
+      })), Uw
     }
-    let qJ = null;
+    let sP = null;
 
-    function hJ(II, JI) {
-      const iI = JI.trim().toLowerCase();
-      if (!iI) return [];
-      const pI = II => {
-          if (II === iI) return 0;
-          if (II.startsWith(iI)) return 1;
-          const JI = II.indexOf(iI);
-          return -1 === JI ? -1 : 2 + JI
+    function aP(ww, Pw) {
+      const Uw = Pw.trim().toLowerCase();
+      if (!Uw) return [];
+      const Fw = ww => {
+          if (ww === Uw) return 0;
+          if (ww.startsWith(Uw)) return 1;
+          const Pw = ww.indexOf(Uw);
+          return -1 === Pw ? -1 : 2 + Pw
         },
-        rI = [];
-      for (const gI of II) {
-        const II = [pI(gI.lowerLabel), pI(gI.lowerName)].filter((II => -1 !== II));
-        II.length && rI.push({
-          item: gI,
-          rank: Math.min(...II)
+        Dw = [];
+      for (const pw of ww) {
+        const ww = [Fw(pw.lowerLabel), Fw(pw.lowerName)].filter((ww => -1 !== ww));
+        ww.length && Dw.push({
+          item: pw,
+          rank: Math.min(...ww)
         })
       }
-      if (rI.length > 0) return rI.sort(((II, JI) => II.rank - JI.rank)).map((II => II.item));
-      const mI = [...iI],
-        EI = II => {
-          let JI = 0;
-          for (const iI of mI) {
-            if (JI = II.indexOf(iI, JI), -1 === JI) return !1;
-            JI++
+      if (Dw.length > 0) return Dw.sort(((ww, Pw) => ww.rank - Pw.rank)).map((ww => ww.item));
+      const uw = [...Uw],
+        jw = ww => {
+          let Pw = 0;
+          for (const Uw of uw) {
+            if (Pw = ww.indexOf(Uw, Pw), -1 === Pw) return !1;
+            Pw++
           }
           return !0
         };
-      return II.filter((II => EI(II.lowerLabel) || EI(II.lowerName)))
+      return ww.filter((ww => jw(ww.lowerLabel) || jw(ww.lowerName)))
     }
 
-    function ZJ(II, JI) {
-      var iI;
-      return null !== (iI = null === II || void 0 === II ? void 0 : II[JI]) && void 0 !== iI ? iI : JI
+    function AP(ww, Pw) {
+      var Uw;
+      return null !== (Uw = null === ww || void 0 === ww ? void 0 : ww[Pw]) && void 0 !== Uw ? Uw : Pw
     }
 
-    function KJ(II, JI) {
-      const iI = II.userInput;
-      return void 0 !== JI && "dropdown" === (null === iI || void 0 === iI ? void 0 : iI.type) && iI.dropdownOptions.map(xI.f).includes(JI) ? JI : function(II) {
-        const JI = II.userInput;
-        if ("dropdown" !== (null === JI || void 0 === JI ? void 0 : JI.type) || 0 === JI.dropdownOptions.length) return null;
-        const iI = JI.dropdownOptions.map(xI.f);
-        return JI.initialValue && iI.includes(JI.initialValue) ? JI.initialValue : iI[iI.length - 1]
-      }(II)
+    function lP(ww, Pw) {
+      const Uw = ww.userInput;
+      return void 0 !== Pw && "dropdown" === (null === Uw || void 0 === Uw ? void 0 : Uw.type) && Uw.dropdownOptions.map(tw.d).includes(Pw) ? Pw : function(ww) {
+        const Pw = ww.userInput;
+        if ("dropdown" !== (null === Pw || void 0 === Pw ? void 0 : Pw.type) || 0 === Pw.dropdownOptions.length) return null;
+        const Uw = Pw.dropdownOptions.map(tw.d);
+        return Pw.initialValue && Uw.includes(Pw.initialValue) ? Pw.initialValue : Uw[Uw.length - 1]
+      }(ww)
     }
 
-    function yJ(II) {
-      return void 0 === II ? "" : JSON.stringify(II)
+    function dP(ww) {
+      return void 0 === ww ? "" : JSON.stringify(ww)
     }
-    const cJ = (0, jI.createContext)(null);
+    const HP = (0, iw.createContext)(null);
 
-    function nJ() {
-      return (0, jI.useContext)(cJ)
+    function qP() {
+      return (0, iw.useContext)(HP)
     }
-    var CJ = iI(5600);
-    const FJ = (0, jI.memo)((function(II) {
+    var MP = Uw(5478);
+    const mP = (0, iw.memo)((function(ww) {
         let {
-          name: JI,
-          label: iI,
-          onPick: pI
-        } = II;
-        return (0, yI.jsxs)(IJ, {
+          name: Pw,
+          label: Uw,
+          onPick: Fw
+        } = ww;
+        return (0, lw.jsxs)(PP, {
           className: "SmpCatalogueTile",
-          title: iI,
+          title: Uw,
           onClick: () => {
-            pI(JI)
+            Fw(Pw)
           },
-          children: [(0, yI.jsx)(lI, {
-            item: JI,
+          children: [(0, lw.jsx)(Xw, {
+            item: Pw,
             size: "big"
-          }), (0, yI.jsx)("span", {
-            children: iI
+          }), (0, lw.jsx)("span", {
+            children: Uw
           })]
         })
       })),
-      NJ = (0, jI.memo)((function(II) {
+      fP = (0, iw.memo)((function(ww) {
         let {
-          items: JI,
-          query: iI,
-          onPick: pI
-        } = II;
+          items: Pw,
+          query: Uw,
+          onPick: Fw
+        } = ww;
         const {
-          t: rI
-        } = (0, oI.D)(), [mI, EI] = (0, jI.useState)(new Set), gI = (0, jI.useMemo)((() => function(II) {
-          const JI = new Map;
-          for (const iI of II) {
-            let II = JI.get(iI.category);
-            II || (II = [], JI.set(iI.category, II)), II.push(iI)
+          t: Dw
+        } = (0, kw.F)(), [uw, jw] = (0, iw.useState)(new Set), pw = (0, iw.useMemo)((() => function(ww) {
+          const Pw = new Map;
+          for (const Uw of ww) {
+            let ww = Pw.get(Uw.category);
+            ww || (ww = [], Pw.set(Uw.category, ww)), ww.push(Uw)
           }
-          return [...uJ, "other"].filter((II => JI.has(II))).map((II => ({
-            category: II,
-            items: JI.get(II)
+          return [...tP, "other"].filter((ww => Pw.has(ww))).map((ww => ({
+            category: ww,
+            items: Pw.get(ww)
           })))
-        }(JI)), [JI]), wI = (0, jI.useMemo)((() => hJ(JI, iI).slice(0, 60)), [JI, iI]);
-        return iI.trim() ? 0 === wI.length ? (0, yI.jsx)(iJ, {
-          title: rI("smpShop:noItemsFound", {
-            query: iI.trim()
+        }(Pw)), [Pw]), ow = (0, iw.useMemo)((() => aP(Pw, Uw).slice(0, 60)), [Pw, Uw]);
+        return Uw.trim() ? 0 === ow.length ? (0, lw.jsx)(FP, {
+          title: Dw("smpShop:noItemsFound", {
+            query: Uw.trim()
           }),
-          children: rI("smpShop:tryShorterName")
-        }) : (0, yI.jsx)(CJ.b, {
+          children: Dw("smpShop:tryShorterName")
+        }) : (0, lw.jsx)(MP.e, {
           lazyLoadedClassName: "SmpCatalogueGrid",
           observerRoot: "SmpBody",
-          rootMargin: DJ,
-          observerUpdateDeps: [iI],
-          children: wI.map((II => (0, yI.jsx)(FJ, {
-            name: II.name,
-            label: II.label,
-            onPick: pI
-          }, II.name)))
-        }) : (0, yI.jsx)(yI.Fragment, {
-          children: gI.map((II => {
+          rootMargin: ZP,
+          observerUpdateDeps: [Uw],
+          children: ow.map((ww => (0, lw.jsx)(mP, {
+            name: ww.name,
+            label: ww.label,
+            onPick: Fw
+          }, ww.name)))
+        }) : (0, lw.jsx)(lw.Fragment, {
+          children: pw.map((ww => {
             let {
-              category: JI,
-              items: iI
-            } = II;
-            const gI = mI.has(JI) || iI.length <= 48,
-              wI = gI ? iI : iI.slice(0, 48);
-            return (0, yI.jsxs)("section", {
+              category: Pw,
+              items: Uw
+            } = ww;
+            const pw = uw.has(Pw) || Uw.length <= 48,
+              ow = pw ? Uw : Uw.slice(0, 48);
+            return (0, lw.jsxs)("section", {
               className: "SmpCatalogueSection",
-              children: [(0, yI.jsxs)("h4", {
-                children: [rI("other" === JI ? "smpShop:otherItems" : `creativeInventory:${JI}`), !gI && (0, yI.jsx)("button", {
+              children: [(0, lw.jsxs)("h4", {
+                children: [Dw("other" === Pw ? "smpShop:otherItems" : `creativeInventory:${Pw}`), !pw && (0, lw.jsx)("button", {
                   type: "button",
                   className: "SmpLink",
                   onClick: () => {
-                    EI(new Set([...mI, JI]))
+                    jw(new Set([...uw, Pw]))
                   },
-                  children: rI("smpShop:showAll", {
-                    count: iI.length
+                  children: Dw("smpShop:showAll", {
+                    count: Uw.length
                   })
                 })]
-              }), (0, yI.jsx)(CJ.b, {
+              }), (0, lw.jsx)(MP.e, {
                 lazyLoadedClassName: "SmpCatalogueGrid",
                 observerRoot: "SmpBody",
-                rootMargin: DJ,
-                observerUpdateDeps: [gI],
-                children: wI.map((II => (0, yI.jsx)(FJ, {
-                  name: II.name,
-                  label: II.label,
-                  onPick: pI
-                }, II.name)))
+                rootMargin: ZP,
+                observerUpdateDeps: [pw],
+                children: ow.map((ww => (0, lw.jsx)(mP, {
+                  name: ww.name,
+                  label: ww.label,
+                  onPick: Fw
+                }, ww.name)))
               })]
-            }, JI)
+            }, Pw)
           }))
         })
       }));
 
-    function AJ(II, JI) {
+    function BP(ww, Pw) {
       const {
-        searched: iI,
-        shown: pI,
-        searchFor: rI,
-        loading: mI
-      } = function(II, JI) {
-        var iI;
-        const pI = nJ(),
-          [rI, mI] = (0, jI.useState)(void 0),
-          EI = (0, jI.useRef)(void 0),
-          gI = (0, jI.useRef)(0),
-          wI = (0, jI.useRef)(void 0),
-          MI = null !== (iI = null === II || void 0 === II ? void 0 : II.meta.item) && void 0 !== iI ? iI : null,
-          uI = !!II && pI.isPending(II.key);
-        (0, jI.useEffect)((() => {
-          if (!II || uI || !JI || void 0 === rI || rI === MI) return;
-          const iI = rI === EI.current && pI.gaveUpAt(II.key) > gI.current && wI.current !== rI;
-          (rI !== EI.current || iI) && pI.act(II.key, null !== rI && void 0 !== rI ? rI : "*", iI) && (iI && (wI.current = rI), EI.current = rI, gI.current = Date.now())
-        }), [II, uI, JI, rI, MI, pI]);
-        const xI = (0, jI.useCallback)((II => {
-            EI.current = void 0, wI.current = void 0, mI(II)
+        searched: Uw,
+        shown: Fw,
+        searchFor: Dw,
+        loading: uw
+      } = function(ww, Pw) {
+        var Uw;
+        const Fw = qP(),
+          [Dw, uw] = (0, iw.useState)(void 0),
+          jw = (0, iw.useRef)(void 0),
+          pw = (0, iw.useRef)(0),
+          ow = (0, iw.useRef)(void 0),
+          Lw = null !== (Uw = null === ww || void 0 === ww ? void 0 : ww.meta.item) && void 0 !== Uw ? Uw : null,
+          Kw = !!ww && Fw.isPending(ww.key);
+        (0, iw.useEffect)((() => {
+          if (!ww || Kw || !Pw || void 0 === Dw || Dw === Lw) return;
+          const Uw = Dw === jw.current && Fw.gaveUpAt(ww.key) > pw.current && ow.current !== Dw;
+          (Dw !== jw.current || Uw) && Fw.act(ww.key, null !== Dw && void 0 !== Dw ? Dw : "*", Uw) && (Uw && (ow.current = Dw), jw.current = Dw, pw.current = Date.now())
+        }), [ww, Kw, Pw, Dw, Lw, Fw]);
+        const tw = (0, iw.useCallback)((ww => {
+            jw.current = void 0, ow.current = void 0, uw(ww)
           }), []),
-          kI = void 0 !== rI && rI !== MI && (uI || EI.current !== rI);
+          ew = void 0 !== Dw && Dw !== Lw && (Kw || jw.current !== Dw);
         return {
-          searched: MI,
-          shown: kI ? rI : MI,
-          searchFor: xI,
-          loading: kI || uI || null !== MI && !JI
+          searched: Lw,
+          shown: ew ? Dw : Lw,
+          searchFor: tw,
+          loading: ew || Kw || null !== Lw && !Pw
         }
-      }(II, JI), EI = (0, jI.useMemo)((() => function() {
-        var II;
-        let JI = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [],
-          iI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [],
-          pI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        const rI = `${(0,xJ.h)()}\x1f${JI.join("\x1e")}\x1f${iI.join("\x1e")}\x1f${JSON.stringify(pI)}`;
-        if ((null === (II = qJ) || void 0 === II ? void 0 : II.key) === rI) return qJ.items;
-        const mI = new Set(iI),
-          EI = new Set,
-          gI = [],
-          wI = (II, JI) => {
-            var iI;
-            if (!II || EI.has(II) || mI.has(II)) return;
-            EI.add(II);
-            const rI = null !== (iI = pI[II]) && void 0 !== iI ? iI : II;
-            gI.push({
-              name: II,
-              label: rI,
-              lowerLabel: rI.toLowerCase(),
-              lowerName: II.toLowerCase(),
-              category: JI
+      }(ww, Pw), jw = (0, iw.useMemo)((() => function() {
+        var ww;
+        let Pw = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [],
+          Uw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [],
+          Fw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        const Dw = `${(0,eP.g)()}\x1f${Pw.join("\x1e")}\x1f${Uw.join("\x1e")}\x1f${JSON.stringify(Fw)}`;
+        if ((null === (ww = sP) || void 0 === ww ? void 0 : ww.key) === Dw) return sP.items;
+        const uw = new Set(Uw),
+          jw = new Set,
+          pw = [],
+          ow = (ww, Pw) => {
+            var Uw;
+            if (!ww || jw.has(ww) || uw.has(ww)) return;
+            jw.add(ww);
+            const Dw = null !== (Uw = Fw[ww]) && void 0 !== Uw ? Uw : ww;
+            pw.push({
+              name: ww,
+              label: Dw,
+              lowerLabel: Dw.toLowerCase(),
+              lowerName: ww.toLowerCase(),
+              category: Pw
             })
           };
-        for (const uI of (0, wJ.creativeItemIds)()) {
-          var MI;
-          (0, wJ.itemIsDisabled)(uI, !0, !0, !1) || (0, wJ.showOnlyInCreativeSearch)(uI) || wI((0, xJ.f)(uI), null !== (MI = (0, wJ.creativeCategoryOf)(uI)) && void 0 !== MI ? MI : "other")
+        for (const Kw of (0, LP.creativeItemIds)()) {
+          var Lw;
+          (0, LP.itemIsDisabled)(Kw, !0, !0, !1) || (0, LP.showOnlyInCreativeSearch)(Kw) || ow((0, eP.f)(Kw), null !== (Lw = (0, LP.creativeCategoryOf)(Kw)) && void 0 !== Lw ? Lw : "other")
         }
-        for (const uI of JI) wI(uI, "other");
-        return qJ = {
-          key: rI,
-          items: gI
-        }, gI
-      }(null === II || void 0 === II ? void 0 : II.meta.extra, null === II || void 0 === II ? void 0 : II.meta.excluded, null === II || void 0 === II ? void 0 : II.meta.names)), [null === II || void 0 === II ? void 0 : II.meta.extra, null === II || void 0 === II ? void 0 : II.meta.excluded, null === II || void 0 === II ? void 0 : II.meta.names]), [gI, wI] = (0, jI.useState)(""), [MI, uI] = (0, jI.useState)(0), [xI, kI] = (0, jI.useState)("recent"), eI = (0, jI.useCallback)((II => {
-        wI(""), uI((II => II + 1)), rI(II)
-      }), [rI]), PI = "browse" === xI || "" !== gI.trim();
+        for (const Kw of Pw) ow(Kw, "other");
+        return sP = {
+          key: Dw,
+          items: pw
+        }, pw
+      }(null === ww || void 0 === ww ? void 0 : ww.meta.extra, null === ww || void 0 === ww ? void 0 : ww.meta.excluded, null === ww || void 0 === ww ? void 0 : ww.meta.names)), [null === ww || void 0 === ww ? void 0 : ww.meta.extra, null === ww || void 0 === ww ? void 0 : ww.meta.excluded, null === ww || void 0 === ww ? void 0 : ww.meta.names]), [pw, ow] = (0, iw.useState)(""), [Lw, Kw] = (0, iw.useState)(0), [tw, ew] = (0, iw.useState)("recent"), Qw = (0, iw.useCallback)((ww => {
+        ow(""), Kw((ww => ww + 1)), Dw(ww)
+      }), [Dw]), hw = "browse" === tw || "" !== pw.trim();
       return {
-        searched: iI,
-        shown: pI,
-        searchFor: rI,
-        loading: mI,
-        catalogue: EI,
-        names: null === II || void 0 === II ? void 0 : II.meta.names,
-        query: gI,
-        setQuery: wI,
-        searchBoxKey: MI,
-        pickItem: eI,
-        setView: kI,
-        browsing: PI
+        searched: Uw,
+        shown: Fw,
+        searchFor: Dw,
+        loading: uw,
+        catalogue: jw,
+        names: null === ww || void 0 === ww ? void 0 : ww.meta.names,
+        query: pw,
+        setQuery: ow,
+        searchBoxKey: Lw,
+        pickItem: Qw,
+        setView: ew,
+        browsing: hw
       }
     }
 
-    function VJ(II) {
+    function zP(ww) {
       let {
-        browser: JI,
-        children: iI
-      } = II;
+        browser: Pw,
+        children: Uw
+      } = ww;
       const {
-        t: pI
-      } = (0, oI.D)(), rI = nJ();
-      return (0, yI.jsxs)("div", {
+        t: Fw
+      } = (0, kw.F)(), Dw = qP();
+      return (0, lw.jsxs)("div", {
         className: "SmpTopBar",
-        children: [(0, yI.jsx)("div", {
+        children: [(0, lw.jsx)("div", {
           className: "SmpSearch",
-          children: (0, yI.jsx)(GI.e, {
+          children: (0, lw.jsx)(Sw.e, {
             className: "SmpSearchInput",
-            placeholderText: pI("smpShop:searchPlaceholder"),
-            defaultValue: JI.query,
-            onValueChange: II => {
-              JI.setQuery(II), JI.searched && II.trim() && JI.searchFor(null)
+            placeholderText: Fw("smpShop:searchPlaceholder"),
+            defaultValue: Pw.query,
+            onValueChange: ww => {
+              Pw.setQuery(ww), Pw.searched && ww.trim() && Pw.searchFor(null)
             },
             blurOnEnter: !0,
             onEnter: () => {
-              const II = hJ(JI.catalogue, JI.query)[0];
-              II ? JI.pickItem(II.name) : JI.query.trim() && rI.notify(pI("smpShop:noItemsFound", {
-                query: JI.query.trim()
+              const ww = aP(Pw.catalogue, Pw.query)[0];
+              ww ? Pw.pickItem(ww.name) : Pw.query.trim() && Dw.notify(Fw("smpShop:noItemsFound", {
+                query: Pw.query.trim()
               }))
             }
-          }, JI.searchBoxKey)
-        }), iI]
+          }, Pw.searchBoxKey)
+        }), Uw]
       })
     }
 
-    function bJ(II) {
+    function YP(ww) {
       let {
-        browser: JI,
-        recentLabel: iI,
-        children: pI
-      } = II;
+        browser: Pw,
+        recentLabel: Uw,
+        children: Fw
+      } = ww;
       const {
-        t: rI
-      } = (0, oI.D)();
-      return (0, yI.jsxs)("div", {
+        t: Dw
+      } = (0, kw.F)();
+      return (0, lw.jsxs)("div", {
         className: "SmpViewBar",
-        children: [(0, yI.jsx)(rJ, {
+        children: [(0, lw.jsx)(uP, {
           options: [{
             value: "recent",
-            label: iI
+            label: Uw
           }, {
             value: "browse",
-            label: rI("smpShop:browseItems")
+            label: Dw("smpShop:browseItems")
           }],
-          value: JI.browsing ? "browse" : "recent",
-          onChange: JI.setView,
-          ariaLabel: rI("smpShop:show")
-        }), !JI.browsing && pI]
+          value: Pw.browsing ? "browse" : "recent",
+          onChange: Pw.setView,
+          ariaLabel: Dw("smpShop:show")
+        }), !Pw.browsing && Fw]
       })
     }
 
-    function WJ(II) {
+    function SP(ww) {
       let {
-        item: JI,
-        names: iI,
-        summary: pI,
-        onBack: rI,
-        children: mI
-      } = II;
+        item: Pw,
+        names: Uw,
+        summary: Fw,
+        onBack: Dw,
+        children: uw
+      } = ww;
       const {
-        t: EI
-      } = (0, oI.D)();
-      return (0, yI.jsxs)("div", {
+        t: jw
+      } = (0, kw.F)();
+      return (0, lw.jsxs)("div", {
         className: "SmpItemHeader",
-        children: [(0, yI.jsx)(gI.e, {
+        children: [(0, lw.jsx)(pw.e, {
           className: "SmpBackButton",
-          onClick: rI,
-          children: EI("general:back")
-        }), (0, yI.jsx)(lI, {
-          item: JI,
+          onClick: Dw,
+          children: jw("general:back")
+        }), (0, lw.jsx)(Xw, {
+          item: Pw,
           size: "big"
-        }), (0, yI.jsxs)("div", {
+        }), (0, lw.jsxs)("div", {
           className: "SmpItemHeaderText",
-          children: [(0, yI.jsx)("b", {
-            children: ZJ(iI, JI)
-          }), pI && (0, yI.jsx)("small", {
-            children: pI
+          children: [(0, lw.jsx)("b", {
+            children: AP(Uw, Pw)
+          }), Fw && (0, lw.jsx)("small", {
+            children: Fw
           })]
-        }), mI]
+        }), uw]
       })
     }
 
-    function GJ(II) {
+    function iP(ww) {
       let {
-        browser: JI,
-        className: iI,
-        action: pI,
-        above: rI,
-        list: EI,
-        summary: gI,
-        recentLabel: wI,
-        listControls: MI,
-        onBack: uI
-      } = II;
-      return (0, yI.jsxs)("div", {
-        className: mI()("SmpScreen", iI),
-        children: [(0, yI.jsx)(VJ, {
-          browser: JI,
-          children: pI
-        }), JI.shown && (0, yI.jsx)(WJ, {
-          item: JI.shown,
-          names: JI.names,
-          summary: !JI.loading && gI,
+        browser: Pw,
+        className: Uw,
+        action: Fw,
+        above: Dw,
+        list: jw,
+        summary: pw,
+        recentLabel: ow,
+        listControls: Lw,
+        onBack: Kw
+      } = ww;
+      return (0, lw.jsxs)("div", {
+        className: uw()("SmpScreen", Uw),
+        children: [(0, lw.jsx)(zP, {
+          browser: Pw,
+          children: Fw
+        }), Pw.shown && (0, lw.jsx)(SP, {
+          item: Pw.shown,
+          names: Pw.names,
+          summary: !Pw.loading && pw,
           onBack: () => {
-            null === uI || void 0 === uI || uI(), JI.searchFor(null)
+            null === Kw || void 0 === Kw || Kw(), Pw.searchFor(null)
           },
-          children: MI
-        }), rI, JI.shown ? EI : (0, yI.jsxs)(yI.Fragment, {
-          children: [(0, yI.jsx)(bJ, {
-            browser: JI,
-            recentLabel: wI,
-            children: MI
-          }), JI.browsing ? (0, yI.jsx)(NJ, {
-            items: JI.catalogue,
-            query: JI.query,
-            onPick: JI.pickItem
-          }) : EI]
+          children: Lw
+        }), Dw, Pw.shown ? jw : (0, lw.jsxs)(lw.Fragment, {
+          children: [(0, lw.jsx)(YP, {
+            browser: Pw,
+            recentLabel: ow,
+            children: Lw
+          }), Pw.browsing ? (0, lw.jsx)(fP, {
+            items: Pw.catalogue,
+            query: Pw.query,
+            onPick: Pw.pickItem
+          }) : jw]
         })]
       })
     }
 
-    function jJ(II, JI) {
-      const iI = II.map((II => {
+    function kP(ww, Pw) {
+      const Uw = ww.map((ww => {
         let {
-          meta: JI
-        } = II;
-        return JI.pricePerItem
+          meta: Pw
+        } = ww;
+        return Pw.pricePerItem
       }));
-      return "min" === JI ? Math.min(...iI) : Math.max(...iI)
+      return "min" === Pw ? Math.min(...Uw) : Math.max(...Uw)
     }
-    var oJ = iI(9826);
-    const fJ = (0, jI.memo)((function(II) {
-      var JI, iI, pI;
+    var xP = Uw(9593);
+    const GP = (0, iw.memo)((function(ww) {
+      var Pw, Uw, Fw;
       const {
-        t: rI
-      } = (0, oI.D)(), mI = null === II.seller, EI = II.quantity * II.pricePerItem;
-      return (0, yI.jsxs)(BI, {
-        className: II.grid ? "SmpListingCard" : "SmpRow SmpListingRow",
-        children: [(0, yI.jsx)(lI, {
-          item: II.item,
-          amount: II.quantity,
-          size: II.grid ? "big" : "normal",
-          tier: null !== (JI = null === (iI = II.enchant) || void 0 === iI ? void 0 : iI.tier) && void 0 !== JI ? JI : null
-        }), (0, yI.jsxs)("div", {
+        t: Dw
+      } = (0, kw.F)(), uw = null === ww.seller, jw = ww.quantity * ww.pricePerItem;
+      return (0, lw.jsxs)(wP, {
+        className: ww.grid ? "SmpListingCard" : "SmpRow SmpListingRow",
+        children: [(0, lw.jsx)(Xw, {
+          item: ww.item,
+          amount: ww.quantity,
+          size: ww.grid ? "big" : "normal",
+          tier: null !== (Pw = null === (Uw = ww.enchant) || void 0 === Uw ? void 0 : Uw.tier) && void 0 !== Pw ? Pw : null
+        }), (0, lw.jsxs)("div", {
           className: "SmpRowText",
-          children: [(0, yI.jsx)("b", {
-            children: (0, yI.jsx)(bI.c, {
-              text: null !== (pI = II.title) && void 0 !== pI ? pI : `${II.quantity}x ${II.item}`
+          children: [(0, lw.jsx)("b", {
+            children: (0, lw.jsx)(zw.d, {
+              text: null !== (Fw = ww.title) && void 0 !== Fw ? Fw : `${ww.quantity}x ${ww.item}`
             })
-          }), (0, yI.jsx)(vI, {
-            enchant: II.enchant
-          }), (0, yI.jsxs)("small", {
+          }), (0, lw.jsx)(Nw, {
+            enchant: ww.enchant
+          }), (0, lw.jsxs)("small", {
             className: "SmpListingFacts",
-            children: [(0, yI.jsx)("span", {
-              children: mI ? rI("smpShop:you") : (0, yI.jsx)(bI.c, {
+            children: [(0, lw.jsx)("span", {
+              children: uw ? Dw("smpShop:you") : (0, lw.jsx)(zw.d, {
                 text: [{
-                  entityName: II.seller
+                  entityName: ww.seller
                 }]
               })
-            }), (0, yI.jsx)("span", {
-              children: rI("smpShop:timeLeft", {
-                time: XJ(II.expiresAt)
+            }), (0, lw.jsx)("span", {
+              children: Dw("smpShop:timeLeft", {
+                time: WP(ww.expiresAt)
               })
             })]
           })]
-        }), (0, yI.jsxs)("div", {
+        }), (0, lw.jsxs)("div", {
           className: "SmpRowPrice",
-          children: [(0, yI.jsx)(zI, {
-            amount: II.pricePerItem
-          }), (0, yI.jsx)("small", {
-            children: rI("smpShop:each")
+          children: [(0, lw.jsx)(bw, {
+            amount: ww.pricePerItem
+          }), (0, lw.jsx)("small", {
+            children: Dw("smpShop:each")
           })]
-        }), (0, yI.jsx)(gI.g, {
+        }), (0, lw.jsx)(pw.g, {
           className: "SmpBuyButton",
-          disabled: mI || !II.canAfford && !II.busy,
-          loading: II.busy,
+          disabled: uw || !ww.canAfford && !ww.busy,
+          loading: ww.busy,
           onClick: () => {
-            II.onBuy(II.itemKey)
+            ww.onBuy(ww.itemKey)
           },
-          children: mI ? rI("smpShop:yours") : (0, yI.jsx)(zI, {
-            amount: EI
+          children: uw ? Dw("smpShop:yours") : (0, lw.jsx)(bw, {
+            amount: jw
           })
         })]
       })
     }));
 
-    function sJ(II) {
+    function vP(ww) {
       let {
-        view: JI,
-        onChange: iI
-      } = II;
+        view: Pw,
+        onChange: Uw
+      } = ww;
       const {
-        t: pI
-      } = (0, oI.D)();
-      return (0, yI.jsx)(QI.c, {
+        t: Fw
+      } = (0, kw.F)();
+      return (0, lw.jsx)(rw.c, {
         className: "SmpChoice SmpViewToggle",
-        ariaLabel: pI("smpShop:layout"),
+        ariaLabel: Fw("smpShop:layout"),
         options: [{
           value: "list",
-          label: (0, yI.jsx)(hI.d, {
+          label: (0, lw.jsx)(sw.b, {
             name: "list"
           }),
-          ariaLabel: pI("smpShop:listView")
+          ariaLabel: Fw("smpShop:listView")
         }, {
           value: "grid",
-          label: (0, yI.jsx)(hI.d, {
+          label: (0, lw.jsx)(sw.b, {
             name: "grid-2"
           }),
-          ariaLabel: pI("smpShop:gridView")
+          ariaLabel: Fw("smpShop:gridView")
         }],
-        value: JI,
-        onChange: iI
+        value: Pw,
+        onChange: Uw
       })
     }
 
-    function tJ(II) {
+    function CP(ww) {
       let {
-        entries: JI,
-        view: iI
-      } = II;
+        entries: Pw,
+        view: Uw
+      } = ww;
       const {
-        t: pI
-      } = (0, oI.D)(), rI = nJ(), mI = "grid" === iI;
-      return (0, yI.jsxs)(yI.Fragment, {
-        children: [!mI && (0, yI.jsxs)("div", {
+        t: Fw
+      } = (0, kw.F)(), Dw = qP(), uw = "grid" === Uw;
+      return (0, lw.jsxs)(lw.Fragment, {
+        children: [!uw && (0, lw.jsxs)("div", {
           className: "SmpColumns",
           "aria-hidden": "true",
-          children: [(0, yI.jsx)("span", {}), (0, yI.jsx)("span", {
-            children: pI("smpShop:columnItem")
-          }), (0, yI.jsx)("span", {
-            children: pI("smpShop:columnPriceEach")
-          }), (0, yI.jsx)("span", {
-            children: pI("smpShop:columnTotal")
+          children: [(0, lw.jsx)("span", {}), (0, lw.jsx)("span", {
+            children: Fw("smpShop:columnItem")
+          }), (0, lw.jsx)("span", {
+            children: Fw("smpShop:columnPriceEach")
+          }), (0, lw.jsx)("span", {
+            children: Fw("smpShop:columnTotal")
           })]
-        }), (0, yI.jsx)(CJ.b, {
-          lazyLoadedClassName: mI ? "SmpCardGrid" : "SmpList",
+        }), (0, lw.jsx)(MP.e, {
+          lazyLoadedClassName: uw ? "SmpCardGrid" : "SmpList",
           observerRoot: "SmpBody",
-          rootMargin: DJ,
-          observerUpdateDeps: [JI.length],
-          children: JI.map((II => {
+          rootMargin: ZP,
+          observerUpdateDeps: [Pw.length],
+          children: Pw.map((ww => {
             let {
-              key: JI,
-              item: iI,
-              meta: pI
-            } = II;
-            const EI = pI.quantity * pI.pricePerItem;
-            return (0, yI.jsx)(fJ, {
-              itemKey: JI,
-              item: pI.item,
-              title: iI.customTitle,
-              quantity: pI.quantity,
-              pricePerItem: pI.pricePerItem,
-              seller: pI.seller,
-              expiresAt: pI.expiresAt,
-              enchant: iI.enchant,
-              busy: rI.isPending(JI) || null !== pI.seller && !1 === iI.canBuy,
-              canAfford: rI.canAfford(iI, EI),
-              grid: mI,
-              onBuy: rI.act
-            }, JI)
+              key: Pw,
+              item: Uw,
+              meta: Fw
+            } = ww;
+            const jw = Fw.quantity * Fw.pricePerItem;
+            return (0, lw.jsx)(GP, {
+              itemKey: Pw,
+              item: Fw.item,
+              title: Uw.customTitle,
+              quantity: Fw.quantity,
+              pricePerItem: Fw.pricePerItem,
+              seller: Fw.seller,
+              expiresAt: Fw.expiresAt,
+              enchant: Uw.enchant,
+              busy: Dw.isPending(Pw) || null !== Fw.seller && !1 === Uw.canBuy,
+              canAfford: Dw.canAfford(Uw, jw),
+              grid: uw,
+              onBuy: Dw.act
+            }, Pw)
           }))
-        }, iI)]
+        }, Uw)]
       })
     }
-    const SJ = [1, 10, 100],
-      TJ = [1, 10, 100, 999];
+    const yP = [1, 10, 100],
+      RP = [1, 10, 100, 999];
 
-    function dJ(II) {
-      var JI, iI, rI, EI, wI, MI, uI, xI, kI, eI;
+    function OP(ww) {
+      var Pw, Uw, Dw, jw, ow, Lw, Kw, tw, ew, Qw;
       const {
-        t: PI
-      } = (0, oI.D)(), DI = nJ(), {
-        creator: LI,
-        mode: XI
-      } = II, [HI, qI] = (0, jI.useState)(null !== (JI = null === LI || void 0 === LI ? void 0 : LI.meta.item) && void 0 !== JI ? JI : null), [ZI, KI] = (0, jI.useState)(1), [cI, nI] = (0, jI.useState)(0), [CI, FI] = (0, jI.useState)(""), [NI, AI] = (0, jI.useState)(0), VI = (0, jI.useRef)(HI), bI = (0, jI.useRef)(!1), [WI, fI] = (0, jI.useState)(!1), sI = null !== (iI = null === LI || void 0 === LI ? void 0 : LI.meta.item) && void 0 !== iI ? iI : null, tI = null !== (rI = null === LI || void 0 === LI ? void 0 : LI.meta.owned) && void 0 !== rI ? rI : 0;
-      (0, jI.useEffect)((() => {
-        II.searching || null === sI || sI === VI.current || (VI.current = sI, bI.current = !1, qI(sI), nI(0), KI("list" === XI ? Math.max(1, tI) : 1))
-      }), [sI, II.searching]);
-      const SI = !!LI && !!HI && LI.meta.item === HI,
-        TI = SI ? LI.meta.owned : null !== (EI = null === (wI = II.inventory) || void 0 === wI || null === (MI = wI.find((II => II.item === HI))) || void 0 === MI ? void 0 : MI.quantity) && void 0 !== EI ? EI : 0,
-        dI = "list" === XI ? Math.max(1, TI) : 45954,
-        aI = null !== (uI = II.prices[0]) && void 0 !== uI ? uI : null,
-        OI = II.prices.length ? Math.round(II.prices.reduce(((II, JI) => II + JI), 0) / II.prices.length) : null,
-        RI = null === (xI = II.inventory) || void 0 === xI || null === (kI = xI.find((II => II.item === HI))) || void 0 === kI ? void 0 : kI.sellPrice;
-      (0, jI.useEffect)((() => {
-        var II;
-        SI && (KI((II => "list" === XI ? Math.min(Math.max(1, II), Math.max(1, TI)) : II)), bI.current || nI(null !== (II = null !== aI && void 0 !== aI ? aI : OI) && void 0 !== II ? II : Math.max(1, null !== RI && void 0 !== RI ? RI : 1)))
-      }), [SI, TI, HI, aI, OI]);
-      const QI = II => {
-          bI.current = !0, nI(II)
+        t: hw
+      } = (0, kw.F)(), Ew = qP(), {
+        creator: Zw,
+        mode: gw
+      } = ww, [Ww, nw] = (0, iw.useState)(null !== (Pw = null === Zw || void 0 === Zw ? void 0 : Zw.meta.item) && void 0 !== Pw ? Pw : null), [aw, Aw] = (0, iw.useState)(1), [dw, Hw] = (0, iw.useState)(0), [qw, Mw] = (0, iw.useState)(""), [mw, fw] = (0, iw.useState)(0), Bw = (0, iw.useRef)(Ww), zw = (0, iw.useRef)(!1), [Yw, xw] = (0, iw.useState)(!1), Gw = null !== (Uw = null === Zw || void 0 === Zw ? void 0 : Zw.meta.item) && void 0 !== Uw ? Uw : null, vw = null !== (Dw = null === Zw || void 0 === Zw ? void 0 : Zw.meta.owned) && void 0 !== Dw ? Dw : 0;
+      (0, iw.useEffect)((() => {
+        ww.searching || null === Gw || Gw === Bw.current || (Bw.current = Gw, zw.current = !1, nw(Gw), Hw(0), Aw("list" === gw ? Math.max(1, vw) : 1))
+      }), [Gw, ww.searching]);
+      const Cw = !!Zw && !!Ww && Zw.meta.item === Ww,
+        yw = Cw ? Zw.meta.owned : null !== (jw = null === (ow = ww.inventory) || void 0 === ow || null === (Lw = ow.find((ww => ww.item === Ww))) || void 0 === Lw ? void 0 : Lw.quantity) && void 0 !== jw ? jw : 0,
+        Rw = "list" === gw ? Math.max(1, yw) : 45954,
+        Ow = null !== (Kw = ww.prices[0]) && void 0 !== Kw ? Kw : null,
+        Tw = ww.prices.length ? Math.round(ww.prices.reduce(((ww, Pw) => ww + Pw), 0) / ww.prices.length) : null,
+        Vw = null === (tw = ww.inventory) || void 0 === tw || null === (ew = tw.find((ww => ww.item === Ww))) || void 0 === ew ? void 0 : ew.sellPrice;
+      (0, iw.useEffect)((() => {
+        var ww;
+        Cw && (Aw((ww => "list" === gw ? Math.min(Math.max(1, ww), Math.max(1, yw)) : ww)), zw.current || Hw(null !== (ww = null !== Ow && void 0 !== Ow ? Ow : Tw) && void 0 !== ww ? ww : Math.max(1, null !== Vw && void 0 !== Vw ? Vw : 1)))
+      }), [Cw, yw, Ww, Ow, Tw]);
+      const rw = ww => {
+          zw.current = !0, Hw(ww)
         },
-        UI = JI => {
-          var iI, pI, rI;
-          VI.current = JI, bI.current = !1, fI(!1), FI(""), AI((II => II + 1)), qI(JI), nI(0), KI("list" === XI && null !== (iI = null === (pI = II.inventory) || void 0 === pI || null === (rI = pI.find((II => II.item === JI))) || void 0 === rI ? void 0 : rI.quantity) && void 0 !== iI ? iI : 1), (null === LI || void 0 === LI ? void 0 : LI.meta.item) !== JI && II.onPickItem(JI)
+        Iw = Pw => {
+          var Uw, Fw, Dw;
+          Bw.current = Pw, zw.current = !1, xw(!1), Mw(""), fw((ww => ww + 1)), nw(Pw), Hw(0), Aw("list" === gw && null !== (Uw = null === (Fw = ww.inventory) || void 0 === Fw || null === (Dw = Fw.find((ww => ww.item === Pw))) || void 0 === Dw ? void 0 : Dw.quantity) && void 0 !== Uw ? Uw : 1), (null === Zw || void 0 === Zw ? void 0 : Zw.meta.item) !== Pw && ww.onPickItem(Pw)
         },
-        vI = ZI * cI,
-        BI = "list" === XI && null !== LI && void 0 !== LI && LI.meta.fee ? function(II, JI) {
-          const iI = Math.max(0, JI - II.taxFreeAllowance);
-          return Math.ceil(Math.round(iI * II.rate * 1e6) / 1e6)
-        }(LI.meta.fee, vI) : 0,
-        JJ = !!LI && DI.isPending(LI.key),
-        iJ = SI && !II.searching && ZI >= 1 && cI >= 1 && ("order" === XI || TI >= ZI) && !JJ,
-        pJ = !!HI && !SI && !II.searching && ZI >= 1 && cI >= 1,
-        wJ = () => {
-          iJ ? DI.act(LI.key, `${ZI}|${cI}`) : pJ && (II.onPickItem(HI), fI(!0))
+        Nw = aw * dw,
+        wP = "list" === gw && null !== Zw && void 0 !== Zw && Zw.meta.fee ? function(ww, Pw) {
+          const Uw = Math.max(0, Pw - ww.taxFreeAllowance);
+          return Math.ceil(Math.round(Uw * ww.rate * 1e6) / 1e6)
+        }(Zw.meta.fee, Nw) : 0,
+        UP = !!Zw && Ew.isPending(Zw.key),
+        FP = Cw && !ww.searching && aw >= 1 && dw >= 1 && ("order" === gw || yw >= aw) && !UP,
+        DP = !!Ww && !Cw && !ww.searching && aw >= 1 && dw >= 1,
+        LP = () => {
+          FP ? Ew.act(Zw.key, `${aw}|${dw}`) : DP && (ww.onPickItem(Ww), xw(!0))
         };
-      (0, jI.useEffect)((() => {
-        WI && SI && !II.searching && (fI(!1), wJ())
-      }), [WI, SI, II.searching]);
-      const MJ = !!HI && !SI && (II.searching || WI),
-        uJ = HI ? ZJ(II.names, HI) : "",
-        xJ = (0, jI.useMemo)((() => hJ(II.catalogue, CI).slice(0, 8)), [II.catalogue, CI]),
-        kJ = ("list" === XI ? SJ.filter((II => II < TI)) : TJ).map((II => ({
-          value: II,
-          label: String(II)
+      (0, iw.useEffect)((() => {
+        Yw && Cw && !ww.searching && (xw(!1), LP())
+      }), [Yw, Cw, ww.searching]);
+      const KP = !!Ww && !Cw && (ww.searching || Yw),
+        tP = Ww ? AP(ww.names, Ww) : "",
+        eP = (0, iw.useMemo)((() => aP(ww.catalogue, qw).slice(0, 8)), [ww.catalogue, qw]),
+        QP = ("list" === gw ? yP.filter((ww => ww < yw)) : RP).map((ww => ({
+          value: ww,
+          label: String(ww)
         })));
-      "list" === XI && TI > 0 && kJ.push({
-        value: TI,
-        label: PI("smpShop:all", {
-          count: TI
+      "list" === gw && yw > 0 && QP.push({
+        value: yw,
+        label: hw("smpShop:all", {
+          count: yw
         })
       });
-      const eJ = [];
-      return null !== aI && (aI > 1 && eJ.push({
-        value: aI - 1,
-        label: PI("smpShop:undercut", {
-          price: YI(aI - 1)
+      const hP = [];
+      return null !== Ow && (Ow > 1 && hP.push({
+        value: Ow - 1,
+        label: hw("smpShop:undercut", {
+          price: Jw(Ow - 1)
         })
-      }), eJ.push({
-        value: aI,
-        label: PI("smpShop:lowest", {
-          price: YI(aI)
+      }), hP.push({
+        value: Ow,
+        label: hw("smpShop:lowest", {
+          price: Jw(Ow)
         })
-      })), null !== OI && OI !== aI && eJ.push({
-        value: OI,
-        label: PI("smpShop:average", {
-          price: YI(OI)
+      })), null !== Tw && Tw !== Ow && hP.push({
+        value: Tw,
+        label: hw("smpShop:average", {
+          price: Jw(Tw)
         })
-      }), (0, yI.jsxs)(pI.d, {
+      }), (0, lw.jsxs)(Fw.d, {
         level: 3,
         surface: "panel",
         className: "SmpTradeForm",
-        children: [(0, yI.jsxs)("div", {
+        children: [(0, lw.jsxs)("div", {
           className: "SmpTradeFormHead",
-          children: [(0, yI.jsx)("b", {
-            children: PI("list" === XI ? "smpShop:sellOnMarket" : "smpShop:createOrder")
-          }), (0, yI.jsx)(IJ, {
+          children: [(0, lw.jsx)("b", {
+            children: hw("list" === gw ? "smpShop:sellOnMarket" : "smpShop:createOrder")
+          }), (0, lw.jsx)(PP, {
             className: "SmpIconButton",
-            "aria-label": PI("smpShop:close"),
-            onClick: II.onClose,
-            children: (0, yI.jsx)(hI.d, {
+            "aria-label": hw("smpShop:close"),
+            onClick: ww.onClose,
+            children: (0, lw.jsx)(sw.b, {
               name: "xmark"
             })
           })]
-        }), "list" === XI && (0, yI.jsx)("div", {
+        }), "list" === gw && (0, lw.jsx)("div", {
           className: "SmpPicker",
           role: "listbox",
-          children: null !== (eI = II.inventory) && void 0 !== eI && eI.length ? II.inventory.map((II => {
+          children: null !== (Qw = ww.inventory) && void 0 !== Qw && Qw.length ? ww.inventory.map((ww => {
             let {
-              item: JI,
-              quantity: iI
-            } = II;
-            return (0, yI.jsx)(IJ, {
-              title: JI,
-              className: mI()("SmpPickerSlot", {
-                SmpPickerSlotOn: JI === HI
+              item: Pw,
+              quantity: Uw
+            } = ww;
+            return (0, lw.jsx)(PP, {
+              title: Pw,
+              className: uw()("SmpPickerSlot", {
+                SmpPickerSlotOn: Pw === Ww
               }),
               onClick: () => {
-                UI(JI)
+                Iw(Pw)
               },
-              children: (0, yI.jsx)(lI, {
-                item: JI,
-                amount: iI
+              children: (0, lw.jsx)(Xw, {
+                item: Pw,
+                amount: Uw
               })
-            }, JI)
-          })) : (0, yI.jsx)("span", {
+            }, Pw)
+          })) : (0, lw.jsx)("span", {
             className: "SmpMuted",
-            children: PI("smpShop:nothingToList")
+            children: hw("smpShop:nothingToList")
           })
-        }), ("list" === XI || !HI) && (0, yI.jsxs)("div", {
+        }), ("list" === gw || !Ww) && (0, lw.jsxs)("div", {
           className: "SmpItemSearch",
-          children: [(0, yI.jsx)(GI.e, {
+          children: [(0, lw.jsx)(Sw.e, {
             className: "SmpSearchInput",
-            placeholderText: PI("list" === XI ? "smpShop:listSearchPlaceholder" : "smpShop:orderSearchPlaceholder"),
-            defaultValue: CI,
-            onValueChange: FI,
+            placeholderText: hw("list" === gw ? "smpShop:listSearchPlaceholder" : "smpShop:orderSearchPlaceholder"),
+            defaultValue: qw,
+            onValueChange: Mw,
             blurOnEnter: !0,
             onEnter: () => {
-              xJ[0] && UI(xJ[0].name)
+              eP[0] && Iw(eP[0].name)
             }
-          }, NI), xJ.length > 0 && (0, yI.jsx)("div", {
+          }, mw), eP.length > 0 && (0, lw.jsx)("div", {
             className: "SmpPicker",
-            children: xJ.map((II => {
+            children: eP.map((ww => {
               let {
-                name: JI
-              } = II;
-              return (0, yI.jsx)(IJ, {
-                title: JI,
-                className: mI()("SmpPickerSlot", {
-                  SmpPickerSlotOn: JI === HI
+                name: Pw
+              } = ww;
+              return (0, lw.jsx)(PP, {
+                title: Pw,
+                className: uw()("SmpPickerSlot", {
+                  SmpPickerSlotOn: Pw === Ww
                 }),
                 onClick: () => {
-                  UI(JI)
+                  Iw(Pw)
                 },
-                children: (0, yI.jsx)(lI, {
-                  item: JI
+                children: (0, lw.jsx)(Xw, {
+                  item: Pw
                 })
-              }, JI)
+              }, Pw)
             }))
           })]
-        }), HI && (0, yI.jsxs)(yI.Fragment, {
-          children: [(0, yI.jsxs)("div", {
+        }), Ww && (0, lw.jsxs)(lw.Fragment, {
+          children: [(0, lw.jsxs)("div", {
             className: "SmpPickedName",
-            children: [uJ, MJ && (0, yI.jsx)(mJ, {})]
-          }), (0, yI.jsxs)("div", {
+            children: [tP, KP && (0, lw.jsx)(jP, {})]
+          }), (0, lw.jsxs)("div", {
             className: "SmpFormGrid",
-            children: [(0, yI.jsxs)("div", {
+            children: [(0, lw.jsxs)("div", {
               className: "SmpField",
-              children: [(0, yI.jsxs)("span", {
-                children: [PI("smpShop:quantity"), "list" === XI && SI && (0, yI.jsx)("small", {
-                  children: PI("smpShop:youHave", {
-                    count: TI
+              children: [(0, lw.jsxs)("span", {
+                children: [hw("smpShop:quantity"), "list" === gw && Cw && (0, lw.jsx)("small", {
+                  children: hw("smpShop:youHave", {
+                    count: yw
                   })
                 })]
-              }), (0, yI.jsx)(EJ, {
-                value: ZI,
-                onChange: KI,
-                max: dI,
-                label: PI("smpShop:quantity")
-              }), (0, yI.jsx)(rJ, {
-                options: kJ,
-                value: ZI,
-                onChange: KI,
-                ariaLabel: PI("smpShop:quantity")
+              }), (0, lw.jsx)(pP, {
+                value: aw,
+                onChange: Aw,
+                max: Rw,
+                label: hw("smpShop:quantity")
+              }), (0, lw.jsx)(uP, {
+                options: QP,
+                value: aw,
+                onChange: Aw,
+                ariaLabel: hw("smpShop:quantity")
               })]
-            }), (0, yI.jsxs)("div", {
+            }), (0, lw.jsxs)("div", {
               className: "SmpField",
-              children: [(0, yI.jsx)("span", {
-                children: PI("smpShop:pricePerItem")
-              }), (0, yI.jsx)(EJ, {
-                value: Math.max(1, cI),
-                onChange: QI,
+              children: [(0, lw.jsx)("span", {
+                children: hw("smpShop:pricePerItem")
+              }), (0, lw.jsx)(pP, {
+                value: Math.max(1, dw),
+                onChange: rw,
                 max: 9999999,
-                step: gJ,
-                label: PI("smpShop:pricePerItem")
-              }), (0, yI.jsx)(rJ, {
-                options: eJ,
-                value: cI,
-                onChange: QI,
-                ariaLabel: PI("smpShop:pricePerItem")
+                step: oP,
+                label: hw("smpShop:pricePerItem")
+              }), (0, lw.jsx)(uP, {
+                options: hP,
+                value: dw,
+                onChange: rw,
+                ariaLabel: hw("smpShop:pricePerItem")
               })]
             })]
-          }), "list" === XI && (0, yI.jsxs)("div", {
+          }), "list" === gw && (0, lw.jsxs)("div", {
             className: "SmpTradeSummary",
-            children: [(0, yI.jsxs)("span", {
-              children: [PI("smpShop:youGet"), " ", (0, yI.jsx)(zI, {
-                amount: Math.max(0, vI - BI),
+            children: [(0, lw.jsxs)("span", {
+              children: [hw("smpShop:youGet"), " ", (0, lw.jsx)(bw, {
+                amount: Math.max(0, Nw - wP),
                 exact: !0
               })]
-            }), (0, yI.jsx)("small", {
-              children: BI > 0 ? PI("smpShop:listingFee", {
-                fee: BI.toLocaleString("en-US")
-              }) : PI("smpShop:listingRules")
+            }), (0, lw.jsx)("small", {
+              children: wP > 0 ? hw("smpShop:listingFee", {
+                fee: wP.toLocaleString("en-US")
+              }) : hw("smpShop:listingRules")
             })]
-          }), (0, yI.jsx)(gI.u, {
+          }), (0, lw.jsx)(pw.r, {
             className: "SmpSubmit",
-            disabled: !iJ && !pJ && !JJ,
-            loading: JJ || MJ || SI && II.searching,
-            onClick: wJ,
-            children: "list" === XI ? PI("smpShop:listButton", {
-              count: ZI,
-              item: uJ
-            }) : (0, yI.jsxs)(yI.Fragment, {
-              children: [PI("smpShop:orderButton", {
-                count: ZI,
-                item: uJ
-              }), " ", cI >= 1 && (0, yI.jsx)(zI, {
-                amount: vI
+            disabled: !FP && !DP && !UP,
+            loading: UP || KP || Cw && ww.searching,
+            onClick: LP,
+            children: "list" === gw ? hw("smpShop:listButton", {
+              count: aw,
+              item: tP
+            }) : (0, lw.jsxs)(lw.Fragment, {
+              children: [hw("smpShop:orderButton", {
+                count: aw,
+                item: tP
+              }), " ", dw >= 1 && (0, lw.jsx)(bw, {
+                amount: Nw
               })]
             })
           })]
@@ -4783,661 +4783,661 @@ export const modules = {
       })
     }
 
-    function aJ() {
-      var II;
+    function cP() {
+      var ww;
       const {
-        t: JI
-      } = (0, oI.D)(), iI = nJ(), pI = null === (II = iI.shopInfo[iI.categoryKey]) || void 0 === II ? void 0 : II.items, rI = PJ(pI, "search"), mI = PJ(pI, "creator"), EI = eJ(pI, "enchantedCreator"), wI = eJ(pI, "listing"), MI = PJ(pI, "empty"), uI = AJ(rI, wI.length > 0 || null !== MI), {
-        searched: xI,
-        shown: kI,
-        loading: eI
-      } = uI, [PI, DI] = (0, jI.useState)(!1), [LI, XI] = function() {
-        const [II, JI] = (0, oJ.b)("smpMarketView", "list");
-        return ["grid" === II ? "grid" : "list", JI]
-      }(), HI = "grid" === LI, qI = (0, jI.useMemo)((() => wI.filter((II => {
+        t: Pw
+      } = (0, kw.F)(), Uw = qP(), Fw = null === (ww = Uw.shopInfo[Uw.categoryKey]) || void 0 === ww ? void 0 : ww.items, Dw = EP(Fw, "search"), uw = EP(Fw, "creator"), jw = hP(Fw, "enchantedCreator"), ow = hP(Fw, "listing"), Lw = EP(Fw, "empty"), Kw = BP(Dw, ow.length > 0 || null !== Lw), {
+        searched: tw,
+        shown: ew,
+        loading: Qw
+      } = Kw, [hw, Ew] = (0, iw.useState)(!1), [Zw, gw] = function() {
+        const [ww, Pw] = (0, xP.e)("smpMarketView", "list");
+        return ["grid" === ww ? "grid" : "list", Pw]
+      }(), Ww = "grid" === Zw, nw = (0, iw.useMemo)((() => ow.filter((ww => {
         let {
-          meta: JI
-        } = II;
-        return null !== JI.seller && JI.item === xI
-      })).map((II => {
+          meta: Pw
+        } = ww;
+        return null !== Pw.seller && Pw.item === tw
+      })).map((ww => {
         let {
-          meta: JI
-        } = II;
-        return JI.pricePerItem
-      })).sort(((II, JI) => II - JI))), [wI, xI]), hI = (0, jI.useMemo)((() => {
-        const II = new Set(uI.catalogue.map((II => {
+          meta: Pw
+        } = ww;
+        return Pw.pricePerItem
+      })).sort(((ww, Pw) => ww - Pw))), [ow, tw]), sw = (0, iw.useMemo)((() => {
+        const ww = new Set(Kw.catalogue.map((ww => {
           let {
-            name: JI
-          } = II;
-          return JI
+            name: Pw
+          } = ww;
+          return Pw
         })));
-        return function(II) {
-          for (const JI in II)
-            if ("sell" === II[JI].smp) return eJ(II[JI].items, "sell").filter((II => {
+        return function(ww) {
+          for (const Pw in ww)
+            if ("sell" === ww[Pw].smp) return hP(ww[Pw].items, "sell").filter((ww => {
               let {
-                item: JI
-              } = II;
-              return !JI.enchant
-            })).map((II => {
+                item: Pw
+              } = ww;
+              return !Pw.enchant
+            })).map((ww => {
               let {
-                meta: JI
-              } = II;
+                meta: Pw
+              } = ww;
               return {
-                item: JI.item,
-                quantity: JI.quantity,
-                sellPrice: JI.pricePerItem
+                item: Pw.item,
+                quantity: Pw.quantity,
+                sellPrice: Pw.pricePerItem
               }
             }));
           return []
-        }(iI.shopInfo).filter((JI => {
+        }(Uw.shopInfo).filter((Pw => {
           let {
-            item: iI
-          } = JI;
-          return II.has(iI)
+            item: Uw
+          } = Pw;
+          return ww.has(Uw)
         }))
-      }), [iI.shopInfo, uI.catalogue]);
-      return (0, yI.jsx)(GJ, {
-        browser: uI,
+      }), [Uw.shopInfo, Kw.catalogue]);
+      return (0, lw.jsx)(iP, {
+        browser: Kw,
         className: "SmpMarketTab",
-        recentLabel: JI("smpShop:recentlyListed"),
-        action: (0, yI.jsx)(gI.u, {
+        recentLabel: Pw("smpShop:recentlyListed"),
+        action: (0, lw.jsx)(pw.r, {
           className: "SmpSellButton",
           onClick: () => {
-            DI((II => !II))
+            Ew((ww => !ww))
           },
-          children: JI("smpShop:sell")
+          children: Pw("smpShop:sell")
         }),
-        above: PI && (0, yI.jsxs)(yI.Fragment, {
-          children: [(0, yI.jsx)(dJ, {
+        above: hw && (0, lw.jsxs)(lw.Fragment, {
+          children: [(0, lw.jsx)(OP, {
             mode: "list",
-            creator: mI,
-            inventory: hI,
-            catalogue: uI.catalogue,
-            names: uI.names,
-            searching: eI,
-            prices: qI,
-            onPickItem: uI.searchFor,
+            creator: uw,
+            inventory: sw,
+            catalogue: Kw.catalogue,
+            names: Kw.names,
+            searching: Qw,
+            prices: nw,
+            onPickItem: Kw.searchFor,
             onClose: () => {
-              DI(!1)
+              Ew(!1)
             }
-          }), EI.length > 0 && (0, yI.jsx)(OJ, {
-            entries: EI
+          }), jw.length > 0 && (0, lw.jsx)(TP, {
+            entries: jw
           })]
         }),
-        listControls: (0, yI.jsx)(sJ, {
-          view: LI,
-          onChange: XI
+        listControls: (0, lw.jsx)(vP, {
+          view: Zw,
+          onChange: gw
         }),
-        summary: kI && (wI.length > 0 ? JI(1 === wI.length ? "smpShop:listingSummaryOne" : "smpShop:listingSummary", {
-          count: wI.length,
-          price: YI(jJ(wI, "min"))
-        }) : JI("smpShop:noOneSelling", {
-          item: ZJ(uI.names, kI)
+        summary: ew && (ow.length > 0 ? Pw(1 === ow.length ? "smpShop:listingSummaryOne" : "smpShop:listingSummary", {
+          count: ow.length,
+          price: Jw(kP(ow, "min"))
+        }) : Pw("smpShop:noOneSelling", {
+          item: AP(Kw.names, ew)
         })),
-        list: eI ? (0, yI.jsx)(JJ, {
-          grid: HI
-        }) : wI.length > 0 ? (0, yI.jsx)(tJ, {
-          entries: wI,
-          view: LI
-        }) : MI ? (0, yI.jsx)(pJ, {
-          entry: MI
-        }) : (0, yI.jsx)(JJ, {
+        list: Qw ? (0, lw.jsx)(UP, {
+          grid: Ww
+        }) : ow.length > 0 ? (0, lw.jsx)(CP, {
+          entries: ow,
+          view: Zw
+        }) : Lw ? (0, lw.jsx)(DP, {
+          entry: Lw
+        }) : (0, lw.jsx)(UP, {
           count: 3,
-          grid: HI
+          grid: Ww
         })
       })
     }
 
-    function OJ(II) {
+    function TP(ww) {
       let {
-        entries: JI
-      } = II;
+        entries: Pw
+      } = ww;
       const {
-        t: iI
-      } = (0, oI.D)(), pI = nJ(), [rI, mI] = (0, jI.useState)({});
-      return (0, yI.jsx)("div", {
+        t: Uw
+      } = (0, kw.F)(), Fw = qP(), [Dw, uw] = (0, iw.useState)({});
+      return (0, lw.jsx)("div", {
         className: "SmpList",
-        children: JI.map((II => {
-          var JI, EI, wI;
+        children: Pw.map((ww => {
+          var Pw, jw, ow;
           let {
-            key: MI,
-            item: uI,
-            meta: xI
-          } = II;
-          const kI = null !== (JI = rI[MI]) && void 0 !== JI ? JI : 1;
-          return (0, yI.jsxs)(BI, {
+            key: Lw,
+            item: Kw,
+            meta: tw
+          } = ww;
+          const ew = null !== (Pw = Dw[Lw]) && void 0 !== Pw ? Pw : 1;
+          return (0, lw.jsxs)(wP, {
             className: "SmpRow",
-            children: [(0, yI.jsx)(lI, {
-              item: xI.item,
-              amount: xI.quantity,
-              tier: null !== (EI = null === (wI = uI.enchant) || void 0 === wI ? void 0 : wI.tier) && void 0 !== EI ? EI : null
-            }), (0, yI.jsxs)("div", {
+            children: [(0, lw.jsx)(Xw, {
+              item: tw.item,
+              amount: tw.quantity,
+              tier: null !== (jw = null === (ow = Kw.enchant) || void 0 === ow ? void 0 : ow.tier) && void 0 !== jw ? jw : null
+            }), (0, lw.jsxs)("div", {
               className: "SmpRowText",
-              children: [(0, yI.jsx)("b", {
-                children: (0, yI.jsx)(bI.c, {
-                  text: uI.customTitle
+              children: [(0, lw.jsx)("b", {
+                children: (0, lw.jsx)(zw.d, {
+                  text: Kw.customTitle
                 })
-              }), (0, yI.jsx)(vI, {
-                enchant: uI.enchant
+              }), (0, lw.jsx)(Nw, {
+                enchant: Kw.enchant
               })]
-            }), (0, yI.jsx)(EJ, {
-              value: kI,
-              onChange: II => {
-                mI({
-                  ...rI,
-                  [MI]: II
+            }), (0, lw.jsx)(pP, {
+              value: ew,
+              onChange: ww => {
+                uw({
+                  ...Dw,
+                  [Lw]: ww
                 })
               },
               max: 9999999,
-              step: gJ,
-              label: iI("smpShop:pricePerItem")
-            }), (0, yI.jsxs)(gI.u, {
-              loading: pI.isPending(MI),
+              step: oP,
+              label: Uw("smpShop:pricePerItem")
+            }), (0, lw.jsxs)(pw.r, {
+              loading: Fw.isPending(Lw),
               onClick: () => {
-                pI.act(MI, String(kI))
+                Fw.act(Lw, String(ew))
               },
-              children: [iI("smpShop:list"), " ", (0, yI.jsx)(zI, {
-                amount: kI
+              children: [Uw("smpShop:list"), " ", (0, lw.jsx)(bw, {
+                amount: ew
               })]
             })]
-          }, MI)
+          }, Lw)
         }))
       })
     }
-    const YJ = (0, jI.memo)((function(II) {
+    const JP = (0, iw.memo)((function(ww) {
       let {
-        itemKey: JI,
-        item: iI,
-        quantity: pI,
-        pricePerItem: rI,
-        tier: EI,
-        selected: gI,
-        onSelect: wI
-      } = II;
-      return (0, yI.jsxs)(IJ, {
-        className: mI()("SmpInventorySlot", {
-          SmpInventorySlotOn: gI
+        itemKey: Pw,
+        item: Uw,
+        quantity: Fw,
+        pricePerItem: Dw,
+        tier: jw,
+        selected: pw,
+        onSelect: ow
+      } = ww;
+      return (0, lw.jsxs)(PP, {
+        className: uw()("SmpInventorySlot", {
+          SmpInventorySlotOn: pw
         }),
-        title: iI,
+        title: Uw,
         onClick: () => {
-          wI(JI)
+          ow(Pw)
         },
-        children: [(0, yI.jsx)(lI, {
-          item: iI,
-          amount: pI,
-          tier: EI
-        }), (0, yI.jsx)(zI, {
-          amount: rI
+        children: [(0, lw.jsx)(Xw, {
+          item: Uw,
+          amount: Fw,
+          tier: jw
+        }), (0, lw.jsx)(bw, {
+          amount: Dw
         })]
       })
     }));
 
-    function RJ() {
-      var II;
+    function VP() {
+      var ww;
       const {
-        t: JI
-      } = (0, oI.D)(), iI = nJ(), rI = null === (II = iI.shopInfo[iI.categoryKey]) || void 0 === II ? void 0 : II.items, EI = eJ(rI, "sell"), gI = PJ(rI, "empty"), [wI, MI] = (0, jI.useState)(null), [uI, xI] = (0, jI.useState)({}), kI = EI.find((II => {
+        t: Pw
+      } = (0, kw.F)(), Uw = qP(), Dw = null === (ww = Uw.shopInfo[Uw.categoryKey]) || void 0 === ww ? void 0 : ww.items, jw = hP(Dw, "sell"), pw = EP(Dw, "empty"), [ow, Lw] = (0, iw.useState)(null), [Kw, tw] = (0, iw.useState)({}), ew = jw.find((ww => {
         let {
-          key: JI
-        } = II;
-        return JI === wI
+          key: Pw
+        } = ww;
+        return Pw === ow
       }));
-      return 0 === EI.length ? (0, yI.jsx)("div", {
+      return 0 === jw.length ? (0, lw.jsx)("div", {
         className: "SmpScreen",
-        children: (0, yI.jsx)(iJ, {
-          title: gI ? (0, yI.jsx)(bI.c, {
-            text: gI.item.customTitle
-          }) : JI("smpShop:nothingToSell"),
-          children: gI && (0, yI.jsx)(bI.c, {
-            text: gI.item.description
+        children: (0, lw.jsx)(FP, {
+          title: pw ? (0, lw.jsx)(zw.d, {
+            text: pw.item.customTitle
+          }) : Pw("smpShop:nothingToSell"),
+          children: pw && (0, lw.jsx)(zw.d, {
+            text: pw.item.description
           })
         })
-      }) : (0, yI.jsxs)("div", {
+      }) : (0, lw.jsxs)("div", {
         className: "SmpScreen SmpInstantSellTab",
-        children: [(0, yI.jsx)("div", {
+        children: [(0, lw.jsx)("div", {
           className: "SmpInventoryGrid",
-          children: EI.map((II => {
-            var JI, iI;
+          children: jw.map((ww => {
+            var Pw, Uw;
             let {
-              key: pI,
-              item: rI,
-              meta: mI
-            } = II;
-            return (0, yI.jsx)(YJ, {
-              itemKey: pI,
-              item: mI.item,
-              quantity: mI.quantity,
-              pricePerItem: mI.pricePerItem,
-              tier: null !== (JI = null === (iI = rI.enchant) || void 0 === iI ? void 0 : iI.tier) && void 0 !== JI ? JI : null,
-              selected: pI === wI,
-              onSelect: MI
-            }, pI)
+              key: Fw,
+              item: Dw,
+              meta: uw
+            } = ww;
+            return (0, lw.jsx)(JP, {
+              itemKey: Fw,
+              item: uw.item,
+              quantity: uw.quantity,
+              pricePerItem: uw.pricePerItem,
+              tier: null !== (Pw = null === (Uw = Dw.enchant) || void 0 === Uw ? void 0 : Uw.tier) && void 0 !== Pw ? Pw : null,
+              selected: Fw === ow,
+              onSelect: Lw
+            }, Fw)
           }))
-        }), (0, yI.jsx)(pI.d, {
+        }), (0, lw.jsx)(Fw.d, {
           level: 3,
           surface: "panel",
-          className: mI()("SmpSellBar", {
-            SmpSellBarIdle: !kI
+          className: uw()("SmpSellBar", {
+            SmpSellBarIdle: !ew
           }),
-          children: kI ? (0, yI.jsx)(QJ, {
-            entry: kI,
-            choice: KJ(kI.item, uI[kI.key]),
-            onChoose: II => {
-              xI({
-                ...uI,
-                [kI.key]: II
+          children: ew ? (0, lw.jsx)(rP, {
+            entry: ew,
+            choice: lP(ew.item, Kw[ew.key]),
+            onChoose: ww => {
+              tw({
+                ...Kw,
+                [ew.key]: ww
               })
             }
-          }) : (0, yI.jsx)("span", {
+          }) : (0, lw.jsx)("span", {
             className: "SmpMuted",
-            children: JI("smpShop:tapToSell")
+            children: Pw("smpShop:tapToSell")
           })
         })]
       })
     }
 
-    function QJ(II) {
-      var JI, iI, pI, rI;
+    function rP(ww) {
+      var Pw, Uw, Fw, Dw;
       let {
-        entry: mI,
-        choice: EI,
-        onChoose: wI
-      } = II;
+        entry: uw,
+        choice: jw,
+        onChoose: ow
+      } = ww;
       const {
-        t: MI
-      } = (0, oI.D)(), uI = nJ(), {
-        key: kI,
-        item: eI,
-        meta: PI
-      } = mI, DI = HJ("dropdown" === (null === (JI = eI.userInput) || void 0 === JI ? void 0 : JI.type) ? eI.userInput.dropdownOptions : []), LI = null === EI ? 0 : -(0, xI.d)(eI, EI);
-      return (0, yI.jsxs)(yI.Fragment, {
-        children: [(0, yI.jsx)(lI, {
-          item: PI.item,
-          amount: PI.quantity,
-          tier: null !== (iI = null === (pI = eI.enchant) || void 0 === pI ? void 0 : pI.tier) && void 0 !== iI ? iI : null
-        }), (0, yI.jsxs)("div", {
+        t: Lw
+      } = (0, kw.F)(), Kw = qP(), {
+        key: ew,
+        item: Qw,
+        meta: hw
+      } = uw, Ew = nP("dropdown" === (null === (Pw = Qw.userInput) || void 0 === Pw ? void 0 : Pw.type) ? Qw.userInput.dropdownOptions : []), Zw = null === jw ? 0 : -(0, tw.c)(Qw, jw);
+      return (0, lw.jsxs)(lw.Fragment, {
+        children: [(0, lw.jsx)(Xw, {
+          item: hw.item,
+          amount: hw.quantity,
+          tier: null !== (Uw = null === (Fw = Qw.enchant) || void 0 === Fw ? void 0 : Fw.tier) && void 0 !== Uw ? Uw : null
+        }), (0, lw.jsxs)("div", {
           className: "SmpRowText",
-          children: [(0, yI.jsx)("b", {
-            children: (0, yI.jsx)(bI.c, {
-              text: null !== (rI = eI.customTitle) && void 0 !== rI ? rI : PI.item
+          children: [(0, lw.jsx)("b", {
+            children: (0, lw.jsx)(zw.d, {
+              text: null !== (Dw = Qw.customTitle) && void 0 !== Dw ? Dw : hw.item
             })
-          }), (0, yI.jsx)(vI, {
-            enchant: eI.enchant
-          }), (0, yI.jsx)("small", {
-            children: MI("smpShop:sellEach", {
-              count: PI.quantity
+          }), (0, lw.jsx)(Nw, {
+            enchant: Qw.enchant
+          }), (0, lw.jsx)("small", {
+            children: Lw("smpShop:sellEach", {
+              count: hw.quantity
             })
           })]
-        }), (0, yI.jsx)(rJ, {
-          options: DI.map((II => {
+        }), (0, lw.jsx)(uP, {
+          options: Ew.map((ww => {
             let {
-              label: JI,
-              quantity: iI,
-              isAll: pI
-            } = II;
+              label: Pw,
+              quantity: Uw,
+              isAll: Fw
+            } = ww;
             return {
-              value: JI,
-              label: pI ? MI("smpShop:all", {
-                count: iI
-              }) : String(iI)
+              value: Pw,
+              label: Fw ? Lw("smpShop:all", {
+                count: Uw
+              }) : String(Uw)
             }
           })),
-          value: EI,
-          onChange: wI,
-          ariaLabel: MI("smpShop:quantity")
-        }), (0, yI.jsxs)(gI.u, {
-          loading: uI.isPending(kI),
-          disabled: null === EI,
+          value: jw,
+          onChange: ow,
+          ariaLabel: Lw("smpShop:quantity")
+        }), (0, lw.jsxs)(pw.r, {
+          loading: Kw.isPending(ew),
+          disabled: null === jw,
           onClick: () => {
-            uI.act(kI, EI)
+            Kw.act(ew, jw)
           },
-          children: [MI("smpShop:sellButton"), " ", (0, yI.jsx)(zI, {
-            amount: LI
+          children: [Lw("smpShop:sellButton"), " ", (0, lw.jsx)(bw, {
+            amount: Zw
           })]
         })]
       })
     }
-    var UJ = iI(749),
-      lJ = iI(4067),
-      vJ = iI(1481),
-      zJ = iI(2845),
-      BJ = iI(2764),
-      Ii = iI(4063);
+    var IP = Uw(756),
+      XP = Uw(4055),
+      NP = Uw(1455),
+      bP = Uw(2808),
+      wU = Uw(2718),
+      PU = Uw(4047);
 
-    function Ji(II) {
+    function UU(ww) {
       let {
-        count: JI
-      } = II;
+        count: Pw
+      } = ww;
       const {
-        t: iI
-      } = (0, oI.D)(), pI = (0, vJ.b)().userContext.getPlayerRanks().includes(UJ.g.rank), rI = (0, BJ.i)(), mI = pI ? lJ.h : lJ.f;
-      return (0, yI.jsxs)("h3", {
+        t: Uw
+      } = (0, kw.F)(), Fw = (0, NP.b)().userContext.getPlayerRanks().includes(IP.e.rank), Dw = (0, wU.e)(), uw = Fw ? XP.k : XP.f;
+      return (0, lw.jsxs)("h3", {
         className: "SmpSectionTitle SmpListingsTitle",
-        children: [iI(JI > mI ? "smpShop:listingsOverLimit" : "smpShop:activeListingsOfLimit", {
-          count: JI,
-          limit: mI
-        }), !pI && rI && (0, yI.jsxs)(IJ, {
+        children: [Uw(Pw > uw ? "smpShop:listingsOverLimit" : "smpShop:activeListingsOfLimit", {
+          count: Pw,
+          limit: uw
+        }), !Fw && Dw && (0, lw.jsxs)(PP, {
           className: "SmpHyperLimit",
           onClick: () => {
-            (0, Ii.p)("smpListings", "hyperLimit:smpListings")
+            (0, PU.s)("smpListings", "hyperLimit:smpListings")
           },
-          children: [(0, yI.jsx)(zJ.c, {}), " ", iI("smpShop:hyperRankUpTo", {
-            count: lJ.h
+          children: [(0, lw.jsx)(bP.e, {}), " ", Uw("smpShop:hyperRankUpTo", {
+            count: XP.k
           })]
         })]
       })
     }
 
-    function ii() {
-      var II;
+    function FU() {
+      var ww;
       const {
-        t: JI
-      } = (0, oI.D)(), iI = nJ(), pI = null === (II = iI.shopInfo[iI.categoryKey]) || void 0 === II ? void 0 : II.items, rI = eJ(pI, "collect"), mI = eJ(pI, "myListing"), EI = (II, JI) => iI.isPending(II) || !1 === JI.canBuy;
-      return (0, yI.jsxs)("div", {
+        t: Pw
+      } = (0, kw.F)(), Uw = qP(), Fw = null === (ww = Uw.shopInfo[Uw.categoryKey]) || void 0 === ww ? void 0 : ww.items, Dw = hP(Fw, "collect"), uw = hP(Fw, "myListing"), jw = (ww, Pw) => Uw.isPending(ww) || !1 === Pw.canBuy;
+      return (0, lw.jsxs)("div", {
         className: "SmpScreen",
-        children: [(0, yI.jsx)("h3", {
+        children: [(0, lw.jsx)("h3", {
           className: "SmpSectionTitle",
-          children: JI("smpShop:readyToCollect")
-        }), rI.length > 0 ? (0, yI.jsx)("div", {
+          children: Pw("smpShop:readyToCollect")
+        }), Dw.length > 0 ? (0, lw.jsx)("div", {
           className: "SmpList",
-          children: rI.map((II => {
-            var pI, rI;
+          children: Dw.map((ww => {
+            var Fw, Dw;
             let {
-              key: mI,
-              item: wI,
-              meta: MI
-            } = II;
-            return (0, yI.jsxs)(BI, {
+              key: uw,
+              item: ow,
+              meta: Lw
+            } = ww;
+            return (0, lw.jsxs)(wP, {
               className: "SmpRow",
-              children: [(0, yI.jsx)(lI, {
-                item: "sold" === MI.type ? "Gold Coin" : MI.item,
-                amount: "sold" === MI.type ? 0 : MI.quantity,
-                tier: null !== (pI = null === (rI = wI.enchant) || void 0 === rI ? void 0 : rI.tier) && void 0 !== pI ? pI : null
-              }), (0, yI.jsxs)("div", {
+              children: [(0, lw.jsx)(Xw, {
+                item: "sold" === Lw.type ? "Gold Coin" : Lw.item,
+                amount: "sold" === Lw.type ? 0 : Lw.quantity,
+                tier: null !== (Fw = null === (Dw = ow.enchant) || void 0 === Dw ? void 0 : Dw.tier) && void 0 !== Fw ? Fw : null
+              }), (0, lw.jsxs)("div", {
                 className: "SmpRowText",
-                children: [(0, yI.jsx)("b", {
-                  children: (0, yI.jsx)(bI.c, {
-                    text: wI.customTitle
+                children: [(0, lw.jsx)("b", {
+                  children: (0, lw.jsx)(zw.d, {
+                    text: ow.customTitle
                   })
-                }), (0, yI.jsx)(vI, {
-                  enchant: wI.enchant
-                }), (0, yI.jsx)("small", {
-                  children: (0, yI.jsx)(bI.c, {
-                    text: wI.description
+                }), (0, lw.jsx)(Nw, {
+                  enchant: ow.enchant
+                }), (0, lw.jsx)("small", {
+                  children: (0, lw.jsx)(zw.d, {
+                    text: ow.description
                   })
                 })]
-              }), (0, yI.jsx)(gI.p, {
-                loading: EI(mI, wI),
+              }), (0, lw.jsx)(pw.n, {
+                loading: jw(uw, ow),
                 onClick: () => {
-                  iI.act(mI)
+                  Uw.act(uw)
                 },
-                children: JI("smpShop:collect")
+                children: Pw("smpShop:collect")
               })]
-            }, mI)
+            }, uw)
           }))
-        }) : (0, yI.jsx)(iJ, {
-          title: JI("smpShop:nothingToCollect"),
-          children: JI("smpShop:nothingToCollectHint")
-        }), (0, yI.jsx)(Ji, {
-          count: mI.length
-        }), mI.length > 0 ? (0, yI.jsx)("div", {
+        }) : (0, lw.jsx)(FP, {
+          title: Pw("smpShop:nothingToCollect"),
+          children: Pw("smpShop:nothingToCollectHint")
+        }), (0, lw.jsx)(UU, {
+          count: uw.length
+        }), uw.length > 0 ? (0, lw.jsx)("div", {
           className: "SmpList",
-          children: mI.map((II => {
-            var pI, rI;
+          children: uw.map((ww => {
+            var Fw, Dw;
             let {
-              key: mI,
-              item: wI,
-              meta: MI
-            } = II;
-            return (0, yI.jsxs)(BI, {
+              key: uw,
+              item: ow,
+              meta: Lw
+            } = ww;
+            return (0, lw.jsxs)(wP, {
               className: "SmpRow",
-              children: [(0, yI.jsx)(lI, {
-                item: MI.item,
-                amount: MI.quantity,
-                tier: null !== (pI = null === (rI = wI.enchant) || void 0 === rI ? void 0 : rI.tier) && void 0 !== pI ? pI : null
-              }), (0, yI.jsxs)("div", {
+              children: [(0, lw.jsx)(Xw, {
+                item: Lw.item,
+                amount: Lw.quantity,
+                tier: null !== (Fw = null === (Dw = ow.enchant) || void 0 === Dw ? void 0 : Dw.tier) && void 0 !== Fw ? Fw : null
+              }), (0, lw.jsxs)("div", {
                 className: "SmpRowText",
-                children: [(0, yI.jsx)("b", {
-                  children: (0, yI.jsx)(bI.c, {
-                    text: wI.customTitle
+                children: [(0, lw.jsx)("b", {
+                  children: (0, lw.jsx)(zw.d, {
+                    text: ow.customTitle
                   })
-                }), (0, yI.jsx)(vI, {
-                  enchant: wI.enchant
-                }), (0, yI.jsx)("small", {
-                  children: JI("smpShop:timeLeft", {
-                    time: XJ(MI.expiresAt)
+                }), (0, lw.jsx)(Nw, {
+                  enchant: ow.enchant
+                }), (0, lw.jsx)("small", {
+                  children: Pw("smpShop:timeLeft", {
+                    time: WP(Lw.expiresAt)
                   })
                 })]
-              }), (0, yI.jsxs)("div", {
+              }), (0, lw.jsxs)("div", {
                 className: "SmpRowPrice",
-                children: [(0, yI.jsx)(zI, {
-                  amount: MI.pricePerItem
-                }), (0, yI.jsx)("small", {
-                  children: JI("smpShop:each")
+                children: [(0, lw.jsx)(bw, {
+                  amount: Lw.pricePerItem
+                }), (0, lw.jsx)("small", {
+                  children: Pw("smpShop:each")
                 })]
-              }), (0, yI.jsx)(gI.Q, {
-                loading: EI(mI, wI),
+              }), (0, lw.jsx)(pw.P, {
+                loading: jw(uw, ow),
                 onClick: () => {
-                  iI.act(mI)
+                  Uw.act(uw)
                 },
-                children: JI("smpShop:cancel")
+                children: Pw("smpShop:cancel")
               })]
-            }, mI)
+            }, uw)
           }))
-        }) : (0, yI.jsx)(iJ, {
-          title: JI("smpShop:noActiveListings"),
-          children: JI("smpShop:noActiveListingsHint")
+        }) : (0, lw.jsx)(FP, {
+          title: Pw("smpShop:noActiveListings"),
+          children: Pw("smpShop:noActiveListingsHint")
         })]
       })
     }
 
-    function ri(II) {
+    function DU(ww) {
       let {
-        done: JI,
-        of: iI
-      } = II;
-      return (0, yI.jsx)("span", {
+        done: Pw,
+        of: Uw
+      } = ww;
+      return (0, lw.jsx)("span", {
         className: "SmpProgress",
-        children: (0, yI.jsx)("i", {
+        children: (0, lw.jsx)("i", {
           style: {
-            width: `${Math.min(100,JI/Math.max(1,iI)*100)}%`
+            width: `${Math.min(100,Pw/Math.max(1,Uw)*100)}%`
           }
         })
       })
     }
 
-    function mi(II) {
-      var JI, iI, pI;
+    function uU(ww) {
+      var Pw, Uw, Fw;
       let {
-        entry: rI,
-        choice: mI,
-        onChoose: EI
-      } = II;
+        entry: Dw,
+        choice: uw,
+        onChoose: jw
+      } = ww;
       const {
-        t: wI
-      } = (0, oI.D)(), MI = nJ(), {
-        key: uI,
-        item: xI,
-        meta: kI
-      } = rI, eI = "dropdown" === (null === (JI = xI.userInput) || void 0 === JI ? void 0 : JI.type) ? xI.userInput.dropdownOptions : [], PI = !0 === kI.processing, DI = null !== kI.creator && (kI.owned > 0 || PI), LI = DI && kI.owned > 0 ? HJ(eI) : [], XI = null === mI ? 0 : null !== (iI = null === (pI = LI.find((II => II.label === mI))) || void 0 === pI ? void 0 : pI.quantity) && void 0 !== iI ? iI : 0;
-      return (0, yI.jsxs)(BI, {
+        t: ow
+      } = (0, kw.F)(), Lw = qP(), {
+        key: Kw,
+        item: tw,
+        meta: ew
+      } = Dw, Qw = "dropdown" === (null === (Pw = tw.userInput) || void 0 === Pw ? void 0 : Pw.type) ? tw.userInput.dropdownOptions : [], hw = !0 === ew.processing, Ew = null !== ew.creator && (ew.owned > 0 || hw), Zw = Ew && ew.owned > 0 ? nP(Qw) : [], gw = null === uw ? 0 : null !== (Uw = null === (Fw = Zw.find((ww => ww.label === uw))) || void 0 === Fw ? void 0 : Fw.quantity) && void 0 !== Uw ? Uw : 0;
+      return (0, lw.jsxs)(wP, {
         className: "SmpRow SmpOrderRow",
-        children: [(0, yI.jsx)(lI, {
-          item: kI.item
-        }), (0, yI.jsxs)("div", {
+        children: [(0, lw.jsx)(Xw, {
+          item: ew.item
+        }), (0, lw.jsxs)("div", {
           className: "SmpRowText",
-          children: [(0, yI.jsx)("b", {
-            children: (0, yI.jsx)(bI.c, {
-              text: xI.customTitle
+          children: [(0, lw.jsx)("b", {
+            children: (0, lw.jsx)(zw.d, {
+              text: tw.customTitle
             })
-          }), (0, yI.jsxs)("small", {
-            children: [(0, yI.jsx)(zI, {
-              amount: kI.pricePerItem
-            }), " ", wI("smpShop:each"), " \xb7", " ", null === kI.creator ? wI("smpShop:you") : (0, yI.jsx)(bI.c, {
+          }), (0, lw.jsxs)("small", {
+            children: [(0, lw.jsx)(bw, {
+              amount: ew.pricePerItem
+            }), " ", ow("smpShop:each"), " \xb7", " ", null === ew.creator ? ow("smpShop:you") : (0, lw.jsx)(zw.d, {
               text: [{
-                entityName: kI.creator
+                entityName: ew.creator
               }]
             })]
-          }), (0, yI.jsx)(ri, {
-            done: kI.delivered,
-            of: kI.wanted
+          }), (0, lw.jsx)(DU, {
+            done: ew.delivered,
+            of: ew.wanted
           })]
-        }), DI ? (0, yI.jsxs)(yI.Fragment, {
-          children: [(0, yI.jsx)(rJ, {
-            options: LI.map((II => {
+        }), Ew ? (0, lw.jsxs)(lw.Fragment, {
+          children: [(0, lw.jsx)(uP, {
+            options: Zw.map((ww => {
               let {
-                label: JI,
-                quantity: iI,
-                isAll: pI
-              } = II;
+                label: Pw,
+                quantity: Uw,
+                isAll: Fw
+              } = ww;
               return {
-                value: JI,
-                label: pI ? wI("smpShop:max", {
-                  count: iI
-                }) : String(iI)
+                value: Pw,
+                label: Fw ? ow("smpShop:max", {
+                  count: Uw
+                }) : String(Uw)
               }
             })),
-            value: mI,
-            onChange: EI,
-            ariaLabel: wI("smpShop:quantity")
-          }), (0, yI.jsxs)(gI.u, {
-            loading: MI.isPending(uI) || PI,
-            disabled: null === mI,
+            value: uw,
+            onChange: jw,
+            ariaLabel: ow("smpShop:quantity")
+          }), (0, lw.jsxs)(pw.r, {
+            loading: Lw.isPending(Kw) || hw,
+            disabled: null === uw,
             onClick: () => {
-              MI.act(uI, mI)
+              Lw.act(Kw, uw)
             },
-            children: [wI("smpShop:deliver"), " ", (0, yI.jsx)(zI, {
-              amount: XI * kI.pricePerItem
+            children: [ow("smpShop:deliver"), " ", (0, lw.jsx)(bw, {
+              amount: gw * ew.pricePerItem
             })]
           })]
-        }) : (0, yI.jsx)("span", {
+        }) : (0, lw.jsx)("span", {
           className: "SmpMuted SmpRowNote",
-          children: null === kI.creator ? wI("smpShop:yourOrder") : wI("smpShop:youHave", {
+          children: null === ew.creator ? ow("smpShop:yourOrder") : ow("smpShop:youHave", {
             count: 0
           })
         })]
       })
     }
 
-    function Ei() {
-      var II;
+    function jU() {
+      var ww;
       const {
-        t: JI
-      } = (0, oI.D)(), iI = nJ(), pI = null === (II = iI.shopInfo[iI.categoryKey]) || void 0 === II ? void 0 : II.items, rI = PJ(pI, "search"), mI = PJ(pI, "creator"), EI = eJ(pI, "order"), wI = PJ(pI, "empty"), MI = AJ(rI, EI.length > 0 || null !== wI), [uI, xI] = (0, jI.useState)(!1), [kI, eI] = (0, jI.useState)({});
-      return (0, yI.jsx)(GJ, {
-        browser: MI,
-        recentLabel: JI("smpShop:recentOrders"),
-        action: (0, yI.jsx)(gI.u, {
+        t: Pw
+      } = (0, kw.F)(), Uw = qP(), Fw = null === (ww = Uw.shopInfo[Uw.categoryKey]) || void 0 === ww ? void 0 : ww.items, Dw = EP(Fw, "search"), uw = EP(Fw, "creator"), jw = hP(Fw, "order"), ow = EP(Fw, "empty"), Lw = BP(Dw, jw.length > 0 || null !== ow), [Kw, tw] = (0, iw.useState)(!1), [ew, Qw] = (0, iw.useState)({});
+      return (0, lw.jsx)(iP, {
+        browser: Lw,
+        recentLabel: Pw("smpShop:recentOrders"),
+        action: (0, lw.jsx)(pw.r, {
           onClick: () => {
-            xI((II => !II))
+            tw((ww => !ww))
           },
-          children: JI("smpShop:createOrder")
+          children: Pw("smpShop:createOrder")
         }),
-        above: uI && (0, yI.jsx)(dJ, {
+        above: Kw && (0, lw.jsx)(OP, {
           mode: "order",
-          creator: mI,
-          catalogue: MI.catalogue,
-          names: MI.names,
-          searching: MI.loading,
+          creator: uw,
+          catalogue: Lw.catalogue,
+          names: Lw.names,
+          searching: Lw.loading,
           prices: [],
-          onPickItem: MI.searchFor,
+          onPickItem: Lw.searchFor,
           onClose: () => {
-            xI(!1)
+            tw(!1)
           }
         }),
         onBack: () => {
-          xI(!1)
+          tw(!1)
         },
-        summary: EI.length > 0 && JI(1 === EI.length ? "smpShop:orderSummaryOne" : "smpShop:orderSummary", {
-          count: EI.length,
-          price: YI(jJ(EI, "max"))
+        summary: jw.length > 0 && Pw(1 === jw.length ? "smpShop:orderSummaryOne" : "smpShop:orderSummary", {
+          count: jw.length,
+          price: Jw(kP(jw, "max"))
         }),
-        list: MI.loading ? (0, yI.jsx)(JJ, {}) : EI.length > 0 ? (0, yI.jsx)(CJ.b, {
+        list: Lw.loading ? (0, lw.jsx)(UP, {}) : jw.length > 0 ? (0, lw.jsx)(MP.e, {
           lazyLoadedClassName: "SmpList",
           observerRoot: "SmpBody",
-          rootMargin: DJ,
-          observerUpdateDeps: [EI.length],
-          children: EI.map((II => (0, yI.jsx)(mi, {
-            entry: II,
-            choice: KJ(II.item, kI[II.key]),
-            onChoose: JI => {
-              eI({
-                ...kI,
-                [II.key]: JI
+          rootMargin: ZP,
+          observerUpdateDeps: [jw.length],
+          children: jw.map((ww => (0, lw.jsx)(uU, {
+            entry: ww,
+            choice: lP(ww.item, ew[ww.key]),
+            onChoose: Pw => {
+              Qw({
+                ...ew,
+                [ww.key]: Pw
               })
             }
-          }, II.key)))
-        }) : wI ? (0, yI.jsx)(pJ, {
-          entry: wI
-        }) : (0, yI.jsx)(JJ, {
+          }, ww.key)))
+        }) : ow ? (0, lw.jsx)(DP, {
+          entry: ow
+        }) : (0, lw.jsx)(UP, {
           count: 3
         })
       })
     }
 
-    function gi() {
-      var II;
+    function pU() {
+      var ww;
       const {
-        t: JI
-      } = (0, oI.D)(), iI = nJ(), pI = eJ(null === (II = iI.shopInfo[iI.categoryKey]) || void 0 === II ? void 0 : II.items, "myOrder");
-      return 0 === pI.length ? (0, yI.jsx)("div", {
+        t: Pw
+      } = (0, kw.F)(), Uw = qP(), Fw = hP(null === (ww = Uw.shopInfo[Uw.categoryKey]) || void 0 === ww ? void 0 : ww.items, "myOrder");
+      return 0 === Fw.length ? (0, lw.jsx)("div", {
         className: "SmpScreen",
-        children: (0, yI.jsx)(iJ, {
-          title: JI("smpShop:noOrders"),
-          children: JI("smpShop:noOrdersHint")
+        children: (0, lw.jsx)(FP, {
+          title: Pw("smpShop:noOrders"),
+          children: Pw("smpShop:noOrdersHint")
         })
-      }) : (0, yI.jsx)("div", {
+      }) : (0, lw.jsx)("div", {
         className: "SmpScreen",
-        children: (0, yI.jsx)("div", {
+        children: (0, lw.jsx)("div", {
           className: "SmpList",
-          children: pI.map((II => {
+          children: Fw.map((ww => {
             let {
-              key: pI,
-              item: rI,
-              meta: mI
-            } = II;
-            const EI = iI.isPending(pI) || !1 === rI.canBuy;
-            return (0, yI.jsxs)(BI, {
+              key: Fw,
+              item: Dw,
+              meta: uw
+            } = ww;
+            const jw = Uw.isPending(Fw) || !1 === Dw.canBuy;
+            return (0, lw.jsxs)(wP, {
               className: "SmpRow",
-              children: [(0, yI.jsx)(lI, {
-                item: mI.item,
-                amount: mI.collectable
-              }), (0, yI.jsxs)("div", {
+              children: [(0, lw.jsx)(Xw, {
+                item: uw.item,
+                amount: uw.collectable
+              }), (0, lw.jsxs)("div", {
                 className: "SmpRowText",
-                children: [(0, yI.jsx)("b", {
-                  children: (0, yI.jsx)(bI.c, {
-                    text: rI.customTitle
+                children: [(0, lw.jsx)("b", {
+                  children: (0, lw.jsx)(zw.d, {
+                    text: Dw.customTitle
                   })
-                }), (0, yI.jsxs)("small", {
-                  children: [(0, yI.jsx)(zI, {
-                    amount: mI.pricePerItem
-                  }), " ", JI("smpShop:each"), mI.collectable > 0 && ` \xb7 ${JI("smpShop:readyCount",{count:mI.collectable})}`]
-                }), (0, yI.jsx)(ri, {
-                  done: mI.delivered,
-                  of: mI.wanted
+                }), (0, lw.jsxs)("small", {
+                  children: [(0, lw.jsx)(bw, {
+                    amount: uw.pricePerItem
+                  }), " ", Pw("smpShop:each"), uw.collectable > 0 && ` \xb7 ${Pw("smpShop:readyCount",{count:uw.collectable})}`]
+                }), (0, lw.jsx)(DU, {
+                  done: uw.delivered,
+                  of: uw.wanted
                 })]
-              }), mI.collectable > 0 ? (0, yI.jsx)(gI.p, {
-                loading: EI,
+              }), uw.collectable > 0 ? (0, lw.jsx)(pw.n, {
+                loading: jw,
                 onClick: () => {
-                  iI.act(pI)
+                  Uw.act(Fw)
                 },
-                children: JI("smpShop:collectCount", {
-                  count: mI.collectable
+                children: Pw("smpShop:collectCount", {
+                  count: uw.collectable
                 })
-              }) : (0, yI.jsx)(gI.Q, {
-                loading: EI,
+              }) : (0, lw.jsx)(pw.P, {
+                loading: jw,
                 onClick: () => {
-                  iI.act(pI)
+                  Uw.act(Fw)
                 },
-                children: JI("smpShop:cancel")
+                children: Pw("smpShop:cancel")
               })]
-            }, pI)
+            }, Fw)
           }))
         })
       })
     }
-    const wi = new Set(["search", "creator", "enchantedCreator", "collect", "myOrder", "order"]),
-      Mi = {
+    const oU = new Set(["search", "creator", "enchantedCreator", "collect", "myOrder", "order"]),
+      LU = {
         sell: "coins",
         market: "store",
         collect: "backpack",
@@ -5445,313 +5445,313 @@ export const modules = {
         myOrders: "location-check"
       };
 
-    function ui(II, JI) {
-      let iI = !1;
-      const pI = {};
-      for (const rI in II) JI(rI, II[rI]) ? pI[rI] = II[rI] : iI = !0;
-      return iI ? pI : II
+    function KU(ww, Pw) {
+      let Uw = !1;
+      const Fw = {};
+      for (const Dw in ww) Pw(Dw, ww[Dw]) ? Fw[Dw] = ww[Dw] : Uw = !0;
+      return Uw ? Fw : ww
     }
 
-    function xi(II) {
-      var JI, iI, rI, EI;
+    function tU(ww) {
+      var Pw, Uw, Dw, jw;
       const {
-        show: gI,
-        shopInfo: wI,
-        selectedCategoryKey: MI
-      } = II, {
-        t: uI
-      } = (0, oI.D)(), kI = null !== MI && void 0 !== MI ? MI : "", eI = kJ(wI, kI), PI = null === (JI = wI[kI]) || void 0 === JI ? void 0 : JI.items, DI = null !== eI, [LI, XI] = (0, jI.useState)({}), [HI, qI] = (0, jI.useState)([]), [ZI, KI] = (0, jI.useState)(!1), [cI, nI] = (0, jI.useState)(null), [, CI] = (0, jI.useState)(0), FI = (0, jI.useRef)(0), NI = (0, jI.useRef)({}), AI = (0, jI.useRef)({
-        items: PI,
-        pending: LI,
-        shopInfo: wI,
-        active: DI,
-        show: gI,
-        canAfford: II.canAfford,
-        buy: II.buy
+        show: pw,
+        shopInfo: ow,
+        selectedCategoryKey: Lw
+      } = ww, {
+        t: Kw
+      } = (0, kw.F)(), ew = null !== Lw && void 0 !== Lw ? Lw : "", Qw = QP(ow, ew), hw = null === (Pw = ow[ew]) || void 0 === Pw ? void 0 : Pw.items, Ew = null !== Qw, [Zw, gw] = (0, iw.useState)({}), [Ww, nw] = (0, iw.useState)([]), [aw, Aw] = (0, iw.useState)(!1), [dw, Hw] = (0, iw.useState)(null), [, qw] = (0, iw.useState)(0), Mw = (0, iw.useRef)(0), mw = (0, iw.useRef)({}), fw = (0, iw.useRef)({
+        items: hw,
+        pending: Zw,
+        shopInfo: ow,
+        active: Ew,
+        show: pw,
+        canAfford: ww.canAfford,
+        buy: ww.buy
       });
-      AI.current = {
-        items: PI,
-        pending: LI,
-        shopInfo: wI,
-        active: DI,
-        show: gI,
-        canAfford: II.canAfford,
-        buy: II.buy
+      fw.current = {
+        items: hw,
+        pending: Zw,
+        shopInfo: ow,
+        active: Ew,
+        show: pw,
+        canAfford: ww.canAfford,
+        buy: ww.buy
       };
-      const VI = (0, jI.useCallback)((II => {
-        FI.current++;
-        const JI = FI.current;
-        qI((iI => [{
-          id: JI,
-          text: II
-        }, ...iI].slice(0, 8))), nI(JI)
+      const Bw = (0, iw.useCallback)((ww => {
+        Mw.current++;
+        const Pw = Mw.current;
+        nw((Uw => [{
+          id: Pw,
+          text: ww
+        }, ...Uw].slice(0, 8))), Hw(Pw)
       }), []);
-      (0, jI.useEffect)((() => {
-        if (null === cI) return;
-        const II = setTimeout((() => {
-          nI(null)
-        }), aI.d);
+      (0, iw.useEffect)((() => {
+        if (null === dw) return;
+        const ww = setTimeout((() => {
+          Hw(null)
+        }), Ow.c);
         return () => {
-          clearTimeout(II)
+          clearTimeout(ww)
         }
-      }), [cI]), (0, jI.useEffect)((() => {
-        const JI = II.message;
-        if (!JI) return;
+      }), [dw]), (0, iw.useEffect)((() => {
+        const Pw = ww.message;
+        if (!Pw) return;
         const {
-          shopInfo: iI,
-          active: pI,
-          items: rI
-        } = AI.current, mI = null !== JI.categoryKey ? null !== kJ(iI, JI.categoryKey) : pI;
-        (mI || pI) && VI(JI.text), mI && XI((II => ui(II, (II => {
-          var JI, iI;
-          return !wi.has(null === rI || void 0 === rI || null === (JI = rI[II]) || void 0 === JI || null === (iI = JI.smp) || void 0 === iI ? void 0 : iI.kind)
+          shopInfo: Uw,
+          active: Fw,
+          items: Dw
+        } = fw.current, uw = null !== Pw.categoryKey ? null !== QP(Uw, Pw.categoryKey) : Fw;
+        (uw || Fw) && Bw(Pw.text), uw && gw((ww => KU(ww, (ww => {
+          var Pw, Uw;
+          return !oU.has(null === Dw || void 0 === Dw || null === (Pw = Dw[ww]) || void 0 === Pw || null === (Uw = Pw.smp) || void 0 === Uw ? void 0 : Uw.kind)
         }))))
-      }), [II.message, VI]), (0, jI.useEffect)((() => {
-        XI((II => ui(II, ((II, JI) => yJ(null === PI || void 0 === PI ? void 0 : PI[II]) === JI.snapshot))))
-      }), [wI, PI]);
-      const WI = Object.keys(LI).length > 0;
-      (0, jI.useEffect)((() => {
-        if (!WI) return;
-        const II = setInterval((() => {
+      }), [ww.message, Bw]), (0, iw.useEffect)((() => {
+        gw((ww => KU(ww, ((ww, Pw) => dP(null === hw || void 0 === hw ? void 0 : hw[ww]) === Pw.snapshot))))
+      }), [ow, hw]);
+      const Yw = Object.keys(Zw).length > 0;
+      (0, iw.useEffect)((() => {
+        if (!Yw) return;
+        const ww = setInterval((() => {
           const {
-            pending: II,
-            items: JI,
-            show: iI
-          } = AI.current;
-          if (!iI) return;
-          CI((II => II + 1));
-          const pI = Date.now(),
-            rI = Object.keys(II).filter((iI => pI - II[iI].at >= 12e3 && yJ(null === JI || void 0 === JI ? void 0 : JI[iI]) === II[iI].snapshot));
-          if (0 === rI.length) return;
-          const mI = rI.some((iI => {
-            var pI, rI;
-            return "search" !== (null === JI || void 0 === JI || null === (pI = JI[iI]) || void 0 === pI || null === (rI = pI.smp) || void 0 === rI ? void 0 : rI.kind) || II[iI].resend
+            pending: ww,
+            items: Pw,
+            show: Uw
+          } = fw.current;
+          if (!Uw) return;
+          qw((ww => ww + 1));
+          const Fw = Date.now(),
+            Dw = Object.keys(ww).filter((Uw => Fw - ww[Uw].at >= 12e3 && dP(null === Pw || void 0 === Pw ? void 0 : Pw[Uw]) === ww[Uw].snapshot));
+          if (0 === Dw.length) return;
+          const uw = Dw.some((Uw => {
+            var Fw, Dw;
+            return "search" !== (null === Pw || void 0 === Pw || null === (Fw = Pw[Uw]) || void 0 === Fw || null === (Dw = Fw.smp) || void 0 === Dw ? void 0 : Dw.kind) || ww[Uw].resend
           }));
-          for (const EI of rI) NI.current[EI] = pI;
-          XI((II => ui(II, (II => !rI.includes(II))))), mI && VI(uI("smpShop:noAnswer"))
+          for (const jw of Dw) mw.current[jw] = Fw;
+          gw((ww => KU(ww, (ww => !Dw.includes(ww))))), uw && Bw(Kw("smpShop:noAnswer"))
         }), 500);
         return () => {
-          clearInterval(II)
+          clearInterval(ww)
         }
-      }), [WI]), (0, jI.useEffect)((() => {
-        XI({})
-      }), [kI]), (0, jI.useEffect)((() => {
-        gI || KI(!1)
-      }), [gI]);
-      const GI = (0, jI.useCallback)((function(II, JI) {
-          let iI = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      }), [Yw]), (0, iw.useEffect)((() => {
+        gw({})
+      }), [ew]), (0, iw.useEffect)((() => {
+        pw || Aw(!1)
+      }), [pw]);
+      const Sw = (0, iw.useCallback)((function(ww, Pw) {
+          let Uw = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
           const {
-            items: pI,
-            pending: rI,
-            canAfford: mI,
-            buy: EI
-          } = AI.current, gI = null === pI || void 0 === pI ? void 0 : pI[II];
-          if (!gI || II in rI || !1 === gI.canBuy) return !1;
-          if (!mI(gI, (0, xI.d)(gI, JI))) return !1;
-          EI(II, gI, JI);
-          const wI = {
-            snapshot: yJ(gI),
+            items: Fw,
+            pending: Dw,
+            canAfford: uw,
+            buy: jw
+          } = fw.current, pw = null === Fw || void 0 === Fw ? void 0 : Fw[ww];
+          if (!pw || ww in Dw || !1 === pw.canBuy) return !1;
+          if (!uw(pw, (0, tw.c)(pw, Pw))) return !1;
+          jw(ww, pw, Pw);
+          const ow = {
+            snapshot: dP(pw),
             at: Date.now(),
-            resend: iI
+            resend: Uw
           };
-          return AI.current.pending = {
-            ...AI.current.pending,
-            [II]: wI
-          }, XI((JI => ({
-            ...JI,
-            [II]: wI
+          return fw.current.pending = {
+            ...fw.current.pending,
+            [ww]: ow
+          }, gw((Pw => ({
+            ...Pw,
+            [ww]: ow
           }))), !0
         }), []),
-        fI = (0, jI.useMemo)((() => ({
-          shopInfo: wI,
-          categoryKey: kI,
-          canAfford: II.canAfford,
-          isPending: II => II in LI,
-          gaveUpAt: II => {
-            var JI;
-            return null !== (JI = NI.current[II]) && void 0 !== JI ? JI : 0
+        xw = (0, iw.useMemo)((() => ({
+          shopInfo: ow,
+          categoryKey: ew,
+          canAfford: ww.canAfford,
+          isPending: ww => ww in Zw,
+          gaveUpAt: ww => {
+            var Pw;
+            return null !== (Pw = mw.current[ww]) && void 0 !== Pw ? Pw : 0
           },
-          act: GI,
-          notify: VI
-        })), [wI, kI, II.canAfford, LI, GI, VI]),
-        sI = Math.min(...Object.values(LI).map((II => II.at))),
-        tI = WI && Date.now() - sI > 1500,
-        SI = HI.length > 1,
-        TI = null !== (iI = null === (rI = wI[kI]) || void 0 === rI ? void 0 : rI.customTitle) && void 0 !== iI ? iI : kI,
-        dI = null === (EI = wI[kI]) || void 0 === EI ? void 0 : EI.description;
-      let OI = null;
-      return "market" === eI ? OI = (0, yI.jsx)(aJ, {}) : "sell" === eI ? OI = (0, yI.jsx)(RJ, {}) : "collect" === eI ? OI = (0, yI.jsx)(ii, {}) : "orders" === eI ? OI = (0, yI.jsx)(Ei, {}) : "myOrders" === eI && (OI = (0, yI.jsx)(gi, {})), (0, yI.jsx)(cJ.Provider, {
-        value: fI,
-        children: (0, yI.jsx)("div", {
+          act: Sw,
+          notify: Bw
+        })), [ow, ew, ww.canAfford, Zw, Sw, Bw]),
+        Gw = Math.min(...Object.values(Zw).map((ww => ww.at))),
+        vw = Yw && Date.now() - Gw > 1500,
+        Cw = Ww.length > 1,
+        yw = null !== (Uw = null === (Dw = ow[ew]) || void 0 === Dw ? void 0 : Dw.customTitle) && void 0 !== Uw ? Uw : ew,
+        Rw = null === (jw = ow[ew]) || void 0 === jw ? void 0 : jw.description;
+      let Tw = null;
+      return "market" === Qw ? Tw = (0, lw.jsx)(cP, {}) : "sell" === Qw ? Tw = (0, lw.jsx)(VP, {}) : "collect" === Qw ? Tw = (0, lw.jsx)(FU, {}) : "orders" === Qw ? Tw = (0, lw.jsx)(jU, {}) : "myOrders" === Qw && (Tw = (0, lw.jsx)(pU, {})), (0, lw.jsx)(HP.Provider, {
+        value: xw,
+        children: (0, lw.jsx)("div", {
           className: "SmpShopHost",
-          hidden: !DI,
-          children: (0, yI.jsxs)("div", {
+          hidden: !Ew,
+          children: (0, lw.jsxs)("div", {
             className: "SmpShop",
-            children: [(0, yI.jsx)("header", {
+            children: [(0, lw.jsx)("header", {
               className: "SmpHeader",
-              children: (0, yI.jsxs)("div", {
+              children: (0, lw.jsxs)("div", {
                 className: "SmpHeaderTitle",
-                children: [(0, yI.jsxs)("h2", {
-                  children: [eI && (0, yI.jsx)(hI.d, {
-                    name: Mi[eI]
-                  }), uI(TI)]
-                }), dI && (0, yI.jsx)("p", {
-                  children: (0, yI.jsx)(bI.c, {
-                    text: dI
+                children: [(0, lw.jsxs)("h2", {
+                  children: [Qw && (0, lw.jsx)(sw.b, {
+                    name: LU[Qw]
+                  }), Kw(yw)]
+                }), Rw && (0, lw.jsx)("p", {
+                  children: (0, lw.jsx)(zw.d, {
+                    text: Rw
                   })
                 })]
               })
-            }), (0, yI.jsx)("main", {
+            }), (0, lw.jsx)("main", {
               className: "SmpBody",
               "data-pad-initial-area": !0,
-              children: gI && OI
-            }), (0, yI.jsxs)("button", {
+              children: pw && Tw
+            }), (0, lw.jsxs)("button", {
               type: "button",
-              className: mI()("SmpStatus", {
-                SmpStatusWaiting: WI,
-                SmpStatusFresh: !WI && null !== cI,
-                SmpStatusHasHistory: SI
+              className: uw()("SmpStatus", {
+                SmpStatusWaiting: Yw,
+                SmpStatusFresh: !Yw && null !== dw,
+                SmpStatusHasHistory: Cw
               }),
               "aria-live": "polite",
-              "aria-expanded": SI ? ZI : void 0,
+              "aria-expanded": Cw ? aw : void 0,
               onClick: () => {
-                SI && KI((II => !II))
+                Cw && Aw((ww => !ww))
               },
-              children: [WI ? (0, yI.jsxs)("span", {
+              children: [Yw ? (0, lw.jsxs)("span", {
                 className: "SmpStatusText",
-                children: [(0, yI.jsx)(mJ, {}), uI(tI ? "smpShop:slowConnection" : "smpShop:waiting")]
-              }) : HI[0] ? (0, yI.jsx)("span", {
+                children: [(0, lw.jsx)(jP, {}), Kw(vw ? "smpShop:slowConnection" : "smpShop:waiting")]
+              }) : Ww[0] ? (0, lw.jsx)("span", {
                 className: "SmpStatusText",
-                children: (0, yI.jsx)(bI.c, {
-                  text: HI[0].text
+                children: (0, lw.jsx)(zw.d, {
+                  text: Ww[0].text
                 })
-              }, HI[0].id) : (0, yI.jsx)("span", {
+              }, Ww[0].id) : (0, lw.jsx)("span", {
                 className: "SmpStatusText SmpMuted",
-                children: uI("smpShop:ready")
-              }), SI && (0, yI.jsx)("small", {
-                children: uI("smpShop:recentMessages", {
-                  count: HI.length
+                children: Kw("smpShop:ready")
+              }), Cw && (0, lw.jsx)("small", {
+                children: Kw("smpShop:recentMessages", {
+                  count: Ww.length
                 })
               })]
-            }), ZI && SI && (0, yI.jsx)(pI.d, {
+            }), aw && Cw && (0, lw.jsx)(Fw.d, {
               level: 3,
               surface: "panel",
               className: "SmpStatusHistory",
-              children: HI.map((II => (0, yI.jsx)("div", {
-                children: (0, yI.jsx)(bI.c, {
-                  text: II.text
+              children: Ww.map((ww => (0, lw.jsx)("div", {
+                children: (0, lw.jsx)(zw.d, {
+                  text: ww.text
                 })
-              }, II.id)))
+              }, ww.id)))
             })]
           })
         })
       })
     }
-    var ki = iI(2706),
-      ei = iI(39088);
-    const Pi = "\x1floadout";
+    var eU = Uw(2654),
+      QU = Uw(38714);
+    const hU = "\x1floadout";
 
-    function Di(II) {
-      const JI = [];
-      for (const iI in II) {
-        const pI = II[iI].loadout;
-        pI && JI.push({
-          categoryKey: iI,
-          config: pI
+    function EU(ww) {
+      const Pw = [];
+      for (const Uw in ww) {
+        const Fw = ww[Uw].loadout;
+        Fw && Pw.push({
+          categoryKey: Uw,
+          config: Fw
         })
       }
-      return JI.sort(((II, JI) => Li(II.config) - Li(JI.config)))
+      return Pw.sort(((ww, Pw) => ZU(ww.config) - ZU(Pw.config)))
     }
 
-    function Li(II) {
-      return "gun" === II.slot ? 0 : II.tier
+    function ZU(ww) {
+      return "gun" === ww.slot ? 0 : ww.tier
     }
 
-    function Xi(II) {
-      const JI = [];
-      for (const iI of (0, aI.m)(II)) II[iI].loadout ? JI.includes(Pi) || JI.push(Pi) : JI.push(iI);
-      return JI
+    function gU(ww) {
+      const Pw = [];
+      for (const Uw of (0, Ow.j)(ww)) ww[Uw].loadout ? Pw.includes(hU) || Pw.push(hU) : Pw.push(Uw);
+      return Pw
     }
 
-    function Hi(II, JI) {
-      const iI = [];
-      for (const pI in II) {
-        const rI = II[pI].loadout;
-        (null === rI || void 0 === rI ? void 0 : rI.kind) === JI && iI.push({
-          key: pI,
-          item: II[pI],
-          meta: rI
+    function WU(ww, Pw) {
+      const Uw = [];
+      for (const Fw in ww) {
+        const Dw = ww[Fw].loadout;
+        (null === Dw || void 0 === Dw ? void 0 : Dw.kind) === Pw && Uw.push({
+          key: Fw,
+          item: ww[Fw],
+          meta: Dw
         })
       }
-      return iI.sort(((II, JI) => {
-        const iI = Zi(II.meta) - Zi(JI.meta);
-        return 0 !== iI ? iI : II.meta.free !== JI.meta.free ? II.meta.free ? -1 : 1 : II.key.localeCompare(JI.key)
+      return Uw.sort(((ww, Pw) => {
+        const Uw = sU(ww.meta) - sU(Pw.meta);
+        return 0 !== Uw ? Uw : ww.meta.free !== Pw.meta.free ? ww.meta.free ? -1 : 1 : ww.key.localeCompare(Pw.key)
       }))
     }
-    const qi = ["assaultRifle", "battleRifle", "smg", "shotgun", "marksman", "sniper", "machineGun", "pistol", "machinePistol"];
+    const nU = ["assaultRifle", "battleRifle", "smg", "shotgun", "marksman", "sniper", "machineGun", "pistol", "machinePistol"];
 
-    function Zi(II) {
-      return "gun" === II.kind ? qi.indexOf(II.gunClass) : 0
+    function sU(ww) {
+      return "gun" === ww.kind ? nU.indexOf(ww.gunClass) : 0
     }
-    const Ki = ["damage", "fireRate", "accuracy"];
+    const aU = ["damage", "fireRate", "accuracy"];
 
-    function yi(II, JI) {
-      var iI, pI, rI;
-      const mI = ei.d[II];
-      if (!mI) return null;
-      const EI = {
-        ...mI,
-        ...JI
+    function AU(ww, Pw) {
+      var Uw, Fw, Dw;
+      const uw = QU.c[ww];
+      if (!uw) return null;
+      const jw = {
+        ...uw,
+        ...Pw
       };
       return {
-        damage: EI.damage * (null !== (iI = EI.shotPelletCount) && void 0 !== iI ? iI : 1),
-        fireRate: ci(EI.fireRate, null !== (pI = EI.burstCount) && void 0 !== pI ? pI : 1, null !== (rI = EI.burstDelay) && void 0 !== rI ? rI : 0),
-        accuracy: -(EI.altInaccuracyStanding + EI.altInaccuracyFromShot),
-        clipSize: EI.clipSize
+        damage: jw.damage * (null !== (Uw = jw.shotPelletCount) && void 0 !== Uw ? Uw : 1),
+        fireRate: lU(jw.fireRate, null !== (Fw = jw.burstCount) && void 0 !== Fw ? Fw : 1, null !== (Dw = jw.burstDelay) && void 0 !== Dw ? Dw : 0),
+        accuracy: -(jw.altInaccuracyStanding + jw.altInaccuracyFromShot),
+        clipSize: jw.clipSize
       }
     }
 
-    function ci(II, JI, iI) {
-      return 6e4 * JI / (6e4 / II + (JI - 1) * iI)
+    function lU(ww, Pw, Uw) {
+      return 6e4 * Pw / (6e4 / ww + (Pw - 1) * Uw)
     }
 
-    function ni(II, JI, iI, pI) {
-      if ("accuracy" !== II) return iI <= 0 ? 1 : JI / iI;
-      const rI = Math.sqrt(-pI) - Math.sqrt(-iI);
-      return rI <= 0 ? 1 : 1 - (Math.sqrt(-JI) - Math.sqrt(-iI)) / rI * .94
+    function dU(ww, Pw, Uw, Fw) {
+      if ("accuracy" !== ww) return Uw <= 0 ? 1 : Pw / Uw;
+      const Dw = Math.sqrt(-Fw) - Math.sqrt(-Uw);
+      return Dw <= 0 ? 1 : 1 - (Math.sqrt(-Pw) - Math.sqrt(-Uw)) / Dw * .94
     }
 
-    function Ci(II) {
+    function HU(ww) {
       let {
-        iconName: JI
-      } = II;
-      return kI.gameBridge.lookup("isItemName", JI) ? (0, yI.jsx)(ZI.e, {
-        itemName: JI,
+        iconName: Pw
+      } = ww;
+      return ew.gameBridge.lookup("isItemName", Pw) ? (0, lw.jsx)(aw.e, {
+        itemName: Pw,
         amount: 1
-      }) : (0, yI.jsx)(hI.d, {
-        name: JI,
+      }) : (0, lw.jsx)(sw.b, {
+        name: Pw,
         className: "2x"
       })
     }
 
-    function Fi(II) {
+    function qU(ww) {
       let {
-        currency: JI,
-        className: iI,
-        iconRef: pI
-      } = II;
-      return (0, yI.jsx)("span", {
-        ref: pI,
-        className: iI,
+        currency: Pw,
+        className: Uw,
+        iconRef: Fw
+      } = ww;
+      return (0, lw.jsx)("span", {
+        ref: Fw,
+        className: Uw,
         style: {
-          color: JI.iconColour
+          color: Pw.iconColour
         },
-        children: (0, yI.jsx)(Ci, {
-          iconName: JI.icon
+        children: (0, lw.jsx)(HU, {
+          iconName: Pw.icon
         })
       })
     }
-    const Ni = {
+    const MU = {
       assaultRifle: "loadoutShop:classAssaultRifle",
       battleRifle: "loadoutShop:classBattleRifle",
       smg: "loadoutShop:classSmg",
@@ -5763,246 +5763,246 @@ export const modules = {
       machinePistol: "loadoutShop:classMachinePistol"
     };
 
-    function Ai(II) {
+    function mU(ww) {
       let {
-        entry: JI,
-        stats: iI,
-        bars: pI,
-        compared: rI,
-        buy: EI,
-        canAfford: gI,
-        currency: wI
-      } = II;
+        entry: Pw,
+        stats: Uw,
+        bars: Fw,
+        compared: Dw,
+        buy: jw,
+        canAfford: pw,
+        currency: ow
+      } = ww;
       const {
-        t: MI
-      } = (0, oI.D)(), {
-        meta: uI
-      } = JI;
-      return (0, yI.jsxs)("div", {
-        className: mI()("LoadoutCard", "LoadoutGunCard", {
-          LoadoutCardEquipped: uI.equipped,
-          LoadoutCardLocked: !uI.unlocked
+        t: Lw
+      } = (0, kw.F)(), {
+        meta: Kw
+      } = Pw;
+      return (0, lw.jsxs)("div", {
+        className: uw()("LoadoutCard", "LoadoutGunCard", {
+          LoadoutCardEquipped: Kw.equipped,
+          LoadoutCardLocked: !Kw.unlocked
         }),
-        children: [!uI.unlocked && (0, yI.jsx)(hI.d, {
+        children: [!Kw.unlocked && (0, lw.jsx)(sw.b, {
           name: "lock",
           className: "LoadoutCardLock"
-        }), (0, yI.jsx)("div", {
+        }), (0, lw.jsx)("div", {
           className: "LoadoutGunArt",
-          children: (0, yI.jsx)(ZI.e, {
-            itemName: uI.gun,
+          children: (0, lw.jsx)(aw.e, {
+            itemName: Kw.gun,
             amount: 0,
             gunTransform: "none"
           })
-        }), (0, yI.jsxs)("div", {
+        }), (0, lw.jsxs)("div", {
           className: "LoadoutCardTitle",
-          children: [(0, yI.jsx)("b", {
-            children: JI.key
-          }), (0, yI.jsxs)("small", {
-            children: [MI(Ni[uI.gunClass]), iI && (0, yI.jsxs)(yI.Fragment, {
-              children: [" \xb7 ", MI("loadoutShop:rounds", {
-                count: iI.clipSize
+          children: [(0, lw.jsx)("b", {
+            children: Pw.key
+          }), (0, lw.jsxs)("small", {
+            children: [Lw(MU[Kw.gunClass]), Uw && (0, lw.jsxs)(lw.Fragment, {
+              children: [" \xb7 ", Lw("loadoutShop:rounds", {
+                count: Uw.clipSize
               })]
             })]
           })]
-        }), iI && pI && (0, yI.jsx)("div", {
+        }), Uw && Fw && (0, lw.jsx)("div", {
           className: "LoadoutStats",
-          children: Ki.map((II => {
-            const JI = rI ? function(II, JI) {
-              const iI = Math.max(Math.abs(II), Math.abs(JI), 1);
-              return Math.abs(II - JI) / iI < .05 ? null : II > JI ? "better" : "worse"
-            }(iI[II], rI[II]) : null;
-            return (0, yI.jsxs)("div", {
+          children: aU.map((ww => {
+            const Pw = Dw ? function(ww, Pw) {
+              const Uw = Math.max(Math.abs(ww), Math.abs(Pw), 1);
+              return Math.abs(ww - Pw) / Uw < .05 ? null : ww > Pw ? "better" : "worse"
+            }(Uw[ww], Dw[ww]) : null;
+            return (0, lw.jsxs)("div", {
               className: "LoadoutStat",
-              children: [(0, yI.jsx)("span", {
-                children: MI(`loadoutShop:${II}`)
-              }), (0, yI.jsx)("div", {
+              children: [(0, lw.jsx)("span", {
+                children: Lw(`loadoutShop:${ww}`)
+              }), (0, lw.jsx)("div", {
                 className: "LoadoutBar",
-                children: (0, yI.jsx)("i", {
-                  className: mI()({
-                    LoadoutBarBetter: "better" === JI,
-                    LoadoutBarWorse: "worse" === JI
+                children: (0, lw.jsx)("i", {
+                  className: uw()({
+                    LoadoutBarBetter: "better" === Pw,
+                    LoadoutBarWorse: "worse" === Pw
                   }),
                   style: {
-                    width: 100 * pI[II] + "%"
+                    width: 100 * Fw[ww] + "%"
                   }
                 })
               })]
-            }, II)
+            }, ww)
           }))
-        }), (0, yI.jsx)(bi, {
-          entry: JI,
-          buy: EI,
-          canAfford: gI,
-          currency: wI
+        }), (0, lw.jsx)(BU, {
+          entry: Pw,
+          buy: jw,
+          canAfford: pw,
+          currency: ow
         })]
       })
     }
 
-    function Vi(II) {
+    function fU(ww) {
       let {
-        entry: JI,
-        buy: iI,
-        canAfford: pI,
-        currency: rI
-      } = II;
+        entry: Pw,
+        buy: Uw,
+        canAfford: Fw,
+        currency: Dw
+      } = ww;
       const {
-        meta: EI
-      } = JI;
-      return (0, yI.jsxs)("div", {
-        className: mI()("LoadoutCard", "LoadoutPerkCard", {
-          LoadoutCardEquipped: EI.equipped,
-          LoadoutCardLocked: !EI.unlocked
+        meta: jw
+      } = Pw;
+      return (0, lw.jsxs)("div", {
+        className: uw()("LoadoutCard", "LoadoutPerkCard", {
+          LoadoutCardEquipped: jw.equipped,
+          LoadoutCardLocked: !jw.unlocked
         }),
-        children: [!EI.unlocked && (0, yI.jsx)(hI.d, {
+        children: [!jw.unlocked && (0, lw.jsx)(sw.b, {
           name: "lock",
           className: "LoadoutCardLock"
-        }), (0, yI.jsx)("div", {
+        }), (0, lw.jsx)("div", {
           className: "LoadoutPerkIcon",
-          children: (0, yI.jsx)(hI.d, {
-            name: EI.icon
+          children: (0, lw.jsx)(sw.b, {
+            name: jw.icon
           })
-        }), (0, yI.jsxs)("div", {
+        }), (0, lw.jsxs)("div", {
           className: "LoadoutCardTitle",
-          children: [(0, yI.jsx)("b", {
-            children: JI.key
-          }), (0, yI.jsx)("small", {
-            children: EI.description
+          children: [(0, lw.jsx)("b", {
+            children: Pw.key
+          }), (0, lw.jsx)("small", {
+            children: jw.description
           })]
-        }), (0, yI.jsx)(bi, {
-          entry: JI,
-          buy: iI,
-          canAfford: pI,
-          currency: rI
+        }), (0, lw.jsx)(BU, {
+          entry: Pw,
+          buy: Uw,
+          canAfford: Fw,
+          currency: Dw
         })]
       })
     }
 
-    function bi(II) {
+    function BU(ww) {
       let {
-        entry: JI,
-        buy: iI,
-        canAfford: pI,
-        currency: rI
-      } = II;
+        entry: Pw,
+        buy: Uw,
+        canAfford: Fw,
+        currency: Dw
+      } = ww;
       const {
-        t: EI
-      } = (0, oI.D)(), {
-        meta: wI,
-        item: MI
-      } = JI, uI = () => {
-        iI(JI.key, MI)
+        t: jw
+      } = (0, kw.F)(), {
+        meta: ow,
+        item: Lw
+      } = Pw, Kw = () => {
+        Uw(Pw.key, Lw)
       };
-      return (0, yI.jsxs)("div", {
+      return (0, lw.jsxs)("div", {
         className: "LoadoutCardFoot",
-        children: [wI.equipped && (0, yI.jsxs)("span", {
+        children: [ow.equipped && (0, lw.jsxs)("span", {
           className: "LoadoutCardState LoadoutCardStateEquipped",
-          children: [(0, yI.jsx)(hI.d, {
+          children: [(0, lw.jsx)(sw.b, {
             name: "check"
-          }), EI("loadoutShop:equipped")]
-        }), wI.unlocked && !wI.equipped && (0, yI.jsxs)(yI.Fragment, {
-          children: [(0, yI.jsx)("span", {
+          }), jw("loadoutShop:equipped")]
+        }), ow.unlocked && !ow.equipped && (0, lw.jsxs)(lw.Fragment, {
+          children: [(0, lw.jsx)("span", {
             className: "LoadoutCardState",
-            children: wI.free ? EI("loadoutShop:free") : EI("loadoutShop:owned")
-          }), (0, yI.jsx)(gI.g, {
+            children: ow.free ? jw("loadoutShop:free") : jw("loadoutShop:owned")
+          }), (0, lw.jsx)(pw.g, {
             className: "LoadoutCardButton",
-            disabled: !pI,
-            onClick: uI,
-            children: EI("loadoutShop:equip")
+            disabled: !Fw,
+            onClick: Kw,
+            children: jw("loadoutShop:equip")
           })]
-        }), !wI.unlocked && (0, yI.jsxs)(yI.Fragment, {
-          children: [(0, yI.jsxs)("span", {
-            className: mI()("LoadoutPrice", {
-              LoadoutPriceShort: !pI
+        }), !ow.unlocked && (0, lw.jsxs)(lw.Fragment, {
+          children: [(0, lw.jsxs)("span", {
+            className: uw()("LoadoutPrice", {
+              LoadoutPriceShort: !Fw
             }),
-            children: [rI && (0, yI.jsx)(Fi, {
-              currency: rI,
+            children: [Dw && (0, lw.jsx)(qU, {
+              currency: Dw,
               className: "LoadoutPriceIcon"
-            }), MI.cost]
-          }), (0, yI.jsx)(gI.p, {
+            }), Lw.cost]
+          }), (0, lw.jsx)(pw.n, {
             className: "LoadoutCardButton",
-            disabled: !pI,
-            onClick: uI,
-            children: EI("loadoutShop:unlock")
+            disabled: !Fw,
+            onClick: Kw,
+            children: jw("loadoutShop:unlock")
           })]
         })]
       })
     }
 
-    function Wi(II) {
+    function zU(ww) {
       let {
-        shopInfo: JI,
-        selectedCategoryKey: iI,
-        selectCategory: pI,
-        buy: rI,
-        canAfford: mI,
-        currencyAmounts: EI
-      } = II;
+        shopInfo: Pw,
+        selectedCategoryKey: Uw,
+        selectCategory: Fw,
+        buy: Dw,
+        canAfford: uw,
+        currencyAmounts: jw
+      } = ww;
       const {
-        t: gI
-      } = (0, oI.D)(), wI = Di(JI), {
-        loadout: MI,
-        items: uI
-      } = JI[iI], kI = II => mI(II, (0, xI.d)(II, null)), eI = {
-        buy: (II, JI) => {
-          kI(JI) && rI(II, JI)
+        t: pw
+      } = (0, kw.F)(), ow = EU(Pw), {
+        loadout: Lw,
+        items: Kw
+      } = Pw[Uw], ew = ww => uw(ww, (0, tw.c)(ww, null)), Qw = {
+        buy: (ww, Pw) => {
+          ew(Pw) && Dw(ww, Pw)
         },
-        affordable: kI,
-        currencyAmounts: EI
+        affordable: ew,
+        currencyAmounts: jw
       };
-      return (0, yI.jsx)("div", {
+      return (0, lw.jsx)("div", {
         className: "LoadoutShopHost",
-        children: (0, yI.jsxs)("div", {
+        children: (0, lw.jsxs)("div", {
           className: "LoadoutShop",
-          children: [(0, yI.jsxs)("header", {
+          children: [(0, lw.jsxs)("header", {
             className: "LoadoutHeader",
-            children: [(0, yI.jsx)("h2", {
-              children: gI("loadoutShop:title")
-            }), (0, yI.jsx)("p", {
-              children: gI("loadoutShop:subtitle")
+            children: [(0, lw.jsx)("h2", {
+              children: pw("loadoutShop:title")
+            }), (0, lw.jsx)("p", {
+              children: pw("loadoutShop:subtitle")
             })]
-          }), (0, yI.jsx)("nav", {
+          }), (0, lw.jsx)("nav", {
             className: "LoadoutSlots",
             "data-pad-tabs": "3",
-            children: wI.map((II => {
-              var rI, mI;
+            children: ow.map((ww => {
+              var Dw, uw;
               const {
-                config: gI
-              } = II;
-              return (0, yI.jsxs)(jI.Fragment, {
-                children: ["perk" === gI.slot && (0, yI.jsx)(ji, {
-                  points: gI.points,
-                  reached: (null !== (rI = null === EI || void 0 === EI || null === (mI = EI[gI.pointsCurrency]) || void 0 === mI ? void 0 : mI.amount) && void 0 !== rI ? rI : 0) >= gI.points
-                }), (0, yI.jsx)(oi, {
-                  slot: II,
-                  items: JI[II.categoryKey].items,
-                  selected: II.categoryKey === iI,
+                config: pw
+              } = ww;
+              return (0, lw.jsxs)(iw.Fragment, {
+                children: ["perk" === pw.slot && (0, lw.jsx)(SU, {
+                  points: pw.points,
+                  reached: (null !== (Dw = null === jw || void 0 === jw || null === (uw = jw[pw.pointsCurrency]) || void 0 === uw ? void 0 : uw.amount) && void 0 !== Dw ? Dw : 0) >= pw.points
+                }), (0, lw.jsx)(iU, {
+                  slot: ww,
+                  items: Pw[ww.categoryKey].items,
+                  selected: ww.categoryKey === Uw,
                   onClick: () => {
-                    pI(II.categoryKey)
+                    Fw(ww.categoryKey)
                   }
                 })]
-              }, II.categoryKey)
+              }, ww.categoryKey)
             }))
-          }), (0, yI.jsxs)("main", {
+          }), (0, lw.jsxs)("main", {
             className: "LoadoutPicker",
             "data-pad-initial-area": !0,
-            children: ["gun" === (null === MI || void 0 === MI ? void 0 : MI.slot) && (0, yI.jsx)(si, {
-              items: uI,
-              ...eI
-            }), "perk" === (null === MI || void 0 === MI ? void 0 : MI.slot) && (0, yI.jsxs)(yI.Fragment, {
-              children: [(0, yI.jsx)("p", {
+            children: ["gun" === (null === Lw || void 0 === Lw ? void 0 : Lw.slot) && (0, lw.jsx)(xU, {
+              items: Kw,
+              ...Qw
+            }), "perk" === (null === Lw || void 0 === Lw ? void 0 : Lw.slot) && (0, lw.jsxs)(lw.Fragment, {
+              children: [(0, lw.jsx)("p", {
                 className: "LoadoutPickerNote",
-                children: gI("loadoutShop:tierPicker", {
-                  tier: MI.tier,
-                  points: MI.points
+                children: pw("loadoutShop:tierPicker", {
+                  tier: Lw.tier,
+                  points: Lw.points
                 })
-              }), (0, yI.jsx)("div", {
+              }), (0, lw.jsx)("div", {
                 className: "LoadoutPerkGrid",
-                children: Hi(uI, "perk").map((II => (0, yI.jsx)(Vi, {
-                  entry: II,
-                  buy: eI.buy,
-                  canAfford: kI(II.item),
-                  currency: Gi(EI, II.item)
-                }, II.key)))
+                children: WU(Kw, "perk").map((ww => (0, lw.jsx)(fU, {
+                  entry: ww,
+                  buy: Qw.buy,
+                  canAfford: ew(ww.item),
+                  currency: YU(jw, ww.item)
+                }, ww.key)))
               })]
             })]
           })]
@@ -6010,461 +6010,461 @@ export const modules = {
       })
     }
 
-    function Gi(II, JI) {
-      return JI.currency ? null === II || void 0 === II ? void 0 : II[JI.currency] : void 0
+    function YU(ww, Pw) {
+      return Pw.currency ? null === ww || void 0 === ww ? void 0 : ww[Pw.currency] : void 0
     }
 
-    function ji(II) {
+    function SU(ww) {
       let {
-        points: JI,
-        reached: iI
-      } = II;
+        points: Pw,
+        reached: Uw
+      } = ww;
       const {
-        t: pI
-      } = (0, oI.D)();
-      return (0, yI.jsxs)("div", {
-        className: mI()("LoadoutStep", {
-          LoadoutStepReached: iI
+        t: Fw
+      } = (0, kw.F)();
+      return (0, lw.jsxs)("div", {
+        className: uw()("LoadoutStep", {
+          LoadoutStepReached: Uw
         }),
-        title: pI("loadoutShop:pointsTooltip", {
-          points: JI
+        title: Fw("loadoutShop:pointsTooltip", {
+          points: Pw
         }),
-        children: [(0, yI.jsx)(hI.d, {
+        children: [(0, lw.jsx)(sw.b, {
           name: "arrow-right",
           className: "LoadoutStepArrow"
-        }), (0, yI.jsxs)("span", {
-          children: [iI && (0, yI.jsx)(hI.d, {
+        }), (0, lw.jsxs)("span", {
+          children: [Uw && (0, lw.jsx)(sw.b, {
             name: "check"
-          }), pI("loadoutShop:points", {
-            points: JI
+          }), Fw("loadoutShop:points", {
+            points: Pw
           })]
         })]
       })
     }
 
-    function oi(II) {
+    function iU(ww) {
       let {
-        slot: JI,
-        items: iI,
-        selected: pI,
-        onClick: rI
-      } = II;
+        slot: Pw,
+        items: Uw,
+        selected: Fw,
+        onClick: Dw
+      } = ww;
       const {
-        t: EI
-      } = (0, oI.D)(), {
-        config: gI
-      } = JI, wI = "gun" === gI.slot ? fi(Hi(iI, "gun")) : fi(Hi(iI, "perk")), MI = "gun" === gI.slot ? EI("loadoutShop:gun") : EI("loadoutShop:tier", {
-        tier: gI.tier
+        t: jw
+      } = (0, kw.F)(), {
+        config: pw
+      } = Pw, ow = "gun" === pw.slot ? kU(WU(Uw, "gun")) : kU(WU(Uw, "perk")), Lw = "gun" === pw.slot ? jw("loadoutShop:gun") : jw("loadoutShop:tier", {
+        tier: pw.tier
       });
-      return (0, yI.jsxs)("button", {
+      return (0, lw.jsxs)("button", {
         type: "button",
-        className: mI()("LoadoutSlot", {
-          LoadoutSlotSelected: pI,
-          LoadoutSlotEmpty: !wI
+        className: uw()("LoadoutSlot", {
+          LoadoutSlotSelected: Fw,
+          LoadoutSlotEmpty: !ow
         }),
         "data-pad-tab": !0,
-        "data-pad-selected": pI ? "true" : void 0,
-        "aria-pressed": pI,
-        onClick: rI,
-        children: [(0, yI.jsxs)("span", {
+        "data-pad-selected": Fw ? "true" : void 0,
+        "aria-pressed": Fw,
+        onClick: Dw,
+        children: [(0, lw.jsxs)("span", {
           className: "LoadoutSlotArt",
-          children: ["gun" === (null === wI || void 0 === wI ? void 0 : wI.meta.kind) && (0, yI.jsx)(ZI.e, {
-            itemName: wI.meta.gun,
+          children: ["gun" === (null === ow || void 0 === ow ? void 0 : ow.meta.kind) && (0, lw.jsx)(aw.e, {
+            itemName: ow.meta.gun,
             amount: 0,
             gunTransform: "none"
-          }), "perk" === (null === wI || void 0 === wI ? void 0 : wI.meta.kind) && (0, yI.jsx)(hI.d, {
-            name: wI.meta.icon
-          }), !wI && (0, yI.jsx)(hI.d, {
+          }), "perk" === (null === ow || void 0 === ow ? void 0 : ow.meta.kind) && (0, lw.jsx)(sw.b, {
+            name: ow.meta.icon
+          }), !ow && (0, lw.jsx)(sw.b, {
             name: "plus"
           })]
-        }), (0, yI.jsxs)("span", {
+        }), (0, lw.jsxs)("span", {
           className: "LoadoutSlotText",
-          children: [(0, yI.jsx)("small", {
-            children: MI
-          }), (0, yI.jsx)("b", {
-            children: wI ? wI.key : EI("gun" === gI.slot ? "loadoutShop:noGun" : "loadoutShop:noPerk")
+          children: [(0, lw.jsx)("small", {
+            children: Lw
+          }), (0, lw.jsx)("b", {
+            children: ow ? ow.key : jw("gun" === pw.slot ? "loadoutShop:noGun" : "loadoutShop:noPerk")
           })]
         })]
       })
     }
 
-    function fi(II) {
-      var JI;
-      return null !== (JI = II.find((II => II.meta.equipped))) && void 0 !== JI ? JI : null
+    function kU(ww) {
+      var Pw;
+      return null !== (Pw = ww.find((ww => ww.meta.equipped))) && void 0 !== Pw ? Pw : null
     }
 
-    function si(II) {
+    function xU(ww) {
       let {
-        items: JI,
-        buy: iI,
-        affordable: pI,
-        currencyAmounts: rI
-      } = II;
+        items: Pw,
+        buy: Uw,
+        affordable: Fw,
+        currencyAmounts: Dw
+      } = ww;
       const {
-        t: mI
-      } = (0, oI.D)(), EI = Hi(JI, "gun"), gI = fi(EI), wI = {};
+        t: uw
+      } = (0, kw.F)(), jw = WU(Pw, "gun"), pw = kU(jw), ow = {};
       for (const {
-          meta: eI
+          meta: Qw
         }
-        of EI) {
-        const II = ki.d.get(`${eI.gun}GunStats`),
-          JI = yi(eI.gun, II);
-        JI && (wI[eI.gun] = JI)
+        of jw) {
+        const ww = eU.b.get(`${Qw.gun}GunStats`),
+          Pw = AU(Qw.gun, ww);
+        Pw && (ow[Qw.gun] = Pw)
       }
-      const MI = function(II) {
-          const JI = {},
-            iI = {};
-          for (const rI of Ki) {
-            JI[rI] = -1 / 0, iI[rI] = 1 / 0;
-            for (const pI in II) JI[rI] = Math.max(JI[rI], II[pI][rI]), iI[rI] = Math.min(iI[rI], II[pI][rI])
+      const Lw = function(ww) {
+          const Pw = {},
+            Uw = {};
+          for (const Dw of aU) {
+            Pw[Dw] = -1 / 0, Uw[Dw] = 1 / 0;
+            for (const Fw in ww) Pw[Dw] = Math.max(Pw[Dw], ww[Fw][Dw]), Uw[Dw] = Math.min(Uw[Dw], ww[Fw][Dw])
           }
-          const pI = {};
-          for (const rI in II) {
-            pI[rI] = {};
-            for (const mI of Ki) pI[rI][mI] = Math.max(.06, ni(mI, II[rI][mI], JI[mI], iI[mI]))
+          const Fw = {};
+          for (const Dw in ww) {
+            Fw[Dw] = {};
+            for (const uw of aU) Fw[Dw][uw] = Math.max(.06, dU(uw, ww[Dw][uw], Pw[uw], Uw[uw]))
           }
-          return pI
-        }(wI),
-        uI = gI ? wI[gI.meta.gun] : void 0,
-        [xI, kI] = mI("loadoutShop:comparing", {
+          return Fw
+        }(ow),
+        Kw = pw ? ow[pw.meta.gun] : void 0,
+        [tw, ew] = uw("loadoutShop:comparing", {
           gun: "\x01"
         }).split("\x01");
-      return (0, yI.jsxs)(yI.Fragment, {
-        children: [gI && (0, yI.jsxs)("p", {
+      return (0, lw.jsxs)(lw.Fragment, {
+        children: [pw && (0, lw.jsxs)("p", {
           className: "LoadoutPickerNote",
-          children: [xI, (0, yI.jsx)("b", {
+          children: [tw, (0, lw.jsx)("b", {
             className: "LoadoutGold",
-            children: gI.key
-          }), kI]
-        }), (0, yI.jsx)("div", {
+            children: pw.key
+          }), ew]
+        }), (0, lw.jsx)("div", {
           className: "LoadoutGunGrid",
-          children: EI.map((II => (0, yI.jsx)(Ai, {
-            entry: II,
-            stats: wI[II.meta.gun],
-            bars: MI[II.meta.gun],
-            compared: II.meta.equipped ? void 0 : uI,
-            buy: iI,
-            canAfford: pI(II.item),
-            currency: Gi(rI, II.item)
-          }, II.key)))
+          children: jw.map((ww => (0, lw.jsx)(mU, {
+            entry: ww,
+            stats: ow[ww.meta.gun],
+            bars: Lw[ww.meta.gun],
+            compared: ww.meta.equipped ? void 0 : Kw,
+            buy: Uw,
+            canAfford: Fw(ww.item),
+            currency: YU(Dw, ww.item)
+          }, ww.key)))
         })]
       })
     }
-    var ti = iI(12),
-      Si = iI(2421),
-      Ti = iI(39095),
-      di = iI(1182),
-      ai = iI(6449),
-      Oi = iI(39101);
+    var GU = Uw(18),
+      vU = Uw(2360),
+      CU = Uw(38718),
+      yU = Uw(1182),
+      RU = Uw(6319),
+      OU = Uw(38720);
 
-    function Yi(II, JI, iI) {
-      const pI = II.filter((II => II !== JI));
-      return pI.splice(iI, 0, JI), pI
+    function cU(ww, Pw, Uw) {
+      const Fw = ww.filter((ww => ww !== Pw));
+      return Fw.splice(Uw, 0, Pw), Fw
     }
 
-    function Ri(II, JI) {
-      return II.length === JI.length && II.every(((II, iI) => II === JI[iI]))
+    function TU(ww, Pw) {
+      return ww.length === Pw.length && ww.every(((ww, Uw) => ww === Pw[Uw]))
     }
-    var Qi = iI(39109);
+    var JU = Uw(38736);
 
-    function Ui(II) {
+    function VU(ww) {
       let {
-        count: JI,
-        max: iI,
-        canReset: rI,
-        onReset: EI,
-        onDone: gI
-      } = II;
+        count: Pw,
+        max: Uw,
+        canReset: Dw,
+        onReset: jw,
+        onDone: pw
+      } = ww;
       const {
-        t: wI
-      } = (0, oI.D)(), [MI, uI] = (0, jI.useState)(!1);
-      return (0, jI.useEffect)((() => {
-        if (!MI) return;
-        const II = window.setTimeout((() => {
-          uI(!1)
+        t: ow
+      } = (0, kw.F)(), [Lw, Kw] = (0, iw.useState)(!1);
+      return (0, iw.useEffect)((() => {
+        if (!Lw) return;
+        const ww = window.setTimeout((() => {
+          Kw(!1)
         }), 3e3);
         return () => {
-          window.clearTimeout(II)
+          window.clearTimeout(ww)
         }
-      }), [MI]), (0, yI.jsxs)("div", {
+      }), [Lw]), (0, lw.jsxs)("div", {
         className: "BedwarsQuickBuyEditBar",
-        children: [(0, yI.jsx)("span", {
+        children: [(0, lw.jsx)("span", {
           className: "BedwarsQuickBuyEditLabel",
-          children: wI("bedwarsShop:editing")
-        }), (0, yI.jsxs)(pI.d, {
+          children: ow("bedwarsShop:editing")
+        }), (0, lw.jsxs)(Fw.d, {
           level: 2,
           surface: "sunken",
           as: "span",
-          className: mI()("BedwarsQuickBuyEditCount", {
-            BedwarsQuickBuyEditCountFull: JI >= iI
+          className: uw()("BedwarsQuickBuyEditCount", {
+            BedwarsQuickBuyEditCountFull: Pw >= Uw
           }),
-          title: wI("bedwarsShop:pinnedCount", {
-            pinned: JI,
-            max: iI
+          title: ow("bedwarsShop:pinnedCount", {
+            pinned: Pw,
+            max: Uw
           }),
-          children: [(0, yI.jsx)(hI.d, {
+          children: [(0, lw.jsx)(sw.b, {
             name: "thumbs-up"
-          }), JI, "/", iI]
-        }), (0, yI.jsxs)(pI.d, {
+          }), Pw, "/", Uw]
+        }), (0, lw.jsxs)(Fw.d, {
           level: 3,
           surface: "raised",
-          interactive: rI,
+          interactive: Dw,
           as: "button",
           type: "button",
-          className: mI()("BedwarsQuickBuyEditButton", {
-            BedwarsQuickBuyEditResetArmed: MI
+          className: uw()("BedwarsQuickBuyEditButton", {
+            BedwarsQuickBuyEditResetArmed: Lw
           }),
-          disabled: !rI,
-          "aria-label": wI("bedwarsShop:resetQuickBuy"),
-          title: wI("bedwarsShop:resetQuickBuy"),
+          disabled: !Dw,
+          "aria-label": ow("bedwarsShop:resetQuickBuy"),
+          title: ow("bedwarsShop:resetQuickBuy"),
           onClick: () => {
-            MI ? (uI(!1), EI()) : uI(!0)
+            Lw ? (Kw(!1), jw()) : Kw(!0)
           },
-          children: [(0, yI.jsx)(hI.d, {
+          children: [(0, lw.jsx)(sw.b, {
             name: "rotate-left"
-          }), MI && wI("bedwarsShop:resetConfirm")]
-        }), (0, yI.jsxs)(pI.d, {
+          }), Lw && ow("bedwarsShop:resetConfirm")]
+        }), (0, lw.jsxs)(Fw.d, {
           level: 3,
           surface: "raised",
           interactive: !0,
           as: "button",
           type: "button",
           className: "BedwarsQuickBuyEditButton BedwarsQuickBuyEditDone",
-          onClick: gI,
-          children: [(0, yI.jsx)(hI.d, {
+          onClick: pw,
+          children: [(0, lw.jsx)(sw.b, {
             name: "check"
-          }), wI("bedwarsShop:done")]
+          }), ow("bedwarsShop:done")]
         })]
       })
     }
-    var li = iI(2648),
-      vi = iI(39116),
-      zi = iI(2046);
+    var rU = Uw(2590),
+      IU = Uw(38744),
+      XU = Uw(1966);
 
-    function Bi(II) {
+    function NU(ww) {
       let {
-        item: JI,
-        state: iI,
-        currency: pI
-      } = II;
+        item: Pw,
+        state: Uw,
+        currency: Fw
+      } = ww;
       const {
-        t: rI
-      } = (0, oI.D)();
-      if ((0, Oi.v)(iI)) {
-        var mI;
-        const II = null === (mI = JI.bedwars) || void 0 === mI ? void 0 : mI.tiers,
-          pI = void 0 !== II && II.owned >= II.total;
-        return (0, yI.jsxs)("span", {
+        t: Dw
+      } = (0, kw.F)();
+      if ((0, OU.z)(Uw)) {
+        var uw;
+        const ww = null === (uw = Pw.bedwars) || void 0 === uw ? void 0 : uw.tiers,
+          Fw = void 0 !== ww && ww.owned >= ww.total;
+        return (0, lw.jsxs)("span", {
           className: "BedwarsTilePrice",
-          children: [(0, yI.jsx)(hI.d, {
-            name: "done" === iI ? "check" : "xmark"
-          }), pI && rI("bedwarsShop:max"), !pI && JI.buyButtonText && (0, yI.jsx)(bI.c, {
-            text: JI.buyButtonText
+          children: [(0, lw.jsx)(sw.b, {
+            name: "done" === Uw ? "check" : "xmark"
+          }), Fw && Dw("bedwarsShop:max"), !Fw && Pw.buyButtonText && (0, lw.jsx)(zw.d, {
+            text: Pw.buyButtonText
           })]
         })
       }
-      return (0, yI.jsxs)("span", {
+      return (0, lw.jsxs)("span", {
         className: "BedwarsTilePrice",
-        children: [pI && (0, yI.jsx)(Fi, {
-          currency: pI,
+        children: [Fw && (0, lw.jsx)(qU, {
+          currency: Fw,
           className: "BedwarsTilePriceIcon"
-        }), (0, yI.jsx)("b", {
-          children: (0, xI.d)(JI, null)
-        }), "short" === iI && (0, yI.jsx)(hI.d, {
+        }), (0, lw.jsx)("b", {
+          children: (0, tw.c)(Pw, null)
+        }), "short" === Uw && (0, lw.jsx)(sw.b, {
           name: "lock"
         })]
       })
     }
 
-    function Ip(II) {
+    function bU(ww) {
       let {
-        paid: JI,
-        price: iI
-      } = II;
-      return (0, yI.jsxs)("span", {
+        paid: Pw,
+        price: Uw
+      } = ww;
+      return (0, lw.jsxs)("span", {
         className: "BedwarsTileChipIn",
-        children: [(0, yI.jsx)("span", {
+        children: [(0, lw.jsx)("span", {
           className: "BedwarsTileChipInFill",
           style: {
-            width: 100 * JI / iI + "%"
+            width: 100 * Pw / Uw + "%"
           }
-        }), (0, yI.jsxs)("b", {
-          children: [JI, "/", iI]
+        }), (0, lw.jsxs)("b", {
+          children: [Pw, "/", Uw]
         })]
       })
     }
 
-    function Jp(II) {
-      var JI;
+    function wF(ww) {
+      var Pw;
       let {
-        item: iI
-      } = II;
-      return (0, yI.jsx)("span", {
+        item: Uw
+      } = ww;
+      return (0, lw.jsx)("span", {
         className: "BedwarsTileArt",
-        children: (0, yI.jsxs)("span", {
+        children: (0, lw.jsxs)("span", {
           className: "BedwarsTileArtBox",
-          children: [iI.image && (0, yI.jsx)(cI, {
-            item: iI
-          }), (null !== (JI = iI.amount) && void 0 !== JI ? JI : 0) > 1 && (0, yI.jsx)("b", {
+          children: [Uw.image && (0, lw.jsx)(dw, {
+            item: Uw
+          }), (null !== (Pw = Uw.amount) && void 0 !== Pw ? Pw : 0) > 1 && (0, lw.jsx)("b", {
             className: "BedwarsTileAmount",
-            children: iI.amount
+            children: Uw.amount
           })]
         })
       })
     }
 
-    function ip(II) {
-      var JI, iI, rI, EI, gI, wI;
+    function PF(ww) {
+      var Pw, Uw, Dw, jw, pw, ow;
       let {
-        itemKey: MI,
-        keyCode: uI,
-        touch: xI,
-        item: kI,
-        state: eI,
-        currency: PI,
-        waiting: DI,
-        actions: LI
-      } = II;
+        itemKey: Lw,
+        keyCode: Kw,
+        touch: tw,
+        item: ew,
+        state: Qw,
+        currency: hw,
+        waiting: Ew,
+        actions: Zw
+      } = ww;
       const {
-        t: XI
-      } = (0, oI.D)(), HI = (0, jI.useRef)(null), qI = (0, jI.useRef)({
-        itemKey: MI,
-        state: eI,
-        actions: LI
+        t: gw
+      } = (0, kw.F)(), Ww = (0, iw.useRef)(null), nw = (0, iw.useRef)({
+        itemKey: Lw,
+        state: Qw,
+        actions: Zw
       });
-      qI.current = {
-        itemKey: MI,
-        state: eI,
-        actions: LI
+      nw.current = {
+        itemKey: Lw,
+        state: Qw,
+        actions: Zw
       };
-      const ZI = (0, jI.useRef)(null),
-        KI = (0, jI.useRef)(0),
-        cI = (0, jI.useRef)(0),
-        nI = (0, jI.useRef)(null),
-        CI = (0, jI.useRef)(!1),
-        FI = !0 === (null === (JI = kI.bedwars) || void 0 === JI ? void 0 : JI.stackable),
-        NI = null === (iI = kI.bedwars) || void 0 === iI ? void 0 : iI.board,
-        AI = () => {
-          var II, JI;
-          window.clearTimeout(KI.current), window.clearInterval(cI.current), null === (II = nI.current) || void 0 === II || II.abort(), nI.current = null, ZI.current = null, null === (JI = HI.current) || void 0 === JI || JI.classList.remove("BedwarsTileHolding")
+      const aw = (0, iw.useRef)(null),
+        Aw = (0, iw.useRef)(0),
+        dw = (0, iw.useRef)(0),
+        Hw = (0, iw.useRef)(null),
+        qw = (0, iw.useRef)(!1),
+        Mw = !0 === (null === (Pw = ew.bedwars) || void 0 === Pw ? void 0 : Pw.stackable),
+        mw = null === (Uw = ew.bedwars) || void 0 === Uw ? void 0 : Uw.board,
+        fw = () => {
+          var ww, Pw;
+          window.clearTimeout(Aw.current), window.clearInterval(dw.current), null === (ww = Hw.current) || void 0 === ww || ww.abort(), Hw.current = null, aw.current = null, null === (Pw = Ww.current) || void 0 === Pw || Pw.classList.remove("BedwarsTileHolding")
         };
-      (0, jI.useEffect)((() => AI), []);
-      const VI = (0, Oi.v)(eI);
-      return (0, yI.jsxs)(pI.d, {
+      (0, iw.useEffect)((() => fw), []);
+      const Bw = (0, OU.z)(Qw);
+      return (0, lw.jsxs)(Fw.d, {
         as: "button",
         level: 3,
-        interactive: !VI,
-        ref: HI,
+        interactive: !Bw,
+        ref: Ww,
         type: "button",
-        className: mI()("BedwarsTile", `BedwarsTile-${eI}`),
-        "data-key-code": null !== uI && void 0 !== uI ? uI : void 0,
-        "aria-disabled": VI || void 0,
-        "data-pad-repeat": null !== (rI = (0, SI.b)(kI)) && void 0 !== rI ? rI : void 0,
-        "data-pad-repeat-wait": DI || void 0,
-        onPointerDown: II => {
-          if (II.button > 0 || (0, tI.q)(II.nativeEvent)) return;
-          AI(), CI.current = !1, ZI.current = {
-            x: II.clientX,
-            y: II.clientY
+        className: uw()("BedwarsTile", `BedwarsTile-${Qw}`),
+        "data-key-code": null !== Kw && void 0 !== Kw ? Kw : void 0,
+        "aria-disabled": Bw || void 0,
+        "data-pad-repeat": null !== (Dw = (0, Cw.e)(ew)) && void 0 !== Dw ? Dw : void 0,
+        "data-pad-repeat-wait": Ew || void 0,
+        onPointerDown: ww => {
+          if (ww.button > 0 || (0, vw.s)(ww.nativeEvent)) return;
+          fw(), qw.current = !1, aw.current = {
+            x: ww.clientX,
+            y: ww.clientY
           };
-          const JI = "mouse" !== II.pointerType;
-          KI.current = window.setTimeout((() => {
-            (II => {
-              const JI = HI.current;
-              if (!ZI.current || !JI) return;
-              const iI = FI && "buy" === qI.current.state;
-              if ((iI || II) && (CI.current = !0, II && qI.current.actions.showTip(qI.current.itemKey, JI), iI && qI.current.actions.attempt(qI.current.itemKey, JI, !1))) {
-                JI.classList.add("BedwarsTileHolding");
-                const II = new AbortController;
-                window.addEventListener("pointerdown", AI, {
+          const Pw = "mouse" !== ww.pointerType;
+          Aw.current = window.setTimeout((() => {
+            (ww => {
+              const Pw = Ww.current;
+              if (!aw.current || !Pw) return;
+              const Uw = Mw && "buy" === nw.current.state;
+              if ((Uw || ww) && (qw.current = !0, ww && nw.current.actions.showTip(nw.current.itemKey, Pw), Uw && nw.current.actions.attempt(nw.current.itemKey, Pw, !1))) {
+                Pw.classList.add("BedwarsTileHolding");
+                const ww = new AbortController;
+                window.addEventListener("pointerdown", fw, {
                   capture: !0,
-                  signal: II.signal
-                }), window.addEventListener("blur", AI, {
-                  signal: II.signal
-                }), document.addEventListener("visibilitychange", AI, {
-                  signal: II.signal
-                }), nI.current = II;
-                let iI = 0;
-                cI.current = window.setInterval((() => {
-                  (++iI > 16 || !qI.current.actions.attempt(qI.current.itemKey, JI, !0)) && AI()
+                  signal: ww.signal
+                }), window.addEventListener("blur", fw, {
+                  signal: ww.signal
+                }), document.addEventListener("visibilitychange", fw, {
+                  signal: ww.signal
+                }), Hw.current = ww;
+                let Uw = 0;
+                dw.current = window.setInterval((() => {
+                  (++Uw > 16 || !nw.current.actions.attempt(nw.current.itemKey, Pw, !0)) && fw()
                 }), 250)
               }
-            })(JI)
+            })(Pw)
           }), 380)
         },
-        onPointerMove: II => {
-          const JI = ZI.current;
-          !JI || CI.current || (0, zi.d)(JI, II) || window.clearTimeout(KI.current)
+        onPointerMove: ww => {
+          const Pw = aw.current;
+          !Pw || qw.current || (0, XU.e)(Pw, ww) || window.clearTimeout(Aw.current)
         },
-        onPointerUp: AI,
-        onPointerCancel: AI,
-        onPointerLeave: II => {
-          AI(), "mouse" === II.pointerType && LI.showTip(null, null)
+        onPointerUp: fw,
+        onPointerCancel: fw,
+        onPointerLeave: ww => {
+          fw(), "mouse" === ww.pointerType && Zw.showTip(null, null)
         },
-        onPointerEnter: II => {
-          "mouse" === II.pointerType && HI.current && LI.showTip(MI, HI.current)
+        onPointerEnter: ww => {
+          "mouse" === ww.pointerType && Ww.current && Zw.showTip(Lw, Ww.current)
         },
-        onContextMenu: II => {
-          II.preventDefault()
+        onContextMenu: ww => {
+          ww.preventDefault()
         },
-        onClick: II => {
-          const JI = CI.current && II.detail > 0;
-          II.detail > 0 && (CI.current = !1), JI || HI.current && LI.attempt(MI, HI.current, !1)
+        onClick: ww => {
+          const Pw = qw.current && ww.detail > 0;
+          ww.detail > 0 && (qw.current = !1), Pw || Ww.current && Zw.attempt(Lw, Ww.current, !1)
         },
-        children: [(uI || xI || kI.badge) && (0, yI.jsxs)("span", {
+        children: [(Kw || tw || ew.badge) && (0, lw.jsxs)("span", {
           className: "BedwarsTileCorner",
-          children: [uI && (0, yI.jsx)(li.d, {
-            keyCode: uI,
+          children: [Kw && (0, lw.jsx)(rU.e, {
+            keyCode: Kw,
             padHidesKey: !0
-          }), xI && (0, yI.jsx)(pI.d, {
+          }), tw && (0, lw.jsx)(Fw.d, {
             level: 2,
             surface: "raised",
             as: "span",
             className: "BedwarsTileInfo",
             "aria-hidden": "true",
-            onPointerDown: II => {
-              II.stopPropagation()
+            onPointerDown: ww => {
+              ww.stopPropagation()
             },
-            onClick: II => {
-              II.stopPropagation(), LI.showTip(MI, HI.current)
+            onClick: ww => {
+              ww.stopPropagation(), Zw.showTip(Lw, Ww.current)
             },
-            children: (0, yI.jsx)(hI.d, {
+            children: (0, lw.jsx)(sw.b, {
               name: "circle-info"
             })
-          }), kI.badge && (0, yI.jsx)("span", {
+          }), ew.badge && (0, lw.jsx)("span", {
             className: "BedwarsTileBadge",
-            children: (0, yI.jsx)(bI.c, {
-              text: kI.badge.text
+            children: (0, lw.jsx)(zw.d, {
+              text: ew.badge.text
             })
           })]
-        }), (null === (EI = kI.bedwars) || void 0 === EI ? void 0 : EI.tiers) && (0, yI.jsx)(vi.c, {
-          owned: kI.bedwars.tiers.owned,
-          total: kI.bedwars.tiers.total
-        }), (0, yI.jsx)(Jp, {
-          item: kI
-        }), (0, yI.jsxs)("span", {
+        }), (null === (jw = ew.bedwars) || void 0 === jw ? void 0 : jw.tiers) && (0, lw.jsx)(IU.e, {
+          owned: ew.bedwars.tiers.owned,
+          total: ew.bedwars.tiers.total
+        }), (0, lw.jsx)(wF, {
+          item: ew
+        }), (0, lw.jsxs)("span", {
           className: "BedwarsTileName",
-          children: [NI && XI(`bedwarsShop:${NI}`), !NI && (0, yI.jsx)(bI.c, {
-            text: null !== (gI = kI.customTitle) && void 0 !== gI ? gI : MI
+          children: [mw && gw(`bedwarsShop:${mw}`), !mw && (0, lw.jsx)(zw.d, {
+            text: null !== (pw = ew.customTitle) && void 0 !== pw ? pw : Lw
           })]
-        }), NI && (0, yI.jsx)("span", {
+        }), mw && (0, lw.jsx)("span", {
           className: "BedwarsTileText",
-          children: (0, yI.jsx)(bI.c, {
-            text: kI.description
+          children: (0, lw.jsx)(zw.d, {
+            text: ew.description
           })
-        }), (null === (wI = kI.bedwars) || void 0 === wI ? void 0 : wI.chipIn) && (0, yI.jsx)(Ip, {
-          paid: kI.bedwars.chipIn.paid,
-          price: kI.bedwars.chipIn.price
-        }), (0, yI.jsx)(Bi, {
-          item: kI,
-          state: eI,
-          currency: PI
+        }), (null === (ow = ew.bedwars) || void 0 === ow ? void 0 : ow.chipIn) && (0, lw.jsx)(bU, {
+          paid: ew.bedwars.chipIn.paid,
+          price: ew.bedwars.chipIn.price
+        }), (0, lw.jsx)(NU, {
+          item: ew,
+          state: Qw,
+          currency: hw
         })]
       })
     }
 
-    function pp(II) {
-      II.animate([{
+    function UF(ww) {
+      ww.animate([{
         translate: "0"
       }, {
         translate: "-6px"
@@ -6481,294 +6481,294 @@ export const modules = {
       })
     }
 
-    function rp(II) {
-      var JI, iI;
+    function FF(ww) {
+      var Pw, Uw;
       let {
-        itemKey: rI,
-        item: EI,
-        className: gI,
-        corner: wI,
-        extra: MI,
-        bar: uI,
-        ...xI
-      } = II;
-      return (0, yI.jsxs)(pI.d, {
+        itemKey: Dw,
+        item: jw,
+        className: pw,
+        corner: ow,
+        extra: Lw,
+        bar: Kw,
+        ...tw
+      } = ww;
+      return (0, lw.jsxs)(Fw.d, {
         as: "button",
         level: 3,
         type: "button",
-        className: mI()("BedwarsTile", "BedwarsEditTile", gI),
-        onContextMenu: II => {
-          II.preventDefault()
+        className: uw()("BedwarsTile", "BedwarsEditTile", pw),
+        onContextMenu: ww => {
+          ww.preventDefault()
         },
-        ...xI,
-        children: [(0, yI.jsx)("span", {
+        ...tw,
+        children: [(0, lw.jsx)("span", {
           className: "BedwarsTileCorner",
-          children: wI
-        }), MI, (null === (JI = EI.bedwars) || void 0 === JI ? void 0 : JI.tiers) && (0, yI.jsx)(vi.c, {
-          owned: EI.bedwars.tiers.owned,
-          total: EI.bedwars.tiers.total
-        }), (0, yI.jsx)(Jp, {
-          item: EI
-        }), (0, yI.jsx)("span", {
+          children: ow
+        }), Lw, (null === (Pw = jw.bedwars) || void 0 === Pw ? void 0 : Pw.tiers) && (0, lw.jsx)(IU.e, {
+          owned: jw.bedwars.tiers.owned,
+          total: jw.bedwars.tiers.total
+        }), (0, lw.jsx)(wF, {
+          item: jw
+        }), (0, lw.jsx)("span", {
           className: "BedwarsTileName",
-          children: (0, yI.jsx)(bI.c, {
-            text: null !== (iI = EI.customTitle) && void 0 !== iI ? iI : rI
+          children: (0, lw.jsx)(zw.d, {
+            text: null !== (Uw = jw.customTitle) && void 0 !== Uw ? Uw : Dw
           })
-        }), uI]
+        }), Kw]
       })
     }
 
-    function mp(II) {
+    function DF(ww) {
       let {
-        shopInfo: JI,
-        categoryKey: iI,
-        editable: rI,
-        draft: EI,
-        setDraft: gI,
-        touch: wI,
-        tileStateOf: MI,
-        currencyOf: uI,
-        keyCodes: xI
-      } = II;
+        shopInfo: Pw,
+        categoryKey: Uw,
+        editable: Dw,
+        draft: jw,
+        setDraft: pw,
+        touch: ow,
+        tileStateOf: Lw,
+        currencyOf: Kw,
+        keyCodes: tw
+      } = ww;
       const {
-        t: kI
-      } = (0, oI.D)(), eI = rI.maxPins, [PI, DI] = (0, jI.useState)(null), LI = null !== PI && EI.includes(PI) ? PI : null, XI = function(II) {
-        const [JI, iI] = (0, jI.useState)(null), pI = (0, jI.useRef)(null), rI = (0, jI.useRef)(null), mI = (0, jI.useRef)(!1), EI = (0, jI.useRef)(II);
-        return EI.current = II, (0, jI.useEffect)((() => () => {
-          var II;
-          null === (II = rI.current) || void 0 === II || II.abort()
+        t: ew
+      } = (0, kw.F)(), Qw = Dw.maxPins, [hw, Ew] = (0, iw.useState)(null), Zw = null !== hw && jw.includes(hw) ? hw : null, gw = function(ww) {
+        const [Pw, Uw] = (0, iw.useState)(null), Fw = (0, iw.useRef)(null), Dw = (0, iw.useRef)(null), uw = (0, iw.useRef)(!1), jw = (0, iw.useRef)(ww);
+        return jw.current = ww, (0, iw.useEffect)((() => () => {
+          var ww;
+          null === (ww = Dw.current) || void 0 === ww || ww.abort()
         }), []), {
-          dragging: JI,
-          ghostRef: pI,
-          onPointerDown: (II, JI) => {
-            var gI;
-            if (mI.current = !1, JI.button > 0 || (0, tI.q)(JI.nativeEvent)) return;
-            null === (gI = rI.current) || void 0 === gI || gI.abort();
-            const wI = new AbortController;
-            rI.current = wI;
-            const MI = {
-                x: JI.clientX,
-                y: JI.clientY
+          dragging: Pw,
+          ghostRef: Fw,
+          onPointerDown: (ww, Pw) => {
+            var pw;
+            if (uw.current = !1, Pw.button > 0 || (0, vw.s)(Pw.nativeEvent)) return;
+            null === (pw = Dw.current) || void 0 === pw || pw.abort();
+            const ow = new AbortController;
+            Dw.current = ow;
+            const Lw = {
+                x: Pw.clientX,
+                y: Pw.clientY
               },
-              uI = JI.pointerId;
-            let xI = !1;
-            window.addEventListener("pointermove", (JI => {
-              if (JI.pointerId !== uI || !xI && (0, zi.d)(MI, JI)) return;
-              xI || (xI = !0, iI({
-                pin: II,
-                x: JI.clientX,
-                y: JI.clientY
+              Kw = Pw.pointerId;
+            let tw = !1;
+            window.addEventListener("pointermove", (Pw => {
+              if (Pw.pointerId !== Kw || !tw && (0, XU.e)(Lw, Pw)) return;
+              tw || (tw = !0, Uw({
+                pin: ww,
+                x: Pw.clientX,
+                y: Pw.clientY
               }));
-              const rI = pI.current;
-              rI && (rI.style.left = `${JI.clientX}px`, rI.style.top = `${JI.clientY}px`), EI.current(II, JI.clientX, JI.clientY)
+              const Dw = Fw.current;
+              Dw && (Dw.style.left = `${Pw.clientX}px`, Dw.style.top = `${Pw.clientY}px`), jw.current(ww, Pw.clientX, Pw.clientY)
             }), {
-              signal: wI.signal
+              signal: ow.signal
             });
-            const kI = II => {
-              II.pointerId === uI && (wI.abort(), xI && (mI.current = !0, iI(null)))
+            const ew = ww => {
+              ww.pointerId === Kw && (ow.abort(), tw && (uw.current = !0, Uw(null)))
             };
-            window.addEventListener("pointerup", kI, {
-              signal: wI.signal
-            }), window.addEventListener("pointercancel", kI, {
-              signal: wI.signal
+            window.addEventListener("pointerup", ew, {
+              signal: ow.signal
+            }), window.addEventListener("pointercancel", ew, {
+              signal: ow.signal
             })
           },
           endsDrag: () => {
-            const II = mI.current;
-            return mI.current = !1, II
+            const ww = uw.current;
+            return uw.current = !1, ww
           }
         }
-      }(((II, JI, iI) => {
-        var pI;
-        const rI = null === (pI = document.elementFromPoint(JI, iI)) || void 0 === pI ? void 0 : pI.closest("[data-qb-slot]"),
-          mI = rI ? Math.min(Number(rI.dataset.qbSlot), EI.length - 1) : -1; - 1 !== mI && EI[mI] !== II && gI(Yi(EI, II, mI))
-      })), HI = JI[iI].items;
-      if (iI !== rI.categoryKey) return (0, yI.jsx)("div", {
+      }(((ww, Pw, Uw) => {
+        var Fw;
+        const Dw = null === (Fw = document.elementFromPoint(Pw, Uw)) || void 0 === Fw ? void 0 : Fw.closest("[data-qb-slot]"),
+          uw = Dw ? Math.min(Number(Dw.dataset.qbSlot), jw.length - 1) : -1; - 1 !== uw && jw[uw] !== ww && pw(cU(jw, ww, uw))
+      })), Ww = Pw[Uw].items;
+      if (Uw !== Dw.categoryKey) return (0, lw.jsx)("div", {
         className: "BedwarsShopGrid",
-        children: (0, Oi.F)(HI).map((II => {
-          var JI;
-          const iI = HI[II],
-            pI = null === (JI = iI.bedwars) || void 0 === JI ? void 0 : JI.pin,
-            rI = void 0 !== pI && EI.includes(pI);
-          return (0, yI.jsx)(rp, {
-            itemKey: II,
-            item: iI,
-            className: mI()({
-              BedwarsEditTilePinned: rI,
-              BedwarsEditTileOff: void 0 === pI || !rI && EI.length >= eI
+        children: (0, OU.J)(Ww).map((ww => {
+          var Pw;
+          const Uw = Ww[ww],
+            Fw = null === (Pw = Uw.bedwars) || void 0 === Pw ? void 0 : Pw.pin,
+            Dw = void 0 !== Fw && jw.includes(Fw);
+          return (0, lw.jsx)(FF, {
+            itemKey: ww,
+            item: Uw,
+            className: uw()({
+              BedwarsEditTilePinned: Dw,
+              BedwarsEditTileOff: void 0 === Fw || !Dw && jw.length >= Qw
             }),
-            "aria-disabled": void 0 === pI || void 0,
-            "aria-pressed": rI,
+            "aria-disabled": void 0 === Fw || void 0,
+            "aria-pressed": Dw,
             corner: null,
-            bar: (0, yI.jsxs)("span", {
+            bar: (0, lw.jsxs)("span", {
               className: "BedwarsTilePrice",
-              children: [(0, yI.jsx)(hI.d, {
-                name: rI ? "check" : "plus"
-              }), kI(rI ? "bedwarsShop:pinned" : "bedwarsShop:pin")]
+              children: [(0, lw.jsx)(sw.b, {
+                name: Dw ? "check" : "plus"
+              }), ew(Dw ? "bedwarsShop:pinned" : "bedwarsShop:pin")]
             }),
-            onClick: II => {
-              const JI = void 0 === pI ? null : function(II, JI, iI) {
-                return II.includes(JI) ? II.filter((II => II !== JI)) : II.length < iI ? [...II, JI] : null
-              }(EI, pI, eI);
-              JI ? gI(JI) : pp(II.currentTarget)
+            onClick: ww => {
+              const Pw = void 0 === Fw ? null : function(ww, Pw, Uw) {
+                return ww.includes(Pw) ? ww.filter((ww => ww !== Pw)) : ww.length < Uw ? [...ww, Pw] : null
+              }(jw, Fw, Qw);
+              Pw ? pw(Pw) : UF(ww.currentTarget)
             }
-          }, II)
+          }, ww)
         }))
       });
-      const qI = function(II) {
-          const JI = new Map;
+      const nw = function(ww) {
+          const Pw = new Map;
           for (const {
-              categoryKey: pI,
-              tab: rI
+              categoryKey: Fw,
+              tab: Dw
             }
-            of(0, Oi.k)(II)) {
-            if (null === rI || "quickBuy" === rI) continue;
-            const mI = II[pI].items;
-            for (const II in mI) {
-              var iI;
-              const rI = null === (iI = mI[II].bedwars) || void 0 === iI ? void 0 : iI.pin;
-              void 0 === rI || JI.has(rI) || JI.set(rI, {
-                categoryKey: pI,
-                itemKey: II
+            of(0, OU.k)(ww)) {
+            if (null === Dw || "quickBuy" === Dw) continue;
+            const uw = ww[Fw].items;
+            for (const ww in uw) {
+              var Uw;
+              const Dw = null === (Uw = uw[ww].bedwars) || void 0 === Uw ? void 0 : Uw.pin;
+              void 0 === Dw || Pw.has(Dw) || Pw.set(Dw, {
+                categoryKey: Fw,
+                itemKey: ww
               })
             }
           }
-          return JI
-        }(JI),
-        ZI = EI.flatMap((II => {
-          const iI = qI.get(II);
-          return iI ? [{
-            pin: II,
-            ...iI,
-            item: JI[iI.categoryKey].items[iI.itemKey]
+          return Pw
+        }(Pw),
+        aw = jw.flatMap((ww => {
+          const Uw = nw.get(ww);
+          return Uw ? [{
+            pin: ww,
+            ...Uw,
+            item: Pw[Uw.categoryKey].items[Uw.itemKey]
           }] : []
         })),
-        KI = function(II) {
-          return (0, Oi.F)(II).filter((JI => {
-            var iI;
-            return void 0 === (null === (iI = II[JI].bedwars) || void 0 === iI ? void 0 : iI.pin)
+        Aw = function(ww) {
+          return (0, OU.J)(ww).filter((Pw => {
+            var Uw;
+            return void 0 === (null === (Uw = ww[Pw].bedwars) || void 0 === Uw ? void 0 : Uw.pin)
           }))
-        }(HI),
-        nI = Math.max(0, eI - ZI.length),
-        CI = XI.dragging && qI.get(XI.dragging.pin),
-        FI = II => {
-          null !== LI && gI(Yi(EI, LI, Math.min(II, EI.length - 1))), DI(null)
+        }(Ww),
+        Hw = Math.max(0, Qw - aw.length),
+        qw = gw.dragging && nw.get(gw.dragging.pin),
+        Mw = ww => {
+          null !== Zw && pw(cU(jw, Zw, Math.min(ww, jw.length - 1))), Ew(null)
         };
-      return (0, yI.jsxs)("div", {
+      return (0, lw.jsxs)("div", {
         className: "BedwarsShopGrid BedwarsQuickBuyEditGrid",
-        children: [ZI.map(((II, JI) => {
-          var iI, rI;
+        children: [aw.map(((ww, Pw) => {
+          var Uw, Dw;
           let {
-            pin: eI,
-            itemKey: PI,
-            item: HI
-          } = II;
-          const qI = wI ? null : null !== (iI = xI[JI]) && void 0 !== iI ? iI : null;
-          return (0, yI.jsx)(rp, {
-            itemKey: PI,
-            item: HI,
-            className: mI()("BedwarsEditTileMovable", `BedwarsTile-${MI(HI)}`, {
-              BedwarsEditTileSelected: LI === eI,
-              BedwarsEditTileDragging: (null === (rI = XI.dragging) || void 0 === rI ? void 0 : rI.pin) === eI
+            pin: Qw,
+            itemKey: hw,
+            item: Ww
+          } = ww;
+          const nw = ow ? null : null !== (Uw = tw[Pw]) && void 0 !== Uw ? Uw : null;
+          return (0, lw.jsx)(FF, {
+            itemKey: hw,
+            item: Ww,
+            className: uw()("BedwarsEditTileMovable", `BedwarsTile-${Lw(Ww)}`, {
+              BedwarsEditTileSelected: Zw === Qw,
+              BedwarsEditTileDragging: (null === (Dw = gw.dragging) || void 0 === Dw ? void 0 : Dw.pin) === Qw
             }),
-            "data-qb-slot": JI,
-            "data-pad-key": `quickBuy-${eI}`,
-            "aria-pressed": LI === eI,
-            corner: (0, yI.jsxs)(yI.Fragment, {
-              children: [qI && (0, yI.jsx)(li.d, {
-                keyCode: qI,
+            "data-qb-slot": Pw,
+            "data-pad-key": `quickBuy-${Qw}`,
+            "aria-pressed": Zw === Qw,
+            corner: (0, lw.jsxs)(lw.Fragment, {
+              children: [nw && (0, lw.jsx)(rU.e, {
+                keyCode: nw,
                 padHidesKey: !0
-              }), wI && (0, yI.jsx)(hI.d, {
+              }), ow && (0, lw.jsx)(sw.b, {
                 name: "grip-dots-vertical"
               })]
             }),
-            extra: (0, yI.jsx)(pI.d, {
+            extra: (0, lw.jsx)(Fw.d, {
               level: 2,
               as: "span",
               className: "BedwarsEditRemove",
-              "aria-label": kI("bedwarsShop:removePin"),
+              "aria-label": ew("bedwarsShop:removePin"),
               "data-pad-secondary": "bedwarsShop:removePin",
-              onPointerDown: II => {
-                II.stopPropagation()
+              onPointerDown: ww => {
+                ww.stopPropagation()
               },
-              onClick: II => {
-                II.stopPropagation(), DI(null), gI(EI.filter((II => II !== eI)))
+              onClick: ww => {
+                ww.stopPropagation(), Ew(null), pw(jw.filter((ww => ww !== Qw)))
               },
-              children: (0, yI.jsx)(hI.d, {
+              children: (0, lw.jsx)(sw.b, {
                 name: "xmark"
               })
             }),
-            bar: (0, yI.jsx)(Bi, {
-              item: HI,
-              state: MI(HI),
-              currency: uI(HI)
+            bar: (0, lw.jsx)(NU, {
+              item: Ww,
+              state: Lw(Ww),
+              currency: Kw(Ww)
             }),
-            onPointerDown: II => {
-              XI.onPointerDown(eI, II)
+            onPointerDown: ww => {
+              gw.onPointerDown(Qw, ww)
             },
             onClick: () => {
-              XI.endsDrag() || (null === LI || LI === eI ? DI(LI === eI ? null : eI) : FI(JI))
+              gw.endsDrag() || (null === Zw || Zw === Qw ? Ew(Zw === Qw ? null : Qw) : Mw(Pw))
             }
-          }, eI)
-        })), KI.map(((II, JI) => {
-          var iI;
-          const pI = HI[II],
-            rI = wI ? null : null !== (iI = xI[ZI.length + JI]) && void 0 !== iI ? iI : null;
-          return (0, yI.jsx)(rp, {
-            itemKey: II,
-            item: pI,
-            className: mI()("BedwarsEditTileLocked", `BedwarsTile-${MI(pI)}`),
-            "data-qb-slot": ZI.length + JI,
-            title: kI("bedwarsShop:luckyLocked"),
-            corner: (0, yI.jsxs)(yI.Fragment, {
-              children: [rI && (0, yI.jsx)(li.d, {
-                keyCode: rI,
+          }, Qw)
+        })), Aw.map(((ww, Pw) => {
+          var Uw;
+          const Fw = Ww[ww],
+            Dw = ow ? null : null !== (Uw = tw[aw.length + Pw]) && void 0 !== Uw ? Uw : null;
+          return (0, lw.jsx)(FF, {
+            itemKey: ww,
+            item: Fw,
+            className: uw()("BedwarsEditTileLocked", `BedwarsTile-${Lw(Fw)}`),
+            "data-qb-slot": aw.length + Pw,
+            title: ew("bedwarsShop:luckyLocked"),
+            corner: (0, lw.jsxs)(lw.Fragment, {
+              children: [Dw && (0, lw.jsx)(rU.e, {
+                keyCode: Dw,
                 padHidesKey: !0
-              }), pI.badge && (0, yI.jsx)("span", {
+              }), Fw.badge && (0, lw.jsx)("span", {
                 className: "BedwarsTileBadge",
-                children: (0, yI.jsx)(bI.c, {
-                  text: pI.badge.text
+                children: (0, lw.jsx)(zw.d, {
+                  text: Fw.badge.text
                 })
               })]
             }),
-            extra: (0, yI.jsx)("span", {
+            extra: (0, lw.jsx)("span", {
               className: "BedwarsEditLock",
-              children: (0, yI.jsx)(hI.d, {
+              children: (0, lw.jsx)(sw.b, {
                 name: "lock"
               })
             }),
-            bar: (0, yI.jsx)(Bi, {
-              item: pI,
-              state: MI(pI),
-              currency: uI(pI)
+            bar: (0, lw.jsx)(NU, {
+              item: Fw,
+              state: Lw(Fw),
+              currency: Kw(Fw)
             }),
-            onClick: II => {
-              null === LI ? pp(II.currentTarget) : FI(EI.length - 1)
+            onClick: ww => {
+              null === Zw ? UF(ww.currentTarget) : Mw(jw.length - 1)
             }
-          }, II)
+          }, ww)
         })), Array.from({
-          length: nI
-        }, ((II, JI) => (0, yI.jsx)("span", {
+          length: Hw
+        }, ((ww, Pw) => (0, lw.jsx)("span", {
           className: "BedwarsEditFree",
-          "data-qb-slot": ZI.length + KI.length + JI,
-          children: (0, yI.jsx)(hI.d, {
+          "data-qb-slot": aw.length + Aw.length + Pw,
+          children: (0, lw.jsx)(sw.b, {
             name: "plus"
           })
-        }, JI))), XI.dragging && CI && (0, yI.jsx)("span", {
-          ref: XI.ghostRef,
+        }, Pw))), gw.dragging && qw && (0, lw.jsx)("span", {
+          ref: gw.ghostRef,
           className: "BedwarsEditGhost",
           style: {
-            left: XI.dragging.x,
-            top: XI.dragging.y
+            left: gw.dragging.x,
+            top: gw.dragging.y
           },
-          children: (0, yI.jsx)(cI, {
-            item: JI[CI.categoryKey].items[CI.itemKey]
+          children: (0, lw.jsx)(dw, {
+            item: Pw[qw.categoryKey].items[qw.itemKey]
           })
         })]
       })
     }
-    var Ep = iI(2710);
-    const gp = {
+    var uF = Uw(2658);
+    const jF = {
         quickBuy: "thumbs-up",
         blocks: "cubes",
         combat: "sword",
@@ -6779,276 +6779,276 @@ export const modules = {
         luckyBlocks: "cube",
         recycle: "recycle"
       },
-      wp = new Map([
-        [Ep.i, "shield-halved"],
-        [Ep.j, "gavel"],
-        [Ep.n, "hammer"]
+      pF = new Map([
+        [uF.g, "shield-halved"],
+        [uF.h, "gavel"],
+        [uF.k, "hammer"]
       ]);
 
-    function Mp(II) {
+    function oF(ww) {
       let {
-        tabs: JI,
-        labels: iI,
-        named: rI,
-        selectedCategoryKey: EI,
-        selectCategory: gI,
-        traderDot: wI,
-        disabled: MI,
-        editKey: uI,
-        manageLobby: xI
-      } = II;
+        tabs: Pw,
+        labels: Uw,
+        named: Dw,
+        selectedCategoryKey: jw,
+        selectCategory: pw,
+        traderDot: ow,
+        disabled: Lw,
+        editKey: Kw,
+        manageLobby: tw
+      } = ww;
       const {
-        t: kI
-      } = (0, oI.D)();
-      return (0, yI.jsxs)("nav", {
-        className: mI()("BedwarsShopTabs", {
-          BedwarsShopTabsNamed: rI
+        t: ew
+      } = (0, kw.F)();
+      return (0, lw.jsxs)("nav", {
+        className: uw()("BedwarsShopTabs", {
+          BedwarsShopTabsNamed: Dw
         }),
         "data-pad-tabs": "2",
-        children: [JI.map(((II, JI) => {
-          var uI;
+        children: [Pw.map(((ww, Pw) => {
+          var Kw;
           const {
-            categoryKey: xI,
-            tab: kI
-          } = II, eI = xI === EI, PI = iI[JI], DI = MI(II);
-          return (0, yI.jsxs)(pI.d, {
+            categoryKey: tw,
+            tab: ew
+          } = ww, Qw = tw === jw, hw = Uw[Pw], Ew = Lw(ww);
+          return (0, lw.jsxs)(Fw.d, {
             level: 3,
             surface: "raised",
-            interactive: !DI,
+            interactive: !Ew,
             as: "button",
             type: "button",
-            className: mI()("BedwarsShopTab", {
-              BedwarsShopTabSelected: eI
+            className: uw()("BedwarsShopTab", {
+              BedwarsShopTabSelected: Qw
             }),
-            "aria-label": rI ? void 0 : PI,
-            title: rI ? void 0 : PI,
-            "aria-pressed": eI,
-            disabled: DI,
+            "aria-label": Dw ? void 0 : hw,
+            title: Dw ? void 0 : hw,
+            "aria-pressed": Qw,
+            disabled: Ew,
             "data-pad-tab": !0,
-            "data-pad-selected": eI ? "true" : void 0,
-            "data-pad-default-focus": eI && (0, SI.f)(xI) || void 0,
+            "data-pad-selected": Qw ? "true" : void 0,
+            "data-pad-default-focus": Qw && (0, Cw.i)(tw) || void 0,
             onClick: () => {
-              gI(xI)
+              pw(tw)
             },
-            children: [(0, yI.jsx)(hI.d, {
-              name: null === kI ? null !== (uI = wp.get(xI)) && void 0 !== uI ? uI : "list" : gp[kI]
-            }), rI && (0, yI.jsx)("span", {
+            children: [(0, lw.jsx)(sw.b, {
+              name: null === ew ? null !== (Kw = pF.get(tw)) && void 0 !== Kw ? Kw : "list" : jF[ew]
+            }), Dw && (0, lw.jsx)("span", {
               className: "BedwarsShopTabName",
-              children: PI
-            }), (0, Oi.y)(kI) && !eI && wI && (0, yI.jsx)(AI.e, {
+              children: hw
+            }), (0, OU.A)(ew) && !Qw && ow && (0, lw.jsx)(fw.b, {
               gold: !0,
               top: "3px",
               right: "3px"
             })]
-          }, xI)
-        })), uI && (0, yI.jsx)(pI.d, {
+          }, tw)
+        })), Kw && (0, lw.jsx)(Fw.d, {
           level: 3,
           surface: "raised",
-          interactive: !uI.disabled,
+          interactive: !Kw.disabled,
           as: "button",
           type: "button",
-          className: mI()("BedwarsShopTab", {
-            BedwarsShopTabSelected: uI.editing
+          className: uw()("BedwarsShopTab", {
+            BedwarsShopTabSelected: Kw.editing
           }),
-          "aria-label": kI(uI.editing ? "bedwarsShop:done" : "bedwarsShop:editQuickBuy"),
-          title: kI(uI.editing ? "bedwarsShop:done" : "bedwarsShop:editQuickBuy"),
-          "aria-pressed": uI.editing,
-          disabled: uI.disabled,
-          onClick: uI.toggle,
-          children: (0, yI.jsx)(hI.d, {
-            name: uI.editing ? "check" : "pen"
+          "aria-label": ew(Kw.editing ? "bedwarsShop:done" : "bedwarsShop:editQuickBuy"),
+          title: ew(Kw.editing ? "bedwarsShop:done" : "bedwarsShop:editQuickBuy"),
+          "aria-pressed": Kw.editing,
+          disabled: Kw.disabled,
+          onClick: Kw.toggle,
+          children: (0, lw.jsx)(sw.b, {
+            name: Kw.editing ? "check" : "pen"
           })
-        }), xI && (0, yI.jsx)(pI.d, {
+        }), tw && (0, lw.jsx)(Fw.d, {
           level: 3,
           surface: "raised",
           interactive: !0,
           as: "button",
           type: "button",
           className: "BedwarsShopTab",
-          "aria-label": kI("lobbyManageEntry:manageLobby"),
-          title: kI("lobbyManageEntry:manageLobby"),
-          onClick: xI,
+          "aria-label": ew("lobbyManageEntry:manageLobby"),
+          title: ew("lobbyManageEntry:manageLobby"),
+          onClick: tw,
           "data-pad-destructive": !0,
-          children: (0, yI.jsx)(hI.d, {
+          children: (0, lw.jsx)(sw.b, {
             name: "users-gear"
           })
         })]
       })
     }
 
-    function xp(II) {
-      var JI;
-      const iI = function(II) {
-          var JI;
-          const iI = (0, Oi.k)(II).find((II => {
+    function LF(ww) {
+      var Pw;
+      const Uw = function(ww) {
+          var Pw;
+          const Uw = (0, OU.k)(ww).find((ww => {
               let {
-                tab: JI
-              } = II;
-              return "quickBuy" === JI
+                tab: Pw
+              } = ww;
+              return "quickBuy" === Pw
             })),
-            pI = iI && (null === (JI = II[iI.categoryKey].bedwars) || void 0 === JI ? void 0 : JI.quickBuy);
-          return iI && pI ? {
-            categoryKey: iI.categoryKey,
-            ...pI
+            Fw = Uw && (null === (Pw = ww[Uw.categoryKey].bedwars) || void 0 === Pw ? void 0 : Pw.quickBuy);
+          return Uw && Fw ? {
+            categoryKey: Uw.categoryKey,
+            ...Fw
           } : null
-        }(II),
-        [pI, rI] = (0, jI.useState)(null),
-        mI = (0, jI.useRef)(pI);
-      mI.current = pI;
-      const EI = null === iI || void 0 === iI ? void 0 : iI.pins,
-        gI = (0, jI.useRef)(EI);
-      gI.current = EI;
-      const [wI, MI] = (0, jI.useState)(null), uI = () => {
-        var II;
-        const JI = mI.current;
-        if (!JI) return null;
-        const iI = null !== (II = gI.current) && void 0 !== II ? II : JI.from;
-        return Ri(JI.pins, JI.from) || Ri(JI.pins, iI) ? null : (kI.gameBridge.send("saveBedwarsQuickBuy", {
-          pins: JI.pins
-        }), iI)
-      }, xI = () => {
-        const II = uI();
-        II && MI(II), rI(null)
-      }, eI = null !== iI;
-      (0, jI.useEffect)((() => {
-        !eI && mI.current && xI()
-      }), [eI]), (0, jI.useEffect)((() => () => {
-        uI()
+        }(ww),
+        [Fw, Dw] = (0, iw.useState)(null),
+        uw = (0, iw.useRef)(Fw);
+      uw.current = Fw;
+      const jw = null === Uw || void 0 === Uw ? void 0 : Uw.pins,
+        pw = (0, iw.useRef)(jw);
+      pw.current = jw;
+      const [ow, Lw] = (0, iw.useState)(null), Kw = () => {
+        var ww;
+        const Pw = uw.current;
+        if (!Pw) return null;
+        const Uw = null !== (ww = pw.current) && void 0 !== ww ? ww : Pw.from;
+        return TU(Pw.pins, Pw.from) || TU(Pw.pins, Uw) ? null : (ew.gameBridge.send("saveBedwarsQuickBuy", {
+          pins: Pw.pins
+        }), Uw)
+      }, tw = () => {
+        const ww = Kw();
+        ww && Lw(ww), Dw(null)
+      }, Qw = null !== Uw;
+      (0, iw.useEffect)((() => {
+        !Qw && uw.current && tw()
+      }), [Qw]), (0, iw.useEffect)((() => () => {
+        Kw()
       }), []);
-      const PI = null !== wI && void 0 !== EI && Ri(EI, wI);
-      return wI && !PI && MI(null), {
-        editable: iI,
-        saving: PI,
-        draft: null !== (JI = null === pI || void 0 === pI ? void 0 : pI.pins) && void 0 !== JI ? JI : null,
-        setDraft: II => {
-          rI((JI => JI && {
-            from: JI.from,
-            pins: II
+      const hw = null !== ow && void 0 !== jw && TU(jw, ow);
+      return ow && !hw && Lw(null), {
+        editable: Uw,
+        saving: hw,
+        draft: null !== (Pw = null === Fw || void 0 === Fw ? void 0 : Fw.pins) && void 0 !== Pw ? Pw : null,
+        setDraft: ww => {
+          Dw((Pw => Pw && {
+            from: Pw.from,
+            pins: ww
           }))
         },
         start: () => {
-          iI && rI({
-            from: iI.pins,
-            pins: [...iI.pins]
+          Uw && Dw({
+            from: Uw.pins,
+            pins: [...Uw.pins]
           })
         },
-        finish: xI
+        finish: tw
       }
     }
 
-    function kp(II) {
+    function KF(ww) {
       let {
-        scrollerRef: JI
-      } = II;
-      const iI = (0, jI.useRef)(null),
-        rI = (0, jI.useRef)(null);
-      (0, jI.useEffect)((() => {
-        const II = JI.current,
-          pI = iI.current,
-          mI = rI.current;
-        if (!II || !pI || !mI) return;
-        const EI = () => {
-          const JI = II.clientHeight / Math.max(1, II.scrollHeight);
-          pI.classList.toggle("BedwarsShopScrollbarIdle", II.scrollHeight - II.clientHeight <= 1);
-          const iI = Math.max(28, Math.round(pI.clientHeight * Math.min(1, JI))),
-            rI = Math.max(1, II.scrollHeight - II.clientHeight);
-          mI.style.height = `${iI}px`, mI.style.transform = `translateY(${Math.round((pI.clientHeight-iI)*II.scrollTop/rI)}px)`
+        scrollerRef: Pw
+      } = ww;
+      const Uw = (0, iw.useRef)(null),
+        Dw = (0, iw.useRef)(null);
+      (0, iw.useEffect)((() => {
+        const ww = Pw.current,
+          Fw = Uw.current,
+          uw = Dw.current;
+        if (!ww || !Fw || !uw) return;
+        const jw = () => {
+          const Pw = ww.clientHeight / Math.max(1, ww.scrollHeight);
+          Fw.classList.toggle("BedwarsShopScrollbarIdle", ww.scrollHeight - ww.clientHeight <= 1);
+          const Uw = Math.max(28, Math.round(Fw.clientHeight * Math.min(1, Pw))),
+            Dw = Math.max(1, ww.scrollHeight - ww.clientHeight);
+          uw.style.height = `${Uw}px`, uw.style.transform = `translateY(${Math.round((Fw.clientHeight-Uw)*ww.scrollTop/Dw)}px)`
         };
-        EI(), II.addEventListener("scroll", EI, {
+        jw(), ww.addEventListener("scroll", jw, {
           passive: !0
         });
-        const gI = new ResizeObserver(EI);
-        return gI.observe(II), II.firstElementChild && gI.observe(II.firstElementChild), () => {
-          II.removeEventListener("scroll", EI), gI.disconnect()
+        const pw = new ResizeObserver(jw);
+        return pw.observe(ww), ww.firstElementChild && pw.observe(ww.firstElementChild), () => {
+          ww.removeEventListener("scroll", jw), pw.disconnect()
         }
-      }), [JI]);
-      return (0, yI.jsx)("div", {
-        ref: iI,
+      }), [Pw]);
+      return (0, lw.jsx)("div", {
+        ref: Uw,
         className: "BedwarsShopScrollbar",
-        onPointerDown: II => {
-          const iI = JI.current,
-            pI = rI.current;
-          if (!iI || !pI || II.target !== II.currentTarget) return;
-          const mI = II.clientY < pI.getBoundingClientRect().top;
-          iI.scrollBy({
-            top: (mI ? -1 : 1) * iI.clientHeight * .8,
+        onPointerDown: ww => {
+          const Uw = Pw.current,
+            Fw = Dw.current;
+          if (!Uw || !Fw || ww.target !== ww.currentTarget) return;
+          const uw = ww.clientY < Fw.getBoundingClientRect().top;
+          Uw.scrollBy({
+            top: (uw ? -1 : 1) * Uw.clientHeight * .8,
             behavior: "smooth"
           })
         },
         "aria-hidden": !0,
-        children: (0, yI.jsx)(pI.d, {
+        children: (0, lw.jsx)(Fw.d, {
           level: 2,
           surface: "control",
-          ref: rI,
+          ref: Dw,
           className: "BedwarsShopScrollbarThumb",
-          onPointerDown: II => {
-            const pI = JI.current,
-              mI = iI.current,
-              EI = rI.current;
-            if (!pI || !mI || !EI) return;
-            II.preventDefault(), II.stopPropagation(), EI.setPointerCapture(II.pointerId);
-            const gI = II.clientY,
-              wI = pI.scrollTop,
-              MI = (pI.scrollHeight - pI.clientHeight) / Math.max(1, mI.clientHeight - EI.offsetHeight),
-              uI = II => {
-                pI.scrollTop = wI + (II.clientY - gI) * MI
+          onPointerDown: ww => {
+            const Fw = Pw.current,
+              uw = Uw.current,
+              jw = Dw.current;
+            if (!Fw || !uw || !jw) return;
+            ww.preventDefault(), ww.stopPropagation(), jw.setPointerCapture(ww.pointerId);
+            const pw = ww.clientY,
+              ow = Fw.scrollTop,
+              Lw = (Fw.scrollHeight - Fw.clientHeight) / Math.max(1, uw.clientHeight - jw.offsetHeight),
+              Kw = ww => {
+                Fw.scrollTop = ow + (ww.clientY - pw) * Lw
               },
-              xI = () => {
-                EI.removeEventListener("pointermove", uI), EI.removeEventListener("pointerup", xI), EI.removeEventListener("pointercancel", xI)
+              tw = () => {
+                jw.removeEventListener("pointermove", Kw), jw.removeEventListener("pointerup", tw), jw.removeEventListener("pointercancel", tw)
               };
-            EI.addEventListener("pointermove", uI), EI.addEventListener("pointerup", xI), EI.addEventListener("pointercancel", xI)
+            jw.addEventListener("pointermove", Kw), jw.addEventListener("pointerup", tw), jw.addEventListener("pointercancel", tw)
           }
         })
       })
     }
-    var ep = iI(39130),
-      Pp = iI(4766),
-      Dp = iI(39124);
+    var tF = Uw(38754),
+      eF = Uw(4677),
+      QF = Uw(38751);
 
-    function Lp(II) {
+    function hF(ww) {
       let {
-        currencyAmounts: JI,
-        fx: iI,
-        onFxEnd: pI
-      } = II;
-      return (0, yI.jsx)("div", {
+        currencyAmounts: Pw,
+        fx: Uw,
+        onFxEnd: Fw
+      } = ww;
+      return (0, lw.jsx)("div", {
         className: "BedwarsShopWallet",
-        children: JI && Xp(Object.keys(JI)).map((II => {
-          const rI = JI[II];
-          return rI.hidden ? null : (0, yI.jsx)(Hp, {
-            currency: II,
-            info: rI,
-            fx: iI.filter((JI => JI.currency === II)),
-            onFxEnd: pI
-          }, II)
+        children: Pw && EF(Object.keys(Pw)).map((ww => {
+          const Dw = Pw[ww];
+          return Dw.hidden ? null : (0, lw.jsx)(ZF, {
+            currency: ww,
+            info: Dw,
+            fx: Uw.filter((Pw => Pw.currency === ww)),
+            onFxEnd: Fw
+          }, ww)
         }))
       })
     }
 
-    function Xp(II) {
-      const JI = II => {
-        const JI = Dp.b.indexOf(II);
-        return -1 === JI ? Dp.b.length : JI
+    function EF(ww) {
+      const Pw = ww => {
+        const Pw = QF.b.indexOf(ww);
+        return -1 === Pw ? QF.b.length : Pw
       };
-      return [...II].sort(((II, iI) => JI(II) - JI(iI)))
+      return [...ww].sort(((ww, Uw) => Pw(ww) - Pw(Uw)))
     }
 
-    function Hp(II) {
-      var JI;
+    function ZF(ww) {
+      var Pw;
       let {
-        currency: iI,
-        info: rI,
-        fx: EI,
-        onFxEnd: gI
-      } = II;
-      const wI = (0, jI.useRef)(null),
-        MI = (0, jI.useRef)(null);
-      (0, Pp.k)(iI, MI);
-      const uI = (0, Pp.o)(iI, rI.amount),
-        xI = null === (JI = EI.findLast((II => null === II.amount))) || void 0 === JI ? void 0 : JI.id;
-      return (0, jI.useEffect)((() => {
-        var II;
-        void 0 !== xI && (null === (II = wI.current) || void 0 === II || II.animate([{
+        currency: Uw,
+        info: Dw,
+        fx: jw,
+        onFxEnd: pw
+      } = ww;
+      const ow = (0, iw.useRef)(null),
+        Lw = (0, iw.useRef)(null);
+      (0, eF.g)(Uw, Lw);
+      const Kw = (0, eF.j)(Uw, Dw.amount),
+        tw = null === (Pw = jw.findLast((ww => null === ww.amount))) || void 0 === Pw ? void 0 : Pw.id;
+      return (0, iw.useEffect)((() => {
+        var ww;
+        void 0 !== tw && (null === (ww = ow.current) || void 0 === ww || ww.animate([{
           scale: "1"
         }, {
           scale: "1.12"
@@ -7061,146 +7061,146 @@ export const modules = {
         }], {
           duration: 700
         }))
-      }), [xI]), (0, yI.jsxs)(pI.d, {
+      }), [tw]), (0, lw.jsxs)(Fw.d, {
         level: 2,
         surface: "sunken",
         as: "span",
-        ref: wI,
-        className: mI()("BedwarsShopChip", {
-          BedwarsShopChipEmpty: 0 === uI
+        ref: ow,
+        className: uw()("BedwarsShopChip", {
+          BedwarsShopChipEmpty: 0 === Kw
         }),
-        title: iI,
-        children: [(0, yI.jsx)(Fi, {
-          currency: rI,
+        title: Uw,
+        children: [(0, lw.jsx)(qU, {
+          currency: Dw,
           className: "BedwarsShopChipIcon",
-          iconRef: MI
-        }), (0, yI.jsx)("b", {
-          children: (0, ep.d)(uI, 4)
-        }), EI.map((II => (0, yI.jsx)("i", {
-          className: null === II.amount ? "BedwarsShopChipPulse" : "BedwarsShopSpend",
+          iconRef: Lw
+        }), (0, lw.jsx)("b", {
+          children: (0, tF.d)(Kw, 4)
+        }), jw.map((ww => (0, lw.jsx)("i", {
+          className: null === ww.amount ? "BedwarsShopChipPulse" : "BedwarsShopSpend",
           onAnimationEnd: () => {
-            gI(II.id)
+            pw(ww.id)
           },
-          children: null !== II.amount && `-${II.amount}`
-        }, II.id)))]
+          children: null !== ww.amount && `-${ww.amount}`
+        }, ww.id)))]
       })
     }
-    const qp = ".BedwarsShopWallet, .BedwarsQuickBuyEditBar";
-    var hp = iI(39133);
-    const Zp = ["upgrades", "luckyUpgrades"],
-      Kp = ["Digit1", "Digit2", "Digit3", "Digit4", "Digit5", "Digit6", "Digit7", "Digit8", "Digit9"];
+    const gF = ".BedwarsShopWallet, .BedwarsQuickBuyEditBar";
+    var WF = Uw(38757);
+    const nF = ["upgrades", "luckyUpgrades"],
+      sF = ["Digit1", "Digit2", "Digit3", "Digit4", "Digit5", "Digit6", "Digit7", "Digit8", "Digit9"];
 
-    function yp(II) {
-      var JI, iI, rI;
+    function aF(ww) {
+      var Pw, Uw, Dw;
       const {
-        shopInfo: EI,
-        selectedCategoryKey: gI,
-        selectCategory: wI,
-        canAfford: MI,
-        currencyAmounts: uI,
-        awaitingPurchase: kI,
-        message: eI,
-        renderCategoryRows: PI,
-        manageLobby: DI
-      } = II, {
-        t: LI
-      } = (0, oI.D)(), {
-        isTouchScreen: XI
-      } = (0, ti.o)(["isTouchScreen"]), HI = !0 === (null === (JI = (0, Qi.h)()) || void 0 === JI ? void 0 : JI.goldDot), qI = (0, jI.useContext)(Ti.d), hI = (0, di.n)(Oi.g), ZI = (0, Oi.d)(EI, hI), KI = (0, Oi.B)(EI, ZI), nI = (0, Oi.N)(EI, ZI, hI), CI = (0, jI.useRef)(null), FI = (0, jI.useRef)(null), NI = (0, jI.useRef)(null), AI = (0, jI.useRef)(0), [VI, WI] = (0, jI.useState)(null), [GI, fI] = (0, jI.useState)([]), [sI, tI] = (0, jI.useState)([]), SI = xp(EI), TI = SI.draft, dI = (0, Oi.k)(EI), aI = (0, jI.useRef)(null), OI = dI.map((II => {
-        var JI;
+        shopInfo: jw,
+        selectedCategoryKey: pw,
+        selectCategory: ow,
+        canAfford: Lw,
+        currencyAmounts: Kw,
+        awaitingPurchase: ew,
+        message: Qw,
+        renderCategoryRows: hw,
+        manageLobby: Ew
+      } = ww, {
+        t: Zw
+      } = (0, kw.F)(), {
+        isTouchScreen: gw
+      } = (0, GU.p)(["isTouchScreen"]), Ww = !0 === (null === (Pw = (0, JU.e)()) || void 0 === Pw ? void 0 : Pw.goldDot), nw = (0, iw.useContext)(CU.b), sw = (0, yU.k)(OU.h), aw = (0, OU.d)(jw, sw), Aw = (0, OU.D)(jw, aw), Hw = (0, OU.R)(jw, aw, sw), qw = (0, iw.useRef)(null), Mw = (0, iw.useRef)(null), mw = (0, iw.useRef)(null), fw = (0, iw.useRef)(0), [Bw, Yw] = (0, iw.useState)(null), [Sw, xw] = (0, iw.useState)([]), [Gw, vw] = (0, iw.useState)([]), Cw = LF(jw), yw = Cw.draft, Rw = (0, OU.k)(jw), Ow = (0, iw.useRef)(null), Tw = Rw.map((ww => {
+        var Pw;
         let {
-          categoryKey: iI,
-          tab: pI
-        } = II;
-        return LI(null === pI ? null !== (JI = EI[iI].customTitle) && void 0 !== JI ? JI : iI : `bedwarsShop:${pI}`)
-      })), YI = [...OI, DI && "manageLobby", SI.editable && "editQuickBuy", TI && "editing"].join(), RI = function(II, JI) {
-        const [iI, pI] = (0, jI.useState)(""), [rI, mI] = (0, jI.useState)("measureIcons"), EI = (0, jI.useRef)(0), [gI, wI] = (0, jI.useState)(""), MI = `${iI}|${JI}`, uI = (0, jI.useRef)(null);
-        return (0, jI.useLayoutEffect)((() => {
-          const JI = II.current;
-          if (!JI) return;
-          const iI = new ResizeObserver((() => {
-            var II, iI;
-            const rI = JI.querySelector(qp);
-            pI(`${JI.offsetWidth}:${null!==(II=null===rI||void 0===rI?void 0:rI.offsetWidth)&&void 0!==II?II:0}x${null!==(iI=null===rI||void 0===rI?void 0:rI.offsetHeight)&&void 0!==iI?iI:0}`)
+          categoryKey: Uw,
+          tab: Fw
+        } = ww;
+        return Zw(null === Fw ? null !== (Pw = jw[Uw].customTitle) && void 0 !== Pw ? Pw : Uw : `bedwarsShop:${Fw}`)
+      })), Jw = [...Tw, Ew && "manageLobby", Cw.editable && "editQuickBuy", yw && "editing"].join(), Vw = function(ww, Pw) {
+        const [Uw, Fw] = (0, iw.useState)(""), [Dw, uw] = (0, iw.useState)("measureIcons"), jw = (0, iw.useRef)(0), [pw, ow] = (0, iw.useState)(""), Lw = `${Uw}|${Pw}`, Kw = (0, iw.useRef)(null);
+        return (0, iw.useLayoutEffect)((() => {
+          const Pw = ww.current;
+          if (!Pw) return;
+          const Uw = new ResizeObserver((() => {
+            var ww, Uw;
+            const Dw = Pw.querySelector(gF);
+            Fw(`${Pw.offsetWidth}:${null!==(ww=null===Dw||void 0===Dw?void 0:Dw.offsetWidth)&&void 0!==ww?ww:0}x${null!==(Uw=null===Dw||void 0===Dw?void 0:Dw.offsetHeight)&&void 0!==Uw?Uw:0}`)
           }));
-          return iI.observe(JI), uI.current = iI, () => {
-            iI.disconnect(), uI.current = null
+          return Uw.observe(Pw), Kw.current = Uw, () => {
+            Uw.disconnect(), Kw.current = null
           }
-        }), [II]), (0, jI.useLayoutEffect)((() => {
-          var JI;
-          const iI = uI.current,
-            pI = null === (JI = II.current) || void 0 === JI ? void 0 : JI.querySelector(qp);
-          if (iI && pI) return iI.observe(pI), () => {
-            iI.unobserve(pI)
+        }), [ww]), (0, iw.useLayoutEffect)((() => {
+          var Pw;
+          const Uw = Kw.current,
+            Fw = null === (Pw = ww.current) || void 0 === Pw ? void 0 : Pw.querySelector(gF);
+          if (Uw && Fw) return Uw.observe(Fw), () => {
+            Uw.unobserve(Fw)
           }
-        }), [II, JI]), (0, jI.useLayoutEffect)((() => {
-          mI("measureIcons")
-        }), [iI, JI]), (0, jI.useLayoutEffect)((() => {
-          const JI = II.current;
-          if (JI && 0 !== JI.offsetWidth)
-            if ("measureIcons" === rI) EI.current = JI.offsetHeight, mI("measureNames");
-            else if ("measureNames" === rI) {
-            wI(MI);
-            const II = JI.querySelector(".BedwarsShopTabs"),
-              iI = JI.getBoundingClientRect().right - parseFloat(getComputedStyle(JI).paddingRight),
-              pI = JI.scrollWidth > JI.clientWidth + 1 || null !== II && II.getBoundingClientRect().right > iI + 1;
-            mI(JI.offsetHeight > EI.current || pI ? "icons" : "names")
+        }), [ww, Pw]), (0, iw.useLayoutEffect)((() => {
+          uw("measureIcons")
+        }), [Uw, Pw]), (0, iw.useLayoutEffect)((() => {
+          const Pw = ww.current;
+          if (Pw && 0 !== Pw.offsetWidth)
+            if ("measureIcons" === Dw) jw.current = Pw.offsetHeight, uw("measureNames");
+            else if ("measureNames" === Dw) {
+            ow(Lw);
+            const ww = Pw.querySelector(".BedwarsShopTabs"),
+              Uw = Pw.getBoundingClientRect().right - parseFloat(getComputedStyle(Pw).paddingRight),
+              Fw = Pw.scrollWidth > Pw.clientWidth + 1 || null !== ww && ww.getBoundingClientRect().right > Uw + 1;
+            uw(Pw.offsetHeight > jw.current || Fw ? "icons" : "names")
           }
-        }), [rI, iI, II, MI]), {
-          named: "names" === rI || "measureNames" === rI,
-          settled: ("names" === rI || "icons" === rI) && gI === MI
+        }), [Dw, Uw, ww, Lw]), {
+          named: "names" === Dw || "measureNames" === Dw,
+          settled: ("names" === Dw || "icons" === Dw) && pw === Lw
         }
-      }(aI, YI), QI = function(II, JI, iI, pI, rI) {
-        const [mI, EI] = (0, jI.useState)(""), [gI, wI] = (0, jI.useState)(!1);
-        return (0, jI.useLayoutEffect)((() => {
-          const JI = II.current;
-          if (!JI) return;
-          const iI = new ResizeObserver((() => {
-            EI(`${JI.offsetWidth}x${JI.offsetHeight}`)
+      }(Ow, Jw), rw = function(ww, Pw, Uw, Fw, Dw) {
+        const [uw, jw] = (0, iw.useState)(""), [pw, ow] = (0, iw.useState)(!1);
+        return (0, iw.useLayoutEffect)((() => {
+          const Pw = ww.current;
+          if (!Pw) return;
+          const Uw = new ResizeObserver((() => {
+            jw(`${Pw.offsetWidth}x${Pw.offsetHeight}`)
           }));
-          return iI.observe(JI), () => {
-            iI.disconnect()
+          return Uw.observe(Pw), () => {
+            Uw.disconnect()
           }
-        }), [II]), (0, jI.useLayoutEffect)((() => {
-          wI(!1)
-        }), [mI, pI]), (0, jI.useLayoutEffect)((() => {
-          const II = JI.current,
-            pI = iI.current;
-          !gI && rI && II && pI && II.offsetHeight > 0 && pI.offsetHeight > II.offsetHeight + 1 && wI(!0)
-        }), [JI, iI, gI, rI, mI, pI]), gI
-      }(CI, FI, NI, `${nI}|${YI}`, RI.settled), UI = null === (iI = dI.find((II => II.categoryKey === gI))) || void 0 === iI ? void 0 : iI.tab, lI = (0, Oi.s)(null !== UI && void 0 !== UI ? UI : null), vI = EI[gI].items, zI = (0, Oi.l)(vI), BI = (0, Oi.F)(vI), IJ = (0, Oi.J)(EI, gI, hI), JJ = II => MI(II, (0, xI.d)(II, null)), iJ = II => II.currency ? null === uI || void 0 === uI ? void 0 : uI[II.currency] : void 0, pJ = (0, jI.useRef)({
-        props: II,
-        items: vI,
-        selectedTab: UI
+        }), [ww]), (0, iw.useLayoutEffect)((() => {
+          ow(!1)
+        }), [uw, Fw]), (0, iw.useLayoutEffect)((() => {
+          const ww = Pw.current,
+            Fw = Uw.current;
+          !pw && Dw && ww && Fw && ww.offsetHeight > 0 && Fw.offsetHeight > ww.offsetHeight + 1 && ow(!0)
+        }), [Pw, Uw, pw, Dw, uw, Fw]), pw
+      }(qw, Mw, mw, `${Hw}|${Jw}`, Vw.settled), Iw = null === (Uw = Rw.find((ww => ww.categoryKey === pw))) || void 0 === Uw ? void 0 : Uw.tab, Xw = (0, OU.v)(null !== Iw && void 0 !== Iw ? Iw : null), Nw = jw[pw].items, bw = (0, OU.m)(Nw), wP = (0, OU.J)(Nw), PP = (0, OU.Q)(jw, pw, sw), UP = ww => Lw(ww, (0, tw.c)(ww, null)), FP = ww => ww.currency ? null === Kw || void 0 === Kw ? void 0 : Kw[ww.currency] : void 0, DP = (0, iw.useRef)({
+        props: ww,
+        items: Nw,
+        selectedTab: Iw
       });
-      pJ.current = {
-        props: II,
-        items: vI,
-        selectedTab: UI
-      }, (0, jI.useEffect)((() => {
-        var II;
-        null === (II = FI.current) || void 0 === II || II.scrollTo({
+      DP.current = {
+        props: ww,
+        items: Nw,
+        selectedTab: Iw
+      }, (0, iw.useEffect)((() => {
+        var ww;
+        null === (ww = Mw.current) || void 0 === ww || ww.scrollTo({
           top: 0
-        }), WI(null)
-      }), [gI]), (0, ai.d)((II => !XI && Kp.includes(II.code) && !II.ctrlKey && !II.altKey && !II.metaKey && !(0, Si.isTypingInInput)()), (II => {
-        var JI, iI;
-        (II.stopPropagation(), II.repeat) || (null === (JI = FI.current) || void 0 === JI || null === (iI = JI.querySelector(`.BedwarsTile[data-key-code="${II.code}"]`)) || void 0 === iI || iI.click())
+        }), Yw(null)
+      }), [pw]), (0, RU.c)((ww => !gw && sF.includes(ww.code) && !ww.ctrlKey && !ww.altKey && !ww.metaKey && !(0, vU.isTypingInInput)()), (ww => {
+        var Pw, Uw;
+        (ww.stopPropagation(), ww.repeat) || (null === (Pw = Mw.current) || void 0 === Pw || null === (Uw = Pw.querySelector(`.BedwarsTile[data-key-code="${ww.code}"]`)) || void 0 === Uw || Uw.click())
       }));
-      const rJ = II => {
-          fI((JI => [...JI, II]))
+      const uP = ww => {
+          xw((Pw => [...Pw, ww]))
         },
-        mJ = {
-          attempt: (II, JI, iI) => {
+        jP = {
+          attempt: (ww, Pw, Uw) => {
             const {
-              props: pI,
-              items: rI,
-              selectedTab: mI
-            } = pJ.current, EI = rI[II];
-            if (!EI) return !1;
-            if (iI && pI.awaitingPurchase) return !0;
-            const gI = (0, xI.d)(EI, null),
-              wI = (0, Oi.I)(EI, pI.canAfford(EI, gI));
-            if ("buy" !== wI) return JI.animate([{
+              props: Fw,
+              items: Dw,
+              selectedTab: uw
+            } = DP.current, jw = Dw[ww];
+            if (!jw) return !1;
+            if (Uw && Fw.awaitingPurchase) return !0;
+            const pw = (0, tw.c)(jw, null),
+              ow = (0, OU.N)(jw, Fw.canAfford(jw, pw));
+            if ("buy" !== ow) return Pw.animate([{
               translate: "0"
             }, {
               translate: "-6px"
@@ -7214,935 +7214,935 @@ export const modules = {
               translate: "0"
             }], {
               duration: 420
-            }), "short" === wI && EI.currency && rJ({
-              id: AI.current++,
-              currency: EI.currency,
+            }), "short" === ow && jw.currency && uP({
+              id: fw.current++,
+              currency: jw.currency,
               amount: null
             }), !1;
-            pI.buy(II, EI), JI.animate([{
+            Fw.buy(ww, jw), Pw.animate([{
               filter: "brightness(1.7)"
             }, {
               filter: "brightness(1)"
             }], {
               duration: 450
-            }), EI.currency && gI > 0 && rJ({
-              id: AI.current++,
-              currency: EI.currency,
-              amount: gI
+            }), jw.currency && pw > 0 && uP({
+              id: fw.current++,
+              currency: jw.currency,
+              amount: pw
             });
-            const MI = JI.querySelector(".BedwarsTileArtBox");
-            if (MI && mI && !Zp.includes(mI)) {
-              const II = MI.getBoundingClientRect(),
-                JI = {
-                  id: AI.current++,
-                  item: EI,
-                  left: II.left,
-                  top: II.top,
-                  size: II.width,
-                  drop: window.innerHeight - II.top
+            const Lw = Pw.querySelector(".BedwarsTileArtBox");
+            if (Lw && uw && !nF.includes(uw)) {
+              const ww = Lw.getBoundingClientRect(),
+                Pw = {
+                  id: fw.current++,
+                  item: jw,
+                  left: ww.left,
+                  top: ww.top,
+                  size: ww.width,
+                  drop: window.innerHeight - ww.top
                 };
-              tI((II => [...II, JI]))
+              vw((ww => [...ww, Pw]))
             }
             return !0
           },
-          showTip: (II, JI) => {
-            if (null === II || null === JI) return void WI(null);
-            const iI = JI.getBoundingClientRect();
-            WI({
-              itemKey: II,
-              left: iI.left + iI.width / 2,
-              top: iI.top,
-              bottom: iI.bottom
+          showTip: (ww, Pw) => {
+            if (null === ww || null === Pw) return void Yw(null);
+            const Uw = Pw.getBoundingClientRect();
+            Yw({
+              itemKey: ww,
+              left: Uw.left + Uw.width / 2,
+              top: Uw.top,
+              bottom: Uw.bottom
             })
           }
         },
-        EJ = (II, JI, iI) => {
-          var pI;
-          const rI = vI[JI];
-          return (0, yI.jsx)(ip, {
-            itemKey: JI,
-            keyCode: null !== (pI = Kp[iI]) && void 0 !== pI ? pI : null,
-            touch: XI,
-            item: rI,
-            state: (0, Oi.I)(rI, JJ(rI)),
-            currency: iJ(rI),
-            waiting: kI,
-            actions: mJ
-          }, II)
+        pP = (ww, Pw, Uw) => {
+          var Fw;
+          const Dw = Nw[Pw];
+          return (0, lw.jsx)(PF, {
+            itemKey: Pw,
+            keyCode: null !== (Fw = sF[Uw]) && void 0 !== Fw ? Fw : null,
+            touch: gw,
+            item: Dw,
+            state: (0, OU.N)(Dw, UP(Dw)),
+            currency: FP(Dw),
+            waiting: ew,
+            actions: jP
+          }, ww)
         },
-        gJ = SI.editable,
-        wJ = gJ && {
-          editing: null !== TI,
-          disabled: SI.saving,
+        oP = Cw.editable,
+        LP = oP && {
+          editing: null !== yw,
+          disabled: Cw.saving,
           toggle: () => {
-            null === TI ? SI.start() : SI.finish(), wI(gJ.categoryKey)
+            null === yw ? Cw.start() : Cw.finish(), ow(oP.categoryKey)
           }
         },
-        MJ = VI ? vI[VI.itemKey] : void 0;
-      (0, hp.g)(void 0 !== MJ, WI);
-      const uJ = {
-        "--bwRows": KI,
-        "--bwCols": ZI.columns,
-        "--bwTileMinW": `${ZI.minTileWidth}px`,
+        KP = Bw ? Nw[Bw.itemKey] : void 0;
+      (0, WF.j)(void 0 !== KP, Yw);
+      const tP = {
+        "--bwRows": Aw,
+        "--bwCols": aw.columns,
+        "--bwTileMinW": `${aw.minTileWidth}px`,
         "--bwRepeat": "250ms"
       };
-      return (0, yI.jsxs)("div", {
-        ref: CI,
-        className: mI()("BedwarsShopHost", {
-          BedwarsShopTouch: XI,
-          BedwarsShopScrolls: QI,
-          BedwarsShopFullTiles: ZI.fullTiles
+      return (0, lw.jsxs)("div", {
+        ref: qw,
+        className: uw()("BedwarsShopHost", {
+          BedwarsShopTouch: gw,
+          BedwarsShopScrolls: rw,
+          BedwarsShopFullTiles: aw.fullTiles
         }),
-        style: uJ,
-        children: [(0, yI.jsxs)(pI.d, {
+        style: tP,
+        children: [(0, lw.jsxs)(Fw.d, {
           level: 3,
           size: "large",
           surface: "panel",
-          className: mI()("BedwarsShop", {
-            BedwarsShopEditing: TI
+          className: uw()("BedwarsShop", {
+            BedwarsShopEditing: yw
           }),
-          children: [(0, yI.jsxs)("header", {
-            ref: aI,
+          children: [(0, lw.jsxs)("header", {
+            ref: Ow,
             className: "BedwarsShopHead",
-            children: [(0, yI.jsx)(Mp, {
-              tabs: dI,
-              labels: OI,
-              named: RI.named,
-              selectedCategoryKey: gI,
-              selectCategory: wI,
-              traderDot: HI,
-              disabled: II => {
+            children: [(0, lw.jsx)(oF, {
+              tabs: Rw,
+              labels: Tw,
+              named: Vw.named,
+              selectedCategoryKey: pw,
+              selectCategory: ow,
+              traderDot: Ww,
+              disabled: ww => {
                 let {
-                  categoryKey: JI,
-                  tab: iI
-                } = II;
-                return null !== TI && ! function(II, JI) {
-                  return "quickBuy" === II || Object.values(JI).some((II => {
-                    var JI;
-                    return void 0 !== (null === (JI = II.bedwars) || void 0 === JI ? void 0 : JI.pin)
+                  categoryKey: Pw,
+                  tab: Uw
+                } = ww;
+                return null !== yw && ! function(ww, Pw) {
+                  return "quickBuy" === ww || Object.values(Pw).some((ww => {
+                    var Pw;
+                    return void 0 !== (null === (Pw = ww.bedwars) || void 0 === Pw ? void 0 : Pw.pin)
                   }))
-                }(iI, EI[JI].items)
+                }(Uw, jw[Pw].items)
               },
-              editKey: wJ,
-              manageLobby: DI
-            }), TI && gJ && wJ && (0, yI.jsx)(Ui, {
-              count: TI.length,
-              max: gJ.maxPins,
-              canReset: !Ri(TI, gJ.defaults),
+              editKey: LP,
+              manageLobby: Ew
+            }), yw && oP && LP && (0, lw.jsx)(VU, {
+              count: yw.length,
+              max: oP.maxPins,
+              canReset: !TU(yw, oP.defaults),
               onReset: () => {
-                SI.setDraft([...gJ.defaults])
+                Cw.setDraft([...oP.defaults])
               },
-              onDone: wJ.toggle
-            }), !TI && (0, yI.jsx)(Lp, {
-              currencyAmounts: uI,
-              fx: GI,
-              onFxEnd: II => {
-                fI((JI => JI.filter((JI => JI.id !== II))))
+              onDone: LP.toggle
+            }), !yw && (0, lw.jsx)(hF, {
+              currencyAmounts: Kw,
+              fx: Sw,
+              onFxEnd: ww => {
+                xw((Pw => Pw.filter((Pw => Pw.id !== ww))))
               }
-            }), (0, yI.jsx)("div", {
-              ref: qI,
+            }), (0, lw.jsx)("div", {
+              ref: nw,
               className: "BedwarsShopClose"
             })]
-          }), (0, yI.jsxs)(pI.d, {
+          }), (0, lw.jsxs)(Fw.d, {
             level: 2,
             surface: "sunken",
             className: "BedwarsShopMain",
             style: {
-              "--bwWellH": nI
+              "--bwWellH": Hw
             },
-            children: [(0, yI.jsx)("div", {
-              ref: NI,
+            children: [(0, lw.jsx)("div", {
+              ref: mw,
               className: "BedwarsShopRuler",
               "aria-hidden": !0
-            }), (0, yI.jsx)("div", {
-              ref: FI,
+            }), (0, lw.jsx)("div", {
+              ref: Mw,
               className: "BedwarsShopWell",
               "data-pad-initial-area": !0,
               onScroll: () => {
-                WI(null)
+                Yw(null)
               },
-              children: (0, yI.jsxs)("div", {
-                className: mI()("BedwarsShopWellInner", {
-                  BedwarsShopWellChipIn: (0, Oi.q)(vI)
+              children: (0, lw.jsxs)("div", {
+                className: uw()("BedwarsShopWellInner", {
+                  BedwarsShopWellChipIn: (0, OU.q)(Nw)
                 }),
-                children: [lI && (0, yI.jsx)("div", {
+                children: [Xw && (0, lw.jsx)("div", {
                   className: "BedwarsShopRows",
-                  children: PI()
-                }), zI.length > 0 && (0, yI.jsx)("div", {
+                  children: hw()
+                }), bw.length > 0 && (0, lw.jsx)("div", {
                   className: "BedwarsShopBoard",
                   style: {
-                    "--bwStats": zI.length
+                    "--bwStats": bw.length
                   },
-                  children: zI.map(((II, JI) => {
+                  children: bw.map(((ww, Pw) => {
                     let {
-                      stat: iI,
-                      itemKey: pI
-                    } = II;
-                    return EJ(iI, pI, JI)
+                      stat: Uw,
+                      itemKey: Fw
+                    } = ww;
+                    return pP(Uw, Fw, Pw)
                   }))
-                }), TI && gJ && !lI && (0, yI.jsx)(mp, {
-                  shopInfo: EI,
-                  categoryKey: gI,
-                  editable: gJ,
-                  draft: TI,
-                  setDraft: SI.setDraft,
-                  touch: XI,
-                  tileStateOf: II => (0, Oi.I)(II, JJ(II)),
-                  currencyOf: iJ,
-                  keyCodes: Kp
-                }, gI), !TI && !lI && (0, yI.jsx)("div", {
-                  className: mI()("BedwarsShopGrid", {
-                    BedwarsShopGridTransposed: null !== IJ
+                }), yw && oP && !Xw && (0, lw.jsx)(DF, {
+                  shopInfo: jw,
+                  categoryKey: pw,
+                  editable: oP,
+                  draft: yw,
+                  setDraft: Cw.setDraft,
+                  touch: gw,
+                  tileStateOf: ww => (0, OU.N)(ww, UP(ww)),
+                  currencyOf: FP,
+                  keyCodes: sF
+                }, pw), !yw && !Xw && (0, lw.jsx)("div", {
+                  className: uw()("BedwarsShopGrid", {
+                    BedwarsShopGridTransposed: null !== PP
                   }),
-                  style: null === IJ ? void 0 : {
-                    "--bwGridRows": IJ
+                  style: null === PP ? void 0 : {
+                    "--bwGridRows": PP
                   },
-                  children: BI.map(((II, JI) => EJ(II, II, zI.length + JI)))
+                  children: wP.map(((ww, Pw) => pP(ww, ww, bw.length + Pw)))
                 })]
               })
-            }), (0, yI.jsx)(kp, {
-              scrollerRef: FI
+            }), (0, lw.jsx)(KF, {
+              scrollerRef: Mw
             })]
-          }), eI]
-        }), VI && MJ && (0, yI.jsxs)(pI.d, {
+          }), Qw]
+        }), Bw && KP && (0, lw.jsxs)(Fw.d, {
           level: 3,
           surface: "page",
-          className: mI()("BedwarsShopTip", {
-            BedwarsShopTipBelow: VI.top < 120
+          className: uw()("BedwarsShopTip", {
+            BedwarsShopTipBelow: Bw.top < 120
           }),
           style: {
-            "--bwTipX": `${VI.left}px`,
-            top: VI.top < 120 ? VI.bottom : VI.top
+            "--bwTipX": `${Bw.left}px`,
+            top: Bw.top < 120 ? Bw.bottom : Bw.top
           },
-          children: [(0, yI.jsx)("b", {
-            children: (0, yI.jsx)(bI.c, {
-              text: null !== (rI = MJ.customTitle) && void 0 !== rI ? rI : VI.itemKey
+          children: [(0, lw.jsx)("b", {
+            children: (0, lw.jsx)(zw.d, {
+              text: null !== (Dw = KP.customTitle) && void 0 !== Dw ? Dw : Bw.itemKey
             })
-          }), (0, yI.jsx)(bI.c, {
-            text: MJ.description
+          }), (0, lw.jsx)(zw.d, {
+            text: KP.description
           })]
-        }), sI.map((II => (0, yI.jsx)("span", {
+        }), Gw.map((ww => (0, lw.jsx)("span", {
           className: "BedwarsShopFlyer",
           style: {
-            left: II.left,
-            top: II.top,
-            width: II.size,
-            height: II.size,
-            "--bwDrop": `${II.drop}px`
+            left: ww.left,
+            top: ww.top,
+            width: ww.size,
+            height: ww.size,
+            "--bwDrop": `${ww.drop}px`
           },
           onAnimationEnd: () => {
-            tI((JI => JI.filter((JI => JI.id !== II.id))))
+            vw((Pw => Pw.filter((Pw => Pw.id !== ww.id))))
           },
-          children: II.item.image && (0, yI.jsx)(cI, {
-            item: II.item
+          children: ww.item.image && (0, lw.jsx)(dw, {
+            item: ww.item
           })
-        }, II.id)))]
+        }, ww.id)))]
       })
     }
 
-    function cp(II) {
+    function AF(ww) {
       let {
-        currency: JI,
-        info: iI,
-        smaller: pI,
-        show: rI
-      } = II;
-      const EI = (0, jI.useRef)(null);
-      (0, Pp.k)(JI, EI, rI);
-      const gI = (0, Pp.o)(JI, iI.amount);
-      return (0, yI.jsxs)("div", {
-        className: mI()("ShopCurrencyDiv", {
-          SmallText: pI
+        currency: Pw,
+        info: Uw,
+        smaller: Fw,
+        show: Dw
+      } = ww;
+      const jw = (0, iw.useRef)(null);
+      (0, eF.g)(Pw, jw, Dw);
+      const pw = (0, eF.j)(Pw, Uw.amount);
+      return (0, lw.jsxs)("div", {
+        className: uw()("ShopCurrencyDiv", {
+          SmallText: Fw
         }),
-        children: [(0, yI.jsxs)("div", {
+        children: [(0, lw.jsxs)("div", {
           className: "ShopCurrencyDetails",
-          children: [(0, yI.jsx)("div", {
-            ref: EI,
+          children: [(0, lw.jsx)("div", {
+            ref: jw,
             className: "ShopCurrencyAmtIcon",
             style: {
-              color: iI.iconColour
+              color: Uw.iconColour
             },
-            children: (0, yI.jsx)(Ci, {
-              iconName: iI.icon
+            children: (0, lw.jsx)(HU, {
+              iconName: Uw.icon
             })
-          }), "\xa0", (0, ep.d)(gI, 6)]
-        }), void 0 !== iI.subtext && iI.subtext.length > 0 && (0, yI.jsx)("div", {
+          }), "\xa0", (0, tF.d)(pw, 6)]
+        }), void 0 !== Uw.subtext && Uw.subtext.length > 0 && (0, lw.jsx)("div", {
           className: "ShopCurrencySubtext",
-          children: (0, yI.jsx)(bI.c, {
-            text: iI.subtext
+          children: (0, lw.jsx)(zw.d, {
+            text: Uw.subtext
           })
         })]
       })
     }
-    var np = iI(870);
-    class Cp {
-      constructor(II) {
-        this.info = II
+    var lF = Uw(868);
+    class dF {
+      constructor(ww) {
+        this.info = ww
       }
-      static fromShopInfo(II) {
-        const JI = {};
-        for (const iI in II) {
-          const pI = !0 === II[iI].redDot && !0 !== II[iI].forceRemoveRedDot;
-          JI[iI] = {
-            redDot: pI,
+      static fromShopInfo(ww) {
+        const Pw = {};
+        for (const Uw in ww) {
+          const Fw = !0 === ww[Uw].redDot && !0 !== ww[Uw].forceRemoveRedDot;
+          Pw[Uw] = {
+            redDot: Fw,
             items: {}
           };
-          for (const rI in II[iI].items) {
-            const pI = II[iI].items[rI],
-              mI = !0 === pI.redDot && !0 !== pI.forceRemoveRedDot;
-            JI[iI].items[rI] = {
-              redDot: mI
+          for (const Dw in ww[Uw].items) {
+            const Fw = ww[Uw].items[Dw],
+              uw = !0 === Fw.redDot && !0 !== Fw.forceRemoveRedDot;
+            Pw[Uw].items[Dw] = {
+              redDot: uw
             }
           }
         }
-        return new Cp(JI)
+        return new dF(Pw)
       }
       anyCategoryHasRedDots() {
-        for (const II in this.info)
-          if (this.categoryHasRedDot(II)) return !0;
+        for (const ww in this.info)
+          if (this.categoryHasRedDot(ww)) return !0;
         return !1
       }
-      doesCategoryExist(II) {
-        return !(0, qI.G)(this.info[II])
+      doesCategoryExist(ww) {
+        return !(0, nw.C)(this.info[ww])
       }
-      categoryHasRedDot(II) {
-        return !0 === this.info[II].redDot
+      categoryHasRedDot(ww) {
+        return !0 === this.info[ww].redDot
       }
-      updateCategoryRedDot(II, JI) {
-        this.info[II].redDot = JI
+      updateCategoryRedDot(ww, Pw) {
+        this.info[ww].redDot = Pw
       }
-      doesItemExist(II, JI) {
-        return this.doesCategoryExist(II) && !(0, qI.G)(this.info[II].items[JI])
+      doesItemExist(ww, Pw) {
+        return this.doesCategoryExist(ww) && !(0, nw.C)(this.info[ww].items[Pw])
       }
-      itemHasRedDot(II, JI) {
-        return !0 === this.info[II].items[JI].redDot
+      itemHasRedDot(ww, Pw) {
+        return !0 === this.info[ww].items[Pw].redDot
       }
-      updateItemRedDot(II, JI, iI) {
-        this.info[II].items[JI].redDot = iI
+      updateItemRedDot(ww, Pw, Uw) {
+        this.info[ww].items[Pw].redDot = Uw
       }
       shallowCopy() {
-        return new Cp(this.info)
+        return new dF(this.info)
       }
     }
 
-    function Fp(II, JI) {
-      return `${II}\x1f${JI}`
+    function HF(ww, Pw) {
+      return `${ww}\x1f${Pw}`
     }
 
-    function Np(II, JI, iI) {
-      const pI = Cp.fromShopInfo(II);
-      for (const gI in II) {
-        var rI;
-        if (iI.doesCategoryExist(gI)) {
-          (null === (rI = JI[gI]) || void 0 === rI ? void 0 : rI.redDot) === II[gI].redDot && pI.updateCategoryRedDot(gI, iI.categoryHasRedDot(gI));
-          for (const rI in II[gI].items) {
-            var mI, EI;
-            iI.doesItemExist(gI, rI) && ((null === (mI = JI[gI]) || void 0 === mI || null === (EI = mI.items[rI]) || void 0 === EI ? void 0 : EI.redDot) === II[gI].items[rI].redDot && pI.updateItemRedDot(gI, rI, iI.itemHasRedDot(gI, rI)))
+    function qF(ww, Pw, Uw) {
+      const Fw = dF.fromShopInfo(ww);
+      for (const pw in ww) {
+        var Dw;
+        if (Uw.doesCategoryExist(pw)) {
+          (null === (Dw = Pw[pw]) || void 0 === Dw ? void 0 : Dw.redDot) === ww[pw].redDot && Fw.updateCategoryRedDot(pw, Uw.categoryHasRedDot(pw));
+          for (const Dw in ww[pw].items) {
+            var uw, jw;
+            Uw.doesItemExist(pw, Dw) && ((null === (uw = Pw[pw]) || void 0 === uw || null === (jw = uw.items[Dw]) || void 0 === jw ? void 0 : jw.redDot) === ww[pw].items[Dw].redDot && Fw.updateItemRedDot(pw, Dw, Uw.itemHasRedDot(pw, Dw)))
           }
         }
       }
-      return pI
+      return Fw
     }
 
-    function Ap(II, JI, iI, pI, rI) {
-      if (null !== JI && !pI) return JI;
-      if (null === iI || !II[iI] || rI && !pI) {
-        const JI = (0, Oi.m)(II);
-        return JI.length > 0 ? JI[0] : null
+    function MF(ww, Pw, Uw, Fw, Dw) {
+      if (null !== Pw && !Fw) return Pw;
+      if (null === Uw || !ww[Uw] || Dw && !Fw) {
+        const Pw = (0, OU.p)(ww);
+        return Pw.length > 0 ? Pw[0] : null
       }
-      return iI
+      return Uw
     }
 
-    function Vp(II, JI, iI) {
-      if ((0, qI.G)(II) || 0 === Object.keys(II).length) return {
+    function mF(ww, Pw, Uw) {
+      if ((0, nw.C)(ww) || 0 === Object.keys(ww).length) return {
         shopInfo: {},
-        redDotInfo: Cp.fromShopInfo({}),
+        redDotInfo: dF.fromShopInfo({}),
         selectedCategoryKey: null
       };
       const {
-        shopInfo: pI,
-        autoSelectCategory: rI
-      } = function(II) {
-        const JI = np.siteUsedData[np.siteUsed].adConfig.showRewardedAds,
-          iI = {};
-        let pI = null;
-        for (const rI in II) {
-          const mI = II[rI],
-            EI = {};
-          let gI = !1;
-          for (const II in mI.items) {
-            const iI = mI.items[II];
-            (0, xI.j)(iI, JI) && (EI[II] = iI, gI = !0)
+        shopInfo: Fw,
+        autoSelectCategory: Dw
+      } = function(ww) {
+        const Pw = lF.siteUsedData[lF.siteUsed].adConfig.showRewardedAds,
+          Uw = {};
+        let Fw = null;
+        for (const Dw in ww) {
+          const uw = ww[Dw],
+            jw = {};
+          let pw = !1;
+          for (const ww in uw.items) {
+            const Uw = uw.items[ww];
+            (0, tw.i)(Uw, Pw) && (jw[ww] = Uw, pw = !0)
           }
-          gI && (iI[rI] = {
-            ...mI,
-            items: EI
-          }, !0 === mI.autoSelectCategory && (pI = rI))
+          pw && (Uw[Dw] = {
+            ...uw,
+            items: jw
+          }, !0 === uw.autoSelectCategory && (Fw = Dw))
         }
         return {
-          shopInfo: iI,
-          autoSelectCategory: pI
+          shopInfo: Uw,
+          autoSelectCategory: Fw
         }
-      }(II);
+      }(ww);
       return {
-        shopInfo: pI,
-        redDotInfo: Np(pI, JI.shopInfo, JI.redDotInfo),
-        selectedCategoryKey: Ap(pI, rI, JI.selectedCategoryKey, iI, (0, Oi.r)(pI) && !(0, Oi.r)(JI.shopInfo))
+        shopInfo: Fw,
+        redDotInfo: qF(Fw, Pw.shopInfo, Pw.redDotInfo),
+        selectedCategoryKey: MF(Fw, Dw, Pw.selectedCategoryKey, Uw, (0, OU.u)(Fw) && !(0, OU.u)(Pw.shopInfo))
       }
     }
 
-    function bp(II, JI, iI, pI, rI) {
-      const mI = {},
-        EI = (II, JI, EI, gI) => {
-          var wI, MI;
-          const uI = Fp(II, JI),
-            kI = null !== (wI = iI[uI]) && void 0 !== wI ? wI : iI[JI];
-          if (null !== (MI = gI.userInput) && void 0 !== MI && MI.type) switch (gI.userInput.type) {
+    function fF(ww, Pw, Uw, Fw, Dw) {
+      const uw = {},
+        jw = (ww, Pw, jw, pw) => {
+          var ow, Lw;
+          const Kw = HF(ww, Pw),
+            ew = null !== (ow = Uw[Kw]) && void 0 !== ow ? ow : Uw[Pw];
+          if (null !== (Lw = pw.userInput) && void 0 !== Lw && Lw.type) switch (pw.userInput.type) {
             case "dropdown": {
-              var eI;
-              const II = !kI || !gI.userInput.dropdownOptions.some((II => (0, xI.f)(II) === kI)),
-                JI = gI.userInput.shouldResetSelectionOnOptionsChange && ("dropdown" !== (null === EI || void 0 === EI || null === (eI = EI.userInput) || void 0 === eI ? void 0 : eI.type) || JSON.stringify(EI.userInput.dropdownOptions) !== JSON.stringify(gI.userInput.dropdownOptions)),
-                iI = gI.userInput,
-                pI = !(0, qI.G)(iI.initialValue) && iI.dropdownOptions.some((II => (0, xI.f)(II) === iI.initialValue));
-              var PI;
-              if (II || JI)
-                if (pI) mI[uI] = null !== (PI = gI.userInput.initialValue) && void 0 !== PI ? PI : null;
-                else gI.userInput.dropdownOptions.length > 0 ? mI[uI] = (0, xI.f)(gI.userInput.dropdownOptions[0]) : mI[uI] = null;
-              else mI[uI] = kI;
+              var Qw;
+              const ww = !ew || !pw.userInput.dropdownOptions.some((ww => (0, tw.d)(ww) === ew)),
+                Pw = pw.userInput.shouldResetSelectionOnOptionsChange && ("dropdown" !== (null === jw || void 0 === jw || null === (Qw = jw.userInput) || void 0 === Qw ? void 0 : Qw.type) || JSON.stringify(jw.userInput.dropdownOptions) !== JSON.stringify(pw.userInput.dropdownOptions)),
+                Uw = pw.userInput,
+                Fw = !(0, nw.C)(Uw.initialValue) && Uw.dropdownOptions.some((ww => (0, tw.d)(ww) === Uw.initialValue));
+              var hw;
+              if (ww || Pw)
+                if (Fw) uw[Kw] = null !== (hw = pw.userInput.initialValue) && void 0 !== hw ? hw : null;
+                else pw.userInput.dropdownOptions.length > 0 ? uw[Kw] = (0, tw.d)(pw.userInput.dropdownOptions[0]) : uw[Kw] = null;
+              else uw[Kw] = ew;
               return
             }
             case "text":
             case "number":
-              var DI, LI, XI;
-              if ((null === EI || void 0 === EI ? void 0 : EI.userInput) !== gI.userInput) mI[uI] = null !== (DI = null !== (LI = gI.userInput.initialValue) && void 0 !== LI ? LI : kI) && void 0 !== DI ? DI : "";
-              else mI[uI] = null !== (XI = null !== kI && void 0 !== kI ? kI : gI.userInput.initialValue) && void 0 !== XI ? XI : "";
+              var Ew, Zw, gw;
+              if ((null === jw || void 0 === jw ? void 0 : jw.userInput) !== pw.userInput) uw[Kw] = null !== (Ew = null !== (Zw = pw.userInput.initialValue) && void 0 !== Zw ? Zw : ew) && void 0 !== Ew ? Ew : "";
+              else uw[Kw] = null !== (gw = null !== ew && void 0 !== ew ? ew : pw.userInput.initialValue) && void 0 !== gw ? gw : "";
               return;
             case "color":
-              var HI, hI, ZI;
-              if ((null === EI || void 0 === EI ? void 0 : EI.userInput) !== gI.userInput) mI[uI] = null !== (HI = null !== (hI = gI.userInput.initialValue) && void 0 !== hI ? hI : kI) && void 0 !== HI ? HI : "#000000";
-              else mI[uI] = null !== (ZI = null !== kI && void 0 !== kI ? kI : gI.userInput.initialValue) && void 0 !== ZI ? ZI : "#000000";
+              var Ww, sw, aw;
+              if ((null === jw || void 0 === jw ? void 0 : jw.userInput) !== pw.userInput) uw[Kw] = null !== (Ww = null !== (sw = pw.userInput.initialValue) && void 0 !== sw ? sw : ew) && void 0 !== Ww ? Ww : "#000000";
+              else uw[Kw] = null !== (aw = null !== ew && void 0 !== ew ? ew : pw.userInput.initialValue) && void 0 !== aw ? aw : "#000000";
               return;
             case "player": {
-              const II = (0, xI.g)(pI, rI, gI.userInput);
-              return void(kI && II.includes(kI) ? mI[uI] = kI : mI[uI] = II.length > 0 ? II[0] : null)
+              const ww = (0, tw.e)(Fw, Dw, pw.userInput);
+              return void(ew && ww.includes(ew) ? uw[Kw] = ew : uw[Kw] = ww.length > 0 ? ww[0] : null)
             }
           }
         };
-      for (const wI in II)
-        for (const iI in II[wI].items) {
-          var gI;
-          const pI = II[wI].items[iI];
-          EI(wI, iI, null === (gI = JI[wI]) || void 0 === gI ? void 0 : gI.items[iI], pI)
+      for (const ow in ww)
+        for (const Uw in ww[ow].items) {
+          var pw;
+          const Fw = ww[ow].items[Uw];
+          jw(ow, Uw, null === (pw = Pw[ow]) || void 0 === pw ? void 0 : pw.items[Uw], Fw)
         }
-      return mI
+      return uw
     }
-    const Wp = (0, jI.memo)((function(II) {
+    const BF = (0, iw.memo)((function(ww) {
       let {
-        show: JI,
-        LegacySidebar: iI
-      } = II;
+        show: Pw,
+        LegacySidebar: Uw
+      } = ww;
       const {
-        t: rI
-      } = (0, oI.D)(), MI = (0, eI.l)("players", fp), uI = (0, eI.l)("players", sp), qI = (0, TI.b)(), [hI, ZI] = (0, jI.useState)({
+        t: Dw
+      } = (0, kw.F)(), Lw = (0, Qw.h)("players", iF), Kw = (0, Qw.h)("players", kF), nw = (0, yw.d)(), [sw, aw] = (0, iw.useState)({
         shopInfo: {},
         userInputsPerItem: {},
-        redDotInfo: Cp.fromShopInfo({}),
+        redDotInfo: dF.fromShopInfo({}),
         currencyAmounts: {},
         selectedCategoryKey: null,
         onBoughtInfo: null,
         awaitingPurchase: !1
-      }), KI = (0, jI.useRef)(""), nI = (0, jI.useRef)(null), GI = (0, jI.useRef)(0), fI = (0, jI.useRef)(void 0), sI = (0, jI.useRef)(null), OI = (0, jI.useRef)(hI), YI = (0, jI.useRef)(null), RI = (0, jI.useRef)(!1), QI = hI.redDotInfo.anyCategoryHasRedDots(), [UI, lI] = (0, jI.useState)(null), vI = (0, jI.useRef)(!1);
-      let zI = !1,
-        BI = 0,
-        IJ = 0;
-      if (hI.currencyAmounts) {
-        for (const II in hI.currencyAmounts) {
-          var JJ;
-          const JI = hI.currencyAmounts[II];
-          JI.hidden || (BI++, (null === (JJ = JI.subtext) || void 0 === JJ ? void 0 : JJ.length) > 0 && IJ++)
+      }), Aw = (0, iw.useRef)(""), Hw = (0, iw.useRef)(null), Sw = (0, iw.useRef)(0), xw = (0, iw.useRef)(void 0), Gw = (0, iw.useRef)(null), Tw = (0, iw.useRef)(sw), Jw = (0, iw.useRef)(null), Vw = (0, iw.useRef)(!1), rw = sw.redDotInfo.anyCategoryHasRedDots(), [Iw, Xw] = (0, iw.useState)(null), Nw = (0, iw.useRef)(!1);
+      let bw = !1,
+        wP = 0,
+        PP = 0;
+      if (sw.currencyAmounts) {
+        for (const ww in sw.currencyAmounts) {
+          var UP;
+          const Pw = sw.currencyAmounts[ww];
+          Pw.hidden || (wP++, (null === (UP = Pw.subtext) || void 0 === UP ? void 0 : UP.length) > 0 && PP++)
         }
-        zI = BI + IJ > 4
-      }(0, jI.useEffect)((() => {
-        CI.p.Mx("showShopIconRedDot", QI, !0)
-      }), [QI]), (0, jI.useEffect)((() => {
-        kI.gameBridge.send("setShopOpen", JI), JI || (clearTimeout(fI.current), ZI((II => II.awaitingPurchase ? {
-          ...II,
+        bw = wP + PP > 4
+      }(0, iw.useEffect)((() => {
+        qw.l.Kt("showShopIconRedDot", rw, !0)
+      }), [rw]), (0, iw.useEffect)((() => {
+        ew.gameBridge.send("setShopOpen", Pw), Pw || (clearTimeout(xw.current), aw((ww => ww.awaitingPurchase ? {
+          ...ww,
           awaitingPurchase: !1
-        } : II)))
-      }), [JI]), (0, jI.useEffect)((() => () => {
-        kI.gameBridge.send("setShopOpen", !1), clearTimeout(fI.current)
-      }), []), (0, jI.useEffect)((() => {
-        var II;
-        OI.current = hI, (0, Qi.d)((null !== (II = YI.current) && void 0 !== II ? II : hI).shopInfo, hI.currencyAmounts)
-      }), [hI]), (0, jI.useEffect)((() => {
-        if (null === UI) return;
-        return (0, tI.b)("pointerdown", (II => {
-          const JI = II.target;
-          null !== JI && void 0 !== JI && JI.closest(".ShopItem") || lI(null)
+        } : ww)))
+      }), [Pw]), (0, iw.useEffect)((() => () => {
+        ew.gameBridge.send("setShopOpen", !1), clearTimeout(xw.current)
+      }), []), (0, iw.useEffect)((() => {
+        var ww;
+        Tw.current = sw, (0, JU.d)((null !== (ww = Jw.current) && void 0 !== ww ? ww : sw).shopInfo, sw.currencyAmounts)
+      }), [sw]), (0, iw.useEffect)((() => {
+        if (null === Iw) return;
+        return (0, vw.d)("pointerdown", (ww => {
+          const Pw = ww.target;
+          null !== Pw && void 0 !== Pw && Pw.closest(".ShopItem") || Xw(null)
         }))
-      }), [UI]);
-      const iJ = II => {
-          ZI((JI => ({
-            ...JI,
-            ...II
+      }), [Iw]);
+      const FP = ww => {
+          aw((Pw => ({
+            ...Pw,
+            ...ww
           })))
         },
-        pJ = II => {
-          var JI;
-          clearTimeout(null === (JI = hI.onBoughtInfo) || void 0 === JI ? void 0 : JI.timeout);
-          const iI = setTimeout((() => {
-            iJ({
+        DP = ww => {
+          var Pw;
+          clearTimeout(null === (Pw = sw.onBoughtInfo) || void 0 === Pw ? void 0 : Pw.timeout);
+          const Uw = setTimeout((() => {
+            FP({
               onBoughtInfo: null
             })
-          }), aI.d);
-          KI.current = II, iJ({
+          }), Ow.c);
+          Aw.current = ww, FP({
             onBoughtInfo: {
-              text: II,
-              timeout: iI,
-              categoryKey: nI.current
+              text: ww,
+              timeout: Uw,
+              categoryKey: Hw.current
             }
           })
         },
-        rJ = II => {
-          const JI = Vp(II, hI, !0);
-          return (0 === Object.keys(JI.shopInfo).length || RI.current && !(0, Oi.r)(JI.shopInfo)) && EI.b.closePage(wI.r.SHOP), {
-            ...JI,
-            userInputsPerItem: bp(JI.shopInfo, hI.shopInfo, hI.userInputsPerItem, MI, uI)
+        uP = ww => {
+          const Pw = mF(ww, sw, !0);
+          return (0 === Object.keys(Pw.shopInfo).length || Vw.current && !(0, OU.u)(Pw.shopInfo)) && jw.b.closePage(ow.p.SHOP), {
+            ...Pw,
+            userInputsPerItem: fF(Pw.shopInfo, sw.shopInfo, sw.userInputsPerItem, Lw, Kw)
           }
         },
-        mJ = () => {
-          var II;
-          return null !== (II = YI.current) && void 0 !== II ? II : hI
+        jP = () => {
+          var ww;
+          return null !== (ww = Jw.current) && void 0 !== ww ? ww : sw
         },
-        EJ = II => {
-          const JI = mJ(),
-            iI = Vp(II, JI, !1);
-          YI.current = iI, (0, Qi.d)(iI.shopInfo, OI.current.currencyAmounts);
-          const pI = iI.redDotInfo.anyCategoryHasRedDots();
-          pI !== JI.redDotInfo.anyCategoryHasRedDots() && CI.p.Mx("showShopIconRedDot", pI, !0)
+        pP = ww => {
+          const Pw = jP(),
+            Uw = mF(ww, Pw, !1);
+          Jw.current = Uw, (0, JU.d)(Uw.shopInfo, Tw.current.currencyAmounts);
+          const Fw = Uw.redDotInfo.anyCategoryHasRedDots();
+          Fw !== Pw.redDotInfo.anyCategoryHasRedDots() && qw.l.Kt("showShopIconRedDot", Fw, !0)
         },
-        gJ = () => {
-          const II = YI.current;
-          null !== II && (YI.current = null, ZI((JI => {
-            const iI = bp(II.shopInfo, JI.shopInfo, JI.userInputsPerItem, MI, uI);
+        oP = () => {
+          const ww = Jw.current;
+          null !== ww && (Jw.current = null, aw((Pw => {
+            const Uw = fF(ww.shopInfo, Pw.shopInfo, Pw.userInputsPerItem, Lw, Kw);
             return {
-              ...JI,
-              ...II,
-              userInputsPerItem: iI
+              ...Pw,
+              ...ww,
+              userInputsPerItem: Uw
             }
           })))
         },
-        wJ = (II, JI, iI) => {
-          const pI = hI.selectedCategoryKey,
-            rI = Fp(pI, II),
-            mI = null !== iI && void 0 !== iI ? iI : hI.userInputsPerItem[rI],
-            EI = {
-              categoryKey: pI,
-              itemKey: II,
-              userInput: mI
+        LP = (ww, Pw, Uw) => {
+          const Fw = sw.selectedCategoryKey,
+            Dw = HF(Fw, ww),
+            uw = null !== Uw && void 0 !== Uw ? Uw : sw.userInputsPerItem[Dw],
+            jw = {
+              categoryKey: Fw,
+              itemKey: ww,
+              userInput: uw
             };
-          if (nI.current = pI, JI.isRewardedAd) {
-            if (Date.now() - GI.current < 5e3) return;
-            (0, XI.cb)((() => {
-              var iI, pI, mI;
+          if (Hw.current = Fw, Pw.isRewardedAd) {
+            if (Date.now() - Sw.current < 5e3) return;
+            (0, gw.eb)((() => {
+              var Uw, Fw, uw;
               console.log("bought rewarded ad");
-              const gI = YI.current,
-                wI = (null !== gI && void 0 !== gI ? gI : OI.current).shopInfo,
-                MI = EI.categoryKey ? null === (iI = wI[EI.categoryKey]) || void 0 === iI ? void 0 : iI.items[II] : null;
-              if (!MI || !MI.isRewardedAd) return void console.warn("Shop item no longer valid or a rewarded ad, early out");
-              if (!((null === (pI = JI.userInput) || void 0 === pI ? void 0 : pI.type) === (null === MI || void 0 === MI || null === (mI = MI.userInput) || void 0 === mI ? void 0 : mI.type))) return void console.warn("Shop item input type changed, early out");
+              const pw = Jw.current,
+                ow = (null !== pw && void 0 !== pw ? pw : Tw.current).shopInfo,
+                Lw = jw.categoryKey ? null === (Uw = ow[jw.categoryKey]) || void 0 === Uw ? void 0 : Uw.items[ww] : null;
+              if (!Lw || !Lw.isRewardedAd) return void console.warn("Shop item no longer valid or a rewarded ad, early out");
+              if (!((null === (Fw = Pw.userInput) || void 0 === Fw ? void 0 : Fw.type) === (null === Lw || void 0 === Lw || null === (uw = Lw.userInput) || void 0 === uw ? void 0 : uw.type))) return void console.warn("Shop item input type changed, early out");
               const {
-                shopInfo: uI,
-                userInputsPerItem: xI
-              } = OI.current, eI = xJ.current;
-              EI.userInput = (null === gI ? xI : bp(gI.shopInfo, uI, xI, eI.playerIds, eI.localPlayerId))[rI], kI.gameBridge.send("buyShopItem", EI), JI.onBoughtMessage && pJ(JI.onBoughtMessage)
-            })), GI.current = Date.now()
+                shopInfo: Kw,
+                userInputsPerItem: tw
+              } = Tw.current, Qw = eP.current;
+              jw.userInput = (null === pw ? tw : fF(pw.shopInfo, Kw, tw, Qw.playerIds, Qw.localPlayerId))[Dw], ew.gameBridge.send("buyShopItem", jw), Pw.onBoughtMessage && DP(Pw.onBoughtMessage)
+            })), Sw.current = Date.now()
           } else {
-            kI.gameBridge.send("buyShopItem", EI), iJ({
+            ew.gameBridge.send("buyShopItem", jw), FP({
               awaitingPurchase: !0
-            }), clearTimeout(fI.current), fI.current = setTimeout((() => {
-              sI.current = null, iJ({
+            }), clearTimeout(xw.current), xw.current = setTimeout((() => {
+              Gw.current = null, FP({
                 awaitingPurchase: !1
               })
             }), 1e3);
-            const II = (0, xI.d)(JI, mI);
-            if (sI.current = null, !isNaN(II) && (0, aI.i)(hI.currencyAmounts, JI.currency)) {
-              0 !== II && (sI.current = {
-                currency: JI.currency,
-                amountBefore: hI.currencyAmounts[JI.currency].amount
+            const ww = (0, tw.c)(Pw, uw);
+            if (Gw.current = null, !isNaN(ww) && (0, Ow.g)(sw.currencyAmounts, Pw.currency)) {
+              0 !== ww && (Gw.current = {
+                currency: Pw.currency,
+                amountBefore: sw.currencyAmounts[Pw.currency].amount
               });
-              const iI = {
-                ...hI.currencyAmounts
+              const Uw = {
+                ...sw.currencyAmounts
               };
-              iI[JI.currency].amount -= II, iJ({
-                currencyAmounts: iI
+              Uw[Pw.currency].amount -= ww, FP({
+                currencyAmounts: Uw
               })
             }
-            JI.onBoughtMessage && pJ(JI.onBoughtMessage)
+            Pw.onBoughtMessage && DP(Pw.onBoughtMessage)
           }
         },
-        MJ = (II, JI) => {
-          if (null === JI || !II.shopInfo[JI]) return II;
-          let iI = II.redDotInfo;
-          return iI.categoryHasRedDot(JI) && (iI.updateCategoryRedDot(JI, !1), iI = iI.shallowCopy()), {
-            ...II,
-            selectedCategoryKey: JI,
-            redDotInfo: iI
+        KP = (ww, Pw) => {
+          if (null === Pw || !ww.shopInfo[Pw]) return ww;
+          let Uw = ww.redDotInfo;
+          return Uw.categoryHasRedDot(Pw) && (Uw.updateCategoryRedDot(Pw, !1), Uw = Uw.shallowCopy()), {
+            ...ww,
+            selectedCategoryKey: Pw,
+            redDotInfo: Uw
           }
         },
-        uJ = II => {
-          gJ(), ZI((JI => MJ(JI, II)))
+        tP = ww => {
+          oP(), aw((Pw => KP(Pw, ww)))
         };
-      (0, FI.d)(SI.l, (() => {
-        gJ(), ZI((II => {
-          const JI = (0, SI.o)((0, Oi.m)(II.shopInfo), II.selectedCategoryKey, (JI => (0, SI.j)(II.shopInfo[JI].items)));
-          return JI === II.selectedCategoryKey ? II : MJ(II, JI)
+      (0, Mw.i)(Cw.n, (() => {
+        oP(), aw((ww => {
+          const Pw = (0, Cw.o)((0, OU.p)(ww.shopInfo), ww.selectedCategoryKey, (Pw => (0, Cw.k)(ww.shopInfo[Pw].items)));
+          return Pw === ww.selectedCategoryKey ? ww : KP(ww, Pw)
         }))
-      })), (0, FI.d)("showShopFromServer", (II => {
+      })), (0, Mw.i)("showShopFromServer", (ww => {
         let {
-          toggle: iI,
-          mE: pI
-        } = II;
-        const rI = 0 !== Object.keys(mJ().shopInfo).length;
-        pI && uJ(pI), !rI || iI && JI ? EI.b.closePage(wI.r.SHOP) : EI.b.openPage(wI.r.SHOP)
-      })), (0, FI.d)(aI.k, (II => {
-        uJ(II), EI.b.openPage(wI.r.SHOP)
-      })), (0, FI.d)("closeShopOnDamaged", (() => {
-        JI && EI.b.close()
-      })), (0, FI.d)("overShopInfo", (II => {
-        pJ(II)
-      })), (0, NI.i)("currencyAmounts", (II => {
-        var JI;
-        const iI = sI.current;
-        iI && (null === II || void 0 === II || null === (JI = II[iI.currency]) || void 0 === JI ? void 0 : JI.amount) === iI.amountBefore ? iJ({
-          currencyAmounts: II
-        }) : (sI.current = null, iJ({
-          currencyAmounts: II,
+          toggle: Uw,
+          Xu: Fw
+        } = ww;
+        const Dw = 0 !== Object.keys(jP().shopInfo).length;
+        Fw && tP(Fw), !Dw || Uw && Pw ? jw.b.closePage(ow.p.SHOP) : jw.b.openPage(ow.p.SHOP)
+      })), (0, Mw.i)(Ow.h, (ww => {
+        tP(ww), jw.b.openPage(ow.p.SHOP)
+      })), (0, Mw.i)("closeShopOnDamaged", (() => {
+        Pw && jw.b.close()
+      })), (0, Mw.i)("overShopInfo", (ww => {
+        DP(ww)
+      })), (0, mw.j)("currencyAmounts", (ww => {
+        var Pw;
+        const Uw = Gw.current;
+        Uw && (null === ww || void 0 === ww || null === (Pw = ww[Uw.currency]) || void 0 === Pw ? void 0 : Pw.amount) === Uw.amountBefore ? FP({
+          currencyAmounts: ww
+        }) : (Gw.current = null, FP({
+          currencyAmounts: ww,
           awaitingPurchase: !1
         }))
-      })), (0, NI.i)("shopInfo", (II => {
-        JI ? iJ({
-          ...rJ(II),
+      })), (0, mw.j)("shopInfo", (ww => {
+        Pw ? FP({
+          ...uP(ww),
           awaitingPurchase: !1
-        }) : EJ(II)
-      })), (0, jI.useLayoutEffect)((() => {
-        JI && (RI.current = (0, Oi.r)(mJ().shopInfo), gJ())
-      }), [JI]);
-      const xJ = (0, jI.useRef)({
-        playerIds: MI,
-        localPlayerId: uI
+        }) : pP(ww)
+      })), (0, iw.useLayoutEffect)((() => {
+        Pw && (Vw.current = (0, OU.u)(jP().shopInfo), oP())
+      }), [Pw]);
+      const eP = (0, iw.useRef)({
+        playerIds: Lw,
+        localPlayerId: Kw
       });
-      (0, jI.useEffect)((() => {
-        xJ.current.playerIds === MI && xJ.current.localPlayerId === uI || (xJ.current = {
-          playerIds: MI,
-          localPlayerId: uI
-        }, JI ? ZI((II => {
-          const JI = rJ(II.shopInfo);
+      (0, iw.useEffect)((() => {
+        eP.current.playerIds === Lw && eP.current.localPlayerId === Kw || (eP.current = {
+          playerIds: Lw,
+          localPlayerId: Kw
+        }, Pw ? aw((ww => {
+          const Pw = uP(ww.shopInfo);
           return {
-            ...II,
-            ...JI
+            ...ww,
+            ...Pw
           }
-        })) : EJ(mJ().shopInfo))
-      }), [MI, uI]);
-      const eJ = hI.selectedCategoryKey,
-        PJ = (0, BJ.i)(),
-        DJ = (II, JI) => (0, aI.f)(hI.currencyAmounts, II, JI),
-        LJ = (II, JI) => {
-          var iI, rI, EI;
-          const wI = Fp(eJ, II),
-            MI = hI.shopInfo[eJ].items[II],
-            uI = PJ ? MI : function(II) {
-              var JI, iI, pI, rI, mI;
-              const EI = II.ifHyperRankUnsold;
-              if (!EI) return II;
+        })) : pP(jP().shopInfo))
+      }), [Lw, Kw]);
+      const hP = sw.selectedCategoryKey,
+        EP = (0, wU.e)(),
+        ZP = (ww, Pw) => (0, Ow.d)(sw.currencyAmounts, ww, Pw),
+        gP = (ww, Pw) => {
+          var Uw, Dw, jw;
+          const ow = HF(hP, ww),
+            Lw = sw.shopInfo[hP].items[ww],
+            Kw = EP ? Lw : function(ww) {
+              var Pw, Uw, Fw, Dw, uw;
+              const jw = ww.ifHyperRankUnsold;
+              if (!jw) return ww;
               return {
-                ...II,
-                canBuy: null !== (JI = EI.canBuy) && void 0 !== JI ? JI : II.canBuy,
-                buyButtonText: null !== (iI = EI.buyButtonText) && void 0 !== iI ? iI : II.buyButtonText,
-                customTitle: null !== (pI = EI.customTitle) && void 0 !== pI ? pI : II.customTitle,
-                description: null !== (rI = EI.description) && void 0 !== rI ? rI : II.description,
-                hidden: null !== (mI = EI.hidden) && void 0 !== mI ? mI : II.hidden
+                ...ww,
+                canBuy: null !== (Pw = jw.canBuy) && void 0 !== Pw ? Pw : ww.canBuy,
+                buyButtonText: null !== (Uw = jw.buyButtonText) && void 0 !== Uw ? Uw : ww.buyButtonText,
+                customTitle: null !== (Fw = jw.customTitle) && void 0 !== Fw ? Fw : ww.customTitle,
+                description: null !== (Dw = jw.description) && void 0 !== Dw ? Dw : ww.description,
+                hidden: null !== (uw = jw.hidden) && void 0 !== uw ? uw : ww.hidden
               }
-            }(MI);
-          if (uI.hidden) return null;
-          const kI = hI.userInputsPerItem[wI],
-            eI = (0, xI.d)(uI, kI),
-            XI = DJ(uI, eI),
-            HI = uI.enchant,
-            qI = HI ? (0, DI.Eb)(null !== (iI = uI.customTitle) && void 0 !== iI ? iI : II, {
-              colour: DI.vb[HI.tier]
-            }) : null !== (rI = uI.customTitle) && void 0 !== rI ? rI : II,
-            ZI = JI => {
-              const iI = null !== JI && void 0 !== JI ? JI : kI,
-                pI = void 0 !== JI ? (0, xI.d)(uI, JI) : eI;
-              DJ(uI, pI) && null !== iI && wJ(II, uI, JI);
-              let rI = hI.redDotInfo;
-              rI.itemHasRedDot(eJ, II) && (rI.updateItemRedDot(eJ, II, !1), rI = rI.shallowCopy()), iJ({
-                redDotInfo: rI
+            }(Lw);
+          if (Kw.hidden) return null;
+          const ew = sw.userInputsPerItem[ow],
+            Qw = (0, tw.c)(Kw, ew),
+            gw = ZP(Kw, Qw),
+            Ww = Kw.enchant,
+            nw = Ww ? (0, Ew.Ab)(null !== (Uw = Kw.customTitle) && void 0 !== Uw ? Uw : ww, {
+              colour: Ew.tb[Ww.tier]
+            }) : null !== (Dw = Kw.customTitle) && void 0 !== Dw ? Dw : ww,
+            aw = Pw => {
+              const Uw = null !== Pw && void 0 !== Pw ? Pw : ew,
+                Fw = void 0 !== Pw ? (0, tw.c)(Kw, Pw) : Qw;
+              ZP(Kw, Fw) && null !== Uw && LP(ww, Kw, Pw);
+              let Dw = sw.redDotInfo;
+              Dw.itemHasRedDot(hP, ww) && (Dw.updateItemRedDot(hP, ww, !1), Dw = Dw.shallowCopy()), FP({
+                redDotInfo: Dw
               })
             };
-          return uI.hyperRankOffer && !uI.userInput ? (0, yI.jsx)(WI.b, {
-            title: qI,
-            buttonText: uI.buyButtonText,
+          return Kw.hyperRankOffer && !Kw.userInput ? (0, lw.jsx)(Yw.d, {
+            title: nw,
+            buttonText: Kw.buyButtonText,
             onClick: () => {
-              ZI()
+              aw()
             }
-          }, wI) : (0, yI.jsxs)(pI.d, {
+          }, ow) : (0, lw.jsxs)(Fw.d, {
             level: 3,
             size: "medium",
-            interactive: !uI.userInput && XI,
-            className: mI()("ShopItem", {
-              ShopItemNoInput: !uI.userInput,
-              ShopItemNoInputCanBuy: !uI.userInput && XI,
-              ShopItemNoInputSelected: uI.isSelected,
-              ShopItemEnchant: !!HI
+            interactive: !Kw.userInput && gw,
+            className: uw()("ShopItem", {
+              ShopItemNoInput: !Kw.userInput,
+              ShopItemNoInputCanBuy: !Kw.userInput && gw,
+              ShopItemNoInputSelected: Kw.isSelected,
+              ShopItemEnchant: !!Ww
             }),
-            "data-pad-focusable": !uI.userInput || void 0,
-            "data-pad-unavailable": !uI.userInput && !XI || void 0,
-            "data-pad-repeat": null !== (EI = (0, SI.b)(uI)) && void 0 !== EI ? EI : void 0,
-            "data-pad-repeat-wait": hI.awaitingPurchase || void 0,
+            "data-pad-focusable": !Kw.userInput || void 0,
+            "data-pad-unavailable": !Kw.userInput && !gw || void 0,
+            "data-pad-repeat": null !== (jw = (0, Cw.e)(Kw)) && void 0 !== jw ? jw : void 0,
+            "data-pad-repeat-wait": sw.awaitingPurchase || void 0,
             onClick: () => {
-              if (HI && vI.current) {
-                if (UI !== wI) return void lI(wI);
-                lI(null)
+              if (Ww && Nw.current) {
+                if (Iw !== ow) return void Xw(ow);
+                Xw(null)
               }
-              uI.userInput || ZI()
+              Kw.userInput || aw()
             },
-            onPointerDown: II => {
-              HI && (vI.current = (0, LI.p)(II))
+            onPointerDown: ww => {
+              Ww && (Nw.current = (0, Zw.o)(ww))
             },
-            onPointerEnter: II => {
-              HI && !(0, LI.p)(II) && lI(wI)
+            onPointerEnter: ww => {
+              Ww && !(0, Zw.o)(ww) && Xw(ow)
             },
-            onPointerLeave: II => {
-              HI && !(0, LI.p)(II) && lI((II => II === wI ? null : II))
+            onPointerLeave: ww => {
+              Ww && !(0, Zw.o)(ww) && Xw((ww => ww === ow ? null : ww))
             },
             style: {
-              zIndex: Object.keys(hI.shopInfo[eJ].items).length - JI
+              zIndex: Object.keys(sw.shopInfo[hP].items).length - Pw
             },
-            children: [hI.redDotInfo.itemHasRedDot(eJ, II) && (0, yI.jsx)(AI.e, {
+            children: [sw.redDotInfo.itemHasRedDot(hP, ww) && (0, lw.jsx)(fw.b, {
               top: "-6px",
               right: "-6px"
-            }), uI.badge && (0, yI.jsx)("div", {
+            }), Kw.badge && (0, lw.jsx)("div", {
               className: "ShopBadgeContainer",
-              children: (0, yI.jsx)("div", {
-                className: mI()("ShopBadgeMain", uI.badge.type),
-                children: (0, yI.jsx)(bI.c, {
-                  text: uI.badge.text
+              children: (0, lw.jsx)("div", {
+                className: uw()("ShopBadgeMain", Kw.badge.type),
+                children: (0, lw.jsx)(zw.d, {
+                  text: Kw.badge.text
                 })
               })
-            }), (0, yI.jsx)("div", {
+            }), (0, lw.jsx)("div", {
               className: "ShopItemLeft",
-              children: uI.image && (0, yI.jsx)(cI, {
-                item: uI,
+              children: Kw.image && (0, lw.jsx)(dw, {
+                item: Kw,
                 size: {
                   width: 5,
                   height: 4.8
                 }
               })
-            }), (0, yI.jsxs)("div", {
+            }), (0, lw.jsxs)("div", {
               className: "ShopItemRight",
-              children: [(0, yI.jsxs)("div", {
+              children: [(0, lw.jsxs)("div", {
                 className: "ShopItemHeader",
-                children: [(0, yI.jsx)("div", {
+                children: [(0, lw.jsx)("div", {
                   className: "ShopItemHeaderTitle",
-                  children: (0, yI.jsx)(bI.c, {
-                    text: qI
+                  children: (0, lw.jsx)(zw.d, {
+                    text: nw
                   })
-                }), (0, yI.jsx)("div", {
+                }), (0, lw.jsx)("div", {
                   className: "ShopItemHeaderDescription",
-                  children: (0, yI.jsx)(bI.c, {
-                    text: uI.description
+                  children: (0, lw.jsx)(zw.d, {
+                    text: Kw.description
                   })
                 })]
-              }), uI.userInput && (0, yI.jsxs)("div", {
+              }), Kw.userInput && (0, lw.jsxs)("div", {
                 className: "ShopItemInputsContainer",
-                onClick: II => {
-                  II.stopPropagation()
+                onClick: ww => {
+                  ww.stopPropagation()
                 },
-                children: [(0, yI.jsx)(jp, {
-                  item: uI,
-                  currInput: kI,
-                  updateInput: JI => {
-                    ((II, JI, iI) => {
-                      const pI = Fp(II, JI),
-                        rI = {
-                          ...hI.userInputsPerItem
+                children: [(0, lw.jsx)(YF, {
+                  item: Kw,
+                  currInput: ew,
+                  updateInput: Pw => {
+                    ((ww, Pw, Uw) => {
+                      const Fw = HF(ww, Pw),
+                        Dw = {
+                          ...sw.userInputsPerItem
                         };
-                      rI[pI] = iI, iJ({
-                        userInputsPerItem: rI
+                      Dw[Fw] = Uw, FP({
+                        userInputsPerItem: Dw
                       })
-                    })(eJ, II, JI)
+                    })(hP, ww, Pw)
                   },
-                  onSubmit: II => {
-                    ZI(II)
+                  onSubmit: ww => {
+                    aw(ww)
                   }
-                }), ("dropdown" !== uI.userInput.type || !uI.userInput.autoSubmit) && (0, yI.jsx)(gI.g, {
+                }), ("dropdown" !== Kw.userInput.type || !Kw.userInput.autoSubmit) && (0, lw.jsx)(pw.g, {
                   className: "ItemCostButton",
-                  disabled: !XI && null !== kI,
+                  disabled: !gw && null !== ew,
                   onClick: () => {
-                    ZI()
+                    aw()
                   },
-                  children: (0, yI.jsx)(Gp, {
-                    item: uI,
-                    cost: eI,
-                    currencyAmounts: hI.currencyAmounts
+                  children: (0, lw.jsx)(zF, {
+                    item: Kw,
+                    cost: Qw,
+                    currencyAmounts: sw.currencyAmounts
                   })
                 })]
               })]
-            }), !uI.userInput && (0, yI.jsx)("div", {
+            }), !Kw.userInput && (0, lw.jsx)("div", {
               className: "ShopItemNoInputCost",
-              children: (0, yI.jsx)(Gp, {
-                item: uI,
-                cost: eI,
-                currencyAmounts: hI.currencyAmounts
+              children: (0, lw.jsx)(zF, {
+                item: Kw,
+                cost: Qw,
+                currencyAmounts: sw.currencyAmounts
               })
-            }), HI && UI === wI && (0, yI.jsxs)(pI.d, {
+            }), Ww && Iw === ow && (0, lw.jsxs)(Fw.d, {
               level: 2,
               surface: "page",
               className: "ShopItemEnchantInfo SmallTextBold",
-              children: [(0, yI.jsx)(bI.c, {
-                text: qI
-              }), (0, yI.jsx)("div", {
+              children: [(0, lw.jsx)(zw.d, {
+                text: nw
+              }), (0, lw.jsx)("div", {
                 className: "ShopItemEnchantInfoDescription",
-                children: (0, yI.jsx)(bI.c, {
-                  text: (0, PI.d)("", HI.enchantments, HI.enchantmentData)
+                children: (0, lw.jsx)(zw.d, {
+                  text: (0, hw.e)("", Ww.enchantments, Ww.enchantmentData)
                 })
               })]
             })]
-          }, wI)
+          }, ow)
         },
-        XJ = function(II) {
-          for (const JI in II)
-            if (II[JI].smp) return !0;
+        WP = function(ww) {
+          for (const Pw in ww)
+            if (ww[Pw].smp) return !0;
           return !1
-        }(hI.shopInfo),
-        HJ = kJ(hI.shopInfo, eJ),
-        qJ = function(II, JI) {
-          var iI;
-          return !!JI && !(null === (iI = II[JI]) || void 0 === iI || !iI.loadout)
-        }(hI.shopInfo, eJ),
-        hJ = () => {
-          (0, dI.e)({
-            page: (0, dI.b)(),
+        }(sw.shopInfo),
+        nP = QP(sw.shopInfo, hP),
+        sP = function(ww, Pw) {
+          var Uw;
+          return !!Pw && !(null === (Uw = ww[Pw]) || void 0 === Uw || !Uw.loadout)
+        }(sw.shopInfo, hP),
+        aP = () => {
+          (0, Rw.h)({
+            page: (0, Rw.e)(),
             source: "shop"
           })
         },
-        ZJ = (0, Oi.r)(hI.shopInfo),
-        KJ = ZJ && JI,
-        yJ = () => {
-          var II, iI;
-          return (0, yI.jsxs)(yI.Fragment, {
-            children: [(null === (II = hI.shopInfo[eJ]) || void 0 === II ? void 0 : II.description) && (0, yI.jsx)(pI.d, {
+        AP = (0, OU.u)(sw.shopInfo),
+        lP = AP && Pw,
+        dP = () => {
+          var ww, Uw;
+          return (0, lw.jsxs)(lw.Fragment, {
+            children: [(null === (ww = sw.shopInfo[hP]) || void 0 === ww ? void 0 : ww.description) && (0, lw.jsx)(Fw.d, {
               level: 2,
               surface: "raised",
               className: "ShopCategoryDescription",
-              children: (0, yI.jsx)(bI.c, {
-                text: hI.shopInfo[eJ].description
+              children: (0, lw.jsx)(zw.d, {
+                text: sw.shopInfo[hP].description
               })
-            }), JI && (0, yI.jsx)("div", {
+            }), Pw && (0, lw.jsx)("div", {
               className: "ShopItems",
               "data-pad-initial-area": !0,
-              children: (0, aI.m)(null === (iI = hI.shopInfo[eJ]) || void 0 === iI ? void 0 : iI.items).map(((II, JI) => LJ(II, JI)))
+              children: (0, Ow.j)(null === (Uw = sw.shopInfo[hP]) || void 0 === Uw ? void 0 : Uw.items).map(((ww, Pw) => gP(ww, Pw)))
             })]
           })
         },
-        cJ = (0, yI.jsx)("div", {
-          className: mI()("ShopOnBoughtInfo", {
-            ShopOnBoughtInfoShow: null !== hI.onBoughtInfo
+        HP = (0, lw.jsx)("div", {
+          className: uw()("ShopOnBoughtInfo", {
+            ShopOnBoughtInfoShow: null !== sw.onBoughtInfo
           }),
-          children: (0, yI.jsx)(bI.c, {
-            text: KI.current
+          children: (0, lw.jsx)(zw.d, {
+            text: Aw.current
           })
         });
-      return (0, yI.jsxs)(HI.d, {
-        className: mI()("Menu ShopBody", {
-          ShopBodyBedwars: KJ
+      return (0, lw.jsxs)(Ww.c, {
+        className: uw()("Menu ShopBody", {
+          ShopBodyBedwars: lP
         }),
-        show: JI,
-        children: [KJ && hI.shopInfo[eJ] && (0, yI.jsx)(yp, {
-          shopInfo: hI.shopInfo,
-          selectedCategoryKey: eJ,
-          selectCategory: uJ,
-          buy: wJ,
-          canAfford: DJ,
-          currencyAmounts: hI.currencyAmounts,
-          awaitingPurchase: hI.awaitingPurchase,
-          message: cJ,
-          renderCategoryRows: yJ,
-          manageLobby: qI ? hJ : null
-        }), 0 !== Object.keys(hI.shopInfo).length && !ZJ && (0, yI.jsxs)(yI.Fragment, {
-          children: [(0, yI.jsxs)("div", {
+        show: Pw,
+        children: [lP && sw.shopInfo[hP] && (0, lw.jsx)(aF, {
+          shopInfo: sw.shopInfo,
+          selectedCategoryKey: hP,
+          selectCategory: tP,
+          buy: LP,
+          canAfford: ZP,
+          currencyAmounts: sw.currencyAmounts,
+          awaitingPurchase: sw.awaitingPurchase,
+          message: HP,
+          renderCategoryRows: dP,
+          manageLobby: nw ? aP : null
+        }), 0 !== Object.keys(sw.shopInfo).length && !AP && (0, lw.jsxs)(lw.Fragment, {
+          children: [(0, lw.jsxs)("div", {
             className: "MenuSideBar",
             children: [(() => {
-              const II = II => iI ? II : rI(II),
-                JI = {
-                  items: Xi(hI.shopInfo).map((JI => {
-                    var iI;
-                    return JI === Pi ? {
-                      id: JI,
-                      title: II("loadoutShop:title"),
+              const ww = ww => Uw ? ww : Dw(ww),
+                Pw = {
+                  items: gU(sw.shopInfo).map((Pw => {
+                    var Uw;
+                    return Pw === hU ? {
+                      id: Pw,
+                      title: ww("loadoutShop:title"),
                       redDot: !1
                     } : {
-                      id: JI,
-                      title: II(null !== (iI = hI.shopInfo[JI].customTitle) && void 0 !== iI ? iI : JI),
-                      redDot: hI.redDotInfo.categoryHasRedDot(JI)
+                      id: Pw,
+                      title: ww(null !== (Uw = sw.shopInfo[Pw].customTitle) && void 0 !== Uw ? Uw : Pw),
+                      redDot: sw.redDotInfo.categoryHasRedDot(Pw)
                     }
                   })),
-                  link: qI ? {
+                  link: nw ? {
                     faIcon: "users-gear",
-                    title: II("lobbyManageEntry:manageLobby"),
-                    onClick: hJ
+                    title: ww("lobbyManageEntry:manageLobby"),
+                    onClick: aP
                   } : void 0,
-                  selectedItemId: qJ ? Pi : eJ,
-                  onClick: II => {
-                    II !== Pi ? uJ(II) : qJ || uJ(Di(hI.shopInfo)[0].categoryKey)
+                  selectedItemId: sP ? hU : hP,
+                  onClick: ww => {
+                    ww !== hU ? tP(ww) : sP || tP(EU(sw.shopInfo)[0].categoryKey)
                   },
-                  padStartsOnTab: (0, SI.f)(eJ)
+                  padStartsOnTab: (0, Cw.i)(hP)
                 };
-              return iI ? (0, yI.jsx)(iI, {
-                ...JI
-              }) : (0, yI.jsx)(VI.d, {
-                ...JI
+              return Uw ? (0, lw.jsx)(Uw, {
+                ...Pw
+              }) : (0, lw.jsx)(Bw.e, {
+                ...Pw
               })
-            })(), (0, yI.jsx)("div", {
+            })(), (0, lw.jsx)("div", {
               className: "MenuSideBarFooter",
-              children: hI.currencyAmounts && Object.keys(hI.currencyAmounts).map((II => {
-                const iI = hI.currencyAmounts[II];
-                return iI.hidden ? null : (0, yI.jsx)(cp, {
-                  currency: II,
-                  info: iI,
-                  smaller: zI,
-                  show: JI
-                }, II)
+              children: sw.currencyAmounts && Object.keys(sw.currencyAmounts).map((ww => {
+                const Uw = sw.currencyAmounts[ww];
+                return Uw.hidden ? null : (0, lw.jsx)(AF, {
+                  currency: ww,
+                  info: Uw,
+                  smaller: bw,
+                  show: Pw
+                }, ww)
               }))
             })]
-          }), (0, yI.jsxs)("div", {
+          }), (0, lw.jsxs)("div", {
             className: "MenuBody ShopMenuBody",
-            children: [XJ && (0, yI.jsx)(xi, {
-              show: JI,
-              shopInfo: hI.shopInfo,
-              selectedCategoryKey: eJ,
-              buy: (II, JI, iI) => {
-                wJ(II, JI, iI)
+            children: [WP && (0, lw.jsx)(tU, {
+              show: Pw,
+              shopInfo: sw.shopInfo,
+              selectedCategoryKey: hP,
+              buy: (ww, Pw, Uw) => {
+                LP(ww, Pw, Uw)
               },
-              canAfford: DJ,
-              message: hI.onBoughtInfo
-            }), qJ && JI && (0, yI.jsxs)(yI.Fragment, {
-              children: [cJ, (0, yI.jsx)(Wi, {
-                shopInfo: hI.shopInfo,
-                selectedCategoryKey: eJ,
-                selectCategory: uJ,
-                buy: wJ,
-                canAfford: DJ,
-                currencyAmounts: hI.currencyAmounts
+              canAfford: ZP,
+              message: sw.onBoughtInfo
+            }), sP && Pw && (0, lw.jsxs)(lw.Fragment, {
+              children: [HP, (0, lw.jsx)(zU, {
+                shopInfo: sw.shopInfo,
+                selectedCategoryKey: hP,
+                selectCategory: tP,
+                buy: LP,
+                canAfford: ZP,
+                currencyAmounts: sw.currencyAmounts
               })]
-            }), null === HJ && !qJ && (0, yI.jsxs)(yI.Fragment, {
-              children: [cJ, (0, yI.jsx)("div", {
+            }), null === nP && !sP && (0, lw.jsxs)(lw.Fragment, {
+              children: [HP, (0, lw.jsx)("div", {
                 className: "ShopItemsWrapper",
-                children: (0, yI.jsx)("div", {
+                children: (0, lw.jsx)("div", {
                   className: "ShopItemsInner",
-                  children: yJ()
+                  children: dP()
                 })
               })]
             })]
@@ -8151,268 +8151,268 @@ export const modules = {
       })
     }));
 
-    function Gp(II) {
+    function zF(ww) {
       let {
-        item: JI,
-        cost: iI,
-        currencyAmounts: pI
-      } = II;
-      const rI = !isNaN(iI) && 0 !== iI && (0, aI.i)(pI, JI.currency);
-      let mI = null;
-      return JI.buyButtonText ? mI = JI.buyButtonText : rI ? (mI = iI, JI.sell && (mI = -1 * iI), mI = mI.toString()) : 0 === iI ? mI = "Free" : JI.isRewardedAd && (mI = "Watch ad"), (0, qI.G)(mI) || " " === mI ? null : (0, yI.jsxs)("div", {
+        item: Pw,
+        cost: Uw,
+        currencyAmounts: Fw
+      } = ww;
+      const Dw = !isNaN(Uw) && 0 !== Uw && (0, Ow.g)(Fw, Pw.currency);
+      let uw = null;
+      return Pw.buyButtonText ? uw = Pw.buyButtonText : Dw ? (uw = Uw, Pw.sell && (uw = -1 * Uw), uw = uw.toString()) : 0 === Uw ? uw = "Free" : Pw.isRewardedAd && (uw = "Watch ad"), (0, nw.C)(uw) || " " === uw ? null : (0, lw.jsxs)("div", {
         className: "BuyItemCostAndIcon",
-        children: [rI && (0, yI.jsx)("div", {
+        children: [Dw && (0, lw.jsx)("div", {
           style: {
-            color: pI[JI.currency].iconColour
+            color: Fw[Pw.currency].iconColour
           },
           className: "BuyItemIcon",
-          children: (0, yI.jsx)(Ci, {
-            iconName: pI[JI.currency].icon
+          children: (0, lw.jsx)(HU, {
+            iconName: Fw[Pw.currency].icon
           })
-        }), (0, yI.jsx)("div", {
+        }), (0, lw.jsx)("div", {
           className: "BuyItemCost",
-          children: (0, yI.jsx)(bI.c, {
-            text: mI
+          children: (0, lw.jsx)(zw.d, {
+            text: uw
           })
         })]
       })
     }
 
-    function jp(II) {
+    function YF(ww) {
       let {
-        item: JI,
-        currInput: iI,
-        updateInput: pI,
-        onSubmit: rI
-      } = II;
+        item: Pw,
+        currInput: Uw,
+        updateInput: Fw,
+        onSubmit: Dw
+      } = ww;
       const {
-        t: mI
-      } = (0, oI.D)(), EI = (0, jI.useRef)(null);
-      if ((0, jI.useEffect)((() => {
-          const II = EI.current;
-          II && II.value !== iI && document.activeElement !== II && (II.value = null !== iI && void 0 !== iI ? iI : "")
-        }), [iI]), !JI.userInput) return null;
-      let gI = JI.userInput;
-      if (uI.featureFlags.sanitizeShopInput && "text" === JI.userInput.type && (gI = {
+        t: uw
+      } = (0, kw.F)(), jw = (0, iw.useRef)(null);
+      if ((0, iw.useEffect)((() => {
+          const ww = jw.current;
+          ww && ww.value !== Uw && document.activeElement !== ww && (ww.value = null !== Uw && void 0 !== Uw ? Uw : "")
+        }), [Uw]), !Pw.userInput) return null;
+      let pw = Pw.userInput;
+      if (Kw.featureFlags.sanitizeShopInput && "text" === Pw.userInput.type && (pw = {
           type: "number",
           placeholderText: "Numbers Only"
-        }), "text" === gI.type || "number" === gI.type) {
-        var wI, kI;
-        console.assert(void 0 !== iI, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(JI)}`);
-        const II = "text" === gI.type && gI.wordCharsOnly;
-        return (0, yI.jsx)("div", {
+        }), "text" === pw.type || "number" === pw.type) {
+        var ow, ew;
+        console.assert(void 0 !== Uw, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(Pw)}`);
+        const ww = "text" === pw.type && pw.wordCharsOnly;
+        return (0, lw.jsx)("div", {
           className: "ShopItemUserInput ShopItemUserInputTextWrapper",
-          children: (0, yI.jsx)(GI.e, {
+          children: (0, lw.jsx)(Sw.e, {
             className: "ShopItemUserInputText",
-            placeholderText: mI(gI.placeholderText),
-            defaultValue: iI,
-            domRef: EI,
-            onValueChange: (JI, iI) => {
-              !0 === II && (JI = (0, sI.Q)(JI)), EI.current.value = JI, pI(JI)
+            placeholderText: uw(pw.placeholderText),
+            defaultValue: Uw,
+            domRef: jw,
+            onValueChange: (Pw, Uw) => {
+              !0 === ww && (Pw = (0, Gw.hb)(Pw)), jw.current.value = Pw, Fw(Pw)
             },
-            onEnter: rI,
-            type: gI.type
-          }, (null !== (wI = gI.initialValue) && void 0 !== wI ? wI : "") + (null !== (kI = gI.placeholderText) && void 0 !== kI ? kI : ""))
+            onEnter: Dw,
+            type: pw.type
+          }, (null !== (ow = pw.initialValue) && void 0 !== ow ? ow : "") + (null !== (ew = pw.placeholderText) && void 0 !== ew ? ew : ""))
         })
       }
-      if ("dropdown" === gI.type) {
-        console.assert(void 0 !== iI, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(JI)}`);
-        const II = gI.autoSubmit;
-        return (0, yI.jsx)("div", {
+      if ("dropdown" === pw.type) {
+        console.assert(void 0 !== Uw, `Rendered ItemUserInput but currInput is undefined. Item: ${JSON.stringify(Pw)}`);
+        const ww = pw.autoSubmit;
+        return (0, lw.jsx)("div", {
           className: "ShopItemUserInput ShopItemUserInputDropdown",
-          children: (0, yI.jsx)(MI.e, {
+          children: (0, lw.jsx)(Lw.b, {
             revealOnOpen: !0,
-            options: gI.dropdownOptions.map((II => (0, xI.f)(II))),
-            value: iI,
-            onChange: JI => {
+            options: pw.dropdownOptions.map((ww => (0, tw.d)(ww))),
+            value: Uw,
+            onChange: Pw => {
               let {
-                value: iI
-              } = JI;
-              pI(iI), II && rI(iI)
+                value: Uw
+              } = Pw;
+              Fw(Uw), ww && Dw(Uw)
             }
           })
         })
       }
-      return "player" === gI.type ? (0, yI.jsx)(op, {
-        userInput: gI,
-        currInput: iI,
-        updateInput: pI
-      }) : "color" === gI.type ? (0, yI.jsx)("div", {
+      return "player" === pw.type ? (0, lw.jsx)(SF, {
+        userInput: pw,
+        currInput: Uw,
+        updateInput: Fw
+      }) : "color" === pw.type ? (0, lw.jsx)("div", {
         className: "ShopItemUserInput ShopItemUserInputColor",
-        children: (0, yI.jsx)("input", {
+        children: (0, lw.jsx)("input", {
           type: "color",
-          value: iI,
-          onChange: II => {
-            pI(II.target.value)
+          value: Uw,
+          onChange: ww => {
+            Fw(ww.target.value)
           }
         })
       }) : null
     }
 
-    function op(II) {
+    function SF(ww) {
       let {
-        userInput: JI,
-        currInput: iI,
-        updateInput: pI
-      } = II;
-      const rI = (0, eI.n)("players"),
-        mI = (0, eI.n)("hiddenPlayerNames"),
-        EI = (0, xI.g)(rI.ids, rI.localId, JI);
-      return (0, yI.jsx)("div", {
+        userInput: Pw,
+        currInput: Uw,
+        updateInput: Fw
+      } = ww;
+      const Dw = (0, Qw.i)("players"),
+        uw = (0, Qw.i)("hiddenPlayerNames"),
+        jw = (0, tw.e)(Dw.ids, Dw.localId, Pw);
+      return (0, lw.jsx)("div", {
         className: "ShopItemUserInput ShopItemUserInputDropdown",
-        children: (0, yI.jsx)(MI.e, {
+        children: (0, lw.jsx)(Lw.b, {
           revealOnOpen: !0,
-          options: EI.map((II => {
+          options: jw.map((ww => {
             const {
-              name: JI
-            } = rI.byId[II];
+              name: Pw
+            } = Dw.byId[ww];
             return {
-              value: II,
-              label: null === JI ? "" : (0, fI.d)(JI, mI)
+              value: ww,
+              label: null === Pw ? "" : (0, xw.g)(Pw, uw)
             }
           })),
-          value: iI,
-          onChange: II => {
+          value: Uw,
+          onChange: ww => {
             let {
-              value: JI
-            } = II;
-            pI(JI)
+              value: Pw
+            } = ww;
+            Fw(Pw)
           }
         })
       })
     }
 
-    function fp(II) {
+    function iF(ww) {
       let {
-        ids: JI
-      } = II;
-      return JI
+        ids: Pw
+      } = ww;
+      return Pw
     }
 
-    function sp(II) {
+    function kF(ww) {
       let {
-        localId: JI
-      } = II;
-      return JI
+        localId: Pw
+      } = ww;
+      return Pw
     }
   },
-  39070: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => kI
+  38699: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => ew
     });
-    var pI = iI(1639),
-      rI = iI(1427),
-      mI = iI.n(rI),
-      EI = iI(2048),
-      gI = iI(2046),
-      wI = iI(2845),
-      MI = iI(2640),
-      uI = iI(1453);
+    var Fw = Uw(1597),
+      Dw = Uw(1390),
+      uw = Uw.n(Dw),
+      jw = Uw(1972),
+      pw = Uw(1966),
+      ow = Uw(2808),
+      Lw = Uw(2581),
+      Kw = Uw(1428);
 
-    function xI(II) {
-      return Array.isArray(II) ? II.map((II => "object" === typeof II && "style" in II && II.style ? {
-        ...II,
+    function tw(ww) {
+      return Array.isArray(ww) ? ww.map((ww => "object" === typeof ww && "style" in ww && ww.style ? {
+        ...ww,
         style: {
-          ...II.style,
+          ...ww.style,
           colour: void 0,
           color: void 0
         }
-      } : II)) : II
+      } : ww)) : ww
     }
 
-    function kI(II) {
-      var JI, iI;
+    function ew(ww) {
+      var Pw, Uw;
       let {
-        title: rI,
-        buttonText: kI,
-        onClick: eI,
-        analyticsClick: PI,
-        touchPressOn: DI,
-        compact: LI = !1
-      } = II;
-      return (0, uI.jsxs)(pI.d, {
+        title: Dw,
+        buttonText: ew,
+        onClick: Qw,
+        analyticsClick: hw,
+        touchPressOn: Ew,
+        compact: Zw = !1
+      } = ww;
+      return (0, Kw.jsxs)(Fw.d, {
         level: 2,
-        className: mI()("ShopHyperOffer", {
-          Compact: LI
+        className: uw()("ShopHyperOffer", {
+          Compact: Zw
         }),
         "data-pad-focusable": !0,
-        ...(0, EI.getAnalyticsClickAttributes)(PI),
-        ...DI ? (0, gI.h)(eI, DI) : {
-          onClick: eI
+        ...(0, jw.getAnalyticsClickAttributes)(hw),
+        ...Ew ? (0, pw.f)(Qw, Ew) : {
+          onClick: Qw
         },
-        children: [(0, uI.jsx)(wI.c, {
+        children: [(0, Kw.jsx)(ow.e, {
           className: "ShopHyperOfferLogo"
-        }), (0, uI.jsx)("div", {
+        }), (0, Kw.jsx)("div", {
           className: "ShopHyperOfferTitle",
-          children: (0, uI.jsx)(MI.c, {
-            text: null !== (JI = xI(rI)) && void 0 !== JI ? JI : ""
+          children: (0, Kw.jsx)(Lw.d, {
+            text: null !== (Pw = tw(Dw)) && void 0 !== Pw ? Pw : ""
           })
-        }), !LI && void 0 !== kI && (0, uI.jsx)("div", {
+        }), !Zw && void 0 !== ew && (0, Kw.jsx)("div", {
           className: "ShopHyperOfferButton",
-          children: (0, uI.jsx)(MI.c, {
-            text: null !== (iI = xI(kI)) && void 0 !== iI ? iI : ""
+          children: (0, Kw.jsx)(Lw.d, {
+            text: null !== (Uw = tw(ew)) && void 0 !== Uw ? Uw : ""
           })
         })]
       })
     }
   },
-  38687: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => xI,
-      f: () => uI
+  38325: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => tw,
+      f: () => Kw
     });
-    var pI = iI(1566),
-      rI = iI(114),
-      mI = iI(7304),
-      EI = iI(1481),
-      gI = iI(2008),
-      wI = iI(1908),
-      MI = iI(1453);
+    var Fw = Uw(1527),
+      Dw = Uw(127),
+      uw = Uw(7225),
+      jw = Uw(1455),
+      pw = Uw(1943),
+      ow = Uw(1853),
+      Lw = Uw(1428);
 
-    function uI(II) {
-      return rI.featureFlags.useLogin && (null !== II.loggedInInfo || II.isLoggedIn())
+    function Kw(ww) {
+      return Dw.featureFlags.useLogin && (null !== ww.loggedInInfo || ww.isLoggedIn())
     }
 
-    function xI(II) {
+    function tw(ww) {
       let {
-        className: JI
-      } = II;
+        className: Pw
+      } = ww;
       const {
-        t: iI
-      } = (0, pI.D)(), {
-        userContext: rI
-      } = (0, EI.b)();
-      return uI(rI) ? (0, MI.jsxs)(gI.Q, {
+        t: Uw
+      } = (0, Fw.F)(), {
+        userContext: Dw
+      } = (0, jw.b)();
+      return Kw(Dw) ? (0, Lw.jsxs)(pw.P, {
         onClick: () => {
-          (0, mI.g)(rI.whamm)
+          (0, uw.d)(Dw.whamm)
         },
         analyticsClick: {
           id: "auth.sign_out",
-          value: rI.type
+          value: Dw.type
         },
-        className: JI,
-        children: [(0, MI.jsx)(wI.d, {
+        className: Pw,
+        children: [(0, Lw.jsx)(ow.b, {
           name: "right-from-bracket"
-        }), iI("auth:signOut")]
+        }), Uw("auth:signOut")]
       }) : null
     }
   },
-  38743: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => XI
+  38372: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => gw
     });
-    var pI = iI(1427),
-      rI = iI.n(pI),
-      mI = iI(7177),
-      EI = iI(1566),
-      gI = iI(1908),
-      wI = iI(2008),
-      MI = iI(2066),
-      uI = iI(1857),
-      xI = iI(4541),
-      kI = iI(1639),
-      eI = iI(1453);
-    const PI = {
+    var Fw = Uw(1390),
+      Dw = Uw.n(Fw),
+      uw = Uw(7082),
+      jw = Uw(1527),
+      pw = Uw(1853),
+      ow = Uw(1943),
+      Lw = Uw(1998),
+      Kw = Uw(1813),
+      tw = Uw(4470),
+      ew = Uw(1597),
+      Qw = Uw(1428);
+    const hw = {
       youtube: {
         icon: "youtube",
         color: "#FF0033",
@@ -8440,417 +8440,417 @@ export const modules = {
       }
     };
 
-    function DI(II) {
+    function Ew(ww) {
       let {
-        platform: JI
-      } = II;
-      const iI = "youtube" === JI;
-      return (0, eI.jsxs)("span", {
-        className: rI()("PlayerProfileSocialLinkIcon", {
-          PlayerProfileSocialLinkIconYoutube: iI
+        platform: Pw
+      } = ww;
+      const Uw = "youtube" === Pw;
+      return (0, Qw.jsxs)("span", {
+        className: Dw()("PlayerProfileSocialLinkIcon", {
+          PlayerProfileSocialLinkIconYoutube: Uw
         }),
-        children: [iI && (0, eI.jsx)(xI.d, {
+        children: [Uw && (0, Qw.jsx)(tw.b, {
           variant: "white"
-        }), !iI && (0, eI.jsx)(gI.d, {
-          name: PI[JI].icon,
+        }), !Uw && (0, Qw.jsx)(pw.b, {
+          name: hw[Pw].icon,
           kit: "brands"
         })]
       })
     }
 
-    function LI(II) {
+    function Zw(ww) {
       let {
-        platform: JI,
-        link: iI,
-        editable: pI,
-        userContext: rI,
-        onLinksUpdated: xI
-      } = II;
+        platform: Pw,
+        link: Uw,
+        editable: Fw,
+        userContext: Dw,
+        onLinksUpdated: tw
+      } = ww;
       const {
-        t: LI
-      } = (0, EI.D)(), XI = PI[JI];
-      if (!iI && !pI) return null;
+        t: Zw
+      } = (0, jw.F)(), gw = hw[Pw];
+      if (!Uw && !Fw) return null;
 
-      function HI() {
-        var II;
-        if (!rI || !xI) return;
-        uI.NotificationProvider.showInputPopup({
+      function Ww() {
+        var ww;
+        if (!Dw || !tw) return;
+        Kw.NotificationProvider.showInputPopup({
           title: "homePage:profileSocialLinkEditTitle",
           textOpts: {
             title: {
-              platform: XI.name
+              platform: gw.name
             }
           },
-          prefixText: mI.v[JI],
+          prefixText: uw.q[Pw],
           placeholderText: "playBloxd",
-          initialValue: null !== (II = null === iI || void 0 === iI ? void 0 : iI.handle) && void 0 !== II ? II : "",
+          initialValue: null !== (ww = null === Uw || void 0 === Uw ? void 0 : Uw.handle) && void 0 !== ww ? ww : "",
           maxLength: 30,
           submitText: "general:save",
-          secondaryButtonText: iI ? "general:remove" : void 0
-        }).getResult().then((async II => {
-          if ("notificationTornDown" !== II && null !== II) try {
-            "submit" === II.type ? await MI.e.setSocialLink(rI, JI, II.value) : await MI.e.clearSocialLink(rI, JI), xI()
-          } catch (iI) {
-            console.error("Failed to update social link", iI), uI.NotificationProvider.showAlertPopup({
-              title: iI.errorMessageForUser,
+          secondaryButtonText: Uw ? "general:remove" : void 0
+        }).getResult().then((async ww => {
+          if ("notificationTornDown" !== ww && null !== ww) try {
+            "submit" === ww.type ? await Lw.e.setSocialLink(Dw, Pw, ww.value) : await Lw.e.clearSocialLink(Dw, Pw), tw()
+          } catch (Uw) {
+            console.error("Failed to update social link", Uw), Kw.NotificationProvider.showAlertPopup({
+              title: Uw.errorMessageForUser,
               confirmText: "general:ok"
             })
           }
         }))
       }
-      if (iI) {
-        const II = `@${iI.handle}`;
-        return (0, eI.jsxs)(kI.d, {
+      if (Uw) {
+        const ww = `@${Uw.handle}`;
+        return (0, Qw.jsxs)(ew.d, {
           as: "a",
           level: 3,
           interactive: !0,
           className: "PlayerProfileSocialLink",
           style: {
-            "--boxBackground": XI.color
+            "--boxBackground": gw.color
           },
-          href: iI.profileUrl,
+          href: Uw.profileUrl,
           target: "_blank",
           rel: "noopener noreferrer",
-          children: [(0, eI.jsxs)("div", {
+          children: [(0, Qw.jsxs)("div", {
             className: "PlayerProfileSocialLinkMain",
-            children: [(0, eI.jsx)(DI, {
-              platform: JI
-            }), (0, eI.jsx)("span", {
+            children: [(0, Qw.jsx)(Ew, {
+              platform: Pw
+            }), (0, Qw.jsx)("span", {
               className: "PlayerProfileSocialLinkText",
-              children: (0, eI.jsx)("span", {
+              children: (0, Qw.jsx)("span", {
                 className: "PlayerProfileSocialLinkName SmallTextBold",
-                children: II
+                children: ww
               })
             })]
-          }), pI && (0, eI.jsx)(kI.d, {
+          }), Fw && (0, Qw.jsx)(ew.d, {
             as: "button",
             level: 3,
             type: "button",
             className: "PlayerProfileSocialLinkEditButton",
-            ...(0, wI.fb)({
+            ...(0, ow.ib)({
               stopPropagation: !0
             }),
-            onClick: II => {
-              II.stopPropagation(), II.preventDefault(), HI()
+            onClick: ww => {
+              ww.stopPropagation(), ww.preventDefault(), Ww()
             },
-            children: (0, eI.jsx)(gI.d, {
+            children: (0, Qw.jsx)(pw.b, {
               name: "pen-to-square"
             })
-          }), !pI && (0, eI.jsx)("span", {
+          }), !Fw && (0, Qw.jsx)("span", {
             className: "PlayerProfileSocialLinkArrow",
-            children: (0, eI.jsx)(gI.d, {
+            children: (0, Qw.jsx)(pw.b, {
               name: "arrow-up-right-from-square"
             })
           })]
         })
       }
-      return (0, eI.jsxs)(kI.d, {
+      return (0, Qw.jsxs)(ew.d, {
         as: "button",
         level: 3,
         interactive: !0,
         type: "button",
         className: "PlayerProfileSocialLink PlayerProfileSocialLinkUnlinked",
         style: {
-          "--boxBackground": XI.color
+          "--boxBackground": gw.color
         },
-        ...(0, wI.fb)(),
+        ...(0, ow.ib)(),
         onClick: () => {
-          HI()
+          Ww()
         },
-        children: [(0, eI.jsx)(DI, {
-          platform: JI
-        }), (0, eI.jsxs)("span", {
+        children: [(0, Qw.jsx)(Ew, {
+          platform: Pw
+        }), (0, Qw.jsxs)("span", {
           className: "PlayerProfileSocialLinkText",
-          children: [(0, eI.jsx)("span", {
+          children: [(0, Qw.jsx)("span", {
             className: "PlayerProfileSocialLinkName SmallTextBold",
-            children: XI.name
-          }), (0, eI.jsx)("span", {
+            children: gw.name
+          }), (0, Qw.jsx)("span", {
             className: "PlayerProfileSocialLinkCount SmallTextLight",
-            children: LI("homePage:profileSocialLinkAdd")
+            children: Zw("homePage:profileSocialLinkAdd")
           })]
-        }), (0, eI.jsx)(kI.d, {
+        }), (0, Qw.jsx)(ew.d, {
           as: "span",
           level: 3,
           className: "PlayerProfileSocialLinkEditButton",
-          children: (0, eI.jsx)(gI.d, {
+          children: (0, Qw.jsx)(pw.b, {
             name: "pen-to-square"
           })
         })]
       })
     }
 
-    function XI(II) {
+    function gw(ww) {
       let {
-        socialLinks: JI,
-        editable: iI = !1,
-        userContext: pI,
-        onLinksUpdated: rI
-      } = II;
-      if (!iI && 0 === JI.length) return null;
-      const EI = new Map(JI.map((II => [II.platform, II]))),
-        gI = iI ? mI.u : JI.map((II => II.platform));
-      return (0, eI.jsx)("div", {
+        socialLinks: Pw,
+        editable: Uw = !1,
+        userContext: Fw,
+        onLinksUpdated: Dw
+      } = ww;
+      if (!Uw && 0 === Pw.length) return null;
+      const jw = new Map(Pw.map((ww => [ww.platform, ww]))),
+        pw = Uw ? uw.p : Pw.map((ww => ww.platform));
+      return (0, Qw.jsx)("div", {
         className: "PlayerProfileSocialLinks",
-        children: (0, eI.jsx)("div", {
+        children: (0, Qw.jsx)("div", {
           className: "PlayerProfileSocialLinksList",
-          children: gI.map((II => (0, eI.jsx)(LI, {
-            platform: II,
-            link: EI.get(II),
-            editable: iI,
-            userContext: pI,
-            onLinksUpdated: rI
-          }, II)))
+          children: pw.map((ww => (0, Qw.jsx)(Zw, {
+            platform: ww,
+            link: jw.get(ww),
+            editable: Uw,
+            userContext: Fw,
+            onLinksUpdated: Dw
+          }, ww)))
         })
       })
     }
   },
-  38723: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => oI
+  38352: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => kw
     });
-    var pI = iI(1427),
-      rI = iI.n(pI),
-      mI = iI(2771),
-      EI = iI(38725),
-      gI = iI(66),
-      wI = iI(4856),
-      MI = iI(4851),
-      uI = iI(749),
-      xI = iI(139),
-      kI = iI(468),
-      eI = iI(2976),
-      PI = iI(4260),
-      DI = iI(1481),
-      LI = iI(2243),
-      XI = iI(870),
-      HI = iI(1612),
-      qI = iI(4286),
-      hI = iI(4899),
-      ZI = iI(38731),
-      KI = iI(4836),
-      yI = iI(4841);
-    const cI = {
+    var Fw = Uw(1390),
+      Dw = Uw.n(Fw),
+      uw = Uw(2725),
+      jw = Uw(38358),
+      pw = Uw(76),
+      ow = Uw(4770),
+      Lw = Uw(4765),
+      Kw = Uw(756),
+      tw = Uw(166),
+      ew = Uw(472),
+      Qw = Uw(2947),
+      hw = Uw(4232),
+      Ew = Uw(1455),
+      Zw = Uw(2180),
+      gw = Uw(868),
+      Ww = Uw(1577),
+      nw = Uw(4248),
+      sw = Uw(4832),
+      aw = Uw(38361),
+      Aw = Uw(4746),
+      lw = Uw(4753);
+    const dw = {
       cancel: !1,
       resume: !1,
       manage: !1
     };
 
-    function nI() {
-      (0, eI.g)({
+    function Hw() {
+      (0, Qw.i)({
         titleKey: "payments:logInToManageSubscription"
       })
     }
-    async function CI() {
+    async function qw() {
       try {
-        var II;
+        var ww;
         const {
-          offering: JI
-        } = await (0, yI.getBillingClient)().getOfferings((0, PI.n)(uI.g.id).placementId);
-        return null !== (II = null === JI || void 0 === JI ? void 0 : JI.packages.find(KI.isPricedPackage)) && void 0 !== II ? II : null
-      } catch (JI) {
-        return console.warn("Billing: loading the rank plan's price failed:", JI), null
+          offering: Pw
+        } = await (0, lw.getBillingClient)().getOfferings((0, hw.l)(Kw.e.id).placementId);
+        return null !== (ww = null === Pw || void 0 === Pw ? void 0 : Pw.packages.find(Aw.isPricedPackage)) && void 0 !== ww ? ww : null
+      } catch (Pw) {
+        return console.warn("Billing: loading the rank plan's price failed:", Pw), null
       }
     }
 
-    function FI(II) {
+    function Mw(ww) {
       const {
-        userContext: JI
-      } = (0, DI.b)(), {
-        superRankInfo: iI
-      } = JI, pI = (0, mI.usePurchasesAllowed)(), rI = (0, kI.Ic)(iI), eI = II && pI && (rI || JI.ranksMayChange), [PI, KI] = (0, gI.useState)(null), [FI, NI] = (0, gI.useState)(!1), [AI, VI] = (0, gI.useState)(!1), [bI, WI] = (0, gI.useState)(null);
-      (0, gI.useEffect)((() => {
-        if (!eI) return;
-        let II = !1;
-        const iI = () => {
-          Promise.all([(0, yI.getBillingClient)().getSubscriptions(), CI()]).then((iI => {
-            let [pI, rI] = iI;
-            II || (KI({
-              for: JI,
-              answer: pI,
-              pkg: rI
-            }), NI(!1))
-          }), (JI => {
-            console.error("Billing: loading the player's subscriptions failed:", JI), II || NI(!0)
+        userContext: Pw
+      } = (0, Ew.b)(), {
+        superRankInfo: Uw
+      } = Pw, Fw = (0, uw.usePurchasesAllowed)(), Dw = (0, ew.Cc)(Uw), Qw = ww && Fw && (Dw || Pw.ranksMayChange), [hw, Aw] = (0, pw.useState)(null), [Mw, mw] = (0, pw.useState)(!1), [fw, Bw] = (0, pw.useState)(!1), [zw, Yw] = (0, pw.useState)(null);
+      (0, pw.useEffect)((() => {
+        if (!Qw) return;
+        let ww = !1;
+        const Uw = () => {
+          Promise.all([(0, lw.getBillingClient)().getSubscriptions(), qw()]).then((Uw => {
+            let [Fw, Dw] = Uw;
+            ww || (Aw({
+              for: Pw,
+              answer: Fw,
+              pkg: Dw
+            }), mw(!1))
+          }), (Pw => {
+            console.error("Billing: loading the player's subscriptions failed:", Pw), ww || mw(!0)
           }))
         };
-        iI();
-        const pI = LI.d.addRefetchListener("billing", iI);
+        Uw();
+        const Fw = Zw.d.addRefetchListener("billing", Uw);
         return () => {
-          II = !0, pI()
+          ww = !0, Fw()
         }
-      }), [eI, JI]);
-      const GI = eI && rI && null !== PI && PI.for === JI ? function(II, JI, iI, pI) {
-        var rI;
+      }), [Qw, Pw]);
+      const Sw = Qw && Dw && null !== hw && hw.for === Pw ? function(ww, Pw, Uw, Fw) {
+        var Dw;
         const {
-          customerInfo: gI,
-          actions: wI
-        } = II, kI = uI.p[(0, uI.n)(uI.p, JI)], eI = void 0 === kI ? void 0 : (0, xI.b)(gI.entitlements, kI.entitlementId), PI = (0, ZI.c)(gI, JI, pI);
-        if (void 0 === eI || null === PI) return null;
-        const DI = Object.entries(gI.subscriptions).find((II => {
-          let [, JI] = II;
-          return JI.productId === eI.productId && JI.store === eI.store && !(0, MI.i)(JI.status)
+          customerInfo: pw,
+          actions: ow
+        } = ww, ew = Kw.l[(0, Kw.j)(Kw.l, Pw)], Qw = void 0 === ew ? void 0 : (0, tw.e)(pw.entitlements, ew.entitlementId), hw = (0, aw.d)(pw, Pw, Fw);
+        if (void 0 === Qw || null === hw) return null;
+        const Ew = Object.entries(pw.subscriptions).find((ww => {
+          let [, Pw] = ww;
+          return Pw.productId === Qw.productId && Pw.store === Qw.store && !(0, Lw.f)(Pw.status)
         }));
-        if (void 0 === DI) return null;
-        const [LI, XI] = DI, HI = (0, mI.getBillingStore)(), qI = (null === iI || void 0 === iI ? void 0 : iI.productId) === XI.productId && XI.store === HI;
+        if (void 0 === Ew) return null;
+        const [Zw, gw] = Ew, Ww = (0, uw.getBillingStore)(), nw = (null === Uw || void 0 === Uw ? void 0 : Uw.productId) === gw.productId && gw.store === Ww;
         return {
-          key: LI,
-          tierId: JI,
-          info: XI,
-          actions: null !== (rI = (0, xI.b)(wI, LI)) && void 0 !== rI ? rI : cI,
-          date: PI,
-          pkg: qI ? iI : null,
-          storePage: (0, EI.d)(XI, HI)
+          key: Zw,
+          tierId: Pw,
+          info: gw,
+          actions: null !== (Dw = (0, tw.e)(ow, Zw)) && void 0 !== Dw ? Dw : dw,
+          date: hw,
+          pkg: nw ? Uw : null,
+          storePage: (0, jw.h)(gw, Ww)
         }
-      }(PI.answer, iI.tier, PI.pkg, Date.now()) : null;
+      }(hw.answer, Uw.tier, hw.pkg, Date.now()) : null;
 
-      function jI() {
-        return !(0, mI.sessionActsForAccount)(JI) && (nI(), !0)
+      function iw() {
+        return !(0, uw.sessionActsForAccount)(Pw) && (Hw(), !0)
       }
 
-      function oI(II) {
-        II instanceof wI.b && "loginRequired" === II.code ? nI() : WI(function(II) {
-          return II instanceof wI.b && "storeUnavailable" === II.code ? (console.warn("Billing: the store didn't take a subscription change:", II), "store:subscriptionStoreUnavailable") : II instanceof wI.b && "subscriptionActionUnavailable" === II.code ? (console.warn("Billing: a subscription action billing no longer offers:", II), "store:subscriptionActionUnavailable") : (console.error("Billing: changing a subscription failed:", II), "store:subscriptionChangeFailed")
-        }(II))
+      function kw(ww) {
+        ww instanceof ow.e && "loginRequired" === ww.code ? Hw() : Yw(function(ww) {
+          return ww instanceof ow.e && "storeUnavailable" === ww.code ? (console.warn("Billing: the store didn't take a subscription change:", ww), "store:subscriptionStoreUnavailable") : ww instanceof ow.e && "subscriptionActionUnavailable" === ww.code ? (console.warn("Billing: a subscription action billing no longer offers:", ww), "store:subscriptionActionUnavailable") : (console.error("Billing: changing a subscription failed:", ww), "store:subscriptionChangeFailed")
+        }(ww))
       }
       return {
-        subscription: GI,
-        loadFailed: eI && rI && FI,
-        busy: AI,
-        errorKey: bI,
-        change: async function(II, iI) {
-          if (null === GI || AI || jI()) return;
-          if (void 0 !== iI && !await iI()) return;
-          VI(!0), WI(null);
-          const pI = (0, yI.getBillingClient)();
+        subscription: Sw,
+        loadFailed: Qw && Dw && Mw,
+        busy: fw,
+        errorKey: zw,
+        change: async function(ww, Uw) {
+          if (null === Sw || fw || iw()) return;
+          if (void 0 !== Uw && !await Uw()) return;
+          Bw(!0), Yw(null);
+          const Fw = (0, lw.getBillingClient)();
           try {
-            const iI = await ("cancel" === II ? pI.cancelSubscription(GI.key) : pI.resumeSubscription(GI.key));
-            KI({
-              for: JI,
-              answer: iI,
-              pkg: GI.pkg
-            }), (0, hI.h)()
-          } catch (rI) {
-            oI(rI)
+            const Uw = await ("cancel" === ww ? Fw.cancelSubscription(Sw.key) : Fw.resumeSubscription(Sw.key));
+            Aw({
+              for: Pw,
+              answer: Uw,
+              pkg: Sw.pkg
+            }), (0, sw.h)()
+          } catch (Dw) {
+            kw(Dw)
           } finally {
-            VI(!1)
+            Bw(!1)
           }
         },
         openManagePage: async function() {
-          if (null === GI || AI || jI()) return;
-          const II = (0, XI.isDiscordClient)() ? null : window.open("", "_blank");
-          VI(!0), WI(null);
+          if (null === Sw || fw || iw()) return;
+          const ww = (0, gw.isDiscordClient)() ? null : window.open("", "_blank");
+          Bw(!0), Yw(null);
           try {
-            const JI = await (0, yI.getBillingClient)().subscriptionManagementUrl(GI.key, HI.i.get().getCurrentLanguageCode());
-            null === II ? await (0, qI.h)(JI) : (II.opener = null, II.location.href = JI)
-          } catch (JI) {
-            null === II || void 0 === II || II.close(), oI(JI)
+            const Pw = await (0, lw.getBillingClient)().subscriptionManagementUrl(Sw.key, Ww.i.get().getCurrentLanguageCode());
+            null === ww ? await (0, nw.k)(Pw) : (ww.opener = null, ww.location.href = Pw)
+          } catch (Pw) {
+            null === ww || void 0 === ww || ww.close(), kw(Pw)
           } finally {
-            VI(!1)
+            Bw(!1)
           }
         }
       }
     }
-    var NI = iI(1566),
-      AI = iI(1857),
-      VI = iI(5112),
-      bI = iI(1908),
-      WI = iI(2008),
-      GI = iI(1453);
+    var mw = Uw(1527),
+      fw = Uw(1813),
+      Bw = Uw(5037),
+      zw = Uw(1853),
+      Yw = Uw(1943),
+      Sw = Uw(1428);
 
-    function jI(II, JI) {
-      return new Date(II).toLocaleDateString(JI, {
+    function iw(ww, Pw) {
+      return new Date(ww).toLocaleDateString(Pw, {
         year: "numeric",
         month: "short",
         day: "numeric"
       })
     }
 
-    function oI(II) {
-      var JI;
+    function kw(ww) {
+      var Pw;
       let {
-        showing: iI = !0,
-        className: pI
-      } = II;
+        showing: Uw = !0,
+        className: Fw
+      } = ww;
       const {
-        t: gI,
-        selectedLanguage: wI
-      } = (0, NI.D)(), {
-        subscription: MI,
-        loadFailed: uI,
-        busy: xI,
-        errorKey: kI,
-        change: eI,
-        openManagePage: DI
-      } = FI(iI);
-      if (uI) return (0, GI.jsx)("div", {
-        className: rI()("RankSubscriptionManage SmallTextBold RankSubscriptionManageError", pI),
-        children: gI("store:subscriptionLoadFailed")
+        t: pw,
+        selectedLanguage: ow
+      } = (0, mw.F)(), {
+        subscription: Lw,
+        loadFailed: Kw,
+        busy: tw,
+        errorKey: ew,
+        change: Qw,
+        openManagePage: Ew
+      } = Mw(Uw);
+      if (Kw) return (0, Sw.jsx)("div", {
+        className: Dw()("RankSubscriptionManage SmallTextBold RankSubscriptionManageError", Fw),
+        children: pw("store:subscriptionLoadFailed")
       });
-      if (null === MI) return null;
+      if (null === Lw) return null;
       const {
-        date: LI,
-        info: XI,
-        actions: HI,
-        pkg: hI,
-        storePage: ZI
-      } = MI, KI = LI.renews ? "store:renewsOn" : "store:endsOn", yI = jI(LI.at, (0, NI.m)(wI.code, KI)), cI = gI((0, PI.n)(MI.tierId).nameKey), nI = null !== XI.billingIssueDetectedAt, CI = null === ZI ? null : gI("store:manageInStore", {
-        store: EI.h[ZI.store]
-      }), oI = null !== (JI = null === ZI || void 0 === ZI ? void 0 : ZI.url) && void 0 !== JI ? JI : null;
-      return (0, GI.jsxs)("div", {
-        className: rI()("RankSubscriptionManage", pI),
-        children: [(0, GI.jsxs)("div", {
+        date: Zw,
+        info: gw,
+        actions: Ww,
+        pkg: sw,
+        storePage: aw
+      } = Lw, Aw = Zw.renews ? "store:renewsOn" : "store:endsOn", lw = iw(Zw.at, (0, mw.r)(ow.code, Aw)), dw = pw((0, hw.l)(Lw.tierId).nameKey), Hw = null !== gw.billingIssueDetectedAt, qw = null === aw ? null : pw("store:manageInStore", {
+        store: jw.m[aw.store]
+      }), kw = null !== (Pw = null === aw || void 0 === aw ? void 0 : aw.url) && void 0 !== Pw ? Pw : null;
+      return (0, Sw.jsxs)("div", {
+        className: Dw()("RankSubscriptionManage", Fw),
+        children: [(0, Sw.jsxs)("div", {
           className: "RankSubscriptionManageStatus SmallTextBold",
-          children: [gI(KI, {
-            date: yI
-          }), LI.renews && null !== hI && (0, mI.subscriptionsSold)() && (0, GI.jsxs)(GI.Fragment, {
-            children: [" \xb7 ", gI("store:pricePerMonth", {
-              price: (0, VI.e)(hI)
+          children: [pw(Aw, {
+            date: lw
+          }), Zw.renews && null !== sw && (0, uw.subscriptionsSold)() && (0, Sw.jsxs)(Sw.Fragment, {
+            children: [" \xb7 ", pw("store:pricePerMonth", {
+              price: (0, Bw.f)(sw)
             })]
           })]
-        }), nI && (0, GI.jsxs)("div", {
+        }), Hw && (0, Sw.jsxs)("div", {
           className: "RankSubscriptionManageWarning SmallTextBold",
-          children: [(0, GI.jsx)(bI.d, {
+          children: [(0, Sw.jsx)(zw.b, {
             name: "triangle-exclamation"
-          }), " ", gI("store:paymentFailing", {
-            rank: cI
+          }), " ", pw("store:paymentFailing", {
+            rank: dw
           })]
-        }), null !== CI && null === oI && (0, GI.jsx)("div", {
+        }), null !== qw && null === kw && (0, Sw.jsx)("div", {
           className: "RankSubscriptionManageStatus SmallTextBold",
-          children: CI
-        }), (0, GI.jsxs)("div", {
+          children: qw
+        }), (0, Sw.jsxs)("div", {
           className: "RankSubscriptionManageActions",
-          children: [null !== oI && (0, GI.jsx)(WI.k, {
+          children: [null !== kw && (0, Sw.jsx)(Yw.k, {
             onClick: () => {
-              (0, qI.h)(oI).catch((() => {}))
+              (0, nw.k)(kw).catch((() => {}))
             },
-            children: CI
-          }), HI.manage && (0, GI.jsx)(WI.k, {
-            disabled: xI,
+            children: qw
+          }), Ww.manage && (0, Sw.jsx)(Yw.k, {
+            disabled: tw,
             onClick: () => {
-              DI()
+              Ew()
             },
-            children: gI(nI ? "store:updatePayment" : "payments:manageSubscription")
-          }), HI.resume && (0, GI.jsx)(WI.g, {
-            loading: xI,
+            children: pw(Hw ? "store:updatePayment" : "payments:manageSubscription")
+          }), Ww.resume && (0, Sw.jsx)(Yw.g, {
+            loading: tw,
             onClick: () => {
-              eI("resume")
+              Qw("resume")
             },
-            children: gI("store:resumeSubscription")
-          }), HI.cancel && (0, GI.jsx)(WI.Q, {
-            loading: xI,
+            children: pw("store:resumeSubscription")
+          }), Ww.cancel && (0, Sw.jsx)(Yw.P, {
+            loading: tw,
             onClick: () => {
-              eI("cancel", (() => async function(II, JI, iI) {
-                const pI = Date.now() >= II.info.currentPeriodEnd;
-                return !0 === await AI.NotificationProvider.showPromptPopup({
+              Qw("cancel", (() => async function(ww, Pw, Uw) {
+                const Fw = Date.now() >= ww.info.currentPeriodEnd;
+                return !0 === await fw.NotificationProvider.showPromptPopup({
                   title: "store:cancelSubscriptionTitle",
-                  subtitle: pI ? "store:cancelEndsNow" : "store:cancelKeepsUntil",
+                  subtitle: Fw ? "store:cancelEndsNow" : "store:cancelKeepsUntil",
                   textOpts: {
                     title: {
-                      rank: JI
+                      rank: Pw
                     },
                     subtitle: {
-                      rank: JI,
-                      date: iI
+                      rank: Pw,
+                      date: Uw
                     }
                   },
                   confirmText: "store:cancelSubscription",
@@ -8860,173 +8860,173 @@ export const modules = {
                   destructive: !0,
                   unlockPointerKey: "rankSubscriptionCancel"
                 }).getResult()
-              }(MI, cI, jI(XI.currentPeriodEnd, (0, NI.m)(wI.code, "store:cancelKeepsUntil")))))
+              }(Lw, dw, iw(gw.currentPeriodEnd, (0, mw.r)(ow.code, "store:cancelKeepsUntil")))))
             },
-            children: gI("store:cancelSubscription")
+            children: pw("store:cancelSubscription")
           })]
-        }), null !== kI && (0, GI.jsx)("div", {
+        }), null !== ew && (0, Sw.jsx)("div", {
           className: "RankSubscriptionManageError SmallTextBold",
-          children: gI(kI)
+          children: pw(ew)
         })]
       })
     }
   },
-  38706: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => HI
+  38348: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => Ww
     });
-    var pI = iI(66),
-      rI = iI(1596),
-      mI = iI(749),
-      EI = iI(765),
-      gI = iI(4816),
-      wI = iI(1566),
-      MI = iI(1857),
-      uI = iI(4752),
-      xI = iI(1488),
-      kI = iI(2008),
-      eI = iI(5188),
-      PI = iI(1453);
+    var Fw = Uw(76),
+      Dw = Uw(1557),
+      uw = Uw(756),
+      jw = Uw(776),
+      pw = Uw(4726),
+      ow = Uw(1527),
+      Lw = Uw(1813),
+      Kw = Uw(4670),
+      tw = Uw(1462),
+      ew = Uw(1943),
+      Qw = Uw(5103),
+      hw = Uw(1428);
 
-    function DI(II) {
+    function Ew(ww) {
       let {
-        preview: JI
-      } = II;
+        preview: Pw
+      } = ww;
       const {
-        t: iI
-      } = (0, wI.D)(), pI = (0, eI.h)(JI, "store:retiredRankRefundText"), EI = JI.premiumCurrency.toLocaleString();
-      return (0, PI.jsx)(PI.Fragment, {
-        children: iI("store:retiredRankRefundText", {
-          time: pI,
-          amount: EI,
-          superFriendLimit: (0, rI.b)([mI.s.rank]),
-          friendLimit: (0, rI.b)([])
+        t: Uw
+      } = (0, ow.F)(), Fw = (0, Qw.e)(Pw, "store:retiredRankRefundText"), jw = Pw.premiumCurrency.toLocaleString();
+      return (0, hw.jsx)(hw.Fragment, {
+        children: Uw("store:retiredRankRefundText", {
+          time: Fw,
+          amount: jw,
+          superFriendLimit: (0, Dw.d)([uw.o.rank]),
+          friendLimit: (0, Dw.d)([])
         })
       })
     }
 
-    function LI(II, JI) {
-      MI.NotificationProvider.showAlertPopup({
-        title: II,
-        textOpts: JI,
+    function Zw(ww, Pw) {
+      Lw.NotificationProvider.showAlertPopup({
+        title: ww,
+        textOpts: Pw,
         confirmText: "general:ok",
         unlockPointerKey: "retiredRankRefund"
       })
     }
 
-    function XI(II, JI, iI) {
-      const pI = JI instanceof EI.b ? JI.errorMessageForUser : null;
-      null === pI && console.error(`Retired rank refund: ${II} failed:`, JI), LI(null !== pI && void 0 !== pI ? pI : iI)
+    function gw(ww, Pw, Uw) {
+      const Fw = Pw instanceof jw.d ? Pw.errorMessageForUser : null;
+      null === Fw && console.error(`Retired rank refund: ${ww} failed:`, Pw), Zw(null !== Fw && void 0 !== Fw ? Fw : Uw)
     }
 
-    function HI(II) {
+    function Ww(ww) {
       let {
-        className: JI
-      } = II;
+        className: Pw
+      } = ww;
       const {
-        t: iI
-      } = (0, wI.D)(), [rI, mI] = (0, pI.useState)(!1);
-      return (0, PI.jsx)(kI.k, {
-        className: JI,
-        loading: rI,
+        t: Uw
+      } = (0, ow.F)(), [Dw, uw] = (0, Fw.useState)(!1);
+      return (0, hw.jsx)(ew.k, {
+        className: Pw,
+        loading: Dw,
         analyticsClick: {
           id: "store.retired_rank_refund"
         },
         onClick: () => {
-          mI(!0), async function() {
-            let II;
+          uw(!0), async function() {
+            let ww;
             try {
-              II = await (0, gI.j)()
-            } catch (JI) {
-              return void XI("loading the preview", JI, "store:rankCheckFailed")
+              ww = await (0, pw.f)()
+            } catch (Pw) {
+              return void gw("loading the preview", Pw, "store:rankCheckFailed")
             }
-            if (!0 === await MI.NotificationProvider.showPromptPopup({
+            if (!0 === await Lw.NotificationProvider.showPromptPopup({
                 title: "store:retiredRankRefundTitle",
-                subtitle: (0, PI.jsx)(DI, {
-                  preview: II
+                subtitle: (0, hw.jsx)(Ew, {
+                  preview: ww
                 }),
                 confirmText: "store:retiredRankRefundConfirm",
                 cancelText: "general:cancel",
                 unlockPointerKey: "retiredRankRefundConfirm"
               }).getResult()) try {
-              const II = await (0, gI.q)();
-              (await xI.userContextManager.getCurrentUserContext()).setRanks(II.ranks), uI.premiumCurrencyWalletStore.refresh(), LI("store:retiredRankRefunded", {
+              const ww = await (0, pw.k)();
+              (await tw.userContextManager.getCurrentUserContext()).setRanks(ww.ranks), Kw.premiumCurrencyWalletStore.refresh(), Zw("store:retiredRankRefunded", {
                 title: {
-                  amount: II.premiumCurrency.toLocaleString()
+                  amount: ww.premiumCurrency.toLocaleString()
                 }
               })
-            } catch (JI) {
-              XI("refunding", JI, "store:retiredRankRefundFailed")
+            } catch (Pw) {
+              gw("refunding", Pw, "store:retiredRankRefundFailed")
             }
           }().finally((() => {
-            mI(!1)
+            uw(!1)
           }))
         },
-        children: iI("store:retiredRankRefund")
+        children: Uw("store:retiredRankRefund")
       })
     }
   },
-  39174: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => iJ
+  38806: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => FP
     });
-    var pI = iI(1427),
-      rI = iI.n(pI),
-      mI = iI(66),
-      EI = iI(5112),
-      gI = iI(2123),
-      wI = iI(5301),
-      MI = iI(39176),
-      uI = iI(2121),
-      xI = iI(4268),
-      kI = iI(1566),
-      eI = iI(2037),
-      PI = iI(5218),
-      DI = iI(3174),
-      LI = iI(4948),
-      XI = iI(1908),
-      HI = iI(2083),
-      qI = iI(1639),
-      hI = iI(39162),
-      ZI = iI(2028),
-      KI = iI(3281),
-      yI = iI(2129),
-      cI = iI(39196),
-      nI = iI(4975),
-      CI = iI(39194),
-      FI = iI(1453);
+    var Fw = Uw(1390),
+      Dw = Uw.n(Fw),
+      uw = Uw(76),
+      jw = Uw(5037),
+      pw = Uw(2067),
+      ow = Uw(5198),
+      Lw = Uw(38809),
+      Kw = Uw(2059),
+      tw = Uw(4236),
+      ew = Uw(1527),
+      Qw = Uw(1959),
+      hw = Uw(5124),
+      Ew = Uw(3135),
+      Zw = Uw(4864),
+      gw = Uw(1853),
+      Ww = Uw(2014),
+      nw = Uw(1597),
+      sw = Uw(38783),
+      aw = Uw(1955),
+      Aw = Uw(3248),
+      lw = Uw(2069),
+      dw = Uw(38831),
+      Hw = Uw(4891),
+      qw = Uw(38823),
+      Mw = Uw(1428);
 
-    function NI(II) {
+    function mw(ww) {
       let {
-        character: JI,
-        drawn: iI,
-        onDrawn: pI
-      } = II;
-      const EI = (0, mI.useRef)(null);
-      if ((0, mI.useContext)(CI.d)) return null;
-      const gI = (0, cI.b)(JI);
-      return (0, FI.jsx)("div", {
-        className: rI()("StoreCharacterLive", {
-          StoreCharacterLiveDrawn: iI
+        character: Pw,
+        drawn: Uw,
+        onDrawn: Fw
+      } = ww;
+      const jw = (0, uw.useRef)(null);
+      if ((0, uw.useContext)(qw.e)) return null;
+      const pw = (0, dw.b)(Pw);
+      return (0, Mw.jsx)("div", {
+        className: Dw()("StoreCharacterLive", {
+          StoreCharacterLiveDrawn: Uw
         }),
-        children: (0, FI.jsx)(nI.d, {
-          ref: EI,
+        children: (0, Mw.jsx)(Hw.c, {
+          ref: jw,
           framing: "store",
-          turntableFromYaw: iI ? gI.yaw : null,
-          loadingCover: iI,
+          turntableFromYaw: Uw ? pw.yaw : null,
+          loadingCover: Uw,
           onReady: () => {
-            var II, iI;
-            null === (II = EI.current) || void 0 === II || II.setOrbit(gI), null === (iI = EI.current) || void 0 === iI || iI.setAllCosmetics(yI.d[JI].cosmetics)
+            var ww, Uw;
+            null === (ww = jw.current) || void 0 === ww || ww.setOrbit(pw), null === (Uw = jw.current) || void 0 === Uw || Uw.setAllCosmetics(lw.c[Pw].cosmetics)
           },
-          onDrawn: pI
+          onDrawn: Fw
         })
       })
     }
-    var AI = iI(5081),
-      VI = iI(5087),
-      bI = iI(5089),
-      WI = iI(5231);
-    const GI = {
+    var fw = Uw(5007),
+      Bw = Uw(5016),
+      zw = Uw(5021),
+      Yw = Uw(5144);
+    const Sw = {
         common: "StoreCharacterCardCommon",
         uncommon: "StoreCharacterCardUncommon",
         rare: "StoreCharacterCardRare",
@@ -9035,177 +9035,177 @@ export const modules = {
         mythic: "StoreCharacterCardMythic",
         ultra: "StoreCharacterCardUltra"
       },
-      jI = new Set(["infernal", "bubbles", "yeti", "snorkleson", "edgar", "sable", "camilla", "ron", "robin", "seasonPass1SnowmanSet", "seasonPass1JollySweater"]);
+      iw = new Set(["infernal", "bubbles", "yeti", "snorkleson", "edgar", "sable", "camilla", "ron", "robin", "seasonPass1SnowmanSet", "seasonPass1JollySweater"]);
 
-    function oI(II) {
-      var JI;
+    function kw(ww) {
+      var Pw;
       let {
-        tile: iI,
-        seasonPass: pI,
-        canGoLive: EI,
-        live: MI,
-        busy: DI,
-        highlight: yI,
-        onLiveStart: cI,
-        onLiveEnd: nI,
-        onOpen: CI,
-        onAct: WI,
-        onNeedRecipient: oI
-      } = II;
+        tile: Uw,
+        seasonPass: Fw,
+        canGoLive: jw,
+        live: Lw,
+        busy: Ew,
+        highlight: lw,
+        onLiveStart: dw,
+        onLiveEnd: Hw,
+        onOpen: qw,
+        onAct: Yw,
+        onNeedRecipient: kw
+      } = ww;
       const {
-        t: fI
-      } = (0, kI.D)(), {
-        pack: sI,
-        state: tI
-      } = iI, SI = gI.d[sI], TI = (0, gI.f)(sI), dI = (0, KI.m)(sI), aI = LI.j[dI], OI = jI.has(dI), {
-        tier: YI
-      } = SI, RI = (0, bI.g)(sI), QI = "legendary" === YI || "mythic" === YI || "ultra" === YI, UI = (0, mI.useRef)(null);
-      (0, ZI.d)(UI, "epic" === YI || QI || OI);
-      const [lI, vI] = (0, mI.useState)(!1);
-      return !MI && lI && vI(!1), (0, FI.jsx)(qI.d, {
+        t: xw
+      } = (0, ew.F)(), {
+        pack: Gw,
+        state: vw
+      } = Uw, Cw = pw.c[Gw], yw = (0, pw.g)(Gw), Rw = (0, Aw.p)(Gw), Ow = Zw.j[Rw], Tw = iw.has(Rw), {
+        tier: Jw
+      } = Cw, Vw = (0, zw.f)(Gw), rw = "legendary" === Jw || "mythic" === Jw || "ultra" === Jw, Iw = (0, uw.useRef)(null);
+      (0, aw.c)(Iw, "epic" === Jw || rw || Tw);
+      const [Xw, Nw] = (0, uw.useState)(!1);
+      return !Lw && Xw && Nw(!1), (0, Mw.jsx)(nw.d, {
         level: 3,
         size: "medium",
         interactive: !0,
         surface: "content",
-        ref: UI,
-        className: rI()("StoreCharacterCard", GI[YI], {
-          StoreCharacterCardOwned: "owned" === tI || "recipientOwns" === tI,
-          StoreCharacterCardGift: (0, wI.j)(tI),
-          StoreCharacterCardItem: void 0 === TI
+        ref: Iw,
+        className: Dw()("StoreCharacterCard", Sw[Jw], {
+          StoreCharacterCardOwned: "owned" === vw || "recipientOwns" === vw,
+          StoreCharacterCardGift: (0, ow.l)(vw),
+          StoreCharacterCardItem: void 0 === yw
         }),
-        onPointerMove: II => {
-          "mouse" !== II.pointerType || 0 === II.movementX && 0 === II.movementY || !EI || MI || void 0 === TI || cI()
+        onPointerMove: ww => {
+          "mouse" !== ww.pointerType || 0 === ww.movementX && 0 === ww.movementY || !jw || Lw || void 0 === yw || dw()
         },
-        onPointerLeave: nI,
-        children: (0, FI.jsxs)("div", {
+        onPointerLeave: Hw,
+        children: (0, Mw.jsxs)("div", {
           className: "StoreCharacterCardClip",
-          children: [(0, FI.jsx)("div", {
+          children: [(0, Mw.jsx)("div", {
             className: "StoreCharacterBackdrop",
-            children: aI && (0, FI.jsx)(aI, {
+            children: Ow && (0, Mw.jsx)(Ow, {
               simple: !0
             })
-          }), QI && (0, FI.jsx)("div", {
+          }), rw && (0, Mw.jsx)("div", {
             className: "StoreCharacterRays"
-          }), (0, FI.jsxs)(HI.LinkPreserveSearch, {
+          }), (0, Mw.jsxs)(Ww.LinkPreserveSearch, {
             className: "StoreCharacterLink",
-            to: (0, uI.d)({
+            to: (0, Kw.e)({
               kind: "pack",
-              pack: sI
+              pack: Gw
             }, Date.now()),
-            "data-store-item": sI,
-            onClick: II => {
-              (0, eI.b)(II) && (II.preventDefault(), CI())
+            "data-store-item": Gw,
+            onClick: ww => {
+              (0, Qw.e)(ww) && (ww.preventDefault(), qw())
             },
-            children: [(0, FI.jsxs)("div", {
+            children: [(0, Mw.jsxs)("div", {
               className: "StoreCharacterStage",
-              children: [(0, FI.jsx)("div", {
+              children: [(0, Mw.jsx)("div", {
                 className: "StoreCharacterHalo"
-              }), (0, FI.jsx)("div", {
-                className: rI()("StoreCharacterFigure", {
-                  StoreCharacterFigureCovered: lI
+              }), (0, Mw.jsx)("div", {
+                className: Dw()("StoreCharacterFigure", {
+                  StoreCharacterFigureCovered: Xw
                 }),
                 style: {
-                  backgroundImage: `url(${(0,KI.t)(sI)})`
+                  backgroundImage: `url(${(0,Aw.w)(Gw)})`
                 }
-              }), MI && void 0 !== TI && (0, FI.jsx)(NI, {
-                character: TI,
-                drawn: lI,
+              }), Lw && void 0 !== yw && (0, Mw.jsx)(mw, {
+                character: yw,
+                drawn: Xw,
                 onDrawn: () => {
-                  vI(!0)
+                  Nw(!0)
                 }
               })]
-            }), (0, FI.jsx)("div", {
+            }), (0, Mw.jsx)("div", {
               className: "StoreCharacterName",
-              children: null !== (JI = SI.displayName) && void 0 !== JI ? JI : sI
-            }), (0, FI.jsxs)("div", {
+              children: null !== (Pw = Cw.displayName) && void 0 !== Pw ? Pw : Gw
+            }), (0, Mw.jsxs)("div", {
               className: "StoreCharacterTierLine",
-              children: [(0, FI.jsx)(AI.e, {
-                tier: YI
-              }), RI && (0, FI.jsxs)("span", {
+              children: [(0, Mw.jsx)(fw.b, {
+                tier: Jw
+              }), Vw && (0, Mw.jsxs)("span", {
                 className: "StoreTierLabel StoreCharacterAnimated",
-                children: [(0, FI.jsx)(XI.d, {
+                children: [(0, Mw.jsx)(gw.b, {
                   name: "film"
-                }), fI("packPerks:badgeAnimated")]
-              }), null !== pI && (0, PI.K)(pI, sI) && (0, FI.jsx)("span", {
+                }), xw("packPerks:badgeAnimated")]
+              }), null !== Fw && (0, hw.P)(Fw, Gw) && (0, Mw.jsx)("span", {
                 className: "StoreTierLabel StoreCharacterInSeasonPass",
-                children: fI("store:inBlockPass", {
-                  emoji: pI.emoji
+                children: xw("store:inBlockPass", {
+                  emoji: Fw.emoji
                 })
               })]
             })]
-          }), (0, FI.jsx)("div", {
+          }), (0, Mw.jsx)("div", {
             className: "StoreCharacterScrim"
-          }), OI && (0, FI.jsx)("span", {
+          }), Tw && (0, Mw.jsx)("span", {
             className: "StoreCharacterNew",
-            children: (0, FI.jsx)(hI.b, {})
-          }), (0, FI.jsx)(VI.b, {
-            pack: sI,
+            children: (0, Mw.jsx)(sw.b, {})
+          }), (0, Mw.jsx)(Bw.c, {
+            pack: Gw,
             iconOnly: !0,
-            className: rI()({
-              PackAnimatedBadgeBelowOwned: "owned" === tI
+            className: Dw()({
+              PackAnimatedBadgeBelowOwned: "owned" === vw
             })
-          }), "owned" === tI && (0, FI.jsx)("span", {
+          }), "owned" === vw && (0, Mw.jsx)("span", {
             className: "StoreCharacterOwned",
-            title: fI("general:owned"),
-            "aria-label": fI("general:owned"),
-            children: (0, FI.jsx)(XI.d, {
+            title: xw("general:owned"),
+            "aria-label": xw("general:owned"),
+            children: (0, Mw.jsx)(gw.b, {
               name: "check"
             })
-          }), (0, FI.jsx)("div", {
+          }), (0, Mw.jsx)("div", {
             className: "StoreCharacterPlate",
-            children: (0, FI.jsx)(wI.g, {
-              state: tI,
-              item: sI,
-              price: (0, xI.f)(sI),
-              busy: DI,
-              highlight: yI,
-              onAct: WI,
-              onNeedRecipient: oI
+            children: (0, Mw.jsx)(ow.f, {
+              state: vw,
+              item: Gw,
+              price: (0, tw.h)(Gw),
+              busy: Ew,
+              highlight: lw,
+              onAct: Yw,
+              onNeedRecipient: kw
             })
           })]
         })
       })
     }
 
-    function fI(II) {
+    function xw(ww) {
       let {
-        tiles: JI,
-        busy: iI,
-        highlightItem: pI,
-        onOpen: rI,
-        onAct: EI,
-        onNeedRecipient: gI,
-        livePack: wI,
-        setLivePack: MI
-      } = II;
-      const [uI] = (0, mI.useState)(DI.k), xI = (0, WI.b)();
-      return (0, FI.jsx)("div", {
+        tiles: Pw,
+        busy: Uw,
+        highlightItem: Fw,
+        onOpen: Dw,
+        onAct: jw,
+        onNeedRecipient: pw,
+        livePack: ow,
+        setLivePack: Lw
+      } = ww;
+      const [Kw] = (0, uw.useState)(Ew.j), tw = (0, Yw.b)();
+      return (0, Mw.jsx)("div", {
         className: "StoreCharacterGrid",
-        children: JI.map((II => (0, FI.jsx)(oI, {
-          tile: II,
-          seasonPass: xI,
-          canGoLive: !uI,
-          live: wI === II.pack,
-          busy: iI,
-          highlight: pI === II.pack,
+        children: Pw.map((ww => (0, Mw.jsx)(kw, {
+          tile: ww,
+          seasonPass: tw,
+          canGoLive: !Kw,
+          live: ow === ww.pack,
+          busy: Uw,
+          highlight: Fw === ww.pack,
           onLiveStart: () => {
-            MI(II.pack)
+            Lw(ww.pack)
           },
           onLiveEnd: () => {
-            MI((JI => JI === II.pack ? null : JI))
+            Lw((Pw => Pw === ww.pack ? null : Pw))
           },
           onOpen: () => {
-            rI(II.pack)
+            Dw(ww.pack)
           },
           onAct: () => {
-            EI(II.pack)
+            jw(ww.pack)
           },
-          onNeedRecipient: gI
-        }, II.pack)))
+          onNeedRecipient: pw
+        }, ww.pack)))
       })
     }
-    const sI = ["infernalCharacter", "wildSpiritsShark", "wildSpiritsWolfKnight"],
-      tI = [
+    const Gw = ["infernalCharacter", "wildSpiritsShark", "wildSpiritsWolfKnight"],
+      vw = [
         ["edgarCharacter", "bubblesCharacter", "yetiCharacter", "camillaCharacter"],
         ["astroVex", "astroNova", "astroRex", "astroZara"],
         ["wildSpiritsKitsune", "wildSpiritsBear"],
@@ -9214,446 +9214,446 @@ export const modules = {
         ["springDaisy", "springHarry", "springGnome", "springPoppy"],
         ["snorklesonCharacter", "robinCharacter", "sableCharacter", "ronCharacter"]
       ].flat();
-    var SI = iI(853);
-    const TI = new URLSearchParams(window.location.search).has("storeFeatured"),
-      dI = TI || "featured" === SI.c.store_featured_v1;
-    var aI = iI(4260),
-      OI = iI(39209),
-      YI = iI(39217),
-      RI = iI(4308),
-      QI = iI(2008),
-      UI = iI(39225),
-      lI = iI(4283),
-      vI = iI(38756),
-      zI = iI(4291);
+    var Cw = Uw(849);
+    const yw = new URLSearchParams(window.location.search).has("storeFeatured"),
+      Rw = yw || "featured" === Cw.c.store_featured_v1;
+    var Ow = Uw(4232),
+      Tw = Uw(38843),
+      Jw = Uw(38852),
+      Vw = Uw(4271),
+      rw = Uw(1943),
+      Iw = Uw(38857),
+      Xw = Uw(4243),
+      Nw = Uw(38394),
+      bw = Uw(4255);
 
-    function BI() {
-      (0, zI.g)(), (0, vI.e)()
+    function wP() {
+      (0, bw.h)(), (0, Nw.d)()
     }
 
-    function IJ() {
+    function PP() {
       const {
-        t: II
-      } = (0, kI.D)();
-      return (0, FI.jsxs)(qI.d, {
+        t: ww
+      } = (0, ew.F)();
+      return (0, Mw.jsxs)(nw.d, {
         level: 3,
         className: "GiftCardStoreTile",
-        children: [(0, FI.jsxs)("div", {
+        children: [(0, Mw.jsxs)("div", {
           className: "GiftCardStoreTileCard",
           "aria-hidden": !0,
-          children: [(0, FI.jsx)("img", {
+          children: [(0, Mw.jsx)("img", {
             className: "GiftCardStoreTileCardArt",
-            src: UI.i,
+            src: Iw.e,
             alt: "",
             draggable: !1
-          }), (0, FI.jsx)(XI.d, {
+          }), (0, Mw.jsx)(gw.b, {
             name: "gift",
             className: "GiftCardStoreTileBow"
           })]
-        }), (0, FI.jsx)("div", {
+        }), (0, Mw.jsx)("div", {
           className: "GiftCardStoreTileText",
-          children: II("giftCard:subline")
-        }), (0, FI.jsxs)("div", {
+          children: ww("giftCard:subline")
+        }), (0, Mw.jsxs)("div", {
           className: "GiftCardStoreTileButtons",
-          children: [(0, FI.jsxs)(QI.p, {
+          children: [(0, Mw.jsxs)(rw.n, {
             className: "GiftCardStoreTileBuy",
-            onClick: lI.d,
-            ariaLabel: II("giftCard:storeTileBuyLabel"),
-            children: [II("general:buy"), " ", (0, FI.jsx)(XI.d, {
+            onClick: Xw.d,
+            ariaLabel: ww("giftCard:storeTileBuyLabel"),
+            children: [ww("general:buy"), " ", (0, Mw.jsx)(gw.b, {
               name: "arrow-up-right-from-square"
             })]
-          }), (0, FI.jsx)(QI.V, {
+          }), (0, Mw.jsx)(rw.W, {
             className: "GiftCardStoreTileRedeem",
-            onClick: BI,
-            children: II("giftCardRedeem:redeem")
+            onClick: wP,
+            children: ww("giftCardRedeem:redeem")
           })]
         })]
       })
     }
 
-    function JJ(II) {
+    function UP(ww) {
       let {
-        mountAtOnce: JI,
-        children: iI
-      } = II;
-      const pI = (0, mI.useRef)(null),
-        [rI, EI] = (0, mI.useState)(JI),
-        gI = (0, OI.c)();
-      return (0, mI.useLayoutEffect)((() => {
-        const II = pI.current;
-        II && II.getBoundingClientRect().top < II.parentElement.getBoundingClientRect().bottom && EI(!0)
-      }), []), rI || gI ? (0, FI.jsx)(FI.Fragment, {
-        children: iI
-      }) : (0, FI.jsx)("div", {
-        ref: pI
+        mountAtOnce: Pw,
+        children: Uw
+      } = ww;
+      const Fw = (0, uw.useRef)(null),
+        [Dw, jw] = (0, uw.useState)(Pw),
+        pw = (0, Tw.d)();
+      return (0, uw.useLayoutEffect)((() => {
+        const ww = Fw.current;
+        ww && ww.getBoundingClientRect().top < ww.parentElement.getBoundingClientRect().bottom && jw(!0)
+      }), []), Dw || pw ? (0, Mw.jsx)(Mw.Fragment, {
+        children: Uw
+      }) : (0, Mw.jsx)("div", {
+        ref: Fw
       })
     }
 
-    function iJ(II) {
-      const [JI, iI] = (0, mI.useState)(null), [pI, rI] = (0, mI.useState)(II.hidden);
-      return pI !== II.hidden && (rI(II.hidden), II.hidden || iI(null)), (0, FI.jsx)(CI.d.Provider, {
-        value: II.hidden,
-        children: (0, FI.jsx)(pJ, {
-          ...II,
-          livePack: JI,
-          setLivePack: iI
+    function FP(ww) {
+      const [Pw, Uw] = (0, uw.useState)(null), [Fw, Dw] = (0, uw.useState)(ww.hidden);
+      return Fw !== ww.hidden && (Dw(ww.hidden), ww.hidden || Uw(null)), (0, Mw.jsx)(qw.e.Provider, {
+        value: ww.hidden,
+        children: (0, Mw.jsx)(DP, {
+          ...ww,
+          livePack: Pw,
+          setLivePack: Uw
         })
       })
     }
-    const pJ = (0, mI.memo)(rJ, ((II, JI) => JI.hidden));
+    const DP = (0, uw.memo)(uP, ((ww, Pw) => Pw.hidden));
 
-    function rJ(II) {
+    function uP(ww) {
       let {
-        layout: JI,
-        livePack: iI,
-        setLivePack: pI,
-        mountAtOnce: uI,
-        bundleGift: xI,
-        superRankTotalDays: eI,
-        busy: PI,
-        highlightItem: DI,
-        onOpen: LI,
-        onAct: XI,
-        onNeedRecipient: HI,
-        dailyDropTile: qI,
-        dealBanner: hI,
-        rankWearer: ZI,
-        portrait: KI
-      } = II;
+        layout: Pw,
+        livePack: Uw,
+        setLivePack: Fw,
+        mountAtOnce: Kw,
+        bundleGift: tw,
+        superRankTotalDays: Qw,
+        busy: hw,
+        highlightItem: Ew,
+        onOpen: Zw,
+        onAct: gw,
+        onNeedRecipient: Ww,
+        dailyDropTile: nw,
+        dealBanner: sw,
+        rankWearer: aw,
+        portrait: Aw
+      } = ww;
       const {
-        t: yI
-      } = (0, kI.D)(), cI = (0, RI.k)(), nI = JI.packs.filter((II => void 0 === (0, gI.f)(II.pack) && !(0, gI.j)(II.pack))), CI = JI.packs.filter((II => void 0 !== (0, gI.f)(II.pack))), NI = JI.packs.filter((II => (0, gI.j)(II.pack))), {
-        featured: AI,
-        rest: VI
-      } = dI ? function(II, JI) {
-        const iI = new Map(II.map((II => [II.pack, II]))),
-          pI = II => II.flatMap((II => {
-            const JI = iI.get(II);
-            return JI ? [JI] : []
+        t: lw
+      } = (0, ew.F)(), dw = (0, Vw.p)(), Hw = Pw.packs.filter((ww => void 0 === (0, pw.g)(ww.pack) && !(0, pw.m)(ww.pack))), qw = Pw.packs.filter((ww => void 0 !== (0, pw.g)(ww.pack))), mw = Pw.packs.filter((ww => (0, pw.m)(ww.pack))), {
+        featured: fw,
+        rest: Bw
+      } = Rw ? function(ww, Pw) {
+        const Uw = new Map(ww.map((ww => [ww.pack, ww]))),
+          Fw = ww => ww.flatMap((ww => {
+            const Pw = Uw.get(ww);
+            return Pw ? [Pw] : []
           })),
-          rI = pI(sI),
-          mI = JI ? rI.slice(0, rI.length - rI.length % 2) : rI,
-          EI = new Set([...sI, ...tI]),
-          gI = II.filter((II => !EI.has(II.pack)));
+          Dw = Fw(Gw),
+          uw = Pw ? Dw.slice(0, Dw.length - Dw.length % 2) : Dw,
+          jw = new Set([...Gw, ...vw]),
+          pw = ww.filter((ww => !jw.has(ww.pack)));
         return {
-          featured: mI,
-          rest: [...rI.slice(mI.length), ...pI(tI), ...gI]
+          featured: uw,
+          rest: [...Dw.slice(uw.length), ...Fw(vw), ...pw]
         }
-      }(CI, KI) : {
+      }(qw, Aw) : {
         featured: [],
-        rest: CI
-      }, bI = AI.length > 0, WI = bI && null !== JI.superRank && "hyper" === (0, aI.q)(Date.now()).look;
-      (0, mI.useEffect)((() => {
-        !TI && (0, SI.h)("store_featured_v1") && (0, SI.k)("store_featured_v1")
+        rest: qw
+      }, zw = fw.length > 0, Yw = zw && null !== Pw.superRank && "hyper" === (0, Ow.p)(Date.now()).look;
+      (0, uw.useEffect)((() => {
+        !yw && (0, Cw.j)("store_featured_v1") && (0, Cw.l)("store_featured_v1")
       }), []);
-      const GI = null === iI,
-        jI = null !== JI.superRank && (0, FI.jsx)(MI.c, {
-          state: JI.superRank.state,
-          urgent: JI.superRank.urgent,
-          daysLeft: JI.superRankDaysLeft,
-          totalDays: eI,
-          recipientHasSuperRank: JI.recipientHasSuperRank,
-          wearer: ZI,
-          live: GI,
-          portrait: KI,
-          half: WI,
-          busy: PI,
-          highlight: "superRank" === DI,
+      const Sw = null === Uw,
+        iw = null !== Pw.superRank && (0, Mw.jsx)(Lw.d, {
+          state: Pw.superRank.state,
+          urgent: Pw.superRank.urgent,
+          daysLeft: Pw.superRankDaysLeft,
+          totalDays: Qw,
+          recipientHasSuperRank: Pw.recipientHasSuperRank,
+          wearer: aw,
+          live: Sw,
+          portrait: Aw,
+          half: Yw,
+          busy: hw,
+          highlight: "superRank" === Ew,
           onOpen: () => {
-            LI("superRank")
+            Zw("superRank")
           },
           onAct: () => {
-            XI("superRank")
+            gw("superRank")
           },
-          onNeedRecipient: HI
+          onNeedRecipient: Ww
         });
-      return (0, FI.jsxs)(FI.Fragment, {
-        children: [(0, FI.jsx)(EI.b, {
+      return (0, Mw.jsxs)(Mw.Fragment, {
+        children: [(0, Mw.jsx)(jw.d, {
           className: "StoreSuperGems",
-          gift: xI,
-          highlightSku: DI,
-          leadingTile: qI,
-          afterLeadingTile: hI
-        }), jI && !WI && (0, FI.jsxs)(FI.Fragment, {
-          children: [(0, FI.jsx)(YI.d, {
-            title: yI("store:rank")
-          }), jI]
-        }), bI && (0, FI.jsxs)(FI.Fragment, {
-          children: [(0, FI.jsx)(YI.d, {
-            title: yI("store:featured")
-          }), (0, FI.jsx)("div", {
+          gift: tw,
+          highlightSku: Ew,
+          leadingTile: nw,
+          afterLeadingTile: sw
+        }), iw && !Yw && (0, Mw.jsxs)(Mw.Fragment, {
+          children: [(0, Mw.jsx)(Jw.b, {
+            title: lw("store:rank")
+          }), iw]
+        }), zw && (0, Mw.jsxs)(Mw.Fragment, {
+          children: [(0, Mw.jsx)(Jw.b, {
+            title: lw("store:featured")
+          }), (0, Mw.jsx)("div", {
             className: "StoreFeaturedBand",
-            children: (0, FI.jsxs)("div", {
-              className: rI()("StoreFeaturedBandGrid", {
-                StoreFeaturedBandWithRank: WI
+            children: (0, Mw.jsxs)("div", {
+              className: Dw()("StoreFeaturedBandGrid", {
+                StoreFeaturedBandWithRank: Yw
               }),
               style: {
-                "--featuredCount": AI.length
+                "--featuredCount": fw.length
               },
-              children: [WI && jI, (0, FI.jsx)(fI, {
-                tiles: AI,
-                busy: PI,
-                highlightItem: DI,
-                onOpen: LI,
-                onAct: XI,
-                onNeedRecipient: HI,
-                livePack: iI,
-                setLivePack: pI
+              children: [Yw && iw, (0, Mw.jsx)(xw, {
+                tiles: fw,
+                busy: hw,
+                highlightItem: Ew,
+                onOpen: Zw,
+                onAct: gw,
+                onNeedRecipient: Ww,
+                livePack: Uw,
+                setLivePack: Fw
               })]
             })
           })]
-        }), (0, FI.jsxs)(JJ, {
-          mountAtOnce: uI,
-          children: [nI.length > 0 && (0, FI.jsxs)(FI.Fragment, {
-            children: [(0, FI.jsx)(YI.d, {
-              title: yI("store:bundles")
-            }), (0, FI.jsx)("div", {
+        }), (0, Mw.jsxs)(UP, {
+          mountAtOnce: Kw,
+          children: [Hw.length > 0 && (0, Mw.jsxs)(Mw.Fragment, {
+            children: [(0, Mw.jsx)(Jw.b, {
+              title: lw("store:bundles")
+            }), (0, Mw.jsx)("div", {
               className: "StorePackGrid",
-              children: nI.map((II => (0, FI.jsx)(wI.d, {
-                pack: II.pack,
-                state: II.state,
-                busy: PI,
+              children: Hw.map((ww => (0, Mw.jsx)(ow.b, {
+                pack: ww.pack,
+                state: ww.state,
+                busy: hw,
                 onOpen: () => {
-                  LI(II.pack)
+                  Zw(ww.pack)
                 },
                 onAct: () => {
-                  XI(II.pack)
+                  gw(ww.pack)
                 },
-                onNeedRecipient: HI
-              }, II.pack)))
+                onNeedRecipient: Ww
+              }, ww.pack)))
             })]
-          }), (0, FI.jsxs)(JJ, {
-            mountAtOnce: uI,
-            children: [(0, FI.jsx)(YI.d, {
-              title: yI("store:characters")
-            }), (0, FI.jsx)(fI, {
-              tiles: VI,
-              busy: PI,
-              highlightItem: DI,
-              onOpen: LI,
-              onAct: XI,
-              onNeedRecipient: HI,
-              livePack: iI,
-              setLivePack: pI
-            }), NI.length > 0 && (0, FI.jsxs)(FI.Fragment, {
-              children: [(0, FI.jsx)(YI.d, {
-                title: yI("store:premiumItems")
-              }), (0, FI.jsx)(fI, {
-                tiles: NI,
-                busy: PI,
-                highlightItem: DI,
-                onOpen: LI,
-                onAct: XI,
-                onNeedRecipient: HI,
-                livePack: iI,
-                setLivePack: pI
+          }), (0, Mw.jsxs)(UP, {
+            mountAtOnce: Kw,
+            children: [(0, Mw.jsx)(Jw.b, {
+              title: lw("store:characters")
+            }), (0, Mw.jsx)(xw, {
+              tiles: Bw,
+              busy: hw,
+              highlightItem: Ew,
+              onOpen: Zw,
+              onAct: gw,
+              onNeedRecipient: Ww,
+              livePack: Uw,
+              setLivePack: Fw
+            }), mw.length > 0 && (0, Mw.jsxs)(Mw.Fragment, {
+              children: [(0, Mw.jsx)(Jw.b, {
+                title: lw("store:premiumItems")
+              }), (0, Mw.jsx)(xw, {
+                tiles: mw,
+                busy: hw,
+                highlightItem: Ew,
+                onOpen: Zw,
+                onAct: gw,
+                onNeedRecipient: Ww,
+                livePack: Uw,
+                setLivePack: Fw
               })]
-            }), cI && (0, FI.jsxs)(FI.Fragment, {
-              children: [(0, FI.jsx)(YI.d, {
-                title: yI("giftCard:storeTileTitle")
-              }), (0, FI.jsx)(IJ, {})]
+            }), dw && (0, Mw.jsxs)(Mw.Fragment, {
+              children: [(0, Mw.jsx)(Jw.b, {
+                title: lw("giftCard:storeTileTitle")
+              }), (0, Mw.jsx)(PP, {})]
             })]
           })]
         })]
       })
     }
   },
-  39176: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => CI,
-      d: () => cI
+  38809: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => qw,
+      e: () => dw
     });
-    var pI = iI(66),
-      rI = iI(1427),
-      mI = iI.n(rI),
-      EI = iI(1596),
-      gI = iI(2135),
-      wI = iI(1566),
-      MI = iI(1908),
-      uI = iI(1639),
-      xI = iI(38737),
-      kI = iI(2771),
-      eI = iI(39184),
-      PI = iI(5301),
-      DI = iI(4260),
-      LI = iI(2797),
-      XI = iI(5721),
-      HI = iI(5266),
-      qI = iI(5375),
-      hI = iI(39194),
-      ZI = iI(5121),
-      KI = iI(1453);
+    var Fw = Uw(76),
+      Dw = Uw(1390),
+      uw = Uw.n(Dw),
+      jw = Uw(1557),
+      pw = Uw(2078),
+      ow = Uw(1527),
+      Lw = Uw(1853),
+      Kw = Uw(1597),
+      tw = Uw(38363),
+      ew = Uw(2725),
+      Qw = Uw(38813),
+      hw = Uw(5198),
+      Ew = Uw(4232),
+      Zw = Uw(2758),
+      gw = Uw(5588),
+      Ww = Uw(5181),
+      nw = Uw(5263),
+      sw = Uw(38823),
+      aw = Uw(5048),
+      Aw = Uw(1428);
 
-    function yI() {
+    function lw() {
       const {
-        t: II
-      } = (0, wI.D)();
-      return (0, KI.jsxs)("ul", {
+        t: ww
+      } = (0, ow.F)();
+      return (0, Aw.jsxs)("ul", {
         className: "StorePerks",
-        children: [(0, KI.jsxs)("li", {
-          children: [(0, KI.jsx)(MI.d, {
+        children: [(0, Aw.jsxs)("li", {
+          children: [(0, Aw.jsx)(Lw.b, {
             name: "check"
-          }), (0, KI.jsx)(PI.f, {
-            text: II("store:colourfulNames")
+          }), (0, Aw.jsx)(hw.c, {
+            text: ww("store:colourfulNames")
           })]
-        }), (0, KI.jsxs)("li", {
-          children: [(0, KI.jsx)(MI.d, {
+        }), (0, Aw.jsxs)("li", {
+          children: [(0, Aw.jsx)(Lw.b, {
             name: "check"
-          }), II("store:perkCapes")]
-        }), (0, KI.jsxs)("li", {
-          children: [(0, KI.jsx)(MI.d, {
+          }), ww("store:perkCapes")]
+        }), (0, Aw.jsxs)("li", {
+          children: [(0, Aw.jsx)(Lw.b, {
             name: "check"
-          }), II("store:perkNoAdverts")]
-        }), (0, KI.jsxs)("li", {
-          children: [(0, KI.jsx)(MI.d, {
+          }), ww("store:perkNoAdverts")]
+        }), (0, Aw.jsxs)("li", {
+          children: [(0, Aw.jsx)(Lw.b, {
             name: "check"
-          }), II("store:perkFriends", {
-            count: (0, EI.b)(["super"])
+          }), ww("store:perkFriends", {
+            count: (0, jw.d)(["super"])
           })]
         })]
       })
     }
 
-    function cI(II, JI) {
-      return 1 === JI ? II("store:oneDayLeft") : II("store:daysLeft", {
-        days: JI
+    function dw(ww, Pw) {
+      return 1 === Pw ? ww("store:oneDayLeft") : ww("store:daysLeft", {
+        days: Pw
       })
     }
 
-    function nI(II) {
+    function Hw(ww) {
       let {
-        daysLeft: JI,
-        totalDays: iI,
-        urgent: pI
-      } = II;
+        daysLeft: Pw,
+        totalDays: Uw,
+        urgent: Fw
+      } = ww;
       const {
-        t: rI
-      } = (0, wI.D)(), EI = iI > 0 ? Math.min(1, Math.max(.03, JI / iI)) : 1;
-      return (0, KI.jsxs)("div", {
-        className: mI()("StoreSuperRankMeterArea", {
-          StoreSuperRankMeterUrgent: pI
+        t: Dw
+      } = (0, ow.F)(), jw = Uw > 0 ? Math.min(1, Math.max(.03, Pw / Uw)) : 1;
+      return (0, Aw.jsxs)("div", {
+        className: uw()("StoreSuperRankMeterArea", {
+          StoreSuperRankMeterUrgent: Fw
         }),
-        children: [(0, KI.jsx)("span", {
+        children: [(0, Aw.jsx)("span", {
           className: "StoreSuperRankDaysLeft",
-          children: cI(rI, JI)
-        }), (0, KI.jsx)("div", {
+          children: dw(Dw, Pw)
+        }), (0, Aw.jsx)("div", {
           className: "StoreSuperRankMeter",
-          children: (0, KI.jsx)("i", {
+          children: (0, Aw.jsx)("i", {
             style: {
-              width: 100 * EI + "%"
+              width: 100 * jw + "%"
             }
           })
         })]
       })
     }
 
-    function CI(II) {
-      var JI;
+    function qw(ww) {
+      var Pw;
       let {
-        state: iI,
-        urgent: rI,
-        daysLeft: EI,
-        totalDays: MI,
-        recipientHasSuperRank: cI,
-        busy: CI,
-        highlight: FI,
-        onOpen: NI,
-        onAct: AI,
-        onNeedRecipient: VI,
-        wearer: bI,
-        live: WI,
-        portrait: GI,
-        half: jI = !1
-      } = II;
+        state: Uw,
+        urgent: Dw,
+        daysLeft: jw,
+        totalDays: Lw,
+        recipientHasSuperRank: dw,
+        busy: qw,
+        highlight: Mw,
+        onOpen: mw,
+        onAct: fw,
+        onNeedRecipient: Bw,
+        wearer: zw,
+        live: Yw,
+        portrait: Sw,
+        half: iw = !1
+      } = ww;
       const {
-        t: oI
-      } = (0, wI.D)(), fI = Date.now(), sI = (0, DI.q)(fI), tI = "hyper" === sI.look, SI = tI ? void 0 : eI.h, TI = (0, PI.j)(iI), dI = (0, DI.s)(fI), {
-        days: aI
-      } = dI.product, OI = oI("store:recipientHasSuperRank", {
-        giftDays: aI
-      }), YI = null === (JI = (0, xI.c)("subscribed" === iI)) || void 0 === JI ? void 0 : JI.text, RI = tI && !TI && "subscribed" !== iI && "pending" !== iI && (0, kI.subscriptionsSold)(), [QI, UI] = (0, pI.useState)(!0), lI = (0, pI.useContext)(hI.d), vI = (0, pI.useRef)(null);
-      return (0, ZI.d)(vI), (0, KI.jsx)(uI.d, {
+        t: kw
+      } = (0, ow.F)(), xw = Date.now(), Gw = (0, Ew.p)(xw), vw = "hyper" === Gw.look, Cw = vw ? void 0 : Qw.f, yw = (0, hw.l)(Uw), Rw = (0, Ew.q)(xw), {
+        days: Ow
+      } = Rw.product, Tw = kw("store:recipientHasSuperRank", {
+        giftDays: Ow
+      }), Jw = null === (Pw = (0, tw.b)("subscribed" === Uw)) || void 0 === Pw ? void 0 : Pw.text, Vw = vw && !yw && "subscribed" !== Uw && "pending" !== Uw && (0, ew.subscriptionsSold)(), [rw, Iw] = (0, Fw.useState)(!0), Xw = (0, Fw.useContext)(sw.e), Nw = (0, Fw.useRef)(null);
+      return (0, aw.b)(Nw), (0, Aw.jsx)(Kw.d, {
         level: 3,
         size: "medium",
         interactive: !0,
         surface: "content",
-        className: mI()("StoreTile StoreSuperRankTile", {
-          StoreTileGift: TI,
-          StoreSuperRankTileUrgent: "recharge" === iI && rI,
-          StoreSuperRankTileWithChip: cI,
-          StoreSuperRankTileGiftReady: "gift" === iI,
-          StoreHyperRankTile: tI,
-          StoreHyperRankTileHalf: jI
+        className: uw()("StoreTile StoreSuperRankTile", {
+          StoreTileGift: yw,
+          StoreSuperRankTileUrgent: "recharge" === Uw && Dw,
+          StoreSuperRankTileWithChip: dw,
+          StoreSuperRankTileGiftReady: "gift" === Uw,
+          StoreHyperRankTile: vw,
+          StoreHyperRankTileHalf: iw
         }),
-        ...(0, PI.h)(oI(sI.nameKey)),
+        ...(0, hw.i)(kw(Gw.nameKey)),
         "data-store-item": "superRank",
-        onPointerEnter: SI,
-        onFocus: SI,
-        onClick: NI,
-        children: (0, KI.jsxs)("div", {
+        onPointerEnter: Cw,
+        onFocus: Cw,
+        onClick: mw,
+        children: (0, Aw.jsxs)("div", {
           className: "StoreTileClip",
-          children: [tI && (0, KI.jsx)(XI.b, {
+          children: [vw && (0, Aw.jsx)(gw.b, {
             className: "StoreHyperRankTileStage",
-            wearer: bI,
-            active: WI && !lI,
+            wearer: zw,
+            active: Yw && !Xw,
             turnable: !0
-          }), !tI && (0, KI.jsx)("div", {
+          }), !vw && (0, Aw.jsx)("div", {
             className: "StoreSuperRankArt",
             style: {
-              backgroundImage: `url(${sI.artUrl})`
+              backgroundImage: `url(${Gw.artUrl})`
             }
-          }), TI && (0, KI.jsx)("div", {
+          }), yw && (0, Aw.jsx)("div", {
             className: "StoreGiftRibbon"
-          }), (0, KI.jsxs)("div", {
+          }), (0, Aw.jsxs)("div", {
             className: "StoreTileContent",
-            children: [cI && (0, KI.jsx)("span", {
+            children: [dw && (0, Aw.jsx)("span", {
               className: "StoreChip StoreChipGift",
-              title: OI,
-              children: OI
-            }), (0, KI.jsx)("div", {
-              ref: vI,
+              title: Tw,
+              children: Tw
+            }), (0, Aw.jsx)("div", {
+              ref: Nw,
               className: "StoreTileTitle StoreSuperRankTitle",
-              children: (0, KI.jsx)(DI.g, {
-                tierId: (0, LI.j)(fI).id
+              children: (0, Aw.jsx)(Ew.g, {
+                tierId: (0, Zw.k)(xw).id
               })
-            }), TI && (0, KI.jsx)("div", {
+            }), yw && (0, Aw.jsx)("div", {
               className: "StoreTilePitch",
-              children: oI("store:giftPitch", {
-                days: aI
+              children: kw("store:giftPitch", {
+                days: Ow
               })
-            }), "recharge" === iI && (0, KI.jsx)(nI, {
-              daysLeft: EI,
-              totalDays: MI,
-              urgent: rI
-            }), YI && (0, KI.jsx)("div", {
+            }), "recharge" === Uw && (0, Aw.jsx)(Hw, {
+              daysLeft: jw,
+              totalDays: Lw,
+              urgent: Dw
+            }), Jw && (0, Aw.jsx)("div", {
               className: "StoreSuperRankMeterArea",
-              children: (0, KI.jsx)("span", {
+              children: (0, Aw.jsx)("span", {
                 className: "StoreSuperRankDaysLeft",
-                children: YI
+                children: Jw
               })
-            }), tI && (0, KI.jsx)(HI.f, {
-              portrait: GI,
-              summary: jI
-            }), !tI && (0, KI.jsx)(yI, {}), (0, KI.jsxs)("div", {
+            }), vw && (0, Aw.jsx)(Ww.f, {
+              portrait: Sw,
+              summary: iw
+            }), !vw && (0, Aw.jsx)(lw, {}), (0, Aw.jsxs)("div", {
               className: "StoreTileActions",
-              children: [RI && (0, KI.jsx)(qI.d, {
-                onOfferedChange: UI
-              }), (0, gI.i)(dI.product.tierId, fI) && (0, KI.jsx)(PI.g, {
-                state: iI,
+              children: [Vw && (0, Aw.jsx)(nw.d, {
+                onOfferedChange: Iw
+              }), (0, pw.f)(Rw.product.tierId, xw) && (0, Aw.jsx)(hw.f, {
+                state: Uw,
                 item: "superRank",
-                price: dI.price,
-                busy: CI,
-                highlight: FI,
-                quiet: RI && QI,
-                onAct: AI,
-                onNeedRecipient: VI
-              }), "needsRecipient" === iI && (0, KI.jsx)("span", {
+                price: Rw.price,
+                busy: qw,
+                highlight: Mw,
+                quiet: Vw && rw,
+                onAct: fw,
+                onNeedRecipient: Bw
+              }), "needsRecipient" === Uw && (0, Aw.jsx)("span", {
                 className: "StoreTileNote StoreTileNoteGift",
-                children: oI("store:pickRecipientFirst")
-              }), "recharge" === iI && rI && (0, KI.jsx)("span", {
+                children: kw("store:pickRecipientFirst")
+              }), "recharge" === Uw && Dw && (0, Aw.jsx)("span", {
                 className: "StoreTileNote StoreSuperRankEnding",
-                children: 1 === EI ? oI("store:endsInOneDay") : oI("store:endsInDays", {
-                  days: EI
+                children: 1 === jw ? kw("store:endsInOneDay") : kw("store:endsInDays", {
+                  days: jw
                 })
               })]
             })]
@@ -9662,269 +9662,269 @@ export const modules = {
       })
     }
   },
-  39217: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => rI
+  38852: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => Dw
     });
-    var pI = iI(1453);
+    var Fw = Uw(1428);
 
-    function rI(II) {
+    function Dw(ww) {
       let {
-        title: JI
-      } = II;
-      return (0, pI.jsx)("h2", {
+        title: Pw
+      } = ww;
+      return (0, Fw.jsx)("h2", {
         className: "StoreSectionDivider",
-        children: (0, pI.jsx)("span", {
+        children: (0, Fw.jsx)("span", {
           className: "StoreSectionDividerTitle",
-          children: JI
+          children: Pw
         })
       })
     }
   },
-  39257: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => ZI
+  38889: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => aw
     });
-    var pI = iI(66),
-      rI = iI(749),
-      mI = iI(2135),
-      EI = iI(1566),
-      gI = iI(4286),
-      wI = iI(2008),
-      MI = iI(3386),
-      uI = iI(5301),
-      xI = iI(39176),
-      kI = iI(39184),
-      eI = iI(38737),
-      PI = iI(2771),
-      DI = iI(5375),
-      LI = iI(38723),
-      XI = iI(4260),
-      HI = iI(2797),
-      qI = iI(1453);
+    var Fw = Uw(76),
+      Dw = Uw(756),
+      uw = Uw(2078),
+      jw = Uw(1527),
+      pw = Uw(4248),
+      ow = Uw(1943),
+      Lw = Uw(3331),
+      Kw = Uw(5198),
+      tw = Uw(38809),
+      ew = Uw(38813),
+      Qw = Uw(38363),
+      hw = Uw(2725),
+      Ew = Uw(5263),
+      Zw = Uw(38352),
+      gw = Uw(4232),
+      Ww = Uw(2758),
+      nw = Uw(1428);
 
-    function hI(II) {
+    function sw(ww) {
       let {
-        giftName: JI,
-        onChooseRecipient: iI
-      } = II;
+        giftName: Pw,
+        onChooseRecipient: Uw
+      } = ww;
       const {
-        t: pI
-      } = (0, EI.D)();
-      return JI ? (0, qI.jsxs)("span", {
+        t: Fw
+      } = (0, jw.F)();
+      return Pw ? (0, nw.jsxs)("span", {
         className: "StoreDetailRecipient",
-        title: pI("store:giftFor", {
-          name: JI
+        title: Fw("store:giftFor", {
+          name: Pw
         }),
-        children: [MI.e, " ", pI("store:giftFor", {
-          name: JI
+        children: [Lw.c, " ", Fw("store:giftFor", {
+          name: Pw
         })]
-      }) : (0, qI.jsxs)("div", {
-        ...(0, wI.fb)(),
+      }) : (0, nw.jsxs)("div", {
+        ...(0, ow.ib)(),
         className: "StoreDetailRecipient StoreDetailRecipientChoose",
-        onClick: iI,
-        children: [MI.e, " ", pI("store:chooseRecipient")]
+        onClick: Uw,
+        children: [Lw.c, " ", Fw("store:chooseRecipient")]
       })
     }
 
-    function ZI(II) {
-      return (0, HI.d)(Date.now()) ? (0, qI.jsx)(yI, {
-        ...II
-      }) : (0, qI.jsx)(KI, {
-        ...II
+    function aw(ww) {
+      return (0, Ww.c)(Date.now()) ? (0, nw.jsx)(lw, {
+        ...ww
+      }) : (0, nw.jsx)(Aw, {
+        ...ww
       })
     }
 
-    function KI(II) {
+    function Aw(ww) {
       let {
-        state: JI,
-        wearer: iI,
-        mode: pI,
-        giftName: mI,
-        busy: wI,
-        highlight: MI,
-        purchaseError: xI,
-        onBack: PI,
-        onChooseRecipient: DI,
-        onAct: LI
-      } = II;
+        state: Pw,
+        wearer: Uw,
+        mode: Fw,
+        giftName: uw,
+        busy: ow,
+        highlight: Lw,
+        purchaseError: tw,
+        onBack: hw,
+        onChooseRecipient: Ew,
+        onAct: Zw
+      } = ww;
       const {
-        t: HI
-      } = (0, EI.D)(), ZI = (0, eI.c)("gift" !== pI);
-      return (0, qI.jsx)(kI.d, {
-        tierId: rI.s.id,
-        wearer: iI,
-        onBack: PI,
-        recipient: "gift" === pI && (0, qI.jsx)(hI, {
-          giftName: mI,
-          onChooseRecipient: DI
+        t: Ww
+      } = (0, jw.F)(), aw = (0, Qw.b)("gift" !== Fw);
+      return (0, nw.jsx)(ew.d, {
+        tierId: Dw.o.id,
+        wearer: Uw,
+        onBack: hw,
+        recipient: "gift" === Fw && (0, nw.jsx)(sw, {
+          giftName: uw,
+          onChooseRecipient: Ew
         }),
-        cta: (0, qI.jsx)(uI.g, {
-          state: JI,
+        cta: (0, nw.jsx)(Kw.f, {
+          state: Pw,
           item: "superRank",
-          price: (0, XI.s)(Date.now()).price,
-          busy: wI,
-          highlight: MI,
-          onAct: LI,
-          onNeedRecipient: DI
+          price: (0, gw.q)(Date.now()).price,
+          busy: ow,
+          highlight: Lw,
+          onAct: Zw,
+          onNeedRecipient: Ew
         }),
-        afterCta: (0, qI.jsxs)(qI.Fragment, {
-          children: [ZI && (0, qI.jsx)("span", {
+        afterCta: (0, nw.jsxs)(nw.Fragment, {
+          children: [aw && (0, nw.jsx)("span", {
             className: "StoreTileNote",
-            children: ZI.text
-          }), (null === ZI || void 0 === ZI ? void 0 : ZI.manageUrl) && (0, qI.jsx)("a", {
+            children: aw.text
+          }), (null === aw || void 0 === aw ? void 0 : aw.manageUrl) && (0, nw.jsx)("a", {
             className: "StoreTileNote StoreManageSubscription",
-            href: ZI.manageUrl,
+            href: aw.manageUrl,
             target: "_blank",
             rel: "noreferrer",
-            onClick: II => {
-              (0, gI.d)(II, ZI.manageUrl)
+            onClick: ww => {
+              (0, pw.g)(ww, aw.manageUrl)
             },
-            children: HI("payments:manageSubscription")
-          }), xI && (0, qI.jsx)("span", {
+            children: Ww("payments:manageSubscription")
+          }), tw && (0, nw.jsx)("span", {
             className: "StoreTileNote StoreTileNoteError",
-            children: HI(xI)
+            children: Ww(tw)
           })]
         })
       })
     }
 
-    function yI(II) {
+    function lw(ww) {
       let {
-        state: JI,
-        daysLeft: iI,
-        wearer: gI,
-        mode: wI,
-        giftName: MI,
-        busy: eI,
-        highlight: HI,
-        purchaseError: ZI,
-        onBack: KI,
-        onChooseRecipient: yI,
-        onAct: cI
-      } = II;
+        state: Pw,
+        daysLeft: Uw,
+        wearer: pw,
+        mode: ow,
+        giftName: Lw,
+        busy: Qw,
+        highlight: Ww,
+        purchaseError: aw,
+        onBack: Aw,
+        onChooseRecipient: lw,
+        onAct: dw
+      } = ww;
       const {
-        t: nI
-      } = (0, EI.D)(), CI = Date.now(), FI = "gift" !== wI, NI = FI && "subscribed" === JI, AI = FI && !NI && "pending" !== JI && (0, PI.subscriptionsSold)(), [VI, bI] = (0, pI.useState)(!0);
-      return (0, qI.jsx)(kI.d, {
-        tierId: rI.g.id,
-        wearer: gI,
-        onBack: KI,
-        recipient: !FI && (0, qI.jsx)(hI, {
-          giftName: MI,
-          onChooseRecipient: yI
+        t: Hw
+      } = (0, jw.F)(), qw = Date.now(), Mw = "gift" !== ow, mw = Mw && "subscribed" === Pw, fw = Mw && !mw && "pending" !== Pw && (0, hw.subscriptionsSold)(), [Bw, zw] = (0, Fw.useState)(!0);
+      return (0, nw.jsx)(ew.d, {
+        tierId: Dw.e.id,
+        wearer: pw,
+        onBack: Aw,
+        recipient: !Mw && (0, nw.jsx)(sw, {
+          giftName: Lw,
+          onChooseRecipient: lw
         }),
-        cta: (0, qI.jsxs)(qI.Fragment, {
-          children: ["recharge" === JI && iI > 0 && (0, qI.jsx)("span", {
+        cta: (0, nw.jsxs)(nw.Fragment, {
+          children: ["recharge" === Pw && Uw > 0 && (0, nw.jsx)("span", {
             className: "StoreTileNote StoreDetailNote",
-            children: (0, xI.d)(nI, iI)
-          }), AI && (0, qI.jsx)(DI.d, {
-            onOfferedChange: bI
-          }), FI && (0, qI.jsx)(LI.d, {}), !NI && (0, mI.i)(rI.g.id, CI) && (0, qI.jsx)(uI.g, {
-            state: JI,
+            children: (0, tw.e)(Hw, Uw)
+          }), fw && (0, nw.jsx)(Ew.d, {
+            onOfferedChange: zw
+          }), Mw && (0, nw.jsx)(Zw.b, {}), !mw && (0, uw.f)(Dw.e.id, qw) && (0, nw.jsx)(Kw.f, {
+            state: Pw,
             item: "superRank",
-            price: (0, XI.s)(CI).price,
-            busy: eI,
-            highlight: HI,
-            quiet: AI && VI,
-            onAct: cI,
-            onNeedRecipient: yI
+            price: (0, gw.q)(qw).price,
+            busy: Qw,
+            highlight: Ww,
+            quiet: fw && Bw,
+            onAct: dw,
+            onNeedRecipient: lw
           })]
         }),
-        afterCta: ZI && (0, qI.jsx)("span", {
+        afterCta: aw && (0, nw.jsx)("span", {
           className: "StoreTileNote StoreDetailNote StoreTileNoteError",
-          children: nI(ZI)
+          children: Hw(aw)
         })
       })
     }
   },
-  39184: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => KI,
-      h: () => hI
+  38813: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => Aw,
+      f: () => sw
     });
-    var pI = iI(1427),
-      rI = iI.n(pI),
-      mI = iI(66),
-      EI = iI(1566),
-      gI = iI(1574),
-      wI = iI(6631),
-      MI = iI(2008),
-      uI = iI(3028),
-      xI = iI(1908),
-      kI = iI(6115),
-      eI = iI(4260),
-      PI = iI(5721),
-      DI = iI(1453);
+    var Fw = Uw(1390),
+      Dw = Uw.n(Fw),
+      uw = Uw(76),
+      jw = Uw(1527),
+      pw = Uw(1538),
+      ow = Uw(6515),
+      Lw = Uw(1943),
+      Kw = Uw(3002),
+      tw = Uw(1853),
+      ew = Uw(5990),
+      Qw = Uw(4232),
+      hw = Uw(5588),
+      Ew = Uw(1428);
 
-    function LI(II) {
+    function Zw(ww) {
       let {
-        wearer: JI
-      } = II;
-      return (0, DI.jsx)(PI.b, {
+        wearer: Pw
+      } = ww;
+      return (0, Ew.jsx)(hw.b, {
         className: "HyperRankShowcase",
-        wearer: JI,
+        wearer: Pw,
         active: !0,
         glow: !1,
         turnable: !0
       })
     }
-    var XI = iI(5266),
-      HI = iI(3302);
-    const qI = iI.p + "static/media/superRankPreviewPoster.e64783181b692cc31e08.webp";
+    var gw = Uw(5181),
+      Ww = Uw(3264);
+    const nw = Uw.p + "static/media/superRankPreviewPoster.e64783181b692cc31e08.webp";
 
-    function hI() {
-      (0, HI.l)(qI, {
+    function sw() {
+      (0, Ww.j)(nw, {
         lowPriority: !1
       })
     }
 
-    function ZI() {
+    function aw() {
       const {
-        t: II
-      } = (0, EI.D)(), [JI, iI] = (0, mI.useState)("starting"), pI = (0, mI.useRef)(null), rI = (0, uI.b)(), kI = (0, mI.useRef)(null), eI = (0, mI.useCallback)((() => {
-        const II = pI.current;
-        null !== II.error && II.load();
-        const JI = II.play();
-        kI.current = JI, JI.catch((II => {
-          (0, wI.b)("Failed to play Super Rank video", II), rI.current && kI.current === JI && iI("failed")
+        t: ww
+      } = (0, jw.F)(), [Pw, Uw] = (0, uw.useState)("starting"), Fw = (0, uw.useRef)(null), Dw = (0, Kw.b)(), ew = (0, uw.useRef)(null), Qw = (0, uw.useCallback)((() => {
+        const ww = Fw.current;
+        null !== ww.error && ww.load();
+        const Pw = ww.play();
+        ew.current = Pw, Pw.catch((ww => {
+          (0, ow.c)("Failed to play Super Rank video", ww), Dw.current && ew.current === Pw && Uw("failed")
         }))
-      }), [rI]);
-      return (0, mI.useEffect)((() => {
-        const II = pI.current;
-        let JI;
+      }), [Dw]);
+      return (0, uw.useEffect)((() => {
+        const ww = Fw.current;
+        let Pw;
 
-        function iI() {
-          clearTimeout(JI), JI = setTimeout(eI, 3e3)
+        function Uw() {
+          clearTimeout(Pw), Pw = setTimeout(Qw, 3e3)
         }
-        return eI(), II.addEventListener("ended", iI), () => {
-          clearTimeout(JI), II.removeEventListener("ended", iI)
+        return Qw(), ww.addEventListener("ended", Uw), () => {
+          clearTimeout(Pw), ww.removeEventListener("ended", Uw)
         }
-      }), [eI]), (0, DI.jsxs)("div", {
+      }), [Qw]), (0, Ew.jsxs)("div", {
         className: "StoreSuperRankVideo",
-        children: [(0, DI.jsx)("video", {
-          ref: pI,
-          src: `${gI.clientSideServerUrls.staticUrl}/videos/SuperRankPreview.mp4`,
-          poster: qI,
+        children: [(0, Ew.jsx)("video", {
+          ref: Fw,
+          src: `${pw.clientSideServerUrls.staticUrl}/videos/SuperRankPreview.mp4`,
+          poster: nw,
           muted: !0,
           playsInline: !0,
-          controls: "playing" === JI,
+          controls: "playing" === Pw,
           onPlaying: () => {
-            iI("playing")
+            Uw("playing")
           },
           onError: () => {
-            iI("failed")
+            Uw("failed")
           }
-        }), ("failed" === JI || "loading" === JI) && (0, DI.jsx)("div", {
+        }), ("failed" === Pw || "loading" === Pw) && (0, Ew.jsx)("div", {
           className: "StoreSuperRankPlay",
-          children: (0, DI.jsx)(MI.g, {
-            ariaLabel: II("general:play"),
-            loading: "loading" === JI,
+          children: (0, Ew.jsx)(Lw.g, {
+            ariaLabel: ww("general:play"),
+            loading: "loading" === Pw,
             onClick: () => {
-              iI("loading"), eI()
+              Uw("loading"), Qw()
             },
             touchPressOn: "pointerup",
-            children: (0, DI.jsx)(xI.d, {
+            children: (0, Ew.jsx)(tw.b, {
               name: "play"
             })
           })
@@ -9932,283 +9932,283 @@ export const modules = {
       })
     }
 
-    function KI(II) {
+    function Aw(ww) {
       let {
-        tierId: JI,
-        wearer: iI,
-        onBack: pI,
-        cta: mI,
-        recipient: gI,
-        afterCta: wI
-      } = II;
+        tierId: Pw,
+        wearer: Uw,
+        onBack: Fw,
+        cta: uw,
+        recipient: pw,
+        afterCta: ow
+      } = ww;
       const {
-        t: uI
-      } = (0, EI.D)(), xI = "hyper" === (0, eI.n)(JI).look;
-      return (0, DI.jsxs)("div", {
-        className: rI()("StoreSuperRankDetail", {
-          StoreHyperRankDetail: xI
+        t: Kw
+      } = (0, jw.F)(), tw = "hyper" === (0, Qw.l)(Pw).look;
+      return (0, Ew.jsxs)("div", {
+        className: Dw()("StoreSuperRankDetail", {
+          StoreHyperRankDetail: tw
         }),
-        children: [(0, DI.jsxs)("div", {
+        children: [(0, Ew.jsxs)("div", {
           className: "StoreDetailHeader",
-          children: [(0, DI.jsx)(MI.e, {
+          children: [(0, Ew.jsx)(Lw.e, {
             className: "StoreDetailBackButton",
-            onClick: pI,
+            onClick: Fw,
             padBack: !0,
             showPress: !0,
-            children: uI("general:back")
-          }), (0, DI.jsx)("div", {
+            children: Kw("general:back")
+          }), (0, Ew.jsx)("div", {
             className: "StoreTileTitle StoreSuperRankTitle",
-            children: (0, DI.jsx)(eI.g, {
-              tierId: JI
+            children: (0, Ew.jsx)(Qw.g, {
+              tierId: Pw
             })
-          }), gI]
-        }), (0, DI.jsxs)("div", {
+          }), pw]
+        }), (0, Ew.jsxs)("div", {
           className: "StoreSuperRankDetailBody",
-          children: [xI && (0, DI.jsx)(LI, {
-            wearer: iI
-          }), !xI && (0, DI.jsx)(ZI, {}), (0, DI.jsxs)("div", {
+          children: [tw && (0, Ew.jsx)(Zw, {
+            wearer: Uw
+          }), !tw && (0, Ew.jsx)(aw, {}), (0, Ew.jsxs)("div", {
             className: "StoreSuperRankDetailSide",
-            children: [xI && (0, DI.jsx)(XI.c, {}), !xI && (0, DI.jsx)("div", {
+            children: [tw && (0, Ew.jsx)(gw.b, {}), !tw && (0, Ew.jsx)("div", {
               className: "StoreSuperRankDetailTable",
-              children: (0, DI.jsx)(kI.b, {
-                tierId: JI
+              children: (0, Ew.jsx)(ew.d, {
+                tierId: Pw
               })
-            }), (0, DI.jsxs)("div", {
+            }), (0, Ew.jsxs)("div", {
               className: "StoreTileActions",
-              children: [mI, wI]
+              children: [uw, ow]
             })]
           })]
         })]
       })
     }
   },
-  39194: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => pI
+  38823: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Fw
     });
-    const pI = (0, iI(66).createContext)(!1)
+    const Fw = (0, Uw(76).createContext)(!1)
   },
-  39168: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => kI
+  38797: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => ew
     });
-    var pI = iI(66),
-      rI = iI(7322),
-      mI = iI(976),
-      EI = iI(3174),
-      gI = iI(4841),
-      wI = iI(1928);
-    const MI = 2e3,
-      uI = 5e3,
-      xI = ["pointerdown", "pointermove", "keydown", "wheel", "touchstart", "scroll", "blur", "focus"];
+    var Fw = Uw(76),
+      Dw = Uw(7245),
+      uw = Uw(978),
+      jw = Uw(3135),
+      pw = Uw(4753),
+      ow = Uw(1869);
+    const Lw = 2e3,
+      Kw = 5e3,
+      tw = ["pointerdown", "pointermove", "keydown", "wheel", "touchstart", "scroll", "blur", "focus"];
 
-    function kI(II, JI) {
-      const [kI] = (0, pI.useState)(EI.k), [eI, PI] = (0, pI.useState)(!1);
-      kI && JI && !eI && PI(!0);
-      const DI = (0, wI.D)(),
-        LI = kI && eI && II && !DI;
-      (0, pI.useEffect)((() => {
-        if (!LI) return;
-        let II = null,
-          JI = null,
-          pI = null;
-        const EI = () => !document.hasFocus() || document.activeElement instanceof HTMLIFrameElement || (0, gI.getBillingClient)().purchaseUnderWay,
-          wI = () => {
-            var iI;
-            null === (iI = pI) || void 0 === iI || iI(), pI = null, null !== II && (clearTimeout(II), II = null), null !== JI && (clearTimeout(JI), JI = null)
+    function ew(ww, Pw) {
+      const [ew] = (0, Fw.useState)(jw.j), [Qw, hw] = (0, Fw.useState)(!1);
+      ew && Pw && !Qw && hw(!0);
+      const Ew = (0, ow.u)(),
+        Zw = ew && Qw && ww && !Ew;
+      (0, Fw.useEffect)((() => {
+        if (!Zw) return;
+        let ww = null,
+          Pw = null,
+          Fw = null;
+        const jw = () => !document.hasFocus() || document.activeElement instanceof HTMLIFrameElement || (0, pw.getBillingClient)().purchaseUnderWay,
+          ow = () => {
+            var Uw;
+            null === (Uw = Fw) || void 0 === Uw || Uw(), Fw = null, null !== ww && (clearTimeout(ww), ww = null), null !== Pw && (clearTimeout(Pw), Pw = null)
           },
-          kI = () => {
-            (0, rI.k)(!1), (0, rI.j)(!1), wI(), II = setTimeout((() => {
-              II = null, pI = (0, mI.b)((() => {
-                pI = null, EI() ? kI() : ((0, rI.k)(!0), JI = setTimeout((() => {
-                  JI = null, pI = (0, mI.b)((() => {
-                    pI = null, EI() ? kI() : (0, rI.j)(!0)
+          ew = () => {
+            (0, Dw.p)(!1), (0, Dw.l)(!1), ow(), ww = setTimeout((() => {
+              ww = null, Fw = (0, uw.d)((() => {
+                Fw = null, jw() ? ew() : ((0, Dw.p)(!0), Pw = setTimeout((() => {
+                  Pw = null, Fw = (0, uw.d)((() => {
+                    Fw = null, jw() ? ew() : (0, Dw.l)(!0)
                   }))
-                }), uI - MI), Promise.resolve().then((() => iI(7313))).then((II => {
-                  II.startBackgroundGameSetup()
-                }), (II => {
-                  console.warn("Background game setup: its chunk failed to load", II)
+                }), Kw - Lw), Promise.resolve().then((() => Uw(7234))).then((ww => {
+                  ww.startBackgroundGameSetup()
+                }), (ww => {
+                  console.warn("Background game setup: its chunk failed to load", ww)
                 })))
               }))
-            }), MI)
+            }), Lw)
           };
-        for (const iI of xI) window.addEventListener(iI, kI, {
+        for (const Uw of tw) window.addEventListener(Uw, ew, {
           capture: !0,
           passive: !0
         });
-        return kI(), () => {
-          for (const II of xI) window.removeEventListener(II, kI, {
+        return ew(), () => {
+          for (const ww of tw) window.removeEventListener(ww, ew, {
             capture: !0
           });
-          wI(), (0, rI.k)(!1), (0, rI.j)(!1)
+          ow(), (0, Dw.p)(!1), (0, Dw.l)(!1)
         }
-      }), [LI])
+      }), [Zw])
     }
   },
-  38714: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => gI
+  38350: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => pw
     });
-    var pI = iI(1015),
-      rI = iI(4936),
-      mI = iI(6810),
-      EI = iI(6813);
+    var Fw = Uw(1020),
+      Dw = Uw(4860),
+      uw = Uw(6729),
+      jw = Uw(6733);
 
-    function gI() {
-      var II;
-      return (0, rI.b)(pI.T, (null !== (II = (0, EI.h)()) && void 0 !== II ? II : mI.j).settingsLine)
+    function pw() {
+      var ww;
+      return (0, Dw.c)(Fw.U, (null !== (ww = (0, jw.d)()) && void 0 !== ww ? ww : uw.j).settingsLine)
     }
   },
-  39162: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => rI
+  38783: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => Dw
     });
-    var pI = iI(1453);
+    var Fw = Uw(1428);
 
-    function rI() {
-      return (0, pI.jsx)("span", {
+    function Dw() {
+      return (0, Fw.jsx)("span", {
         className: "NewBadge",
         children: "NEW"
       })
     }
   },
-  39116: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => EI
+  38744: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => jw
     });
-    var pI = iI(1427),
-      rI = iI.n(pI),
-      mI = iI(1453);
+    var Fw = Uw(1390),
+      Dw = Uw.n(Fw),
+      uw = Uw(1428);
 
-    function EI(II) {
+    function jw(ww) {
       let {
-        owned: JI,
-        total: iI
-      } = II;
-      return iI <= 1 ? null : (0, mI.jsx)("span", {
+        owned: Pw,
+        total: Uw
+      } = ww;
+      return Uw <= 1 ? null : (0, uw.jsx)("span", {
         className: "TierPips",
         children: Array.from({
-          length: iI
-        }, ((II, iI) => (0, mI.jsx)("span", {
-          className: rI()("TierPip", {
-            Filled: iI < JI
+          length: Uw
+        }, ((ww, Uw) => (0, uw.jsx)("span", {
+          className: Dw()("TierPip", {
+            Filled: Uw < Pw
           })
-        }, iI)))
+        }, Uw)))
       })
     }
   },
-  39209: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => mI
+  38843: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => uw
     });
-    var pI = iI(66),
-      rI = iI(6468);
+    var Fw = Uw(76),
+      Dw = Uw(6345);
 
-    function mI() {
-      const [II, JI] = (0, pI.useState)(!1);
-      return (0, pI.useLayoutEffect)((() => {
-        let II = !0;
-        return (0, rI.i)().then((() => {
-          II && JI(!0)
+    function uw() {
+      const [ww, Pw] = (0, Fw.useState)(!1);
+      return (0, Fw.useLayoutEffect)((() => {
+        let ww = !0;
+        return (0, Dw.c)().then((() => {
+          ww && Pw(!0)
         })), () => {
-          II = !1
+          ww = !1
         }
-      }), []), II
+      }), []), ww
     }
   },
-  39372: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => EI,
-      e: () => gI
+  38984: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => jw,
+      e: () => pw
     });
-    var pI = iI(66),
-      rI = iI(976);
-    const mI = 2e3,
-      EI = {
+    var Fw = Uw(76),
+      Dw = Uw(978);
+    const uw = 2e3,
+      jw = {
         display: "none"
       };
 
-    function gI(II) {
-      const [JI, iI] = (0, pI.useState)({
-        show: II,
+    function pw(ww) {
+      const [Pw, Uw] = (0, Fw.useState)({
+        show: ww,
         key: 0,
         hiddenKeys: []
       });
-      JI.show !== II && iI(II ? {
-        ...JI,
-        show: II
+      Pw.show !== ww && Uw(ww ? {
+        ...Pw,
+        show: ww
       } : {
-        show: II,
-        key: JI.key + 1,
-        hiddenKeys: [...JI.hiddenKeys, JI.key]
+        show: ww,
+        key: Pw.key + 1,
+        hiddenKeys: [...Pw.hiddenKeys, Pw.key]
       });
-      const EI = JI.hiddenKeys.length > 0;
-      return (0, pI.useEffect)((() => {
-        if (EI) return (0, rI.b)((() => {
-          iI((II => ({
-            ...II,
+      const jw = Pw.hiddenKeys.length > 0;
+      return (0, Fw.useEffect)((() => {
+        if (jw) return (0, Dw.d)((() => {
+          Uw((ww => ({
+            ...ww,
             hiddenKeys: []
           })))
         }), {
-          timeoutMs: mI
+          timeoutMs: uw
         })
-      }), [EI]), II ? {
-        keys: [...JI.hiddenKeys, JI.key],
-        shownKey: JI.key
+      }), [jw]), ww ? {
+        keys: [...Pw.hiddenKeys, Pw.key],
+        shownKey: Pw.key
       } : {
-        keys: JI.hiddenKeys,
+        keys: Pw.hiddenKeys,
         shownKey: null
       }
     }
   },
-  39133: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => rI,
-      f: () => EI,
-      g: () => gI
+  38757: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => Dw,
+      h: () => jw,
+      j: () => pw
     });
-    var pI = iI(66);
-    const rI = ["BedwarsShopHost", "ShopBodyBedwars", "EverythingMenuBannerDiv", "EverythingMenuBody"];
-    let mI = !1;
+    var Fw = Uw(76);
+    const Dw = ["BedwarsShopHost", "ShopBodyBedwars", "EverythingMenuBannerDiv", "EverythingMenuBody"];
+    let uw = !1;
 
-    function EI() {
-      return !mI
+    function jw() {
+      return !uw
     }
 
-    function gI(II, JI) {
-      const iI = (0, pI.useRef)(II);
-      iI.current = II, (0, pI.useEffect)((() => {
-        const II = () => {
-          mI = iI.current, JI(null)
+    function pw(ww, Pw) {
+      const Uw = (0, Fw.useRef)(ww);
+      Uw.current = ww, (0, Fw.useEffect)((() => {
+        const ww = () => {
+          uw = Uw.current, Pw(null)
         };
-        return window.addEventListener("pointerdown", II, {
+        return window.addEventListener("pointerdown", ww, {
           capture: !0
         }), () => {
-          window.removeEventListener("pointerdown", II, {
+          window.removeEventListener("pointerdown", ww, {
             capture: !0
-          }), mI = !1
+          }), uw = !1
         }
-      }), [JI])
+      }), [Pw])
     }
   },
-  38923: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => PI
+  38543: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => hw
     });
-    var pI = iI(1566),
-      rI = iI(9932),
-      mI = iI(12615),
-      EI = iI(38927),
-      gI = iI(1453);
-    const wI = {
+    var Fw = Uw(1527),
+      Dw = Uw(9697),
+      uw = Uw(12418),
+      jw = Uw(38552),
+      pw = Uw(1428);
+    const ow = {
         color: 16777215,
         name: "white"
       },
-      MI = {
+      Lw = {
         color: 0,
         name: "black"
       },
-      uI = [wI, {
+      Kw = [ow, {
         color: 5046092,
         name: "green"
       }, {
@@ -10223,262 +10223,262 @@ export const modules = {
       }, {
         color: 16726843,
         name: "red"
-      }, MI],
-      xI = [MI, wI];
+      }, Lw],
+      tw = [Lw, ow];
 
-    function kI(II) {
-      return `${II} px`
+    function ew(ww) {
+      return `${ww} px`
     }
 
-    function eI(II) {
-      return `${II}%`
+    function Qw(ww) {
+      return `${ww}%`
     }
 
-    function PI(II) {
+    function hw(ww) {
       let {
-        settings: JI,
-        onChange: iI
-      } = II;
+        settings: Pw,
+        onChange: Uw
+      } = ww;
       const {
-        t: wI
-      } = (0, pI.D)(), MI = (II, pI) => {
-        iI((0, EI.s)(JI, II, pI))
-      }, PI = function(II, iI) {
-        let pI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : kI;
+        t: ow
+      } = (0, Fw.F)(), Lw = (ww, Fw) => {
+        Uw((0, jw.w)(Pw, ww, Fw))
+      }, hw = function(ww, Uw) {
+        let Fw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ew;
         const {
-          min: mI,
-          max: wI,
-          step: uI
-        } = EI.b[II];
-        return (0, gI.jsx)(rI.j, {
-          name: iI,
-          min: mI,
-          max: wI,
-          step: uI,
-          initValue: JI[II],
-          format: pI,
-          onChange: JI => {
-            MI(II, JI)
+          min: uw,
+          max: ow,
+          step: Kw
+        } = jw.d[ww];
+        return (0, pw.jsx)(Dw.j, {
+          name: Uw,
+          min: uw,
+          max: ow,
+          step: Kw,
+          initValue: Pw[ww],
+          format: Fw,
+          onChange: Pw => {
+            Lw(ww, Pw)
           }
-        }, II)
-      }, DI = (II, iI, pI) => (0, gI.jsx)(mI.e, {
-        label: II,
-        value: (0, EI.k)(JI[iI]),
-        swatches: pI.map((II => {
+        }, ww)
+      }, Ew = (ww, Uw, Fw) => (0, pw.jsx)(uw.e, {
+        label: ww,
+        value: (0, jw.m)(Pw[Uw]),
+        swatches: Fw.map((ww => {
           let {
-            color: JI,
-            name: iI
-          } = II;
+            color: Pw,
+            name: Uw
+          } = ww;
           return {
-            colour: (0, EI.k)(JI),
-            label: wI(`crosshairSettings:color_${iI}`)
+            colour: (0, jw.m)(Pw),
+            label: ow(`crosshairSettings:color_${Uw}`)
           }
         })),
-        customLabel: wI("crosshairSettings:customColor"),
-        onChange: II => {
-          const JI = (0, EI.p)(II);
-          null !== JI && MI(iI, JI)
+        customLabel: ow("crosshairSettings:customColor"),
+        onChange: ww => {
+          const Pw = (0, jw.r)(ww);
+          null !== Pw && Lw(Uw, Pw)
         }
-      }), LI = ["lines", "dot", "circle"].filter((II => JI[II])), XI = (II, iI, pI) => (0, gI.jsx)(rI.e, {
-        label: iI,
-        checked: JI[II],
-        disabled: 1 === LI.length && LI[0] === II,
-        circleInfoText: pI,
-        onClick: JI => {
-          MI(II, JI)
+      }), Zw = ["lines", "dot", "circle"].filter((ww => Pw[ww])), gw = (ww, Uw, Fw) => (0, pw.jsx)(Dw.e, {
+        label: Uw,
+        checked: Pw[ww],
+        disabled: 1 === Zw.length && Zw[0] === ww,
+        circleInfoText: Fw,
+        onClick: Pw => {
+          Lw(ww, Pw)
         }
-      }, II), HI = "shapes" === JI.style;
-      return (0, gI.jsxs)(gI.Fragment, {
-        children: [(0, gI.jsx)(rI.i, {
-          label: wI("crosshairSettings:style"),
+      }, ww), Ww = "shapes" === Pw.style;
+      return (0, pw.jsxs)(pw.Fragment, {
+        children: [(0, pw.jsx)(Dw.f, {
+          label: ow("crosshairSettings:style"),
           options: [{
             value: "classic",
-            label: wI("crosshairSettings:styleClassic")
+            label: ow("crosshairSettings:styleClassic")
           }, {
             value: "shapes",
-            label: wI("crosshairSettings:styleShapes")
+            label: ow("crosshairSettings:styleShapes")
           }],
-          value: JI.style,
-          onChange: II => {
-            MI("style", II)
+          value: Pw.style,
+          onChange: ww => {
+            Lw("style", ww)
           }
-        }), DI(wI("crosshairSettings:color"), "color", uI), PI("opacity", wI("crosshairSettings:opacity"), eI), !HI && PI("size", wI("crosshairSettings:size"), eI), HI && (0, gI.jsxs)("div", {
+        }), Ew(ow("crosshairSettings:color"), "color", Kw), hw("opacity", ow("crosshairSettings:opacity"), Qw), !Ww && hw("size", ow("crosshairSettings:size"), Qw), Ww && (0, pw.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [XI("lines", wI("crosshairSettings:lines")), JI.lines && PI("lineLength", wI("crosshairSettings:lineLength")), JI.lines && PI("lineThickness", wI("crosshairSettings:lineThickness")), JI.lines && PI("gap", wI("crosshairSettings:gap")), JI.lines && XI("tStyle", wI("crosshairSettings:tStyle"))]
-        }), HI && (0, gI.jsxs)("div", {
+          children: [gw("lines", ow("crosshairSettings:lines")), Pw.lines && hw("lineLength", ow("crosshairSettings:lineLength")), Pw.lines && hw("lineThickness", ow("crosshairSettings:lineThickness")), Pw.lines && hw("gap", ow("crosshairSettings:gap")), Pw.lines && gw("tStyle", ow("crosshairSettings:tStyle"))]
+        }), Ww && (0, pw.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [XI("dot", wI("crosshairSettings:dot")), JI.dot && PI("dotSize", wI("crosshairSettings:dotSize"))]
-        }), HI && (0, gI.jsxs)("div", {
+          children: [gw("dot", ow("crosshairSettings:dot")), Pw.dot && hw("dotSize", ow("crosshairSettings:dotSize"))]
+        }), Ww && (0, pw.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [XI("circle", wI("crosshairSettings:circle")), JI.circle && PI("circleRadius", wI("crosshairSettings:circleRadius")), JI.circle && PI("circleThickness", wI("crosshairSettings:circleThickness"))]
-        }), (0, gI.jsxs)("div", {
+          children: [gw("circle", ow("crosshairSettings:circle")), Pw.circle && hw("circleRadius", ow("crosshairSettings:circleRadius")), Pw.circle && hw("circleThickness", ow("crosshairSettings:circleThickness"))]
+        }), (0, pw.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [PI("outline", wI("crosshairSettings:outline"), (II => II > 0 ? kI(II) : wI("crosshairSettings:off"))), JI.outline > 0 && DI(wI("crosshairSettings:outlineColor"), "outlineColor", xI)]
-        }), XI("growOnClick", wI("crosshairSettings:growOnClick")), HI && XI("forGuns", wI("crosshairSettings:forGuns"), wI("crosshairSettings:forGunsInfo"))]
+          children: [hw("outline", ow("crosshairSettings:outline"), (ww => ww > 0 ? ew(ww) : ow("crosshairSettings:off"))), Pw.outline > 0 && Ew(ow("crosshairSettings:outlineColor"), "outlineColor", tw)]
+        }), gw("growOnClick", ow("crosshairSettings:growOnClick")), Ww && gw("forGuns", ow("crosshairSettings:forGuns"), ow("crosshairSettings:forGunsInfo"))]
       })
     }
   },
-  38931: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => hI
+  38558: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => sw
     });
-    var pI = iI(1427),
-      rI = iI.n(pI),
-      mI = iI(66),
-      EI = iI(88),
-      gI = iI(12),
-      wI = iI(1653),
-      MI = iI(1566),
-      uI = iI(1639),
-      xI = iI(2008),
-      kI = iI(1908),
-      eI = iI(38936),
-      PI = iI(38941),
-      DI = iI(38923),
-      LI = iI(38960),
-      XI = iI(38948),
-      HI = iI(1453);
-    const qI = "crosshairFullScreen";
+    var Fw = Uw(1390),
+      Dw = Uw.n(Fw),
+      uw = Uw(76),
+      jw = Uw(97),
+      pw = Uw(18),
+      ow = Uw(1612),
+      Lw = Uw(1527),
+      Kw = Uw(1597),
+      tw = Uw(1943),
+      ew = Uw(1853),
+      Qw = Uw(38565),
+      hw = Uw(38569),
+      Ew = Uw(38543),
+      Zw = Uw(38586),
+      gw = Uw(38574),
+      Ww = Uw(1428);
+    const nw = "crosshairFullScreen";
 
-    function hI(II) {
+    function sw(ww) {
       let {
-        settings: JI,
-        touch: iI,
-        backdrop: pI,
-        onBackdrop: hI,
-        inGame: ZI,
-        onChange: KI,
-        onClose: yI
-      } = II;
+        settings: Pw,
+        touch: Uw,
+        backdrop: Fw,
+        onBackdrop: sw,
+        inGame: aw,
+        onChange: Aw,
+        onClose: lw
+      } = ww;
       const {
-        t: cI
-      } = (0, MI.D)(), nI = (0, mI.useRef)(null);
-      (0, wI.m)("popup", nI, yI),
-      function(II) {
-        const JI = (0, mI.useRef)(II);
-        JI.current = II, (0, mI.useEffect)((() => {
+        t: dw
+      } = (0, Lw.F)(), Hw = (0, uw.useRef)(null);
+      (0, ow.r)("popup", Hw, lw),
+      function(ww) {
+        const Pw = (0, uw.useRef)(ww);
+        Pw.current = ww, (0, uw.useEffect)((() => {
           window.history.pushState({
             ...window.history.state,
-            [qI]: !0
+            [nw]: !0
           }, "");
-          let II = !1;
-          const iI = () => {
-            II = !0, JI.current()
+          let ww = !1;
+          const Uw = () => {
+            ww = !0, Pw.current()
           };
-          return window.addEventListener("popstate", iI), () => {
-            var JI;
-            window.removeEventListener("popstate", iI), !II && null !== (JI = window.history.state) && void 0 !== JI && JI[qI] && window.history.back()
+          return window.addEventListener("popstate", Uw), () => {
+            var Pw;
+            window.removeEventListener("popstate", Uw), !ww && null !== (Pw = window.history.state) && void 0 !== Pw && Pw[nw] && window.history.back()
           }
         }), [])
-      }(yI);
-      const CI = (0, mI.useRef)(yI);
-      CI.current = yI, (0, mI.useEffect)((() => {
-        function II(II) {
-          "Escape" === II.key && (II.stopPropagation(), CI.current())
+      }(lw);
+      const qw = (0, uw.useRef)(lw);
+      qw.current = lw, (0, uw.useEffect)((() => {
+        function ww(ww) {
+          "Escape" === ww.key && (ww.stopPropagation(), qw.current())
         }
-        return window.addEventListener("keydown", II, !0), () => {
-          window.removeEventListener("keydown", II, !0)
+        return window.addEventListener("keydown", ww, !0), () => {
+          window.removeEventListener("keydown", ww, !0)
         }
       }), []);
-      const FI = (0, LI.g)(JI, ".CrosshairFullScreenPanel"),
-        [NI, AI] = (0, mI.useState)(!0),
-        VI = NI && ZI;
-      (0, mI.useEffect)((() => {
-        if (VI) return gI.d.set({
+      const Mw = (0, Zw.h)(Pw, ".CrosshairFullScreenPanel"),
+        [mw, fw] = (0, uw.useState)(!0),
+        Bw = mw && aw;
+      (0, uw.useEffect)((() => {
+        if (Bw) return pw.d.set({
           crosshairGameView: !0
         }), () => {
-          gI.d.set({
+          pw.d.set({
             crosshairGameView: !1
           })
         }
-      }), [VI]);
-      const [bI, WI] = (0, mI.useState)(!0);
-      return (0, EI.createPortal)((0, HI.jsxs)("div", {
-        ref: nI,
+      }), [Bw]);
+      const [zw, Yw] = (0, uw.useState)(!0);
+      return (0, jw.createPortal)((0, Ww.jsxs)("div", {
+        ref: Hw,
         className: "CrosshairFullScreen",
-        style: VI ? void 0 : (0, eI.e)(pI),
-        ...FI.handlers,
-        children: [(0, HI.jsx)(XI.e, {
-          settings: JI,
-          touch: iI,
+        style: Bw ? void 0 : (0, Qw.g)(Fw),
+        ...Mw.handlers,
+        children: [(0, Ww.jsx)(gw.b, {
+          settings: Pw,
+          touch: Uw,
           inEditor: !0,
-          ...FI.view
-        }), (0, HI.jsxs)(uI.d, {
+          ...Mw.view
+        }), (0, Ww.jsxs)(Kw.d, {
           level: 2,
-          className: rI()("CrosshairFullScreenPanel", {
-            Collapsed: !bI
+          className: Dw()("CrosshairFullScreenPanel", {
+            Collapsed: !zw
           }),
-          children: [(0, HI.jsxs)("div", {
+          children: [(0, Ww.jsxs)("div", {
             className: "CrosshairFullScreenBar",
-            children: [(0, HI.jsx)(PI.d, {
-              backdrop: pI,
-              onChange: II => {
-                AI(!1), hI(II)
+            children: [(0, Ww.jsx)(hw.b, {
+              backdrop: Fw,
+              onChange: ww => {
+                fw(!1), sw(ww)
               },
-              game: ZI ? {
-                selected: VI,
+              game: aw ? {
+                selected: Bw,
                 onSelect: () => {
-                  AI(!0)
+                  fw(!0)
                 }
               } : void 0
-            }), (0, HI.jsx)(xI.V, {
+            }), (0, Ww.jsx)(tw.W, {
               className: "CrosshairPanelToggle",
-              ariaLabel: cI(bI ? "crosshairSettings:hideEditor" : "crosshairSettings:showEditor"),
+              ariaLabel: dw(zw ? "crosshairSettings:hideEditor" : "crosshairSettings:showEditor"),
               onClick: () => {
-                WI(!bI)
+                Yw(!zw)
               },
-              children: (0, HI.jsx)(kI.d, {
-                name: bI ? "caret-up" : "pen"
+              children: (0, Ww.jsx)(ew.b, {
+                name: zw ? "caret-up" : "pen"
               })
-            }), (0, HI.jsx)(xI.g, {
+            }), (0, Ww.jsx)(tw.g, {
               className: "CrosshairFullScreenDone",
-              onClick: yI,
+              onClick: lw,
               padDefaultFocus: !0,
-              children: cI("crosshairSettings:done")
+              children: dw("crosshairSettings:done")
             })]
-          }), bI && (0, HI.jsxs)("div", {
+          }), zw && (0, Ww.jsxs)("div", {
             className: "CrosshairFullScreenFields",
-            children: [(0, HI.jsx)(PI.f, {
-              settings: JI,
-              touch: iI,
-              backdrop: pI,
-              onChange: KI
-            }), (0, HI.jsx)(DI.c, {
-              settings: JI,
-              onChange: KI
+            children: [(0, Ww.jsx)(hw.e, {
+              settings: Pw,
+              touch: Uw,
+              backdrop: Fw,
+              onChange: Aw
+            }), (0, Ww.jsx)(Ew.e, {
+              settings: Pw,
+              onChange: Aw
             })]
           })]
         })]
       }), document.body)
     }
   },
-  38941: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => DI,
-      f: () => LI
+  38569: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => Ew,
+      e: () => Zw
     });
-    var pI = iI(1427),
-      rI = iI.n(pI),
-      mI = iI(1566),
-      EI = iI(1908),
-      gI = iI(38936),
-      wI = iI(38927);
+    var Fw = Uw(1390),
+      Dw = Uw.n(Fw),
+      uw = Uw(1527),
+      jw = Uw(1853),
+      pw = Uw(38565),
+      ow = Uw(38552);
 
-    function MI(II) {
+    function Lw(ww) {
       return Object.freeze({
-        ...wI.e,
+        ...ow.h,
         style: "shapes",
         outline: 1,
         lines: !1,
-        ...II
+        ...ww
       })
     }
-    const uI = [{
+    const Kw = [{
         id: "default",
-        settings: wI.e
+        settings: ow.h
       }, {
         id: "cross",
-        settings: MI({
+        settings: Lw({
           color: 5046092,
           lines: !0,
           lineLength: 7,
@@ -10487,7 +10487,7 @@ export const modules = {
         })
       }, {
         id: "crossDot",
-        settings: MI({
+        settings: Lw({
           color: 65535,
           lines: !0,
           lineLength: 6,
@@ -10498,13 +10498,13 @@ export const modules = {
         })
       }, {
         id: "dot",
-        settings: MI({
+        settings: Lw({
           dot: !0,
           dotSize: 4
         })
       }, {
         id: "circle",
-        settings: MI({
+        settings: Lw({
           circle: !0,
           circleRadius: 12,
           circleThickness: 1.5,
@@ -10513,7 +10513,7 @@ export const modules = {
         })
       }, {
         id: "tShape",
-        settings: MI({
+        settings: Lw({
           color: 16731391,
           lines: !0,
           lineLength: 7,
@@ -10523,7 +10523,7 @@ export const modules = {
         })
       }, {
         id: "tiny",
-        settings: MI({
+        settings: Lw({
           color: 16776960,
           lines: !0,
           lineLength: 3,
@@ -10532,7 +10532,7 @@ export const modules = {
         })
       }, {
         id: "bold",
-        settings: MI({
+        settings: Lw({
           lines: !0,
           lineLength: 10,
           lineThickness: 3,
@@ -10540,314 +10540,314 @@ export const modules = {
           outline: 1.5
         })
       }],
-      xI = ["growOnClick", "forGuns"];
-    var kI = iI(38948),
-      eI = iI(1453);
+      tw = ["growOnClick", "forGuns"];
+    var ew = Uw(38574),
+      Qw = Uw(1428);
 
-    function PI(II) {
+    function hw(ww) {
       let {
-        label: JI,
-        selected: iI,
-        onClick: pI,
-        className: mI,
-        style: EI,
-        children: gI
-      } = II;
-      return (0, eI.jsx)("button", {
+        label: Pw,
+        selected: Uw,
+        onClick: Fw,
+        className: uw,
+        style: jw,
+        children: pw
+      } = ww;
+      return (0, Qw.jsx)("button", {
         type: "button",
         role: "radio",
-        "aria-checked": iI,
-        title: JI,
-        "aria-label": JI,
+        "aria-checked": Uw,
+        title: Pw,
+        "aria-label": Pw,
         "data-pad-focusable": !0,
-        className: rI()("CrosshairBackdropSwatch", mI, {
-          Selected: iI
+        className: Dw()("CrosshairBackdropSwatch", uw, {
+          Selected: Uw
         }),
-        style: EI,
-        onClick: pI,
-        children: gI
+        style: jw,
+        onClick: Fw,
+        children: pw
       })
     }
 
-    function DI(II) {
+    function Ew(ww) {
       let {
-        backdrop: JI,
-        onChange: iI,
-        game: pI
-      } = II;
+        backdrop: Pw,
+        onChange: Uw,
+        game: Fw
+      } = ww;
       const {
-        t: rI
-      } = (0, mI.D)();
-      return (0, eI.jsxs)("div", {
+        t: Dw
+      } = (0, uw.F)();
+      return (0, Qw.jsxs)("div", {
         className: "CrosshairBackdrops",
         role: "radiogroup",
-        "aria-label": rI("crosshairSettings:background"),
-        children: [pI && (0, eI.jsx)(PI, {
-          label: rI("crosshairSettings:bg_game"),
-          selected: pI.selected,
-          onClick: pI.onSelect,
+        "aria-label": Dw("crosshairSettings:background"),
+        children: [Fw && (0, Qw.jsx)(hw, {
+          label: Dw("crosshairSettings:bg_game"),
+          selected: Fw.selected,
+          onClick: Fw.onSelect,
           className: "CrosshairGameSwatch",
-          children: (0, eI.jsx)(EI.d, {
+          children: (0, Qw.jsx)(jw.b, {
             name: "cube"
           })
-        }), gI.b.map((II => (0, eI.jsx)(PI, {
-          label: rI(`crosshairSettings:bg_${II}`),
-          selected: !(null !== pI && void 0 !== pI && pI.selected) && II === JI,
-          style: (0, gI.e)(II),
+        }), pw.d.map((ww => (0, Qw.jsx)(hw, {
+          label: Dw(`crosshairSettings:bg_${ww}`),
+          selected: !(null !== Fw && void 0 !== Fw && Fw.selected) && ww === Pw,
+          style: (0, pw.g)(ww),
           onClick: () => {
-            iI(II)
+            Uw(ww)
           }
-        }, II)))]
+        }, ww)))]
       })
     }
 
-    function LI(II) {
+    function Zw(ww) {
       let {
-        settings: JI,
-        touch: iI,
-        backdrop: pI,
-        onChange: EI
-      } = II;
+        settings: Pw,
+        touch: Uw,
+        backdrop: Fw,
+        onChange: jw
+      } = ww;
       const {
-        t: MI
-      } = (0, mI.D)(), PI = function(II) {
-        var JI;
-        return null !== (JI = uI.find((JI => (0, wI.q)(JI.settings, II, xI)))) && void 0 !== JI ? JI : null
-      }(JI);
-      return (0, eI.jsx)("div", {
+        t: Lw
+      } = (0, uw.F)(), hw = function(ww) {
+        var Pw;
+        return null !== (Pw = Kw.find((Pw => (0, ow.t)(Pw.settings, ww, tw)))) && void 0 !== Pw ? Pw : null
+      }(Pw);
+      return (0, Qw.jsx)("div", {
         className: "CrosshairPresets",
         role: "radiogroup",
-        "aria-label": MI("crosshairSettings:presets"),
-        children: uI.map((II => {
-          const mI = (null === PI || void 0 === PI ? void 0 : PI.id) === II.id;
-          return (0, eI.jsxs)("button", {
+        "aria-label": Lw("crosshairSettings:presets"),
+        children: Kw.map((ww => {
+          const uw = (null === hw || void 0 === hw ? void 0 : hw.id) === ww.id;
+          return (0, Qw.jsxs)("button", {
             type: "button",
             role: "radio",
-            "aria-checked": mI,
+            "aria-checked": uw,
             "data-pad-focusable": !0,
-            className: rI()("CrosshairPreset", {
-              Selected: mI
+            className: Dw()("CrosshairPreset", {
+              Selected: uw
             }),
             onClick: () => {
-              EI(function(II, JI) {
+              jw(function(ww, Pw) {
                 return {
-                  ...JI.settings,
-                  growOnClick: II.growOnClick,
-                  forGuns: II.forGuns
+                  ...Pw.settings,
+                  growOnClick: ww.growOnClick,
+                  forGuns: ww.forGuns
                 }
-              }(JI, II))
+              }(Pw, ww))
             },
-            children: [(0, eI.jsx)("div", {
+            children: [(0, Qw.jsx)("div", {
               className: "CrosshairPresetStage",
-              style: (0, gI.e)(pI),
-              children: (0, eI.jsx)(kI.e, {
-                settings: II.settings,
-                touch: iI,
+              style: (0, pw.g)(Fw),
+              children: (0, Qw.jsx)(ew.b, {
+                settings: ww.settings,
+                touch: Uw,
                 inPreview: !0
               })
-            }), (0, eI.jsx)("div", {
+            }), (0, Qw.jsx)("div", {
               className: "CrosshairPresetName",
-              children: MI(`crosshairSettings:preset_${II.id}`)
+              children: Lw(`crosshairSettings:preset_${ww.id}`)
             })]
-          }, II.id)
+          }, ww.id)
         }))
       })
     }
   },
-  38964: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => eI
+  38591: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Qw
     });
-    var pI = iI(1427),
-      rI = iI.n(pI),
-      mI = iI(66),
-      EI = iI(1566),
-      gI = iI(5520),
-      wI = iI(1908),
-      MI = iI(2008),
-      uI = iI(2346),
-      xI = iI(38968),
-      kI = iI(1453);
+    var Fw = Uw(1390),
+      Dw = Uw.n(Fw),
+      uw = Uw(76),
+      jw = Uw(1527),
+      pw = Uw(5399),
+      ow = Uw(1853),
+      Lw = Uw(1943),
+      Kw = Uw(2289),
+      tw = Uw(38599),
+      ew = Uw(1428);
 
-    function eI(II) {
+    function Qw(ww) {
       let {
-        settings: JI,
-        onChange: iI
-      } = II;
+        settings: Pw,
+        onChange: Uw
+      } = ww;
       const {
-        t: pI
-      } = (0, EI.D)(), eI = (0, xI.i)(JI), [PI, DI] = (0, gI.g)(), [LI, XI] = (0, mI.useState)(!1), HI = (0, mI.useRef)(null), [qI, hI] = (0, gI.g)(), [ZI, KI] = (0, mI.useState)(!1);
-      return (0, kI.jsxs)("div", {
+        t: Fw
+      } = (0, jw.F)(), Qw = (0, tw.d)(Pw), [hw, Ew] = (0, pw.h)(), [Zw, gw] = (0, uw.useState)(!1), Ww = (0, uw.useRef)(null), [nw, sw] = (0, pw.h)(), [aw, Aw] = (0, uw.useState)(!1);
+      return (0, ew.jsxs)("div", {
         className: "SettingBox CrosshairShare",
-        children: [(0, kI.jsxs)("div", {
+        children: [(0, ew.jsxs)("div", {
           className: "CrosshairShareRow",
-          children: [(0, kI.jsxs)(MI.V, {
-            className: rI()("CrosshairCopy", {
-              ActiveSecondaryButton: PI
+          children: [(0, ew.jsxs)(Lw.W, {
+            className: Dw()("CrosshairCopy", {
+              ActiveSecondaryButton: hw
             }),
             onClick: () => {
-              (0, gI.f)(eI, {
+              (0, pw.e)(Qw, {
                 useShareSheet: !1,
-                onOutcome: II => {
-                  XI("failed" === II), "copied" === II && DI()
+                onOutcome: ww => {
+                  gw("failed" === ww), "copied" === ww && Ew()
                 }
               })
             },
-            children: [(0, kI.jsx)(wI.d, {
-              name: PI ? "check" : "copy"
-            }), " ", pI(PI ? "general:copied" : "crosshairSettings:copy")]
-          }), (0, kI.jsx)(uI.e, {
+            children: [(0, ew.jsx)(ow.b, {
+              name: hw ? "check" : "copy"
+            }), " ", Fw(hw ? "general:copied" : "crosshairSettings:copy")]
+          }), (0, ew.jsx)(Kw.e, {
             className: "CrosshairPaste",
-            domRef: HI,
-            ariaLabel: pI("crosshairSettings:paste"),
-            placeholderText: pI("crosshairSettings:paste"),
-            onValueChange: II => {
-              const JI = (0, xI.g)(II);
-              KI(!JI && II.trim().length >= xI.e), JI && (iI(JI), HI.current.value = "", hI())
+            domRef: Ww,
+            ariaLabel: Fw("crosshairSettings:paste"),
+            placeholderText: Fw("crosshairSettings:paste"),
+            onValueChange: ww => {
+              const Pw = (0, tw.c)(ww);
+              Aw(!Pw && ww.trim().length >= tw.b), Pw && (Uw(Pw), Ww.current.value = "", sw())
             }
           })]
-        }), LI && (0, kI.jsx)("input", {
+        }), Zw && (0, ew.jsx)("input", {
           className: "CrosshairCode",
           readOnly: !0,
-          value: eI,
-          "aria-label": pI("crosshairSettings:copy"),
-          onFocus: II => {
-            II.currentTarget.select()
+          value: Qw,
+          "aria-label": Fw("crosshairSettings:copy"),
+          onFocus: ww => {
+            ww.currentTarget.select()
           }
-        }), (0, kI.jsxs)("div", {
+        }), (0, ew.jsxs)("div", {
           "aria-live": "polite",
-          children: [ZI && (0, kI.jsx)("div", {
+          children: [aw && (0, ew.jsx)("div", {
             className: "CrosshairShareNote Error",
-            children: pI("crosshairSettings:pasteInvalid")
-          }), qI && !ZI && (0, kI.jsx)("div", {
+            children: Fw("crosshairSettings:pasteInvalid")
+          }), nw && !aw && (0, ew.jsx)("div", {
             className: "CrosshairShareNote",
-            children: pI("crosshairSettings:applied")
+            children: Fw("crosshairSettings:applied")
           })]
         })]
       })
     }
   },
-  38960: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => PI,
-      g: () => eI
+  38586: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => hw,
+      h: () => Qw
     });
-    var pI = iI(1427),
-      rI = iI.n(pI),
-      mI = iI(66),
-      EI = iI(2334),
-      gI = iI(1639),
-      wI = iI(38936),
-      MI = iI(38948),
-      uI = iI(1453);
-    const xI = 6,
-      kI = 600;
+    var Fw = Uw(1390),
+      Dw = Uw.n(Fw),
+      uw = Uw(76),
+      jw = Uw(2279),
+      pw = Uw(1597),
+      ow = Uw(38565),
+      Lw = Uw(38574),
+      Kw = Uw(1428);
+    const tw = 6,
+      ew = 600;
 
-    function eI(II, JI) {
-      const [iI, pI] = (0, mI.useState)(!1), rI = () => {
-        pI(!1)
-      }, [gI, wI] = (0, mI.useState)(!1), MI = (0, mI.useRef)({
-        growOnClick: II.growOnClick,
-        forGuns: II.forGuns
+    function Qw(ww, Pw) {
+      const [Uw, Fw] = (0, uw.useState)(!1), Dw = () => {
+        Fw(!1)
+      }, [pw, ow] = (0, uw.useState)(!1), Lw = (0, uw.useRef)({
+        growOnClick: ww.growOnClick,
+        forGuns: ww.forGuns
       });
-      (0, mI.useEffect)((() => {
-        const JI = MI.current;
-        MI.current = {
-          growOnClick: II.growOnClick,
-          forGuns: II.forGuns
-        }, (II.growOnClick && !JI.growOnClick || II.forGuns && !JI.forGuns) && wI(!0)
-      }), [II.growOnClick, II.forGuns]), (0, mI.useEffect)((() => {
-        if (!gI) return;
-        const II = setTimeout((() => {
-          wI(!1)
-        }), kI);
+      (0, uw.useEffect)((() => {
+        const Pw = Lw.current;
+        Lw.current = {
+          growOnClick: ww.growOnClick,
+          forGuns: ww.forGuns
+        }, (ww.growOnClick && !Pw.growOnClick || ww.forGuns && !Pw.forGuns) && ow(!0)
+      }), [ww.growOnClick, ww.forGuns]), (0, uw.useEffect)((() => {
+        if (!pw) return;
+        const ww = setTimeout((() => {
+          ow(!1)
+        }), ew);
         return () => {
-          clearTimeout(II)
+          clearTimeout(ww)
         }
-      }), [gI]);
-      const uI = iI || gI;
+      }), [pw]);
+      const Kw = Uw || pw;
       return {
         view: {
-          pressed: uI,
-          spread: uI && II.forGuns && !II.growOnClick ? xI : 0
+          pressed: Kw,
+          spread: Kw && ww.forGuns && !ww.growOnClick ? tw : 0
         },
         handlers: {
-          onPointerDown: II => {
-            !II.target.closest(JI) && (0, EI.c)(II.currentTarget, II.pointerId) && pI(!0)
+          onPointerDown: ww => {
+            !ww.target.closest(Pw) && (0, jw.b)(ww.currentTarget, ww.pointerId) && Fw(!0)
           },
-          onPointerUp: rI,
-          onPointerCancel: rI,
-          onLostPointerCapture: rI
+          onPointerUp: Dw,
+          onPointerCancel: Dw,
+          onLostPointerCapture: Dw
         }
       }
     }
 
-    function PI(II) {
+    function hw(ww) {
       let {
-        settings: JI,
-        touch: iI,
-        backdrop: pI,
-        className: mI,
-        children: EI,
-        label: xI
-      } = II;
-      const kI = eI(JI, ".CrosshairStageControls");
-      return (0, uI.jsxs)(gI.d, {
+        settings: Pw,
+        touch: Uw,
+        backdrop: Fw,
+        className: uw,
+        children: jw,
+        label: tw
+      } = ww;
+      const ew = Qw(Pw, ".CrosshairStageControls");
+      return (0, Kw.jsxs)(pw.d, {
         level: 2,
-        className: rI()("CrosshairStage", mI),
-        style: (0, wI.e)(pI),
-        ...kI.handlers,
-        children: [(0, uI.jsx)("div", {
+        className: Dw()("CrosshairStage", uw),
+        style: (0, ow.g)(Fw),
+        ...ew.handlers,
+        children: [(0, Kw.jsx)("div", {
           className: "CrosshairStageHold",
           role: "img",
-          "aria-label": xI,
-          children: (0, uI.jsx)(MI.e, {
-            settings: JI,
-            touch: iI,
+          "aria-label": tw,
+          children: (0, Kw.jsx)(Lw.b, {
+            settings: Pw,
+            touch: Uw,
             inPreview: !0,
-            ...kI.view
+            ...ew.view
           })
-        }), EI]
+        }), jw]
       })
     }
   },
-  38936: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => gI,
-      e: () => uI
+  38565: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => pw,
+      g: () => Kw
     });
-    var pI = iI(7450),
-      rI = iI(7562),
-      mI = iI(7593),
-      EI = iI(7602);
-    const gI = ["sky", "grass", "stone", "sand", "snow", "night"],
-      wI = "4rem";
+    var Fw = Uw(7362),
+      Dw = Uw(7477),
+      uw = Uw(7517),
+      jw = Uw(7531);
+    const pw = ["sky", "grass", "stone", "sand", "snow", "night"],
+      ow = "4rem";
 
-    function MI(II) {
+    function Lw(ww) {
       return {
-        backgroundImage: `url(${II})`,
-        backgroundSize: `${wI} ${wI}`,
+        backgroundImage: `url(${ww})`,
+        backgroundSize: `${ow} ${ow}`,
         backgroundRepeat: "repeat",
         imageRendering: "pixelated"
       }
     }
 
-    function uI(II) {
+    function Kw(ww) {
       return {
         ...(() => {
-          switch (II) {
+          switch (ww) {
             case "sky":
               return {
                 backgroundImage: "linear-gradient(#3d8fe0 0%, #8cc8f5 45%, #d6eefc 58%, #6fae4a 58.01%, #4f8a33 100%)", backgroundSize: "100vw 100vh", backgroundRepeat: "no-repeat"
               };
             case "grass":
-              return MI(pI);
+              return Lw(Fw);
             case "stone":
-              return MI(rI);
+              return Lw(Dw);
             case "sand":
-              return MI(mI);
+              return Lw(uw);
             case "snow":
-              return MI(EI);
+              return Lw(jw);
             case "night":
               return {
                 backgroundImage: "radial-gradient(circle at 50% 50%, #1e2a4a 0%, #070b16 100vmax)", backgroundSize: "100vw 100vh", backgroundRepeat: "no-repeat"
@@ -10858,202 +10858,202 @@ export const modules = {
       }
     }
   },
-  39095: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => pI
+  38718: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => Fw
     });
-    const pI = (0, iI(66).createContext)((() => {
+    const Fw = (0, Uw(76).createContext)((() => {
       console.warn("MenuCloseSlotContext used outside EverythingMenu")
     }))
   },
-  38826: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => wI
+  38454: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => ow
     });
-    var pI = iI(2734),
-      rI = iI(1566),
-      mI = iI(12538),
-      EI = iI(38835),
-      gI = iI(1453);
+    var Fw = Uw(2683),
+      Dw = Uw(1527),
+      uw = Uw(12337),
+      jw = Uw(38459),
+      pw = Uw(1428);
 
-    function wI() {
+    function ow() {
       const {
-        t: II
-      } = (0, rI.D)();
-      return (0, pI.n)("localPlayerAlive") ? (0, gI.jsx)(mI.e, {
+        t: ww
+      } = (0, Dw.F)();
+      return (0, Fw.i)("localPlayerAlive") ? (0, pw.jsx)(uw.e, {
         icon: "camera-alt",
-        title: II("screenshotMode:title"),
-        sub: II("screenshotMode:entrySub"),
-        onClick: EI.d
+        title: ww("screenshotMode:title"),
+        sub: ww("screenshotMode:entrySub"),
+        onClick: jw.f
       }) : null
     }
   },
-  38731: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => EI
+  38361: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => jw
     });
-    var pI = iI(4851),
-      rI = iI(749),
-      mI = iI(139);
+    var Fw = Uw(4765),
+      Dw = Uw(756),
+      uw = Uw(166);
 
-    function EI(II, JI, iI) {
-      const EI = rI.p[(0, rI.n)(rI.p, JI)],
-        gI = void 0 === EI ? void 0 : (0, mI.b)(II.entitlements, EI.entitlementId);
-      return void 0 === gI || null === gI.expiresAt || (0, pI.e)(gI) <= iI ? null : gI.willRenew && null === gI.billingIssueDetectedAt ? {
+    function jw(ww, Pw, Uw) {
+      const jw = Dw.l[(0, Dw.j)(Dw.l, Pw)],
+        pw = void 0 === jw ? void 0 : (0, uw.e)(ww.entitlements, jw.entitlementId);
+      return void 0 === pw || null === pw.expiresAt || (0, Fw.c)(pw) <= Uw ? null : pw.willRenew && null === pw.billingIssueDetectedAt ? {
         renews: !0,
-        at: Math.max(gI.expiresAt, iI)
+        at: Math.max(pw.expiresAt, Uw)
       } : {
         renews: !1,
-        at: (0, pI.e)(gI)
+        at: (0, Fw.c)(pw)
       }
     }
   },
-  38725: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => xI,
-      d: () => uI,
-      f: () => MI,
-      h: () => gI
+  38358: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => tw,
+      h: () => Kw,
+      k: () => Lw,
+      m: () => pw
     });
-    var pI = iI(4851),
-      rI = iI(2783),
-      mI = iI(1169),
-      EI = iI(4841);
-    const gI = {
+    var Fw = Uw(4765),
+      Dw = Uw(2743),
+      uw = Uw(1161),
+      jw = Uw(4753);
+    const pw = {
       appStore: "App Store",
       googlePlay: "Google Play",
       discord: "Discord"
     };
 
-    function wI(II, JI) {
-      return null !== JI && void 0 !== JI ? JI : pI.k[II]
+    function ow(ww, Pw) {
+      return null !== Pw && void 0 !== Pw ? Pw : Fw.g[ww]
     }
 
-    function MI(II, JI) {
-      const iI = Object.values(II.subscriptions).find((II => II.store === JI && !(0, pI.i)(II.status)));
-      return void 0 === iI ? null : wI(JI, iI.managementUrl)
+    function Lw(ww, Pw) {
+      const Uw = Object.values(ww.subscriptions).find((ww => ww.store === Pw && !(0, Fw.f)(ww.status)));
+      return void 0 === Uw ? null : ow(Pw, Uw.managementUrl)
     }
 
-    function uI(II, JI) {
+    function Kw(ww, Pw) {
       let {
-        store: iI,
-        managementUrl: mI
-      } = II;
-      if (!(0, pI.f)(iI)) return null;
+        store: Uw,
+        managementUrl: uw
+      } = ww;
+      if (!(0, Fw.d)(Uw)) return null;
       return {
-        store: iI,
-        url: iI === JI || !(0, rI.b)(JI) ? wI(iI, mI) : null
+        store: Uw,
+        url: Uw === Pw || !(0, Dw.e)(Pw) ? ow(Uw, uw) : null
       }
     }
-    async function xI() {
+    async function tw() {
       try {
-        return function(II) {
-          const JI = new Map;
+        return function(ww) {
+          const Pw = new Map;
           for (const {
-              store: iI,
-              status: rI,
-              autoRenewStatus: mI,
-              managementUrl: EI
+              store: Uw,
+              status: Dw,
+              autoRenewStatus: uw,
+              managementUrl: jw
             }
-            of Object.values(II.subscriptions)) !(0, pI.f)(iI) || (0, pI.i)(rI) || "willNotRenew" === mI || JI.has(iI) || JI.set(iI, wI(iI, EI));
-          return Array.from(JI, (II => {
-            let [JI, iI] = II;
+            of Object.values(ww.subscriptions)) !(0, Fw.d)(Uw) || (0, Fw.f)(Dw) || "willNotRenew" === uw || Pw.has(Uw) || Pw.set(Uw, ow(Uw, jw));
+          return Array.from(Pw, (ww => {
+            let [Pw, Uw] = ww;
             return {
-              store: JI,
-              managementUrl: iI
+              store: Pw,
+              managementUrl: Uw
             }
           }))
-        }(await (0, mI.i)((0, EI.getBillingClient)().getCustomerInfo(), 5e3, "CustomerInfo got no answer in 5 s"))
-      } catch (II) {
-        return console.error("Billing: loading CustomerInfo for the player's store subscriptions failed:", II), null
+        }(await (0, uw.n)((0, jw.getBillingClient)().getCustomerInfo(), 5e3, "CustomerInfo got no answer in 5 s"))
+      } catch (ww) {
+        return console.error("Billing: loading CustomerInfo for the player's store subscriptions failed:", ww), null
       }
     }
   },
-  38737: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => PI
+  38363: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => hw
     });
-    var pI = iI(66),
-      rI = iI(4851),
-      mI = iI(468),
-      EI = iI(1481),
-      gI = iI(4759),
-      wI = iI(2243),
-      MI = iI(1566),
-      uI = iI(2771),
-      xI = iI(4899),
-      kI = iI(38731),
-      eI = iI(38725);
+    var Fw = Uw(76),
+      Dw = Uw(4765),
+      uw = Uw(472),
+      jw = Uw(1455),
+      pw = Uw(4672),
+      ow = Uw(2180),
+      Lw = Uw(1527),
+      Kw = Uw(2725),
+      tw = Uw(4832),
+      ew = Uw(38361),
+      Qw = Uw(38358);
 
-    function PI(II) {
+    function hw(ww) {
       const {
-        t: JI,
-        selectedLanguage: iI
-      } = (0, MI.D)(), {
-        userContext: PI
-      } = (0, EI.b)(), {
-        superRankInfo: DI
-      } = PI, LI = (0, uI.usePurchasesAllowed)(), XI = II && ((0, mI.Ic)(DI) || PI.ranksMayChange) && LI, {
-        accountId: HI,
-        data: qI
-      } = (0, gI.h)(xI.e, XI);
-      if ((0, pI.useEffect)((() => {
-          if (XI) return xI.e.watchAccount(), wI.d.addRefetchListener("billing", ((II, JI) => {
-            "reconnected" === II ? xI.e.refreshAfterReconnect(JI) : xI.e.refresh()
+        t: Pw,
+        selectedLanguage: Uw
+      } = (0, Lw.F)(), {
+        userContext: hw
+      } = (0, jw.b)(), {
+        superRankInfo: Ew
+      } = hw, Zw = (0, Kw.usePurchasesAllowed)(), gw = ww && ((0, uw.Cc)(Ew) || hw.ranksMayChange) && Zw, {
+        accountId: Ww,
+        data: nw
+      } = (0, pw.i)(tw.d, gw);
+      if ((0, Fw.useEffect)((() => {
+          if (gw) return tw.d.watchAccount(), ow.d.addRefetchListener("billing", ((ww, Pw) => {
+            "reconnected" === ww ? tw.d.refreshAfterReconnect(Pw) : tw.d.refresh()
           }))
-        }), [XI]), !XI || !(0, mI.Ic)(DI) || null === qI || HI !== PI.whamm) return null;
-      const hI = (0, kI.c)(qI, DI.tier, Date.now());
-      if (null === hI) return null;
-      const ZI = hI.renews ? "store:renewsOn" : "store:endsOn",
-        KI = (0, MI.e)(iI.code, ZI, hI.at, {
+        }), [gw]), !gw || !(0, uw.Cc)(Ew) || null === nw || Ww !== hw.whamm) return null;
+      const sw = (0, ew.d)(nw, Ew.tier, Date.now());
+      if (null === sw) return null;
+      const aw = sw.renews ? "store:renewsOn" : "store:endsOn",
+        Aw = (0, Lw.g)(Uw.code, aw, sw.at, {
           year: "numeric",
           month: "short",
           day: "numeric"
         }),
-        yI = (0, uI.getBillingStore)(),
-        cI = null !== yI && (0, rI.f)(yI) ? (0, eI.f)(qI, yI) : null;
+        lw = (0, Kw.getBillingStore)(),
+        dw = null !== lw && (0, Dw.d)(lw) ? (0, Qw.k)(nw, lw) : null;
       return {
-        text: JI(ZI, {
-          date: KI
+        text: Pw(aw, {
+          date: Aw
         }),
-        manageUrl: cI
+        manageUrl: dw
       }
     }
   },
-  39137: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => pI
+  38765: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => Fw
     });
-    const pI = (0, iI(1946).k)((II => II.PadLobbyShortcuts))
+    const Fw = (0, Uw(1885).i)((ww => ww.PadLobbyShortcuts))
   },
-  38601: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => gJ,
-      f: () => mI,
-      i: () => EI,
-      j: () => rI,
-      m: () => MJ,
-      o: () => wI,
-      q: () => EJ,
-      s: () => PJ
+  38262: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => oP,
+      e: () => uw,
+      g: () => jw,
+      h: () => Dw,
+      i: () => KP,
+      l: () => ow,
+      p: () => pP,
+      s: () => EP
     });
-    const pI = "/index/player-report/submit",
-      rI = ["bug", "feedback"],
-      mI = ["performance", "connection", "gameplay", "controls", "graphics", "ui", "audio", "account", "shop", "worlds", "social", "other"],
-      EI = ["idea", "balance", "like", "dislike", "other"],
-      gI = {
-        bug: mI,
-        feedback: EI
+    const Fw = "/index/player-report/submit",
+      Dw = ["bug", "feedback"],
+      uw = ["performance", "connection", "gameplay", "controls", "graphics", "ui", "audio", "account", "shop", "worlds", "social", "other"],
+      jw = ["idea", "balance", "like", "dislike", "other"],
+      pw = {
+        bug: uw,
+        feedback: jw
       },
-      wI = ["minor", "moderate", "urgent"];
-    const MI = 10,
-      uI = 1e3,
-      xI = ["image/png", "image/jpeg", "image/webp"],
-      kI = [...xI, "video/mp4", "video/webm"],
-      eI = 10485760,
-      PI = 5,
-      DI = 2;
-    const LI = {
+      ow = ["minor", "moderate", "urgent"];
+    const Lw = 10,
+      Kw = 1e3,
+      tw = ["image/png", "image/jpeg", "image/webp"],
+      ew = [...tw, "video/mp4", "video/webm"],
+      Qw = 10485760,
+      hw = 5,
+      Ew = 2;
+    const Zw = {
         stringLength: 200,
         userAgentLength: 500,
         routeLength: 300,
@@ -11063,281 +11063,281 @@ export const modules = {
         recentErrorMessageLength: 300,
         recentErrorFieldLength: 100
       },
-      XI = ["disabled", "rateLimited", "textTooShort", "textTooLong", "badCategory", "badSeverity", "tooManyAttachments", "attachmentTooLarge", "attachmentTypeNotAllowed", "invalid"];
-    var HI = iI(38613),
-      qI = iI(765),
-      hI = iI(1592),
-      ZI = iI(1574),
-      KI = iI(1488);
-    const yI = 1024 * Number.parseInt("32KB", 10),
-      cI = 4096,
-      nI = 512,
-      CI = ["recentErrors", "deviceLines"];
+      gw = ["disabled", "rateLimited", "textTooShort", "textTooLong", "badCategory", "badSeverity", "tooManyAttachments", "attachmentTooLarge", "attachmentTypeNotAllowed", "invalid"];
+    var Ww = Uw(38271),
+      nw = Uw(776),
+      sw = Uw(1555),
+      aw = Uw(1538),
+      Aw = Uw(1462);
+    const lw = 1024 * Number.parseInt("32KB", 10),
+      dw = 4096,
+      Hw = 512,
+      qw = ["recentErrors", "deviceLines"];
 
-    function FI(II) {
-      var JI;
-      return (new TextEncoder).encode(null !== (JI = JSON.stringify(II)) && void 0 !== JI ? JI : "").length
+    function Mw(ww) {
+      var Pw;
+      return (new TextEncoder).encode(null !== (Pw = JSON.stringify(ww)) && void 0 !== Pw ? Pw : "").length
     }
 
-    function NI(II) {
-      let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function() {
-          var II, JI;
-          const iI = null !== (II = null === (JI = KI.userContextManager.peekCurrentUserContext()) || void 0 === JI ? void 0 : JI.getMetricsCookies()) && void 0 !== II ? II : null;
-          return yI - (null === iI ? cI : FI(iI) + nI)
+    function mw(ww) {
+      let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function() {
+          var ww, Pw;
+          const Uw = null !== (ww = null === (Pw = Aw.userContextManager.peekCurrentUserContext()) || void 0 === Pw ? void 0 : Pw.getMetricsCookies()) && void 0 !== ww ? ww : null;
+          return lw - (null === Uw ? dw : Mw(Uw) + Hw)
         }(),
-        iI = II;
-      for (const pI of CI) {
-        if (FI(iI) <= JI) break;
-        const II = {
-          ...iI.context
+        Uw = ww;
+      for (const Fw of qw) {
+        if (Mw(Uw) <= Pw) break;
+        const ww = {
+          ...Uw.context
         };
-        delete II[pI], iI = {
-          ...iI,
-          context: II
+        delete ww[Fw], Uw = {
+          ...Uw,
+          context: ww
         }
       }
-      return iI
+      return Uw
     }
-    var AI = iI(789),
-      VI = iI(441),
-      bI = iI(2051),
-      WI = iI(2358),
-      GI = iI(6094),
-      jI = iI(2513),
-      oI = iI(1829),
-      fI = iI(1270),
-      sI = iI(870),
-      tI = iI(1612);
-    async function SI(II, JI) {
-      let iI;
-      const pI = new Promise((II => {
-        iI = setTimeout((() => {
-          II(!1)
-        }), JI)
+    var fw = Uw(802),
+      Bw = Uw(448),
+      zw = Uw(1980),
+      Yw = Uw(2308),
+      Sw = Uw(5975),
+      iw = Uw(2464),
+      kw = Uw(1784),
+      xw = Uw(1248),
+      Gw = Uw(868),
+      vw = Uw(1577);
+    async function Cw(ww, Pw) {
+      let Uw;
+      const Fw = new Promise((ww => {
+        Uw = setTimeout((() => {
+          ww(!1)
+        }), Pw)
       }));
       try {
-        return await Promise.race([II.then((() => !0)), pI])
+        return await Promise.race([ww.then((() => !0)), Fw])
       } finally {
-        clearTimeout(iI)
+        clearTimeout(Uw)
       }
     }
-    var TI = iI(1259),
-      dI = iI(1836),
-      aI = iI(38609),
-      OI = iI(2479);
-    const YI = 1500,
-      RI = 300,
-      QI = "private";
-    async function UI(II) {
-      const JI = LI,
-        pI = (0, fI.f)(),
-        rI = {
-          build: "" === pI ? String(AI.c) : `${AI.c}+${pI}`,
-          client: jI.r.client,
-          site: sI.siteUsed,
-          userAgent: navigator.userAgent.slice(0, JI.userAgentLength),
-          language: tI.i.get().getCurrentLanguageCode()
+    var yw = Uw(1235),
+      Rw = Uw(1790),
+      Ow = Uw(38264),
+      Tw = Uw(2432);
+    const Jw = 1500,
+      Vw = 300,
+      rw = "private";
+    async function Iw(ww) {
+      const Pw = Zw,
+        Fw = (0, xw.g)(),
+        Dw = {
+          build: "" === Fw ? String(fw.d) : `${fw.d}+${Fw}`,
+          client: iw.m.client,
+          site: Gw.siteUsed,
+          userAgent: navigator.userAgent.slice(0, Pw.userAgentLength),
+          language: vw.i.get().getCurrentLanguageCode()
         },
-        mI = (0, TI.peekVisitSessionId)();
-      null !== mI && (rI.visitSessionId = mI);
-      const EI = (0, bI.d)().route.slice(0, JI.routeLength);
-      "" !== EI && (rI.route = EI), rI.viewport = (0, aI.f)().slice(0, JI.stringLength);
-      const gI = (0, GI.d)();
-      null !== gI && (rI.replayRecordingId = gI);
-      const wI = WI.appBridge.appHello;
-      if (wI) {
-        rI.app = {
-          platform: wI.platform
+        uw = (0, yw.peekVisitSessionId)();
+      null !== uw && (Dw.visitSessionId = uw);
+      const jw = (0, zw.e)().route.slice(0, Pw.routeLength);
+      "" !== jw && (Dw.route = jw), Dw.viewport = (0, Ow.c)().slice(0, Pw.stringLength);
+      const pw = (0, Sw.h)();
+      null !== pw && (Dw.replayRecordingId = pw);
+      const ow = Yw.appBridge.appHello;
+      if (ow) {
+        Dw.app = {
+          platform: ow.platform
         };
-        const II = [wI.appVersion, "" === wI.build ? "" : `(${wI.build})`].filter(Boolean).join(" ");
-        "" !== II && (rI.app.version = II.slice(0, JI.stringLength))
+        const ww = [ow.appVersion, "" === ow.build ? "" : `(${ow.build})`].filter(Boolean).join(" ");
+        "" !== ww && (Dw.app.version = ww.slice(0, Pw.stringLength))
       }
-      const MI = (0, dI.k)();
-      null !== MI.renderBackend && (rI.renderBackend = MI.renderBackend.slice(0, JI.stringLength));
-      const uI = (0, oI.c)();
-      if (null !== uI.gameNameWithVariation) {
-        rI.game = uI.gameNameWithVariation, null !== uI.lobbyName && (rI.lobby = (0, VI.w)(uI.lobbyName) ? String(uI.lobbyName) : QI);
-        const II = function(II) {
-          if (null !== II) try {
-            return new URL(II).host || void 0
+      const Lw = (0, Rw.l)();
+      null !== Lw.renderBackend && (Dw.renderBackend = Lw.renderBackend.slice(0, Pw.stringLength));
+      const Kw = (0, kw.e)();
+      if (null !== Kw.gameNameWithVariation) {
+        Dw.game = Kw.gameNameWithVariation, null !== Kw.lobbyName && (Dw.lobby = (0, Bw.I)(Kw.lobbyName) ? String(Kw.lobbyName) : rw);
+        const ww = function(ww) {
+          if (null !== ww) try {
+            return new URL(ww).host || void 0
           } catch {
             return
           }
-        }(uI.websocketUrl);
-        void 0 !== II && (rI.serverId = II.slice(0, JI.stringLength)), null !== MI.fps && (rI.fps = Math.round(10 * MI.fps) / 10), null !== MI.pingMs && (rI.pingMs = Math.round(MI.pingMs))
-      } else void 0 !== II && "" !== II && (rI.game = II.slice(0, JI.stringLength));
-      const xI = function() {
-        const II = LI.recentErrorFieldLength;
-        return (0, OI.l)().slice(-LI.recentErrors).map((JI => {
+        }(Kw.websocketUrl);
+        void 0 !== ww && (Dw.serverId = ww.slice(0, Pw.stringLength)), null !== Lw.fps && (Dw.fps = Math.round(10 * Lw.fps) / 10), null !== Lw.pingMs && (Dw.pingMs = Math.round(Lw.pingMs))
+      } else void 0 !== ww && "" !== ww && (Dw.game = ww.slice(0, Pw.stringLength));
+      const tw = function() {
+        const ww = Zw.recentErrorFieldLength;
+        return (0, Tw.p)().slice(-Zw.recentErrors).map((Pw => {
           let {
-            atMs: iI,
-            kind: pI,
-            code: rI,
-            message: mI,
-            fingerprint: EI
-          } = JI;
-          const gI = {
-            atMs: Math.round(iI),
-            kind: pI.slice(0, II),
-            code: rI.slice(0, II),
-            message: mI
+            atMs: Uw,
+            kind: Fw,
+            code: Dw,
+            message: uw,
+            fingerprint: jw
+          } = Pw;
+          const pw = {
+            atMs: Math.round(Uw),
+            kind: Fw.slice(0, ww),
+            code: Dw.slice(0, ww),
+            message: uw
           };
-          return null !== EI && (gI.fingerprint = EI), gI
+          return null !== jw && (pw.fingerprint = jw), pw
         }))
       }();
-      xI.length > 0 && (rI.recentErrors = xI);
-      const kI = await async function() {
-        let II;
-        return await SI((async () => {
-          const JI = await iI.e(39).then((() => iI(9979)));
-          await SI(JI.clientHintsRead, RI), II = JI.debugDeviceLines().slice(0, LI.deviceLines).map((II => II.slice(0, LI.deviceLineLength)))
-        })().catch((II => {
-          console.warn("The player report's device lines didn't load", II)
-        })), YI), II
+      tw.length > 0 && (Dw.recentErrors = tw);
+      const ew = await async function() {
+        let ww;
+        return await Cw((async () => {
+          const Pw = await Uw.e(39).then((() => Uw(9742)));
+          await Cw(Pw.clientHintsRead, Vw), ww = Pw.debugDeviceLines().slice(0, Zw.deviceLines).map((ww => ww.slice(0, Zw.deviceLineLength)))
+        })().catch((ww => {
+          console.warn("The player report's device lines didn't load", ww)
+        })), Jw), ww
       }();
-      return void 0 !== kI && (rI.deviceLines = kI), rI
+      return void 0 !== ew && (Dw.deviceLines = ew), Dw
     }
-    var lI = iI(1015),
-      vI = iI(1795);
-    let zI = null,
-      BI = !1,
-      IJ = null,
-      JJ = 0;
-    const iJ = 6e4,
-      pJ = new Set;
+    var Xw = Uw(1020),
+      Nw = Uw(1739);
+    let bw = null,
+      wP = !1,
+      PP = null,
+      UP = 0;
+    const FP = 6e4,
+      DP = new Set;
 
-    function rJ() {
-      return !0 === zI && !BI
+    function uP() {
+      return !0 === bw && !wP
     }
 
-    function mJ() {
-      for (const JI of [...pJ]) try {
-        JI()
-      } catch (II) {
-        console.warn("A player report listener threw", II)
+    function jP() {
+      for (const Pw of [...DP]) try {
+        Pw()
+      } catch (ww) {
+        console.warn("A player report listener threw", ww)
       }
     }
 
-    function EJ() {
-      return null !== IJ || null !== zI || performance.now() < JJ || (IJ = (0, vI.j)(lI.D).catch((II => (console.warn("The player reports flag couldn't be read", II), null))).then((II => {
-        if (IJ = null, null === II) return void(JJ = performance.now() + iJ);
-        const JI = rJ();
-        zI = II, rJ() !== JI && mJ()
-      }))), rJ()
+    function pP() {
+      return null !== PP || null !== bw || performance.now() < UP || (PP = (0, Nw.f)(Xw.D).catch((ww => (console.warn("The player reports flag couldn't be read", ww), null))).then((ww => {
+        if (PP = null, null === ww) return void(UP = performance.now() + FP);
+        const Pw = uP();
+        bw = ww, uP() !== Pw && jP()
+      }))), uP()
     }
 
-    function gJ(II) {
-      return pJ.add(II), () => {
-        pJ.delete(II)
+    function oP(ww) {
+      return DP.add(ww), () => {
+        DP.delete(ww)
       }
     }
 
-    function wJ(II) {
+    function LP(ww) {
       const {
-        maxAttachments: JI,
-        contentTypes: iI
-      } = function(II) {
-        return II ? {
-          maxAttachments: DI,
-          contentTypes: xI
+        maxAttachments: Pw,
+        contentTypes: Uw
+      } = function(ww) {
+        return ww ? {
+          maxAttachments: Ew,
+          contentTypes: tw
         } : {
-          maxAttachments: PI,
-          contentTypes: kI
+          maxAttachments: hw,
+          contentTypes: ew
         }
-      }(II);
+      }(ww);
       return {
-        maxFiles: JI,
-        contentTypes: iI,
-        maxFileBytes: eI,
-        minTextLength: MI,
-        maxTextLength: uI
+        maxFiles: Pw,
+        contentTypes: Uw,
+        maxFileBytes: Qw,
+        minTextLength: Lw,
+        maxTextLength: Kw
       }
     }
 
-    function MJ() {
-      return wJ(function() {
-        var II;
-        const JI = null === (II = KI.userContextManager.peekCurrentUserContext()) || void 0 === II ? void 0 : II.signedInAccountId();
-        return void 0 === JI || null === JI
+    function KP() {
+      return LP(function() {
+        var ww;
+        const Pw = null === (ww = Aw.userContextManager.peekCurrentUserContext()) || void 0 === ww ? void 0 : ww.signedInAccountId();
+        return void 0 === Pw || null === Pw
       }())
     }
 
-    function uJ(II, JI) {
+    function tP(ww, Pw) {
       let {
-        kind: iI,
-        category: pI,
-        severity: rI,
-        text: mI,
-        files: EI
-      } = II;
-      if (!(iI in gI)) return "invalid";
-      if (!gI[iI].includes(pI)) return "badCategory";
-      if (! function(II, JI) {
-          return void 0 === JI || null === JI ? "bug" !== II : wI.includes(JI)
-        }(iI, rI)) return "badSeverity";
-      if (mI.length < JI.minTextLength) return "textTooShort";
-      if (mI.length > JI.maxTextLength) return "textTooLong";
-      if (EI.length > JI.maxFiles) return "tooManyAttachments";
-      for (const gI of EI) {
-        if (!JI.contentTypes.includes(gI.type)) return "attachmentTypeNotAllowed";
-        if (gI.size < 1) return "invalid";
-        if (gI.size > JI.maxFileBytes) return "attachmentTooLarge"
+        kind: Uw,
+        category: Fw,
+        severity: Dw,
+        text: uw,
+        files: jw
+      } = ww;
+      if (!(Uw in pw)) return "invalid";
+      if (!pw[Uw].includes(Fw)) return "badCategory";
+      if (! function(ww, Pw) {
+          return void 0 === Pw || null === Pw ? "bug" !== ww : ow.includes(Pw)
+        }(Uw, Dw)) return "badSeverity";
+      if (uw.length < Pw.minTextLength) return "textTooShort";
+      if (uw.length > Pw.maxTextLength) return "textTooLong";
+      if (jw.length > Pw.maxFiles) return "tooManyAttachments";
+      for (const pw of jw) {
+        if (!Pw.contentTypes.includes(pw.type)) return "attachmentTypeNotAllowed";
+        if (pw.size < 1) return "invalid";
+        if (pw.size > Pw.maxFileBytes) return "attachmentTooLarge"
       }
       return null
     }
-    async function xJ(II, JI) {
-      const iI = new Set,
-        pI = new Set;
-      return await Promise.all(II.map((async II => {
-        const rI = JI[II.index];
-        void 0 === rI || pI.has(II.index) || (pI.add(II.index), await async function(II, JI) {
+    async function eP(ww, Pw) {
+      const Uw = new Set,
+        Fw = new Set;
+      return await Promise.all(ww.map((async ww => {
+        const Dw = Pw[ww.index];
+        void 0 === Dw || Fw.has(ww.index) || (Fw.add(ww.index), await async function(ww, Pw) {
           try {
-            const iI = await fetch(II.uploadUrl, {
+            const Uw = await fetch(ww.uploadUrl, {
                 method: "PUT",
-                headers: II.headers,
-                body: JI,
+                headers: ww.headers,
+                body: Pw,
                 credentials: "omit",
                 referrerPolicy: "no-referrer",
-                signal: (0, hI.v)(HI.u + (0, HI.x)(JI.size))
+                signal: (0, sw.t)(Ww.t + (0, Ww.w)(Pw.size))
               }),
-              pI = iI.ok || 412 === iI.status;
-            return pI || console.warn(`A player report attachment's upload was answered ${iI.status}`), pI
-          } catch (iI) {
-            return console.warn("A player report attachment didn't upload", iI instanceof Error ? iI.name : ""), !1
+              Fw = Uw.ok || 412 === Uw.status;
+            return Fw || console.warn(`A player report attachment's upload was answered ${Uw.status}`), Fw
+          } catch (Uw) {
+            return console.warn("A player report attachment didn't upload", Uw instanceof Error ? Uw.name : ""), !1
           }
-        }(II, rI) && iI.add(II.index))
-      }))), JI.flatMap(((II, JI) => iI.has(JI) ? [] : [JI]))
+        }(ww, Dw) && Uw.add(ww.index))
+      }))), Pw.flatMap(((ww, Pw) => Uw.has(Pw) ? [] : [Pw]))
     }
 
-    function kJ(II) {
-      if (!(II instanceof qI.b)) return {
+    function QP(ww) {
+      if (!(ww instanceof nw.d)) return {
         ok: !1,
         reason: "failed"
       };
-      if (435 === II.httpCode) {
-        const JI = II.responseBody,
-          iI = function(II) {
-            return "string" === typeof II && XI.includes(II)
-          }(null === JI || void 0 === JI ? void 0 : JI.reason) ? JI.reason : "invalid";
-        return "disabled" === iI ? (function() {
-          const II = rJ();
-          BI = !0, II && mJ()
+      if (435 === ww.httpCode) {
+        const Pw = ww.responseBody,
+          Uw = function(ww) {
+            return "string" === typeof ww && gw.includes(ww)
+          }(null === Pw || void 0 === Pw ? void 0 : Pw.reason) ? Pw.reason : "invalid";
+        return "disabled" === Uw ? (function() {
+          const ww = uP();
+          wP = !0, ww && jP()
         }(), {
           ok: !1,
-          reason: iI
-        }) : "rateLimited" === iI ? {
+          reason: Uw
+        }) : "rateLimited" === Uw ? {
           ok: !1,
-          reason: iI
+          reason: Uw
         } : {
           ok: !1,
           reason: "refused",
-          refusal: iI
+          refusal: Uw
         }
       }
-      return 429 === II.httpCode ? {
+      return 429 === ww.httpCode ? {
         ok: !1,
         reason: "rateLimited"
-      } : 413 === II.httpCode || 400 === II.httpCode ? {
+      } : 413 === ww.httpCode || 400 === ww.httpCode ? {
         ok: !1,
         reason: "refused",
         refusal: "invalid"
@@ -11347,179 +11347,179 @@ export const modules = {
       }
     }
 
-    function eJ(II) {
-      return (0, KI.postJsonWithMetricsCookiesAndJsonResponse)(`${ZI.clientSideServerUrls.indexUrl}${pI}`, II, {
+    function hP(ww) {
+      return (0, Aw.postJsonWithMetricsCookiesAndJsonResponse)(`${aw.clientSideServerUrls.indexUrl}${Fw}`, ww, {
         retries: 0
       })
     }
-    async function PJ(II) {
+    async function EP(ww) {
       try {
-        if (!1 === zI || BI) return {
+        if (!1 === bw || wP) return {
           ok: !1,
           reason: "disabled"
         };
-        const iI = {
-            ...II,
-            text: II.text.trim(),
-            files: [...II.files]
+        const Uw = {
+            ...ww,
+            text: ww.text.trim(),
+            files: [...ww.files]
           },
-          pI = uJ(iI, MJ());
-        if (null !== pI) return {
+          Fw = tP(Uw, KP());
+        if (null !== Fw) return {
           ok: !1,
           reason: "refused",
-          refusal: pI
+          refusal: Fw
         };
-        const rI = iI.files.map((II => ({
-            contentType: II.type,
-            byteLength: II.size
+        const Dw = Uw.files.map((ww => ({
+            contentType: ww.type,
+            byteLength: ww.size
           }))),
-          mI = await UI(iI.game).catch((II => (console.warn("A player report's context couldn't be read", II), {}))),
-          EI = {
-            kind: iI.kind,
-            category: iI.category,
-            text: iI.text,
-            attachments: rI,
-            context: mI
+          uw = await Iw(Uw.game).catch((ww => (console.warn("A player report's context couldn't be read", ww), {}))),
+          jw = {
+            kind: Uw.kind,
+            category: Uw.category,
+            text: Uw.text,
+            attachments: Dw,
+            context: uw
           };
-        let gI;
-        void 0 !== iI.severity && (EI.severity = iI.severity);
+        let pw;
+        void 0 !== Uw.severity && (jw.severity = Uw.severity);
         try {
-          gI = await async function(II) {
-            const JI = NI(II);
+          pw = await async function(ww) {
+            const Pw = mw(ww);
             try {
-              return await eJ(JI)
-            } catch (iI) {
-              const pI = NI(II, 0);
-              if (!(iI instanceof qI.b) || 413 !== iI.httpCode || JSON.stringify(pI) === JSON.stringify(JI)) throw iI;
-              return await eJ(pI)
+              return await hP(Pw)
+            } catch (Uw) {
+              const Fw = mw(ww, 0);
+              if (!(Uw instanceof nw.d) || 413 !== Uw.httpCode || JSON.stringify(Fw) === JSON.stringify(Pw)) throw Uw;
+              return await hP(Fw)
             }
-          }(EI)
-        } catch (JI) {
-          return kJ(JI)
+          }(jw)
+        } catch (Pw) {
+          return QP(Pw)
         }
-        const wI = !0 === gI.attachmentsRefused,
-          MI = wI ? [] : await xJ(Array.isArray(gI.uploads) ? gI.uploads : [], iI.files);
+        const ow = !0 === pw.attachmentsRefused,
+          Lw = ow ? [] : await eP(Array.isArray(pw.uploads) ? pw.uploads : [], Uw.files);
         return {
           ok: !0,
-          reportId: String(gI.reportId),
-          attachmentsFailed: MI.length,
-          attachmentsRefused: wI
+          reportId: String(pw.reportId),
+          attachmentsFailed: Lw.length,
+          attachmentsRefused: ow
         }
-      } catch (iI) {
-        return console.warn("A player report couldn't be sent", iI instanceof Error ? iI.name : ""), {
+      } catch (Uw) {
+        return console.warn("A player report couldn't be sent", Uw instanceof Error ? Uw.name : ""), {
           ok: !1,
           reason: "failed"
         }
       }
     }
   },
-  38609: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => MI,
-      f: () => uI
+  38264: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => Lw,
+      c: () => Kw
     });
-    var pI = iI(1991);
+    var Fw = Uw(1927);
 
-    function rI(II, JI) {
-      const iI = 10 ** JI;
-      return Math.round(II * iI) / iI
+    function Dw(ww, Pw) {
+      const Uw = 10 ** Pw;
+      return Math.round(ww * Uw) / Uw
     }
 
-    function mI(II, JI) {
-      return `${rI(II,1)}x${rI(JI,1)}`
+    function uw(ww, Pw) {
+      return `${Dw(ww,1)}x${Dw(Pw,1)}`
     }
 
-    function EI(II, JI, iI, pI) {
-      return `${mI(II,JI)}+${rI(iI,1)}+${rI(pI,1)}`
+    function jw(ww, Pw, Uw, Fw) {
+      return `${uw(ww,Pw)}+${Dw(Uw,1)}+${Dw(Fw,1)}`
     }
 
-    function gI() {
-      var II, JI;
-      const iI = [`inner ${mI(window.innerWidth,window.innerHeight)}`, `screen ${mI(window.screen.width,window.screen.height)}`],
-        gI = window.visualViewport;
-      gI && iI.push(`visual ${EI(gI.width,gI.height,gI.offsetLeft,gI.offsetTop)}@${rI(gI.scale,2)}`), iI.push(`dpr ${rI(window.devicePixelRatio,2)}`, "fullscreen " + ((0, pI.m)() ? "yes" : "no"));
-      const wI = null === (II = window.screen.orientation) || void 0 === II ? void 0 : II.type;
-      wI && iI.push(`orientation ${wI}`);
-      const MI = null !== (JI = document.getElementById("wasm-game-canvas")) && void 0 !== JI ? JI : document.getElementById("noa-canvas");
-      if (MI) {
-        const II = MI.getBoundingClientRect(),
-          JI = "hidden" === getComputedStyle(MI).visibility ? " hidden" : "";
-        iI.push(`canvas ${EI(II.width,II.height,II.left,II.top)}${JI}`)
-      } else iI.push("canvas none");
-      return iI.join(" ")
+    function pw() {
+      var ww, Pw;
+      const Uw = [`inner ${uw(window.innerWidth,window.innerHeight)}`, `screen ${uw(window.screen.width,window.screen.height)}`],
+        pw = window.visualViewport;
+      pw && Uw.push(`visual ${jw(pw.width,pw.height,pw.offsetLeft,pw.offsetTop)}@${Dw(pw.scale,2)}`), Uw.push(`dpr ${Dw(window.devicePixelRatio,2)}`, "fullscreen " + ((0, Fw.s)() ? "yes" : "no"));
+      const ow = null === (ww = window.screen.orientation) || void 0 === ww ? void 0 : ww.type;
+      ow && Uw.push(`orientation ${ow}`);
+      const Lw = null !== (Pw = document.getElementById("wasm-game-canvas")) && void 0 !== Pw ? Pw : document.getElementById("noa-canvas");
+      if (Lw) {
+        const ww = Lw.getBoundingClientRect(),
+          Pw = "hidden" === getComputedStyle(Lw).visibility ? " hidden" : "";
+        Uw.push(`canvas ${jw(ww.width,ww.height,ww.left,ww.top)}${Pw}`)
+      } else Uw.push("canvas none");
+      return Uw.join(" ")
     }
-    let wI = null;
+    let ow = null;
 
-    function MI() {
+    function Lw() {
       try {
-        wI = gI()
-      } catch (II) {
-        wI = null, console.warn("The player report's viewport wasn't read", II)
+        ow = pw()
+      } catch (ww) {
+        ow = null, console.warn("The player report's viewport wasn't read", ww)
       }
     }
 
-    function uI() {
-      var II;
-      return null !== (II = wI) && void 0 !== II ? II : gI()
+    function Kw() {
+      var ww;
+      return null !== (ww = ow) && void 0 !== ww ? ww : pw()
     }
   },
-  39124: (II, JI, iI) => {
-    iI.d(JI, {
-      B: () => wI,
-      C: () => uI,
-      G: () => HI,
-      b: () => mI,
-      d: () => rI,
-      e: () => gI,
-      h: () => xI,
-      k: () => MI,
-      l: () => EI,
-      o: () => DI,
-      q: () => LI,
-      u: () => qI,
-      w: () => eI,
-      x: () => kI
+  38751: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      B: () => Qw,
+      C: () => ew,
+      D: () => ow,
+      F: () => Kw,
+      G: () => Ww,
+      b: () => uw,
+      f: () => Dw,
+      i: () => pw,
+      j: () => tw,
+      l: () => Lw,
+      o: () => jw,
+      p: () => Ew,
+      t: () => Zw,
+      x: () => nw
     });
-    var pI = iI(468);
-    const rI = "bedwarsHud:",
-      mI = ["Coal", "Iron Bar", "Diamond", "Moonstone"];
+    var Fw = Uw(472);
+    const Dw = "bedwarsHud:",
+      uw = ["Coal", "Iron Bar", "Diamond", "Moonstone"];
 
-    function EI(II) {
-      if ("" !== II) return {
-        "--team": (0, pI.V)(II),
-        "--teamText": (0, pI.Z)(II)
+    function jw(ww) {
+      if ("" !== ww) return {
+        "--team": (0, Fw.U)(ww),
+        "--teamText": (0, Fw.Y)(ww)
       }
     }
 
-    function gI(II) {
-      return `${(0,pI.T)(II)} Bed`
+    function pw(ww) {
+      return `${(0,Fw.Q)(ww)} Bed`
     }
 
-    function wI(II) {
-      const JI = /^_?(\w+) Bed$/.exec(II);
-      return JI ? (0, pI.K)(JI[1]) : null
+    function ow(ww) {
+      const Pw = /^_?(\w+) Bed$/.exec(ww);
+      return Pw ? (0, Fw.G)(Pw[1]) : null
     }
 
-    function MI(II, JI) {
-      return II(`${rI}team_${JI}`)
+    function Lw(ww, Pw) {
+      return ww(`${Dw}team_${Pw}`)
     }
 
-    function uI(II, JI) {
-      return [...II.filter((II => {
-        let [iI] = II;
-        return iI === JI
-      })), ...II.filter((II => {
-        let [iI] = II;
-        return iI !== JI
+    function Kw(ww, Pw) {
+      return [...ww.filter((ww => {
+        let [Uw] = ww;
+        return Uw === Pw
+      })), ...ww.filter((ww => {
+        let [Uw] = ww;
+        return Uw !== Pw
       }))]
     }
 
-    function xI(II, JI) {
-      return II(`${rI}phase_${JI}`)
+    function tw(ww, Pw) {
+      return ww(`${Dw}phase_${Pw}`)
     }
 
-    function kI(II) {
-      switch (II) {
+    function ew(ww) {
+      switch (ww) {
         case "moonstone2":
         case "moonstone3":
           return "Moonstone";
@@ -11538,282 +11538,282 @@ export const modules = {
       }
     }
 
-    function eI(II) {
-      return "slowerRespawns" === II ? "hourglass" : "shield-halved"
+    function Qw(ww) {
+      return "slowerRespawns" === ww ? "hourglass" : "shield-halved"
     }
-    const PI = new Set(["armour", "damage", "generator", "fortune", "bedTrap"]);
+    const hw = new Set(["armour", "damage", "generator", "fortune", "bedTrap"]);
 
-    function DI(II, JI, iI) {
-      return PI.has(JI) ? II(`${rI}upgrade_${JI}`, {
-        level: (0, pI.M)(iI)
-      }) : II("alarm" === JI && iI >= 2 ? `${rI}upgrade_recallAlarm` : `${rI}upgrade_${JI}`)
+    function Ew(ww, Pw, Uw) {
+      return hw.has(Pw) ? ww(`${Dw}upgrade_${Pw}`, {
+        level: (0, Fw.I)(Uw)
+      }) : ww("alarm" === Pw && Uw >= 2 ? `${Dw}upgrade_recallAlarm` : `${Dw}upgrade_${Pw}`)
     }
 
-    function LI(II) {
-      return II.chest ? null : mI.map((JI => {
-        let iI = 0;
-        for (const rI of II.player) {
-          var pI;
-          if ((null === rI || void 0 === rI ? void 0 : rI.name) === JI) iI += null !== (pI = rI.amount) && void 0 !== pI ? pI : 1
+    function Zw(ww) {
+      return ww.chest ? null : uw.map((Pw => {
+        let Uw = 0;
+        for (const Dw of ww.player) {
+          var Fw;
+          if ((null === Dw || void 0 === Dw ? void 0 : Dw.name) === Pw) Uw += null !== (Fw = Dw.amount) && void 0 !== Fw ? Fw : 1
         }
-        return iI
+        return Uw
       })).join(",")
     }
 
-    function XI(II) {
-      return II.split(",").map(Number)
+    function gw(ww) {
+      return ww.split(",").map(Number)
     }
 
-    function HI(II, JI) {
-      const iI = null === JI ? void 0 : XI(JI);
-      return Object.fromEntries(mI.map(((JI, pI) => {
-        var rI;
-        const mI = II[JI],
-          EI = null !== (rI = null === mI || void 0 === mI ? void 0 : mI.amount) && void 0 !== rI ? rI : 0,
-          gI = null === mI || void 0 === mI ? void 0 : mI.inventoryAmount;
-        return [JI, iI && void 0 !== gI ? Math.max(0, EI + iI[pI] - gI) : EI]
+    function Ww(ww, Pw) {
+      const Uw = null === Pw ? void 0 : gw(Pw);
+      return Object.fromEntries(uw.map(((Pw, Fw) => {
+        var Dw;
+        const uw = ww[Pw],
+          jw = null !== (Dw = null === uw || void 0 === uw ? void 0 : uw.amount) && void 0 !== Dw ? Dw : 0,
+          pw = null === uw || void 0 === uw ? void 0 : uw.inventoryAmount;
+        return [Pw, Uw && void 0 !== pw ? Math.max(0, jw + Uw[Fw] - pw) : jw]
       })))
     }
 
-    function qI(II, JI) {
-      const iI = XI(JI);
-      return mI.every(((JI, pI) => {
-        var rI;
-        return (null === (rI = II[JI]) || void 0 === rI ? void 0 : rI.inventoryAmount) === iI[pI]
+    function nw(ww, Pw) {
+      const Uw = gw(Pw);
+      return uw.every(((Pw, Fw) => {
+        var Dw;
+        return (null === (Dw = ww[Pw]) || void 0 === Dw ? void 0 : Dw.inventoryAmount) === Uw[Fw]
       }))
     }
   },
-  38871: (II, JI, iI) => {
-    function pI(II, JI) {
-      return II && !JI
+  38503: (ww, Pw, Uw) => {
+    function Fw(ww, Pw) {
+      return ww && !Pw
     }
-    iI.d(JI, {
-      d: () => pI
+    Uw.d(Pw, {
+      c: () => Fw
     })
   },
-  38698: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => HI,
-      f: () => MI,
-      j: () => DI,
-      m: () => PI
+  38339: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Ww,
+      i: () => Lw,
+      m: () => Ew,
+      p: () => hw
     });
-    var pI = iI(765),
-      rI = iI(1630),
-      mI = iI(1574),
-      EI = iI(1488),
-      gI = iI(2412);
-    const wI = {
+    var Fw = Uw(776),
+      Dw = Uw(1591),
+      uw = Uw(1538),
+      jw = Uw(1462),
+      pw = Uw(2355);
+    const ow = {
       offline: "homePage:onboardingNameNoAccount",
       outdated: "general:updatedReloading",
       busy: "homePage:changeNameTooFast",
       server: "homePage:changeNameFailed"
     };
 
-    function MI(II) {
-      return wI[II]
+    function Lw(ww) {
+      return ow[ww]
     }
 
-    function uI(II) {
-      return (0, gI.c)(II) ? "outdated" : II instanceof pI.b ? 429 === II.httpCode ? "busy" : "server" : "offline"
+    function Kw(ww) {
+      return (0, pw.d)(ww) ? "outdated" : ww instanceof Fw.d ? 429 === ww.httpCode ? "busy" : "server" : "offline"
     }
 
-    function xI(II, JI, iI) {
-      return (0, EI.postJsonWithMetricsCookiesAndJsonResponse)(`${mI.clientSideServerUrls.indexUrl}${JI}`, iI, {
+    function tw(ww, Pw, Uw) {
+      return (0, jw.postJsonWithMetricsCookiesAndJsonResponse)(`${uw.clientSideServerUrls.indexUrl}${Pw}`, Uw, {
         retries: 3
-      }, II.getMetricsCookies()).catch((II => (console.error("Bad response from the server when trying to change name:", JI, II), {
+      }, ww.getMetricsCookies()).catch((ww => (console.error("Bad response from the server when trying to change name:", Pw, ww), {
         outcome: "failed",
-        failure: uI(II)
+        failure: Kw(ww)
       })))
     }
 
-    function kI(II) {
-      return "outcome" in II && "failed" === II.outcome
+    function ew(ww) {
+      return "outcome" in ww && "failed" === ww.outcome
     }
 
-    function eI(II) {
-      return console.error("Error when trying to get with new name from DB", II), {
+    function Qw(ww) {
+      return console.error("Error when trying to get with new name from DB", ww), {
         outcome: "refused",
-        message: II
+        message: ww
       }
     }
-    async function PI(II) {
-      const JI = await xI(II, "/index/name/random", {});
-      return kI(JI) ? JI : "err" in JI ? eI(JI.err) : (II.setPlayerName(JI.name), {
+    async function hw(ww) {
+      const Pw = await tw(ww, "/index/name/random", {});
+      return ew(Pw) ? Pw : "err" in Pw ? Qw(Pw.err) : (ww.setPlayerName(Pw.name), {
         outcome: "changed",
-        name: JI.name
+        name: Pw.name
       })
     }
-    async function DI(II, JI) {
-      const iI = await xI(II, "/index/name/update", {
-        name: JI
+    async function Ew(ww, Pw) {
+      const Uw = await tw(ww, "/index/name/update", {
+        name: Pw
       });
-      return kI(iI) ? iI : "err" in iI ? eI(iI.err) : iI.nameExists ? {
+      return ew(Uw) ? Uw : "err" in Uw ? Qw(Uw.err) : Uw.nameExists ? {
         outcome: "taken"
-      } : (II.setPlayerName(JI), {
+      } : (ww.setPlayerName(Pw), {
         outcome: "changed",
-        name: JI
+        name: Pw
       })
     }
 
-    function LI(II, JI) {
-      let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const pI = 1 === JI ? 1 : 10 ** (JI - 1),
-        mI = String(pI + Math.floor(iI() * (10 ** JI - pI)));
-      return `${II.slice(0,rI.j-JI)}${mI}`
+    function Zw(ww, Pw) {
+      let Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const Fw = 1 === Pw ? 1 : 10 ** (Pw - 1),
+        uw = String(Fw + Math.floor(Uw() * (10 ** Pw - Fw)));
+      return `${ww.slice(0,Dw.h-Pw)}${uw}`
     }
-    const XI = [1, 2, 3, 4];
-    async function HI(II, JI) {
-      const iI = await DI(II, JI);
-      if ("taken" !== iI.outcome) return iI;
-      for (const pI of XI) {
-        const iI = LI(JI, pI),
-          rI = await DI(II, iI);
-        if ("taken" !== rI.outcome) return rI
+    const gw = [1, 2, 3, 4];
+    async function Ww(ww, Pw) {
+      const Uw = await Ew(ww, Pw);
+      if ("taken" !== Uw.outcome) return Uw;
+      for (const Fw of gw) {
+        const Uw = Zw(Pw, Fw),
+          Dw = await Ew(ww, Uw);
+        if ("taken" !== Dw.outcome) return Dw
       }
       return {
         outcome: "taken"
       }
     }
   },
-  39323: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => wI
+  38934: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => ow
     });
-    var pI = iI(2143),
-      rI = iI(5405),
-      mI = iI(5231);
-    let EI = null,
-      gI = 0;
+    var Fw = Uw(2081),
+      Dw = Uw(5299),
+      uw = Uw(5144);
+    let jw = null,
+      pw = 0;
 
-    function wI(II) {
-      var JI;
-      let iI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-      const wI = (0, mI.r)(iI),
-        MI = (0, pI.i)(wI);
-      if (null === MI) return null;
-      if ((null === (JI = EI) || void 0 === JI ? void 0 : JI.config) !== MI || EI.state.hasHyperRank !== II || gI !== (0, mI.c)()) {
-        gI = (0, mI.c)();
-        const JI = {
-          seasonId: MI.seasonId,
-          seasonNumber: MI.seasonNumber,
+    function ow(ww) {
+      var Pw;
+      let Uw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+      const ow = (0, uw.A)(Uw),
+        Lw = (0, Fw.i)(ow);
+      if (null === Lw) return null;
+      if ((null === (Pw = jw) || void 0 === Pw ? void 0 : Pw.config) !== Lw || jw.state.hasHyperRank !== ww || pw !== (0, uw.e)()) {
+        pw = (0, uw.e)();
+        const Pw = {
+          seasonId: Lw.seasonId,
+          seasonNumber: Lw.seasonNumber,
           xp: 0,
-          endsInMs: MI.endsAtMs - wI,
-          claimEndsInMs: MI.endsAtMs + MI.claimGraceMs - wI,
-          hasHyperRank: II,
+          endsInMs: Lw.endsAtMs - ow,
+          claimEndsInMs: Lw.endsAtMs + Lw.claimGraceMs - ow,
+          hasHyperRank: ww,
           claimedFree: [],
           claimedHyper: [],
           xpBoost: null
         };
-        EI = {
-          ...(0, rI.f)(MI, JI, iI),
+        jw = {
+          ...(0, Dw.i)(Lw, Pw, Uw),
           claimable: [],
           placeholder: !0
         }
       }
-      return EI
+      return jw
     }
   },
-  38902: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => gI,
-      i: () => mI,
-      l: () => EI
+  38527: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => pw,
+      e: () => uw,
+      g: () => jw
     });
-    var pI = iI(38592);
-    let rI = null;
+    var Fw = Uw(38255);
+    let Dw = null;
 
-    function mI(II) {
-      rI = null === II ? null : {
-        ...II
+    function uw(ww) {
+      Dw = null === ww ? null : {
+        ...ww
       }
     }
 
-    function EI(II) {
-      return null === rI ? II : {
-        horizontal: Math.min(II.horizontal, rI.horizontal),
-        vertical: Math.min(II.vertical, rI.vertical)
+    function jw(ww) {
+      return null === Dw ? ww : {
+        horizontal: Math.min(ww.horizontal, Dw.horizontal),
+        vertical: Math.min(ww.vertical, Dw.vertical)
       }
     }
 
-    function gI(II) {
-      const [JI, iI] = (0, pI.e)(II);
-      return null === rI ? [JI, iI] : [Math.max(II[0], Math.min(JI, rI.horizontal)), Math.max(II[1], Math.min(iI, rI.vertical))]
+    function pw(ww) {
+      const [Pw, Uw] = (0, Fw.c)(ww);
+      return null === Dw ? [Pw, Uw] : [Math.max(ww[0], Math.min(Pw, Dw.horizontal)), Math.max(ww[1], Math.min(Uw, Dw.vertical))]
     }
   },
-  38894: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => gI,
-      f: () => wI
+  38521: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => pw,
+      f: () => ow
     });
-    var pI = iI(12);
-    const rI = 24,
-      mI = "farNametags",
-      EI = 1e5;
+    var Fw = Uw(18);
+    const Dw = 24,
+      uw = "farNametags",
+      jw = 1e5;
 
-    function gI() {
-      var II;
-      return null === (II = pI.d.get("showDistantNametags")) || void 0 === II || II
+    function pw() {
+      var ww;
+      return null === (ww = Fw.d.get("showDistantNametags")) || void 0 === ww || ww
     }
 
-    function wI() {
-      var II;
-      return null !== (II = function() {
-        const II = new URLSearchParams(window.location.search).get(mI),
-          JI = null === II || "" === II ? NaN : Number(II);
-        return Number.isFinite(JI) && JI >= 0 ? Math.min(JI, EI) : null
-      }()) && void 0 !== II ? II : gI() ? 0 : rI
+    function ow() {
+      var ww;
+      return null !== (ww = function() {
+        const ww = new URLSearchParams(window.location.search).get(uw),
+          Pw = null === ww || "" === ww ? NaN : Number(ww);
+        return Number.isFinite(Pw) && Pw >= 0 ? Math.min(Pw, jw) : null
+      }()) && void 0 !== ww ? ww : pw() ? 0 : Dw
     }
   },
-  38906: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => wI,
-      g: () => uI,
-      k: () => MI
+  38533: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => ow,
+      d: () => Kw,
+      g: () => Lw
     });
-    var pI = iI(991),
-      rI = iI(114),
-      mI = iI(836),
-      EI = iI(1082);
-    const gI = new Set;
+    var Fw = Uw(997),
+      Dw = Uw(127),
+      uw = Uw(838),
+      jw = Uw(1083);
+    const pw = new Set;
 
-    function wI() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : gI;
-      if (EI.g) return;
-      const JI = (0, rI.pageOperatingSystem)();
-      if ("android" !== JI && "windows" !== JI) return;
-      if ("windows" === JI) {
-        if ((0, EI.c)("webgl_default")) return;
-        return II => "qualcomm" === (0, rI.normaliseGpuVendor)((0, mI.c)(II).vendor)
+    function ow() {
+      let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : pw;
+      if (jw.g) return;
+      const Pw = (0, Dw.pageOperatingSystem)();
+      if ("android" !== Pw && "windows" !== Pw) return;
+      if ("windows" === Pw) {
+        if ((0, jw.c)("webgl_default")) return;
+        return ww => "qualcomm" === (0, Dw.normaliseGpuVendor)((0, uw.d)(ww).vendor)
       }
-      const iI = (0, pI.n)();
-      return null !== iI && II.has(iI) ? II => (0, pI.k)((0, mI.c)(II).vendor, iI) : void 0
+      const Uw = (0, Fw.o)();
+      return null !== Uw && ww.has(Uw) ? ww => (0, Fw.k)((0, uw.d)(ww).vendor, Uw) : void 0
     }
 
-    function MI(II, JI) {
-      return "override" === II ? () => !0 : JI()
+    function Lw(ww, Pw) {
+      return "override" === ww ? () => !0 : Pw()
     }
-    async function uI() {
+    async function Kw() {
       try {
-        const II = wI(),
-          JI = navigator.gpu;
-        if (void 0 === II || void 0 === JI) return !1;
-        const iI = await (0, mI.i)(JI, {
+        const ww = ow(),
+          Pw = navigator.gpu;
+        if (void 0 === ww || void 0 === Pw) return !1;
+        const Uw = await (0, uw.q)(Pw, {
           seed: !1,
-          compatibility: II
+          compatibility: ww
         });
-        return "string" !== typeof iI && iI.compatibility && !(0, mI.g)(iI.adapter)
-      } catch (II) {
-        return console.error("WebGPU compatibility-mode adapter request failed.", II), !1
+        return "string" !== typeof Uw && Uw.compatibility && !(0, uw.j)(Uw.adapter)
+      } catch (ww) {
+        return console.error("WebGPU compatibility-mode adapter request failed.", ww), !1
       }
     }
   },
-  39130: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => rI,
-      e: () => EI
+  38754: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => Dw,
+      h: () => jw
     });
-    const pI = [{
+    const Fw = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -11995,129 +11995,129 @@ export const modules = {
       suffix: "K"
     }];
 
-    function rI(II) {
-      let JI, iI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof II) {
-        if (!Number.isFinite(II)) return "0";
-        if (Math.abs(II) < 100) {
-          const JI = II < 0 ? "-" : "",
-            iI = Math.abs(II);
-          return iI >= 10 ? `${JI}${iI.toFixed(1).replace(/\.0$/,"")}` : `${JI}${iI.toFixed(2).replace(/\.?0+$/,"")}`
+    function Dw(ww) {
+      let Pw, Uw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof ww) {
+        if (!Number.isFinite(ww)) return "0";
+        if (Math.abs(ww) < 100) {
+          const Pw = ww < 0 ? "-" : "",
+            Uw = Math.abs(ww);
+          return Uw >= 10 ? `${Pw}${Uw.toFixed(1).replace(/\.0$/,"")}` : `${Pw}${Uw.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        JI = BigInt(Math.floor(II))
-      } else JI = II;
-      const rI = JI < 0n ? -JI : JI,
-        mI = JI < 0n ? "-" : "",
-        EI = rI.toString();
-      if (EI.length <= iI) return `${mI}${EI}`;
-      const gI = 3 * Math.floor((EI.length - 1) / 3);
-      if (gI < 3) return `${mI}${EI}`;
-      if (gI > 3 * pI.length) {
-        const II = EI[0],
-          JI = EI.slice(1, 3).replace(/0+$/, "");
-        return `${mI}${JI?`${II}.${JI}`:II}e${EI.length-1}`
+        Pw = BigInt(Math.floor(ww))
+      } else Pw = ww;
+      const Dw = Pw < 0n ? -Pw : Pw,
+        uw = Pw < 0n ? "-" : "",
+        jw = Dw.toString();
+      if (jw.length <= Uw) return `${uw}${jw}`;
+      const pw = 3 * Math.floor((jw.length - 1) / 3);
+      if (pw < 3) return `${uw}${jw}`;
+      if (pw > 3 * Fw.length) {
+        const ww = jw[0],
+          Pw = jw.slice(1, 3).replace(/0+$/, "");
+        return `${uw}${Pw?`${ww}.${Pw}`:ww}e${jw.length-1}`
       }
       const {
-        threshold: wI,
-        suffix: MI
-      } = pI[pI.length - gI / 3], uI = rI / wI, xI = Number(1000n * (rI % wI) / wI), kI = Number(uI) + xI / 1e3;
-      let eI;
-      return eI = kI >= 100 ? Math.floor(kI).toString() : kI >= 10 ? kI.toFixed(1).replace(/\.0$/, "") : kI.toFixed(2).replace(/\.?0+$/, ""), `${mI}${eI}${MI}`
+        threshold: ow,
+        suffix: Lw
+      } = Fw[Fw.length - pw / 3], Kw = Dw / ow, tw = Number(1000n * (Dw % ow) / ow), ew = Number(Kw) + tw / 1e3;
+      let Qw;
+      return Qw = ew >= 100 ? Math.floor(ew).toString() : ew >= 10 ? ew.toFixed(1).replace(/\.0$/, "") : ew.toFixed(2).replace(/\.?0+$/, ""), `${uw}${Qw}${Lw}`
     }
-    const mI = pI.map((II => {
+    const uw = Fw.map((ww => {
       let {
-        threshold: JI,
-        suffix: iI
-      } = II;
+        threshold: Pw,
+        suffix: Uw
+      } = ww;
       return {
-        threshold: Number(JI),
-        suffix: iI
+        threshold: Number(Pw),
+        suffix: Uw
       }
-    })).filter((II => {
+    })).filter((ww => {
       let {
-        threshold: JI
-      } = II;
-      return Number.isFinite(JI)
+        threshold: Pw
+      } = ww;
+      return Number.isFinite(Pw)
     }));
 
-    function EI(II) {
-      const JI = Math.abs(II),
-        iI = II < 0 ? "-" : "";
+    function jw(ww) {
+      const Pw = Math.abs(ww),
+        Uw = ww < 0 ? "-" : "";
       for (const {
-          threshold: pI,
-          suffix: rI
+          threshold: Fw,
+          suffix: Dw
         }
-        of mI)
-        if (JI >= pI) {
-          const II = JI / pI;
-          if (II >= 1e3) return `${iI}${JI.toExponential(2).replace("e+","e")}`;
-          let mI;
-          return mI = II >= 100 ? Math.floor(II).toString() : II >= 10 ? II.toFixed(1).replace(/\.0$/, "") : II.toFixed(2).replace(/\.?0+$/, ""), `${iI}${mI}${rI}`
-        } return `${iI}${JI}`
+        of uw)
+        if (Pw >= Fw) {
+          const ww = Pw / Fw;
+          if (ww >= 1e3) return `${Uw}${Pw.toExponential(2).replace("e+","e")}`;
+          let uw;
+          return uw = ww >= 100 ? Math.floor(ww).toString() : ww >= 10 ? ww.toFixed(1).replace(/\.0$/, "") : ww.toFixed(2).replace(/\.?0+$/, ""), `${Uw}${uw}${Dw}`
+        } return `${Uw}${Pw}`
     }
   },
-  38592: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => rI
+  38255: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => Dw
     });
-    var pI = iI(955);
+    var Fw = Uw(958);
 
-    function rI(II) {
-      return [Math.max(pI.g.maxChunkHorizAddDistance, II[0]), Math.max(pI.g.maxChunkVertAddDistance, II[1])]
+    function Dw(ww) {
+      return [Math.max(Fw.h.maxChunkHorizAddDistance, ww[0]), Math.max(Fw.h.maxChunkVertAddDistance, ww[1])]
     }
   },
-  39331: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => pI
+  38945: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => Fw
     });
-    const pI = 10
+    const Fw = 10
   },
-  38615: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => pI,
-      f: () => rI,
-      j: () => gI,
-      n: () => mI,
-      q: () => EI
+  38277: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Fw,
+      i: () => Dw,
+      m: () => pw,
+      n: () => uw,
+      q: () => jw
     });
-    const pI = 4194304,
-      rI = 16777216,
-      mI = 25,
-      EI = 4096,
-      gI = 8192
+    const Fw = 4194304,
+      Dw = 16777216,
+      uw = 25,
+      jw = 4096,
+      pw = 8192
   },
-  38613: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => mI,
-      f: () => wI,
-      i: () => rI,
-      k: () => gI,
-      m: () => EI,
-      q: () => uI,
-      u: () => MI,
-      x: () => xI
+  38271: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => uw,
+      h: () => ow,
+      j: () => Dw,
+      l: () => pw,
+      o: () => jw,
+      r: () => Kw,
+      t: () => Lw,
+      w: () => tw
     });
-    var pI = iI(38615);
-    const rI = "/v1/part",
-      mI = "/v1/finish",
-      EI = "/v1/release",
-      gI = "/v1/relay",
-      wI = pI.c,
-      MI = 6e4,
-      uI = 15e3;
+    var Fw = Uw(38277);
+    const Dw = "/v1/part",
+      uw = "/v1/finish",
+      jw = "/v1/release",
+      pw = "/v1/relay",
+      ow = Fw.e,
+      Lw = 6e4,
+      Kw = 15e3;
 
-    function xI(II) {
-      return Math.ceil(II / 16384 * 1e3)
+    function tw(ww) {
+      return Math.ceil(ww / 16384 * 1e3)
     }
   },
-  39027: () => {},
-  38995: () => {},
-  39300: () => {},
-  38682: () => {},
-  38786: () => {},
-  38804: () => {},
-  39164: () => {},
-  38915: () => {}
+  38662: () => {},
+  38624: () => {},
+  38916: () => {},
+  38323: () => {},
+  38420: () => {},
+  38431: () => {},
+  38790: () => {},
+  38535: () => {}
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

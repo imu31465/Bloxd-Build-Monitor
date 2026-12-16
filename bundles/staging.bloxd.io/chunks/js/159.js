@@ -1,173 +1,173 @@
 export const id = 159;
 export const ids = [159];
 export const modules = {
-  9938: (II, JI, iI) => {
-    function pI(II) {
-      return pI = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(II) {
-        return typeof II
-      } : function(II) {
-        return II && "function" == typeof Symbol && II.constructor === Symbol && II !== Symbol.prototype ? "symbol" : typeof II
-      }, pI(II)
+  9703: (ww, Pw, Uw) => {
+    function Fw(ww) {
+      return Fw = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(ww) {
+        return typeof ww
+      } : function(ww) {
+        return ww && "function" == typeof Symbol && ww.constructor === Symbol && ww !== Symbol.prototype ? "symbol" : typeof ww
+      }, Fw(ww)
     }
-    Object.defineProperty(JI, "__esModule", {
+    Object.defineProperty(Pw, "__esModule", {
       value: !0
-    }), JI.default = void 0;
-    var rI = xI(iI(1427)),
-      mI = function(II, JI) {
-        if (!JI && II && II.__esModule) return II;
-        if (null === II || "object" !== pI(II) && "function" !== typeof II) return {
-          default: II
+    }), Pw.default = void 0;
+    var Dw = tw(Uw(1390)),
+      uw = function(ww, Pw) {
+        if (!Pw && ww && ww.__esModule) return ww;
+        if (null === ww || "object" !== Fw(ww) && "function" !== typeof ww) return {
+          default: ww
         };
-        var iI = uI(JI);
-        if (iI && iI.has(II)) return iI.get(II);
-        var rI = {},
-          mI = Object.defineProperty && Object.getOwnPropertyDescriptor;
-        for (var EI in II)
-          if ("default" !== EI && Object.prototype.hasOwnProperty.call(II, EI)) {
-            var gI = mI ? Object.getOwnPropertyDescriptor(II, EI) : null;
-            gI && (gI.get || gI.set) ? Object.defineProperty(rI, EI, gI) : rI[EI] = II[EI]
-          } rI.default = II, iI && iI.set(II, rI);
-        return rI
-      }(iI(66)),
-      EI = xI(iI(8036)),
-      gI = xI(iI(9944)),
-      wI = iI(9949),
-      MI = iI(1453);
+        var Uw = Kw(Pw);
+        if (Uw && Uw.has(ww)) return Uw.get(ww);
+        var Dw = {},
+          uw = Object.defineProperty && Object.getOwnPropertyDescriptor;
+        for (var jw in ww)
+          if ("default" !== jw && Object.prototype.hasOwnProperty.call(ww, jw)) {
+            var pw = uw ? Object.getOwnPropertyDescriptor(ww, jw) : null;
+            pw && (pw.get || pw.set) ? Object.defineProperty(Dw, jw, pw) : Dw[jw] = ww[jw]
+          } Dw.default = ww, Uw && Uw.set(ww, Dw);
+        return Dw
+      }(Uw(76)),
+      jw = tw(Uw(7966)),
+      pw = tw(Uw(9710)),
+      ow = Uw(9714),
+      Lw = Uw(1428);
 
-    function uI(II) {
+    function Kw(ww) {
       if ("function" !== typeof WeakMap) return null;
-      var JI = new WeakMap,
-        iI = new WeakMap;
-      return (uI = function(II) {
-        return II ? iI : JI
-      })(II)
+      var Pw = new WeakMap,
+        Uw = new WeakMap;
+      return (Kw = function(ww) {
+        return ww ? Uw : Pw
+      })(ww)
     }
 
-    function xI(II) {
-      return II && II.__esModule ? II : {
-        default: II
+    function tw(ww) {
+      return ww && ww.__esModule ? ww : {
+        default: ww
       }
     }
 
-    function kI(II, JI) {
-      var iI = "undefined" !== typeof Symbol && II[Symbol.iterator] || II["@@iterator"];
-      if (!iI) {
-        if (Array.isArray(II) || (iI = function(II, JI) {
-            if (!II) return;
-            if ("string" === typeof II) return eI(II, JI);
-            var iI = Object.prototype.toString.call(II).slice(8, -1);
-            "Object" === iI && II.constructor && (iI = II.constructor.name);
-            if ("Map" === iI || "Set" === iI) return Array.from(II);
-            if ("Arguments" === iI || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(iI)) return eI(II, JI)
-          }(II)) || JI && II && "number" === typeof II.length) {
-          iI && (II = iI);
-          var pI = 0,
-            rI = function() {};
+    function ew(ww, Pw) {
+      var Uw = "undefined" !== typeof Symbol && ww[Symbol.iterator] || ww["@@iterator"];
+      if (!Uw) {
+        if (Array.isArray(ww) || (Uw = function(ww, Pw) {
+            if (!ww) return;
+            if ("string" === typeof ww) return Qw(ww, Pw);
+            var Uw = Object.prototype.toString.call(ww).slice(8, -1);
+            "Object" === Uw && ww.constructor && (Uw = ww.constructor.name);
+            if ("Map" === Uw || "Set" === Uw) return Array.from(ww);
+            if ("Arguments" === Uw || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(Uw)) return Qw(ww, Pw)
+          }(ww)) || Pw && ww && "number" === typeof ww.length) {
+          Uw && (ww = Uw);
+          var Fw = 0,
+            Dw = function() {};
           return {
-            s: rI,
+            s: Dw,
             n: function() {
-              return pI >= II.length ? {
+              return Fw >= ww.length ? {
                 done: !0
               } : {
                 done: !1,
-                value: II[pI++]
+                value: ww[Fw++]
               }
             },
-            e: function(II) {
-              throw II
+            e: function(ww) {
+              throw ww
             },
-            f: rI
+            f: Dw
           }
         }
         throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
       }
-      var mI, EI = !0,
-        gI = !1;
+      var uw, jw = !0,
+        pw = !1;
       return {
         s: function() {
-          iI = iI.call(II)
+          Uw = Uw.call(ww)
         },
         n: function() {
-          var II = iI.next();
-          return EI = II.done, II
+          var ww = Uw.next();
+          return jw = ww.done, ww
         },
-        e: function(II) {
-          gI = !0, mI = II
+        e: function(ww) {
+          pw = !0, uw = ww
         },
         f: function() {
           try {
-            EI || null == iI.return || iI.return()
+            jw || null == Uw.return || Uw.return()
           } finally {
-            if (gI) throw mI
+            if (pw) throw uw
           }
         }
       }
     }
 
-    function eI(II, JI) {
-      (null == JI || JI > II.length) && (JI = II.length);
-      for (var iI = 0, pI = new Array(JI); iI < JI; iI++) pI[iI] = II[iI];
-      return pI
+    function Qw(ww, Pw) {
+      (null == Pw || Pw > ww.length) && (Pw = ww.length);
+      for (var Uw = 0, Fw = new Array(Pw); Uw < Pw; Uw++) Fw[Uw] = ww[Uw];
+      return Fw
     }
 
-    function PI(II, JI) {
-      for (var iI = 0; iI < JI.length; iI++) {
-        var pI = JI[iI];
-        pI.enumerable = pI.enumerable || !1, pI.configurable = !0, "value" in pI && (pI.writable = !0), Object.defineProperty(II, pI.key, pI)
+    function hw(ww, Pw) {
+      for (var Uw = 0; Uw < Pw.length; Uw++) {
+        var Fw = Pw[Uw];
+        Fw.enumerable = Fw.enumerable || !1, Fw.configurable = !0, "value" in Fw && (Fw.writable = !0), Object.defineProperty(ww, Fw.key, Fw)
       }
     }
 
-    function DI(II, JI) {
-      return DI = Object.setPrototypeOf || function(II, JI) {
-        return II.__proto__ = JI, II
-      }, DI(II, JI)
+    function Ew(ww, Pw) {
+      return Ew = Object.setPrototypeOf || function(ww, Pw) {
+        return ww.__proto__ = Pw, ww
+      }, Ew(ww, Pw)
     }
 
-    function LI(II) {
-      var JI = function() {
+    function Zw(ww) {
+      var Pw = function() {
         if ("undefined" === typeof Reflect || !Reflect.construct) return !1;
         if (Reflect.construct.sham) return !1;
         if ("function" === typeof Proxy) return !0;
         try {
           return Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], (function() {}))), !0
-        } catch (II) {
+        } catch (ww) {
           return !1
         }
       }();
       return function() {
-        var iI, rI = HI(II);
-        if (JI) {
-          var mI = HI(this).constructor;
-          iI = Reflect.construct(rI, arguments, mI)
-        } else iI = rI.apply(this, arguments);
-        return function(II, JI) {
-          if (JI && ("object" === pI(JI) || "function" === typeof JI)) return JI;
-          if (void 0 !== JI) throw new TypeError("Derived constructors may only return object or undefined");
-          return XI(II)
-        }(this, iI)
+        var Uw, Dw = Ww(ww);
+        if (Pw) {
+          var uw = Ww(this).constructor;
+          Uw = Reflect.construct(Dw, arguments, uw)
+        } else Uw = Dw.apply(this, arguments);
+        return function(ww, Pw) {
+          if (Pw && ("object" === Fw(Pw) || "function" === typeof Pw)) return Pw;
+          if (void 0 !== Pw) throw new TypeError("Derived constructors may only return object or undefined");
+          return gw(ww)
+        }(this, Uw)
       }
     }
 
-    function XI(II) {
-      if (void 0 === II) throw new ReferenceError("this hasn't been initialised - super() hasn't been called");
-      return II
+    function gw(ww) {
+      if (void 0 === ww) throw new ReferenceError("this hasn't been initialised - super() hasn't been called");
+      return ww
     }
 
-    function HI(II) {
-      return HI = Object.setPrototypeOf ? Object.getPrototypeOf : function(II) {
-        return II.__proto__ || Object.getPrototypeOf(II)
-      }, HI(II)
+    function Ww(ww) {
+      return Ww = Object.setPrototypeOf ? Object.getPrototypeOf : function(ww) {
+        return ww.__proto__ || Object.getPrototypeOf(ww)
+      }, Ww(ww)
     }
 
-    function qI(II, JI, iI) {
-      return JI in II ? Object.defineProperty(II, JI, {
-        value: iI,
+    function nw(ww, Pw, Uw) {
+      return Pw in ww ? Object.defineProperty(ww, Pw, {
+        value: Uw,
         enumerable: !0,
         configurable: !0,
         writable: !0
-      }) : II[JI] = iI, II
+      }) : ww[Pw] = Uw, ww
     }
-    var hI = {
+    var sw = {
         orientation: {
           horizontal: {
             dimension: "width",
@@ -183,258 +183,258 @@ export const modules = {
           }
         }
       },
-      ZI = function(II) {
-        ! function(II, JI) {
-          if ("function" !== typeof JI && null !== JI) throw new TypeError("Super expression must either be null or a function");
-          Object.defineProperty(II, "prototype", {
-            value: Object.create(JI && JI.prototype, {
+      aw = function(ww) {
+        ! function(ww, Pw) {
+          if ("function" !== typeof Pw && null !== Pw) throw new TypeError("Super expression must either be null or a function");
+          Object.defineProperty(ww, "prototype", {
+            value: Object.create(Pw && Pw.prototype, {
               constructor: {
-                value: II,
+                value: ww,
                 writable: !0,
                 configurable: !0
               }
             }),
             writable: !1
-          }), JI && DI(II, JI)
-        }(EI, II);
-        var JI, iI, pI, mI = LI(EI);
+          }), Pw && Ew(ww, Pw)
+        }(jw, ww);
+        var Pw, Uw, Fw, uw = Zw(jw);
 
-        function EI(II, JI) {
-          var iI;
-          return function(II, JI) {
-            if (!(II instanceof JI)) throw new TypeError("Cannot call a class as a function")
-          }(this, EI), qI(XI(iI = mI.call(this, II, JI)), "handleFormat", (function(II) {
-            var JI = iI.props.format;
-            return JI ? JI(II) : II
-          })), qI(XI(iI), "handleUpdate", (function() {
-            if (iI.slider) {
-              var II = iI.props.orientation,
-                JI = (0, wI.capitalize)(hI.orientation[II].dimension),
-                pI = iI.slider["offset".concat(JI)],
-                rI = iI.handle["offset".concat(JI)];
-              iI.setState({
-                limit: pI - rI,
-                grab: rI / 2
+        function jw(ww, Pw) {
+          var Uw;
+          return function(ww, Pw) {
+            if (!(ww instanceof Pw)) throw new TypeError("Cannot call a class as a function")
+          }(this, jw), nw(gw(Uw = uw.call(this, ww, Pw)), "handleFormat", (function(ww) {
+            var Pw = Uw.props.format;
+            return Pw ? Pw(ww) : ww
+          })), nw(gw(Uw), "handleUpdate", (function() {
+            if (Uw.slider) {
+              var ww = Uw.props.orientation,
+                Pw = (0, ow.capitalize)(sw.orientation[ww].dimension),
+                Fw = Uw.slider["offset".concat(Pw)],
+                Dw = Uw.handle["offset".concat(Pw)];
+              Uw.setState({
+                limit: Fw - Dw,
+                grab: Dw / 2
               })
             }
-          })), qI(XI(iI), "handleStart", (function(II) {
-            var JI = iI.props.onChangeStart;
-            document.addEventListener("mousemove", iI.handleDrag), document.addEventListener("mouseup", iI.handleEnd), iI.setState({
+          })), nw(gw(Uw), "handleStart", (function(ww) {
+            var Pw = Uw.props.onChangeStart;
+            document.addEventListener("mousemove", Uw.handleDrag), document.addEventListener("mouseup", Uw.handleEnd), Uw.setState({
               active: !0
             }, (function() {
-              JI && JI(II)
+              Pw && Pw(ww)
             }))
-          })), qI(XI(iI), "handleDrag", (function(II) {
-            II.stopPropagation();
-            var JI = iI.props.onChange,
-              pI = II.target,
-              rI = pI.className,
-              mI = pI.classList,
-              EI = pI.dataset;
-            if (JI && "rangeslider__labels" !== rI) {
-              var gI = iI.position(II);
-              mI && mI.contains("rangeslider__label-item") && EI.value && (gI = parseFloat(EI.value)), JI && JI(gI, II)
+          })), nw(gw(Uw), "handleDrag", (function(ww) {
+            ww.stopPropagation();
+            var Pw = Uw.props.onChange,
+              Fw = ww.target,
+              Dw = Fw.className,
+              uw = Fw.classList,
+              jw = Fw.dataset;
+            if (Pw && "rangeslider__labels" !== Dw) {
+              var pw = Uw.position(ww);
+              uw && uw.contains("rangeslider__label-item") && jw.value && (pw = parseFloat(jw.value)), Pw && Pw(pw, ww)
             }
-          })), qI(XI(iI), "handleEnd", (function(II) {
-            var JI = iI.props.onChangeComplete;
-            iI.setState({
+          })), nw(gw(Uw), "handleEnd", (function(ww) {
+            var Pw = Uw.props.onChangeComplete;
+            Uw.setState({
               active: !1
             }, (function() {
-              JI && JI(II)
-            })), document.removeEventListener("mousemove", iI.handleDrag), document.removeEventListener("mouseup", iI.handleEnd)
-          })), qI(XI(iI), "handleKeyDown", (function(II) {
-            II.preventDefault();
-            var JI, pI = II.keyCode,
-              rI = iI.props,
-              mI = rI.value,
-              EI = rI.min,
-              gI = rI.max,
-              wI = rI.step,
-              MI = rI.onChange;
-            switch (pI) {
+              Pw && Pw(ww)
+            })), document.removeEventListener("mousemove", Uw.handleDrag), document.removeEventListener("mouseup", Uw.handleEnd)
+          })), nw(gw(Uw), "handleKeyDown", (function(ww) {
+            ww.preventDefault();
+            var Pw, Fw = ww.keyCode,
+              Dw = Uw.props,
+              uw = Dw.value,
+              jw = Dw.min,
+              pw = Dw.max,
+              ow = Dw.step,
+              Lw = Dw.onChange;
+            switch (Fw) {
               case 38:
               case 39:
-                JI = mI + wI > gI ? gI : mI + wI, MI && MI(JI, II);
+                Pw = uw + ow > pw ? pw : uw + ow, Lw && Lw(Pw, ww);
                 break;
               case 37:
               case 40:
-                JI = mI - wI < EI ? EI : mI - wI, MI && MI(JI, II)
+                Pw = uw - ow < jw ? jw : uw - ow, Lw && Lw(Pw, ww)
             }
-          })), qI(XI(iI), "getPositionFromValue", (function(II) {
-            var JI = iI.state.limit,
-              pI = iI.props,
-              rI = pI.min,
-              mI = (II - rI) / (pI.max - rI);
-            return Math.round(mI * JI)
-          })), qI(XI(iI), "getValueFromPosition", (function(II) {
-            var JI = iI.state.limit,
-              pI = iI.props,
-              rI = pI.orientation,
-              mI = pI.min,
-              EI = pI.max,
-              gI = pI.step,
-              MI = (0, wI.clamp)(II, 0, JI) / (JI || 1),
-              uI = gI * Math.round(MI * (EI - mI) / gI),
-              xI = "horizontal" === rI ? uI + mI : EI - uI;
-            return (0, wI.clamp)(xI, mI, EI)
-          })), qI(XI(iI), "position", (function(II) {
-            var JI = iI.state.grab,
-              pI = iI.props,
-              rI = pI.orientation,
-              mI = pI.reverse,
-              EI = iI.slider,
-              gI = hI.orientation[rI].coordinate,
-              MI = mI ? hI.orientation[rI].reverseDirection : hI.orientation[rI].direction,
-              uI = "client".concat((0, wI.capitalize)(gI)),
-              xI = II.touches ? II.touches[0][uI] : II[uI],
-              kI = EI.getBoundingClientRect()[MI],
-              eI = mI ? kI - xI - JI : xI - kI - JI;
-            return iI.getValueFromPosition(eI)
-          })), qI(XI(iI), "coordinates", (function(II) {
-            var JI = iI.state,
-              pI = JI.limit,
-              rI = JI.grab,
-              mI = iI.props.orientation,
-              EI = iI.getValueFromPosition(II),
-              gI = iI.getPositionFromValue(EI),
-              wI = "horizontal" === mI ? gI + rI : gI;
+          })), nw(gw(Uw), "getPositionFromValue", (function(ww) {
+            var Pw = Uw.state.limit,
+              Fw = Uw.props,
+              Dw = Fw.min,
+              uw = (ww - Dw) / (Fw.max - Dw);
+            return Math.round(uw * Pw)
+          })), nw(gw(Uw), "getValueFromPosition", (function(ww) {
+            var Pw = Uw.state.limit,
+              Fw = Uw.props,
+              Dw = Fw.orientation,
+              uw = Fw.min,
+              jw = Fw.max,
+              pw = Fw.step,
+              Lw = (0, ow.clamp)(ww, 0, Pw) / (Pw || 1),
+              Kw = pw * Math.round(Lw * (jw - uw) / pw),
+              tw = "horizontal" === Dw ? Kw + uw : jw - Kw;
+            return (0, ow.clamp)(tw, uw, jw)
+          })), nw(gw(Uw), "position", (function(ww) {
+            var Pw = Uw.state.grab,
+              Fw = Uw.props,
+              Dw = Fw.orientation,
+              uw = Fw.reverse,
+              jw = Uw.slider,
+              pw = sw.orientation[Dw].coordinate,
+              Lw = uw ? sw.orientation[Dw].reverseDirection : sw.orientation[Dw].direction,
+              Kw = "client".concat((0, ow.capitalize)(pw)),
+              tw = ww.touches ? ww.touches[0][Kw] : ww[Kw],
+              ew = jw.getBoundingClientRect()[Lw],
+              Qw = uw ? ew - tw - Pw : tw - ew - Pw;
+            return Uw.getValueFromPosition(Qw)
+          })), nw(gw(Uw), "coordinates", (function(ww) {
+            var Pw = Uw.state,
+              Fw = Pw.limit,
+              Dw = Pw.grab,
+              uw = Uw.props.orientation,
+              jw = Uw.getValueFromPosition(ww),
+              pw = Uw.getPositionFromValue(jw),
+              ow = "horizontal" === uw ? pw + Dw : pw;
             return {
-              fill: "horizontal" === mI ? wI : pI - wI,
-              handle: wI,
-              label: wI
+              fill: "horizontal" === uw ? ow : Fw - ow,
+              handle: ow,
+              label: ow
             }
-          })), qI(XI(iI), "renderLabels", (function(II) {
-            return (0, MI.jsx)("ul", {
-              ref: function(II) {
-                iI.labels = II
+          })), nw(gw(Uw), "renderLabels", (function(ww) {
+            return (0, Lw.jsx)("ul", {
+              ref: function(ww) {
+                Uw.labels = ww
               },
-              className: (0, rI.default)("rangeslider__labels"),
-              children: II
+              className: (0, Dw.default)("rangeslider__labels"),
+              children: ww
             })
-          })), iI.state = {
+          })), Uw.state = {
             active: !1,
             limit: 0,
             grab: 0
-          }, iI
+          }, Uw
         }
-        return JI = EI, (iI = [{
+        return Pw = jw, (Uw = [{
           key: "componentDidMount",
           value: function() {
-            this.handleUpdate(), new gI.default(this.handleUpdate).observe(this.slider)
+            this.handleUpdate(), new pw.default(this.handleUpdate).observe(this.slider)
           }
         }, {
           key: "render",
           value: function() {
-            var II = this,
-              JI = this.props,
-              iI = JI.value,
-              pI = JI.orientation,
-              mI = JI.className,
-              EI = JI.tooltip,
-              gI = JI.reverse,
-              wI = JI.labels,
-              uI = JI.min,
-              xI = JI.max,
-              eI = JI.handleLabel,
-              PI = this.state.active,
-              DI = hI.orientation[pI].dimension,
-              LI = gI ? hI.orientation[pI].reverseDirection : hI.orientation[pI].direction,
-              XI = this.getPositionFromValue(iI),
-              HI = this.coordinates(XI),
-              ZI = qI({}, DI, "".concat(HI.fill, "px")),
-              KI = qI({}, LI, "".concat(HI.handle, "px")),
-              yI = EI && PI,
-              cI = [],
-              nI = Object.keys(wI);
-            if (nI.length > 0) {
-              var CI, FI = kI(nI = nI.sort((function(II, JI) {
-                return gI ? II - JI : JI - II
+            var ww = this,
+              Pw = this.props,
+              Uw = Pw.value,
+              Fw = Pw.orientation,
+              uw = Pw.className,
+              jw = Pw.tooltip,
+              pw = Pw.reverse,
+              ow = Pw.labels,
+              Kw = Pw.min,
+              tw = Pw.max,
+              Qw = Pw.handleLabel,
+              hw = this.state.active,
+              Ew = sw.orientation[Fw].dimension,
+              Zw = pw ? sw.orientation[Fw].reverseDirection : sw.orientation[Fw].direction,
+              gw = this.getPositionFromValue(Uw),
+              Ww = this.coordinates(gw),
+              aw = nw({}, Ew, "".concat(Ww.fill, "px")),
+              Aw = nw({}, Zw, "".concat(Ww.handle, "px")),
+              lw = jw && hw,
+              dw = [],
+              Hw = Object.keys(ow);
+            if (Hw.length > 0) {
+              var qw, Mw = ew(Hw = Hw.sort((function(ww, Pw) {
+                return pw ? ww - Pw : Pw - ww
               })));
               try {
-                for (FI.s(); !(CI = FI.n()).done;) {
-                  var NI = CI.value,
-                    AI = this.getPositionFromValue(NI),
-                    VI = this.coordinates(AI),
-                    bI = qI({}, LI, "".concat(VI.label, "px"));
-                  cI.push((0, MI.jsx)("li", {
-                    className: (0, rI.default)("rangeslider__label-item"),
-                    "data-value": NI,
+                for (Mw.s(); !(qw = Mw.n()).done;) {
+                  var mw = qw.value,
+                    fw = this.getPositionFromValue(mw),
+                    Bw = this.coordinates(fw),
+                    zw = nw({}, Zw, "".concat(Bw.label, "px"));
+                  dw.push((0, Lw.jsx)("li", {
+                    className: (0, Dw.default)("rangeslider__label-item"),
+                    "data-value": mw,
                     onMouseDown: this.handleDrag,
                     onTouchStart: this.handleStart,
                     onTouchEnd: this.handleEnd,
-                    style: bI,
-                    children: this.props.labels[NI]
-                  }, NI))
+                    style: zw,
+                    children: this.props.labels[mw]
+                  }, mw))
                 }
-              } catch (WI) {
-                FI.e(WI)
+              } catch (Yw) {
+                Mw.e(Yw)
               } finally {
-                FI.f()
+                Mw.f()
               }
             }
-            return (0, MI.jsxs)("div", {
-              ref: function(JI) {
-                II.slider = JI
+            return (0, Lw.jsxs)("div", {
+              ref: function(Pw) {
+                ww.slider = Pw
               },
-              className: (0, rI.default)("rangeslider", "rangeslider-".concat(pI), {
-                "rangeslider-reverse": gI
-              }, mI),
+              className: (0, Dw.default)("rangeslider", "rangeslider-".concat(Fw), {
+                "rangeslider-reverse": pw
+              }, uw),
               onMouseDown: this.handleDrag,
               onMouseUp: this.handleEnd,
               onTouchStart: this.handleStart,
               onTouchEnd: this.handleEnd,
-              "aria-valuemin": uI,
-              "aria-valuemax": xI,
-              "aria-valuenow": iI,
-              "aria-orientation": pI,
-              children: [(0, MI.jsx)("div", {
+              "aria-valuemin": Kw,
+              "aria-valuemax": tw,
+              "aria-valuenow": Uw,
+              "aria-orientation": Fw,
+              children: [(0, Lw.jsx)("div", {
                 className: "rangeslider__fill",
-                style: ZI
-              }), (0, MI.jsxs)("div", {
-                ref: function(JI) {
-                  II.handle = JI
+                style: aw
+              }), (0, Lw.jsxs)("div", {
+                ref: function(Pw) {
+                  ww.handle = Pw
                 },
                 className: "rangeslider__handle",
                 onMouseDown: this.handleStart,
                 onTouchMove: this.handleDrag,
                 onTouchEnd: this.handleEnd,
                 onKeyDown: this.handleKeyDown,
-                style: KI,
+                style: Aw,
                 tabIndex: 0,
-                children: [yI && (0, MI.jsx)("div", {
-                  ref: function(JI) {
-                    II.tooltip = JI
+                children: [lw && (0, Lw.jsx)("div", {
+                  ref: function(Pw) {
+                    ww.tooltip = Pw
                   },
                   className: "rangeslider__handle-tooltip",
-                  children: (0, MI.jsx)("span", {
-                    children: this.handleFormat(iI)
+                  children: (0, Lw.jsx)("span", {
+                    children: this.handleFormat(Uw)
                   })
-                }), (0, MI.jsx)("div", {
+                }), (0, Lw.jsx)("div", {
                   className: "rangeslider__handle-label",
-                  children: eI
+                  children: Qw
                 })]
-              }), wI && this.renderLabels(cI)]
+              }), ow && this.renderLabels(dw)]
             })
           }
-        }]) && PI(JI.prototype, iI), pI && PI(JI, pI), Object.defineProperty(JI, "prototype", {
+        }]) && hw(Pw.prototype, Uw), Fw && hw(Pw, Fw), Object.defineProperty(Pw, "prototype", {
           writable: !1
-        }), EI
-      }(mI.Component);
-    qI(ZI, "propTypes", {
-      min: EI.default.number,
-      max: EI.default.number,
-      step: EI.default.number,
-      value: EI.default.number,
-      orientation: EI.default.string,
-      tooltip: EI.default.bool,
-      reverse: EI.default.bool,
-      labels: EI.default.object,
-      handleLabel: EI.default.string,
-      format: EI.default.func,
-      onChangeStart: EI.default.func,
-      onChange: EI.default.func,
-      onChangeComplete: EI.default.func
-    }), qI(ZI, "defaultProps", {
+        }), jw
+      }(uw.Component);
+    nw(aw, "propTypes", {
+      min: jw.default.number,
+      max: jw.default.number,
+      step: jw.default.number,
+      value: jw.default.number,
+      orientation: jw.default.string,
+      tooltip: jw.default.bool,
+      reverse: jw.default.bool,
+      labels: jw.default.object,
+      handleLabel: jw.default.string,
+      format: jw.default.func,
+      onChangeStart: jw.default.func,
+      onChange: jw.default.func,
+      onChangeComplete: jw.default.func
+    }), nw(aw, "defaultProps", {
       min: 0,
       max: 100,
       step: 1,
@@ -445,359 +445,359 @@ export const modules = {
       labels: {},
       handleLabel: ""
     });
-    var KI = ZI;
-    JI.default = KI
+    var Aw = aw;
+    Pw.default = Aw
   },
-  9934: (II, JI, iI) => {
-    var pI;
-    JI.e = void 0;
-    var rI = ((pI = iI(9938)) && pI.__esModule ? pI : {
-      default: pI
+  9699: (ww, Pw, Uw) => {
+    var Fw;
+    Pw.c = void 0;
+    var Dw = ((Fw = Uw(9703)) && Fw.__esModule ? Fw : {
+      default: Fw
     }).default;
-    JI.e = rI
+    Pw.c = Dw
   },
-  9949: (II, JI) => {
-    Object.defineProperty(JI, "__esModule", {
+  9714: (ww, Pw) => {
+    Object.defineProperty(Pw, "__esModule", {
       value: !0
-    }), JI.capitalize = function(II) {
-      return II.charAt(0).toUpperCase() + II.substr(1)
-    }, JI.clamp = function(II, JI, iI) {
-      return Math.min(Math.max(II, JI), iI)
+    }), Pw.capitalize = function(ww) {
+      return ww.charAt(0).toUpperCase() + ww.substr(1)
+    }, Pw.clamp = function(ww, Pw, Uw) {
+      return Math.min(Math.max(ww, Pw), Uw)
     }
   },
-  8038: (II, JI, iI) => {
-    var pI = iI(8047);
+  7971: (ww, Pw, Uw) => {
+    var Fw = Uw(7974);
 
-    function rI() {}
+    function Dw() {}
 
-    function mI() {}
-    mI.resetWarningCache = rI, II.exports = function() {
-      function II(II, JI, iI, rI, mI, EI) {
-        if (EI !== pI) {
-          var gI = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw gI.name = "Invariant Violation", gI
+    function uw() {}
+    uw.resetWarningCache = Dw, ww.exports = function() {
+      function ww(ww, Pw, Uw, Dw, uw, jw) {
+        if (jw !== Fw) {
+          var pw = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw pw.name = "Invariant Violation", pw
         }
       }
 
-      function JI() {
-        return II
+      function Pw() {
+        return ww
       }
-      II.isRequired = II;
-      var iI = {
-        array: II,
-        bigint: II,
-        bool: II,
-        func: II,
-        number: II,
-        object: II,
-        string: II,
-        symbol: II,
-        any: II,
-        arrayOf: JI,
-        element: II,
-        elementType: II,
-        instanceOf: JI,
-        node: II,
-        objectOf: JI,
-        oneOf: JI,
-        oneOfType: JI,
-        shape: JI,
-        exact: JI,
-        checkPropTypes: mI,
-        resetWarningCache: rI
+      ww.isRequired = ww;
+      var Uw = {
+        array: ww,
+        bigint: ww,
+        bool: ww,
+        func: ww,
+        number: ww,
+        object: ww,
+        string: ww,
+        symbol: ww,
+        any: ww,
+        arrayOf: Pw,
+        element: ww,
+        elementType: ww,
+        instanceOf: Pw,
+        node: ww,
+        objectOf: Pw,
+        oneOf: Pw,
+        oneOfType: Pw,
+        shape: Pw,
+        exact: Pw,
+        checkPropTypes: uw,
+        resetWarningCache: Dw
       };
-      return iI.PropTypes = iI, iI
+      return Uw.PropTypes = Uw, Uw
     }
   },
-  8036: (II, JI, iI) => {
-    II.exports = iI(8038)()
+  7966: (ww, Pw, Uw) => {
+    ww.exports = Uw(7971)()
   },
-  8047: II => {
-    II.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  7974: ww => {
+    ww.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  9944: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      default: () => cI
+  9710: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      default: () => dw
     });
-    var pI = function() {
+    var Fw = function() {
         if ("undefined" !== typeof Map) return Map;
 
-        function II(II, JI) {
-          var iI = -1;
-          return II.some((function(II, pI) {
-            return II[0] === JI && (iI = pI, !0)
-          })), iI
+        function ww(ww, Pw) {
+          var Uw = -1;
+          return ww.some((function(ww, Fw) {
+            return ww[0] === Pw && (Uw = Fw, !0)
+          })), Uw
         }
         return function() {
-          function JI() {
+          function Pw() {
             this.__entries__ = []
           }
-          return Object.defineProperty(JI.prototype, "size", {
+          return Object.defineProperty(Pw.prototype, "size", {
             get: function() {
               return this.__entries__.length
             },
             enumerable: !0,
             configurable: !0
-          }), JI.prototype.get = function(JI) {
-            var iI = II(this.__entries__, JI),
-              pI = this.__entries__[iI];
-            return pI && pI[1]
-          }, JI.prototype.set = function(JI, iI) {
-            var pI = II(this.__entries__, JI);
-            ~pI ? this.__entries__[pI][1] = iI : this.__entries__.push([JI, iI])
-          }, JI.prototype.delete = function(JI) {
-            var iI = this.__entries__,
-              pI = II(iI, JI);
-            ~pI && iI.splice(pI, 1)
-          }, JI.prototype.has = function(JI) {
-            return !!~II(this.__entries__, JI)
-          }, JI.prototype.clear = function() {
+          }), Pw.prototype.get = function(Pw) {
+            var Uw = ww(this.__entries__, Pw),
+              Fw = this.__entries__[Uw];
+            return Fw && Fw[1]
+          }, Pw.prototype.set = function(Pw, Uw) {
+            var Fw = ww(this.__entries__, Pw);
+            ~Fw ? this.__entries__[Fw][1] = Uw : this.__entries__.push([Pw, Uw])
+          }, Pw.prototype.delete = function(Pw) {
+            var Uw = this.__entries__,
+              Fw = ww(Uw, Pw);
+            ~Fw && Uw.splice(Fw, 1)
+          }, Pw.prototype.has = function(Pw) {
+            return !!~ww(this.__entries__, Pw)
+          }, Pw.prototype.clear = function() {
             this.__entries__.splice(0)
-          }, JI.prototype.forEach = function(II, JI) {
-            void 0 === JI && (JI = null);
-            for (var iI = 0, pI = this.__entries__; iI < pI.length; iI++) {
-              var rI = pI[iI];
-              II.call(JI, rI[1], rI[0])
+          }, Pw.prototype.forEach = function(ww, Pw) {
+            void 0 === Pw && (Pw = null);
+            for (var Uw = 0, Fw = this.__entries__; Uw < Fw.length; Uw++) {
+              var Dw = Fw[Uw];
+              ww.call(Pw, Dw[1], Dw[0])
             }
-          }, JI
+          }, Pw
         }()
       }(),
-      rI = "undefined" !== typeof window && "undefined" !== typeof document && window.document === document,
-      mI = "undefined" !== typeof iI.g && iI.g.Math === Math ? iI.g : "undefined" !== typeof self && self.Math === Math ? self : "undefined" !== typeof window && window.Math === Math ? window : Function("return this")(),
-      EI = "function" === typeof requestAnimationFrame ? requestAnimationFrame.bind(mI) : function(II) {
+      Dw = "undefined" !== typeof window && "undefined" !== typeof document && window.document === document,
+      uw = "undefined" !== typeof Uw.g && Uw.g.Math === Math ? Uw.g : "undefined" !== typeof self && self.Math === Math ? self : "undefined" !== typeof window && window.Math === Math ? window : Function("return this")(),
+      jw = "function" === typeof requestAnimationFrame ? requestAnimationFrame.bind(uw) : function(ww) {
         return setTimeout((function() {
-          return II(Date.now())
+          return ww(Date.now())
         }), 1e3 / 60)
       };
-    var gI = ["top", "right", "bottom", "left", "width", "height", "size", "weight"],
-      wI = "undefined" !== typeof MutationObserver,
-      MI = function() {
-        function II() {
-          this.connected_ = !1, this.mutationEventsAdded_ = !1, this.mutationsObserver_ = null, this.observers_ = [], this.onTransitionEnd_ = this.onTransitionEnd_.bind(this), this.refresh = function(II, JI) {
-            var iI = !1,
-              pI = !1,
-              rI = 0;
+    var pw = ["top", "right", "bottom", "left", "width", "height", "size", "weight"],
+      ow = "undefined" !== typeof MutationObserver,
+      Lw = function() {
+        function ww() {
+          this.connected_ = !1, this.mutationEventsAdded_ = !1, this.mutationsObserver_ = null, this.observers_ = [], this.onTransitionEnd_ = this.onTransitionEnd_.bind(this), this.refresh = function(ww, Pw) {
+            var Uw = !1,
+              Fw = !1,
+              Dw = 0;
 
-            function mI() {
-              iI && (iI = !1, II()), pI && wI()
+            function uw() {
+              Uw && (Uw = !1, ww()), Fw && ow()
             }
 
-            function gI() {
-              EI(mI)
+            function pw() {
+              jw(uw)
             }
 
-            function wI() {
-              var II = Date.now();
-              if (iI) {
-                if (II - rI < 2) return;
-                pI = !0
-              } else iI = !0, pI = !1, setTimeout(gI, JI);
-              rI = II
+            function ow() {
+              var ww = Date.now();
+              if (Uw) {
+                if (ww - Dw < 2) return;
+                Fw = !0
+              } else Uw = !0, Fw = !1, setTimeout(pw, Pw);
+              Dw = ww
             }
-            return wI
+            return ow
           }(this.refresh.bind(this), 20)
         }
-        return II.prototype.addObserver = function(II) {
-          ~this.observers_.indexOf(II) || this.observers_.push(II), this.connected_ || this.connect_()
-        }, II.prototype.removeObserver = function(II) {
-          var JI = this.observers_,
-            iI = JI.indexOf(II);
-          ~iI && JI.splice(iI, 1), !JI.length && this.connected_ && this.disconnect_()
-        }, II.prototype.refresh = function() {
+        return ww.prototype.addObserver = function(ww) {
+          ~this.observers_.indexOf(ww) || this.observers_.push(ww), this.connected_ || this.connect_()
+        }, ww.prototype.removeObserver = function(ww) {
+          var Pw = this.observers_,
+            Uw = Pw.indexOf(ww);
+          ~Uw && Pw.splice(Uw, 1), !Pw.length && this.connected_ && this.disconnect_()
+        }, ww.prototype.refresh = function() {
           this.updateObservers_() && this.refresh()
-        }, II.prototype.updateObservers_ = function() {
-          var II = this.observers_.filter((function(II) {
-            return II.gatherActive(), II.hasActive()
+        }, ww.prototype.updateObservers_ = function() {
+          var ww = this.observers_.filter((function(ww) {
+            return ww.gatherActive(), ww.hasActive()
           }));
-          return II.forEach((function(II) {
-            return II.broadcastActive()
-          })), II.length > 0
-        }, II.prototype.connect_ = function() {
-          rI && !this.connected_ && (document.addEventListener("transitionend", this.onTransitionEnd_), window.addEventListener("resize", this.refresh), wI ? (this.mutationsObserver_ = new MutationObserver(this.refresh), this.mutationsObserver_.observe(document, {
+          return ww.forEach((function(ww) {
+            return ww.broadcastActive()
+          })), ww.length > 0
+        }, ww.prototype.connect_ = function() {
+          Dw && !this.connected_ && (document.addEventListener("transitionend", this.onTransitionEnd_), window.addEventListener("resize", this.refresh), ow ? (this.mutationsObserver_ = new MutationObserver(this.refresh), this.mutationsObserver_.observe(document, {
             attributes: !0,
             childList: !0,
             characterData: !0,
             subtree: !0
           })) : (document.addEventListener("DOMSubtreeModified", this.refresh), this.mutationEventsAdded_ = !0), this.connected_ = !0)
-        }, II.prototype.disconnect_ = function() {
-          rI && this.connected_ && (document.removeEventListener("transitionend", this.onTransitionEnd_), window.removeEventListener("resize", this.refresh), this.mutationsObserver_ && this.mutationsObserver_.disconnect(), this.mutationEventsAdded_ && document.removeEventListener("DOMSubtreeModified", this.refresh), this.mutationsObserver_ = null, this.mutationEventsAdded_ = !1, this.connected_ = !1)
-        }, II.prototype.onTransitionEnd_ = function(II) {
-          var JI = II.propertyName,
-            iI = void 0 === JI ? "" : JI;
-          gI.some((function(II) {
-            return !!~iI.indexOf(II)
+        }, ww.prototype.disconnect_ = function() {
+          Dw && this.connected_ && (document.removeEventListener("transitionend", this.onTransitionEnd_), window.removeEventListener("resize", this.refresh), this.mutationsObserver_ && this.mutationsObserver_.disconnect(), this.mutationEventsAdded_ && document.removeEventListener("DOMSubtreeModified", this.refresh), this.mutationsObserver_ = null, this.mutationEventsAdded_ = !1, this.connected_ = !1)
+        }, ww.prototype.onTransitionEnd_ = function(ww) {
+          var Pw = ww.propertyName,
+            Uw = void 0 === Pw ? "" : Pw;
+          pw.some((function(ww) {
+            return !!~Uw.indexOf(ww)
           })) && this.refresh()
-        }, II.getInstance = function() {
-          return this.instance_ || (this.instance_ = new II), this.instance_
-        }, II.instance_ = null, II
+        }, ww.getInstance = function() {
+          return this.instance_ || (this.instance_ = new ww), this.instance_
+        }, ww.instance_ = null, ww
       }(),
-      uI = function(II, JI) {
-        for (var iI = 0, pI = Object.keys(JI); iI < pI.length; iI++) {
-          var rI = pI[iI];
-          Object.defineProperty(II, rI, {
-            value: JI[rI],
+      Kw = function(ww, Pw) {
+        for (var Uw = 0, Fw = Object.keys(Pw); Uw < Fw.length; Uw++) {
+          var Dw = Fw[Uw];
+          Object.defineProperty(ww, Dw, {
+            value: Pw[Dw],
             enumerable: !1,
             writable: !1,
             configurable: !0
           })
         }
-        return II
+        return ww
       },
-      xI = function(II) {
-        return II && II.ownerDocument && II.ownerDocument.defaultView || mI
+      tw = function(ww) {
+        return ww && ww.ownerDocument && ww.ownerDocument.defaultView || uw
       },
-      kI = HI(0, 0, 0, 0);
+      ew = Ww(0, 0, 0, 0);
 
-    function eI(II) {
-      return parseFloat(II) || 0
+    function Qw(ww) {
+      return parseFloat(ww) || 0
     }
 
-    function PI(II) {
-      for (var JI = [], iI = 1; iI < arguments.length; iI++) JI[iI - 1] = arguments[iI];
-      return JI.reduce((function(JI, iI) {
-        return JI + eI(II["border-" + iI + "-width"])
+    function hw(ww) {
+      for (var Pw = [], Uw = 1; Uw < arguments.length; Uw++) Pw[Uw - 1] = arguments[Uw];
+      return Pw.reduce((function(Pw, Uw) {
+        return Pw + Qw(ww["border-" + Uw + "-width"])
       }), 0)
     }
 
-    function DI(II) {
-      var JI = II.clientWidth,
-        iI = II.clientHeight;
-      if (!JI && !iI) return kI;
-      var pI = xI(II).getComputedStyle(II),
-        rI = function(II) {
-          for (var JI = {}, iI = 0, pI = ["top", "right", "bottom", "left"]; iI < pI.length; iI++) {
-            var rI = pI[iI],
-              mI = II["padding-" + rI];
-            JI[rI] = eI(mI)
+    function Ew(ww) {
+      var Pw = ww.clientWidth,
+        Uw = ww.clientHeight;
+      if (!Pw && !Uw) return ew;
+      var Fw = tw(ww).getComputedStyle(ww),
+        Dw = function(ww) {
+          for (var Pw = {}, Uw = 0, Fw = ["top", "right", "bottom", "left"]; Uw < Fw.length; Uw++) {
+            var Dw = Fw[Uw],
+              uw = ww["padding-" + Dw];
+            Pw[Dw] = Qw(uw)
           }
-          return JI
-        }(pI),
-        mI = rI.left + rI.right,
-        EI = rI.top + rI.bottom,
-        gI = eI(pI.width),
-        wI = eI(pI.height);
-      if ("border-box" === pI.boxSizing && (Math.round(gI + mI) !== JI && (gI -= PI(pI, "left", "right") + mI), Math.round(wI + EI) !== iI && (wI -= PI(pI, "top", "bottom") + EI)), ! function(II) {
-          return II === xI(II).document.documentElement
-        }(II)) {
-        var MI = Math.round(gI + mI) - JI,
-          uI = Math.round(wI + EI) - iI;
-        1 !== Math.abs(MI) && (gI -= MI), 1 !== Math.abs(uI) && (wI -= uI)
+          return Pw
+        }(Fw),
+        uw = Dw.left + Dw.right,
+        jw = Dw.top + Dw.bottom,
+        pw = Qw(Fw.width),
+        ow = Qw(Fw.height);
+      if ("border-box" === Fw.boxSizing && (Math.round(pw + uw) !== Pw && (pw -= hw(Fw, "left", "right") + uw), Math.round(ow + jw) !== Uw && (ow -= hw(Fw, "top", "bottom") + jw)), ! function(ww) {
+          return ww === tw(ww).document.documentElement
+        }(ww)) {
+        var Lw = Math.round(pw + uw) - Pw,
+          Kw = Math.round(ow + jw) - Uw;
+        1 !== Math.abs(Lw) && (pw -= Lw), 1 !== Math.abs(Kw) && (ow -= Kw)
       }
-      return HI(rI.left, rI.top, gI, wI)
+      return Ww(Dw.left, Dw.top, pw, ow)
     }
-    var LI = "undefined" !== typeof SVGGraphicsElement ? function(II) {
-      return II instanceof xI(II).SVGGraphicsElement
-    } : function(II) {
-      return II instanceof xI(II).SVGElement && "function" === typeof II.getBBox
+    var Zw = "undefined" !== typeof SVGGraphicsElement ? function(ww) {
+      return ww instanceof tw(ww).SVGGraphicsElement
+    } : function(ww) {
+      return ww instanceof tw(ww).SVGElement && "function" === typeof ww.getBBox
     };
 
-    function XI(II) {
-      return rI ? LI(II) ? function(II) {
-        var JI = II.getBBox();
-        return HI(0, 0, JI.width, JI.height)
-      }(II) : DI(II) : kI
+    function gw(ww) {
+      return Dw ? Zw(ww) ? function(ww) {
+        var Pw = ww.getBBox();
+        return Ww(0, 0, Pw.width, Pw.height)
+      }(ww) : Ew(ww) : ew
     }
 
-    function HI(II, JI, iI, pI) {
+    function Ww(ww, Pw, Uw, Fw) {
       return {
-        x: II,
-        y: JI,
-        width: iI,
-        height: pI
+        x: ww,
+        y: Pw,
+        width: Uw,
+        height: Fw
       }
     }
-    var qI = function() {
-        function II(II) {
-          this.broadcastWidth = 0, this.broadcastHeight = 0, this.contentRect_ = HI(0, 0, 0, 0), this.target = II
+    var nw = function() {
+        function ww(ww) {
+          this.broadcastWidth = 0, this.broadcastHeight = 0, this.contentRect_ = Ww(0, 0, 0, 0), this.target = ww
         }
-        return II.prototype.isActive = function() {
-          var II = XI(this.target);
-          return this.contentRect_ = II, II.width !== this.broadcastWidth || II.height !== this.broadcastHeight
-        }, II.prototype.broadcastRect = function() {
-          var II = this.contentRect_;
-          return this.broadcastWidth = II.width, this.broadcastHeight = II.height, II
-        }, II
+        return ww.prototype.isActive = function() {
+          var ww = gw(this.target);
+          return this.contentRect_ = ww, ww.width !== this.broadcastWidth || ww.height !== this.broadcastHeight
+        }, ww.prototype.broadcastRect = function() {
+          var ww = this.contentRect_;
+          return this.broadcastWidth = ww.width, this.broadcastHeight = ww.height, ww
+        }, ww
       }(),
-      hI = function(II, JI) {
-        var iI = function(II) {
-          var JI = II.x,
-            iI = II.y,
-            pI = II.width,
-            rI = II.height,
-            mI = "undefined" !== typeof DOMRectReadOnly ? DOMRectReadOnly : Object,
-            EI = Object.create(mI.prototype);
-          return uI(EI, {
-            x: JI,
-            y: iI,
-            width: pI,
-            height: rI,
-            top: iI,
-            right: JI + pI,
-            bottom: rI + iI,
-            left: JI
-          }), EI
-        }(JI);
-        uI(this, {
-          target: II,
-          contentRect: iI
+      sw = function(ww, Pw) {
+        var Uw = function(ww) {
+          var Pw = ww.x,
+            Uw = ww.y,
+            Fw = ww.width,
+            Dw = ww.height,
+            uw = "undefined" !== typeof DOMRectReadOnly ? DOMRectReadOnly : Object,
+            jw = Object.create(uw.prototype);
+          return Kw(jw, {
+            x: Pw,
+            y: Uw,
+            width: Fw,
+            height: Dw,
+            top: Uw,
+            right: Pw + Fw,
+            bottom: Dw + Uw,
+            left: Pw
+          }), jw
+        }(Pw);
+        Kw(this, {
+          target: ww,
+          contentRect: Uw
         })
       },
-      ZI = function() {
-        function II(II, JI, iI) {
-          if (this.activeObservations_ = [], this.observations_ = new pI, "function" !== typeof II) throw new TypeError("The callback provided as parameter 1 is not a function.");
-          this.callback_ = II, this.controller_ = JI, this.callbackCtx_ = iI
+      aw = function() {
+        function ww(ww, Pw, Uw) {
+          if (this.activeObservations_ = [], this.observations_ = new Fw, "function" !== typeof ww) throw new TypeError("The callback provided as parameter 1 is not a function.");
+          this.callback_ = ww, this.controller_ = Pw, this.callbackCtx_ = Uw
         }
-        return II.prototype.observe = function(II) {
+        return ww.prototype.observe = function(ww) {
           if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
           if ("undefined" !== typeof Element && Element instanceof Object) {
-            if (!(II instanceof xI(II).Element)) throw new TypeError('parameter 1 is not of type "Element".');
-            var JI = this.observations_;
-            JI.has(II) || (JI.set(II, new qI(II)), this.controller_.addObserver(this), this.controller_.refresh())
+            if (!(ww instanceof tw(ww).Element)) throw new TypeError('parameter 1 is not of type "Element".');
+            var Pw = this.observations_;
+            Pw.has(ww) || (Pw.set(ww, new nw(ww)), this.controller_.addObserver(this), this.controller_.refresh())
           }
-        }, II.prototype.unobserve = function(II) {
+        }, ww.prototype.unobserve = function(ww) {
           if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
           if ("undefined" !== typeof Element && Element instanceof Object) {
-            if (!(II instanceof xI(II).Element)) throw new TypeError('parameter 1 is not of type "Element".');
-            var JI = this.observations_;
-            JI.has(II) && (JI.delete(II), JI.size || this.controller_.removeObserver(this))
+            if (!(ww instanceof tw(ww).Element)) throw new TypeError('parameter 1 is not of type "Element".');
+            var Pw = this.observations_;
+            Pw.has(ww) && (Pw.delete(ww), Pw.size || this.controller_.removeObserver(this))
           }
-        }, II.prototype.disconnect = function() {
+        }, ww.prototype.disconnect = function() {
           this.clearActive(), this.observations_.clear(), this.controller_.removeObserver(this)
-        }, II.prototype.gatherActive = function() {
-          var II = this;
-          this.clearActive(), this.observations_.forEach((function(JI) {
-            JI.isActive() && II.activeObservations_.push(JI)
+        }, ww.prototype.gatherActive = function() {
+          var ww = this;
+          this.clearActive(), this.observations_.forEach((function(Pw) {
+            Pw.isActive() && ww.activeObservations_.push(Pw)
           }))
-        }, II.prototype.broadcastActive = function() {
+        }, ww.prototype.broadcastActive = function() {
           if (this.hasActive()) {
-            var II = this.callbackCtx_,
-              JI = this.activeObservations_.map((function(II) {
-                return new hI(II.target, II.broadcastRect())
+            var ww = this.callbackCtx_,
+              Pw = this.activeObservations_.map((function(ww) {
+                return new sw(ww.target, ww.broadcastRect())
               }));
-            this.callback_.call(II, JI, II), this.clearActive()
+            this.callback_.call(ww, Pw, ww), this.clearActive()
           }
-        }, II.prototype.clearActive = function() {
+        }, ww.prototype.clearActive = function() {
           this.activeObservations_.splice(0)
-        }, II.prototype.hasActive = function() {
+        }, ww.prototype.hasActive = function() {
           return this.activeObservations_.length > 0
-        }, II
+        }, ww
       }(),
-      KI = "undefined" !== typeof WeakMap ? new WeakMap : new pI,
-      yI = function II(JI) {
-        if (!(this instanceof II)) throw new TypeError("Cannot call a class as a function.");
+      Aw = "undefined" !== typeof WeakMap ? new WeakMap : new Fw,
+      lw = function ww(Pw) {
+        if (!(this instanceof ww)) throw new TypeError("Cannot call a class as a function.");
         if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
-        var iI = MI.getInstance(),
-          pI = new ZI(JI, iI, this);
-        KI.set(this, pI)
+        var Uw = Lw.getInstance(),
+          Fw = new aw(Pw, Uw, this);
+        Aw.set(this, Fw)
       };
-    ["observe", "unobserve", "disconnect"].forEach((function(II) {
-      yI.prototype[II] = function() {
-        var JI;
-        return (JI = KI.get(this))[II].apply(JI, arguments)
+    ["observe", "unobserve", "disconnect"].forEach((function(ww) {
+      lw.prototype[ww] = function() {
+        var Pw;
+        return (Pw = Aw.get(this))[ww].apply(Pw, arguments)
       }
     }));
-    const cI = "undefined" !== typeof mI.ResizeObserver ? mI.ResizeObserver : yI
+    const dw = "undefined" !== typeof uw.ResizeObserver ? uw.ResizeObserver : lw
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

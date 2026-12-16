@@ -1,81 +1,81 @@
 export const id = 220;
 export const ids = [220];
 export const modules = {
-  45392: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => MI,
-      h: () => wI,
-      k: () => gI
+  44838: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => Lw,
+      f: () => ow,
+      i: () => pw
     });
-    var pI = iI(139);
-    const rI = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}');
-    let mI = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
-      EI = rI;
+    var Fw = Uw(166);
+    const Dw = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}');
+    let uw = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
+      jw = Dw;
     new Map, new Map, new Map;
 
-    function gI(II) {
-      var JI;
-      return null !== (JI = (0, pI.b)(mI, II)) && void 0 !== JI ? JI : null
+    function pw(ww) {
+      var Pw;
+      return null !== (Pw = (0, Fw.e)(uw, ww)) && void 0 !== Pw ? Pw : null
     }
 
-    function wI(II) {
-      var JI;
-      return null !== (JI = (0, pI.b)(EI, II)) && void 0 !== JI ? JI : null
+    function ow(ww) {
+      var Pw;
+      return null !== (Pw = (0, Fw.e)(jw, ww)) && void 0 !== Pw ? Pw : null
     }
 
-    function MI(II, JI) {
-      const iI = II[JI];
-      return void 0 === iI || null === ("pet" === JI ? gI(iI) : wI(iI)) ? null : iI
+    function Lw(ww, Pw) {
+      const Uw = ww[Pw];
+      return void 0 === Uw || null === ("pet" === Pw ? pw(Uw) : ow(Uw)) ? null : Uw
     }
   },
-  38920: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => mI,
-      g: () => rI
+  38538: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => uw,
+      h: () => Dw
     });
-    var pI = iI(12);
+    var Fw = Uw(18);
 
-    function rI(II, JI) {
-      return II && !JI
+    function Dw(ww, Pw) {
+      return ww && !Pw
     }
 
-    function mI() {
-      return rI(pI.d.get("isTouchScreen"), pI.d.get("clientEscMenuOptions").touchActionButtons)
+    function uw() {
+      return Dw(Fw.d.get("isTouchScreen"), Fw.d.get("clientEscMenuOptions").touchActionButtons)
     }
   },
-  12516: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => rI,
-      i: () => EI,
-      j: () => gI,
-      m: () => wI
+  12307: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => Dw,
+      f: () => jw,
+      h: () => pw,
+      l: () => ow
     });
-    var pI = iI(19);
-    const rI = "touchSprintChanged";
-    let mI = !0;
+    var Fw = Uw(25);
+    const Dw = "touchSprintChanged";
+    let uw = !0;
 
-    function EI() {
-      return mI
+    function jw() {
+      return uw
     }
 
-    function gI(II) {
-      II !== mI && (mI = II, pI.p.Mx(rI, II))
+    function pw(ww) {
+      ww !== uw && (uw = ww, Fw.l.Kt(Dw, ww))
     }
 
-    function wI(II, JI) {
-      return null !== II && null !== JI && II > JI
+    function ow(ww, Pw) {
+      return null !== ww && null !== Pw && ww > Pw
     }
   },
-  45809: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => kI,
-      e: () => gI
+  45234: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => ew,
+      g: () => pw
     });
-    var pI = iI(13011),
-      rI = iI(12989),
-      mI = iI(468),
-      EI = iI(6254);
-    const gI = {
+    var Fw = Uw(12837),
+      Dw = Uw(12813),
+      uw = Uw(472),
+      jw = Uw(6117);
+    const pw = {
       "Maple Door": {
         positions: [{
           block: "Maple Door",
@@ -3014,52 +3014,52 @@ export const modules = {
           z: 0
         }]
       },
-      ...wI("White"),
-      ...wI("Orange"),
-      ...wI("Magenta"),
-      ...wI("Light Blue"),
-      ...wI("Yellow"),
-      ...wI("Lime"),
-      ...wI("Pink"),
-      ...wI("Gray"),
-      ...wI("Light Gray"),
-      ...wI("Cyan"),
-      ...wI("Purple"),
-      ...wI("Blue"),
-      ...wI("Brown"),
-      ...wI("Green"),
-      ...wI("Red"),
-      ...wI("Black"),
-      ...wI("Draugr"),
-      ...wI("Skull"),
-      ...wI("Rainbow"),
-      ...MI("Sheep"),
-      ...MI("Cow"),
-      ...MI("Pig"),
-      ...MI("Horse"),
-      ...MI("Camel"),
-      ...MI("Wolf"),
-      ...MI("Deer"),
-      ...MI("Wildcat"),
-      ...uI("Radar"),
-      ...uI("Inactive Radar"),
-      ...uI("Active Radar"),
-      ...xI("Magenta"),
-      ...xI("Light Gray"),
-      ...xI("Red"),
-      ...xI("White"),
-      ...xI("Orange"),
-      ...xI("Light Blue"),
-      ...xI("Yellow"),
-      ...xI("Lime"),
-      ...xI("Pink"),
-      ...xI("Gray"),
-      ...xI("Cyan"),
-      ...xI("Purple"),
-      ...xI("Blue"),
-      ...xI("Brown"),
-      ...xI("Green"),
-      ...xI("Black"),
+      ...ow("White"),
+      ...ow("Orange"),
+      ...ow("Magenta"),
+      ...ow("Light Blue"),
+      ...ow("Yellow"),
+      ...ow("Lime"),
+      ...ow("Pink"),
+      ...ow("Gray"),
+      ...ow("Light Gray"),
+      ...ow("Cyan"),
+      ...ow("Purple"),
+      ...ow("Blue"),
+      ...ow("Brown"),
+      ...ow("Green"),
+      ...ow("Red"),
+      ...ow("Black"),
+      ...ow("Draugr"),
+      ...ow("Skull"),
+      ...ow("Rainbow"),
+      ...Lw("Sheep"),
+      ...Lw("Cow"),
+      ...Lw("Pig"),
+      ...Lw("Horse"),
+      ...Lw("Camel"),
+      ...Lw("Wolf"),
+      ...Lw("Deer"),
+      ...Lw("Wildcat"),
+      ...Kw("Radar"),
+      ...Kw("Inactive Radar"),
+      ...Kw("Active Radar"),
+      ...tw("Magenta"),
+      ...tw("Light Gray"),
+      ...tw("Red"),
+      ...tw("White"),
+      ...tw("Orange"),
+      ...tw("Light Blue"),
+      ...tw("Yellow"),
+      ...tw("Lime"),
+      ...tw("Pink"),
+      ...tw("Gray"),
+      ...tw("Cyan"),
+      ...tw("Purple"),
+      ...tw("Blue"),
+      ...tw("Brown"),
+      ...tw("Green"),
+      ...tw("Black"),
       "Auto Miner": {
         positions: [{
           block: "Auto Miner",
@@ -3173,11 +3173,11 @@ export const modules = {
         }]
       },
       ... function() {
-        const II = "Lunite Auto Miner";
+        const ww = "Lunite Auto Miner";
         return {
-          [II]: {
+          [ww]: {
             positions: [{
-              block: II,
+              block: ww,
               x: 0,
               y: 0,
               z: 0
@@ -3203,9 +3203,9 @@ export const modules = {
               z: -2
             }]
           },
-          [`${II}|meta|rot2`]: {
+          [`${ww}|meta|rot2`]: {
             positions: [{
-              block: `${II}|meta|rot2`,
+              block: `${ww}|meta|rot2`,
               x: 0,
               y: 0,
               z: 0
@@ -3231,9 +3231,9 @@ export const modules = {
               z: 0
             }]
           },
-          [`${II}|meta|rot3`]: {
+          [`${ww}|meta|rot3`]: {
             positions: [{
-              block: `${II}|meta|rot3`,
+              block: `${ww}|meta|rot3`,
               x: 0,
               y: 0,
               z: 0
@@ -3259,9 +3259,9 @@ export const modules = {
               z: 2
             }]
           },
-          [`${II}|meta|rot4`]: {
+          [`${ww}|meta|rot4`]: {
             positions: [{
-              block: `${II}|meta|rot4`,
+              block: `${ww}|meta|rot4`,
               x: 0,
               y: 0,
               z: 0
@@ -3290,74 +3290,74 @@ export const modules = {
         }
       }(),
       ... function() {
-        const II = {
-            1: II => ({
+        const ww = {
+            1: ww => ({
               x: 0,
-              z: II
+              z: ww
             }),
-            2: II => ({
-              x: II,
+            2: ww => ({
+              x: ww,
               z: 0
             }),
-            3: II => ({
+            3: ww => ({
               x: 0,
-              z: -II
+              z: -ww
             }),
-            4: II => ({
-              x: -II,
+            4: ww => ({
+              x: -ww,
               z: 0
             })
           },
-          JI = {};
-        for (let iI = 1; iI <= 4; iI++) {
-          const rI = 1 === iI ? "" : `|meta|rot${iI}`;
-          JI[`${pI.d[0].block}${rI}`] = {
-            positions: pI.d.map((JI => {
+          Pw = {};
+        for (let Uw = 1; Uw <= 4; Uw++) {
+          const Dw = 1 === Uw ? "" : `|meta|rot${Uw}`;
+          Pw[`${Fw.d[0].block}${Dw}`] = {
+            positions: Fw.d.map((Pw => {
               let {
-                block: pI,
-                y: mI,
-                z: EI
-              } = JI;
+                block: Fw,
+                y: uw,
+                z: jw
+              } = Pw;
               return {
-                block: `${pI}${rI}`,
-                y: mI,
-                ...II[iI](EI)
+                block: `${Fw}${Dw}`,
+                y: uw,
+                ...ww[Uw](jw)
               }
             }))
           }
         }
-        return JI
+        return Pw
       }(),
       ... function() {
-        const II = {};
-        for (let JI = 1; JI <= pI.o; JI++) {
-          const iI = (0, pI.pc)(JI),
-            rI = pI.r[JI - 1],
-            mI = [{
-              block: iI,
+        const ww = {};
+        for (let Pw = 1; Pw <= Fw.q; Pw++) {
+          const Uw = (0, Fw.mc)(Pw),
+            Dw = Fw.t[Pw - 1],
+            uw = [{
+              block: Uw,
               x: 0,
               y: 0,
               z: 0
             }];
-          for (const II of pI.j)
-            for (let JI = 1; JI <= rI; JI++) {
-              if ("southwest" === II && 1 === JI) continue;
+          for (const ww of Fw.j)
+            for (let Pw = 1; Pw <= Dw; Pw++) {
+              if ("southwest" === ww && 1 === Pw) continue;
               const {
-                x: iI,
-                z: rI
-              } = pI.k[II];
-              mI.push({
-                block: (0, pI.oc)(II, JI),
-                x: iI,
-                y: JI - 1,
-                z: rI
+                x: Uw,
+                z: Dw
+              } = Fw.m[ww];
+              uw.push({
+                block: (0, Fw.kc)(ww, Pw),
+                x: Uw,
+                y: Pw - 1,
+                z: Dw
               })
             }
-          II[iI] = {
-            positions: mI
+          ww[Uw] = {
+            positions: uw
           }
         }
-        return II
+        return ww
       }(),
       "Solar Panel": {
         positions: [{
@@ -3452,24 +3452,24 @@ export const modules = {
         }]
       },
       ... function() {
-        const II = {};
-        for (const JI in rI.e) {
+        const ww = {};
+        for (const Pw in Dw.h) {
           const {
-            model: iI,
-            meta: pI
-          } = rI.e[JI];
-          if ("door" === iI && !JI.includes("|") && !JI.startsWith("_") && JI === pI.rootName)
-            for (let rI = 1; rI <= 4; rI++)
-              for (const iI of [!1, !0]) {
-                const pI = (0, EI.p)(JI, rI, iI);
-                II[pI] = {
+            model: Uw,
+            meta: Fw
+          } = Dw.h[Pw];
+          if ("door" === Uw && !Pw.includes("|") && !Pw.startsWith("_") && Pw === Fw.rootName)
+            for (let Dw = 1; Dw <= 4; Dw++)
+              for (const Uw of [!1, !0]) {
+                const Fw = (0, jw.n)(Pw, Dw, Uw);
+                ww[Fw] = {
                   positions: [{
-                    block: pI,
+                    block: Fw,
                     x: 0,
                     y: 0,
                     z: 0
                   }, {
-                    block: (0, EI.p)(`_${JI} Top`, rI, iI),
+                    block: (0, jw.n)(`_${Pw} Top`, Dw, Uw),
                     x: 0,
                     y: 1,
                     z: 0
@@ -3477,7 +3477,7 @@ export const modules = {
                 }
               }
         }
-        return II
+        return ww
       }(),
       "Homestead Core": {
         positions: [{
@@ -3499,159 +3499,159 @@ export const modules = {
       }
     };
 
-    function wI(II) {
+    function ow(ww) {
       return {
-        [`${II} Banner`]: {
+        [`${ww} Banner`]: {
           positions: [{
-            block: `${II} Banner`,
+            block: `${ww} Banner`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${II} Banner Flag|meta|rot1|bot`,
+            block: `_${ww} Banner Flag|meta|rot1|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${II} Banner|meta|rot2|bot`]: {
+        [`${ww} Banner|meta|rot2|bot`]: {
           positions: [{
-            block: `${II} Banner|meta|rot2|bot`,
+            block: `${ww} Banner|meta|rot2|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${II} Banner Flag|meta|rot2|bot`,
+            block: `_${ww} Banner Flag|meta|rot2|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${II} Banner|meta|rot3|bot`]: {
+        [`${ww} Banner|meta|rot3|bot`]: {
           positions: [{
-            block: `${II} Banner|meta|rot3|bot`,
+            block: `${ww} Banner|meta|rot3|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${II} Banner Flag|meta|rot3|bot`,
+            block: `_${ww} Banner Flag|meta|rot3|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${II} Banner|meta|rot4|bot`]: {
+        [`${ww} Banner|meta|rot4|bot`]: {
           positions: [{
-            block: `${II} Banner|meta|rot4|bot`,
+            block: `${ww} Banner|meta|rot4|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${II} Banner Flag|meta|rot4|bot`,
+            block: `_${ww} Banner Flag|meta|rot4|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${II} Banner|meta|rot1|side`]: {
+        [`${ww} Banner|meta|rot1|side`]: {
           positions: [{
-            block: `${II} Banner|meta|rot1|side`,
+            block: `${ww} Banner|meta|rot1|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${II} Banner Flag|meta|rot1|side`,
+            block: `_${ww} Banner Flag|meta|rot1|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${II} Banner|meta|rot2|side`]: {
+        [`${ww} Banner|meta|rot2|side`]: {
           positions: [{
-            block: `${II} Banner|meta|rot2|side`,
+            block: `${ww} Banner|meta|rot2|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${II} Banner Flag|meta|rot2|side`,
+            block: `_${ww} Banner Flag|meta|rot2|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${II} Banner|meta|rot3|side`]: {
+        [`${ww} Banner|meta|rot3|side`]: {
           positions: [{
-            block: `${II} Banner|meta|rot3|side`,
+            block: `${ww} Banner|meta|rot3|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${II} Banner Flag|meta|rot3|side`,
+            block: `_${ww} Banner Flag|meta|rot3|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${II} Banner|meta|rot4|side`]: {
+        [`${ww} Banner|meta|rot4|side`]: {
           positions: [{
-            block: `${II} Banner|meta|rot4|side`,
+            block: `${ww} Banner|meta|rot4|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${II} Banner Flag|meta|rot4|side`,
+            block: `_${ww} Banner Flag|meta|rot4|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${II} Banner|meta|rot1|top`]: {
+        [`${ww} Banner|meta|rot1|top`]: {
           positions: [{
-            block: `${II} Banner|meta|rot1|top`,
+            block: `${ww} Banner|meta|rot1|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${II} Banner Flag`,
+            block: `_${ww} Banner Flag`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${II} Banner|meta|rot2|top`]: {
+        [`${ww} Banner|meta|rot2|top`]: {
           positions: [{
-            block: `${II} Banner|meta|rot2|top`,
+            block: `${ww} Banner|meta|rot2|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${II} Banner Flag|meta|rot2|top`,
+            block: `_${ww} Banner Flag|meta|rot2|top`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${II} Banner|meta|rot3|top`]: {
+        [`${ww} Banner|meta|rot3|top`]: {
           positions: [{
-            block: `${II} Banner|meta|rot3|top`,
+            block: `${ww} Banner|meta|rot3|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${II} Banner Flag|meta|rot3|top`,
+            block: `_${ww} Banner Flag|meta|rot3|top`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${II} Banner|meta|rot4|top`]: {
+        [`${ww} Banner|meta|rot4|top`]: {
           positions: [{
-            block: `${II} Banner|meta|rot4|top`,
+            block: `${ww} Banner|meta|rot4|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${II} Banner Flag|meta|rot4|top`,
+            block: `_${ww} Banner Flag|meta|rot4|top`,
             x: 0,
             y: -1,
             z: 0
@@ -3660,96 +3660,96 @@ export const modules = {
       }
     }
 
-    function MI(II) {
-      const JI = (0, mI.gc)(II);
+    function Lw(ww) {
+      const Pw = (0, uw.cc)(ww);
       return {
-        [JI]: {
+        [Pw]: {
           positions: [{
-            block: JI,
+            block: Pw,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${JI} Top Left`,
+            block: `_${Pw} Top Left`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${JI} Top Right`,
+            block: `_${Pw} Top Right`,
             x: -1,
             y: 1,
             z: 0
           }, {
-            block: `_${JI} Bottom Right`,
+            block: `_${Pw} Bottom Right`,
             x: -1,
             y: 0,
             z: 0
           }]
         },
-        [`${JI}|meta|rot2`]: {
+        [`${Pw}|meta|rot2`]: {
           positions: [{
-            block: `${JI}|meta|rot2`,
+            block: `${Pw}|meta|rot2`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${JI} Top Left|meta|rot2`,
+            block: `_${Pw} Top Left|meta|rot2`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${JI} Top Right|meta|rot2`,
+            block: `_${Pw} Top Right|meta|rot2`,
             x: 0,
             y: 1,
             z: 1
           }, {
-            block: `_${JI} Bottom Right|meta|rot2`,
+            block: `_${Pw} Bottom Right|meta|rot2`,
             x: 0,
             y: 0,
             z: 1
           }]
         },
-        [`${JI}|meta|rot3`]: {
+        [`${Pw}|meta|rot3`]: {
           positions: [{
-            block: `${JI}|meta|rot3`,
+            block: `${Pw}|meta|rot3`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${JI} Top Left|meta|rot3`,
+            block: `_${Pw} Top Left|meta|rot3`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${JI} Top Right|meta|rot3`,
+            block: `_${Pw} Top Right|meta|rot3`,
             x: 1,
             y: 1,
             z: 0
           }, {
-            block: `_${JI} Bottom Right|meta|rot3`,
+            block: `_${Pw} Bottom Right|meta|rot3`,
             x: 1,
             y: 0,
             z: 0
           }]
         },
-        [`${JI}|meta|rot4`]: {
+        [`${Pw}|meta|rot4`]: {
           positions: [{
-            block: `${JI}|meta|rot4`,
+            block: `${Pw}|meta|rot4`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${JI} Top Left|meta|rot4`,
+            block: `_${Pw} Top Left|meta|rot4`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${JI} Top Right|meta|rot4`,
+            block: `_${Pw} Top Right|meta|rot4`,
             x: 0,
             y: 1,
             z: -1
           }, {
-            block: `_${JI} Bottom Right|meta|rot4`,
+            block: `_${Pw} Bottom Right|meta|rot4`,
             x: 0,
             y: 0,
             z: -1
@@ -3758,77 +3758,77 @@ export const modules = {
       }
     }
 
-    function uI(II) {
-      const JI = `_${II} Back`,
-        iI = `_${II} Dish`;
+    function Kw(ww) {
+      const Pw = `_${ww} Back`,
+        Uw = `_${ww} Dish`;
       return {
-        [II]: {
+        [ww]: {
           positions: [{
-            block: II,
+            block: ww,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: JI,
+            block: Pw,
             x: 0,
             y: 0,
             z: -1
           }, {
-            block: iI,
+            block: Uw,
             x: 0,
             y: 1,
             z: -1
           }]
         },
-        [`${II}|meta|rot2`]: {
+        [`${ww}|meta|rot2`]: {
           positions: [{
-            block: `${II}|meta|rot2`,
+            block: `${ww}|meta|rot2`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${JI}|meta|rot2`,
+            block: `${Pw}|meta|rot2`,
             x: -1,
             y: 0,
             z: 0
           }, {
-            block: `${iI}|meta|rot2`,
+            block: `${Uw}|meta|rot2`,
             x: -1,
             y: 1,
             z: 0
           }]
         },
-        [`${II}|meta|rot3`]: {
+        [`${ww}|meta|rot3`]: {
           positions: [{
-            block: `${II}|meta|rot3`,
+            block: `${ww}|meta|rot3`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${JI}|meta|rot3`,
+            block: `${Pw}|meta|rot3`,
             x: 0,
             y: 0,
             z: 1
           }, {
-            block: `${iI}|meta|rot3`,
+            block: `${Uw}|meta|rot3`,
             x: 0,
             y: 1,
             z: 1
           }]
         },
-        [`${II}|meta|rot4`]: {
+        [`${ww}|meta|rot4`]: {
           positions: [{
-            block: `${II}|meta|rot4`,
+            block: `${ww}|meta|rot4`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${JI}|meta|rot4`,
+            block: `${Pw}|meta|rot4`,
             x: 1,
             y: 0,
             z: 0
           }, {
-            block: `${iI}|meta|rot4`,
+            block: `${Uw}|meta|rot4`,
             x: 1,
             y: 1,
             z: 0
@@ -3837,22 +3837,22 @@ export const modules = {
       }
     }
 
-    function xI(II) {
-      const JI = `Small ${II} Pod`;
+    function tw(ww) {
+      const Pw = `Small ${ww} Pod`;
       return {
-        [JI]: {
+        [Pw]: {
           positions: [{
-            block: JI,
+            block: Pw,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_Small ${II} Pod Mid`,
+            block: `_Small ${ww} Pod Mid`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_Small ${II} Pod Top`,
+            block: `_Small ${ww} Pod Top`,
             x: 0,
             y: 2,
             z: 0
@@ -3860,257 +3860,257 @@ export const modules = {
         }
       }
     }
-    for (const eI in gI) {
-      for (const II of gI[eI].positions)
-        if (II.id = rI.e[II.block].id, eI === II.block && (0 !== II.x || 0 !== II.y || 0 !== II.z)) throw new Error(`Multiblock "${eI}" has main block "${II.block}" at non-origin position (${II.x}, ${II.y}, ${II.z}) - if you need to do something like this, you'll need to rethink your approach: Banners are a good template to follow.`);
-      gI[rI.e[eI].id] = gI[eI]
+    for (const Qw in pw) {
+      for (const ww of pw[Qw].positions)
+        if (ww.id = Dw.h[ww.block].id, Qw === ww.block && (0 !== ww.x || 0 !== ww.y || 0 !== ww.z)) throw new Error(`Multiblock "${Qw}" has main block "${ww.block}" at non-origin position (${ww.x}, ${ww.y}, ${ww.z}) - if you need to do something like this, you'll need to rethink your approach: Banners are a good template to follow.`);
+      pw[Dw.h[Qw].id] = pw[Qw]
     }
-    const kI = {};
-    for (const eI in gI)
+    const ew = {};
+    for (const Qw in pw)
       for (const {
-          block: II,
-          x: JI,
-          y: iI,
-          z: pI
+          block: ww,
+          x: Pw,
+          y: Uw,
+          z: Fw
         }
-        of gI[eI].positions) {
-        const mI = {
-          mainMultiblock: eI,
-          compX: JI,
-          compY: iI,
-          compZ: pI
+        of pw[Qw].positions) {
+        const uw = {
+          mainMultiblock: Qw,
+          compX: Pw,
+          compY: Uw,
+          compZ: Fw
         };
-        kI[II] = mI, kI[rI.e[II].id] = mI
+        ew[ww] = uw, ew[Dw.h[ww].id] = uw
       }
   },
-  45947: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => wI,
-      i: () => gI
+  45367: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => ow,
+      f: () => pw
     });
-    var pI = iI(12989),
-      rI = iI(13040),
-      mI = iI(13043);
-    const EI = rI.r.map((II => {
+    var Fw = Uw(12813),
+      Dw = Uw(12859),
+      uw = Uw(12864);
+    const jw = Dw.p.map((ww => {
       let {
-        dx: JI,
-        dz: iI
-      } = II;
-      return [JI, 0, iI]
+        dx: Pw,
+        dz: Uw
+      } = ww;
+      return [Pw, 0, Uw]
     }));
 
-    function gI(II) {
-      const JI = pI.e[II];
-      return !!JI && II !== pI.b && !JI.model && !JI.Pk && !1 !== JI.solid && !JI.gL
+    function pw(ww) {
+      const Pw = Fw.h[ww];
+      return !!Pw && ww !== Fw.d && !Pw.model && !Pw.pe && !1 !== Pw.solid && !Pw.UZ
     }
-    class wI {
-      constructor(II) {
-        this.model = II, this.reshapeOffsets = [...EI, [0, -1, 0]]
+    class ow {
+      constructor(ww) {
+        this.model = ww, this.reshapeOffsets = [...jw, [0, -1, 0]]
       }
-      handles(II) {
-        const JI = pI.e[II];
-        return (null === JI || void 0 === JI ? void 0 : JI.model) === this.model && void 0 !== JI.attachedTop
+      handles(ww) {
+        const Pw = Fw.h[ww];
+        return (null === Pw || void 0 === Pw ? void 0 : Pw.model) === this.model && void 0 !== Pw.attachedTop
       }
-      affects(II) {
-        return this.handles(II) || gI(II) || (0, mI.q)(pI.e[II])
+      affects(ww) {
+        return this.handles(ww) || pw(ww) || (0, uw.t)(Fw.h[ww])
       }
-      shape(II, JI, iI, EI, wI) {
-        let MI = this.handles(II(JI, iI + 1, EI)) ? rI.h : 0;
-        return rI.r.forEach(((wI, uI) => {
+      shape(ww, Pw, Uw, jw, ow) {
+        let Lw = this.handles(ww(Pw, Uw + 1, jw)) ? Dw.i : 0;
+        return Dw.p.forEach(((ow, Kw) => {
           let {
-            dx: xI,
-            dz: kI
-          } = wI;
-          const eI = II(JI + xI, iI, EI + kI);
-          (this.handles(eI) || gI(eI) || function(II, JI) {
-            const iI = pI.e[II];
-            return (0, mI.q)(iI) && (0, mI.o)(iI.meta.rot) === (0 !== rI.r[JI].dx)
-          }(eI, uI)) && (MI |= 1 << uI)
-        })), (0, pI.g)((0, rI.l)(pI.e[wI].meta.rootName, MI))
+            dx: tw,
+            dz: ew
+          } = ow;
+          const Qw = ww(Pw + tw, Uw, jw + ew);
+          (this.handles(Qw) || pw(Qw) || function(ww, Pw) {
+            const Uw = Fw.h[ww];
+            return (0, uw.t)(Uw) && (0, uw.o)(Uw.meta.rot) === (0 !== Dw.p[Pw].dx)
+          }(Qw, Kw)) && (Lw |= 1 << Kw)
+        })), (0, Fw.k)((0, Dw.k)(Fw.h[ow].meta.rootName, Lw))
       }
     }
   },
-  45930: (II, JI, iI) => {
-    function pI(II, JI) {
-      var iI;
-      JI || (JI = {});
-      const pI = null !== (iI = JI.customAttributes) && void 0 !== iI ? iI : {};
-      var rI, mI, EI;
-      "Gun" === (null === II || void 0 === II ? void 0 : II.type) && (pI.shotsLeft = null !== (rI = null !== (mI = pI.shotsLeft) && void 0 !== mI ? mI : null === (EI = pI.gunStats) || void 0 === EI ? void 0 : EI.clipSize) && void 0 !== rI ? rI : II.clipSize);
-      if (pI.enchantmentTier && (pI.enchantmentTier = pI.enchantmentTier.toString()), pI.enchantments)
-        for (const xI in pI.enchantments) {
-          const II = pI.enchantments[xI];
-          if ("number" !== typeof II) {
-            const JI = parseInt(II);
-            isNaN(JI) || JI < 0 ? pI.enchantments[xI] = void 0 : pI.enchantments[xI] = JI > 1e9 ? 1e9 : JI
+  45344: (ww, Pw, Uw) => {
+    function Fw(ww, Pw) {
+      var Uw;
+      Pw || (Pw = {});
+      const Fw = null !== (Uw = Pw.customAttributes) && void 0 !== Uw ? Uw : {};
+      var Dw, uw, jw;
+      "Gun" === (null === ww || void 0 === ww ? void 0 : ww.type) && (Fw.shotsLeft = null !== (Dw = null !== (uw = Fw.shotsLeft) && void 0 !== uw ? uw : null === (jw = Fw.gunStats) || void 0 === jw ? void 0 : jw.clipSize) && void 0 !== Dw ? Dw : ww.clipSize);
+      if (Fw.enchantmentTier && (Fw.enchantmentTier = Fw.enchantmentTier.toString()), Fw.enchantments)
+        for (const tw in Fw.enchantments) {
+          const ww = Fw.enchantments[tw];
+          if ("number" !== typeof ww) {
+            const Pw = parseInt(ww);
+            isNaN(Pw) || Pw < 0 ? Fw.enchantments[tw] = void 0 : Fw.enchantments[tw] = Pw > 1e9 ? 1e9 : Pw
           }
         }
-      if (pI.enchantmentData)
-        for (const xI in pI.enchantmentData) {
-          const II = pI.enchantmentData[xI];
-          if (!II) continue;
-          if ("object" !== typeof II) {
-            pI.enchantmentData[xI] = void 0;
+      if (Fw.enchantmentData)
+        for (const tw in Fw.enchantmentData) {
+          const ww = Fw.enchantmentData[tw];
+          if (!ww) continue;
+          if ("object" !== typeof ww) {
+            Fw.enchantmentData[tw] = void 0;
             continue
           }
-          const JI = II.icon,
-            iI = II.description;
-          var gI, wI, MI, uI;
-          if ("string" !== typeof JI) pI.enchantmentData[xI].icon = null !== (gI = null === JI || void 0 === JI || null === (wI = JI.toString) || void 0 === wI ? void 0 : wI.call(JI)) && void 0 !== gI ? gI : void 0;
-          if ("string" !== typeof iI) pI.enchantmentData[xI].description = null !== (MI = null === iI || void 0 === iI || null === (uI = iI.toString) || void 0 === uI ? void 0 : uI.call(iI)) && void 0 !== MI ? MI : void 0
+          const Pw = ww.icon,
+            Uw = ww.description;
+          var pw, ow, Lw, Kw;
+          if ("string" !== typeof Pw) Fw.enchantmentData[tw].icon = null !== (pw = null === Pw || void 0 === Pw || null === (ow = Pw.toString) || void 0 === ow ? void 0 : ow.call(Pw)) && void 0 !== pw ? pw : void 0;
+          if ("string" !== typeof Uw) Fw.enchantmentData[tw].description = null !== (Lw = null === Uw || void 0 === Uw || null === (Kw = Uw.toString) || void 0 === Kw ? void 0 : Kw.call(Uw)) && void 0 !== Lw ? Lw : void 0
         }
-      return JI.customAttributes = pI, JI
+      return Pw.customAttributes = Fw, Pw
     }
-    iI.d(JI, {
-      b: () => pI
+    Uw.d(Pw, {
+      e: () => Fw
     })
   },
-  45945: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => KI,
-      f: () => wI,
-      j: () => yI
+  45361: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => Aw,
+      f: () => ow,
+      g: () => lw
     });
-    var pI = iI(12989),
-      rI = iI(13020),
-      mI = iI(45947);
-    const EI = (0, pI.g)("Noticeboard"),
-      gI = (0, pI.g)("Standing Noticeboard|meta|rot4|lrud");
+    var Fw = Uw(12813),
+      Dw = Uw(12847),
+      uw = Uw(45367);
+    const jw = (0, Fw.k)("Noticeboard"),
+      pw = (0, Fw.k)("Standing Noticeboard|meta|rot4|lrud");
 
-    function wI(II) {
-      return EI <= II && II <= gI
+    function ow(ww) {
+      return jw <= ww && ww <= pw
     }
-    const MI = new Uint8Array(gI - EI + 1);
-    for (let cI = EI; cI <= gI; cI++) MI[cI - EI] = (0, rI.s)(pI.e[cI].meta.metaStr);
-    const uI = 64,
-      xI = uI * uI,
-      [kI, eI, PI, DI] = [0, 1, 2, 3];
+    const Lw = new Uint8Array(pw - jw + 1);
+    for (let dw = jw; dw <= pw; dw++) Lw[dw - jw] = (0, Dw.v)(Fw.h[dw].meta.metaStr);
+    const Kw = 64,
+      tw = Kw * Kw,
+      [ew, Qw, hw, Ew] = [0, 1, 2, 3];
 
-    function LI(II) {
-      var JI, iI;
-      return "string" === typeof(null === II || void 0 === II || null === (JI = II.persisted) || void 0 === JI || null === (iI = JI.shared) || void 0 === iI ? void 0 : iI.text)
-    }
-
-    function XI(II, JI) {
-      let [iI, , pI] = JI;
-      const [mI, , EI] = rI.w[II][eI];
-      return iI * mI + pI * EI
+    function Zw(ww) {
+      var Pw, Uw;
+      return "string" === typeof(null === ww || void 0 === ww || null === (Pw = ww.persisted) || void 0 === Pw || null === (Uw = Pw.shared) || void 0 === Uw ? void 0 : Uw.text)
     }
 
-    function HI(II, JI, iI) {
-      return iI[1] - JI[1] || XI(II, JI) - XI(II, iI)
+    function gw(ww, Pw) {
+      let [Uw, , Fw] = Pw;
+      const [uw, , jw] = Dw.z[ww][Qw];
+      return Uw * uw + Fw * jw
     }
 
-    function qI(II, JI, iI, mI, gI) {
-      var wI;
-      let uI = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : II(JI[0], JI[1], JI[2]);
-      if (!(MI[uI - EI] & 1 << iI)) return null;
-      const [xI, kI, eI] = rI.w[gI][iI], PI = [JI[0] + xI, JI[1] + kI, JI[2] + eI], DI = II(PI[0], PI[1], PI[2]), LI = null === (wI = pI.e[DI]) || void 0 === wI ? void 0 : wI.meta;
-      return (null === LI || void 0 === LI ? void 0 : LI.rootId) === mI && LI.rot === gI && MI[DI - EI] & 1 << (1 ^ iI) ? PI : null
+    function Ww(ww, Pw, Uw) {
+      return Uw[1] - Pw[1] || gw(ww, Pw) - gw(ww, Uw)
     }
 
-    function hI(II, JI, iI, mI) {
-      const EI = II(JI, iI, mI);
-      if (!wI(EI)) return null;
+    function nw(ww, Pw, Uw, uw, pw) {
+      var ow;
+      let Kw = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : ww(Pw[0], Pw[1], Pw[2]);
+      if (!(Lw[Kw - jw] & 1 << Uw)) return null;
+      const [tw, ew, Qw] = Dw.z[pw][Uw], hw = [Pw[0] + tw, Pw[1] + ew, Pw[2] + Qw], Ew = ww(hw[0], hw[1], hw[2]), Zw = null === (ow = Fw.h[Ew]) || void 0 === ow ? void 0 : ow.meta;
+      return (null === Zw || void 0 === Zw ? void 0 : Zw.rootId) === uw && Zw.rot === pw && Lw[Ew - jw] & 1 << (1 ^ Uw) ? hw : null
+    }
+
+    function sw(ww, Pw, Uw, uw) {
+      const jw = ww(Pw, Uw, uw);
+      if (!ow(jw)) return null;
       const {
-        rootId: gI,
-        rot: MI
-      } = pI.e[EI].meta, xI = (JI, iI) => {
-        let pI = JI,
-          rI = 1;
-        for (let mI = qI(II, pI, iI, gI, MI); mI && rI < uI; mI = qI(II, pI, iI, gI, MI)) pI = mI, rI++;
+        rootId: pw,
+        rot: Lw
+      } = Fw.h[jw].meta, tw = (Pw, Uw) => {
+        let Fw = Pw,
+          Dw = 1;
+        for (let uw = nw(ww, Fw, Uw, pw, Lw); uw && Dw < Kw; uw = nw(ww, Fw, Uw, pw, Lw)) Fw = uw, Dw++;
         return {
-          end: pI,
-          cells: rI
+          end: Fw,
+          cells: Dw
         }
-      }, LI = xI(xI([JI, iI, mI], kI).end, PI).end, XI = xI(LI, eI).cells, [HI, , hI] = rI.w[MI][eI];
-      let ZI = 1;
-      II: for (; ZI < uI; ZI++)
-        for (let JI = 0; JI < XI; JI++)
-          if (!qI(II, [LI[0] + HI * JI, LI[1] - ZI + 1, LI[2] + hI * JI], DI, gI, MI)) break II;
+      }, Zw = tw(tw([Pw, Uw, uw], ew).end, hw).end, gw = tw(Zw, Qw).cells, [Ww, , sw] = Dw.z[Lw][Qw];
+      let aw = 1;
+      ww: for (; aw < Kw; aw++)
+        for (let Pw = 0; Pw < gw; Pw++)
+          if (!nw(ww, [Zw[0] + Ww * Pw, Zw[1] - aw + 1, Zw[2] + sw * Pw], Ew, pw, Lw)) break ww;
       return {
-        anchor: LI,
-        rootId: gI,
-        rot: MI,
-        width: XI,
-        height: ZI
+        anchor: Zw,
+        rootId: pw,
+        rot: Lw,
+        width: gw,
+        height: aw
       }
     }
 
-    function ZI(II, JI) {
-      for (const iI of function(II) {
+    function aw(ww, Pw) {
+      for (const Uw of function(ww) {
           let {
-            anchor: JI,
-            rot: iI,
-            width: pI,
-            height: mI
-          } = II;
-          const [EI, , gI] = rI.w[iI][eI], wI = [];
-          for (let rI = 0; rI < mI; rI++)
-            for (let II = 0; II < pI; II++) wI.push([JI[0] + EI * II, JI[1] - rI, JI[2] + gI * II]);
-          return wI
-        }(II))
-        if (LI(JI(iI[0], iI[1], iI[2]))) return iI;
+            anchor: Pw,
+            rot: Uw,
+            width: Fw,
+            height: uw
+          } = ww;
+          const [jw, , pw] = Dw.z[Uw][Qw], ow = [];
+          for (let Dw = 0; Dw < uw; Dw++)
+            for (let ww = 0; ww < Fw; ww++) ow.push([Pw[0] + jw * ww, Pw[1] - Dw, Pw[2] + pw * ww]);
+          return ow
+        }(ww))
+        if (Zw(Pw(Uw[0], Uw[1], Uw[2]))) return Uw;
       return null
     }
 
-    function KI(II, JI, iI, rI, mI) {
-      const EI = II(iI, rI, mI);
-      if (!wI(EI)) return null;
+    function Aw(ww, Pw, Uw, Dw, uw) {
+      const jw = ww(Uw, Dw, uw);
+      if (!ow(jw)) return null;
       const {
-        rootId: gI,
-        rot: MI
-      } = pI.e[EI].meta, uI = [
-        [iI, rI, mI]
-      ], kI = new Set([uI[0].join()]);
-      let eI = uI[0],
-        PI = null;
-      for (let pI = 0; pI < uI.length; pI++) {
-        const iI = uI[pI];
-        if (HI(MI, iI, eI) < 0 && (eI = iI), LI(JI(iI[0], iI[1], iI[2]))) {
-          const JI = hI(II, iI[0], iI[1], iI[2]);
-          (!PI || HI(MI, JI.anchor, PI.anchor) < 0) && (PI = JI)
+        rootId: pw,
+        rot: Lw
+      } = Fw.h[jw].meta, Kw = [
+        [Uw, Dw, uw]
+      ], ew = new Set([Kw[0].join()]);
+      let Qw = Kw[0],
+        hw = null;
+      for (let Fw = 0; Fw < Kw.length; Fw++) {
+        const Uw = Kw[Fw];
+        if (Ww(Lw, Uw, Qw) < 0 && (Qw = Uw), Zw(Pw(Uw[0], Uw[1], Uw[2]))) {
+          const Pw = sw(ww, Uw[0], Uw[1], Uw[2]);
+          (!hw || Ww(Lw, Pw.anchor, hw.anchor) < 0) && (hw = Pw)
         }
-        for (let JI = 0; JI < 4 && uI.length < xI; JI++) {
-          const pI = qI(II, iI, JI, gI, MI);
-          pI && !kI.has(pI.join()) && (kI.add(pI.join()), uI.push(pI))
+        for (let Pw = 0; Pw < 4 && Kw.length < tw; Pw++) {
+          const Fw = nw(ww, Uw, Pw, pw, Lw);
+          Fw && !ew.has(Fw.join()) && (ew.add(Fw.join()), Kw.push(Fw))
         }
       }
-      return PI ??= hI(II, eI[0], eI[1], eI[2]), {
-        cells: uI,
-        topLeft: eI,
-        rect: PI,
-        textCell: ZI(PI, JI)
+      return hw ??= sw(ww, Qw[0], Qw[1], Qw[2]), {
+        cells: Kw,
+        topLeft: Qw,
+        rect: hw,
+        textCell: aw(hw, Pw)
       }
     }
 
-    function yI(II, JI, iI, EI, gI) {
-      if (null !== iI && wI(iI)) {
+    function lw(ww, Pw, Uw, jw, pw) {
+      if (null !== Uw && ow(Uw)) {
         const {
-          rootName: II,
-          rot: JI
-        } = pI.e[iI].meta;
-        if (rI.w[JI].some((II => {
-            let [JI, iI, pI] = II;
-            return JI === EI[0] && iI === EI[1] && pI === EI[2]
+          rootName: ww,
+          rot: Pw
+        } = Fw.h[Uw].meta;
+        if (Dw.z[Pw].some((ww => {
+            let [Pw, Uw, Fw] = ww;
+            return Pw === jw[0] && Uw === jw[1] && Fw === jw[2]
           }))) return {
-          root: II,
-          rot: JI
+          root: ww,
+          rot: Pw
         }
       }
-      const [MI, uI] = rI.n[gI], xI = II(JI[0] - MI, JI[1], JI[2] - uI);
+      const [Lw, Kw] = Dw.q[pw], tw = ww(Pw[0] - Lw, Pw[1], Pw[2] - Kw);
       return {
-        root: (0, mI.i)(xI) ? rI.C : rI.z,
-        rot: gI
+        root: (0, uw.f)(tw) ? Dw.G : Dw.D,
+        rot: pw
       }
     }
   },
-  45941: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => pI
+  45352: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Fw
     });
-    const pI = {
-      wx: 1,
+    const Fw = {
+      Lt: 1,
       fluidDrag: -1,
       fluidDragHorizontal: -1,
       fluidDragVertical: -1,
@@ -4149,20 +4149,20 @@ export const modules = {
       airborneFallSpeedLimit: null
     }
   },
-  45939: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => dI,
-      c: () => tI,
-      g: () => jI,
-      k: () => UI,
-      o: () => sI
+  45350: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => Rw,
+      e: () => vw,
+      h: () => iw,
+      l: () => Iw,
+      o: () => Gw
     });
-    var pI = iI(9606),
-      rI = iI(12989),
-      mI = iI(45941),
-      EI = iI(468);
-    const gI = {
-        wx: .25,
+    var Fw = Uw(9371),
+      Dw = Uw(12813),
+      uw = Uw(45352),
+      jw = Uw(472);
+    const pw = {
+        Lt: .25,
         fluidDrag: 2,
         fluidDragHorizontal: 0,
         fluidDragVertical: 2,
@@ -4172,7 +4172,7 @@ export const modules = {
         canRun: !1,
         jumpMultiplier: 0,
         canAutoStep: !1,
-        canAutoStepByBlock: Object.fromEntries(EI.Cc.map((II => [II, !0]))),
+        canAutoStepByBlock: Object.fromEntries(jw.wc.map((ww => [ww, !0]))),
         pose: "sitting",
         effect: {
           name: "Boating",
@@ -4181,21 +4181,21 @@ export const modules = {
         speedMultiplier: .25,
         fluidSpeedMultiplier: 40,
         airSpeedMultiplier: 32,
-        speedMultiplierByBlock: Object.fromEntries(EI.Cc.map((II => [II, 40]))),
+        speedMultiplierByBlock: Object.fromEntries(jw.wc.map((ww => [ww, 40]))),
         movementForceMultiplier: .03,
         maxPushDistance: 7.3,
         standingFriction: .4,
         disableFootstepSounds: !0
       },
-      wI = {
-        [pI.e.WOOD]: {},
-        [pI.e.OBSIDIAN]: {
+      ow = {
+        [Fw.e.WOOD]: {},
+        [Fw.e.OBSIDIAN]: {
           effect: {
             name: "Boating",
             icon: "Obsidian Boating"
           }
         },
-        [pI.e.SPEED]: {
+        [Fw.e.SPEED]: {
           fluidSpeedMultiplier: 60,
           airSpeedMultiplier: 56,
           movementForceMultiplier: .07,
@@ -4214,14 +4214,14 @@ export const modules = {
           }
         }
       },
-      MI = {
+      Lw = {
         turnRate: 3,
         corneringSpeedDamping: .25,
         gripStrength: 10,
         gripInFluid: !1
       },
-      uI = {
-        wx: 2.5,
+      Kw = {
+        Lt: 2.5,
         fluidDrag: 1,
         fluidDragHorizontal: 1,
         fluidDragVertical: 0,
@@ -4244,15 +4244,15 @@ export const modules = {
         standingFriction: 2,
         disableFootstepSounds: !0,
         horizontalBounciness: .6,
-        steering: MI
+        steering: Lw
       },
-      xI = {
-        ...MI,
+      tw = {
+        ...Lw,
         gripStrength: 5,
         turnRate: 2.2
       },
-      kI = {
-        wx: 3,
+      ew = {
+        Lt: 3,
         gravityMultiplier: 4,
         jumpMultiplier: 3,
         speedMultiplier: 10,
@@ -4264,7 +4264,7 @@ export const modules = {
         },
         horizontalBounciness: .3,
         verticalBounciness: .4,
-        steering: xI,
+        steering: tw,
         minVerticalSpeedToBounce: 2,
         verticalImpactCameraShake: {
           minSpeed: 4,
@@ -4274,27 +4274,27 @@ export const modules = {
         }
       };
 
-    function eI(II, JI) {
+    function Qw(ww, Pw) {
       return {
-        ...kI,
-        speedMultiplier: JI,
+        ...ew,
+        speedMultiplier: Pw,
         fluidSpeedMultiplier: .02,
         effect: {
           name: "Driving",
-          icon: II
+          icon: ww
         },
         horizontalBounciness: 0,
         steering: {
-          ...xI,
+          ...tw,
           turnRate: 1.65
         }
       }
     }
-    const PI = {
-      [pI.f.KART]: {},
-      [pI.f.OFF_ROADER]: kI,
-      [pI.f.CAR]: {
-        wx: 2.75,
+    const hw = {
+      [Fw.g.KART]: {},
+      [Fw.g.OFF_ROADER]: ew,
+      [Fw.g.CAR]: {
+        Lt: 2.75,
         gravityMultiplier: 3.5,
         jumpMultiplier: 2.625,
         speedMultiplier: 11,
@@ -4306,7 +4306,7 @@ export const modules = {
         },
         horizontalBounciness: .45,
         steering: {
-          ...MI,
+          ...Lw,
           gripStrength: 7.5,
           turnRate: 2.6
         },
@@ -4317,14 +4317,14 @@ export const modules = {
           maxIntensity: .25,
           durationMs: 250
         },
-        speedMultiplierByBlock: Object.fromEntries(["Dirt", "Messy Dirt", "Rocky Dirt", "Grass Block", "Pine Grass Block", "Jungle Grass Block", "Overgrown Grass Block", "Overgrown Pine Grass Block", "Overgrown Jungle Grass Block", "Dry Grass Block", "Overgrown Dry Grass Block", "Sand", "Red Sand", "Gravel", "Clay", "Snow", "Packed Snow"].map((II => [II, .6])))
+        speedMultiplierByBlock: Object.fromEntries(["Dirt", "Messy Dirt", "Rocky Dirt", "Grass Block", "Pine Grass Block", "Jungle Grass Block", "Overgrown Grass Block", "Overgrown Pine Grass Block", "Overgrown Jungle Grass Block", "Dry Grass Block", "Overgrown Dry Grass Block", "Sand", "Red Sand", "Gravel", "Clay", "Snow", "Packed Snow"].map((ww => [ww, .6])))
       },
-      [pI.f.GOLD_MINING_DRILL]: eI("Gold Mining Drill", 5),
-      [pI.f.IRON_MINING_DRILL]: eI("Iron Mining Drill", 4),
-      [pI.f.DIAMOND_MINING_DRILL]: eI("Diamond Mining Drill", 6),
-      [pI.f.MOONSTONE_MINING_DRILL]: eI("Moonstone Mining Drill", 7),
-      [pI.f.ARMORED_CAR]: {
-        wx: 4.5,
+      [Fw.g.GOLD_MINING_DRILL]: Qw("Gold Mining Drill", 5),
+      [Fw.g.IRON_MINING_DRILL]: Qw("Iron Mining Drill", 4),
+      [Fw.g.DIAMOND_MINING_DRILL]: Qw("Diamond Mining Drill", 6),
+      [Fw.g.MOONSTONE_MINING_DRILL]: Qw("Moonstone Mining Drill", 7),
+      [Fw.g.ARMORED_CAR]: {
+        Lt: 4.5,
         gravityMultiplier: 4,
         jumpMultiplier: 2.5,
         speedMultiplier: 9,
@@ -4338,7 +4338,7 @@ export const modules = {
         horizontalBounciness: .15,
         verticalBounciness: .15,
         steering: {
-          ...MI,
+          ...Lw,
           gripStrength: 6,
           turnRate: 1.6,
           corneringSpeedDamping: .35
@@ -4353,10 +4353,10 @@ export const modules = {
       }
     };
 
-    function DI(II) {
+    function Ew(ww) {
       return {
         model: "cameraDirection",
-        maxSpeed: II,
+        maxSpeed: ww,
         minSpeed: .5,
         pitchAcceleration: .0125,
         friction: 0,
@@ -4365,7 +4365,7 @@ export const modules = {
         excessVelocityBleedPerTick: .5
       }
     }
-    const LI = {
+    const Zw = {
         gravityMultiplier: 0,
         width: .5,
         height: 1.4,
@@ -4377,30 +4377,30 @@ export const modules = {
           icon: "Gliding"
         },
         airborneMode: {
-          activeMovementType: pI.k.GLIDING,
+          activeMovementType: Fw.j.GLIDING,
           durationMs: null,
           exitsVehicleOnEnd: !1
         },
-        airborneMovement: DI(13)
+        airborneMovement: Ew(13)
       },
-      XI = {
-        [pI.i.WOOD]: {},
-        [pI.i.IRON]: {
-          airborneMovement: DI(17)
+      gw = {
+        [Fw.h.WOOD]: {},
+        [Fw.h.IRON]: {
+          airborneMovement: Ew(17)
         },
-        [pI.i.GOLD]: {
-          airborneMovement: DI(21)
+        [Fw.h.GOLD]: {
+          airborneMovement: Ew(21)
         },
-        [pI.i.DIAMOND]: {
-          airborneMovement: DI(25)
+        [Fw.h.DIAMOND]: {
+          airborneMovement: Ew(25)
         }
       },
-      HI = {
+      Ww = {
         gravityMultiplier: 0,
         upwardImpulseOnUse: 20,
-        ...hI("Red"),
+        ...sw("Red"),
         airborneMode: {
-          activeMovementType: pI.k.FLOATING,
+          activeMovementType: Fw.j.FLOATING,
           durationMs: 16e3,
           exitsVehicleOnEnd: !0
         },
@@ -4413,149 +4413,149 @@ export const modules = {
           compensateGravity: !0
         }
       },
-      qI = {
-        [pI.b.YELLOW]: hI("Yellow"),
-        [pI.b.WHITE]: hI("White"),
-        [pI.b.RED]: hI("Red"),
-        [pI.b.PURPLE]: hI("Purple"),
-        [pI.b.PINK]: hI("Pink"),
-        [pI.b.ORANGE]: hI("Orange"),
-        [pI.b.MAGENTA]: hI("Magenta"),
-        [pI.b.LIME]: hI("Lime"),
-        [pI.b.LIGHT_GRAY]: hI("Light Gray"),
-        [pI.b.LIGHT_BLUE]: hI("Light Blue"),
-        [pI.b.GREEN]: hI("Green"),
-        [pI.b.GRAY]: hI("Gray"),
-        [pI.b.CYAN]: hI("Cyan"),
-        [pI.b.BROWN]: hI("Brown"),
-        [pI.b.BLUE]: hI("Blue"),
-        [pI.b.BLACK]: hI("Black")
+      nw = {
+        [Fw.b.YELLOW]: sw("Yellow"),
+        [Fw.b.WHITE]: sw("White"),
+        [Fw.b.RED]: sw("Red"),
+        [Fw.b.PURPLE]: sw("Purple"),
+        [Fw.b.PINK]: sw("Pink"),
+        [Fw.b.ORANGE]: sw("Orange"),
+        [Fw.b.MAGENTA]: sw("Magenta"),
+        [Fw.b.LIME]: sw("Lime"),
+        [Fw.b.LIGHT_GRAY]: sw("Light Gray"),
+        [Fw.b.LIGHT_BLUE]: sw("Light Blue"),
+        [Fw.b.GREEN]: sw("Green"),
+        [Fw.b.GRAY]: sw("Gray"),
+        [Fw.b.CYAN]: sw("Cyan"),
+        [Fw.b.BROWN]: sw("Brown"),
+        [Fw.b.BLUE]: sw("Blue"),
+        [Fw.b.BLACK]: sw("Black")
       };
 
-    function hI(II) {
+    function sw(ww) {
       return {
         effect: {
           name: "Floating",
-          icon: `${II} Balloon`,
+          icon: `${ww} Balloon`,
           duration: 16e3
         }
       }
     }
-    const ZI = {
-      [pI.s.ROTATION_1]: {
+    const aw = {
+      [Fw.o.ROTATION_1]: {
         fixedHeading: 0
       },
-      [pI.s.ROTATION_2]: {
+      [Fw.o.ROTATION_2]: {
         fixedHeading: Math.PI / 2
       },
-      [pI.s.ROTATION_3]: {
+      [Fw.o.ROTATION_3]: {
         fixedHeading: Math.PI
       },
-      [pI.s.ROTATION_4]: {
+      [Fw.o.ROTATION_4]: {
         fixedHeading: -Math.PI / 2
       }
     };
-    var KI = function(II) {
-      return II[II.Unset = 0] = "Unset", II[II.Off = 1] = "Off", II[II.On = 2] = "On", II
-    }(KI || {});
-    class yI {
-      constructor(II, JI) {
+    var Aw = function(ww) {
+      return ww[ww.Unset = 0] = "Unset", ww[ww.Off = 1] = "Off", ww[ww.On = 2] = "On", ww
+    }(Aw || {});
+    class lw {
+      constructor(ww, Pw) {
         this.baseSettings = void 0, this.tierSettings = void 0, this.minSettings = void 0, this.maxSettings = void 0, this.baseBlockLookups = void 0, this.tierBlockLookups = void 0, this.baseSettings = {
-          ...mI.d,
-          ...II
+          ...uw.e,
+          ...ww
         };
-        const iI = {};
-        for (const mI in JI) {
-          const II = Number(mI);
-          iI[II] = {
+        const Uw = {};
+        for (const uw in Pw) {
+          const ww = Number(uw);
+          Uw[ww] = {
             ...this.baseSettings,
-            ...JI[II]
+            ...Pw[ww]
           }
         }
         this.tierSettings = {
-          ...iI
+          ...Uw
         };
-        const pI = {},
-          rI = {};
-        for (const mI in this.baseSettings) {
-          const II = this.baseSettings[mI];
-          if ("number" !== typeof II) continue;
-          let JI = II,
-            iI = II;
-          for (const pI in this.tierSettings) {
-            const II = this.tierSettings[pI][mI];
-            "number" === typeof II && (II > iI && (iI = II), II < JI && (JI = II))
+        const Fw = {},
+          Dw = {};
+        for (const uw in this.baseSettings) {
+          const ww = this.baseSettings[uw];
+          if ("number" !== typeof ww) continue;
+          let Pw = ww,
+            Uw = ww;
+          for (const Fw in this.tierSettings) {
+            const ww = this.tierSettings[Fw][uw];
+            "number" === typeof ww && (ww > Uw && (Uw = ww), ww < Pw && (Pw = ww))
           }
-          pI[mI] = JI, rI[mI] = iI
+          Fw[uw] = Pw, Dw[uw] = Uw
         }
         this.minSettings = {
-          ...pI
+          ...Fw
         }, this.maxSettings = {
-          ...rI
+          ...Dw
         };
-        const EI = this.buildTierLookups((II => II.speedMultiplierByBlock), cI),
-          gI = this.buildTierLookups((II => II.canAutoStepByBlock), nI);
+        const jw = this.buildTierLookups((ww => ww.speedMultiplierByBlock), dw),
+          pw = this.buildTierLookups((ww => ww.canAutoStepByBlock), Hw);
         this.baseBlockLookups = {
-          speedMultiplier: EI.base,
-          canAutoStep: gI.base
+          speedMultiplier: jw.base,
+          canAutoStep: pw.base
         };
-        const wI = {};
-        for (const mI in this.tierSettings) {
-          const II = Number(mI);
-          wI[II] = {
-            speedMultiplier: EI.tiers[II],
-            canAutoStep: gI.tiers[II]
+        const ow = {};
+        for (const uw in this.tierSettings) {
+          const ww = Number(uw);
+          ow[ww] = {
+            speedMultiplier: jw.tiers[ww],
+            canAutoStep: pw.tiers[ww]
           }
         }
-        this.tierBlockLookups = wI
+        this.tierBlockLookups = ow
       }
-      getAllSettingsForTier(II) {
-        return null === II ? this.baseSettings : this.tierSettings[II]
+      getAllSettingsForTier(ww) {
+        return null === ww ? this.baseSettings : this.tierSettings[ww]
       }
-      getBlockLookupsForTier(II) {
-        return null === II ? this.baseBlockLookups : this.tierBlockLookups[II]
+      getBlockLookupsForTier(ww) {
+        return null === ww ? this.baseBlockLookups : this.tierBlockLookups[ww]
       }
-      getMinSetting(II) {
-        return this.minSettings[II]
+      getMinSetting(ww) {
+        return this.minSettings[ww]
       }
-      getMaxSetting(II) {
-        return this.maxSettings[II]
+      getMaxSetting(ww) {
+        return this.maxSettings[ww]
       }
-      buildTierLookups(II, JI) {
-        const iI = II(this.baseSettings),
-          pI = JI(iI),
-          rI = {};
-        for (const mI in this.tierSettings) {
-          const EI = Number(mI),
-            gI = II(this.tierSettings[EI]);
-          rI[EI] = gI === iI ? pI : JI(gI)
+      buildTierLookups(ww, Pw) {
+        const Uw = ww(this.baseSettings),
+          Fw = Pw(Uw),
+          Dw = {};
+        for (const uw in this.tierSettings) {
+          const jw = Number(uw),
+            pw = ww(this.tierSettings[jw]);
+          Dw[jw] = pw === Uw ? Fw : Pw(pw)
         }
         return {
-          base: pI,
-          tiers: rI
+          base: Fw,
+          tiers: Dw
         }
       }
     }
 
-    function cI(II) {
-      return (0, EI.Hc)(II) ? null : (0, EI.bb)(rI.i, (JI => {
-        var iI;
-        return null !== (iI = II[(0, rI.c)(JI)]) && void 0 !== iI ? iI : 1
+    function dw(ww) {
+      return (0, jw.yc)(ww) ? null : (0, jw.$)(Dw.l, (Pw => {
+        var Uw;
+        return null !== (Uw = ww[(0, Dw.e)(Pw)]) && void 0 !== Uw ? Uw : 1
       }), Float64Array)
     }
 
-    function nI(II) {
-      return (0, EI.Hc)(II) ? null : (0, EI.bb)(rI.i, (JI => {
-        const iI = II[(0, rI.c)(JI)];
-        return void 0 === iI ? KI.Unset : iI ? KI.On : KI.Off
+    function Hw(ww) {
+      return (0, jw.yc)(ww) ? null : (0, jw.$)(Dw.l, (Pw => {
+        const Uw = ww[(0, Dw.e)(Pw)];
+        return void 0 === Uw ? Aw.Unset : Uw ? Aw.On : Aw.Off
       }), Uint8Array)
     }
-    const CI = {
-      [pI.o.DEFAULT]: new yI(mI.d, {}),
-      [pI.o.BOAT]: new yI(gI, wI),
-      [pI.o.GLIDER]: new yI(LI, XI),
-      [pI.o.BALLOON]: new yI(HI, qI),
-      [pI.o.SLEEPING]: new yI({
+    const qw = {
+      [Fw.k.DEFAULT]: new lw(uw.e, {}),
+      [Fw.k.BOAT]: new lw(pw, ow),
+      [Fw.k.GLIDER]: new lw(Zw, gw),
+      [Fw.k.BALLOON]: new lw(Ww, nw),
+      [Fw.k.SLEEPING]: new lw({
         canRun: !1,
         jumpMultiplier: 0,
         speedMultiplier: 0,
@@ -4566,9 +4566,9 @@ export const modules = {
         },
         movementForceMultiplier: 0,
         disableBaseMovement: !0
-      }, ZI),
-      [pI.o.RIDING_MOB]: new yI({
-        wx: 1,
+      }, aw),
+      [Fw.k.RIDING_MOB]: new lw({
+        Lt: 1,
         fluidDrag: 4,
         gravityMultiplier: 6,
         canRun: !0,
@@ -4583,9 +4583,9 @@ export const modules = {
         speedMultiplier: 2.25,
         movementForceMultiplier: .9
       }, {}),
-      [pI.o.CAR]: new yI(uI, PI),
-      [pI.o.HOVERCRAFT]: new yI({
-        wx: .5,
+      [Fw.k.CAR]: new lw(Kw, hw),
+      [Fw.k.HOVERCRAFT]: new lw({
+        Lt: .5,
         fluidDrag: 2,
         fluidDragHorizontal: 0,
         fluidDragVertical: 2,
@@ -4608,20 +4608,20 @@ export const modules = {
         disableFootstepSounds: !0
       }, {})
     };
-    const FI = (0, rI.g)("Water"),
-      NI = (0, rI.g)("Lava"),
-      AI = (0, rI.g)("Air"),
-      VI = (0, rI.g)("River Water"),
-      bI = {
+    const Mw = (0, Dw.k)("Water"),
+      mw = (0, Dw.k)("Lava"),
+      fw = (0, Dw.k)("Air"),
+      Bw = (0, Dw.k)("River Water"),
+      zw = {
         physicsState: {
-          type: pI.o.CAR,
-          tier: pI.f.KART
+          type: Fw.k.CAR,
+          tier: Fw.g.KART
         },
         validBlockIds: "solidBlocks",
         meshSize: 4,
         placeSound: null
       },
-      WI = {
+      Yw = {
         validBlockIds: "solidBlocks",
         meshSize: 4,
         placeSound: null,
@@ -4631,12 +4631,12 @@ export const modules = {
         }]
       };
 
-    function GI(II, JI, iI) {
+    function Sw(ww, Pw, Uw) {
       return {
-        meshItemName: `INTERNAL_MESH_${II}`,
+        meshItemName: `INTERNAL_MESH_${ww}`,
         physicsState: {
-          type: pI.o.CAR,
-          tier: JI
+          type: Fw.k.CAR,
+          tier: Pw
         },
         validBlockIds: "solidBlocks",
         meshSize: 4,
@@ -4648,47 +4648,47 @@ export const modules = {
         settings: {
           effect: {
             name: "Driving",
-            icon: II
+            icon: ww
           },
-          ...iI
+          ...Uw
         }
       }
     }
-    const jI = {
+    const iw = {
       Boat: {
         meshItemName: "INTERNAL_MESH_Boat",
         physicsState: {
-          type: pI.o.BOAT,
-          tier: pI.e.WOOD
+          type: Fw.k.BOAT,
+          tier: Fw.e.WOOD
         },
-        validBlockIds: [FI, NI],
+        validBlockIds: [Mw, mw],
         meshSize: 1.2,
         placeSound: "splash1"
       },
       "Obsidian Boat": {
         meshItemName: "INTERNAL_MESH_Obsidian Boat",
         physicsState: {
-          type: pI.o.BOAT,
-          tier: pI.e.OBSIDIAN
+          type: Fw.k.BOAT,
+          tier: Fw.e.OBSIDIAN
         },
-        validBlockIds: [FI, NI],
+        validBlockIds: [Mw, mw],
         meshSize: 1.2,
         placeSound: "splash1"
       },
       Speedboat: {
         meshItemName: "INTERNAL_MESH_Speedboat",
         physicsState: {
-          type: pI.o.BOAT,
-          tier: pI.e.SPEED
+          type: Fw.k.BOAT,
+          tier: Fw.e.SPEED
         },
-        validBlockIds: [FI],
+        validBlockIds: [Mw],
         meshSize: 1.2,
         placeSound: "splash1"
       },
       Hovercraft: {
         meshItemName: "INTERNAL_MESH_Hovercraft",
         physicsState: {
-          type: pI.o.HOVERCRAFT,
+          type: Fw.k.HOVERCRAFT,
           tier: null
         },
         validBlockIds: "solidBlocksOrFluid",
@@ -4696,74 +4696,74 @@ export const modules = {
         placeSound: null
       },
       "Yellow Kart": {
-        ...bI,
+        ...zw,
         meshItemName: "INTERNAL_MESH_Yellow Kart"
       },
       "White Kart": {
-        ...bI,
+        ...zw,
         meshItemName: "INTERNAL_MESH_White Kart"
       },
       "Red Kart": {
-        ...bI,
+        ...zw,
         meshItemName: "INTERNAL_MESH_Red Kart"
       },
       "Purple Kart": {
-        ...bI,
+        ...zw,
         meshItemName: "INTERNAL_MESH_Purple Kart"
       },
       "Pink Kart": {
-        ...bI,
+        ...zw,
         meshItemName: "INTERNAL_MESH_Pink Kart"
       },
       "Orange Kart": {
-        ...bI,
+        ...zw,
         meshItemName: "INTERNAL_MESH_Orange Kart"
       },
       "Magenta Kart": {
-        ...bI,
+        ...zw,
         meshItemName: "INTERNAL_MESH_Magenta Kart"
       },
       "Lime Kart": {
-        ...bI,
+        ...zw,
         meshItemName: "INTERNAL_MESH_Lime Kart"
       },
       "Light Gray Kart": {
-        ...bI,
+        ...zw,
         meshItemName: "INTERNAL_MESH_Light Gray Kart"
       },
       "Light Blue Kart": {
-        ...bI,
+        ...zw,
         meshItemName: "INTERNAL_MESH_Light Blue Kart"
       },
       "Green Kart": {
-        ...bI,
+        ...zw,
         meshItemName: "INTERNAL_MESH_Green Kart"
       },
       "Gray Kart": {
-        ...bI,
+        ...zw,
         meshItemName: "INTERNAL_MESH_Gray Kart"
       },
       "Cyan Kart": {
-        ...bI,
+        ...zw,
         meshItemName: "INTERNAL_MESH_Cyan Kart"
       },
       "Brown Kart": {
-        ...bI,
+        ...zw,
         meshItemName: "INTERNAL_MESH_Brown Kart"
       },
       "Blue Kart": {
-        ...bI,
+        ...zw,
         meshItemName: "INTERNAL_MESH_Blue Kart"
       },
       "Black Kart": {
-        ...bI,
+        ...zw,
         meshItemName: "INTERNAL_MESH_Black Kart"
       },
       "Off Roader": {
         meshItemName: "INTERNAL_MESH_Off Roader",
         physicsState: {
-          type: pI.o.CAR,
-          tier: pI.f.OFF_ROADER
+          type: Fw.k.CAR,
+          tier: Fw.g.OFF_ROADER
         },
         validBlockIds: "solidBlocks",
         meshSize: 4,
@@ -4777,42 +4777,42 @@ export const modules = {
         }]
       },
       "Gold Mining Drill": {
-        ...WI,
+        ...Yw,
         meshItemName: "INTERNAL_MESH_Gold Mining Drill",
         physicsState: {
-          type: pI.o.CAR,
-          tier: pI.f.GOLD_MINING_DRILL
+          type: Fw.k.CAR,
+          tier: Fw.g.GOLD_MINING_DRILL
         }
       },
       "Iron Mining Drill": {
-        ...WI,
+        ...Yw,
         meshItemName: "INTERNAL_MESH_Iron Mining Drill",
         physicsState: {
-          type: pI.o.CAR,
-          tier: pI.f.IRON_MINING_DRILL
+          type: Fw.k.CAR,
+          tier: Fw.g.IRON_MINING_DRILL
         }
       },
       "Diamond Mining Drill": {
-        ...WI,
+        ...Yw,
         meshItemName: "INTERNAL_MESH_Diamond Mining Drill",
         physicsState: {
-          type: pI.o.CAR,
-          tier: pI.f.DIAMOND_MINING_DRILL
+          type: Fw.k.CAR,
+          tier: Fw.g.DIAMOND_MINING_DRILL
         }
       },
       "Moonstone Mining Drill": {
-        ...WI,
+        ...Yw,
         meshItemName: "INTERNAL_MESH_Moonstone Mining Drill",
         physicsState: {
-          type: pI.o.CAR,
-          tier: pI.f.MOONSTONE_MINING_DRILL
+          type: Fw.k.CAR,
+          tier: Fw.g.MOONSTONE_MINING_DRILL
         }
       },
       "Armored Car": {
         meshItemName: "INTERNAL_MESH_Armored Car",
         physicsState: {
-          type: pI.o.CAR,
-          tier: pI.f.ARMORED_CAR
+          type: Fw.k.CAR,
+          tier: Fw.g.ARMORED_CAR
         },
         validBlockIds: "solidBlocks",
         meshSize: 4,
@@ -4828,27 +4828,27 @@ export const modules = {
       "Light Blue Car": {
         meshItemName: "INTERNAL_MESH_Car",
         physicsState: {
-          type: pI.o.CAR,
-          tier: pI.f.CAR
+          type: Fw.k.CAR,
+          tier: Fw.g.CAR
         },
         validBlockIds: "solidBlocks",
         meshSize: 4,
         placeSound: null
       },
-      "City Mini": GI("City Mini", pI.f.CAR),
-      "Muscle Car": GI("Muscle Car", pI.f.CAR),
-      "Police Car": GI("Police Car", pI.f.CAR),
-      "F1 Racer": GI("F1 Racer", pI.f.KART),
-      Truck: GI("Truck", pI.f.ARMORED_CAR),
-      "Monster Truck": GI("Monster Truck", pI.f.OFF_ROADER),
+      "City Mini": Sw("City Mini", Fw.g.CAR),
+      "Muscle Car": Sw("Muscle Car", Fw.g.CAR),
+      "Police Car": Sw("Police Car", Fw.g.CAR),
+      "F1 Racer": Sw("F1 Racer", Fw.g.KART),
+      Truck: Sw("Truck", Fw.g.ARMORED_CAR),
+      "Monster Truck": Sw("Monster Truck", Fw.g.OFF_ROADER),
       "Amphibious Buggy": {
-        ...GI("Amphibious Buggy", pI.f.OFF_ROADER, {
-          wx: .5,
+        ...Sw("Amphibious Buggy", Fw.g.OFF_ROADER, {
+          Lt: .5,
           fluidDragVertical: 2,
           fluidDragHorizontal: .5,
           fluidSpeedMultiplier: .6,
           steering: {
-            ...(oI = pI.o.CAR, fI = pI.f.OFF_ROADER, CI[oI].getAllSettingsForTier(fI)).steering,
+            ...(kw = Fw.k.CAR, xw = Fw.g.OFF_ROADER, qw[kw].getAllSettingsForTier(xw)).steering,
             gripInFluid: !0
           }
         }),
@@ -4858,218 +4858,218 @@ export const modules = {
           height: 1.2
         }
       },
-      Motorcycle: GI("Motorcycle", pI.f.KART)
+      Motorcycle: Sw("Motorcycle", Fw.g.KART)
     };
-    var oI, fI;
-    const sI = Object.values(jI).map((II => II.meshItemName));
+    var kw, xw;
+    const Gw = Object.values(iw).map((ww => ww.meshItemName));
 
-    function tI(II, JI) {
-      const iI = II.validBlockIds;
-      if (Array.isArray(iI)) return iI.includes(JI) || JI === VI && iI.includes(FI);
-      if (JI === AI) return !1;
-      if ("solidBlocks" === iI) return !0 !== rI.e[JI].Pk;
-      if ("solidBlocksOrFluid" === iI) return !0;
-      throw new Error(`Unsupported validBlockIds for ${JI}: ${JSON.stringify(iI)}`)
+    function vw(ww, Pw) {
+      const Uw = ww.validBlockIds;
+      if (Array.isArray(Uw)) return Uw.includes(Pw) || Pw === Bw && Uw.includes(Mw);
+      if (Pw === fw) return !1;
+      if ("solidBlocks" === Uw) return !0 !== Dw.h[Pw].pe;
+      if ("solidBlocksOrFluid" === Uw) return !0;
+      throw new Error(`Unsupported validBlockIds for ${Pw}: ${JSON.stringify(Uw)}`)
     }
-    const SI = {
+    const Cw = {
         meshAttachment: {
           size: .12,
           offset: [0, 1.8, -.24],
           rotation: [0, 0, 0]
         }
       },
-      TI = {
+      yw = {
         "Yellow Balloon": {
-          ...SI,
+          ...Cw,
           physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.YELLOW
+            type: Fw.k.BALLOON,
+            tier: Fw.b.YELLOW
           }
         },
         "White Balloon": {
-          ...SI,
+          ...Cw,
           physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.WHITE
+            type: Fw.k.BALLOON,
+            tier: Fw.b.WHITE
           }
         },
         "Red Balloon": {
-          ...SI,
+          ...Cw,
           physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.RED
+            type: Fw.k.BALLOON,
+            tier: Fw.b.RED
           }
         },
         "Purple Balloon": {
-          ...SI,
+          ...Cw,
           physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.PURPLE
+            type: Fw.k.BALLOON,
+            tier: Fw.b.PURPLE
           }
         },
         "Pink Balloon": {
-          ...SI,
+          ...Cw,
           physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.PINK
+            type: Fw.k.BALLOON,
+            tier: Fw.b.PINK
           }
         },
         "Orange Balloon": {
-          ...SI,
+          ...Cw,
           physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.ORANGE
+            type: Fw.k.BALLOON,
+            tier: Fw.b.ORANGE
           }
         },
         "Magenta Balloon": {
-          ...SI,
+          ...Cw,
           physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.MAGENTA
+            type: Fw.k.BALLOON,
+            tier: Fw.b.MAGENTA
           }
         },
         "Lime Balloon": {
-          ...SI,
+          ...Cw,
           physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.LIME
+            type: Fw.k.BALLOON,
+            tier: Fw.b.LIME
           }
         },
         "Light Gray Balloon": {
-          ...SI,
+          ...Cw,
           physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.LIGHT_GRAY
+            type: Fw.k.BALLOON,
+            tier: Fw.b.LIGHT_GRAY
           }
         },
         "Light Blue Balloon": {
-          ...SI,
+          ...Cw,
           physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.LIGHT_BLUE
+            type: Fw.k.BALLOON,
+            tier: Fw.b.LIGHT_BLUE
           }
         },
         "Green Balloon": {
-          ...SI,
+          ...Cw,
           physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.GREEN
+            type: Fw.k.BALLOON,
+            tier: Fw.b.GREEN
           }
         },
         "Gray Balloon": {
-          ...SI,
+          ...Cw,
           physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.GRAY
+            type: Fw.k.BALLOON,
+            tier: Fw.b.GRAY
           }
         },
         "Cyan Balloon": {
-          ...SI,
+          ...Cw,
           physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.CYAN
+            type: Fw.k.BALLOON,
+            tier: Fw.b.CYAN
           }
         },
         "Brown Balloon": {
-          ...SI,
+          ...Cw,
           physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.BROWN
+            type: Fw.k.BALLOON,
+            tier: Fw.b.BROWN
           }
         },
         "Blue Balloon": {
-          ...SI,
+          ...Cw,
           physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.BLUE
+            type: Fw.k.BALLOON,
+            tier: Fw.b.BLUE
           }
         },
         "Black Balloon": {
-          ...SI,
+          ...Cw,
           physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.BLACK
+            type: Fw.k.BALLOON,
+            tier: Fw.b.BLACK
           }
         }
       };
 
-    function dI(II) {
-      var JI;
-      return null === II || void 0 === II ? null : null !== (JI = TI[II]) && void 0 !== JI ? JI : null
+    function Rw(ww) {
+      var Pw;
+      return null === ww || void 0 === ww ? null : null !== (Pw = yw[ww]) && void 0 !== Pw ? Pw : null
     }
-    const aI = {
+    const Ow = {
         meshAttachment: {
           size: 3,
           offset: [0, .72, .3],
           rotation: [-Math.PI / 2, Math.PI, Math.PI]
         }
       },
-      OI = {
+      Tw = {
         "Wood Hang Glider": {
-          ...aI,
+          ...Ow,
           physicsState: {
-            type: pI.o.GLIDER,
-            tier: pI.i.WOOD
+            type: Fw.k.GLIDER,
+            tier: Fw.h.WOOD
           }
         },
         "Iron Hang Glider": {
-          ...aI,
+          ...Ow,
           physicsState: {
-            type: pI.o.GLIDER,
-            tier: pI.i.IRON
+            type: Fw.k.GLIDER,
+            tier: Fw.h.IRON
           }
         },
         "Gold Hang Glider": {
-          ...aI,
+          ...Ow,
           physicsState: {
-            type: pI.o.GLIDER,
-            tier: pI.i.GOLD
+            type: Fw.k.GLIDER,
+            tier: Fw.h.GOLD
           }
         },
         "Diamond Hang Glider": {
-          ...aI,
+          ...Ow,
           physicsState: {
-            type: pI.o.GLIDER,
-            tier: pI.i.DIAMOND
+            type: Fw.k.GLIDER,
+            tier: Fw.h.DIAMOND
           }
         }
       };
-    const YI = new Set(Object.values(TI).map((II => II.physicsState.type))),
-      RI = new Set(Object.values(OI).map((II => II.physicsState.type)));
+    const Jw = new Set(Object.values(yw).map((ww => ww.physicsState.type))),
+      Vw = new Set(Object.values(Tw).map((ww => ww.physicsState.type)));
 
-    function QI(II) {
-      return II === pI.o.DEFAULT || function(II) {
-        return YI.has(II) || RI.has(II)
-      }(II)
+    function rw(ww) {
+      return ww === Fw.k.DEFAULT || function(ww) {
+        return Jw.has(ww) || Vw.has(ww)
+      }(ww)
     }
 
-    function UI(II) {
-      return !QI(II) && II !== pI.o.SLEEPING
+    function Iw(ww) {
+      return !rw(ww) && ww !== Fw.k.SLEEPING
     }
   },
-  45955: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => mI,
-      i: () => EI,
-      m: () => rI,
-      n: () => gI
+  45369: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => uw,
+      e: () => jw,
+      h: () => Dw,
+      l: () => pw
     });
-    var pI = iI(476);
-    const rI = ["Snowball", "Snowball Launcher", "Pebble", "Reinforced Pebble", "Ball", "Reinforced Ball", "Mango", "Moonstone Orb", ...iI(780).v.map((II => `${II} Spawn Orb`)), "Fireball", "RPG", "Obby RPG", "Super RPG", "Grenade Launcher", "Iceball", "Bouncy Bomb", "Coconut", "Splash Speed Potion", "Splash Speed Potion II", "Splash Defense Potion", "Splash Defense Potion II", "Splash Strength Potion", "Splash Strength Potion II", "Splash Invisibility Potion", "Splash Jump Potion", "Splash Jump Potion II", "Splash Knockback Potion", "Splash Knockback Potion II", "Splash Poison Potion", "Splash Poison Potion II", "Splash Slowness Potion", "Splash Slowness Potion II", "Splash Weakness Potion", "Splash Weakness Potion II", "Splash Milk Potion", "Splash Instant Damage Potion", "Splash Instant Damage Potion II", "Splash Regeneration Potion", "Splash Regeneration Potion II", "Splash Instant Healing Potion", "Splash Instant Healing Potion II", "Splash Haste Potion", "Splash Haste Potion II", "Splash Shield Potion", "Splash Shield Potion II", "Splash Double Jump Potion", "Splash Heat Resistance Potion", "Splash X-Ray Vision Potion", "Splash Mining Yield Potion", "Splash Mining Yield Potion II", "Splash Brain Rot Potion", "Yellow Paintball Gun", "White Paintball Gun", "Red Paintball Gun", "Purple Paintball Gun", "Pink Paintball Gun", "Orange Paintball Gun", "Magenta Paintball Gun", "Lime Paintball Gun", "Light Gray Paintball Gun", "Light Blue Paintball Gun", "Green Paintball Gun", "Gray Paintball Gun", "Cyan Paintball Gun", "Brown Paintball Gun", "Blue Paintball Gun", "Black Paintball Gun", "Yellow Heavy Paintball Gun", "White Heavy Paintball Gun", "Red Heavy Paintball Gun", "Purple Heavy Paintball Gun", "Pink Heavy Paintball Gun", "Orange Heavy Paintball Gun", "Magenta Heavy Paintball Gun", "Lime Heavy Paintball Gun", "Light Gray Heavy Paintball Gun", "Light Blue Heavy Paintball Gun", "Green Heavy Paintball Gun", "Gray Heavy Paintball Gun", "Cyan Heavy Paintball Gun", "Brown Heavy Paintball Gun", "Blue Heavy Paintball Gun", "Black Heavy Paintball Gun", "Toxin Ball", "Splash Aura XP Potion", "Splash Aura XP Potion II", "Firecracker", "Rainbow Firecracker", "White Firecracker", "Orange Firecracker", "Magenta Firecracker", "Light Blue Firecracker", "Yellow Firecracker", "Lime Firecracker", "Pink Firecracker", "Gray Firecracker", "Light Gray Firecracker", "Cyan Firecracker", "Purple Firecracker", "Blue Firecracker", "Brown Firecracker", "Green Firecracker", "Red Firecracker", "Black Firecracker", "Firecracker Pebble", "Rainbow Firecracker Pebble", "White Firecracker Pebble", "Orange Firecracker Pebble", "Magenta Firecracker Pebble", "Light Blue Firecracker Pebble", "Yellow Firecracker Pebble", "Lime Firecracker Pebble", "Pink Firecracker Pebble", "Gray Firecracker Pebble", "Light Gray Firecracker Pebble", "Cyan Firecracker Pebble", "Purple Firecracker Pebble", "Blue Firecracker Pebble", "Brown Firecracker Pebble", "Green Firecracker Pebble", "Red Firecracker Pebble", "Black Firecracker Pebble", "Blinding Pebble", "Poop", "Wood Boomerang", "Stone Boomerang", "Iron Boomerang", "Gold Boomerang", "Diamond Boomerang", "Moonstone Boomerang", ...pI.l, "67 Base Projectile", "67 Boosted Projectile", "Capitano Grenade", "Scatter Pellet", "Lucky Bomb", "Unlucky Bomb", "Swap Orb"],
-      mI = ["Obby RPG"];
+    var Fw = Uw(475);
+    const Dw = ["Snowball", "Snowball Launcher", "Pebble", "Reinforced Pebble", "Ball", "Reinforced Ball", "Mango", "Moonstone Orb", ...Uw(789).t.map((ww => `${ww} Spawn Orb`)), "Fireball", "RPG", "Obby RPG", "Super RPG", "Grenade Launcher", "Iceball", "Bouncy Bomb", "Coconut", "Splash Speed Potion", "Splash Speed Potion II", "Splash Defense Potion", "Splash Defense Potion II", "Splash Strength Potion", "Splash Strength Potion II", "Splash Invisibility Potion", "Splash Jump Potion", "Splash Jump Potion II", "Splash Knockback Potion", "Splash Knockback Potion II", "Splash Poison Potion", "Splash Poison Potion II", "Splash Slowness Potion", "Splash Slowness Potion II", "Splash Weakness Potion", "Splash Weakness Potion II", "Splash Milk Potion", "Splash Instant Damage Potion", "Splash Instant Damage Potion II", "Splash Regeneration Potion", "Splash Regeneration Potion II", "Splash Instant Healing Potion", "Splash Instant Healing Potion II", "Splash Haste Potion", "Splash Haste Potion II", "Splash Shield Potion", "Splash Shield Potion II", "Splash Double Jump Potion", "Splash Heat Resistance Potion", "Splash X-Ray Vision Potion", "Splash Mining Yield Potion", "Splash Mining Yield Potion II", "Splash Brain Rot Potion", "Yellow Paintball Gun", "White Paintball Gun", "Red Paintball Gun", "Purple Paintball Gun", "Pink Paintball Gun", "Orange Paintball Gun", "Magenta Paintball Gun", "Lime Paintball Gun", "Light Gray Paintball Gun", "Light Blue Paintball Gun", "Green Paintball Gun", "Gray Paintball Gun", "Cyan Paintball Gun", "Brown Paintball Gun", "Blue Paintball Gun", "Black Paintball Gun", "Yellow Heavy Paintball Gun", "White Heavy Paintball Gun", "Red Heavy Paintball Gun", "Purple Heavy Paintball Gun", "Pink Heavy Paintball Gun", "Orange Heavy Paintball Gun", "Magenta Heavy Paintball Gun", "Lime Heavy Paintball Gun", "Light Gray Heavy Paintball Gun", "Light Blue Heavy Paintball Gun", "Green Heavy Paintball Gun", "Gray Heavy Paintball Gun", "Cyan Heavy Paintball Gun", "Brown Heavy Paintball Gun", "Blue Heavy Paintball Gun", "Black Heavy Paintball Gun", "Toxin Ball", "Splash Aura XP Potion", "Splash Aura XP Potion II", "Firecracker", "Rainbow Firecracker", "White Firecracker", "Orange Firecracker", "Magenta Firecracker", "Light Blue Firecracker", "Yellow Firecracker", "Lime Firecracker", "Pink Firecracker", "Gray Firecracker", "Light Gray Firecracker", "Cyan Firecracker", "Purple Firecracker", "Blue Firecracker", "Brown Firecracker", "Green Firecracker", "Red Firecracker", "Black Firecracker", "Firecracker Pebble", "Rainbow Firecracker Pebble", "White Firecracker Pebble", "Orange Firecracker Pebble", "Magenta Firecracker Pebble", "Light Blue Firecracker Pebble", "Yellow Firecracker Pebble", "Lime Firecracker Pebble", "Pink Firecracker Pebble", "Gray Firecracker Pebble", "Light Gray Firecracker Pebble", "Cyan Firecracker Pebble", "Purple Firecracker Pebble", "Blue Firecracker Pebble", "Brown Firecracker Pebble", "Green Firecracker Pebble", "Red Firecracker Pebble", "Black Firecracker Pebble", "Blinding Pebble", "Poop", "Wood Boomerang", "Stone Boomerang", "Iron Boomerang", "Gold Boomerang", "Diamond Boomerang", "Moonstone Boomerang", ...Fw.h, "67 Base Projectile", "67 Boosted Projectile", "Capitano Grenade", "Scatter Pellet", "Lucky Bomb", "Unlucky Bomb", "Swap Orb"],
+      uw = ["Obby RPG"];
 
-    function EI(II) {
-      const JI = II.indexOf("|");
-      return -1 === JI ? {
-        item: II,
+    function jw(ww) {
+      const Pw = ww.indexOf("|");
+      return -1 === Pw ? {
+        item: ww,
         clientPredictedThrower: null
       } : {
-        item: II.slice(0, JI),
-        clientPredictedThrower: II.slice(JI + 1)
+        item: ww.slice(0, Pw),
+        clientPredictedThrower: ww.slice(Pw + 1)
       }
     }
-    const gI = [...rI, "Arrow", "Arrow of Speed", "Arrow of Slowness", "Arrow of Poison", "Arrow of Weakness", "Arrow of Knockback", "Arrow of Strength", "Arrow of Defense", "Arrow of Invisibility", "Arrow of Jumping", "Arrow of Milk", "Arrow of Instant Damage", "Arrow of Regeneration", "Arrow of Instant Healing", "Arrow of Haste", "Arrow of Shield", "Arrow of Double Jump", "Arrow of Heat Resistance", "Arrow of X-Ray Vision", "Arrow of Mining Yield", "Arrow of Brain Rot", "Arrow of Aura XP", "Bullet"]
+    const pw = [...Dw, "Arrow", "Arrow of Speed", "Arrow of Slowness", "Arrow of Poison", "Arrow of Weakness", "Arrow of Knockback", "Arrow of Strength", "Arrow of Defense", "Arrow of Invisibility", "Arrow of Jumping", "Arrow of Milk", "Arrow of Instant Damage", "Arrow of Regeneration", "Arrow of Instant Healing", "Arrow of Haste", "Arrow of Shield", "Arrow of Double Jump", "Arrow of Heat Resistance", "Arrow of X-Ray Vision", "Arrow of Mining Yield", "Arrow of Brain Rot", "Arrow of Aura XP", "Bullet"]
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

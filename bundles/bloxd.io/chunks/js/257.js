@@ -1,164 +1,164 @@
 export const id = 257;
 export const ids = [257];
 export const modules = {
-  12973: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      LegacyTouchCodeEditorIcon: () => XI,
-      LegacyTouchMenusRightOfCamera: () => LI
+  12805: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      LegacyTouchCodeEditorIcon: () => gw,
+      LegacyTouchMenusRightOfCamera: () => Zw
     });
-    var pI = iI(66),
-      rI = iI(1427),
-      mI = iI.n(rI),
-      EI = iI(1429),
-      gI = iI(19),
-      wI = iI(2895),
-      MI = iI(4366),
-      uI = iI(4437),
-      xI = iI(4511),
-      kI = iI(4523),
-      eI = iI(12978),
-      PI = iI(1453);
+    var Fw = Uw(76),
+      Dw = Uw(1390),
+      uw = Uw.n(Dw),
+      jw = Uw(1392),
+      pw = Uw(25),
+      ow = Uw(2865),
+      Lw = Uw(4314),
+      Kw = Uw(4367),
+      tw = Uw(4441),
+      ew = Uw(4447),
+      Qw = Uw(12807),
+      hw = Uw(1428);
 
-    function DI(II) {
+    function Ew(ww) {
       let {
-        menuIcon: JI
-      } = II;
-      return (0, PI.jsx)(MI.d, {
-        menuIcon: JI,
+        menuIcon: Pw
+      } = ww;
+      return (0, hw.jsx)(Lw.h, {
+        menuIcon: Pw,
         className: "TopRightIcon"
       })
     }
 
-    function LI(II) {
+    function Zw(ww) {
       let {
-        placed: JI,
-        column: iI,
-        movedKey: rI
-      } = II;
-      const [LI, XI] = (0, pI.useState)(!1), HI = (0, EI.g)(), qI = (0, uI.db)().hudLayouts.portrait, hI = (0, eI.c)(), ZI = (0, eI.g)(), KI = (0, xI.N)(qI, ZI.map((II => II.hudId))), yI = ZI.filter((II => KI.inTray.includes(II.hudId))), cI = ZI.filter((II => KI.outOfTray.includes(II.hudId)));
-      (0, pI.useLayoutEffect)((() => {
-        XI(!1)
-      }), [iI, HI]);
-      const nI = ZI.map((II => II.hudId)).join();
-      (0, pI.useLayoutEffect)((() => {
-        if ("" !== rI) return gI.p.Mx(kI.t), () => {
-          gI.p.Mx(kI.t)
+        placed: Pw,
+        column: Uw,
+        movedKey: Dw
+      } = ww;
+      const [Zw, gw] = (0, Fw.useState)(!1), Ww = (0, jw.k)(), nw = (0, Kw.mb)().hudLayouts.portrait, sw = (0, Qw.b)(), aw = (0, Qw.c)(), Aw = (0, tw.H)(nw, aw.map((ww => ww.hudId))), lw = aw.filter((ww => Aw.inTray.includes(ww.hudId))), dw = aw.filter((ww => Aw.outOfTray.includes(ww.hudId)));
+      (0, Fw.useLayoutEffect)((() => {
+        gw(!1)
+      }), [Uw, Ww]);
+      const Hw = aw.map((ww => ww.hudId)).join();
+      (0, Fw.useLayoutEffect)((() => {
+        if ("" !== Dw) return pw.l.Kt(ew.u), () => {
+          pw.l.Kt(ew.u)
         }
-      }), [rI, nI, iI]);
-      const CI = II => iI => (0, PI.jsx)(MI.d, {
-          menuIcon: iI,
-          className: mI()("TopRightIcon", kI.n[iI.hudId], II),
-          showPress: !(0, xI.F)(iI.hudId, JI.hudElements[iI.hudId])
-        }, iI.id),
-        FI = CI(),
-        NI = CI("OutOfTray");
-      return (0, PI.jsxs)(PI.Fragment, {
-        children: [!iI && [...ZI].reverse().map(FI), iI && ZI.length > 0 && (0, PI.jsxs)("div", {
-          className: mI()("TopRightIcon TopRightTrayToggle", {
-            Open: LI && "filled" === KI.state,
-            Empty: "empty" === KI.state,
-            [xI.o]: "gone" === KI.state
+      }), [Dw, Hw, Uw]);
+      const qw = ww => Uw => (0, hw.jsx)(Lw.h, {
+          menuIcon: Uw,
+          className: uw()("TopRightIcon", ew.o[Uw.hudId], ww),
+          showPress: !(0, tw.B)(Uw.hudId, Pw.hudElements[Uw.hudId])
+        }, Uw.id),
+        Mw = qw(),
+        mw = qw("OutOfTray");
+      return (0, hw.jsxs)(hw.Fragment, {
+        children: [!Uw && [...aw].reverse().map(Mw), Uw && aw.length > 0 && (0, hw.jsxs)("div", {
+          className: uw()("TopRightIcon TopRightTrayToggle", {
+            Open: Zw && "filled" === Aw.state,
+            Empty: "empty" === Aw.state,
+            [tw.l]: "gone" === Aw.state
           }),
-          children: [(0, PI.jsx)(wI.e, {
+          children: [(0, hw.jsx)(ow.e, {
             icon: "ellipsis",
             touchPressOn: "pointerup",
             onClick: () => {
-              XI(!LI)
+              gw(!Zw)
             }
-          }), LI && "filled" === KI.state && (0, PI.jsx)("div", {
+          }), Zw && "filled" === Aw.state && (0, hw.jsx)("div", {
             className: "TopRightTray",
-            children: yI.map(FI)
+            children: lw.map(Mw)
           })]
-        }), iI && cI.map(NI), hI.rightOfCamera && (0, PI.jsx)(DI, {
-          menuIcon: hI.rightOfCamera
+        }), Uw && dw.map(mw), sw.rightOfCamera && (0, hw.jsx)(Ew, {
+          menuIcon: sw.rightOfCamera
         })]
       })
     }
 
-    function XI() {
+    function gw() {
       const {
-        leftEnd: II
-      } = (0, eI.c)();
-      return II && (0, PI.jsx)(DI, {
-        menuIcon: II
+        leftEnd: ww
+      } = (0, Qw.b)();
+      return ww && (0, hw.jsx)(Ew, {
+        menuIcon: ww
       })
     }
   },
-  12978: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => KI,
-      g: () => hI,
-      h: () => ZI
+  12807: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => Aw,
+      c: () => sw,
+      d: () => aw
     });
-    var pI = iI(2679),
-      rI = iI(2734),
-      mI = iI(4429),
-      EI = iI(4370),
-      gI = iI(4437),
-      wI = iI(4511),
-      MI = iI(4366),
-      uI = iI(4394),
-      xI = iI(4376),
-      kI = iI(4433);
-    const eI = {
-        ...MI.s,
+    var Fw = Uw(2629),
+      Dw = Uw(2683),
+      uw = Uw(4357),
+      jw = Uw(4321),
+      pw = Uw(4367),
+      ow = Uw(4441),
+      Lw = Uw(4314),
+      Kw = Uw(4334),
+      tw = Uw(4325),
+      ew = Uw(4359);
+    const Qw = {
+        ...Lw.y,
         hudId: "tasks"
       },
-      PI = {
-        ...MI.f,
+      hw = {
+        ...Lw.l,
         hudId: "cosmetics"
       },
-      DI = {
-        ...MI.n,
+      Ew = {
+        ...Lw.u,
         hudId: "scoreboard"
       },
-      LI = {
-        ...MI.h,
+      Zw = {
+        ...Lw.p,
         hudId: "emotes"
       },
-      XI = {
-        ...MI.j,
+      gw = {
+        ...Lw.q,
         hudId: "invite"
       },
-      HI = {
-        ...MI.G,
+      Ww = {
+        ...Lw.I,
         hudId: "invite"
       },
-      qI = {
+      nw = {
         id: "CodeEditor",
         icon: "code",
         noaAction: null,
         open: () => {
-          (0, EI.i)(pI.gameBridge.lookup("localPos", null), "touch_button")
+          (0, jw.k)(Fw.gameBridge.lookup("localPos", null), "touch_button")
         }
       };
 
-    function hI() {
-      return function(II, JI) {
-        const iI = [...II, ...JI];
-        return (0, wI.L)(gI.I).flatMap((II => iI.filter((JI => JI.hudId === II))))
+    function sw() {
+      return function(ww, Pw) {
+        const Uw = [...ww, ...Pw];
+        return (0, ow.G)(pw.F).flatMap((ww => Uw.filter((Pw => Pw.hudId === ww))))
       }(function() {
-        const II = !!(0, xI.m)("canCustomiseChar"),
-          JI = [];
-        return (0, MI.y)() && JI.push(eI), II && JI.push(PI), JI.push(DI, LI), JI
+        const ww = !!(0, tw.n)("canCustomiseChar"),
+          Pw = [];
+        return (0, Lw.F)() && Pw.push(Qw), ww && Pw.push(hw), Pw.push(Ew, Zw), Pw
       }(), function() {
-        const II = (0, rI.l)("connectedGame", kI.e);
-        return (0, mI.d)() ? [XI] : II ? [HI] : []
+        const ww = (0, Dw.h)("connectedGame", ew.c);
+        return (0, uw.b)() ? [gw] : ww ? [Ww] : []
       }())
     }
 
-    function ZI() {
-      const II = hI();
-      return gI.I.filter((JI => !wI.q.has(JI) || II.some((II => II.hudId === JI))))
+    function aw() {
+      const ww = sw();
+      return pw.F.filter((Pw => !ow.m.has(Pw) || ww.some((ww => ww.hudId === Pw))))
     }
 
-    function KI() {
+    function Aw() {
       return {
-        rightOfCamera: (0, uI.b)() ? MI.r : null,
-        leftEnd: null === (0, MI.u)() ? null : qI
+        rightOfCamera: (0, Kw.d)() ? Lw.w : null,
+        leftEnd: null === (0, Lw.B)() ? null : nw
       }
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

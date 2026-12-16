@@ -1,37 +1,37 @@
 export const id = 268;
 export const ids = [268];
 export const modules = {
-  38342: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => MI
+  38022: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => Lw
     });
-    var pI = iI(1566),
-      rI = iI(1908),
-      mI = iI(5464),
-      EI = iI(5701),
-      gI = iI(5605),
-      wI = iI(1453);
+    var Fw = Uw(1527),
+      Dw = Uw(1853),
+      uw = Uw(5350),
+      jw = Uw(5565),
+      pw = Uw(5480),
+      ow = Uw(1428);
 
-    function MI(II) {
+    function Lw(ww) {
       let {
-        children: JI
-      } = II;
+        children: Pw
+      } = ww;
       const {
-        t: iI
-      } = (0, pI.D)();
-      return (0, wI.jsxs)(EI.c, {
+        t: Uw
+      } = (0, Fw.F)();
+      return (0, ow.jsxs)(jw.c, {
         className: "SocialMenuBox SocialMenuParty",
-        children: [(0, wI.jsx)(gI.e, {
-          label: (0, wI.jsxs)(wI.Fragment, {
-            children: [(0, wI.jsx)(rI.d, {
+        children: [(0, ow.jsx)(pw.e, {
+          label: (0, ow.jsxs)(ow.Fragment, {
+            children: [(0, ow.jsx)(Dw.b, {
               name: "user-group"
-            }), " ", iI("socialBar:party")]
+            }), " ", Uw("socialBar:party")]
           })
-        }), (0, wI.jsx)(mI.b, {}), JI]
+        }), (0, ow.jsx)(uw.e, {}), Pw]
       })
     }
   },
-  38334: () => {}
+  38013: () => {}
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

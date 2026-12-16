@@ -1,17 +1,17 @@
 export const id = 16;
 export const ids = [16];
 export const modules = {
-  66948: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => mI,
-      c: () => EI,
-      g: () => gI
+  66444: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => uw,
+      d: () => jw,
+      g: () => pw
     });
-    var pI = iI(66950),
-      rI = iI(19);
-    const mI = "smp2OnboardingView",
-      EI = 5e3;
-    class gI {
+    var Fw = Uw(66453),
+      Dw = Uw(25);
+    const uw = "smp2OnboardingView",
+      jw = 5e3;
+    class pw {
       constructor() {
         this.view = {
           path: null,
@@ -21,121 +21,121 @@ export const modules = {
       get() {
         return this.view
       }
-      receivePath(II) {
-        let [JI, iI, rI] = II;
-        const mI = pI.f[JI];
-        if (void 0 === mI) return;
+      receivePath(ww) {
+        let [Pw, Uw, Dw] = ww;
+        const uw = Fw.i[Pw];
+        if (void 0 === uw) return;
         const {
-          title: EI,
-          steps: gI
-        } = pI.b[mI];
-        this.Mx({
+          title: jw,
+          steps: pw
+        } = Fw.e[uw];
+        this.Kt({
           ...this.view,
-          path: iI < gI.length ? {
-            title: EI,
-            steps: gI,
-            step: iI,
-            progress: rI
+          path: Uw < pw.length ? {
+            title: jw,
+            steps: pw,
+            step: Uw,
+            progress: Dw
           } : null
         })
       }
-      receiveReward(II) {
-        let [JI, iI] = II;
-        const rI = pI.j[JI];
-        if (void 0 !== rI && !this.seenRewardIds.has(iI)) {
-          var mI;
-          if (this.seenRewardIds.add(iI), this.queued.push({
-              ...rI,
-              id: iI
-            }), null === this.view.reward) this.Mx({
+      receiveReward(ww) {
+        let [Pw, Uw] = ww;
+        const Dw = Fw.m[Pw];
+        if (void 0 !== Dw && !this.seenRewardIds.has(Uw)) {
+          var uw;
+          if (this.seenRewardIds.add(Uw), this.queued.push({
+              ...Dw,
+              id: Uw
+            }), null === this.view.reward) this.Kt({
             ...this.view,
-            reward: null !== (mI = this.queued.shift()) && void 0 !== mI ? mI : null
+            reward: null !== (uw = this.queued.shift()) && void 0 !== uw ? uw : null
           });
           this.runTimers()
         }
       }
-      setShowing(II) {
-        this.showing = II, this.runTimers()
+      setShowing(ww) {
+        this.showing = ww, this.runTimers()
       }
       dispose() {
         this.clearTimers()
       }
       runTimers() {
         this.showing ? this.view.reward && null === this.rewardTimer && (this.rewardTimer = setTimeout((() => {
-          var II;
-          this.rewardTimer = null, this.Mx({
+          var ww;
+          this.rewardTimer = null, this.Kt({
             ...this.view,
-            reward: null !== (II = this.queued.shift()) && void 0 !== II ? II : null
+            reward: null !== (ww = this.queued.shift()) && void 0 !== ww ? ww : null
           }), this.runTimers()
-        }), EI)) : this.clearTimers()
+        }), jw)) : this.clearTimers()
       }
       clearTimers() {
         null !== this.rewardTimer && (clearTimeout(this.rewardTimer), this.rewardTimer = null)
       }
-      Mx(II) {
-        this.view = II, rI.p.Mx(mI, II)
+      Kt(ww) {
+        this.view = ww, Dw.l.Kt(uw, ww)
       }
     }
   },
-  66943: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      makeSmp2ClientGame: () => xI
+  66441: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      makeSmp2ClientGame: () => tw
     });
-    var pI = iI(66);
-    const rI = "smp2FirstSpawn",
-      mI = "smp2Path",
-      EI = "smp2Reward";
-    var gI = iI(2322),
-      wI = iI(5022),
-      MI = iI(4411),
-      uI = iI(66948);
+    var Fw = Uw(76);
+    const Dw = "smp2FirstSpawn",
+      uw = "smp2Path",
+      jw = "smp2Reward";
+    var pw = Uw(2265),
+      ow = Uw(4933),
+      Lw = Uw(4349),
+      Kw = Uw(66444);
 
-    function xI() {
-      let II = !1,
-        JI = !1,
-        xI = "loading",
-        kI = !1;
-      const eI = () => {
-          !II || JI || kI || "loading" === xI || (JI = !0, (0, gI.c)({
+    function tw() {
+      let ww = !1,
+        Pw = !1,
+        tw = "loading",
+        ew = !1;
+      const Qw = () => {
+          !ww || Pw || ew || "loading" === tw || (Pw = !0, (0, pw.g)({
             id: "smp2.first_spawn",
-            value: xI
+            value: tw
           }))
         },
-        PI = new uI.g;
-      let DI = null;
+        hw = new Kw.g;
+      let Ew = null;
       return {
         onCreate: () => {
-          iI.e(216).then((() => iI(69275))).then((II => {
+          Uw.e(216).then((() => Uw(68861))).then((ww => {
             let {
-              Smp2OnboardingUi: JI
-            } = II;
-            kI || (DI = (0, MI.S)((0, pI.createElement)(JI, {
-              store: PI
-            })), xI = "cards")
-          })).catch((II => {
-            kI || (xI = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, wI.f)(II) ? " (chunk load failed)" : ""), II))
-          })).finally(eI)
+              Smp2OnboardingUi: Pw
+            } = ww;
+            ew || (Ew = (0, Lw.W)((0, Fw.createElement)(Pw, {
+              store: hw
+            })), tw = "cards")
+          })).catch((ww => {
+            ew || (tw = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, ow.h)(ww) ? " (chunk load failed)" : ""), ww))
+          })).finally(Qw)
         },
         onClose: () => {
-          var II;
-          "loading" === xI && (xI = "no_cards"), eI(), kI = !0, null === (II = DI) || void 0 === II || II(), PI.dispose()
+          var ww;
+          "loading" === tw && (tw = "no_cards"), Qw(), ew = !0, null === (ww = Ew) || void 0 === ww || ww(), hw.dispose()
         },
-        onReceivedMessageFromServer: (JI, iI) => {
-          JI === rI ? (II = !0, eI()) : JI === mI ? PI.receivePath(iI) : JI === EI && PI.receiveReward(iI)
+        onReceivedMessageFromServer: (Pw, Uw) => {
+          Pw === Dw ? (ww = !0, Qw()) : Pw === uw ? hw.receivePath(Uw) : Pw === jw && hw.receiveReward(Uw)
         }
       }
     }
   },
-  66950: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => mI,
-      f: () => pI,
-      j: () => gI,
-      l: () => EI
+  66453: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => uw,
+      i: () => Fw,
+      m: () => pw,
+      n: () => jw
     });
-    const pI = ["starter_path", "portal_first"],
-      rI = "Iron Pickaxe",
-      mI = {
+    const Fw = ["starter_path", "portal_first"],
+      Dw = "Iron Pickaxe",
+      uw = {
         starter_path: {
           title: "Starter Path",
           steps: [{
@@ -185,10 +185,10 @@ export const modules = {
         }
       };
 
-    function EI(II) {
-      return "logs" === II.goal ? II.amount : 1
+    function jw(ww) {
+      return "logs" === ww.goal ? ww.amount : 1
     }
-    const gI = [{
+    const pw = [{
       title: "Starter Path done!",
       text: "+100 gold. The world is yours.",
       icon: "Gold Coin"
@@ -198,19 +198,19 @@ export const modules = {
       icon: "Wood Pickaxe"
     }, {
       title: "Come back tomorrow",
-      text: `A free ${rI} is waiting for you`,
-      icon: rI
+      text: `A free ${Dw} is waiting for you`,
+      icon: Dw
     }, {
       title: "Welcome back!",
-      text: `Here's your ${rI}`,
-      icon: rI
+      text: `Here's your ${Dw}`,
+      icon: Dw
     }, {
       title: "Nice!",
       text: "Keep exploring: the hub's traders buy what you find",
       icon: "Maple Log"
     }];
-    pI.flatMap((II => [...mI[II].steps.map((JI => `${II}:${JI.key}`)), `${II}:done`]))
+    Fw.flatMap((ww => [...uw[ww].steps.map((Pw => `${ww}:${Pw.key}`)), `${ww}:done`]))
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

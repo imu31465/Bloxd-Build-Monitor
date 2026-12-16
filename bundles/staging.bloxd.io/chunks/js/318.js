@@ -1,265 +1,265 @@
 export const id = 318;
 export const ids = [318];
 export const modules = {
-  41839: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => AI,
-      e: () => QI,
-      i: () => RI,
-      l: () => YI,
-      o: () => sI,
-      q: () => OI,
-      s: () => dI
+  41358: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => fw,
+      f: () => rw,
+      h: () => Vw,
+      l: () => Jw,
+      p: () => Gw,
+      q: () => Tw,
+      s: () => Rw
     });
-    var pI = iI(955),
-      rI = iI(114),
-      mI = iI(870),
-      EI = iI(998),
-      gI = iI(6012),
-      wI = iI(6894),
-      MI = iI(1257),
-      uI = iI(1706),
-      xI = iI(6903),
-      kI = iI(3182),
-      eI = iI(6911),
-      PI = iI(41842),
-      DI = iI(41849),
-      LI = iI(41854);
-    const XI = 1048576,
-      HI = 1024 * XI,
-      qI = 400 * XI,
-      hI = 147456,
-      ZI = .5,
-      KI = 2048,
-      yI = 1.5 * HI,
-      cI = 768 * XI,
-      nI = 560 * XI;
+    var Fw = Uw(958),
+      Dw = Uw(127),
+      uw = Uw(868),
+      jw = Uw(1002),
+      pw = Uw(5915),
+      ow = Uw(6826),
+      Lw = Uw(1227),
+      Kw = Uw(1659),
+      tw = Uw(6829),
+      ew = Uw(3142),
+      Qw = Uw(6842),
+      hw = Uw(41367),
+      Ew = Uw(41372),
+      Zw = Uw(41380);
+    const gw = 1048576,
+      Ww = 1024 * gw,
+      nw = 400 * gw,
+      sw = 147456,
+      aw = .5,
+      Aw = 2048,
+      lw = 1.5 * Ww,
+      dw = 768 * gw,
+      Hw = 560 * gw;
 
-    function CI(II, JI) {
+    function qw(ww, Pw) {
       const {
-        os: iI,
-        deviceMemory: pI
-      } = II;
-      if (II.oldIosLowMem) return {
-        footprintBytes: nI,
+        os: Uw,
+        deviceMemory: Fw
+      } = ww;
+      if (ww.oldIosLowMem) return {
+        footprintBytes: Hw,
         basis: "ios-old",
         namesLimit: !0
       };
-      if ("ios" === iI) switch ((0, EI.h)(II)) {
+      if ("ios" === Uw) switch ((0, jw.f)(ww)) {
         case "ipad_m":
           return {
-            footprintBytes: NI(PI.d, JI), basis: "ipad-m", namesLimit: !1
+            footprintBytes: mw(hw.b, Pw), basis: "ipad-m", namesLimit: !1
           };
         case "ipad":
           return {
-            footprintBytes: cI, basis: "ipad", namesLimit: !0
+            footprintBytes: dw, basis: "ipad", namesLimit: !0
           };
         case "iphone_6gb":
           return {
-            footprintBytes: yI, basis: "iphone-6gb", namesLimit: !0
+            footprintBytes: lw, basis: "iphone-6gb", namesLimit: !0
           };
         case "iphone":
           return {
-            footprintBytes: cI, basis: "iphone", namesLimit: !0
+            footprintBytes: dw, basis: "iphone", namesLimit: !0
           }
       }
-      return "number" === typeof pI && Number.isFinite(pI) && pI > 0 ? {
-        footprintBytes: pI * HI * ZI,
-        basis: `memory-${pI}`,
+      return "number" === typeof Fw && Number.isFinite(Fw) && Fw > 0 ? {
+        footprintBytes: Fw * Ww * aw,
+        basis: `memory-${Fw}`,
         namesLimit: !0
-      } : "android" === iI ? {
-        footprintBytes: cI,
+      } : "android" === Uw ? {
+        footprintBytes: dw,
         basis: "android",
         namesLimit: !0
       } : {
-        footprintBytes: NI(PI.j, JI),
+        footprintBytes: mw(hw.f, Pw),
         basis: "unreported",
         namesLimit: !1
       }
     }
 
-    function FI(II) {
-      var JI;
-      return qI + (0, DI.j)(null !== (JI = II.jsFloor) && void 0 !== JI ? JI : null) - DI.g
+    function Mw(ww) {
+      var Pw;
+      return nw + (0, Ew.i)(null !== (Pw = ww.jsFloor) && void 0 !== Pw ? Pw : null) - Ew.g
     }
 
-    function NI(II) {
-      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : qI) + II * hI
+    function mw(ww) {
+      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : nw) + ww * sw
     }
 
-    function AI() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : oI(),
-        JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mI.siteUsed;
-      if ("android" !== II.os || "mobileAndroid" === JI) return !0;
+    function fw() {
+      let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : kw(),
+        Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : uw.siteUsed;
+      if ("android" !== ww.os || "mobileAndroid" === Pw) return !0;
       const {
-        footprintBytes: iI,
-        basis: pI
-      } = CI(II, FI(II));
-      return "android" === pI || iI > 2 * HI
+        footprintBytes: Uw,
+        basis: Fw
+      } = qw(ww, Mw(ww));
+      return "android" === Fw || Uw > 2 * Ww
     }
 
-    function VI(II, JI) {
-      const iI = Math.min(II, NI(PI.d, JI));
-      return JI + Math.max(0, iI - JI) / 2
+    function Bw(ww, Pw) {
+      const Uw = Math.min(ww, mw(hw.b, Pw));
+      return Pw + Math.max(0, Uw - Pw) / 2
     }
 
-    function bI(II, JI, iI) {
-      var rI, mI, EI, wI, MI;
-      let uI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const kI = FI(II);
+    function zw(ww, Pw, Uw) {
+      var Dw, uw, jw, ow, Lw;
+      let Kw = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const ew = Mw(ww);
       let {
-        footprintBytes: DI,
-        basis: LI,
-        namesLimit: XI
-      } = CI(II, kI);
-      iI && (DI = VI(DI, kI), LI += "+killed", XI = !0), null !== JI && NI(JI, kI) < DI && (DI = NI(JI, kI), LI += "+learned", XI = !0), LI += (0, eI.B)(null !== (rI = II.x32) && void 0 !== rI ? rI : null) + (0, xI.i)(null !== (mI = II.lowRam) && void 0 !== mI ? mI : null) + (0, gI.h)(null !== (EI = II.jsFloor) && void 0 !== EI ? EI : null), "fix" === II.x32 && NI(KI, kI) < DI && (DI = NI(KI, kI), XI = !0), uI && (DI = VI(DI, kI), LI += "+refused", XI = !0);
-      const HI = function(II) {
-          let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : qI;
-          const iI = Math.floor((II - JI) / hI);
-          return Math.min(PI.d, Math.max(PI.i, iI))
-        }(DI, kI),
-        ZI = XI && HI < PI.d ? Math.min(HI, PI.h) : HI,
-        yI = (0, PI.m)(ZI);
+        footprintBytes: Ew,
+        basis: Zw,
+        namesLimit: gw
+      } = qw(ww, ew);
+      Uw && (Ew = Bw(Ew, ew), Zw += "+killed", gw = !0), null !== Pw && mw(Pw, ew) < Ew && (Ew = mw(Pw, ew), Zw += "+learned", gw = !0), Zw += (0, Qw.y)(null !== (Dw = ww.x32) && void 0 !== Dw ? Dw : null) + (0, tw.g)(null !== (uw = ww.lowRam) && void 0 !== uw ? uw : null) + (0, pw.f)(null !== (jw = ww.jsFloor) && void 0 !== jw ? jw : null), "fix" === ww.x32 && mw(Aw, ew) < Ew && (Ew = mw(Aw, ew), gw = !0), Kw && (Ew = Bw(Ew, ew), Zw += "+refused", gw = !0);
+      const Ww = function(ww) {
+          let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : nw;
+          const Uw = Math.floor((ww - Pw) / sw);
+          return Math.min(hw.b, Math.max(hw.e, Uw))
+        }(Ew, ew),
+        aw = gw && Ww < hw.b ? Math.min(Ww, hw.c) : Ww,
+        lw = (0, hw.i)(aw);
       return {
-        footprintBytes: DI,
-        shedFootprintBytes: XI ? Math.max(DI, NI(ZI, kI)) : null,
-        chunkCap: ZI,
-        maxHorizDistance: null !== (wI = null === yI || void 0 === yI ? void 0 : yI.horizontal) && void 0 !== wI ? wI : pI.g.maxChunkHorizAddDistance,
-        maxVertDistance: null !== (MI = null === yI || void 0 === yI ? void 0 : yI.vertical) && void 0 !== MI ? MI : pI.g.maxChunkVertAddDistance,
-        basis: LI
+        footprintBytes: Ew,
+        shedFootprintBytes: gw ? Math.max(Ew, mw(aw, ew)) : null,
+        chunkCap: aw,
+        maxHorizDistance: null !== (ow = null === lw || void 0 === lw ? void 0 : lw.horizontal) && void 0 !== ow ? ow : Fw.h.maxChunkHorizAddDistance,
+        maxVertDistance: null !== (Lw = null === lw || void 0 === lw ? void 0 : lw.vertical) && void 0 !== Lw ? Lw : Fw.h.maxChunkVertAddDistance,
+        basis: Zw
       }
     }
-    let WI = null,
-      GI = null,
-      jI = null;
+    let Yw = null,
+      Sw = null,
+      iw = null;
 
-    function oI() {
-      var II, JI, iI;
-      return WI ??= {
-        os: (0, rI.getOperatingSystem)(),
+    function kw() {
+      var ww, Pw, Uw;
+      return Yw ??= {
+        os: (0, Dw.getOperatingSystem)(),
         deviceMemory: navigator.deviceMemory,
-        ...(0, EI.l)(),
-        oldIosLowMem: (0, kI.f)()
+        ...(0, jw.j)(),
+        oldIosLowMem: (0, ew.m)()
       }, {
-        ...WI,
-        x32: null !== (II = (0, eI.z)()) && void 0 !== II ? II : void 0,
-        lowRam: null !== (JI = (0, xI.h)()) && void 0 !== JI ? JI : void 0,
-        jsFloor: null !== (iI = (0, gI.d)()) && void 0 !== iI ? iI : void 0
+        ...Yw,
+        x32: null !== (ww = (0, Qw.w)()) && void 0 !== ww ? ww : void 0,
+        lowRam: null !== (Pw = (0, tw.d)()) && void 0 !== Pw ? Pw : void 0,
+        jsFloor: null !== (Uw = (0, pw.b)()) && void 0 !== Uw ? Uw : void 0
       }
     }
 
-    function fI() {
-      return bI(oI(), (0, wI.g)(), (0, MI.T)("wasm").length > 0, dI())
+    function xw() {
+      return zw(kw(), (0, ow.e)(), (0, Lw.U)("wasm").length > 0, Rw())
     }
 
-    function sI() {
-      return jI ??= (0, LI.l)(bI(oI(), null, !1, dI()).chunkCap), jI
+    function Gw() {
+      return iw ??= (0, Zw.k)(zw(kw(), null, !1, Rw()).chunkCap), iw
     }
-    const tI = "wasmMemoryRecord",
-      SI = {
+    const vw = "wasmMemoryRecord",
+      Cw = {
         halvedAt: null,
         reloadSpent: !1
       };
 
-    function TI() {
-      let II = null;
+    function yw() {
+      let ww = null;
       try {
-        var JI;
-        II = JSON.parse(null !== (JI = (0, uI.q)((0, uI.y)(), tI)) && void 0 !== JI ? JI : "null")
+        var Pw;
+        ww = JSON.parse(null !== (Pw = (0, Kw.w)((0, Kw.A)(), vw)) && void 0 !== Pw ? Pw : "null")
       } catch {
-        return SI
+        return Cw
       }
-      if ("object" !== typeof II || null === II) return SI;
+      if ("object" !== typeof ww || null === ww) return Cw;
       const {
-        halvedAt: iI,
-        reloadSpent: pI
-      } = II;
+        halvedAt: Uw,
+        reloadSpent: Fw
+      } = ww;
       return {
-        halvedAt: "number" === typeof iI && Number.isFinite(iI) ? iI : null,
-        reloadSpent: !0 === pI
+        halvedAt: "number" === typeof Uw && Number.isFinite(Uw) ? Uw : null,
+        reloadSpent: !0 === Fw
       }
     }
 
-    function dI() {
-      return null !== TI().halvedAt
+    function Rw() {
+      return null !== yw().halvedAt
     }
 
-    function aI(II) {
-      const JI = (0, uI.y)(),
-        iI = JSON.stringify(II);
+    function Ow(ww) {
+      const Pw = (0, Kw.A)(),
+        Uw = JSON.stringify(ww);
       try {
-        null === JI || void 0 === JI || JI.setItem(tI, iI)
+        null === Pw || void 0 === Pw || Pw.setItem(vw, Uw)
       } catch {
         return !1
       }
-      return (0, uI.q)(JI, tI) === iI
+      return (0, Kw.w)(Pw, vw) === Uw
     }
 
-    function OI() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
-        JI = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const iI = TI();
-      return null === iI.halvedAt ? aI({
-        halvedAt: II,
-        reloadSpent: JI
-      }) ? (jI = null, GI = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : iI.reloadSpent ? "spent" : aI({
-        ...iI,
+    function Tw() {
+      let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
+        Pw = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const Uw = yw();
+      return null === Uw.halvedAt ? Ow({
+        halvedAt: ww,
+        reloadSpent: Pw
+      }) ? (iw = null, Sw = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : Uw.reloadSpent ? "spent" : Ow({
+        ...Uw,
         reloadSpent: !0
       }) ? "reload" : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent")
     }
 
-    function YI() {
-      return GI ??= fI(), GI
+    function Jw() {
+      return Sw ??= xw(), Sw
     }
 
-    function RI() {
-      var II;
-      return (null !== (II = GI) && void 0 !== II ? II : fI()).basis
+    function Vw() {
+      var ww;
+      return (null !== (ww = Sw) && void 0 !== ww ? ww : xw()).basis
     }
 
-    function QI(II, JI) {
-      return II.setChunkCap(JI.chunkCap)
+    function rw(ww, Pw) {
+      return ww.setChunkCap(Pw.chunkCap)
     }
   },
-  41849: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => xI,
-      g: () => EI,
-      j: () => uI,
-      n: () => MI
+  41372: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => tw,
+      g: () => jw,
+      i: () => Kw,
+      j: () => Lw
     });
-    var pI = iI(41565);
-    const rI = 216 * pI.f,
-      mI = 92 * pI.d,
-      EI = 64 * pI.f,
-      gI = 136 * pI.f,
-      wI = 16 * pI.f;
+    var Fw = Uw(41112);
+    const Dw = 216 * Fw.f,
+      uw = 92 * Fw.e,
+      jw = 64 * Fw.f,
+      pw = 136 * Fw.f,
+      ow = 16 * Fw.f;
 
-    function MI() {
-      var II, JI;
-      return null !== (II = null === (JI = performance.memory) || void 0 === JI ? void 0 : JI.wq) && void 0 !== II ? II : null
+    function Lw() {
+      var ww, Pw;
+      return null !== (ww = null === (Pw = performance.memory) || void 0 === Pw ? void 0 : Pw.iW) && void 0 !== ww ? ww : null
     }
 
-    function uI(II) {
-      return "floor" === II ? gI : EI
+    function Kw(ww) {
+      return "floor" === ww ? pw : jw
     }
-    class xI {
-      constructor(II, JI) {
-        this.budgetBytes = II, this.reads = JI, this.estimate = null, this.shedAt = null, this.peak = null
+    class tw {
+      constructor(ww, Pw) {
+        this.budgetBytes = ww, this.reads = Pw, this.estimate = null, this.shedAt = null, this.peak = null
       }
-      read(II) {
-        var JI, iI;
-        const pI = this.reads.storedChunks(),
-          EI = this.reads.gpuBytes(),
-          gI = Math.max(null !== (JI = this.reads.jsHeapBytes()) && void 0 !== JI ? JI : 0, this.reads.jsHeapFloorBytes),
-          wI = rI + II + gI + EI + pI * mI;
+      read(ww) {
+        var Pw, Uw;
+        const Fw = this.reads.storedChunks(),
+          jw = this.reads.gpuBytes(),
+          pw = Math.max(null !== (Pw = this.reads.jsHeapBytes()) && void 0 !== Pw ? Pw : 0, this.reads.jsHeapFloorBytes),
+          ow = Dw + ww + pw + jw + Fw * uw;
         this.estimate = {
-          wasmBytes: II,
-          jsHeapBytes: gI,
-          gpuBytes: EI,
-          storedChunks: pI,
-          totalBytes: wI
-        }, this.peak = Math.max(null !== (iI = this.peak) && void 0 !== iI ? iI : 0, wI)
+          wasmBytes: ww,
+          jsHeapBytes: pw,
+          gpuBytes: jw,
+          storedChunks: Fw,
+          totalBytes: ow
+        }, this.peak = Math.max(null !== (Uw = this.peak) && void 0 !== Uw ? Uw : 0, ow)
       }
       peakBytes() {
         return this.peak
@@ -269,36 +269,36 @@ export const modules = {
       }
       takeShed() {
         const {
-          estimate: II,
-          budgetBytes: JI,
-          shedAt: iI
+          estimate: ww,
+          budgetBytes: Pw,
+          shedAt: Uw
         } = this;
-        return !(null === II || null === JI || II.totalBytes < JI || null !== iI && II.totalBytes < iI + wI) && (this.shedAt = II.totalBytes, !0)
+        return !(null === ww || null === Pw || ww.totalBytes < Pw || null !== Uw && ww.totalBytes < Uw + ow) && (this.shedAt = ww.totalBytes, !0)
       }
       describe() {
         const {
-          estimate: II,
-          budgetBytes: JI
+          estimate: ww,
+          budgetBytes: Pw
         } = this;
-        return null === II ? null : `estimate ${(0,pI.j)(II.totalBytes)} MiB of budget ${null===JI?"none":(0,pI.j)(JI)}: wasm ${(0,pI.j)(II.wasmBytes)} js ${(0,pI.j)(II.jsHeapBytes)} gpu ${(0,pI.j)(II.gpuBytes)} chunks ${II.storedChunks}`
+        return null === ww ? null : `estimate ${(0,Fw.g)(ww.totalBytes)} MiB of budget ${null===Pw?"none":(0,Fw.g)(Pw)}: wasm ${(0,Fw.g)(ww.wasmBytes)} js ${(0,Fw.g)(ww.jsHeapBytes)} gpu ${(0,Fw.g)(ww.gpuBytes)} chunks ${ww.storedChunks}`
       }
       snapshot() {
         const {
-          estimate: II,
-          budgetBytes: JI
+          estimate: ww,
+          budgetBytes: Pw
         } = this;
         return {
-          ...null === II ? {} : {
-            footprintMiB: Number((0, pI.j)(II.totalBytes)),
-            footprintJsMiB: Number((0, pI.j)(II.jsHeapBytes)),
-            gpuMiB: Number((0, pI.j)(II.gpuBytes)),
-            storedChunks: II.storedChunks
+          ...null === ww ? {} : {
+            footprintMiB: Number((0, Fw.g)(ww.totalBytes)),
+            footprintJsMiB: Number((0, Fw.g)(ww.jsHeapBytes)),
+            gpuMiB: Number((0, Fw.g)(ww.gpuBytes)),
+            storedChunks: ww.storedChunks
           },
-          footprintBudgetMiB: null === JI ? -1 : Number((0, pI.j)(JI))
+          footprintBudgetMiB: null === Pw ? -1 : Number((0, Fw.g)(Pw))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

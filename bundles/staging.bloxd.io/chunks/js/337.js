@@ -1,87 +1,87 @@
 export const id = 337;
 export const ids = [337];
 export const modules = {
-  43091: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      getBlockFaces: () => kI,
-      getBlockTextureUrl: () => eI,
-      getIngameIconUrl: () => LI,
-      getItemIconUrl: () => DI,
-      getItemTextureUrl: () => PI,
-      getParticleTextureUrl: () => XI
+  42589: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      getBlockFaces: () => ew,
+      getBlockTextureUrl: () => Qw,
+      getIngameIconUrl: () => Zw,
+      getItemIconUrl: () => Ew,
+      getItemTextureUrl: () => hw,
+      getParticleTextureUrl: () => gw
     });
-    var pI = iI(13073),
-      rI = iI(43099),
-      mI = iI(12984),
-      EI = iI(6179);
-    const gI = new Set,
-      wI = new Set;
-    let MI = null;
+    var Fw = Uw(12889),
+      Dw = Uw(42591),
+      uw = Uw(12811),
+      jw = Uw(6063);
+    const pw = new Set,
+      ow = new Set;
+    let Lw = null;
 
-    function uI(II) {
-      gI.has(II) || (gI.add(II), wI.add(II), MI ??= setTimeout((() => {
-        console.warn(`Docs gallery: no default texture for ${wI.size} names`, [...wI]), wI.clear(), MI = null
+    function Kw(ww) {
+      pw.has(ww) || (pw.add(ww), ow.add(ww), Lw ??= setTimeout((() => {
+        console.warn(`Docs gallery: no default texture for ${ow.size} names`, [...ow]), ow.clear(), Lw = null
       }), 1e3))
     }
 
-    function xI(II, JI) {
+    function tw(ww, Pw) {
       try {
-        return (0, mI.getDefaultTexture)(II, JI).url
+        return (0, uw.getDefaultTexture)(ww, Pw).url
       } catch {
-        return uI(II), null
+        return Kw(ww), null
       }
     }
 
-    function kI(II) {
-      var JI, iI;
-      const mI = rI.l[II];
-      if (!mI || mI.itemTexture || !mI.textureInfo) return null;
+    function ew(ww) {
+      var Pw, Uw;
+      const uw = Dw.h[ww];
+      if (!uw || uw.itemTexture || !uw.textureInfo) return null;
       const {
-        textureInfo: gI,
-        texturePerSide: wI
-      } = mI, MI = II => {
-        return "string" === typeof(JI = wI && Array.isArray(gI) ? gI[wI[II]] : gI) ? xI(JI, EI.g.BLOCK) : JI && "object" === typeof JI && "animTextures" in JI ? xI((0, pI.i)(JI), EI.g.BLOCK) : null;
-        var JI
-      }, uI = MI(2);
-      return uI ? {
-        top: uI,
-        left: null !== (JI = MI(4)) && void 0 !== JI ? JI : uI,
-        right: null !== (iI = MI(0)) && void 0 !== iI ? iI : uI
+        textureInfo: pw,
+        texturePerSide: ow
+      } = uw, Lw = ww => {
+        return "string" === typeof(Pw = ow && Array.isArray(pw) ? pw[ow[ww]] : pw) ? tw(Pw, jw.g.BLOCK) : Pw && "object" === typeof Pw && "animTextures" in Pw ? tw((0, Fw.k)(Pw), jw.g.BLOCK) : null;
+        var Pw
+      }, Kw = Lw(2);
+      return Kw ? {
+        top: Kw,
+        left: null !== (Pw = Lw(4)) && void 0 !== Pw ? Pw : Kw,
+        right: null !== (Uw = Lw(0)) && void 0 !== Uw ? Uw : Kw
       } : null
     }
 
-    function eI(II) {
-      return xI(II.replace(/\.png$/, ""), EI.g.BLOCK)
+    function Qw(ww) {
+      return tw(ww.replace(/\.png$/, ""), jw.g.BLOCK)
     }
 
-    function PI(II) {
-      var JI;
-      const iI = rI.l[II];
-      return xI(null !== (JI = null === iI || void 0 === iI ? void 0 : iI.itemTexture) && void 0 !== JI ? JI : "string" === typeof(null === iI || void 0 === iI ? void 0 : iI.textureInfo) ? iI.textureInfo : II, EI.g.ITEM)
+    function hw(ww) {
+      var Pw;
+      const Uw = Dw.h[ww];
+      return tw(null !== (Pw = null === Uw || void 0 === Uw ? void 0 : Uw.itemTexture) && void 0 !== Pw ? Pw : "string" === typeof(null === Uw || void 0 === Uw ? void 0 : Uw.textureInfo) ? Uw.textureInfo : ww, jw.g.ITEM)
     }
 
-    function DI(II) {
-      var JI, iI;
-      return rI.l[II] ? null !== (JI = null === (iI = kI(II)) || void 0 === iI ? void 0 : iI.top) && void 0 !== JI ? JI : PI(II) : null
+    function Ew(ww) {
+      var Pw, Uw;
+      return Dw.h[ww] ? null !== (Pw = null === (Uw = ew(ww)) || void 0 === Uw ? void 0 : Uw.top) && void 0 !== Pw ? Pw : hw(ww) : null
     }
 
-    function LI(II) {
-      return xI(II, EI.g.ICON)
+    function Zw(ww) {
+      return tw(ww, jw.g.ICON)
     }
 
-    function XI(II) {
+    function gw(ww) {
       try {
-        return iI(6364)(`./${II}.png`)
+        return Uw(6208)(`./${ww}.png`)
       } catch {
-        return uI(II), null
+        return Kw(ww), null
       }
     }
   },
-  43125: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => pI
+  42622: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => Fw
     });
-    const pI = {
+    const Fw = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -243,4 +243,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

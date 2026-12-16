@@ -1,673 +1,673 @@
 export const id = 165;
 export const ids = [165];
 export const modules = {
-    9632: (II, JI, iI) => {
-      iI.d(JI, {
-        d: () => jI,
-        g: () => MI,
-        j: () => kI,
-        k: () => CI,
-        m: () => SI,
-        p: () => XI,
-        q: () => xI,
-        u: () => wI,
-        v: () => DI,
-        x: () => VI
+    9399: (ww, Pw, Uw) => {
+      Uw.d(Pw, {
+        A: () => Ew,
+        B: () => Bw,
+        e: () => iw,
+        g: () => Lw,
+        j: () => ew,
+        n: () => qw,
+        q: () => Cw,
+        t: () => gw,
+        x: () => tw,
+        y: () => ow
       });
-      var pI = iI(9581),
-        rI = iI(9635);
-      const mI = {
+      var Fw = Uw(9344),
+        Dw = Uw(9401);
+      const uw = {
           sendMessage: 1,
           broadcastMessage: 0,
           sendFlyingMiddleMessage: 1,
           sendTopRightHelper: 2
         },
-        EI = new Set(["giveItem", "applyEffect"]);
+        jw = new Set(["giveItem", "applyEffect"]);
 
-      function gI(II) {
-        return II.toLowerCase().replace(/\s+/g, " ").replace(/[\s.!]+$/, "").trim()
+      function pw(ww) {
+        return ww.toLowerCase().replace(/\s+/g, " ").replace(/[\s.!]+$/, "").trim()
       }
 
-      function wI(II, JI) {
-        const iI = [];
-        let pI = 0,
-          rI = null,
-          mI = JI;
-        for (let EI = JI; EI < II.length; EI++) {
-          const JI = II[EI];
-          if (null !== rI) "\\" === JI ? EI++ : JI === rI && (rI = null);
-          else if ('"' === JI || "'" === JI || "`" === JI) rI = JI;
-          else if ("([{".includes(JI)) pI++;
-          else if (")]}".includes(JI)) {
-            if (0 === pI) return iI.push(II.slice(mI, EI).trim()), iI;
-            pI--
-          } else "," === JI && 0 === pI && (iI.push(II.slice(mI, EI).trim()), mI = EI + 1)
+      function ow(ww, Pw) {
+        const Uw = [];
+        let Fw = 0,
+          Dw = null,
+          uw = Pw;
+        for (let jw = Pw; jw < ww.length; jw++) {
+          const Pw = ww[jw];
+          if (null !== Dw) "\\" === Pw ? jw++ : Pw === Dw && (Dw = null);
+          else if ('"' === Pw || "'" === Pw || "`" === Pw) Dw = Pw;
+          else if ("([{".includes(Pw)) Fw++;
+          else if (")]}".includes(Pw)) {
+            if (0 === Fw) return Uw.push(ww.slice(uw, jw).trim()), Uw;
+            Fw--
+          } else "," === Pw && 0 === Fw && (Uw.push(ww.slice(uw, jw).trim()), uw = jw + 1)
         }
         return null
       }
 
-      function MI(II, JI) {
-        var iI, pI, rI, mI;
-        const EI = null !== (iI = null !== (pI = null === (rI = /^\[\s*(.*?)\s*\]$/.exec(null !== II && void 0 !== II ? II : "")) || void 0 === rI ? void 0 : rI[1]) && void 0 !== pI ? pI : II) && void 0 !== iI ? iI : "",
-          gI = /^(["'`])((?:(?!\1)[^\\$]|\\.)*)\1$/.exec(EI);
-        return null !== gI ? gI[2] : null !== (mI = JI.get(EI)) && void 0 !== mI ? mI : null
+      function Lw(ww, Pw) {
+        var Uw, Fw, Dw, uw;
+        const jw = null !== (Uw = null !== (Fw = null === (Dw = /^\[\s*(.*?)\s*\]$/.exec(null !== ww && void 0 !== ww ? ww : "")) || void 0 === Dw ? void 0 : Dw[1]) && void 0 !== Fw ? Fw : ww) && void 0 !== Uw ? Uw : "",
+          pw = /^(["'`])((?:(?!\1)[^\\$]|\\.)*)\1$/.exec(jw);
+        return null !== pw ? pw[2] : null !== (uw = Pw.get(jw)) && void 0 !== uw ? uw : null
       }
 
-      function uI(II) {
-        const JI = /\bapi\.\w+\s*\(/.exec(II);
-        return null === JI ? null : wI(II, JI.index + JI[0].length)
+      function Kw(ww) {
+        const Pw = /\bapi\.\w+\s*\(/.exec(ww);
+        return null === Pw ? null : ow(ww, Pw.index + Pw[0].length)
       }
 
-      function xI(II, JI, iI, pI) {
-        var rI, mI;
-        const EI = null === (rI = uI(JI)) || void 0 === rI ? void 0 : rI[0];
-        if (void 0 === II || void 0 === EI) return !1;
-        if (II.replace(/\s+/g, "") === EI.replace(/\s+/g, "")) return !0;
-        const gI = null === (mI = pI.callbacks.find((II => {
+      function tw(ww, Pw, Uw, Fw) {
+        var Dw, uw;
+        const jw = null === (Dw = Kw(Pw)) || void 0 === Dw ? void 0 : Dw[0];
+        if (void 0 === ww || void 0 === jw) return !1;
+        if (ww.replace(/\s+/g, "") === jw.replace(/\s+/g, "")) return !0;
+        const pw = null === (uw = Fw.callbacks.find((ww => {
             let {
-              name: JI
-            } = II;
-            return JI === iI
-          }))) || void 0 === mI ? void 0 : mI.params,
-          wI = (null !== gI && void 0 !== gI ? gI : []).filter((II => null !== II && /player|id$|^p$/i.test(II)));
-        return void 0 !== gI && 1 === wI.length
+              name: Pw
+            } = ww;
+            return Pw === Uw
+          }))) || void 0 === uw ? void 0 : uw.params,
+          ow = (null !== pw && void 0 !== pw ? pw : []).filter((ww => null !== ww && /player|id$|^p$/i.test(ww)));
+        return void 0 !== pw && 1 === ow.length
       }
 
-      function kI(II, JI, iI) {
-        let uI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        if (null === II || null === JI || null === iI || void 0 === iI || II.length > pI.x || /\breplace\b/i.test(JI)) return null;
-        const kI = new Set(iI.callbacks.map((II => {
+      function ew(ww, Pw, Uw) {
+        let Kw = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        if (null === ww || null === Pw || null === Uw || void 0 === Uw || ww.length > Fw.t || /\breplace\b/i.test(Pw)) return null;
+        const ew = new Set(Uw.callbacks.map((ww => {
             let {
-              name: JI
-            } = II;
-            return JI
+              name: Pw
+            } = ww;
+            return Pw
           }))),
-          eI = [...JI.matchAll(rI.f)].map((II => {
-            let [JI] = II;
-            return JI
-          })).filter((II => kI.has(II)));
-        if (1 !== new Set(eI).size) return null;
-        const PI = eI[0],
-          DI = TI(iI.constants);
-        for (const pI of II.matchAll(/\bapi\.(\w+)\s*\(/g)) {
-          var LI;
-          const JI = pI[1],
-            kI = wI(II, pI.index + pI[0].length);
-          if (null === kI) continue;
-          const eI = Object.hasOwn(mI, JI) ? mI[JI] : void 0;
-          if (void 0 !== eI) {
-            var XI;
-            const II = MI(kI[eI], DI),
-              pI = null === II ? void 0 : (null !== (XI = iI.messages) && void 0 !== XI ? XI : []).find((iI => {
-                var pI;
-                const mI = void 0 === iI.line || null === (pI = /\bapi\.(\w+)/.exec(iI.line)) || void 0 === pI ? void 0 : pI[1];
-                return (0, rI.h)(iI.where) === PI && !iI.text.includes("\u2026") && gI(iI.text) === gI(II) && (void 0 === mI || mI === JI)
+          Qw = [...Pw.matchAll(Dw.f)].map((ww => {
+            let [Pw] = ww;
+            return Pw
+          })).filter((ww => ew.has(ww)));
+        if (1 !== new Set(Qw).size) return null;
+        const hw = Qw[0],
+          Ew = yw(Uw.constants);
+        for (const Fw of ww.matchAll(/\bapi\.(\w+)\s*\(/g)) {
+          var Zw;
+          const Pw = Fw[1],
+            ew = ow(ww, Fw.index + Fw[0].length);
+          if (null === ew) continue;
+          const Qw = Object.hasOwn(uw, Pw) ? uw[Pw] : void 0;
+          if (void 0 !== Qw) {
+            var gw;
+            const ww = Lw(ew[Qw], Ew),
+              Fw = null === ww ? void 0 : (null !== (gw = Uw.messages) && void 0 !== gw ? gw : []).find((Uw => {
+                var Fw;
+                const uw = void 0 === Uw.line || null === (Fw = /\bapi\.(\w+)/.exec(Uw.line)) || void 0 === Fw ? void 0 : Fw[1];
+                return (0, Dw.h)(Uw.where) === hw && !Uw.text.includes("\u2026") && pw(Uw.text) === pw(ww) && (void 0 === uw || uw === Pw)
               }));
-            var HI;
-            if (void 0 !== pI) return {
-              where: pI.where,
-              line: null !== (HI = pI.line) && void 0 !== HI ? HI : null,
-              text: pI.text
+            var Ww;
+            if (void 0 !== Fw) return {
+              where: Fw.where,
+              line: null !== (Ww = Fw.line) && void 0 !== Ww ? Ww : null,
+              text: Fw.text
             };
             continue
           }
-          if (!EI.has(JI)) continue;
-          const ZI = kI.flatMap((II => {
-              const JI = MI(II, DI);
-              return null === JI ? [] : [JI]
+          if (!jw.has(Pw)) continue;
+          const aw = ew.flatMap((ww => {
+              const Pw = Lw(ww, Ew);
+              return null === Pw ? [] : [Pw]
             })),
-            KI = 0 === ZI.length ? void 0 : (null !== (LI = iI.calls) && void 0 !== LI ? LI : []).find((II => II.name === JI && (0, rI.h)(II.where) === PI && II.strings.join("\n") === ZI.join("\n") && (void 0 === II.line || xI(kI[0], II.line, PI, iI)) && (uI || void 0 === II.line || hI(kI, II.line, DI, !0))));
-          var qI;
-          if (void 0 !== KI) return {
-            where: KI.where,
-            line: null !== (qI = KI.line) && void 0 !== qI ? qI : null,
-            text: KI.strings.join(", ")
+            Aw = 0 === aw.length ? void 0 : (null !== (Zw = Uw.calls) && void 0 !== Zw ? Zw : []).find((ww => ww.name === Pw && (0, Dw.h)(ww.where) === hw && ww.strings.join("\n") === aw.join("\n") && (void 0 === ww.line || tw(ew[0], ww.line, hw, Uw)) && (Kw || void 0 === ww.line || sw(ew, ww.line, Ew, !0))));
+          var nw;
+          if (void 0 !== Aw) return {
+            where: Aw.where,
+            line: null !== (nw = Aw.line) && void 0 !== nw ? nw : null,
+            text: Aw.strings.join(", ")
           }
         }
         return null
       }
-      const eI = /^\s*api\.\w+\s*\(/,
-        PI = /^(?:\}\s*)?(?:if|else|for|while|do)\b/;
+      const Qw = /^\s*api\.\w+\s*\(/,
+        hw = /^(?:\}\s*)?(?:if|else|for|while|do)\b/;
 
-      function DI(II, JI, iI) {
-        if (null === II || II.length > pI.x) return null;
-        const rI = II.split("\n"),
-          mI = [],
-          EI = [];
-        let gI = "";
-        for (const pI of rI) {
-          const II = LI(pI) && !HI(gI) ? kI(pI, JI, iI) : null;
-          null !== II && qI(pI, II, iI) ? mI.push({
-            line: pI.trim(),
-            done: II
-          }) : EI.push(pI), "" === pI.trim() || /^\s*\/\//.test(pI) || (gI = pI)
+      function Ew(ww, Pw, Uw) {
+        if (null === ww || ww.length > Fw.t) return null;
+        const Dw = ww.split("\n"),
+          uw = [],
+          jw = [];
+        let pw = "";
+        for (const Fw of Dw) {
+          const ww = Zw(Fw) && !Ww(pw) ? ew(Fw, Pw, Uw) : null;
+          null !== ww && nw(Fw, ww, Uw) ? uw.push({
+            line: Fw.trim(),
+            done: ww
+          }) : jw.push(Fw), "" === Fw.trim() || /^\s*\/\//.test(Fw) || (pw = Fw)
         }
-        const wI = EI.join("\n").trim(),
-          MI = wI.replace(/\/\/.*$/gm, "").replace(/(^|[\n;{}])\s*(?:(?:async\s+)?function\s*[\w$]*\s*\([^()]*\)|[\w$.]+\s*=\s*(?:async\s+)?(?:function\s*[\w$]*\s*\([^()]*\)|\([^()]*\)\s*=>|[\w$]+\s*=>))/g, "$1").replace(/\b(?:if|while|for)\s*\((?:[^()]|\([^()]*\))*\)/g, "").replace(/\belse\b/g, ""),
-          uI = /[\w$\]]\s*\(|[^=!<>]=(?!=)|\+\+|--/.test(MI);
-        return 0 !== mI.length && uI ? {
-          code: wI,
-          leftOut: mI
+        const ow = jw.join("\n").trim(),
+          Lw = ow.replace(/\/\/.*$/gm, "").replace(/(^|[\n;{}])\s*(?:(?:async\s+)?function\s*[\w$]*\s*\([^()]*\)|[\w$.]+\s*=\s*(?:async\s+)?(?:function\s*[\w$]*\s*\([^()]*\)|\([^()]*\)\s*=>|[\w$]+\s*=>))/g, "$1").replace(/\b(?:if|while|for)\s*\((?:[^()]|\([^()]*\))*\)/g, "").replace(/\belse\b/g, ""),
+          Kw = /[\w$\]]\s*\(|[^=!<>]=(?!=)|\+\+|--/.test(Lw);
+        return 0 !== uw.length && Kw ? {
+          code: ow,
+          leftOut: uw
         } : null
       }
 
-      function LI(II) {
-        const JI = eI.exec(II);
-        if (null === JI) return !1;
-        const iI = XI(II, JI[0].length);
-        return null !== iI && /^\s*;?\s*(?:\/\/.*)?$/.test(II.slice(iI + 1))
+      function Zw(ww) {
+        const Pw = Qw.exec(ww);
+        if (null === Pw) return !1;
+        const Uw = gw(ww, Pw[0].length);
+        return null !== Uw && /^\s*;?\s*(?:\/\/.*)?$/.test(ww.slice(Uw + 1))
       }
 
-      function XI(II, JI) {
-        let iI = 0,
-          pI = null;
-        for (let rI = JI; rI < II.length; rI++) {
-          const JI = II[rI];
-          if (null !== pI) "\\" === JI ? rI++ : JI === pI && (pI = null);
-          else if ('"' === JI || "'" === JI || "`" === JI) pI = JI;
-          else if ("([{".includes(JI)) iI++;
-          else if (")]}".includes(JI)) {
-            if (0 === iI) return rI;
-            iI--
+      function gw(ww, Pw) {
+        let Uw = 0,
+          Fw = null;
+        for (let Dw = Pw; Dw < ww.length; Dw++) {
+          const Pw = ww[Dw];
+          if (null !== Fw) "\\" === Pw ? Dw++ : Pw === Fw && (Fw = null);
+          else if ('"' === Pw || "'" === Pw || "`" === Pw) Fw = Pw;
+          else if ("([{".includes(Pw)) Uw++;
+          else if (")]}".includes(Pw)) {
+            if (0 === Uw) return Dw;
+            Uw--
           }
         }
         return null
       }
 
-      function HI(II) {
-        const JI = II.replace(/\/\/.*$/, "").trim();
-        return PI.test(JI) && !/[{;]$/.test(JI)
+      function Ww(ww) {
+        const Pw = ww.replace(/\/\/.*$/, "").trim();
+        return hw.test(Pw) && !/[{;]$/.test(Pw)
       }
 
-      function qI(II, JI, iI) {
-        var pI, rI;
-        if (!EI.has(null !== (pI = oI(II)) && void 0 !== pI ? pI : "") || null === JI.line) return !0;
-        const mI = uI(II),
-          gI = TI(null !== (rI = null === iI || void 0 === iI ? void 0 : iI.constants) && void 0 !== rI ? rI : []);
-        return null !== mI && hI(mI, JI.line, gI)
+      function nw(ww, Pw, Uw) {
+        var Fw, Dw;
+        if (!jw.has(null !== (Fw = kw(ww)) && void 0 !== Fw ? Fw : "") || null === Pw.line) return !0;
+        const uw = Kw(ww),
+          pw = yw(null !== (Dw = null === Uw || void 0 === Uw ? void 0 : Uw.constants) && void 0 !== Dw ? Dw : []);
+        return null !== uw && sw(uw, Pw.line, pw)
       }
 
-      function hI(II, JI, iI) {
-        var pI, rI;
-        let mI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        const EI = uI(JI);
-        if (null === EI) return !1;
-        const gI = null !== (pI = ZI[null !== (rI = oI(JI)) && void 0 !== rI ? rI : ""]) && void 0 !== pI ? pI : [],
-          wI = II => {
-            var JI;
-            return null !== (JI = MI(II, iI)) && void 0 !== JI ? JI : II.replace(/\s+/g, "").replace(/'/g, '"')
+      function sw(ww, Pw, Uw) {
+        var Fw, Dw;
+        let uw = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const jw = Kw(Pw);
+        if (null === jw) return !1;
+        const pw = null !== (Fw = aw[null !== (Dw = kw(Pw)) && void 0 !== Dw ? Dw : ""]) && void 0 !== Fw ? Fw : [],
+          ow = ww => {
+            var Pw;
+            return null !== (Pw = Lw(ww, Uw)) && void 0 !== Pw ? Pw : ww.replace(/\s+/g, "").replace(/'/g, '"')
           };
-        for (let uI = 1; uI < Math.max(II.length, EI.length); uI++) {
-          var xI, kI;
-          const JI = null !== (xI = II[uI]) && void 0 !== xI ? xI : gI[uI],
-            pI = null !== (kI = EI[uI]) && void 0 !== kI ? kI : gI[uI];
-          if (void 0 === JI || void 0 === pI) return !1;
-          if ((!mI || null === MI(JI, iI)) && wI(JI) !== wI(pI)) return !1
+        for (let Kw = 1; Kw < Math.max(ww.length, jw.length); Kw++) {
+          var tw, ew;
+          const Pw = null !== (tw = ww[Kw]) && void 0 !== tw ? tw : pw[Kw],
+            Fw = null !== (ew = jw[Kw]) && void 0 !== ew ? ew : pw[Kw];
+          if (void 0 === Pw || void 0 === Fw) return !1;
+          if ((!uw || null === Lw(Pw, Uw)) && ow(Pw) !== ow(Fw)) return !1
         }
         return !0
       }
-      const ZI = {
+      const aw = {
           giveItem: [void 0, void 0, "1"]
         },
-        KI = {
+        Aw = {
           giveItem: 1,
           applyEffect: 1
         },
-        yI = /\bjoin|\bnew players?\b|\bstarter\b|\bspawn|\bstart with\b|\bat the start\b(?!\s+of\b)/i,
-        cI = /`([^`\n]+)`/g,
-        nI = 1e3;
+        lw = /\bjoin|\bnew players?\b|\bstarter\b|\bspawn|\bstart with\b|\bat the start\b(?!\s+of\b)/i,
+        dw = /`([^`\n]+)`/g,
+        Hw = 1e3;
 
-      function CI(II, JI) {
-        if (null === JI || void 0 === JI || II.length > nI || !II.includes("api.")) return null;
-        const iI = new Set([...II.matchAll(rI.f)].map((II => {
-          let [JI] = II;
-          return JI
+      function qw(ww, Pw) {
+        if (null === Pw || void 0 === Pw || ww.length > Hw || !ww.includes("api.")) return null;
+        const Uw = new Set([...ww.matchAll(Dw.f)].map((ww => {
+          let [Pw] = ww;
+          return Pw
         })));
-        if (iI.size > 1 || 0 === iI.size && !yI.test(II)) return null;
-        const pI = 1 === iI.size ? [...iI][0] : "onPlayerJoin",
-          mI = TI(JI.constants);
-        for (const [, uI] of II.matchAll(cI))
-          for (const II of uI.matchAll(/\bapi\.(\w+)\s*\(/g)) {
-            var EI;
-            const iI = II[1],
-              xI = Object.hasOwn(KI, iI) ? KI[iI] : void 0,
-              kI = void 0 === xI ? null : wI(uI, II.index + II[0].length),
-              eI = null === kI || void 0 === xI ? null : MI(kI[xI], mI);
-            if (null === eI) continue;
-            const PI = (null !== (EI = JI.calls) && void 0 !== EI ? EI : []).find((II => {
-              var JI;
-              return II.name === iI && (0, rI.h)(II.where) === pI && (null === (JI = II.strings[0]) || void 0 === JI ? void 0 : JI.trim().toLowerCase()) === eI.trim().toLowerCase()
+        if (Uw.size > 1 || 0 === Uw.size && !lw.test(ww)) return null;
+        const Fw = 1 === Uw.size ? [...Uw][0] : "onPlayerJoin",
+          uw = yw(Pw.constants);
+        for (const [, Kw] of ww.matchAll(dw))
+          for (const ww of Kw.matchAll(/\bapi\.(\w+)\s*\(/g)) {
+            var jw;
+            const Uw = ww[1],
+              tw = Object.hasOwn(Aw, Uw) ? Aw[Uw] : void 0,
+              ew = void 0 === tw ? null : ow(Kw, ww.index + ww[0].length),
+              Qw = null === ew || void 0 === tw ? null : Lw(ew[tw], uw);
+            if (null === Qw) continue;
+            const hw = (null !== (jw = Pw.calls) && void 0 !== jw ? jw : []).find((ww => {
+              var Pw;
+              return ww.name === Uw && (0, Dw.h)(ww.where) === Fw && (null === (Pw = ww.strings[0]) || void 0 === Pw ? void 0 : Pw.trim().toLowerCase()) === Qw.trim().toLowerCase()
             }));
-            var gI;
-            if (void 0 !== PI) return {
-              where: PI.where,
-              line: null !== (gI = PI.line) && void 0 !== gI ? gI : null,
-              text: PI.strings[0]
+            var pw;
+            if (void 0 !== hw) return {
+              where: hw.where,
+              line: null !== (pw = hw.line) && void 0 !== pw ? pw : null,
+              text: hw.strings[0]
             }
           }
         return null
       }
-      const FI = 4,
-        NI = 2,
-        AI = 50;
+      const Mw = 4,
+        mw = 2,
+        fw = 50;
 
-      function VI(II) {
-        var JI, iI;
-        if (null === II || void 0 === II) return null;
-        const pI = (null !== (JI = II.calls) && void 0 !== JI ? JI : []).flatMap((II => {
+      function Bw(ww) {
+        var Pw, Uw;
+        if (null === ww || void 0 === ww) return null;
+        const Fw = (null !== (Pw = ww.calls) && void 0 !== Pw ? Pw : []).flatMap((ww => {
             let {
-              name: JI,
-              strings: iI,
-              where: pI
-            } = II;
-            return "onPlayerJoin" !== (0, rI.h)(pI) || void 0 === iI[0] ? [] : "giveItem" === JI ? [iI[0]] : "applyEffect" === JI ? [`the ${iI[0]} effect`] : []
+              name: Pw,
+              strings: Uw,
+              where: Fw
+            } = ww;
+            return "onPlayerJoin" !== (0, Dw.h)(Fw) || void 0 === Uw[0] ? [] : "giveItem" === Pw ? [Uw[0]] : "applyEffect" === Pw ? [`the ${Uw[0]} effect`] : []
           })),
-          mI = (null !== (iI = II.messages) && void 0 !== iI ? iI : []).filter((II => {
+          uw = (null !== (Uw = ww.messages) && void 0 !== Uw ? Uw : []).filter((ww => {
             let {
-              where: JI
-            } = II;
-            return "onPlayerJoin" === (0, rI.h)(JI)
-          })).slice(0, NI).map((II => {
+              where: Pw
+            } = ww;
+            return "onPlayerJoin" === (0, Dw.h)(Pw)
+          })).slice(0, mw).map((ww => {
             let {
-              text: JI
-            } = II;
-            return JSON.stringify(JI.length > AI ? `${JI.slice(0,AI-1).trimEnd()}\u2026` : JI)
+              text: Pw
+            } = ww;
+            return JSON.stringify(Pw.length > fw ? `${Pw.slice(0,fw-1).trimEnd()}\u2026` : Pw)
           })),
-          EI = [...new Set(pI)].slice(0, FI),
-          gI = [...0 === EI.length ? [] : [`gives ${bI(EI)}`], ...0 === mI.length ? [] : [`says ${bI(mI)}`]];
-        return 0 === gI.length ? null : gI.join(", and ")
+          jw = [...new Set(Fw)].slice(0, Mw),
+          pw = [...0 === jw.length ? [] : [`gives ${zw(jw)}`], ...0 === uw.length ? [] : [`says ${zw(uw)}`]];
+        return 0 === pw.length ? null : pw.join(", and ")
       }
 
-      function bI(II) {
-        var JI;
-        return II.length <= 1 ? null !== (JI = II[0]) && void 0 !== JI ? JI : "" : `${II.slice(0,-1).join(", ")} and ${II[II.length-1]}`
+      function zw(ww) {
+        var Pw;
+        return ww.length <= 1 ? null !== (Pw = ww[0]) && void 0 !== Pw ? Pw : "" : `${ww.slice(0,-1).join(", ")} and ${ww[ww.length-1]}`
       }
-      const WI = new Set("a an the to and or of in on at for is are be been you your youre u ur it its this that these with now just get gets got all so do does if then here there will can from by as i we our my me lol now let lets go up out into more very really".split(" "));
+      const Yw = new Set("a an the to and or of in on at for is are be been you your youre u ur it its this that these with now just get gets got all so do does if then here there will can from by as i we our my me lol now let lets go up out into more very really".split(" "));
 
-      function GI(II) {
-        return new Set(II.toLowerCase().replace(/'/g, "").replace(/([+-])(\d)/g, " $1$2").split(/(?:[^a-z\d+-]|[+-](?!\d))+/).flatMap((II => "" === II || WI.has(II) ? [] : /^(?:minutes?|mins?)$/.test(II) ? ["min"] : /^(?:seconds?|secs?)$/.test(II) ? ["sec"] : [II.length > 3 && II.endsWith("s") && !II.endsWith("ss") ? II.slice(0, -1) : II])))
-      }
-
-      function jI(II, JI) {
-        let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        const pI = GI(II),
-          rI = GI(JI);
-        return pI.size >= 2 && pI.size >= iI * rI.size && [...pI].every((II => rI.has(II)))
+      function Sw(ww) {
+        return new Set(ww.toLowerCase().replace(/'/g, "").replace(/([+-])(\d)/g, " $1$2").split(/(?:[^a-z\d+-]|[+-](?!\d))+/).flatMap((ww => "" === ww || Yw.has(ww) ? [] : /^(?:minutes?|mins?)$/.test(ww) ? ["min"] : /^(?:seconds?|secs?)$/.test(ww) ? ["sec"] : [ww.length > 3 && ww.endsWith("s") && !ww.endsWith("ss") ? ww.slice(0, -1) : ww])))
       }
 
-      function oI(II) {
-        var JI, iI;
-        return void 0 === II ? null : null !== (JI = null === (iI = /\bapi\.(\w+)/.exec(II)) || void 0 === iI ? void 0 : iI[1]) && void 0 !== JI ? JI : null
+      function iw(ww, Pw) {
+        let Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        const Fw = Sw(ww),
+          Dw = Sw(Pw);
+        return Fw.size >= 2 && Fw.size >= Uw * Dw.size && [...Fw].every((ww => Dw.has(ww)))
       }
-      const fI = .7,
-        sI = /\b(?:change|changes|changing|replace|update|rewrite|edit|reword)\b[^.\n]{0,40}\b(?:message|text|welcome)\b/i,
-        tI = /\b(?:starter|starting|items?|kits?|loot|gear)\b/i;
 
-      function SI(II, JI, iI, EI, uI) {
-        var xI, eI;
-        if (null === II || null === JI || null === uI || void 0 === uI || II.length > pI.x) return null;
-        const PI = (null !== (xI = uI.messages) && void 0 !== xI ? xI : []).filter((II => !II.text.includes("\u2026"))),
-          DI = TI(uI.constants),
-          LI = [];
-        for (const pI of II.matchAll(/\bapi\.(\w+)\s*\(/g)) {
-          const JI = pI[1],
-            iI = Object.hasOwn(mI, JI) ? mI[JI] : void 0,
-            rI = void 0 === iI ? null : wI(II, pI.index + pI[0].length),
-            EI = null === rI || void 0 === iI ? null : MI(rI[iI], DI);
-          null !== EI && LI.push({
-            name: JI,
-            text: EI
+      function kw(ww) {
+        var Pw, Uw;
+        return void 0 === ww ? null : null !== (Pw = null === (Uw = /\bapi\.(\w+)/.exec(ww)) || void 0 === Uw ? void 0 : Uw[1]) && void 0 !== Pw ? Pw : null
+      }
+      const xw = .7,
+        Gw = /\b(?:change|changes|changing|replace|update|rewrite|edit|reword)\b[^.\n]{0,40}\b(?:message|text|welcome)\b/i,
+        vw = /\b(?:starter|starting|items?|kits?|loot|gear)\b/i;
+
+      function Cw(ww, Pw, Uw, jw, Kw) {
+        var tw, Qw;
+        if (null === ww || null === Pw || null === Kw || void 0 === Kw || ww.length > Fw.t) return null;
+        const hw = (null !== (tw = Kw.messages) && void 0 !== tw ? tw : []).filter((ww => !ww.text.includes("\u2026"))),
+          Ew = yw(Kw.constants),
+          Zw = [];
+        for (const Fw of ww.matchAll(/\bapi\.(\w+)\s*\(/g)) {
+          const Pw = Fw[1],
+            Uw = Object.hasOwn(uw, Pw) ? uw[Pw] : void 0,
+            Dw = void 0 === Uw ? null : ow(ww, Fw.index + Fw[0].length),
+            jw = null === Dw || void 0 === Uw ? null : Lw(Dw[Uw], Ew);
+          null !== jw && Zw.push({
+            name: Pw,
+            text: jw
           })
         }
-        if (/\breplace\b/i.test(JI)) {
-          var XI, HI, qI;
-          const II = null === (XI = /`([^`\n]+)`/.exec(JI)) || void 0 === XI || null === (HI = XI[1]) || void 0 === HI ? void 0 : HI.replace(/\s+/g, " ").trim(),
-            iI = void 0 === II ? void 0 : PI.find((JI => void 0 !== JI.line && JI.line.replace(/\s+/g, " ").trim() === II));
-          return void 0 !== iI && 1 === LI.length && oI(iI.line) === LI[0].name && jI(LI[0].text, iI.text, fI) && gI(LI[0].text) !== gI(iI.text) ? {
+        if (/\breplace\b/i.test(Pw)) {
+          var gw, Ww, nw;
+          const ww = null === (gw = /`([^`\n]+)`/.exec(Pw)) || void 0 === gw || null === (Ww = gw[1]) || void 0 === Ww ? void 0 : Ww.replace(/\s+/g, " ").trim(),
+            Uw = void 0 === ww ? void 0 : hw.find((Pw => void 0 !== Pw.line && Pw.line.replace(/\s+/g, " ").trim() === ww));
+          return void 0 !== Uw && 1 === Zw.length && kw(Uw.line) === Zw[0].name && iw(Zw[0].text, Uw.text, xw) && pw(Zw[0].text) !== pw(Uw.text) ? {
             kind: "sameWords",
-            where: iI.where,
-            line: null !== (qI = iI.line) && void 0 !== qI ? qI : null,
-            text: iI.text
+            where: Uw.where,
+            line: null !== (nw = Uw.line) && void 0 !== nw ? nw : null,
+            text: Uw.text
           } : null
         }
-        const hI = new Set(uI.callbacks.map((II => {
+        const sw = new Set(Kw.callbacks.map((ww => {
             let {
-              name: JI
-            } = II;
-            return JI
+              name: Pw
+            } = ww;
+            return Pw
           }))),
-          ZI = new Set([...JI.matchAll(rI.f)].map((II => {
-            let [JI] = II;
-            return JI
-          })).filter((II => hI.has(II))));
-        if (1 !== ZI.size) return null;
-        const KI = [...ZI][0],
-          yI = PI.filter((II => (0, rI.h)(II.where) === KI));
+          aw = new Set([...Pw.matchAll(Dw.f)].map((ww => {
+            let [Pw] = ww;
+            return Pw
+          })).filter((ww => sw.has(ww))));
+        if (1 !== aw.size) return null;
+        const Aw = [...aw][0],
+          lw = hw.filter((ww => (0, Dw.h)(ww.where) === Aw));
         for (const {
-            name: pI,
-            text: rI
+            name: Fw,
+            text: Dw
           }
-          of LI) {
-          const II = yI.find((II => oI(II.line) === pI && jI(rI, II.text) && gI(rI) !== gI(II.text)));
-          var cI;
-          if (void 0 !== II) return {
+          of Zw) {
+          const ww = lw.find((ww => kw(ww.line) === Fw && iw(Dw, ww.text) && pw(Dw) !== pw(ww.text)));
+          var dw;
+          if (void 0 !== ww) return {
             kind: "sameWords",
-            where: II.where,
-            line: null !== (cI = II.line) && void 0 !== cI ? cI : null,
-            text: II.text
+            where: ww.where,
+            line: null !== (dw = ww.line) && void 0 !== dw ? dw : null,
+            text: ww.text
           }
         }
-        const nI = yI.find((II => void 0 !== II.line && /\bapi\.sendMessage\b/.test(II.line))),
-          CI = sI.test(`${null!==iI&&void 0!==iI?iI:""}\n${EI}`);
-        var FI;
-        if ("onPlayerJoin" === KI && void 0 !== nI && CI && LI.some((II => {
+        const Hw = lw.find((ww => void 0 !== ww.line && /\bapi\.sendMessage\b/.test(ww.line))),
+          qw = Gw.test(`${null!==Uw&&void 0!==Uw?Uw:""}\n${jw}`);
+        var Mw;
+        if ("onPlayerJoin" === Aw && void 0 !== Hw && qw && Zw.some((ww => {
             let {
-              name: JI
-            } = II;
-            return "sendMessage" === JI
+              name: Pw
+            } = ww;
+            return "sendMessage" === Pw
           }))) return {
           kind: "secondMessage",
-          where: nI.where,
-          line: null !== (FI = nI.line) && void 0 !== FI ? FI : null,
-          text: nI.text
+          where: Hw.where,
+          line: null !== (Mw = Hw.line) && void 0 !== Mw ? Mw : null,
+          text: Hw.text
         };
-        const NI = (null !== (eI = uI.calls) && void 0 !== eI ? eI : []).filter((II => "giveItem" === II.name && (0, rI.h)(II.where) === KI && void 0 !== II.strings[0]));
-        return tI.test(null !== iI && void 0 !== iI ? iI : "") && II.split("\n").some((II => /\bapi\.giveItem\s*\(/.test(II) && null !== kI(II, JI, uI, !0))) && NI.length > 0 ? {
+        const mw = (null !== (Qw = Kw.calls) && void 0 !== Qw ? Qw : []).filter((ww => "giveItem" === ww.name && (0, Dw.h)(ww.where) === Aw && void 0 !== ww.strings[0]));
+        return vw.test(null !== Uw && void 0 !== Uw ? Uw : "") && ww.split("\n").some((ww => /\bapi\.giveItem\s*\(/.test(ww) && null !== ew(ww, Pw, Kw, !0))) && mw.length > 0 ? {
           kind: "gives",
-          where: KI,
-          items: [...new Set(NI.map((II => II.strings[0])))]
+          where: Aw,
+          items: [...new Set(mw.map((ww => ww.strings[0])))]
         } : null
       }
 
-      function TI(II) {
-        return new Map(II.flatMap((II => {
-          var JI;
+      function yw(ww) {
+        return new Map(ww.flatMap((ww => {
+          var Pw;
           let {
-            name: iI,
-            value: pI
-          } = II;
-          const rI = null === (JI = /^(["'`])(.*)\1$/.exec(pI)) || void 0 === JI ? void 0 : JI[2];
-          return void 0 === rI ? [] : [
-            [iI, rI]
+            name: Uw,
+            value: Fw
+          } = ww;
+          const Dw = null === (Pw = /^(["'`])(.*)\1$/.exec(Fw)) || void 0 === Pw ? void 0 : Pw[2];
+          return void 0 === Dw ? [] : [
+            [Uw, Dw]
           ]
         })))
       }
     },
-    9635: (II, JI, iI) => {
-      iI.d(JI, {
-        d: () => rI,
-        f: () => pI,
-        h: () => mI,
-        i: () => EI,
-        m: () => gI
+    9401: (ww, Pw, Uw) => {
+      Uw.d(Pw, {
+        d: () => Dw,
+        f: () => Fw,
+        h: () => uw,
+        j: () => jw,
+        m: () => pw
       });
-      const pI = /\b(?:on[A-Z]\w*|tick)\b/g,
-        rI = /tick|loop|update/i;
+      const Fw = /\b(?:on[A-Z]\w*|tick)\b/g,
+        Dw = /tick|loop|update/i;
 
-      function mI(II) {
-        return II.split(" > ")[0].trim()
+      function uw(ww) {
+        return ww.split(" > ")[0].trim()
       }
 
-      function EI(II) {
-        return II.replace(/\s*\(\+\d+ more\)\s*$/, "").split(";").map((II => II.split(">").map((II => II.trim()))))
+      function jw(ww) {
+        return ww.replace(/\s*\(\+\d+ more\)\s*$/, "").split(";").map((ww => ww.split(">").map((ww => ww.trim()))))
       }
 
-      function gI(II) {
-        var JI;
-        const iI = II.trim(),
-          pI = null === (JI = /^\((.*)\)$/.exec(iI)) || void 0 === JI ? void 0 : JI[1];
-        if (void 0 === pI) return iI;
-        let rI = 0;
-        for (const mI of pI)
-          if (rI += "(" === mI ? 1 : ")" === mI ? -1 : 0, rI < 0) return iI;
-        return pI.trim()
+      function pw(ww) {
+        var Pw;
+        const Uw = ww.trim(),
+          Fw = null === (Pw = /^\((.*)\)$/.exec(Uw)) || void 0 === Pw ? void 0 : Pw[1];
+        if (void 0 === Fw) return Uw;
+        let Dw = 0;
+        for (const uw of Fw)
+          if (Dw += "(" === uw ? 1 : ")" === uw ? -1 : 0, Dw < 0) return Uw;
+        return Fw.trim()
       }
     },
-    9624: (II, JI, iI) => {
-      iI.d(JI, {
-        d: () => nI,
-        f: () => CI
+    9393: (ww, Pw, Uw) => {
+      Uw.d(Pw, {
+        d: () => Hw,
+        f: () => qw
       });
-      var pI = iI(9581),
-        rI = iI(7935);
-      const mI = /(?:_MS|_MILLIS|_SECS?|_SECONDS|_TIME|_DURATION|_TICKS|[a-z](?:Ms|Millis|Secs?|Seconds|Time|Duration|Ticks))$/,
-        EI = /(<=|>=|<|>)\s*$/,
-        gI = /^\s*(<=|>=|<|>)(?![<>=])/,
-        wI = /^\s*(?:$|[)\]};,?:]|&&|\|\||[=!]==?)/,
-        MI = /(?:^|[([{};,?:]|&&|\|\||(?:^|[^<>=!])=|[=!]==?|\breturn)\s*$/,
-        uI = 50,
-        xI = /^(?:now|Date\.now\(\)|\w*(?:[Tt]ime|[Tt]ick)\w*)\s*-\s*[\w$.[\]]+$/;
+      var Fw = Uw(9344),
+        Dw = Uw(7866);
+      const uw = /(?:_MS|_MILLIS|_SECS?|_SECONDS|_TIME|_DURATION|_TICKS|[a-z](?:Ms|Millis|Secs?|Seconds|Time|Duration|Ticks))$/,
+        jw = /(<=|>=|<|>)\s*$/,
+        pw = /^\s*(<=|>=|<|>)(?![<>=])/,
+        ow = /^\s*(?:$|[)\]};,?:]|&&|\|\||[=!]==?)/,
+        Lw = /(?:^|[([{};,?:]|&&|\|\||(?:^|[^<>=!])=|[=!]==?|\breturn)\s*$/,
+        Kw = 50,
+        tw = /^(?:now|Date\.now\(\)|\w*(?:[Tt]ime|[Tt]ick)\w*)\s*-\s*[\w$.[\]]+$/;
 
-      function kI(II) {
-        return mI.test(II.split(".").pop())
+      function ew(ww) {
+        return uw.test(ww.split(".").pop())
       }
 
-      function eI(II, JI, iI) {
-        let pI = 0,
-          rI = JI;
-        for (; rI >= 0 && rI < II.length; rI += iI) {
-          const JI = II[rI],
-            mI = 1 === iI ? ")]}" : "([{";
-          if ((1 === iI ? "([{" : ")]}").includes(JI)) pI++;
-          else if (mI.includes(JI)) {
-            if (0 === pI) break;
-            pI--
-          } else if (0 === pI) {
-            const pI = 1 === iI ? II.slice(rI, rI + 2) : II.slice(rI - 1, rI + 1),
-              mI = ">" === JI && "=" === II[rI - 1];
-            if ("&&" === pI || "||" === pI || "?:,;".includes(JI) || "=" === JI && "<=" !== pI && ">=" !== pI || mI) break;
-            if ("!" === JI && -1 === iI && "=" !== II[rI + 1]) return null
+      function Qw(ww, Pw, Uw) {
+        let Fw = 0,
+          Dw = Pw;
+        for (; Dw >= 0 && Dw < ww.length; Dw += Uw) {
+          const Pw = ww[Dw],
+            uw = 1 === Uw ? ")]}" : "([{";
+          if ((1 === Uw ? "([{" : ")]}").includes(Pw)) Fw++;
+          else if (uw.includes(Pw)) {
+            if (0 === Fw) break;
+            Fw--
+          } else if (0 === Fw) {
+            const Fw = 1 === Uw ? ww.slice(Dw, Dw + 2) : ww.slice(Dw - 1, Dw + 1),
+              uw = ">" === Pw && "=" === ww[Dw - 1];
+            if ("&&" === Fw || "||" === Fw || "?:,;".includes(Pw) || "=" === Pw && "<=" !== Fw && ">=" !== Fw || uw) break;
+            if ("!" === Pw && -1 === Uw && "=" !== ww[Dw + 1]) return null
           }
         }
-        const mI = (1 === iI ? II.slice(JI, rI) : II.slice(rI + 1, JI + 1)).trim();
-        return "" === mI || mI.includes("\u2026") || 0 !== pI ? null : mI
+        const uw = (1 === Uw ? ww.slice(Pw, Dw) : ww.slice(Dw + 1, Pw + 1)).trim();
+        return "" === uw || uw.includes("\u2026") || 0 !== Fw ? null : uw
       }
-      const PI = {
+      const hw = {
           bigger: "bigger = lasts longer",
           smaller: "smaller = ends sooner"
         },
-        DI = {
+        Ew = {
           bigger: "bigger = waits longer",
           smaller: "smaller = waits less"
         },
-        LI = {
+        Zw = {
           bigger: "bigger = happens more often",
           smaller: "smaller = happens less often"
         },
-        XI = /^Math\.random\(\)(?:\s*\*\s*[\w$.]+)?$/;
+        gw = /^Math\.random\(\)(?:\s*\*\s*[\w$.]+)?$/;
 
-      function HI(II) {
-        return II.split(".").pop().replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/)
+      function Ww(ww) {
+        return ww.split(".").pop().replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/)
       }
 
-      function qI(II) {
-        const JI = HI(II);
-        return /^(?:cost|price)$/.test(JI.at(-1)) ? {
+      function nw(ww) {
+        const Pw = Ww(ww);
+        return /^(?:cost|price)$/.test(Pw.at(-1)) ? {
           bigger: "bigger = costs more",
           smaller: "smaller = costs less"
-        } : /^(?:need|needed|required)$/.test(JI[0]) || /^(?:needed|required)$/.test(JI.at(-1)) ? {
+        } : /^(?:need|needed|required)$/.test(Pw[0]) || /^(?:needed|required)$/.test(Pw.at(-1)) ? {
           bigger: "bigger = players need more",
           smaller: "smaller = players need less"
         } : null
       }
-      const hI = /^[^;{}()]*\)\s*\{?\s*(?:continue\b|return(?=[ \t]*(?:[;}\n]|$)))/;
-      const ZI = /^(?:[\w$.]*\[1\]|(?:[\w$]+\.)*y)$/,
-        KI = /^(void|height|kill|death|dead|fall|floor|min|max|limit|lava|reset|respawn)$/;
+      const sw = /^[^;{}()]*\)\s*\{?\s*(?:continue\b|return(?=[ \t]*(?:[;}\n]|$)))/;
+      const aw = /^(?:[\w$.]*\[1\]|(?:[\w$]+\.)*y)$/,
+        Aw = /^(void|height|kill|death|dead|fall|floor|min|max|limit|lava|reset|respawn)$/;
 
-      function yI(II, JI, iI) {
-        let pI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          rI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-          mI = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-          EI = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-        if (JI.length > uI) return null;
-        if (pI) return {
-          hint: `a bigger ${II} makes \`${JI}\` true later, so it lasts longer`,
-          ...PI
+      function lw(ww, Pw, Uw) {
+        let Fw = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          Dw = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+          uw = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+          jw = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        if (Pw.length > Kw) return null;
+        if (Fw) return {
+          hint: `a bigger ${ww} makes \`${Pw}\` true later, so it lasts longer`,
+          ...hw
         };
-        const gI = `a bigger ${II} makes \`${JI}\` true ${iI?"more":"less"} often`,
-          wI = function(II, JI, iI, pI) {
-            var rI, mI;
-            if (null === JI || ! function(II) {
-                const JI = HI(II);
-                return JI.includes("void") || JI.includes("height") || "y" === JI.at(-1) && JI.some((II => KI.test(II)))
-              }(II) || !ZI.test(JI)) return null;
-            const [EI, gI] = pI ? ["sooner", "later"] : ["later", "sooner"], wI = null !== iI && /^-?\d+(?:\.\d+)?$/.test(iI.trim()) ? Number(iI) : null, MI = null !== (rI = null === iI || void 0 === iI || null === (mI = iI.trim().split(".")[1]) || void 0 === mI ? void 0 : mI.length) && void 0 !== rI ? rI : 0, uI = II => Number(((null !== wI && void 0 !== wI ? wI : 0) + II).toFixed(MI)), xI = null === wI ? "" : ` (${uI(3)} ${EI} than ${wI}, ${uI(-3)} ${gI})`;
+        const pw = `a bigger ${ww} makes \`${Pw}\` true ${Uw?"more":"less"} often`,
+          ow = function(ww, Pw, Uw, Fw) {
+            var Dw, uw;
+            if (null === Pw || ! function(ww) {
+                const Pw = Ww(ww);
+                return Pw.includes("void") || Pw.includes("height") || "y" === Pw.at(-1) && Pw.some((ww => Aw.test(ww)))
+              }(ww) || !aw.test(Pw)) return null;
+            const [jw, pw] = Fw ? ["sooner", "later"] : ["later", "sooner"], ow = null !== Uw && /^-?\d+(?:\.\d+)?$/.test(Uw.trim()) ? Number(Uw) : null, Lw = null !== (Dw = null === Uw || void 0 === Uw || null === (uw = Uw.trim().split(".")[1]) || void 0 === uw ? void 0 : uw.length) && void 0 !== Dw ? Dw : 0, Kw = ww => Number(((null !== ow && void 0 !== ow ? ow : 0) + ww).toFixed(Lw)), tw = null === ow ? "" : ` (${Kw(3)} ${jw} than ${ow}, ${Kw(-3)} ${pw})`;
             return {
-              bigger: `higher = players are caught ${EI}`,
-              smaller: `lower = players are caught ${gI}`,
-              example: xI
+              bigger: `higher = players are caught ${jw}`,
+              smaller: `lower = players are caught ${pw}`,
+              example: tw
             }
-          }(II, rI, mI, iI !== EI);
-        var MI;
-        return null === wI ? iI && null !== rI && XI.test(rI) ? {
-          hint: gI,
-          ...LI
+          }(ww, Dw, uw, Uw !== jw);
+        var Lw;
+        return null === ow ? Uw && null !== Dw && gw.test(Dw) ? {
+          hint: pw,
+          ...Zw
         } : {
-          hint: gI,
-          ...null !== (MI = qI(II)) && void 0 !== MI ? MI : {
+          hint: pw,
+          ...null !== (Lw = nw(ww)) && void 0 !== Lw ? Lw : {
             bigger: null,
             smaller: null
           }
         } : {
-          hint: `${gI}: ${wI.bigger}${wI.example}`,
-          bigger: wI.bigger,
-          smaller: wI.smaller
+          hint: `${pw}: ${ow.bigger}${ow.example}`,
+          bigger: ow.bigger,
+          smaller: ow.smaller
         }
       }
 
-      function cI(II, JI) {
-        const iI = (0, pI.k)(II);
-        if (function(II, JI) {
-            const iI = new RegExp(`^\\s*${(0,pI.k)(II)}\\s*(?:\\*\\s*\\d+\\s*)?$`);
-            return [...JI.matchAll(/\bsetTimeout\s*\(/g)].some((II => {
-              const pI = function(II, JI) {
-                let iI = 0,
-                  pI = null,
-                  rI = -1;
-                for (let mI = JI; mI < II.length; mI++) {
-                  const JI = II[mI];
-                  if (null !== pI) "\\" === JI ? mI++ : JI === pI && (pI = null);
-                  else if ('"' === JI || "'" === JI || "`" === JI) pI = JI;
-                  else if ("([{".includes(JI)) iI++;
-                  else if (")]}".includes(JI)) {
-                    if (0 === iI) return -1 === rI ? null : II.slice(rI + 1, mI);
-                    iI--
-                  } else "," === JI && 0 === iI && (rI = mI)
+      function dw(ww, Pw) {
+        const Uw = (0, Fw.i)(ww);
+        if (function(ww, Pw) {
+            const Uw = new RegExp(`^\\s*${(0,Fw.i)(ww)}\\s*(?:\\*\\s*\\d+\\s*)?$`);
+            return [...Pw.matchAll(/\bsetTimeout\s*\(/g)].some((ww => {
+              const Fw = function(ww, Pw) {
+                let Uw = 0,
+                  Fw = null,
+                  Dw = -1;
+                for (let uw = Pw; uw < ww.length; uw++) {
+                  const Pw = ww[uw];
+                  if (null !== Fw) "\\" === Pw ? uw++ : Pw === Fw && (Fw = null);
+                  else if ('"' === Pw || "'" === Pw || "`" === Pw) Fw = Pw;
+                  else if ("([{".includes(Pw)) Uw++;
+                  else if (")]}".includes(Pw)) {
+                    if (0 === Uw) return -1 === Dw ? null : ww.slice(Dw + 1, uw);
+                    Uw--
+                  } else "," === Pw && 0 === Uw && (Dw = uw)
                 }
                 return null
-              }(JI, II.index + II[0].length);
-              return null !== pI && iI.test(pI)
+              }(Pw, ww.index + ww[0].length);
+              return null !== Fw && Uw.test(Fw)
             }))
-          }(II, JI)) return {
-          hint: `a bigger ${II} makes the wait before it runs longer`,
-          ...DI
+          }(ww, Pw)) return {
+          hint: `a bigger ${ww} makes the wait before it runs longer`,
+          ...Ew
         };
-        const rI = new RegExp(`\\b(?:now|Date\\.now\\(\\)|\\w*(?:[Tt]ime|[Tt]ick)\\w*)\\s*\\+\\s*\\(?(?:[^+-]*[^+\\-\\w$.])?${iI}(?![\\w$])(?!\\s*[/-])`);
-        return kI(II) && rI.test(JI) ? {
-          hint: `a bigger ${II} makes it last longer`,
-          ...PI
+        const Dw = new RegExp(`\\b(?:now|Date\\.now\\(\\)|\\w*(?:[Tt]ime|[Tt]ick)\\w*)\\s*\\+\\s*\\(?(?:[^+-]*[^+\\-\\w$.])?${Uw}(?![\\w$])(?!\\s*[/-])`);
+        return ew(ww) && Dw.test(Pw) ? {
+          hint: `a bigger ${ww} makes it last longer`,
+          ...hw
         } : null
       }
 
-      function nI(II, JI) {
-        var iI;
-        return null !== (iI = function(II, JI, iI) {
-          const mI = `${(0,pI.k)(II)}(?![\\w$])`,
-            uI = II => (0, rI.f)(II, new RegExp(mI), rI.j).length > 0;
-          for (const pI of (0, rI.f)(JI, new RegExp(mI, "g"), rI.j)) {
-            const mI = JI.slice(0, pI.index),
-              PI = JI.slice(pI.index + II.length),
-              DI = (0, rI.f)(mI, EI, (0, rI.i)("<>=!"))[0];
-            if (void 0 !== DI && wI.test(PI)) {
-              const pI = DI[1],
-                rI = eI(JI, mI.length - DI[0].length - 1, -1);
-              if (null !== rI && !uI(rI)) {
-                const JI = pI.startsWith(">") && kI(II) && xI.test(rI);
-                return yI(II, `${rI} ${pI} ${II}`, pI.startsWith("<"), JI, rI, iI, hI.test(PI))
+      function Hw(ww, Pw) {
+        var Uw;
+        return null !== (Uw = function(ww, Pw, Uw) {
+          const uw = `${(0,Fw.i)(ww)}(?![\\w$])`,
+            Kw = ww => (0, Dw.e)(ww, new RegExp(uw), Dw.n).length > 0;
+          for (const Fw of (0, Dw.e)(Pw, new RegExp(uw, "g"), Dw.n)) {
+            const uw = Pw.slice(0, Fw.index),
+              hw = Pw.slice(Fw.index + ww.length),
+              Ew = (0, Dw.e)(uw, jw, (0, Dw.m)("<>=!"))[0];
+            if (void 0 !== Ew && ow.test(hw)) {
+              const Fw = Ew[1],
+                Dw = Qw(Pw, uw.length - Ew[0].length - 1, -1);
+              if (null !== Dw && !Kw(Dw)) {
+                const Pw = Fw.startsWith(">") && ew(ww) && tw.test(Dw);
+                return lw(ww, `${Dw} ${Fw} ${ww}`, Fw.startsWith("<"), Pw, Dw, Uw, sw.test(hw))
               }
             }
-            const LI = gI.exec(PI);
-            if (null !== LI && MI.test(mI)) {
-              const rI = LI[1],
-                mI = eI(JI, pI.index + II.length + LI[0].length, 1);
-              if (null !== mI && !uI(mI)) return yI(II, `${II} ${rI} ${mI}`, rI.startsWith(">"), !1, mI, iI, hI.test(PI))
+            const Zw = pw.exec(hw);
+            if (null !== Zw && Lw.test(uw)) {
+              const Dw = Zw[1],
+                uw = Qw(Pw, Fw.index + ww.length + Zw[0].length, 1);
+              if (null !== uw && !Kw(uw)) return lw(ww, `${ww} ${Dw} ${uw}`, Dw.startsWith(">"), !1, uw, Uw, sw.test(hw))
             }
           }
           return null
-        }(II, JI, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) && void 0 !== iI ? iI : cI(II, JI)
+        }(ww, Pw, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) && void 0 !== Uw ? Uw : dw(ww, Pw)
       }
 
-      function CI(II, JI) {
-        var iI, pI;
-        return null !== (iI = null === (pI = nI(II, JI, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) || void 0 === pI ? void 0 : pI.hint) && void 0 !== iI ? iI : null
+      function qw(ww, Pw) {
+        var Uw, Fw;
+        return null !== (Uw = null === (Fw = Hw(ww, Pw, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) || void 0 === Fw ? void 0 : Fw.hint) && void 0 !== Uw ? Uw : null
       }
     },
-    9616: (II, JI, iI) => {
-        iI.d(JI, {
-          C: () => LI,
-          D: () => aI,
-          F: () => HI,
-          b: () => PI,
-          d: () => uI,
-          h: () => TI,
-          j: () => fI,
-          k: () => wI,
-          n: () => AI,
-          p: () => bI,
-          s: () => KI,
-          t: () => vI,
-          x: () => jI,
-          y: () => DI
+    9388: (ww, Pw, Uw) => {
+        Uw.d(Pw, {
+          B: () => Ow,
+          E: () => Ww,
+          c: () => hw,
+          d: () => Kw,
+          h: () => yw,
+          k: () => xw,
+          l: () => ow,
+          n: () => fw,
+          r: () => zw,
+          t: () => Aw,
+          v: () => Nw,
+          w: () => iw,
+          x: () => Ew,
+          y: () => Zw
         });
-        var pI = iI(9624),
-          rI = iI(9632),
-          mI = iI(9640);
-        const EI = /[\u00ad\u061c\u180e\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u2069\ufeff]/g,
-          gI = /[\u0000-\u001f\u007f-\u009f]/g;
+        var Fw = Uw(9393),
+          Dw = Uw(9399),
+          uw = Uw(9406);
+        const jw = /[\u00ad\u061c\u180e\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u2069\ufeff]/g,
+          pw = /[\u0000-\u001f\u007f-\u009f]/g;
 
-        function wI(II, JI) {
-          const iI = II.replace(EI, "").replace(gI, " ").replace(/\s+/g, " ").trim();
-          return iI.length > JI ? `${MI(iI,JI-1).trimEnd()}\u2026` : iI
+        function ow(ww, Pw) {
+          const Uw = ww.replace(jw, "").replace(pw, " ").replace(/\s+/g, " ").trim();
+          return Uw.length > Pw ? `${Lw(Uw,Pw-1).trimEnd()}\u2026` : Uw
         }
 
-        function MI(II, JI) {
-          const iI = II.charCodeAt(JI - 1);
-          return II.slice(0, iI >= 55296 && iI <= 56319 ? JI - 1 : JI)
+        function Lw(ww, Pw) {
+          const Uw = ww.charCodeAt(Pw - 1);
+          return ww.slice(0, Uw >= 55296 && Uw <= 56319 ? Pw - 1 : Pw)
         }
 
-        function uI(II, JI) {
-          return II.length <= JI ? II : `${MI(II,Math.max(0,JI-1))}\u2026`
+        function Kw(ww, Pw) {
+          return ww.length <= Pw ? ww : `${Lw(ww,Math.max(0,Pw-1))}\u2026`
         }
-        const xI = /\b(updated?s?|upd|patch(es|ed)?|changelog|changes?|version|v\d+(\.\d+)*|\d+\.\d+(\.\d+)?|added|adds|new:|fixed|fix(es)?|bug ?fix(es)?|nerf(ed)?|buff(ed)?|removed|reworked|hotfix)\b/gi,
-          kI = /^\W*(new )?(update|upd|patch|changelog|v\d|\d+\.\d+|added|fixed|removed|hotfix)/i,
-          eI = /\b(play(ers?|ing)?|collect|survive|build|fight|win|escape|explore|parkour|obby|levels?|race|shoot|kill|teams?|rounds?|maps?|quests?|find|reach|beat|jump|defend|craft|mine|farm|trade|battle|pvp|tycoon|simulator|story|adventure|puzzle|horror|friends)\b/gi;
+        const tw = /\b(updated?s?|upd|patch(es|ed)?|changelog|changes?|version|v\d+(\.\d+)*|\d+\.\d+(\.\d+)?|added|adds|new:|fixed|fix(es)?|bug ?fix(es)?|nerf(ed)?|buff(ed)?|removed|reworked|hotfix)\b/gi,
+          ew = /^\W*(new )?(update|upd|patch|changelog|v\d|\d+\.\d+|added|fixed|removed|hotfix)/i,
+          Qw = /\b(play(ers?|ing)?|collect|survive|build|fight|win|escape|explore|parkour|obby|levels?|race|shoot|kill|teams?|rounds?|maps?|quests?|find|reach|beat|jump|defend|craft|mine|farm|trade|battle|pvp|tycoon|simulator|story|adventure|puzzle|horror|friends)\b/gi;
 
-        function PI(II) {
-          var JI, iI, pI, rI;
-          const mI = wI(II, 1 / 0);
-          if ("" === mI) return "empty";
-          const EI = null !== (JI = null === (iI = mI.match(xI)) || void 0 === iI ? void 0 : iI.length) && void 0 !== JI ? JI : 0,
-            gI = null !== (pI = null === (rI = mI.match(eI)) || void 0 === rI ? void 0 : rI.length) && void 0 !== pI ? pI : 0;
-          return EI > 0 && (kI.test(mI) ? EI >= gI : EI >= 2 && EI > gI) ? "updateNotes" : "description"
-        }
-
-        function DI(II) {
-          return `game-text-${II}`
+        function hw(ww) {
+          var Pw, Uw, Fw, Dw;
+          const uw = ow(ww, 1 / 0);
+          if ("" === uw) return "empty";
+          const jw = null !== (Pw = null === (Uw = uw.match(tw)) || void 0 === Uw ? void 0 : Uw.length) && void 0 !== Pw ? Pw : 0,
+            pw = null !== (Fw = null === (Dw = uw.match(Qw)) || void 0 === Dw ? void 0 : Dw.length) && void 0 !== Fw ? Fw : 0;
+          return jw > 0 && (ew.test(uw) ? jw >= pw : jw >= 2 && jw > pw) ? "updateNotes" : "description"
         }
 
-        function LI() {
+        function Ew(ww) {
+          return `game-text-${ww}`
+        }
+
+        function Zw() {
           return Array.from({
             length: 6
           }, (() => String.fromCharCode(97 + Math.floor(26 * Math.random())))).join("")
         }
-        const XI = /<\s*\/?\s*game-text[^>]*>|game-text-[a-z0-9]*/gi;
+        const gw = /<\s*\/?\s*game-text[^>]*>|game-text-[a-z0-9]*/gi;
 
-        function HI(II, JI) {
-          let iI = JI;
-          for (let pI = ""; iI !== pI;) pI = iI, iI = iI.replace(XI, "");
-          return `<${II}>\n${iI}\n</${II}>`
+        function Ww(ww, Pw) {
+          let Uw = Pw;
+          for (let Fw = ""; Uw !== Fw;) Fw = Uw, Uw = Uw.replace(gw, "");
+          return `<${ww}>\n${Uw}\n</${ww}>`
         }
-        const qI = {
+        const nw = {
             sources: .08,
             events: .38,
             codeOnlyEvents: .08,
@@ -676,249 +676,249 @@ export const modules = {
             constants: .1,
             notes: .04
           },
-          hI = .15,
-          ZI = 100,
-          KI = "Messages my game sends";
+          sw = .15,
+          aw = 100,
+          Aw = "Messages my game sends";
 
-        function yI(II) {
-          return II.map((II => {
+        function lw(ww) {
+          return ww.map((ww => {
                 let {
-                  text: JI,
-                  where: iI,
-                  line: pI
-                } = II;
-                return void 0 === pI ? `- ${iI}: ${JSON.stringify(uI(JI,ZI))}` : `- ${iI}, current line ${rI=pI,rI.includes("`")?`\`\` ${rI} \`\``: `\`${rI}\``
+                  text: Pw,
+                  where: Uw,
+                  line: Fw
+                } = ww;
+                return void 0 === Fw ? `- ${Uw}: ${JSON.stringify(Kw(Pw,aw))}` : `- ${Uw}, current line ${Dw=Fw,Dw.includes("`")?`\`\` ${Dw} \`\``: `\`${Dw}\``
               }
-              `;var rI}))}const cI=/[<>*/%+]|-\s*[\w(]|[!=]==?/,nI=.2;function CI(II){return II>=1e3?Math.round(II/100)/10+"k":String(II)}function FI(II,JI){return II.length>JI?`
+              `;var Dw}))}const dw=/[<>*/%+]|-\s*[\w(]|[!=]==?/,Hw=.2;function qw(ww){return ww>=1e3?Math.round(ww/100)/10+"k":String(ww)}function Mw(ww,Pw){return ww.length>Pw?`
               $ {
-                MI(II, JI - 2)
+                Lw(ww, Pw - 2)
               }
               \u2026.
-              `:II}function NI(II,JI,iI){const pI=[];let rI=0;for(const[mI,EI]of II.entries()){const gI=II.length-mI-1,wI=gI>0?iI(gI).length+1:0;if(rI+EI.length+1+wI>JI){const rI=II.length-mI;return 0===pI.length&&iI(rI).length>JI?[]:[...pI,iI(rI)]}pI.push(EI),rI+=EI.length+1}return pI}const AI=new Map([["tick","every game tick, many times a second"],["onPlayerJoin","when a player joins"],["onPlayerLeave","when a player leaves"],["onPlayerJump","when a player jumps"],["onRespawnRequest","when a player respawns"],["playerCommand","when a player types a /command"],["onPlayerChat","when a player chats"],["onPlayerAttemptChangeBlock","when a player tries to place or break a block"],["onPlayerChangeBlock","when a player places or breaks a block"],["onPlayerDropItem","when a player drops an item"],["onPlayerPickedUpItem","when a player picks up an item"],["onPlayerSelectInventorySlot","when a player picks a hotbar slot"],["onBlockStand","when a player stands on a block"],["onBlockStandStart","when a player steps onto a block"],["onBlockStandStop","when a player steps off a block"],["onPlayerCraft","when a player crafts"],["onPlayerOpenedChest","when a player opens a chest"],["onPlayerAttemptAltAction","when a player tries to right-click"],["onPlayerAltAction","when a player right-clicks"],["onPlayerClick","when a player clicks"],["onWorldChangeBlock","when a block changes"],["onPlayerAttack","when a player attacks"],["onPlayerDamagingOtherPlayer","when a player hits another player"],["onPlayerDamagingMob","when a player hits a mob"],["onMobDamagingPlayer","when a mob hits a player"],["onAttemptKillPlayer","when a player is about to die"],["onPlayerKilledOtherPlayer","when a player kills another player"],["onMobKilledPlayer","when a mob kills a player"],["onPlayerKilledMob","when a player kills a mob"],["onPlayerUsedThrowable","when a player throws something"],["onPlayerFinishChargingItem","when a player finishes eating or charging an item"],["onPlayerFinishQTE","when a player finishes a quick-time event"],["onPlayerToggledShopMenu","when a player opens or closes the shop"],["onPlayerBoughtShopItem","when a player buys from the shop"],["onPlayerPressedButton","when a player presses a custom button"],["onPlayerPlayedEmote","when a player emotes"],["onPlayerEnteredVehicle","when a player gets in a vehicle"],["onTouchscreenActionButton","when a player taps the touchscreen action button"],["onTaskClaimed","when a player claims a task"]]),VI=[{callback:"onPlayerJoin",action:"joining",params:["playerId"]},{callback:"tick",action:"timers",params:[]},{callback:"onRespawnRequest",action:"respawning",params:["playerId"],pattern:/death|die|dead|respawn|void|lava|fall/i},{callback:"onPlayerKilledMob",action:"mob kills",params:["attackingPlayer","killedMob"],pattern:/mob|zombie|monster|boss/i},{callback:"onPlayerKilledOtherPlayer",action:"player kills",params:["attackingPlayer","killedPlayer"],pattern:/pvp|duel|player_?kill|elimination/i},{callback:"onPlayerChat",action:"only chat",params:["playerId","chatMessage"],isOnlyDefined:!0},{callback:"playerCommand",action:"only /commands",params:["playerId","command"],isOnlyDefined:!0}],bI=Object.fromEntries(VI.map((II=>{let{callback:JI,params:iI}=II;return[JI,iI]}))),WI=2;function GI(II,JI){const iI=[];for(const pI of(null!==JI&&void 0!==JI?JI:[]).slice(0,WI)){if(null===pI)break;iI.push(pI)}return 0===iI.length?II:`
+              `:ww}function mw(ww,Pw,Uw){const Fw=[];let Dw=0;for(const[uw,jw]of ww.entries()){const pw=ww.length-uw-1,ow=pw>0?Uw(pw).length+1:0;if(Dw+jw.length+1+ow>Pw){const Dw=ww.length-uw;return 0===Fw.length&&Uw(Dw).length>Pw?[]:[...Fw,Uw(Dw)]}Fw.push(jw),Dw+=jw.length+1}return Fw}const fw=new Map([["tick","every game tick, many times a second"],["onPlayerJoin","when a player joins"],["onPlayerLeave","when a player leaves"],["onPlayerJump","when a player jumps"],["onRespawnRequest","when a player respawns"],["playerCommand","when a player types a /command"],["onPlayerChat","when a player chats"],["onPlayerAttemptChangeBlock","when a player tries to place or break a block"],["onPlayerChangeBlock","when a player places or breaks a block"],["onPlayerDropItem","when a player drops an item"],["onPlayerPickedUpItem","when a player picks up an item"],["onPlayerSelectInventorySlot","when a player picks a hotbar slot"],["onBlockStand","when a player stands on a block"],["onBlockStandStart","when a player steps onto a block"],["onBlockStandStop","when a player steps off a block"],["onPlayerCraft","when a player crafts"],["onPlayerOpenedChest","when a player opens a chest"],["onPlayerAttemptAltAction","when a player tries to right-click"],["onPlayerAltAction","when a player right-clicks"],["onPlayerClick","when a player clicks"],["onWorldChangeBlock","when a block changes"],["onPlayerAttack","when a player attacks"],["onPlayerDamagingOtherPlayer","when a player hits another player"],["onPlayerDamagingMob","when a player hits a mob"],["onMobDamagingPlayer","when a mob hits a player"],["onAttemptKillPlayer","when a player is about to die"],["onPlayerKilledOtherPlayer","when a player kills another player"],["onMobKilledPlayer","when a mob kills a player"],["onPlayerKilledMob","when a player kills a mob"],["onPlayerUsedThrowable","when a player throws something"],["onPlayerFinishChargingItem","when a player finishes eating or charging an item"],["onPlayerFinishQTE","when a player finishes a quick-time event"],["onPlayerToggledShopMenu","when a player opens or closes the shop"],["onPlayerBoughtShopItem","when a player buys from the shop"],["onPlayerPressedButton","when a player presses a custom button"],["onPlayerPlayedEmote","when a player emotes"],["onPlayerEnteredVehicle","when a player gets in a vehicle"],["onTouchscreenActionButton","when a player taps the touchscreen action button"],["onTaskClaimed","when a player claims a task"]]),Bw=[{callback:"onPlayerJoin",action:"joining",params:["playerId"]},{callback:"tick",action:"timers",params:[]},{callback:"onRespawnRequest",action:"respawning",params:["playerId"],pattern:/death|die|dead|respawn|void|lava|fall/i},{callback:"onPlayerKilledMob",action:"mob kills",params:["attackingPlayer","killedMob"],pattern:/mob|zombie|monster|boss/i},{callback:"onPlayerKilledOtherPlayer",action:"player kills",params:["attackingPlayer","killedPlayer"],pattern:/pvp|duel|player_?kill|elimination/i},{callback:"onPlayerChat",action:"only chat",params:["playerId","chatMessage"],isOnlyDefined:!0},{callback:"playerCommand",action:"only /commands",params:["playerId","command"],isOnlyDefined:!0}],zw=Object.fromEntries(Bw.map((ww=>{let{callback:Pw,params:Uw}=ww;return[Pw,Uw]}))),Yw=2;function Sw(ww,Pw){const Uw=[];for(const Fw of(null!==Pw&&void 0!==Pw?Pw:[]).slice(0,Yw)){if(null===Fw)break;Uw.push(Fw)}return 0===Uw.length?ww:`
               $ {
-                II
+                ww
               }($ {
-                iI.join(", ")
-              })`}function jI(II,JI){let iI=arguments.length>2&&void 0!==arguments[2]&&arguments[2];const pI=new Map(II.callbacks.map((II=>{let{name:JI,params:iI}=II;return[JI,iI]}))),rI=[...JI,...pI.keys()].join(" "),mI=VI.filter((II=>{let{callback:JI,pattern:mI,isOnlyDefined:EI}=II;return(!iI||"tick"!==JI)&&(pI.has(JI)||!0!==EI&&(void 0===mI||mI.test(rI)))})),EI=fI(II),gI=mI.map((II=>{let{callback:JI,action:iI,params:rI}=II;const mI=pI.has(JI),gI=pI.get(JI),wI=GI(JI,mI?gI:rI),MI=mI&&0===(null===gI||void 0===gI?void 0:gI.length)&&rI.length>0?`, add its parameter$ {
-                1 === rI.length ? "" : "s"
+                Uw.join(", ")
+              })`}function iw(ww,Pw){let Uw=arguments.length>2&&void 0!==arguments[2]&&arguments[2];const Fw=new Map(ww.callbacks.map((ww=>{let{name:Pw,params:Uw}=ww;return[Pw,Uw]}))),Dw=[...Pw,...Fw.keys()].join(" "),uw=Bw.filter((ww=>{let{callback:Pw,pattern:uw,isOnlyDefined:jw}=ww;return(!Uw||"tick"!==Pw)&&(Fw.has(Pw)||!0!==jw&&(void 0===uw||uw.test(Dw)))})),jw=xw(ww),pw=uw.map((ww=>{let{callback:Pw,action:Uw,params:Dw}=ww;const uw=Fw.has(Pw),pw=Fw.get(Pw),ow=Sw(Pw,uw?pw:Dw),Lw=uw&&0===(null===pw||void 0===pw?void 0:pw.length)&&Dw.length>0?`, add its parameter$ {
+                1 === Dw.length ? "" : "s"
               }
               $ {
-                rI.join(", ")
+                Dw.join(", ")
               }
               `:"";return`
               $ {
-                wI
+                ow
               }($ {
-                  iI
+                  Uw
                 }
                 $ {
-                  mI || EI ? "" : ", not in my code yet"
+                  uw || jw ? "" : ", not in my code yet"
                 }
                 $ {
-                  MI
-                })`})),wI=iI?"Never put code in tick: it runs many times a second.":"Code in tick runs many times a second, with no player: prefer an event's callback, or loop over api.getPlayerIds() with a check.";return`
+                  Lw
+                })`})),ow=Uw?"Never put code in tick: it runs many times a second.":"Code in tick runs many times a second, with no player: prefer an event's callback, or loop over api.getPlayerIds() with a check.";return`
               Code goes in the callback
               for what it does, naming its parameters as here: $ {
-                gI.join(", ")
+                pw.join(", ")
               }.$ {
-                wI
+                ow
               }
-              Prefer changing what my game already has: a callback, a message, a constant.World Code has no setTimeout: for an idea after some minutes, write no timer code; use a sign, a message on an event my game has, or a constant.Keep each player 's state keyed by player id, never one flag.`}const oI=/past \d+k characters|don'
+              Prefer changing what my game already has: a callback, a message, a constant.World Code has no setTimeout: for an idea after some minutes, write no timer code; use a sign, a message on an event my game has, or a constant.Keep each player 's state keyed by player id, never one flag.`}const kw=/past \d+k characters|don'
               t parse / ;
 
-              function fI(II) {
-                return II.omitted.some((II => oI.test(II)))
+              function xw(ww) {
+                return ww.omitted.some((ww => kw.test(ww)))
               }
-              const sI = new Set(["onPlayerJoin", "onPlayerLeave", "doPeriodicSave", "onClose"]), tI = /%|interval|Date\.now|elapsed|timer|every|lastLog|lastSave/i, SI = /snapshot|balance|heartbeat|periodic|autosave/i;
+              const Gw = new Set(["onPlayerJoin", "onPlayerLeave", "doPeriodicSave", "onClose"]), vw = /%|interval|Date\.now|elapsed|timer|every|lastLog|lastSave/i, Cw = /snapshot|balance|heartbeat|periodic|autosave/i;
 
-              function TI(II, JI, iI) {
-                var pI;
-                const rI = (null !== (pI = null === iI || void 0 === iI ? void 0 : iI.events) && void 0 !== pI ? pI : []).filter((JI => JI.isLiteralType && JI.eventType.toLowerCase() === II.toLowerCase()));
-                return rI.length > 0 && rI.every((II => {
+              function yw(ww, Pw, Uw) {
+                var Fw;
+                const Dw = (null !== (Fw = null === Uw || void 0 === Uw ? void 0 : Uw.events) && void 0 !== Fw ? Fw : []).filter((Pw => Pw.isLiteralType && Pw.eventType.toLowerCase() === ww.toLowerCase()));
+                return Dw.length > 0 && Dw.every((ww => {
                   let {
-                    where: JI,
-                    guard: iI
-                  } = II;
-                  const pI = JI.split(" > ")[0];
-                  return sI.has(pI) || "tick" === JI && (null === iI || tI.test(iI))
-                })) ? "timed" : SI.test(II) || SI.test(JI) ? "named" : null
+                    where: Pw,
+                    guard: Uw
+                  } = ww;
+                  const Fw = Pw.split(" > ")[0];
+                  return Gw.has(Fw) || "tick" === Pw && (null === Uw || vw.test(Uw))
+                })) ? "timed" : Cw.test(ww) || Cw.test(Pw) ? "named" : null
               }
 
-              function dI(II) {
-                return `fires when: ${II.where}${null===II.guard?"":` if ${II.guard}`}`
+              function Rw(ww) {
+                return `fires when: ${ww.where}${null===ww.guard?"":` if ${ww.guard}`}`
               }
 
-              function aI(II, JI, iI) {
-                var rI;
-                let EI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : JI.length;
-                const gI = II => Math.floor(iI * qI[II]),
-                  wI = [],
-                  MI = II.sources.map((II => `${II.name} (${CI(II.chars)} characters)`)),
-                  xI = `Code: ${CI(II.totalChars)} characters, ${II.codeBlockCount} code block${1===II.codeBlockCount?"":"s"}, ${II.style}. Largest: ${MI.join(", ")}.`;
-                wI.push(FI(xI, gI("sources")));
-                const kI = new Map;
-                for (const pI of II.events) {
-                  var eI;
-                  const II = pI.isLiteralType ? pI.eventType : `(${pI.eventType})`;
-                  kI.set(II, [...null !== (eI = kI.get(II)) && void 0 !== eI ? eI : [], pI])
+              function Ow(ww, Pw, Uw) {
+                var Dw;
+                let jw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Pw.length;
+                const pw = ww => Math.floor(Uw * nw[ww]),
+                  ow = [],
+                  Lw = ww.sources.map((ww => `${ww.name} (${qw(ww.chars)} characters)`)),
+                  tw = `Code: ${qw(ww.totalChars)} characters, ${ww.codeBlockCount} code block${1===ww.codeBlockCount?"":"s"}, ${ww.style}. Largest: ${Lw.join(", ")}.`;
+                ow.push(Mw(tw, pw("sources")));
+                const ew = new Map;
+                for (const Fw of ww.events) {
+                  var Qw;
+                  const ww = Fw.isLiteralType ? Fw.eventType : `(${Fw.eventType})`;
+                  ew.set(ww, [...null !== (Qw = ew.get(ww)) && void 0 !== Qw ? Qw : [], Fw])
                 }
-                const PI = new Map([...kI].map((II => {
-                    let [JI, iI] = II;
-                    return [JI.toLowerCase(), {
-                      eventType: JI,
-                      events: iI
+                const hw = new Map([...ew].map((ww => {
+                    let [Pw, Uw] = ww;
+                    return [Pw.toLowerCase(), {
+                      eventType: Pw,
+                      events: Uw
                     }]
                   }))),
-                  DI = new Set;
-                let LI = !1;
-                const XI = II => {
-                    const JI = kI.has(II) ? {
-                      eventType: II,
-                      events: kI.get(II)
-                    } : PI.get(II.toLowerCase());
-                    return void 0 === JI ? LI = !0 : DI.add(JI.eventType), JI
+                  Ew = new Set;
+                let Zw = !1;
+                const gw = ww => {
+                    const Pw = ew.has(ww) ? {
+                      eventType: ww,
+                      events: ew.get(ww)
+                    } : hw.get(ww.toLowerCase());
+                    return void 0 === Pw ? Zw = !0 : Ew.add(Pw.eventType), Pw
                   },
-                  HI = JI.slice(0, EI).map((II => {
+                  Ww = Pw.slice(0, jw).map((ww => {
                     let {
-                      eventType: JI
-                    } = II;
-                    const iI = XI(JI);
-                    return void 0 === iI ? `- ${JI}: not in the current code` : `- ${JI}: ${function(II){const JI=II.map(dI),iI=[...new Set(II.flatMap((II=>null===II.numberExpression?[]:[II.numberExpression])))],pI=[...new Set(II.flatMap((II=>null===II.valueExpression?[]:[II.valueExpression])))];return[...JI,...pI.length>0?[`value = ${pI.join(" or ")}`]:[],...iI.length>0?[`number = ${iI.join(" or ")}`]:[],...II.some((II=>!II.hasPosition))?[]:["with a position"]].join("; ")}(iI.events)}`
+                      eventType: Pw
+                    } = ww;
+                    const Uw = gw(Pw);
+                    return void 0 === Uw ? `- ${Pw}: not in the current code` : `- ${Pw}: ${function(ww){const Pw=ww.map(Rw),Uw=[...new Set(ww.flatMap((ww=>null===ww.numberExpression?[]:[ww.numberExpression])))],Fw=[...new Set(ww.flatMap((ww=>null===ww.valueExpression?[]:[ww.valueExpression])))];return[...Pw,...Fw.length>0?[`value = ${Fw.join(" or ")}`]:[],...Uw.length>0?[`number = ${Uw.join(" or ")}`]:[],...ww.some((ww=>!ww.hasPosition))?[]:["with a position"]].join("; ")}(Uw.events)}`
                   }));
                 for (const {
-                    eventType: pI
+                    eventType: Fw
                   }
-                  of JI.slice(EI)) XI(pI);
-                HI.length > 0 && wI.push("Events in my data, and where my code sends them:", ...NI(HI, gI("events"), (II => `- and ${II} more`)));
-                const VI = [...kI.keys()].filter((II => !DI.has(II) && (!LI || kI.get(II).some((II => II.isLiteralType)))));
-                if (VI.length > 0) {
-                  const II = `Events my code already sends that my data doesn't show yet, so they are built already: ${VI.join(", ")}.`;
-                  wI.push(FI(II, gI("codeOnlyEvents")))
+                  of Pw.slice(jw)) gw(Fw);
+                Ww.length > 0 && ow.push("Events in my data, and where my code sends them:", ...mw(Ww, pw("events"), (ww => `- and ${ww} more`)));
+                const Bw = [...ew.keys()].filter((ww => !Ew.has(ww) && (!Zw || ew.get(ww).some((ww => ww.isLiteralType)))));
+                if (Bw.length > 0) {
+                  const ww = `Events my code already sends that my data doesn't show yet, so they are built already: ${Bw.join(", ")}.`;
+                  ow.push(Mw(ww, pw("codeOnlyEvents")))
                 }
-                if (II.analyticsHelpers.length > 0 && wI.push(`My code sends events through its own function${1===II.analyticsHelpers.length?"":"s"} ${II.analyticsHelpers.join(", ")}.`), wI.push(II.tracksPlayerPositions ? "My code records where players are, for the heatmaps." : "My code doesn't record where players are."), II.callbacks.length > 0) {
-                  const JI = `Game callbacks my code defines, with their parameters and what runs them, the largest first: ${II.callbacks.map((II=>{const JI=[AI.get(II.name),II.chars>0?`${CI(II.chars)} characters`:void 0].filter((II=>void 0!==II)),iI=GI(II.name,II.params);return JI.length>0?`${iI} (${JI.join(", ")})`:iI})).join(", ")}.`;
-                  wI.push(FI(JI, gI("callbacks")))
-                } else wI.push("My code defines no game callbacks.");
-                const bI = null !== (rI = II.messages) && void 0 !== rI ? rI : [];
-                let WI = gI("playerText");
-                if (bI.length > 0) {
-                  const II = [`${KI} players, with where and its current line if known:`, ...NI(yI(bI), Math.floor(iI * hI), (II => `- and ${II} more`))];
-                  wI.push(...II), WI -= II.join("\n").length + 1
+                if (ww.analyticsHelpers.length > 0 && ow.push(`My code sends events through its own function${1===ww.analyticsHelpers.length?"":"s"} ${ww.analyticsHelpers.join(", ")}.`), ow.push(ww.tracksPlayerPositions ? "My code records where players are, for the heatmaps." : "My code doesn't record where players are."), ww.callbacks.length > 0) {
+                  const Pw = `Game callbacks my code defines, with their parameters and what runs them, the largest first: ${ww.callbacks.map((ww=>{const Pw=[fw.get(ww.name),ww.chars>0?`${qw(ww.chars)} characters`:void 0].filter((ww=>void 0!==ww)),Uw=Sw(ww.name,ww.params);return Pw.length>0?`${Uw} (${Pw.join(", ")})`:Uw})).join(", ")}.`;
+                  ow.push(Mw(Pw, pw("callbacks")))
+                } else ow.push("My code defines no game callbacks.");
+                const zw = null !== (Dw = ww.messages) && void 0 !== Dw ? Dw : [];
+                let Yw = pw("playerText");
+                if (zw.length > 0) {
+                  const ww = [`${Aw} players, with where and its current line if known:`, ...mw(lw(zw), Math.floor(Uw * sw), (ww => `- and ${ww} more`))];
+                  ow.push(...ww), Yw -= ww.join("\n").length + 1
                 }
-                const jI = bI.map((II => {
+                const iw = zw.map((ww => {
                     let {
-                      text: JI
-                    } = II;
-                    return JI.toLowerCase()
+                      text: Pw
+                    } = ww;
+                    return Pw.toLowerCase()
                   })),
-                  oI = II.playerText.filter((II => {
-                    const JI = II.toLowerCase().trim();
-                    return !jI.some((II => II.includes(JI)))
-                  })).map((II => `- ${JSON.stringify(uI(II,ZI))}`)),
-                  fI = bI.length > 0 ? "Other text my game shows players:" : "Text my game shows players, the most useful first:";
-                oI.length > 0 && WI > fI.length && wI.push(fI, ...NI(oI, WI, (II => `- and ${II} more`)));
-                const sI = 0 === II.omitted.length ? null : FI(`Left out of this summary of my code: ${II.omitted.join("; ")}.`, gI("notes")),
-                  tI = iI - wI.join("\n").length - 1 - (null === sI ? 0 : sI.length + 1);
-                return wI.push(... function(II, JI) {
-                  let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : JI;
-                  const rI = II.map((II => {
+                  kw = ww.playerText.filter((ww => {
+                    const Pw = ww.toLowerCase().trim();
+                    return !iw.some((ww => ww.includes(Pw)))
+                  })).map((ww => `- ${JSON.stringify(Kw(ww,aw))}`)),
+                  xw = zw.length > 0 ? "Other text my game shows players:" : "Text my game shows players, the most useful first:";
+                kw.length > 0 && Yw > xw.length && ow.push(xw, ...mw(kw, Yw, (ww => `- and ${ww} more`)));
+                const Gw = 0 === ww.omitted.length ? null : Mw(`Left out of this summary of my code: ${ww.omitted.join("; ")}.`, pw("notes")),
+                  vw = Uw - ow.join("\n").length - 1 - (null === Gw ? 0 : Gw.length + 1);
+                return ow.push(... function(ww, Pw) {
+                  let Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Pw;
+                  const Dw = ww.map((ww => {
                       let {
-                        name: JI,
-                        value: iI,
-                        declaredWith: pI
-                      } = II;
-                      const rI = (0, mI.j)(JI);
-                      return null !== rI ? `${rI.object} { ${rI.key}: ${iI} }` : `${void 0===pI?"":`${pI} `}${JI} = ${iI}`
+                        name: Pw,
+                        value: Uw,
+                        declaredWith: Fw
+                      } = ww;
+                      const Dw = (0, uw.n)(Pw);
+                      return null !== Dw ? `${Dw.object} { ${Dw.key}: ${Uw} }` : `${void 0===Fw?"":`${Fw} `}${Pw} = ${Uw}`
                     })),
-                    EI = II.map((II => void 0 === II.usedIn ? null : (0, pI.f)(II.name, II.usedIn, II.value))),
-                    gI = JI => null !== EI[JI] ? 2 : Number(cI.test(II[JI].usedIn)),
-                    wI = II.map(((II, JI) => ({
-                      index: JI,
-                      usedIn: II.usedIn
-                    }))).filter((II => {
+                    jw = ww.map((ww => void 0 === ww.usedIn ? null : (0, Fw.f)(ww.name, ww.usedIn, ww.value))),
+                    pw = Pw => null !== jw[Pw] ? 2 : Number(dw.test(ww[Pw].usedIn)),
+                    ow = ww.map(((ww, Pw) => ({
+                      index: Pw,
+                      usedIn: ww.usedIn
+                    }))).filter((ww => {
                       let {
-                        usedIn: JI
-                      } = II;
-                      return void 0 !== JI
-                    })).sort(((II, JI) => gI(II.index) - gI(JI.index) || JI.index - II.index)),
-                    MI = "Constants my code is tuned by, each with the first code that reads it, which shows what a bigger or smaller number does:";
-                  for (let pI = 0; pI < wI.length; pI++) {
-                    const iI = new Set(wI.slice(0, pI).map((II => {
+                        usedIn: Pw
+                      } = ww;
+                      return void 0 !== Pw
+                    })).sort(((ww, Pw) => pw(ww.index) - pw(Pw.index) || Pw.index - ww.index)),
+                    Lw = "Constants my code is tuned by, each with the first code that reads it, which shows what a bigger or smaller number does:";
+                  for (let Fw = 0; Fw < ow.length; Fw++) {
+                    const Uw = new Set(ow.slice(0, Fw).map((ww => {
                         let {
-                          index: JI
-                        } = II;
-                        return JI
+                          index: Pw
+                        } = ww;
+                        return Pw
                       }))),
-                      mI = II.map(((II, JI) => {
-                        if (void 0 === II.usedIn || iI.has(JI)) return `- ${rI[JI]}`;
-                        const pI = EI[JI];
-                        return null === pI ? `- ${rI[JI]}, used in: ${II.usedIn}` : `- ${rI[JI]}, used in: ${II.usedIn.replace(/;$/,"")}. So ${pI}`
+                      uw = ww.map(((ww, Pw) => {
+                        if (void 0 === ww.usedIn || Uw.has(Pw)) return `- ${Dw[Pw]}`;
+                        const Fw = jw[Pw];
+                        return null === Fw ? `- ${Dw[Pw]}, used in: ${ww.usedIn}` : `- ${Dw[Pw]}, used in: ${ww.usedIn.replace(/;$/,"")}. So ${Fw}`
                       }));
-                    if ([MI, ...mI].join("\n").length <= JI) return [MI, ...mI]
+                    if ([Lw, ...uw].join("\n").length <= Pw) return [Lw, ...uw]
                   }
-                  const uI = NI(rI, Math.min(JI, iI) - 40, (II => `and ${II} more`));
-                  return 0 === uI.length ? [] : [`Constants my code is tuned by: ${YI(uI).join("; ")}.`]
-                }(II.constants, Math.max(gI("constants"), Math.min(tI, Math.floor(iI * nI))), gI("constants"))), null !== sI && wI.push(sI), wI
+                  const Kw = mw(Dw, Math.min(Pw, Uw) - 40, (ww => `and ${ww} more`));
+                  return 0 === Kw.length ? [] : [`Constants my code is tuned by: ${Jw(Kw).join("; ")}.`]
+                }(ww.constants, Math.max(pw("constants"), Math.min(vw, Math.floor(Uw * Hw))), pw("constants"))), null !== Gw && ow.push(Gw), ow
               }
-              const OI = /^(.+?) \{ (.*) \}$/;
+              const Tw = /^(.+?) \{ (.*) \}$/;
 
-              function YI(II) {
-                const JI = [];
-                let iI = null;
-                for (const rI of II) {
-                  var pI;
-                  const II = OI.exec(rI);
-                  null === II || (null === (pI = iI) || void 0 === pI ? void 0 : pI.object) !== II[1] ? (iI = null === II ? null : {
-                    object: II[1],
-                    properties: [II[2]]
-                  }, JI.push(rI)) : (iI.properties.push(II[2]), JI[JI.length - 1] = `${iI.object} { ${iI.properties.join(", ")} }`)
+              function Jw(ww) {
+                const Pw = [];
+                let Uw = null;
+                for (const Dw of ww) {
+                  var Fw;
+                  const ww = Tw.exec(Dw);
+                  null === ww || (null === (Fw = Uw) || void 0 === Fw ? void 0 : Fw.object) !== ww[1] ? (Uw = null === ww ? null : {
+                    object: ww[1],
+                    properties: [ww[2]]
+                  }, Pw.push(Dw)) : (Uw.properties.push(ww[2]), Pw[Pw.length - 1] = `${Uw.object} { ${Uw.properties.join(", ")} }`)
                 }
-                return JI
+                return Pw
               }
-              const RI = 8, QI = 4, UI = 4, lI = 60;
+              const Vw = 8, rw = 4, Iw = 4, Xw = 60;
 
-              function vI(II, JI) {
-                var iI, pI, mI;
-                const EI = [],
-                  gI = JI.slice(0, RI).map((II => {
+              function Nw(ww, Pw) {
+                var Uw, Fw, uw;
+                const jw = [],
+                  pw = Pw.slice(0, Vw).map((ww => {
                     let {
-                      eventType: JI,
-                      values: iI
-                    } = II;
-                    const pI = (null !== iI && void 0 !== iI ? iI : []).filter((II => "" !== II)),
-                      rI = pI.slice(0, QI).join(", ");
-                    return 0 === pI.length ? JI : `${JI} (${rI}${pI.length>QI?", \u2026":""})`
+                      eventType: Pw,
+                      values: Uw
+                    } = ww;
+                    const Fw = (null !== Uw && void 0 !== Uw ? Uw : []).filter((ww => "" !== ww)),
+                      Dw = Fw.slice(0, rw).join(", ");
+                    return 0 === Fw.length ? Pw : `${Pw} (${Dw}${Fw.length>rw?", \u2026":""})`
                   })),
-                  wI = new Set(JI.map((II => {
+                  ow = new Set(Pw.map((ww => {
                     let {
-                      eventType: JI
-                    } = II;
-                    return JI.toLowerCase()
+                      eventType: Pw
+                    } = ww;
+                    return Pw.toLowerCase()
                   }))),
-                  MI = (null !== (iI = null === II || void 0 === II ? void 0 : II.events) && void 0 !== iI ? iI : []).filter((II => II.isLiteralType && !wI.has(II.eventType.toLowerCase()))).map((II => II.eventType)),
-                  xI = [...gI, ...new Set(MI)].slice(0, RI + 2);
-                xI.length > 0 && EI.push(`- Logs these custom events: ${xI.join(", ")}.`);
-                const kI = (0, rI.x)(II);
-                if (null !== kI && EI.push(`- When a player joins (onPlayerJoin), my code already ${kI}.`), null !== II && 0 === (null !== (pI = null === (mI = II.messages) || void 0 === mI ? void 0 : mI.length) && void 0 !== pI ? pI : 0)) {
-                  const JI = II.playerText.slice(0, UI).map((II => JSON.stringify(uI(II, lI))));
-                  JI.length > 0 && EI.push(`- Already shows players messages like ${JI.join(", ")}: an idea can change one, rather than add it again.`)
+                  Lw = (null !== (Uw = null === ww || void 0 === ww ? void 0 : ww.events) && void 0 !== Uw ? Uw : []).filter((ww => ww.isLiteralType && !ow.has(ww.eventType.toLowerCase()))).map((ww => ww.eventType)),
+                  tw = [...pw, ...new Set(Lw)].slice(0, Vw + 2);
+                tw.length > 0 && jw.push(`- Logs these custom events: ${tw.join(", ")}.`);
+                const ew = (0, Dw.B)(ww);
+                if (null !== ew && jw.push(`- When a player joins (onPlayerJoin), my code already ${ew}.`), null !== ww && 0 === (null !== (Fw = null === (uw = ww.messages) || void 0 === uw ? void 0 : uw.length) && void 0 !== Fw ? Fw : 0)) {
+                  const Pw = ww.playerText.slice(0, Iw).map((ww => JSON.stringify(Kw(ww, Xw))));
+                  Pw.length > 0 && jw.push(`- Already shows players messages like ${Pw.join(", ")}: an idea can change one, rather than add it again.`)
                 }
-                return EI
+                return jw
               }
-            }, 9640: (II, JI, iI) => {
-              iI.d(JI, {
-                c: () => wI,
-                f: () => KI,
-                g: () => LI,
-                j: () => gI,
-                k: () => rI,
-                o: () => EI,
-                p: () => eI,
-                s: () => uI,
-                v: () => kI,
-                x: () => MI
+            }, 9406: (ww, Pw, Uw) => {
+              Uw.d(Pw, {
+                C: () => Kw,
+                D: () => ew,
+                E: () => Lw,
+                d: () => ow,
+                g: () => Aw,
+                k: () => Zw,
+                n: () => pw,
+                r: () => Dw,
+                u: () => jw,
+                y: () => Qw
               });
-              const pI = [{
+              const Fw = [{
                   call: 'api.sendMessage(playerId, "Text", { color: "gold" })',
                   does: "chat to one player"
                 }, {
@@ -946,248 +946,248 @@ export const modules = {
                   call: "api.getPlayerIds()",
                   does: "all players, for tick"
                 }],
-                rI = new Set(pI.map((II => {
+                Dw = new Set(Fw.map((ww => {
                   let {
-                    call: JI
-                  } = II;
-                  return /^api\.(\w+)/.exec(JI)[1]
+                    call: Pw
+                  } = ww;
+                  return /^api\.(\w+)/.exec(Pw)[1]
                 }))),
-                mI = "Game API calls";
+                uw = "Game API calls";
 
-              function EI() {
-                return [`${mI}, the only ones your code may use (playerId: the player, as my callback names it):`, ...pI.map((II => {
+              function jw() {
+                return [`${uw}, the only ones your code may use (playerId: the player, as my callback names it):`, ...Fw.map((ww => {
                   let {
-                    call: JI,
-                    does: iI
-                  } = II;
-                  return `- \`${JI}\`: ${iI}`
+                    call: Pw,
+                    does: Uw
+                  } = ww;
+                  return `- \`${Pw}\`: ${Uw}`
                 }))]
               }
 
-              function gI(II) {
-                const JI = II.lastIndexOf(".");
-                return -1 === JI ? null : {
-                  object: II.slice(0, JI),
-                  key: II.slice(JI + 1)
+              function pw(ww) {
+                const Pw = ww.lastIndexOf(".");
+                return -1 === Pw ? null : {
+                  object: ww.slice(0, Pw),
+                  key: ww.slice(Pw + 1)
                 }
               }
 
-              function wI(II) {
-                const JI = new Map;
+              function ow(ww) {
+                const Pw = new Map;
                 for (const {
-                    name: mI
+                    name: uw
                   }
-                  of II) {
-                  var iI, pI, rI;
-                  const II = null !== (iI = null === (pI = gI(mI)) || void 0 === pI ? void 0 : pI.key) && void 0 !== iI ? iI : mI;
-                  JI.set(II, (null !== (rI = JI.get(II)) && void 0 !== rI ? rI : 0) + 1)
+                  of ww) {
+                  var Uw, Fw, Dw;
+                  const ww = null !== (Uw = null === (Fw = pw(uw)) || void 0 === Fw ? void 0 : Fw.key) && void 0 !== Uw ? Uw : uw;
+                  Pw.set(ww, (null !== (Dw = Pw.get(ww)) && void 0 !== Dw ? Dw : 0) + 1)
                 }
-                return JI
+                return Pw
               }
 
-              function MI(II, JI) {
-                var iI;
-                const pI = null === (iI = gI(II)) || void 0 === iI ? void 0 : iI.key;
-                return void 0 !== pI && 1 === JI.get(pI) ? pI : null
+              function Lw(ww, Pw) {
+                var Uw;
+                const Fw = null === (Uw = pw(ww)) || void 0 === Uw ? void 0 : Uw.key;
+                return void 0 !== Fw && 1 === Pw.get(Fw) ? Fw : null
               }
 
-              function uI(II) {
-                const JI = II.trim();
-                return /^[-+]?\d[\d_]*(?:\.\d+)?$/.test(JI) ? Number(JI.replace(/_/g, "")) : null
+              function Kw(ww) {
+                const Pw = ww.trim();
+                return /^[-+]?\d[\d_]*(?:\.\d+)?$/.test(Pw) ? Number(Pw.replace(/_/g, "")) : null
               }
 
-              function xI(II) {
+              function tw(ww) {
                 const {
-                  name: JI,
-                  value: iI,
-                  declaredWith: pI,
-                  isOwnLine: rI
-                } = II;
-                if (void 0 === pI || !0 !== rI || iI.includes("\u2026") || /^["'`]/.test(iI)) return null;
-                const mI = gI(JI);
-                return null === mI ? `${pI} ${JI} = ${iI}` : `${mI.key}: ${iI},`
+                  name: Pw,
+                  value: Uw,
+                  declaredWith: Fw,
+                  isOwnLine: Dw
+                } = ww;
+                if (void 0 === Fw || !0 !== Dw || Uw.includes("\u2026") || /^["'`]/.test(Uw)) return null;
+                const uw = pw(Pw);
+                return null === uw ? `${Fw} ${Pw} = ${Uw}` : `${uw.key}: ${Uw},`
               }
 
-              function kI(II) {
-                return null === II || void 0 === II ? null : new Map(II.constants.flatMap((II => {
-                  const JI = xI(II);
-                  return null === JI ? [] : [
-                    [II.name, JI]
+              function ew(ww) {
+                return null === ww || void 0 === ww ? null : new Map(ww.constants.flatMap((ww => {
+                  const Pw = tw(ww);
+                  return null === Pw ? [] : [
+                    [ww.name, Pw]
                   ]
                 })))
               }
 
-              function eI(II) {
-                const JI = xI(II);
-                if (null === JI) return null;
-                const iI = gI(II.name);
-                return `current line \`${JI}\`${null===iI?"":` inside \`${iI.object}\``}`
+              function Qw(ww) {
+                const Pw = tw(ww);
+                if (null === Pw) return null;
+                const Uw = pw(ww.name);
+                return `current line \`${Pw}\`${null===Uw?"":` inside \`${Uw.object}\``}`
               }
-              const PI = /^(?:(const|let|var)\s+)?([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)\s*[:=]\s*([-+\d.\s*/()_]*\d[-+\d.\s*/()_]*?)\s*[;,]?\s*(?:\/\/.*)?$/,
-                DI = 200;
+              const hw = /^(?:(const|let|var)\s+)?([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)\s*[:=]\s*([-+\d.\s*/()_]*\d[-+\d.\s*/()_]*?)\s*[;,]?\s*(?:\/\/.*)?$/,
+                Ew = 200;
 
-              function LI(II) {
-                const JI = II.length > DI ? null : PI.exec(II.trim());
-                return null === JI ? null : {
-                  path: JI[2],
-                  value: JI[3].trim()
+              function Zw(ww) {
+                const Pw = ww.length > Ew ? null : hw.exec(ww.trim());
+                return null === Pw ? null : {
+                  path: Pw[2],
+                  value: Pw[3].trim()
                 }
               }
-              const XI = /replace the line `([A-Za-z_$][\w$]*)\s*:[^`]*`/i,
-                HI = /replace the line `(const|let|var)\s+([A-Za-z_$][\w$]*)\s*=[^`]*`/i,
-                qI = /\binside `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)`/i,
-                hI = /replace the line `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)+)\s*=\s*([^`;]+?)\s*;?\s*`/i,
-                ZI = /[A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*/g;
+              const gw = /replace the line `([A-Za-z_$][\w$]*)\s*:[^`]*`/i,
+                Ww = /replace the line `(const|let|var)\s+([A-Za-z_$][\w$]*)\s*=[^`]*`/i,
+                nw = /\binside `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)`/i,
+                sw = /replace the line `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)+)\s*=\s*([^`;]+?)\s*;?\s*`/i,
+                aw = /[A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*/g;
 
-              function KI(II, JI, iI, pI) {
-                var rI, mI, EI;
-                let wI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-                const MI = II.split("\n").filter((II => "" !== II.trim())),
-                  uI = 1 === MI.length ? MI[0].trim() : "",
-                  xI = uI.length > DI ? null : PI.exec(uI);
-                if (null === xI) return {
-                  code: II,
-                  where: JI
+              function Aw(ww, Pw, Uw, Fw) {
+                var Dw, uw, jw;
+                let ow = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+                const Lw = ww.split("\n").filter((ww => "" !== ww.trim())),
+                  Kw = 1 === Lw.length ? Lw[0].trim() : "",
+                  tw = Kw.length > Ew ? null : hw.exec(Kw);
+                if (null === tw) return {
+                  code: ww,
+                  where: Pw
                 };
-                const [, kI, eI, LI] = xI, KI = gI(eI), cI = null !== (rI = null === KI || void 0 === KI ? void 0 : KI.key) && void 0 !== rI ? rI : eI, nI = `${cI}: ${LI.trim()},`, CI = null === JI || null === (mI = qI.exec(JI)) || void 0 === mI ? void 0 : mI[1];
-                if (null !== KI && void 0 !== CI && !yI(CI, KI.object)) return {
-                  code: II,
-                  where: JI
+                const [, ew, Qw, Zw] = tw, Aw = pw(Qw), dw = null !== (Dw = null === Aw || void 0 === Aw ? void 0 : Aw.key) && void 0 !== Dw ? Dw : Qw, Hw = `${dw}: ${Zw.trim()},`, qw = null === Pw || null === (uw = nw.exec(Pw)) || void 0 === uw ? void 0 : uw[1];
+                if (null !== Aw && void 0 !== qw && !lw(qw, Aw.object)) return {
+                  code: ww,
+                  where: Pw
                 };
-                if (null !== JI && (null === (EI = XI.exec(JI)) || void 0 === EI ? void 0 : EI[1]) === cI) return {
-                  code: nI,
-                  where: JI
+                if (null !== Pw && (null === (jw = gw.exec(Pw)) || void 0 === jw ? void 0 : jw[1]) === dw) return {
+                  code: Hw,
+                  where: Pw
                 };
-                const FI = null === JI ? null : HI.exec(JI);
-                if (null === KI && void 0 === kI && (null === FI || void 0 === FI ? void 0 : FI[2]) === eI) return {
-                  code: `${FI[1]} ${eI} = ${LI.trim()}`,
-                  where: JI
+                const Mw = null === Pw ? null : Ww.exec(Pw);
+                if (null === Aw && void 0 === ew && (null === Mw || void 0 === Mw ? void 0 : Mw[2]) === Qw) return {
+                  code: `${Mw[1]} ${Qw} = ${Zw.trim()}`,
+                  where: Pw
                 };
-                if (null === KI || !0 !== (null === iI || void 0 === iI ? void 0 : iI.has(eI))) return {
-                  code: II,
-                  where: JI
+                if (null === Aw || !0 !== (null === Uw || void 0 === Uw ? void 0 : Uw.has(Qw))) return {
+                  code: ww,
+                  where: Pw
                 };
-                if (!(null === JI || /\breplace the line\b/i.test(JI) || [...JI.matchAll(ZI)].some((II => {
-                    let [JI] = II;
-                    return yI(JI, KI.object)
+                if (!(null === Pw || /\breplace the line\b/i.test(Pw) || [...Pw.matchAll(aw)].some((ww => {
+                    let [Pw] = ww;
+                    return lw(Pw, Aw.object)
                   })))) return {
-                  code: II,
-                  where: JI
+                  code: ww,
+                  where: Pw
                 };
-                const NI = null === wI || void 0 === wI ? void 0 : wI.get(eI),
-                  AI = null === JI ? null : hI.exec(JI),
-                  VI = void 0 !== NI && NI.startsWith(`${cI}:`) ? NI : null !== AI && AI[1] === eI ? `${cI}: ${AI[2].trim()},` : null;
-                return null !== VI ? {
-                  code: nI,
-                  where: `${pI("Replace the line")} \`${VI}\` ${pI("inside")} \`${KI.object}\``
+                const mw = null === ow || void 0 === ow ? void 0 : ow.get(Qw),
+                  fw = null === Pw ? null : sw.exec(Pw),
+                  Bw = void 0 !== mw && mw.startsWith(`${dw}:`) ? mw : null !== fw && fw[1] === Qw ? `${dw}: ${fw[2].trim()},` : null;
+                return null !== Bw ? {
+                  code: Hw,
+                  where: `${Fw("Replace the line")} \`${Bw}\` ${Fw("inside")} \`${Aw.object}\``
                 } : {
-                  code: nI,
-                  where: void 0 === CI ? `${pI("Replace the line starting")} \`${cI}:\` ${pI("inside")} \`${KI.object}\`` : JI
+                  code: Hw,
+                  where: void 0 === qw ? `${Fw("Replace the line starting")} \`${dw}:\` ${Fw("inside")} \`${Aw.object}\`` : Pw
                 }
               }
 
-              function yI(II, JI) {
-                return II === JI || JI.startsWith(`${II}.`)
+              function lw(ww, Pw) {
+                return ww === Pw || Pw.startsWith(`${ww}.`)
               }
-            }, 9581: (II, JI, iI) => {
-              iI.d(JI, {
-                B: () => hI,
-                F: () => KI,
-                H: () => LI,
-                L: () => qI,
-                M: () => ZI,
-                O: () => HI,
-                R: () => xI,
-                U: () => MI,
-                Y: () => eI,
-                d: () => PI,
-                h: () => gI,
-                k: () => EI,
-                l: () => DI,
-                n: () => kI,
-                r: () => uI,
-                t: () => mI,
-                x: () => rI
+            }, 9344: (ww, Pw, Uw) => {
+              Uw.d(Pw, {
+                C: () => Zw,
+                E: () => nw,
+                G: () => aw,
+                K: () => Ww,
+                M: () => tw,
+                N: () => Lw,
+                R: () => Qw,
+                b: () => hw,
+                f: () => pw,
+                i: () => jw,
+                m: () => Ew,
+                n: () => ew,
+                o: () => Kw,
+                r: () => uw,
+                t: () => Dw,
+                x: () => sw,
+                y: () => Aw
               });
-              var pI = iI(7935);
-              const rI = 2e3,
-                mI = 2e4;
+              var Fw = Uw(7866);
+              const Dw = 2e3,
+                uw = 2e4;
 
-              function EI(II) {
-                return II.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+              function jw(ww) {
+                return ww.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
               }
 
-              function gI(II) {
-                return II.replace(/\$/g, "\\$")
+              function pw(ww) {
+                return ww.replace(/\$/g, "\\$")
               }
-              const wI = /[.!?](?=\s|\*|_|$)|\n|$/g;
+              const ow = /[.!?](?=\s|\*|_|$)|\n|$/g;
 
-              function MI(II, JI) {
-                wI.lastIndex = JI;
-                const iI = wI.exec(II);
-                return iI.index + iI[0].length
-              }
-
-              function uI(II) {
-                return (0, pI.r)(II, /\s+/g, (0, pI.n)(".!?")).flatMap((II => II.split("\n")))
+              function Lw(ww, Pw) {
+                ow.lastIndex = Pw;
+                const Uw = ow.exec(ww);
+                return Uw.index + Uw[0].length
               }
 
-              function xI(II, JI) {
-                let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : JI;
-                const pI = [...II.matchAll(/[.!?](?!\d)(?=\s|$)/g)].map((II => II.index)),
-                  rI = pI.filter((II => II < JI)),
-                  mI = pI.find((II => II >= iI));
-                return [0 === rI.length ? 0 : rI.at(-1) + 1, void 0 === mI ? II.length : mI + 1]
+              function Kw(ww) {
+                return (0, Fw.w)(ww, /\s+/g, (0, Fw.r)(".!?")).flatMap((ww => ww.split("\n")))
               }
 
-              function kI(II, JI) {
-                const iI = II.charCodeAt(JI - 1);
-                return II.slice(0, JI > 0 && JI < II.length && iI >= 55296 && iI <= 56319 ? JI - 1 : JI)
+              function tw(ww, Pw) {
+                let Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Pw;
+                const Fw = [...ww.matchAll(/[.!?](?!\d)(?=\s|$)/g)].map((ww => ww.index)),
+                  Dw = Fw.filter((ww => ww < Pw)),
+                  uw = Fw.find((ww => ww >= Uw));
+                return [0 === Dw.length ? 0 : Dw.at(-1) + 1, void 0 === uw ? ww.length : uw + 1]
               }
 
-              function eI(II, JI) {
-                return `${JI}${II.replace(/\\/g,"\\\\").split(JI).join(`\\${JI}`)}${JI}`
+              function ew(ww, Pw) {
+                const Uw = ww.charCodeAt(Pw - 1);
+                return ww.slice(0, Pw > 0 && Pw < ww.length && Uw >= 55296 && Uw <= 56319 ? Pw - 1 : Pw)
               }
 
-              function PI(II) {
-                return II.charAt(0).toUpperCase() + II.slice(1)
+              function Qw(ww, Pw) {
+                return `${Pw}${ww.replace(/\\/g,"\\\\").split(Pw).join(`\\${Pw}`)}${Pw}`
               }
 
-              function DI(II) {
-                return Math.round(II).toLocaleString("en-US")
+              function hw(ww) {
+                return ww.charAt(0).toUpperCase() + ww.slice(1)
               }
 
-              function LI(II) {
-                return II.replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/).filter((II => "" !== II))
-              }
-              const XI = 3;
-
-              function HI(II, JI) {
-                return LI(II).filter((II => II.length >= XI && !/\d/.test(II))).map((II => `${II} ${JI}`))
+              function Ew(ww) {
+                return Math.round(ww).toLocaleString("en-US")
               }
 
-              function qI(II) {
-                return II.split(/[\s:_]+/).filter((II => "" !== II)).map(EI).join("[`:_\\s]+")
+              function Zw(ww) {
+                return ww.replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/).filter((ww => "" !== ww))
+              }
+              const gw = 3;
+
+              function Ww(ww, Pw) {
+                return Zw(ww).filter((ww => ww.length >= gw && !/\d/.test(ww))).map((ww => `${ww} ${Pw}`))
               }
 
-              function hI(II) {
-                return LI(II.split(".").pop())
+              function nw(ww) {
+                return ww.split(/[\s:_]+/).filter((ww => "" !== ww)).map(jw).join("[`:_\\s]+")
               }
 
-              function ZI(II) {
-                return II.replace(/([a-z0-9])([A-Z])/g, "$1 $2").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()
+              function sw(ww) {
+                return Zw(ww.split(".").pop())
               }
 
-              function KI(II) {
-                let JI = null;
+              function aw(ww) {
+                return ww.replace(/([a-z0-9])([A-Z])/g, "$1 $2").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()
+              }
+
+              function Aw(ww) {
+                let Pw = null;
                 return () => {
-                  const iI = JI ??= II();
-                  return iI.catch((() => {
-                    JI === iI && (JI = null)
-                  })), iI
+                  const Uw = Pw ??= ww();
+                  return Uw.catch((() => {
+                    Pw === Uw && (Pw = null)
+                  })), Uw
                 }
               }
             }
           };
           Object.freeze(modules);
-          for (const II in modules) Object.freeze(modules[II]);
+          for (const ww in modules) Object.freeze(modules[ww]);

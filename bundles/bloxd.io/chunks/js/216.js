@@ -1,256 +1,256 @@
 export const id = 216;
 export const ids = [216];
 export const modules = {
-  42458: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => LI,
-      f: () => HI,
-      i: () => eI,
-      l: () => hI,
-      p: () => kI,
-      s: () => qI,
-      v: () => XI
+  41992: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => Zw,
+      f: () => Ww,
+      g: () => Qw,
+      k: () => sw,
+      m: () => ew,
+      q: () => nw,
+      u: () => gw
     });
-    var pI = iI(39038),
-      rI = iI(4411),
-      mI = iI(4420),
-      EI = iI(12267),
-      gI = iI(2002),
-      wI = iI(6727),
-      MI = iI(66),
-      uI = iI(88),
-      xI = iI(1453);
+    var Fw = Uw(38667),
+      Dw = Uw(4349),
+      uw = Uw(4355),
+      jw = Uw(12061),
+      pw = Uw(1938),
+      ow = Uw(6620),
+      Lw = Uw(76),
+      Kw = Uw(97),
+      tw = Uw(1428);
 
-    function kI() {
-      var II;
-      return (0, gI.h)(rI.d, (0, rI.C)()), (0, xI.jsx)(xI.Fragment, {
-        children: null === (II = (0, rI.C)()) || void 0 === II ? void 0 : II.content
+    function ew() {
+      var ww;
+      return (0, pw.m)(Dw.h, (0, Dw.I)()), (0, tw.jsx)(tw.Fragment, {
+        children: null === (ww = (0, Dw.I)()) || void 0 === ww ? void 0 : ww.content
       })
     }
 
-    function eI(II) {
-      var JI;
+    function Qw(ww) {
+      var Pw;
       let {
-        show: iI
-      } = II;
-      (0, gI.h)(rI.d, (0, rI.C)());
-      const wI = null === (JI = (0, rI.C)()) || void 0 === JI ? void 0 : JI.menu;
-      return (0, MI.useEffect)((() => {
-        var II;
-        iI || (null === wI || void 0 === wI || null === (II = wI.onClose) || void 0 === II || II.call(wI), (0, mI.q)())
-      }), [iI, wI]), (0, MI.useEffect)((() => iI ? (0, EI.g)(mI.y, mI.g) : void 0), [iI]), (0, xI.jsx)(pI.e, {
-        showing: iI,
+        show: Uw
+      } = ww;
+      (0, pw.m)(Dw.h, (0, Dw.I)());
+      const ow = null === (Pw = (0, Dw.I)()) || void 0 === Pw ? void 0 : Pw.menu;
+      return (0, Lw.useEffect)((() => {
+        var ww;
+        Uw || (null === ow || void 0 === ow || null === (ww = ow.onClose) || void 0 === ww || ww.call(ow), (0, uw.n)())
+      }), [Uw, ow]), (0, Lw.useEffect)((() => Uw ? (0, jw.h)(uw.v, uw.f) : void 0), [Uw]), (0, tw.jsx)(Fw.d, {
+        showing: Uw,
         globallyUniqueKey: "clientGameMenu",
-        children: null === wI || void 0 === wI ? void 0 : wI.content
+        children: null === ow || void 0 === ow ? void 0 : ow.content
       })
     }
-    const PI = new Map;
+    const hw = new Map;
 
-    function DI(II) {
-      let JI = PI.get(II);
-      return JI || (JI = new wI.d, PI.set(II, JI)), JI
+    function Ew(ww) {
+      let Pw = hw.get(ww);
+      return Pw || (Pw = new ow.c, hw.set(ww, Pw)), Pw
     }
 
-    function LI(II) {
+    function Zw(ww) {
       let {
-        placement: JI = "bottom"
-      } = II;
-      const iI = (0, MI.useRef)(null);
-      return (0, MI.useLayoutEffect)((() => DI(JI).claim(iI.current)), [JI]), (0, xI.jsx)("div", {
-        ref: iI,
-        id: `clientGameHud-${JI}`,
+        placement: Pw = "bottom"
+      } = ww;
+      const Uw = (0, Lw.useRef)(null);
+      return (0, Lw.useLayoutEffect)((() => Ew(Pw).claim(Uw.current)), [Pw]), (0, tw.jsx)("div", {
+        ref: Uw,
+        id: `clientGameHud-${Pw}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function XI(II) {
-      return (0, wI.g)(DI(II))
+    function gw(ww) {
+      return (0, ow.e)(Ew(ww))
     }
 
-    function HI(II) {
+    function Ww(ww) {
       let {
-        children: JI,
-        placement: iI = "bottom"
-      } = II;
-      const pI = XI(iI);
-      return pI ? (0, uI.createPortal)(JI, pI) : null
+        children: Pw,
+        placement: Uw = "bottom"
+      } = ww;
+      const Fw = gw(Uw);
+      return Fw ? (0, Kw.createPortal)(Pw, Fw) : null
     }
-    const qI = new wI.d;
+    const nw = new ow.c;
 
-    function hI() {
-      const II = (0, wI.g)(qI);
-      return (0, xI.jsx)("div", {
+    function sw() {
+      const ww = (0, ow.e)(nw);
+      return (0, tw.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === II ? void 0 : {
-          "--top-hud-floor": `${II}px`
+        style: null === ww ? void 0 : {
+          "--top-hud-floor": `${ww}px`
         },
-        children: (0, xI.jsx)(LI, {
+        children: (0, tw.jsx)(Zw, {
           placement: "topCentre"
         })
       })
     }
   },
-  39038: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => mI
+  38667: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => uw
     });
-    var pI = iI(7082),
-      rI = iI(7064);
+    var Fw = Uw(6987),
+      Dw = Uw(6968);
 
-    function mI(II) {
+    function uw(ww) {
       let {
-        children: JI,
-        showing: iI,
-        globallyUniqueKey: mI,
-        alwaysMountChildren: EI = !1,
-        doGameplayStartStopOnShow: gI = !0,
-        keepsMovement: wI = !1
-      } = II;
-      return (0, rI.e)(!0, iI, mI, wI), (0, pI.b)(gI, iI), iI || EI ? JI : null
+        children: Pw,
+        showing: Uw,
+        globallyUniqueKey: uw,
+        alwaysMountChildren: jw = !1,
+        doGameplayStartStopOnShow: pw = !0,
+        keepsMovement: ow = !1
+      } = ww;
+      return (0, Dw.d)(!0, Uw, uw, ow), (0, Fw.e)(pw, Uw), Uw || jw ? Pw : null
     }
   },
-  12267: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => mI,
-      g: () => rI
+  12061: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => uw,
+      h: () => Dw
     });
-    let pI = null;
-    const rI = function(II) {
-        const JI = {
-          cycle: II,
+    let Fw = null;
+    const Dw = function(ww) {
+        const Pw = {
+          cycle: ww,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return pI = JI, () => {
-          pI === JI && (pI = null)
+        return Fw = Pw, () => {
+          Fw === Pw && (Fw = null)
         }
       },
-      mI = () => {
-        var II;
-        return null !== (II = pI) && void 0 !== II && II.canCycle() ? pI.cycle : null
+      uw = () => {
+        var ww;
+        return null !== (ww = Fw) && void 0 !== ww && ww.canCycle() ? Fw.cycle : null
       }
   },
-  69275: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      Smp2OnboardingUi: () => LI
+  68861: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      Smp2OnboardingUi: () => Zw
     });
-    var pI = iI(66),
-      rI = iI(1427),
-      mI = iI.n(rI),
-      EI = iI(66950),
-      gI = iI(19),
-      wI = iI(42458),
-      MI = iI(4096),
-      uI = iI(2821),
-      xI = iI(1639),
-      kI = iI(5438),
-      eI = iI(1429),
-      PI = iI(66948),
-      DI = iI(1453);
+    var Fw = Uw(76),
+      Dw = Uw(1390),
+      uw = Uw.n(Dw),
+      jw = Uw(66453),
+      pw = Uw(25),
+      ow = Uw(41992),
+      Lw = Uw(4084),
+      Kw = Uw(2780),
+      tw = Uw(1597),
+      ew = Uw(5328),
+      Qw = Uw(1392),
+      hw = Uw(66444),
+      Ew = Uw(1428);
 
-    function LI(II) {
+    function Zw(ww) {
       let {
-        store: JI
-      } = II;
-      const iI = function(II) {
-          const [JI, iI] = (0, pI.useState)((() => II.get()));
-          return (0, pI.useEffect)((() => {
-            const JI = gI.p.subscribe(PI.b, (II => {
-              iI(II)
+        store: Pw
+      } = ww;
+      const Uw = function(ww) {
+          const [Pw, Uw] = (0, Fw.useState)((() => ww.get()));
+          return (0, Fw.useEffect)((() => {
+            const Pw = pw.l.subscribe(hw.c, (ww => {
+              Uw(ww)
             }));
-            return iI(II.get()), () => {
-              gI.p.unsubscribe(JI)
+            return Uw(ww.get()), () => {
+              pw.l.unsubscribe(Pw)
             }
-          }), [II]), JI
-        }(JI),
-        rI = (0, kI.c)(),
-        mI = (0, eI.f)().length > 0,
-        EI = !rI && !mI;
-      (0, pI.useEffect)((() => {
-        JI.setShowing(EI)
-      }), [JI, EI]);
-      const LI = Boolean(iI.path);
-      return (0, pI.useEffect)((() => {
-        if (LI) return (0, MI.d)()
-      }), [LI]), EI ? (0, DI.jsxs)(DI.Fragment, {
-        children: [iI.path && (0, DI.jsx)(wI.f, {
+          }), [ww]), Pw
+        }(Pw),
+        Dw = (0, ew.d)(),
+        uw = (0, Qw.i)().length > 0,
+        jw = !Dw && !uw;
+      (0, Fw.useEffect)((() => {
+        Pw.setShowing(jw)
+      }), [Pw, jw]);
+      const Zw = Boolean(Uw.path);
+      return (0, Fw.useEffect)((() => {
+        if (Zw) return (0, Lw.h)()
+      }), [Zw]), jw ? (0, Ew.jsxs)(Ew.Fragment, {
+        children: [Uw.path && (0, Ew.jsx)(ow.f, {
           placement: "topRight",
-          children: (0, DI.jsx)(XI, {
-            path: iI.path
+          children: (0, Ew.jsx)(gw, {
+            path: Uw.path
           })
-        }), iI.reward && (0, DI.jsxs)(xI.d, {
+        }), Uw.reward && (0, Ew.jsxs)(tw.d, {
           level: 3,
           surface: "hud",
           className: "Smp2RewardCard",
           role: "status",
           style: {
-            "--smp2-reward-show-ms": `${PI.c}ms`
+            "--smp2-reward-show-ms": `${hw.d}ms`
           },
-          children: [(0, DI.jsx)("span", {
+          children: [(0, Ew.jsx)("span", {
             className: "Smp2RewardBurst",
             "aria-hidden": "true"
-          }), (0, DI.jsx)("div", {
+          }), (0, Ew.jsx)("div", {
             className: "Smp2RewardIcon",
-            children: (0, DI.jsx)(uI.e, {
-              itemName: iI.reward.icon,
+            children: (0, Ew.jsx)(Kw.e, {
+              itemName: Uw.reward.icon,
               amount: 1
             })
-          }), (0, DI.jsxs)("div", {
+          }), (0, Ew.jsxs)("div", {
             className: "Smp2RewardText",
-            children: [(0, DI.jsx)("strong", {
-              children: iI.reward.title
-            }), (0, DI.jsx)("span", {
-              children: iI.reward.text
+            children: [(0, Ew.jsx)("strong", {
+              children: Uw.reward.title
+            }), (0, Ew.jsx)("span", {
+              children: Uw.reward.text
             })]
           })]
-        }, iI.reward.id)]
+        }, Uw.reward.id)]
       }) : null
     }
 
-    function XI(II) {
+    function gw(ww) {
       let {
-        path: JI
-      } = II;
-      const iI = JI.steps[JI.step],
-        pI = (0, EI.l)(iI);
-      return (0, DI.jsxs)(xI.d, {
+        path: Pw
+      } = ww;
+      const Uw = Pw.steps[Pw.step],
+        Fw = (0, jw.n)(Uw);
+      return (0, Ew.jsxs)(tw.d, {
         level: 2,
         surface: "hud",
         className: "Smp2PathCard",
-        children: [(0, DI.jsx)("span", {
+        children: [(0, Ew.jsx)("span", {
           className: "Smp2PathTitle",
-          children: JI.title
-        }), (0, DI.jsx)("div", {
+          children: Pw.title
+        }), (0, Ew.jsx)("div", {
           className: "Smp2PathSegments",
           "aria-hidden": "true",
-          children: JI.steps.map(((II, iI) => (0, DI.jsx)("span", {
-            className: mI()("Smp2PathSegment", {
-              Filled: iI < JI.step,
-              Current: iI === JI.step
+          children: Pw.steps.map(((ww, Uw) => (0, Ew.jsx)("span", {
+            className: uw()("Smp2PathSegment", {
+              Filled: Uw < Pw.step,
+              Current: Uw === Pw.step
             })
-          }, II.key)))
-        }), (0, DI.jsxs)("div", {
+          }, ww.key)))
+        }), (0, Ew.jsxs)("div", {
           className: "Smp2PathStep",
-          children: [(0, DI.jsx)(xI.d, {
+          children: [(0, Ew.jsx)(tw.d, {
             level: 2,
             surface: "tint",
             className: "Smp2PathStepIcon",
-            children: (0, DI.jsx)(uI.e, {
-              itemName: iI.icon,
+            children: (0, Ew.jsx)(Kw.e, {
+              itemName: Uw.icon,
               amount: 1
             })
-          }), (0, DI.jsx)("span", {
+          }), (0, Ew.jsx)("span", {
             className: "Smp2PathStepText",
-            children: iI.text
-          }), pI > 1 && (0, DI.jsxs)("span", {
+            children: Uw.text
+          }), Fw > 1 && (0, Ew.jsxs)("span", {
             className: "Smp2PathStepProgress",
-            children: [JI.progress, "/", pI]
+            children: [Pw.progress, "/", Fw]
           })]
-        }, `${JI.step}`)]
+        }, `${Pw.step}`)]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

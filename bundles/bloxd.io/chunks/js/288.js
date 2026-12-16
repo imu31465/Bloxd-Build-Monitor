@@ -1,270 +1,270 @@
 export const id = 288;
 export const ids = [288];
 export const modules = {
-  42109: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      isMoreOptionsInFooter: () => YI,
-      isOnboardingShort: () => RI,
-      showOnboardingPopup: () => QI
+  41642: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      isMoreOptionsInFooter: () => Jw,
+      isOnboardingShort: () => Vw,
+      showOnboardingPopup: () => rw
     });
-    var pI = iI(66),
-      rI = iI(1427),
-      mI = iI.n(rI),
-      EI = iI(1566),
-      gI = iI(1658),
-      wI = iI(1857),
-      MI = iI(2976),
-      uI = iI(2008),
-      xI = iI(1674),
-      kI = iI(1182),
-      eI = iI(6781),
-      PI = iI(2129),
-      DI = iI(468),
-      LI = iI(2123),
-      XI = iI(3366),
-      HI = iI(1488),
-      qI = iI(39341),
-      hI = iI(4325),
-      ZI = iI(3028),
-      KI = iI(1481),
-      yI = iI(1908),
-      cI = iI(1453);
-    const nI = "OnboardingMorePanel";
+    var Fw = Uw(76),
+      Dw = Uw(1390),
+      uw = Uw.n(Dw),
+      jw = Uw(1527),
+      pw = Uw(1614),
+      ow = Uw(1813),
+      Lw = Uw(2947),
+      Kw = Uw(1943),
+      tw = Uw(1629),
+      ew = Uw(1182),
+      Qw = Uw(6690),
+      hw = Uw(2069),
+      Ew = Uw(472),
+      Zw = Uw(2067),
+      gw = Uw(3313),
+      Ww = Uw(1462),
+      nw = Uw(38956),
+      sw = Uw(4290),
+      aw = Uw(3002),
+      Aw = Uw(1455),
+      lw = Uw(1853),
+      dw = Uw(1428);
+    const Hw = "OnboardingMorePanel";
 
-    function CI(II) {
+    function qw(ww) {
       let {
-        open: JI,
-        onToggle: iI
-      } = II;
+        open: Pw,
+        onToggle: Uw
+      } = ww;
       const {
-        t: pI
-      } = (0, EI.D)();
-      return (0, cI.jsxs)("button", {
+        t: Fw
+      } = (0, jw.F)();
+      return (0, dw.jsxs)("button", {
         type: "button",
         className: "OnboardingMoreOptions",
-        "aria-expanded": JI,
-        "aria-controls": JI ? nI : void 0,
+        "aria-expanded": Pw,
+        "aria-controls": Pw ? Hw : void 0,
         onClick: () => {
-          JI || (0, eI.g)("more"), iI()
+          Pw || (0, Qw.n)("more"), Uw()
         },
-        children: [pI("homePage:onboardingMoreOptions"), (0, cI.jsx)(yI.d, {
-          name: JI ? "caret-up" : "caret-down"
+        children: [Fw("homePage:onboardingMoreOptions"), (0, dw.jsx)(lw.b, {
+          name: Pw ? "caret-up" : "caret-down"
         })]
       })
     }
-    const FI = Object.entries(PI.d).filter((II => {
-      let [, JI] = II;
-      return "default" === JI.cosmeticPack
+    const Mw = Object.entries(hw.c).filter((ww => {
+      let [, Pw] = ww;
+      return "default" === Pw.cosmeticPack
     }));
 
-    function NI(II) {
-      return LI.d.default.colourGroups[II].colours.map(((II, JI) => {
+    function mw(ww) {
+      return Zw.c.default.colourGroups[ww].colours.map(((ww, Pw) => {
         let {
-          rbg: iI,
-          order: pI
-        } = II;
+          rbg: Uw,
+          order: Fw
+        } = ww;
         return {
-          rbg: iI,
-          order: pI,
-          index: JI
+          rbg: Uw,
+          order: Fw,
+          index: Pw
         }
-      })).sort(((II, JI) => II.order - JI.order))
+      })).sort(((ww, Pw) => ww.order - Pw.order))
     }
-    const AI = NI("eyes"),
-      VI = NI("skin");
+    const fw = mw("eyes"),
+      Bw = mw("skin");
 
-    function bI(II, JI) {
-      var iI;
-      if (void 0 === JI || "default" !== (null === (iI = (0, XI.k)(II, JI)) || void 0 === iI ? void 0 : iI.cosmeticPack)) return null;
-      const pI = (0, XI.h)(JI);
-      return pI && [pI[0], Number(pI[1])]
-    }
-
-    function WI(II, JI, iI) {
-      return `${II}_${JI}_${iI}`
+    function zw(ww, Pw) {
+      var Uw;
+      if (void 0 === Pw || "default" !== (null === (Uw = (0, gw.n)(ww, Pw)) || void 0 === Uw ? void 0 : Uw.cosmeticPack)) return null;
+      const Fw = (0, gw.j)(Pw);
+      return Fw && [Fw[0], Number(Fw[1])]
     }
 
-    function GI(II) {
+    function Yw(ww, Pw, Uw) {
+      return `${ww}_${Pw}_${Uw}`
+    }
+
+    function Sw(ww) {
       let {
-        label: JI,
-        colours: iI,
-        picked: pI,
-        onPick: rI
-      } = II;
+        label: Pw,
+        colours: Uw,
+        picked: Fw,
+        onPick: Dw
+      } = ww;
       const {
-        t: gI
-      } = (0, EI.D)();
-      return (0, cI.jsxs)("div", {
+        t: pw
+      } = (0, jw.F)();
+      return (0, dw.jsxs)("div", {
         className: "OnboardingColours",
-        children: [(0, cI.jsx)("div", {
+        children: [(0, dw.jsx)("div", {
           className: "OnboardingColoursLabel",
-          children: JI
-        }), (0, cI.jsx)("div", {
+          children: Pw
+        }), (0, dw.jsx)("div", {
           className: "OnboardingSwatches",
           role: "radiogroup",
-          "aria-label": JI,
-          children: iI.map(((II, JI) => {
+          "aria-label": Pw,
+          children: Uw.map(((ww, Pw) => {
             let {
-              rbg: iI,
-              index: EI
-            } = II;
-            return (0, cI.jsx)("button", {
+              rbg: Uw,
+              index: jw
+            } = ww;
+            return (0, dw.jsx)("button", {
               type: "button",
-              className: mI()("OnboardingSwatch", {
-                OnboardingSwatchSelected: EI === pI
+              className: uw()("OnboardingSwatch", {
+                OnboardingSwatchSelected: jw === Fw
               }),
               style: {
-                backgroundColor: `rgb(${iI.join(",")})`
+                backgroundColor: `rgb(${Uw.join(",")})`
               },
               role: "radio",
-              "aria-checked": EI === pI,
-              "aria-label": gI("homePage:onboardingColour", {
-                number: JI + 1
+              "aria-checked": jw === Fw,
+              "aria-label": pw("homePage:onboardingColour", {
+                number: Pw + 1
               }),
               onClick: () => {
-                rI(EI)
+                Dw(jw)
               }
-            }, EI)
+            }, jw)
           }))
         })]
       })
     }
 
-    function jI(II) {
+    function iw(ww) {
       let {
-        moreOptions: JI,
-        onToggleMoreOptions: iI,
-        moreOptionsBelowPresets: rI
-      } = II;
+        moreOptions: Pw,
+        onToggleMoreOptions: Uw,
+        moreOptionsBelowPresets: Dw
+      } = ww;
       const {
-        t: gI
-      } = (0, EI.D)(), {
-        userContext: wI,
-        isUserContextUpdating: MI
-      } = (0, KI.b)(), [, uI] = (0, pI.useReducer)((II => II + 1), 0), xI = (0, pI.useRef)({}), kI = (0, pI.useRef)(null), PI = (0, pI.useRef)({}), LI = (0, ZI.b)(), XI = {
-        ...wI.getPlayerCosmetics(),
-        ...kI.current
-      }, yI = (0, pI.useRef)(null);
-      (0, pI.useEffect)((() => {
-        var II;
-        JI && (null === (II = yI.current) || void 0 === II || II.scrollIntoView({
+        t: pw
+      } = (0, jw.F)(), {
+        userContext: ow,
+        isUserContextUpdating: Lw
+      } = (0, Aw.b)(), [, Kw] = (0, Fw.useReducer)((ww => ww + 1), 0), tw = (0, Fw.useRef)({}), ew = (0, Fw.useRef)(null), hw = (0, Fw.useRef)({}), Zw = (0, aw.b)(), gw = {
+        ...ow.getPlayerCosmetics(),
+        ...ew.current
+      }, lw = (0, Fw.useRef)(null);
+      (0, Fw.useEffect)((() => {
+        var ww;
+        Pw && (null === (ww = lw.current) || void 0 === ww || ww.scrollIntoView({
           block: "nearest"
         }))
-      }), [JI]);
-      const NI = (II, JI) => {
-          (0, qI.d)(II, Object.entries(JI)), LI.current ? uI() : II.publishUpdateIfCurrent()
+      }), [Pw]);
+      const mw = (ww, Pw) => {
+          (0, nw.d)(ww, Object.entries(Pw)), Zw.current ? Kw() : ww.publishUpdateIfCurrent()
         },
-        jI = function(II) {
+        iw = function(ww) {
           let {
-            isDefault: JI = !1
+            isDefault: Pw = !1
           } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          const iI = {
-            ...!MI && wI.isLoggedIn() ? PI.current : kI.current,
-            ...II
+          const Uw = {
+            ...!Lw && ow.isLoggedIn() ? hw.current : ew.current,
+            ...ww
           };
-          if (!MI) return kI.current = null, PI.current = {}, void NI(wI, iI);
-          kI.current = iI, JI || (PI.current = {
-            ...PI.current,
-            ...II
-          }), uI(), HI.userContextManager.getCurrentUserContext().then((II => {
-            if (kI.current !== iI) return;
-            kI.current = null;
-            const JI = PI.current;
-            PI.current = {};
-            const pI = II.isLoggedIn() ? JI : iI;
-            0 !== Object.keys(pI).length ? NI(II, pI) : LI.current && uI()
-          })).catch((II => {
-            console.warn("Couldn't put on the onboarding look held for the account", II), kI.current === iI && (kI.current = null, PI.current = {}, LI.current && uI())
+          if (!Lw) return ew.current = null, hw.current = {}, void mw(ow, Uw);
+          ew.current = Uw, Pw || (hw.current = {
+            ...hw.current,
+            ...ww
+          }), Kw(), Ww.userContextManager.getCurrentUserContext().then((ww => {
+            if (ew.current !== Uw) return;
+            ew.current = null;
+            const Pw = hw.current;
+            hw.current = {};
+            const Fw = ww.isLoggedIn() ? Pw : Uw;
+            0 !== Object.keys(Fw).length ? mw(ww, Fw) : Zw.current && Kw()
+          })).catch((ww => {
+            console.warn("Couldn't put on the onboarding look held for the account", ww), ew.current === Uw && (ew.current = null, hw.current = {}, Zw.current && Kw())
           }))
         },
-        oI = (0, pI.useRef)(!1);
-      (0, pI.useEffect)((() => {
-        oI.current || (oI.current = !0, !MI && wI.isLoggedIn() || jI((0, DI.nc)(FI)[1].cosmetics, {
+        kw = (0, Fw.useRef)(!1);
+      (0, Fw.useEffect)((() => {
+        kw.current || (kw.current = !0, !Lw && ow.isLoggedIn() || iw((0, Ew.kc)(Mw)[1].cosmetics, {
           isDefault: !0
         }))
-      }), []), (0, pI.useEffect)((() => () => {
-        wI.publishUpdateIfCurrent()
-      }), [wI]);
-      const fI = bI("eyes", XI.eyes),
-        sI = bI("skin", XI.skin);
-      return (0, cI.jsxs)(cI.Fragment, {
-        children: [(0, cI.jsx)("div", {
+      }), []), (0, Fw.useEffect)((() => () => {
+        ow.publishUpdateIfCurrent()
+      }), [ow]);
+      const xw = zw("eyes", gw.eyes),
+        Gw = zw("skin", gw.skin);
+      return (0, dw.jsxs)(dw.Fragment, {
+        children: [(0, dw.jsx)("div", {
           className: "OnboardingPresets",
-          children: FI.map(((II, JI) => {
-            let [iI, {
-              cosmetics: pI
-            }] = II;
-            const rI = function(II, JI) {
-              return Object.entries(JI).every((JI => {
-                let [iI, pI] = JI;
-                return "skin" === iI || ("eyes" === iI ? (null === (rI = bI("eyes", II.eyes)) || void 0 === rI ? void 0 : rI[0]) === (null === (mI = bI("eyes", pI)) || void 0 === mI ? void 0 : mI[0]) : II[iI] === pI);
-                var rI, mI
+          children: Mw.map(((ww, Pw) => {
+            let [Uw, {
+              cosmetics: Fw
+            }] = ww;
+            const Dw = function(ww, Pw) {
+              return Object.entries(Pw).every((Pw => {
+                let [Uw, Fw] = Pw;
+                return "skin" === Uw || ("eyes" === Uw ? (null === (Dw = zw("eyes", ww.eyes)) || void 0 === Dw ? void 0 : Dw[0]) === (null === (uw = zw("eyes", Fw)) || void 0 === uw ? void 0 : uw[0]) : ww[Uw] === Fw);
+                var Dw, uw
               }))
-            }(XI, pI);
-            return (0, cI.jsx)("button", {
+            }(gw, Fw);
+            return (0, dw.jsx)("button", {
               type: "button",
-              className: mI()("OnboardingPreset", {
-                OnboardingPresetSelected: rI
+              className: uw()("OnboardingPreset", {
+                OnboardingPresetSelected: Dw
               }),
-              "aria-label": gI("homePage:onboardingPreset", {
-                number: JI + 1
+              "aria-label": pw("homePage:onboardingPreset", {
+                number: Pw + 1
               }),
-              "aria-pressed": rI,
+              "aria-pressed": Dw,
               onClick: () => {
-                (0, eI.g)(`preset.${iI}`);
+                (0, Qw.n)(`preset.${Uw}`);
                 const {
-                  eyes: II,
-                  skin: JI
-                } = xI.current;
-                jI({
-                  ...pI,
-                  ...void 0 !== II && {
-                    eyes: WI("eyes", bI("eyes", pI.eyes)[0], II)
+                  eyes: ww,
+                  skin: Pw
+                } = tw.current;
+                iw({
+                  ...Fw,
+                  ...void 0 !== ww && {
+                    eyes: Yw("eyes", zw("eyes", Fw.eyes)[0], ww)
                   },
-                  ...void 0 !== JI && {
-                    skin: WI("skin", "0", JI)
+                  ...void 0 !== Pw && {
+                    skin: Yw("skin", "0", Pw)
                   }
                 })
               },
-              children: (0, cI.jsx)("div", {
+              children: (0, dw.jsx)("div", {
                 className: "OnboardingPresetImage",
                 style: {
-                  backgroundImage: `url(/textures/charSkins/previews/character_${iI}_preview.png)`
+                  backgroundImage: `url(/textures/charSkins/previews/character_${Uw}_preview.png)`
                 }
               })
-            }, iI)
+            }, Uw)
           }))
-        }), rI && (0, cI.jsx)(CI, {
-          open: JI,
-          onToggle: iI
-        }), JI && (0, cI.jsxs)("div", {
-          ref: yI,
-          id: nI,
+        }), Dw && (0, dw.jsx)(qw, {
+          open: Pw,
+          onToggle: Uw
+        }), Pw && (0, dw.jsxs)("div", {
+          ref: lw,
+          id: Hw,
           className: "OnboardingMore",
-          children: [(0, cI.jsx)("div", {
+          children: [(0, dw.jsx)("div", {
             className: "OnboardingMorePreview",
-            children: (0, cI.jsx)(hI.b, {
-              cosmetics: XI
+            children: (0, dw.jsx)(sw.d, {
+              cosmetics: gw
             })
-          }), (0, cI.jsxs)("div", {
+          }), (0, dw.jsxs)("div", {
             className: "OnboardingMoreColours",
-            children: [(0, cI.jsx)(GI, {
-              label: gI("homePage:onboardingEyeColour"),
-              colours: AI,
-              picked: null === fI || void 0 === fI ? void 0 : fI[1],
-              onPick: II => {
-                var JI;
-                (0, eI.g)("eyes"), xI.current.eyes = II, jI({
-                  eyes: WI("eyes", null !== (JI = null === fI || void 0 === fI ? void 0 : fI[0]) && void 0 !== JI ? JI : "0", II)
+            children: [(0, dw.jsx)(Sw, {
+              label: pw("homePage:onboardingEyeColour"),
+              colours: fw,
+              picked: null === xw || void 0 === xw ? void 0 : xw[1],
+              onPick: ww => {
+                var Pw;
+                (0, Qw.n)("eyes"), tw.current.eyes = ww, iw({
+                  eyes: Yw("eyes", null !== (Pw = null === xw || void 0 === xw ? void 0 : xw[0]) && void 0 !== Pw ? Pw : "0", ww)
                 })
               }
-            }), (0, cI.jsx)(GI, {
-              label: gI("homePage:onboardingSkinColour"),
-              colours: VI,
-              picked: null === sI || void 0 === sI ? void 0 : sI[1],
-              onPick: II => {
-                (0, eI.g)("skin"), xI.current.skin = II, jI({
-                  skin: WI("skin", "0", II)
+            }), (0, dw.jsx)(Sw, {
+              label: pw("homePage:onboardingSkinColour"),
+              colours: Bw,
+              picked: null === Gw || void 0 === Gw ? void 0 : Gw[1],
+              onPick: ww => {
+                (0, Qw.n)("skin"), tw.current.skin = ww, iw({
+                  skin: Yw("skin", "0", ww)
                 })
               }
             })]
@@ -272,495 +272,495 @@ export const modules = {
         })]
       })
     }
-    var oI = iI(853),
-      fI = iI(2963);
+    var kw = Uw(849),
+      xw = Uw(2934);
 
-    function sI(II) {
+    function Gw(ww) {
       let {
-        disabled: JI,
-        loading: iI,
-        onPress: pI,
-        held: rI
-      } = II;
+        disabled: Pw,
+        loading: Uw,
+        onPress: Fw,
+        held: Dw
+      } = ww;
       const {
-        t: gI
-      } = (0, EI.D)();
-      return (0, cI.jsxs)("div", {
-        className: mI()("OnboardingSignIn", {
-          OnboardingSignInHeld: rI
+        t: pw
+      } = (0, jw.F)();
+      return (0, dw.jsxs)("div", {
+        className: uw()("OnboardingSignIn", {
+          OnboardingSignInHeld: Dw
         }),
-        "aria-hidden": rI || void 0,
-        children: [(0, cI.jsx)(yI.d, {
+        "aria-hidden": Dw || void 0,
+        children: [(0, dw.jsx)(lw.b, {
           className: "OnboardingSignInIcon",
           name: "user"
-        }), (0, cI.jsx)("div", {
+        }), (0, dw.jsx)("div", {
           className: "OnboardingSignInText",
-          children: gI("appPrompts:signInTitleOptional")
-        }), (0, cI.jsx)(uI.g, {
+          children: pw("appPrompts:signInTitleOptional")
+        }), (0, dw.jsx)(Kw.g, {
           className: "OnboardingSignInButton",
-          disabled: JI || rI,
-          loading: iI,
-          onClick: pI,
-          children: gI("appPrompts:signInAction")
+          disabled: Pw || Dw,
+          loading: Uw,
+          onClick: Fw,
+          children: pw("appPrompts:signInAction")
         })]
       })
     }
-    var tI = iI(1630),
-      SI = iI(12),
-      TI = iI(38698),
-      dI = iI(2021),
-      aI = iI(2346);
+    var vw = Uw(1591),
+      Cw = Uw(18),
+      yw = Uw(38339),
+      Rw = Uw(1951),
+      Ow = Uw(2289);
 
-    function OI(II) {
+    function Tw(ww) {
       const {
-        t: JI
-      } = (0, EI.D)(), {
-        userContext: iI,
-        isUserContextUpdating: rI
-      } = (0, KI.b)(), mI = rI ? null : iI.getPlayerName(), gI = (0, pI.useRef)(null), [wI, MI] = (0, pI.useState)((() => null === mI ? (0, tI.h)() : null)), [xI, kI] = (0, pI.useState)(null), [PI, DI] = (0, pI.useState)(!1), [LI, XI] = (0, pI.useState)(!1), HI = (0, pI.useRef)("Px"), qI = (0, ZI.b)(), hI = (0, pI.useRef)(null !== wI), nI = (0, pI.useRef)(!1), CI = (0, pI.useRef)(null), FI = null !== wI && void 0 !== wI ? wI : mI, NI = (0, pI.useRef)(null), AI = II => {
-        gI.current && (gI.current.value = II), MI(II)
-      }, VI = (0, pI.useRef)(!1);
-      (0, pI.useEffect)((() => {
-        var II, JI;
-        !LI && VI.current && (VI.current = !1, null === (II = gI.current) || void 0 === II || II.focus(), null === (JI = gI.current) || void 0 === JI || JI.select())
-      }), [LI]);
-      const bI = (0, pI.useRef)(null);
-      (0, pI.useEffect)((() => {
-        var II;
-        null !== xI && (null === (II = bI.current) || void 0 === II || II.scrollIntoView({
+        t: Pw
+      } = (0, jw.F)(), {
+        userContext: Uw,
+        isUserContextUpdating: Dw
+      } = (0, Aw.b)(), uw = Dw ? null : Uw.getPlayerName(), pw = (0, Fw.useRef)(null), [ow, Lw] = (0, Fw.useState)((() => null === uw ? (0, vw.e)() : null)), [tw, ew] = (0, Fw.useState)(null), [hw, Ew] = (0, Fw.useState)(!1), [Zw, gw] = (0, Fw.useState)(!1), Ww = (0, Fw.useRef)("Qt"), nw = (0, aw.b)(), sw = (0, Fw.useRef)(null !== ow), Hw = (0, Fw.useRef)(!1), qw = (0, Fw.useRef)(null), Mw = null !== ow && void 0 !== ow ? ow : uw, mw = (0, Fw.useRef)(null), fw = ww => {
+        pw.current && (pw.current.value = ww), Lw(ww)
+      }, Bw = (0, Fw.useRef)(!1);
+      (0, Fw.useEffect)((() => {
+        var ww, Pw;
+        !Zw && Bw.current && (Bw.current = !1, null === (ww = pw.current) || void 0 === ww || ww.focus(), null === (Pw = pw.current) || void 0 === Pw || Pw.select())
+      }), [Zw]);
+      const zw = (0, Fw.useRef)(null);
+      (0, Fw.useEffect)((() => {
+        var ww;
+        null !== tw && (null === (ww = zw.current) || void 0 === ww || ww.scrollIntoView({
           block: "nearest"
         }))
-      }), [xI]);
-      const WI = (II, JI) => {
-        const iI = document.activeElement === gI.current || VI.current;
-        XI(!0), kI(null), II.then((II => {
-          qI.current && (XI(!1), VI.current = iI, JI(II))
+      }), [tw]);
+      const Yw = (ww, Pw) => {
+        const Uw = document.activeElement === pw.current || Bw.current;
+        gw(!0), ew(null), ww.then((ww => {
+          nw.current && (gw(!1), Bw.current = Uw, Pw(ww))
         }))
       };
-      (0, pI.useEffect)((() => {
-        var II, JI;
-        SI.d.get("isTouchScreen") || (null === (II = gI.current) || void 0 === II || II.focus(), null === (JI = gI.current) || void 0 === JI || JI.select())
+      (0, Fw.useEffect)((() => {
+        var ww, Pw;
+        Cw.d.get("isTouchScreen") || (null === (ww = pw.current) || void 0 === ww || ww.focus(), null === (Pw = pw.current) || void 0 === Pw || Pw.select())
       }), []);
-      const GI = () => {
-          (0, eI.j)(HI.current), II()
+      const Sw = () => {
+          (0, Qw.o)(Ww.current), ww()
         },
-        jI = (II, JI) => {
-          var iI, pI;
-          if (CI.current === II) return HI.current = null !== (iI = null === (pI = NI.current) || void 0 === pI ? void 0 : pI.outcome) && void 0 !== iI ? iI : "Px", void GI();
-          CI.current = II, kI(JI)
+        iw = (ww, Pw) => {
+          var Uw, Fw;
+          if (qw.current === ww) return Ww.current = null !== (Uw = null === (Fw = mw.current) || void 0 === Fw ? void 0 : Fw.outcome) && void 0 !== Uw ? Uw : "Qt", void Sw();
+          qw.current = ww, ew(Pw)
         },
-        oI = II => "refused" === II.outcome ? II.message : JI((0, TI.f)(II.failure)),
-        fI = II => !(II.length >= tI.l) && (kI({
+        kw = ww => "refused" === ww.outcome ? ww.message : Pw((0, yw.i)(ww.failure)),
+        xw = ww => !(ww.length >= vw.i) && (ew({
           kind: "error",
-          message: JI("homePage:changeNameMinLengthError", {
-            length: tI.l
+          message: Pw("homePage:changeNameMinLengthError", {
+            length: vw.i
           })
         }), !0),
-        sI = II => {
-          var pI, rI, EI;
-          II.toLowerCase() !== (null === (pI = null !== (rI = null === (EI = NI.current) || void 0 === EI ? void 0 : EI.name) && void 0 !== rI ? rI : mI) || void 0 === pI ? void 0 : pI.toLowerCase()) ? fI(II) || WI((0, TI.b)(iI, II), (iI => {
-            "taken" !== iI.outcome ? "refused" !== iI.outcome && "failed" !== iI.outcome ? iI.name !== II ? (HI.current = "suffixed", NI.current = {
-              name: iI.name,
-              outcome: HI.current
-            }, AI(iI.name), kI({
+        Gw = ww => {
+          var Fw, Dw, jw;
+          ww.toLowerCase() !== (null === (Fw = null !== (Dw = null === (jw = mw.current) || void 0 === jw ? void 0 : jw.name) && void 0 !== Dw ? Dw : uw) || void 0 === Fw ? void 0 : Fw.toLowerCase()) ? xw(ww) || Yw((0, yw.e)(Uw, ww), (Uw => {
+            "taken" !== Uw.outcome ? "refused" !== Uw.outcome && "failed" !== Uw.outcome ? Uw.name !== ww ? (Ww.current = "suffixed", mw.current = {
+              name: Uw.name,
+              outcome: Ww.current
+            }, fw(Uw.name), ew({
               kind: "suffixed",
-              taken: II,
-              name: iI.name
-            })) : GI() : jI(II, {
+              taken: ww,
+              name: Uw.name
+            })) : Sw() : iw(ww, {
               kind: "error",
-              message: oI(iI)
-            }) : jI(II, {
+              message: kw(Uw)
+            }) : iw(ww, {
               kind: "error",
-              message: JI("homePage:onboardingNameAllTaken")
+              message: Pw("homePage:onboardingNameAllTaken")
             })
-          })) : GI()
+          })) : Sw()
         };
-      (0, pI.useEffect)((() => {
-        if (!LI || null !== mI || !nI.current) return;
-        const II = setTimeout((() => {
-          nI.current = !1, XI(!1), jI(FI, {
+      (0, Fw.useEffect)((() => {
+        if (!Zw || null !== uw || !Hw.current) return;
+        const ww = setTimeout((() => {
+          Hw.current = !1, gw(!1), iw(Mw, {
             kind: "noAccount"
           })
         }), 2e4);
         return () => {
-          clearTimeout(II)
+          clearTimeout(ww)
         }
-      }), [LI, mI]), (0, pI.useEffect)((() => {
-        if (null === mI) return;
-        const II = hI.current && "Px" === HI.current && iI.isLoggedIn();
-        hI.current = !1, CI.current = null, "noAccount" === (null === xI || void 0 === xI ? void 0 : xI.kind) && kI(null), II && AI(mI), nI.current && (nI.current = !1, XI(!1), sI(II ? mI : FI))
-      }), [mI]);
-      const OI = "error" === (null === xI || void 0 === xI ? void 0 : xI.kind) ? xI.message : "noAccount" === (null === xI || void 0 === xI ? void 0 : xI.kind) ? JI("homePage:onboardingNameNoAccount") : null;
+      }), [Zw, uw]), (0, Fw.useEffect)((() => {
+        if (null === uw) return;
+        const ww = sw.current && "Qt" === Ww.current && Uw.isLoggedIn();
+        sw.current = !1, qw.current = null, "noAccount" === (null === tw || void 0 === tw ? void 0 : tw.kind) && ew(null), ww && fw(uw), Hw.current && (Hw.current = !1, gw(!1), Gw(ww ? uw : Mw))
+      }), [uw]);
+      const Tw = "error" === (null === tw || void 0 === tw ? void 0 : tw.kind) ? tw.message : "noAccount" === (null === tw || void 0 === tw ? void 0 : tw.kind) ? Pw("homePage:onboardingNameNoAccount") : null;
       return {
-        field: (0, cI.jsxs)("div", {
+        field: (0, dw.jsxs)("div", {
           className: "OnboardingNameField",
-          ref: bI,
-          onFocus: II => {
-            II.target === gI.current && DI(!0)
+          ref: zw,
+          onFocus: ww => {
+            ww.target === pw.current && Ew(!0)
           },
-          children: [(0, cI.jsx)("div", {
+          children: [(0, dw.jsx)("div", {
             className: "OnboardingSubtitle",
-            children: JI("general:name")
-          }), null === FI && (0, cI.jsx)(dI.d, {}), null !== FI && (0, cI.jsxs)("div", {
+            children: Pw("general:name")
+          }), null === Mw && (0, dw.jsx)(Rw.d, {}), null !== Mw && (0, dw.jsxs)("div", {
             className: "OnboardingNameRow",
-            children: [(0, cI.jsx)(aI.e, {
+            children: [(0, dw.jsx)(Ow.e, {
               className: "OnboardingNameInput",
-              ariaLabel: JI("general:name"),
-              maxLength: tI.j,
-              defaultValue: FI,
-              domRef: gI,
-              forcedText: LI ? FI : null,
+              ariaLabel: Pw("general:name"),
+              maxLength: vw.h,
+              defaultValue: Mw,
+              domRef: pw,
+              forcedText: Zw ? Mw : null,
               onEnter: () => {
-                var II;
-                null === (II = gI.current) || void 0 === II || II.blur()
+                var ww;
+                null === (ww = pw.current) || void 0 === ww || ww.blur()
               },
-              onValueChange: II => {
-                const iI = (0, tI.o)(II);
-                iI !== II && gI.current && (gI.current.value = iI), kI(iI !== II ? {
+              onValueChange: ww => {
+                const Uw = (0, vw.p)(ww);
+                Uw !== ww && pw.current && (pw.current.value = Uw), ew(Uw !== ww ? {
                   kind: "error",
-                  message: JI("homePage:nameCharacters")
-                } : null), iI !== FI && (HI.current = "changed"), MI(iI)
+                  message: Pw("homePage:nameCharacters")
+                } : null), Uw !== Mw && (Ww.current = "changed"), Lw(Uw)
               }
-            }), (0, cI.jsx)(uI.g, {
+            }), (0, dw.jsx)(Kw.g, {
               className: "OnboardingRandomName",
-              ariaLabel: JI("homePage:onboardingRandomName"),
-              disabled: LI,
+              ariaLabel: Pw("homePage:onboardingRandomName"),
+              disabled: Zw,
               onClick: () => {
                 (() => {
-                  if (kI(null), null === mI || iI.isLoggedIn()) return AI((0, tI.h)()), void(HI.current = "rolled");
-                  WI((0, TI.m)(iI), (II => {
-                    var JI, pI;
-                    if ("refused" === II.outcome || "failed" === II.outcome) return AI(iI.getPlayerName()), HI.current = null !== (JI = null === (pI = NI.current) || void 0 === pI ? void 0 : pI.outcome) && void 0 !== JI ? JI : "Px", void kI({
+                  if (ew(null), null === uw || Uw.isLoggedIn()) return fw((0, vw.e)()), void(Ww.current = "rolled");
+                  Yw((0, yw.p)(Uw), (ww => {
+                    var Pw, Fw;
+                    if ("refused" === ww.outcome || "failed" === ww.outcome) return fw(Uw.getPlayerName()), Ww.current = null !== (Pw = null === (Fw = mw.current) || void 0 === Fw ? void 0 : Fw.outcome) && void 0 !== Pw ? Pw : "Qt", void ew({
                       kind: "error",
-                      message: oI(II)
+                      message: kw(ww)
                     });
-                    HI.current = "rolled", NI.current = {
-                      name: II.name,
+                    Ww.current = "rolled", mw.current = {
+                      name: ww.name,
                       outcome: "rolled"
-                    }, AI(II.name)
+                    }, fw(ww.name)
                   }))
                 })()
               },
-              children: (0, cI.jsx)(yI.d, {
+              children: (0, dw.jsx)(lw.b, {
                 name: "dice"
               })
             })]
-          }), "suffixed" === (null === xI || void 0 === xI ? void 0 : xI.kind) && (0, cI.jsx)("div", {
+          }), "suffixed" === (null === tw || void 0 === tw ? void 0 : tw.kind) && (0, dw.jsx)("div", {
             className: "OnboardingNameNote",
-            children: JI("homePage:onboardingNameSuffixed", {
-              taken: xI.taken,
-              name: xI.name
+            children: Pw("homePage:onboardingNameSuffixed", {
+              taken: tw.taken,
+              name: tw.name
             })
-          }), null !== OI && (0, cI.jsx)("div", {
+          }), null !== Tw && (0, dw.jsx)("div", {
             className: "OnboardingNameNote OnboardingNameError",
-            children: OI
+            children: Tw
           })]
         }),
         submit: () => {
-          if (!LI && null !== FI) {
-            if (null === mI) {
-              if (fI(FI)) return;
-              return VI.current = document.activeElement === gI.current, nI.current = !0, XI(!0), void kI(null)
+          if (!Zw && null !== Mw) {
+            if (null === uw) {
+              if (xw(Mw)) return;
+              return Bw.current = document.activeElement === pw.current, Hw.current = !0, gw(!0), void ew(null)
             }
-            sI(FI)
+            Gw(Mw)
           }
         },
-        busy: LI,
-        ready: null !== FI,
-        hadFocus: PI
+        busy: Zw,
+        ready: null !== Mw,
+        hadFocus: hw
       }
     }
 
-    function YI(II) {
-      return II < 500
+    function Jw(ww) {
+      return ww < 500
     }
 
-    function RI(II) {
-      return II < 320
+    function Vw(ww) {
+      return ww < 320
     }
 
-    function QI() {
-      const II = {
+    function rw() {
+      const ww = {
           finished: !1,
           signIn: !1
         },
-        JI = {
+        Pw = {
           press: null
         };
-      return wI.NotificationProvider.showCustomPopup({
-        body: iI => (0, cI.jsx)(UI, {
-          onFinish: JI => {
-            II.finished || ((0, eI.f)(), JI && (0, eI.q)(), II.finished = !0, II.signIn = JI, iI())
+      return ow.NotificationProvider.showCustomPopup({
+        body: Uw => (0, dw.jsx)(Iw, {
+          onFinish: Pw => {
+            ww.finished || ((0, Qw.k)(), Pw && (0, Qw.x)(), ww.finished = !0, ww.signIn = Pw, Uw())
           },
-          doneRef: JI
+          doneRef: Pw
         }),
         middleScreenPopupClassName: "OnboardingPopup",
         disableExitButton: !0,
         ignoreBackgroundPress: !0,
         aboveTouchKeyboard: !0,
         dismiss: () => {
-          var II;
-          null === (II = JI.press) || void 0 === II || II.call(JI)
+          var ww;
+          null === (ww = Pw.press) || void 0 === ww || ww.call(Pw)
         },
         onClose: () => {
-          II.finished || (0, eI.e)(), II.signIn && (0, MI.g)()
+          ww.finished || (0, Qw.g)(), ww.signIn && (0, Lw.i)()
         }
       })
     }
 
-    function UI(II) {
+    function Iw(ww) {
       let {
-        onFinish: JI,
-        doneRef: iI
-      } = II;
+        onFinish: Pw,
+        doneRef: Uw
+      } = ww;
       const {
-        t: rI
-      } = (0, EI.D)(), [wI, MI] = (0, pI.useState)(!1), PI = (0, pI.useRef)(!1), DI = OI((() => {
-        JI(PI.current)
-      })), LI = II => {
-        PI.current = II, MI(II), DI.submit()
+        t: Dw
+      } = (0, jw.F)(), [ow, Lw] = (0, Fw.useState)(!1), hw = (0, Fw.useRef)(!1), Ew = Tw((() => {
+        Pw(hw.current)
+      })), Zw = ww => {
+        hw.current = ww, Lw(ww), Ew.submit()
       };
-      (0, pI.useEffect)((() => {
-        !DI.busy && wI && MI(!1)
-      }), [DI.busy, wI]);
-      const XI = DI.busy ? wI ? "signIn" : "done" : null,
-        HI = II => ({
-          loading: XI === II,
-          disabled: !DI.ready || null !== XI && XI !== II
+      (0, Fw.useEffect)((() => {
+        !Ew.busy && ow && Lw(!1)
+      }), [Ew.busy, ow]);
+      const gw = Ew.busy ? ow ? "signIn" : "done" : null,
+        Ww = ww => ({
+          loading: gw === ww,
+          disabled: !Ew.ready || null !== gw && gw !== ww
         }),
-        qI = DI.ready && !DI.busy ? () => {
-          LI(!1)
+        nw = Ew.ready && !Ew.busy ? () => {
+          Zw(!1)
         } : null,
-        hI = function() {
-          const II = "one_screen_signin" === oI.c.onboarding_popup_v1,
-            [JI, iI] = (0, pI.useState)(null),
-            rI = (0, ZI.b)();
-          (0, pI.useEffect)((() => {
-            II && (0, fI.f)().then((II => {
-              rI.current && iI(II)
+        sw = function() {
+          const ww = "one_screen_signin" === kw.c.onboarding_popup_v1,
+            [Pw, Uw] = (0, Fw.useState)(null),
+            Dw = (0, aw.b)();
+          (0, Fw.useEffect)((() => {
+            ww && (0, xw.f)().then((ww => {
+              Dw.current && Uw(ww)
             }))
-          }), [II, rI]);
+          }), [ww, Dw]);
           const {
-            userContext: mI,
-            isUserContextUpdating: EI
-          } = (0, KI.b)(), [gI, wI] = (0, pI.useState)(!EI);
-          (0, pI.useEffect)((() => {
-            EI || wI(!0)
-          }), [EI]);
-          const MI = gI && mI.isLoggedIn(),
-            uI = II && !0 === JI && gI && !MI,
-            xI = II && !1 !== JI && !MI && (null === JI || !gI),
-            kI = (0, pI.useRef)(!1);
-          return (0, pI.useEffect)((() => {
-            uI && !kI.current && (kI.current = !0, (0, eI.p)())
-          }), [uI]), uI ? "shown" : xI ? "held" : null
+            userContext: uw,
+            isUserContextUpdating: jw
+          } = (0, Aw.b)(), [pw, ow] = (0, Fw.useState)(!jw);
+          (0, Fw.useEffect)((() => {
+            jw || ow(!0)
+          }), [jw]);
+          const Lw = pw && uw.isLoggedIn(),
+            Kw = ww && !0 === Pw && pw && !Lw,
+            tw = ww && !1 !== Pw && !Lw && (null === Pw || !pw),
+            ew = (0, Fw.useRef)(!1);
+          return (0, Fw.useEffect)((() => {
+            Kw && !ew.current && (ew.current = !0, (0, Qw.t)())
+          }), [Kw]), Kw ? "shown" : tw ? "held" : null
         }();
-      (0, pI.useEffect)((() => (iI.press = qI, () => {
-        iI.press = null
+      (0, Fw.useEffect)((() => (Uw.press = nw, () => {
+        Uw.press = null
       })));
-      const [yI, nI] = (0, pI.useState)(!1), FI = function(II) {
-        const [JI, iI] = (0, pI.useState)(!1);
-        return (0, pI.useLayoutEffect)((() => {
-          if (II) return (0, gI.e)((II => {
+      const [lw, Hw] = (0, Fw.useState)(!1), Mw = function(ww) {
+        const [Pw, Uw] = (0, Fw.useState)(!1);
+        return (0, Fw.useLayoutEffect)((() => {
+          if (ww) return (0, pw.d)((ww => {
             let {
-              height: JI
-            } = II;
-            iI(RI(JI))
+              height: Pw
+            } = ww;
+            Uw(Vw(Pw))
           }))
-        }), [II]), II && JI
-      }(DI.hadFocus), NI = (0, pI.useRef)(null);
-      (0, pI.useLayoutEffect)((() => {
-        FI && NI.current && (NI.current.scrollTop = 0)
-      }), [FI]);
-      const AI = (0, kI.n)(((II, JI) => YI(JI))) || FI,
-        VI = () => {
-          nI(!yI)
+        }), [ww]), ww && Pw
+      }(Ew.hadFocus), mw = (0, Fw.useRef)(null);
+      (0, Fw.useLayoutEffect)((() => {
+        Mw && mw.current && (mw.current.scrollTop = 0)
+      }), [Mw]);
+      const fw = (0, ew.k)(((ww, Pw) => Jw(Pw))) || Mw,
+        Bw = () => {
+          Hw(!lw)
         };
-      return (0, pI.useEffect)((() => {
-        (0, eI.n)()
-      }), []), (0, cI.jsxs)("div", {
-        className: mI()("Onboarding", {
-          OnboardingShort: FI
+      return (0, Fw.useEffect)((() => {
+        (0, Qw.s)()
+      }), []), (0, dw.jsxs)("div", {
+        className: uw()("Onboarding", {
+          OnboardingShort: Mw
         }),
-        children: [(0, cI.jsx)(xI.b, {
-          children: rI("homePage:onboardingTitle")
-        }), (0, cI.jsxs)("div", {
+        children: [(0, dw.jsx)(tw.c, {
+          children: Dw("homePage:onboardingTitle")
+        }), (0, dw.jsxs)("div", {
           className: "OnboardingBody",
-          ref: NI,
-          children: [DI.field, null !== hI && (0, cI.jsx)(sI, {
-            ...HI("signIn"),
+          ref: mw,
+          children: [Ew.field, null !== sw && (0, dw.jsx)(Gw, {
+            ...Ww("signIn"),
             onPress: () => {
-              LI(!0)
+              Zw(!0)
             },
-            held: "held" === hI
-          }), (0, cI.jsx)(jI, {
-            moreOptions: yI,
-            onToggleMoreOptions: VI,
-            moreOptionsBelowPresets: !AI
+            held: "held" === sw
+          }), (0, dw.jsx)(iw, {
+            moreOptions: lw,
+            onToggleMoreOptions: Bw,
+            moreOptionsBelowPresets: !fw
           })]
-        }), (0, cI.jsxs)("div", {
+        }), (0, dw.jsxs)("div", {
           className: "OnboardingFooter",
-          children: [AI && (0, cI.jsx)(CI, {
-            open: yI,
-            onToggle: VI
-          }), (0, cI.jsx)(uI.p, {
+          children: [fw && (0, dw.jsx)(qw, {
+            open: lw,
+            onToggle: Bw
+          }), (0, dw.jsx)(Kw.n, {
             className: "OnboardingPrimaryButton",
             padDefaultFocus: !0,
-            ...HI("done"),
+            ...Ww("done"),
             onClick: () => {
-              LI(!1)
+              Zw(!1)
             },
-            children: rI("homePage:onboardingDone")
+            children: Dw("homePage:onboardingDone")
           })]
         })]
       })
     }
   },
-  39341: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => gI,
-      h: () => EI
+  38956: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => pw,
+      f: () => jw
     });
-    var pI = iI(2679),
-      rI = iI(2066);
-    const mI = new class {
+    var Fw = Uw(2629),
+      Dw = Uw(1998);
+    const uw = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1, this.inFlight = Promise.resolve(!0), this.sendsInFlight = 0, this.heldWaiters = []
       }
-      save(II, JI) {
-        II !== this.userContext && this.sendHeld(), this.userContext = II;
-        for (const [pI, rI] of JI) this.pending.set(pI, rI);
+      save(ww, Pw) {
+        ww !== this.userContext && this.sendHeld(), this.userContext = ww;
+        for (const [Fw, Dw] of Pw) this.pending.set(Fw, Dw);
         if (null !== this.timer) return;
-        const iI = this.lastSentAt + 1100 - Date.now();
-        iI <= 0 ? this.send(II) : (this.timer = setTimeout((() => {
+        const Uw = this.lastSentAt + 1100 - Date.now();
+        Uw <= 0 ? this.send(ww) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), iI), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), Uw), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(II) {
-        const JI = Array.from(this.pending, (II => {
-          let [JI, iI] = II;
+      send(ww) {
+        const Pw = Array.from(this.pending, (ww => {
+          let [Pw, Uw] = ww;
           return {
-            EI: JI,
-            gI: iI
+            jw: Pw,
+            pw: Uw
           }
         }));
         this.pending.clear(), this.lastSentAt = Date.now();
-        const iI = this.heldWaiters;
+        const Uw = this.heldWaiters;
         this.heldWaiters = [];
-        const pI = rI.e.updateCosmetics(II, JI).then((() => !0), (II => (console.error("Failed to update cosmetics", II), !1))),
-          mI = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
-        this.sendsInFlight++, this.inFlight = Promise.all([mI, pI]).then((II => {
-          let [JI, iI] = II;
-          return this.sendsInFlight--, JI && iI
-        })), this.inFlight.then((II => {
-          for (const JI of iI) JI(II)
+        const Fw = Dw.e.updateCosmetics(ww, Pw).then((() => !0), (ww => (console.error("Failed to update cosmetics", ww), !1))),
+          uw = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
+        this.sendsInFlight++, this.inFlight = Promise.all([uw, Fw]).then((ww => {
+          let [Pw, Uw] = ww;
+          return this.sendsInFlight--, Pw && Uw
+        })), this.inFlight.then((ww => {
+          for (const Pw of Uw) Pw(ww)
         }))
       }
       whenSaved() {
-        return null === this.timer ? this.inFlight : new Promise((II => {
-          this.heldWaiters.push(II)
+        return null === this.timer ? this.inFlight : new Promise((ww => {
+          this.heldWaiters.push(ww)
         }))
       }
     };
 
-    function EI() {
-      return mI.whenSaved()
+    function jw() {
+      return uw.whenSaved()
     }
 
-    function gI(II, JI) {
-      for (const [iI, pI] of JI) II.setPlayerCosmetics(iI, pI);
-      if (null === pI.gameBridge.latest("connectedGame").websocketUrl) mI.save(II, JI);
+    function pw(ww, Pw) {
+      for (const [Uw, Fw] of Pw) ww.setPlayerCosmetics(Uw, Fw);
+      if (null === Fw.gameBridge.latest("connectedGame").websocketUrl) uw.save(ww, Pw);
       else
-        for (const [iI, rI] of JI) pI.gameBridge.send("updateMyCosmetic", {
-          EI: iI,
-          gI: rI
+        for (const [Uw, Dw] of Pw) Fw.gameBridge.send("updateMyCosmetic", {
+          jw: Uw,
+          pw: Dw
         })
     }
   },
-  38698: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => HI,
-      f: () => MI,
-      j: () => DI,
-      m: () => PI
+  38339: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Ww,
+      i: () => Lw,
+      m: () => Ew,
+      p: () => hw
     });
-    var pI = iI(765),
-      rI = iI(1630),
-      mI = iI(1574),
-      EI = iI(1488),
-      gI = iI(2412);
-    const wI = {
+    var Fw = Uw(776),
+      Dw = Uw(1591),
+      uw = Uw(1538),
+      jw = Uw(1462),
+      pw = Uw(2355);
+    const ow = {
       offline: "homePage:onboardingNameNoAccount",
       outdated: "general:updatedReloading",
       busy: "homePage:changeNameTooFast",
       server: "homePage:changeNameFailed"
     };
 
-    function MI(II) {
-      return wI[II]
+    function Lw(ww) {
+      return ow[ww]
     }
 
-    function uI(II) {
-      return (0, gI.c)(II) ? "outdated" : II instanceof pI.b ? 429 === II.httpCode ? "busy" : "server" : "offline"
+    function Kw(ww) {
+      return (0, pw.d)(ww) ? "outdated" : ww instanceof Fw.d ? 429 === ww.httpCode ? "busy" : "server" : "offline"
     }
 
-    function xI(II, JI, iI) {
-      return (0, EI.postJsonWithMetricsCookiesAndJsonResponse)(`${mI.clientSideServerUrls.indexUrl}${JI}`, iI, {
+    function tw(ww, Pw, Uw) {
+      return (0, jw.postJsonWithMetricsCookiesAndJsonResponse)(`${uw.clientSideServerUrls.indexUrl}${Pw}`, Uw, {
         retries: 3
-      }, II.getMetricsCookies()).catch((II => (console.error("Bad response from the server when trying to change name:", JI, II), {
+      }, ww.getMetricsCookies()).catch((ww => (console.error("Bad response from the server when trying to change name:", Pw, ww), {
         outcome: "failed",
-        failure: uI(II)
+        failure: Kw(ww)
       })))
     }
 
-    function kI(II) {
-      return "outcome" in II && "failed" === II.outcome
+    function ew(ww) {
+      return "outcome" in ww && "failed" === ww.outcome
     }
 
-    function eI(II) {
-      return console.error("Error when trying to get with new name from DB", II), {
+    function Qw(ww) {
+      return console.error("Error when trying to get with new name from DB", ww), {
         outcome: "refused",
-        message: II
+        message: ww
       }
     }
-    async function PI(II) {
-      const JI = await xI(II, "/index/name/random", {});
-      return kI(JI) ? JI : "err" in JI ? eI(JI.err) : (II.setPlayerName(JI.name), {
+    async function hw(ww) {
+      const Pw = await tw(ww, "/index/name/random", {});
+      return ew(Pw) ? Pw : "err" in Pw ? Qw(Pw.err) : (ww.setPlayerName(Pw.name), {
         outcome: "changed",
-        name: JI.name
+        name: Pw.name
       })
     }
-    async function DI(II, JI) {
-      const iI = await xI(II, "/index/name/update", {
-        name: JI
+    async function Ew(ww, Pw) {
+      const Uw = await tw(ww, "/index/name/update", {
+        name: Pw
       });
-      return kI(iI) ? iI : "err" in iI ? eI(iI.err) : iI.nameExists ? {
+      return ew(Uw) ? Uw : "err" in Uw ? Qw(Uw.err) : Uw.nameExists ? {
         outcome: "taken"
-      } : (II.setPlayerName(JI), {
+      } : (ww.setPlayerName(Pw), {
         outcome: "changed",
-        name: JI
+        name: Pw
       })
     }
 
-    function LI(II, JI) {
-      let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const pI = 1 === JI ? 1 : 10 ** (JI - 1),
-        mI = String(pI + Math.floor(iI() * (10 ** JI - pI)));
-      return `${II.slice(0,rI.j-JI)}${mI}`
+    function Zw(ww, Pw) {
+      let Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const Fw = 1 === Pw ? 1 : 10 ** (Pw - 1),
+        uw = String(Fw + Math.floor(Uw() * (10 ** Pw - Fw)));
+      return `${ww.slice(0,Dw.h-Pw)}${uw}`
     }
-    const XI = [1, 2, 3, 4];
-    async function HI(II, JI) {
-      const iI = await DI(II, JI);
-      if ("taken" !== iI.outcome) return iI;
-      for (const pI of XI) {
-        const iI = LI(JI, pI),
-          rI = await DI(II, iI);
-        if ("taken" !== rI.outcome) return rI
+    const gw = [1, 2, 3, 4];
+    async function Ww(ww, Pw) {
+      const Uw = await Ew(ww, Pw);
+      if ("taken" !== Uw.outcome) return Uw;
+      for (const Fw of gw) {
+        const Uw = Zw(Pw, Fw),
+          Dw = await Ew(ww, Uw);
+        if ("taken" !== Dw.outcome) return Dw
       }
       return {
         outcome: "taken"
@@ -769,4 +769,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

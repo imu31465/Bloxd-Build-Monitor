@@ -1,74 +1,74 @@
 export const id = 303;
 export const ids = [303];
 export const modules = {
-  56094: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      CharacterCustomisationUI: () => ZJ
+  55337: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      CharacterCustomisationUI: () => AP
     });
-    var pI = iI(66),
-      rI = iI(4056),
-      mI = iI(6541),
-      EI = iI(6505),
-      gI = iI(1481),
-      wI = iI(1488),
-      MI = iI(1427),
-      uI = iI.n(MI),
-      xI = iI(813),
-      kI = iI(756),
-      eI = iI(749),
-      PI = iI(453),
-      DI = iI(1566),
-      LI = iI(3366),
-      XI = iI(2129),
-      HI = iI(4702),
-      qI = iI(7271),
-      hI = iI(5072),
-      ZI = iI(2734),
-      KI = iI(2008),
-      yI = iI(4260),
-      cI = iI(12),
-      nI = iI(56098),
-      CI = iI(2123),
-      FI = iI(3360),
-      NI = iI(5024),
-      AI = iI(3281),
-      VI = iI(1908);
-    iI(4984), iI(39196), iI(5077);
+    var Fw = Uw(76),
+      Dw = Uw(4044),
+      uw = Uw(6418),
+      jw = Uw(6380),
+      pw = Uw(1455),
+      ow = Uw(1462),
+      Lw = Uw(1390),
+      Kw = Uw.n(Lw),
+      tw = Uw(824),
+      ew = Uw(769),
+      Qw = Uw(756),
+      hw = Uw(459),
+      Ew = Uw(1527),
+      Zw = Uw(3313),
+      gw = Uw(2069),
+      Ww = Uw(4619),
+      nw = Uw(7195),
+      sw = Uw(4994),
+      aw = Uw(2683),
+      Aw = Uw(1943),
+      lw = Uw(4232),
+      dw = Uw(18),
+      Hw = Uw(55341),
+      qw = Uw(2067),
+      Mw = Uw(3304),
+      mw = Uw(4942),
+      fw = Uw(3248),
+      Bw = Uw(1853);
+    Uw(4905), Uw(38831), Uw(5001);
     Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI, Math.PI;
-    iI(5296);
-    var bI = iI(2771),
-      WI = iI(5100),
-      GI = iI(4325),
-      jI = iI(4759),
-      oI = iI(2066),
-      fI = iI(2253);
-    class sI {
+    Uw(5193);
+    var zw = Uw(2725),
+      Yw = Uw(5030),
+      Sw = Uw(4290),
+      iw = Uw(4672),
+      kw = Uw(1998),
+      xw = Uw(2191);
+    class Gw {
       constructor() {
         this.slots = new Map, this.before = new Map, this.accountId = null
       }
-      moveTo(II) {
-        null !== II && II !== this.accountId && (null !== this.accountId && this.slots.size > 0 && (console.warn("saved_outfits_dropped_on_account_switch", this.slots.size), this.slots.clear()), null !== this.accountId && this.before.clear(), this.accountId = II)
+      moveTo(ww) {
+        null !== ww && ww !== this.accountId && (null !== this.accountId && this.slots.size > 0 && (console.warn("saved_outfits_dropped_on_account_switch", this.slots.size), this.slots.clear()), null !== this.accountId && this.before.clear(), this.accountId = ww)
       }
-      isFor(II) {
-        return null === this.accountId || this.accountId === II
+      isFor(ww) {
+        return null === this.accountId || this.accountId === ww
       }
-      overlay(II) {
-        let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Map;
-        return II.map(((II, iI) => {
-          var pI, rI;
-          return null !== (pI = null !== (rI = this.slots.get(iI)) && void 0 !== rI ? rI : JI.get(iI)) && void 0 !== pI ? pI : II
+      overlay(ww) {
+        let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : new Map;
+        return ww.map(((ww, Uw) => {
+          var Fw, Dw;
+          return null !== (Fw = null !== (Dw = this.slots.get(Uw)) && void 0 !== Dw ? Dw : Pw.get(Uw)) && void 0 !== Fw ? Fw : ww
         }))
       }
     }
-    class tI extends jI.c {
+    class vw extends iw.b {
       constructor() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new sI;
-        super("saved outfits", (async JI => {
-          const iI = II.isFor(JI.whamm),
-            pI = new Map(II.slots),
-            rI = await oI.e.getSavedOutfits(JI);
-          return iI ? II.overlay(rI, pI) : rI
-        })), this.unsaved = II, this.started = !1, this.sending = !1
+        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : new Gw;
+        super("saved outfits", (async Pw => {
+          const Uw = ww.isFor(Pw.whamm),
+            Fw = new Map(ww.slots),
+            Dw = await kw.e.getSavedOutfits(Pw);
+          return Uw ? ww.overlay(Dw, Fw) : Dw
+        })), this.unsaved = ww, this.started = !1, this.sending = !1
       }
       ensureLoaded() {
         if (this.started) {
@@ -76,550 +76,550 @@ export const modules = {
         } else this.started = !0, this.watchAccount();
         this.refresh()
       }
-      save(II, JI) {
-        var iI, pI;
-        (this.unsaved.moveTo(this.getState().accountId), this.unsaved.before.has(II)) || this.unsaved.before.set(II, null !== (iI = null === (pI = this.getState().data) || void 0 === pI ? void 0 : pI[II]) && void 0 !== iI ? iI : {});
-        this.unsaved.slots.set(II, JI), this.update((iI => iI.map(((iI, pI) => pI === II ? JI : iI)))), this.sending || this.sendUnsaved()
+      save(ww, Pw) {
+        var Uw, Fw;
+        (this.unsaved.moveTo(this.getState().accountId), this.unsaved.before.has(ww)) || this.unsaved.before.set(ww, null !== (Uw = null === (Fw = this.getState().data) || void 0 === Fw ? void 0 : Fw[ww]) && void 0 !== Uw ? Uw : {});
+        this.unsaved.slots.set(ww, Pw), this.update((Uw => Uw.map(((Uw, Fw) => Fw === ww ? Pw : Uw)))), this.sending || this.sendUnsaved()
       }
-      clear(II) {
-        this.save(II, {})
+      clear(ww) {
+        this.save(ww, {})
       }
       async sendUnsaved() {
         this.sending = !0;
-        let II = !1;
+        let ww = !1;
         for (; this.unsaved.slots.size > 0;) {
-          const iI = new Map(this.unsaved.slots);
-          let pI = this.getState().accountId;
+          const Uw = new Map(this.unsaved.slots);
+          let Fw = this.getState().accountId;
           try {
-            const II = await wI.userContextManager.getCurrentUserContext();
-            if (pI = II.whamm, this.unsaved.moveTo(II.whamm), 0 === this.unsaved.slots.size) {
+            const ww = await ow.userContextManager.getCurrentUserContext();
+            if (Fw = ww.whamm, this.unsaved.moveTo(ww.whamm), 0 === this.unsaved.slots.size) {
               this.refresh();
               break
             }
             const {
-              accountId: JI,
-              data: rI
+              accountId: Pw,
+              data: Dw
             } = this.getState();
-            let mI = rI;
-            JI === II.whamm && null !== mI || (mI = this.unsaved.overlay(await oI.e.getSavedOutfits(II)), this.refresh()), await oI.e.setSavedOutfits(II, mI), this.unsaved.isFor(II.whamm) && mI.forEach(((II, JI) => {
-              const pI = this.unsaved.slots.get(JI);
-              void 0 === pI || pI === iI.get(JI) ? this.unsaved.before.delete(JI) : this.unsaved.before.set(JI, II)
+            let uw = Dw;
+            Pw === ww.whamm && null !== uw || (uw = this.unsaved.overlay(await kw.e.getSavedOutfits(ww)), this.refresh()), await kw.e.setSavedOutfits(ww, uw), this.unsaved.isFor(ww.whamm) && uw.forEach(((ww, Pw) => {
+              const Fw = this.unsaved.slots.get(Pw);
+              void 0 === Fw || Fw === Uw.get(Pw) ? this.unsaved.before.delete(Pw) : this.unsaved.before.set(Pw, ww)
             }))
-          } catch (JI) {
-            if (console.error("Failed to save outfits", JI), this.getState().accountId === pI && [...this.unsaved.slots].every((II => {
-                let [JI, pI] = II;
-                return iI.get(JI) === pI
+          } catch (Pw) {
+            if (console.error("Failed to save outfits", Pw), this.getState().accountId === Fw && [...this.unsaved.slots].every((ww => {
+                let [Pw, Fw] = ww;
+                return Uw.get(Pw) === Fw
               }))) {
-              const JI = [...iI.values()].every(qI.h);
-              fI.k.showMessage({
-                translationKey: JI ? "homePage:deleteOutfitFailed" : "homePage:saveOutfitFailed"
+              const Pw = [...Uw.values()].every(nw.h);
+              xw.d.showMessage({
+                translationKey: Pw ? "homePage:deleteOutfitFailed" : "homePage:saveOutfitFailed"
               });
-              const pI = new Map(this.unsaved.before);
-              this.unsaved.before.clear(), this.update((II => II.map(((II, JI) => {
-                var iI;
-                return null !== (iI = pI.get(JI)) && void 0 !== iI ? iI : II
-              })))), II = !0
+              const Fw = new Map(this.unsaved.before);
+              this.unsaved.before.clear(), this.update((ww => ww.map(((ww, Pw) => {
+                var Uw;
+                return null !== (Uw = Fw.get(Pw)) && void 0 !== Uw ? Uw : ww
+              })))), ww = !0
             }
           }
-          for (const [II, JI] of iI) this.unsaved.slots.get(II) === JI && this.unsaved.slots.delete(II)
+          for (const [ww, Pw] of Uw) this.unsaved.slots.get(ww) === Pw && this.unsaved.slots.delete(ww)
         }
-        this.sending = !1, II && this.refresh()
+        this.sending = !1, ww && this.refresh()
       }
     }
-    const SI = new tI;
-    var TI = iI(1857),
-      dI = iI(1453);
+    const Cw = new vw;
+    var yw = Uw(1813),
+      Rw = Uw(1428);
 
-    function aI(II) {
+    function Ow(ww) {
       let {
-        wornOutfit: JI,
-        onApply: iI
-      } = II;
+        wornOutfit: Pw,
+        onApply: Uw
+      } = ww;
       const {
-        t: rI
-      } = (0, DI.D)(), {
-        accountId: mI,
-        data: EI
-      } = (0, jI.h)(SI, !1), {
-        userContext: wI
-      } = (0, gI.b)();
+        t: Dw
+      } = (0, Ew.F)(), {
+        accountId: uw,
+        data: jw
+      } = (0, iw.i)(Cw, !1), {
+        userContext: ow
+      } = (0, pw.b)();
 
-      function MI(II) {
-        var iI;
-        (0, qI.c)(null !== (iI = SI.getState().data) && void 0 !== iI ? iI : [], JI, II) ? fI.k.showMessage({
+      function Lw(ww) {
+        var Uw;
+        (0, nw.b)(null !== (Uw = Cw.getState().data) && void 0 !== Uw ? Uw : [], Pw, ww) ? xw.d.showMessage({
           translationKey: "homePage:outfitAlreadySaved"
-        }): SI.save(II, JI)
+        }): Cw.save(ww, Pw)
       }
-      return (0, pI.useEffect)((() => {
-        SI.ensureLoaded()
-      }), []), null === EI || mI !== wI.whamm ? null : (0, dI.jsxs)("div", {
+      return (0, Fw.useEffect)((() => {
+        Cw.ensureLoaded()
+      }), []), null === jw || uw !== ow.whamm ? null : (0, Rw.jsxs)("div", {
         className: "CharCustomisationGroup SavedOutfits",
-        children: [(0, dI.jsx)("div", {
+        children: [(0, Rw.jsx)("div", {
           className: "CharCustomisationGroupLabel",
-          children: rI("homePage:myOutfits")
-        }), (0, dI.jsx)("div", {
+          children: Dw("homePage:myOutfits")
+        }), (0, Rw.jsx)("div", {
           className: "CharacterPresetsGrid SavedOutfitsGrid",
-          children: EI.map(((II, pI) => {
-            const EI = (0, qI.h)(II);
-            return (0, dI.jsxs)("div", {
-              className: uI()("SavedOutfitSlot", {
-                SavedOutfitSlotFilled: !EI
+          children: jw.map(((ww, Fw) => {
+            const jw = (0, nw.h)(ww);
+            return (0, Rw.jsxs)("div", {
+              className: Kw()("SavedOutfitSlot", {
+                SavedOutfitSlotFilled: !jw
               }),
-              children: [(0, dI.jsxs)("div", {
-                ...(0, KI.fb)(),
-                role: EI ? "button" : "link",
+              children: [(0, Rw.jsxs)("div", {
+                ...(0, Aw.ib)(),
+                role: jw ? "button" : "link",
                 "data-pad-focusable": !0,
-                className: uI()("CharacterPresetCard SavedOutfitCard", {
-                  SavedOutfitCardEmpty: EI,
-                  CharacterPresetCardActive: !EI && (0, qI.e)(II, JI)
+                className: Kw()("CharacterPresetCard SavedOutfitCard", {
+                  SavedOutfitCardEmpty: jw,
+                  CharacterPresetCardActive: !jw && (0, nw.f)(ww, Pw)
                 }),
                 onClick: () => {
-                  EI ? MI(pI) : iI(II)
+                  jw ? Lw(Fw) : Uw(ww)
                 },
-                children: [EI && (0, dI.jsxs)(dI.Fragment, {
-                  children: [(0, dI.jsx)(VI.d, {
+                children: [jw && (0, Rw.jsxs)(Rw.Fragment, {
+                  children: [(0, Rw.jsx)(Bw.b, {
                     name: "plus"
-                  }), rI("homePage:saveOutfit")]
-                }), !EI && (0, dI.jsxs)(dI.Fragment, {
-                  children: [(0, dI.jsx)("div", {
+                  }), Dw("homePage:saveOutfit")]
+                }), !jw && (0, Rw.jsxs)(Rw.Fragment, {
+                  children: [(0, Rw.jsx)("div", {
                     className: "SavedOutfitCardPicture",
-                    children: (0, dI.jsx)(GI.b, {
-                      cosmetics: II
+                    children: (0, Rw.jsx)(Sw.d, {
+                      cosmetics: ww
                     })
-                  }), (0, dI.jsx)(KI.V, {
+                  }), (0, Rw.jsx)(Aw.W, {
                     padSecondaryLabelKey: "homePage:saveOutfit",
                     stopPropagation: !0,
                     onClick: () => {
-                      (0, qI.e)(JI, II) || MI(pI)
+                      (0, nw.f)(Pw, ww) || Lw(Fw)
                     },
-                    children: rI("general:save")
+                    children: Dw("general:save")
                   })]
                 })]
-              }), !EI && (0, dI.jsx)("button", {
+              }), !jw && (0, Rw.jsx)("button", {
                 type: "button",
                 className: "SavedOutfitDeleteButton",
                 "data-pad-destructive": !0,
-                "aria-label": rI("general:delete"),
-                title: rI("general:delete"),
+                "aria-label": Dw("general:delete"),
+                title: Dw("general:delete"),
                 onClick: () => {
-                  !async function(II, JI) {
-                    const iI = await TI.NotificationProvider.showPromptPopup({
+                  !async function(ww, Pw) {
+                    const Uw = await yw.NotificationProvider.showPromptPopup({
                         title: "homePage:deleteOutfitConfirm",
                         confirmText: "general:delete",
                         cancelText: "general:cancel",
                         destructive: !0
                       }).getResult(),
                       {
-                        accountId: pI,
-                        data: rI
-                      } = SI.getState();
-                    !0 === iI && pI === mI && null !== rI && (0, qI.f)(rI[II], JI) && SI.clear(II)
-                  }(pI, II)
+                        accountId: Fw,
+                        data: Dw
+                      } = Cw.getState();
+                    !0 === Uw && Fw === uw && null !== Dw && (0, nw.g)(Dw[ww], Pw) && Cw.clear(ww)
+                  }(Fw, ww)
                 },
-                children: (0, dI.jsx)(VI.d, {
+                children: (0, Rw.jsx)(Bw.b, {
                   name: "trash-can"
                 })
               })]
-            }, pI)
+            }, Fw)
           }))
         })]
       })
     }
-    var OI = iI(468),
-      YI = iI(1866),
-      RI = iI(3274);
+    var Tw = Uw(472),
+      Jw = Uw(1817),
+      Vw = Uw(3239);
 
-    function QI() {
-      (0, RI.j)({
+    function rw() {
+      (0, Vw.t)({
         mode: "self",
         source: "characterCustomisation",
         openItem: "superRank"
       })
     }
 
-    function UI(II) {
+    function Iw(ww) {
       let {
-        EI: JI,
-        gI: iI,
-        missingRanks: pI,
-        playerRanks: rI,
-        canBuy: mI,
-        closePopup: EI
-      } = II;
+        jw: Pw,
+        pw: Uw,
+        missingRanks: Fw,
+        playerRanks: Dw,
+        canBuy: uw,
+        closePopup: jw
+      } = ww;
       const {
-        t: gI
-      } = (0, DI.D)(), wI = (0, yI.q)(Date.now()), MI = eI.p.find((II => rI.includes(II.rank))), uI = gI((void 0 === MI ? wI : (0, yI.n)(MI.id)).nameKey), {
-        title: xI,
-        subtitle: PI,
-        textOpts: LI,
-        soldRankUnlocks: XI
-      } = function(II, JI, iI, pI) {
-        const rI = II.find((II => !(0, eI.k)(eI.p, II)));
-        if (void 0 === rI) return {
-          title: iI.unlockWithKey,
+        t: pw
+      } = (0, Ew.F)(), ow = (0, lw.p)(Date.now()), Lw = Qw.l.find((ww => Dw.includes(ww.rank))), Kw = pw((void 0 === Lw ? ow : (0, lw.l)(Lw.id)).nameKey), {
+        title: tw,
+        subtitle: hw,
+        textOpts: Zw,
+        soldRankUnlocks: gw
+      } = function(ww, Pw, Uw, Fw) {
+        const Dw = ww.find((ww => !(0, Qw.h)(Qw.l, ww)));
+        if (void 0 === Dw) return {
+          title: Uw.unlockWithKey,
           soldRankUnlocks: !0
         };
-        if ("youtuber" === rI) return {
+        if ("youtuber" === Dw) return {
           title: "homePage:youtuberCape",
           subtitle: "homePage:youtuberCapeHow",
           textOpts: {
             subtitle: {
-              tierRank: pI
+              tierRank: Fw
             }
           },
           soldRankUnlocks: !1
         };
-        const mI = {
-          rank: kI.l[rI].chatTag[0].str
+        const uw = {
+          rank: ew.h[Dw].chatTag[0].str
         };
         return {
           title: "homePage:creatorCape",
-          subtitle: JI.some(kI.s) ? "homePage:creatorCapeOtherTier" : "homePage:creatorCapeHow",
+          subtitle: Pw.some(ew.o) ? "homePage:creatorCapeOtherTier" : "homePage:creatorCapeHow",
           textOpts: {
-            title: mI,
+            title: uw,
             subtitle: {
-              ...mI,
-              tierRank: pI
+              ...uw,
+              tierRank: Fw
             }
           },
           soldRankUnlocks: !1
         }
-      }(pI, rI, wI, uI), HI = mI && XI;
-      return (0, dI.jsx)(YI.f, {
+      }(Fw, Dw, ow, Kw), Ww = uw && gw;
+      return (0, Rw.jsx)(Jw.g, {
         className: "RankLockedCosmeticPopup",
-        title: xI,
-        subtitle: PI,
-        textOpts: LI,
-        confirm: HI ? {
+        title: tw,
+        subtitle: hw,
+        textOpts: Zw,
+        confirm: Ww ? {
           text: "general:getItNow",
           onClick: () => {
-            EI(), QI()
+            jw(), rw()
           }
         } : {
           text: "general:ok",
-          onClick: EI
+          onClick: jw
         },
-        cancel: HI ? {
+        cancel: Ww ? {
           text: "general:cancel",
-          onClick: EI
+          onClick: jw
         } : void 0,
-        children: (0, dI.jsx)("div", {
+        children: (0, Rw.jsx)("div", {
           className: "RankLockedCosmeticPicture",
-          children: (0, dI.jsx)(WI.e, {
-            EI: JI,
-            gI: iI
+          children: (0, Rw.jsx)(Yw.b, {
+            jw: Pw,
+            pw: Uw
           })
         })
       })
     }
-    var lI = iI(39341),
-      vI = iI(4672);
+    var Xw = Uw(38956),
+      Nw = Uw(4589);
 
-    function zI(II, JI) {
-      const iI = (0, LI.k)(II, JI);
-      return void 0 === (null === iI || void 0 === iI ? void 0 : iI.colourGroup) ? null : `${iI.cosmeticPack}_${II}_${iI.colourGroup}`
+    function bw(ww, Pw) {
+      const Uw = (0, Zw.n)(ww, Pw);
+      return void 0 === (null === Uw || void 0 === Uw ? void 0 : Uw.colourGroup) ? null : `${Uw.cosmeticPack}_${ww}_${Uw.colourGroup}`
     }
 
-    function BI(II, JI) {
-      const iI = new Set,
-        pI = new Set,
-        rI = new Set;
-      for (const mI of Object.keys(LI.e[II])) {
-        const EI = zI(II, mI);
-        null !== EI && ((0, vI.A)(II, mI, JI) ? (pI.add(EI), (0, vI.F)((0, LI.k)(II, mI).cosmeticPack, JI) || rI.add(EI)) : iI.add(EI))
+    function wP(ww, Pw) {
+      const Uw = new Set,
+        Fw = new Set,
+        Dw = new Set;
+      for (const uw of Object.keys(Zw.i[ww])) {
+        const jw = bw(ww, uw);
+        null !== jw && ((0, Nw.t)(ww, uw, Pw) ? (Fw.add(jw), (0, Nw.w)((0, Zw.n)(ww, uw).cosmeticPack, Pw) || Dw.add(jw)) : Uw.add(jw))
       }
-      for (const mI of iI) pI.has(mI) && rI.add(mI);
-      return rI
+      for (const uw of Uw) Fw.has(uw) && Dw.add(uw);
+      return Dw
     }
 
-    function IJ(II, JI, iI) {
-      var pI;
-      const rI = (0, LI.k)(II, JI);
-      if (void 0 === (null === rI || void 0 === rI ? void 0 : rI.colourGroup)) return null;
-      const mI = null === (pI = CI.d[rI.cosmeticPack].colourGroups) || void 0 === pI ? void 0 : pI[rI.colourGroup];
-      return !0 !== (null === mI || void 0 === mI ? void 0 : mI.showSwatchSelector) || iI.has(zI(II, JI)) ? null : mI
+    function PP(ww, Pw, Uw) {
+      var Fw;
+      const Dw = (0, Zw.n)(ww, Pw);
+      if (void 0 === (null === Dw || void 0 === Dw ? void 0 : Dw.colourGroup)) return null;
+      const uw = null === (Fw = qw.c[Dw.cosmeticPack].colourGroups) || void 0 === Fw ? void 0 : Fw[Dw.colourGroup];
+      return !0 !== (null === uw || void 0 === uw ? void 0 : uw.showSwatchSelector) || Uw.has(bw(ww, Pw)) ? null : uw
     }
 
-    function JJ(II, JI, iI, pI) {
-      return !(0, vI.A)(II, JI, iI) || pI && null !== (0, vI.q)(II, JI, iI)
+    function UP(ww, Pw, Uw, Fw) {
+      return !(0, Nw.t)(ww, Pw, Uw) || Fw && null !== (0, Nw.m)(ww, Pw, Uw)
     }
 
-    function iJ(II, JI, iI, pI) {
-      const rI = BI(II, JI),
-        mI = [],
-        EI = Object.keys(LI.e[II]).sort(((JI, iI) => {
-          var pI, rI, mI, EI;
-          return (null !== (pI = null === (rI = (0, LI.k)(II, JI)) || void 0 === rI ? void 0 : rI.clientIdx) && void 0 !== pI ? pI : 0) - (null !== (mI = null === (EI = (0, LI.k)(II, iI)) || void 0 === EI ? void 0 : EI.clientIdx) && void 0 !== mI ? mI : 0)
+    function FP(ww, Pw, Uw, Fw) {
+      const Dw = wP(ww, Pw),
+        uw = [],
+        jw = Object.keys(Zw.i[ww]).sort(((Pw, Uw) => {
+          var Fw, Dw, uw, jw;
+          return (null !== (Fw = null === (Dw = (0, Zw.n)(ww, Pw)) || void 0 === Dw ? void 0 : Dw.clientIdx) && void 0 !== Fw ? Fw : 0) - (null !== (uw = null === (jw = (0, Zw.n)(ww, Uw)) || void 0 === jw ? void 0 : jw.clientIdx) && void 0 !== uw ? uw : 0)
         }));
-      for (const wI of EI) {
-        var gI;
-        if (!JJ(II, wI, JI, iI)) continue;
-        const EI = IJ(II, wI, rI),
-          MI = (0, LI.h)(wI);
-        if (null === EI || !MI) {
-          mI.push({
-            gI: wI,
+      for (const ow of jw) {
+        var pw;
+        if (!UP(ww, ow, Pw, Uw)) continue;
+        const jw = PP(ww, ow, Dw),
+          Lw = (0, Zw.j)(ow);
+        if (null === jw || !Lw) {
+          uw.push({
+            pw: ow,
             hasColours: !1
           });
           continue
         }
-        const uI = (0, CI.g)(EI.colours),
-          xI = null !== (gI = pI[zI(II, wI)]) && void 0 !== gI ? gI : uI;
-        (null === (0, LI.k)(II, `${II}_${MI[0]}_${xI}`) ? uI : xI).toString() === MI[1].toString() && mI.push({
-          gI: wI,
+        const Kw = (0, qw.i)(jw.colours),
+          tw = null !== (pw = Fw[bw(ww, ow)]) && void 0 !== pw ? pw : Kw;
+        (null === (0, Zw.n)(ww, `${ww}_${Lw[0]}_${tw}`) ? Kw : tw).toString() === Lw[1].toString() && uw.push({
+          pw: ow,
           hasColours: !0
         })
       }
-      return mI
+      return uw
     }
-    const pJ = CSS.supports("content-visibility", "auto");
+    const DP = CSS.supports("content-visibility", "auto");
 
-    function rJ(II, JI, iI) {
-      const rI = (0, pI.useRef)(null),
-        mI = (0, pI.useRef)(new Map),
-        EI = (0, pI.useRef)(null),
-        gI = (0, pI.useRef)(null),
-        [wI, MI] = (0, pI.useState)(new Set);
+    function uP(ww, Pw, Uw) {
+      const Dw = (0, Fw.useRef)(null),
+        uw = (0, Fw.useRef)(new Map),
+        jw = (0, Fw.useRef)(null),
+        pw = (0, Fw.useRef)(null),
+        [ow, Lw] = (0, Fw.useState)(new Set);
 
-      function uI() {
-        null !== gI.current && (cancelAnimationFrame(gI.current), gI.current = null)
+      function Kw() {
+        null !== pw.current && (cancelAnimationFrame(pw.current), pw.current = null)
       }
 
-      function xI(II, JI, iI) {
-        if (0 === iI) return void(gI.current = null);
-        const pI = rI.current,
-          mI = pI.scrollTop;
-        pI.scrollTop += II.getBoundingClientRect().top - pI.getBoundingClientRect().top;
-        const EI = pI.scrollTop === mI ? JI + 1 : 0;
-        gI.current = EI > 2 ? null : requestAnimationFrame((() => {
-          xI(II, EI, iI - 1)
+      function tw(ww, Pw, Uw) {
+        if (0 === Uw) return void(pw.current = null);
+        const Fw = Dw.current,
+          uw = Fw.scrollTop;
+        Fw.scrollTop += ww.getBoundingClientRect().top - Fw.getBoundingClientRect().top;
+        const jw = Fw.scrollTop === uw ? Pw + 1 : 0;
+        pw.current = jw > 2 ? null : requestAnimationFrame((() => {
+          tw(ww, jw, Uw - 1)
         }))
       }
-      return (0, pI.useEffect)((() => {
-        if (pJ) return;
-        const II = new Map;
-        for (const [iI, pI] of mI.current) II.set(pI, iI);
-        const JI = new IntersectionObserver((JI => {
-          const iI = JI.filter((II => II.isIntersecting));
-          iI.length > 0 && MI((JI => {
-            const pI = new Set(JI);
-            for (const rI of iI) pI.add(II.get(rI.target));
-            return pI
+      return (0, Fw.useEffect)((() => {
+        if (DP) return;
+        const ww = new Map;
+        for (const [Uw, Fw] of uw.current) ww.set(Fw, Uw);
+        const Pw = new IntersectionObserver((Pw => {
+          const Uw = Pw.filter((ww => ww.isIntersecting));
+          Uw.length > 0 && Lw((Pw => {
+            const Fw = new Set(Pw);
+            for (const Dw of Uw) Fw.add(ww.get(Dw.target));
+            return Fw
           }))
         }), {
-          root: rI.current,
+          root: Dw.current,
           rootMargin: "100% 0px"
         });
-        for (const iI of II.keys()) JI.observe(iI);
+        for (const Uw of ww.keys()) Pw.observe(Uw);
         return () => {
-          JI.disconnect()
+          Pw.disconnect()
         }
-      }), [II]), (0, pI.useLayoutEffect)((() => {
-        var pI;
-        const rI = 0 === JI.seq ? II[0] : II.includes(JI.tab) ? JI.tab : null !== (pI = EI.current) && void 0 !== pI ? pI : II[0];
-        EI.current = rI, iI(rI);
-        const gI = mI.current.get(JI.tab);
-        return 0 !== JI.seq && gI && xI(gI, 0, 30), uI
-      }), [JI]), {
-        listRef: rI,
+      }), [ww]), (0, Fw.useLayoutEffect)((() => {
+        var Fw;
+        const Dw = 0 === Pw.seq ? ww[0] : ww.includes(Pw.tab) ? Pw.tab : null !== (Fw = jw.current) && void 0 !== Fw ? Fw : ww[0];
+        jw.current = Dw, Uw(Dw);
+        const pw = uw.current.get(Pw.tab);
+        return 0 !== Pw.seq && pw && tw(pw, 0, 30), Kw
+      }), [Pw]), {
+        listRef: Dw,
         listProps: {
           onScroll: function() {
-            if (null !== gI.current) return;
-            const JI = rI.current,
-              pI = JI.getBoundingClientRect().top,
-              wI = JI.scrollTop + JI.clientHeight >= JI.scrollHeight - 2;
-            let MI = II[0];
-            for (const iI of II) {
-              const II = mI.current.get(iI);
-              II && (wI || II.getBoundingClientRect().top <= pI + 48) && (MI = iI)
+            if (null !== pw.current) return;
+            const Pw = Dw.current,
+              Fw = Pw.getBoundingClientRect().top,
+              ow = Pw.scrollTop + Pw.clientHeight >= Pw.scrollHeight - 2;
+            let Lw = ww[0];
+            for (const Uw of ww) {
+              const ww = uw.current.get(Uw);
+              ww && (ow || ww.getBoundingClientRect().top <= Fw + 48) && (Lw = Uw)
             }
-            MI !== EI.current && (EI.current = MI, iI(MI))
+            Lw !== jw.current && (jw.current = Lw, Uw(Lw))
           },
-          onWheel: uI,
-          onTouchStart: uI,
-          onPointerDown: uI,
-          onKeyDown: uI
+          onWheel: Kw,
+          onTouchStart: Kw,
+          onPointerDown: Kw,
+          onKeyDown: Kw
         },
-        isSectionDrawn: II => pJ || wI.has(II),
-        sectionRef: II => JI => {
-          JI ? mI.current.set(II, JI) : mI.current.delete(II)
+        isSectionDrawn: ww => DP || ow.has(ww),
+        sectionRef: ww => Pw => {
+          Pw ? uw.current.set(ww, Pw) : uw.current.delete(ww)
         }
       }
     }
-    var mJ = iI(3371),
-      EJ = iI(5093),
-      gJ = iI(1868);
+    var jP = Uw(3322),
+      pP = Uw(5028),
+      oP = Uw(1825);
 
-    function wJ(II) {
+    function LP(ww) {
       let {
-        emotes: JI,
-        equippedEmoteIds: iI,
-        ownedPacks: pI,
-        onUpdateLoadout: rI,
-        onEmoteSelected: mI,
-        onEquipPreviewSkin: EI
-      } = II;
+        emotes: Pw,
+        equippedEmoteIds: Uw,
+        ownedPacks: Fw,
+        onUpdateLoadout: Dw,
+        onEmoteSelected: uw,
+        onEquipPreviewSkin: jw
+      } = ww;
       const {
-        t: gI
-      } = (0, DI.D)(), wI = new Set(iI), MI = iI.length >= xI.l;
-      return (0, dI.jsxs)(dI.Fragment, {
-        children: [!1, (0, dI.jsxs)("div", {
+        t: pw
+      } = (0, Ew.F)(), ow = new Set(Uw), Lw = Uw.length >= tw.m;
+      return (0, Rw.jsxs)(Rw.Fragment, {
+        children: [!1, (0, Rw.jsxs)("div", {
           className: "EmoteLoadoutSummary",
-          children: [(0, dI.jsx)("span", {
+          children: [(0, Rw.jsx)("span", {
             className: "EmoteLoadoutSummaryText SmallTextBold",
-            children: gI("emotes:equippedCount", {
-              count: iI.length,
-              max: xI.l
+            children: pw("emotes:equippedCount", {
+              count: Uw.length,
+              max: tw.m
             })
-          }), (0, dI.jsx)("span", {
+          }), (0, Rw.jsx)("span", {
             className: "EmoteLoadoutSummaryHint SmallTextLight",
-            children: gI("emotes:loadoutHint")
+            children: pw("emotes:loadoutHint")
           })]
-        }), (0, dI.jsx)("div", {
+        }), (0, Rw.jsx)("div", {
           className: "CharCustomisationSectionItems",
-          children: JI.map((II => {
-            var JI, EI;
+          children: Pw.map((ww => {
+            var Pw, jw;
             let {
-              gI: xI
-            } = II;
-            const kI = xI,
-              eI = iI.indexOf(kI),
-              PI = -1 !== eI,
-              DI = (0, vI.A)("emote", kI, pI),
-              LI = DI || !PI && MI;
-            return (0, dI.jsxs)("div", {
-              className: uI()("CharCustomPartWrapper", "EmoteCustomPartWrapper", {
-                SelectedCharCustomPartWrapper: PI
+              pw: tw
+            } = ww;
+            const ew = tw,
+              Qw = Uw.indexOf(ew),
+              hw = -1 !== Qw,
+              Ew = (0, Nw.t)("emote", ew, Fw),
+              Zw = Ew || !hw && Lw;
+            return (0, Rw.jsxs)("div", {
+              className: Kw()("CharCustomPartWrapper", "EmoteCustomPartWrapper", {
+                SelectedCharCustomPartWrapper: hw
               }),
               onClick: () => {
-                mI(kI)
+                uw(ew)
               },
-              children: [(0, dI.jsxs)("div", {
+              children: [(0, Rw.jsxs)("div", {
                 className: "CharCustomPart EmoteCustomPart",
-                children: [(0, dI.jsx)("div", {
+                children: [(0, Rw.jsx)("div", {
                   className: "EmoteCustomPartIcon",
                   style: {
-                    backgroundImage: `url(${(0,EJ.g)("emote",kI)})`
+                    backgroundImage: `url(${(0,pP.f)("emote",ew)})`
                   },
                   "aria-hidden": !0
-                }), (0, dI.jsx)("span", {
+                }), (0, Rw.jsx)("span", {
                   className: "EmoteCustomPartLabel SmallTextBold",
-                  children: null !== (JI = null === (EI = (0, mJ.f)(kI)) || void 0 === EI ? void 0 : EI.displayName) && void 0 !== JI ? JI : kI
+                  children: null !== (Pw = null === (jw = (0, jP.h)(ew)) || void 0 === jw ? void 0 : jw.displayName) && void 0 !== Pw ? Pw : ew
                 })]
-              }), (0, dI.jsxs)("div", {
+              }), (0, Rw.jsxs)("div", {
                 className: "EmoteCustomPartToggleContainer",
-                children: [PI && (0, dI.jsx)("span", {
+                children: [hw && (0, Rw.jsx)("span", {
                   className: "EmoteCustomPartSlotBadge",
-                  children: eI + 1
-                }), DI && (0, dI.jsx)(VI.d, {
+                  children: Qw + 1
+                }), Ew && (0, Rw.jsx)(Bw.b, {
                   name: "lock",
                   className: "LockedCosmeticIcon"
-                }), (0, dI.jsx)(gJ.g, {
-                  tooltipInner: (0, dI.jsx)(dI.Fragment, {
-                    children: gI(PI ? "general:remove" : "general:add")
+                }), (0, Rw.jsx)(oP.f, {
+                  tooltipInner: (0, Rw.jsx)(Rw.Fragment, {
+                    children: pw(hw ? "general:remove" : "general:add")
                   }),
                   delayShow: 0,
                   delayHide: 0,
-                  children: (0, dI.jsx)("div", {
-                    className: uI()("EmoteCustomPartToggle", {
-                      EmoteCustomPartToggleDisabled: LI,
-                      EmoteCustomPartToggleEquipped: PI
+                  children: (0, Rw.jsx)("div", {
+                    className: Kw()("EmoteCustomPartToggle", {
+                      EmoteCustomPartToggleDisabled: Zw,
+                      EmoteCustomPartToggleEquipped: hw
                     }),
-                    onClick: II => {
-                      II.stopPropagation(), LI || function(II) {
-                        wI.has(II) ? rI(iI.filter((JI => JI !== II))) : MI || rI([...iI, II])
-                      }(kI)
+                    onClick: ww => {
+                      ww.stopPropagation(), Zw || function(ww) {
+                        ow.has(ww) ? Dw(Uw.filter((Pw => Pw !== ww))) : Lw || Dw([...Uw, ww])
+                      }(ew)
                     },
-                    children: (0, dI.jsx)(VI.d, {
-                      name: PI ? "minus" : "plus",
+                    children: (0, Rw.jsx)(Bw.b, {
+                      name: hw ? "minus" : "plus",
                       "aria-hidden": !0
                     })
                   })
                 })]
               })]
-            }, kI)
+            }, ew)
           }))
         })]
       })
     }
-    var MJ = iI(1639);
+    var KP = Uw(1597);
 
-    function uJ(II) {
-      var JI;
+    function tP(ww) {
+      var Pw;
       let {
-        EI: iI,
-        gI: pI,
-        colourGroup: rI,
-        onPickColour: mI
-      } = II;
-      const EI = null === (JI = (0, LI.h)(pI)) || void 0 === JI ? void 0 : JI[1].toString(),
-        gI = rI.colours.map(((II, JI) => ({
-          colour: II,
-          index: JI
-        }))).sort(((II, JI) => II.colour.order - JI.colour.order));
-      return (0, dI.jsxs)(MJ.d, {
+        jw: Uw,
+        pw: Fw,
+        colourGroup: Dw,
+        onPickColour: uw
+      } = ww;
+      const jw = null === (Pw = (0, Zw.j)(Fw)) || void 0 === Pw ? void 0 : Pw[1].toString(),
+        pw = Dw.colours.map(((ww, Pw) => ({
+          colour: ww,
+          index: Pw
+        }))).sort(((ww, Pw) => ww.colour.order - Pw.colour.order));
+      return (0, Rw.jsxs)(KP.d, {
         level: 3,
         size: "medium",
         surface: "panel",
         className: "CharCustomisationPiecePanel",
-        children: [(0, dI.jsx)(VI.d, {
+        children: [(0, Rw.jsx)(Bw.b, {
           className: "CharCustomisationPiecePanelIcon",
-          name: PI.K[iI]
-        }), (0, dI.jsx)("div", {
+          name: hw.M[Uw]
+        }), (0, Rw.jsx)("div", {
           className: "CharCustomisationPiecePanelColours",
-          children: gI.map((II => {
+          children: pw.map((ww => {
             let {
-              colour: JI,
-              index: iI
-            } = II;
-            return (0, dI.jsx)("button", {
+              colour: Pw,
+              index: Uw
+            } = ww;
+            return (0, Rw.jsx)("button", {
               type: "button",
               "data-pad-focusable": !0,
-              "aria-label": `${iI+1}`,
-              className: uI()("CosmeticColorOption", {
-                CosmeticColorOptionSelected: EI === iI.toString()
+              "aria-label": `${Uw+1}`,
+              className: Kw()("CosmeticColorOption", {
+                CosmeticColorOptionSelected: jw === Uw.toString()
               }),
               style: {
-                backgroundColor: `rgb(${JI.rbg.join(",")})`
+                backgroundColor: `rgb(${Pw.rbg.join(",")})`
               },
               onClick: () => {
-                mI(iI)
+                uw(Uw)
               }
-            }, JI.rbg.join())
+            }, Pw.rbg.join())
           }))
         })]
       })
     }
-    var xJ = iI(47006),
-      kJ = iI(6857);
+    var eP = Uw(46422),
+      QP = Uw(6783);
 
-    function eJ(II) {
+    function hP(ww) {
       let {
-        name: JI
-      } = II;
+        name: Pw
+      } = ww;
       const {
-        t: iI
-      } = (0, DI.D)(), {
-        clientEscMenuOptions: pI
-      } = (0, cI.o)(["clientEscMenuOptions"]), rI = pI.ownCosmeticsInFirstPerson;
-      return (0, dI.jsxs)("label", {
+        t: Uw
+      } = (0, Ew.F)(), {
+        clientEscMenuOptions: Fw
+      } = (0, dw.p)(["clientEscMenuOptions"]), Dw = Fw.ownCosmeticsInFirstPerson;
+      return (0, Rw.jsxs)("label", {
         className: "CharCustomisationFirstPersonToggle",
-        children: [iI("general:showInFirstPerson"), (0, dI.jsx)(kJ.b, {
-          checked: (0, xJ.h)(rI, JI),
-          onChange: II => {
-            cI.d.setClientEscMenuOptions({
+        children: [Uw("general:showInFirstPerson"), (0, Rw.jsx)(QP.b, {
+          checked: (0, eP.f)(Dw, Pw),
+          onChange: ww => {
+            dw.d.setClientEscMenuOptions({
               ownCosmeticsInFirstPerson: {
-                ...rI,
-                [JI]: II.target.checked
+                ...Dw,
+                [Pw]: ww.target.checked
               }
             })
           }
         })]
       })
     }
-    var PJ = iI(4948),
-      DJ = iI(4115);
-    const LJ = {
+    var EP = Uw(4864),
+      ZP = Uw(4109);
+    const gP = {
       skin: "homePage:getTriedOnSkin",
       hat: "homePage:getTriedOnHat",
       head: "homePage:getTriedOnHead",
@@ -639,469 +639,469 @@ export const modules = {
       walk: "homePage:getTriedOnWalk"
     };
 
-    function XJ(II) {
+    function WP(ww) {
       let {
         get: {
-          kind: JI,
-          pack: iI
+          kind: Pw,
+          pack: Uw
         }
-      } = II;
+      } = ww;
       const {
-        t: pI
-      } = (0, DI.D)();
-      return (0, dI.jsxs)(KI.O, {
+        t: Fw
+      } = (0, Ew.F)();
+      return (0, Rw.jsxs)(Aw.O, {
         className: "CharCustomisationGet",
         onClick: () => {
-          (0, PJ.g)(iI, "triedOnGet")
+          (0, EP.f)(Uw, "triedOnGet")
         },
-        children: [(0, dI.jsx)(VI.d, {
+        children: [(0, Rw.jsx)(Bw.b, {
           name: "store"
-        }), "characters" === JI ? pI("homePage:getPack", {
-          name: (0, DJ.h)(iI)
-        }) : pI(LJ[JI])]
+        }), "characters" === Pw ? Fw("homePage:getPack", {
+          name: (0, ZP.l)(Uw)
+        }) : Fw(gP[Pw])]
       })
     }
-    var HJ = iI(4680);
+    var nP = Uw(4594);
 
-    function qJ(II) {
+    function sP(ww) {
       let {
-        locked: JI,
-        children: iI
-      } = II;
-      return JI ? (0, dI.jsx)(hJ, {
-        children: iI
-      }) : iI
+        locked: Pw,
+        children: Uw
+      } = ww;
+      return Pw ? (0, Rw.jsx)(aP, {
+        children: Uw
+      }) : Uw
     }
 
-    function hJ(II) {
-      var JI;
+    function aP(ww) {
+      var Pw;
       let {
-        children: iI
-      } = II;
+        children: Uw
+      } = ww;
       const {
-        t: pI
-      } = (0, DI.D)(), {
-        userContext: rI
-      } = (0, gI.b)(), mI = null !== (JI = rI.dailyDrop) && void 0 !== JI && JI.hidden ? pI("dailyDrop:lockedFromHidden") : pI("dailyDrop:lockedFrom");
-      return (0, dI.jsx)(gJ.g, {
-        tooltipInner: (0, dI.jsx)(dI.Fragment, {
-          children: mI
+        t: Fw
+      } = (0, Ew.F)(), {
+        userContext: Dw
+      } = (0, pw.b)(), uw = null !== (Pw = Dw.dailyDrop) && void 0 !== Pw && Pw.hidden ? Fw("dailyDrop:lockedFromHidden") : Fw("dailyDrop:lockedFrom");
+      return (0, Rw.jsx)(oP.f, {
+        tooltipInner: (0, Rw.jsx)(Rw.Fragment, {
+          children: uw
         }),
-        children: iI
+        children: Uw
       })
     }
-    const ZJ = (0, pI.memo)((function(II) {
-      var JI, iI;
+    const AP = (0, Fw.memo)((function(ww) {
+      var Pw, Uw;
       let {
-        sections: MI,
-        jump: jI,
-        onSectionShown: oI
-      } = II;
+        sections: Lw,
+        jump: iw,
+        onSectionShown: kw
+      } = ww;
       const {
-        t: fI
-      } = (0, DI.D)(), {
-        userContext: sI,
-        isUserContextUpdating: tI
-      } = (0, gI.b)(), SI = (0, rI.b)(), {
-        gameState: YI
-      } = (0, cI.o)(["gameState"]), [RI, JJ] = (0, pI.useState)({}), pJ = (0, pI.useRef)(RI);
-      pJ.current = RI;
-      const [mJ, EJ] = (0, pI.useState)({}), [gJ, MJ] = (0, pI.useState)(null), {
-        previewEmote: kJ,
-        triggerEmote: PJ
-      } = (0, hI.c)(), DJ = (0, pI.useRef)(xI.s.reduce(((II, JI) => (II[JI] = (0, HI.e)(JI), II)), {})), LJ = (0, pI.useRef)(!1), hJ = (0, pI.useRef)(null), {
-        listRef: ZJ,
-        listProps: KJ,
-        isSectionDrawn: yJ,
-        sectionRef: cJ
-      } = rJ(MI, jI, oI), [nJ, CJ] = (0, pI.useState)(!1), FJ = (0, pI.useRef)(kJ);
-      FJ.current = kJ;
-      const NJ = (0, pI.useRef)(null),
-        AJ = (0, pI.useRef)(null);
+        t: xw
+      } = (0, Ew.F)(), {
+        userContext: Gw,
+        isUserContextUpdating: vw
+      } = (0, pw.b)(), Cw = (0, Dw.e)(), {
+        gameState: Jw
+      } = (0, dw.p)(["gameState"]), [Vw, UP] = (0, Fw.useState)({}), DP = (0, Fw.useRef)(Vw);
+      DP.current = Vw;
+      const [jP, pP] = (0, Fw.useState)({}), [oP, KP] = (0, Fw.useState)(null), {
+        previewEmote: QP,
+        triggerEmote: EP
+      } = (0, sw.g)(), ZP = (0, Fw.useRef)(tw.o.reduce(((ww, Pw) => (ww[Pw] = (0, Ww.e)(Pw), ww)), {})), gP = (0, Fw.useRef)(!1), aP = (0, Fw.useRef)(null), {
+        listRef: AP,
+        listProps: lP,
+        isSectionDrawn: dP,
+        sectionRef: HP
+      } = uP(Lw, iw, kw), [qP, MP] = (0, Fw.useState)(!1), mP = (0, Fw.useRef)(QP);
+      mP.current = QP;
+      const fP = (0, Fw.useRef)(null),
+        BP = (0, Fw.useRef)(null);
 
-      function VJ() {
-        null !== NJ.current && (clearTimeout(NJ.current), NJ.current = null);
-        const II = AJ.current;
-        null !== II && (AJ.current = null, (0, lI.d)(sI, [
-          ["emote", II]
+      function zP() {
+        null !== fP.current && (clearTimeout(fP.current), fP.current = null);
+        const ww = BP.current;
+        null !== ww && (BP.current = null, (0, Xw.d)(Gw, [
+          ["emote", ww]
         ]))
       }
 
-      function bJ(II, JI, iI) {
-        var pI;
-        DJ.current = {
-          ...DJ.current,
-          [II]: JI
-        }, SI(), iI && (0, lI.d)(sI, [
-          [II, JI]
+      function YP(ww, Pw, Uw) {
+        var Fw;
+        ZP.current = {
+          ...ZP.current,
+          [ww]: Pw
+        }, Cw(), Uw && (0, Xw.d)(Gw, [
+          [ww, Pw]
         ]);
-        const rI = (0, LI.h)(JI),
-          mI = zI(II, JI);
-        rI && null !== mI && EJ((II => ({
-          ...II,
-          [mI]: parseInt(rI[1])
-        }))), null !== (pI = hJ.current) && void 0 !== pI && pI.isReady() && hJ.current.updateCosmetic(II, JI)
+        const Dw = (0, Zw.j)(Pw),
+          uw = bw(ww, Pw);
+        Dw && null !== uw && pP((ww => ({
+          ...ww,
+          [uw]: parseInt(Dw[1])
+        }))), null !== (Fw = aP.current) && void 0 !== Fw && Fw.isReady() && aP.current.updateCosmetic(ww, Pw)
       }
 
-      function WJ(II) {
-        JJ((JI => {
-          const iI = {
-            ...JI
+      function SP(ww) {
+        UP((Pw => {
+          const Uw = {
+            ...Pw
           };
-          return delete iI[II], iI
+          return delete Uw[ww], Uw
         }))
       }
 
-      function GJ(II) {
-        Object.keys(RI).length > 0 && JJ({});
-        const JI = (0, vI.n)(II, DJ.current, jJ, fJ);
-        for (const [iI, pI] of JI) bJ(iI, pI, !1);
-        JI.length > 0 && (0, lI.d)(sI, JI)
-      }(0, ZI.e)("cosmeticsUpdated", (II => {
-        let JI = !1;
+      function iP(ww) {
+        Object.keys(Vw).length > 0 && UP({});
+        const Pw = (0, Nw.j)(ww, ZP.current, kP, GP);
+        for (const [Uw, Fw] of Pw) YP(Uw, Fw, !1);
+        Pw.length > 0 && (0, Xw.d)(Gw, Pw)
+      }(0, aw.c)("cosmeticsUpdated", (ww => {
+        let Pw = !1;
         for (const {
-            local: iI,
-            EI: pI,
-            gI: rI
+            local: Uw,
+            jw: Fw,
+            pw: Dw
           }
-          of II) {
-          if (!iI) return;
-          JI = !0, LJ.current || bJ(pI, rI, !1), SI()
+          of ww) {
+          if (!Uw) return;
+          Pw = !0, gP.current || YP(Fw, Dw, !1), Cw()
         }
-        JI && (LJ.current = !0)
-      })), (0, pI.useEffect)((() => {
-        if (!tI) {
-          for (const [II, JI] of Object.entries(sI.getPlayerCosmetics())) bJ(II, JI, !1);
-          SI()
+        Pw && (gP.current = !0)
+      })), (0, Fw.useEffect)((() => {
+        if (!vw) {
+          for (const [ww, Pw] of Object.entries(Gw.getPlayerCosmetics())) YP(ww, Pw, !1);
+          Cw()
         }
-      }), [tI]), (0, pI.useEffect)((() => () => {
-        VJ()
+      }), [vw]), (0, Fw.useEffect)((() => () => {
+        zP()
       }), []);
-      const jJ = sI.getOwnedCosmeticPacks(),
-        oJ = (0, HJ.d)(sI.dailyDrop, jJ),
-        fJ = (II, JI) => (0, HJ.e)(oJ, II, JI),
-        sJ = (0, bI.usePurchasesAllowed)(),
-        tJ = (0, pI.useMemo)((() => {
-          const II = new Map;
-          for (const JI of MI) "characters" !== JI && II.set(JI, iJ(JI, jJ, sJ, mJ));
-          return II
-        }), [MI, jJ, sJ, mJ]),
-        SJ = sI.getPlayerRanks(),
-        TJ = sI === wI.NULL_USER_CONTEXT ? "" : sI.getPlayerName(),
-        dJ = null !== (JI = null !== (iI = RI.nameColour) && void 0 !== iI ? iI : sI.getPlayerCosmetics().nameColour) && void 0 !== JI ? JI : kI.e,
-        aJ = (0, pI.useMemo)((() => ({
-          name: TJ,
-          ranks: SJ,
-          nameColour: dJ
-        })), [TJ, SJ, dJ]),
-        OJ = Object.entries(XI.d).filter((II => {
-          let [JI, iI] = II;
-          const pI = CI.d[iI.cosmeticPack],
-            rI = (0, FI.C)(iI.cosmetics, jJ) || (0, vI.I)(iI.cosmetics, jJ),
-            mI = void 0 !== (0, vI.h)(JI);
-          return !!(pI.clientSelectable || mI || rI) && !((pI.purchasable || mI) && !rI && !sJ)
+      const kP = Gw.getOwnedCosmeticPacks(),
+        xP = (0, nP.d)(Gw.dailyDrop, kP),
+        GP = (ww, Pw) => (0, nP.h)(xP, ww, Pw),
+        vP = (0, zw.usePurchasesAllowed)(),
+        CP = (0, Fw.useMemo)((() => {
+          const ww = new Map;
+          for (const Pw of Lw) "characters" !== Pw && ww.set(Pw, FP(Pw, kP, vP, jP));
+          return ww
+        }), [Lw, kP, vP, jP]),
+        yP = Gw.getPlayerRanks(),
+        RP = Gw === ow.NULL_USER_CONTEXT ? "" : Gw.getPlayerName(),
+        OP = null !== (Pw = null !== (Uw = Vw.nameColour) && void 0 !== Uw ? Uw : Gw.getPlayerCosmetics().nameColour) && void 0 !== Pw ? Pw : ew.d,
+        cP = (0, Fw.useMemo)((() => ({
+          name: RP,
+          ranks: yP,
+          nameColour: OP
+        })), [RP, yP, OP]),
+        TP = Object.entries(gw.c).filter((ww => {
+          let [Pw, Uw] = ww;
+          const Fw = qw.c[Uw.cosmeticPack],
+            Dw = (0, Mw.C)(Uw.cosmetics, kP) || (0, Nw.z)(Uw.cosmetics, kP),
+            uw = void 0 !== (0, Nw.c)(Pw);
+          return !!(Fw.clientSelectable || uw || Dw) && !((Fw.purchasable || uw) && !Dw && !vP)
         })),
-        YJ = "piece" === (null === gJ || void 0 === gJ ? void 0 : gJ.kind) ? gJ : null,
-        RJ = null !== YJ && RI[YJ.EI] === YJ.gI,
-        QJ = null !== YJ && !RJ && DJ.current[YJ.EI] === YJ.gI,
-        UJ = null === YJ ? null : function(II, JI, iI) {
-          return IJ(II, JI, BI(II, iI))
-        }(YJ.EI, YJ.gI, jJ),
-        lJ = (RJ || QJ) && null !== UJ ? YJ : null,
-        vJ = sJ && null !== gJ ? (0, vI.i)(gJ, jJ) : null;
+        JP = "piece" === (null === oP || void 0 === oP ? void 0 : oP.kind) ? oP : null,
+        VP = null !== JP && Vw[JP.jw] === JP.pw,
+        rP = null !== JP && !VP && ZP.current[JP.jw] === JP.pw,
+        IP = null === JP ? null : function(ww, Pw, Uw) {
+          return PP(ww, Pw, wP(ww, Uw))
+        }(JP.jw, JP.pw, kP),
+        XP = (VP || rP) && null !== IP ? JP : null,
+        NP = vP && null !== oP ? (0, Nw.d)(oP, kP) : null;
 
-      function zJ(II, JI) {
+      function bP(ww, Pw) {
         let {
-          EI: iI,
-          gI: pI
-        } = II;
-        const rI = `${iI}_${(0,LI.h)(pI)[0]}_${JI}`;
-        EJ((II => ({
-          ...II,
-          [zI(iI, pI)]: JI
-        }))), MJ({
+          jw: Uw,
+          pw: Fw
+        } = ww;
+        const Dw = `${Uw}_${(0,Zw.j)(Fw)[0]}_${Pw}`;
+        pP((ww => ({
+          ...ww,
+          [bw(Uw, Fw)]: Pw
+        }))), KP({
           kind: "piece",
-          EI: iI,
-          gI: rI
-        }), ((II, JI) => (0, vI.A)(II, JI, jJ) || fJ(II, JI))(iI, rI) ? JJ((II => ({
-          ...II,
-          [iI]: rI
-        }))) : (RI[iI] && WJ(iI), bJ(iI, rI, !0))
+          jw: Uw,
+          pw: Dw
+        }), ((ww, Pw) => (0, Nw.t)(ww, Pw, kP) || GP(ww, Pw))(Uw, Dw) ? UP((ww => ({
+          ...ww,
+          [Uw]: Dw
+        }))) : (Vw[Uw] && SP(Uw), YP(Uw, Dw, !0))
       }
 
-      function BJ(II, JI) {
-        let iI = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const pI = JI === DJ.current[II],
-          rI = RI[II] === JI,
-          mI = (0, vI.A)(II, JI, jJ),
-          EI = !mI && (0, HJ.e)(oJ, II, JI),
-          gI = mI || EI,
-          wI = gI || pI ? [] : function(II, JI, iI) {
-            if ("cape" === II) {
+      function wU(ww, Pw) {
+        let Uw = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const Fw = Pw === ZP.current[ww],
+          Dw = Vw[ww] === Pw,
+          uw = (0, Nw.t)(ww, Pw, kP),
+          jw = !uw && (0, nP.h)(xP, ww, Pw),
+          pw = uw || jw,
+          ow = pw || Fw ? [] : function(ww, Pw, Uw) {
+            if ("cape" === ww) {
               const {
-                needsSuperRankPerks: II,
-                rank: pI
-              } = kI.j[JI];
-              return [...II && !(0, eI.c)(iI) ? [eI.s.rank] : [], ...void 0 === pI || iI.includes(pI) ? [] : [pI]]
+                needsSuperRankPerks: ww,
+                rank: Fw
+              } = ew.f[Pw];
+              return [...ww && !(0, Qw.c)(Uw) ? [Qw.o.rank] : [], ...void 0 === Fw || Uw.includes(Fw) ? [] : [Fw]]
             }
-            return "nameColour" !== II || (0, OI.pd)(iI, JI) ? [] : [eI.s.rank]
-          }(II, JI, SJ),
-          MI = 0 === wI.length;
-        return (0, dI.jsx)(qJ, {
-          locked: EI,
-          children: (0, dI.jsxs)("div", {
+            return "nameColour" !== ww || (0, Tw.kd)(Uw, Pw) ? [] : [Qw.o.rank]
+          }(ww, Pw, yP),
+          Lw = 0 === ow.length;
+        return (0, Rw.jsx)(sP, {
+          locked: jw,
+          children: (0, Rw.jsxs)("div", {
             "data-pad-focusable": !0,
-            className: uI()("CharCustomPartWrapper", {
-              SelectedCharCustomPartWrapper: pI && !rI,
-              TryingOnCharCustomPartWrapper: rI,
-              DisabledCharCustomPartWrapper: !MI,
-              CharCustomPartWrapperProfileEffect: "profileEffect" === II
+            className: Kw()("CharCustomPartWrapper", {
+              SelectedCharCustomPartWrapper: Fw && !Dw,
+              TryingOnCharCustomPartWrapper: Dw,
+              DisabledCharCustomPartWrapper: !Lw,
+              CharCustomPartWrapperProfileEffect: "profileEffect" === ww
             }),
             onClick: () => {
-              if (!MI) return iI = {
-                EI: II,
-                gI: JI,
-                missingRanks: wI,
-                playerRanks: SJ,
-                canBuy: sJ
-              }, void TI.NotificationProvider.showCustomPopup({
-                body: II => (0, dI.jsx)(UI, {
-                  ...iI,
-                  closePopup: II
+              if (!Lw) return Uw = {
+                jw: ww,
+                pw: Pw,
+                missingRanks: ow,
+                playerRanks: yP,
+                canBuy: vP
+              }, void yw.NotificationProvider.showCustomPopup({
+                body: ww => (0, Rw.jsx)(Iw, {
+                  ...Uw,
+                  closePopup: ww
                 }),
                 disableExitButton: !0
               });
-              var iI;
-              if (MJ({
+              var Uw;
+              if (KP({
                   kind: "piece",
-                  EI: II,
-                  gI: JI
-                }), gI) JJ((iI => {
-                if (iI[II] === JI) {
-                  const JI = {
-                    ...iI
+                  jw: ww,
+                  pw: Pw
+                }), pw) UP((Uw => {
+                if (Uw[ww] === Pw) {
+                  const Pw = {
+                    ...Uw
                   };
-                  return delete JI[II], JI
+                  return delete Pw[ww], Pw
                 }
                 return {
-                  ...iI,
-                  [II]: JI
+                  ...Uw,
+                  [ww]: Pw
                 }
               }));
               else {
-                var pI;
-                if (RI[II] && WJ(II), JI === DJ.current[II]) return;
-                (nJ || null !== (pI = hJ.current) && void 0 !== pI && pI.isReady()) && bJ(II, JI, !0)
+                var Fw;
+                if (Vw[ww] && SP(ww), Pw === ZP.current[ww]) return;
+                (qP || null !== (Fw = aP.current) && void 0 !== Fw && Fw.isReady()) && YP(ww, Pw, !0)
               }
             },
-            children: ["profileEffect" === II && (0, dI.jsx)(NI.e, {
-              profileEffect: JI,
-              name: sI.getPlayerName(),
-              cosmetics: sI.getPlayerCosmetics()
-            }), "profileEffect" !== II && (0, dI.jsx)(WI.e, {
-              EI: II,
-              gI: JI
-            }), gI && (0, dI.jsx)(VI.d, {
+            children: ["profileEffect" === ww && (0, Rw.jsx)(mw.b, {
+              profileEffect: Pw,
+              name: Gw.getPlayerName(),
+              cosmetics: Gw.getPlayerCosmetics()
+            }), "profileEffect" !== ww && (0, Rw.jsx)(Yw.b, {
+              jw: ww,
+              pw: Pw
+            }), pw && (0, Rw.jsx)(Bw.b, {
               name: "lock",
               className: "LockedCosmeticIcon"
-            }), iI && (0, dI.jsx)(VI.d, {
+            }), Uw && (0, Rw.jsx)(Bw.b, {
               name: "palette",
               className: "CharCustomPartColoursIcon"
             })]
           })
-        }, JI)
+        }, Pw)
       }
 
-      function Ii() {
-        return (0, dI.jsxs)(dI.Fragment, {
-          children: [!1, (0, dI.jsx)(aI, {
-            wornOutfit: (0, qI.k)(DJ.current),
-            onApply: II => {
-              GJ(II)
+      function PU() {
+        return (0, Rw.jsxs)(Rw.Fragment, {
+          children: [!1, (0, Rw.jsx)(Ow, {
+            wornOutfit: (0, nw.i)(ZP.current),
+            onApply: ww => {
+              iP(ww)
             }
-          }), (0, dI.jsx)("div", {
+          }), (0, Rw.jsx)("div", {
             className: "CharacterPresetsGrid",
-            children: OJ.map((II => {
-              let [JI, iI] = II;
+            children: TP.map((ww => {
+              let [Pw, Uw] = ww;
               const {
-                cosmetics: pI
-              } = iI, rI = (0, XI.f)(iI), mI = (0, vI.B)(pI, jJ), EI = !mI && function(II, JI) {
-                return Object.entries(JI).some((JI => {
-                  let [iI, pI] = JI;
-                  return (0, HJ.e)(II, iI, pI)
+                cosmetics: Fw
+              } = Uw, Dw = (0, gw.f)(Uw), uw = (0, Nw.v)(Fw, kP), jw = !uw && function(ww, Pw) {
+                return Object.entries(Pw).some((Pw => {
+                  let [Uw, Fw] = Pw;
+                  return (0, nP.h)(ww, Uw, Fw)
                 }))
-              }(oJ, pI), gI = mI || EI, wI = (0, qI.e)(rI, RI), MI = !wI && (0, qI.e)(pI, DJ.current);
-              return (0, dI.jsx)(qJ, {
-                locked: EI,
-                children: (0, dI.jsxs)("div", {
+              }(xP, Fw), pw = uw || jw, ow = (0, nw.f)(Dw, Vw), Lw = !ow && (0, nw.f)(Fw, ZP.current);
+              return (0, Rw.jsx)(sP, {
+                locked: jw,
+                children: (0, Rw.jsxs)("div", {
                   "data-pad-focusable": !0,
-                  className: uI()("CharacterPresetCard", {
-                    CharacterPresetCardActive: MI,
-                    CharacterPresetCardTryingOn: wI
+                  className: Kw()("CharacterPresetCard", {
+                    CharacterPresetCardActive: Lw,
+                    CharacterPresetCardTryingOn: ow
                   }),
                   onClick: () => {
-                    MJ({
+                    KP({
                       kind: "characters",
-                      setName: JI
-                    }), gI && !(0, vI.I)(pI, jJ) ? function(II) {
-                      (0, qI.e)(II, RI) ? JJ({}): JJ({
-                        ...II
+                      setName: Pw
+                    }), pw && !(0, Nw.z)(Fw, kP) ? function(ww) {
+                      (0, nw.f)(ww, Vw) ? UP({}): UP({
+                        ...ww
                       })
-                    }(rI) : GJ(rI)
+                    }(Dw) : iP(Dw)
                   },
-                  children: [(0, dI.jsx)("div", {
+                  children: [(0, Rw.jsx)("div", {
                     className: "CharacterPresetCardPreview",
                     style: {
-                      backgroundImage: `url(${(0,AI.h)(JI)})`
+                      backgroundImage: `url(${(0,fw.h)(Pw)})`
                     }
-                  }), gI && (0, dI.jsx)(VI.d, {
+                  }), pw && (0, Rw.jsx)(Bw.b, {
                     name: "lock",
                     className: "LockedCosmeticIcon"
                   })]
                 })
-              }, JI)
+              }, Pw)
             }))
-          }), OJ.map((II => {
-            let [JI, {
-              cosmetics: iI
-            }] = II;
-            return (0, vI.I)(iI, jJ) && (0, dI.jsx)("div", {
+          }), TP.map((ww => {
+            let [Pw, {
+              cosmetics: Uw
+            }] = ww;
+            return (0, Nw.z)(Uw, kP) && (0, Rw.jsx)("div", {
               className: "CharCustomisationSectionItems",
-              children: (0, vI.e)(iI).map((II => {
-                let [JI, iI] = II;
-                return BJ(JI, iI)
+              children: (0, Nw.b)(Uw).map((ww => {
+                let [Pw, Uw] = ww;
+                return wU(Pw, Uw)
               }))
-            }, JI)
+            }, Pw)
           }))]
         })
       }
 
-      function Ji(II) {
-        return (0, dI.jsxs)(dI.Fragment, {
-          children: [("cape" === II || "nameColour" === II) && !(0, eI.c)(SJ) && (0, dI.jsxs)("div", {
+      function UU(ww) {
+        return (0, Rw.jsxs)(Rw.Fragment, {
+          children: [("cape" === ww || "nameColour" === ww) && !(0, Qw.c)(yP) && (0, Rw.jsxs)("div", {
             className: "CharCustomisationBodyHeader",
-            children: [(0, dI.jsx)(yI.h, {}), fI((0, yI.q)(Date.now()).unlockWithKey), sJ && (0, dI.jsx)(KI.p, {
+            children: [(0, Rw.jsx)(lw.h, {}), xw((0, lw.p)(Date.now()).unlockWithKey), vP && (0, Rw.jsx)(Aw.n, {
               onClick: () => {
-                QI()
+                rw()
               },
-              children: fI("general:getItNow")
+              children: xw("general:getItNow")
             })]
-          }), "characters" === II && Ii(), "emote" === II && (0, dI.jsx)(wJ, {
-            emotes: tJ.get("emote"),
-            equippedEmoteIds: (0, vI.u)(DJ.current.emote, jJ, fJ),
-            ownedPacks: jJ,
-            onUpdateLoadout: II => {
-              const JI = (0, HI.m)(II);
-              var iI;
-              DJ.current = {
-                ...DJ.current,
-                emote: JI
-              }, sI.setPlayerCosmetics("emote", JI), SI(), iI = JI, AJ.current = iI, null !== NJ.current && clearTimeout(NJ.current), NJ.current = setTimeout(VJ, 350)
+          }), "characters" === ww && PU(), "emote" === ww && (0, Rw.jsx)(LP, {
+            emotes: CP.get("emote"),
+            equippedEmoteIds: (0, Nw.n)(ZP.current.emote, kP, GP),
+            ownedPacks: kP,
+            onUpdateLoadout: ww => {
+              const Pw = (0, Ww.p)(ww);
+              var Uw;
+              ZP.current = {
+                ...ZP.current,
+                emote: Pw
+              }, Gw.setPlayerCosmetics("emote", Pw), Cw(), Uw = Pw, BP.current = Uw, null !== fP.current && clearTimeout(fP.current), fP.current = setTimeout(zP, 350)
             },
-            onEmoteSelected: II => {
-              PJ(II), MJ({
+            onEmoteSelected: ww => {
+              EP(ww), KP({
                 kind: "piece",
-                EI: "emote",
-                gI: II
+                jw: "emote",
+                pw: ww
               })
             },
             onEquipPreviewSkin: () => {
-              ! function(II, JI) {
-                for (const iI of xI.s)(0, XI.h)(iI) && II(iI, "skin" === iI ? "skin_preview" : `${iI}_none`, !1);
-                JI()
-              }(bJ, SI)
+              ! function(ww, Pw) {
+                for (const Uw of tw.o)(0, gw.g)(Uw) && ww(Uw, "skin" === Uw ? "skin_preview" : `${Uw}_none`, !1);
+                Pw()
+              }(YP, Cw)
             }
-          }), "characters" !== II && "emote" !== II && (JI = II, (0, dI.jsxs)(dI.Fragment, {
-            children: [!1, (0, dI.jsx)("div", {
-              className: uI()("CharCustomisationSectionItems", {
-                CharCustomisationSectionItemsWide: "profileEffect" === JI
+          }), "characters" !== ww && "emote" !== ww && (Pw = ww, (0, Rw.jsxs)(Rw.Fragment, {
+            children: [!1, (0, Rw.jsx)("div", {
+              className: Kw()("CharCustomisationSectionItems", {
+                CharCustomisationSectionItemsWide: "profileEffect" === Pw
               }),
-              children: tJ.get(JI).map((II => {
+              children: CP.get(Pw).map((ww => {
                 let {
-                  gI: iI,
-                  hasColours: pI
-                } = II;
-                return BJ(JI, iI, pI)
+                  pw: Uw,
+                  hasColours: Fw
+                } = ww;
+                return wU(Pw, Uw, Fw)
               }))
             })]
           }))]
         });
-        var JI
+        var Pw
       }
-      return (0, dI.jsx)("div", {
+      return (0, Rw.jsx)("div", {
         className: "CharCustomisationBody",
-        children: (0, dI.jsxs)("div", {
+        children: (0, Rw.jsxs)("div", {
           className: "CharCustomisationBodyInner",
-          children: [(0, dI.jsx)("div", {
-            ref: ZJ,
+          children: [(0, Rw.jsx)("div", {
+            ref: AP,
             className: "CharCustomisPartSelectorWrapper",
-            ...KJ,
-            children: MI.map((II => {
-              const JI = (0, xJ.d)(II, DJ.current);
-              return (0, dI.jsxs)("section", {
-                ref: cJ(II),
-                className: uI()("CharCustomisationSection", {
-                  CharCustomisationSectionPending: !yJ(II)
+            ...lP,
+            children: Lw.map((ww => {
+              const Pw = (0, eP.b)(ww, ZP.current);
+              return (0, Rw.jsxs)("section", {
+                ref: HP(ww),
+                className: Kw()("CharCustomisationSection", {
+                  CharCustomisationSectionPending: !dP(ww)
                 }),
-                children: [(0, dI.jsxs)("h3", {
-                  className: uI()("CharCustomisationSectionHeading SmallTextBold", {
-                    CharCustomisationSectionHeadingSwitch: null !== JI
+                children: [(0, Rw.jsxs)("h3", {
+                  className: Kw()("CharCustomisationSectionHeading SmallTextBold", {
+                    CharCustomisationSectionHeadingSwitch: null !== Pw
                   }),
-                  children: [(0, dI.jsx)(VI.d, {
-                    name: PI.K[II]
-                  }), fI(PI.O[II]), null !== JI && (0, dI.jsx)(eJ, {
-                    name: JI
+                  children: [(0, Rw.jsx)(Bw.b, {
+                    name: hw.M[ww]
+                  }), xw(hw.N[ww]), null !== Pw && (0, Rw.jsx)(hP, {
+                    name: Pw
                   })]
-                }), yJ(II) && Ji(II)]
-              }, II)
+                }), dP(ww) && UU(ww)]
+              }, ww)
             }))
-          }), (0, dI.jsxs)("div", {
+          }), (0, Rw.jsxs)("div", {
             className: "CharCustomisationPreviewColumn",
-            children: [nJ && (0, dI.jsx)("div", {
+            children: [qP && (0, Rw.jsx)("div", {
               className: "CharCustomisationPreview CharCustomisationPreviewFallback",
-              children: (0, dI.jsx)(GI.b, {
+              children: (0, Rw.jsx)(Sw.d, {
                 cosmetics: {
-                  ...DJ.current,
-                  ...RI
+                  ...ZP.current,
+                  ...Vw
                 }
               })
-            }), !nJ && (0, dI.jsx)(nI.CharacterPreview, {
-              ref: hJ,
-              forcedCosmetics: RI,
-              ag: kJ.id,
-              emotePlaySeq: kJ.seq,
-              nametag: aJ,
-              loadingOutfit: sI.getPlayerCosmetics(),
+            }), !qP && (0, Rw.jsx)(Hw.CharacterPreview, {
+              ref: aP,
+              forcedCosmetics: Vw,
+              Sp: QP.id,
+              emotePlaySeq: QP.seq,
+              nametag: cP,
+              loadingOutfit: Gw.getPlayerCosmetics(),
               onReady: () => {
-                for (const II of xI.s) bJ(II, DJ.current[II], !1)
+                for (const ww of tw.o) YP(ww, ZP.current[ww], !1)
               },
-              onDrawn: II => {
-                var JI, iI;
-                const pI = null === (JI = hJ.current) || void 0 === JI || null === (iI = JI.getDevTools()) || void 0 === iI ? void 0 : iI.canvas(),
-                  rI = (II, JI) => 0 === Object.keys(pJ.current).length && JSON.stringify(sI.getPlayerCosmetics()) === II && FJ.current.seq === JI.seq && null === FJ.current.id,
-                  gI = JSON.stringify(sI.getPlayerCosmetics()),
-                  wI = FJ.current;
-                if (!mI.k || !II || void 0 === pI || !rI(gI, wI)) return;
-                const MI = (0, EI.f)(sI),
-                  uI = hJ.current.hideNametag();
-                (0, EI.e)(pI, MI, (() => rI(gI, wI))).catch((II => {
-                  console.warn("[loading-character] couldn't keep your picture from Customise", II)
-                })).finally(uI)
+              onDrawn: ww => {
+                var Pw, Uw;
+                const Fw = null === (Pw = aP.current) || void 0 === Pw || null === (Uw = Pw.getDevTools()) || void 0 === Uw ? void 0 : Uw.canvas(),
+                  Dw = (ww, Pw) => 0 === Object.keys(DP.current).length && JSON.stringify(Gw.getPlayerCosmetics()) === ww && mP.current.seq === Pw.seq && null === mP.current.id,
+                  pw = JSON.stringify(Gw.getPlayerCosmetics()),
+                  ow = mP.current;
+                if (!uw.m || !ww || void 0 === Fw || !Dw(pw, ow)) return;
+                const Lw = (0, jw.g)(Gw),
+                  Kw = aP.current.hideNametag();
+                (0, jw.c)(Fw, Lw, (() => Dw(pw, ow))).catch((ww => {
+                  console.warn("[loading-character] couldn't keep your picture from Customise", ww)
+                })).finally(Kw)
               },
               onSetupFailed: () => {
-                CJ(!0)
+                MP(!0)
               }
-            }), null !== lJ && (0, dI.jsx)(uJ, {
-              EI: lJ.EI,
-              gI: lJ.gI,
-              colourGroup: UJ,
-              onPickColour: II => {
-                zJ(lJ, II)
+            }), null !== XP && (0, Rw.jsx)(tP, {
+              jw: XP.jw,
+              pw: XP.pw,
+              colourGroup: IP,
+              onPickColour: ww => {
+                bP(XP, ww)
               }
-            }), null !== vJ && (0, dI.jsx)("div", {
+            }), null !== NP && (0, Rw.jsx)("div", {
               className: "CharCustomisationPreviewActions",
-              children: (0, dI.jsx)(XJ, {
-                get: vJ
+              children: (0, Rw.jsx)(WP, {
+                get: NP
               })
             })]
           })]
@@ -1109,116 +1109,116 @@ export const modules = {
       })
     }))
   },
-  39341: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => gI,
-      h: () => EI
+  38956: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => pw,
+      f: () => jw
     });
-    var pI = iI(2679),
-      rI = iI(2066);
-    const mI = new class {
+    var Fw = Uw(2629),
+      Dw = Uw(1998);
+    const uw = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1, this.inFlight = Promise.resolve(!0), this.sendsInFlight = 0, this.heldWaiters = []
       }
-      save(II, JI) {
-        II !== this.userContext && this.sendHeld(), this.userContext = II;
-        for (const [pI, rI] of JI) this.pending.set(pI, rI);
+      save(ww, Pw) {
+        ww !== this.userContext && this.sendHeld(), this.userContext = ww;
+        for (const [Fw, Dw] of Pw) this.pending.set(Fw, Dw);
         if (null !== this.timer) return;
-        const iI = this.lastSentAt + 1100 - Date.now();
-        iI <= 0 ? this.send(II) : (this.timer = setTimeout((() => {
+        const Uw = this.lastSentAt + 1100 - Date.now();
+        Uw <= 0 ? this.send(ww) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), iI), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), Uw), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(II) {
-        const JI = Array.from(this.pending, (II => {
-          let [JI, iI] = II;
+      send(ww) {
+        const Pw = Array.from(this.pending, (ww => {
+          let [Pw, Uw] = ww;
           return {
-            EI: JI,
-            gI: iI
+            jw: Pw,
+            pw: Uw
           }
         }));
         this.pending.clear(), this.lastSentAt = Date.now();
-        const iI = this.heldWaiters;
+        const Uw = this.heldWaiters;
         this.heldWaiters = [];
-        const pI = rI.e.updateCosmetics(II, JI).then((() => !0), (II => (console.error("Failed to update cosmetics", II), !1))),
-          mI = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
-        this.sendsInFlight++, this.inFlight = Promise.all([mI, pI]).then((II => {
-          let [JI, iI] = II;
-          return this.sendsInFlight--, JI && iI
-        })), this.inFlight.then((II => {
-          for (const JI of iI) JI(II)
+        const Fw = Dw.e.updateCosmetics(ww, Pw).then((() => !0), (ww => (console.error("Failed to update cosmetics", ww), !1))),
+          uw = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
+        this.sendsInFlight++, this.inFlight = Promise.all([uw, Fw]).then((ww => {
+          let [Pw, Uw] = ww;
+          return this.sendsInFlight--, Pw && Uw
+        })), this.inFlight.then((ww => {
+          for (const Pw of Uw) Pw(ww)
         }))
       }
       whenSaved() {
-        return null === this.timer ? this.inFlight : new Promise((II => {
-          this.heldWaiters.push(II)
+        return null === this.timer ? this.inFlight : new Promise((ww => {
+          this.heldWaiters.push(ww)
         }))
       }
     };
 
-    function EI() {
-      return mI.whenSaved()
+    function jw() {
+      return uw.whenSaved()
     }
 
-    function gI(II, JI) {
-      for (const [iI, pI] of JI) II.setPlayerCosmetics(iI, pI);
-      if (null === pI.gameBridge.latest("connectedGame").websocketUrl) mI.save(II, JI);
+    function pw(ww, Pw) {
+      for (const [Uw, Fw] of Pw) ww.setPlayerCosmetics(Uw, Fw);
+      if (null === Fw.gameBridge.latest("connectedGame").websocketUrl) uw.save(ww, Pw);
       else
-        for (const [iI, rI] of JI) pI.gameBridge.send("updateMyCosmetic", {
-          EI: iI,
-          gI: rI
+        for (const [Uw, Dw] of Pw) Fw.gameBridge.send("updateMyCosmetic", {
+          jw: Uw,
+          pw: Dw
         })
     }
   },
-  45392: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => MI,
-      h: () => wI,
-      k: () => gI
+  44838: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => Lw,
+      f: () => ow,
+      i: () => pw
     });
-    var pI = iI(139);
-    const rI = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}');
-    let mI = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
-      EI = rI;
+    var Fw = Uw(166);
+    const Dw = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}');
+    let uw = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
+      jw = Dw;
     new Map, new Map, new Map;
 
-    function gI(II) {
-      var JI;
-      return null !== (JI = (0, pI.b)(mI, II)) && void 0 !== JI ? JI : null
+    function pw(ww) {
+      var Pw;
+      return null !== (Pw = (0, Fw.e)(uw, ww)) && void 0 !== Pw ? Pw : null
     }
 
-    function wI(II) {
-      var JI;
-      return null !== (JI = (0, pI.b)(EI, II)) && void 0 !== JI ? JI : null
+    function ow(ww) {
+      var Pw;
+      return null !== (Pw = (0, Fw.e)(jw, ww)) && void 0 !== Pw ? Pw : null
     }
 
-    function MI(II, JI) {
-      const iI = II[JI];
-      return void 0 === iI || null === ("pet" === JI ? gI(iI) : wI(iI)) ? null : iI
+    function Lw(ww, Pw) {
+      const Uw = ww[Pw];
+      return void 0 === Uw || null === ("pet" === Pw ? pw(Uw) : ow(Uw)) ? null : Uw
     }
   },
-  47006: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => mI,
-      h: () => EI
+  46422: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => uw,
+      f: () => jw
     });
-    var pI = iI(139),
-      rI = iI(45392);
+    var Fw = Uw(166),
+      Dw = Uw(44838);
 
-    function mI(II, JI) {
-      return "pet" === II || "aura" === II ? (0, rI.d)(JI, II) : null
+    function uw(ww, Pw) {
+      return "pet" === ww || "aura" === ww ? (0, Dw.d)(Pw, ww) : null
     }
 
-    function EI(II, JI) {
-      var iI, mI, EI;
-      return null !== (iI = null !== (mI = (0, pI.b)(II, JI)) && void 0 !== mI ? mI : null === (EI = (0, rI.h)(JI)) || void 0 === EI ? void 0 : EI.ownInFirstPerson) && void 0 !== iI && iI
+    function jw(ww, Pw) {
+      var Uw, uw, jw;
+      return null !== (Uw = null !== (uw = (0, Fw.e)(ww, Pw)) && void 0 !== uw ? uw : null === (jw = (0, Dw.f)(Pw)) || void 0 === jw ? void 0 : jw.ownInFirstPerson) && void 0 !== Uw && Uw
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

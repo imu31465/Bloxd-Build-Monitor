@@ -1,22 +1,22 @@
 export const id = 12;
 export const ids = [12];
 export const modules = {
-  66888: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      default: () => pI
+  66383: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      default: () => Fw
     });
-    const pI = function(II, JI, iI) {
-      let pI;
+    const Fw = function(ww, Pw, Uw) {
+      let Fw;
       return {
-        onCreate: II => {
-          pI = II
+        onCreate: ww => {
+          Fw = ww
         },
-        onPlayerAltAction: (II, JI, iI, rI, mI, EI) => {
-          EI && "Mesh" === pI.getEntityType(EI) && ("Permanent Upgrades" === pI.getEntityName(EI) ? pI.openShop(II, !1, "Upgrades") : "Items" === pI.getEntityName(EI) ? pI.openShop(II, !1, "Items") : "Prestige" === pI.getEntityName(EI) && pI.openShop(II, !1, "Prestige"))
+        onPlayerAltAction: (ww, Pw, Uw, Dw, uw, jw) => {
+          jw && "Mesh" === Fw.getEntityType(jw) && ("Permanent Upgrades" === Fw.getEntityName(jw) ? Fw.openShop(ww, !1, "Upgrades") : "Items" === Fw.getEntityName(jw) ? Fw.openShop(ww, !1, "Items") : "Prestige" === Fw.getEntityName(jw) && Fw.openShop(ww, !1, "Prestige"))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

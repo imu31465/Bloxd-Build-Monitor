@@ -1,251 +1,251 @@
 export const id = 32;
 export const ids = [32];
 export const modules = {
-  7969: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => kI
+  7903: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => ew
     });
-    var pI = iI(1427),
-      rI = iI.n(pI),
-      mI = iI(1908),
-      EI = iI(2021),
-      gI = iI(5288),
-      wI = iI(870),
-      MI = iI(5222),
-      uI = iI(6590),
-      xI = iI(1453);
+    var Fw = Uw(1390),
+      Dw = Uw.n(Fw),
+      uw = Uw(1853),
+      jw = Uw(1951),
+      pw = Uw(5190),
+      ow = Uw(868),
+      Lw = Uw(5130),
+      Kw = Uw(6469),
+      tw = Uw(1428);
 
-    function kI(II) {
+    function ew(ww) {
       let {
-        game: JI
-      } = II;
-      const iI = (0, wI.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        pI = (0, MI.e)(JI, iI),
-        kI = (0, gI.c)(pI),
-        eI = void 0 !== kI.blurhash;
-      return (0, xI.jsxs)("div", {
+        game: Pw
+      } = ww;
+      const Uw = (0, ow.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        Fw = (0, Lw.h)(Pw, Uw),
+        ew = (0, pw.h)(Fw),
+        Qw = void 0 !== ew.blurhash;
+      return (0, tw.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [kI.isLoading && !eI && (0, xI.jsx)(EI.d, {
+        children: [ew.isLoading && !Qw && (0, tw.jsx)(jw.d, {
           loaderType: "Secondary"
-        }), !kI.failed && (null !== kI.src || eI) && (0, xI.jsx)("div", {
-          className: rI()("SchematicImage", uI.g, {
-            SchematicImageFadeIn: kI.fadeIn && !eI
+        }), !ew.failed && (null !== ew.src || Qw) && (0, tw.jsx)("div", {
+          className: Dw()("SchematicImage", Kw.g, {
+            SchematicImageFadeIn: ew.fadeIn && !Qw
           }),
-          style: (0, uI.e)(kI),
-          children: (0, xI.jsx)(uI.d, {
-            image: kI
+          style: (0, Kw.f)(ew),
+          children: (0, tw.jsx)(Kw.e, {
+            image: ew
           })
-        }), kI.failed && (0, xI.jsx)("div", {
+        }), ew.failed && (0, tw.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, xI.jsx)(mI.d, {
+          children: (0, tw.jsx)(uw.b, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  39038: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => mI
+  38667: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => uw
     });
-    var pI = iI(7082),
-      rI = iI(7064);
+    var Fw = Uw(6987),
+      Dw = Uw(6968);
 
-    function mI(II) {
+    function uw(ww) {
       let {
-        children: JI,
-        showing: iI,
-        globallyUniqueKey: mI,
-        alwaysMountChildren: EI = !1,
-        doGameplayStartStopOnShow: gI = !0,
-        keepsMovement: wI = !1
-      } = II;
-      return (0, rI.e)(!0, iI, mI, wI), (0, pI.b)(gI, iI), iI || EI ? JI : null
+        children: Pw,
+        showing: Uw,
+        globallyUniqueKey: uw,
+        alwaysMountChildren: jw = !1,
+        doGameplayStartStopOnShow: pw = !0,
+        keepsMovement: ow = !1
+      } = ww;
+      return (0, Dw.d)(!0, Uw, uw, ow), (0, Fw.e)(pw, Uw), Uw || jw ? Pw : null
     }
   },
-  67402: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      default: () => RJ
+  66876: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      default: () => VP
     });
-    var pI = iI(66);
-    const rI = "shootingLobby",
-      mI = {
+    var Fw = Uw(76);
+    const Dw = "shootingLobby",
+      uw = {
         Red: "#ee6f6f",
         Blue: "#5899f1"
       };
-    var EI = iI(4411),
-      gI = iI(67139),
-      wI = iI(67137),
-      MI = iI(66808),
-      uI = iI(1427),
-      xI = iI.n(uI),
-      kI = iI(1908),
-      eI = iI(42480),
-      PI = iI(1566),
-      DI = iI(66815),
-      LI = iI(66818),
-      XI = iI(468);
-    const HI = "shootingOverlays:";
+    var jw = Uw(4349),
+      pw = Uw(66627),
+      ow = Uw(66624),
+      Lw = Uw(66297),
+      Kw = Uw(1390),
+      tw = Uw.n(Kw),
+      ew = Uw(1853),
+      Qw = Uw(42019),
+      hw = Uw(1527),
+      Ew = Uw(66303),
+      Zw = Uw(66309),
+      gw = Uw(472);
+    const Ww = "shootingOverlays:";
 
-    function qI(II, JI) {
-      var iI;
-      return "tdm" === JI && yI(II) ? mI[II] : null !== (iI = (0, XI.yb)(II)) && void 0 !== iI ? iI : "#ffffff"
+    function nw(ww, Pw) {
+      var Uw;
+      return "tdm" === Pw && lw(ww) ? uw[ww] : null !== (Uw = (0, gw.wb)(ww)) && void 0 !== Uw ? Uw : "#ffffff"
     }
 
-    function hI(II, JI) {
+    function sw(ww, Pw) {
       return {
-        "--team": qI(II, JI)
+        "--team": nw(ww, Pw)
       }
     }
-    const ZI = {
-        Red: `${HI}teamRed`,
-        Blue: `${HI}teamBlue`
+    const aw = {
+        Red: `${Ww}teamRed`,
+        Blue: `${Ww}teamBlue`
       },
-      KI = {
-        diamonds: `${HI}mutation_diamonds`,
-        explosives: `${HI}mutation_explosives`,
-        gungame: `${HI}mutation_gungame`
+      Aw = {
+        diamonds: `${Ww}mutation_diamonds`,
+        explosives: `${Ww}mutation_explosives`,
+        gungame: `${Ww}mutation_gungame`
       };
 
-    function yI(II) {
-      return Object.hasOwn(mI, II)
+    function lw(ww) {
+      return Object.hasOwn(uw, ww)
     }
-    const cI = {
+    const dw = {
       normal: "streak",
       explosives: "streak",
       diamonds: "diamonds",
       gungame: "kills"
     };
 
-    function nI(II) {
-      return cI[II]
+    function Hw(ww) {
+      return dw[ww]
     }
-    var CI = iI(66823),
-      FI = iI(1453);
-    const NI = ["Red", "Blue"],
-      AI = {
-        streak: `${HI}scoreIs_streak`,
-        diamonds: `${HI}scoreIs_diamonds`,
-        kills: `${HI}scoreIs_kills`
+    var qw = Uw(66311),
+      Mw = Uw(1428);
+    const mw = ["Red", "Blue"],
+      fw = {
+        streak: `${Ww}scoreIs_streak`,
+        diamonds: `${Ww}scoreIs_diamonds`,
+        kills: `${Ww}scoreIs_kills`
       };
 
-    function VI(II) {
-      var JI;
+    function Bw(ww) {
+      var Pw;
       let {
-        store: iI,
-        variation: pI
-      } = II;
+        store: Uw,
+        variation: Fw
+      } = ww;
       const {
-        t: rI
-      } = (0, PI.D)(), mI = (0, CI.h)(iI, "leaderboard"), EI = (0, CI.h)(iI, "hud"), [, gI = "lobby", , wI = "normal", , , MI = "", , , uI = null] = null !== (JI = EI.wire) && void 0 !== JI ? JI : [], XI = (0, eI.i)("match" === gI ? EI.endsAt : 0), qI = (0, LI.h)(), hI = "tdm" === pI, yI = "normal" === wI ? null : KI[wI], cI = "Blue" === MI ? [...NI].reverse() : NI, VI = II => "tdm" !== (null === uI || void 0 === uI ? void 0 : uI[0]) ? 0 : "Red" === II ? uI[1] : uI[2];
-      return (0, FI.jsxs)(DI.g, {
+        t: Dw
+      } = (0, hw.F)(), uw = (0, qw.f)(Uw, "leaderboard"), jw = (0, qw.f)(Uw, "hud"), [, pw = "lobby", , ow = "normal", , , Lw = "", , , Kw = null] = null !== (Pw = jw.wire) && void 0 !== Pw ? Pw : [], gw = (0, Qw.f)("match" === pw ? jw.endsAt : 0), nw = (0, Zw.l)(), sw = "tdm" === Fw, lw = "normal" === ow ? null : Aw[ow], dw = "Blue" === Lw ? [...mw].reverse() : mw, Bw = ww => "tdm" !== (null === Kw || void 0 === Kw ? void 0 : Kw[0]) ? 0 : "Red" === ww ? Kw[1] : Kw[2];
+      return (0, Mw.jsxs)(Ew.l, {
         titleId: "shootingBoardTitle",
-        title: rI(hI ? `${HI}teamDeathmatch` : `${HI}freeForAll`),
-        className: xI()({
-          ShootingBoardFfa: !hI
+        title: Dw(sw ? `${Ww}teamDeathmatch` : `${Ww}freeForAll`),
+        className: tw()({
+          ShootingBoardFfa: !sw
         }),
-        meta: (0, FI.jsxs)(FI.Fragment, {
-          children: [yI && (0, FI.jsx)("span", {
-            children: rI(yI)
-          }), "match" === gI && (0, FI.jsxs)("span", {
-            children: [(0, FI.jsx)(kI.d, {
+        meta: (0, Mw.jsxs)(Mw.Fragment, {
+          children: [lw && (0, Mw.jsx)("span", {
+            children: Dw(lw)
+          }), "match" === pw && (0, Mw.jsxs)("span", {
+            children: [(0, Mw.jsx)(ew.b, {
               name: "stopwatch"
-            }), " ", (0, eI.d)(XI)]
+            }), " ", (0, Qw.d)(gw)]
           })]
         }),
-        footer: (0, FI.jsxs)(FI.Fragment, {
-          children: [(0, FI.jsx)("span", {
-            children: rI(AI[nI(wI)])
-          }), (0, FI.jsx)("span", {
-            children: rI(`${HI}kdLegend`)
+        footer: (0, Mw.jsxs)(Mw.Fragment, {
+          children: [(0, Mw.jsx)("span", {
+            children: Dw(fw[Hw(ow)])
+          }), (0, Mw.jsx)("span", {
+            children: Dw(`${Ww}kdLegend`)
           })]
         }),
-        children: [hI && cI.map((II => (0, FI.jsx)(bI, {
-          title: rI(ZI[II]),
+        children: [sw && dw.map((ww => (0, Mw.jsx)(zw, {
+          title: Dw(aw[ww]),
           team: {
-            id: II,
-            score: VI(II),
-            mine: II === MI
+            id: ww,
+            score: Bw(ww),
+            mine: ww === Lw
           },
-          rows: mI.filter((JI => JI[2] === II)),
-          localId: qI
-        }, II))), !hI && (0, FI.jsx)(bI, {
-          title: rI(`${HI}players`),
+          rows: uw.filter((Pw => Pw[2] === ww)),
+          localId: nw
+        }, ww))), !sw && (0, Mw.jsx)(zw, {
+          title: Dw(`${Ww}players`),
           team: null,
-          rows: mI,
-          localId: qI
+          rows: uw,
+          localId: nw
         })]
       })
     }
 
-    function bI(II) {
+    function zw(ww) {
       let {
-        title: JI,
-        team: iI,
-        rows: pI,
-        localId: rI
-      } = II;
+        title: Pw,
+        team: Uw,
+        rows: Fw,
+        localId: Dw
+      } = ww;
       const {
-        t: mI
-      } = (0, PI.D)(), EI = (0, LI.j)(), gI = [{
+        t: uw
+      } = (0, hw.F)(), jw = (0, Zw.t)(), pw = [{
         key: "name",
-        header: (0, FI.jsxs)("span", {
+        header: (0, Mw.jsxs)("span", {
           className: "MatchBoardTeam",
-          children: [(0, FI.jsxs)("span", {
-            children: [JI, (null === iI || void 0 === iI ? void 0 : iI.mine) && (0, FI.jsxs)("span", {
+          children: [(0, Mw.jsxs)("span", {
+            children: [Pw, (null === Uw || void 0 === Uw ? void 0 : Uw.mine) && (0, Mw.jsxs)("span", {
               className: "MatchBoardYou",
-              children: [" \xb7 ", mI(`${HI}you`)]
+              children: [" \xb7 ", uw(`${Ww}you`)]
             })]
-          }), iI && (0, FI.jsx)("b", {
-            children: iI.score
+          }), Uw && (0, Mw.jsx)("b", {
+            children: Uw.score
           })]
         })
       }, {
         key: "kills",
-        header: (0, FI.jsx)("abbr", {
-          title: mI(`${HI}kills`),
-          children: mI(`${HI}killsShort`)
+        header: (0, Mw.jsx)("abbr", {
+          title: uw(`${Ww}kills`),
+          children: uw(`${Ww}killsShort`)
         })
       }, {
         key: "deaths",
-        header: (0, FI.jsx)("abbr", {
-          title: mI(`${HI}deaths`),
-          children: mI(`${HI}deathsShort`)
+        header: (0, Mw.jsx)("abbr", {
+          title: uw(`${Ww}deaths`),
+          children: uw(`${Ww}deathsShort`)
         })
       }, {
         key: "score",
-        header: mI(`${HI}score`)
+        header: uw(`${Ww}score`)
       }];
-      return (0, FI.jsx)(DI.f, {
-        columns: gI,
-        teamStyle: iI ? hI(iI.id, "tdm") : void 0,
-        rows: pI,
-        getRowKey: II => II[0],
-        renderRow: (II, JI) => {
-          const [pI, mI, gI, wI, MI, uI, kI] = II, eI = JI + 1;
-          return (0, FI.jsx)(DI.c, {
-            playerId: pI,
-            name: EI(mI),
-            mine: pI === rI,
-            dead: !kI,
-            style: iI ? void 0 : hI(gI, "ffa"),
-            lead: !iI && (0, FI.jsx)("span", {
-              className: xI()("ShootingBoardPlace", `Place${eI}`),
-              children: eI
+      return (0, Mw.jsx)(Ew.i, {
+        columns: pw,
+        teamStyle: Uw ? sw(Uw.id, "tdm") : void 0,
+        rows: Fw,
+        getRowKey: ww => ww[0],
+        renderRow: (ww, Pw) => {
+          const [Fw, uw, pw, ow, Lw, Kw, ew] = ww, Qw = Pw + 1;
+          return (0, Mw.jsx)(Ew.e, {
+            playerId: Fw,
+            name: jw(uw),
+            mine: Fw === Dw,
+            dead: !ew,
+            style: Uw ? void 0 : sw(pw, "ffa"),
+            lead: !Uw && (0, Mw.jsx)("span", {
+              className: tw()("ShootingBoardPlace", `Place${Qw}`),
+              children: Qw
             }),
-            values: [wI, MI, uI]
+            values: [ow, Lw, Kw]
           })
         }
       })
     }
-    var WI = iI(66827);
+    var Yw = Uw(66318);
 
-    function GI(II) {
-      return `shooting:${II}`
+    function Sw(ww) {
+      return `shooting:${ww}`
     }
-    class jI extends CI.d {
+    class iw extends qw.e {
       constructor() {
-        super(GI, {
+        super(Sw, {
           hud: {
             wire: null,
             endsAt: 0,
@@ -266,740 +266,740 @@ export const modules = {
           death: null
         })
       }
-      jx(II, JI) {
-        switch (II) {
+      Gt(ww, Pw) {
+        switch (ww) {
           case "shootingHud":
-            return this.receiveHud(JI), !0;
-          case rI: {
-            const II = JI;
+            return this.receiveHud(Pw), !0;
+          case Dw: {
+            const ww = Pw;
             return this.set("lobby", {
-              wire: II,
-              startsAt: "lobby" === II[0] ? (0, WI.b)(II[2], this.get("lobby").startsAt) : 0
+              wire: ww,
+              startsAt: "lobby" === ww[0] ? (0, Yw.c)(ww[2], this.get("lobby").startsAt) : 0
             }), !0
           }
           case "shootingRoundEnd": {
-            const II = JI;
+            const ww = Pw;
             return this.set("roundEnd", {
-              wire: II,
-              lobbyAt: "roundEnd" === II[0] ? performance.now() + II[17] : 0
+              wire: ww,
+              lobbyAt: "roundEnd" === ww[0] ? performance.now() + ww[17] : 0
             }), !0
           }
           case "shootingLeaderboard":
-            return this.set("leaderboard", JI), !0;
+            return this.set("leaderboard", Pw), !0;
           case "shootingKillfeed":
-            return this.set("killfeed", [...this.get("killfeed").slice(-11), this.entry(JI)]), !0;
+            return this.set("killfeed", [...this.get("killfeed").slice(-11), this.entry(Pw)]), !0;
           case "shootingEvent":
-            return this.receiveEvent(JI), !0;
+            return this.receiveEvent(Pw), !0;
           default:
             return !1
         }
       }
-      receiveHud(II) {
-        var JI;
-        const iI = this.get("hud"),
-          pI = (null === (JI = iI.wire) || void 0 === JI ? void 0 : JI[1]) === II[1];
-        iI.wire && !pI && (this.set("kill", null), this.set("tier", null), this.set("death", null)), this.set("hud", {
-          wire: II,
-          endsAt: (0, WI.b)(II[4], pI ? iI.endsAt : 0),
-          spawnProtectionEndsAt: 0 === II[13] ? 0 : (0, WI.b)(II[13], iI.spawnProtectionEndsAt)
+      receiveHud(ww) {
+        var Pw;
+        const Uw = this.get("hud"),
+          Fw = (null === (Pw = Uw.wire) || void 0 === Pw ? void 0 : Pw[1]) === ww[1];
+        Uw.wire && !Fw && (this.set("kill", null), this.set("tier", null), this.set("death", null)), this.set("hud", {
+          wire: ww,
+          endsAt: (0, Yw.c)(ww[4], Fw ? Uw.endsAt : 0),
+          spawnProtectionEndsAt: 0 === ww[13] ? 0 : (0, Yw.c)(ww[13], Uw.spawnProtectionEndsAt)
         })
       }
-      receiveEvent(II) {
-        switch (II[0]) {
+      receiveEvent(ww) {
+        switch (ww[0]) {
           case "kill":
-            this.set("kill", this.entry(II));
+            this.set("kill", this.entry(ww));
             break;
           case "tier":
-            this.set("tier", this.entry(II));
+            this.set("tier", this.entry(ww));
             break;
           case "death":
-            this.set("death", this.entry(II))
+            this.set("death", this.entry(ww))
         }
       }
     }
-    var oI = iI(66832),
-      fI = iI(66838),
-      sI = iI(66852);
+    var kw = Uw(66326),
+      xw = Uw(66330),
+      Gw = Uw(66343);
 
-    function tI(II) {
-      var JI;
+    function vw(ww) {
+      var Pw;
       let {
-        store: iI,
-        votes: pI,
-        variation: rI
-      } = II;
+        store: Uw,
+        votes: Fw,
+        variation: Dw
+      } = ww;
       const {
-        t: mI
-      } = (0, PI.D)(), EI = (0, CI.h)(iI, "lobby");
-      if ("lobby" !== EI.wire[0]) return null;
-      const gI = EI.wire;
-      return (0, FI.jsx)(oI.e, {
-        status: (0, FI.jsx)(SI, {
-          wire: gI,
-          startsAt: EI.startsAt,
-          variation: rI
+        t: uw
+      } = (0, hw.F)(), jw = (0, qw.f)(Uw, "lobby");
+      if ("lobby" !== jw.wire[0]) return null;
+      const pw = jw.wire;
+      return (0, Mw.jsx)(kw.d, {
+        status: (0, Mw.jsx)(Cw, {
+          wire: pw,
+          startsAt: jw.startsAt,
+          variation: Dw
         }),
-        cards: gI[9].length > 0 && (0, FI.jsx)(sI.b, {
-          maps: gI[9],
-          myVoteWeight: null !== (JI = gI[10]) && void 0 !== JI ? JI : 1,
-          mapAdd: gI[11],
-          votes: pI,
+        cards: pw[9].length > 0 && (0, Mw.jsx)(Gw.d, {
+          maps: pw[9],
+          myVoteWeight: null !== (Pw = pw[10]) && void 0 !== Pw ? Pw : 1,
+          mapAdd: pw[11],
+          votes: Fw,
           imageDir: "shooting",
-          mutationLabel: II => "normal" === II ? null : mI(KI[II])
+          mutationLabel: ww => "normal" === ww ? null : uw(Aw[ww])
         })
       })
     }
-    const SI = (0, pI.memo)((function(II) {
+    const Cw = (0, Fw.memo)((function(ww) {
       let {
-        wire: JI,
-        startsAt: iI,
-        variation: pI
-      } = II;
+        wire: Pw,
+        startsAt: Uw,
+        variation: Fw
+      } = ww;
       const {
-        t: rI
-      } = (0, PI.D)(), [, mI, , EI, gI, wI, MI, uI, xI] = JI;
-      return (0, FI.jsxs)(fI.j, {
-        waiting: "waiting" === mI,
-        startsAt: iI,
-        children: ["tdm" === pI && (0, FI.jsxs)(FI.Fragment, {
-          children: [(0, FI.jsx)(fI.e, {
-            label: rI(ZI.Blue),
-            count: MI,
-            cap: uI,
-            mine: "Blue" === xI,
-            style: hI("Blue", "tdm")
-          }), (0, FI.jsx)(fI.k, {
-            onPad: "" !== xI
-          }), (0, FI.jsx)(fI.e, {
-            label: rI(ZI.Red),
-            count: wI,
-            cap: uI,
-            mine: "Red" === xI,
-            style: hI("Red", "tdm")
+        t: Dw
+      } = (0, hw.F)(), [, uw, , jw, pw, ow, Lw, Kw, tw] = Pw;
+      return (0, Mw.jsxs)(xw.g, {
+        waiting: "waiting" === uw,
+        startsAt: Uw,
+        children: ["tdm" === Fw && (0, Mw.jsxs)(Mw.Fragment, {
+          children: [(0, Mw.jsx)(xw.c, {
+            label: Dw(aw.Blue),
+            count: Lw,
+            cap: Kw,
+            mine: "Blue" === tw,
+            style: sw("Blue", "tdm")
+          }), (0, Mw.jsx)(xw.h, {
+            onPad: "" !== tw
+          }), (0, Mw.jsx)(xw.c, {
+            label: Dw(aw.Red),
+            count: ow,
+            cap: Kw,
+            mine: "Red" === tw,
+            style: sw("Red", "tdm")
           })]
-        }), "ffa" === pI && (0, FI.jsx)(fI.g, {
-          count: EI,
-          max: gI
+        }), "ffa" === Fw && (0, Mw.jsx)(xw.e, {
+          count: jw,
+          max: pw
         })]
       })
     }));
-    var TI = iI(12),
-      dI = iI(2002),
-      aI = iI(42262),
-      OI = iI(42503),
-      YI = iI(2821),
-      RI = iI(1639),
-      QI = iI(66854);
-    const UI = (0, pI.memo)((function(II) {
+    var yw = Uw(18),
+      Rw = Uw(1938),
+      Ow = Uw(41801),
+      Tw = Uw(42038),
+      Jw = Uw(2780),
+      Vw = Uw(1597),
+      rw = Uw(66345);
+    const Iw = (0, Fw.memo)((function(ww) {
       let {
-        wire: JI,
-        endsAt: iI,
-        leaderboard: rI
-      } = II;
+        wire: Pw,
+        endsAt: Uw,
+        leaderboard: Dw
+      } = ww;
       const {
-        t: mI
-      } = (0, PI.D)(), {
-        isTouchScreen: EI
-      } = (0, TI.o)(["isTouchScreen"]), [gI, wI] = (0, pI.useState)(null), [MI, uI] = (0, pI.useState)(null), {
-        top: xI
-      } = (0, OI.E)(MI, gI, EI);
-      (0, QI.d)(gI, xI);
-      const [, , kI, eI, , DI, LI, XI, HI, qI, hI] = JI, ZI = DI > 0 ? mI("cubeWarfareHud:firstTo", {
-        target: DI
-      }) : mI("cubeWarfareHud:timeLeft");
-      return (0, FI.jsxs)("div", {
-        ref: wI,
+        t: uw
+      } = (0, hw.F)(), {
+        isTouchScreen: jw
+      } = (0, yw.p)(["isTouchScreen"]), [pw, ow] = (0, Fw.useState)(null), [Lw, Kw] = (0, Fw.useState)(null), {
+        top: tw
+      } = (0, Tw.A)(Lw, pw, jw);
+      (0, rw.c)(pw, tw);
+      const [, , ew, Qw, , Ew, Zw, gw, Ww, nw, sw] = Pw, aw = Ew > 0 ? uw("cubeWarfareHud:firstTo", {
+        target: Ew
+      }) : uw("cubeWarfareHud:timeLeft");
+      return (0, Mw.jsxs)("div", {
+        ref: ow,
         className: "CubeWarfareScoreBarContainer",
-        style: null === xI ? void 0 : {
-          top: xI
+        style: null === tw ? void 0 : {
+          top: tw
         },
-        children: [(0, FI.jsxs)("div", {
-          ref: uI,
+        children: [(0, Mw.jsxs)("div", {
+          ref: Kw,
           className: "CubeWarfareScoreBar",
-          children: ["tdm" === qI[0] && (0, FI.jsx)(zI, {
-            myTeam: LI,
-            redScore: qI[1],
-            blueScore: qI[2],
-            leaderboard: rI,
-            target: "diamonds" === eI ? DI : 0,
-            clock: (0, FI.jsx)(vI, {
-              endsAt: iI,
-              label: ZI
+          children: ["tdm" === nw[0] && (0, Mw.jsx)(bw, {
+            myTeam: Zw,
+            redScore: nw[1],
+            blueScore: nw[2],
+            leaderboard: Dw,
+            target: "diamonds" === Qw ? Ew : 0,
+            clock: (0, Mw.jsx)(Nw, {
+              endsAt: Uw,
+              label: aw
             })
-          }), "ffa" === qI[0] && (0, FI.jsx)(BI, {
-            myTeam: LI,
-            myScore: HI,
-            myRank: qI[1],
-            playerCount: qI[2],
-            leader: qI[3],
-            second: qI[4],
-            spectating: XI,
-            target: DI,
-            clock: (0, FI.jsx)(vI, {
-              endsAt: iI,
-              label: ZI
+          }), "ffa" === nw[0] && (0, Mw.jsx)(wP, {
+            myTeam: Zw,
+            myScore: Ww,
+            myRank: nw[1],
+            playerCount: nw[2],
+            leader: nw[3],
+            second: nw[4],
+            spectating: gw,
+            target: Ew,
+            clock: (0, Mw.jsx)(Nw, {
+              endsAt: Uw,
+              label: aw
             })
           })]
-        }), null !== hI && (0, FI.jsxs)(lI, {
-          children: [(0, FI.jsx)("span", {
-            children: mI("cubeWarfareHud:gungameKills", {
-              kills: hI[0],
-              target: DI
+        }), null !== sw && (0, Mw.jsxs)(Xw, {
+          children: [(0, Mw.jsx)("span", {
+            children: uw("cubeWarfareHud:gungameKills", {
+              kills: sw[0],
+              target: Ew
             })
-          }), "" !== hI[2] && (0, FI.jsxs)(FI.Fragment, {
-            children: [(0, FI.jsx)("span", {
+          }), "" !== sw[2] && (0, Mw.jsxs)(Mw.Fragment, {
+            children: [(0, Mw.jsx)("span", {
               "aria-hidden": !0,
               children: "\xb7"
-            }), (0, FI.jsx)("span", {
-              children: mI("cubeWarfareHud:nextWeapon")
-            }), (0, FI.jsx)("span", {
+            }), (0, Mw.jsx)("span", {
+              children: uw("cubeWarfareHud:nextWeapon")
+            }), (0, Mw.jsx)("span", {
               className: "CubeWarfareScoreLineItem",
-              children: (0, FI.jsx)(YI.e, {
-                itemName: hI[2],
+              children: (0, Mw.jsx)(Jw.e, {
+                itemName: sw[2],
                 amount: 0,
                 gunTransform: "none"
               })
             })]
           })]
-        }), null === hI && "diamonds" === eI && (0, FI.jsxs)(lI, {
-          children: [(0, FI.jsx)("span", {
+        }), null === sw && "diamonds" === Qw && (0, Mw.jsxs)(Xw, {
+          children: [(0, Mw.jsx)("span", {
             className: "CubeWarfareScoreLineItem",
-            children: (0, FI.jsx)(YI.e, {
+            children: (0, Mw.jsx)(Jw.e, {
               itemName: "Diamond",
               amount: 0
             })
-          }), (0, FI.jsx)("span", {
-            children: mI("cubeWarfareHud:collectDiamonds")
+          }), (0, Mw.jsx)("span", {
+            children: uw("cubeWarfareHud:collectDiamonds")
           })]
-        }), null === hI && "diamonds" !== eI && "tdm" === kI && !XI && (0, FI.jsxs)(lI, {
-          children: [(0, FI.jsx)("span", {
-            children: mI("cubeWarfareHud:yourScore")
-          }), (0, FI.jsx)("b", {
-            children: HI
+        }), null === sw && "diamonds" !== Qw && "tdm" === ew && !gw && (0, Mw.jsxs)(Xw, {
+          children: [(0, Mw.jsx)("span", {
+            children: uw("cubeWarfareHud:yourScore")
+          }), (0, Mw.jsx)("b", {
+            children: Ww
           })]
         })]
       })
     }));
 
-    function lI(II) {
+    function Xw(ww) {
       let {
-        children: JI
-      } = II;
-      return (0, FI.jsx)(RI.d, {
+        children: Pw
+      } = ww;
+      return (0, Mw.jsx)(Vw.d, {
         level: 3,
         surface: "hud",
         className: "CubeWarfareScoreLine SmallTextBold",
-        children: JI
+        children: Pw
       })
     }
 
-    function vI(II) {
+    function Nw(ww) {
       let {
-        endsAt: JI,
-        label: iI
-      } = II;
-      const pI = (0, eI.i)(JI);
-      return (0, FI.jsxs)(RI.d, {
+        endsAt: Pw,
+        label: Uw
+      } = ww;
+      const Fw = (0, Qw.f)(Pw);
+      return (0, Mw.jsxs)(Vw.d, {
         level: 3,
         className: "CubeWarfareClock",
-        children: [(0, FI.jsx)("div", {
-          className: xI()("CubeWarfareClockTime", {
-            Urgent: pI < 60
+        children: [(0, Mw.jsx)("div", {
+          className: tw()("CubeWarfareClockTime", {
+            Urgent: Fw < 60
           }),
-          children: (0, eI.d)(pI)
-        }), (0, FI.jsx)("div", {
+          children: (0, Qw.d)(Fw)
+        }), (0, Mw.jsx)("div", {
           className: "CubeWarfareClockLabel",
-          children: iI
+          children: Uw
         })]
       })
     }
 
-    function zI(II) {
+    function bw(ww) {
       const {
-        t: JI
-      } = (0, PI.D)(), iI = JI => II.leaderboard.filter((II => II[2] === JI)), pI = {
+        t: Pw
+      } = (0, hw.F)(), Uw = Pw => ww.leaderboard.filter((ww => ww[2] === Pw)), Fw = {
         team: "Red",
-        name: JI(ZI.Red),
-        score: II.redScore,
-        members: iI("Red")
-      }, rI = {
+        name: Pw(aw.Red),
+        score: ww.redScore,
+        members: Uw("Red")
+      }, Dw = {
         team: "Blue",
-        name: JI(ZI.Blue),
-        score: II.blueScore,
-        members: iI("Blue")
-      }, [mI, EI] = "Blue" === II.myTeam ? [rI, pI] : [pI, rI], gI = (iI, pI) => (0, FI.jsxs)(RI.d, {
+        name: Pw(aw.Blue),
+        score: ww.blueScore,
+        members: Uw("Blue")
+      }, [uw, jw] = "Blue" === ww.myTeam ? [Dw, Fw] : [Fw, Dw], pw = (Uw, Fw) => (0, Mw.jsxs)(Vw.d, {
         level: 3,
         surface: "hud",
-        className: xI()("CubeWarfareSide", pI, `Team-${iI.team}`, {
-          Mine: iI.team === II.myTeam
+        className: tw()("CubeWarfareSide", Fw, `Team-${Uw.team}`, {
+          Mine: Uw.team === ww.myTeam
         }),
-        style: hI(iI.team, "tdm"),
-        children: [iI.team === II.myTeam && (0, FI.jsx)("span", {
+        style: sw(Uw.team, "tdm"),
+        children: [Uw.team === ww.myTeam && (0, Mw.jsx)("span", {
           className: "CubeWarfareYouTag",
-          children: JI("shootingOverlays:you")
-        }), (0, FI.jsx)("div", {
+          children: Pw("shootingOverlays:you")
+        }), (0, Mw.jsx)("div", {
           className: "CubeWarfareHeads",
-          children: iI.members.map((II => {
-            let [JI, , , , , , iI] = II;
-            return (0, FI.jsx)("span", {
-              className: xI()("CubeWarfareHead", {
-                Dead: !iI
+          children: Uw.members.map((ww => {
+            let [Pw, , , , , , Uw] = ww;
+            return (0, Mw.jsx)("span", {
+              className: tw()("CubeWarfareHead", {
+                Dead: !Uw
               }),
-              children: (0, FI.jsx)(LI.b, {
-                playerId: JI
+              children: (0, Mw.jsx)(Zw.c, {
+                playerId: Pw
               })
-            }, JI)
+            }, Pw)
           }))
-        }), (0, FI.jsxs)("div", {
+        }), (0, Mw.jsxs)("div", {
           className: "CubeWarfareSideText",
-          children: [(0, FI.jsx)("div", {
+          children: [(0, Mw.jsx)("div", {
             className: "CubeWarfareSideName",
-            children: (0, FI.jsx)("span", {
+            children: (0, Mw.jsx)("span", {
               className: "CubeWarfareSideLabel",
-              children: iI.name
+              children: Uw.name
             })
-          }), (0, FI.jsx)("div", {
+          }), (0, Mw.jsx)("div", {
             className: "CubeWarfareSideScore SmallTextBold",
-            children: iI.score
+            children: Uw.score
           })]
-        }), (0, FI.jsx)(IJ, {
-          score: iI.score,
-          target: II.target
+        }), (0, Mw.jsx)(PP, {
+          score: Uw.score,
+          target: ww.target
         })]
       });
-      return (0, FI.jsxs)(FI.Fragment, {
-        children: [gI(mI, "Left"), II.clock, gI(EI, "Right")]
+      return (0, Mw.jsxs)(Mw.Fragment, {
+        children: [pw(uw, "Left"), ww.clock, pw(jw, "Right")]
       })
     }
 
-    function BI(II) {
-      var JI;
+    function wP(ww) {
+      var Pw;
       const {
-        t: iI
-      } = (0, PI.D)(), pI = (0, LI.j)(), rI = null !== (JI = II.second) && void 0 !== JI ? JI : II.spectating || II.playerCount > 1 ? II.leader : null;
-      return (0, FI.jsxs)(FI.Fragment, {
-        children: [!II.spectating && (0, FI.jsxs)(RI.d, {
+        t: Uw
+      } = (0, hw.F)(), Fw = (0, Zw.t)(), Dw = null !== (Pw = ww.second) && void 0 !== Pw ? Pw : ww.spectating || ww.playerCount > 1 ? ww.leader : null;
+      return (0, Mw.jsxs)(Mw.Fragment, {
+        children: [!ww.spectating && (0, Mw.jsxs)(Vw.d, {
           level: 3,
           surface: "hud",
-          className: xI()("CubeWarfareSide", "Left", "Mine", "Ffa"),
+          className: tw()("CubeWarfareSide", "Left", "Mine", "Ffa"),
           style: {
-            "--team": (0, XI.yb)(II.myTeam)
+            "--team": (0, gw.wb)(ww.myTeam)
           },
-          children: [(0, FI.jsx)("span", {
+          children: [(0, Mw.jsx)("span", {
             className: "CubeWarfareYouTag",
-            children: iI("shootingOverlays:you")
-          }), (0, FI.jsxs)("div", {
+            children: Uw("shootingOverlays:you")
+          }), (0, Mw.jsxs)("div", {
             className: "CubeWarfareSideText",
-            children: [(0, FI.jsx)("div", {
+            children: [(0, Mw.jsx)("div", {
               className: "CubeWarfareSideName",
-              children: (0, FI.jsx)("span", {
+              children: (0, Mw.jsx)("span", {
                 className: "CubeWarfareSideLabel",
-                children: iI("cubeWarfareHud:rank", {
-                  rank: II.myRank
+                children: Uw("cubeWarfareHud:rank", {
+                  rank: ww.myRank
                 })
               })
-            }), (0, FI.jsx)("div", {
+            }), (0, Mw.jsx)("div", {
               className: "CubeWarfareSideScore SmallTextBold",
-              children: II.myScore
+              children: ww.myScore
             })]
-          }), (0, FI.jsx)(IJ, {
-            score: II.myScore,
-            target: II.target
+          }), (0, Mw.jsx)(PP, {
+            score: ww.myScore,
+            target: ww.target
           })]
-        }), II.clock, null !== rI && (0, FI.jsxs)(RI.d, {
+        }), ww.clock, null !== Dw && (0, Mw.jsxs)(Vw.d, {
           level: 3,
           surface: "hud",
-          className: xI()("CubeWarfareSide", "Right", "Ffa"),
-          children: [(0, FI.jsxs)("div", {
+          className: tw()("CubeWarfareSide", "Right", "Ffa"),
+          children: [(0, Mw.jsxs)("div", {
             className: "CubeWarfareSideText",
-            children: [(0, FI.jsxs)("div", {
+            children: [(0, Mw.jsxs)("div", {
               className: "CubeWarfareSideName",
-              children: [(0, FI.jsx)("span", {
+              children: [(0, Mw.jsx)("span", {
                 className: "CubeWarfareSideLabel",
-                children: null !== II.second ? iI("cubeWarfareHud:second") : iI("cubeWarfareHud:leader")
-              }), (0, FI.jsx)("span", {
+                children: null !== ww.second ? Uw("cubeWarfareHud:second") : Uw("cubeWarfareHud:leader")
+              }), (0, Mw.jsx)("span", {
                 className: "CubeWarfareSideWho",
-                children: pI(rI[1])
+                children: Fw(Dw[1])
               })]
-            }), (0, FI.jsx)("div", {
+            }), (0, Mw.jsx)("div", {
               className: "CubeWarfareSideScore SmallTextBold",
-              children: rI[2]
+              children: Dw[2]
             })]
-          }), (0, FI.jsx)(IJ, {
-            score: rI[2],
-            target: II.target
+          }), (0, Mw.jsx)(PP, {
+            score: Dw[2],
+            target: ww.target
           })]
         })]
       })
     }
 
-    function IJ(II) {
+    function PP(ww) {
       let {
-        score: JI,
-        target: iI
-      } = II;
-      return (0, FI.jsx)("div", {
-        className: xI()("CubeWarfareStrip", {
-          Progress: iI > 0
+        score: Pw,
+        target: Uw
+      } = ww;
+      return (0, Mw.jsx)("div", {
+        className: tw()("CubeWarfareStrip", {
+          Progress: Uw > 0
         }),
-        children: iI > 0 && (0, FI.jsx)("i", {
+        children: Uw > 0 && (0, Mw.jsx)("i", {
           style: {
-            transform: `scaleX(${Math.min(1,JI/iI)})`
+            transform: `scaleX(${Math.min(1,Pw/Uw)})`
           }
         })
       })
     }
-    var JJ = iI(42458);
-    const iJ = (0, pI.memo)((function(II) {
+    var UP = Uw(41992);
+    const FP = (0, Fw.memo)((function(ww) {
       let {
-        wire: JI
-      } = II;
+        wire: Pw
+      } = ww;
       const {
-        isTouchScreen: iI
-      } = (0, TI.o)(["isTouchScreen"]);
-      return iI ? (0, FI.jsx)("div", {
+        isTouchScreen: Uw
+      } = (0, yw.p)(["isTouchScreen"]);
+      return Uw ? (0, Mw.jsx)("div", {
         className: "CubeWarfarePerkColumnTouch",
-        children: (0, FI.jsx)(pJ, {
-          wire: JI,
+        children: (0, Mw.jsx)(DP, {
+          wire: Pw,
           touch: !0
         })
-      }) : (0, FI.jsx)(JJ.f, {
+      }) : (0, Mw.jsx)(UP.f, {
         placement: "bottomLeft",
-        children: (0, FI.jsx)(pJ, {
-          wire: JI
+        children: (0, Mw.jsx)(DP, {
+          wire: Pw
         })
       })
     }));
 
-    function pJ(II) {
+    function DP(ww) {
       let {
-        wire: JI,
-        touch: iI = !1
-      } = II;
+        wire: Pw,
+        touch: Uw = !1
+      } = ww;
       const {
-        t: pI
-      } = (0, PI.D)(), rI = JI[11], mI = JI[12], EI = mI.findIndex((II => {
-        let [, JI] = II;
-        return rI < JI
+        t: Fw
+      } = (0, hw.F)(), Dw = Pw[11], uw = Pw[12], jw = uw.findIndex((ww => {
+        let [, Pw] = ww;
+        return Dw < Pw
       }));
-      return (0, FI.jsxs)("div", {
+      return (0, Mw.jsxs)("div", {
         className: "CubeWarfarePerkColumn",
-        children: [(0, FI.jsxs)("div", {
+        children: [(0, Mw.jsxs)("div", {
           className: "CubeWarfarePerkPoints SmallTextBold",
-          children: [(0, FI.jsx)(kI.d, {
+          children: [(0, Mw.jsx)(ew.b, {
             name: "crosshairs"
-          }), rI]
-        }), mI.map(((II, JI) => {
-          let [gI, wI, MI, uI, eI] = II;
-          const PI = rI >= wI,
-            DI = 0 === JI ? 0 : mI[JI - 1][1],
-            LI = PI ? 1 : JI === EI ? Math.max(0, (rI - DI) / (wI - DI)) : 0;
-          return (0, FI.jsxs)("div", {
-            className: xI()("CubeWarfarePerk", {
-              Active: eI,
-              Reached: PI,
-              Next: JI === EI
+          }), Dw]
+        }), uw.map(((ww, Pw) => {
+          let [pw, ow, Lw, Kw, Qw] = ww;
+          const hw = Dw >= ow,
+            Ew = 0 === Pw ? 0 : uw[Pw - 1][1],
+            Zw = hw ? 1 : Pw === jw ? Math.max(0, (Dw - Ew) / (ow - Ew)) : 0;
+          return (0, Mw.jsxs)("div", {
+            className: tw()("CubeWarfarePerk", {
+              Active: Qw,
+              Reached: hw,
+              Next: Pw === jw
             }),
-            children: [(0, FI.jsxs)(RI.d, {
+            children: [(0, Mw.jsxs)(Vw.d, {
               level: 3,
               surface: "hud",
               className: "CubeWarfarePerkTile",
-              children: [!PI && (0, FI.jsx)("div", {
+              children: [!hw && (0, Mw.jsx)("div", {
                 className: "CubeWarfarePerkFill",
                 style: {
-                  transform: `scaleY(${LI})`
+                  transform: `scaleY(${Zw})`
                 }
-              }), (0, FI.jsx)(kI.d, {
-                name: uI || "lock"
+              }), (0, Mw.jsx)(ew.b, {
+                name: Kw || "lock"
               })]
-            }), (0, FI.jsxs)("div", {
+            }), (0, Mw.jsxs)("div", {
               className: "CubeWarfarePerkText SmallTextBold",
-              children: [(0, FI.jsx)("span", {
+              children: [(0, Mw.jsx)("span", {
                 className: "CubeWarfarePerkName",
-                children: MI || pI("cubeWarfareHud:tier", {
-                  tier: gI
+                children: Lw || Fw("cubeWarfareHud:tier", {
+                  tier: pw
                 })
-              }), (0, FI.jsxs)("small", {
-                children: [PI && pI(eI ? "cubeWarfareHud:active" : "cubeWarfareHud:noPerk"), !PI && !iI && pI("cubeWarfareHud:toGo", {
-                  count: wI - rI
-                }), !PI && iI && (0, FI.jsxs)(FI.Fragment, {
-                  children: [(0, FI.jsx)(kI.d, {
+              }), (0, Mw.jsxs)("small", {
+                children: [hw && Fw(Qw ? "cubeWarfareHud:active" : "cubeWarfareHud:noPerk"), !hw && !Uw && Fw("cubeWarfareHud:toGo", {
+                  count: ow - Dw
+                }), !hw && Uw && (0, Mw.jsxs)(Mw.Fragment, {
+                  children: [(0, Mw.jsx)(ew.b, {
                     name: "crosshairs"
-                  }), " ", wI]
+                  }), " ", ow]
                 })]
               })]
             })]
-          }, gI)
+          }, pw)
         }))]
       })
     }
-    var rJ = iI(66865);
-    const mJ = ["", "", "cubeWarfareHud:doubleKill", "cubeWarfareHud:tripleKill", "cubeWarfareHud:quadKill", "cubeWarfareHud:rampage"];
+    var uP = Uw(66357);
+    const jP = ["", "", "cubeWarfareHud:doubleKill", "cubeWarfareHud:tripleKill", "cubeWarfareHud:quadKill", "cubeWarfareHud:rampage"];
 
-    function EJ(II) {
+    function pP(ww) {
       let {
-        store: JI
-      } = II;
-      const iI = uJ((0, CI.h)(JI, "kill"), 2500),
-        pI = (0, LI.j)();
-      return iI ? (0, FI.jsx)(wJ, {
-        victimName: pI(iI.wire[2]),
-        headshot: iI.wire[4],
-        killsThisLife: iI.wire[5],
-        gold: iI.wire[6]
-      }, iI.seq) : null
+        store: Pw
+      } = ww;
+      const Uw = tP((0, qw.f)(Pw, "kill"), 2500),
+        Fw = (0, Zw.t)();
+      return Uw ? (0, Mw.jsx)(LP, {
+        victimName: Fw(Uw.wire[2]),
+        headshot: Uw.wire[4],
+        killsThisLife: Uw.wire[5],
+        gold: Uw.wire[6]
+      }, Uw.seq) : null
     }
 
-    function gJ(II) {
+    function oP(ww) {
       let {
-        store: JI
-      } = II;
-      const iI = uJ((0, CI.h)(JI, "tier"), 3500);
-      return iI ? (0, FI.jsx)(MJ, {
-        tier: iI.wire[1],
-        perk: iI.wire[2],
-        icon: iI.wire[3]
-      }, iI.seq) : null
+        store: Pw
+      } = ww;
+      const Uw = tP((0, qw.f)(Pw, "tier"), 3500);
+      return Uw ? (0, Mw.jsx)(KP, {
+        tier: Uw.wire[1],
+        perk: Uw.wire[2],
+        icon: Uw.wire[3]
+      }, Uw.seq) : null
     }
 
-    function wJ(II) {
+    function LP(ww) {
       let {
-        victimName: JI,
-        headshot: iI,
-        killsThisLife: pI,
-        gold: rI
-      } = II;
+        victimName: Pw,
+        headshot: Uw,
+        killsThisLife: Fw,
+        gold: Dw
+      } = ww;
       const {
-        t: mI
-      } = (0, PI.D)(), EI = mJ[Math.min(pI, mJ.length - 1)];
-      return (0, FI.jsxs)("div", {
+        t: uw
+      } = (0, hw.F)(), jw = jP[Math.min(Fw, jP.length - 1)];
+      return (0, Mw.jsxs)("div", {
         className: "CubeWarfareKillPop",
-        children: [EI && (0, FI.jsx)("div", {
+        children: [jw && (0, Mw.jsx)("div", {
           className: "CubeWarfareMultiKill SmallTextBold",
-          children: mI(EI)
-        }), (0, FI.jsxs)(RI.d, {
+          children: uw(jw)
+        }), (0, Mw.jsxs)(Vw.d, {
           level: 3,
           surface: "hud",
           className: "CubeWarfareKillLine SmallTextBold",
-          children: [(0, FI.jsx)("span", {
+          children: [(0, Mw.jsx)("span", {
             className: "CubeWarfareKillTag",
-            children: mI("cubeWarfareHud:eliminated")
-          }), (0, FI.jsx)("span", {
+            children: uw("cubeWarfareHud:eliminated")
+          }), (0, Mw.jsx)("span", {
             className: "CubeWarfareKillName",
-            children: JI
+            children: Pw
           })]
-        }), (0, FI.jsxs)("div", {
+        }), (0, Mw.jsxs)("div", {
           className: "CubeWarfareKillRewards",
-          children: [rI > 0 && (0, FI.jsxs)(RI.d, {
+          children: [Dw > 0 && (0, Mw.jsxs)(Vw.d, {
             as: "span",
             level: 3,
             surface: "hud",
             className: "CubeWarfareReward Gold SmallTextBold",
-            children: [`+${rI}`, (0, FI.jsx)(kI.d, {
+            children: [`+${Dw}`, (0, Mw.jsx)(ew.b, {
               name: "coins",
               className: "CubeWarfareCoin"
             })]
-          }), iI && (0, FI.jsxs)(RI.d, {
+          }), Uw && (0, Mw.jsxs)(Vw.d, {
             as: "span",
             level: 3,
             surface: "hud",
             className: "CubeWarfareReward Headshot SmallTextBold",
-            children: [(0, FI.jsx)(kI.d, {
+            children: [(0, Mw.jsx)(ew.b, {
               name: "crosshairs"
-            }), mI("shootingOverlays:headshot")]
+            }), uw("shootingOverlays:headshot")]
           })]
         })]
       })
     }
 
-    function MJ(II) {
+    function KP(ww) {
       let {
-        tier: JI,
-        perk: iI,
-        icon: pI
-      } = II;
+        tier: Pw,
+        perk: Uw,
+        icon: Fw
+      } = ww;
       const {
-        t: rI
-      } = (0, PI.D)();
-      return (0, FI.jsxs)(RI.d, {
+        t: Dw
+      } = (0, hw.F)();
+      return (0, Mw.jsxs)(Vw.d, {
         level: 3,
         surface: "hud",
         className: "CubeWarfareTierBanner",
-        children: [(0, FI.jsx)(RI.d, {
+        children: [(0, Mw.jsx)(Vw.d, {
           level: 3,
           className: "CubeWarfareTierIcon",
-          children: (0, FI.jsx)(kI.d, {
-            name: pI || "crosshairs"
+          children: (0, Mw.jsx)(ew.b, {
+            name: Fw || "crosshairs"
           })
-        }), (0, FI.jsxs)("div", {
-          children: [(0, FI.jsx)("div", {
+        }), (0, Mw.jsxs)("div", {
+          children: [(0, Mw.jsx)("div", {
             className: "CubeWarfareTierTitle",
-            children: rI("cubeWarfareHud:tierReached", {
-              tier: JI
+            children: Dw("cubeWarfareHud:tierReached", {
+              tier: Pw
             })
-          }), (0, FI.jsx)("div", {
+          }), (0, Mw.jsx)("div", {
             className: "CubeWarfareTierPerk SmallTextBold",
-            children: iI ? rI("cubeWarfareHud:perkActive", {
-              perk: iI
-            }) : rI("cubeWarfareHud:noPerk")
+            children: Uw ? Dw("cubeWarfareHud:perkActive", {
+              perk: Uw
+            }) : Dw("cubeWarfareHud:noPerk")
           })]
         })]
       })
     }
 
-    function uJ(II, JI) {
-      return (0, rJ.c)(II ? II.at + JI : 0), II && performance.now() - II.at < JI ? II : null
+    function tP(ww, Pw) {
+      return (0, uP.c)(ww ? ww.at + Pw : 0), ww && performance.now() - ww.at < Pw ? ww : null
     }
-    var xJ = iI(4376);
+    var eP = Uw(4325);
 
-    function kJ() {
-      var II, JI;
-      const iI = null === (II = (0, xJ.m)("currencyAmounts")) || void 0 === II || null === (JI = II.gold) || void 0 === JI ? void 0 : JI.amount,
-        [rI, mI] = (0, pI.useState)(0),
-        EI = (0, pI.useRef)(iI);
-      return (0, pI.useEffect)((() => {
-        void 0 !== iI && void 0 !== EI.current && iI > EI.current && mI((II => II + 1)), EI.current = iI
-      }), [iI]), void 0 === iI ? null : (0, FI.jsx)(JJ.f, {
+    function QP() {
+      var ww, Pw;
+      const Uw = null === (ww = (0, eP.n)("currencyAmounts")) || void 0 === ww || null === (Pw = ww.gold) || void 0 === Pw ? void 0 : Pw.amount,
+        [Dw, uw] = (0, Fw.useState)(0),
+        jw = (0, Fw.useRef)(Uw);
+      return (0, Fw.useEffect)((() => {
+        void 0 !== Uw && void 0 !== jw.current && Uw > jw.current && uw((ww => ww + 1)), jw.current = Uw
+      }), [Uw]), void 0 === Uw ? null : (0, Mw.jsx)(UP.f, {
         placement: "statBars",
-        children: (0, FI.jsxs)(RI.d, {
+        children: (0, Mw.jsxs)(Vw.d, {
           level: 3,
           surface: "hud",
-          className: xI()("CubeWarfareWallet SmallTextBold", {
-            Bump: rI > 0
+          className: tw()("CubeWarfareWallet SmallTextBold", {
+            Bump: Dw > 0
           }),
-          children: [(0, FI.jsx)(kI.d, {
+          children: [(0, Mw.jsx)(ew.b, {
             name: "coins",
             className: "CubeWarfareCoin"
-          }), iI]
-        }, rI)
+          }), Uw]
+        }, Dw)
       })
     }
 
-    function eJ(II) {
+    function hP(ww) {
       let {
-        endsAt: JI
-      } = II;
-      return 0 === JI ? null : (0, FI.jsx)(DJ, {
-        endsAt: JI
-      }, JI)
+        endsAt: Pw
+      } = ww;
+      return 0 === Pw ? null : (0, Mw.jsx)(ZP, {
+        endsAt: Pw
+      }, Pw)
     }
 
-    function PJ(II) {
+    function EP(ww) {
       let {
-        endsAt: JI
-      } = II;
-      return (0, rJ.c)(JI), JI <= performance.now() ? null : (0, FI.jsx)("div", {
+        endsAt: Pw
+      } = ww;
+      return (0, uP.c)(Pw), Pw <= performance.now() ? null : (0, Mw.jsx)("div", {
         className: "CubeWarfareProtectionEdge"
       })
     }
 
-    function DJ(II) {
+    function ZP(ww) {
       let {
-        endsAt: JI
-      } = II;
+        endsAt: Pw
+      } = ww;
       const {
-        t: iI
-      } = (0, PI.D)(), [rI] = (0, pI.useState)((() => Math.max(0, JI - performance.now())));
-      return (0, rJ.c)(JI), JI <= performance.now() ? null : (0, FI.jsxs)(RI.d, {
+        t: Uw
+      } = (0, hw.F)(), [Dw] = (0, Fw.useState)((() => Math.max(0, Pw - performance.now())));
+      return (0, uP.c)(Pw), Pw <= performance.now() ? null : (0, Mw.jsxs)(Vw.d, {
         level: 3,
         surface: "hud",
         className: "CubeWarfareProtection",
-        children: [(0, FI.jsx)(kI.d, {
+        children: [(0, Mw.jsx)(ew.b, {
           name: "shield-halved",
           className: "CubeWarfareProtectionIcon"
-        }), (0, FI.jsxs)("div", {
+        }), (0, Mw.jsxs)("div", {
           className: "CubeWarfareProtectionText SmallTextBold",
-          children: [iI("cubeWarfareHud:spawnProtected"), (0, FI.jsx)("small", {
-            children: iI("cubeWarfareHud:spawnProtectedHint")
+          children: [Uw("cubeWarfareHud:spawnProtected"), (0, Mw.jsx)("small", {
+            children: Uw("cubeWarfareHud:spawnProtectedHint")
           })]
-        }), (0, FI.jsx)("div", {
+        }), (0, Mw.jsx)("div", {
           className: "CubeWarfareProtectionDrain",
           style: {
-            "--cubeWarfareDrainMs": `${rI}ms`
+            "--cubeWarfareDrainMs": `${Dw}ms`
           }
         })]
       })
     }
-    var LJ = iI(66856),
-      XJ = iI(2648);
-    const HJ = II => {
-      var JI;
-      const iI = null === (JI = II.attributes.customAttributes) || void 0 === JI ? void 0 : JI.shotsLeft;
-      return "number" === typeof iI && II.clipSize ? (0, FI.jsx)(qJ, {
-        item: II,
-        shotsLeft: iI,
-        clipSize: II.clipSize
+    var gP = Uw(66351),
+      WP = Uw(2590);
+    const nP = ww => {
+      var Pw;
+      const Uw = null === (Pw = ww.attributes.customAttributes) || void 0 === Pw ? void 0 : Pw.shotsLeft;
+      return "number" === typeof Uw && ww.clipSize ? (0, Mw.jsx)(sP, {
+        item: ww,
+        shotsLeft: Uw,
+        clipSize: ww.clipSize
       }) : null
     };
 
-    function qJ(II) {
+    function sP(ww) {
       let {
-        item: JI,
-        shotsLeft: iI,
-        clipSize: rI
-      } = II;
+        item: Pw,
+        shotsLeft: Uw,
+        clipSize: Dw
+      } = ww;
       const {
-        t: mI
-      } = (0, PI.D)(), EI = function(II, JI, iI) {
-        const [rI, mI] = (0, pI.useState)(null), EI = (0, pI.useRef)(II), gI = (0, pI.useRef)(0);
-        return (0, dI.d)("middleScreenBarInitiate", (II => {
+        t: uw
+      } = (0, hw.F)(), jw = function(ww, Pw, Uw) {
+        const [Dw, uw] = (0, Fw.useState)(null), jw = (0, Fw.useRef)(ww), pw = (0, Fw.useRef)(0);
+        return (0, Rw.i)("middleScreenBarInitiate", (ww => {
           let {
-            duration: iI
-          } = II;
-          iI >= 400 && EI.current < JI && mI({
-            key: ++gI.current,
-            ms: iI
+            duration: Uw
+          } = ww;
+          Uw >= 400 && jw.current < Pw && uw({
+            key: ++pw.current,
+            ms: Uw
           })
-        })), (0, dI.d)("middleScreenBarRemove", (() => {
-          mI(null)
-        })), (0, pI.useEffect)((() => {
-          const JI = II > EI.current;
-          EI.current = II, JI && mI(null)
-        }), [II]), (0, pI.useEffect)((() => {
-          mI(null)
-        }), [iI]), (0, pI.useEffect)((() => {
-          if (!rI) return;
-          const II = window.setTimeout((() => {
-            mI(null)
-          }), rI.ms);
+        })), (0, Rw.i)("middleScreenBarRemove", (() => {
+          uw(null)
+        })), (0, Fw.useEffect)((() => {
+          const Pw = ww > jw.current;
+          jw.current = ww, Pw && uw(null)
+        }), [ww]), (0, Fw.useEffect)((() => {
+          uw(null)
+        }), [Uw]), (0, Fw.useEffect)((() => {
+          if (!Dw) return;
+          const ww = window.setTimeout((() => {
+            uw(null)
+          }), Dw.ms);
           return () => {
-            window.clearTimeout(II)
+            window.clearTimeout(ww)
           }
-        }), [rI]), rI
-      }(iI, rI, JI.instance), gI = iI <= Math.ceil(.25 * rI);
-      return (0, FI.jsx)(JJ.f, {
+        }), [Dw]), Dw
+      }(Uw, Dw, Pw.instance), pw = Uw <= Math.ceil(.25 * Dw);
+      return (0, Mw.jsx)(UP.f, {
         placement: "statBars",
-        children: (0, FI.jsxs)(RI.d, {
+        children: (0, Mw.jsxs)(Vw.d, {
           level: 3,
           surface: "hud",
-          className: xI()("CubeWarfareAmmo", {
-            Low: gI,
-            Reloading: null !== EI
+          className: tw()("CubeWarfareAmmo", {
+            Low: pw,
+            Reloading: null !== jw
           }),
-          children: [null === EI && (0, FI.jsxs)(FI.Fragment, {
-            children: [(0, FI.jsx)("span", {
+          children: [null === jw && (0, Mw.jsxs)(Mw.Fragment, {
+            children: [(0, Mw.jsx)("span", {
               className: "CubeWarfareAmmoMag SmallTextBold",
-              children: iI
-            }), (0, FI.jsx)("span", {
+              children: Uw
+            }), (0, Mw.jsx)("span", {
               className: "CubeWarfareAmmoClip SmallTextBold",
-              children: `/ ${rI}`
+              children: `/ ${Dw}`
             })]
-          }), null !== EI && (0, FI.jsxs)("span", {
+          }), null !== jw && (0, Mw.jsxs)("span", {
             className: "CubeWarfareAmmoReloading SmallTextBold",
-            children: [mI("cubeWarfareHud:reloading"), (0, FI.jsx)("i", {
+            children: [uw("cubeWarfareHud:reloading"), (0, Mw.jsx)("i", {
               className: "CubeWarfareAmmoReloadBar",
               style: {
-                "--cubeWarfareReloadMs": `${EI.ms}ms`
+                "--cubeWarfareReloadMs": `${jw.ms}ms`
               }
-            }, EI.key)]
-          }), (0, FI.jsx)("span", {
+            }, jw.key)]
+          }), (0, Mw.jsx)("span", {
             className: "CubeWarfareAmmoGun",
-            children: (0, FI.jsx)(YI.e, {
-              itemName: JI.name,
+            children: (0, Mw.jsx)(Jw.e, {
+              itemName: Pw.name,
               amount: 0,
               gunTransform: "none"
             })
-          }), gI && null === EI && (0, FI.jsx)(XJ.d, {
+          }), pw && null === jw && (0, Mw.jsx)(WP.e, {
             noaAction: "ReloadGun",
             className: "CubeWarfareAmmoKey",
             padHidesKey: !0
@@ -1008,622 +1008,622 @@ export const modules = {
       })
     }
 
-    function hJ(II) {
+    function aP(ww) {
       let {
-        store: JI
-      } = II;
-      const iI = (0, CI.h)(JI, "hud"),
-        rI = (0, CI.h)(JI, "leaderboard"),
-        mI = (0, LI.i)();
-      ! function(II) {
-        (0, pI.useEffect)((() => {
-          const JI = (0, aI.s)({
-              headshot: (JI, iI) => {
-                var pI;
-                const rI = performance.now(),
-                  mI = II.get("killfeed").findLast((II => {
+        store: Pw
+      } = ww;
+      const Uw = (0, qw.f)(Pw, "hud"),
+        Dw = (0, qw.f)(Pw, "leaderboard"),
+        uw = (0, Zw.p)();
+      ! function(ww) {
+        (0, Fw.useEffect)((() => {
+          const Pw = (0, Ow.o)({
+              headshot: (Pw, Uw) => {
+                var Fw;
+                const Dw = performance.now(),
+                  uw = ww.get("killfeed").findLast((ww => {
                     let {
-                      at: pI,
-                      wire: mI
-                    } = II;
-                    return mI[0] === JI && mI[1] === iI && rI - pI < 3e3
+                      at: Fw,
+                      wire: uw
+                    } = ww;
+                    return uw[0] === Pw && uw[1] === Uw && Dw - Fw < 3e3
                   }));
-                return null !== (pI = null === mI || void 0 === mI ? void 0 : mI.wire[3]) && void 0 !== pI && pI
+                return null !== (Fw = null === uw || void 0 === uw ? void 0 : uw.wire[3]) && void 0 !== Fw && Fw
               },
-              streakLabel: II => `\xd7${II}`
+              streakLabel: ww => `\xd7${ww}`
             }),
-            iI = (0, aI.p)(HJ);
+            Uw = (0, Ow.n)(nP);
           return () => {
-            JI(), iI()
+            Pw(), Uw()
           }
-        }), [II])
-      }(JI);
-      const EI = iI.wire;
-      if (!EI || "match" !== EI[1] || mI) return null;
-      const gI = !EI[7];
-      return (0, FI.jsxs)("div", {
+        }), [ww])
+      }(Pw);
+      const jw = Uw.wire;
+      if (!jw || "match" !== jw[1] || uw) return null;
+      const pw = !jw[7];
+      return (0, Mw.jsxs)("div", {
         className: "CubeWarfareHud",
-        children: [(0, FI.jsx)(UI, {
-          wire: EI,
-          endsAt: iI.endsAt,
-          leaderboard: rI
-        }), gI && (0, FI.jsxs)(FI.Fragment, {
-          children: [(0, FI.jsx)(iJ, {
-            wire: EI
-          }), (0, FI.jsx)(ZJ, {
-            store: JI,
-            protectionEndsAt: iI.spawnProtectionEndsAt
-          }), (0, FI.jsx)(kJ, {}), (0, FI.jsx)(PJ, {
-            endsAt: iI.spawnProtectionEndsAt
+        children: [(0, Mw.jsx)(Iw, {
+          wire: jw,
+          endsAt: Uw.endsAt,
+          leaderboard: Dw
+        }), pw && (0, Mw.jsxs)(Mw.Fragment, {
+          children: [(0, Mw.jsx)(FP, {
+            wire: jw
+          }), (0, Mw.jsx)(AP, {
+            store: Pw,
+            protectionEndsAt: Uw.spawnProtectionEndsAt
+          }), (0, Mw.jsx)(QP, {}), (0, Mw.jsx)(EP, {
+            endsAt: Uw.spawnProtectionEndsAt
           })]
         })]
       })
     }
 
-    function ZJ(II) {
+    function AP(ww) {
       let {
-        store: JI,
-        protectionEndsAt: iI
-      } = II;
+        store: Pw,
+        protectionEndsAt: Uw
+      } = ww;
       const {
-        isTouchScreen: pI
-      } = (0, TI.o)(["isTouchScreen"]), rI = (0, dI.h)("aimingOverlay", "none"), mI = (0, FI.jsx)(eJ, {
-        endsAt: iI
-      }), EI = (0, FI.jsx)(gJ, {
-        store: JI
-      }), gI = (0, FI.jsx)(EJ, {
-        store: JI
+        isTouchScreen: Fw
+      } = (0, yw.p)(["isTouchScreen"]), Dw = (0, Rw.m)("aimingOverlay", "none"), uw = (0, Mw.jsx)(hP, {
+        endsAt: Uw
+      }), jw = (0, Mw.jsx)(oP, {
+        store: Pw
+      }), pw = (0, Mw.jsx)(pP, {
+        store: Pw
       });
-      if (!pI) return (0, FI.jsxs)(LJ.e, {
+      if (!Fw) return (0, Mw.jsxs)(gP.d, {
         place: "OverHotbar",
-        children: [mI, EI, gI]
+        children: [uw, jw, pw]
       });
-      const wI = "sniper" === rI;
-      return (0, FI.jsxs)(FI.Fragment, {
-        children: [(0, FI.jsxs)(LJ.e, {
+      const ow = "sniper" === Dw;
+      return (0, Mw.jsxs)(Mw.Fragment, {
+        children: [(0, Mw.jsxs)(gP.d, {
           place: "AboveCrosshair",
-          hidden: wI,
-          children: [mI, gI]
-        }), (0, FI.jsx)(LJ.e, {
+          hidden: ow,
+          children: [uw, pw]
+        }), (0, Mw.jsx)(gP.d, {
           place: "BelowCrosshair",
-          hidden: wI,
-          children: EI
+          hidden: ow,
+          children: jw
         })]
       })
     }
-    var KJ = iI(66872),
-      yJ = iI(453),
-      cJ = iI(1429),
-      nJ = iI(2008),
-      CJ = iI(66880),
-      FJ = iI(66868);
+    var lP = Uw(66369),
+      dP = Uw(459),
+      HP = Uw(1392),
+      qP = Uw(1943),
+      MP = Uw(66376),
+      mP = Uw(66364);
 
-    function NJ(II) {
-      var JI;
+    function fP(ww) {
+      var Pw;
       let {
-        store: iI,
-        variation: pI,
-        state: rI
-      } = II;
+        store: Uw,
+        variation: Fw,
+        state: Dw
+      } = ww;
       const {
-        t: mI
-      } = (0, PI.D)(), EI = (0, CI.h)(iI, "death"), gI = (0, CI.h)(iI, "leaderboard"), wI = (0, LI.j)(), MI = (0, FJ.i)(EI, rI.alive), [, uI, xI, eI, DI, XI, hI, ZI, KI] = null !== MI && void 0 !== MI ? MI : [], yI = "player" === uI && "" !== xI, cI = null === (JI = gI.find((II => II[0] === xI))) || void 0 === JI ? void 0 : JI[2];
-      return (0, FI.jsxs)("div", {
+        t: uw
+      } = (0, hw.F)(), jw = (0, qw.f)(Uw, "death"), pw = (0, qw.f)(Uw, "leaderboard"), ow = (0, Zw.t)(), Lw = (0, mP.f)(jw, Dw.alive), [, Kw, tw, Qw, Ew, gw, sw, aw, Aw] = null !== Lw && void 0 !== Lw ? Lw : [], lw = "player" === Kw && "" !== tw, dw = null === (Pw = pw.find((ww => ww[0] === tw))) || void 0 === Pw ? void 0 : Pw[2];
+      return (0, Mw.jsxs)("div", {
         className: "ShootingDeathCard MatchDeathCard",
         style: {
-          "--team": yI && cI ? qI(cI, pI) : void 0
+          "--team": lw && dw ? nw(dw, Fw) : void 0
         },
-        children: [(0, FI.jsx)(CJ.d, {
-          killerId: yI && null !== xI && void 0 !== xI ? xI : null,
-          eyebrow: yI && mI(`${HI}killedBy`),
-          title: yI ? wI(null !== eI && void 0 !== eI ? eI : "") : mI(AJ(uI)),
-          detail: DI && (0, FI.jsxs)(FI.Fragment, {
-            children: [(0, FI.jsx)("span", {
+        children: [(0, Mw.jsx)(MP.b, {
+          killerId: lw && null !== tw && void 0 !== tw ? tw : null,
+          eyebrow: lw && uw(`${Ww}killedBy`),
+          title: lw ? ow(null !== Qw && void 0 !== Qw ? Qw : "") : uw(BP(Kw)),
+          detail: Ew && (0, Mw.jsxs)(Mw.Fragment, {
+            children: [(0, Mw.jsx)("span", {
               className: "ShootingDeathGun",
-              children: (0, FI.jsx)(YI.e, {
-                itemName: DI,
+              children: (0, Mw.jsx)(Jw.e, {
+                itemName: Ew,
                 amount: 0,
                 gunTransform: "none"
               })
-            }), (0, FI.jsx)("span", {
-              children: DI
-            }), XI && (0, FI.jsxs)("span", {
+            }), (0, Mw.jsx)("span", {
+              children: Ew
+            }), gw && (0, Mw.jsxs)("span", {
               className: "ShootingDeathHeadshot",
-              children: [(0, FI.jsx)(kI.d, {
+              children: [(0, Mw.jsx)(ew.b, {
                 name: "crosshairs"
-              }), " ", mI(`${HI}headshot`)]
+              }), " ", uw(`${Ww}headshot`)]
             })]
           }),
-          state: rI
-        }), MI && (0, FI.jsxs)("div", {
+          state: Dw
+        }), Lw && (0, Mw.jsxs)("div", {
           className: "ShootingDeathLife",
-          children: [(0, FI.jsx)(LI.f, {
+          children: [(0, Mw.jsx)(Zw.i, {
             surface: "card",
-            value: String(hI),
-            label: mI(`${HI}killsThisLife`)
-          }), (0, FI.jsx)(LI.f, {
+            value: String(sw),
+            label: uw(`${Ww}killsThisLife`)
+          }), (0, Mw.jsx)(Zw.i, {
             surface: "card",
-            icon: (0, FI.jsx)(kI.d, {
+            icon: (0, Mw.jsx)(ew.b, {
               name: "crosshairs"
             }),
-            value: String(ZI),
-            label: mI(`${HI}streakPoints`)
-          }), (0, FI.jsx)(LI.f, {
+            value: String(aw),
+            label: uw(`${Ww}streakPoints`)
+          }), (0, Mw.jsx)(Zw.i, {
             surface: "card",
-            icon: (0, FI.jsx)(kI.d, {
+            icon: (0, Mw.jsx)(ew.b, {
               name: "coins"
             }),
-            value: `+${KI}`,
-            label: mI(`${HI}goldEarned`),
+            value: `+${Aw}`,
+            label: uw(`${Ww}goldEarned`),
             gold: !0
           })]
-        }), (0, FI.jsxs)("div", {
+        }), (0, Mw.jsxs)("div", {
           className: "ShootingDeathActions",
-          children: [(0, FI.jsx)(nJ.g, {
+          children: [(0, Mw.jsx)(qP.g, {
             className: "ShootingDeathLoadout",
             onClick: () => {
-              cJ.b.openPage(yJ.r.SHOP)
+              HP.b.openPage(dP.p.SHOP)
             },
             touchPressOn: "pointerup",
-            children: (0, FI.jsxs)("span", {
+            children: (0, Mw.jsxs)("span", {
               className: "ShootingDeathLoadoutText",
-              children: [mI(`${HI}changeLoadout`), (0, FI.jsx)(XJ.d, {
+              children: [uw(`${Ww}changeLoadout`), (0, Mw.jsx)(WP.e, {
                 noaAction: "OpenShop",
                 padHidesKey: !0
               })]
             })
-          }), (0, FI.jsx)("div", {
+          }), (0, Mw.jsx)("div", {
             className: "ShootingDeathStatus FullyFancyText",
-            children: rI.status
+            children: Dw.status
           })]
         })]
       })
     }
 
-    function AJ(II) {
-      switch (II) {
+    function BP(ww) {
+      switch (ww) {
         case "self":
-          return `${HI}diedSelf`;
+          return `${Ww}diedSelf`;
         case "void":
-          return `${HI}diedVoid`;
+          return `${Ww}diedVoid`;
         default:
           return "respawnPage:youDied"
       }
     }
-    var VJ = iI(2734);
-    const bJ = [1, 0, 2],
-      WJ = [`${HI}place1`, `${HI}place2`, `${HI}place3`],
-      GJ = [`${HI}place1Short`, `${HI}place2Short`, `${HI}place3Short`],
-      jJ = {
-        streak: `${HI}reasonTimeUp_streak`,
-        diamonds: `${HI}reasonTimeUp_diamonds`,
-        kills: `${HI}reasonTimeUp_kills`
+    var zP = Uw(2683);
+    const YP = [1, 0, 2],
+      SP = [`${Ww}place1`, `${Ww}place2`, `${Ww}place3`],
+      iP = [`${Ww}place1Short`, `${Ww}place2Short`, `${Ww}place3Short`],
+      kP = {
+        streak: `${Ww}reasonTimeUp_streak`,
+        diamonds: `${Ww}reasonTimeUp_diamonds`,
+        kills: `${Ww}reasonTimeUp_kills`
       },
-      oJ = {
+      xP = {
         streak: null,
-        diamonds: `${HI}reasonTarget_diamonds`,
-        kills: `${HI}reasonTarget_kills`
+        diamonds: `${Ww}reasonTarget_diamonds`,
+        kills: `${Ww}reasonTarget_kills`
       };
 
-    function fJ(II) {
+    function GP(ww) {
       let {
-        store: JI
-      } = II;
-      const iI = (0, CI.h)(JI, "roundEnd"),
-        pI = (0, CI.h)(JI, "hud").wire,
-        rI = (0, VJ.n)("localPlayerAlive"),
-        mI = (0, eI.i)(iI.lobbyAt),
-        EI = (0, LI.i)();
-      return "roundEnd" !== iI.wire[0] || !pI || !rI || mI <= 0 || EI ? null : (0, FI.jsx)(sJ, {
-        wire: iI.wire,
-        hud: pI,
-        lobbyAt: iI.lobbyAt,
-        secondsLeft: mI
-      }, iI.lobbyAt)
+        store: Pw
+      } = ww;
+      const Uw = (0, qw.f)(Pw, "roundEnd"),
+        Fw = (0, qw.f)(Pw, "hud").wire,
+        Dw = (0, zP.i)("localPlayerAlive"),
+        uw = (0, Qw.f)(Uw.lobbyAt),
+        jw = (0, Zw.p)();
+      return "roundEnd" !== Uw.wire[0] || !Fw || !Dw || uw <= 0 || jw ? null : (0, Mw.jsx)(vP, {
+        wire: Uw.wire,
+        hud: Fw,
+        lobbyAt: Uw.lobbyAt,
+        secondsLeft: uw
+      }, Uw.lobbyAt)
     }
-    const sJ = (0, pI.memo)((function(II) {
+    const vP = (0, Fw.memo)((function(ww) {
       let {
-        wire: JI,
-        hud: iI,
-        lobbyAt: rI,
-        secondsLeft: mI
-      } = II;
+        wire: Pw,
+        hud: Uw,
+        lobbyAt: Dw,
+        secondsLeft: uw
+      } = ww;
       const {
-        t: EI
-      } = (0, PI.D)(), [gI] = (0, pI.useState)((() => Math.max(0, rI - performance.now()))), wI = (0, LI.j)(), [, MI, uI, eI, , DI, XI, qI, KI, yI, , cI, CI, NI, AI, VI, bI, WI] = JI, [, , GI, jI, , oI, fI, sI] = iI, tI = "tdm" === GI, SI = II => II === fI ? EI(`${HI}teamYours`, {
-        team: EI(ZI[II])
-      }) : EI(ZI[II]);
-      return (0, FI.jsxs)("div", {
-        className: xI()("ShootingResults", "win" === MI ? "Won" : "Lost"),
+        t: jw
+      } = (0, hw.F)(), [pw] = (0, Fw.useState)((() => Math.max(0, Dw - performance.now()))), ow = (0, Zw.t)(), [, Lw, Kw, Qw, , Ew, gw, nw, Aw, lw, , dw, qw, mw, fw, Bw, zw, Yw] = Pw, [, , Sw, iw, , kw, xw, Gw] = Uw, vw = "tdm" === Sw, Cw = ww => ww === xw ? jw(`${Ww}teamYours`, {
+        team: jw(aw[ww])
+      }) : jw(aw[ww]);
+      return (0, Mw.jsxs)("div", {
+        className: tw()("ShootingResults", "win" === Lw ? "Won" : "Lost"),
         style: {
-          "--lobbyMs": `${WI}ms`,
-          "--lobbyElapsedMs": `${Math.max(0,WI-gI)}ms`
+          "--lobbyMs": `${Yw}ms`,
+          "--lobbyElapsedMs": `${Math.max(0,Yw-pw)}ms`
         },
-        children: [(0, FI.jsx)(LI.d, {
-          children: tJ(EI, JI, tI, sI, wI)
-        }), (0, FI.jsxs)("div", {
+        children: [(0, Mw.jsx)(Zw.g, {
+          children: CP(jw, Pw, vw, Gw, ow)
+        }), (0, Mw.jsxs)("div", {
           className: "ShootingResultsScore FullyFancyText",
-          children: [tI && (0, FI.jsxs)(FI.Fragment, {
-            children: [(0, FI.jsx)("span", {
+          children: [vw && (0, Mw.jsxs)(Mw.Fragment, {
+            children: [(0, Mw.jsx)("span", {
               className: "ShootingResultsTeam",
-              children: SI("Red")
-            }), (0, FI.jsx)("b", {
-              style: hI("Red", "tdm"),
-              children: qI
-            }), (0, FI.jsx)("span", {
+              children: Cw("Red")
+            }), (0, Mw.jsx)("b", {
+              style: sw("Red", "tdm"),
+              children: nw
+            }), (0, Mw.jsx)("span", {
               className: "ShootingResultsDash",
               children: "\u2013"
-            }), (0, FI.jsx)("b", {
-              style: hI("Blue", "tdm"),
-              children: KI
-            }), (0, FI.jsx)("span", {
+            }), (0, Mw.jsx)("b", {
+              style: sw("Blue", "tdm"),
+              children: Aw
+            }), (0, Mw.jsx)("span", {
               className: "ShootingResultsTeam",
-              children: SI("Blue")
+              children: Cw("Blue")
             })]
-          }), !tI && ("win" === MI || "" !== DI) && (0, FI.jsxs)(FI.Fragment, {
-            children: [(0, FI.jsx)("span", {
+          }), !vw && ("win" === Lw || "" !== Ew) && (0, Mw.jsxs)(Mw.Fragment, {
+            children: [(0, Mw.jsx)("span", {
               className: "ShootingResultsTeam",
-              children: "win" === MI ? EI(`${HI}youWonWith`) : EI(`${HI}playerWonWith`, {
-                name: wI(DI)
+              children: "win" === Lw ? jw(`${Ww}youWonWith`) : jw(`${Ww}playerWonWith`, {
+                name: ow(Ew)
               })
-            }), (0, FI.jsx)("b", {
-              style: hI(eI, "ffa"),
-              children: yI
+            }), (0, Mw.jsx)("b", {
+              style: sw(Qw, "ffa"),
+              children: lw
             })]
           })]
-        }), (0, FI.jsx)("div", {
+        }), (0, Mw.jsx)("div", {
           className: "ShootingResultsWhy SmallTextBold",
-          children: SJ(EI, XI, tI, nI(jI), oI)
-        }), cI.length > 0 && (0, FI.jsx)("div", {
+          children: yP(jw, gw, vw, Hw(iw), kw)
+        }), dw.length > 0 && (0, Mw.jsx)("div", {
           className: "ShootingResultsPodium",
-          children: bJ.filter((II => II < cI.length)).map((II => (0, FI.jsx)(TJ, {
-            entry: cI[II],
-            place: II,
-            mvp: cI[II][0] === CI,
-            tdm: tI
-          }, II)))
-        }), !sI && (0, FI.jsxs)("div", {
+          children: YP.filter((ww => ww < dw.length)).map((ww => (0, Mw.jsx)(RP, {
+            entry: dw[ww],
+            place: ww,
+            mvp: dw[ww][0] === qw,
+            tdm: vw
+          }, ww)))
+        }), !Gw && (0, Mw.jsxs)("div", {
           className: "ShootingResultsYou",
-          children: [(0, FI.jsx)(LI.f, {
+          children: [(0, Mw.jsx)(Zw.i, {
             surface: "hud",
-            value: String(NI),
-            label: EI(`${HI}kills`)
-          }), (0, FI.jsx)(LI.f, {
+            value: String(mw),
+            label: jw(`${Ww}kills`)
+          }), (0, Mw.jsx)(Zw.i, {
             surface: "hud",
-            value: String(AI),
-            label: EI(`${HI}deaths`)
-          }), (0, FI.jsx)(LI.f, {
+            value: String(fw),
+            label: jw(`${Ww}deaths`)
+          }), (0, Mw.jsx)(Zw.i, {
             surface: "hud",
-            icon: (0, FI.jsx)(kI.d, {
+            icon: (0, Mw.jsx)(ew.b, {
               name: "crosshairs"
             }),
-            value: String(VI),
-            label: EI(`${HI}bestStreak`)
-          }), (0, FI.jsx)(LI.f, {
+            value: String(Bw),
+            label: jw(`${Ww}bestStreak`)
+          }), (0, Mw.jsx)(Zw.i, {
             surface: "hud",
-            icon: (0, FI.jsx)(kI.d, {
+            icon: (0, Mw.jsx)(ew.b, {
               name: "coins"
             }),
-            value: `+${bI}`,
-            label: EI(`${HI}goldEarned`),
+            value: `+${zw}`,
+            label: jw(`${Ww}goldEarned`),
             gold: !0
           })]
-        }), (0, FI.jsxs)("div", {
+        }), (0, Mw.jsxs)("div", {
           className: "ShootingResultsNext SmallTextBold",
-          children: [(0, FI.jsx)("span", {
-            children: EI(`${HI}backToLobby`, {
-              seconds: String(mI)
+          children: [(0, Mw.jsx)("span", {
+            children: jw(`${Ww}backToLobby`, {
+              seconds: String(uw)
             })
-          }), (0, FI.jsx)("span", {
+          }), (0, Mw.jsx)("span", {
             className: "ShootingResultsBar",
-            children: (0, FI.jsx)("i", {})
+            children: (0, Mw.jsx)("i", {})
           })]
         })]
       })
     }));
 
-    function tJ(II, JI, iI, pI, rI) {
-      const [, mI, EI, gI, , wI] = JI;
-      return pI && iI ? II(`${HI}teamWins`, {
-        team: yI(gI) ? II(ZI[gI]) : gI
-      }) : pI ? "" === wI ? II(`${HI}matchOver`) : II(`${HI}playerWins`, {
-        name: rI(wI)
-      }) : "win" === mI ? II(`${HI}victory`) : iI || 0 === EI ? II(`${HI}defeat`) : EI <= WJ.length ? II(WJ[EI - 1]) : II(`${HI}placeNth`, {
-        place: String(EI)
+    function CP(ww, Pw, Uw, Fw, Dw) {
+      const [, uw, jw, pw, , ow] = Pw;
+      return Fw && Uw ? ww(`${Ww}teamWins`, {
+        team: lw(pw) ? ww(aw[pw]) : pw
+      }) : Fw ? "" === ow ? ww(`${Ww}matchOver`) : ww(`${Ww}playerWins`, {
+        name: Dw(ow)
+      }) : "win" === uw ? ww(`${Ww}victory`) : Uw || 0 === jw ? ww(`${Ww}defeat`) : jw <= SP.length ? ww(SP[jw - 1]) : ww(`${Ww}placeNth`, {
+        place: String(jw)
       })
     }
 
-    function SJ(II, JI, iI, pI, rI) {
-      switch (JI) {
+    function yP(ww, Pw, Uw, Fw, Dw) {
+      switch (Pw) {
         case "timeUp":
-          return II(jJ[pI]);
+          return ww(kP[Fw]);
         case "target": {
-          const JI = oJ[pI];
-          return JI && rI > 0 ? II(JI, {
-            target: String(rI)
-          }) : II(`${HI}reasonTarget`)
+          const Pw = xP[Fw];
+          return Pw && Dw > 0 ? ww(Pw, {
+            target: String(Dw)
+          }) : ww(`${Ww}reasonTarget`)
         }
         case "lastTeam":
-          return II(iI ? `${HI}reasonLastTeam` : `${HI}reasonLastPlayer`)
+          return ww(Uw ? `${Ww}reasonLastTeam` : `${Ww}reasonLastPlayer`)
       }
     }
 
-    function TJ(II) {
+    function RP(ww) {
       let {
-        entry: JI,
-        place: iI,
-        mvp: pI,
-        tdm: rI
-      } = II;
+        entry: Pw,
+        place: Uw,
+        mvp: Fw,
+        tdm: Dw
+      } = ww;
       const {
-        t: mI
-      } = (0, PI.D)(), EI = (0, LI.j)(), [gI, wI, MI, uI, eI] = JI, DI = (0, LI.h)();
-      return (0, FI.jsxs)(RI.d, {
+        t: uw
+      } = (0, hw.F)(), jw = (0, Zw.t)(), [pw, ow, Lw, Kw, Qw] = Pw, Ew = (0, Zw.l)();
+      return (0, Mw.jsxs)(Vw.d, {
         level: 3,
         surface: "page",
-        className: xI()("ShootingPodiumCard", `Place${iI+1}`, {
-          Mvp: pI,
-          Mine: gI === DI,
-          Team: rI
+        className: tw()("ShootingPodiumCard", `Place${Uw+1}`, {
+          Mvp: Fw,
+          Mine: pw === Ew,
+          Team: Dw
         }),
-        style: rI ? hI(MI, "tdm") : void 0,
-        children: [pI && (0, FI.jsx)("span", {
+        style: Dw ? sw(Lw, "tdm") : void 0,
+        children: [Fw && (0, Mw.jsx)("span", {
           className: "ShootingPodiumCrown",
-          children: (0, FI.jsx)(kI.d, {
+          children: (0, Mw.jsx)(ew.b, {
             name: "crown"
           })
-        }), (0, FI.jsx)("div", {
+        }), (0, Mw.jsx)("div", {
           className: "ShootingPodiumHead",
-          children: (0, FI.jsx)(LI.b, {
-            playerId: gI
+          children: (0, Mw.jsx)(Zw.c, {
+            playerId: pw
           })
-        }), (0, FI.jsxs)("div", {
+        }), (0, Mw.jsxs)("div", {
           className: "ShootingPodiumPlace SmallTextBold",
-          children: [mI(GJ[iI]), pI && ` \xb7 ${mI(`${HI}mvp`)}`]
-        }), (0, FI.jsx)("div", {
+          children: [uw(iP[Uw]), Fw && ` \xb7 ${uw(`${Ww}mvp`)}`]
+        }), (0, Mw.jsx)("div", {
           className: "ShootingPodiumName SmallTextBold",
-          children: EI(wI)
-        }), (0, FI.jsx)("div", {
+          children: jw(ow)
+        }), (0, Mw.jsx)("div", {
           className: "ShootingPodiumStats SmallTextBold",
-          children: mI(`${HI}podiumStats`, {
-            kills: String(uI),
-            score: String(eI)
+          children: uw(`${Ww}podiumStats`, {
+            kills: String(Kw),
+            score: String(Qw)
           })
         })]
       })
     }
 
-    function dJ(II) {
-      var JI, iI;
+    function OP(ww) {
+      var Pw, Uw;
       let {
-        store: rI,
-        variation: mI
-      } = II;
-      const gI = "lobby" !== (null !== (JI = null === (iI = (0, CI.h)(rI, "hud").wire) || void 0 === iI ? void 0 : iI[1]) && void 0 !== JI ? JI : "lobby");
-      return (0, KJ.e)(gI), (0, pI.useEffect)((() => (0, EI.P)((II => (0, FI.jsx)(NJ, {
-        store: rI,
-        variation: mI,
-        state: II
-      })))), [rI, mI]), (0, FI.jsx)(fJ, {
-        store: rI
+        store: Dw,
+        variation: uw
+      } = ww;
+      const pw = "lobby" !== (null !== (Pw = null === (Uw = (0, qw.f)(Dw, "hud").wire) || void 0 === Uw ? void 0 : Uw[1]) && void 0 !== Pw ? Pw : "lobby");
+      return (0, lP.c)(pw), (0, Fw.useEffect)((() => (0, jw.V)((ww => (0, Mw.jsx)(fP, {
+        store: Dw,
+        variation: uw,
+        state: ww
+      })))), [Dw, uw]), (0, Mw.jsx)(GP, {
+        store: Dw
       })
     }
 
-    function aJ(II) {
-      return (0, FI.jsxs)(FI.Fragment, {
-        children: [(0, FI.jsx)(hJ, {
-          ...II
-        }), (0, FI.jsx)(dJ, {
-          ...II
-        }), (0, FI.jsx)(tI, {
-          ...II
+    function cP(ww) {
+      return (0, Mw.jsxs)(Mw.Fragment, {
+        children: [(0, Mw.jsx)(aP, {
+          ...ww
+        }), (0, Mw.jsx)(OP, {
+          ...ww
+        }), (0, Mw.jsx)(vw, {
+          ...ww
         })]
       })
     }
-    const OJ = "CubeWarfareUi",
-      YJ = "CubeWarfareFfa",
-      RJ = function(II, JI, iI, mI) {
+    const TP = "CubeWarfareUi",
+      JP = "CubeWarfareFfa",
+      VP = function(ww, Pw, Uw, uw) {
         let {
-          localPlayerId: uI
-        } = mI;
-        const xI = new jI,
-          kI = "tdm" === iI ? "tdm" : "ffa";
-        let eI = null,
-          PI = null,
-          DI = null;
+          localPlayerId: Kw
+        } = uw;
+        const tw = new iw,
+          ew = "tdm" === Uw ? "tdm" : "ffa";
+        let Qw = null,
+          hw = null,
+          Ew = null;
         return {
-          onCreate: II => {
-            document.body.classList.add(OJ), document.body.classList.toggle(YJ, "ffa" === kI), PI = new wI.c(II, uI), DI = (0, MI.g)(II), eI = (0, EI.S)((0, pI.createElement)(pI.Fragment, null, (0, pI.createElement)(gI.e, {
-              controller: PI
-            }), (0, pI.createElement)(aJ, {
-              store: xI,
-              votes: DI,
-              variation: kI
+          onCreate: ww => {
+            document.body.classList.add(TP), document.body.classList.toggle(JP, "ffa" === ew), hw = new ow.e(ww, Kw), Ew = (0, Lw.h)(ww), Qw = (0, jw.W)((0, Fw.createElement)(Fw.Fragment, null, (0, Fw.createElement)(pw.d, {
+              controller: hw
+            }), (0, Fw.createElement)(cP, {
+              store: tw,
+              votes: Ew,
+              variation: ew
             })), {
-              content: (0, pI.createElement)(VI, {
-                store: xI,
-                variation: kI
+              content: (0, Fw.createElement)(Bw, {
+                store: tw,
+                variation: ew
               })
             })
           },
           onClose: () => {
-            var II, JI, iI;
-            document.body.classList.remove(OJ, YJ), null === (II = eI) || void 0 === II || II(), eI = null, null === (JI = PI) || void 0 === JI || JI.dispose(), PI = null, null === (iI = DI) || void 0 === iI || iI.dispose(), DI = null
+            var ww, Pw, Uw;
+            document.body.classList.remove(TP, JP), null === (ww = Qw) || void 0 === ww || ww(), Qw = null, null === (Pw = hw) || void 0 === Pw || Pw.dispose(), hw = null, null === (Uw = Ew) || void 0 === Uw || Uw.dispose(), Ew = null
           },
-          onAfterRender: (II, JI) => {
-            var iI;
-            null === (iI = PI) || void 0 === iI || iI.frame(JI.cameraHeading)
+          onAfterRender: (ww, Pw) => {
+            var Uw;
+            null === (Uw = hw) || void 0 === Uw || Uw.frame(Pw.cameraHeading)
           },
-          onReceivedMessageFromServer: (II, JI) => {
-            if (xI.jx(II, JI), II === rI) {
-              var iI;
-              const II = xI.get("lobby").wire;
-              null === (iI = DI) || void 0 === iI || iI.onCards("lobby" === II[0] ? II[9] : [])
+          onReceivedMessageFromServer: (ww, Pw) => {
+            if (tw.Gt(ww, Pw), ww === Dw) {
+              var Uw;
+              const ww = tw.get("lobby").wire;
+              null === (Uw = Ew) || void 0 === Uw || Uw.onCards("lobby" === ww[0] ? ww[9] : [])
             }
           }
         }
       }
   },
-  67139: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => mI
+  66627: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => uw
     });
-    var pI = iI(66),
-      rI = iI(1453);
-    const mI = (0, pI.memo)((function(II) {
+    var Fw = Uw(76),
+      Dw = Uw(1428);
+    const uw = (0, Fw.memo)((function(ww) {
       let {
-        controller: JI
-      } = II;
-      return (0, rI.jsxs)("div", {
+        controller: Pw
+      } = ww;
+      return (0, Dw.jsxs)("div", {
         className: "DamageFeedback",
-        ref: JI.bindElement,
-        children: [(0, rI.jsx)("div", {
+        ref: Pw.bindElement,
+        children: [(0, Dw.jsx)("div", {
           className: "DamageFeedbackLow",
-          children: (0, rI.jsx)("div", {
+          children: (0, Dw.jsx)("div", {
             className: "DamageFeedbackShade"
           })
-        }), (0, rI.jsx)("div", {
+        }), (0, Dw.jsx)("div", {
           className: "DamageFeedbackArcs"
         })]
       })
     }))
   },
-  67137: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => MI
+  66624: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Lw
     });
-    var pI = iI(4389),
-      rI = iI(19);
-    const mI = "DamageFeedbackArcsShown",
-      EI = "DamageFeedbackLowShown",
-      gI = .45,
-      wI = .2;
-    class MI {
-      constructor(II, JI) {
+    var Fw = Uw(4332),
+      Dw = Uw(25);
+    const uw = "DamageFeedbackArcsShown",
+      jw = "DamageFeedbackLowShown",
+      pw = .45,
+      ow = .2;
+    class Lw {
+      constructor(ww, Pw) {
         let {
-          arcs: iI = !0,
-          edgeGlow: pI = !0,
-          lowHealthShade: mI = !0,
-          enabled: EI = !0
+          arcs: Uw = !0,
+          edgeGlow: Fw = !0,
+          lowHealthShade: uw = !0,
+          enabled: jw = !0
         } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.api = II, this.localPlayerId = JI, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
+        this.api = ww, this.localPlayerId = Pw, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
           frac: 0,
           at: -1 / 0
-        }, this.maxHealth = null, this.am = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.readWatching = void 0, this.bindElement = II => {
-          var JI, iI;
-          this.clearHits(), this.root = II, this.lowLayer = null !== (JI = null === II || void 0 === II ? void 0 : II.querySelector(".DamageFeedbackLow")) && void 0 !== JI ? JI : null, this.arcLayer = null !== (iI = null === II || void 0 === II ? void 0 : II.querySelector(".DamageFeedbackArcs")) && void 0 !== iI ? iI : null, this.showRoot(), this.drawLow()
+        }, this.maxHealth = null, this.ku = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.readWatching = void 0, this.bindElement = ww => {
+          var Pw, Uw;
+          this.clearHits(), this.root = ww, this.lowLayer = null !== (Pw = null === ww || void 0 === ww ? void 0 : ww.querySelector(".DamageFeedbackLow")) && void 0 !== Pw ? Pw : null, this.arcLayer = null !== (Uw = null === ww || void 0 === ww ? void 0 : ww.querySelector(".DamageFeedbackArcs")) && void 0 !== Uw ? Uw : null, this.showRoot(), this.drawLow()
         }, this.parts = {
-          arcs: iI,
-          edgeGlow: pI,
-          lowHealthShade: mI
-        }, this.enabled = EI, this.token = rI.p.subscribe("damagedByOtherPlayer", (II => {
+          arcs: Uw,
+          edgeGlow: Fw,
+          lowHealthShade: uw
+        }, this.enabled = jw, this.token = Dw.l.subscribe("damagedByOtherPlayer", (ww => {
           let {
-            direction: JI,
-            Tm: iI
-          } = II;
-          this.onHurt(JI, iI)
+            direction: Pw,
+            Su: Uw
+          } = ww;
+          this.onHurt(Pw, Uw)
         })), this.syncHealth(), this.showBodyClasses()
       }
-      Iy(II) {
-        II !== this.enabled && (this.enabled = II, this.showBodyClasses(), II || this.clearHits(), this.showRoot())
+      XM(ww) {
+        ww !== this.enabled && (this.enabled = ww, this.showBodyClasses(), ww || this.clearHits(), this.showRoot())
       }
-      frame(II) {
-        this.syncHealth(), this.cameraHeading = II;
-        for (const JI of this.arcs) this.drawArcAngle(JI)
+      frame(ww) {
+        this.syncHealth(), this.cameraHeading = ww;
+        for (const Pw of this.arcs) this.drawArcAngle(Pw)
       }
       dispose() {
-        rI.p.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(mI, EI)
+        Dw.l.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(uw, jw)
       }
       showBodyClasses() {
-        document.body.classList.toggle(mI, this.enabled && this.parts.arcs), document.body.classList.toggle(EI, this.enabled && this.parts.lowHealthShade)
+        document.body.classList.toggle(uw, this.enabled && this.parts.arcs), document.body.classList.toggle(jw, this.enabled && this.parts.lowHealthShade)
       }
       showRoot() {
         this.root && (this.root.style.display = this.enabled ? "" : "none")
       }
       syncHealth() {
-        var II;
-        const JI = this.api.getClientOption(this.localPlayerId, "_spectatorHud"),
-          iI = null !== (II = null === JI || void 0 === JI ? void 0 : JI.watchingId) && void 0 !== II ? II : null;
-        iI !== this.readWatching && (void 0 !== this.readWatching && (this.readHealth = NaN, this.lastHealthPool = null, this.lastDrop = {
+        var ww;
+        const Pw = this.api.getClientOption(this.localPlayerId, "_spectatorHud"),
+          Uw = null !== (ww = null === Pw || void 0 === Pw ? void 0 : Pw.watchingId) && void 0 !== ww ? ww : null;
+        Uw !== this.readWatching && (void 0 !== this.readWatching && (this.readHealth = NaN, this.lastHealthPool = null, this.lastDrop = {
           frac: 0,
           at: -1 / 0
-        }, this.clearHits()), this.readWatching = iI);
-        const rI = (0, pI.e)(JI, "_health", this.api.getClientOption(this.localPlayerId, "_health")),
-          mI = (0, pI.e)(JI, "_shield", this.api.getClientOption(this.localPlayerId, "_shield")),
-          EI = (0, pI.e)(JI, "_totalMaxHealth", this.api.getClientOption(this.localPlayerId, "_totalMaxHealth"));
-        if (Object.is(rI, this.readHealth) && Object.is(mI, this.readShield) && Object.is(EI, this.readMaxHealth)) return;
-        if (this.readHealth = rI, this.readShield = mI, this.readMaxHealth = EI, null === rI || void 0 === rI || !EI) return this.lastHealthPool = null, this.maxHealth = null, this.am = 1, this.dead = !1, void this.drawLow();
-        const gI = rI + (null !== mI && void 0 !== mI ? mI : 0);
-        if (null !== this.lastHealthPool && gI < this.lastHealthPool) {
-          const II = performance.now(),
-            JI = (this.lastHealthPool - gI) / EI;
-          this.lastDrop = II - this.lastDrop.at < 300 ? {
-            frac: this.lastDrop.frac + JI,
+        }, this.clearHits()), this.readWatching = Uw);
+        const Dw = (0, Fw.f)(Pw, "_health", this.api.getClientOption(this.localPlayerId, "_health")),
+          uw = (0, Fw.f)(Pw, "_shield", this.api.getClientOption(this.localPlayerId, "_shield")),
+          jw = (0, Fw.f)(Pw, "_totalMaxHealth", this.api.getClientOption(this.localPlayerId, "_totalMaxHealth"));
+        if (Object.is(Dw, this.readHealth) && Object.is(uw, this.readShield) && Object.is(jw, this.readMaxHealth)) return;
+        if (this.readHealth = Dw, this.readShield = uw, this.readMaxHealth = jw, null === Dw || void 0 === Dw || !jw) return this.lastHealthPool = null, this.maxHealth = null, this.ku = 1, this.dead = !1, void this.drawLow();
+        const pw = Dw + (null !== uw && void 0 !== uw ? uw : 0);
+        if (null !== this.lastHealthPool && pw < this.lastHealthPool) {
+          const ww = performance.now(),
+            Pw = (this.lastHealthPool - pw) / jw;
+          this.lastDrop = ww - this.lastDrop.at < 300 ? {
+            frac: this.lastDrop.frac + Pw,
             at: this.lastDrop.at
           } : {
-            frac: JI,
-            at: II
+            frac: Pw,
+            at: ww
           }
         }
-        this.dead = rI <= 0, this.dead && this.clearHits(), this.lastHealthPool = gI, this.maxHealth = EI, this.am = rI > 0 ? rI / EI : 1, this.drawLow()
+        this.dead = Dw <= 0, this.dead && this.clearHits(), this.lastHealthPool = pw, this.maxHealth = jw, this.ku = Dw > 0 ? Dw / jw : 1, this.drawLow()
       }
-      onHurt(II, JI) {
+      onHurt(ww, Pw) {
         if (this.syncHealth(), this.dead || !this.enabled) return;
-        const iI = Math.min(1, this.takeDamageFrac(JI) / .3);
-        null !== II && this.parts.arcs && this.showArc(II, iI), this.parts.edgeGlow && this.flashEdge(null === II ? null : II - this.cameraHeading, .4 + .6 * iI)
+        const Uw = Math.min(1, this.takeDamageFrac(Pw) / .3);
+        null !== ww && this.parts.arcs && this.showArc(ww, Uw), this.parts.edgeGlow && this.flashEdge(null === ww ? null : ww - this.cameraHeading, .4 + .6 * Uw)
       }
-      takeDamageFrac(II) {
-        if (void 0 !== II && this.maxHealth) return II / this.maxHealth;
+      takeDamageFrac(ww) {
+        if (void 0 !== ww && this.maxHealth) return ww / this.maxHealth;
         if (performance.now() - this.lastDrop.at >= 300) return .12;
         const {
-          frac: JI
+          frac: Pw
         } = this.lastDrop;
         return this.lastDrop = {
           frac: 0,
           at: -1 / 0
-        }, JI
+        }, Pw
       }
       drawLow() {
         if (!this.lowLayer || !this.parts.lowHealthShade) return;
-        const II = xI((gI - this.am) / .25),
-          JI = xI((wI - this.am) / .15000000000000002),
-          iI = this.am < gI;
-        this.lowLayer.classList.toggle("Active", iI), this.lowLayer.classList.toggle("Critical", this.am < wI), this.lowLayer.style.opacity = String(iI ? .55 + .3 * II + .15 * JI : 0)
+        const ww = tw((pw - this.ku) / .25),
+          Pw = tw((ow - this.ku) / .15000000000000002),
+          Uw = this.ku < pw;
+        this.lowLayer.classList.toggle("Active", Uw), this.lowLayer.classList.toggle("Critical", this.ku < ow), this.lowLayer.style.opacity = String(Uw ? .55 + .3 * ww + .15 * Pw : 0)
       }
-      showArc(II, JI) {
-        var iI, pI;
+      showArc(ww, Pw) {
+        var Uw, Fw;
         if (!this.arcLayer) return;
-        let rI = this.arcs.find((JI => uI(JI.direction, II) < .6));
-        if (!rI) {
-          const JI = document.createElement("div");
-          JI.className = "DamageFeedbackArc", JI.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(JI), rI = {
-            element: JI,
-            direction: II,
+        let Dw = this.arcs.find((Pw => Kw(Pw.direction, ww) < .6));
+        if (!Dw) {
+          const Pw = document.createElement("div");
+          Pw.className = "DamageFeedbackArc", Pw.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(Pw), Dw = {
+            element: Pw,
+            direction: ww,
             drawnAngle: null,
             fade: null,
             pop: null
-          }, this.arcs.push(rI)
+          }, this.arcs.push(Dw)
         }
-        rI.direction = II, this.drawArcAngle(rI);
-        const mI = rI.fade ? Number(getComputedStyle(rI.element).opacity) : 0;
-        null === (iI = rI.fade) || void 0 === iI || iI.cancel(), null === (pI = rI.pop) || void 0 === pI || pI.cancel(), rI.element.style.opacity = "1";
-        const EI = rI.element.animate([{
-          opacity: mI
+        Dw.direction = ww, this.drawArcAngle(Dw);
+        const uw = Dw.fade ? Number(getComputedStyle(Dw.element).opacity) : 0;
+        null === (Uw = Dw.fade) || void 0 === Uw || Uw.cancel(), null === (Fw = Dw.pop) || void 0 === Fw || Fw.cancel(), Dw.element.style.opacity = "1";
+        const jw = Dw.element.animate([{
+          opacity: uw
         }, {
           opacity: 1
         }], 144);
-        rI.fade = EI, rI.pop = rI.element.animate([{
-          scale: 1.1 + (1.16 - 1.1) * JI
+        Dw.fade = jw, Dw.pop = Dw.element.animate([{
+          scale: 1.1 + (1.16 - 1.1) * Pw
         }, {
           scale: 1
         }], {
           duration: 160,
           easing: "cubic-bezier(0.2, 0.7, 0.3, 1)"
         });
-        const gI = rI;
-        EI.onfinish = () => {
-          if (gI.fade !== EI) return;
-          const II = gI.element.animate([{
+        const pw = Dw;
+        jw.onfinish = () => {
+          if (pw.fade !== jw) return;
+          const ww = pw.element.animate([{
             opacity: 1
           }, {
             opacity: 0
@@ -1633,120 +1633,120 @@ export const modules = {
             easing: "cubic-bezier(0.4, 0, 0.7, 1)",
             fill: "forwards"
           });
-          II.startTime = EI.startTime, gI.fade = II, II.onfinish = () => {
-            gI.fade === II && (gI.element.remove(), kI(this.arcs, gI))
+          ww.startTime = jw.startTime, pw.fade = ww, ww.onfinish = () => {
+            pw.fade === ww && (pw.element.remove(), ew(this.arcs, pw))
           }
         }
       }
-      drawArcAngle(II) {
-        const JI = II.direction - this.cameraHeading;
-        (null === II.drawnAngle || Math.abs(JI - II.drawnAngle) > .005) && (II.drawnAngle = JI, II.element.style.rotate = `${JI}rad`)
+      drawArcAngle(ww) {
+        const Pw = ww.direction - this.cameraHeading;
+        (null === ww.drawnAngle || Math.abs(Pw - ww.drawnAngle) > .005) && (ww.drawnAngle = Pw, ww.element.style.rotate = `${Pw}rad`)
       }
-      flashEdge(II, JI) {
-        var iI, pI, rI;
+      flashEdge(ww, Pw) {
+        var Uw, Fw, Dw;
         if (!this.root) return;
-        let mI = this.flashes.find((JI => null === JI.angle || null === II ? JI.angle === II : uI(JI.angle, II) < .5));
-        if (!mI) {
-          const JI = document.createElement("div");
-          JI.className = "DamageFeedbackFlash";
-          const iI = JI.appendChild(document.createElement("div"));
-          iI.className = "DamageFeedbackFlashGlow", this.root.insertBefore(JI, this.arcLayer), mI = {
-            element: JI,
-            glow: iI,
-            angle: II,
+        let uw = this.flashes.find((Pw => null === Pw.angle || null === ww ? Pw.angle === ww : Kw(Pw.angle, ww) < .5));
+        if (!uw) {
+          const Pw = document.createElement("div");
+          Pw.className = "DamageFeedbackFlash";
+          const Uw = Pw.appendChild(document.createElement("div"));
+          Uw.className = "DamageFeedbackFlashGlow", this.root.insertBefore(Pw, this.arcLayer), uw = {
+            element: Pw,
+            glow: Uw,
+            angle: ww,
             level: 0,
             animation: null
-          }, this.flashes.push(mI)
+          }, this.flashes.push(uw)
         }
-        const EI = null === (iI = mI.animation) || void 0 === iI || null === (pI = iI.effect) || void 0 === pI ? void 0 : pI.getComputedTiming().progress,
-          gI = null === EI || void 0 === EI ? 0 : mI.level * (1 - EI);
-        mI.level = Math.min(1, Math.max(JI, gI + .6 * JI)), mI.angle = II;
+        const jw = null === (Uw = uw.animation) || void 0 === Uw || null === (Fw = Uw.effect) || void 0 === Fw ? void 0 : Fw.getComputedTiming().progress,
+          pw = null === jw || void 0 === jw ? 0 : uw.level * (1 - jw);
+        uw.level = Math.min(1, Math.max(Pw, pw + .6 * Pw)), uw.angle = ww;
         const {
-          x: wI,
-          y: MI,
-          rx: xI,
-          ry: eI
-        } = function(II, JI) {
-          const iI = window.innerWidth,
-            pI = window.innerHeight;
-          if (null === II) return {
-            x: iI / 2,
-            y: pI / 2,
+          x: ow,
+          y: Lw,
+          rx: tw,
+          ry: Qw
+        } = function(ww, Pw) {
+          const Uw = window.innerWidth,
+            Fw = window.innerHeight;
+          if (null === ww) return {
+            x: Uw / 2,
+            y: Fw / 2,
             rx: 0,
             ry: 0
           };
-          const rI = Math.sin(II),
-            mI = -Math.cos(II),
-            EI = iI / 2 / Math.max(1e-6, Math.abs(rI)),
-            gI = pI / 2 / Math.max(1e-6, Math.abs(mI)),
-            wI = Math.min(EI, gI),
-            MI = Math.round(iI / 2 + rI * wI),
-            uI = Math.round(pI / 2 + mI * wI),
-            xI = pI / 100 * (.85 + .25 * JI),
-            kI = EI <= gI,
-            eI = Math.round((kI ? 30 : 74) * xI),
-            PI = Math.round((kI ? 58 : 26) * xI);
+          const Dw = Math.sin(ww),
+            uw = -Math.cos(ww),
+            jw = Uw / 2 / Math.max(1e-6, Math.abs(Dw)),
+            pw = Fw / 2 / Math.max(1e-6, Math.abs(uw)),
+            ow = Math.min(jw, pw),
+            Lw = Math.round(Uw / 2 + Dw * ow),
+            Kw = Math.round(Fw / 2 + uw * ow),
+            tw = Fw / 100 * (.85 + .25 * Pw),
+            ew = jw <= pw,
+            Qw = Math.round((ew ? 30 : 74) * tw),
+            hw = Math.round((ew ? 58 : 26) * tw);
           return {
-            x: MI,
-            y: uI,
-            rx: eI,
-            ry: PI
+            x: Lw,
+            y: Kw,
+            rx: Qw,
+            ry: hw
           }
-        }(II, mI.level), {
-          style: PI
-        } = mI.glow;
-        mI.glow.classList.toggle("Everywhere", null === II), PI.setProperty("--glowX", `${wI}px`), PI.setProperty("--glowY", `${MI}px`), PI.setProperty("--glowRx", `${xI}px`), PI.setProperty("--glowRy", `${eI}px`), mI.element.style.transformOrigin = `${wI}px ${MI}px`, null === (rI = mI.animation) || void 0 === rI || rI.cancel();
-        const DI = mI.element.animate([{
+        }(ww, uw.level), {
+          style: hw
+        } = uw.glow;
+        uw.glow.classList.toggle("Everywhere", null === ww), hw.setProperty("--glowX", `${ow}px`), hw.setProperty("--glowY", `${Lw}px`), hw.setProperty("--glowRx", `${tw}px`), hw.setProperty("--glowRy", `${Qw}px`), uw.element.style.transformOrigin = `${ow}px ${Lw}px`, null === (Dw = uw.animation) || void 0 === Dw || Dw.cancel();
+        const Ew = uw.element.animate([{
           opacity: 0,
           scale: .82,
           easing: "cubic-bezier(0.2, 0.8, 0.3, 1)"
         }, {
-          opacity: mI.level,
+          opacity: uw.level,
           scale: 1,
           offset: .12,
           easing: "linear"
         }, {
-          opacity: .8 * mI.level,
+          opacity: .8 * uw.level,
           offset: .38,
           easing: "cubic-bezier(0.4, 0, 0.7, 1)"
         }, {
           opacity: 0,
           scale: .92
         }], {
-          duration: 520 + 180 * mI.level
+          duration: 520 + 180 * uw.level
         });
-        mI.animation = DI;
-        const LI = mI;
-        DI.onfinish = () => {
-          LI.animation === DI && (LI.element.remove(), kI(this.flashes, LI))
+        uw.animation = Ew;
+        const Zw = uw;
+        Ew.onfinish = () => {
+          Zw.animation === Ew && (Zw.element.remove(), ew(this.flashes, Zw))
         }
       }
       clearHits() {
-        for (const pI of this.arcs) {
-          var II, JI;
-          null === (II = pI.fade) || void 0 === II || II.cancel(), pI.fade = null, null === (JI = pI.pop) || void 0 === JI || JI.cancel(), pI.element.remove()
+        for (const Fw of this.arcs) {
+          var ww, Pw;
+          null === (ww = Fw.fade) || void 0 === ww || ww.cancel(), Fw.fade = null, null === (Pw = Fw.pop) || void 0 === Pw || Pw.cancel(), Fw.element.remove()
         }
         this.arcs.length = 0;
-        for (const pI of this.flashes) {
-          var iI;
-          null === (iI = pI.animation) || void 0 === iI || iI.cancel(), pI.element.remove()
+        for (const Fw of this.flashes) {
+          var Uw;
+          null === (Uw = Fw.animation) || void 0 === Uw || Uw.cancel(), Fw.element.remove()
         }
         this.flashes.length = 0
       }
     }
 
-    function uI(II, JI) {
-      return Math.abs(Math.atan2(Math.sin(II - JI), Math.cos(II - JI)))
+    function Kw(ww, Pw) {
+      return Math.abs(Math.atan2(Math.sin(ww - Pw), Math.cos(ww - Pw)))
     }
 
-    function xI(II) {
-      return Math.max(0, Math.min(1, II))
+    function tw(ww) {
+      return Math.max(0, Math.min(1, ww))
     }
 
-    function kI(II, JI) {
-      const iI = II.indexOf(JI); - 1 !== iI && II.splice(iI, 1)
+    function ew(ww, Pw) {
+      const Uw = ww.indexOf(Pw); - 1 !== Uw && ww.splice(Uw, 1)
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

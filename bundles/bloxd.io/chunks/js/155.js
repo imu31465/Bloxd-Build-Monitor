@@ -1,196 +1,196 @@
 export const id = 155;
 export const ids = [155];
 export const modules = {
-  38303: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => wI
+  37969: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => ow
     });
-    var pI = iI(1427),
-      rI = iI.n(pI),
-      mI = iI(66),
-      EI = iI(7136),
-      gI = iI(1453);
+    var Fw = Uw(1390),
+      Dw = Uw.n(Fw),
+      uw = Uw(76),
+      jw = Uw(7036),
+      pw = Uw(1428);
 
-    function wI(II) {
+    function ow(ww) {
       let {
-        locked: JI,
-        children: iI
-      } = II;
-      const pI = (0, mI.useRef)(null),
-        wI = (0, EI.e)(pI, "y");
-      return (0, gI.jsx)("div", {
-        ref: pI,
-        className: rI()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: wI.before,
-          CreateCustomLobbyBodyMoreBelow: wI.after
+        locked: Pw,
+        children: Uw
+      } = ww;
+      const Fw = (0, uw.useRef)(null),
+        ow = (0, jw.g)(Fw, "y");
+      return (0, pw.jsx)("div", {
+        ref: Fw,
+        className: Dw()("CreateCustomLobbyBody", {
+          CreateCustomLobbyBodyMoreAbove: ow.before,
+          CreateCustomLobbyBodyMoreBelow: ow.after
         }),
-        "data-pad-ignore": JI || void 0,
-        children: iI
+        "data-pad-ignore": Pw || void 0,
+        children: Uw
       })
     }
   },
-  42132: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      showFirstWorldSetupPopup: () => XI
+  41681: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      showFirstWorldSetupPopup: () => gw
     });
-    iI(7998), iI(38283);
-    var pI = iI(7172),
-      rI = iI(66),
-      mI = iI(3132),
-      EI = iI(1566),
-      gI = iI(1857),
-      wI = iI(38303),
-      MI = iI(1908),
-      uI = iI(8e3),
-      xI = iI(2008),
-      kI = iI(1674),
-      eI = iI(3028),
-      PI = iI(38295),
-      DI = iI(7170),
-      LI = iI(1453);
+    Uw(7935), Uw(37956);
+    var Fw = Uw(7080),
+      Dw = Uw(76),
+      uw = Uw(3096),
+      jw = Uw(1527),
+      pw = Uw(1813),
+      ow = Uw(37969),
+      Lw = Uw(1853),
+      Kw = Uw(7939),
+      tw = Uw(1943),
+      ew = Uw(1629),
+      Qw = Uw(3002),
+      hw = Uw(37961),
+      Ew = Uw(7078),
+      Zw = Uw(1428);
 
-    function XI(II) {
-      const JI = {
+    function gw(ww) {
+      const Pw = {
         requested: !1,
         closed: !1,
         requestClose: () => {}
       };
-      gI.NotificationProvider.showCustomPopup({
-        body: iI => (0, LI.jsx)(HI, {
-          flow: JI,
-          close: iI,
-          ...II
+      pw.NotificationProvider.showCustomPopup({
+        body: Uw => (0, Zw.jsx)(Ww, {
+          flow: Pw,
+          close: Uw,
+          ...ww
         }),
         middleScreenPopupClassName: "CreateCustomLobbyPopup",
         ignoreBackgroundPress: !0,
         onExitButton: () => {
-          JI.requestClose("x")
+          Pw.requestClose("x")
         },
         dismiss: () => {
-          JI.requestClose("back")
+          Pw.requestClose("back")
         },
         onClose: () => {
-          JI.closed = !0, JI.requested || (0, DI.n)("none")
+          Pw.closed = !0, Pw.requested || (0, Ew.m)("none")
         }
       })
     }
 
-    function HI(II) {
+    function Ww(ww) {
       let {
-        flow: JI,
-        close: iI,
-        onCreating: gI,
-        onCreated: XI,
-        onFailedClosed: HI,
-        join: qI
-      } = II;
+        flow: Pw,
+        close: Uw,
+        onCreating: pw,
+        onCreated: gw,
+        onFailedClosed: Ww,
+        join: nw
+      } = ww;
       const {
-        t: hI
-      } = (0, EI.D)(), [ZI, KI] = (0, rI.useState)(pI.v), [yI, cI] = (0, rI.useState)(!1), [nI, CI] = (0, rI.useState)(!1), [FI, NI] = (0, rI.useState)(""), AI = (0, rI.useRef)(performance.now()), VI = (0, eI.b)();
-      (0, rI.useEffect)((() => {
-        (0, DI.t)()
+        t: sw
+      } = (0, jw.F)(), [aw, Aw] = (0, Dw.useState)(Fw.t), [lw, dw] = (0, Dw.useState)(!1), [Hw, qw] = (0, Dw.useState)(!1), [Mw, mw] = (0, Dw.useState)(""), fw = (0, Dw.useRef)(performance.now()), Bw = (0, Qw.b)();
+      (0, Dw.useEffect)((() => {
+        (0, Ew.s)()
       }), []);
-      const bI = () => (performance.now() - AI.current) / 1e3,
-        WI = II => ({
-          isEnabled: () => ZI.plugins[II],
-          Iy: JI => {
-            (0, DI.q)({
-              plugin: II,
-              enabled: JI
-            }), KI({
-              ...ZI,
+      const zw = () => (performance.now() - fw.current) / 1e3,
+        Yw = ww => ({
+          isEnabled: () => aw.plugins[ww],
+          XM: Pw => {
+            (0, Ew.o)({
+              plugin: ww,
+              enabled: Pw
+            }), Aw({
+              ...aw,
               plugins: {
-                ...ZI.plugins,
-                [II]: JI
+                ...aw.plugins,
+                [ww]: Pw
               }
             })
           }
         }),
-        GI = II => {
-          (0, DI.i)(II, bI()), JI.requested = !0, CI(!0), gI(!0), NI(""), (0, DI.r)(ZI), mI.d.createPersonalWorld(ZI).then((II => {
-            gI(!1);
-            const pI = XI(II);
-            !JI.closed && VI.current ? (iI(), qI(II)) : pI || (0, DI.n)("Px")
-          }), (II => {
-            if (console.error("Failed to create personal world:", II), gI(!1), JI.requested = !1, JI.closed || !VI.current) return (0, DI.n)("none"), void HI(II);
-            NI(II.message), CI(!1)
+        Sw = ww => {
+          (0, Ew.k)(ww, zw()), Pw.requested = !0, qw(!0), pw(!0), mw(""), (0, Ew.p)(aw), uw.d.createPersonalWorld(aw).then((ww => {
+            pw(!1);
+            const Fw = gw(ww);
+            !Pw.closed && Bw.current ? (Uw(), nw(ww)) : Fw || (0, Ew.m)("Qt")
+          }), (ww => {
+            if (console.error("Failed to create personal world:", ww), pw(!1), Pw.requested = !1, Pw.closed || !Bw.current) return (0, Ew.m)("none"), void Ww(ww);
+            mw(ww.message), qw(!1)
           }))
         };
-      (0, rI.useLayoutEffect)((() => {
-        JI.requestClose = II => {
-          if (JI.requested || FI) return (0, DI.i)(II, bI()), void iI();
-          GI(II)
+      (0, Dw.useLayoutEffect)((() => {
+        Pw.requestClose = ww => {
+          if (Pw.requested || Mw) return (0, Ew.k)(ww, zw()), void Uw();
+          Sw(ww)
         }
       }));
-      const jI = (0, DI.f)(ZI, hI);
-      return (0, LI.jsxs)("div", {
+      const iw = (0, Ew.g)(aw, sw);
+      return (0, Zw.jsxs)("div", {
         className: "CreateCustomLobby FirstWorldSetup",
-        children: [(0, LI.jsx)(kI.b, {
-          children: hI("homePage:myWorld")
-        }), (0, LI.jsxs)("div", {
+        children: [(0, Zw.jsx)(ew.c, {
+          children: sw("homePage:myWorld")
+        }), (0, Zw.jsxs)("div", {
           className: "FirstWorldSetupLead",
-          children: [(0, LI.jsx)("div", {
+          children: [(0, Zw.jsx)("div", {
             className: "FirstWorldSetupSummary",
-            children: jI
-          }), (0, LI.jsx)(xI.p, {
+            children: iw
+          }), (0, Zw.jsx)(tw.n, {
             className: "FirstWorldSetupPlay",
             padDefaultFocus: !0,
-            loading: nI,
+            loading: Hw,
             onClick: () => {
-              GI("play")
+              Sw("play")
             },
-            children: hI("general:play")
-          }), FI && (0, LI.jsx)("div", {
+            children: sw("general:play")
+          }), Mw && (0, Zw.jsx)("div", {
             className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: FI
-          }), (0, LI.jsxs)("button", {
+            children: Mw
+          }), (0, Zw.jsxs)("button", {
             type: "button",
             className: "FirstWorldSetupCustomise",
-            "aria-expanded": yI,
-            disabled: nI,
+            "aria-expanded": lw,
+            disabled: Hw,
             onClick: () => {
-              yI || (0, DI.k)(), cI(!yI)
+              lw || (0, Ew.l)(), dw(!lw)
             },
-            children: [hI("general:customize"), (0, LI.jsx)(MI.d, {
-              name: yI ? "caret-up" : "caret-down"
+            children: [sw("general:customize"), (0, Zw.jsx)(Lw.b, {
+              name: lw ? "caret-up" : "caret-down"
             })]
           })]
-        }), yI && (0, LI.jsx)(wI.e, {
-          locked: nI,
-          children: (0, LI.jsxs)("div", {
+        }), lw && (0, Zw.jsx)(ow.d, {
+          locked: Hw,
+          children: (0, Zw.jsxs)("div", {
             className: "CreateCustomLobbyFields",
-            children: [(0, LI.jsx)(PI.d, {
-              value: ZI.defaultGamemode,
-              onChange: II => {
-                (0, pI.x)(II) && II !== ZI.defaultGamemode && ((0, DI.q)({
-                  defaultGamemode: II
-                }), KI({
-                  ...ZI,
-                  defaultGamemode: II
+            children: [(0, Zw.jsx)(hw.d, {
+              value: aw.defaultGamemode,
+              onChange: ww => {
+                (0, Fw.u)(ww) && ww !== aw.defaultGamemode && ((0, Ew.o)({
+                  defaultGamemode: ww
+                }), Aw({
+                  ...aw,
+                  defaultGamemode: ww
                 }))
               },
               showAll: !1,
-              disabled: nI
-            }), (0, LI.jsx)(PI.h, {
-              mapTypes: pI.d,
-              value: ZI.mapType,
-              onChange: II => {
-                (0, pI.z)(II) && II !== ZI.mapType && ((0, DI.q)({
-                  mapType: II
-                }), KI({
-                  ...ZI,
-                  mapType: II
+              disabled: Hw
+            }), (0, Zw.jsx)(hw.f, {
+              mapTypes: Fw.j,
+              value: aw.mapType,
+              onChange: ww => {
+                (0, Fw.x)(ww) && ww !== aw.mapType && ((0, Ew.o)({
+                  mapType: ww
+                }), Aw({
+                  ...aw,
+                  mapType: ww
                 }))
               },
               showAll: !1,
-              disabled: nI
-            }), (0, LI.jsx)(uI.b, {
+              disabled: Hw
+            }), (0, Zw.jsx)(Kw.d, {
               callbacks: {
-                dayNight: WI("dayNight"),
-                fallDamage: WI("fallDamage"),
-                survivalGuns: WI("survivalGuns")
+                dayNight: Yw("dayNight"),
+                fallDamage: Yw("fallDamage"),
+                survivalGuns: Yw("survivalGuns")
               },
-              disabled: nI,
+              disabled: Hw,
               advancedMode: !1
             })]
           })
@@ -198,93 +198,93 @@ export const modules = {
       })
     }
   },
-  8e3: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => uI
+  7939: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => Kw
     });
-    var pI = iI(1427),
-      rI = iI.n(pI),
-      mI = iI(7172),
-      EI = iI(1566),
-      gI = iI(1639),
-      wI = iI(1453);
-    const MI = [...mI.g, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
+    var Fw = Uw(1390),
+      Dw = Uw.n(Fw),
+      uw = Uw(7080),
+      jw = Uw(1527),
+      pw = Uw(1597),
+      ow = Uw(1428);
+    const Lw = [...uw.n, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
 
-    function uI(II) {
+    function Kw(ww) {
       const {
-        disabled: JI,
-        hideWrapper: iI
-      } = II, {
-        t: pI
-      } = (0, EI.D)(), rI = (II.advancedMode ? MI.map((JI => [JI, II.callbacks[JI]])) : mI.g.map((JI => [JI, II.callbacks[JI]]))).map((II => {
-        let [iI, pI] = II;
-        return (0, wI.jsx)(xI, {
-          plugin: iI,
-          callbacks: pI,
-          disabled: JI
-        }, iI)
+        disabled: Pw,
+        hideWrapper: Uw
+      } = ww, {
+        t: Fw
+      } = (0, jw.F)(), Dw = (ww.advancedMode ? Lw.map((Pw => [Pw, ww.callbacks[Pw]])) : uw.n.map((Pw => [Pw, ww.callbacks[Pw]]))).map((ww => {
+        let [Uw, Fw] = ww;
+        return (0, ow.jsx)(tw, {
+          plugin: Uw,
+          callbacks: Fw,
+          disabled: Pw
+        }, Uw)
       }));
-      return iI ? (0, wI.jsx)("div", {
+      return Uw ? (0, ow.jsx)("div", {
         className: "PluginsGrid",
-        children: rI
-      }) : (0, wI.jsxs)("div", {
+        children: Dw
+      }) : (0, ow.jsxs)("div", {
         className: "BloxdForm",
-        children: [(0, wI.jsx)("div", {
+        children: [(0, ow.jsx)("div", {
           className: "SectionTitle",
-          children: pI("worldBuilder:pluginsSection")
-        }), (0, wI.jsx)(gI.d, {
+          children: Fw("worldBuilder:pluginsSection")
+        }), (0, ow.jsx)(pw.d, {
           level: 2,
           className: "PluginsGrid SectionBody",
-          children: rI
+          children: Dw
         })]
       })
     }
 
-    function xI(II) {
+    function tw(ww) {
       let {
-        plugin: JI,
+        plugin: Pw,
         callbacks: {
-          isEnabled: iI,
-          Iy: pI
+          isEnabled: Uw,
+          XM: Fw
         },
-        disabled: mI
-      } = II;
+        disabled: uw
+      } = ww;
       const {
-        t: MI
-      } = (0, EI.D)(), uI = iI();
-      return (0, wI.jsxs)(gI.d, {
+        t: Lw
+      } = (0, jw.F)(), Kw = Uw();
+      return (0, ow.jsxs)(pw.d, {
         level: 2,
-        className: rI()("PluginCard", {
-          PluginCardEnabled: uI,
-          PluginCardDisabledForm: mI
+        className: Dw()("PluginCard", {
+          PluginCardEnabled: Kw,
+          PluginCardDisabledForm: uw
         }),
         "data-pad-focusable": !0,
-        "aria-disabled": mI || void 0,
+        "aria-disabled": uw || void 0,
         onClick: () => {
-          mI || pI(!uI)
+          uw || Fw(!Kw)
         },
-        children: [(0, wI.jsx)("div", {
+        children: [(0, ow.jsx)("div", {
           className: "PluginCardIcon",
-          children: (0, wI.jsx)("img", {
-            src: `/textures/games/classic/customGames/${JI}.png`,
-            alt: JI
+          children: (0, ow.jsx)("img", {
+            src: `/textures/games/classic/customGames/${Pw}.png`,
+            alt: Pw
           })
-        }), (0, wI.jsxs)("div", {
+        }), (0, ow.jsxs)("div", {
           className: "PluginCardBody",
-          children: [(0, wI.jsx)("div", {
+          children: [(0, ow.jsx)("div", {
             className: "PluginCardTitle",
-            children: MI(kI[JI])
-          }), (0, wI.jsx)("div", {
+            children: Lw(ew[Pw])
+          }), (0, ow.jsx)("div", {
             className: "PluginCardDescription",
-            children: MI(eI[JI])
+            children: Lw(Qw[Pw])
           })]
-        }), (0, wI.jsx)("span", {
+        }), (0, ow.jsx)("span", {
           className: "PluginCardToggleLabel",
-          children: MI(uI ? "general:on" : "general:off")
+          children: Lw(Kw ? "general:on" : "general:off")
         })]
       })
     }
-    const kI = {
+    const ew = {
         fallDamage: "classic:enableFallDamage",
         tpRequests: "classic:enableTpRequests",
         spawnProtection: "classic:enableSpawnProtection",
@@ -293,7 +293,7 @@ export const modules = {
         survivalGuns: "classic:enableSurvivalGuns",
         dayNight: "classic:enableDayNight"
       },
-      eI = {
+      Qw = {
         fallDamage: "classic:enableFallDamageDescription",
         tpRequests: "classic:enableTpRequestsDescription",
         spawnProtection: "classic:enableSpawnProtectionDescription",
@@ -303,99 +303,99 @@ export const modules = {
         dayNight: "classic:enableDayNightDescription"
       }
   },
-  38295: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => uI,
-      h: () => xI
+  37961: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => Kw,
+      f: () => tw
     });
-    var pI = iI(1639),
-      rI = (iI(66), iI(1427)),
-      mI = iI.n(rI),
-      EI = iI(7172),
-      gI = iI(453),
-      wI = iI(1566),
-      MI = iI(1453);
+    var Fw = Uw(1597),
+      Dw = (Uw(76), Uw(1390)),
+      uw = Uw.n(Dw),
+      jw = Uw(7080),
+      pw = Uw(459),
+      ow = Uw(1527),
+      Lw = Uw(1428);
 
-    function uI(II) {
+    function Kw(ww) {
       let {
-        value: JI,
-        onChange: iI,
-        showAll: rI,
-        disabled: uI = !1
-      } = II;
+        value: Pw,
+        onChange: Uw,
+        showAll: Dw,
+        disabled: Kw = !1
+      } = ww;
       const {
-        t: xI
-      } = (0, wI.D)();
-      return (0, MI.jsxs)("div", {
-        className: mI()("BloxdForm GamemodeForm", {
-          BasicOptions: !rI
+        t: tw
+      } = (0, ow.F)();
+      return (0, Lw.jsxs)("div", {
+        className: uw()("BloxdForm GamemodeForm", {
+          BasicOptions: !Dw
         }),
-        children: [(0, MI.jsx)("div", {
+        children: [(0, Lw.jsx)("div", {
           className: "SectionTitle",
-          children: xI("classic:defaultGamemode")
-        }), (0, MI.jsx)(pI.d, {
+          children: tw("classic:defaultGamemode")
+        }), (0, Lw.jsx)(Fw.d, {
           level: 2,
           className: "SectionBody",
-          children: EI.E.map((II => rI || (0, EI.x)(II) ? (0, MI.jsx)("button", {
+          children: jw.C.map((ww => Dw || (0, jw.u)(ww) ? (0, Lw.jsx)("button", {
             type: "button",
-            className: mI()("WorldGamemode", {
-              Selected: JI === II
+            className: uw()("WorldGamemode", {
+              Selected: Pw === ww
             }),
-            disabled: uI,
+            disabled: Kw,
             onClick: () => {
-              iI(II)
+              Uw(ww)
             },
             style: {
-              "--background-image": `url(${gI.z[II]})`
+              "--background-image": `url(${pw.x[ww]})`
             },
-            children: gI.x[II]
-          }, II) : null))
+            children: pw.v[ww]
+          }, ww) : null))
         })]
       })
     }
 
-    function xI(II) {
+    function tw(ww) {
       let {
-        mapTypes: JI,
-        value: iI,
-        onChange: rI,
-        showAll: uI,
-        disabled: xI = !1,
-        children: kI
-      } = II;
+        mapTypes: Pw,
+        value: Uw,
+        onChange: Dw,
+        showAll: Kw,
+        disabled: tw = !1,
+        children: ew
+      } = ww;
       const {
-        t: eI
-      } = (0, wI.D)();
-      return (0, MI.jsxs)("div", {
-        className: mI()("BloxdForm MapTypeForm", {
-          BasicOptions: !uI
+        t: Qw
+      } = (0, ow.F)();
+      return (0, Lw.jsxs)("div", {
+        className: uw()("BloxdForm MapTypeForm", {
+          BasicOptions: !Kw
         }),
-        children: [(0, MI.jsx)("div", {
+        children: [(0, Lw.jsx)("div", {
           className: "SectionTitle",
-          children: eI("customLobby:mapType")
-        }), (0, MI.jsx)(pI.d, {
+          children: Qw("customLobby:mapType")
+        }), (0, Lw.jsx)(Fw.d, {
           level: 2,
           className: "SectionBody",
-          children: JI.map((II => uI || (0, EI.z)(II) ? (0, MI.jsx)("button", {
+          children: Pw.map((ww => Kw || (0, jw.x)(ww) ? (0, Lw.jsx)("button", {
             type: "button",
-            className: mI()("MapType", {
-              Selected: iI === II
+            className: uw()("MapType", {
+              Selected: Uw === ww
             }),
-            disabled: xI,
+            disabled: tw,
             onClick: () => {
-              rI(II)
+              Dw(ww)
             },
             style: {
-              "--background-image": `url(${gI.n[II]})`
+              "--background-image": `url(${pw.l[ww]})`
             },
-            children: gI.m[II]
-          }, II) : null))
-        }), kI]
+            children: pw.i[ww]
+          }, ww) : null))
+        }), ew]
       })
     }
   },
-  7998: () => {},
-  38283: () => {}
+  7935: () => {},
+  37956: () => {}
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

@@ -1,924 +1,924 @@
 export const id = 356;
 export const ids = [356];
 export const modules = {
-  45012: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => BI
+  44475: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => wP
     });
-    var pI = iI(66),
-      rI = iI(88),
-      mI = iI(1427),
-      EI = iI.n(mI),
-      gI = iI(4572),
-      wI = iI(42073),
-      MI = iI(1566),
-      uI = iI(4646),
-      xI = iI(38629),
-      kI = iI(7136),
-      eI = iI(45015),
-      PI = iI(45023),
-      DI = iI(2008),
-      LI = iI(1868),
-      XI = iI(1908),
-      HI = iI(45036),
-      qI = iI(45045),
-      hI = iI(45049),
-      ZI = iI(38350),
-      KI = iI(45060),
-      yI = iI(45063),
-      cI = iI(45066),
-      nI = iI(45074),
-      CI = iI(42071),
-      FI = iI(1639),
-      NI = iI(1453);
+    var Fw = Uw(76),
+      Dw = Uw(97),
+      uw = Uw(1390),
+      jw = Uw.n(uw),
+      pw = Uw(4506),
+      ow = Uw(41611),
+      Lw = Uw(1527),
+      Kw = Uw(4564),
+      tw = Uw(38293),
+      ew = Uw(7036),
+      Qw = Uw(44478),
+      hw = Uw(44480),
+      Ew = Uw(1943),
+      Zw = Uw(1825),
+      gw = Uw(1853),
+      Ww = Uw(44485),
+      nw = Uw(44488),
+      sw = Uw(44497),
+      aw = Uw(38027),
+      Aw = Uw(44508),
+      lw = Uw(44516),
+      dw = Uw(44524),
+      Hw = Uw(44528),
+      qw = Uw(41606),
+      Mw = Uw(1597),
+      mw = Uw(1428);
 
-    function AI(II) {
+    function fw(ww) {
       let {
-        badge: JI,
-        snapshot: iI,
-        context: rI,
-        shownKey: mI,
-        onShowTier: gI,
-        onClose: wI,
-        nowMs: uI
-      } = II;
+        badge: Pw,
+        snapshot: Uw,
+        context: Dw,
+        shownKey: uw,
+        onShowTier: pw,
+        onClose: ow,
+        nowMs: Kw
+      } = ww;
       const {
-        t: xI,
-        selectedLanguage: eI
-      } = (0, MI.D)(), LI = (0, PI.z)(JI, mI), yI = (0, PI.s)(JI, LI), cI = null === LI.unlockedAt, AI = (0, CI.l)(xI, LI), jI = cI ? LI : JI.next, oI = null === jI || null === jI.countsIn || jI.hidden ? null : (0, CI.j)(xI, jI.countsIn, jI.scope, jI.countsInMaxPerMinute), fI = rI.rarities.get(LI.key), sI = cI || LI.toClaim ? (0, CI.M)(xI, eI.code, LI.xp) : null, tI = (0, KI.i)(xI, eI.code, LI, uI), SI = (0, pI.useRef)(null), TI = (0, pI.useRef)(null), {
-        after: dI
-      } = (0, kI.e)(SI, "y", LI.key), aI = (0, pI.useRef)(!0);
-      return (0, pI.useEffect)((() => {
-        var II;
-        null === mI || aI.current || (null === (II = TI.current) || void 0 === II || II.focus());
-        aI.current = !1
-      }), [mI]), (0, NI.jsxs)(FI.d, {
+        t: tw,
+        selectedLanguage: Qw
+      } = (0, Lw.F)(), Zw = (0, hw.C)(Pw, uw), lw = (0, hw.u)(Pw, Zw), dw = null === Zw.unlockedAt, fw = (0, qw.k)(tw, Zw), iw = dw ? Zw : Pw.next, kw = null === iw || null === iw.countsIn || iw.hidden ? null : (0, qw.j)(tw, iw.countsIn, iw.scope, iw.countsInMaxPerMinute), xw = Dw.rarities.get(Zw.key), Gw = dw || Zw.toClaim ? (0, qw.U)(tw, Qw.code, Zw.xp) : null, vw = (0, Aw.m)(tw, Qw.code, Zw, Kw), Cw = (0, Fw.useRef)(null), yw = (0, Fw.useRef)(null), {
+        after: Rw
+      } = (0, ew.g)(Cw, "y", Zw.key), Ow = (0, Fw.useRef)(!0);
+      return (0, Fw.useEffect)((() => {
+        var ww;
+        null === uw || Ow.current || (null === (ww = yw.current) || void 0 === ww || ww.focus());
+        Ow.current = !1
+      }), [uw]), (0, mw.jsxs)(Mw.d, {
         level: 3,
         size: "medium",
         surface: "panel",
-        ref: SI,
-        className: EI()("AchievementCabinetDetail", (0, qI.h)(LI.difficulty), {
-          MoreBelow: dI
+        ref: Cw,
+        className: jw()("AchievementCabinetDetail", (0, nw.d)(Zw.difficulty), {
+          MoreBelow: Rw
         }),
-        children: [(0, NI.jsx)(DI.Q, {
+        children: [(0, mw.jsx)(Ew.P, {
           className: "AchievementCabinetDetailClose",
-          ariaLabel: xI("notifications:close"),
-          onClick: wI,
-          children: (0, NI.jsx)(XI.d, {
+          ariaLabel: tw("notifications:close"),
+          onClick: ow,
+          children: (0, mw.jsx)(gw.b, {
             name: "xmark"
           })
-        }), (0, NI.jsxs)("div", {
-          ref: TI,
+        }), (0, mw.jsxs)("div", {
+          ref: yw,
           className: "AchievementCabinetDetailHead",
           tabIndex: -1,
-          children: [(0, NI.jsx)(ZI.b, {
+          children: [(0, mw.jsx)(aw.d, {
             className: "AchievementCabinetDetailIcon",
-            scope: LI.scope,
-            id: LI.id,
-            locked: cI,
-            hidden: LI.hidden
-          }), (0, NI.jsxs)("div", {
+            scope: Zw.scope,
+            id: Zw.id,
+            locked: dw,
+            hidden: Zw.hidden
+          }), (0, mw.jsxs)("div", {
             className: "AchievementCabinetDetailHeading",
-            children: [(0, NI.jsx)("span", {
+            children: [(0, mw.jsx)("span", {
               className: "AchievementCabinetDetailTitle",
-              children: (0, CI.G)(xI, LI)
-            }), (0, NI.jsxs)("span", {
+              children: (0, qw.H)(tw, Zw)
+            }), (0, mw.jsxs)("span", {
               className: "AchievementCabinetDetailSub",
-              children: [(0, NI.jsx)("span", {
-                children: (0, CI.A)(xI, LI.scope)
-              }), LI.tier && (0, NI.jsx)("span", {
-                children: (0, CI.E)(xI, LI.tier)
-              }), (0, NI.jsx)(qI.e, {
-                difficulty: LI.difficulty
-              }), null !== sI && (0, NI.jsx)("span", {
-                children: sI
-              }), LI.toClaim && (0, NI.jsx)("span", {
+              children: [(0, mw.jsx)("span", {
+                children: (0, qw.y)(tw, Zw.scope)
+              }), Zw.tier && (0, mw.jsx)("span", {
+                children: (0, qw.C)(tw, Zw.tier)
+              }), (0, mw.jsx)(nw.b, {
+                difficulty: Zw.difficulty
+              }), null !== Gw && (0, mw.jsx)("span", {
+                children: Gw
+              }), Zw.toClaim && (0, mw.jsx)("span", {
                 className: "AchievementCabinetDetailClaimTag",
-                children: xI("achievements:toClaimTag")
-              }), null !== tI && (0, NI.jsx)("span", {
-                children: tI
+                children: tw("achievements:toClaimTag")
+              }), null !== vw && (0, mw.jsx)("span", {
+                children: vw
               })]
             })]
           })]
-        }), (AI || null !== oI) && (0, NI.jsxs)("p", {
+        }), (fw || null !== kw) && (0, mw.jsxs)("p", {
           className: "AchievementCabinetDetailDescription",
-          children: [AI, null !== oI && (0, NI.jsx)(WI, {
-            text: oI
+          children: [fw, null !== kw && (0, mw.jsx)(Yw, {
+            text: kw
           })]
-        }), (0, NI.jsx)(VI, {
-          view: LI
-        }), fI && (0, NI.jsx)(nI.e, {
-          rarity: fI
-        }), null !== LI.companion && (0, NI.jsxs)("span", {
+        }), (0, mw.jsx)(Bw, {
+          view: Zw
+        }), xw && (0, mw.jsx)(Hw.d, {
+          rarity: xw
+        }), null !== Zw.companion && (0, mw.jsxs)("span", {
           className: "AchievementCabinetDetailCompanion",
-          children: [(0, NI.jsx)(XI.d, {
+          children: [(0, mw.jsx)(gw.b, {
             name: "user-group"
-          }), xI("achievements:earnedWith", {
-            name: LI.companion
+          }), tw("achievements:earnedWith", {
+            name: Zw.companion
           })]
-        }), rI.friends && (0, NI.jsx)(hI.b, {
-          friends: rI.friends,
-          achievementKey: LI.key,
-          companion: LI.companion
-        }), (rI.claims || rI.saveShowcase) && (0, NI.jsxs)("div", {
-          className: EI()("AchievementCabinetDetailActions", {
-            Hidden: cI
+        }), Dw.friends && (0, mw.jsx)(sw.b, {
+          friends: Dw.friends,
+          achievementKey: Zw.key,
+          companion: Zw.companion
+        }), (Dw.claims || Dw.saveShowcase) && (0, mw.jsxs)("div", {
+          className: jw()("AchievementCabinetDetailActions", {
+            Hidden: dw
           }),
-          children: [rI.claims && (0, NI.jsx)(HI.d, {
-            badge: JI,
-            claims: rI.claims,
+          children: [Dw.claims && (0, mw.jsx)(Ww.e, {
+            badge: Pw,
+            claims: Dw.claims,
             className: "AchievementCabinetDetailAction",
             failedClassName: "AchievementCabinetDetailActionFailed"
-          }), null !== JI.face.unlockedAt && rI.saveShowcase && (0, NI.jsx)(GI, {
-            badge: JI,
-            snapshot: iI,
-            save: rI.saveShowcase
+          }), null !== Pw.face.unlockedAt && Dw.saveShowcase && (0, mw.jsx)(Sw, {
+            badge: Pw,
+            snapshot: Uw,
+            save: Dw.saveShowcase
           })]
-        }), yI.length > 0 && (0, NI.jsx)("ol", {
+        }), lw.length > 0 && (0, mw.jsx)("ol", {
           className: "AchievementCabinetTiers",
-          children: yI.map((II => (0, NI.jsx)("li", {
-            children: (0, NI.jsx)(bI, {
-              view: II,
-              next: II === JI.next,
+          children: lw.map((ww => (0, mw.jsx)("li", {
+            children: (0, mw.jsx)(zw, {
+              view: ww,
+              next: ww === Pw.next,
               onPick: () => {
-                gI(II.key)
+                pw(ww.key)
               }
             })
-          }, II.key)))
+          }, ww.key)))
         })]
       })
     }
 
-    function VI(II) {
+    function Bw(ww) {
       let {
-        view: JI
-      } = II;
+        view: Pw
+      } = ww;
       const {
-        t: iI,
-        selectedLanguage: pI
-      } = (0, MI.D)();
-      return null !== JI.unlockedAt ? (0, NI.jsx)("span", {
+        t: Uw,
+        selectedLanguage: Fw
+      } = (0, Lw.F)();
+      return null !== Pw.unlockedAt ? (0, mw.jsx)("span", {
         className: "AchievementCabinetDetailDate",
-        children: JI.undated ? iI("achievements:earned") : iI("achievements:unlockedOn", {
-          date: (0, CI.b)(pI.code, JI.unlockedAt)
+        children: Pw.undated ? Uw("achievements:earned") : Uw("achievements:unlockedOn", {
+          date: (0, qw.e)(Fw.code, Pw.unlockedAt)
         })
-      }) : JI.hidden ? (0, NI.jsx)("span", {
+      }) : Pw.hidden ? (0, mw.jsx)("span", {
         className: "AchievementCabinetDetailSecret",
-        children: iI("achievements:secretProgress")
-      }) : JI.progress && (0, NI.jsx)(cI.e, {
-        value: JI.progress.value,
-        target: JI.progress.target
+        children: Uw("achievements:secretProgress")
+      }) : Pw.progress && (0, mw.jsx)(dw.d, {
+        value: Pw.progress.value,
+        target: Pw.progress.target
       })
     }
 
-    function bI(II) {
+    function zw(ww) {
       let {
-        view: JI,
-        next: iI,
-        onPick: pI
-      } = II;
+        view: Pw,
+        next: Uw,
+        onPick: Fw
+      } = ww;
       const {
-        t: rI,
-        selectedLanguage: mI
-      } = (0, MI.D)(), gI = null === JI.unlockedAt, wI = gI ? (0, CI.M)(rI, mI.code, JI.xp) : JI.undated ? rI("achievements:earned") : (0, CI.b)(mI.code, JI.unlockedAt);
-      return (0, NI.jsxs)("button", {
+        t: Dw,
+        selectedLanguage: uw
+      } = (0, Lw.F)(), pw = null === Pw.unlockedAt, ow = pw ? (0, qw.U)(Dw, uw.code, Pw.xp) : Pw.undated ? Dw("achievements:earned") : (0, qw.e)(uw.code, Pw.unlockedAt);
+      return (0, mw.jsxs)("button", {
         type: "button",
-        className: EI()("AchievementCabinetTier", (0, qI.h)(JI.difficulty), {
-          Locked: gI,
-          Next: iI
+        className: jw()("AchievementCabinetTier", (0, nw.d)(Pw.difficulty), {
+          Locked: pw,
+          Next: Uw
         }),
-        onClick: pI,
-        children: [(0, NI.jsx)(ZI.b, {
-          scope: JI.scope,
-          id: JI.id,
-          locked: gI,
-          hidden: JI.hidden,
+        onClick: Fw,
+        children: [(0, mw.jsx)(aw.d, {
+          scope: Pw.scope,
+          id: Pw.id,
+          locked: pw,
+          hidden: Pw.hidden,
           lockBadge: !1
-        }), (0, NI.jsxs)("span", {
+        }), (0, mw.jsxs)("span", {
           className: "AchievementCabinetTierBody",
-          children: [(0, NI.jsxs)("span", {
+          children: [(0, mw.jsxs)("span", {
             className: "AchievementCabinetTierTitle",
-            children: [(0, NI.jsx)("span", {
-              children: (0, CI.G)(rI, JI)
-            }), (0, NI.jsxs)("span", {
+            children: [(0, mw.jsx)("span", {
+              children: (0, qw.H)(Dw, Pw)
+            }), (0, mw.jsxs)("span", {
               className: "AchievementCabinetTierMeta",
-              children: [(0, NI.jsx)(qI.e, {
-                difficulty: JI.difficulty
-              }), null !== wI && (0, NI.jsxs)("span", {
-                children: [wI, JI.toClaim && (0, NI.jsxs)(NI.Fragment, {
-                  children: [" \xb7 ", (0, NI.jsx)("span", {
+              children: [(0, mw.jsx)(nw.b, {
+                difficulty: Pw.difficulty
+              }), null !== ow && (0, mw.jsxs)("span", {
+                children: [ow, Pw.toClaim && (0, mw.jsxs)(mw.Fragment, {
+                  children: [" \xb7 ", (0, mw.jsx)("span", {
                     className: "AchievementCabinetTierClaim",
-                    children: rI("achievements:toClaimTag")
+                    children: Dw("achievements:toClaimTag")
                   })]
                 })]
               })]
             })]
-          }), (0, NI.jsx)("span", {
+          }), (0, mw.jsx)("span", {
             className: "AchievementCabinetTierDescription",
-            children: (0, CI.l)(rI, JI)
-          }), iI && (0, NI.jsx)(VI, {
-            view: JI
+            children: (0, qw.k)(Dw, Pw)
+          }), Uw && (0, mw.jsx)(Bw, {
+            view: Pw
           })]
         })]
       })
     }
 
-    function WI(II) {
+    function Yw(ww) {
       let {
-        text: JI
-      } = II;
-      return (0, NI.jsx)(LI.g, {
+        text: Pw
+      } = ww;
+      return (0, mw.jsx)(Zw.f, {
         delayShow: 0,
         tapToggles: !0,
         edgeGap: 8,
-        tooltipInner: (0, NI.jsx)("div", {
+        tooltipInner: (0, mw.jsx)("div", {
           className: "CircleInfoTooltip",
-          children: JI
+          children: Pw
         }),
-        children: (0, NI.jsx)("button", {
+        children: (0, mw.jsx)("button", {
           type: "button",
           className: "AchievementCabinetDetailCountsIn",
-          "aria-label": JI,
-          children: (0, NI.jsx)(XI.d, {
+          "aria-label": Pw,
+          children: (0, mw.jsx)(gw.b, {
             name: "circle-question"
           })
         })
       })
     }
 
-    function GI(II) {
+    function Sw(ww) {
       let {
-        badge: JI,
-        snapshot: iI,
-        save: rI
-      } = II;
+        badge: Pw,
+        snapshot: Uw,
+        save: Dw
+      } = ww;
       const {
-        t: mI
-      } = (0, MI.D)(), [EI, gI] = (0, pI.useState)(!1), uI = (0, yI.g)(), [xI, kI] = (0, pI.useState)(null), eI = II => (0, PI.b)(JI, II), HI = iI.showcase.some(eI), qI = !HI && iI.showcase.length >= wI.e;
-      return (0, NI.jsxs)(NI.Fragment, {
-        children: [(0, NI.jsx)(LI.g, {
-          tooltipInner: mI("achievements:showcaseFull"),
-          hideTooltip: !qI,
-          children: (0, NI.jsxs)(DI.V, {
+        t: uw
+      } = (0, Lw.F)(), [jw, pw] = (0, Fw.useState)(!1), Kw = (0, lw.e)(), [tw, ew] = (0, Fw.useState)(null), Qw = ww => (0, hw.b)(Pw, ww), Ww = Uw.showcase.some(Qw), nw = !Ww && Uw.showcase.length >= ow.d;
+      return (0, mw.jsxs)(mw.Fragment, {
+        children: [(0, mw.jsx)(Zw.f, {
+          tooltipInner: uw("achievements:showcaseFull"),
+          hideTooltip: !nw,
+          children: (0, mw.jsxs)(Ew.W, {
             className: "AchievementCabinetDetailAction",
-            active: HI,
-            disabled: qI || EI || uI,
+            active: Ww,
+            disabled: nw || jw || Kw,
             onClick: () => {
-              const II = JI.face.key;
-              gI(!0), kI(null), rI(HI ? iI.showcase.filter((II => !eI(II))) : [...iI.showcase, II]).catch((JI => {
-                console.warn("Couldn't save the achievement showcase", JI), kI(II)
+              const ww = Pw.face.key;
+              pw(!0), ew(null), Dw(Ww ? Uw.showcase.filter((ww => !Qw(ww))) : [...Uw.showcase, ww]).catch((Pw => {
+                console.warn("Couldn't save the achievement showcase", Pw), ew(ww)
               })).finally((() => {
-                gI(!1)
+                pw(!1)
               }))
             },
-            children: [(0, NI.jsx)(XI.d, {
+            children: [(0, mw.jsx)(gw.b, {
               name: "star"
-            }), mI(HI ? "achievements:showcaseRemove" : "achievements:showcaseAdd")]
+            }), uw(Ww ? "achievements:showcaseRemove" : "achievements:showcaseAdd")]
           })
-        }), xI === JI.face.key && (0, NI.jsx)("span", {
+        }), tw === Pw.face.key && (0, mw.jsx)("span", {
           className: "AchievementCabinetDetailActionFailed",
-          children: mI("achievements:showcaseFailed")
+          children: uw("achievements:showcaseFailed")
         })]
       })
     }
-    var jI = iI(468);
-    const oI = (0, pI.memo)((function(II) {
+    var iw = Uw(472);
+    const kw = (0, Fw.memo)((function(ww) {
       let {
-        badge: JI,
-        rarities: iI,
-        picked: pI,
-        onPick: rI,
-        dragProps: mI,
-        endsIn: gI = null,
-        caption: wI = null
-      } = II;
+        badge: Pw,
+        rarities: Uw,
+        picked: Fw,
+        onPick: Dw,
+        dragProps: uw,
+        endsIn: pw = null,
+        caption: ow = null
+      } = ww;
       const {
-        t: uI,
-        selectedLanguage: xI
-      } = (0, MI.D)(), {
-        face: kI
-      } = JI, eI = JI.tiers.length > 1, DI = iI.get(kI.key), LI = (0, PI.i)(JI), XI = null !== LI, HI = [(0, CI.G)(uI, kI), ...DI ? [(0, CI.x)(uI, xI.code, DI)] : [], ...XI ? [uI("achievements:toClaimTag")] : [], ...gI ? [(0, CI.r)(uI, xI.code, gI)] : [], ...null !== wI ? [wI] : []].join(" \xb7 ");
-      return (0, NI.jsxs)("button", {
-        ...mI,
+        t: Kw,
+        selectedLanguage: tw
+      } = (0, Lw.F)(), {
+        face: ew
+      } = Pw, Qw = Pw.tiers.length > 1, Ew = Uw.get(ew.key), Zw = (0, hw.j)(Pw), gw = null !== Zw, Ww = [(0, qw.H)(Kw, ew), ...Ew ? [(0, qw.u)(Kw, tw.code, Ew)] : [], ...gw ? [Kw("achievements:toClaimTag")] : [], ...pw ? [(0, qw.n)(Kw, tw.code, pw)] : [], ...null !== ow ? [ow] : []].join(" \xb7 ");
+      return (0, mw.jsxs)("button", {
+        ...uw,
         type: "button",
-        className: EI()("AchievementCabinetBadge", {
-          Picked: pI,
-          ToClaim: XI
+        className: jw()("AchievementCabinetBadge", {
+          Picked: Fw,
+          ToClaim: gw
         }),
-        "aria-pressed": pI,
-        title: HI,
-        onClick: II => {
-          rI(JI.key, II.currentTarget)
+        "aria-pressed": Fw,
+        title: Ww,
+        onClick: ww => {
+          Dw(Pw.key, ww.currentTarget)
         },
-        children: [(0, NI.jsxs)("span", {
+        children: [(0, mw.jsxs)("span", {
           className: "AchievementCabinetBadgeTile",
-          children: [(0, NI.jsx)(ZI.b, {
-            scope: kI.scope,
-            id: kI.id,
-            locked: null === kI.unlockedAt,
-            hidden: kI.hidden,
+          children: [(0, mw.jsx)(aw.d, {
+            scope: ew.scope,
+            id: ew.id,
+            locked: null === ew.unlockedAt,
+            hidden: ew.hidden,
             lockBadge: !1
-          }), LI && (0, NI.jsx)("span", {
-            className: EI()("AchievementCabinetBadgeClaim", {
-              Here: LI.here
+          }), Zw && (0, mw.jsx)("span", {
+            className: jw()("AchievementCabinetBadgeClaim", {
+              Here: Zw.here
             })
-          }), gI && (0, NI.jsx)("span", {
+          }), pw && (0, mw.jsx)("span", {
             className: "AchievementCabinetBadgeEndsIn",
-            children: (0, CI.F)(uI, xI.code, gI)
-          }), eI && (0, NI.jsx)("span", {
+            children: (0, qw.G)(Kw, tw.code, pw)
+          }), Qw && (0, mw.jsx)("span", {
             className: "AchievementCabinetBadgeTiers",
-            children: JI.tiers.map((II => (0, NI.jsx)("span", {
-              className: EI()("AchievementCabinetBadgeTier", {
-                Earned: null !== II.unlockedAt,
-                ToClaim: II.toClaim
+            children: Pw.tiers.map((ww => (0, mw.jsx)("span", {
+              className: jw()("AchievementCabinetBadgeTier", {
+                Earned: null !== ww.unlockedAt,
+                ToClaim: ww.toClaim
               })
-            }, II.key)))
+            }, ww.key)))
           })]
-        }), null !== wI && (0, NI.jsx)("span", {
+        }), null !== ow && (0, mw.jsx)("span", {
           className: "AchievementCabinetBadgeCaption",
-          children: wI
+          children: ow
         })]
       })
-    }), fI);
+    }), xw);
 
-    function fI(II, JI) {
+    function xw(ww, Pw) {
       let {
-        endsIn: iI = null,
-        ...pI
-      } = II, {
-        endsIn: rI = null,
-        ...mI
-      } = JI;
-      return (0, jI.yd)(pI, mI) && (0, jI.yd)(iI, rI)
+        endsIn: Uw = null,
+        ...Fw
+      } = ww, {
+        endsIn: Dw = null,
+        ...uw
+      } = Pw;
+      return (0, iw.rd)(Fw, uw) && (0, iw.rd)(Uw, Dw)
     }
-    var sI = iI(45028);
+    var Gw = Uw(44483);
 
-    function tI(II) {
+    function vw(ww) {
       let {
-        snapshot: JI,
-        set: iI,
-        badges: pI,
-        summary: rI,
-        retiresAtMs: mI,
-        nowMs: gI,
-        rarities: wI,
-        picked: uI,
-        onPick: xI,
-        dragProps: kI,
-        sectionRef: eI
-      } = II;
+        snapshot: Pw,
+        set: Uw,
+        badges: Fw,
+        summary: Dw,
+        retiresAtMs: uw,
+        nowMs: pw,
+        rarities: ow,
+        picked: Kw,
+        onPick: tw,
+        dragProps: ew,
+        sectionRef: Qw
+      } = ww;
       const {
-        t: PI,
-        selectedLanguage: DI
-      } = (0, MI.D)(), LI = DI.code, HI = (0, sI.r)(JI, iI.scope), qI = null === mI || rI.mastered ? null : (0, KI.c)(mI, gI), hI = PI("achievements:toClaim", {
-        count: rI.toClaim.toLocaleString(LI)
+        t: hw,
+        selectedLanguage: Ew
+      } = (0, Lw.F)(), Zw = Ew.code, Ww = (0, Gw.o)(Pw, Uw.scope), nw = null === uw || Dw.mastered ? null : (0, Aw.d)(uw, pw), sw = hw("achievements:toClaim", {
+        count: Dw.toClaim.toLocaleString(Zw)
       });
-      return (0, NI.jsxs)("section", {
-        ref: eI,
+      return (0, mw.jsxs)("section", {
+        ref: Qw,
         className: "AchievementCabinetShelf",
-        children: [(0, NI.jsxs)("div", {
+        children: [(0, mw.jsxs)("div", {
           className: "AchievementCabinetShelfLabel",
-          children: [rI.mastered && (0, NI.jsx)(XI.d, {
+          children: [Dw.mastered && (0, mw.jsx)(gw.b, {
             name: "crown"
-          }), (0, NI.jsx)("span", {
-            children: (0, CI.A)(PI, iI.scope)
-          }), HI > 0 && (0, NI.jsx)("span", {
+          }), (0, mw.jsx)("span", {
+            children: (0, qw.y)(hw, Uw.scope)
+          }), Ww > 0 && (0, mw.jsx)("span", {
             className: "AchievementCabinetShelfSecrets",
-            children: 1 === HI ? PI("achievements:secretsEarnedOne") : PI("achievements:secretsEarnedMany", {
-              count: HI.toLocaleString(LI)
+            children: 1 === Ww ? hw("achievements:secretsEarnedOne") : hw("achievements:secretsEarnedMany", {
+              count: Ww.toLocaleString(Zw)
             })
-          }), qI && (0, NI.jsx)("span", {
+          }), nw && (0, mw.jsx)("span", {
             className: "AchievementCabinetShelfEndsIn",
-            children: (0, CI.r)(PI, LI, qI)
-          }), (0, NI.jsx)("span", {
-            className: EI()("AchievementCabinetShelfCount", {
-              Mastered: rI.mastered
+            children: (0, qw.n)(hw, Zw, nw)
+          }), (0, mw.jsx)("span", {
+            className: jw()("AchievementCabinetShelfCount", {
+              Mastered: Dw.mastered
             }),
-            children: PI("achievements:unlockedCount", {
-              unlocked: rI.unlocked,
-              total: rI.total
+            children: hw("achievements:unlockedCount", {
+              unlocked: Dw.unlocked,
+              total: Dw.total
             })
-          }), rI.toClaim > 0 && (0, NI.jsx)("span", {
+          }), Dw.toClaim > 0 && (0, mw.jsx)("span", {
             className: "AchievementCabinetShelfClaim",
-            title: hI,
-            "aria-label": hI,
-            children: rI.toClaim.toLocaleString(LI)
+            title: sw,
+            "aria-label": sw,
+            children: Dw.toClaim.toLocaleString(Zw)
           })]
-        }), (0, NI.jsx)(FI.d, {
+        }), (0, mw.jsx)(Mw.d, {
           level: 3,
           surface: "panel",
           className: "AchievementCabinetShelfItems",
-          children: pI.map((II => {
-            const JI = (0, KI.d)(II, gI);
-            return (0, NI.jsx)(oI, {
-              badge: II,
-              rarities: wI,
-              picked: II === uI,
-              onPick: xI,
-              dragProps: kI(II),
-              endsIn: null === JI || JI === mI ? null : (0, KI.c)(JI, gI)
-            }, II.key)
+          children: Fw.map((ww => {
+            const Pw = (0, Aw.g)(ww, pw);
+            return (0, mw.jsx)(kw, {
+              badge: ww,
+              rarities: ow,
+              picked: ww === Kw,
+              onPick: tw,
+              dragProps: ew(ww),
+              endsIn: null === Pw || Pw === uw ? null : (0, Aw.d)(Pw, pw)
+            }, ww.key)
           }))
         })]
       })
     }
 
-    function SI(II) {
+    function Cw(ww) {
       let {
-        groups: JI,
-        rarities: iI,
-        picked: pI,
-        onPick: rI,
-        dragProps: mI
-      } = II;
+        groups: Pw,
+        rarities: Uw,
+        picked: Fw,
+        onPick: Dw,
+        dragProps: uw
+      } = ww;
       const {
-        t: EI,
-        selectedLanguage: gI
-      } = (0, MI.D)();
-      return (0, NI.jsxs)("section", {
+        t: jw,
+        selectedLanguage: pw
+      } = (0, Lw.F)();
+      return (0, mw.jsxs)("section", {
         className: "AchievementCabinetShelf AchievementCabinetLimitedTime",
-        children: [(0, NI.jsx)("div", {
+        children: [(0, mw.jsx)("div", {
           className: "AchievementCabinetShelfLabel",
-          children: (0, NI.jsx)("span", {
-            children: EI("achievements:limitedTime")
+          children: (0, mw.jsx)("span", {
+            children: jw("achievements:limitedTime")
           })
-        }), JI.map((II => {
-          var JI;
+        }), Pw.map((ww => {
+          var Pw;
           let {
-            set: wI,
-            badges: MI
-          } = II;
-          return (0, NI.jsxs)("div", {
+            set: ow,
+            badges: Lw
+          } = ww;
+          return (0, mw.jsxs)("div", {
             className: "AchievementCabinetLimitedTimeGroup",
-            children: [wI && (0, NI.jsx)("span", {
+            children: [ow && (0, mw.jsx)("span", {
               className: "AchievementCabinetLimitedTimeGame",
-              children: (0, CI.A)(EI, wI.scope)
-            }), (0, NI.jsx)(FI.d, {
+              children: (0, qw.y)(jw, ow.scope)
+            }), (0, mw.jsx)(Mw.d, {
               level: 3,
               surface: "panel",
               className: "AchievementCabinetShelfItems",
-              children: MI.map((II => {
-                const JI = (0, KI.l)(II.face.definition);
-                return (0, NI.jsx)(oI, {
-                  badge: II,
-                  rarities: iI,
-                  picked: II === pI,
-                  onPick: rI,
-                  dragProps: mI(II),
-                  caption: null === JI ? null : (0, CI.f)(gI.code, JI)
-                }, II.key)
+              children: Lw.map((ww => {
+                const Pw = (0, Aw.o)(ww.face.definition);
+                return (0, mw.jsx)(kw, {
+                  badge: ww,
+                  rarities: Uw,
+                  picked: ww === Fw,
+                  onPick: Dw,
+                  dragProps: uw(ww),
+                  caption: null === Pw ? null : (0, qw.f)(pw.code, Pw)
+                }, ww.key)
               }))
             })]
-          }, null !== (JI = null === wI || void 0 === wI ? void 0 : wI.scope) && void 0 !== JI ? JI : "")
+          }, null !== (Pw = null === ow || void 0 === ow ? void 0 : ow.scope) && void 0 !== Pw ? Pw : "")
         }))]
       })
     }
-    var TI = iI(45082),
-      dI = iI(38638);
+    var yw = Uw(44530),
+      Rw = Uw(38300);
 
-    function aI(II) {
+    function Ow(ww) {
       let {
-        tabs: JI,
-        onPick: iI
-      } = II;
-      const rI = (0, pI.useRef)(null),
-        mI = JI.map((II => II.value)).join(),
+        tabs: Pw,
+        onPick: Uw
+      } = ww;
+      const Dw = (0, Fw.useRef)(null),
+        uw = Pw.map((ww => ww.value)).join(),
         {
-          before: gI,
-          after: wI
-        } = (0, kI.e)(rI, "x", mI),
-        MI = (II, JI) => {
-          const iI = rI.current,
-            pI = II * iI.clientWidth * .75,
-            mI = (0, kI.c)(iI, "x", iI.scrollLeft + pI),
-            EI = II < 0 ? iI.firstElementChild : iI.lastElementChild;
-          (II < 0 ? !mI.before : !mI.after) && EI instanceof HTMLElement && document.activeElement === JI && JI.matches(":focus-visible") && EI.focus({
+          before: pw,
+          after: ow
+        } = (0, ew.g)(Dw, "x", uw),
+        Lw = (ww, Pw) => {
+          const Uw = Dw.current,
+            Fw = ww * Uw.clientWidth * .75,
+            uw = (0, ew.e)(Uw, "x", Uw.scrollLeft + Fw),
+            jw = ww < 0 ? Uw.firstElementChild : Uw.lastElementChild;
+          (ww < 0 ? !uw.before : !uw.after) && jw instanceof HTMLElement && document.activeElement === Pw && Pw.matches(":focus-visible") && jw.focus({
             preventScroll: !0
-          }), iI.scrollBy({
-            left: pI,
+          }), Uw.scrollBy({
+            left: Fw,
             behavior: "smooth"
           })
         };
-      return (0, NI.jsxs)("div", {
+      return (0, mw.jsxs)("div", {
         className: "AchievementSetPickerFrame",
-        children: [gI && (0, NI.jsx)(OI, {
+        children: [pw && (0, mw.jsx)(Tw, {
           direction: -1,
-          onClick: MI
-        }), (0, NI.jsx)("div", {
-          ref: rI,
-          className: EI()("AchievementSetPicker", {
-            FadeBefore: gI,
-            FadeAfter: wI
+          onClick: Lw
+        }), (0, mw.jsx)("div", {
+          ref: Dw,
+          className: jw()("AchievementSetPicker", {
+            FadeBefore: pw,
+            FadeAfter: ow
           }),
-          children: JI.map((II => (0, NI.jsxs)("button", {
+          children: Pw.map((ww => (0, mw.jsxs)("button", {
             type: "button",
             className: "AchievementSetPickerChip",
-            onMouseDown: DI.cb,
+            onMouseDown: Ew.fb,
             onClick: () => {
-              iI(II.value)
+              Uw(ww.value)
             },
-            children: [(0, NI.jsx)(dI.b, {
-              icon: II.icon
-            }), II.label]
-          }, II.value)))
-        }), wI && (0, NI.jsx)(OI, {
+            children: [(0, mw.jsx)(Rw.c, {
+              icon: ww.icon
+            }), ww.label]
+          }, ww.value)))
+        }), ow && (0, mw.jsx)(Tw, {
           direction: 1,
-          onClick: MI
+          onClick: Lw
         })]
       })
     }
 
-    function OI(II) {
+    function Tw(ww) {
       let {
-        direction: JI,
-        onClick: iI
-      } = II;
+        direction: Pw,
+        onClick: Uw
+      } = ww;
       const {
-        t: pI
-      } = (0, MI.D)();
-      return (0, NI.jsx)("button", {
+        t: Fw
+      } = (0, Lw.F)();
+      return (0, mw.jsx)("button", {
         type: "button",
-        className: EI()("AchievementSetPickerArrow", JI < 0 ? "AchievementSetPickerArrowBefore" : "AchievementSetPickerArrowAfter"),
-        "aria-label": pI(JI < 0 ? "achievements:setsBack" : "achievements:setsMore"),
+        className: jw()("AchievementSetPickerArrow", Pw < 0 ? "AchievementSetPickerArrowBefore" : "AchievementSetPickerArrowAfter"),
+        "aria-label": Fw(Pw < 0 ? "achievements:setsBack" : "achievements:setsMore"),
         "data-pad-ignore": !0,
-        onClick: II => {
-          iI(JI, II.currentTarget)
+        onClick: ww => {
+          Uw(Pw, ww.currentTarget)
         },
-        children: (0, NI.jsx)(XI.d, {
-          name: JI < 0 ? "caret-left" : "caret-right"
+        children: (0, mw.jsx)(gw.b, {
+          name: Pw < 0 ? "caret-left" : "caret-right"
         })
       })
     }
-    var YI = iI(45091),
-      RI = iI(45099);
-    const QI = "(max-width: 600px), (orientation: portrait) and (max-width: 700px)",
-      UI = .6,
-      lI = 120,
-      vI = "creatorGames";
+    var Jw = Uw(44542),
+      Vw = Uw(44544);
+    const rw = "(max-width: 600px), (orientation: portrait) and (max-width: 700px)",
+      Iw = .6,
+      Xw = 120,
+      Nw = "creatorGames";
 
-    function zI(II, JI) {
-      return JI.offsetHeight + (parseFloat(getComputedStyle(II).rowGap) || 0)
+    function bw(ww, Pw) {
+      return Pw.offsetHeight + (parseFloat(getComputedStyle(ww).rowGap) || 0)
     }
 
-    function BI(II) {
+    function wP(ww) {
       let {
-        snapshot: JI,
-        context: iI,
-        openOnKey: mI = null,
-        tabsInMenuBar: DI
-      } = II;
+        snapshot: Pw,
+        context: Uw,
+        openOnKey: uw = null,
+        tabsInMenuBar: Ew
+      } = ww;
       const {
-        t: LI
-      } = (0, MI.D)(), [XI, HI] = (0, pI.useState)(null), qI = (0, pI.useRef)(null), hI = (0, pI.useRef)(null), cI = (0, pI.useRef)(null), nI = (0, pI.useRef)(null), FI = (0, pI.useRef)(null), VI = (0, pI.useRef)(null), bI = (0, KI.r)(JI.shown.sets), WI = (0, pI.useMemo)((() => (0, PI.l)(JI, bI)), [JI, bI]), GI = WI.map((II => II.scope)).join(), jI = void 0 === JI.otherPlayer || null !== iI.saveShowcase, oI = function(II, JI) {
-        const [iI, rI] = (0, pI.useState)(null), mI = JI && !1 !== iI, {
-          cabinet: EI,
-          column: gI,
-          showcase: wI,
-          shelves: MI
-        } = II;
-        (0, pI.useLayoutEffect)((() => {
-          const II = EI.current,
-            JI = gI.current,
-            iI = wI.current;
-          if (null === II || null === JI || null === iI) return;
-          const pI = () => {
-            const pI = window.matchMedia(QI).matches ? II.clientHeight * UI : 0;
-            rI(JI.clientHeight - pI - zI(JI, iI) >= lI)
+        t: Zw
+      } = (0, Lw.F)(), [gw, Ww] = (0, Fw.useState)(null), nw = (0, Fw.useRef)(null), sw = (0, Fw.useRef)(null), dw = (0, Fw.useRef)(null), Hw = (0, Fw.useRef)(null), Mw = (0, Fw.useRef)(null), Bw = (0, Fw.useRef)(null), zw = (0, Aw.s)(Pw.shown.sets), Yw = (0, Fw.useMemo)((() => (0, hw.m)(Pw, zw)), [Pw, zw]), Sw = Yw.map((ww => ww.scope)).join(), iw = void 0 === Pw.otherPlayer || null !== Uw.saveShowcase, kw = function(ww, Pw) {
+        const [Uw, Dw] = (0, Fw.useState)(null), uw = Pw && !1 !== Uw, {
+          cabinet: jw,
+          column: pw,
+          showcase: ow,
+          shelves: Lw
+        } = ww;
+        (0, Fw.useLayoutEffect)((() => {
+          const ww = jw.current,
+            Pw = pw.current,
+            Uw = ow.current;
+          if (null === ww || null === Pw || null === Uw) return;
+          const Fw = () => {
+            const Fw = window.matchMedia(rw).matches ? ww.clientHeight * Iw : 0;
+            Dw(Pw.clientHeight - Fw - bw(Pw, Uw) >= Xw)
           };
-          pI();
-          const mI = new ResizeObserver(pI);
-          return mI.observe(JI), mI.observe(iI), () => {
-            mI.disconnect()
+          Fw();
+          const uw = new ResizeObserver(Fw);
+          return uw.observe(Pw), uw.observe(Uw), () => {
+            uw.disconnect()
           }
-        }), [EI, gI, wI, mI]);
-        const uI = (0, pI.useRef)(null);
-        return (0, pI.useLayoutEffect)((() => {
-          if (null === iI) return;
-          const II = uI.current;
-          if (uI.current = mI, !1 !== II || !mI) return;
-          const JI = gI.current,
-            pI = wI.current,
-            rI = MI.current,
-            EI = null === rI || void 0 === rI ? void 0 : rI.querySelector(".AchievementCabinetBadge.Picked");
-          if (JI && pI && rI && EI) {
-            const II = EI.getBoundingClientRect(),
-              iI = rI.getBoundingClientRect().top - II.top;
-            iI > 0 && iI < zI(JI, pI) + II.height && (rI.scrollTop -= iI)
+        }), [jw, pw, ow, uw]);
+        const Kw = (0, Fw.useRef)(null);
+        return (0, Fw.useLayoutEffect)((() => {
+          if (null === Uw) return;
+          const ww = Kw.current;
+          if (Kw.current = uw, !1 !== ww || !uw) return;
+          const Pw = pw.current,
+            Fw = ow.current,
+            Dw = Lw.current,
+            jw = null === Dw || void 0 === Dw ? void 0 : Dw.querySelector(".AchievementCabinetBadge.Picked");
+          if (Pw && Fw && Dw && jw) {
+            const ww = jw.getBoundingClientRect(),
+              Uw = Dw.getBoundingClientRect().top - ww.top;
+            Uw > 0 && Uw < bw(Pw, Fw) + ww.height && (Dw.scrollTop -= Uw)
           }
-        }), [gI, wI, MI, mI, iI]), mI
+        }), [pw, ow, Lw, uw, Uw]), uw
       }({
-        cabinet: FI,
-        column: cI,
-        showcase: nI,
-        shelves: qI
-      }, jI && JI.showcase.length > 0), fI = (0, pI.useMemo)((() => (0, KI.f)(JI, bI)), [JI, bI]), {
-        after: dI
-      } = (0, kI.e)(qI, "y", `${GI}|${oI}|${fI.length>0}`), {
-        saveShowcase: OI
-      } = iI, BI = (0, yI.g)(), IJ = (0, RI.e)(JI.showcase, OI && !BI ? II => {
-        OI(II).catch((II => {
-          console.warn("Couldn't save the achievement showcase", II)
+        cabinet: Mw,
+        column: dw,
+        showcase: Hw,
+        shelves: nw
+      }, iw && Pw.showcase.length > 0), xw = (0, Fw.useMemo)((() => (0, Aw.k)(Pw, zw)), [Pw, zw]), {
+        after: Rw
+      } = (0, ew.g)(nw, "y", `${Sw}|${kw}|${xw.length>0}`), {
+        saveShowcase: Tw
+      } = Uw, wP = (0, lw.e)(), PP = (0, Vw.b)(Pw.showcase, Tw && !wP ? ww => {
+        Tw(ww).catch((ww => {
+          console.warn("Couldn't save the achievement showcase", ww)
         }))
-      } : null, qI), JJ = (0, pI.useMemo)((() => WI.map((II => ({
-        set: II,
-        badges: (0, PI.w)(JI, II, bI),
-        summary: (0, sI.w)(JI, II, bI),
-        retiresAtMs: (0, KI.p)(II)
-      })))), [JI, WI, bI]), iJ = (0, pI.useMemo)((() => [...JJ, ...fI].flatMap((II => II.badges))), [JJ, fI]), [pJ] = (0, pI.useState)((() => null !== mI && (0, PI.h)(iJ, mI) ? mI : null)), [rJ, mJ] = (0, pI.useState)((() => {
-        const II = null === pJ ? null : (0, PI.h)(iJ, pJ);
-        return null === pJ || null === II || II.face.key === pJ ? null : {
-          badgeKey: II.key,
-          tierKey: pJ
+      } : null, nw), UP = (0, Fw.useMemo)((() => Yw.map((ww => ({
+        set: ww,
+        badges: (0, hw.y)(Pw, ww, zw),
+        summary: (0, Gw.t)(Pw, ww, zw),
+        retiresAtMs: (0, Aw.q)(ww)
+      })))), [Pw, Yw, zw]), FP = (0, Fw.useMemo)((() => [...UP, ...xw].flatMap((ww => ww.badges))), [UP, xw]), [DP] = (0, Fw.useState)((() => null !== uw && (0, hw.f)(FP, uw) ? uw : null)), [uP, jP] = (0, Fw.useState)((() => {
+        const ww = null === DP ? null : (0, hw.f)(FP, DP);
+        return null === DP || null === ww || ww.face.key === DP ? null : {
+          badgeKey: ww.key,
+          tierKey: DP
         }
-      })), [EJ, gJ] = (0, pI.useState)(null !== pJ), [wJ, MJ] = (0, pI.useState)((() => ({
-        withRecord: JI.hasRecord,
-        key: null !== pJ && void 0 !== pJ ? pJ : (0, PI.r)(JI, JJ[0].badges)
+      })), [pP, oP] = (0, Fw.useState)(null !== DP), [LP, KP] = (0, Fw.useState)((() => ({
+        withRecord: Pw.hasRecord,
+        key: null !== DP && void 0 !== DP ? DP : (0, hw.r)(Pw, UP[0].badges)
       })));
-      !wJ.withRecord && JI.hasRecord && MJ({
+      !LP.withRecord && Pw.hasRecord && KP({
         withRecord: !0,
-        key: null !== pJ && void 0 !== pJ ? pJ : (0, PI.r)(JI, JJ[0].badges)
-      }), (0, pI.useEffect)((() => {
-        if (null === pJ) return;
-        const II = requestAnimationFrame((() => {
-          var II;
-          const JI = null === (II = qI.current) || void 0 === II ? void 0 : II.querySelector(".AchievementCabinetBadge.Picked");
-          null === JI || void 0 === JI || JI.scrollIntoView({
-            block: window.matchMedia(QI).matches ? "start" : "nearest"
+        key: null !== DP && void 0 !== DP ? DP : (0, hw.r)(Pw, UP[0].badges)
+      }), (0, Fw.useEffect)((() => {
+        if (null === DP) return;
+        const ww = requestAnimationFrame((() => {
+          var ww;
+          const Pw = null === (ww = nw.current) || void 0 === ww ? void 0 : ww.querySelector(".AchievementCabinetBadge.Picked");
+          null === Pw || void 0 === Pw || Pw.scrollIntoView({
+            block: window.matchMedia(rw).matches ? "start" : "nearest"
           })
         }));
         return () => {
-          cancelAnimationFrame(II)
+          cancelAnimationFrame(ww)
         }
       }), []);
-      const uJ = null !== XI && void 0 !== XI ? XI : wJ.key,
-        xJ = null === uJ ? null : (0, PI.h)(iJ, uJ),
-        kJ = (0, pI.useCallback)(((II, JI) => {
-          HI(II), mJ(null), gJ(!0), null !== JI && window.matchMedia(QI).matches && requestAnimationFrame((() => {
-            var II;
-            !0 === (null === (II = (0, uI.r)()) || void 0 === II ? void 0 : II.badgePickScrollsOnlyUnderSheet) ? function(II, JI) {
-              const iI = null === JI || void 0 === JI ? void 0 : JI.querySelector(".AchievementCabinetDetail");
-              if (!JI || !iI) return void console.warn("Achievement cabinet: no sheet to lift the picked badge clear of");
-              const pI = JI.getBoundingClientRect().bottom - iI.offsetHeight,
-                rI = II.getBoundingClientRect().bottom + 8 - pI;
-              var mI;
-              rI > 0 && (null === (mI = II.closest(".AchievementCabinetShelves")) || void 0 === mI || mI.scrollBy({
-                top: rI,
+      const tP = null !== gw && void 0 !== gw ? gw : LP.key,
+        eP = null === tP ? null : (0, hw.f)(FP, tP),
+        QP = (0, Fw.useCallback)(((ww, Pw) => {
+          Ww(ww), jP(null), oP(!0), null !== Pw && window.matchMedia(rw).matches && requestAnimationFrame((() => {
+            var ww;
+            !0 === (null === (ww = (0, Kw.k)()) || void 0 === ww ? void 0 : ww.badgePickScrollsOnlyUnderSheet) ? function(ww, Pw) {
+              const Uw = null === Pw || void 0 === Pw ? void 0 : Pw.querySelector(".AchievementCabinetDetail");
+              if (!Pw || !Uw) return void console.warn("Achievement cabinet: no sheet to lift the picked badge clear of");
+              const Fw = Pw.getBoundingClientRect().bottom - Uw.offsetHeight,
+                Dw = ww.getBoundingClientRect().bottom + 8 - Fw;
+              var uw;
+              Dw > 0 && (null === (uw = ww.closest(".AchievementCabinetShelves")) || void 0 === uw || uw.scrollBy({
+                top: Dw,
                 behavior: "smooth"
               }))
-            }(JI, FI.current) : JI.scrollIntoView({
+            }(Pw, Mw.current) : Pw.scrollIntoView({
               block: "start",
               behavior: "smooth"
             })
           }))
         }), []),
-        eJ = JJ.map((II => {
+        hP = UP.map((ww => {
           let {
-            set: JI,
-            summary: iI
-          } = II;
+            set: Pw,
+            summary: Uw
+          } = ww;
           return {
-            value: JI.scope,
-            icon: iI.mastered ? "crown" : JI.scope === gI.mb ? "user" : "gamepad",
-            label: (0, CI.A)(LI, JI.scope)
+            value: Pw.scope,
+            icon: Uw.mastered ? "crown" : Pw.scope === pw.cb ? "user" : "gamepad",
+            label: (0, qw.y)(Zw, Pw.scope)
           }
         }));
-      (0, YI.c)(JI).length > 0 && eJ.push({
-        value: vI,
+      (0, Jw.g)(Pw).length > 0 && hP.push({
+        value: Nw,
         icon: "hammer",
-        label: LI("achievements:creatorGames")
+        label: Zw("achievements:creatorGames")
       });
-      const PJ = (0, eI.c)({
-          pages: eJ.map((II => II.value)),
-          bodyRef: qI,
-          innerRef: hI,
-          tabsRef: VI,
-          mountedCount: eJ.length,
+      const EP = (0, Qw.c)({
+          pages: hP.map((ww => ww.value)),
+          bodyRef: nw,
+          innerRef: sw,
+          tabsRef: Bw,
+          mountedCount: hP.length,
           lastMounted: null
         }),
-        DJ = II => {
-          if (II !== vI) {
-            var JI, iI;
-            const pI = JJ.find((JI => JI.set.scope === II)).badges,
-              rI = null !== (JI = (0, PI.n)(pI)) && void 0 !== JI ? JI : null === (iI = pI[0]) || void 0 === iI ? void 0 : iI.key;
-            rI && (HI(rI), mJ(null))
-          }(0, rI.flushSync)((() => {
-            gJ(!1)
-          })), PJ.jumpTo(II)
+        ZP = ww => {
+          if (ww !== Nw) {
+            var Pw, Uw;
+            const Fw = UP.find((Pw => Pw.set.scope === ww)).badges,
+              Dw = null !== (Pw = (0, hw.q)(Fw)) && void 0 !== Pw ? Pw : null === (Uw = Fw[0]) || void 0 === Uw ? void 0 : Uw.key;
+            Dw && (Ww(Dw), jP(null))
+          }(0, Dw.flushSync)((() => {
+            oP(!1)
+          })), EP.jumpTo(ww)
         },
-        LJ = jI && (0, NI.jsxs)("div", {
-          ...IJ.row(),
-          ref: nI,
+        gP = iw && (0, mw.jsxs)("div", {
+          ...PP.row(),
+          ref: Hw,
           className: "AchievementCabinetShowcase",
           children: [Array.from({
-            length: wI.e
-          }, ((II, iI) => {
-            const pI = iI < JI.showcase.length ? (0, sI.g)(JI, JI.showcase[iI]) : null,
-              rI = IJ.slot(iI, null !== pI),
-              mI = {
-                ...rI.props,
-                className: EI()("AchievementCabinetShowcaseSlot", {
-                  Dragged: rI.dragged,
-                  DropTarget: rI.target,
-                  DropOver: rI.over
+            length: ow.d
+          }, ((ww, Uw) => {
+            const Fw = Uw < Pw.showcase.length ? (0, Gw.i)(Pw, Pw.showcase[Uw]) : null,
+              Dw = PP.slot(Uw, null !== Fw),
+              uw = {
+                ...Dw.props,
+                className: jw()("AchievementCabinetShowcaseSlot", {
+                  Dragged: Dw.dragged,
+                  DropTarget: Dw.target,
+                  DropOver: Dw.over
                 })
               };
-            return pI ? (0, NI.jsx)("button", {
-              ...mI,
+            return Fw ? (0, mw.jsx)("button", {
+              ...uw,
               type: "button",
-              onClick: II => {
-                kJ(pI.key, oI ? null : II.currentTarget)
+              onClick: ww => {
+                QP(Fw.key, kw ? null : ww.currentTarget)
               },
-              children: (0, NI.jsx)(ZI.b, {
-                scope: pI.scope,
-                id: pI.id,
+              children: (0, mw.jsx)(aw.d, {
+                scope: Fw.scope,
+                id: Fw.id,
                 locked: !1
               })
-            }, iI) : (0, NI.jsx)("span", {
-              ...mI
-            }, iI)
-          })), (0, NI.jsx)("span", {
+            }, Uw) : (0, mw.jsx)("span", {
+              ...uw
+            }, Uw)
+          })), (0, mw.jsx)("span", {
             className: "AchievementCabinetShowcaseLabel",
-            children: LI("achievements:showcaseLabel")
+            children: Zw("achievements:showcaseLabel")
           })]
         });
-      return (0, NI.jsxs)("div", {
-        ref: FI,
-        className: EI()("AchievementCabinetView", {
-          SheetOpen: EJ && null !== xJ
+      return (0, mw.jsxs)("div", {
+        ref: Mw,
+        className: jw()("AchievementCabinetView", {
+          SheetOpen: pP && null !== eP
         }),
-        children: [!DI && (0, NI.jsx)(aI, {
-          tabs: eJ,
-          onPick: DJ
-        }), (0, NI.jsxs)("div", {
+        children: [!Ew && (0, mw.jsx)(Ow, {
+          tabs: hP,
+          onPick: ZP
+        }), (0, mw.jsxs)("div", {
           className: "AchievementCabinetPanes",
-          children: [(0, NI.jsxs)("div", {
-            ...IJ.off(),
-            ref: cI,
+          children: [(0, mw.jsxs)("div", {
+            ...PP.off(),
+            ref: dw,
             className: "AchievementCabinetShelvesColumn",
-            children: [oI && LJ, (0, NI.jsx)("div", {
-              ...PJ.scrollerProps,
-              ref: qI,
-              className: EI()("AchievementCabinetShelves", {
-                MoreBelow: dI
+            children: [kw && gP, (0, mw.jsx)("div", {
+              ...EP.scrollerProps,
+              ref: nw,
+              className: jw()("AchievementCabinetShelves", {
+                MoreBelow: Rw
               }),
-              children: (0, NI.jsxs)("div", {
-                ref: hI,
+              children: (0, mw.jsxs)("div", {
+                ref: sw,
                 className: "AchievementCabinetShelvesInner",
-                children: [DI && (0, NI.jsx)(xI.c, {
-                  tabs: eJ,
-                  value: PJ.lit,
-                  ariaLabel: LI("achievements:tab"),
+                children: [Ew && (0, mw.jsx)(tw.e, {
+                  tabs: hP,
+                  value: EP.lit,
+                  ariaLabel: Zw("achievements:tab"),
                   reselectable: !0,
-                  onChange: DJ,
-                  rowRef: VI
-                }), !oI && LJ, JJ.map((II => {
+                  onChange: ZP,
+                  rowRef: Bw
+                }), !kw && gP, UP.map((ww => {
                   let {
-                    set: pI,
-                    badges: rI,
-                    summary: mI,
-                    retiresAtMs: EI
-                  } = II;
-                  return (0, NI.jsx)(tI, {
-                    snapshot: JI,
-                    set: pI,
-                    badges: rI,
-                    summary: mI,
-                    retiresAtMs: EI,
-                    nowMs: bI,
-                    rarities: iI.rarities,
-                    picked: xJ,
-                    onPick: kJ,
-                    dragProps: IJ.shelfBadge,
-                    sectionRef: PJ.sectionRef(pI.scope)
-                  }, pI.scope)
-                })), fI.length > 0 && (0, NI.jsx)(SI, {
-                  groups: fI,
-                  rarities: iI.rarities,
-                  picked: xJ,
-                  onPick: kJ,
-                  dragProps: IJ.shelfBadge
-                }), (0, NI.jsx)("div", {
-                  ref: PJ.sectionRef(vI),
-                  children: (0, NI.jsx)(TI.e, {
-                    snapshot: JI
+                    set: Fw,
+                    badges: Dw,
+                    summary: uw,
+                    retiresAtMs: jw
+                  } = ww;
+                  return (0, mw.jsx)(vw, {
+                    snapshot: Pw,
+                    set: Fw,
+                    badges: Dw,
+                    summary: uw,
+                    retiresAtMs: jw,
+                    nowMs: zw,
+                    rarities: Uw.rarities,
+                    picked: eP,
+                    onPick: QP,
+                    dragProps: PP.shelfBadge,
+                    sectionRef: EP.sectionRef(Fw.scope)
+                  }, Fw.scope)
+                })), xw.length > 0 && (0, mw.jsx)(Cw, {
+                  groups: xw,
+                  rarities: Uw.rarities,
+                  picked: eP,
+                  onPick: QP,
+                  dragProps: PP.shelfBadge
+                }), (0, mw.jsx)("div", {
+                  ref: EP.sectionRef(Nw),
+                  children: (0, mw.jsx)(yw.c, {
+                    snapshot: Pw
                   })
-                }), (0, NI.jsx)("div", {
+                }), (0, mw.jsx)("div", {
                   className: "AchievementCabinetSheetSpace"
                 })]
               })
             })]
-          }), xJ && (0, NI.jsx)(AI, {
-            badge: xJ,
-            snapshot: JI,
-            context: iI,
-            shownKey: (null === rJ || void 0 === rJ ? void 0 : rJ.badgeKey) === xJ.key ? rJ.tierKey : null,
-            onShowTier: II => {
-              mJ({
-                badgeKey: xJ.key,
-                tierKey: II
+          }), eP && (0, mw.jsx)(fw, {
+            badge: eP,
+            snapshot: Pw,
+            context: Uw,
+            shownKey: (null === uP || void 0 === uP ? void 0 : uP.badgeKey) === eP.key ? uP.tierKey : null,
+            onShowTier: ww => {
+              jP({
+                badgeKey: eP.key,
+                tierKey: ww
               })
             },
             onClose: () => {
-              gJ(!1)
+              oP(!1)
             },
-            nowMs: bI
-          }, xJ.key)]
+            nowMs: zw
+          }, eP.key)]
         })]
       })
     }
   },
-  45015: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => rI
+  44478: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => Dw
     });
-    var pI = iI(66);
+    var Fw = Uw(76);
 
-    function rI(II) {
+    function Dw(ww) {
       let {
-        pages: JI,
-        bodyRef: iI,
-        innerRef: rI,
-        tabsRef: mI,
-        mountedCount: EI,
-        lastMounted: gI,
-        placeFocused: wI
-      } = II;
-      const MI = (0, pI.useRef)(new Map),
-        [uI, xI] = (0, pI.useState)(null),
-        kI = (0, pI.useRef)(uI),
-        eI = (0, pI.useRef)(0),
-        [PI, DI] = (0, pI.useState)(JI[0]),
-        LI = null !== uI && void 0 !== uI ? uI : JI.includes(PI) ? PI : JI[0],
-        XI = (0, pI.useRef)(wI);
-      XI.current = wI;
-      const HI = II => {
-          kI.current = II, xI(II)
+        pages: Pw,
+        bodyRef: Uw,
+        innerRef: Dw,
+        tabsRef: uw,
+        mountedCount: jw,
+        lastMounted: pw,
+        placeFocused: ow
+      } = ww;
+      const Lw = (0, Fw.useRef)(new Map),
+        [Kw, tw] = (0, Fw.useState)(null),
+        ew = (0, Fw.useRef)(Kw),
+        Qw = (0, Fw.useRef)(0),
+        [hw, Ew] = (0, Fw.useState)(Pw[0]),
+        Zw = null !== Kw && void 0 !== Kw ? Kw : Pw.includes(hw) ? hw : Pw[0],
+        gw = (0, Fw.useRef)(ow);
+      gw.current = ow;
+      const Ww = ww => {
+          ew.current = ww, tw(ww)
         },
-        qI = II => {
-          var JI;
-          const pI = iI.current,
-            rI = MI.current.get(II);
-          void 0 !== rI && (!0 !== (null === (JI = XI.current) || void 0 === JI ? void 0 : JI.call(XI, rI)) && (null === rI.previousElementSibling ? pI.scrollTop = 0 : rI.scrollIntoView({
+        nw = ww => {
+          var Pw;
+          const Fw = Uw.current,
+            Dw = Lw.current.get(ww);
+          void 0 !== Dw && (!0 !== (null === (Pw = gw.current) || void 0 === Pw ? void 0 : Pw.call(gw, Dw)) && (null === Dw.previousElementSibling ? Fw.scrollTop = 0 : Dw.scrollIntoView({
             block: "start"
-          })), eI.current = pI.scrollTop)
+          })), Qw.current = Fw.scrollTop)
         },
-        hI = () => {
-          null !== kI.current && qI(kI.current)
+        sw = () => {
+          null !== ew.current && nw(ew.current)
         },
-        ZI = () => {
-          const II = iI.current,
-            pI = II.getBoundingClientRect().top,
-            rI = JI.map((II => {
-              var JI, iI;
-              return (null !== (JI = null === (iI = MI.current.get(II)) || void 0 === iI ? void 0 : iI.getBoundingClientRect().top) && void 0 !== JI ? JI : 1 / 0) - pI
+        aw = () => {
+          const ww = Uw.current,
+            Fw = ww.getBoundingClientRect().top,
+            Dw = Pw.map((ww => {
+              var Pw, Uw;
+              return (null !== (Pw = null === (Uw = Lw.current.get(ww)) || void 0 === Uw ? void 0 : Uw.getBoundingClientRect().top) && void 0 !== Pw ? Pw : 1 / 0) - Fw
             })),
-            mI = null === gI && II.scrollTop + II.clientHeight >= II.scrollHeight - 1;
-          DI(JI[function(II, JI) {
-            if (JI) return II.length - 1;
-            const iI = II.findLastIndex((II => II <= 1));
-            return Math.max(0, iI)
-          }(rI, mI)])
+            uw = null === pw && ww.scrollTop + ww.clientHeight >= ww.scrollHeight - 1;
+          Ew(Pw[function(ww, Pw) {
+            if (Pw) return ww.length - 1;
+            const Uw = ww.findLastIndex((ww => ww <= 1));
+            return Math.max(0, Uw)
+          }(Dw, uw)])
         },
-        KI = () => {
-          null !== kI.current && (HI(null), ZI())
+        Aw = () => {
+          null !== ew.current && (Ww(null), aw())
         };
-      (0, pI.useLayoutEffect)((() => {
-        null === kI.current || JI.includes(kI.current) || KI()
-      })), (0, pI.useLayoutEffect)((() => {
-        const II = kI.current;
-        null !== II && (null === gI || JI.indexOf(gI) < JI.indexOf(II)) && qI(II)
-      }), [EI]), (0, pI.useEffect)((() => {
-        const II = new ResizeObserver(hI);
-        return II.observe(iI.current), II.observe(rI.current), () => {
-          II.disconnect()
+      (0, Fw.useLayoutEffect)((() => {
+        null === ew.current || Pw.includes(ew.current) || Aw()
+      })), (0, Fw.useLayoutEffect)((() => {
+        const ww = ew.current;
+        null !== ww && (null === pw || Pw.indexOf(pw) < Pw.indexOf(ww)) && nw(ww)
+      }), [jw]), (0, Fw.useEffect)((() => {
+        const ww = new ResizeObserver(sw);
+        return ww.observe(Uw.current), ww.observe(Dw.current), () => {
+          ww.disconnect()
         }
       }), []);
-      const yI = (0, pI.useRef)(new Map);
+      const lw = (0, Fw.useRef)(new Map);
       return {
-        lit: LI,
-        held: uI,
-        jumpTo: II => {
-          HI(II), qI(II)
+        lit: Zw,
+        held: Kw,
+        jumpTo: ww => {
+          Ww(ww), nw(ww)
         },
-        placeHeld: hI,
-        sectionRef: II => {
-          let JI = yI.current.get(II);
-          return void 0 === JI && (JI = JI => {
-            JI ? MI.current.set(II, JI) : MI.current.delete(II)
-          }, yI.current.set(II, JI)), JI
+        placeHeld: sw,
+        sectionRef: ww => {
+          let Pw = lw.current.get(ww);
+          return void 0 === Pw && (Pw = Pw => {
+            Pw ? Lw.current.set(ww, Pw) : Lw.current.delete(ww)
+          }, lw.current.set(ww, Pw)), Pw
         },
         scrollerProps: {
           onScroll: () => {
-            null === kI.current ? ZI() : Math.abs(iI.current.scrollTop - eI.current) > 1 && KI()
+            null === ew.current ? aw() : Math.abs(Uw.current.scrollTop - Qw.current) > 1 && Aw()
           },
-          onClick: II => {
-            var JI;
-            null !== (JI = mI.current) && void 0 !== JI && JI.contains(II.target) || KI()
+          onClick: ww => {
+            var Pw;
+            null !== (Pw = uw.current) && void 0 !== Pw && Pw.contains(ww.target) || Aw()
           },
-          onFocus: II => {
-            var JI;
-            const iI = null === kI.current ? null : MI.current.get(kI.current);
-            !iI || iI.contains(II.target) || null !== (JI = mI.current) && void 0 !== JI && JI.contains(II.target) || KI()
+          onFocus: ww => {
+            var Pw;
+            const Uw = null === ew.current ? null : Lw.current.get(ew.current);
+            !Uw || Uw.contains(ww.target) || null !== (Pw = uw.current) && void 0 !== Pw && Pw.contains(ww.target) || Aw()
           }
         }
       }
@@ -926,4 +926,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

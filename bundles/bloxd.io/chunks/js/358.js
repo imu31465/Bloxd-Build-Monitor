@@ -1,216 +1,216 @@
 export const id = 358;
 export const ids = [358];
 export const modules = {
-  45036: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => xI,
-      d: () => uI,
-      h: () => MI
+  44485: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => tw,
+      e: () => Kw,
+      i: () => Lw
     });
-    var pI = iI(66),
-      rI = iI(1566),
-      mI = iI(2008),
-      EI = iI(45023),
-      gI = iI(42071),
-      wI = iI(1453);
+    var Fw = Uw(76),
+      Dw = Uw(1527),
+      uw = Uw(1943),
+      jw = Uw(44480),
+      pw = Uw(41606),
+      ow = Uw(1428);
 
-    function MI(II) {
-      const [JI, iI] = (0, pI.useState)(null), [rI, mI] = (0, pI.useState)(null);
+    function Lw(ww) {
+      const [Pw, Uw] = (0, Fw.useState)(null), [Dw, uw] = (0, Fw.useState)(null);
       return {
-        claiming: JI === II,
-        failed: rI === II,
-        send: JI => {
-          iI(II), mI(null), JI().catch((JI => {
-            console.warn("Couldn't claim achievements", JI), mI(II)
+        claiming: Pw === ww,
+        failed: Dw === ww,
+        send: Pw => {
+          Uw(ww), uw(null), Pw().catch((Pw => {
+            console.warn("Couldn't claim achievements", Pw), uw(ww)
           })).finally((() => {
-            iI((JI => JI === II ? null : JI))
+            Uw((Pw => Pw === ww ? null : Pw))
           }))
         }
       }
     }
 
-    function uI(II) {
+    function Kw(ww) {
       let {
-        badge: JI,
-        claims: iI,
-        className: pI,
-        failedClassName: uI
-      } = II;
+        badge: Pw,
+        claims: Uw,
+        className: Fw,
+        failedClassName: Kw
+      } = ww;
       const {
-        t: xI,
-        selectedLanguage: kI
-      } = (0, rI.D)(), eI = MI(JI.key), PI = (0, EI.i)(JI);
-      return PI ? PI.here ? (0, wI.jsxs)(wI.Fragment, {
-        children: [(0, wI.jsx)(mI.p, {
-          className: pI,
-          disabled: eI.claiming,
+        t: tw,
+        selectedLanguage: ew
+      } = (0, Dw.F)(), Qw = Lw(Pw.key), hw = (0, jw.j)(Pw);
+      return hw ? hw.here ? (0, ow.jsxs)(ow.Fragment, {
+        children: [(0, ow.jsx)(uw.n, {
+          className: Fw,
+          disabled: Qw.claiming,
           onClick: () => {
-            eI.send((() => iI.claim(PI.keys)))
+            Qw.send((() => Uw.claim(hw.keys)))
           },
-          children: [xI("achievements:claim"), ...(0, gI.J)(xI, kI.code, PI.xp, PI.rewards)].join(" \xb7 ")
-        }), eI.failed && (0, wI.jsx)("span", {
-          className: uI,
-          children: xI("achievements:claimFailed")
+          children: [tw("achievements:claim"), ...(0, pw.N)(tw, ew.code, hw.xp, hw.rewards)].join(" \xb7 ")
+        }), Qw.failed && (0, ow.jsx)("span", {
+          className: Kw,
+          children: tw("achievements:claimFailed")
         })]
-      }) : (0, wI.jsx)(mI.p, {
-        className: pI,
+      }) : (0, ow.jsx)(uw.n, {
+        className: Fw,
         disabled: !0,
-        children: xI("achievements:claimIn", {
-          game: (0, gI.A)(xI, JI.face.scope)
+        children: tw("achievements:claimIn", {
+          game: (0, pw.y)(tw, Pw.face.scope)
         })
       }) : null
     }
 
-    function xI(II) {
+    function tw(ww) {
       let {
-        snapshot: JI,
-        claims: iI,
-        className: pI,
-        failedClassName: EI
-      } = II;
+        snapshot: Pw,
+        claims: Uw,
+        className: Fw,
+        failedClassName: jw
+      } = ww;
       const {
-        t: gI,
-        selectedLanguage: uI
-      } = (0, rI.D)(), xI = MI("all"), kI = JI.claimable.length;
-      return 0 === kI ? null : (0, wI.jsxs)(wI.Fragment, {
-        children: [(0, wI.jsx)(mI.p, {
-          className: pI,
-          disabled: xI.claiming,
+        t: pw,
+        selectedLanguage: Kw
+      } = (0, Dw.F)(), tw = Lw("all"), ew = Pw.claimable.length;
+      return 0 === ew ? null : (0, ow.jsxs)(ow.Fragment, {
+        children: [(0, ow.jsx)(uw.n, {
+          className: Fw,
+          disabled: tw.claiming,
           analyticsClick: {
             id: "achievements.claim_all",
-            value: String(kI)
+            value: String(ew)
           },
           onClick: () => {
-            xI.send(iI.claimAll)
+            tw.send(Uw.claimAll)
           },
-          children: gI("achievements:claimAll", {
-            count: kI.toLocaleString(uI.code)
+          children: pw("achievements:claimAll", {
+            count: ew.toLocaleString(Kw.code)
           })
-        }), xI.failed && (0, wI.jsx)("span", {
-          className: EI,
-          children: gI("achievements:claimFailed")
+        }), tw.failed && (0, ow.jsx)("span", {
+          className: jw,
+          children: pw("achievements:claimFailed")
         })]
       })
     }
   },
-  45082: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => DI,
-      h: () => eI
+  44530: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => Ew,
+      e: () => Qw
     });
-    iI(45089);
-    var pI = iI(66),
-      rI = iI(1427),
-      mI = iI.n(rI),
-      EI = iI(1566),
-      gI = iI(1639),
-      wI = iI(38350),
-      MI = iI(45066),
-      uI = iI(42071),
-      xI = iI(45091),
-      kI = iI(1453);
+    Uw(44536);
+    var Fw = Uw(76),
+      Dw = Uw(1390),
+      uw = Uw.n(Dw),
+      jw = Uw(1527),
+      pw = Uw(1597),
+      ow = Uw(38027),
+      Lw = Uw(44524),
+      Kw = Uw(41606),
+      tw = Uw(44542),
+      ew = Uw(1428);
 
-    function eI() {
+    function Qw() {
       const {
-        t: II
-      } = (0, EI.D)();
-      return (0, kI.jsx)("span", {
+        t: ww
+      } = (0, jw.F)();
+      return (0, ew.jsx)("span", {
         className: "AchievementUnverifiedBadge",
-        title: II("achievements:unverifiedHint"),
-        children: II("achievements:unverified")
+        title: ww("achievements:unverifiedHint"),
+        children: ww("achievements:unverified")
       })
     }
 
-    function PI(II) {
+    function hw(ww) {
       let {
-        snapshot: JI
-      } = II;
+        snapshot: Pw
+      } = ww;
       const {
-        t: iI,
-        selectedLanguage: pI
-      } = (0, EI.D)(), rI = pI.code, gI = (0, xI.c)(JI);
-      return (0, kI.jsxs)("div", {
+        t: Uw,
+        selectedLanguage: Fw
+      } = (0, jw.F)(), Dw = Fw.code, pw = (0, tw.g)(Pw);
+      return (0, ew.jsxs)("div", {
         className: "AchievementCreatorGames",
-        children: [(0, kI.jsx)("p", {
+        children: [(0, ew.jsx)("p", {
           className: "AchievementCreatorGamesNotice",
-          children: 0 === gI.length ? iI("achievements:creatorGamesEmpty") : iI((0, uI.S)() ? "achievements:creatorGamesNotice" : "achievements:creatorGamesNoticeNoXp")
-        }), gI.map((II => (0, kI.jsxs)("section", {
-          className: mI()("AchievementCreatorGame", {
-            Current: II.current
+          children: 0 === pw.length ? Uw("achievements:creatorGamesEmpty") : Uw((0, Kw.bb)() ? "achievements:creatorGamesNotice" : "achievements:creatorGamesNoticeNoXp")
+        }), pw.map((ww => (0, ew.jsxs)("section", {
+          className: uw()("AchievementCreatorGame", {
+            Current: ww.current
           }),
-          children: [(0, kI.jsxs)("div", {
+          children: [(0, ew.jsxs)("div", {
             className: "AchievementCreatorGameHeading",
-            children: [(0, kI.jsx)("span", {
+            children: [(0, ew.jsx)("span", {
               className: "AchievementCreatorGameName",
-              children: II.name
-            }), (0, kI.jsx)(eI, {}), (0, kI.jsx)("span", {
+              children: ww.name
+            }), (0, ew.jsx)(Qw, {}), (0, ew.jsx)("span", {
               className: "AchievementCreatorGameCount",
-              children: null === II.total ? iI("achievements:creatorUnlockedCount", {
-                count: II.unlocked.toLocaleString(rI)
-              }) : iI("achievements:unlockedCount", {
-                unlocked: II.unlocked.toLocaleString(rI),
-                total: II.total.toLocaleString(rI)
+              children: null === ww.total ? Uw("achievements:creatorUnlockedCount", {
+                count: ww.unlocked.toLocaleString(Dw)
+              }) : Uw("achievements:unlockedCount", {
+                unlocked: ww.unlocked.toLocaleString(Dw),
+                total: ww.total.toLocaleString(Dw)
               })
             })]
-          }), II.achievements.map((II => (0, kI.jsx)(LI, {
-            view: II
-          }, II.key)))]
-        }, II.scope)))]
+          }), ww.achievements.map((ww => (0, ew.jsx)(Zw, {
+            view: ww
+          }, ww.key)))]
+        }, ww.scope)))]
       })
     }
-    const DI = (0, pI.memo)((function(II) {
+    const Ew = (0, Fw.memo)((function(ww) {
       let {
-        snapshot: JI
-      } = II;
+        snapshot: Pw
+      } = ww;
       const {
-        t: iI
-      } = (0, EI.D)();
-      return 0 === (0, xI.c)(JI).length ? null : (0, kI.jsxs)("section", {
+        t: Uw
+      } = (0, jw.F)();
+      return 0 === (0, tw.g)(Pw).length ? null : (0, ew.jsxs)("section", {
         className: "AchievementCreatorGamesSection",
-        children: [(0, kI.jsx)("h3", {
+        children: [(0, ew.jsx)("h3", {
           className: "AchievementCreatorGamesSectionTitle",
-          children: iI("achievements:creatorGames")
-        }), (0, kI.jsx)(PI, {
-          snapshot: JI
+          children: Uw("achievements:creatorGames")
+        }), (0, ew.jsx)(hw, {
+          snapshot: Pw
         })]
       })
     }));
 
-    function LI(II) {
+    function Zw(ww) {
       let {
-        view: JI
-      } = II;
+        view: Pw
+      } = ww;
       const {
-        t: iI,
-        selectedLanguage: pI
-      } = (0, EI.D)(), rI = null === JI.unlockedAt;
-      return (0, kI.jsxs)(gI.d, {
+        t: Uw,
+        selectedLanguage: Fw
+      } = (0, jw.F)(), Dw = null === Pw.unlockedAt;
+      return (0, ew.jsxs)(pw.d, {
         level: 2,
-        surface: rI ? "panel" : "card",
-        className: mI()("AchievementRow", {
-          Locked: rI
+        surface: Dw ? "panel" : "card",
+        className: uw()("AchievementRow", {
+          Locked: Dw
         }),
-        children: [(0, kI.jsx)(wI.b, {
+        children: [(0, ew.jsx)(ow.d, {
           className: "AchievementRowIcon",
-          scope: JI.scope,
-          id: JI.id,
-          locked: rI
-        }), (0, kI.jsxs)("div", {
+          scope: Pw.scope,
+          id: Pw.id,
+          locked: Dw
+        }), (0, ew.jsxs)("div", {
           className: "AchievementRowBody",
-          children: [(0, kI.jsx)("span", {
+          children: [(0, ew.jsx)("span", {
             className: "AchievementRowTitle",
-            children: JI.title
-          }), (0, kI.jsx)("span", {
+            children: Pw.title
+          }), (0, ew.jsx)("span", {
             className: "AchievementRowDescription",
-            children: JI.description
-          }), (0, kI.jsxs)("div", {
+            children: Pw.description
+          }), (0, ew.jsxs)("div", {
             className: "AchievementRowMeta",
-            children: [JI.progress && (0, kI.jsx)(MI.e, {
-              value: JI.progress.value,
-              target: JI.progress.target
-            }), null !== JI.unlockedAt && (0, kI.jsx)("span", {
-              children: iI("achievements:unlockedOn", {
-                date: (0, uI.b)(pI.code, JI.unlockedAt)
+            children: [Pw.progress && (0, ew.jsx)(Lw.d, {
+              value: Pw.progress.value,
+              target: Pw.progress.target
+            }), null !== Pw.unlockedAt && (0, ew.jsx)("span", {
+              children: Uw("achievements:unlockedOn", {
+                date: (0, Kw.e)(Fw.code, Pw.unlockedAt)
               })
             })]
           })]
@@ -218,1031 +218,1031 @@ export const modules = {
       })
     }
   },
-  45049: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => HI
+  44497: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => Ww
     });
-    var pI = iI(1427),
-      rI = iI.n(pI),
-      mI = iI(66),
-      EI = iI(756),
-      gI = iI(1566),
-      wI = iI(1908),
-      MI = iI(139);
-    const uI = 5;
+    var Fw = Uw(1390),
+      Dw = Uw.n(Fw),
+      uw = Uw(76),
+      jw = Uw(769),
+      pw = Uw(1527),
+      ow = Uw(1853),
+      Lw = Uw(166);
+    const Kw = 5;
 
-    function xI(II, JI) {
-      return null !== JI && II.achName.toLowerCase() === JI.toLowerCase()
+    function tw(ww, Pw) {
+      return null !== Pw && ww.achName.toLowerCase() === Pw.toLowerCase()
     }
-    var kI = iI(5608),
-      eI = iI(5038),
-      PI = iI(1481),
-      DI = iI(2253),
-      LI = iI(45051),
-      XI = iI(1453);
+    var ew = Uw(5488),
+      Qw = Uw(4957),
+      hw = Uw(1455),
+      Ew = Uw(2191),
+      Zw = Uw(44502),
+      gw = Uw(1428);
 
-    function HI(II) {
+    function Ww(ww) {
       let {
-        friends: JI,
-        achievementKey: iI,
-        companion: pI
-      } = II;
+        friends: Pw,
+        achievementKey: Uw,
+        companion: Fw
+      } = ww;
       const {
-        t: EI,
-        selectedLanguage: kI
-      } = (0, gI.D)(), {
-        userContext: eI
-      } = (0, PI.b)(), [HI, ZI] = (0, mI.useState)(null), [KI, yI] = (0, mI.useState)(null), cI = (0, mI.useRef)(!0);
-      (0, mI.useEffect)((() => (cI.current = !0, () => {
-        cI.current = !1
+        t: jw,
+        selectedLanguage: ew
+      } = (0, pw.F)(), {
+        userContext: Qw
+      } = (0, hw.b)(), [Ww, aw] = (0, uw.useState)(null), [Aw, lw] = (0, uw.useState)(null), dw = (0, uw.useRef)(!0);
+      (0, uw.useEffect)((() => (dw.current = !0, () => {
+        dw.current = !1
       })), []);
-      const nI = function(II, JI, iI) {
-        const pI = (0, MI.b)(II.achHeld, JI);
-        if (!pI) return null;
-        const rI = pI.achNamed.map((JI => II.achFriends[JI]));
-        null !== pI.achWith && (rI.push(II.achFriends[pI.achWith]), rI.sort(((II, JI) => II.achName.localeCompare(JI.achName))));
-        const mI = II => xI(II, iI),
-          EI = rI.some(mI),
-          gI = EI ? pI.achCount - 1 : pI.achCount;
-        return 0 === gI ? null : {
-          count: gI,
-          named: rI.filter((II => !mI(II))).slice(0, uI),
-          others: EI
+      const Hw = function(ww, Pw, Uw) {
+        const Fw = (0, Lw.e)(ww.achHeld, Pw);
+        if (!Fw) return null;
+        const Dw = Fw.achNamed.map((Pw => ww.achFriends[Pw]));
+        null !== Fw.achWith && (Dw.push(ww.achFriends[Fw.achWith]), Dw.sort(((ww, Pw) => ww.achName.localeCompare(Pw.achName))));
+        const uw = ww => tw(ww, Uw),
+          jw = Dw.some(uw),
+          pw = jw ? Fw.achCount - 1 : Fw.achCount;
+        return 0 === pw ? null : {
+          count: pw,
+          named: Dw.filter((ww => !uw(ww))).slice(0, Kw),
+          others: jw
         }
-      }(JI, iI, pI);
-      if (!nI) return null;
-      const CI = (null === HI || void 0 === HI ? void 0 : HI.key) === iI ? function(II, JI) {
-          return II.filter((II => !xI(II, JI)))
-        }(HI.friends, pI) : null,
-        FI = CI && CI.length > 0 ? CI : null,
-        NI = null !== FI && void 0 !== FI ? FI : nI.named,
-        AI = FI ? 0 : nI.count - nI.named.length,
-        VI = FI ? FI.length : nI.count;
-      return (0, XI.jsxs)("div", {
+      }(Pw, Uw, Fw);
+      if (!Hw) return null;
+      const qw = (null === Ww || void 0 === Ww ? void 0 : Ww.key) === Uw ? function(ww, Pw) {
+          return ww.filter((ww => !tw(ww, Pw)))
+        }(Ww.friends, Fw) : null,
+        Mw = qw && qw.length > 0 ? qw : null,
+        mw = null !== Mw && void 0 !== Mw ? Mw : Hw.named,
+        fw = Mw ? 0 : Hw.count - Hw.named.length,
+        Bw = Mw ? Mw.length : Hw.count;
+      return (0, gw.jsxs)("div", {
         className: "AchievementFriendsLine",
-        children: [(0, XI.jsxs)("span", {
+        children: [(0, gw.jsxs)("span", {
           className: "AchievementFriendsLineCount",
-          children: [(0, XI.jsx)(wI.d, {
+          children: [(0, gw.jsx)(ow.b, {
             name: "user-group"
-          }), qI(EI, VI.toLocaleString(kI.code), 1 === VI, nI.others)]
-        }), NI.length > 0 && (0, XI.jsxs)("span", {
-          className: rI()("AchievementFriendsLineNames", {
-            AchievementFriendsLineEveryone: null !== FI
+          }), nw(jw, Bw.toLocaleString(ew.code), 1 === Bw, Hw.others)]
+        }), mw.length > 0 && (0, gw.jsxs)("span", {
+          className: Dw()("AchievementFriendsLineNames", {
+            AchievementFriendsLineEveryone: null !== Mw
           }),
-          children: [NI.map((II => (0, XI.jsx)(hI, {
-            friend: II
-          }, II.achName))), AI > 0 && (0, XI.jsx)("button", {
+          children: [mw.map((ww => (0, gw.jsx)(sw, {
+            friend: ww
+          }, ww.achName))), fw > 0 && (0, gw.jsx)("button", {
             type: "button",
             className: "AchievementFriendsLineMore",
-            disabled: KI === iI,
+            disabled: Aw === Uw,
             onClick: () => {
-              if (KI === iI) return;
-              const II = iI;
-              yI(II), (0, LI.e)(eI, II).then((JI => {
-                cI.current && JI && JI.length > 0 && ZI({
-                  key: II,
-                  friends: JI
+              if (Aw === Uw) return;
+              const ww = Uw;
+              lw(ww), (0, Zw.e)(Qw, ww).then((Pw => {
+                dw.current && Pw && Pw.length > 0 && aw({
+                  key: ww,
+                  friends: Pw
                 })
-              })).catch((II => {
-                console.error("Failed to load an achievement's friends", II), cI.current && DI.k.showMessage({
+              })).catch((ww => {
+                console.error("Failed to load an achievement's friends", ww), dw.current && Ew.d.showMessage({
                   translationKey: "achievements:friendsMoreFailed"
                 })
               })).finally((() => {
-                cI.current && yI((JI => JI === II ? null : JI))
+                dw.current && lw((Pw => Pw === ww ? null : Pw))
               }))
             },
-            children: EI("achievements:friendsMore", {
-              count: AI.toLocaleString(kI.code)
+            children: jw("achievements:friendsMore", {
+              count: fw.toLocaleString(ew.code)
             })
           })]
         })]
       })
     }
 
-    function qI(II, JI, iI, pI) {
-      return pI ? iI ? II("achievements:otherFriendsHaveOne") : II("achievements:otherFriendsHaveMany", {
-        count: JI
-      }) : iI ? II("achievements:friendsHaveOne") : II("achievements:friendsHaveMany", {
-        count: JI
+    function nw(ww, Pw, Uw, Fw) {
+      return Fw ? Uw ? ww("achievements:otherFriendsHaveOne") : ww("achievements:otherFriendsHaveMany", {
+        count: Pw
+      }) : Uw ? ww("achievements:friendsHaveOne") : ww("achievements:friendsHaveMany", {
+        count: Pw
       })
     }
 
-    function hI(II) {
+    function sw(ww) {
       let {
-        friend: JI
-      } = II;
-      const iI = (0, mI.useRef)(null);
-      return (0, mI.useEffect)((() => () => {
-        eI.b.release(iI)
-      }), []), (0, XI.jsx)("button", {
-        ref: iI,
+        friend: Pw
+      } = ww;
+      const Uw = (0, uw.useRef)(null);
+      return (0, uw.useEffect)((() => () => {
+        Qw.c.release(Uw)
+      }), []), (0, gw.jsx)("button", {
+        ref: Uw,
         type: "button",
         className: "AchievementFriendName",
-        [eI.f]: !0,
+        [Qw.e]: !0,
         onClick: () => {
-          const II = (0, kI.e)(JI.achName);
-          eI.b.toggle(iI, {
-            playerSocialPreview: null !== II && void 0 !== II ? II : ZI(JI),
+          const ww = (0, ew.e)(Pw.achName);
+          Qw.c.toggle(Uw, {
+            playerSocialPreview: null !== ww && void 0 !== ww ? ww : aw(Pw),
             isFriend: !0,
-            showLocation: void 0 !== II,
-            anchor: iI.current
+            showLocation: void 0 !== ww,
+            anchor: Uw.current
           })
         },
-        children: JI.achName
+        children: Pw.achName
       })
     }
 
-    function ZI(II) {
+    function aw(ww) {
       return {
         isError: !1,
-        name: II.achName,
-        urlId: II.achUrlId,
+        name: ww.achName,
+        urlId: ww.achUrlId,
         ranks: [],
         cosmetics: {},
-        nameColour: EI.e,
+        nameColour: jw.d,
         location: {
           status: "offline"
         }
       }
     }
   },
-  45104: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => uI
+  44550: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Kw
     });
-    var pI = iI(1427),
-      rI = iI.n(pI),
-      mI = iI(41661),
-      EI = iI(1566),
-      gI = iI(1908),
-      wI = iI(42071),
-      MI = iI(1453);
+    var Fw = Uw(1390),
+      Dw = Uw.n(Fw),
+      uw = Uw(41190),
+      jw = Uw(1527),
+      pw = Uw(1853),
+      ow = Uw(41606),
+      Lw = Uw(1428);
 
-    function uI(II) {
+    function Kw(ww) {
       let {
-        level: JI,
-        totalXp: iI,
-        wide: pI = !1
-      } = II;
+        level: Pw,
+        totalXp: Uw,
+        wide: Fw = !1
+      } = ww;
       const {
-        t: uI,
-        selectedLanguage: xI
-      } = (0, EI.D)();
-      if (!mI.b) return null;
-      const kI = xI.code,
-        eI = (0, wI.R)(uI, kI, JI);
-      let PI;
-      return pI ? PI = eI : void 0 !== iI && (PI = uI("achievements:xp", {
-        xp: iI.toLocaleString(kI)
-      })), (0, MI.jsxs)("div", {
-        className: rI()("AchievementLevelChip", {
-          Wide: pI
+        t: Kw,
+        selectedLanguage: tw
+      } = (0, jw.F)();
+      if (!uw.d) return null;
+      const ew = tw.code,
+        Qw = (0, ow.$)(Kw, ew, Pw);
+      let hw;
+      return Fw ? hw = Qw : void 0 !== Uw && (hw = Kw("achievements:xp", {
+        xp: Uw.toLocaleString(ew)
+      })), (0, Lw.jsxs)("div", {
+        className: Dw()("AchievementLevelChip", {
+          Wide: Fw
         }),
-        title: eI,
-        children: [(0, MI.jsxs)("span", {
+        title: Qw,
+        children: [(0, Lw.jsxs)("span", {
           className: "AchievementLevelChipBadge",
           style: {
-            color: (0, mI.d)(JI.level)
+            color: (0, uw.g)(Pw.level)
           },
-          children: [(0, MI.jsx)(gI.d, {
+          children: [(0, Lw.jsx)(pw.b, {
             name: "trophy"
-          }), uI("achievements:accountLevel", {
-            level: JI.level.toLocaleString(kI)
+          }), Kw("achievements:accountLevel", {
+            level: Pw.level.toLocaleString(ew)
           })]
-        }), (pI || void 0 !== PI) && (0, MI.jsxs)("span", {
+        }), (Fw || void 0 !== hw) && (0, Lw.jsxs)("span", {
           className: "AchievementLevelChipBody",
-          children: [pI && (0, MI.jsx)("span", {
+          children: [Fw && (0, Lw.jsx)("span", {
             className: "AchievementLevelChipBar",
-            children: (0, MI.jsx)("span", {
+            children: (0, Lw.jsx)("span", {
               className: "AchievementLevelChipFill",
               style: {
-                width: 100 * JI.xpIntoLevel / JI.xpForNextLevel + "%"
+                width: 100 * Pw.xpIntoLevel / Pw.xpForNextLevel + "%"
               }
             })
-          }), void 0 !== PI && (0, MI.jsx)("span", {
+          }), void 0 !== hw && (0, Lw.jsx)("span", {
             className: "AchievementLevelChipText",
-            children: PI
+            children: hw
           })]
         })]
       })
     }
   },
-  45119: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => wI
+  44561: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => ow
     });
-    const pI = 64;
-    var rI = iI(2066),
-      mI = iI(1488),
-      EI = iI(5426),
-      gI = iI(42082);
-    async function wI(II) {
-      const JI = await mI.userContextManager.getCurrentUserContext(),
-        iI = [];
+    const Fw = 64;
+    var Dw = Uw(1998),
+      uw = Uw(1462),
+      jw = Uw(5321),
+      pw = Uw(41613);
+    async function ow(ww) {
+      const Pw = await uw.userContextManager.getCurrentUserContext(),
+        Uw = [];
       try {
-        for (let mI = 0; mI < II.length; mI += pI) {
-          const gI = {
-              achKeys: II.slice(mI, mI + pI)
+        for (let uw = 0; uw < ww.length; uw += Fw) {
+          const pw = {
+              achKeys: ww.slice(uw, uw + Fw)
             },
-            wI = await rI.e.makeSocialApiRequest("/social/claim-achievements", JI, gI, {
+            ow = await Dw.e.makeSocialApiRequest("/social/claim-achievements", Pw, pw, {
               retries: 0
             });
-          if (iI.push(...wI.achClaimed), wI.achPass) {
+          if (Uw.push(...ow.achClaimed), ow.achPass) {
             const {
-              achPassSeasonId: II,
-              achPassXp: iI,
-              achPassGainedXp: pI
-            } = wI.achPass;
-            EI.c.noteClaimedXp(JI, II, iI, pI)
+              achPassSeasonId: ww,
+              achPassXp: Uw,
+              achPassGainedXp: Fw
+            } = ow.achPass;
+            jw.d.noteClaimedXp(Pw, ww, Uw, Fw)
           }
         }
       } finally {
-        (0, gI.f)()
+        (0, pw.c)()
       }
-      return iI
+      return Uw
     }
   },
-  45063: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => xI,
-      g: () => uI
+  44516: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => tw,
+      e: () => Kw
     });
-    var pI = iI(66),
-      rI = iI(2066),
-      mI = iI(1488),
-      EI = iI(42082);
-    let gI = 0;
-    const wI = new Set;
+    var Fw = Uw(76),
+      Dw = Uw(1998),
+      uw = Uw(1462),
+      jw = Uw(41613);
+    let pw = 0;
+    const ow = new Set;
 
-    function MI(II) {
-      gI = II;
-      for (const JI of wI) JI()
+    function Lw(ww) {
+      pw = ww;
+      for (const Pw of ow) Pw()
     }
 
-    function uI() {
-      const [II, JI] = (0, pI.useState)(gI > 0);
-      return (0, pI.useEffect)((() => {
-        const II = () => {
-          JI(gI > 0)
+    function Kw() {
+      const [ww, Pw] = (0, Fw.useState)(pw > 0);
+      return (0, Fw.useEffect)((() => {
+        const ww = () => {
+          Pw(pw > 0)
         };
-        return II(), wI.add(II), () => {
-          wI.delete(II)
+        return ww(), ow.add(ww), () => {
+          ow.delete(ww)
         }
-      }), []), II
+      }), []), ww
     }
-    async function xI(II) {
-      MI(gI + 1);
+    async function tw(ww) {
+      Lw(pw + 1);
       try {
-        const JI = {
-            achKeys: [...II]
+        const Pw = {
+            achKeys: [...ww]
           },
-          iI = await rI.e.makeSocialApiRequest("/social/set-achievement-showcase", await mI.userContextManager.getCurrentUserContext(), JI, {
+          Uw = await Dw.e.makeSocialApiRequest("/social/set-achievement-showcase", await uw.userContextManager.getCurrentUserContext(), Pw, {
             retries: 0
           });
-        return (0, EI.f)(), iI.achShowcase
+        return (0, jw.c)(), Uw.achShowcase
       } finally {
-        MI(gI - 1)
+        Lw(pw - 1)
       }
     }
   },
-  45091: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => EI,
-      c: () => mI
+  44542: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => jw,
+      g: () => uw
     });
-    var pI = iI(4566);
+    var Fw = Uw(4498);
 
-    function rI(II, JI) {
-      let iI = 0;
-      for (const mI in II.unlocks) {
-        var rI;
-        (null === (rI = (0, pI.j)(mI)) || void 0 === rI ? void 0 : rI.scope) === JI && iI++
+    function Dw(ww, Pw) {
+      let Uw = 0;
+      for (const uw in ww.unlocks) {
+        var Dw;
+        (null === (Dw = (0, Fw.l)(uw)) || void 0 === Dw ? void 0 : Dw.scope) === Pw && Uw++
       }
-      return iI
+      return Uw
     }
 
-    function mI(II) {
+    function uw(ww) {
       const {
-        creatorSet: JI
-      } = II, iI = [];
-      if (JI) {
+        creatorSet: Pw
+      } = ww, Uw = [];
+      if (Pw) {
         const {
-          scope: mI,
-          name: EI
-        } = JI.game, gI = JI.achievements.map((JI => {
-          const iI = (0, pI.e)(mI, JI.id),
-            rI = Object.hasOwn(II.unlocks, iI) ? II.unlocks[iI] : null,
-            EI = Object.hasOwn(II.counters, iI) ? II.counters[iI] : 0;
+          scope: uw,
+          name: jw
+        } = Pw.game, pw = Pw.achievements.map((Pw => {
+          const Uw = (0, Fw.f)(uw, Pw.id),
+            Dw = Object.hasOwn(ww.unlocks, Uw) ? ww.unlocks[Uw] : null,
+            jw = Object.hasOwn(ww.counters, Uw) ? ww.counters[Uw] : 0;
           return {
-            key: iI,
-            scope: mI,
-            id: JI.id,
-            title: JI.title,
-            description: JI.description,
-            unlockedAt: rI,
-            progress: null === rI && void 0 !== JI.target ? {
-              value: Math.min(EI, JI.target),
-              target: JI.target
+            key: Uw,
+            scope: uw,
+            id: Pw.id,
+            title: Pw.title,
+            description: Pw.description,
+            unlockedAt: Dw,
+            progress: null === Dw && void 0 !== Pw.target ? {
+              value: Math.min(jw, Pw.target),
+              target: Pw.target
             } : null
           }
         }));
-        iI.push({
-          scope: mI,
-          name: EI,
+        Uw.push({
+          scope: uw,
+          name: jw,
           current: !0,
-          unlocked: rI(II, mI),
-          total: gI.length,
-          achievements: [...gI.filter((II => null !== II.unlockedAt)), ...gI.filter((II => null === II.unlockedAt))]
+          unlocked: Dw(ww, uw),
+          total: pw.length,
+          achievements: [...pw.filter((ww => null !== ww.unlockedAt)), ...pw.filter((ww => null === ww.unlockedAt))]
         })
       }
-      for (const pI of II.creatorGames) pI.scope !== (null === JI || void 0 === JI ? void 0 : JI.game.scope) && iI.push({
-        scope: pI.scope,
-        name: pI.name,
+      for (const Fw of ww.creatorGames) Fw.scope !== (null === Pw || void 0 === Pw ? void 0 : Pw.game.scope) && Uw.push({
+        scope: Fw.scope,
+        name: Fw.name,
         current: !1,
-        unlocked: rI(II, pI.scope),
+        unlocked: Dw(ww, Fw.scope),
         total: null,
         achievements: []
       });
-      return iI
+      return Uw
     }
 
-    function EI(II, JI) {
-      const iI = (0, pI.j)(JI);
-      if (!iI || !(0, pI.i)(iI.scope)) return null;
-      const [rI] = mI(II), EI = null !== rI && void 0 !== rI && rI.current && rI.scope === iI.scope ? rI.achievements.find((II => II.key === JI)) : void 0;
-      return EI ? {
-        ...EI,
-        gameName: rI.name
+    function jw(ww, Pw) {
+      const Uw = (0, Fw.l)(Pw);
+      if (!Uw || !(0, Fw.j)(Uw.scope)) return null;
+      const [Dw] = uw(ww), jw = null !== Dw && void 0 !== Dw && Dw.current && Dw.scope === Uw.scope ? Dw.achievements.find((ww => ww.key === Pw)) : void 0;
+      return jw ? {
+        ...jw,
+        gameName: Dw.name
       } : null
     }
   },
-  45051: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => uI,
-      i: () => wI
+  44502: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => Kw,
+      f: () => ow
     });
-    var pI = iI(66),
-      rI = iI(2066),
-      mI = iI(1481);
-    const EI = 6e4;
-    let gI = null;
+    var Fw = Uw(76),
+      Dw = Uw(1998),
+      uw = Uw(1455);
+    const jw = 6e4;
+    let pw = null;
 
-    function wI() {
+    function ow() {
       const {
-        userContext: II,
-        isUserContextUpdating: JI
-      } = (0, mI.b)(), [iI, wI] = (0, pI.useState)(null);
-      return (0, pI.useEffect)((() => {
-        if (JI) return;
-        let iI = !0;
-        return wI(null),
-          function(II, JI) {
-            var iI;
-            if ((null === (iI = gI) || void 0 === iI ? void 0 : iI.userContext) === II && JI - gI.requestedAtMs < EI) return gI.response;
-            const pI = rI.e.makeSocialApiRequest("/social/get-friends-achievements", II, {}),
-              mI = {
-                userContext: II,
-                response: pI,
-                requestedAtMs: JI
+        userContext: ww,
+        isUserContextUpdating: Pw
+      } = (0, uw.b)(), [Uw, ow] = (0, Fw.useState)(null);
+      return (0, Fw.useEffect)((() => {
+        if (Pw) return;
+        let Uw = !0;
+        return ow(null),
+          function(ww, Pw) {
+            var Uw;
+            if ((null === (Uw = pw) || void 0 === Uw ? void 0 : Uw.userContext) === ww && Pw - pw.requestedAtMs < jw) return pw.response;
+            const Fw = Dw.e.makeSocialApiRequest("/social/get-friends-achievements", ww, {}),
+              uw = {
+                userContext: ww,
+                response: Fw,
+                requestedAtMs: Pw
               };
-            return gI = mI, pI.catch((() => {
-              gI === mI && (gI = null)
-            })), pI
-          }(II, Date.now()).then((II => {
-            iI && null !== II.achHeld && wI(II)
-          })).catch((II => {
-            console.error("Failed to load friends' achievements", II)
+            return pw = uw, Fw.catch((() => {
+              pw === uw && (pw = null)
+            })), Fw
+          }(ww, Date.now()).then((ww => {
+            Uw && null !== ww.achHeld && ow(ww)
+          })).catch((ww => {
+            console.error("Failed to load friends' achievements", ww)
           })), () => {
-            iI = !1
+            Uw = !1
           }
-      }), [JI, II]), iI
+      }), [Pw, ww]), Uw
     }
-    let MI = null;
+    let Lw = null;
 
-    function uI(II, JI) {
-      if (MI) return MI(JI);
-      const iI = {
-        achKey: JI
+    function Kw(ww, Pw) {
+      if (Lw) return Lw(Pw);
+      const Uw = {
+        achKey: Pw
       };
-      return rI.e.makeSocialApiRequest("/social/get-achievement-friends", II, iI).then((II => II.achFriends))
+      return Dw.e.makeSocialApiRequest("/social/get-achievement-friends", ww, Uw).then((ww => ww.achFriends))
     }
   },
-  45111: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => uI,
-      e: () => xI,
-      i: () => kI
+  44555: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => Kw,
+      f: () => tw,
+      i: () => ew
     });
-    var pI = iI(66),
-      rI = iI(38357),
-      mI = iI(44983),
-      EI = iI(45119),
-      gI = iI(45063),
-      wI = iI(45028),
-      MI = iI(45126);
-    const uI = {
-        saveShowcase: gI.e,
-        claim: EI.d
+    var Fw = Uw(76),
+      Dw = Uw(38034),
+      uw = Uw(44444),
+      jw = Uw(44561),
+      pw = Uw(44516),
+      ow = Uw(44483),
+      Lw = Uw(44565);
+    const Kw = {
+        saveShowcase: pw.d,
+        claim: jw.b
       },
-      xI = {
+      tw = {
         achAll: !0
       };
 
-    function kI(II, JI) {
-      const [iI, EI] = (0, pI.useState)(null), gI = (0, pI.useRef)(II);
-      (0, pI.useEffect)((() => {
-        gI.current = II
-      }), [II]);
-      const uI = (0, MI.b)(),
-        xI = (0, pI.useMemo)((() => {
-          var JI;
-          if (null === II || void 0 === II || !II.achView || !II.achAll) return null;
-          const pI = (null === iI || void 0 === iI ? void 0 : iI.over) === II ? iI : null,
-            EI = null === (JI = II.achOwnClaimable) || void 0 === JI ? void 0 : JI.filter((II => !(null !== pI && void 0 !== pI && pI.claimed.includes(II))));
-          let gI;
-          if (EI && II.achOwnAll) gI = function(II, JI, iI, pI) {
-            var EI;
-            const gI = {
-              ...JI.achClaims
+    function ew(ww, Pw) {
+      const [Uw, jw] = (0, Fw.useState)(null), pw = (0, Fw.useRef)(ww);
+      (0, Fw.useEffect)((() => {
+        pw.current = ww
+      }), [ww]);
+      const Kw = (0, Lw.c)(),
+        tw = (0, Fw.useMemo)((() => {
+          var Pw;
+          if (null === ww || void 0 === ww || !ww.achView || !ww.achAll) return null;
+          const Fw = (null === Uw || void 0 === Uw ? void 0 : Uw.over) === ww ? Uw : null,
+            jw = null === (Pw = ww.achOwnClaimable) || void 0 === Pw ? void 0 : Pw.filter((ww => !(null !== Fw && void 0 !== Fw && Fw.claimed.includes(ww))));
+          let pw;
+          if (jw && ww.achOwnAll) pw = function(ww, Pw, Uw, Fw) {
+            var jw;
+            const pw = {
+              ...Pw.achClaims
             };
-            for (const rI of Object.keys(JI.achUnlocks)) Object.hasOwn(gI, rI) || iI.includes(rI) || (gI[rI] = 0);
-            return (0, mI.b)({
-              hasRecord: (null !== (EI = II.achView.achXp) && void 0 !== EI ? EI : 0) > 0 || Object.keys(JI.achUnlocks).length > 0,
-              releasedScopes: II.achReleasedScopes,
+            for (const Dw of Object.keys(Pw.achUnlocks)) Object.hasOwn(pw, Dw) || Uw.includes(Dw) || (pw[Dw] = 0);
+            return (0, uw.b)({
+              hasRecord: (null !== (jw = ww.achView.achXp) && void 0 !== jw ? jw : 0) > 0 || Object.keys(Pw.achUnlocks).length > 0,
+              releasedScopes: ww.achReleasedScopes,
               scopes: [],
               rewardScopes: [],
-              unlocks: JI.achUnlocks,
-              claims: gI,
-              counters: JI.achCounters,
-              showcase: II.achView.achShowcase,
+              unlocks: Pw.achUnlocks,
+              claims: pw,
+              counters: Pw.achCounters,
+              showcase: ww.achView.achShowcase,
               creatorGames: [],
               creatorSet: null,
               companions: {}
-            }, rI.d, pI)
-          }(II, II.achOwnAll, EI, uI);
+            }, Dw.f, Fw)
+          }(ww, ww.achOwnAll, jw, Kw);
           else {
-            const JI = (0, wI.d)(II.achView, II.achAll, II.achReleasedScopes);
-            gI = EI ? function(II, JI, iI) {
-              const pI = {
-                ...II.claims
+            const Pw = (0, ow.c)(ww.achView, ww.achAll, ww.achReleasedScopes);
+            pw = jw ? function(ww, Pw, Uw) {
+              const Fw = {
+                ...ww.claims
               };
-              for (const rI of JI) delete pI[rI];
-              const mI = JI.filter((II => rI.d.givesClaimAt(II, iI))),
-                EI = mI.filter((II => rI.d.isClaimableIn(II, [])));
+              for (const Dw of Pw) delete Fw[Dw];
+              const uw = Pw.filter((ww => Dw.f.givesClaimAt(ww, Uw))),
+                jw = uw.filter((ww => Dw.f.isClaimableIn(ww, [])));
               return {
-                ...II,
-                hasRecord: II.xp > 0 || Object.keys(II.unlocks).length > 0,
-                claims: pI,
-                unclaimed: mI,
-                claimable: EI
+                ...ww,
+                hasRecord: ww.xp > 0 || Object.keys(ww.unlocks).length > 0,
+                claims: Fw,
+                unclaimed: uw,
+                claimable: jw
               }
-            }(JI, EI, uI) : JI
+            }(Pw, jw, Kw) : Pw
           }
-          return null !== pI && void 0 !== pI && pI.showcase ? {
-            ...gI,
-            showcase: pI.showcase
-          } : gI
-        }), [II, iI, uI]);
-      if (!JI) return {
-        snapshot: xI,
+          return null !== Fw && void 0 !== Fw && Fw.showcase ? {
+            ...pw,
+            showcase: Fw.showcase
+          } : pw
+        }), [ww, Uw, Kw]);
+      if (!Pw) return {
+        snapshot: tw,
         saveShowcase: null,
         claims: null
       };
-      const kI = II => {
-          const JI = gI.current;
-          JI && EI((iI => II((null === iI || void 0 === iI ? void 0 : iI.over) === JI ? iI : {
-            over: JI,
+      const ew = ww => {
+          const Pw = pw.current;
+          Pw && jw((Uw => ww((null === Uw || void 0 === Uw ? void 0 : Uw.over) === Pw ? Uw : {
+            over: Pw,
             showcase: null,
             claimed: []
           })))
         },
-        eI = async II => {
-          if (II.length > 0) {
-            const iI = await JI.claim(II);
-            kI((II => ({
-              ...II,
-              claimed: [...II.claimed, ...iI]
+        Qw = async ww => {
+          if (ww.length > 0) {
+            const Uw = await Pw.claim(ww);
+            ew((ww => ({
+              ...ww,
+              claimed: [...ww.claimed, ...Uw]
             })))
           }
         };
       return {
-        snapshot: xI,
-        saveShowcase: async II => {
-          const iI = await JI.saveShowcase(II);
-          kI((II => ({
-            ...II,
-            showcase: iI
+        snapshot: tw,
+        saveShowcase: async ww => {
+          const Uw = await Pw.saveShowcase(ww);
+          ew((ww => ({
+            ...ww,
+            showcase: Uw
           })))
         },
         claims: {
-          claim: eI,
+          claim: Qw,
           claimAll: () => {
-            var II;
-            return eI(null !== (II = null === xI || void 0 === xI ? void 0 : xI.claimable) && void 0 !== II ? II : [])
+            var ww;
+            return Qw(null !== (ww = null === tw || void 0 === tw ? void 0 : tw.claimable) && void 0 !== ww ? ww : [])
           }
         }
       }
     }
   },
-  45126: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => EI
+  44565: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => jw
     });
-    var pI = iI(66),
-      rI = iI(44976),
-      mI = iI(5231);
+    var Fw = Uw(76),
+      Dw = Uw(44437),
+      uw = Uw(5144);
 
-    function EI() {
-      const [II, JI] = (0, pI.useState)(mI.r);
-      return (0, pI.useEffect)((() => (0, rI.b)((() => {
-        JI((0, mI.r)())
-      }))), []), II
+    function jw() {
+      const [ww, Pw] = (0, Fw.useState)(uw.A);
+      return (0, Fw.useEffect)((() => (0, Dw.c)((() => {
+        Pw((0, uw.A)())
+      }))), []), ww
     }
   },
-  45099: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => FI
+  44544: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => Mw
     });
-    var pI = iI(66),
-      rI = iI(42073),
-      mI = iI(45023);
+    var Fw = Uw(76),
+      Dw = Uw(41611),
+      uw = Uw(44480);
 
-    function EI(II, JI, iI) {
-      const pI = [...II];
-      return iI < pI.length ? [pI[JI], pI[iI]] = [pI[iI], pI[JI]] : pI.push(...pI.splice(JI, 1)), pI
+    function jw(ww, Pw, Uw) {
+      const Fw = [...ww];
+      return Uw < Fw.length ? [Fw[Pw], Fw[Uw]] = [Fw[Uw], Fw[Pw]] : Fw.push(...Fw.splice(Pw, 1)), Fw
     }
 
-    function gI(II, JI, iI) {
-      let pI;
-      if ("shelf" === JI.from) {
-        if (null === JI.badge.face.unlockedAt || "off" === iI) return null;
-        pI = function(II, JI, iI) {
-          const pI = II.findIndex((II => (0, mI.b)(JI, II))),
-            rI = [...II];
-          return -1 !== pI ? (rI[pI] = JI.face.key, EI(rI, pI, iI)) : (iI < rI.length ? rI[iI] = JI.face.key : rI.push(JI.face.key), rI)
-        }(II, JI.badge, iI)
+    function pw(ww, Pw, Uw) {
+      let Fw;
+      if ("shelf" === Pw.from) {
+        if (null === Pw.badge.face.unlockedAt || "off" === Uw) return null;
+        Fw = function(ww, Pw, Uw) {
+          const Fw = ww.findIndex((ww => (0, uw.b)(Pw, ww))),
+            Dw = [...ww];
+          return -1 !== Fw ? (Dw[Fw] = Pw.face.key, jw(Dw, Fw, Uw)) : (Uw < Dw.length ? Dw[Uw] = Pw.face.key : Dw.push(Pw.face.key), Dw)
+        }(ww, Pw.badge, Uw)
       } else {
-        if (JI.index < 0 || JI.index >= II.length) return null;
+        if (Pw.index < 0 || Pw.index >= ww.length) return null;
         const {
-          index: rI
-        } = JI;
-        pI = "off" === iI ? II.filter(((II, JI) => JI !== rI)) : EI(II, rI, iI)
+          index: Dw
+        } = Pw;
+        Fw = "off" === Uw ? ww.filter(((ww, Pw) => Pw !== Dw)) : jw(ww, Dw, Uw)
       }
-      return pI.length === II.length && pI.every(((JI, iI) => JI === II[iI])) || pI.length > rI.e ? null : pI
+      return Fw.length === ww.length && Fw.every(((Pw, Uw) => Pw === ww[Uw])) || Fw.length > Dw.d ? null : Fw
     }
-    const wI = 400,
-      MI = 8,
-      uI = 24,
-      xI = 48,
-      kI = .84,
-      eI = 50,
-      PI = "data-achievement-drop",
-      DI = {
+    const ow = 400,
+      Lw = 8,
+      Kw = 24,
+      tw = 48,
+      ew = .84,
+      Qw = 50,
+      hw = "data-achievement-drop",
+      Ew = {
         phase: "idle"
       },
-      LI = {
+      Zw = {
         type: "none"
       };
 
-    function XI(II, JI) {
+    function gw(ww, Pw) {
       return {
-        state: II,
-        effect: JI
+        state: ww,
+        effect: Pw
       }
     }
 
-    function HI(II) {
-      return XI(DI, "dragging" === II.phase ? {
+    function Ww(ww) {
+      return gw(Ew, "dragging" === ww.phase ? {
         type: "cancel"
-      } : "pending" === II.phase ? {
+      } : "pending" === ww.phase ? {
         type: "release"
-      } : LI)
+      } : Zw)
     }
 
-    function qI(II, JI, iI) {
-      return Math.hypot(JI - II.startX, iI - II.startY) > MI
+    function nw(ww, Pw, Uw) {
+      return Math.hypot(Pw - ww.startX, Uw - ww.startY) > Lw
     }
 
-    function hI(II) {
-      return String(II)
+    function sw(ww) {
+      return String(ww)
     }
-    var ZI = iI(12527);
-    const KI = 600,
-      yI = 150;
+    var aw = Uw(12322);
+    const Aw = 600,
+      lw = 150;
 
-    function cI(II, JI) {
-      var iI, pI, rI;
-      return "off" === (rI = null === (iI = document.elementFromPoint(II, JI)) || void 0 === iI || null === (pI = iI.closest(`[${PI}]`)) || void 0 === pI ? void 0 : pI.getAttribute(PI)) || "row" === rI ? rI : null !== rI && void 0 !== rI && /^\d+$/.test(rI) ? Number(rI) : null
+    function dw(ww, Pw) {
+      var Uw, Fw, Dw;
+      return "off" === (Dw = null === (Uw = document.elementFromPoint(ww, Pw)) || void 0 === Uw || null === (Fw = Uw.closest(`[${hw}]`)) || void 0 === Fw ? void 0 : Fw.getAttribute(hw)) || "row" === Dw ? Dw : null !== Dw && void 0 !== Dw && /^\d+$/.test(Dw) ? Number(Dw) : null
     }
 
-    function nI(II) {
-      const JI = new AbortController;
-      window.addEventListener("click", (iI => {
-        iI.target instanceof Node && II.contains(iI.target) && (iI.preventDefault(), iI.stopPropagation()), JI.abort()
+    function Hw(ww) {
+      const Pw = new AbortController;
+      window.addEventListener("click", (Uw => {
+        Uw.target instanceof Node && ww.contains(Uw.target) && (Uw.preventDefault(), Uw.stopPropagation()), Pw.abort()
       }), {
         capture: !0,
-        signal: JI.signal
+        signal: Pw.signal
       }), setTimeout((() => {
-        JI.abort()
-      }), KI)
+        Pw.abort()
+      }), Aw)
     }
 
-    function CI(II, JI, iI, pI, rI, mI, EI) {
-      let gI, MI = DI,
-        PI = 0,
-        hI = 0,
-        KI = null,
-        yI = {
-          x: II.clientX,
-          y: II.clientY
+    function qw(ww, Pw, Uw, Fw, Dw, uw, jw) {
+      let pw, Lw = Ew,
+        hw = 0,
+        sw = 0,
+        Aw = null,
+        lw = {
+          x: ww.clientX,
+          y: ww.clientY
         },
-        CI = !1,
-        FI = !1;
-      const NI = new AbortController,
-        AI = II.target instanceof Node && II.target !== JI ? II.target : null;
-      null === AI || void 0 === AI || AI.addEventListener("touchmove", rI, {
+        qw = !1,
+        Mw = !1;
+      const mw = new AbortController,
+        fw = ww.target instanceof Node && ww.target !== Pw ? ww.target : null;
+      null === fw || void 0 === fw || fw.addEventListener("touchmove", Dw, {
         passive: !1,
-        signal: NI.signal
+        signal: mw.signal
       });
-      const VI = () => {
-          if (null === KI) return null;
-          const II = (JI = yI.x, iI = yI.y, pI = KI.height, {
-            x: JI,
-            y: iI - uI - pI / 2
+      const Bw = () => {
+          if (null === Aw) return null;
+          const ww = (Pw = lw.x, Uw = lw.y, Fw = Aw.height, {
+            x: Pw,
+            y: Uw - Kw - Fw / 2
           });
-          var JI, iI, pI;
-          KI.moveTo(II.x, II.y);
-          const rI = cI(II.x, II.y);
-          return FI = "number" === typeof rI || "row" === rI, "row" === rI ? null : rI
+          var Pw, Uw, Fw;
+          Aw.moveTo(ww.x, ww.y);
+          const Dw = dw(ww.x, ww.y);
+          return Mw = "number" === typeof Dw || "row" === Dw, "row" === Dw ? null : Dw
         },
-        bI = (II, JI) => {
-          yI = {
-            x: II,
-            y: JI
-          }, mI().over(iI, VI())
+        zw = (ww, Pw) => {
+          lw = {
+            x: ww,
+            y: Pw
+          }, uw().over(Uw, Bw())
         },
-        WI = II => {
-          const JI = II - hI;
-          if (hI = II, PI = requestAnimationFrame(WI), null === pI || !CI || FI) return;
-          const iI = pI.getBoundingClientRect(),
-            rI = pI.scrollTop;
-          pI.scrollTop += function(II, JI, iI, pI) {
-            const rI = Math.min(xI, (iI - JI) / 3);
-            if (rI <= 0) return 0;
-            const mI = II < JI + rI ? -(JI + rI - II) : II > iI - rI ? II - (iI - rI) : 0;
-            if (0 === mI) return 0;
-            const EI = Math.ceil(kI * Math.min(pI, eI) * Math.min(1, Math.abs(mI) / rI));
-            return Math.sign(mI) * EI
-          }(yI.y, iI.top, iI.bottom, JI), pI.scrollTop !== rI && bI(yI.x, yI.y)
+        Yw = ww => {
+          const Pw = ww - sw;
+          if (sw = ww, hw = requestAnimationFrame(Yw), null === Fw || !qw || Mw) return;
+          const Uw = Fw.getBoundingClientRect(),
+            Dw = Fw.scrollTop;
+          Fw.scrollTop += function(ww, Pw, Uw, Fw) {
+            const Dw = Math.min(tw, (Uw - Pw) / 3);
+            if (Dw <= 0) return 0;
+            const uw = ww < Pw + Dw ? -(Pw + Dw - ww) : ww > Uw - Dw ? ww - (Uw - Dw) : 0;
+            if (0 === uw) return 0;
+            const jw = Math.ceil(ew * Math.min(Fw, Qw) * Math.min(1, Math.abs(uw) / Dw));
+            return Math.sign(uw) * jw
+          }(lw.y, Uw.top, Uw.bottom, Pw), Fw.scrollTop !== Dw && zw(lw.x, lw.y)
         },
-        GI = II => {
-          var iI;
-          clearTimeout(gI), cancelAnimationFrame(PI), NI.abort(), null === (iI = KI) || void 0 === iI || iI.remove(), KI = null, II && nI(JI), EI()
+        Sw = ww => {
+          var Uw;
+          clearTimeout(pw), cancelAnimationFrame(hw), mw.abort(), null === (Uw = Aw) || void 0 === Uw || Uw.remove(), Aw = null, ww && Hw(Pw), jw()
         },
-        jI = II => {
-          switch (II.type) {
+        iw = ww => {
+          switch (ww.type) {
             case "none":
               return;
             case "wait":
-              return void(gI = setTimeout((() => {
-                oI({
+              return void(pw = setTimeout((() => {
+                kw({
                   type: "hold"
                 })
-              }), wI));
+              }), ow));
             case "release":
-              return void GI(!1);
+              return void Sw(!1);
             case "pickUp":
-              return ZI.e.play("badgePickedUp"), KI = function(II) {
-                var JI, iI;
-                const pI = null !== (JI = II.querySelector(".AchievementIcon")) && void 0 !== JI ? JI : II,
-                  rI = document.createElement("div");
-                rI.className = "AchievementShowcaseTouchDragBadge", rI.style.fontSize = getComputedStyle(II).fontSize, rI.append(pI.cloneNode(!0)), (null !== (iI = II.closest(".AchievementCabinetView")) && void 0 !== iI ? iI : document.body).append(rI);
-                const mI = rI.getBoundingClientRect();
+              return aw.h.play("badgePickedUp"), Aw = function(ww) {
+                var Pw, Uw;
+                const Fw = null !== (Pw = ww.querySelector(".AchievementIcon")) && void 0 !== Pw ? Pw : ww,
+                  Dw = document.createElement("div");
+                Dw.className = "AchievementShowcaseTouchDragBadge", Dw.style.fontSize = getComputedStyle(ww).fontSize, Dw.append(Fw.cloneNode(!0)), (null !== (Uw = ww.closest(".AchievementCabinetView")) && void 0 !== Uw ? Uw : document.body).append(Dw);
+                const uw = Dw.getBoundingClientRect();
                 return {
-                  height: mI.height,
-                  moveTo: (II, JI) => {
-                    rI.style.transform = `translate(${II-mI.left-mI.width/2}px, ${JI-mI.top-mI.height/2}px)`
+                  height: uw.height,
+                  moveTo: (ww, Pw) => {
+                    Dw.style.transform = `translate(${ww-uw.left-uw.width/2}px, ${Pw-uw.top-uw.height/2}px)`
                   },
                   remove: () => {
-                    rI.remove()
+                    Dw.remove()
                   }
                 }
-              }(JI), mI().pickUp(iI), bI(II.x, II.y), void(PI = requestAnimationFrame((II => {
-                hI = II, WI(II)
+              }(Pw), uw().pickUp(Uw), zw(ww.x, ww.y), void(hw = requestAnimationFrame((ww => {
+                sw = ww, Yw(ww)
               })));
             case "drag":
-              return CI = II.moved, void bI(II.x, II.y);
+              return qw = ww.moved, void zw(ww.x, ww.y);
             case "drop": {
-              yI = {
-                x: II.x,
-                y: II.y
+              lw = {
+                x: ww.x,
+                y: ww.y
               };
-              const JI = VI();
-              return GI(!0), void mI().drop(iI, JI)
+              const Pw = Bw();
+              return Sw(!0), void uw().drop(Uw, Pw)
             }
             case "cancel":
-              return GI(!0), void mI().cancel();
+              return Sw(!0), void uw().cancel();
             case "tap":
-              return GI(!1), mI().cancel(), JI.click(), void nI(JI)
+              return Sw(!1), uw().cancel(), Pw.click(), void Hw(Pw)
           }
         },
-        oI = II => {
-          const JI = function(II, JI) {
-            switch (JI.type) {
+        kw = ww => {
+          const Pw = function(ww, Pw) {
+            switch (Pw.type) {
               case "press": {
-                if ("idle" !== II.phase) return XI(II, LI);
+                if ("idle" !== ww.phase) return gw(ww, Zw);
                 const {
-                  pointerId: iI,
-                  x: pI,
-                  y: rI
-                } = JI;
-                return XI({
+                  pointerId: Uw,
+                  x: Fw,
+                  y: Dw
+                } = Pw;
+                return gw({
                   phase: "pending",
-                  pointerId: iI,
-                  startX: pI,
-                  startY: rI,
-                  x: pI,
-                  y: rI
+                  pointerId: Uw,
+                  startX: Fw,
+                  startY: Dw,
+                  x: Fw,
+                  y: Dw
                 }, {
                   type: "wait"
                 })
               }
               case "pointerDown":
-                return "idle" === II.phase || JI.pointerId === II.pointerId ? XI(II, LI) : HI(II);
+                return "idle" === ww.phase || Pw.pointerId === ww.pointerId ? gw(ww, Zw) : Ww(ww);
               case "move": {
-                if ("idle" === II.phase || JI.pointerId !== II.pointerId) return XI(II, LI);
+                if ("idle" === ww.phase || Pw.pointerId !== ww.pointerId) return gw(ww, Zw);
                 const {
-                  x: iI,
-                  y: pI
-                } = JI;
-                if ("pending" === II.phase) return qI(II, iI, pI) ? HI(II) : XI({
-                  ...II,
-                  x: iI,
-                  y: pI
-                }, LI);
-                const rI = II.moved || qI(II, iI, pI);
-                return XI({
-                  ...II,
-                  moved: rI
+                  x: Uw,
+                  y: Fw
+                } = Pw;
+                if ("pending" === ww.phase) return nw(ww, Uw, Fw) ? Ww(ww) : gw({
+                  ...ww,
+                  x: Uw,
+                  y: Fw
+                }, Zw);
+                const Dw = ww.moved || nw(ww, Uw, Fw);
+                return gw({
+                  ...ww,
+                  moved: Dw
                 }, {
                   type: "drag",
-                  x: iI,
-                  y: pI,
-                  moved: rI
+                  x: Uw,
+                  y: Fw,
+                  moved: Dw
                 })
               }
               case "hold":
-                return "pending" !== II.phase ? XI(II, LI) : XI({
+                return "pending" !== ww.phase ? gw(ww, Zw) : gw({
                   phase: "dragging",
-                  pointerId: II.pointerId,
-                  startX: II.startX,
-                  startY: II.startY,
+                  pointerId: ww.pointerId,
+                  startX: ww.startX,
+                  startY: ww.startY,
                   moved: !1
                 }, {
                   type: "pickUp",
-                  x: II.x,
-                  y: II.y
+                  x: ww.x,
+                  y: ww.y
                 });
               case "up":
-                return "idle" === II.phase || JI.pointerId !== II.pointerId ? XI(II, LI) : "pending" === II.phase ? XI(DI, {
+                return "idle" === ww.phase || Pw.pointerId !== ww.pointerId ? gw(ww, Zw) : "pending" === ww.phase ? gw(Ew, {
                   type: "release"
-                }) : XI(DI, II.moved || qI(II, JI.x, JI.y) ? {
+                }) : gw(Ew, ww.moved || nw(ww, Pw.x, Pw.y) ? {
                   type: "drop",
-                  x: JI.x,
-                  y: JI.y
+                  x: Pw.x,
+                  y: Pw.y
                 } : {
                   type: "tap"
                 });
               case "cancel":
-                return "idle" === II.phase || void 0 !== JI.pointerId && JI.pointerId !== II.pointerId ? XI(II, LI) : HI(II)
+                return "idle" === ww.phase || void 0 !== Pw.pointerId && Pw.pointerId !== ww.pointerId ? gw(ww, Zw) : Ww(ww)
             }
-          }(MI, II);
-          MI = JI.state, jI(JI.effect)
+          }(Lw, ww);
+          Lw = Pw.state, iw(Pw.effect)
         },
         {
-          signal: fI
-        } = NI;
-      return window.addEventListener("pointerdown", (II => {
-        oI({
+          signal: xw
+        } = mw;
+      return window.addEventListener("pointerdown", (ww => {
+        kw({
           type: "pointerDown",
-          pointerId: II.pointerId
+          pointerId: ww.pointerId
         })
       }), {
         capture: !0,
-        signal: fI
-      }), window.addEventListener("pointermove", (II => {
-        oI({
+        signal: xw
+      }), window.addEventListener("pointermove", (ww => {
+        kw({
           type: "move",
-          pointerId: II.pointerId,
-          x: II.clientX,
-          y: II.clientY
+          pointerId: ww.pointerId,
+          x: ww.clientX,
+          y: ww.clientY
         })
       }), {
-        signal: fI
-      }), window.addEventListener("pointerup", (II => {
-        oI({
+        signal: xw
+      }), window.addEventListener("pointerup", (ww => {
+        kw({
           type: "up",
-          pointerId: II.pointerId,
-          x: II.clientX,
-          y: II.clientY
+          pointerId: ww.pointerId,
+          x: ww.clientX,
+          y: ww.clientY
         })
       }), {
-        signal: fI
-      }), window.addEventListener("pointercancel", (II => {
-        oI({
+        signal: xw
+      }), window.addEventListener("pointercancel", (ww => {
+        kw({
           type: "cancel",
-          pointerId: II.pointerId
+          pointerId: ww.pointerId
         })
       }), {
-        signal: fI
-      }), window.addEventListener("contextmenu", (II => {
-        II.preventDefault()
+        signal: xw
+      }), window.addEventListener("contextmenu", (ww => {
+        ww.preventDefault()
       }), {
         capture: !0,
-        signal: fI
+        signal: xw
       }), window.addEventListener("visibilitychange", (() => {
-        document.hidden && oI({
+        document.hidden && kw({
           type: "cancel"
         })
       }), {
-        signal: fI
+        signal: xw
       }), window.addEventListener("blur", (() => {
-        oI({
+        kw({
           type: "cancel"
         })
       }), {
-        signal: fI
-      }), oI({
+        signal: xw
+      }), kw({
         type: "press",
-        pointerId: II.pointerId,
-        x: II.clientX,
-        y: II.clientY
+        pointerId: ww.pointerId,
+        x: ww.clientX,
+        y: ww.clientY
       }), {
-        dispatch: oI,
-        dragging: () => "dragging" === MI.phase
+        dispatch: kw,
+        dragging: () => "dragging" === Lw.phase
       }
     }
 
-    function FI(II, JI, iI) {
-      const [rI, mI] = (0, pI.useState)(null), [EI, wI] = (0, pI.useState)(null), [MI, uI] = (0, pI.useState)((() => window.matchMedia("(pointer: fine)").matches)), xI = (0, pI.useRef)(void 0), kI = (0, pI.useCallback)((() => {
-        clearTimeout(xI.current), mI(null), wI(null)
-      }), []), eI = function(II, JI) {
-        const iI = (0, pI.useRef)(JI);
-        iI.current = JI;
-        const rI = (0, pI.useRef)(null),
-          mI = (0, pI.useCallback)((() => {
-            var II;
-            null === (II = rI.current) || void 0 === II || II.dispatch({
+    function Mw(ww, Pw, Uw) {
+      const [Dw, uw] = (0, Fw.useState)(null), [jw, ow] = (0, Fw.useState)(null), [Lw, Kw] = (0, Fw.useState)((() => window.matchMedia("(pointer: fine)").matches)), tw = (0, Fw.useRef)(void 0), ew = (0, Fw.useCallback)((() => {
+        clearTimeout(tw.current), uw(null), ow(null)
+      }), []), Qw = function(ww, Pw) {
+        const Uw = (0, Fw.useRef)(Pw);
+        Uw.current = Pw;
+        const Dw = (0, Fw.useRef)(null),
+          uw = (0, Fw.useCallback)((() => {
+            var ww;
+            null === (ww = Dw.current) || void 0 === ww || ww.dispatch({
               type: "cancel"
             })
           }), []);
-        (0, pI.useEffect)((() => mI), [mI]);
-        const EI = (0, pI.useRef)({
+        (0, Fw.useEffect)((() => uw), [uw]);
+        const jw = (0, Fw.useRef)({
           swiped: !1,
           lastScrollAt: -1 / 0
         });
-        (0, pI.useEffect)((() => {
-          const JI = II.current;
-          if (null === JI) return;
-          const iI = new AbortController,
+        (0, Fw.useEffect)((() => {
+          const Pw = ww.current;
+          if (null === Pw) return;
+          const Uw = new AbortController,
             {
-              signal: pI
-            } = iI;
-          return JI.addEventListener("scroll", (() => {
-            EI.current.lastScrollAt = performance.now()
+              signal: Fw
+            } = Uw;
+          return Pw.addEventListener("scroll", (() => {
+            jw.current.lastScrollAt = performance.now()
           }), {
             passive: !0,
-            signal: pI
-          }), JI.addEventListener("pointercancel", (() => {
-            EI.current.swiped = !0
+            signal: Fw
+          }), Pw.addEventListener("pointercancel", (() => {
+            jw.current.swiped = !0
           }), {
-            signal: pI
+            signal: Fw
           }), window.addEventListener("pointerup", (() => {
-            EI.current.swiped = !1
+            jw.current.swiped = !1
           }), {
-            signal: pI
+            signal: Fw
           }), () => {
-            iI.abort()
+            Uw.abort()
           }
-        }), [II]);
-        const gI = (0, pI.useCallback)((II => {
-            var JI;
-            null !== (JI = rI.current) && void 0 !== JI && JI.dragging() && II.cancelable && II.preventDefault()
+        }), [ww]);
+        const pw = (0, Fw.useCallback)((ww => {
+            var Pw;
+            null !== (Pw = Dw.current) && void 0 !== Pw && Pw.dragging() && ww.cancelable && ww.preventDefault()
           }), []),
-          wI = (0, pI.useCallback)((II => {
-            null === II || void 0 === II || II.addEventListener("touchmove", gI, {
+          ow = (0, Fw.useCallback)((ww => {
+            null === ww || void 0 === ww || ww.addEventListener("touchmove", pw, {
               passive: !1
             })
-          }), [gI]);
+          }), [pw]);
         return {
-          press: (0, pI.useCallback)(((JI, pI, mI) => {
-            if (!JI.isPrimary || null !== rI.current) return;
-            if (EI.current.swiped && performance.now() - EI.current.lastScrollAt < yI) return;
-            const wI = CI(JI, pI, mI, II.current, gI, (() => iI.current), (() => {
-              rI.current === wI && (rI.current = null)
+          press: (0, Fw.useCallback)(((Pw, Fw, uw) => {
+            if (!Pw.isPrimary || null !== Dw.current) return;
+            if (jw.current.swiped && performance.now() - jw.current.lastScrollAt < lw) return;
+            const ow = qw(Pw, Fw, uw, ww.current, pw, (() => Uw.current), (() => {
+              Dw.current === ow && (Dw.current = null)
             }));
-            rI.current = wI
-          }), [II, gI]),
-          cancel: mI,
-          scrollBlocker: wI
+            Dw.current = ow
+          }), [ww, pw]),
+          cancel: uw,
+          scrollBlocker: ow
         }
-      }(iI, {
-        pickUp: mI,
-        over: (JI, iI) => {
-          wI(null !== iI && null !== gI(II, JI, iI) ? iI : null)
+      }(Uw, {
+        pickUp: uw,
+        over: (Pw, Uw) => {
+          ow(null !== Uw && null !== pw(ww, Pw, Uw) ? Uw : null)
         },
-        drop: (iI, pI) => {
-          const rI = null === pI ? null : gI(II, iI, pI);
-          kI(), null !== rI && (null === JI || void 0 === JI || JI(rI))
+        drop: (Uw, Fw) => {
+          const Dw = null === Fw ? null : pw(ww, Uw, Fw);
+          ew(), null !== Dw && (null === Pw || void 0 === Pw || Pw(Dw))
         },
-        cancel: kI
-      }), DI = II.join("\n"), {
-        cancel: LI
-      } = eI;
-      (0, pI.useEffect)((() => {
-        LI(), clearTimeout(xI.current), mI(null), wI(null)
-      }), [DI, LI]);
-      const XI = JI => null === rI ? null : gI(II, rI, JI),
-        HI = II => ({
-          [PI]: hI(II),
-          onDragOver: JI => {
-            JI.currentTarget.contains(JI.target) && (JI.stopPropagation(), null !== XI(II) ? (JI.preventDefault(), JI.dataTransfer.dropEffect = "move", wI(II)) : wI(null))
+        cancel: ew
+      }), Ew = ww.join("\n"), {
+        cancel: Zw
+      } = Qw;
+      (0, Fw.useEffect)((() => {
+        Zw(), clearTimeout(tw.current), uw(null), ow(null)
+      }), [Ew, Zw]);
+      const gw = Pw => null === Dw ? null : pw(ww, Dw, Pw),
+        Ww = ww => ({
+          [hw]: sw(ww),
+          onDragOver: Pw => {
+            Pw.currentTarget.contains(Pw.target) && (Pw.stopPropagation(), null !== gw(ww) ? (Pw.preventDefault(), Pw.dataTransfer.dropEffect = "move", ow(ww)) : ow(null))
           },
-          onDragLeave: JI => {
-            (function(II) {
+          onDragLeave: Pw => {
+            (function(ww) {
               const {
-                relatedTarget: JI,
-                currentTarget: iI,
-                clientX: pI,
-                clientY: rI
-              } = II;
-              if (JI instanceof Node) return !iI.contains(JI);
-              const mI = iI.getBoundingClientRect();
-              return pI < mI.left || pI >= mI.right || rI < mI.top || rI >= mI.bottom
-            })(JI) && wI((JI => JI === II ? null : JI))
+                relatedTarget: Pw,
+                currentTarget: Uw,
+                clientX: Fw,
+                clientY: Dw
+              } = ww;
+              if (Pw instanceof Node) return !Uw.contains(Pw);
+              const uw = Uw.getBoundingClientRect();
+              return Fw < uw.left || Fw >= uw.right || Dw < uw.top || Dw >= uw.bottom
+            })(Pw) && ow((Pw => Pw === ww ? null : Pw))
           },
-          onDrop: iI => {
-            iI.preventDefault(), iI.stopPropagation();
-            const pI = XI(II);
-            kI(), null !== pI && (null === JI || void 0 === JI || JI(pI))
+          onDrop: Uw => {
+            Uw.preventDefault(), Uw.stopPropagation();
+            const Fw = gw(ww);
+            ew(), null !== Fw && (null === Pw || void 0 === Pw || Pw(Fw))
           }
         }),
         {
-          press: qI,
-          scrollBlocker: ZI
-        } = eI,
-        KI = (0, pI.useCallback)((II => ({
-          ref: ZI,
-          draggable: MI,
-          onPointerDown: JI => {
-            uI("mouse" === JI.pointerType), "mouse" !== JI.pointerType && qI(JI.nativeEvent, JI.currentTarget, II)
+          press: nw,
+          scrollBlocker: aw
+        } = Qw,
+        Aw = (0, Fw.useCallback)((ww => ({
+          ref: aw,
+          draggable: Lw,
+          onPointerDown: Pw => {
+            Kw("mouse" === Pw.pointerType), "mouse" !== Pw.pointerType && nw(Pw.nativeEvent, Pw.currentTarget, ww)
           },
-          onDragStart: JI => {
-            ! function(II) {
-              II.dataTransfer.effectAllowed = "move", II.dataTransfer.setData("text/plain", "")
-            }(JI), clearTimeout(xI.current), xI.current = setTimeout((() => {
-              mI(II)
+          onDragStart: Pw => {
+            ! function(ww) {
+              ww.dataTransfer.effectAllowed = "move", ww.dataTransfer.setData("text/plain", "")
+            }(Pw), clearTimeout(tw.current), tw.current = setTimeout((() => {
+              uw(ww)
             }))
           },
-          onDragEnd: kI
-        })), [ZI, MI, qI, kI]),
-        cI = (0, pI.useMemo)((() => {
-          const II = new WeakMap;
-          return JI => {
-            let iI = II.get(JI);
-            return void 0 === iI && (iI = KI({
+          onDragEnd: ew
+        })), [aw, Lw, nw, ew]),
+        dw = (0, Fw.useMemo)((() => {
+          const ww = new WeakMap;
+          return Pw => {
+            let Uw = ww.get(Pw);
+            return void 0 === Uw && (Uw = Aw({
               from: "shelf",
-              badge: JI
-            }), II.set(JI, iI)), iI
+              badge: Pw
+            }), ww.set(Pw, Uw)), Uw
           }
-        }), [KI]);
+        }), [Aw]);
       return {
-        shelfBadge: II => null !== JI && null !== II.face.unlockedAt ? cI(II) : void 0,
-        slot: (II, iI) => ({
-          props: null === JI ? {} : {
-            ...iI ? KI({
+        shelfBadge: ww => null !== Pw && null !== ww.face.unlockedAt ? dw(ww) : void 0,
+        slot: (ww, Uw) => ({
+          props: null === Pw ? {} : {
+            ...Uw ? Aw({
               from: "showcase",
-              index: II
+              index: ww
             }) : {},
-            ...HI(II)
+            ...Ww(ww)
           },
-          dragged: "showcase" === (null === rI || void 0 === rI ? void 0 : rI.from) && rI.index === II,
-          target: null !== XI(II),
-          over: EI === II
+          dragged: "showcase" === (null === Dw || void 0 === Dw ? void 0 : Dw.from) && Dw.index === ww,
+          target: null !== gw(ww),
+          over: jw === ww
         }),
-        row: () => null === JI ? {} : {
-          [PI]: hI("row"),
-          onDragOver: II => {
-            II.stopPropagation(), wI(null)
+        row: () => null === Pw ? {} : {
+          [hw]: sw("row"),
+          onDragOver: ww => {
+            ww.stopPropagation(), ow(null)
           },
-          onDrop: II => {
-            II.stopPropagation()
+          onDrop: ww => {
+            ww.stopPropagation()
           }
         },
-        off: () => null === JI ? {} : HI("off")
+        off: () => null === Pw ? {} : Ww("off")
       }
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

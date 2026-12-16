@@ -1,196 +1,196 @@
 export const id = 352;
 export const ids = [352];
 export const modules = {
-  44530: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => kI,
-      e: () => wI,
-      i: () => uI
+  44029: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => ew,
+      f: () => ow,
+      i: () => Kw
     });
-    var pI = iI(2687),
-      rI = iI(1683),
-      mI = iI(44199),
-      EI = iI(44207),
-      gI = iI(44227);
-    const wI = new class {
+    var Fw = Uw(2634),
+      Dw = Uw(1637),
+      uw = Uw(43685),
+      jw = Uw(43694),
+      pw = Uw(43718);
+    const ow = new class {
       constructor() {
         this.members = new Map
       }
-      apply(II) {
-        const JI = {
+      apply(ww) {
+        const Pw = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const pI of II.xJ) {
-          let II = this.members.get(pI.kJ);
-          if (II || (II = {
+        for (const Fw of ww.QP) {
+          let ww = this.members.get(Fw.hP);
+          if (ww || (ww = {
               name: null,
               settings: {}
-            }, this.members.set(pI.kJ, II), JI.added.push(pI.kJ)), null !== pI.eJ && (II.name = pI.eJ), null !== pI.PJ || pI.DJ.length > 0) {
-            const iI = null === pI.PJ ? {} : JSON.parse(pI.PJ);
-            Object.assign(II.settings, iI);
-            for (const JI of pI.DJ) delete II.settings[JI], iI[JI] = void 0;
-            JI.settingChanges.push({
-              playerId: pI.kJ,
-              settings: iI
+            }, this.members.set(Fw.hP, ww), Pw.added.push(Fw.hP)), null !== Fw.EP && (ww.name = Fw.EP), null !== Fw.ZP || Fw.gP.length > 0) {
+            const Uw = null === Fw.ZP ? {} : JSON.parse(Fw.ZP);
+            Object.assign(ww.settings, Uw);
+            for (const Pw of Fw.gP) delete ww.settings[Pw], Uw[Pw] = void 0;
+            Pw.settingChanges.push({
+              playerId: Fw.hP,
+              settings: Uw
             })
           }
         }
-        for (const pI of II.LJ) {
-          const II = this.members.get(pI);
-          var iI;
-          if (II) this.members.delete(pI), JI.removed.push({
-            playerId: pI,
-            name: null !== (iI = II.name) && void 0 !== iI ? iI : void 0
+        for (const Fw of ww.WP) {
+          const ww = this.members.get(Fw);
+          var Uw;
+          if (ww) this.members.delete(Fw), Pw.removed.push({
+            playerId: Fw,
+            name: null !== (Uw = ww.name) && void 0 !== Uw ? Uw : void 0
           })
         }
-        return JI
+        return Pw
       }
-      has(II) {
-        return this.members.has(II)
+      has(ww) {
+        return this.members.has(ww)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(II) {
-        var JI, iI;
-        return null !== (JI = null === (iI = this.members.get(II)) || void 0 === iI ? void 0 : iI.name) && void 0 !== JI ? JI : void 0
+      getName(ww) {
+        var Pw, Uw;
+        return null !== (Pw = null === (Uw = this.members.get(ww)) || void 0 === Uw ? void 0 : Uw.name) && void 0 !== Pw ? Pw : void 0
       }
-      getSettings(II) {
-        var JI;
-        return null === (JI = this.members.get(II)) || void 0 === JI ? void 0 : JI.settings
+      getSettings(ww) {
+        var Pw;
+        return null === (Pw = this.members.get(ww)) || void 0 === Pw ? void 0 : Pw.settings
       }
-      getSetting(II, JI) {
-        var iI;
-        return null === (iI = this.members.get(II)) || void 0 === iI ? void 0 : iI.settings[JI]
+      getSetting(ww, Pw) {
+        var Uw;
+        return null === (Uw = this.members.get(ww)) || void 0 === Uw ? void 0 : Uw.settings[Pw]
       }
       clear() {
         this.members.clear()
       }
     };
-    let MI = {};
+    let Lw = {};
 
-    function uI(II) {
-      return MI[II]
+    function Kw(ww) {
+      return Lw[ww]
     }
-    const xI = new rI.b;
+    const tw = new Dw.e;
 
-    function kI(II) {
-      return xI.add(II)
+    function ew(ww) {
+      return tw.add(ww)
     }
 
-    function eI(II) {
-      xI.callEach(II, "a roster listener")
-    }(0, gI.g)(mI.cb, (II => {
-      const JI = (0, EI.f)(mI.cb, II);
-      if (void 0 === JI) return;
-      const iI = JI.xJ.some((II => {
+    function Qw(ww) {
+      tw.callEach(ww, "a roster listener")
+    }(0, pw.l)(uw.X, (ww => {
+      const Pw = (0, jw.e)(uw.X, ww);
+      if (void 0 === Pw) return;
+      const Uw = Pw.QP.some((ww => {
           let {
-            kJ: JI,
-            eJ: iI
-          } = II;
-          return null !== iI && wI.has(JI) && wI.getName(JI) !== iI
+            hP: Pw,
+            EP: Uw
+          } = ww;
+          return null !== Uw && ow.has(Pw) && ow.getName(Pw) !== Uw
         })),
         {
-          added: rI,
-          removed: gI,
-          settingChanges: MI
-        } = wI.apply(JI),
-        uI = new Set;
-      for (const pI of MI)
-        for (const II in pI.settings) uI.add(II);
-      const xI = iI || rI.length > 0 || gI.length > 0;
-      (xI || uI.has("hideNameSeed")) && function() {
-        const II = new Map;
-        for (const JI of wI.ids()) {
-          const iI = wI.getName(JI),
-            pI = wI.getSetting(JI, "hideNameSeed");
-          void 0 !== iI && void 0 !== pI && null !== pI && II.set(iI, pI)
+          added: Dw,
+          removed: pw,
+          settingChanges: Lw
+        } = ow.apply(Pw),
+        Kw = new Set;
+      for (const Fw of Lw)
+        for (const ww in Fw.settings) Kw.add(ww);
+      const tw = Uw || Dw.length > 0 || pw.length > 0;
+      (tw || Kw.has("hideNameSeed")) && function() {
+        const ww = new Map;
+        for (const Pw of ow.ids()) {
+          const Uw = ow.getName(Pw),
+            Fw = ow.getSetting(Pw, "hideNameSeed");
+          void 0 !== Uw && void 0 !== Fw && null !== Fw && ww.set(Uw, Fw)
         }
-        pI.b.replaceAll(II)
-      }(), eI({
+        Fw.b.replaceAll(ww)
+      }(), Qw({
         kind: "roster",
-        members: xI,
-        settings: uI
+        members: tw,
+        settings: Kw
       })
-    })), (0, gI.g)(mI.Q, (II => {
-      const JI = (0, EI.f)(mI.Q, II);
-      if (void 0 !== JI) {
+    })), (0, pw.l)(uw.K, (ww => {
+      const Pw = (0, jw.e)(uw.K, ww);
+      if (void 0 !== Pw) {
         for (const {
-            mI: II,
-            EI: iI,
-            gI: pI
+            uw: ww,
+            jw: Uw,
+            pw: Fw
           }
-          of JI) MI[II] = {
-          ...MI[II],
-          [iI]: pI
+          of Pw) Lw[ww] = {
+          ...Lw[ww],
+          [Uw]: Fw
         };
-        eI({
+        Qw({
           kind: "cosmetics",
-          updates: JI
+          updates: Pw
         })
       }
-    })), (0, gI.c)((() => {
-      wI.clear(), MI = {}, pI.b.clear(), eI({
+    })), (0, pw.g)((() => {
+      ow.clear(), Lw = {}, Fw.b.clear(), Qw({
         kind: "reset",
         resume: !1
       })
-    })), (0, gI.d)((() => {
-      wI.clear(), eI({
+    })), (0, pw.h)((() => {
+      ow.clear(), Qw({
         kind: "reset",
         resume: !0
       })
     }))
   },
-  57172: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      packetTapSource: () => kI
+  56422: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      packetTapSource: () => ew
     });
-    var pI = iI(2706),
-      rI = iI(44180),
-      mI = iI(7844),
-      EI = iI(44530),
-      gI = iI(41948),
-      wI = iI(12),
-      MI = (iI(1829), iI(42437), iI(7856));
+    var Fw = Uw(2654),
+      Dw = Uw(43663),
+      uw = Uw(7761),
+      jw = Uw(44029),
+      pw = Uw(41463),
+      ow = Uw(18),
+      Lw = (Uw(1784), Uw(41976), Uw(7773));
 
-    function uI(II) {
-      const JI = II.host(),
-        iI = [],
-        pI = [NaN, NaN, NaN];
-      let mI = Number.MAX_SAFE_INTEGER,
-        EI = !1;
-      if (null !== JI && void 0 !== JI && JI.isCoreRunning)
-        if (JI.api.readPosition(JI.api.localId, pI)) {
-          EI = JI.chunks.isLoaded(pI[0], pI[1], pI[2]);
-          const II = JI.api.apiView;
-          mI = Math.max(Math.abs(rI.v.localVel(II, 0, 0)), Math.abs(rI.v.localVel(II, 0, 1)), Math.abs(rI.v.localVel(II, 0, 2))), EI || iI.push("the player's chunk isn't stored")
-        } else iI.push("the local player hasn't spawned");
-      else iI.push("no game session");
-      const gI = II.header();
-      let uI = !0;
-      if (II.rendererBound()) {
-        var xI, kI;
-        const II = null !== (xI = null === gI || void 0 === gI ? void 0 : gI.firstView) && void 0 !== xI ? xI : MI.R.NotYet,
-          JI = null !== (kI = null === gI || void 0 === gI ? void 0 : gI.renderPending) && void 0 !== kI ? kI : 0;
-        II === MI.R.NotYet && (uI = !1, iI.push("the first view hasn't drawn")), 0 !== JI && (uI = !1, iI.push(`${JI} renderer jobs pending`))
+    function Kw(ww) {
+      const Pw = ww.host(),
+        Uw = [],
+        Fw = [NaN, NaN, NaN];
+      let uw = Number.MAX_SAFE_INTEGER,
+        jw = !1;
+      if (null !== Pw && void 0 !== Pw && Pw.isCoreRunning)
+        if (Pw.api.readPosition(Pw.api.localId, Fw)) {
+          jw = Pw.chunks.isLoaded(Fw[0], Fw[1], Fw[2]);
+          const ww = Pw.api.apiView;
+          uw = Math.max(Math.abs(Dw.y.localVel(ww, 0, 0)), Math.abs(Dw.y.localVel(ww, 0, 1)), Math.abs(Dw.y.localVel(ww, 0, 2))), jw || Uw.push("the player's chunk isn't stored")
+        } else Uw.push("the local player hasn't spawned");
+      else Uw.push("no game session");
+      const pw = ww.header();
+      let Kw = !0;
+      if (ww.rendererBound()) {
+        var tw, ew;
+        const ww = null !== (tw = null === pw || void 0 === pw ? void 0 : pw.firstView) && void 0 !== tw ? tw : Lw.W.NotYet,
+          Pw = null !== (ew = null === pw || void 0 === pw ? void 0 : pw.renderPending) && void 0 !== ew ? ew : 0;
+        ww === Lw.W.NotYet && (Kw = !1, Uw.push("the first view hasn't drawn")), 0 !== Pw && (Kw = !1, Uw.push(`${Pw} renderer jobs pending`))
       }
-      const eI = EI ? 0 : 1;
+      const Qw = jw ? 0 : 1;
       return {
-        gameState: wI.d.get("gameState"),
-        playerChunkReady: EI,
-        pendingChunks: eI,
+        gameState: ow.d.get("gameState"),
+        playerChunkReady: jw,
+        pendingChunks: Qw,
         pendingByQueue: {
-          playerChunk: eI
+          playerChunk: Qw
         },
-        sceneReady: uI,
-        notReady: iI,
-        playerPosition: pI,
-        playerSpeed: mI
+        sceneReady: Kw,
+        notReady: Uw,
+        playerPosition: Fw,
+        playerSpeed: uw
       }
     }
-    const xI = [
+    const tw = [
       [0, 0, 0],
       [1, 0, 0],
       [-1, 0, 0],
@@ -200,80 +200,80 @@ export const modules = {
       [0, 0, -1]
     ];
 
-    function kI(II) {
-      const JI = () => {
-          const II = (0, gI.i)();
-          return null !== II && void 0 !== II && II.isCoreRunning ? II : null
+    function ew(ww) {
+      const Pw = () => {
+          const ww = (0, pw.k)();
+          return null !== ww && void 0 !== ww && ww.isCoreRunning ? ww : null
         },
-        iI = [0, 0, 0];
+        Uw = [0, 0, 0];
       return {
         loadState: () => {
-          const iI = uI({
-              host: gI.i,
-              ...II
+          const Uw = Kw({
+              host: pw.k,
+              ...ww
             }),
-            pI = JI(),
-            [mI, EI, wI] = iI.playerPosition;
-          let MI = 0;
-          if (pI && Number.isFinite(mI) && Number.isFinite(EI) && Number.isFinite(wI))
-            for (const [II, JI, gI] of xI) pI.chunks.isLoaded(mI + II * rI.G, EI + JI * rI.G, wI + gI * rI.G) || MI++;
-          else MI = 1;
+            Fw = Pw(),
+            [uw, jw, ow] = Uw.playerPosition;
+          let Lw = 0;
+          if (Fw && Number.isFinite(uw) && Number.isFinite(jw) && Number.isFinite(ow))
+            for (const [ww, Pw, pw] of tw) Fw.chunks.isLoaded(uw + ww * Dw.J, jw + Pw * Dw.J, ow + pw * Dw.J) || Lw++;
+          else Lw = 1;
           return {
-            ...iI,
-            pendingChunks: MI,
+            ...Uw,
+            pendingChunks: Lw,
             pendingByQueue: {
-              ...iI.pendingByQueue,
-              toRequest: MI,
+              ...Uw.pendingByQueue,
+              toRequest: Lw,
               pending: 0
             }
           }
         },
         ticksRun: () => {
-          var JI, iI;
-          return null !== (JI = null === (iI = II.header()) || void 0 === iI ? void 0 : iI.tickIndex) && void 0 !== JI ? JI : null
+          var Pw, Uw;
+          return null !== (Pw = null === (Uw = ww.header()) || void 0 === Uw ? void 0 : Uw.tickIndex) && void 0 !== Pw ? Pw : null
         },
         pose: () => {
-          const II = JI();
-          if (null === II || void 0 === II || !II.api.readPosition(II.api.localId, iI)) return null;
-          const pI = II.api.apiView;
+          const ww = Pw();
+          if (null === ww || void 0 === ww || !ww.api.readPosition(ww.api.localId, Uw)) return null;
+          const Fw = ww.api.apiView;
           return {
-            p: [iI[0], iI[1], iI[2]],
-            h: rI.v.heading(pI, 0),
-            pi: rI.v.pitch(pI, 0)
+            p: [Uw[0], Uw[1], Uw[2]],
+            h: Dw.y.heading(Fw, 0),
+            pi: Dw.y.pitch(Fw, 0)
           }
         },
         eye: () => {
-          const II = JI();
-          if (!II) return null;
-          const iI = II.api.apiView;
-          return [rI.v.UJI(iI, 0, 0), rI.v.UJI(iI, 0, 1), rI.v.UJI(iI, 0, 2)]
+          const ww = Pw();
+          if (!ww) return null;
+          const Uw = ww.api.apiView;
+          return [Dw.y.yPw(Uw, 0, 0), Dw.y.yPw(Uw, 0, 1), Dw.y.yPw(Uw, 0, 2)]
         },
-        look: II => {
-          const iI = JI();
-          return !!iI && (iI.clientApi.turnCamera([II[0], II[1], II[2]], 0), !0)
+        look: ww => {
+          const Uw = Pw();
+          return !!Uw && (Uw.clientApi.turnCamera([ww[0], ww[1], ww[2]], 0), !0)
         },
-        move: II => {
-          var iI;
-          const pI = JI();
-          return null !== (iI = null === pI || void 0 === pI ? void 0 : pI.padMove(II.x, II.y, II.speed, II.headingOffset, II.padBits, 0)) && void 0 !== iI && iI
+        move: ww => {
+          var Uw;
+          const Fw = Pw();
+          return null !== (Uw = null === Fw || void 0 === Fw ? void 0 : Fw.padMove(ww.x, ww.y, ww.speed, ww.headingOffset, ww.padBits, 0)) && void 0 !== Uw && Uw
         },
-        blockAt: (II, iI, pI) => {
-          const rI = JI();
-          return rI ? rI.chunks.XE(II, iI, pI) : null
+        blockAt: (ww, Uw, Fw) => {
+          const Dw = Pw();
+          return Dw ? Dw.chunks.Kj(ww, Uw, Fw) : null
         },
-        roomPlayers: () => EI.e.ids().length,
+        roomPlayers: () => jw.f.ids().length,
         otherPlayerNames: () => {
-          var II;
-          const iI = null === (II = JI()) || void 0 === II ? void 0 : II.api.localId;
-          return EI.e.ids().filter((II => +II !== iI)).map((II => EI.e.getName(II))).filter((II => !!II))
+          var ww;
+          const Uw = null === (ww = Pw()) || void 0 === ww ? void 0 : ww.api.localId;
+          return jw.f.ids().filter((ww => +ww !== Uw)).map((ww => jw.f.getName(ww))).filter((ww => !!ww))
         },
-        clientOption: II => pI.d.values[II],
-        onTicks: II => (0, mI.B)((JI => {
-          JI > 0 && II()
+        clientOption: ww => Fw.b.values[ww],
+        onTicks: ww => (0, uw.u)((Pw => {
+          Pw > 0 && ww()
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

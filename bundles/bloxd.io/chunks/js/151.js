@@ -1,152 +1,152 @@
 export const id = 151;
 export const ids = [151];
 export const modules = {
-  42286: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => XI
+  41822: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => gw
     });
-    var pI = iI(1639),
-      rI = iI(66),
-      mI = iI(88),
-      EI = iI(1566),
-      gI = iI(1427),
-      wI = iI.n(gI),
-      MI = iI(2421),
-      uI = iI(1908),
-      xI = iI(1653),
-      kI = iI(2048),
-      eI = iI(2327),
-      PI = iI(2046),
-      DI = iI(1453);
-    const LI = 14;
+    var Fw = Uw(1597),
+      Dw = Uw(76),
+      uw = Uw(97),
+      jw = Uw(1527),
+      pw = Uw(1390),
+      ow = Uw.n(pw),
+      Lw = Uw(2360),
+      Kw = Uw(1853),
+      tw = Uw(1612),
+      ew = Uw(1972),
+      Qw = Uw(2274),
+      hw = Uw(1966),
+      Ew = Uw(1428);
+    const Zw = 14;
 
-    function XI(II) {
+    function gw(ww) {
       let {
-        className: JI,
-        triggerElementRef: iI,
-        options: gI
-      } = II;
+        className: Pw,
+        triggerElementRef: Uw,
+        options: pw
+      } = ww;
       const {
-        t: XI
-      } = (0, EI.D)(), [HI, qI] = (0, rI.useState)(!1), [hI, ZI] = (0, rI.useState)({
+        t: gw
+      } = (0, jw.F)(), [Ww, nw] = (0, Dw.useState)(!1), [sw, aw] = (0, Dw.useState)({
         x: 0,
         y: 0
-      }), KI = (0, rI.useRef)(null);
-      (0, rI.useEffect)((() => {
-        let II = null;
-        const JI = JI => {
-            II = {
-              x: JI.clientX,
-              y: JI.clientY
+      }), Aw = (0, Dw.useRef)(null);
+      (0, Dw.useEffect)((() => {
+        let ww = null;
+        const Pw = Pw => {
+            ww = {
+              x: Pw.clientX,
+              y: Pw.clientY
             }
           },
-          pI = JI => {
-            if (null === II || !(0, PI.d)(II, JI)) return;
-            II = null;
-            const iI = LI * (0, MI.getRemInPx)();
-            ZI({
-              x: Math.min(JI.clientX, window.innerWidth - iI - 5),
-              y: JI.clientY
-            }), qI((II => !II))
+          Fw = Pw => {
+            if (null === ww || !(0, hw.e)(ww, Pw)) return;
+            ww = null;
+            const Uw = Zw * (0, Lw.getRemInPx)();
+            aw({
+              x: Math.min(Pw.clientX, window.innerWidth - Uw - 5),
+              y: Pw.clientY
+            }), nw((ww => !ww))
           },
-          rI = II => {
-            var JI;
-            null !== (JI = KI.current) && void 0 !== JI && JI.contains(II.relatedTarget) || qI(!1)
+          Dw = ww => {
+            var Pw;
+            null !== (Pw = Aw.current) && void 0 !== Pw && Pw.contains(ww.relatedTarget) || nw(!1)
           },
-          mI = iI.current;
-        return mI.addEventListener("pointerdown", JI), mI.addEventListener("pointerup", pI), mI.addEventListener("mouseleave", rI), () => {
-          mI.removeEventListener("pointerdown", JI), mI.removeEventListener("pointerup", pI), mI.removeEventListener("mouseleave", rI)
+          uw = Uw.current;
+        return uw.addEventListener("pointerdown", Pw), uw.addEventListener("pointerup", Fw), uw.addEventListener("mouseleave", Dw), () => {
+          uw.removeEventListener("pointerdown", Pw), uw.removeEventListener("pointerup", Fw), uw.removeEventListener("mouseleave", Dw)
         }
-      }), [iI]), (0, rI.useEffect)((() => {
-        if (HI) return (0, eI.b)("pointerdown", (II => {
-          !KI.current || KI.current.contains(II.target) || iI.current.contains(II.target) || qI(!1)
+      }), [Uw]), (0, Dw.useEffect)((() => {
+        if (Ww) return (0, Qw.d)("pointerdown", (ww => {
+          !Aw.current || Aw.current.contains(ww.target) || Uw.current.contains(ww.target) || nw(!1)
         }))
-      }), [HI, iI]), (0, rI.useLayoutEffect)((() => {
-        if (!HI || !KI.current) return;
-        const II = KI.current.getBoundingClientRect().height,
-          JI = Math.max(5, window.innerHeight - II - 5);
-        hI.y > JI && ZI({
-          x: hI.x,
-          y: JI
+      }), [Ww, Uw]), (0, Dw.useLayoutEffect)((() => {
+        if (!Ww || !Aw.current) return;
+        const ww = Aw.current.getBoundingClientRect().height,
+          Pw = Math.max(5, window.innerHeight - ww - 5);
+        sw.y > Pw && aw({
+          x: sw.x,
+          y: Pw
         })
-      }), [HI, hI]), (0, xI.m)("popup", KI, (() => {
-        qI(!1)
-      }), HI);
-      const yI = gI.filter((II => !1 !== II.show));
-      return HI && 0 !== yI.length ? (0, mI.createPortal)((0, DI.jsx)(pI.d, {
+      }), [Ww, sw]), (0, tw.r)("popup", Aw, (() => {
+        nw(!1)
+      }), Ww);
+      const lw = pw.filter((ww => !1 !== ww.show));
+      return Ww && 0 !== lw.length ? (0, uw.createPortal)((0, Ew.jsx)(Fw.d, {
         level: 3,
         surface: "raised",
-        ref: KI,
-        className: wI()("FloatingActions", {
-          [JI]: JI
+        ref: Aw,
+        className: ow()("FloatingActions", {
+          [Pw]: Pw
         }),
         style: {
-          width: `${LI}rem`,
-          top: hI.y,
-          left: hI.x
+          width: `${Zw}rem`,
+          top: sw.y,
+          left: sw.x
         },
-        children: yI.map((II => {
+        children: lw.map((ww => {
           let {
-            icon: JI,
-            text: iI,
-            onPointerDown: pI,
-            analyticsClick: rI
-          } = II;
-          return (0, DI.jsxs)("div", {
+            icon: Pw,
+            text: Uw,
+            onPointerDown: Fw,
+            analyticsClick: Dw
+          } = ww;
+          return (0, Ew.jsxs)("div", {
             className: "FloatingAction",
             "data-pad-focusable": !0,
-            onPointerUp: II => {
-              void 0 !== rI && (0, kI.reportAnalyticsClick)(rI), pI(II), qI(!1), II.stopPropagation()
+            onPointerUp: ww => {
+              void 0 !== Dw && (0, ew.reportAnalyticsClick)(Dw), Fw(ww), nw(!1), ww.stopPropagation()
             },
-            children: [(0, DI.jsx)(uI.d, {
-              name: JI
-            }), (0, DI.jsx)("div", {
-              children: XI(iI)
+            children: [(0, Ew.jsx)(Kw.b, {
+              name: Pw
+            }), (0, Ew.jsx)("div", {
+              children: gw(Uw)
             })]
-          }, iI)
+          }, Uw)
         }))
       }), function() {
-        var II;
-        return null !== (II = document.querySelector(".WholeAppWrapperInner")) && void 0 !== II ? II : document.body
+        var ww;
+        return null !== (ww = document.querySelector(".WholeAppWrapperInner")) && void 0 !== ww ? ww : document.body
       }()) : null
     }
   },
-  42293: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => xI
+  41824: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      c: () => tw
     });
-    var pI = iI(2706),
-      rI = iI(4398),
-      mI = iI(42299),
-      EI = iI(42305);
-    const gI = {
+    var Fw = Uw(2654),
+      Dw = Uw(4341),
+      uw = Uw(41830),
+      jw = Uw(41836);
+    const pw = {
       kick: "lobbyManageEntry:kicked",
       ban: "lobbyManageEntry:banned",
       unban: "lobbyManageEntry:unbanned"
     };
 
-    function wI(II, JI) {
-      return async () => function(II, JI, iI) {
-        return null === JI ? {
+    function ow(ww, Pw) {
+      return async () => function(ww, Pw, Uw) {
+        return null === Pw ? {
           message: {
             key: "lobbyManageEntry:noAnswer"
           },
           next: null
-        } : JI.ok ? {
+        } : Pw.ok ? {
           message: {
-            key: gI[II.type]
+            key: pw[ww.type]
           },
-          next: iI
+          next: Uw
         } : {
           message: {
-            fromServer: JI.message
+            fromServer: Pw.message
           },
           next: null
         }
-      }(II, await (0, mI.d)(II), JI())
+      }(ww, await (0, uw.g)(ww), Pw())
     }
 
-    function MI(II) {
+    function Lw(ww) {
       return {
         kind: "act",
         icon: "gavel",
@@ -157,10 +157,10 @@ export const modules = {
           id: "lobby_manage.ban",
           value: "profile_card"
         },
-        run: wI({
+        run: ow({
           type: "ban",
-          name: II
-        }, (() => function(II) {
+          name: ww
+        }, (() => function(ww) {
           return {
             kind: "act",
             icon: "user-unlock",
@@ -171,24 +171,24 @@ export const modules = {
               id: "lobby_manage.unban",
               value: "profile_card"
             },
-            run: wI({
+            run: ow({
               type: "unban",
-              name: II
+              name: ww
             }, (() => null))
           }
-        }(II)))
+        }(ww)))
       }
     }
 
-    function uI(II, JI) {
-      if (null === II) return [];
-      const iI = [],
-        pI = function(II, JI) {
-          var iI, pI;
-          return null !== (iI = null !== (pI = II.here.find((II => II.name === JI))) && void 0 !== pI ? pI : II.away.find((II => II.name === JI))) && void 0 !== iI ? iI : null
-        }(II, JI);
-      var mI, gI;
-      null !== pI && void 0 !== pI && pI.can.kick && iI.push((mI = JI, gI = pI.can.ban, {
+    function Kw(ww, Pw) {
+      if (null === ww) return [];
+      const Uw = [],
+        Fw = function(ww, Pw) {
+          var Uw, Fw;
+          return null !== (Uw = null !== (Fw = ww.here.find((ww => ww.name === Pw))) && void 0 !== Fw ? Fw : ww.away.find((ww => ww.name === Pw))) && void 0 !== Uw ? Uw : null
+        }(ww, Pw);
+      var uw, pw;
+      null !== Fw && void 0 !== Fw && Fw.can.kick && Uw.push((uw = Pw, pw = Fw.can.ban, {
         kind: "act",
         icon: "person-falling-burst",
         text: "lobbyManageEntry:kick",
@@ -198,189 +198,189 @@ export const modules = {
           id: "lobby_manage.kick",
           value: "profile_card"
         },
-        run: wI({
+        run: ow({
           type: "kick",
-          name: mI
-        }, (() => gI ? MI(mI) : null))
-      })), null !== pI && void 0 !== pI && pI.can.ban && iI.push(MI(JI));
-      const uI = null !== pI && (0, EI.j)(pI).length > 0;
-      let xI = "lobbyManageEntry:manageLobby";
-      return uI && (xI = "none" === pI.role ? "lobbyManageEntry:giveRole" : "lobbyManageEntry:changeRole"), iI.push({
+          name: uw
+        }, (() => pw ? Lw(uw) : null))
+      })), null !== Fw && void 0 !== Fw && Fw.can.ban && Uw.push(Lw(Pw));
+      const Kw = null !== Fw && (0, jw.h)(Fw).length > 0;
+      let tw = "lobbyManageEntry:manageLobby";
+      return Kw && (tw = "none" === Fw.role ? "lobbyManageEntry:giveRole" : "lobbyManageEntry:changeRole"), Uw.push({
         kind: "leave",
         icon: "users-gear",
-        text: xI,
+        text: tw,
         destructive: !1,
         onClick: () => {
-          (0, rI.e)({
+          (0, Dw.h)({
             page: "players",
-            focusName: JI,
-            source: uI ? "profile_card_role" : "profile_card"
+            focusName: Pw,
+            source: Kw ? "profile_card_role" : "profile_card"
           })
         }
-      }), iI
+      }), Uw
     }
 
-    function xI(II) {
-      var JI;
-      return uI(null !== (JI = pI.d.get("lobbyManage")) && void 0 !== JI ? JI : null, II)
+    function tw(ww) {
+      var Pw;
+      return Kw(null !== (Pw = Fw.b.get("lobbyManage")) && void 0 !== Pw ? Pw : null, ww)
     }
   },
-  42299: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => uI,
-      d: () => wI
+  41830: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      d: () => Kw,
+      g: () => ow
     });
-    var pI = iI(2048),
-      rI = iI(2706),
-      mI = iI(2679);
-    const EI = 1e4;
-    let gI = 0;
+    var Fw = Uw(1972),
+      Dw = Uw(2654),
+      uw = Uw(2629);
+    const jw = 1e4;
+    let pw = 0;
 
-    function wI(II) {
-      const JI = ++gI;
-      return new Promise((iI => {
-        const gI = JI => {
-            wI(), clearTimeout(MI), !1 === (null === JI || void 0 === JI ? void 0 : JI.ok) && (0, pI.reportAnalyticsClick)({
+    function ow(ww) {
+      const Pw = ++pw;
+      return new Promise((Uw => {
+        const pw = Pw => {
+            ow(), clearTimeout(Lw), !1 === (null === Pw || void 0 === Pw ? void 0 : Pw.ok) && (0, Fw.reportAnalyticsClick)({
               id: "lobby_manage.refused",
-              value: II.type
-            }), iI(JI)
+              value: ww.type
+            }), Uw(Pw)
           },
-          wI = rI.d.subscribe("lobbyManage", (II => {
-            const iI = function(II, JI) {
-              var iI;
-              return null !== (iI = null === II || void 0 === II ? void 0 : II.results.find((II => II.requestId === JI))) && void 0 !== iI ? iI : null
-            }(II, JI);
-            null !== iI && gI(iI)
+          ow = Dw.b.subscribe("lobbyManage", (ww => {
+            const Uw = function(ww, Pw) {
+              var Uw;
+              return null !== (Uw = null === ww || void 0 === ww ? void 0 : ww.results.find((ww => ww.requestId === Pw))) && void 0 !== Uw ? Uw : null
+            }(ww, Pw);
+            null !== Uw && pw(Uw)
           })),
-          MI = setTimeout((() => {
-            gI(null)
-          }), EI);
-        mI.gameBridge.send("lobbyManage", {
-          ...II,
-          requestId: JI
+          Lw = setTimeout((() => {
+            pw(null)
+          }), jw);
+        uw.gameBridge.send("lobbyManage", {
+          ...ww,
+          requestId: Pw
         })
       }))
     }
-    const MI = [{
+    const Lw = [{
       translationKey: "lobbyManageEntry:noAnswer"
     }];
-    class uI {
-      constructor(II) {
-        let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : wI;
-        this.onChange = II, this.sendAction = JI, this.pending = new Map, this.statuses = new Map
+    class Kw {
+      constructor(ww) {
+        let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ow;
+        this.onChange = ww, this.sendAction = Pw, this.pending = new Map, this.statuses = new Map
       }
-      send(II, JI, iI) {
-        var pI;
-        return this.statuses.delete(JI), this.pending.set(JI, (null !== (pI = this.pending.get(JI)) && void 0 !== pI ? pI : 0) + 1), this.sendAction(II).then((II => {
-          var pI;
-          const rI = null !== II && void 0 !== II ? II : {
+      send(ww, Pw, Uw) {
+        var Fw;
+        return this.statuses.delete(Pw), this.pending.set(Pw, (null !== (Fw = this.pending.get(Pw)) && void 0 !== Fw ? Fw : 0) + 1), this.sendAction(ww).then((ww => {
+          var Fw;
+          const Dw = null !== ww && void 0 !== ww ? ww : {
               requestId: -1,
               ok: !1,
-              message: MI
+              message: Lw
             },
-            mI = (null !== (pI = this.pending.get(JI)) && void 0 !== pI ? pI : 1) - 1;
-          mI > 0 ? this.pending.set(JI, mI) : this.pending.delete(JI);
-          const EI = !rI.ok || rI.message.length > 0 ? rI.message : null === iI ? null : [iI];
-          return null !== EI && this.statuses.set(JI, {
-            ok: rI.ok,
-            text: EI,
+            uw = (null !== (Fw = this.pending.get(Pw)) && void 0 !== Fw ? Fw : 1) - 1;
+          uw > 0 ? this.pending.set(Pw, uw) : this.pending.delete(Pw);
+          const jw = !Dw.ok || Dw.message.length > 0 ? Dw.message : null === Uw ? null : [Uw];
+          return null !== jw && this.statuses.set(Pw, {
+            ok: Dw.ok,
+            text: jw,
             until: Date.now() + 4e3
-          }), this.onChange(), rI
+          }), this.onChange(), Dw
         }))
       }
-      show(II, JI) {
-        this.statuses.set(II, {
-          ...JI,
+      show(ww, Pw) {
+        this.statuses.set(ww, {
+          ...Pw,
           until: Date.now() + 4e3
         }), this.onChange()
       }
-      expire(II) {
-        for (const [JI, iI] of this.statuses) iI.until <= II && this.statuses.delete(JI)
+      expire(ww) {
+        for (const [Pw, Uw] of this.statuses) Uw.until <= ww && this.statuses.delete(Pw)
       }
       nextDeadline() {
-        let II = null;
-        for (const iI of this.statuses.values()) {
-          var JI;
-          II = Math.min(null !== (JI = II) && void 0 !== JI ? JI : 1 / 0, iI.until)
+        let ww = null;
+        for (const Uw of this.statuses.values()) {
+          var Pw;
+          ww = Math.min(null !== (Pw = ww) && void 0 !== Pw ? Pw : 1 / 0, Uw.until)
         }
-        return II
+        return ww
       }
-      statusOf(II, JI) {
-        const iI = this.statuses.get(II);
-        return !iI || iI.until <= JI ? null : {
-          ok: iI.ok,
-          text: iI.text
+      statusOf(ww, Pw) {
+        const Uw = this.statuses.get(ww);
+        return !Uw || Uw.until <= Pw ? null : {
+          ok: Uw.ok,
+          text: Uw.text
         }
       }
-      isPending(II) {
-        return this.pending.has(II)
+      isPending(ww) {
+        return this.pending.has(ww)
       }
     }
   },
-  42305: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => gI,
-      d: () => xI,
-      g: () => uI,
-      j: () => MI,
-      m: () => EI,
-      q: () => pI,
-      s: () => mI
+  41836: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => pw,
+      c: () => tw,
+      g: () => Kw,
+      h: () => Lw,
+      j: () => jw,
+      n: () => Fw,
+      p: () => uw
     });
-    const pI = 2;
+    const Fw = 2;
 
-    function rI(II, JI, iI) {
-      const pI = II.filter((II => II.name !== JI)),
-        rI = pI.filter((II => "none" === II.role)).sort(((II, JI) => JI.at - II.at)),
-        mI = pI.filter((II => "none" !== II.role)).sort(((II, JI) => iI.indexOf(II.role) - iI.indexOf(JI.role) || JI.at - II.at));
-      return [...II.some((II => II.name === JI)) && null !== JI ? [JI] : [], ...[...rI, ...mI].map((II => II.name))]
+    function Dw(ww, Pw, Uw) {
+      const Fw = ww.filter((ww => ww.name !== Pw)),
+        Dw = Fw.filter((ww => "none" === ww.role)).sort(((ww, Pw) => Pw.at - ww.at)),
+        uw = Fw.filter((ww => "none" !== ww.role)).sort(((ww, Pw) => Uw.indexOf(ww.role) - Uw.indexOf(Pw.role) || Pw.at - ww.at));
+      return [...ww.some((ww => ww.name === Pw)) && null !== Pw ? [Pw] : [], ...[...Dw, ...uw].map((ww => ww.name))]
     }
 
-    function mI(II, JI) {
-      const iI = II.banned.map((II => II.name)),
-        pI = new Set(iI);
+    function uw(ww, Pw) {
+      const Uw = ww.banned.map((ww => ww.name)),
+        Fw = new Set(Uw);
       return {
-        here: rI(II.here, JI, II.roles.map((II => II.role))),
-        away: II.away.filter((II => !pI.has(II.name))).map((II => II.name)),
-        banned: iI
+        here: Dw(ww.here, Pw, ww.roles.map((ww => ww.role))),
+        away: ww.away.filter((ww => !Fw.has(ww.name))).map((ww => ww.name)),
+        banned: Uw
       }
     }
 
-    function EI(II, JI, iI) {
-      const pI = new Set([...II.here, ...II.away, ...II.banned]),
-        rI = mI(JI, iI),
-        EI = JI => {
-          const iI = rI[JI].filter((II => !pI.has(II)));
-          for (const II of iI) pI.add(II);
-          return [...II[JI], ...iI]
+    function jw(ww, Pw, Uw) {
+      const Fw = new Set([...ww.here, ...ww.away, ...ww.banned]),
+        Dw = uw(Pw, Uw),
+        jw = Pw => {
+          const Uw = Dw[Pw].filter((ww => !Fw.has(ww)));
+          for (const ww of Uw) Fw.add(ww);
+          return [...ww[Pw], ...Uw]
         };
       return {
-        here: EI("here"),
-        away: EI("away"),
-        banned: EI("banned")
+        here: jw("here"),
+        away: jw("away"),
+        banned: jw("banned")
       }
     }
 
-    function gI(II, JI) {
-      const iI = II.here.find((II => II.name === JI));
-      if (iI) return {
+    function pw(ww, Pw) {
+      const Uw = ww.here.find((ww => ww.name === Pw));
+      if (Uw) return {
         section: "here",
-        player: iI
+        player: Uw
       };
-      const pI = II.banned.find((II => II.name === JI));
-      if (pI) return {
+      const Fw = ww.banned.find((ww => ww.name === Pw));
+      if (Fw) return {
         section: "banned",
-        bannedAt: pI.at
+        bannedAt: Fw.at
       };
-      const rI = II.away.find((II => II.name === JI));
-      return rI ? {
+      const Dw = ww.away.find((ww => ww.name === Pw));
+      return Dw ? {
         section: "away",
-        player: rI
+        player: Dw
       } : {
         section: "gone"
       }
     }
-    const wI = {
+    const ow = {
       gamemode: !1,
       roles: [],
       fixedRole: null,
@@ -389,215 +389,215 @@ export const modules = {
       unban: !1
     };
 
-    function MI(II) {
-      const JI = II.can.roles.filter((JI => "none" !== JI || "none" !== II.role));
-      return JI.some((JI => JI !== II.role)) ? JI : []
+    function Lw(ww) {
+      const Pw = ww.can.roles.filter((Pw => "none" !== Pw || "none" !== ww.role));
+      return Pw.some((Pw => Pw !== ww.role)) ? Pw : []
     }
 
-    function uI(II, JI) {
-      if ("banned" === II.section) return {
-        ...wI,
+    function Kw(ww, Pw) {
+      if ("banned" === ww.section) return {
+        ...ow,
         unban: !0
       };
-      if ("gone" === II.section) return wI;
+      if ("gone" === ww.section) return ow;
       const {
-        player: iI
-      } = II, pI = "here" === II.section, rI = MI(iI), mI = pI && JI && null !== iI.gamemode && iI.can.gamemode;
+        player: Uw
+      } = ww, Fw = "here" === ww.section, Dw = Lw(Uw), uw = Fw && Pw && null !== Uw.gamemode && Uw.can.gamemode;
       return {
-        gamemode: mI,
-        roles: rI,
-        fixedRole: 0 !== rI.length || "none" === iI.role && !mI ? null : iI.role,
-        kick: pI && iI.can.kick,
-        ban: iI.can.ban,
+        gamemode: uw,
+        roles: Dw,
+        fixedRole: 0 !== Dw.length || "none" === Uw.role && !uw ? null : Uw.role,
+        kick: Fw && Uw.can.kick,
+        ban: Uw.can.ban,
         unban: !1
       }
     }
 
-    function xI(II, JI) {
-      return II.here.filter((II => II.name !== JI && "none" === II.role && II.can.kick)).length
+    function tw(ww, Pw) {
+      return ww.here.filter((ww => ww.name !== Pw && "none" === ww.role && ww.can.kick)).length
     }
   },
-  7976: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => gI
+  7910: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      e: () => pw
     });
-    var pI = iI(66),
-      rI = iI(1427),
-      mI = iI.n(rI),
-      EI = iI(1453);
+    var Fw = Uw(76),
+      Dw = Uw(1390),
+      uw = Uw.n(Dw),
+      jw = Uw(1428);
 
-    function gI(II) {
+    function pw(ww) {
       let {
-        columns: JI,
-        rows: iI,
-        getRowKey: rI,
-        renderRow: gI,
-        className: wI
-      } = II;
-      return (0, EI.jsxs)("table", {
-        className: mI()("Table", wI),
-        children: [(0, EI.jsx)("thead", {
-          children: (0, EI.jsx)("tr", {
-            children: JI.map((II => (0, EI.jsx)("th", {
-              children: II.header
-            }, II.key)))
+        columns: Pw,
+        rows: Uw,
+        getRowKey: Dw,
+        renderRow: pw,
+        className: ow
+      } = ww;
+      return (0, jw.jsxs)("table", {
+        className: uw()("Table", ow),
+        children: [(0, jw.jsx)("thead", {
+          children: (0, jw.jsx)("tr", {
+            children: Pw.map((ww => (0, jw.jsx)("th", {
+              children: ww.header
+            }, ww.key)))
           })
-        }), (0, EI.jsx)("tbody", {
-          children: iI.map(((II, JI) => (0, EI.jsx)(pI.Fragment, {
-            children: gI(II, JI)
-          }, rI(II))))
+        }), (0, jw.jsx)("tbody", {
+          children: Uw.map(((ww, Pw) => (0, jw.jsx)(Fw.Fragment, {
+            children: pw(ww, Pw)
+          }, Dw(ww))))
         })]
       })
     }
   },
-  42792: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => mI
+  42349: (ww, Pw, Uw) => {
+    Uw.d(Pw, {
+      b: () => uw
     });
-    var pI = iI(66),
-      rI = iI(4376);
+    var Fw = Uw(76),
+      Dw = Uw(4325);
 
-    function mI() {
-      const II = (0, rI.m)("lobbyLeaderboardInfo");
-      return (0, pI.useMemo)((() => function(II) {
-        if (null === II) return null;
-        const JI = Object.entries(II),
-          iI = JI.filter((II => {
-            let [, JI] = II;
-            return void 0 !== JI
+    function uw() {
+      const ww = (0, Dw.n)("lobbyLeaderboardInfo");
+      return (0, Fw.useMemo)((() => function(ww) {
+        if (null === ww) return null;
+        const Pw = Object.entries(ww),
+          Uw = Pw.filter((ww => {
+            let [, Pw] = ww;
+            return void 0 !== Pw
           }));
-        if (iI.length === JI.length) return II;
-        const pI = Object.fromEntries(iI),
-          rI = Object.keys(II).filter((II => !Object.hasOwn(pI, II)));
-        return console.warn(`lobbyLeaderboardInfo left out its undefined columns: ${rI.join(", ")}`), pI
-      }(II)), [II])
+        if (Uw.length === Pw.length) return ww;
+        const Fw = Object.fromEntries(Uw),
+          Dw = Object.keys(ww).filter((ww => !Object.hasOwn(Fw, ww)));
+        return console.warn(`lobbyLeaderboardInfo left out its undefined columns: ${Dw.join(", ")}`), Fw
+      }(ww)), [ww])
     }
   },
-  46269: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      LegacyLobbyLeaderboard: () => nI
+  45719: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      LegacyLobbyLeaderboard: () => Hw
     });
-    var pI = iI(66),
-      rI = iI(42792),
-      mI = iI(2640),
-      EI = iI(756),
-      gI = iI(19),
-      wI = iI(1427),
-      MI = iI.n(wI),
-      uI = iI(42286),
-      xI = iI(5038),
-      kI = iI(5608),
-      eI = iI(5060),
-      PI = iI(5046),
-      DI = iI(6662),
-      LI = iI(42293),
-      XI = iI(12),
-      HI = iI(2740),
-      qI = iI(4325),
-      hI = iI(441),
-      ZI = iI(7976),
-      KI = iI(2734),
-      yI = iI(114),
-      cI = iI(1453);
-    const nI = (0, pI.memo)((function() {
-      const II = (0, rI.d)(),
-        JI = (0, KI.n)("players"),
-        iI = (0, KI.n)("lobbyLeaderboardRows"),
-        gI = (0, KI.n)("hiddenPlayerNames"),
-        wI = (0, pI.useRef)(null),
-        [MI, uI] = (0, pI.useReducer)((II => II + 1), 0);
-      return (0, pI.useEffect)((() => (0, HI.c)((() => {
-        uI()
-      }))), []), (0, cI.jsx)("div", {
+    var Fw = Uw(76),
+      Dw = Uw(42349),
+      uw = Uw(2581),
+      jw = Uw(769),
+      pw = Uw(25),
+      ow = Uw(1390),
+      Lw = Uw.n(ow),
+      Kw = Uw(41822),
+      tw = Uw(4957),
+      ew = Uw(5488),
+      Qw = Uw(4978),
+      hw = Uw(4964),
+      Ew = Uw(6545),
+      Zw = Uw(41824),
+      gw = Uw(18),
+      Ww = Uw(2687),
+      nw = Uw(4290),
+      sw = Uw(448),
+      aw = Uw(7910),
+      Aw = Uw(2683),
+      lw = Uw(127),
+      dw = Uw(1428);
+    const Hw = (0, Fw.memo)((function() {
+      const ww = (0, Dw.b)(),
+        Pw = (0, Aw.i)("players"),
+        Uw = (0, Aw.i)("lobbyLeaderboardRows"),
+        pw = (0, Aw.i)("hiddenPlayerNames"),
+        ow = (0, Fw.useRef)(null),
+        [Lw, Kw] = (0, Fw.useReducer)((ww => ww + 1), 0);
+      return (0, Fw.useEffect)((() => (0, Ww.c)((() => {
+        Kw()
+      }))), []), (0, dw.jsx)("div", {
         className: "LegacyLobbyLeaderboardContainer Menu",
-        children: (0, cI.jsx)("div", {
+        children: (0, dw.jsx)("div", {
           className: "MenuBody",
           children: function() {
-            if (!II) return (0, cI.jsx)(cI.Fragment, {});
-            const pI = [...JI.ids],
-              rI = {},
-              MI = {};
-            for (const II of pI) {
-              var uI, xI;
-              rI[II] = null === (uI = iI[II]) || void 0 === uI ? void 0 : uI.colour;
-              const JI = null === (xI = iI[II]) || void 0 === xI ? void 0 : xI.values;
-              JI && (MI[II] = {
-                ...JI
+            if (!ww) return (0, dw.jsx)(dw.Fragment, {});
+            const Fw = [...Pw.ids],
+              Dw = {},
+              Lw = {};
+            for (const ww of Fw) {
+              var Kw, tw;
+              Dw[ww] = null === (Kw = Uw[ww]) || void 0 === Kw ? void 0 : Kw.colour;
+              const Pw = null === (tw = Uw[ww]) || void 0 === tw ? void 0 : tw.values;
+              Pw && (Lw[ww] = {
+                ...Pw
               })
             }
-            const eI = Object.keys(II);
-            eI.sort(((JI, iI) => II[JI].sortPriority - II[iI].sortPriority)), pI.sort(((JI, iI) => {
-              if (!MI[JI] || !MI[iI]) return 0;
-              for (const pI of eI) {
-                const rI = MI[JI][pI],
-                  mI = MI[iI][pI];
-                let EI = 0;
-                if ("string" == typeof rI && "string" == typeof mI ? EI = rI.localeCompare(mI) : "number" == typeof rI && "number" == typeof mI ? EI = rI - mI : "number" == typeof rI && "string" == typeof mI ? EI = 1 : "string" == typeof rI && "number" == typeof mI && (EI = -1), EI) return EI * ("ascending" === II[pI].sortOrder ? 1 : -1)
+            const Qw = Object.keys(ww);
+            Qw.sort(((Pw, Uw) => ww[Pw].sortPriority - ww[Uw].sortPriority)), Fw.sort(((Pw, Uw) => {
+              if (!Lw[Pw] || !Lw[Uw]) return 0;
+              for (const Fw of Qw) {
+                const Dw = Lw[Pw][Fw],
+                  uw = Lw[Uw][Fw];
+                let jw = 0;
+                if ("string" == typeof Dw && "string" == typeof uw ? jw = Dw.localeCompare(uw) : "number" == typeof Dw && "number" == typeof uw ? jw = Dw - uw : "number" == typeof Dw && "string" == typeof uw ? jw = 1 : "string" == typeof Dw && "number" == typeof uw && (jw = -1), jw) return jw * ("ascending" === ww[Fw].sortOrder ? 1 : -1)
               }
               return 0
             }));
-            for (const II of pI) {
-              var PI, DI, LI;
+            for (const ww of Fw) {
+              var hw, Ew, Zw;
               const {
-                name: pI,
-                ranks: rI,
-                cosmetics: mI
-              } = JI.byId[II], gI = [], wI = null !== (PI = null === (DI = iI[II]) || void 0 === DI || null === (LI = DI.tags) || void 0 === LI ? void 0 : LI.flatMap((II => 0 === II.length ? II : [...II, String.fromCharCode(8198)]))) && void 0 !== PI ? PI : [];
-              gI.push(...wI), gI.push(...(0, hI.n)(rI, pI, (null === mI || void 0 === mI ? void 0 : mI.nameColour) === EI.e || null === mI || void 0 === mI ? void 0 : mI.nameColour)), MI[II] ??= {}, MI[II].name = gI
+                name: Fw,
+                ranks: Dw,
+                cosmetics: uw
+              } = Pw.byId[ww], pw = [], ow = null !== (hw = null === (Ew = Uw[ww]) || void 0 === Ew || null === (Zw = Ew.tags) || void 0 === Zw ? void 0 : Zw.flatMap((ww => 0 === ww.length ? ww : [...ww, String.fromCharCode(8198)]))) && void 0 !== hw ? hw : [];
+              pw.push(...ow), pw.push(...(0, sw.v)(Dw, Fw, (null === uw || void 0 === uw ? void 0 : uw.nameColour) === jw.d || null === uw || void 0 === uw ? void 0 : uw.nameColour)), Lw[ww] ??= {}, Lw[ww].name = pw
             }
 
-            function XI(II, iI) {
-              if (MI[II] && void 0 !== MI[II][iI]) {
-                if ("name" === iI) {
+            function gw(ww, Uw) {
+              if (Lw[ww] && void 0 !== Lw[ww][Uw]) {
+                if ("name" === Uw) {
                   const {
-                    name: pI,
-                    cosmetics: rI
-                  } = JI.byId[II];
-                  return (0, cI.jsxs)("div", {
+                    name: Fw,
+                    cosmetics: Dw
+                  } = Pw.byId[ww];
+                  return (0, dw.jsxs)("div", {
                     className: "PlayerPfpAndName",
-                    children: [rI && (0, cI.jsx)(qI.b, {
-                      cosmetics: rI
-                    }), " ", (0, cI.jsx)(mI.c, {
-                      text: MI[II][iI],
-                      friendBadgeFor: (0, HI.f)(pI, gI) ? pI : void 0
+                    children: [Dw && (0, dw.jsx)(nw.d, {
+                      cosmetics: Dw
+                    }), " ", (0, dw.jsx)(uw.d, {
+                      text: Lw[ww][Uw],
+                      friendBadgeFor: (0, Ww.g)(Fw, pw) ? Fw : void 0
                     })]
                   })
                 }
-                return (0, cI.jsx)(mI.c, {
-                  text: MI[II][iI]
+                return (0, dw.jsx)(uw.d, {
+                  text: Lw[ww][Uw]
                 })
               }
               return ""
             }
-            const KI = Object.keys(II).filter((JI => !0 !== II[JI].hidden)).map((JI => {
-              var iI;
+            const Aw = Object.keys(ww).filter((Pw => !0 !== ww[Pw].hidden)).map((Pw => {
+              var Uw;
               return {
-                key: JI,
-                header: (0, cI.jsx)("div", {
+                key: Pw,
+                header: (0, dw.jsx)("div", {
                   className: "LobbyLeaderboardHeaderText",
-                  children: (0, cI.jsx)(mI.c, {
-                    text: null !== (iI = II[JI].displayName) && void 0 !== iI ? iI : ""
+                  children: (0, dw.jsx)(uw.d, {
+                    text: null !== (Uw = ww[Pw].displayName) && void 0 !== Uw ? Uw : ""
                   })
                 })
               }
             }));
-            return (0, cI.jsx)("div", {
-              ref: wI,
+            return (0, dw.jsx)("div", {
+              ref: ow,
               className: "LegacyLobbyLeaderboard",
-              children: (0, cI.jsx)(ZI.d, {
-                columns: KI,
-                rows: pI,
-                getRowKey: II => II,
-                renderRow: iI => {
-                  const pI = iI !== JI.localId;
-                  return (0, cI.jsx)(CI, {
-                    playerId: iI,
-                    playerName: JI.byId[iI].name,
-                    isOtherPlayer: pI,
-                    opensProfileCard: (0, kI.l)(pI, JI.byId[iI].name, gI),
-                    lobbyLeaderboardInfo: II,
-                    getPlayerValue: XI,
-                    playerColors: rI
+              children: (0, dw.jsx)(aw.e, {
+                columns: Aw,
+                rows: Fw,
+                getRowKey: ww => ww,
+                renderRow: Uw => {
+                  const Fw = Uw !== Pw.localId;
+                  return (0, dw.jsx)(qw, {
+                    playerId: Uw,
+                    playerName: Pw.byId[Uw].name,
+                    isOtherPlayer: Fw,
+                    opensProfileCard: (0, ew.m)(Fw, Pw.byId[Uw].name, pw),
+                    lobbyLeaderboardInfo: ww,
+                    getPlayerValue: gw,
+                    playerColors: Dw
                   })
                 }
               })
@@ -607,82 +607,82 @@ export const modules = {
       })
     }));
 
-    function CI(II) {
+    function qw(ww) {
       let {
-        playerId: JI,
-        playerName: iI,
-        isOtherPlayer: rI,
-        opensProfileCard: mI,
-        lobbyLeaderboardInfo: EI,
-        getPlayerValue: wI,
-        playerColors: HI
-      } = II;
-      const qI = (0, pI.useRef)(null);
-      (0, pI.useEffect)((() => () => {
-        xI.b.closeIfOwner(qI)
+        playerId: Pw,
+        playerName: Uw,
+        isOtherPlayer: Dw,
+        opensProfileCard: uw,
+        lobbyLeaderboardInfo: jw,
+        getPlayerValue: ow,
+        playerColors: Ww
+      } = ww;
+      const nw = (0, Fw.useRef)(null);
+      (0, Fw.useEffect)((() => () => {
+        tw.c.closeIfOwner(nw)
       }), []);
-      const hI = {
+      const sw = {
           icon: "flag",
           text: "Report",
           onClick: () => {
-            gI.p.Mx("OpenReportMenu", {
-              playerEId: JI,
-              playerName: iI,
-              ME: null,
+            pw.l.Kt("OpenReportMenu", {
+              playerEId: Pw,
+              playerName: Uw,
+              Uj: null,
               serverChatMsgId: null
             })
           }
         },
-        ZI = () => ({
-          ...(0, kI.i)(JI, iI),
+        aw = () => ({
+          ...(0, ew.j)(Pw, Uw),
           showLocation: !1,
           status: null,
-          extraActions: [hI],
-          moderationActions: null === iI ? [] : (0, LI.c)(iI),
+          extraActions: [sw],
+          moderationActions: null === Uw ? [] : (0, Zw.c)(Uw),
           friendRequestSource: "leaderboard"
         });
-      return (0, cI.jsxs)("tr", {
-        ref: qI,
-        "data-pad-focusable": mI || void 0,
-        [xI.f]: mI || void 0,
-        onClick: mI ? () => {
-          var II;
-          xI.b.toggle(qI, {
-            ...ZI(),
-            anchor: null !== (II = qI.current.querySelector(".PlayerPfpAndName")) && void 0 !== II ? II : qI.current
+      return (0, dw.jsxs)("tr", {
+        ref: nw,
+        "data-pad-focusable": uw || void 0,
+        [tw.e]: uw || void 0,
+        onClick: uw ? () => {
+          var ww;
+          tw.c.toggle(nw, {
+            ...aw(),
+            anchor: null !== (ww = nw.current.querySelector(".PlayerPfpAndName")) && void 0 !== ww ? ww : nw.current
           })
         } : void 0,
-        onContextMenu: mI ? II => {
-          (0, eI.f)(qI, II, ZI(), XI.d.get("isTouchScreen"))
+        onContextMenu: uw ? ww => {
+          (0, Qw.d)(nw, ww, aw(), gw.d.get("isTouchScreen"))
         } : void 0,
-        onPointerDown: mI ? II => {
-          (0, PI.c)(II, (() => (0, kI.i)(JI, iI).playerSocialPreview))
+        onPointerDown: uw ? ww => {
+          (0, hw.e)(ww, (() => (0, ew.j)(Pw, Uw).playerSocialPreview))
         } : void 0,
-        children: [Object.keys(EI).map((II => !0 === EI[II].hidden ? null : (0, cI.jsxs)("td", {
-          className: MI()("LobbyLeaderboardValue SmallTextBold", {
-            LobbyLeaderboardValueHighlighted: !rI
+        children: [Object.keys(jw).map((ww => !0 === jw[ww].hidden ? null : (0, dw.jsxs)("td", {
+          className: Lw()("LobbyLeaderboardValue SmallTextBold", {
+            LobbyLeaderboardValueHighlighted: !Dw
           }),
-          children: [(0, cI.jsx)("div", {
+          children: [(0, dw.jsx)("div", {
             className: "LobbyLeaderboardValueText",
-            children: wI(JI, II)
-          }), (0, cI.jsx)("div", {
+            children: ow(Pw, ww)
+          }), (0, dw.jsx)("div", {
             className: "LobbyLeaderboardValueBg",
             style: {
-              backgroundColor: HI[JI]
+              backgroundColor: Ww[Pw]
             }
           })]
-        }, II))), rI && !mI && (0, cI.jsx)(uI.d, {
+        }, ww))), Dw && !uw && (0, dw.jsx)(Kw.e, {
           className: "LobbyLeaderboardRowFloatingActions",
-          triggerElementRef: qI,
+          triggerElementRef: nw,
           options: [{
-            icon: hI.icon,
-            text: hI.text,
-            onPointerDown: hI.onClick
-          }, ...null === iI || yI.featureFlags.useSocialFeatures ? [] : (0, DI.b)(null, iI)]
+            icon: sw.icon,
+            text: sw.text,
+            onPointerDown: sw.onClick
+          }, ...null === Uw || lw.featureFlags.useSocialFeatures ? [] : (0, Ew.c)(null, Uw)]
         })]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);

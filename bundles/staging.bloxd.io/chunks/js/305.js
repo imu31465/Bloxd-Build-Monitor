@@ -1,166 +1,166 @@
 export const id = 305;
 export const ids = [305];
 export const modules = {
-  39511: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      packDisplayName: () => DI,
-      packModelMessage: () => LI,
-      packModelSummary: () => HI,
-      refusedPackModels: () => XI
+  39113: (ww, Pw, Uw) => {
+    Uw.r(Pw), Uw.d(Pw, {
+      packDisplayName: () => Ew,
+      packModelMessage: () => Zw,
+      packModelSummary: () => Ww,
+      refusedPackModels: () => gw
     });
-    var pI = iI(6230),
-      rI = iI(6238);
-    const mI = "DRACO",
-      EI = 0,
-      gI = 1,
-      wI = 0,
-      MI = 1,
-      uI = 32768;
+    var Fw = Uw(6097),
+      Dw = Uw(6103);
+    const uw = "DRACO",
+      jw = 0,
+      pw = 1,
+      ow = 0,
+      Lw = 1,
+      Kw = 32768;
 
-    function xI(II) {
-      const JI = new DataView(II.buffer, II.byteOffset, II.byteLength);
-      let iI = 0;
-      const pI = () => {
-          if (iI >= II.byteLength) throw new RangeError("past the stream");
-          return II[iI++]
+    function tw(ww) {
+      const Pw = new DataView(ww.buffer, ww.byteOffset, ww.byteLength);
+      let Uw = 0;
+      const Fw = () => {
+          if (Uw >= ww.byteLength) throw new RangeError("past the stream");
+          return ww[Uw++]
         },
-        rI = () => {
-          if (iI + 4 > II.byteLength) throw new RangeError("past the stream");
-          const pI = JI.getUint32(iI, !0);
-          return iI += 4, pI
+        Dw = () => {
+          if (Uw + 4 > ww.byteLength) throw new RangeError("past the stream");
+          const Fw = Pw.getUint32(Uw, !0);
+          return Uw += 4, Fw
         },
-        xI = () => {
-          let II = 0;
-          for (let JI = 0; JI < 35; JI += 7) {
-            const iI = pI();
-            if (II += (127 & iI) * 2 ** JI, 0 === (128 & iI)) return II
+        tw = () => {
+          let ww = 0;
+          for (let Pw = 0; Pw < 35; Pw += 7) {
+            const Uw = Fw();
+            if (ww += (127 & Uw) * 2 ** Pw, 0 === (128 & Uw)) return ww
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let II = 0; II < mI.length; II++)
-          if (pI() !== mI.charCodeAt(II)) return null;
-        const JI = pI(),
-          kI = pI(),
-          eI = pI(),
-          PI = pI(),
-          DI = pI() | pI() << 8;
-        if (2 !== JI) return null;
-        0 !== (DI & uI) && function(II, JI, iI) {
-          const pI = () => {
-              JI(iI())
+        for (let ww = 0; ww < uw.length; ww++)
+          if (Fw() !== uw.charCodeAt(ww)) return null;
+        const Pw = Fw(),
+          ew = Fw(),
+          Qw = Fw(),
+          hw = Fw(),
+          Ew = Fw() | Fw() << 8;
+        if (2 !== Pw) return null;
+        0 !== (Ew & Kw) && function(ww, Pw, Uw) {
+          const Fw = () => {
+              Pw(Uw())
             },
-            rI = () => {
-              let iI = 1,
-                rI = !0;
-              for (; iI > 0;) {
-                iI--, rI || pI(), rI = !1;
-                const mI = II();
-                for (let iI = 0; iI < mI; iI++) pI(), JI(II());
-                iI += II()
+            Dw = () => {
+              let Uw = 1,
+                Dw = !0;
+              for (; Uw > 0;) {
+                Uw--, Dw || Fw(), Dw = !1;
+                const uw = ww();
+                for (let Uw = 0; Uw < uw; Uw++) Fw(), Pw(ww());
+                Uw += ww()
               }
             },
-            mI = II();
-          for (let EI = 0; EI < mI; EI++) II(), rI();
-          rI()
-        }(xI, (JI => {
-          if (iI + JI > II.byteLength) throw new RangeError("past the stream");
-          iI += JI
-        }), pI);
-        const LI = kI < 2 ? rI : xI;
-        if (eI === EI) return {
+            uw = ww();
+          for (let jw = 0; jw < uw; jw++) ww(), Dw();
+          Dw()
+        }(tw, (Pw => {
+          if (Uw + Pw > ww.byteLength) throw new RangeError("past the stream");
+          Uw += Pw
+        }), Fw);
+        const Zw = ew < 2 ? Dw : tw;
+        if (Qw === jw) return {
           faces: 0,
-          vertices: rI(),
-          minor: kI
+          vertices: Dw(),
+          minor: ew
         };
-        if (eI !== gI) return null;
-        if (PI === wI) {
+        if (Qw !== pw) return null;
+        if (hw === ow) {
           return {
-            faces: LI(),
-            vertices: LI(),
-            minor: kI
+            faces: Zw(),
+            vertices: Zw(),
+            minor: ew
           }
         }
-        if (PI !== MI) return null;
-        pI(), kI < 2 && xI();
-        const XI = xI();
+        if (hw !== Lw) return null;
+        Fw(), ew < 2 && tw();
+        const gw = tw();
         return {
-          faces: xI(),
-          vertices: XI,
-          minor: kI
+          faces: tw(),
+          vertices: gw,
+          minor: ew
         }
       } catch {
         return null
       }
     }
 
-    function kI(II, JI, iI) {
-      var pI, rI;
-      if (null === (pI = null === (rI = II.extensionsUsed) || void 0 === rI ? void 0 : rI.includes("KHR_draco_mesh_compression")) || void 0 === pI || !pI) return null;
-      for (const DI of null !== (mI = II.meshes) && void 0 !== mI ? mI : []) {
-        var mI;
-        for (const pI of DI.primitives) {
-          var EI, gI, wI, MI, uI, kI;
-          const rI = null === (EI = pI.extensions) || void 0 === EI ? void 0 : EI.KHR_draco_mesh_compression;
-          if ("object" !== typeof rI || null === rI) continue;
-          const mI = null === (gI = II.bufferViews) || void 0 === gI ? void 0 : gI[rI.bufferView];
-          if (null === JI || void 0 === mI) return eI;
-          const DI = null !== (wI = mI.byteOffset) && void 0 !== wI ? wI : 0,
-            LI = xI(JI.subarray(DI, DI + mI.byteLength));
-          if (null === LI && !iI) continue;
-          const XI = null !== (MI = II.accessors) && void 0 !== MI ? MI : [],
-            HI = null === (uI = XI[pI.attributes.POSITION]) || void 0 === uI ? void 0 : uI.count,
-            qI = void 0 === pI.indices ? 0 : null === (kI = XI[pI.indices]) || void 0 === kI ? void 0 : kI.count;
-          if (null === LI || void 0 === HI || void 0 === qI || 3 * LI.faces !== qI || LI.vertices > HI) return eI;
-          if (iI && LI.minor < 2) return PI
+    function ew(ww, Pw, Uw) {
+      var Fw, Dw;
+      if (null === (Fw = null === (Dw = ww.extensionsUsed) || void 0 === Dw ? void 0 : Dw.includes("KHR_draco_mesh_compression")) || void 0 === Fw || !Fw) return null;
+      for (const Ew of null !== (uw = ww.meshes) && void 0 !== uw ? uw : []) {
+        var uw;
+        for (const Fw of Ew.primitives) {
+          var jw, pw, ow, Lw, Kw, ew;
+          const Dw = null === (jw = Fw.extensions) || void 0 === jw ? void 0 : jw.KHR_draco_mesh_compression;
+          if ("object" !== typeof Dw || null === Dw) continue;
+          const uw = null === (pw = ww.bufferViews) || void 0 === pw ? void 0 : pw[Dw.bufferView];
+          if (null === Pw || void 0 === uw) return Qw;
+          const Ew = null !== (ow = uw.byteOffset) && void 0 !== ow ? ow : 0,
+            Zw = tw(Pw.subarray(Ew, Ew + uw.byteLength));
+          if (null === Zw && !Uw) continue;
+          const gw = null !== (Lw = ww.accessors) && void 0 !== Lw ? Lw : [],
+            Ww = null === (Kw = gw[Fw.attributes.POSITION]) || void 0 === Kw ? void 0 : Kw.count,
+            nw = void 0 === Fw.indices ? 0 : null === (ew = gw[Fw.indices]) || void 0 === ew ? void 0 : ew.count;
+          if (null === Zw || void 0 === Ww || void 0 === nw || 3 * Zw.faces !== nw || Zw.vertices > Ww) return Qw;
+          if (Uw && Zw.minor < 2) return hw
         }
       }
       return null
     }
-    const eI = "has a Draco stream whose counts don't match its accessors",
-      PI = "has a Draco stream too old to decode: export it again";
+    const Qw = "has a Draco stream whose counts don't match its accessors",
+      hw = "has a Draco stream too old to decode: export it again";
 
-    function DI(II) {
-      var JI;
-      return null !== (JI = II.name) && void 0 !== JI ? JI : II.fromFolderName || II.id
+    function Ew(ww) {
+      var Pw;
+      return null !== (Pw = ww.name) && void 0 !== Pw ? Pw : ww.fromFolderName || ww.id
     }
 
-    function LI(II, JI, iI) {
-      return `Texture pack "${II}": model "${JI}" was not loaded because it ${iI}. The default model is used instead.`
+    function Zw(ww, Pw, Uw) {
+      return `Texture pack "${ww}": model "${Pw}" was not loaded because it ${Uw}. The default model is used instead.`
     }
 
-    function XI(II, JI, iI) {
+    function gw(ww, Pw, Uw) {
       let {
-        strictDraco: mI = !1
+        strictDraco: uw = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const EI = {};
-      for (const [gI, wI] of Object.entries(JI)) {
-        let JI;
-        if (wI.startsWith("data:")) try {
-          const II = new Uint8Array((0, rI.z)(wI));
-          if (JI = (0, pI.b)(II), null === JI) {
+      const jw = {};
+      for (const [pw, ow] of Object.entries(Pw)) {
+        let Pw;
+        if (ow.startsWith("data:")) try {
+          const ww = new Uint8Array((0, Dw.t)(ow));
+          if (Pw = (0, Fw.c)(ww), null === Pw) {
             const {
-              json: iI,
-              bin: pI
-            } = (0, rI.H)(II);
-            JI = kI(iI, pI, mI)
+              json: Uw,
+              bin: Fw
+            } = (0, Dw.x)(ww);
+            Pw = ew(Uw, Fw, uw)
           }
         } catch {
-          JI = "is not a binary glTF 2.0 file"
-        } else JI = "loads data from outside the file";
-        JI && (EI[gI] = JI, iI && console.warn(LI(II, gI, JI)))
+          Pw = "is not a binary glTF 2.0 file"
+        } else Pw = "loads data from outside the file";
+        Pw && (jw[pw] = Pw, Uw && console.warn(Zw(ww, pw, Pw)))
       }
-      return EI
+      return jw
     }
 
-    function HI(II, JI) {
-      const iI = Object.keys(JI);
-      if (0 === iI.length) return null;
-      if (1 === iI.length) return LI(II, iI[0], JI[iI[0]]);
-      const pI = iI.map((II => `"${II}" ${JI[II]}`)).join("; ");
-      return `Texture pack "${II}": ${iI.length} models were not loaded (${pI}). The default models are used instead.`
+    function Ww(ww, Pw) {
+      const Uw = Object.keys(Pw);
+      if (0 === Uw.length) return null;
+      if (1 === Uw.length) return Zw(ww, Uw[0], Pw[Uw[0]]);
+      const Fw = Uw.map((ww => `"${ww}" ${Pw[ww]}`)).join("; ");
+      return `Texture pack "${ww}": ${Uw.length} models were not loaded (${Fw}). The default models are used instead.`
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const ww in modules) Object.freeze(modules[ww]);
