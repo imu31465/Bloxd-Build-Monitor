@@ -1,375 +1,375 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var ww = __webpack_require__.u,
-        Pw = __webpack_require__.e,
-        Uw = {},
-        Fw = {};
-      __webpack_require__.u = function(Pw) {
-        return ww(Pw) + (Uw.hasOwnProperty(Pw) ? "?" + Uw[Pw] : "")
-      }, __webpack_require__.e = function(Dw) {
-        return Pw(Dw).catch((function(Pw) {
-          var uw = Fw.hasOwnProperty(Dw) ? Fw[Dw] : 4;
-          if (uw < 1) {
-            var jw = ww(Dw);
-            if (Pw.message = "Loading chunk " + Dw + " failed after 4 retries.\n(" + jw + ")", Pw.request = jw, Uw[Dw] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete Fw[Dw]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === Pw.code) {
-              var pw = __webpack_require__.miniCssF(Dw);
-              Pw.message = Pw.message.replace("Loading chunk", "Loading CSS chunk").replace(jw, pw), Pw.request = pw, "function" === typeof reportError ? reportError(Pw) : console.error(Pw);
-              var ow = [];
-              return __webpack_require__.f.j(Dw, ow), Promise.all(ow)
+      var OO = __webpack_require__.u,
+        DO = __webpack_require__.e,
+        MO = {},
+        TO = {};
+      __webpack_require__.u = function(DO) {
+        return OO(DO) + (MO.hasOwnProperty(DO) ? "?" + MO[DO] : "")
+      }, __webpack_require__.e = function(SO) {
+        return DO(SO).catch((function(DO) {
+          var HO = TO.hasOwnProperty(SO) ? TO[SO] : 4;
+          if (HO < 1) {
+            var IO = OO(SO);
+            if (DO.message = "Loading chunk " + SO + " failed after 4 retries.\n(" + IO + ")", DO.request = IO, MO[SO] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete TO[SO]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === DO.code) {
+              var uO = __webpack_require__.miniCssF(SO);
+              DO.message = DO.message.replace("Loading chunk", "Loading CSS chunk").replace(IO, uO), DO.request = uO, "function" === typeof reportError ? reportError(DO) : console.error(DO);
+              var kO = [];
+              return __webpack_require__.f.j(SO, kO), Promise.all(kO)
             }
-            throw Pw
+            throw DO
           }
-          return new Promise((function(ww) {
-            var Pw = 4 - uw + 1;
+          return new Promise((function(OO) {
+            var DO = 4 - HO + 1;
             setTimeout((function() {
-              var Pw = "cache-bust=" + Date.now();
-              Uw[Dw] = Pw, Fw[Dw] = uw - 1, ww(__webpack_require__.e(Dw))
-            }), function(ww) {
-              return 500 * Math.pow(2, ww)
-            }(Pw))
+              var DO = "cache-bust=" + Date.now();
+              MO[SO] = DO, TO[SO] = HO - 1, OO(__webpack_require__.e(SO))
+            }), function(OO) {
+              return 500 * Math.pow(2, OO)
+            }(DO))
           }))
         }))
       }
     }
   })();
 
-  function ww(ww) {
-    return ww instanceof Error ? ww.message : String(ww)
+  function OO(OO) {
+    return OO instanceof Error ? OO.message : String(OO)
   }
-  const Pw = ArrayBuffer,
-    Uw = Uint8Array,
-    Fw = Uint16Array,
-    Dw = Int16Array,
-    uw = Int32Array,
-    jw = (ww, Pw, Fw) => {
-      if (Uw.prototype.slice) return Uw.prototype.slice.call(ww, Pw, Fw);
-      (null == Pw || Pw < 0) && (Pw = 0), (null == Fw || Fw > ww.length) && (Fw = ww.length);
-      const Dw = new Uw(Fw - Pw);
-      return Dw.set(ww.subarray(Pw, Fw)), Dw
+  const DO = ArrayBuffer,
+    MO = Uint8Array,
+    TO = Uint16Array,
+    SO = Int16Array,
+    HO = Int32Array,
+    IO = (OO, DO, TO) => {
+      if (MO.prototype.slice) return MO.prototype.slice.call(OO, DO, TO);
+      (null == DO || DO < 0) && (DO = 0), (null == TO || TO > OO.length) && (TO = OO.length);
+      const SO = new MO(TO - DO);
+      return SO.set(OO.subarray(DO, TO)), SO
     },
-    pw = (ww, Pw, Fw, Dw) => {
-      if (Uw.prototype.fill) return Uw.prototype.fill.call(ww, Pw, Fw, Dw);
-      for ((null == Fw || Fw < 0) && (Fw = 0), (null == Dw || Dw > ww.length) && (Dw = ww.length); Fw < Dw; ++Fw) ww[Fw] = Pw;
-      return ww
+    uO = (OO, DO, TO, SO) => {
+      if (MO.prototype.fill) return MO.prototype.fill.call(OO, DO, TO, SO);
+      for ((null == TO || TO < 0) && (TO = 0), (null == SO || SO > OO.length) && (SO = OO.length); TO < SO; ++TO) OO[TO] = DO;
+      return OO
     },
-    ow = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
-    Lw = (ww, Pw, Uw) => {
-      const Fw = new Error(Pw || ow[ww]);
-      if (Fw.code = ww, Error.captureStackTrace && Error.captureStackTrace(Fw, Lw), !Uw) throw Fw;
-      return Fw
+    kO = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
+    aO = (OO, DO, MO) => {
+      const TO = new Error(DO || kO[OO]);
+      if (TO.code = OO, Error.captureStackTrace && Error.captureStackTrace(TO, aO), !MO) throw TO;
+      return TO
     },
-    Kw = (ww, Pw, Uw) => {
-      let Fw = 0,
-        Dw = 0;
-      for (; Fw < Uw; ++Fw) Dw |= ww[Pw++] << (Fw << 3);
-      return Dw
+    QO = (OO, DO, MO) => {
+      let TO = 0,
+        SO = 0;
+      for (; TO < MO; ++TO) SO |= OO[DO++] << (TO << 3);
+      return SO
     },
-    tw = (ww, Pw) => {
-      const Fw = ww[0] | ww[1] << 8 | ww[2] << 16;
-      if (3126568 == Fw && 253 == ww[3]) {
-        const Fw = ww[4],
-          Dw = Fw >> 5 & 1,
-          jw = Fw >> 2 & 1,
-          pw = 3 & Fw,
-          ow = Fw >> 6;
-        8 & Fw && Lw(0);
-        let tw = 6 - Dw;
-        const ew = 3 == pw ? 4 : pw,
-          Qw = Kw(ww, tw, ew);
-        tw += ew;
-        const hw = ow ? 1 << ow : Dw,
-          Ew = Kw(ww, tw, hw) + (1 == ow && 256);
-        let Zw = Ew;
-        if (!Dw) {
-          const Pw = 1 << 10 + (ww[5] >> 3);
-          Zw = Pw + (Pw >> 3) * (7 & ww[5])
+    LO = (OO, DO) => {
+      const TO = OO[0] | OO[1] << 8 | OO[2] << 16;
+      if (3126568 == TO && 253 == OO[3]) {
+        const TO = OO[4],
+          SO = TO >> 5 & 1,
+          IO = TO >> 2 & 1,
+          uO = 3 & TO,
+          kO = TO >> 6;
+        8 & TO && aO(0);
+        let LO = 6 - SO;
+        const gO = 3 == uO ? 4 : uO,
+          zO = QO(OO, LO, gO);
+        LO += gO;
+        const EO = kO ? 1 << kO : SO,
+          PO = QO(OO, LO, EO) + (1 == kO && 256);
+        let xO = PO;
+        if (!SO) {
+          const DO = 1 << 10 + (OO[5] >> 3);
+          xO = DO + (DO >> 3) * (7 & OO[5])
         }
-        Zw > 2145386496 && Lw(1);
-        const gw = new Uw((1 == Pw ? Ew || Zw : Pw ? 0 : Zw) + 12);
-        return gw[0] = 1, gw[4] = 4, gw[8] = 8, {
-          b: tw + hw,
+        xO > 2145386496 && aO(1);
+        const XO = new MO((1 == DO ? PO || xO : DO ? 0 : xO) + 12);
+        return XO[0] = 1, XO[4] = 4, XO[8] = 8, {
+          b: LO + EO,
           y: 0,
           l: 0,
-          d: Qw,
-          w: Pw && 1 != Pw ? Pw : gw.subarray(12),
-          e: Zw,
-          o: new uw(gw.buffer, 0, 3),
-          u: Ew,
-          c: jw,
-          m: Math.min(131072, Zw)
+          d: zO,
+          w: DO && 1 != DO ? DO : XO.subarray(12),
+          e: xO,
+          o: new HO(XO.buffer, 0, 3),
+          u: PO,
+          c: IO,
+          m: Math.min(131072, xO)
         }
       }
-      if (25481893 == (Fw >> 4 | ww[3] << 20)) return 8 + (((Dw = ww)[jw = 4] | Dw[jw + 1] << 8 | Dw[jw + 2] << 16 | Dw[jw + 3] << 24) >>> 0);
-      var Dw, jw;
-      Lw(0)
+      if (25481893 == (TO >> 4 | OO[3] << 20)) return 8 + (((SO = OO)[IO = 4] | SO[IO + 1] << 8 | SO[IO + 2] << 16 | SO[IO + 3] << 24) >>> 0);
+      var SO, IO;
+      aO(0)
     },
-    ew = ww => {
-      let Pw = 0;
-      for (; 1 << Pw <= ww; ++Pw);
-      return Pw - 1
+    gO = OO => {
+      let DO = 0;
+      for (; 1 << DO <= OO; ++DO);
+      return DO - 1
     },
-    Qw = (ww, uw, jw) => {
-      let pw = 4 + (uw << 3);
-      const ow = 5 + (15 & ww[uw]);
-      ow > jw && Lw(3);
-      const Kw = 1 << ow;
-      let tw = Kw,
-        Qw = -1,
-        hw = -1,
-        Ew = -1,
-        Zw = Kw;
-      const gw = new Pw(512 + (Kw << 2)),
-        Ww = new Dw(gw, 0, 256),
-        nw = new Fw(gw, 0, 256),
-        sw = new Fw(gw, 512, Kw),
-        aw = 512 + (Kw << 1),
-        Aw = new Uw(gw, aw, Kw),
-        lw = new Uw(gw, aw + Kw);
-      for (; Qw < 255 && tw > 0;) {
-        const Pw = ew(tw + 1),
-          Uw = pw >> 3,
-          Fw = (1 << Pw + 1) - 1;
-        let Dw = (ww[Uw] | ww[Uw + 1] << 8 | ww[Uw + 2] << 16) >> (7 & pw) & Fw;
-        const uw = (1 << Pw) - 1,
-          jw = Fw - tw - 1,
-          ow = Dw & uw;
-        if (ow < jw ? (pw += Pw, Dw = ow) : (pw += Pw + 1, Dw > uw && (Dw -= jw)), Ww[++Qw] = --Dw, -1 == Dw ? (tw += Dw, Aw[--Zw] = Qw) : tw -= Dw, !Dw)
+    zO = (OO, HO, IO) => {
+      let uO = 4 + (HO << 3);
+      const kO = 5 + (15 & OO[HO]);
+      kO > IO && aO(3);
+      const QO = 1 << kO;
+      let LO = QO,
+        zO = -1,
+        EO = -1,
+        PO = -1,
+        xO = QO;
+      const XO = new DO(512 + (QO << 2)),
+        pO = new SO(XO, 0, 256),
+        wO = new TO(XO, 0, 256),
+        CO = new TO(XO, 512, QO),
+        ZO = 512 + (QO << 1),
+        KO = new MO(XO, ZO, QO),
+        UO = new MO(XO, ZO + QO);
+      for (; zO < 255 && LO > 0;) {
+        const DO = gO(LO + 1),
+          MO = uO >> 3,
+          TO = (1 << DO + 1) - 1;
+        let SO = (OO[MO] | OO[MO + 1] << 8 | OO[MO + 2] << 16) >> (7 & uO) & TO;
+        const HO = (1 << DO) - 1,
+          IO = TO - LO - 1,
+          kO = SO & HO;
+        if (kO < IO ? (uO += DO, SO = kO) : (uO += DO + 1, SO > HO && (SO -= IO)), pO[++zO] = --SO, -1 == SO ? (LO += SO, KO[--xO] = zO) : LO -= SO, !SO)
           do {
-            const Pw = pw >> 3;
-            hw = (ww[Pw] | ww[Pw + 1] << 8) >> (7 & pw) & 3, pw += 2, Qw += hw
-          } while (3 == hw)
-      }(Qw > 255 || tw) && Lw(0);
-      let dw = 0;
-      const Hw = (Kw >> 1) + (Kw >> 3) + 3,
-        qw = Kw - 1;
-      for (let Pw = 0; Pw <= Qw; ++Pw) {
-        const ww = Ww[Pw];
-        if (ww < 1) nw[Pw] = -ww;
+            const DO = uO >> 3;
+            EO = (OO[DO] | OO[DO + 1] << 8) >> (7 & uO) & 3, uO += 2, zO += EO
+          } while (3 == EO)
+      }(zO > 255 || LO) && aO(0);
+      let sO = 0;
+      const AO = (QO >> 1) + (QO >> 3) + 3,
+        RO = QO - 1;
+      for (let DO = 0; DO <= zO; ++DO) {
+        const OO = pO[DO];
+        if (OO < 1) wO[DO] = -OO;
         else
-          for (Ew = 0; Ew < ww; ++Ew) {
-            Aw[dw] = Pw;
+          for (PO = 0; PO < OO; ++PO) {
+            KO[sO] = DO;
             do {
-              dw = dw + Hw & qw
-            } while (dw >= Zw)
+              sO = sO + AO & RO
+            } while (sO >= xO)
           }
       }
-      for (dw && Lw(0), Ew = 0; Ew < Kw; ++Ew) {
-        const ww = nw[Aw[Ew]]++,
-          Pw = lw[Ew] = ow - ew(ww);
-        sw[Ew] = (ww << Pw) - Kw
+      for (sO && aO(0), PO = 0; PO < QO; ++PO) {
+        const OO = wO[KO[PO]]++,
+          DO = UO[PO] = kO - gO(OO);
+        CO[PO] = (OO << DO) - QO
       }
-      return [pw + 7 >> 3, {
-        b: ow,
-        s: Aw,
-        n: lw,
-        t: sw
+      return [uO + 7 >> 3, {
+        b: kO,
+        s: KO,
+        n: UO,
+        t: CO
       }]
     },
-    hw = Qw(new Uw([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
-    Ew = Qw(new Uw([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
-    Zw = Qw(new Uw([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
-    gw = (ww, Pw) => {
-      const Uw = ww.length,
-        Fw = new uw(Uw);
-      for (let Dw = 0; Dw < Uw; ++Dw) Fw[Dw] = Pw, Pw += 1 << ww[Dw];
-      return Fw
+    EO = zO(new MO([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
+    PO = zO(new MO([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
+    xO = zO(new MO([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
+    XO = (OO, DO) => {
+      const MO = OO.length,
+        TO = new HO(MO);
+      for (let SO = 0; SO < MO; ++SO) TO[SO] = DO, DO += 1 << OO[SO];
+      return TO
     },
-    Ww = new Uw(new uw([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
-    nw = gw(Ww, 0),
-    sw = new Uw(new uw([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
-    aw = gw(sw, 3),
-    Aw = (ww, Pw, Uw) => {
-      const Fw = ww.length,
-        Dw = Pw.length,
-        uw = ww[Fw - 1],
-        jw = (1 << Uw.b) - 1,
-        pw = -Uw.b;
-      uw || Lw(0);
-      let ow = 0,
-        Kw = Uw.b,
-        tw = (Fw << 3) - 8 + ew(uw) - Kw,
-        Qw = -1;
-      for (; tw > pw && Qw < Dw;) {
-        const Fw = tw >> 3;
-        ow = (ow << Kw | (ww[Fw] | ww[Fw + 1] << 8 | ww[Fw + 2] << 16) >> (7 & tw)) & jw, Pw[++Qw] = Uw.s[ow], tw -= Kw = Uw.n[ow]
+    pO = new MO(new HO([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
+    wO = XO(pO, 0),
+    CO = new MO(new HO([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
+    ZO = XO(CO, 3),
+    KO = (OO, DO, MO) => {
+      const TO = OO.length,
+        SO = DO.length,
+        HO = OO[TO - 1],
+        IO = (1 << MO.b) - 1,
+        uO = -MO.b;
+      HO || aO(0);
+      let kO = 0,
+        QO = MO.b,
+        LO = (TO << 3) - 8 + gO(HO) - QO,
+        zO = -1;
+      for (; LO > uO && zO < SO;) {
+        const TO = LO >> 3;
+        kO = (kO << QO | (OO[TO] | OO[TO + 1] << 8 | OO[TO + 2] << 16) >> (7 & LO)) & IO, DO[++zO] = MO.s[kO], LO -= QO = MO.n[kO]
       }
-      tw == pw && Qw + 1 == Dw || Lw(0)
+      LO == uO && zO + 1 == SO || aO(0)
     },
-    lw = (ww, Pw, Uw) => {
-      let Fw = 6;
-      const Dw = Pw.length + 3 >> 2,
-        uw = Dw << 1,
-        jw = Dw + uw;
-      Aw(ww.subarray(Fw, Fw += ww[0] | ww[1] << 8), Pw.subarray(0, Dw), Uw), Aw(ww.subarray(Fw, Fw += ww[2] | ww[3] << 8), Pw.subarray(Dw, uw), Uw), Aw(ww.subarray(Fw, Fw += ww[4] | ww[5] << 8), Pw.subarray(uw, jw), Uw), Aw(ww.subarray(Fw), Pw.subarray(jw), Uw)
+    UO = (OO, DO, MO) => {
+      let TO = 6;
+      const SO = DO.length + 3 >> 2,
+        HO = SO << 1,
+        IO = SO + HO;
+      KO(OO.subarray(TO, TO += OO[0] | OO[1] << 8), DO.subarray(0, SO), MO), KO(OO.subarray(TO, TO += OO[2] | OO[3] << 8), DO.subarray(SO, HO), MO), KO(OO.subarray(TO, TO += OO[4] | OO[5] << 8), DO.subarray(HO, IO), MO), KO(OO.subarray(TO), DO.subarray(IO), MO)
     },
-    dw = (ww, Pw, Dw) => {
-      let uw = Pw.b;
-      const ow = ww[uw],
-        Kw = ow >> 1 & 3;
-      Pw.l = 1 & ow;
-      const tw = ow >> 3 | ww[uw + 1] << 5 | ww[uw + 2] << 13,
-        gw = (uw += 3) + tw;
-      if (1 == Kw) {
-        if (uw >= ww.length) return;
-        return Pw.b = uw + 1, Dw ? (pw(Dw, ww[uw], Pw.y, Pw.y += tw), Dw) : pw(new Uw(tw), ww[uw])
+    sO = (OO, DO, SO) => {
+      let HO = DO.b;
+      const kO = OO[HO],
+        QO = kO >> 1 & 3;
+      DO.l = 1 & kO;
+      const LO = kO >> 3 | OO[HO + 1] << 5 | OO[HO + 2] << 13,
+        XO = (HO += 3) + LO;
+      if (1 == QO) {
+        if (HO >= OO.length) return;
+        return DO.b = HO + 1, SO ? (uO(SO, OO[HO], DO.y, DO.y += LO), SO) : uO(new MO(LO), OO[HO])
       }
-      if (!(gw > ww.length)) {
-        if (0 == Kw) return Pw.b = gw, Dw ? (Dw.set(ww.subarray(uw, gw), Pw.y), Pw.y += tw, Dw) : jw(ww, uw, gw);
-        if (2 == Kw) {
-          const ow = ww[uw],
-            Kw = 3 & ow,
-            tw = ow >> 2 & 3;
-          let dw = ow >> 4,
-            Hw = 0,
-            qw = 0;
-          Kw < 2 ? 1 & tw ? dw |= ww[++uw] << 4 | (2 & tw && ww[++uw] << 12) : dw = ow >> 3 : (qw = tw, tw < 2 ? (dw |= (63 & ww[++uw]) << 4, Hw = ww[uw] >> 6 | ww[++uw] << 2) : 2 == tw ? (dw |= ww[++uw] << 4 | (3 & ww[++uw]) << 12, Hw = ww[uw] >> 2 | ww[++uw] << 6) : (dw |= ww[++uw] << 4 | (63 & ww[++uw]) << 12, Hw = ww[uw] >> 6 | ww[++uw] << 2 | ww[++uw] << 10)), ++uw;
-          let Mw = Dw ? Dw.subarray(Pw.y, Pw.y + Pw.m) : new Uw(Pw.m),
-            mw = Mw.length - dw;
-          if (mw < 0 && Lw(0), 0 == Kw) Mw.set(ww.subarray(uw, uw += dw), mw);
-          else if (1 == Kw) pw(Mw, ww[uw++], mw);
+      if (!(XO > OO.length)) {
+        if (0 == QO) return DO.b = XO, SO ? (SO.set(OO.subarray(HO, XO), DO.y), DO.y += LO, SO) : IO(OO, HO, XO);
+        if (2 == QO) {
+          const kO = OO[HO],
+            QO = 3 & kO,
+            LO = kO >> 2 & 3;
+          let sO = kO >> 4,
+            AO = 0,
+            RO = 0;
+          QO < 2 ? 1 & LO ? sO |= OO[++HO] << 4 | (2 & LO && OO[++HO] << 12) : sO = kO >> 3 : (RO = LO, LO < 2 ? (sO |= (63 & OO[++HO]) << 4, AO = OO[HO] >> 6 | OO[++HO] << 2) : 2 == LO ? (sO |= OO[++HO] << 4 | (3 & OO[++HO]) << 12, AO = OO[HO] >> 2 | OO[++HO] << 6) : (sO |= OO[++HO] << 4 | (63 & OO[++HO]) << 12, AO = OO[HO] >> 6 | OO[++HO] << 2 | OO[++HO] << 10)), ++HO;
+          let jO = SO ? SO.subarray(DO.y, DO.y + DO.m) : new MO(DO.m),
+            eO = jO.length - sO;
+          if (eO < 0 && aO(0), 0 == QO) jO.set(OO.subarray(HO, HO += sO), eO);
+          else if (1 == QO) uO(jO, OO[HO++], eO);
           else {
-            let Dw = Pw.h;
-            if (2 == Kw) {
-              const jw = ((ww, Pw) => {
-                let Dw = 0,
-                  uw = -1;
-                const jw = new Uw(292),
-                  ow = ww[Pw],
-                  Kw = jw.subarray(0, 256),
-                  tw = jw.subarray(256, 268),
-                  hw = new Fw(jw.buffer, 268);
-                if (ow < 128) {
-                  const [Uw, Fw] = Qw(ww, Pw + 1, 6), Dw = Uw << 3, jw = ww[Pw += ow];
-                  jw || Lw(0);
-                  let pw = 0,
-                    tw = 0,
-                    hw = Fw.b,
-                    Ew = hw,
-                    Zw = (++Pw << 3) - 8 + ew(jw);
-                  for (; uw > 254 && Lw(0), Zw -= hw, !(Zw < Dw);) {
-                    let Pw = Zw >> 3;
-                    if (pw += (ww[Pw] | ww[Pw + 1] << 8) >> (7 & Zw) & (1 << hw) - 1, Kw[++uw] = Fw.s[pw], Zw -= Ew, Zw < Dw) break;
-                    Pw = Zw >> 3, tw += (ww[Pw] | ww[Pw + 1] << 8) >> (7 & Zw) & (1 << Ew) - 1, Kw[++uw] = Fw.s[tw], hw = Fw.n[pw], pw = Fw.t[pw], Ew = Fw.n[tw], tw = Fw.t[tw]
-                  }++uw > 255 && Lw(0)
+            let SO = DO.h;
+            if (2 == QO) {
+              const IO = ((OO, DO) => {
+                let SO = 0,
+                  HO = -1;
+                const IO = new MO(292),
+                  kO = OO[DO],
+                  QO = IO.subarray(0, 256),
+                  LO = IO.subarray(256, 268),
+                  EO = new TO(IO.buffer, 268);
+                if (kO < 128) {
+                  const [MO, TO] = zO(OO, DO + 1, 6), SO = MO << 3, IO = OO[DO += kO];
+                  IO || aO(0);
+                  let uO = 0,
+                    LO = 0,
+                    EO = TO.b,
+                    PO = EO,
+                    xO = (++DO << 3) - 8 + gO(IO);
+                  for (; HO > 254 && aO(0), xO -= EO, !(xO < SO);) {
+                    let DO = xO >> 3;
+                    if (uO += (OO[DO] | OO[DO + 1] << 8) >> (7 & xO) & (1 << EO) - 1, QO[++HO] = TO.s[uO], xO -= PO, xO < SO) break;
+                    DO = xO >> 3, LO += (OO[DO] | OO[DO + 1] << 8) >> (7 & xO) & (1 << PO) - 1, QO[++HO] = TO.s[LO], EO = TO.n[uO], uO = TO.t[uO], PO = TO.n[LO], LO = TO.t[LO]
+                  }++HO > 255 && aO(0)
                 } else {
-                  for (uw = ow - 127; Dw < uw; Dw += 2) {
-                    const Uw = ww[++Pw];
-                    Kw[Dw] = Uw >> 4, Kw[Dw + 1] = 15 & Uw
-                  }++Pw
+                  for (HO = kO - 127; SO < HO; SO += 2) {
+                    const MO = OO[++DO];
+                    QO[SO] = MO >> 4, QO[SO + 1] = 15 & MO
+                  }++DO
                 }
-                let Ew = 0;
-                for (Dw = 0; Dw < uw; ++Dw) {
-                  const ww = Kw[Dw];
-                  ww > 11 && Lw(0), Ew += ww && 1 << ww - 1
+                let PO = 0;
+                for (SO = 0; SO < HO; ++SO) {
+                  const OO = QO[SO];
+                  OO > 11 && aO(0), PO += OO && 1 << OO - 1
                 }
-                const Zw = ew(Ew) + 1,
-                  gw = 1 << Zw,
-                  Ww = gw - Ew;
-                for (Ww & Ww - 1 && Lw(0), Kw[uw++] = ew(Ww) + 1, Dw = 0; Dw < uw; ++Dw) {
-                  const ww = Kw[Dw];
-                  ++tw[Kw[Dw] = ww && Zw + 1 - ww]
+                const xO = gO(PO) + 1,
+                  XO = 1 << xO,
+                  pO = XO - PO;
+                for (pO & pO - 1 && aO(0), QO[HO++] = gO(pO) + 1, SO = 0; SO < HO; ++SO) {
+                  const OO = QO[SO];
+                  ++LO[QO[SO] = OO && xO + 1 - OO]
                 }
-                const nw = new Uw(gw << 1),
-                  sw = nw.subarray(0, gw),
-                  aw = nw.subarray(gw);
-                for (hw[Zw] = 0, Dw = Zw; Dw > 0; --Dw) {
-                  const ww = hw[Dw];
-                  pw(aw, Dw, ww, hw[Dw - 1] = ww + tw[Dw] * (1 << Zw - Dw))
+                const wO = new MO(XO << 1),
+                  CO = wO.subarray(0, XO),
+                  ZO = wO.subarray(XO);
+                for (EO[xO] = 0, SO = xO; SO > 0; --SO) {
+                  const OO = EO[SO];
+                  uO(ZO, SO, OO, EO[SO - 1] = OO + LO[SO] * (1 << xO - SO))
                 }
-                for (hw[0] != gw && Lw(0), Dw = 0; Dw < uw; ++Dw) {
-                  const ww = Kw[Dw];
-                  if (ww) {
-                    const Pw = hw[ww];
-                    pw(sw, Dw, Pw, hw[ww] = Pw + (1 << Zw - ww))
+                for (EO[0] != XO && aO(0), SO = 0; SO < HO; ++SO) {
+                  const OO = QO[SO];
+                  if (OO) {
+                    const DO = EO[OO];
+                    uO(CO, SO, DO, EO[OO] = DO + (1 << xO - OO))
                   }
                 }
-                return [Pw, {
-                  n: aw,
-                  b: Zw,
-                  s: sw
+                return [DO, {
+                  n: ZO,
+                  b: xO,
+                  s: CO
                 }]
-              })(ww, uw);
-              Hw += uw - (uw = jw[0]), Pw.h = Dw = jw[1]
-            } else Dw || Lw(0);
-            (qw ? lw : Aw)(ww.subarray(uw, uw += Hw), Mw.subarray(mw), Dw)
+              })(OO, HO);
+              AO += HO - (HO = IO[0]), DO.h = SO = IO[1]
+            } else SO || aO(0);
+            (RO ? UO : KO)(OO.subarray(HO, HO += AO), jO.subarray(eO), SO)
           }
-          let fw = ww[uw++];
-          if (fw) {
-            255 == fw ? fw = 32512 + (ww[uw++] | ww[uw++] << 8) : fw > 127 && (fw = fw - 128 << 8 | ww[uw++]);
-            const pw = ww[uw++];
-            3 & pw && Lw(0);
-            const ow = [Ew, Zw, hw];
-            for (let Dw = 2; Dw > -1; --Dw) {
-              const jw = pw >> 2 + (Dw << 1) & 3;
-              if (1 == jw) {
-                const Pw = new Uw([0, 0, ww[uw++]]);
-                ow[Dw] = {
-                  s: Pw.subarray(2, 3),
-                  n: Pw.subarray(0, 1),
-                  t: new Fw(Pw.buffer, 0, 1),
+          let yO = OO[HO++];
+          if (yO) {
+            255 == yO ? yO = 32512 + (OO[HO++] | OO[HO++] << 8) : yO > 127 && (yO = yO - 128 << 8 | OO[HO++]);
+            const uO = OO[HO++];
+            3 & uO && aO(0);
+            const kO = [PO, xO, EO];
+            for (let SO = 2; SO > -1; --SO) {
+              const IO = uO >> 2 + (SO << 1) & 3;
+              if (1 == IO) {
+                const DO = new MO([0, 0, OO[HO++]]);
+                kO[SO] = {
+                  s: DO.subarray(2, 3),
+                  n: DO.subarray(0, 1),
+                  t: new TO(DO.buffer, 0, 1),
                   b: 0
                 }
-              } else 2 == jw ? [uw, ow[Dw]] = Qw(ww, uw, 9 - (1 & Dw)) : 3 == jw && (Pw.t || Lw(0), ow[Dw] = Pw.t[Dw])
+              } else 2 == IO ? [HO, kO[SO]] = zO(OO, HO, 9 - (1 & SO)) : 3 == IO && (DO.t || aO(0), kO[SO] = DO.t[SO])
             }
-            const [Kw, tw, Aw] = Pw.t = ow, lw = ww[gw - 1];
-            lw || Lw(0);
-            let dw = (gw << 3) - 8 + ew(lw) - Aw.b,
-              Hw = dw >> 3,
-              qw = 0,
-              Bw = (ww[Hw] | ww[Hw + 1] << 8) >> (7 & dw) & (1 << Aw.b) - 1;
-            Hw = (dw -= tw.b) >> 3;
-            let zw = (ww[Hw] | ww[Hw + 1] << 8) >> (7 & dw) & (1 << tw.b) - 1;
-            Hw = (dw -= Kw.b) >> 3;
-            let Yw = (ww[Hw] | ww[Hw + 1] << 8) >> (7 & dw) & (1 << Kw.b) - 1;
-            for (++fw; --fw;) {
-              const Uw = Aw.s[Bw],
-                Fw = Aw.n[Bw],
-                Dw = Kw.s[Yw],
-                uw = Kw.n[Yw],
-                jw = tw.s[zw],
-                pw = tw.n[zw];
-              Hw = (dw -= jw) >> 3;
-              const ow = 1 << jw;
-              let ew = ow + ((ww[Hw] | ww[Hw + 1] << 8 | ww[Hw + 2] << 16 | ww[Hw + 3] << 24) >>> (7 & dw) & ow - 1);
-              Hw = (dw -= sw[Dw]) >> 3;
-              let Qw = aw[Dw] + ((ww[Hw] | ww[Hw + 1] << 8 | ww[Hw + 2] << 16) >> (7 & dw) & (1 << sw[Dw]) - 1);
-              Hw = (dw -= Ww[Uw]) >> 3;
-              const hw = nw[Uw] + ((ww[Hw] | ww[Hw + 1] << 8 | ww[Hw + 2] << 16) >> (7 & dw) & (1 << Ww[Uw]) - 1);
-              if ((dw < 0 || mw + hw > Mw.length || qw + hw + Qw > Mw.length) && Lw(0), Hw = (dw -= Fw) >> 3, Bw = Aw.t[Bw] + ((ww[Hw] | ww[Hw + 1] << 8) >> (7 & dw) & (1 << Fw) - 1), Hw = (dw -= uw) >> 3, Yw = Kw.t[Yw] + ((ww[Hw] | ww[Hw + 1] << 8) >> (7 & dw) & (1 << uw) - 1), Hw = (dw -= pw) >> 3, zw = tw.t[zw] + ((ww[Hw] | ww[Hw + 1] << 8) >> (7 & dw) & (1 << pw) - 1), ew > 3) Pw.o[2] = Pw.o[1], Pw.o[1] = Pw.o[0], Pw.o[0] = ew -= 3;
+            const [QO, LO, KO] = DO.t = kO, UO = OO[XO - 1];
+            UO || aO(0);
+            let sO = (XO << 3) - 8 + gO(UO) - KO.b,
+              AO = sO >> 3,
+              RO = 0,
+              iO = (OO[AO] | OO[AO + 1] << 8) >> (7 & sO) & (1 << KO.b) - 1;
+            AO = (sO -= LO.b) >> 3;
+            let YO = (OO[AO] | OO[AO + 1] << 8) >> (7 & sO) & (1 << LO.b) - 1;
+            AO = (sO -= QO.b) >> 3;
+            let WO = (OO[AO] | OO[AO + 1] << 8) >> (7 & sO) & (1 << QO.b) - 1;
+            for (++yO; --yO;) {
+              const MO = KO.s[iO],
+                TO = KO.n[iO],
+                SO = QO.s[WO],
+                HO = QO.n[WO],
+                IO = LO.s[YO],
+                uO = LO.n[YO];
+              AO = (sO -= IO) >> 3;
+              const kO = 1 << IO;
+              let gO = kO + ((OO[AO] | OO[AO + 1] << 8 | OO[AO + 2] << 16 | OO[AO + 3] << 24) >>> (7 & sO) & kO - 1);
+              AO = (sO -= CO[SO]) >> 3;
+              let zO = ZO[SO] + ((OO[AO] | OO[AO + 1] << 8 | OO[AO + 2] << 16) >> (7 & sO) & (1 << CO[SO]) - 1);
+              AO = (sO -= pO[MO]) >> 3;
+              const EO = wO[MO] + ((OO[AO] | OO[AO + 1] << 8 | OO[AO + 2] << 16) >> (7 & sO) & (1 << pO[MO]) - 1);
+              if ((sO < 0 || eO + EO > jO.length || RO + EO + zO > jO.length) && aO(0), AO = (sO -= TO) >> 3, iO = KO.t[iO] + ((OO[AO] | OO[AO + 1] << 8) >> (7 & sO) & (1 << TO) - 1), AO = (sO -= HO) >> 3, WO = QO.t[WO] + ((OO[AO] | OO[AO + 1] << 8) >> (7 & sO) & (1 << HO) - 1), AO = (sO -= uO) >> 3, YO = LO.t[YO] + ((OO[AO] | OO[AO + 1] << 8) >> (7 & sO) & (1 << uO) - 1), gO > 3) DO.o[2] = DO.o[1], DO.o[1] = DO.o[0], DO.o[0] = gO -= 3;
               else {
-                const ww = ew - (0 != hw);
-                ww ? (ew = 3 == ww ? Pw.o[0] - 1 : Pw.o[ww], ww > 1 && (Pw.o[2] = Pw.o[1]), Pw.o[1] = Pw.o[0], Pw.o[0] = ew) : ew = Pw.o[0]
+                const OO = gO - (0 != EO);
+                OO ? (gO = 3 == OO ? DO.o[0] - 1 : DO.o[OO], OO > 1 && (DO.o[2] = DO.o[1]), DO.o[1] = DO.o[0], DO.o[0] = gO) : gO = DO.o[0]
               }
-              for (let ww = 0; ww < hw; ++ww) Mw[qw + ww] = Mw[mw + ww];
-              qw += hw, mw += hw;
-              let Ew = qw - ew;
-              if (Ew < 0) {
-                let ww = -Ew;
-                const Uw = Pw.e + Ew;
-                Uw < 0 && Lw(4), ww > Qw && (ww = Qw);
-                for (let Fw = 0; Fw < ww; ++Fw) Mw[qw + Fw] = Pw.w[Uw + Fw];
-                qw += ww, Qw -= ww, Ew = 0
+              for (let OO = 0; OO < EO; ++OO) jO[RO + OO] = jO[eO + OO];
+              RO += EO, eO += EO;
+              let PO = RO - gO;
+              if (PO < 0) {
+                let OO = -PO;
+                const MO = DO.e + PO;
+                MO < 0 && aO(4), OO > zO && (OO = zO);
+                for (let TO = 0; TO < OO; ++TO) jO[RO + TO] = DO.w[MO + TO];
+                RO += OO, zO -= OO, PO = 0
               }
-              for (let ww = 0; ww < Qw; ++ww) Mw[qw + ww] = Mw[Ew + ww];
-              qw += Qw
+              for (let OO = 0; OO < zO; ++OO) jO[RO + OO] = jO[PO + OO];
+              RO += zO
             }
-            if (qw != mw)
-              for (; mw < Mw.length;) Mw[qw++] = Mw[mw++];
-            else qw = Mw.length;
-            Dw ? Pw.y += qw : Mw = jw(Mw, 0, qw)
-          } else if (Dw) {
-            if (Pw.y += dw, mw)
-              for (let ww = 0; ww < dw; ++ww) Mw[ww] = Mw[mw + ww]
-          } else mw && (Mw = jw(Mw, mw));
-          return Pw.b = gw, Mw
+            if (RO != eO)
+              for (; eO < jO.length;) jO[RO++] = jO[eO++];
+            else RO = jO.length;
+            SO ? DO.y += RO : jO = IO(jO, 0, RO)
+          } else if (SO) {
+            if (DO.y += sO, eO)
+              for (let OO = 0; OO < sO; ++OO) jO[OO] = jO[eO + OO]
+          } else eO && (jO = IO(jO, eO));
+          return DO.b = XO, jO
         }
-        Lw(2)
+        aO(2)
       }
     };
-  class Hw {
+  class AO {
     output = null;
     decoded = 0;
     done = !1;
@@ -378,102 +378,102 @@
     held = 0;
     needed = 18;
     size;
-    constructor(ww) {
-      this.size = ww
+    constructor(OO) {
+      this.size = OO
     }
-    push(ww) {
+    push(OO) {
       if (this.done) return;
-      if (this.parts.push(ww), this.held += ww.length, this.held < this.needed) return;
-      const Pw = ((ww, Pw) => {
-        if (1 == ww.length) return ww[0];
-        const Fw = new Uw(Pw);
-        for (let Uw = 0, Dw = 0; Uw < ww.length; ++Uw) {
-          const Pw = ww[Uw];
-          Fw.set(Pw, Dw), Dw += Pw.length
+      if (this.parts.push(OO), this.held += OO.length, this.held < this.needed) return;
+      const DO = ((OO, DO) => {
+        if (1 == OO.length) return OO[0];
+        const TO = new MO(DO);
+        for (let MO = 0, SO = 0; MO < OO.length; ++MO) {
+          const DO = OO[MO];
+          TO.set(DO, SO), SO += DO.length
         }
-        return Fw
+        return TO
       })(this.parts, this.held);
-      let Fw = this.st;
-      if (!Fw) {
-        const ww = tw(Pw, new Uw(0));
-        "number" != typeof ww && ww.u === this.size || Lw(0, `not a zstd frame of ${this.size} bytes`), Fw = this.st = tw(Pw, 1), Fw.e = 0, this.output = Fw.w
+      let TO = this.st;
+      if (!TO) {
+        const OO = LO(DO, new MO(0));
+        "number" != typeof OO && OO.u === this.size || aO(0, `not a zstd frame of ${this.size} bytes`), TO = this.st = LO(DO, 1), TO.e = 0, this.output = TO.w
       }
       for (;;) {
-        const ww = Pw.length - Fw.b;
-        if (ww < 3) {
+        const OO = DO.length - TO.b;
+        if (OO < 3) {
           this.needed = 3;
           break
         }
-        const Uw = Pw[Fw.b],
-          Dw = Uw >> 1 & 3;
-        3 == Dw && Lw(2);
-        const uw = Uw >> 3 | Pw[Fw.b + 1] << 5 | Pw[Fw.b + 2] << 13;
-        uw > Fw.m && Lw(0), 0 == Dw && Fw.y + uw > Fw.u && Lw(0);
-        const jw = 1 == Dw ? 4 : 3 + uw;
-        if (ww < jw) {
-          this.needed = jw;
+        const MO = DO[TO.b],
+          SO = MO >> 1 & 3;
+        3 == SO && aO(2);
+        const HO = MO >> 3 | DO[TO.b + 1] << 5 | DO[TO.b + 2] << 13;
+        HO > TO.m && aO(0), 0 == SO && TO.y + HO > TO.u && aO(0);
+        const IO = 1 == SO ? 4 : 3 + HO;
+        if (OO < IO) {
+          this.needed = IO;
           break
         }
-        if (dw(Pw, Fw, Fw.w) || Lw(5), Fw.e = Fw.y, (Fw.y > Fw.u || Fw.l && Fw.y != Fw.u) && Lw(0), Fw.l) {
+        if (sO(DO, TO, TO.w) || aO(5), TO.e = TO.y, (TO.y > TO.u || TO.l && TO.y != TO.u) && aO(0), TO.l) {
           this.done = !0;
           break
         }
       }
-      this.decoded = Fw.y;
-      const Dw = Pw.subarray(Fw.b);
-      this.parts = Dw.length ? [Dw] : [], this.held = Dw.length, Fw.b = 0
+      this.decoded = TO.y;
+      const SO = DO.subarray(TO.b);
+      this.parts = SO.length ? [SO] : [], this.held = SO.length, TO.b = 0
     }
   }
-  class qw {
+  class RO {
     post;
     href = "";
-    nt = null;
+    XL = null;
     given = 0;
     stopped = !1;
-    constructor(ww) {
-      this.post = ww
+    constructor(OO) {
+      this.post = OO
     }
-    take(Pw) {
+    take(DO) {
       if (!this.stopped) try {
-        this.answer(Pw)
-      } catch (Uw) {
-        this.stop(Uw instanceof RangeError ? `out of memory decoding ${this.href}: ${ww(Uw)}` : `${this.href} did not decode: ${ww(Uw)}`)
+        this.answer(DO)
+      } catch (MO) {
+        this.stop(MO instanceof RangeError ? `out of memory decoding ${this.href}: ${OO(MO)}` : `${this.href} did not decode: ${OO(MO)}`)
       }
     }
-    answer(ww) {
-      if (null === this.nt) {
-        const [Pw, Uw] = ww;
-        return this.href = Pw, void(this.nt = new Hw(Uw))
+    answer(OO) {
+      if (null === this.XL) {
+        const [DO, MO] = OO;
+        return this.href = DO, void(this.XL = new AO(MO))
       }
-      if (null === ww) return void this.stop(`${this.href} ended before its module did`);
-      const Pw = this.nt;
-      Pw.push(ww);
+      if (null === OO) return void this.stop(`${this.href} ended before its module did`);
+      const DO = this.XL;
+      DO.push(OO);
       const {
-        output: Uw,
-        decoded: Fw
-      } = Pw;
-      if (null !== Uw && Fw > this.given) {
-        const ww = Uw.slice(this.given, Fw).buffer;
-        this.given = Fw, this.post(ww, [ww])
+        output: MO,
+        decoded: TO
+      } = DO;
+      if (null !== MO && TO > this.given) {
+        const OO = MO.slice(this.given, TO).buffer;
+        this.given = TO, this.post(OO, [OO])
       }
-      Pw.done && this.stop(!0)
+      DO.done && this.stop(!0)
     }
-    stop(ww) {
-      this.stopped = !0, this.post(ww)
+    stop(OO) {
+      this.stopped = !0, this.post(OO)
     }
   }
-  const Mw = globalThis.WorkerGlobalScope;
-  if (void 0 !== Mw && globalThis instanceof Mw) {
-    const ww = globalThis,
-      Pw = new qw((function(Pw) {
-        let Uw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-        ww.postMessage(Pw, Uw)
+  const jO = globalThis.WorkerGlobalScope;
+  if (void 0 !== jO && globalThis instanceof jO) {
+    const OO = globalThis,
+      DO = new RO((function(DO) {
+        let MO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+        OO.postMessage(DO, MO)
       }));
-    ww.addEventListener("message", (ww => {
+    OO.addEventListener("message", (OO => {
       let {
-        data: Uw
-      } = ww;
-      Pw.take(Uw)
+        data: MO
+      } = OO;
+      DO.take(MO)
     }))
   }
 })();

@@ -1,155 +1,155 @@
 export const id = 59;
 export const ids = [59];
 export const modules = {
-  7636: (ww, Pw, Uw) => {
-    Uw.r(Pw), Uw.d(Pw, {
-      startMenuDebug: () => Kw
+  7598: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      startMenuDebug: () => QO
     });
-    var Fw = Uw(25),
-      Dw = Uw(2629),
-      uw = Uw(1691),
-      jw = Uw(1409),
-      pw = Uw(1392),
-      ow = Uw(7642);
+    var TO = MO(18),
+      SO = MO(2601),
+      HO = MO(1687),
+      IO = MO(1372),
+      uO = MO(1357),
+      kO = MO(7604);
 
-    function Lw(ww, Pw) {
+    function aO(OO, DO) {
       try {
-        return ww()
+        return OO()
       } catch {
-        return Pw
+        return DO
       }
     }
 
-    function Kw() {
-      let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
-      const Pw = ww.document,
-        Uw = (0, ow.e)({
-          log: ww => {
-            (0, uw.i)("menu", ww)
+    function QO() {
+      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : window;
+      const DO = OO.document,
+        MO = (0, kO.e)({
+          log: OO => {
+            (0, HO.f)("menu", OO)
           },
-          now: () => ww.performance.now(),
+          now: () => OO.performance.now(),
           page: () => ({
-            locked: null !== Pw.pointerLockElement,
-            hidden: "hidden" === Pw.visibilityState,
-            focused: Pw.hasFocus()
+            locked: null !== DO.pointerLockElement,
+            hidden: "hidden" === DO.visibilityState,
+            focused: DO.hasFocus()
           }),
-          chestOpen: () => Lw((() => null !== Dw.gameBridge.latest("inventory").chest), !1),
-          alive: () => Lw((() => Dw.gameBridge.latest("localPlayerAlive")), !0),
-          everythingMenu: () => (0, ow.f)(pw.b.stack()),
-          inGameMenu: () => (0, jw.n)(pw.b.stack()),
-          defer: ww => {
-            queueMicrotask(ww)
+          chestOpen: () => aO((() => null !== SO.gameBridge.latest("inventory").chest), !1),
+          alive: () => aO((() => SO.gameBridge.latest("localPlayerAlive")), !0),
+          everythingMenu: () => (0, kO.i)(uO.i.stack()),
+          inGameMenu: () => (0, IO.p)(uO.i.stack()),
+          defer: OO => {
+            queueMicrotask(OO)
           }
         });
-      return ww.addEventListener("keydown", (ww => {
-        const Pw = ww.repeat ? null : (0, ow.i)(ww);
-        null !== Pw && Uw.signal(Pw)
+      return OO.addEventListener("keydown", (OO => {
+        const DO = OO.repeat ? null : (0, kO.m)(OO);
+        null !== DO && MO.signal(DO)
       }), {
         capture: !0,
         passive: !0
-      }), ww.addEventListener("pointerdown", (() => {
-        Uw.signal(null === Pw.pointerLockElement ? "click" : "playClick")
+      }), OO.addEventListener("pointerdown", (() => {
+        MO.signal(null === DO.pointerLockElement ? "click" : "playClick")
       }), {
         capture: !0,
         passive: !0
-      }), ww.addEventListener("blur", (() => {
-        Uw.signal("blur")
-      })), Pw.addEventListener("pointerlockchange", (() => {
-        null === Pw.pointerLockElement && Uw.signal("lockLost")
-      })), Pw.addEventListener("fullscreenchange", (() => {
-        null === Pw.fullscreenElement && Uw.signal("fullscreenExit")
-      })), Pw.addEventListener("visibilitychange", (() => {
-        "hidden" === Pw.visibilityState && Uw.signal("hidden")
-      })), Fw.l.subscribe("appManagerUpdated|menuStack", (ww => {
-        Uw.everythingMenuChanged((0, ow.f)(ww)), Uw.inGameMenuChanged((0, jw.n)(ww))
-      })), Dw.gameBridge.subscribe("chestToggled", (ww => {
-        Uw.chestToggled(ww)
-      })), Dw.gameBridge.subscribe("localPlayerAliveSet", (ww => {
-        ww || Uw.signal("death")
-      })), Uw
+      }), OO.addEventListener("blur", (() => {
+        MO.signal("blur")
+      })), DO.addEventListener("pointerlockchange", (() => {
+        null === DO.pointerLockElement && MO.signal("lockLost")
+      })), DO.addEventListener("fullscreenchange", (() => {
+        null === DO.fullscreenElement && MO.signal("fullscreenExit")
+      })), DO.addEventListener("visibilitychange", (() => {
+        "hidden" === DO.visibilityState && MO.signal("hidden")
+      })), TO.k.subscribe("appManagerUpdated|menuStack", (OO => {
+        MO.everythingMenuChanged((0, kO.i)(OO)), MO.inGameMenuChanged((0, IO.p)(OO))
+      })), SO.gameBridge.subscribe("chestToggled", (OO => {
+        MO.chestToggled(OO)
+      })), SO.gameBridge.subscribe("localPlayerAliveSet", (OO => {
+        OO || MO.signal("death")
+      })), MO
     }
   },
-  7642: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => ew,
-      f: () => Lw,
-      i: () => Qw
+  7604: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => gO,
+      i: () => aO,
+      m: () => zO
     });
-    var Fw = Uw(2368),
-      Dw = Uw(1409);
-    const uw = 300,
-      jw = 2e3,
-      pw = 500,
-      ow = 40;
+    var TO = MO(2345),
+      SO = MO(1372);
+    const HO = 300,
+      IO = 2e3,
+      uO = 500,
+      kO = 40;
 
-    function Lw(ww) {
-      const Pw = ww.findLast((ww => "dialog" !== ww.kind));
-      return void 0 === Pw ? null : (0, Dw.l)(Pw)
+    function aO(OO) {
+      const DO = OO.findLast((OO => "dialog" !== OO.kind));
+      return void 0 === DO ? null : (0, SO.o)(DO)
     }
 
-    function Kw(ww) {
-      const Pw = (null !== ww && void 0 !== ww ? ww : "").trim().replace(/[\s=,:]+/g, ".").slice(0, ow);
-      return "" === Pw ? "-" : Pw
+    function QO(OO) {
+      const DO = (null !== OO && void 0 !== OO ? OO : "").trim().replace(/[\s=,:]+/g, ".").slice(0, kO);
+      return "" === DO ? "-" : DO
     }
 
-    function tw(ww) {
-      return ww ? "1" : "0"
+    function LO(OO) {
+      return OO ? "1" : "0"
     }
 
-    function ew(ww) {
-      const Pw = new Map;
-      let Uw = 0,
-        Fw = ww.everythingMenu(),
-        Dw = ww.inGameMenu(),
-        ow = "inventory" === Dw && ww.chestOpen(),
-        Lw = null,
-        ew = !1;
-      const Qw = Fw => {
-        ww.defer((() => {
-          (Pw => {
-            if (!ew) {
-              if (Uw === uw) return ew = !0, void ww.log(`menu line cap reached: ${uw} lines logged this page load`);
-              Uw++, ww.log(Pw)
+    function gO(OO) {
+      const DO = new Map;
+      let MO = 0,
+        TO = OO.everythingMenu(),
+        SO = OO.inGameMenu(),
+        kO = "inventory" === SO && OO.chestOpen(),
+        aO = null,
+        gO = !1;
+      const zO = TO => {
+        OO.defer((() => {
+          (DO => {
+            if (!gO) {
+              if (MO === HO) return gO = !0, void OO.log(`menu line cap reached: ${HO} lines logged this page load`);
+              MO++, OO.log(DO)
             }
-          })(`${Fw} ${function(ww,Pw){const Uw=[...ww].filter((ww=>{let[,Uw]=ww;return Pw-Uw<=jw})).sort(((ww,Pw)=>Pw[1]-ww[1])).map((ww=>{let[Uw,Fw]=ww;return`
+          })(`${TO} ${function(OO,DO){const MO=[...OO].filter((OO=>{let[,MO]=OO;return DO-MO<=IO})).sort(((OO,DO)=>DO[1]-OO[1])).map((OO=>{let[MO,TO]=OO;return`
             $ {
-              Uw
+              MO
             }: $ {
-              Math.max(0, Math.round(Pw - Fw))
+              Math.max(0, Math.round(DO - TO))
             }
-            `}));return Uw.length>0?`
+            `}));return MO.length>0?`
             recent = $ {
-              Uw.join(",")
+              MO.join(",")
             }
-            `:"via=programmatic"}(Pw,ww.now())} ${(()=>{const Pw=ww.page();return`locked=${tw(Pw.locked)} hidden=${tw(Pw.hidden)} focus=${tw(Pw.focused)}`})()}`)
+            `:"via=programmatic"}(DO,OO.now())} ${(()=>{const DO=OO.page();return`locked=${LO(DO.locked)} hidden=${LO(DO.hidden)} focus=${LO(DO.focused)}`})()}`)
         }))
       };
       return {
-        signal: Uw => {
-          Pw.set(Uw, ww.now())
+        signal: MO => {
+          DO.set(MO, OO.now())
         },
-        everythingMenuChanged: ww => {
-          const Pw = Fw;
-          Fw = ww, null === Pw && null !== ww ? Qw(`menu open name=${Kw(ww)}`) : null !== Pw && null === ww && Qw(`menu close name=${Kw(Pw)}`)
+        everythingMenuChanged: OO => {
+          const DO = TO;
+          TO = OO, null === DO && null !== OO ? zO(`menu open name=${QO(OO)}`) : null !== DO && null === OO && zO(`menu close name=${QO(DO)}`)
         },
-        inGameMenuChanged: Pw => {
-          const Uw = Dw;
-          if (Dw = Pw, "inventory" === Pw) return void(ow = ww.chestOpen() || null !== Lw && ww.now() - Lw <= pw);
-          const Fw = "inventory" === Uw && (ow || ww.chestOpen());
-          ow = !1, Fw && Qw(`chest close to=${Kw(Pw)} menu=${Kw(ww.everythingMenu())} alive=${tw(ww.alive())}`)
+        inGameMenuChanged: DO => {
+          const MO = SO;
+          if (SO = DO, "inventory" === DO) return void(kO = OO.chestOpen() || null !== aO && OO.now() - aO <= uO);
+          const TO = "inventory" === MO && (kO || OO.chestOpen());
+          kO = !1, TO && zO(`chest close to=${QO(DO)} menu=${QO(OO.everythingMenu())} alive=${LO(OO.alive())}`)
         },
-        chestToggled: Uw => {
-          if (!Uw) return void Pw.set("serverClose", ww.now());
-          Lw = ww.now();
-          Qw(`chest open again=${tw("inventory"===Dw)}`)
+        chestToggled: MO => {
+          if (!MO) return void DO.set("serverClose", OO.now());
+          aO = OO.now();
+          zO(`chest open again=${LO("inventory"===SO)}`)
         }
       }
     }
 
-    function Qw(ww) {
-      return "Escape" === ww.key ? "escape" : (0, Fw.e)(ww.target) ? null : "Tab" === ww.key ? "tab" : "key"
+    function zO(OO) {
+      return "Escape" === OO.key ? "escape" : (0, TO.d)(OO.target) ? null : "Tab" === OO.key ? "tab" : "key"
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

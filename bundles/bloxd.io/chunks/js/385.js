@@ -1,456 +1,400 @@
 export const id = 385;
 export const ids = [385];
 export const modules = {
-  55989: (ww, Pw, Uw) => {
-    Uw.r(Pw), Uw.d(Pw, {
-      _KTXTextureLoader: () => Ew
+  56215: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => IO
     });
-    var Fw = Uw(42929);
-    class Dw {
-      constructor(ww, Pw) {
-        if (this.data = ww, this.isInvalid = !1, !Dw.IsValid(ww)) return this.isInvalid = !0, void Fw.b.Error("texture missing KTX identifier");
-        const Uw = Uint32Array.BYTES_PER_ELEMENT,
-          uw = new DataView(this.data.buffer, this.data.byteOffset + 12, 13 * Uw),
-          jw = 67305985 === uw.getUint32(0, !0);
-        return this.glType = uw.getUint32(1 * Uw, jw), this.glTypeSize = uw.getUint32(2 * Uw, jw), this.glFormat = uw.getUint32(3 * Uw, jw), this.glInternalFormat = uw.getUint32(4 * Uw, jw), this.glBaseInternalFormat = uw.getUint32(5 * Uw, jw), this.pixelWidth = uw.getUint32(6 * Uw, jw), this.pixelHeight = uw.getUint32(7 * Uw, jw), this.pixelDepth = uw.getUint32(8 * Uw, jw), this.numberOfArrayElements = uw.getUint32(9 * Uw, jw), this.numberOfFaces = uw.getUint32(10 * Uw, jw), this.numberOfMipmapLevels = uw.getUint32(11 * Uw, jw), this.bytesOfKeyValueData = uw.getUint32(12 * Uw, jw), 0 !== this.glType ? (Fw.b.Error("only compressed formats currently supported"), void(this.isInvalid = !0)) : (this.numberOfMipmapLevels = Math.max(1, this.numberOfMipmapLevels), 0 === this.pixelHeight || 0 !== this.pixelDepth ? (Fw.b.Error("only 2D textures currently supported"), void(this.isInvalid = !0)) : 0 !== this.numberOfArrayElements ? (Fw.b.Error("texture arrays not currently supported"), void(this.isInvalid = !0)) : this.numberOfFaces !== Pw ? (Fw.b.Error("number of faces expected" + Pw + ", but found " + this.numberOfFaces), void(this.isInvalid = !0)) : void(this.loadType = Dw.COMPRESSED_2D))
-      }
-      uploadLevels(ww, Pw) {
-        switch (this.loadType) {
-          case Dw.COMPRESSED_2D:
-            this._upload2DCompressedLevels(ww, Pw);
-          case Dw.TEX_2D:
-          case Dw.COMPRESSED_3D:
-          case Dw.TEX_3D:
-        }
-      }
-      _upload2DCompressedLevels(ww, Pw) {
-        let Uw = Dw.HEADER_LEN + this.bytesOfKeyValueData,
-          Fw = this.pixelWidth,
-          uw = this.pixelHeight;
-        const jw = Pw ? this.numberOfMipmapLevels : 1;
-        for (let Dw = 0; Dw < jw; Dw++) {
-          const Pw = new Int32Array(this.data.buffer, this.data.byteOffset + Uw, 1)[0];
-          Uw += 4;
-          for (let jw = 0; jw < this.numberOfFaces; jw++) {
-            const pw = new Uint8Array(this.data.buffer, this.data.byteOffset + Uw, Pw);
-            ww.jW()._uploadCompressedDataToTextureDirectly(ww, ww.format, Fw, uw, pw, jw, Dw), Uw += Pw, Uw += 3 - (Pw + 3) % 4
-          }
-          Fw = Math.max(1, .5 * Fw), uw = Math.max(1, .5 * uw)
-        }
-      }
-      static IsValid(ww) {
-        if (ww.byteLength >= 12) {
-          const Pw = new Uint8Array(ww.buffer, ww.byteOffset, 12);
-          if (171 === Pw[0] && 75 === Pw[1] && 84 === Pw[2] && 88 === Pw[3] && 32 === Pw[4] && 49 === Pw[5] && 49 === Pw[6] && 187 === Pw[7] && 13 === Pw[8] && 10 === Pw[9] && 26 === Pw[10] && 10 === Pw[11]) return !0
-        }
-        return !1
-      }
+    var TO = MO(43051);
+    const SO = "bakedVertexAnimation",
+      HO = "#ifdef BAKED_VERTEX_ANIMATION_TEXTURE\n{\n#ifdef INSTANCES\n#define BVASNAME bakedVertexAnimationSettingsInstanced\n#else\n#define BVASNAME bakedVertexAnimationSettings\n#endif\nfloat VATStartFrame=BVASNAME.x;float VATEndFrame=BVASNAME.y;float VATOffsetFrame=BVASNAME.z;float VATSpeed=BVASNAME.w;float totalFrames=VATEndFrame-VATStartFrame+1.0;float time=bakedVertexAnimationTime*VATSpeed/totalFrames;float frameCorrection=time<1.0 ? 0.0 : 1.0;float numOfFrames=totalFrames-frameCorrection;float VATFrameNum=fract(time)*numOfFrames;VATFrameNum=mod(VATFrameNum+VATOffsetFrame,numOfFrames);VATFrameNum=floor(VATFrameNum);VATFrameNum+=VATStartFrame+frameCorrection;mat4 VATInfluence;VATInfluence=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndices[0],VATFrameNum)*matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndices[1],VATFrameNum)*matricesWeights[1];\n#endif\n#if NUM_BONE_INFLUENCERS>2\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndices[2],VATFrameNum)*matricesWeights[2];\n#endif\n#if NUM_BONE_INFLUENCERS>3\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndices[3],VATFrameNum)*matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndicesExtra[0],VATFrameNum)*matricesWeightsExtra[0];\n#endif\n#if NUM_BONE_INFLUENCERS>5\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndicesExtra[1],VATFrameNum)*matricesWeightsExtra[1];\n#endif\n#if NUM_BONE_INFLUENCERS>6\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndicesExtra[2],VATFrameNum)*matricesWeightsExtra[2];\n#endif\n#if NUM_BONE_INFLUENCERS>7\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndicesExtra[3],VATFrameNum)*matricesWeightsExtra[3];\n#endif\nfinalWorld=finalWorld*VATInfluence;}\n#endif\n";
+    TO.e.IncludesShadersStore[SO] || (TO.e.IncludesShadersStore[SO] = HO);
+    const IO = {
+      name: SO,
+      shader: HO
     }
-    Dw.HEADER_LEN = 64, Dw.COMPRESSED_2D = 0, Dw.COMPRESSED_3D = 1, Dw.TEX_2D = 2, Dw.TEX_3D = 3;
-    class uw {
-      constructor(ww) {
-        this._pendingActions = new Array, this._workerInfos = ww.map((ww => ({
-          workerPromise: Promise.resolve(ww),
-          idle: !0
-        })))
-      }
-      dispose() {
-        for (const ww of this._workerInfos) ww.workerPromise.then((ww => {
-          ww.terminate()
-        }));
-        this._workerInfos.length = 0, this._pendingActions.length = 0
-      }
-      push(ww) {
-        this._executeOnIdleWorker(ww) || this._pendingActions.push(ww)
-      }
-      _executeOnIdleWorker(ww) {
-        for (const Pw of this._workerInfos)
-          if (Pw.idle) return this._execute(Pw, ww), !0;
-        return !1
-      }
-      _execute(ww, Pw) {
-        ww.idle = !1, ww.workerPromise.then((Uw => {
-          Pw(Uw, (() => {
-            const Pw = this._pendingActions.shift();
-            Pw ? this._execute(ww, Pw) : ww.idle = !0
-          }))
-        }))
-      }
+  },
+  56166: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => IO
+    });
+    var TO = MO(43051);
+    const SO = "bakedVertexAnimationDeclaration",
+      HO = "#ifdef BAKED_VERTEX_ANIMATION_TEXTURE\nuniform float bakedVertexAnimationTime;\n#if !defined(WEBGL2) && !defined(WEBGPU)\nuniform vec2 bakedVertexAnimationTextureSizeInverted;\n#endif\nuniform vec4 bakedVertexAnimationSettings;uniform sampler2D bakedVertexAnimationTexture;\n#ifdef INSTANCES\nattribute vec4 bakedVertexAnimationSettingsInstanced;\n#endif\n#define inline\nmat4 readMatrixFromRawSamplerVAT(sampler2D smp,float index,float frame)\n{\n#if defined(WEBGL2) || defined(WEBGPU)\nint offset=int(index)*4;int frameUV=int(frame);vec4 m0=texelFetch(smp,ivec2(offset+0,frameUV),0);vec4 m1=texelFetch(smp,ivec2(offset+1,frameUV),0);vec4 m2=texelFetch(smp,ivec2(offset+2,frameUV),0);vec4 m3=texelFetch(smp,ivec2(offset+3,frameUV),0);return mat4(m0,m1,m2,m3);\n#else\nfloat offset=index*4.0;float frameUV=(frame+0.5)*bakedVertexAnimationTextureSizeInverted.y;float dx=bakedVertexAnimationTextureSizeInverted.x;vec4 m0=texture2D(smp,vec2(dx*(offset+0.5),frameUV));vec4 m1=texture2D(smp,vec2(dx*(offset+1.5),frameUV));vec4 m2=texture2D(smp,vec2(dx*(offset+2.5),frameUV));vec4 m3=texture2D(smp,vec2(dx*(offset+3.5),frameUV));return mat4(m0,m1,m2,m3);\n#endif\n}\n#endif\n";
+    TO.e.IncludesShadersStore[SO] || (TO.e.IncludesShadersStore[SO] = HO);
+    const IO = {
+      name: SO,
+      shader: HO
     }
-    class jw extends uw {
-      constructor(ww, Pw) {
-        let Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : jw.DefaultOptions;
-        super([]), this._maxWorkers = ww, this._createWorkerAsync = Pw, this._options = Uw
-      }
-      push(ww) {
-        if (!this._executeOnIdleWorker(ww))
-          if (this._workerInfos.length < this._maxWorkers) {
-            const Pw = {
-              workerPromise: this._createWorkerAsync(),
-              idle: !1
-            };
-            this._workerInfos.push(Pw), this._execute(Pw, ww)
-          } else this._pendingActions.push(ww)
-      }
-      _execute(ww, Pw) {
-        ww.timeoutId && (clearTimeout(ww.timeoutId), delete ww.timeoutId), super._execute(ww, ((Uw, Fw) => {
-          Pw(Uw, (() => {
-            Fw(), ww.idle && (ww.timeoutId = setTimeout((() => {
-              ww.workerPromise.then((ww => {
-                ww.terminate()
-              }));
-              const Pw = this._workerInfos.indexOf(ww); - 1 !== Pw && this._workerInfos.splice(Pw, 1)
-            }), this._options.idleTimeElapsedBeforeRelease))
-          }))
-        }))
-      }
+  },
+  56157: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => IO
+    });
+    var TO = MO(43051);
+    const SO = "bonesDeclaration",
+      HO = "#if NUM_BONE_INFLUENCERS>0\nattribute vec4 matricesIndices;attribute vec4 matricesWeights;\n#if NUM_BONE_INFLUENCERS>4\nattribute vec4 matricesIndicesExtra;attribute vec4 matricesWeightsExtra;\n#endif\n#ifndef BAKED_VERTEX_ANIMATION_TEXTURE\n#ifdef BONETEXTURE\nuniform highp sampler2D boneSampler;uniform vec2 boneTextureInfo;\n#else\nuniform mat4 mBones[BonesPerMesh];\n#endif\n#ifdef BONES_VELOCITY_ENABLED\nuniform mat4 mPreviousBones[BonesPerMesh];\n#endif\n#ifdef BONETEXTURE\n#define inline\nmat4 readMatrixFromRawSampler(sampler2D smp,float index)\n{\n#if defined(WEBGL2) || defined(WEBGPU)\nint offset=int(index)*4; \nint textureWidth=int(boneTextureInfo.x);int y=int(offset)/textureWidth;int x=int(offset) % textureWidth;vec4 m0=texelFetch(smp,ivec2(x+0,y),0);vec4 m1=texelFetch(smp,ivec2(x+1,y),0);vec4 m2=texelFetch(smp,ivec2(x+2,y),0);vec4 m3=texelFetch(smp,ivec2(x+3,y),0);return mat4(m0,m1,m2,m3);\n#else\nfloat offset=index*4.0;float y=floor(offset/boneTextureInfo.x);float x=offset-y*boneTextureInfo.x;float dy=1.0/boneTextureInfo.y;float dx=1.0/boneTextureInfo.x;vec4 m0=texture2D(smp,vec2(dx*(x+0.5),dy*(y+0.5)));vec4 m1=texture2D(smp,vec2(dx*(x+1.5),dy*(y+0.5)));vec4 m2=texture2D(smp,vec2(dx*(x+2.5),dy*(y+0.5)));vec4 m3=texture2D(smp,vec2(dx*(x+3.5),dy*(y+0.5))); \nreturn mat4(m0,m1,m2,m3);\n#endif\n}\n#endif\n#endif\n#endif\n";
+    TO.e.IncludesShadersStore[SO] || (TO.e.IncludesShadersStore[SO] = HO);
+    const IO = {
+      name: SO,
+      shader: HO
     }
-    jw.DefaultOptions = {
-      idleTimeElapsedBeforeRelease: 1e3
+  },
+  56206: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => IO
+    });
+    var TO = MO(43051);
+    const SO = "bonesVertex",
+      HO = "#ifndef BAKED_VERTEX_ANIMATION_TEXTURE\n#if NUM_BONE_INFLUENCERS>0\nmat4 influence;\n#ifdef BONETEXTURE\ninfluence=readMatrixFromRawSampler(boneSampler,matricesIndices[0])*matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndices[1])*matricesWeights[1];\n#endif\n#if NUM_BONE_INFLUENCERS>2\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndices[2])*matricesWeights[2];\n#endif\n#if NUM_BONE_INFLUENCERS>3\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndices[3])*matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndicesExtra[0])*matricesWeightsExtra[0];\n#endif\n#if NUM_BONE_INFLUENCERS>5\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndicesExtra[1])*matricesWeightsExtra[1];\n#endif\n#if NUM_BONE_INFLUENCERS>6\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndicesExtra[2])*matricesWeightsExtra[2];\n#endif\n#if NUM_BONE_INFLUENCERS>7\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndicesExtra[3])*matricesWeightsExtra[3];\n#endif\n#else\ninfluence=mBones[int(matricesIndices[0])]*matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\ninfluence+=mBones[int(matricesIndices[1])]*matricesWeights[1];\n#endif\n#if NUM_BONE_INFLUENCERS>2\ninfluence+=mBones[int(matricesIndices[2])]*matricesWeights[2];\n#endif\n#if NUM_BONE_INFLUENCERS>3\ninfluence+=mBones[int(matricesIndices[3])]*matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\ninfluence+=mBones[int(matricesIndicesExtra[0])]*matricesWeightsExtra[0];\n#endif\n#if NUM_BONE_INFLUENCERS>5\ninfluence+=mBones[int(matricesIndicesExtra[1])]*matricesWeightsExtra[1];\n#endif\n#if NUM_BONE_INFLUENCERS>6\ninfluence+=mBones[int(matricesIndicesExtra[2])]*matricesWeightsExtra[2];\n#endif\n#if NUM_BONE_INFLUENCERS>7\ninfluence+=mBones[int(matricesIndicesExtra[3])]*matricesWeightsExtra[3];\n#endif\n#endif\nfinalWorld=finalWorld*influence;\n#endif\n#endif\n";
+    TO.e.IncludesShadersStore[SO] || (TO.e.IncludesShadersStore[SO] = HO);
+    const IO = {
+      name: SO,
+      shader: HO
+    }
+  },
+  56223: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => IO
+    });
+    var TO = MO(43051);
+    const SO = "clipPlaneVertex",
+      HO = "#ifdef CLIPPLANE\nfClipDistance=dot(worldPos,vClipPlane);\n#endif\n#ifdef CLIPPLANE2\nfClipDistance2=dot(worldPos,vClipPlane2);\n#endif\n#ifdef CLIPPLANE3\nfClipDistance3=dot(worldPos,vClipPlane3);\n#endif\n#ifdef CLIPPLANE4\nfClipDistance4=dot(worldPos,vClipPlane4);\n#endif\n#ifdef CLIPPLANE5\nfClipDistance5=dot(worldPos,vClipPlane5);\n#endif\n#ifdef CLIPPLANE6\nfClipDistance6=dot(worldPos,vClipPlane6);\n#endif\n";
+    TO.e.IncludesShadersStore[SO] || (TO.e.IncludesShadersStore[SO] = HO);
+    const IO = {
+      name: SO,
+      shader: HO
+    }
+  },
+  56184: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => IO
+    });
+    var TO = MO(43051);
+    const SO = "clipPlaneVertexDeclaration",
+      HO = "#ifdef CLIPPLANE\nuniform vec4 vClipPlane;varying float fClipDistance;\n#endif\n#ifdef CLIPPLANE2\nuniform vec4 vClipPlane2;varying float fClipDistance2;\n#endif\n#ifdef CLIPPLANE3\nuniform vec4 vClipPlane3;varying float fClipDistance3;\n#endif\n#ifdef CLIPPLANE4\nuniform vec4 vClipPlane4;varying float fClipDistance4;\n#endif\n#ifdef CLIPPLANE5\nuniform vec4 vClipPlane5;varying float fClipDistance5;\n#endif\n#ifdef CLIPPLANE6\nuniform vec4 vClipPlane6;varying float fClipDistance6;\n#endif\n";
+    TO.e.IncludesShadersStore[SO] || (TO.e.IncludesShadersStore[SO] = HO);
+    const IO = {
+      name: SO,
+      shader: HO
+    }
+  },
+  56146: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => IO
+    });
+    var TO = MO(43051);
+    MO(56130), MO(56137);
+    const SO = "defaultUboDeclaration",
+      HO = "layout(std140,column_major) uniform;uniform Material\n{vec4 diffuseLeftColor;vec4 diffuseRightColor;vec4 opacityParts;vec4 reflectionLeftColor;vec4 reflectionRightColor;vec4 refractionLeftColor;vec4 refractionRightColor;vec4 emissiveLeftColor;vec4 emissiveRightColor;vec2 vDiffuseInfos;vec2 vAmbientInfos;vec2 vOpacityInfos;vec2 vEmissiveInfos;vec2 vLightmapInfos;vec2 vSpecularInfos;vec3 vBumpInfos;mat4 diffuseMatrix;mat4 ambientMatrix;mat4 opacityMatrix;mat4 emissiveMatrix;mat4 lightmapMatrix;mat4 specularMatrix;mat4 bumpMatrix;vec2 vTangentSpaceParams;float pointSize;float alphaCutOff;mat4 refractionMatrix;vec4 vRefractionInfos;vec3 vRefractionPosition;vec3 vRefractionSize;vec4 vSpecularColor;vec3 vEmissiveColor;vec4 vDiffuseColor;vec3 vAmbientColor;vec4 cameraInfo;vec4 vTextureRepetitionHexTilingParams;vec2 vReflectionInfos;mat4 reflectionMatrix;vec3 vReflectionPosition;vec3 vReflectionSize;\n#define ADDITIONAL_UBO_DECLARATION\n};\n#include<sceneUboDeclaration>\n#include<meshUboDeclaration>\n";
+    TO.e.IncludesShadersStore[SO] || (TO.e.IncludesShadersStore[SO] = HO);
+    const IO = {
+      name: SO,
+      shader: HO
+    }
+  },
+  56231: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => IO
+    });
+    var TO = MO(43051);
+    const SO = "fogVertex",
+      HO = "#ifdef FOG\nvFogDistance=(view*worldPos).xyz;\n#endif\n";
+    TO.e.IncludesShadersStore[SO] || (TO.e.IncludesShadersStore[SO] = HO);
+    const IO = {
+      name: SO,
+      shader: HO
+    }
+  },
+  56190: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => IO
+    });
+    var TO = MO(43051);
+    const SO = "fogVertexDeclaration",
+      HO = "#ifdef FOG\nvarying vec3 vFogDistance;\n#endif\n";
+    TO.e.IncludesShadersStore[SO] || (TO.e.IncludesShadersStore[SO] = HO);
+    const IO = {
+      name: SO,
+      shader: HO
+    }
+  },
+  56154: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => IO
+    });
+    var TO = MO(43051);
+    const SO = "helperFunctions",
+      HO = "const float PI=3.1415926535897932384626433832795;const float TWO_PI=6.283185307179586;const float HALF_PI=1.5707963267948966;const float RECIPROCAL_PI=0.3183098861837907;const float RECIPROCAL_PI2=0.15915494309189535;const float RECIPROCAL_PI4=0.07957747154594767;const float HALF_MIN=5.96046448e-08; \nconst float LinearEncodePowerApprox=2.2;const float GammaEncodePowerApprox=1.0/LinearEncodePowerApprox;const vec3 LuminanceEncodeApprox=vec3(0.2126,0.7152,0.0722);const float Epsilon=0.0000001;\n#define saturate(x) clamp(x,0.0,1.0)\n#define absEps(x) abs(x)+Epsilon\n#define maxEps(x) max(x,Epsilon)\n#define saturateEps(x) clamp(x,Epsilon,1.0)\nmat3 transposeMat3(mat3 inMatrix) {vec3 i0=inMatrix[0];vec3 i1=inMatrix[1];vec3 i2=inMatrix[2];mat3 outMatrix=mat3(\nvec3(i0.x,i1.x,i2.x),\nvec3(i0.y,i1.y,i2.y),\nvec3(i0.z,i1.z,i2.z)\n);return outMatrix;}\nmat3 inverseMat3(mat3 inMatrix) {float a00=inMatrix[0][0],a01=inMatrix[0][1],a02=inMatrix[0][2];float a10=inMatrix[1][0],a11=inMatrix[1][1],a12=inMatrix[1][2];float a20=inMatrix[2][0],a21=inMatrix[2][1],a22=inMatrix[2][2];float b01=a22*a11-a12*a21;float b11=-a22*a10+a12*a20;float b21=a21*a10-a11*a20;float det=a00*b01+a01*b11+a02*b21;return mat3(b01,(-a22*a01+a02*a21),(a12*a01-a02*a11),\nb11,(a22*a00-a02*a20),(-a12*a00+a02*a10),\nb21,(-a21*a00+a01*a20),(a11*a00-a01*a10))/det;}\n#if USE_EXACT_SRGB_CONVERSIONS\nvec3 toLinearSpaceExact(vec3 color)\n{vec3 nearZeroSection=0.0773993808*color;vec3 remainingSection=pow(0.947867299*(color+vec3(0.055)),vec3(2.4));\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.04045)));\n#else\nreturn\nvec3(\ncolor.r<=0.04045 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.04045 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.04045 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\nvec3 toGammaSpaceExact(vec3 color)\n{vec3 nearZeroSection=12.92*color;vec3 remainingSection=1.055*pow(color,vec3(0.41666))-vec3(0.055);\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.0031308)));\n#else\nreturn\nvec3(\ncolor.r<=0.0031308 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.0031308 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.0031308 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\n#endif\nfloat toLinearSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=0.0773993808*color;float remainingSection=pow(0.947867299*(color+0.055),2.4);return color<=0.04045 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,LinearEncodePowerApprox);\n#endif\n}\nvec3 toLinearSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toLinearSpaceExact(color);\n#else\nreturn pow(color,vec3(LinearEncodePowerApprox));\n#endif\n}\nvec4 toLinearSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toLinearSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(LinearEncodePowerApprox)),color.a);\n#endif\n}\nfloat toGammaSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=12.92*color;float remainingSection=1.055*pow(color,0.41666)-0.055;return color<=0.0031308 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,GammaEncodePowerApprox);\n#endif\n}\nvec3 toGammaSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toGammaSpaceExact(color);\n#else\nreturn pow(color,vec3(GammaEncodePowerApprox));\n#endif\n}\nvec4 toGammaSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toGammaSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(GammaEncodePowerApprox)),color.a);\n#endif\n}\nfloat square(float value)\n{return value*value;}\nvec3 square(vec3 value)\n{return value*value;}\nfloat pow5(float value) {float sq=value*value;return sq*sq*value;}\nvec3 double_refract(vec3 I,vec3 N,float eta) {vec3 Tfront=refract(I,N,1.0/eta);vec3 Nback=normalize(reflect(N,Tfront));return refract(Tfront,-Nback,eta);}\nfloat getLuminanceUnclamped(vec3 color)\n{return dot(color,LuminanceEncodeApprox);}\nfloat getLuminance(vec3 color)\n{return saturate(getLuminanceUnclamped(color));}\nfloat getRand(vec2 seed) {return fract(sin(dot(seed.xy ,vec2(12.9898,78.233)))*43758.5453);}\nfloat dither(vec2 seed,float varianceAmount) {float rand=getRand(seed);float normVariance=varianceAmount/255.0;float dither=mix(-normVariance,normVariance,rand);return dither;}\nconst float rgbdMaxRange=255.;vec4 toRGBD(vec3 color) {float maxRGB=maxEps(max(color.r,max(color.g,color.b)));float D =max(rgbdMaxRange/maxRGB,1.);D =saturate(floor(D)/255.);vec3 rgb=color.rgb*D;rgb=toGammaSpace(rgb);return vec4(saturate(rgb),D);}\nvec3 fromRGBD(vec4 rgbd) {rgbd.rgb=toLinearSpace(rgbd.rgb);return rgbd.rgb/rgbd.a;}\nvec3 parallaxCorrectNormal( vec3 vertexPos,vec3 origVec,vec3 cubeSize,vec3 cubePos ) {vec3 invOrigVec=vec3(1.)/origVec;vec3 halfSize=cubeSize*0.5;vec3 intersecAtMaxPlane=(cubePos+halfSize-vertexPos)*invOrigVec;vec3 intersecAtMinPlane=(cubePos-halfSize-vertexPos)*invOrigVec;vec3 largestIntersec=max(intersecAtMaxPlane,intersecAtMinPlane);float distance=min(min(largestIntersec.x,largestIntersec.y),largestIntersec.z);vec3 intersectPositionWS=vertexPos+origVec*distance;return intersectPositionWS-cubePos;}\nvec3 equirectangularToCubemapDirection(vec2 uv) {float longitude=uv.x*TWO_PI-PI;float latitude=HALF_PI-uv.y*PI;vec3 direction;direction.x=cos(latitude)*sin(longitude);direction.y=sin(latitude);direction.z=cos(latitude)*cos(longitude);return direction;}\nfloat sqrtClamped(float value) {return sqrt(max(value,0.));}\nfloat avg(vec3 value) {return dot(value,vec3(0.333333333));}\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nprecision highp int;uint extractBits(uint value,int offset,int width) {return (value>>offset) & ((1u<<width)-1u);}\nint onlyBitPosition(uint value) {return (floatBitsToInt(float(value))>>23)-0x7f;}\nvec3 singleScatterToMultiScatterAlbedo(vec3 rho_ss) {vec3 s=sqrt(max(vec3(1.0)-rho_ss,vec3(0.0)));return (vec3(1.0)-s)*(vec3(1.0)-vec3(0.139)*s)/(vec3(1.0)+vec3(1.17)*s);}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return 1.0-s*s;}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms,float aniso) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return (1.0-s*s)/maxEps(1.0-aniso*s*s);}\nfloat min3(vec3 v) {return min(v.x,min(v.y,v.z));}\nfloat max3(vec3 v) {return max(v.x,max(v.y,v.z));}\nfloat uint2float(uint i) {return uintBitsToFloat(0x3F800000u | (i>>9u))-1.0;}\nvec2 plasticSequence(const uint rstate) {return vec2(uint2float(rstate*3242174889u),\nuint2float(rstate*2447445414u));}\n#endif\n";
+    TO.e.IncludesShadersStore[SO] || (TO.e.IncludesShadersStore[SO] = HO);
+    const IO = {
+      name: SO,
+      shader: HO
+    }
+  },
+  56171: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => IO
+    });
+    var TO = MO(43051);
+    const SO = "instancesDeclaration",
+      HO = "#ifdef INSTANCES\nattribute vec4 world0;attribute vec4 world1;attribute vec4 world2;attribute vec4 world3;\n#ifdef INSTANCESCOLOR\nattribute vec4 instanceColor;\n#endif\n#if defined(THIN_INSTANCES) && !defined(WORLD_UBO)\nuniform mat4 world;\n#endif\n#if defined(VELOCITY) || defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nattribute vec4 previousWorld0;attribute vec4 previousWorld1;attribute vec4 previousWorld2;attribute vec4 previousWorld3;\n#ifdef THIN_INSTANCES\nuniform mat4 previousWorld;\n#endif\n#endif\n#else\n#if !defined(WORLD_UBO)\nuniform mat4 world;\n#endif\n#if defined(VELOCITY) || defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nuniform mat4 previousWorld;\n#endif\n#endif\n";
+    TO.e.IncludesShadersStore[SO] || (TO.e.IncludesShadersStore[SO] = HO);
+    const IO = {
+      name: SO,
+      shader: HO
+    }
+  },
+  56203: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => IO
+    });
+    var TO = MO(43051);
+    const SO = "instancesVertex",
+      HO = "#ifdef INSTANCES\nmat4 finalWorld=mat4(world0,world1,world2,world3);\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nmat4 finalPreviousWorld=mat4(previousWorld0,previousWorld1,\npreviousWorld2,previousWorld3);\n#endif\n#ifdef THIN_INSTANCES\nfinalWorld=world*finalWorld;\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nfinalPreviousWorld=previousWorld*finalPreviousWorld;\n#endif\n#endif\n#else\nmat4 finalWorld=world;\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nmat4 finalPreviousWorld=previousWorld;\n#endif\n#endif\n";
+    TO.e.IncludesShadersStore[SO] || (TO.e.IncludesShadersStore[SO] = HO);
+    const IO = {
+      name: SO,
+      shader: HO
+    }
+  },
+  56194: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => IO
+    });
+    var TO = MO(43051);
+    const SO = "logDepthDeclaration",
+      HO = "#ifdef LOGARITHMICDEPTH\nuniform float logarithmicDepthConstant;varying float vFragmentDepth;\n#endif\n";
+    TO.e.IncludesShadersStore[SO] || (TO.e.IncludesShadersStore[SO] = HO);
+    const IO = {
+      name: SO,
+      shader: HO
+    }
+  },
+  56245: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => IO
+    });
+    var TO = MO(43051);
+    const SO = "logDepthVertex",
+      HO = "#ifdef LOGARITHMICDEPTH\nvFragmentDepth=1.0+gl_Position.w;gl_Position.z=log2(max(0.000001,vFragmentDepth))*logarithmicDepthConstant;\n#endif\n";
+    TO.e.IncludesShadersStore[SO] || (TO.e.IncludesShadersStore[SO] = HO);
+    const IO = {
+      name: SO,
+      shader: HO
+    }
+  },
+  56177: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => IO
+    });
+    var TO = MO(43051);
+    const SO = "mainUVVaryingDeclaration",
+      HO = "#ifdef MAINUV{X}\nvarying vec2 vMainUV{X};\n#endif\n";
+    TO.e.IncludesShadersStore[SO] || (TO.e.IncludesShadersStore[SO] = HO);
+    const IO = {
+      name: SO,
+      shader: HO
+    }
+  },
+  56137: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => IO
+    });
+    var TO = MO(43051);
+    const SO = "meshUboDeclaration",
+      HO = "#ifdef WEBGL2\nuniform mat4 world;uniform float visibility;\n#else\nlayout(std140,column_major) uniform;uniform Mesh\n{mat4 world;float visibility;};\n#endif\n#define WORLD_UBO\n";
+    TO.e.IncludesShadersStore[SO] || (TO.e.IncludesShadersStore[SO] = HO);
+    const IO = {
+      name: SO,
+      shader: HO
+    }
+  },
+  56130: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => IO
+    });
+    var TO = MO(43051);
+    const SO = "sceneUboDeclaration",
+      HO = "layout(std140,column_major) uniform;uniform Scene {mat4 viewProjection;\n#ifdef MULTIVIEW\nmat4 viewProjectionR;\n#endif \nmat4 view;mat4 projection;vec4 vEyePosition;mat4 inverseProjection;};\n";
+    TO.e.IncludesShadersStore[SO] || (TO.e.IncludesShadersStore[SO] = HO);
+    const IO = {
+      name: SO,
+      shader: HO
+    }
+  },
+  56237: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => IO
+    });
+    var TO = MO(43051);
+    const SO = "vertexColorMixing",
+      HO = "#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvColor=vec4(1.0);\n#ifdef VERTEXCOLOR\n#ifdef VERTEXALPHA\nvColor*=colorUpdated;\n#else\nvColor.rgb*=colorUpdated.rgb;\n#endif\n#endif\n#ifdef INSTANCESCOLOR\nvColor*=instanceColor;\n#endif\n#endif\n";
+    TO.e.IncludesShadersStore[SO] || (TO.e.IncludesShadersStore[SO] = HO);
+    const IO = {
+      name: SO,
+      shader: HO
+    }
+  },
+  56128: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      defaultVertexShader: () => jD
+    });
+    var TO = MO(43051);
+    const SO = "decalVertexDeclaration",
+      HO = "#ifdef DECAL\nuniform vec4 vDecalInfos;uniform mat4 decalMatrix;\n#endif\n";
+    TO.e.IncludesShadersStore[SO] || (TO.e.IncludesShadersStore[SO] = HO);
+    const IO = {
+        name: SO,
+        shader: HO
+      },
+      uO = "defaultVertexDeclaration",
+      kO = "uniform mat4 viewProjection;\n#ifdef MULTIVIEW\nmat4 viewProjectionR;\n#endif \nuniform mat4 view;\n#ifdef DIFFUSE\nuniform mat4 diffuseMatrix;uniform vec2 vDiffuseInfos;\n#endif\n#ifdef AMBIENT\nuniform mat4 ambientMatrix;uniform vec2 vAmbientInfos;\n#endif\n#ifdef OPACITY\nuniform mat4 opacityMatrix;uniform vec2 vOpacityInfos;\n#endif\n#ifdef EMISSIVE\nuniform vec2 vEmissiveInfos;uniform mat4 emissiveMatrix;\n#endif\n#ifdef LIGHTMAP\nuniform vec2 vLightmapInfos;uniform mat4 lightmapMatrix;\n#endif\n#if defined(SPECULAR) && defined(SPECULARTERM)\nuniform vec2 vSpecularInfos;uniform mat4 specularMatrix;\n#endif\n#ifdef BUMP\nuniform vec3 vBumpInfos;uniform mat4 bumpMatrix;\n#endif\n#ifdef REFLECTION\nuniform mat4 reflectionMatrix;\n#endif\n#ifdef POINTSIZE\nuniform float pointSize;\n#endif\n#ifdef DETAIL\nuniform vec4 vDetailInfos;uniform mat4 detailMatrix;\n#endif\nuniform vec4 cameraInfo;uniform vec4 vTextureRepetitionHexTilingParams;\n#include<decalVertexDeclaration>\n#define ADDITIONAL_VERTEX_DECLARATION\n";
+    TO.e.IncludesShadersStore[uO] || (TO.e.IncludesShadersStore[uO] = kO);
+    const aO = {
+      name: uO,
+      shader: kO
     };
-    var pw, ow, Lw, Kw = Uw(43206);
-
-    function tw(ww, Pw) {
-      const Uw = Pw?.jsDecoderModule || KTX2DECODER;
-      ww && (ww.wasmBaseUrl && (Uw.Transcoder.WasmBaseUrl = ww.wasmBaseUrl), ww.wasmUASTCToASTC && (Uw.LiteTranscoder_UASTC_ASTC.WasmModuleURL = ww.wasmUASTCToASTC), ww.wasmUASTCToBC7 && (Uw.LiteTranscoder_UASTC_BC7.WasmModuleURL = ww.wasmUASTCToBC7), ww.wasmUASTCToRGBA_UNORM && (Uw.LiteTranscoder_UASTC_RGBA_UNORM.WasmModuleURL = ww.wasmUASTCToRGBA_UNORM), ww.wasmUASTCToRGBA_SRGB && (Uw.LiteTranscoder_UASTC_RGBA_SRGB.WasmModuleURL = ww.wasmUASTCToRGBA_SRGB), ww.wasmUASTCToR8_UNORM && (Uw.LiteTranscoder_UASTC_R8_UNORM.WasmModuleURL = ww.wasmUASTCToR8_UNORM), ww.wasmUASTCToRG8_UNORM && (Uw.LiteTranscoder_UASTC_RG8_UNORM.WasmModuleURL = ww.wasmUASTCToRG8_UNORM), ww.jsMSCTranscoder && (Uw.MSCTranscoder.JSModuleURL = ww.jsMSCTranscoder), ww.wasmMSCTranscoder && (Uw.MSCTranscoder.WasmModuleURL = ww.wasmMSCTranscoder), ww.wasmZSTDDecoder && (Uw.ZSTDDecoder.WasmModuleURL = ww.wasmZSTDDecoder)), Pw && (Pw.wasmUASTCToASTC && (Uw.LiteTranscoder_UASTC_ASTC.WasmBinary = Pw.wasmUASTCToASTC), Pw.wasmUASTCToBC7 && (Uw.LiteTranscoder_UASTC_BC7.WasmBinary = Pw.wasmUASTCToBC7), Pw.wasmUASTCToRGBA_UNORM && (Uw.LiteTranscoder_UASTC_RGBA_UNORM.WasmBinary = Pw.wasmUASTCToRGBA_UNORM), Pw.wasmUASTCToRGBA_SRGB && (Uw.LiteTranscoder_UASTC_RGBA_SRGB.WasmBinary = Pw.wasmUASTCToRGBA_SRGB), Pw.wasmUASTCToR8_UNORM && (Uw.LiteTranscoder_UASTC_R8_UNORM.WasmBinary = Pw.wasmUASTCToR8_UNORM), Pw.wasmUASTCToRG8_UNORM && (Uw.LiteTranscoder_UASTC_RG8_UNORM.WasmBinary = Pw.wasmUASTCToRG8_UNORM), Pw.jsMSCTranscoder && (Uw.MSCTranscoder.JSModule = Pw.jsMSCTranscoder), Pw.wasmMSCTranscoder && (Uw.MSCTranscoder.WasmBinary = Pw.wasmMSCTranscoder), Pw.wasmZSTDDecoder && (Uw.ZSTDDecoder.WasmBinary = Pw.wasmZSTDDecoder))
-    }
-
-    function ew(ww) {
-      let Pw;
-      "undefined" === typeof ww && "undefined" !== typeof KTX2DECODER && (ww = KTX2DECODER), onmessage = Uw => {
-        if (Uw.data) switch (Uw.data.action) {
-          case "init": {
-            const Fw = Uw.data.urls;
-            Fw && (Fw.jsDecoderModule && "undefined" === typeof ww && (importScripts(Fw.jsDecoderModule), ww = KTX2DECODER), tw(Fw)), Uw.data.wasmBinaries && tw(void 0, {
-              ...Uw.data.wasmBinaries,
-              jsDecoderModule: ww
-            }), Pw = new ww.KTX2Decoder, postMessage({
-              action: "init"
-            });
-            break
-          }
-          case "setDefaultDecoderOptions":
-            ww.KTX2Decoder.DefaultDecoderOptions = Uw.data.options;
-            break;
-          case "decode":
-            Pw.decode(Uw.data.data, Uw.data.caps, Uw.data.options).then((ww => {
-              const Pw = [];
-              for (let Uw = 0; Uw < ww.mipmaps.length; ++Uw) {
-                const Fw = ww.mipmaps[Uw];
-                Fw && Fw.data && Pw.push(Fw.data.buffer)
-              }
-              postMessage({
-                action: "decoded",
-                success: !0,
-                decodedData: ww
-              }, Pw)
-            })).catch((ww => {
-              postMessage({
-                action: "decoded",
-                success: !1,
-                Uj: ww
-              })
-            }))
-        }
-      }
-    }! function(ww) {
-      ww[ww.ETC1S = 0] = "ETC1S", ww[ww.UASTC4x4 = 1] = "UASTC4x4", ww[ww.RGBA32 = 2] = "RGBA32"
-    }(pw || (pw = {})),
-    function(ww) {
-      ww[ww.ASTC_4X4_RGBA = 0] = "ASTC_4X4_RGBA", ww[ww.ASTC_4x4_RGBA = 0] = "ASTC_4x4_RGBA", ww[ww.BC7_RGBA = 1] = "BC7_RGBA", ww[ww.BC3_RGBA = 2] = "BC3_RGBA", ww[ww.BC1_RGB = 3] = "BC1_RGB", ww[ww.PVRTC1_4_RGBA = 4] = "PVRTC1_4_RGBA", ww[ww.PVRTC1_4_RGB = 5] = "PVRTC1_4_RGB", ww[ww.ETC2_RGBA = 6] = "ETC2_RGBA", ww[ww.ETC1_RGB = 7] = "ETC1_RGB", ww[ww.RGBA32 = 8] = "RGBA32", ww[ww.R8 = 9] = "R8", ww[ww.RG8 = 10] = "RG8"
-    }(ow || (ow = {})),
-    function(ww) {
-      ww[ww.COMPRESSED_RGBA_BPTC_UNORM_EXT = 36492] = "COMPRESSED_RGBA_BPTC_UNORM_EXT", ww[ww.COMPRESSED_RGBA_ASTC_4X4_KHR = 37808] = "COMPRESSED_RGBA_ASTC_4X4_KHR", ww[ww.COMPRESSED_RGB_S3TC_DXT1_EXT = 33776] = "COMPRESSED_RGB_S3TC_DXT1_EXT", ww[ww.COMPRESSED_RGBA_S3TC_DXT5_EXT = 33779] = "COMPRESSED_RGBA_S3TC_DXT5_EXT", ww[ww.COMPRESSED_RGBA_PVRTC_4BPPV1_IMG = 35842] = "COMPRESSED_RGBA_PVRTC_4BPPV1_IMG", ww[ww.COMPRESSED_RGB_PVRTC_4BPPV1_IMG = 35840] = "COMPRESSED_RGB_PVRTC_4BPPV1_IMG", ww[ww.COMPRESSED_RGBA8_ETC2_EAC = 37496] = "COMPRESSED_RGBA8_ETC2_EAC", ww[ww.COMPRESSED_RGB8_ETC2 = 37492] = "COMPRESSED_RGB8_ETC2", ww[ww.COMPRESSED_RGB_ETC1_WEBGL = 36196] = "COMPRESSED_RGB_ETC1_WEBGL", ww[ww.RGBA8Format = 32856] = "RGBA8Format", ww[ww.R8Format = 33321] = "R8Format", ww[ww.RG8Format = 33323] = "RG8Format"
-    }(Lw || (Lw = {}));
-    class Qw {
-      static GetDefaultNumWorkers() {
-        return "object" === typeof navigator && navigator.hardwareConcurrency ? Math.min(Math.floor(.5 * navigator.hardwareConcurrency), 4) : 1
-      }
-      static _Initialize(ww) {
-        if (Qw._WorkerPoolPromise || Qw._DecoderModulePromise) return;
-        const Pw = {
-          wasmBaseUrl: Kw.f.ScriptBaseUrl,
-          jsDecoderModule: Kw.f.GetBabylonScriptURL(this.URLConfig.jsDecoderModule, !0),
-          wasmUASTCToASTC: Kw.f.GetBabylonScriptURL(this.URLConfig.wasmUASTCToASTC, !0),
-          wasmUASTCToBC7: Kw.f.GetBabylonScriptURL(this.URLConfig.wasmUASTCToBC7, !0),
-          wasmUASTCToRGBA_UNORM: Kw.f.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_UNORM, !0),
-          wasmUASTCToRGBA_SRGB: Kw.f.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRGBA_SRGB, !0),
-          wasmUASTCToR8_UNORM: Kw.f.GetBabylonScriptURL(this.URLConfig.wasmUASTCToR8_UNORM, !0),
-          wasmUASTCToRG8_UNORM: Kw.f.GetBabylonScriptURL(this.URLConfig.wasmUASTCToRG8_UNORM, !0),
-          jsMSCTranscoder: Kw.f.GetBabylonScriptURL(this.URLConfig.jsMSCTranscoder, !0),
-          wasmMSCTranscoder: Kw.f.GetBabylonScriptURL(this.URLConfig.wasmMSCTranscoder, !0),
-          wasmZSTDDecoder: Kw.f.GetBabylonScriptURL(this.URLConfig.wasmZSTDDecoder, !0)
-        };
-        ww && "function" === typeof Worker && "undefined" !== typeof URL ? Qw._WorkerPoolPromise = new Promise((Uw => {
-          const Fw = `${tw}(${ew})()`,
-            Dw = URL.createObjectURL(new Blob([Fw], {
-              type: "application/javascript"
-            }));
-          Uw(new jw(ww, (async () => await async function(ww, Pw, Uw) {
-            return await new Promise(((Fw, Dw) => {
-              const uw = Pw => {
-                  ww.removeEventListener("error", uw), ww.removeEventListener("message", jw), Dw(Pw)
-                },
-                jw = Pw => {
-                  "init" === Pw.data.action && (ww.removeEventListener("error", uw), ww.removeEventListener("message", jw), Fw(ww))
-                };
-              ww.addEventListener("error", uw), ww.addEventListener("message", jw), ww.postMessage({
-                action: "init",
-                urls: Uw,
-                wasmBinaries: Pw
-              })
-            }))
-          }(new Worker(Dw), void 0, Pw))))
-        })) : "undefined" === typeof Qw._KTX2DecoderModule ? Qw._DecoderModulePromise = Kw.f.LoadBabylonScriptAsync(Pw.jsDecoderModule).then((() => (Qw._KTX2DecoderModule = KTX2DECODER, Qw._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, Qw._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, tw(Pw, Qw._KTX2DecoderModule), new Qw._KTX2DecoderModule.KTX2Decoder))) : (Qw._KTX2DecoderModule.MSCTranscoder.UseFromWorkerThread = !1, Qw._KTX2DecoderModule.WASMMemoryManager.LoadBinariesFromCurrentThread = !0, Qw._DecoderModulePromise = Promise.resolve(new Qw._KTX2DecoderModule.KTX2Decoder))
-      }
-      constructor(ww) {
-        let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Qw.DefaultNumWorkers;
-        this._engine = ww;
-        const Uw = "object" === typeof Pw && Pw.workerPool || Qw.WorkerPool;
-        if (Uw) Qw._WorkerPoolPromise = Promise.resolve(Uw);
-        else {
-          "object" === typeof Pw ? Qw._KTX2DecoderModule = Pw?.binariesAndModulesContainer?.jsDecoderModule : "undefined" !== typeof KTX2DECODER && (Qw._KTX2DecoderModule = KTX2DECODER);
-          const ww = "number" === typeof Pw ? Pw : Pw.numWorkers ?? Qw.DefaultNumWorkers;
-          Qw._Initialize(ww)
-        }
-      }
-      async _uploadAsync(ww, Pw, Uw) {
-        const Fw = await this._decodeAsync(ww, Uw);
-        this._createTexture(Fw, Pw, Uw)
-      }
-      async _decodeAsync(ww, Pw) {
-        const Uw = this._engine.getCaps(),
-          Fw = {
-            astc: !!Uw.astc,
-            bptc: !!Uw.bptc,
-            s3tc: !!Uw.s3tc,
-            pvrtc: !!Uw.pvrtc,
-            etc2: !!Uw.etc2,
-            etc1: !!Uw.etc1
-          };
-        if (Qw._WorkerPoolPromise) {
-          const Uw = await Qw._WorkerPoolPromise;
-          return await new Promise(((Dw, uw) => {
-            Uw.push(((Uw, jw) => {
-              const pw = ww => {
-                  Uw.removeEventListener("error", pw), Uw.removeEventListener("message", ow), uw(ww), jw()
-                },
-                ow = ww => {
-                  "decoded" === ww.data.action && (Uw.removeEventListener("error", pw), Uw.removeEventListener("message", ow), ww.data.success ? Dw(ww.data.decodedData) : uw({
-                    message: ww.data.Uj
-                  }), jw())
-                };
-              Uw.addEventListener("error", pw), Uw.addEventListener("message", ow), Uw.postMessage({
-                action: "setDefaultDecoderOptions",
-                options: Qw.DefaultDecoderOptions._getKTX2DecoderOptions()
-              });
-              const Lw = new Uint8Array(ww.byteLength);
-              Lw.set(new Uint8Array(ww.buffer, ww.byteOffset, ww.byteLength)), Uw.postMessage({
-                action: "decode",
-                data: Lw,
-                caps: Fw,
-                options: Pw
-              }, [Lw.buffer])
-            }))
-          }))
-        }
-        if (Qw._DecoderModulePromise) {
-          const Fw = await Qw._DecoderModulePromise;
-          return Qw.DefaultDecoderOptions.isDirty && (Qw._KTX2DecoderModule.KTX2Decoder.DefaultDecoderOptions = Qw.DefaultDecoderOptions._getKTX2DecoderOptions()), await new Promise(((Dw, uw) => {
-            Fw.decode(ww, Uw, Pw).then((ww => {
-              Dw(ww)
-            })).catch((ww => {
-              uw({
-                message: ww
-              })
-            }))
-          }))
-        }
-        throw new Error("KTX2 decoder module is not available")
-      }
-      _createTexture(ww, Pw, Uw) {
-        if ((ww.layerCount ?? 1) > 1) throw new Error("KTX2 container - array textures are not supported by this texture loader.");
-        this._engine._bindTextureDirectly(3553, Pw), Uw && (Uw.transcodedFormat = ww.transcodedFormat, Uw.isInGammaSpace = ww.isInGammaSpace, Uw.hasAlpha = ww.hasAlpha, Uw.transcoderName = ww.transcoderName);
-        let Fw = !0;
-        switch (ww.transcodedFormat) {
-          case 32856:
-            Pw.type = 0, Pw.format = 5;
-            break;
-          case 33321:
-            Pw.type = 0, Pw.format = 6;
-            break;
-          case 33323:
-            Pw.type = 0, Pw.format = 7;
-            break;
-          default:
-            Pw.format = ww.transcodedFormat, Fw = !1
-        }
-        if (Pw._gammaSpace = ww.isInGammaSpace, Pw.generateMipMaps = ww.mipmaps.length > 1, Pw.width = ww.mipmaps[0].width, Pw.height = ww.mipmaps[0].height, ww.errors) throw new Error("KTX2 container - could not transcode the data. " + ww.errors);
-        for (let Dw = 0; Dw < ww.mipmaps.length; ++Dw) {
-          const Uw = ww.mipmaps[Dw];
-          if (!Uw || !Uw.data) throw new Error("KTX2 container - could not transcode one of the image");
-          Fw ? (Pw.width = Uw.width, Pw.height = Uw.height, this._engine._uploadDataToTextureDirectly(Pw, Uw.data, 0, Dw, void 0, !0)) : this._engine._uploadCompressedDataToTextureDirectly(Pw, ww.transcodedFormat, Uw.width, Uw.height, Uw.data, 0, Dw)
-        }
-        Pw._extension = ".ktx2", Pw.isReady = !0, this._engine._bindTextureDirectly(3553, null)
-      }
-      static IsValid(ww) {
-        if (ww.byteLength >= 12) {
-          const Pw = new Uint8Array(ww.buffer, ww.byteOffset, 12);
-          if (171 === Pw[0] && 75 === Pw[1] && 84 === Pw[2] && 88 === Pw[3] && 32 === Pw[4] && 50 === Pw[5] && 48 === Pw[6] && 187 === Pw[7] && 13 === Pw[8] && 10 === Pw[9] && 26 === Pw[10] && 10 === Pw[11]) return !0
-        }
-        return !1
-      }
-    }
-
-    function hw(ww) {
-      switch (ww) {
-        case 35916:
-          return 33776;
-        case 35918:
-          return 33778;
-        case 35919:
-          return 33779;
-        case 37493:
-          return 37492;
-        case 37497:
-          return 37496;
-        case 37495:
-          return 37494;
-        case 37840:
-          return 37808;
-        case 37841:
-          return 37809;
-        case 37842:
-          return 37810;
-        case 37843:
-          return 37811;
-        case 37844:
-          return 37812;
-        case 37845:
-          return 37813;
-        case 37846:
-          return 37814;
-        case 37847:
-          return 37815;
-        case 37848:
-          return 37816;
-        case 37849:
-          return 37817;
-        case 37850:
-          return 37818;
-        case 37851:
-          return 37819;
-        case 37852:
-          return 37820;
-        case 37853:
-          return 37821;
-        case 36493:
-          return 36492
-      }
-      return null
-    }
-    Qw.URLConfig = {
-      jsDecoderModule: "https://cdn.babylonjs.com/babylon.ktx2Decoder.js",
-      wasmUASTCToASTC: null,
-      wasmUASTCToBC7: null,
-      wasmUASTCToRGBA_UNORM: null,
-      wasmUASTCToRGBA_SRGB: null,
-      wasmUASTCToR8_UNORM: null,
-      wasmUASTCToRG8_UNORM: null,
-      jsMSCTranscoder: null,
-      wasmMSCTranscoder: null,
-      wasmZSTDDecoder: null
-    }, Qw.DefaultNumWorkers = Qw.GetDefaultNumWorkers(), Qw.DefaultDecoderOptions = new class {
-      constructor() {
-        this._isDirty = !0, this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC = !0, this._ktx2DecoderOptions = {}
-      }
-      get isDirty() {
-        return this._isDirty
-      }
-      get useRGBAIfASTCBC7NotAvailableWhenUASTC() {
-        return this._useRGBAIfASTCBC7NotAvailableWhenUASTC
-      }
-      set useRGBAIfASTCBC7NotAvailableWhenUASTC(ww) {
-        this._useRGBAIfASTCBC7NotAvailableWhenUASTC !== ww && (this._useRGBAIfASTCBC7NotAvailableWhenUASTC = ww, this._isDirty = !0)
-      }
-      get useRGBAIfOnlyBC1BC3AvailableWhenUASTC() {
-        return this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC
-      }
-      set useRGBAIfOnlyBC1BC3AvailableWhenUASTC(ww) {
-        this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC !== ww && (this._useRGBAIfOnlyBC1BC3AvailableWhenUASTC = ww, this._isDirty = !0)
-      }
-      get forceRGBA() {
-        return this._forceRGBA
-      }
-      set forceRGBA(ww) {
-        this._forceRGBA !== ww && (this._forceRGBA = ww, this._isDirty = !0)
-      }
-      get forceR8() {
-        return this._forceR8
-      }
-      set forceR8(ww) {
-        this._forceR8 !== ww && (this._forceR8 = ww, this._isDirty = !0)
-      }
-      get forceRG8() {
-        return this._forceRG8
-      }
-      set forceRG8(ww) {
-        this._forceRG8 !== ww && (this._forceRG8 = ww, this._isDirty = !0)
-      }
-      get bypassTranscoders() {
-        return this._bypassTranscoders
-      }
-      set bypassTranscoders(ww) {
-        this._bypassTranscoders !== ww && (this._bypassTranscoders = ww, this._isDirty = !0)
-      }
-      _getKTX2DecoderOptions() {
-        if (!this._isDirty) return this._ktx2DecoderOptions;
-        this._isDirty = !1;
-        const ww = {};
-        return void 0 !== this._useRGBAIfASTCBC7NotAvailableWhenUASTC && (ww.useRGBAIfASTCBC7NotAvailableWhenUASTC = this._useRGBAIfASTCBC7NotAvailableWhenUASTC), void 0 !== this._forceRGBA && (ww.forceRGBA = this._forceRGBA), void 0 !== this._forceR8 && (ww.forceR8 = this._forceR8), void 0 !== this._forceRG8 && (ww.forceRG8 = this._forceRG8), void 0 !== this._bypassTranscoders && (ww.bypassTranscoders = this._bypassTranscoders), this.useRGBAIfOnlyBC1BC3AvailableWhenUASTC && (ww.transcodeFormatDecisionTree = {
-          UASTC: {
-            transcodeFormat: [ow.BC1_RGB, ow.BC3_RGBA],
-            yes: {
-              transcodeFormat: ow.RGBA32,
-              engineFormat: 32856,
-              roundToMultiple4: !1
-            }
-          }
-        }), this._ktx2DecoderOptions = ww, ww
-      }
+    var QO = MO(56130),
+      LO = MO(56137),
+      gO = MO(56146);
+    const zO = "uvAttributeDeclaration",
+      EO = "#ifdef UV{X}\nattribute vec2 uv{X};\n#endif\n";
+    TO.e.IncludesShadersStore[zO] || (TO.e.IncludesShadersStore[zO] = EO);
+    const PO = {
+      name: zO,
+      shader: EO
     };
-    class Ew {
-      constructor() {
-        this.supportCascades = !1
-      }
-      loadCubeData(ww, Pw, Uw, Fw) {
-        if (Array.isArray(ww)) return;
-        Pw._invertVScale = !Pw.invertY;
-        const uw = Pw.jW(),
-          jw = new Dw(ww, 6),
-          pw = hw(jw.glInternalFormat);
-        null !== pw ? (Pw.format = pw, Pw._useSRGBBuffer = uw._getUseSRGBBuffer(!0, !Pw.generateMipMaps), Pw._gammaSpace = !0) : Pw.format = jw.glInternalFormat;
-        const ow = jw.numberOfMipmapLevels > 1 && Pw.generateMipMaps;
-        uw._unpackFlipY(!0), jw.uploadLevels(Pw, Pw.generateMipMaps), Pw.width = jw.pixelWidth, Pw.height = jw.pixelHeight, uw._setCubeMapTextureParams(Pw, ow, jw.numberOfMipmapLevels - 1), Pw.isReady = !0, Pw.onLoadedObservable.notifyObservers(Pw), Pw.onLoadedObservable.clear(), Fw && Fw()
-      }
-      loadData(ww, Pw, Uw, uw) {
-        if (Dw.IsValid(ww)) {
-          Pw._invertVScale = !Pw.invertY;
-          const Fw = new Dw(ww, 1),
-            uw = hw(Fw.glInternalFormat);
-          null !== uw ? (Pw.format = uw, Pw._useSRGBBuffer = Pw.jW()._getUseSRGBBuffer(!0, !Pw.generateMipMaps), Pw._gammaSpace = !0) : Pw.format = Fw.glInternalFormat, Uw(Fw.pixelWidth, Fw.pixelHeight, Pw.generateMipMaps, !0, (() => {
-            Fw.uploadLevels(Pw, Pw.generateMipMaps)
-          }), Fw.isInvalid)
-        } else if (Qw.IsValid(ww)) {
-          new Qw(Pw.jW())._uploadAsync(ww, Pw, uw).then((() => {
-            Uw(Pw.width, Pw.height, Pw.generateMipMaps, !0, (() => {}), !1)
-          }), (ww => {
-            Fw.b.Warn(`Failed to load KTX2 texture data: ${ww.message}`), Uw(0, 0, !1, !1, (() => {}), !0)
-          }))
-        } else Fw.b.Error("texture missing KTX identifier"), Uw(0, 0, !1, !1, (() => {}), !0)
-      }
+    var xO = MO(56154),
+      XO = MO(56157),
+      pO = MO(56166),
+      wO = MO(56171);
+    const CO = "prePassVertexDeclaration",
+      ZO = "#ifdef PREPASS\n#ifdef PREPASS_LOCAL_POSITION\nvarying vec3 vPosition;\n#endif\n#ifdef PREPASS_DEPTH\nvarying vec3 vViewPos;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvarying float vNormViewDepth;\n#endif\n#if defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR)\nuniform mat4 previousViewProjection;varying vec4 vCurrentPosition;varying vec4 vPreviousPosition;\n#endif\n#endif\n";
+    TO.e.IncludesShadersStore[CO] || (TO.e.IncludesShadersStore[CO] = ZO);
+    const KO = {
+      name: CO,
+      shader: ZO
+    };
+    var UO = MO(56177);
+    const sO = "samplerVertexDeclaration",
+      AO = "#if defined(_DEFINENAME_) && _DEFINENAME_DIRECTUV==0\nvarying vec2 v_VARYINGNAME_UV;\n#endif\n";
+    TO.e.IncludesShadersStore[sO] || (TO.e.IncludesShadersStore[sO] = AO);
+    const RO = {
+        name: sO,
+        shader: AO
+      },
+      jO = "bumpVertexDeclaration",
+      eO = "#if defined(BUMP) || defined(PARALLAX) || defined(CLEARCOAT_BUMP) || defined(ANISOTROPIC)\n#if defined(TANGENT) && defined(NORMAL) \nvarying mat3 vTBN;\n#endif\n#endif\n";
+    TO.e.IncludesShadersStore[jO] || (TO.e.IncludesShadersStore[jO] = eO);
+    const yO = {
+      name: jO,
+      shader: eO
+    };
+    var iO = MO(56184),
+      YO = MO(56190);
+    const WO = "lightVxFragmentDeclaration",
+      fO = "#ifdef LIGHT{X}\nuniform vec4 vLightData{X};uniform vec4 vLightDiffuse{X};\n#ifdef SPECULARTERM\nuniform vec4 vLightSpecular{X};\n#else\nvec4 vLightSpecular{X}=vec4(0.);\n#endif\n#ifdef SHADOW{X}\n#ifdef SHADOWCSM{X}\nuniform mat4 lightMatrix{X}[SHADOWCSMNUM_CASCADES{X}];varying vec4 vPositionFromLight{X}[SHADOWCSMNUM_CASCADES{X}];varying float vDepthMetric{X}[SHADOWCSMNUM_CASCADES{X}];varying vec4 vPositionFromCamera{X};\n#elif defined(SHADOWCUBE{X})\n#else\nvarying vec4 vPositionFromLight{X};varying float vDepthMetric{X};uniform mat4 lightMatrix{X};\n#endif\nuniform vec4 shadowsInfo{X};uniform vec2 depthValues{X};\n#endif\n#ifdef SPOTLIGHT{X}\nuniform vec4 vLightDirection{X};uniform vec4 vLightFalloff{X};\n#elif defined(POINTLIGHT{X})\nuniform vec4 vLightFalloff{X};\n#elif defined(HEMILIGHT{X})\nuniform vec3 vLightGround{X};\n#endif\n#if defined(AREALIGHT{X}) && defined(AREALIGHTUSED) && defined(AREALIGHTSUPPORTED)\nuniform vec4 vLightWidth{X};uniform vec4 vLightHeight{X};\n#endif\n#endif\n";
+    TO.e.IncludesShadersStore[WO] || (TO.e.IncludesShadersStore[WO] = fO);
+    const NO = {
+        name: WO,
+        shader: fO
+      },
+      lO = "lightVxUboDeclaration",
+      dO = "#ifdef LIGHT{X}\nuniform Light{X}\n{vec4 vLightData;vec4 vLightDiffuse;vec4 vLightSpecular;\n#ifdef SPOTLIGHT{X}\nvec4 vLightDirection;vec4 vLightFalloff;\n#elif defined(POINTLIGHT{X})\nvec4 vLightFalloff;\n#elif defined(HEMILIGHT{X})\nvec3 vLightGround;\n#elif defined(CLUSTLIGHT{X})\nvec2 vSliceData;vec2 vSliceRanges[CLUSTLIGHT_SLICES];\n#endif\n#if defined(AREALIGHT{X}) && defined(AREALIGHTUSED) && defined(AREALIGHTSUPPORTED)\nvec4 vLightWidth;vec4 vLightHeight;\n#endif\nvec4 shadowsInfo;vec2 depthValues;} light{X};\n#ifdef SHADOW{X}\n#ifdef SHADOWCSM{X}\nuniform mat4 lightMatrix{X}[SHADOWCSMNUM_CASCADES{X}];varying vec4 vPositionFromLight{X}[SHADOWCSMNUM_CASCADES{X}];varying float vDepthMetric{X}[SHADOWCSMNUM_CASCADES{X}];varying vec4 vPositionFromCamera{X};\n#elif defined(SHADOWCUBE{X})\n#else\nvarying vec4 vPositionFromLight{X};varying float vDepthMetric{X};uniform mat4 lightMatrix{X};\n#endif\n#endif\n#endif\n";
+    TO.e.IncludesShadersStore[lO] || (TO.e.IncludesShadersStore[lO] = dO);
+    const qO = {
+        name: lO,
+        shader: dO
+      },
+      hO = "morphTargetsVertexGlobalDeclaration",
+      rO = "#ifdef MORPHTARGETS\nuniform float morphTargetInfluences[NUM_MORPH_INFLUENCERS];\n#ifdef MORPHTARGETS_TEXTURE \nuniform float morphTargetTextureIndices[NUM_MORPH_INFLUENCERS];uniform vec3 morphTargetTextureInfo;uniform highp sampler2DArray morphTargets;vec3 readVector3FromRawSampler(int targetIndex,float vertexIndex)\n{ \n#if defined(WEBGL2) || defined(WEBGPU)\nint textureWidth=int(morphTargetTextureInfo.y);int y=int(vertexIndex)/textureWidth;int x=int(vertexIndex) % textureWidth;return texelFetch(morphTargets,ivec3(x,y,int(morphTargetTextureIndices[targetIndex])),0).xyz;\n#else\nfloat y=floor(vertexIndex/morphTargetTextureInfo.y);float x=vertexIndex-y*morphTargetTextureInfo.y;vec3 textureUV=vec3((x+0.5)/morphTargetTextureInfo.y,(y+0.5)/morphTargetTextureInfo.z,morphTargetTextureIndices[targetIndex]);return texture(morphTargets,textureUV).xyz;\n#endif\n}\nvec4 readVector4FromRawSampler(int targetIndex,float vertexIndex)\n{ \n#if defined(WEBGL2) || defined(WEBGPU)\nint textureWidth=int(morphTargetTextureInfo.y);int y=int(vertexIndex)/textureWidth;int x=int(vertexIndex) % textureWidth;return texelFetch(morphTargets,ivec3(x,y,int(morphTargetTextureIndices[targetIndex])),0);\n#else\nfloat y=floor(vertexIndex/morphTargetTextureInfo.y);float x=vertexIndex-y*morphTargetTextureInfo.y;vec3 textureUV=vec3((x+0.5)/morphTargetTextureInfo.y,(y+0.5)/morphTargetTextureInfo.z,morphTargetTextureIndices[targetIndex]);return texture(morphTargets,textureUV);\n#endif\n}\n#endif\n#endif\n";
+    TO.e.IncludesShadersStore[hO] || (TO.e.IncludesShadersStore[hO] = rO);
+    const cO = {
+        name: hO,
+        shader: rO
+      },
+      JO = "morphTargetsVertexDeclaration",
+      BO = "#ifdef MORPHTARGETS\n#ifndef MORPHTARGETS_TEXTURE\n#ifdef MORPHTARGETS_POSITION\nattribute vec3 position{X};\n#endif\n#ifdef MORPHTARGETS_NORMAL\nattribute vec3 normal{X};\n#endif\n#ifdef MORPHTARGETS_TANGENT\nattribute vec3 tangent{X};\n#endif\n#ifdef MORPHTARGETS_UV\nattribute vec2 uv_{X};\n#endif\n#ifdef MORPHTARGETS_UV2\nattribute vec2 uv2_{X};\n#endif\n#ifdef MORPHTARGETS_COLOR\nattribute vec4 color{X};\n#endif\n#elif {X}==0\nuniform float morphTargetCount;\n#endif\n#endif\n";
+    TO.e.IncludesShadersStore[JO] || (TO.e.IncludesShadersStore[JO] = BO);
+    const mO = {
+      name: JO,
+      shader: BO
+    };
+    var FO = MO(56194);
+    const tO = "morphTargetsVertexGlobal",
+      oO = "#ifdef MORPHTARGETS\n#ifdef MORPHTARGETS_TEXTURE\nfloat vertexID;\n#endif\n#endif\n";
+    TO.e.IncludesShadersStore[tO] || (TO.e.IncludesShadersStore[tO] = oO);
+    const vO = {
+        name: tO,
+        shader: oO
+      },
+      VO = "morphTargetsVertex",
+      bO = "#ifdef MORPHTARGETS\n#ifdef MORPHTARGETS_TEXTURE\n#if {X}==0\nfor (int i=0; i<NUM_MORPH_INFLUENCERS; i++) {if (float(i)>=morphTargetCount) break;vertexID=float(gl_VertexID)*morphTargetTextureInfo.x;\n#ifdef MORPHTARGETS_POSITION\npositionUpdated+=(readVector3FromRawSampler(i,vertexID)-position)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASPOSITIONS\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_NORMAL\nnormalUpdated+=(readVector3FromRawSampler(i,vertexID) -normal)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASNORMALS\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_UV\nuvUpdated+=(readVector3FromRawSampler(i,vertexID).xy-uv)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASUVS\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_TANGENT\ntangentUpdated.xyz+=(readVector3FromRawSampler(i,vertexID) -tangent.xyz)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASTANGENTS\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_UV2\nuv2Updated+=(readVector3FromRawSampler(i,vertexID).xy-uv2)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASUV2S\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_COLOR\ncolorUpdated+=(readVector4FromRawSampler(i,vertexID)-color)*morphTargetInfluences[i];\n#endif\n}\n#endif\n#else\n#ifdef MORPHTARGETS_POSITION\npositionUpdated+=(position{X}-position)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_NORMAL\nnormalUpdated+=(normal{X}-normal)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_TANGENT\ntangentUpdated.xyz+=(tangent{X}-tangent.xyz)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_UV\nuvUpdated+=(uv_{X}-uv)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_UV2\nuv2Updated+=(uv2_{X}-uv2)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_COLOR\ncolorUpdated+=(color{X}-color)*morphTargetInfluences[{X}];\n#endif\n#endif\n#endif\n";
+    TO.e.IncludesShadersStore[VO] || (TO.e.IncludesShadersStore[VO] = bO);
+    const GO = {
+      name: VO,
+      shader: bO
+    };
+    var nO = MO(56203),
+      OD = MO(56206),
+      DD = MO(56215);
+    const MD = "prePassVertex",
+      TD = "#ifdef PREPASS_DEPTH\nvViewPos=(view*worldPos).rgb;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvNormViewDepth=((view*worldPos).z-cameraInfo.x)/(cameraInfo.y-cameraInfo.x);\n#endif\n#ifdef PREPASS_LOCAL_POSITION\nvPosition=positionUpdated.xyz;\n#endif\n#if (defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR)) && defined(BONES_VELOCITY_ENABLED)\nvCurrentPosition=viewProjection*worldPos;\n#if NUM_BONE_INFLUENCERS>0\nmat4 previousInfluence;previousInfluence=mPreviousBones[int(matricesIndices[0])]*matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\npreviousInfluence+=mPreviousBones[int(matricesIndices[1])]*matricesWeights[1];\n#endif \n#if NUM_BONE_INFLUENCERS>2\npreviousInfluence+=mPreviousBones[int(matricesIndices[2])]*matricesWeights[2];\n#endif \n#if NUM_BONE_INFLUENCERS>3\npreviousInfluence+=mPreviousBones[int(matricesIndices[3])]*matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\npreviousInfluence+=mPreviousBones[int(matricesIndicesExtra[0])]*matricesWeightsExtra[0];\n#endif \n#if NUM_BONE_INFLUENCERS>5\npreviousInfluence+=mPreviousBones[int(matricesIndicesExtra[1])]*matricesWeightsExtra[1];\n#endif \n#if NUM_BONE_INFLUENCERS>6\npreviousInfluence+=mPreviousBones[int(matricesIndicesExtra[2])]*matricesWeightsExtra[2];\n#endif \n#if NUM_BONE_INFLUENCERS>7\npreviousInfluence+=mPreviousBones[int(matricesIndicesExtra[3])]*matricesWeightsExtra[3];\n#endif\nvPreviousPosition=previousViewProjection*finalPreviousWorld*previousInfluence*vec4(positionUpdated,1.0);\n#else\nvPreviousPosition=previousViewProjection*finalPreviousWorld*vec4(positionUpdated,1.0);\n#endif\n#endif\n";
+    TO.e.IncludesShadersStore[MD] || (TO.e.IncludesShadersStore[MD] = TD);
+    const SD = {
+        name: MD,
+        shader: TD
+      },
+      HD = "uvVariableDeclaration",
+      ID = "#if !defined(UV{X}) && defined(MAINUV{X})\nvec2 uv{X}=vec2(0.,0.);\n#endif\n#ifdef MAINUV{X}\nvMainUV{X}=uv{X};\n#endif\n";
+    TO.e.IncludesShadersStore[HD] || (TO.e.IncludesShadersStore[HD] = ID);
+    const uD = {
+        name: HD,
+        shader: ID
+      },
+      kD = "samplerVertexImplementation",
+      aD = "#if defined(_DEFINENAME_) && _DEFINENAME_DIRECTUV==0\nif (v_INFONAME_==0.)\n{v_VARYINGNAME_UV=vec2(_MATRIXNAME_Matrix*vec4(uvUpdated,1.0,0.0));}\n#ifdef UV2\nelse if (v_INFONAME_==1.)\n{v_VARYINGNAME_UV=vec2(_MATRIXNAME_Matrix*vec4(uv2Updated,1.0,0.0));}\n#endif\n#ifdef UV3\nelse if (v_INFONAME_==2.)\n{v_VARYINGNAME_UV=vec2(_MATRIXNAME_Matrix*vec4(uv3,1.0,0.0));}\n#endif\n#ifdef UV4\nelse if (v_INFONAME_==3.)\n{v_VARYINGNAME_UV=vec2(_MATRIXNAME_Matrix*vec4(uv4,1.0,0.0));}\n#endif\n#ifdef UV5\nelse if (v_INFONAME_==4.)\n{v_VARYINGNAME_UV=vec2(_MATRIXNAME_Matrix*vec4(uv5,1.0,0.0));}\n#endif\n#ifdef UV6\nelse if (v_INFONAME_==5.)\n{v_VARYINGNAME_UV=vec2(_MATRIXNAME_Matrix*vec4(uv6,1.0,0.0));}\n#endif\n#endif\n";
+    TO.e.IncludesShadersStore[kD] || (TO.e.IncludesShadersStore[kD] = aD);
+    const QD = {
+        name: kD,
+        shader: aD
+      },
+      LD = "bumpVertex",
+      gD = "#if defined(BUMP) || defined(PARALLAX) || defined(CLEARCOAT_BUMP) || defined(ANISOTROPIC)\n#if defined(TANGENT) && defined(NORMAL)\nvec3 tbnNormal=normalize(normalUpdated);vec3 tbnTangent=normalize(tangentUpdated.xyz);vec3 tbnBitangent=cross(tbnNormal,tbnTangent)*tangentUpdated.w;vTBN=mat3(finalWorld)*mat3(tbnTangent,tbnBitangent,tbnNormal);\n#endif\n#endif\n";
+    TO.e.IncludesShadersStore[LD] || (TO.e.IncludesShadersStore[LD] = gD);
+    const zD = {
+      name: LD,
+      shader: gD
+    };
+    var ED = MO(56223),
+      PD = MO(56231);
+    const xD = "shadowsVertex",
+      XD = "#ifdef SHADOWS\n#if defined(SHADOWCSM{X})\nvPositionFromCamera{X}=view*worldPos;for (int i=0; i<SHADOWCSMNUM_CASCADES{X}; i++) {vPositionFromLight{X}[i]=lightMatrix{X}[i]*worldPos;\n#ifdef USE_REVERSE_DEPTHBUFFER\nvDepthMetric{X}[i]=(-vPositionFromLight{X}[i].z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#else\nvDepthMetric{X}[i]=(vPositionFromLight{X}[i].z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#endif\n}\n#elif defined(SHADOW{X}) && !defined(SHADOWCUBE{X})\nvPositionFromLight{X}=lightMatrix{X}*worldPos;\n#ifdef USE_REVERSE_DEPTHBUFFER\nvDepthMetric{X}=(-vPositionFromLight{X}.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#else\nvDepthMetric{X}=(vPositionFromLight{X}.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#endif\n#endif\n#endif\n";
+    TO.e.IncludesShadersStore[xD] || (TO.e.IncludesShadersStore[xD] = XD);
+    const pD = {
+      name: xD,
+      shader: XD
+    };
+    var wD = MO(56237);
+    const CD = "pointCloudVertex",
+      ZD = "#if defined(POINTSIZE) && !defined(WEBGPU)\ngl_PointSize=pointSize;\n#endif\n";
+    TO.e.IncludesShadersStore[CD] || (TO.e.IncludesShadersStore[CD] = ZD);
+    const KD = {
+      name: CD,
+      shader: ZD
+    };
+    var UD = MO(56245);
+    const sD = "defaultVertexShader",
+      AD = "#define CUSTOM_VERTEX_EXTENSION\n#include<__decl__defaultVertex>\n#define CUSTOM_VERTEX_BEGIN\nattribute vec3 position;\n#ifdef NORMAL\nattribute vec3 normal;\n#endif\n#ifdef TANGENT\nattribute vec4 tangent;\n#endif\n#ifdef UV1\nattribute vec2 uv;\n#endif\n#include<uvAttributeDeclaration>[2..7]\n#ifdef VERTEXCOLOR\nattribute vec4 color;\n#endif\n#include<helperFunctions>\n#include<bonesDeclaration>\n#include<bakedVertexAnimationDeclaration>\n#include<instancesDeclaration>\n#include<prePassVertexDeclaration>\n#include<mainUVVaryingDeclaration>[1..7]\n#include<samplerVertexDeclaration>(_DEFINENAME_,DIFFUSE,_VARYINGNAME_,Diffuse)\n#include<samplerVertexDeclaration>(_DEFINENAME_,DETAIL,_VARYINGNAME_,Detail)\n#include<samplerVertexDeclaration>(_DEFINENAME_,AMBIENT,_VARYINGNAME_,Ambient)\n#include<samplerVertexDeclaration>(_DEFINENAME_,OPACITY,_VARYINGNAME_,Opacity)\n#include<samplerVertexDeclaration>(_DEFINENAME_,EMISSIVE,_VARYINGNAME_,Emissive)\n#include<samplerVertexDeclaration>(_DEFINENAME_,LIGHTMAP,_VARYINGNAME_,Lightmap)\n#if defined(SPECULARTERM)\n#include<samplerVertexDeclaration>(_DEFINENAME_,SPECULAR,_VARYINGNAME_,Specular)\n#endif\n#include<samplerVertexDeclaration>(_DEFINENAME_,BUMP,_VARYINGNAME_,Bump)\n#include<samplerVertexDeclaration>(_DEFINENAME_,DECAL,_VARYINGNAME_,Decal)\nvarying vec3 vPositionW;\n#ifdef NORMAL\nvarying vec3 vNormalW;\n#endif\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvarying vec4 vColor;\n#endif\n#include<bumpVertexDeclaration>\n#include<clipPlaneVertexDeclaration>\n#include<fogVertexDeclaration>\n#include<__decl__lightVxFragment>[0..maxSimultaneousLights]\n#include<morphTargetsVertexGlobalDeclaration>\n#include<morphTargetsVertexDeclaration>[0..maxSimultaneousMorphTargets]\n#ifdef REFLECTIONMAP_SKYBOX\nvarying vec3 vPositionUVW;\n#endif\n#if defined(REFLECTIONMAP_EQUIRECTANGULAR_FIXED) || defined(REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED)\nvarying vec3 vDirectionW;\n#endif\n#if defined(CLUSTLIGHT_BATCH) && CLUSTLIGHT_BATCH>0\nvarying float vViewDepth;\n#endif\n#include<logDepthDeclaration>\n#define CUSTOM_VERTEX_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvec3 positionUpdated=position;\n#ifdef NORMAL\nvec3 normalUpdated=normal;\n#endif\n#ifdef TANGENT\nvec4 tangentUpdated=tangent;\n#endif\n#ifdef UV1\nvec2 uvUpdated=uv;\n#endif\n#ifdef UV2\nvec2 uv2Updated=uv2;\n#endif\n#ifdef VERTEXCOLOR\nvec4 colorUpdated=color;\n#endif\n#include<morphTargetsVertexGlobal>\n#include<morphTargetsVertex>[0..maxSimultaneousMorphTargets]\n#ifdef REFLECTIONMAP_SKYBOX\nvPositionUVW=positionUpdated;\n#endif\n#define CUSTOM_VERTEX_UPDATE_POSITION\n#define CUSTOM_VERTEX_UPDATE_NORMAL\n#include<instancesVertex>\n#if defined(PREPASS) && ((defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR)) && !defined(BONES_VELOCITY_ENABLED)\nvCurrentPosition=viewProjection*finalWorld*vec4(positionUpdated,1.0);vPreviousPosition=previousViewProjection*finalPreviousWorld*vec4(positionUpdated,1.0);\n#endif\n#include<bonesVertex>\n#include<bakedVertexAnimation>\nvec4 worldPos=finalWorld*vec4(positionUpdated,1.0);\n#ifdef NORMAL\nmat3 normalWorld=mat3(finalWorld);\n#if defined(INSTANCES) && defined(THIN_INSTANCES)\nvNormalW=normalUpdated/vec3(dot(normalWorld[0],normalWorld[0]),dot(normalWorld[1],normalWorld[1]),dot(normalWorld[2],normalWorld[2]));vNormalW=normalize(normalWorld*vNormalW);\n#else\n#ifdef NONUNIFORMSCALING\nnormalWorld=transposeMat3(inverseMat3(normalWorld));\n#endif\nvNormalW=normalize(normalWorld*normalUpdated);\n#endif\n#endif\n#define CUSTOM_VERTEX_UPDATE_WORLDPOS\n#ifdef MULTIVIEW\nif (gl_ViewID_OVR==0u) {gl_Position=viewProjection*worldPos;} else {gl_Position=viewProjectionR*worldPos;}\n#else\ngl_Position=viewProjection*worldPos;\n#endif\nvPositionW=vec3(worldPos);\n#ifdef PREPASS\n#include<prePassVertex>\n#endif\n#if defined(REFLECTIONMAP_EQUIRECTANGULAR_FIXED) || defined(REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED)\nvDirectionW=normalize(vec3(finalWorld*vec4(positionUpdated,0.0)));\n#endif\n#if defined(CLUSTLIGHT_BATCH) && CLUSTLIGHT_BATCH>0\n#ifdef RIGHT_HANDED\nvViewDepth=-(view*worldPos).z;\n#else\nvViewDepth=(view*worldPos).z;\n#endif\n#endif\n#ifndef UV1\nvec2 uvUpdated=vec2(0.,0.);\n#endif\n#ifndef UV2\nvec2 uv2Updated=vec2(0.,0.);\n#endif\n#ifdef MAINUV1\nvMainUV1=uvUpdated;\n#endif\n#ifdef MAINUV2\nvMainUV2=uv2Updated;\n#endif\n#include<uvVariableDeclaration>[3..7]\n#include<samplerVertexImplementation>(_DEFINENAME_,DIFFUSE,_VARYINGNAME_,Diffuse,_MATRIXNAME_,diffuse,_INFONAME_,DiffuseInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,DETAIL,_VARYINGNAME_,Detail,_MATRIXNAME_,detail,_INFONAME_,DetailInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,AMBIENT,_VARYINGNAME_,Ambient,_MATRIXNAME_,ambient,_INFONAME_,AmbientInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,OPACITY,_VARYINGNAME_,Opacity,_MATRIXNAME_,opacity,_INFONAME_,OpacityInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,EMISSIVE,_VARYINGNAME_,Emissive,_MATRIXNAME_,emissive,_INFONAME_,EmissiveInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,LIGHTMAP,_VARYINGNAME_,Lightmap,_MATRIXNAME_,lightmap,_INFONAME_,LightmapInfos.x)\n#if defined(SPECULARTERM)\n#include<samplerVertexImplementation>(_DEFINENAME_,SPECULAR,_VARYINGNAME_,Specular,_MATRIXNAME_,specular,_INFONAME_,SpecularInfos.x)\n#endif\n#include<samplerVertexImplementation>(_DEFINENAME_,BUMP,_VARYINGNAME_,Bump,_MATRIXNAME_,bump,_INFONAME_,BumpInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,DECAL,_VARYINGNAME_,Decal,_MATRIXNAME_,decal,_INFONAME_,DecalInfos.x)\n#include<bumpVertex>\n#include<clipPlaneVertex>\n#include<fogVertex>\n#include<shadowsVertex>[0..maxSimultaneousLights]\n#include<vertexColorMixing>\n#include<pointCloudVertex>\n#include<logDepthVertex>\n#define CUSTOM_VERTEX_MAIN_END\n}\n";
+    TO.e.ShadersStore[sD] || (TO.e.ShadersStore[sD] = AD);
+    const RD = [IO, aO, QO.d, LO.d, gO.b, PO, xO.d, XO.e, pO.e, wO.b, KO, UO.e, RO, yO, iO.e, YO.c, NO, qO, cO, mO, FO.b, vO, GO, nO.c, OD.b, DD.b, SD, uD, QD, zD, ED.c, PD.d, pD, wD.d, KD, UD.d];
+    for (const eD of RD) TO.e.IncludesShadersStore[eD.name] || (TO.e.IncludesShadersStore[eD.name] = eD.shader);
+    const jD = {
+      name: sD,
+      shader: AD
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

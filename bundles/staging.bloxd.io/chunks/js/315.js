@@ -1,950 +1,976 @@
 export const id = 315;
 export const ids = [315];
 export const modules = {
-  44437: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => pw
-    });
-    var Fw = Uw(38047),
-      Dw = Uw(2652),
-      uw = Uw(5144);
-    const jw = 1e3;
+  41232: (OO, DO, MO) => {
+    function TO(OO, DO, MO) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(OO, DO).getContext("2d", MO);
+      const TO = document.createElement("canvas");
+      return TO.width = OO, TO.height = DO, TO.getContext("2d", MO)
+    }
 
-    function pw(ww) {
-      let Pw;
-      const Uw = () => {
-          clearTimeout(Pw);
-          const ww = (0, uw.A)(),
-            Uw = (0, Fw.i)(ww);
-          null !== Uw && (Pw = setTimeout(pw, Math.min(Uw - ww + jw, Dw.d)))
-        },
-        pw = () => {
-          ww(), Uw()
-        },
-        ow = (0, uw.r)(pw);
-      return Uw(), () => {
-        clearTimeout(Pw), ow()
-      }
+    function SO(OO, DO) {
+      return OO.getContext("2d", DO)
+    }
+    MO.d(DO, {
+      b: () => SO,
+      c: () => TO
+    })
+  },
+  41504: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => uO
+    });
+    const TO = 1 << 20,
+      SO = 1 << 21,
+      HO = 1024,
+      IO = 2048;
+
+    function uO(OO, DO, MO) {
+      const uO = OO + TO,
+        kO = DO + HO,
+        aO = MO + TO;
+      return uO < 0 || uO >= SO || aO < 0 || aO >= SO || kO < 0 || kO >= IO ? -1 : (uO * SO + aO) * IO + kO
     }
   },
-  44431: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      b: () => uw,
-      d: () => jw,
-      g: () => Dw
+  41500: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => TO,
+      f: () => IO,
+      g: () => SO,
+      i: () => HO,
+      l: () => QO,
+      n: () => aO,
+      q: () => kO,
+      u: () => uO
     });
-    var Fw = Uw(41190);
+    MO(5639);
+    MO(41504);
 
-    function Dw(ww) {
-      const Pw = new Map;
-      for (const Fw of ww) {
-        var Uw;
-        if (Fw) Pw.set(Fw.currency, (null !== (Uw = Pw.get(Fw.currency)) && void 0 !== Uw ? Uw : 0) + Fw.amount)
+    function TO(OO) {}
+
+    function SO(OO) {}
+
+    function HO(OO) {}
+
+    function IO(OO) {}
+
+    function uO(OO) {}
+
+    function kO(OO, DO, MO) {}
+
+    function aO(OO) {}
+
+    function QO(OO) {}
+  },
+  41490: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => ZO,
+      e: () => xO,
+      f: () => bO,
+      g: () => yO,
+      j: () => oO,
+      l: () => WO,
+      m: () => fO,
+      p: () => CO,
+      r: () => pO,
+      s: () => wO,
+      t: () => eO,
+      u: () => BO,
+      w: () => sO,
+      z: () => hO,
+      B: () => VO,
+      D: () => NO,
+      H: () => dO
+    });
+    var TO = MO(7734),
+      SO = MO(41494),
+      HO = (MO(41500), MO(6));
+    class IO {
+      constructor(OO, DO) {
+        this.memory = OO, this.access = DO, this.cursor = 0, this.dropped = 0, this.buffer = null, this.ptr = 0, this.capacity = 0, this.u32 = new HO.k(0), this.f32 = new HO.f(0), this.u8 = new HO.b(0), this.dataView = new HO.j(new ArrayBuffer(0)), this.refresh()
       }
-      return [...Pw].map((ww => {
-        let [Pw, Uw] = ww;
-        return {
-          currency: Pw,
-          amount: Uw
+      refresh() {
+        this.ptr = this.access.ptr(), this.capacity = this.access.capacity(), this.buffer = (0, HO.G)(this.memory()), this.u32 = new HO.k(this.buffer, this.ptr, this.capacity >>> 2), this.f32 = new HO.f(this.buffer, this.ptr, this.capacity >>> 2), this.u8 = new HO.b(this.buffer, this.ptr, this.capacity), this.dataView = new HO.j(this.buffer, this.ptr, this.capacity)
+      }
+      ensureViews() {
+        (0, HO.G)(this.memory()) !== this.buffer && this.refresh()
+      }
+      get view() {
+        return this.ensureViews(), this.dataView
+      }
+      room(OO) {
+        return !!this.fits(OO) || (this.dropped++, !1)
+      }
+      fits(OO) {
+        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.cursor;
+        this.ensureViews();
+        const MO = DO + OO;
+        return MO <= this.capacity || MO <= TO.Hc && 0 !== this.access.reserve(MO) && (this.refresh(), MO <= this.capacity)
+      }
+      consume(OO) {
+        const DO = this.cursor - OO;
+        DO > 0 && OO > 0 && (this.ensureViews(), this.u8.copyWithin(0, OO, this.cursor)), this.cursor = DO > 0 ? DO : 0
+      }
+      writeRecord(OO, DO, MO, SO, HO) {
+        if (!this.room(TO.pb)) return !1;
+        const IO = this.cursor >>> 2;
+        return this.u32[IO] = 65535 & OO | (65535 & DO) << 16, this.f32[IO + 1] = MO, this.f32[IO + 2] = SO, this.u32[IO + 3] = HO >>> 0, this.cursor += TO.pb, !0
+      }
+      writeOptions(OO, DO) {
+        const MO = DO.byteLength,
+          SO = TO.pb + (0, TO.re)(MO);
+        if (!this.fits(SO)) return !1;
+        const HO = this.cursor,
+          IO = HO >>> 2;
+        this.u32[IO] = TO.rb.Options, this.u32[IO + 1] = MO, this.u32[IO + 2] = 0, this.u32[IO + 3] = OO >>> 0;
+        const uO = HO + TO.pb;
+        return this.u8.set(DO, uO), this.u8.fill(0, uO + MO, HO + SO), this.cursor += SO, !0
+      }
+      writeWorkerRecord(OO, DO, MO, SO, HO, IO) {
+        const uO = IO.byteLength,
+          kO = TO.Md + (0, TO.re)(uO);
+        if (uO > TO.Jd) return this.dropped++, !1;
+        if (!this.room(kO)) return !1;
+        const aO = this.cursor,
+          QO = aO >>> 2;
+        this.u32[QO] = OO >>> 0, this.u32[QO + 1] = 65535 & DO | (65535 & MO) << 16, this.u32[QO + 2] = SO >>> 0, this.u32[QO + 3] = HO >>> 0, this.u32[QO + 4] = uO;
+        const LO = aO + TO.Md;
+        return this.u8.set(IO, LO), this.u8.fill(0, LO + uO, aO + kO), this.cursor += kO, !0
+      }
+      written() {
+        return this.ensureViews(), this.u8.subarray(0, this.cursor)
+      }
+      writeFrame(OO, DO) {
+        return this.writeNet(TO.$b.Frame, OO, DO)
+      }
+      writeOpen(OO) {
+        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return this.writeNet(TO.$b.Open, OO, kO(DO))
+      }
+      writeClose(OO) {
+        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return this.writeNet(TO.$b.Close, OO, kO(DO))
+      }
+      writeNet(OO, DO, MO) {
+        const SO = MO.byteLength,
+          HO = TO.Zb + (0, TO.re)(SO);
+        if (SO > TO.Wb) return this.dropped++, !1;
+        if (!this.room(HO)) return !1;
+        const IO = this.cursor;
+        this.u32[IO >>> 2] = SO, this.u32[1 + (IO >>> 2)] = (0, TO.ne)(OO, DO);
+        const uO = IO + TO.Zb;
+        return this.u8.set(MO, uO), this.u8.fill(0, uO + SO, IO + HO), this.cursor += HO, !0
+      }
+      AL(OO, DO, MO) {
+        const SO = TO.r + (0, TO.re)(MO);
+        if (!this.room(SO)) return -1;
+        const HO = this.cursor;
+        this.u32[HO >>> 2] = 65535 & OO | (65535 & DO) << 16, this.u32[1 + (HO >>> 2)] = MO;
+        const IO = HO + TO.r;
+        return this.u8.fill(0, IO, HO + SO), this.cursor += SO, IO
+      }
+      growForCmd(OO) {
+        return this.fits(TO.r + (0, TO.re)(OO), 0)
+      }
+      writeCmd(OO, DO, MO) {
+        const TO = this.AL(OO, DO, MO.byteLength);
+        return !(TO < 0) && (this.u8.set(MO, TO), !0)
+      }
+      copyWritten(OO, DO) {
+        return this.ensureViews(), this.u8.slice(OO, OO + DO)
+      }
+    }
+    const uO = new HO.b(0);
+
+    function kO(OO) {
+      if (0 === OO) return uO;
+      const DO = new HO.b(TO.Xb);
+      for (let MO = 0; MO < TO.Xb; MO++) DO[MO] = OO >>> 8 * MO & 255;
+      return DO
+    }
+    class aO {
+      constructor(OO, DO) {
+        this.input = void 0, this.net = void 0, this.worker = void 0, this.cmd = void 0, this.input = new IO(DO, {
+          ptr: () => OO.Ag(),
+          capacity: () => OO.J_(),
+          reserve: DO => OO.pOO(DO)
+        }), this.net = new IO(DO, {
+          ptr: () => OO.DOO(),
+          capacity: () => OO.q4(),
+          reserve: DO => OO.wOO(DO)
+        }), this.worker = new IO(DO, {
+          ptr: () => OO.VOO(),
+          capacity: () => OO.vOO(),
+          reserve: DO => OO.ZOO(DO)
+        }), this.cmd = new IO(DO, {
+          ptr: () => OO.T_(),
+          capacity: () => OO.w6(),
+          reserve: DO => OO.M_(DO)
+        })
+      }
+      reset(OO, DO, MO) {
+        this.input.consume(OO), this.worker.consume(DO), this.cmd.consume(MO)
+      }
+    }
+    var QO = MO(5853),
+      LO = MO(41164),
+      gO = MO(4209),
+      zO = MO(7729),
+      EO = MO(41509);
+    const PO = 1 << 24,
+      xO = "coreFrame",
+      XO = "fatalStatus",
+      pO = "otherCall",
+      wO = "coreRings",
+      CO = "netIn",
+      ZO = "abi",
+      KO = "netOut",
+      UO = "workerOut",
+      sO = "worldgenHost",
+      AO = "eventWalker",
+      RO = "netEvent",
+      jO = "envEvent",
+      eO = "sharedTables",
+      yO = "inputAction",
+      iO = "frameSends",
+      YO = new Set([AO, RO, jO, iO, yO, eO]),
+      WO = "wasmMemory",
+      fO = "meshHost";
+
+    function NO(OO, DO) {
+      OO.forEachWorkerOut(((MO, SO, HO) => {
+        if ((0, TO.fe)(MO)) try {
+          var IO;
+          null === (IO = DO.worldgen) || void 0 === IO || IO.take(MO, HO)
+        } catch (kO) {
+          OO.crash(sO, kO)
+        } else try {
+          var uO;
+          null === (uO = DO.mesh) || void 0 === uO || uO.take(MO, SO, HO)
+        } catch (kO) {
+          OO.crash(fO, kO)
         }
       }))
     }
+    const lO = 1048576;
 
-    function uw(ww) {
-      let Pw = 0;
-      for (const Uw of ww.achClaims) Pw += Uw.achXp;
-      return {
-        keys: ww.achClaims.map((ww => {
-          let {
-            achKey: Pw
-          } = ww;
-          return Pw
-        })),
-        xp: Pw,
-        rewards: Dw(ww.achClaims.map((ww => {
-          let {
-            achReward: Pw
-          } = ww;
-          return Pw && {
-            currency: Pw.achCurrency,
-            amount: Pw.achAmount
-          }
-        }))),
-        newLevel: Fw.d ? ww.achNewLevel : null
+    function dO(OO, DO) {
+      let MO = !1;
+      const TO = () => {
+        MO = !1, DO()
+      };
+      return () => {
+        !MO && OO.cursor >= lO && (MO = !0, queueMicrotask(TO))
       }
     }
+    const qO = new Set([XO, pO, sO, fO]);
 
-    function jw(ww, Pw) {
-      const Uw = [ww.newLevel, Pw.newLevel].filter((ww => null !== ww));
-      return {
-        keys: [...ww.keys, ...Pw.keys],
-        xp: ww.xp + Pw.xp,
-        rewards: Dw([...ww.rewards, ...Pw.rewards]),
-        newLevel: 0 === Uw.length ? null : Math.max(...Uw)
-      }
+    function hO(OO) {
+      return YO.has(OO.site) ? OO.error instanceof WebAssembly.RuntimeError || (0, SO.m)(OO.error) : !qO.has(OO.site) && OO.error instanceof Error
     }
-  },
-  44444: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      b: () => Zw
-    });
-    var Fw = Uw(4498),
-      Dw = Uw(4506),
-      uw = Uw(38034),
-      jw = Uw(41611),
-      pw = Uw(44447),
-      ow = Uw(38945),
-      Lw = Uw(38047),
-      Kw = Uw(41190),
-      tw = Uw(44464),
-      ew = Uw(4489);
-    class Qw {
-      constructor(ww, Pw) {
-        let Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => !0,
-          Fw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, pw.e)(Pw, "all");
-        this.record = ww, this.st = Pw, this.isScopeUnlockable = Uw, this.releaseNow = Fw
-      }
-      get release() {
-        return "function" === typeof this.releaseNow ? this.releaseNow() : this.releaseNow
-      }
-      isUnlocked(ww) {
-        return Object.hasOwn(this.record.unlocks, ww)
-      }
-      isClaimed(ww) {
-        return Object.hasOwn(this.record.claims, ww)
-      }
-      isUnclaimed(ww) {
-        return this.isUnlocked(ww) && !this.isClaimed(ww) && null !== this.st.getDefinition(ww) && this.release.isKeyShown(ww)
-      }
-      isClaimable(ww, Pw) {
-        return this.isUnclaimed(ww) && this.st.givesClaimAt(ww, Pw)
-      }
-      getUnclaimedKeys() {
-        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        return Object.keys(this.record.unlocks).filter((Pw => {
-          var Uw;
-          return this.isUnclaimed(Pw) && (null === ww || (null === (Uw = (0, Fw.l)(Pw)) || void 0 === Uw ? void 0 : Uw.scope) === ww)
-        })).sort(((ww, Pw) => this.record.unlocks[ww] - this.record.unlocks[Pw]))
-      }
-      getClaimableKeys(ww) {
-        let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        return this.getUnclaimedKeys(Pw).filter((Pw => this.st.givesClaimAt(Pw, ww)))
-      }
-      getCounter(ww, Pw) {
-        var Uw;
-        return ww === Dw.cb && Dw.z.includes(Pw) ? this.getDerivedCounters()[Pw] : null !== (Uw = this.record.counters[(0, Fw.f)(ww, Pw)]) && void 0 !== Uw ? Uw : 0
-      }
-      getDerivedCounters() {
-        const {
-          shown: ww
-        } = this.release;
-        let Pw = 0;
-        for (const Fw in this.record.unlocks) !Fw.startsWith(`${Dw.cb}/`) && ww.getDefinition(Fw) && Pw++;
-        const Uw = ww.sets.filter((Pw => Pw !== ww.globalSet && this.isSetMastered(Pw))).length;
-        return {
-          modes_played: this.record.modesPlayed.length,
-          achievements_unlocked: Pw,
-          achievement_xp: this.getAchievementXp(),
-          games_mastered: Uw
-        }
-      }
-      getShownDerivedCounters() {
-        const ww = this.getDerivedCounters(),
-          Pw = {};
-        for (const Uw of Dw.z) {
-          const uw = (0, Fw.f)(Dw.cb, Uw);
-          this.release.isCounterShown(uw) && (Pw[uw] = ww[Uw])
-        }
-        return Pw
-      }
-      getAchievementXp() {
-        let ww = 0;
-        for (const Pw in this.record.claims) {
-          const Uw = this.st.getDefinition(Pw);
-          Uw && this.isUnlocked(Pw) && (ww += (0, Dw.$)(Uw))
-        }
-        return ww
-      }
-      getPlayXp() {
-        var ww;
-        return Math.floor(null !== (ww = this.record.counters[Fw.c]) && void 0 !== ww ? ww : 0) * ow.b
-      }
-      getXp() {
-        return this.getPlayXp() + this.getAchievementXp()
-      }
-      getLevel() {
-        return (0, Kw.h)(this.getXp())
-      }
-      isSetMastered(ww) {
-        const Pw = (0, Dw.bb)(ww);
-        return (0, Dw.bb)(ww, Number.POSITIVE_INFINITY).length > 0 && Pw.length > 0 && Pw.every((Pw => this.isUnlocked((0, Fw.f)(ww.scope, Pw))))
-      }
-      applyIncrement(ww, Pw, Uw, Fw) {
-        const Dw = this.addToSum(ww, Pw, Uw);
-        return Dw ? this.unlockReachedTargets(Dw, Pw, Fw) : []
-      }
-      unlockCounterTargets(ww, Pw, Uw) {
-        const Fw = this.getStoredCounterSet(ww, Pw, "sum");
-        return Fw ? this.unlockReachedTargets(Fw, Pw, Uw) : []
-      }
-      applyMax(ww, Pw, Uw, Fw) {
-        return this.raiseCounter(this.getStoredCounterSet(ww, Pw, "max"), ww, Pw, Uw, Fw)
-      }
-      seedCounter(ww, Pw, Uw, Fw) {
-        var Dw;
-        return this.raiseCounter(null !== (Dw = this.getStoredCounterSet(ww, Pw, "sum")) && void 0 !== Dw ? Dw : this.getStoredCounterSet(ww, Pw, "max"), ww, Pw, Uw, Fw)
-      }
-      raiseCounter(ww, Pw, Uw, Dw, uw) {
-        var jw;
-        if (!ww || !(Number.isSafeInteger(Dw) && Dw >= 0)) return console.warn(`Ignored achievement counter ${Pw}/${Uw} raised to ${Dw}`), [];
-        const pw = (0, Fw.f)(Pw, Uw);
-        return Dw <= (null !== (jw = this.record.counters[pw]) && void 0 !== jw ? jw : 0) ? [] : (this.record.counters[pw] = Dw, this.unlockReachedTargets(ww, Uw, uw))
-      }
-      unlock(ww, Pw, Uw) {
-        return this.unlockWithoutMeta(ww, Pw, Uw) ? [(0, Fw.f)(ww, Pw), ...this.evaluateDerivedUnlocks(Uw)] : []
-      }
-      unlockWithoutMeta(ww, Pw, Uw) {
-        const uw = (0, Fw.f)(ww, Pw),
-          jw = this.st.getDefinition(uw);
-        return !jw || jw.progress || (0, Dw.fb)(jw, 1e3 * Uw) ? (console.warn(`Ignored direct unlock of achievement ${uw}`), !1) : !(this.isUnlocked(uw) || !this.isScopeUnlockable(ww)) && (this.record.unlocks[uw] = Uw, !0)
-      }
-      takeUnannouncedOutOfGame() {
-        const {
-          announcedOutOfGame: ww
-        } = this.record, Pw = ew.g.filter((Pw => this.isUnlocked(Pw) && !ww.includes(Pw)));
-        return this.record.announcedOutOfGame = (0, jw.j)([...ww, ...Pw]), Pw
-      }
-      markModePlayed(ww, Pw) {
-        const Uw = this.st.getModeKey(ww);
-        return !this.record.modesPlayed.includes(Uw) && this.record.modesPlayed.length < jw.c && this.record.modesPlayed.push(Uw), this.evaluateDerivedUnlocks(Pw)
-      }
-      evaluateDerivedUnlocks(ww) {
-        const Pw = this.release.shown.globalSet,
-          Uw = [];
-        let Fw;
-        do {
-          Fw = Uw.length;
-          const uw = this.getDerivedCounters();
-          for (const Fw of Dw.z) Object.hasOwn(Pw.counters, Fw) && Uw.push(...this.unlockTargetsAt(Pw, Fw, uw[Fw], ww))
-        } while (Uw.length > Fw);
-        return Uw
-      }
-      getUnlockSteps(ww) {
-        return ww.map((ww => {
-          const Pw = this.st.getDefinition(ww);
-          return {
-            key: ww,
-            unlockedAt: this.record.unlocks[ww],
-            xp: Pw ? (0, Dw.$)(Pw) : 0
-          }
-        }))
-      }
-      claimWithoutMeta(ww, Pw) {
-        const Uw = (0, Fw.l)(ww);
-        return !!(Uw && this.isClaimable(ww, 1e3 * Pw) && this.isScopeUnlockable(Uw.scope)) && (this.record.claims[ww] = Pw, !0)
-      }
-      getClaimSteps(ww) {
-        const Pw = ww.map((ww => this.st.getDefinition(ww))),
-          Uw = Pw.map((ww => ww ? (0, Dw.$)(ww) : 0));
-        let Fw = this.getXp();
-        for (const Dw of Uw) Fw -= Dw;
-        let uw = (0, Kw.h)(Fw).level;
-        return ww.map(((ww, Dw) => {
-          var jw;
-          Fw += Uw[Dw];
-          const pw = (0, Kw.h)(Fw).level,
-            ow = Pw[Dw],
-            tw = {
-              key: ww,
-              xp: ow ? (0, Lw.f)(ow, 1e3 * (null !== (jw = this.record.claims[ww]) && void 0 !== jw ? jw : 0)) : 0,
-              newLevel: pw > uw ? pw : null
-            };
-          return uw = pw, tw
-        }))
-      }
-      setShowcase(ww) {
-        let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-        const Uw = ww.length <= jw.d && new Set(ww).size === ww.length && ww.every((ww => this.isUnlocked(ww) && null !== this.st.getDefinition(ww) && this.release.isKeyShown(ww)));
-        return Uw && (this.record.showcase = [...ww], this.record.showcaseChosenAt = Math.max(Pw, this.record.showcaseChosenAt + 1)), Uw
-      }
-      unlockStoredTargets(ww, Pw) {
-        const Uw = this.st.getAchievementSet(ww);
-        return Uw ? Object.keys(Uw.counters).flatMap((ww => "derived" === (0, Dw.D)(Uw, ww) ? [] : this.unlockReachedTargets(Uw, ww, Pw))) : []
-      }
-      getStoredCounterSet(ww, Pw, Uw) {
-        const Fw = this.st.getAchievementSet(ww);
-        return Fw && Object.hasOwn(Fw.counters, Pw) && (0, Dw.D)(Fw, Pw) === Uw ? Fw : null
-      }
-      addToSum(ww, Pw, Uw) {
-        var Dw;
-        const uw = this.getStoredCounterSet(ww, Pw, "sum");
-        if (!uw || !(Number.isSafeInteger(Uw) && Uw > 0)) return console.warn(`Ignored achievement increment of ${ww}/${Pw} by ${Uw}`), null;
-        const jw = (0, Fw.f)(ww, Pw);
-        return this.record.counters[jw] = (null !== (Dw = this.record.counters[jw]) && void 0 !== Dw ? Dw : 0) + Uw, uw
-      }
-      unlockReachedTargets(ww, Pw, Uw) {
-        const Dw = this.unlockTargetsAt(ww, Pw, this.record.counters[(0, Fw.f)(ww.scope, Pw)], Uw);
-        return Dw.length > 0 ? [...Dw, ...this.evaluateDerivedUnlocks(Uw)] : []
-      }
-      unlockTargetsAt(ww, Pw, Uw, uw) {
-        const jw = [];
-        if (!this.isScopeUnlockable(ww.scope)) return jw;
-        for (const pw of (0, Dw.L)(ww, Pw)) {
-          const Pw = (0, Fw.f)(ww.scope, pw),
-            ow = ww.achievements[pw];
-          !(0, Dw.fb)(ow, 1e3 * uw) && !this.isUnlocked(Pw) && Uw >= ow.progress.target && (this.record.unlocks[Pw] = uw, this.record.showcase = (0, tw.e)(this.st, Pw, this.record.showcase), jw.push(Pw))
-        }
-        return jw
-      }
-    }
-    var hw = Uw(5144);
-    const Ew = (0, Fw.f)(Dw.cb, "modes_played");
+    const rO = "events",
+      cO = [],
+      JO = "debugLog",
+      BO = "terrainTextures",
+      mO = "setShaderPack",
+      FO = "sunShadowTextures",
+      tO = "joinWarm",
+      oO = {
+        Home: 0,
+        Play: 1,
+        Joined: 2
+      },
+      vO = new TextDecoder;
 
-    function Zw(ww) {
-      let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : uw.f,
-        Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : (0, hw.A)();
-      const Fw = {
-          ...(0, jw.e)(),
-          unlocks: {
-            ...ww.unlocks
-          },
-          claims: {
-            ...ww.claims
-          },
-          counters: {
-            ...ww.counters
-          }
-        },
-        Dw = (0, pw.e)(Pw, ww.releasedScopes),
-        ow = new Qw(Fw, Pw, void 0, Dw),
-        Lw = {
-          ...ww.counters
-        };
-      for (const [uw, jw] of Object.entries(ow.getShownDerivedCounters())) uw !== Ew && (Lw[uw] = jw);
-      const Kw = ow.getClaimableKeys(Uw);
-      return {
-        hasRecord: ww.hasRecord,
-        releasedScopes: ww.releasedScopes,
-        shown: Dw.shown,
-        scopes: [...ww.scopes],
-        rewardScopes: [...ww.rewardScopes],
-        unlocks: ww.unlocks,
-        claims: ww.claims,
-        counters: Lw,
-        xp: ow.getXp(),
-        level: ow.getLevel(),
-        unclaimed: Kw,
-        claimable: Kw.filter((Uw => Pw.isClaimableIn(Uw, ww.rewardScopes))),
-        showcase: Dw.shown.getKnownKeys(ww.showcase),
-        creatorGames: ww.creatorGames,
-        creatorSet: ww.creatorSet,
-        companions: ww.companions,
-        ...!0 === ww.hidden && {
-          hidden: !0
-        }
+    function VO(OO, DO) {
+      const {
+        site: MO,
+        error: SO,
+        header: HO
+      } = OO, IO = HO ? (0, TO.be)(HO.lastError) : "noFrame", uO = `CORE-${MO===XO?IO:MO}`, kO = null === SO || void 0 === SO ? "" : ` ${(0,LO.l)(SO)}`, aO = {
+        site: MO,
+        wasmBuild: DO.wasm,
+        clientVersion: DO.client
+      };
+      return HO && (aO.status = String(HO.status), aO.lastError = IO, aO.lastErrorCode = String(HO.lastError), aO.lastErrorDetail = String(HO.lastErrorDetail), aO.errorCount = String(HO.errorCount), aO.frameIndex = String(HO.frameIndex), aO.tickIndex = String(HO.tickIndex)), {
+        code: uO,
+        message: `core ${MO}, last error ${IO};${kO}`,
+        details: aO
       }
     }
-  },
-  44422: (ww, Pw, Uw) => {
-    Uw.r(Pw), Uw.d(Pw, {
-      AchievementClientState: () => Ww,
-      achievementClientState: () => aw
-    });
-    var Fw = Uw(166),
-      Dw = Uw(25),
-      uw = Uw(38034),
-      jw = Uw(42150),
-      pw = Uw(41611),
-      ow = Uw(4498),
-      Lw = Uw(44464),
-      Kw = Uw(44455),
-      tw = Uw(44431),
-      ew = Uw(44437),
-      Qw = Uw(44444),
-      hw = Uw(2629),
-      Ew = Uw(1784),
-      Zw = Uw(1793);
-    class gw {
-      constructor() {
-        this.listeners = new Set, this.held = []
+    class bO {
+      constructor(OO, DO, MO) {
+        let TO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        this.core = OO, this.memory = DO, this.handlers = MO, this.webGpu = TO, this.rings = void 0, this.lastHeader = null, this.lastFrameKind = "none", this.coreReturnedMs = 0, this.stopped = !1, this.netKept = 0, this.keptFrames = 0, this.headerBuffer = null, this.header = new Uint32Array(0), this.loadCountsBuffer = null, this.loadCounts = new Uint32Array(0), this.unsentUiPrefs = null, this.eventWalker = null, this.netOffsets = [], this.frameEvents = {
+          ptr: 0,
+          len: 0,
+          net: cO,
+          netOffsets: this.netOffsets,
+          kind: "none"
+        }, this.unsentEnvPrefs = null, this.unsentLookPrefs = null, this.envEvents = [], this.graceEvents = [], this.unsentOptions = [], this.optionsDropped = 0, this.drawsHeld = !1, this.gameHost = null, this.atSendsStop = !1, this.rings = new aO(OO, DO)
       }
-      subscribe(ww) {
-        return this.listeners.add(ww), this.held.length > 0 && queueMicrotask((() => {
-          const ww = this.held;
-          this.held = [];
-          for (const Pw of ww) this.tell(Pw)
-        })), () => {
-          this.listeners.delete(ww)
-        }
+      get netKeptFrames() {
+        return this.keptFrames
       }
-      emit(ww) {
-        0 === this.listeners.size ? this.held.push(ww) : this.tell(ww)
+      get netWrittenSinceFrame() {
+        return this.rings.net.cursor - this.netKept
       }
-      dropHeld() {
-        this.held = []
+      hasPendingCommands() {
+        return this.rings.cmd.cursor > 0
       }
-      tell(ww) {
-        for (const Pw of this.listeners) Pw(ww)
-      }
-    }
-    class Ww {
-      constructor(ww) {
-        let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : uw.f;
-        this.sender = ww, this.st = Pw, this.snapshot = void 0, this.listeners = new Set, this.unlocks = new gw, this.backfills = new gw, this.claimed = new gw, this.announced = new Set, this.stopWatchingClaimXp = null, this.snapshot = this.buildSnapshot(nw())
-      }
-      getSnapshot() {
-        return this.snapshot
-      }
-      subscribe(ww) {
-        return this.listeners.add(ww), this.stopWatchingClaimXp ??= (0, ew.c)((() => {
-          this.snapshot = this.buildSnapshot(this.snapshot), this.notify()
-        })), () => {
-          var Pw;
-          (this.listeners.delete(ww), 0 === this.listeners.size) && (null === (Pw = this.stopWatchingClaimXp) || void 0 === Pw || Pw.call(this), this.stopWatchingClaimXp = null)
-        }
-      }
-      onUnlock(ww) {
-        return this.unlocks.subscribe(ww)
-      }
-      onBackfill(ww) {
-        return this.backfills.subscribe(ww)
-      }
-      onClaimed(ww) {
-        return this.claimed.subscribe(ww)
-      }
-      setRequestSender(ww) {
-        const Pw = this.sender;
-        return this.sender = ww, Pw
-      }
-      applyServerMessage(ww) {
-        const Pw = (0, jw.m)(ww);
-        Pw && this.apply(Pw)
-      }
-      setShowcase(ww) {
-        return ww.length <= pw.d && new Set(ww).size === ww.length && ww.every((ww => Object.hasOwn(this.snapshot.unlocks, ww) && null !== this.snapshot.shown.getDefinition(ww))) && this.sendShown({
-          achKind: "setShowcase",
-          achKeys: [...ww]
-        }, {
-          ...this.snapshot,
-          showcase: [...ww]
-        })
-      }
-      claim(ww) {
-        const Pw = [...new Set(ww)].filter((ww => this.snapshot.claimable.includes(ww)));
-        let Uw = !1;
-        for (let Fw = 0; Fw < Pw.length; Fw += jw.e) {
-          const ww = Pw.slice(Fw, Fw + jw.e);
-          if (!this.sendShown({
-              achKind: "claim",
-              achKeys: ww
-            }, this.withClaimed(ww))) break;
-          Uw = !0
-        }
-        return Uw
-      }
-      claimAll(ww) {
-        const Pw = this.snapshot.claimable.filter((Pw => {
-          var Uw;
-          return null === ww || (null === (Uw = (0, ow.l)(Pw)) || void 0 === Uw ? void 0 : Uw.scope) === ww
-        }));
-        return Pw.length > 0 && this.sendShown({
-          achKind: "claimAll",
-          achScope: ww
-        }, this.withClaimed(Pw))
-      }
-      sendShown(ww, Pw) {
-        const Uw = this.snapshot;
-        return this.snapshot = Pw, this.notify(), !!this.sender.send(ww) || (this.snapshot === Pw && (this.snapshot = Uw, this.notify()), !1)
-      }
-      apply(ww) {
-        switch (ww.achKind) {
-          case "snapshot":
-            return void this.applySnapshot(ww);
-          case "unlock":
-            return void this.applyUnlock(ww);
-          case "claimed": {
-            const Pw = (0, tw.b)(ww);
-            return this.markClaimed(Pw.keys), this.claimed.emit(Pw), void Dw.l.Kt("achievementsClaimed")
-          }
-          case "progress":
-            return this.snapshot = this.buildSnapshot({
-              ...this.snapshot,
-              hasRecord: !0,
-              counters: {
-                ...this.snapshot.counters,
-                ...ww.achCounters
-              }
-            }), void this.notify();
-          case "seeded":
-            for (const Pw of ww.achKeys) this.announced.add(Pw);
-            return void this.backfills.emit({
-              scope: ww.achScope,
-              keys: ww.achKeys
-            });
-          case "levelUp":
-            return;
-          case "ui":
-            return void this.applyShown(ww.achShown)
-        }
-      }
-      applyShown(ww) {
-        const Pw = !ww;
-        if (Pw !== (!0 === this.snapshot.hidden) || this.snapshot.hasRecord) {
-          if (this.announced.clear(), Pw)
-            for (const ww of [this.unlocks, this.backfills, this.claimed]) ww.dropHeld();
-          this.snapshot = this.buildSnapshot({
-            ...nw(),
-            ...Pw ? {
-              hidden: !0
-            } : {}
-          }), this.notify()
-        }
-      }
-      applySnapshot(ww) {
-        var Pw;
-        const Uw = ww.achCreatorSet;
-        for (const Fw of this.announced) Object.hasOwn(ww.achUnlocks, Fw) || this.announced.delete(Fw);
-        this.snapshot = this.buildSnapshot({
-          hasRecord: !0,
-          releasedScopes: null !== (Pw = ww.achReleasedScopes) && void 0 !== Pw ? Pw : [],
-          scopes: ww.achScopes,
-          rewardScopes: ww.achRewardScopes,
-          unlocks: sw(ww.achUnlocks),
-          claims: sw(ww.achClaims),
-          counters: sw(ww.achCounters),
-          companions: sw(ww.achCompanions),
-          showcase: ww.achShowcase,
-          creatorGames: ww.achCreatorGames.map((ww => {
-            let {
-              achScope: Pw,
-              achGameName: Uw,
-              achPlayedAt: Fw
-            } = ww;
-            return {
-              scope: Pw,
-              name: Uw,
-              playedAt: Fw
-            }
-          })),
-          creatorSet: Uw && {
-            game: {
-              scope: Uw.achScope,
-              name: Uw.achGameName
-            },
-            achievements: Uw.achAchievements.map((ww => {
-              let {
-                achId: Pw,
-                achTitle: Uw,
-                achDescription: Fw,
-                achTarget: Dw
-              } = ww;
-              return {
-                id: Pw,
-                title: Uw,
-                description: Fw,
-                ...null === Dw ? {} : {
-                  target: Dw
-                }
-              }
-            }))
-          }
-        }), this.notify()
-      }
-      applyUnlock(ww) {
-        const {
-          achKey: Pw
-        } = ww;
-        if (this.announced.has(Pw)) return;
-        this.announced.add(Pw);
-        const Uw = {
-            ...this.snapshot.unlocks,
-            [Pw]: ww.achUnlockedAt
-          },
-          Fw = (0, Lw.e)(this.st, Pw, this.snapshot.showcase),
-          Dw = this.withCreatorGameFirst(Pw, ww.achUnlockedAt),
-          uw = ww.achWith,
-          jw = null === uw ? this.snapshot.companions : {
-            ...this.snapshot.companions,
-            [Pw]: uw
-          };
-        this.snapshot = this.buildSnapshot({
-          ...this.snapshot,
-          hasRecord: !0,
-          unlocks: Uw,
-          showcase: Fw,
-          creatorGames: Dw,
-          companions: jw
-        }), this.notify(), this.unlocks.emit({
-          key: Pw,
-          unlockedAt: ww.achUnlockedAt,
-          companion: uw
-        })
-      }
-      markClaimed(ww) {
-        const Pw = this.withClaimed(ww);
-        Pw !== this.snapshot && (this.snapshot = Pw, this.notify())
-      }
-      withClaimed(ww) {
-        const Pw = ww.filter((ww => !Object.hasOwn(this.snapshot.claims, ww)));
-        if (0 === Pw.length) return this.snapshot;
-        const Uw = Math.floor(Date.now() / 1e3),
-          Fw = sw(this.snapshot.claims);
-        for (const Dw of Pw) Fw[Dw] = Uw;
-        return this.buildSnapshot({
-          ...this.snapshot,
-          claims: Fw
-        })
-      }
-      withCreatorGameFirst(ww, Pw) {
-        var Uw;
-        const {
-          creatorGames: Fw,
-          creatorSet: Dw
-        } = this.snapshot, uw = null === (Uw = (0, ow.l)(ww)) || void 0 === Uw ? void 0 : Uw.scope;
-        if (!Dw || uw !== Dw.game.scope) return Fw;
-        const jw = Fw.filter((ww => ww.scope !== uw));
-        return [{
-          scope: uw,
-          name: Dw.game.name,
-          playedAt: Pw
-        }, ...jw].slice(0, pw.f)
-      }
-      buildSnapshot(ww) {
-        return (0, Qw.b)(ww, this.st)
-      }
-      notify() {
-        for (const ww of this.listeners) ww()
-      }
-    }
-
-    function nw() {
-      return {
-        hasRecord: !1,
-        releasedScopes: Kw.e.releasedSets,
-        scopes: [],
-        rewardScopes: [],
-        unlocks: (0, Fw.m)(),
-        claims: (0, Fw.m)(),
-        counters: (0, Fw.m)(),
-        showcase: [],
-        creatorGames: [],
-        creatorSet: null,
-        companions: (0, Fw.m)()
-      }
-    }
-
-    function sw(ww) {
-      const Pw = (0, Fw.m)();
-      for (const Uw in ww) Pw[Uw] = ww[Uw];
-      return Pw
-    }
-    const aw = new Ww(new class {
-      constructor() {
-        this.sentAtMs = [], this.queued = [], this.queuedFor = null, this.timer = null, Zw.b.subscribe("connectedGameChanged", (() => {
-          (0, Ew.e)().websocketUrl !== this.queuedFor && this.dropQueued()
-        }))
-      }
-      send(ww) {
-        if (null === (0, Ew.e)().websocketUrl) return !1;
-        0 === this.queued.length && (this.queuedFor = (0, Ew.e)().websocketUrl), this.queued.push(ww);
+      framePaces(OO) {
+        if (this.stopped || this.drawsHeld) return !1;
         try {
-          this.flush()
-        } catch (Pw) {
-          return this.dropQueued(), console.warn("Dropped achievement requests made outside a game", Pw), !1
+          return this.core.l_(OO)
+        } catch (DO) {
+          return this.crash(xO, DO), !1
+        }
+      }
+      renderMid(OO) {
+        if (this.stopped || this.drawsHeld || !this.writePendingInput()) return TO.Nb.Refused;
+        try {
+          return this.core.ig(OO, this.rings.input.cursor)
+        } catch (DO) {
+          return this.crash(xO, DO), TO.Nb.Refused
+        }
+      }
+      midRefusal(OO) {
+        if (this.stopped || this.drawsHeld || void 0 === this.core.K4) return PO;
+        try {
+          return this.core.K4(OO)
+        } catch (DO) {
+          return this.crash(xO, DO), PO
+        }
+      }
+      get isStopped() {
+        return this.stopped
+      }
+      frame(OO, DO) {
+        var MO;
+        let HO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        if (this.stopped) return !1;
+        if (!this.writePendingInput()) return !1;
+        const {
+          input: IO,
+          net: uO,
+          worker: kO,
+          cmd: aO
+        } = this.rings, QO = uO.cursor, LO = DO && !this.drawsHeld;
+        let gO = TO.K.Fatal;
+        const PO = IO.cursor,
+          pO = kO.cursor,
+          wO = aO.cursor;
+        let ZO, KO = null;
+        const UO = this.handlers.onSends;
+        try {
+          const DO = (LO ? TO.ab.Draws : 0) | (HO ? TO.ab.NetAll : 0) | (UO ? TO.ab.StopForSends : 0);
+          gO = (0, EO.f)((() => {
+            let MO = this.core.frame(OO, PO, uO.cursor, pO, DO, wO);
+            for (; MO === TO.nd && UO;) {
+              var SO;
+              if (ZO ??= null === (SO = this.gameHost) || void 0 === SO ? void 0 : SO.takeFault(), void 0 === ZO && !this.takeSends(UO)) return TO.K.Fatal;
+              MO = this.core.hg()
+            }
+            return MO
+          }))
+        } catch (BO) {
+          KO = {
+            error: BO
+          }
+        }
+        this.coreReturnedMs = performance.now(), ZO ??= null === (MO = this.gameHost) || void 0 === MO ? void 0 : MO.takeFault();
+        const sO = this.stopped || null !== KO || void 0 !== ZO;
+        this.rings.reset(sO ? IO.cursor : PO, sO ? kO.cursor : pO, sO ? aO.cursor : wO);
+        const jO = null === KO && void 0 === ZO,
+          eO = jO && !this.stopped && gO === TO.K.Fatal && 0 === this.core.CP(),
+          yO = jO && !eO ? this.headerView() : null,
+          iO = eO ? {
+            ...null !== (YO = this.lastHeader) && void 0 !== YO ? YO : (0, TO.ue)(new Uint32Array(TO.db)),
+            status: TO.K.Fatal,
+            lastError: TO.I.CoreBusy,
+            lastErrorDetail: 0
+          } : null === yO ? null : (0, TO.ue)(yO);
+        var YO;
+        null !== iO && (this.lastHeader = iO);
+        const WO = null !== iO && gO !== TO.K.Fatal,
+          fO = WO && null !== yO ? yO[TO.gb.NetInKept] : 0,
+          NO = WO && fO <= QO && fO % 4 === 0 ? fO : null;
+        var lO, dO;
+        null !== iO && null !== NO && gO === TO.K.Errors && (null === (lO = (dO = this.handlers).onErrors) || void 0 === lO || lO.call(dO, iO));
+        const qO = null === NO ? cO : this.readEvents(QO);
+        if (uO.consume(QO - (null !== NO && void 0 !== NO ? NO : 0)), this.netKept = null !== NO && void 0 !== NO ? NO : 0, this.keptFrames = this.netKept > 0 ? this.keptFrames + 1 : 0, null !== KO) return this.crash(xO, void 0 === ZO || ZO instanceof SO.d ? KO.error : ZO), !1;
+        if (void 0 !== ZO || null === iO) return this.crashOn(xO, ZO), !1;
+        if (eO) return this.crash(XO, null), !1;
+        const hO = this.headerView()[TO.gb.FrameDraw];
+        if (this.lastFrameKind = (0, zO.e)(LO, hO), gO === TO.K.Fatal) return this.crash(XO, null), !1;
+        if (null === NO) return this.crash(CO, `the core kept ${fO} of ${QO} net-in bytes`), !1;
+        if (this.eventWalker) {
+          if (this.stopped) return !1;
+          const OO = this.frameEvents,
+            DO = this.headerView();
+          OO.ptr = DO[TO.gb.EventsPtr], OO.len = DO[TO.gb.EventsLen], OO.net = qO, OO.kind = this.lastFrameKind;
+          try {
+            this.eventWalker(OO)
+          } catch (BO) {
+            return this.crashOn(AO, BO), !1
+          }
+          return this.handEnvEvents()
+        }
+        for (const TO of qO) {
+          if (this.stopped) return !1;
+          try {
+            var rO, JO;
+            null === (rO = (JO = this.handlers).onNetEvent) || void 0 === rO || rO.call(JO, TO)
+          } catch (BO) {
+            return this.crashOn(RO, BO), !1
+          }
+        }
+        return this.handEnvEvents()
+      }
+      handEnvEvents() {
+        for (const HO of this.graceEvents) {
+          if (this.stopped) return !1;
+          try {
+            var OO, DO;
+            null === (OO = (DO = this.handlers).onReconnectGrace) || void 0 === OO || OO.call(DO, HO)
+          } catch (SO) {
+            return this.crashOn(RO, SO), !1
+          }
+        }
+        for (const HO of this.envEvents) {
+          if (this.stopped) return !1;
+          try {
+            var MO, TO;
+            null === (MO = (TO = this.handlers).onEnvEvent) || void 0 === MO || MO.call(TO, HO)
+          } catch (SO) {
+            return this.crashOn(jO, SO), !1
+          }
+        }
+        return !this.stopped
+      }
+      setEventWalker(OO) {
+        this.eventWalker = OO
+      }
+      writePendingInput() {
+        if (this.stopped) return !1;
+        const {
+          input: OO
+        } = this.rings;
+        try {
+          const DO = this.unsentUiPrefs;
+          DO && OO.writeRecord(TO.rb.UiPrefs, 0, DO.nametagCutDistance, 0, (0, TO.ye)(DO)) && (this.unsentUiPrefs = null);
+          const MO = this.unsentEnvPrefs;
+          MO && OO.writeRecord(TO.rb.EnvPrefs, (0, TO.ce)(MO), MO.fogChunks, 0, 0) && (this.unsentEnvPrefs = null);
+          const SO = this.unsentLookPrefs;
+          SO && OO.writeRecord(TO.rb.Sensitivity, 0, SO.mouse, SO.touch, (0, gO.i)(SO.fovPercent)) && (this.unsentLookPrefs = null);
+          let HO = 0;
+          for (const {
+              aux: TO,
+              payload: IO
+            }
+            of this.unsentOptions) {
+            if (!OO.writeOptions(TO, IO)) {
+              if (OO.cursor > 0) break;
+              this.optionsDropped++
+            }
+            HO++
+          }
+          HO > 0 && this.unsentOptions.splice(0, HO)
+        } catch (DO) {
+          return this.crash(wO, DO), !1
         }
         return !0
       }
-      dropQueued() {
-        this.queued.length = 0, null !== this.timer && (clearTimeout(this.timer), this.timer = null)
+      setHoldDraws(OO) {
+        this.drawsHeld = OO
       }
-      flush() {
-        const ww = Date.now();
-        for (; this.sentAtMs.length > 0 && ww - this.sentAtMs[0] >= 1e4;) this.sentAtMs.shift();
-        for (; this.queued.length > 0 && this.sentAtMs.length < 9;) {
-          const Pw = this.queued.shift();
-          hw.gameBridge.send("achievementRequest", Pw), this.sentAtMs.push(ww)
+      setUiPrefs(OO) {
+        this.unsentUiPrefs = {
+          ...OO
         }
-        this.queued.length > 0 && null === this.timer && (this.timer = setTimeout((() => {
-          this.timer = null;
-          try {
-            this.flush()
-          } catch (ww) {
-            this.dropQueued(), console.warn("Dropped achievement requests", ww)
-          }
-        }), this.sentAtMs[0] + 1e4 - ww))
       }
-    })
-  },
-  44455: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => Kw,
-      g: () => ow,
-      k: () => Lw
-    });
-    var Fw = Uw(38042),
-      Dw = Uw(4508),
-      uw = Uw(4498),
-      jw = Uw(4506);
-
-    function pw(ww) {
-      return (0, Dw.d)() || Fw.j.includes(ww)
-    }
-
-    function ow(ww, Pw) {
-      let Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
-      return (0, Dw.d)() || (0, Fw.h)(ww, Pw, Uw)
-    }
-
-    function Lw(ww, Pw) {
-      return Pw === jw.cb || (0, uw.j)(Pw) || ("all" === ww || ww.includes(Pw)) && pw(Pw)
-    }
-    const Kw = {
-      writes: !0,
-      ui: !0,
-      disabledScopes: [],
-      releasedSets: (0, Dw.d)() ? "all" : [],
-      reason: "",
-      by: "",
-      changedAtMs: 0
-    };
-    new Set(Object.keys(Kw)), new Set(["rewards", "unreleasedSets", "playXpRates"])
-  },
-  41190: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => Dw,
-      e: () => Ew,
-      g: () => hw,
-      h: () => tw
-    });
-    var Fw = Uw(38945);
-    const Dw = !1,
-      uw = 12e3,
-      jw = 101,
-      pw = Fw.b,
-      ow = (() => {
-        const ww = (uw / 1e3) ** (1 / (jw - 2)),
-          Pw = 1e3 / pw,
-          Uw = [0, 0];
-        for (let Fw = 2; Fw <= jw; Fw++) Uw.push(Uw[Fw - 1] + Math.round(Pw * ww ** (Fw - 2)) * pw);
-        return Uw
-      })();
-
-    function Lw(ww) {
-      return ww < jw ? ow[ww + 1] - ow[ww] : uw
-    }
-
-    function Kw(ww) {
-      return ww <= jw ? ow[Math.max(ww, 1)] : ow[jw] + (ww - jw) * uw
-    }
-
-    function tw(ww) {
-      let Pw;
-      if (ww >= ow[jw]) Pw = jw + Math.floor((ww - ow[jw]) / uw);
-      else
-        for (Pw = 1; ow[Pw + 1] <= ww;) Pw++;
-      return {
-        level: Pw,
-        xpIntoLevel: ww - Kw(Pw),
-        xpForNextLevel: Lw(Pw)
+      setEnvPrefs(OO) {
+        this.unsentEnvPrefs = {
+          ...OO
+        }
       }
-    }
-    const ew = [
-        ["plain", 1],
-        ["bronze", 10],
-        ["silver", 20],
-        ["gold", 30],
-        ["diamond", 40],
-        ["emerald", 60],
-        ["amethyst", 80],
-        ["ruby", 100]
-      ],
-      Qw = {
-        plain: "#959eab",
-        bronze: "#e3965a",
-        silver: "#aac6ea",
-        gold: "#f5d142",
-        diamond: "#66e6f5",
-        emerald: "#5fe08a",
-        amethyst: "#c79bff",
-        ruby: "#ff6b81"
-      };
-
-    function hw(ww) {
-      return Qw[function(ww) {
-        var Pw;
-        return (null !== (Pw = ew.findLast((Pw => {
-          let [, Uw] = Pw;
-          return ww >= Uw
-        }))) && void 0 !== Pw ? Pw : ew[0])[0]
-      }(ww)]
-    }
-    const Ew = "trophy"
-  },
-  41611: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => ow,
-      d: () => pw,
-      e: () => ew,
-      f: () => Lw,
-      j: () => Qw
-    });
-    var Fw = Uw(166),
-      Dw = Uw(4498),
-      uw = Uw(4506),
-      jw = Uw(4489);
-    const pw = 3,
-      ow = 64,
-      Lw = 20,
-      Kw = 64,
-      tw = 1;
-    new Set(["unlocks", "claims", "counters", "modesPlayed", "showcase", "showcaseChosenAt", "creatorGames", "seeds", "companions", "announcedOutOfGame", "schema"]), new Set(["equippedTitle", "levelRewardsClaimed", "playXpRate", "pinned"]);
-
-    function ew() {
-      return {
-        unlocks: (0, Fw.m)(),
-        claims: (0, Fw.m)(),
-        counters: (0, Fw.m)(),
-        modesPlayed: [],
-        showcase: [],
-        showcaseChosenAt: 0,
-        creatorGames: [],
-        seeds: (0, Fw.m)(),
-        companions: (0, Fw.m)(),
-        announcedOutOfGame: [],
-        schema: tw,
-        unknownFields: (0, Fw.m)()
+      setLookPrefs(OO) {
+        this.unsentLookPrefs = {
+          ...OO
+        }
       }
-    }
-
-    function Qw(ww) {
-      const Pw = new Set(ww.filter((ww => {
-          var Pw;
-          return "string" === typeof ww && (null === (Pw = (0, Dw.l)(ww)) || void 0 === Pw ? void 0 : Pw.scope) === uw.cb
-        }))),
-        Uw = jw.g.filter((ww => Pw.has(ww)));
-      return [...new Set([...Uw, ...Pw])].slice(0, Kw)
-    }
-  },
-  44447: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => Ew
-    });
-    var Fw = Uw(166),
-      Dw = Uw(44455),
-      uw = Uw(4498),
-      jw = Uw(38034),
-      pw = Uw(4506);
-
-    function ow(ww) {
-      return (0, pw.bb)(ww, Number.POSITIVE_INFINITY)
-    }
-
-    function Lw(ww) {
-      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ow(ww)).reduce(((Pw, Uw) => Pw + (0, pw.$)(ww.achievements[Uw])), 0)
-    }
-
-    function Kw(ww, Pw, Uw) {
-      return ow(ww).filter((Fw => {
-        const Dw = ww.achievements[Fw].progress;
-        return (null === Dw || void 0 === Dw ? void 0 : Dw.counter) === Pw && Dw.target > Uw
-      }))
-    }
-
-    function tw(ww) {
-      const Pw = Pw => (0, Dw.g)(ww.scope, Pw),
-        Uw = Pw => (0, Dw.g)(ww.scope, Pw, "counter");
-      return Object.keys(ww.achievements).every(Pw) && Object.keys(ww.counters).every(Uw) ? ww : {
-        ...ww,
-        achievements: (0, Fw.n)(ww.achievements, Pw),
-        counters: (0, Fw.n)(ww.counters, Uw)
+      queueOptions(OO, DO) {
+        return !this.isStopped && (DO.byteLength > TO.dc.PayloadMaxBytes ? (this.optionsDropped++, !1) : (this.unsentOptions.push({
+          aux: OO,
+          payload: DO
+        }), !0))
       }
-    }
-    class ew {
-      constructor(ww, Pw) {
-        this.shown = void 0, this.scopes = void 0, this.isScopeShown = ww => (0, uw.j)(ww) || null !== this.shown.getAchievementSet(ww), this.isKeyShown = ww => {
-          var Pw;
-          const Uw = null === (Pw = (0, uw.l)(ww)) || void 0 === Pw ? void 0 : Pw.scope;
-          return void 0 !== Uw && ((0, uw.j)(Uw) || null !== this.shown.getDefinition(ww))
-        }, this.isCounterShown = ww => {
-          const Pw = (0, uw.l)(ww);
-          if (!Pw) return !1;
-          if ((0, uw.j)(Pw.scope)) return !0;
-          const Uw = this.shown.getAchievementSet(Pw.scope);
-          return null !== Uw && Object.hasOwn(Uw.counters, Pw.name)
-        };
-        const Uw = ww.sets.filter((Uw => Uw !== ww.globalSet && (0, Dw.k)(Pw, Uw.scope))).map(tw),
-          Fw = function(ww, Pw) {
-            const Uw = Pw.reduce(((ww, Pw) => ww + ow(Pw).length), 0),
-              Fw = Pw.filter((ww => ow(ww).length > 0)).length,
-              Dw = [...Kw(ww, "achievements_unlocked", Uw), ...Kw(ww, "games_mastered", Fw)],
-              uw = ow(ww).flatMap((Pw => {
-                const Uw = ww.achievements[Pw].progress;
-                return "achievement_xp" === (null === Uw || void 0 === Uw ? void 0 : Uw.counter) ? [{
-                  id: Pw,
-                  target: Uw.target
-                }] : []
-              })).sort(((ww, Pw) => ww.target - Pw.target)),
-              jw = ow(ww).filter((ww => !Dw.includes(ww) && !uw.some((Pw => Pw.id === ww))));
-            let tw = Lw(ww, jw) + Pw.reduce(((ww, Pw) => ww + Lw(Pw)), 0),
-              ew = 0;
-            for (; ew < uw.length && uw[ew].target <= tw;) tw += (0, pw.$)(ww.achievements[uw[ew].id]), ew++;
-            if (Dw.push(...uw.slice(ew).map((ww => ww.id))), 0 === Dw.length) return ww;
-            const Qw = {
-              ...ww.achievements
-            };
-            for (const pw of Dw) delete Qw[pw];
-            return {
-              ...ww,
-              achievements: Qw
-            }
-          }(tw(ww.globalSet), Uw),
-          ew = [Fw, ...Uw],
-          Qw = ew.length === ww.sets.length && ew.every((Pw => ww.sets.includes(Pw)));
-        this.shown = Qw ? ww : new jw.d(ew), this.scopes = ew.map((ww => {
-          let {
-            scope: Pw
-          } = ww;
-          return Pw
+      setChunkCap(OO) {
+        return this.callCore("setChunkCap", null, (DO => DO.yOO(OO)))
+      }
+      shedMemory(OO) {
+        const DO = this.callCore("shedMemory", null, (DO => DO.cOO(OO)));
+        return 0 === DO ? null : DO
+      }
+      releaseLeftGame() {
+        this.callCore("releaseLeftGame", void 0, (OO => {
+          OO.QOO()
         }))
       }
-    }
-    const Qw = new WeakMap,
-      hw = 16;
-
-    function Ew(ww, Pw) {
-      const Uw = "all" === Pw ? "*" : [...Pw].sort().join(",");
-      let Fw = Qw.get(ww);
-      Fw || (Fw = new Map, Qw.set(ww, Fw));
-      let Dw = Fw.get(Uw);
-      return Dw || (Fw.size >= hw && Fw.clear(), Dw = new ew(ww, Pw), Fw.set(Uw, Dw)), Dw
+      addDistanceInUse() {
+        const OO = this.callCore("addDistanceInUse", null, (OO => OO.Y1()));
+        return 0 === OO ? null : OO
+      }
+      setChunkAddDistance(OO, DO) {
+        return this.callCore("setChunkAddDistance", !1, (MO => MO.eOO(OO, DO)))
+      }
+      setGameHost(OO) {
+        return this.callCore("setGameHost", !1, (DO => (DO.N_(OO), this.gameHost = OO, !0)))
+      }
+      setAntiCheatProbes(OO) {
+        return this.callCore("setAntiCheatProbes", !1, (DO => DO.ROO(OO)))
+      }
+      setAmbientOcclusion(OO) {
+        this.callCore("setAmbientOcclusion", void 0, (DO => {
+          DO.AOO(OO)
+        }))
+      }
+      setPoseLod(OO) {
+        this.callCore("setPoseLod", void 0, (DO => {
+          DO.fOO(OO)
+        }))
+      }
+      setReleaseHiddenDayNight(OO) {
+        this.callCore("setReleaseHiddenDayNight", void 0, (DO => {
+          DO.RJ(OO)
+        }))
+      }
+      setDebugLog(OO, DO) {
+        this.callCore(JO, void 0, (MO => {
+          MO.Wg(OO, DO)
+        }))
+      }
+      takeDebugLog(OO) {
+        return this.callCore(JO, [], (DO => DO.fg(OO)))
+      }
+      setTextureLayers(OO) {
+        return this.callCore("setTextureLayers", !1, (DO => DO.hOO(OO)))
+      }
+      setBlockColours(OO) {
+        let {
+          blocks: DO,
+          counts: MO,
+          values: TO
+        } = OO;
+        return this.callCore("setBlockColours", !1, (OO => OO.gJ(DO, MO, TO)))
+      }
+      terrainTextureNames() {
+        return this.callCore(BO, [], (OO => OO.oOO()))
+      }
+      setTerrainTextures(OO, DO, MO, TO) {
+        return this.callCore(BO, !1, (SO => SO.qOO(OO, MO, DO, TO)))
+      }
+      setShaderPack(OO, DO, MO, TO, SO, HO) {
+        return this.callCore(mO, !1, (IO => {
+          var uO, kO;
+          return null !== (uO = null === (kO = IO.lOO) || void 0 === kO ? void 0 : kO.call(IO, OO, DO, MO, TO, SO, HO)) && void 0 !== uO && uO
+        }))
+      }
+      setShaderPackPreset(OO, DO) {
+        return this.callCore(mO, !1, (MO => {
+          var TO, SO;
+          return null !== (TO = null === (SO = MO.iR) || void 0 === SO ? void 0 : SO.call(MO, OO, DO)) && void 0 !== TO && TO
+        }))
+      }
+      warmBeforeJoin(OO, DO) {
+        DO !== oO.Joined && (0, QO.d)(this.webGpu) || this.callCore(tO, void 0, (MO => {
+          var TO;
+          null === (TO = MO.i_) || void 0 === TO || TO.call(MO, OO, DO)
+        }))
+      }
+      firstViewTerrainCodes() {
+        return this.callCore(tO, null, (OO => {
+          var DO, MO;
+          return null !== (DO = null === (MO = OO.Y_) || void 0 === MO ? void 0 : MO.call(OO)) && void 0 !== DO ? DO : null
+        }))
+      }
+      sunShadowWantedTextures() {
+        return this.callCore(FO, null, (OO => {
+          var DO, MO;
+          return null !== (DO = null === (MO = OO.BOO) || void 0 === MO ? void 0 : MO.call(OO)) && void 0 !== DO ? DO : null
+        }))
+      }
+      setSunShadowTexture(OO, DO, MO, TO, SO) {
+        this.callCore(FO, void 0, (HO => {
+          var IO;
+          null === (IO = HO.dOO) || void 0 === IO || IO.call(HO, OO, DO, MO, TO, SO)
+        }))
+      }
+      takeSunShadowWarnings() {
+        return this.callCore(FO, [], (OO => {
+          var DO, MO;
+          return null !== (DO = null === (MO = OO.FOO) || void 0 === MO ? void 0 : MO.call(OO)) && void 0 !== DO ? DO : []
+        }))
+      }
+      sunShadowsHeld() {
+        return this.callCore(FO, null, (OO => {
+          var DO, MO;
+          return null !== (DO = null === (MO = OO.mOO) || void 0 === MO ? void 0 : MO.call(OO)) && void 0 !== DO ? DO : null
+        }))
+      }
+      shaderPackSpotFrames() {
+        return this.callCore(pO, null, (OO => {
+          var DO, MO;
+          return null !== (DO = null === (MO = OO.rOO) || void 0 === MO ? void 0 : MO.call(OO)) && void 0 !== DO ? DO : null
+        }))
+      }
+      callCore(OO, DO, MO) {
+        if (this.stopped) return DO;
+        try {
+          return MO(this.core)
+        } catch (TO) {
+          return this.crash(OO, TO), DO
+        }
+      }
+      readEvents(OO) {
+        this.netOffsets.length = 0;
+        const DO = this.headerView(),
+          MO = DO[TO.gb.EventsPtr],
+          SO = DO[TO.gb.EventsLen];
+        if (this.envEvents.length = 0, this.graceEvents.length = 0, 0 === SO) return cO;
+        const HO = [],
+          IO = this.memory().buffer;
+        if (MO % 4 !== 0 || MO + SO > IO.byteLength) return this.crash(rO, `events of ${SO} bytes at ${MO} outside ${IO.byteLength} bytes of memory`), cO;
+        const uO = new DataView(IO, MO, SO),
+          kO = this.rings.net,
+          aO = (DO, MO) => DO + MO <= OO ? kO.copyWritten(DO, MO) : null;
+        let QO = 0;
+        for (; QO < SO;) {
+          const OO = QO + TO.W,
+            DO = OO <= SO ? uO.getUint32(QO, !0) : -1,
+            kO = DO >>> 16;
+          if (DO < 0 || kO > SO - OO) return this.crash(rO, `event record at ${QO} overruns its ${SO} bytes`), cO;
+          const jO = 65535 & DO,
+            eO = DO => uO.getUint32(OO + 4 * DO, !0);
+          if (jO === TO.Y.RawMessage) {
+            const OO = kO >= TO.Lc.BYTES ? 65535 & eO(1) : -1,
+              DO = OO === TO.Lc.STRING_TYPE,
+              MO = kO === (DO ? TO.Lc.STRING_TYPE_BYTES : TO.Lc.BYTES) ? aO(eO(2), eO(3)) : null,
+              SO = DO && MO ? aO(eO(4), eO(5)) : null;
+            if (!MO || DO && !SO) return this.crash(rO, `RawMessage at ${QO} of ${kO} bytes names bytes outside net-in`), cO;
+            this.netOffsets.push(QO), HO.push({
+              type: "message",
+              conn: eO(0),
+              xu: OO,
+              payloadKind: eO(1) >>> 16,
+              payload: MO,
+              stringType: SO ? vO.decode(SO) : null
+            })
+          } else if (jO === TO.Y.CoreErrors) {
+            var LO, gO;
+            const OO = kO >= 4 ? eO(0) : -1;
+            if (OO < 0 || OO > TO.E.PAIRS_MAX || kO !== 4 * (TO.E.FIXED_WORDS + TO.E.PAIR_WORDS * OO)) return this.crash(rO, `CoreErrors at ${QO} of ${kO} bytes`), cO;
+            const DO = [];
+            for (let MO = 0; MO < OO; MO++) DO.push({
+              code: eO(1 + 2 * MO),
+              detail: eO(2 + 2 * MO)
+            });
+            null === (LO = (gO = this.handlers).onCoreErrors) || void 0 === LO || LO.call(gO, DO, eO(1 + 2 * OO))
+          } else if (jO === TO.Y.RenderReload) {
+            var zO, EO;
+            if (kO !== TO.Wc.BYTES) return this.crash(rO, `RenderReload at ${QO} of ${kO} bytes`), cO;
+            null === (zO = (EO = this.handlers).onRenderReload) || void 0 === zO || zO.call(EO, eO(0), eO(1), eO(2))
+          } else if (jO === TO.Y.JoinPreloadEnded) {
+            var PO, xO;
+            if (kO !== TO.vb.BYTES) return this.crash(rO, `JoinPreloadEnded at ${QO} of ${kO} bytes`), cO;
+            null === (PO = (xO = this.handlers).onJoinPreloadEnded) || void 0 === PO || PO.call(xO, {
+              chunks: eO(TO.vb.CHUNKS),
+              bytes: eO(TO.vb.BYTES_HELD),
+              asked: eO(TO.vb.ASKED),
+              replaced: eO(TO.vb.REPLACED),
+              dropped: eO(TO.vb.DROPPED)
+            })
+          } else if (jO === TO.Y.Images) {
+            var XO, pO;
+            null === (XO = (pO = this.handlers).onImages) || void 0 === XO || XO.call(pO, new Uint8Array(IO.slice(MO + OO, MO + OO + kO)))
+          } else if (jO === TO.Y.ModelRequests)
+            for (let MO = 0; MO < kO >>> 2; MO++) {
+              var wO, CO;
+              null === (wO = (CO = this.handlers).onModelRequest) || void 0 === wO || wO.call(CO, eO(MO))
+            } else if (jO === TO.Y.ModelTaken) {
+              var ZO, KO;
+              if (kO < 4) return this.crash(rO, `ModelTaken at ${QO} of ${kO} bytes`), cO;
+              const OO = new Uint32Array((kO >>> 2) - 1);
+              for (let DO = 0; DO < OO.length; DO++) OO[DO] = eO(1 + DO);
+              null === (ZO = (KO = this.handlers).onModelTaken) || void 0 === ZO || ZO.call(KO, eO(0), OO)
+            } else if (jO === TO.Y.TerrainTexturesWanted) {
+            var UO, sO;
+            if (0 !== kO) return this.crash(rO, `TerrainTexturesWanted at ${QO} of ${kO} bytes`), cO;
+            null === (UO = (sO = this.handlers).onTerrainTexturesWanted) || void 0 === UO || UO.call(sO)
+          } else if (jO === TO.Y.KeepAliveDue) {
+            var AO, RO;
+            if (kO > TO.yb) return this.crash(rO, `KeepAliveDue at ${QO} of ${kO} bytes`), cO;
+            null === (AO = (RO = this.handlers).onKeepAlive) || void 0 === AO || AO.call(RO, new Uint8Array(IO, MO + OO, kO).slice())
+          } else if (jO === TO.Y.ConnectionState) {
+            if (kO !== TO.v) return this.crash(rO, `ConnectionState at ${QO} of ${kO} bytes`), cO;
+            this.netOffsets.push(QO), HO.push({
+              type: "connection",
+              conn: eO(0),
+              phase: eO(1),
+              code: 0 | eO(2)
+            })
+          } else if (jO === TO.Y.EnvLighting || jO === TO.Y.SkyImages) {
+            if (kO !== (jO === TO.Y.EnvLighting ? TO.S : TO.sd)) return this.crash(rO, `event ${jO} at ${QO} of ${kO} bytes`), cO;
+            this.envEvents.push({
+              kind: jO,
+              payload: new Uint8Array(IO.slice(MO + OO, MO + OO + kO))
+            })
+          } else if (jO === TO.Y.ReconnectGrace) {
+            if (kO !== TO.nc) return this.crash(rO, `ReconnectGrace at ${QO} of ${kO} bytes`), cO;
+            const OO = eO(2);
+            this.graceEvents.push({
+              conn: eO(0),
+              graceMs: eO(1),
+              sessionBased: 0 !== (OO & TO.Mc.SessionBased),
+              replayOffer: 0 !== (OO & TO.Mc.ReplayOffer)
+            })
+          }
+          QO = OO + (0, TO.re)(kO)
+        }
+        return HO
+      }
+      takeSends(OO) {
+        this.atSendsStop = !0;
+        try {
+          OO()
+        } catch (DO) {
+          this.crashOn(iO, DO)
+        } finally {
+          this.atSendsStop = !1
+        }
+        return !this.stopped
+      }
+      forEachNetOut(OO) {
+        this.forEachOut(KO, "net-out", TO.gb.NetOutPtr, TO.gb.NetOutLen, TO.Zb, 0, ((DO, MO, SO, HO) => {
+          const IO = (0, TO.ke)(MO);
+          IO === TO.$b.Frame ? OO((0, TO.ge)(MO), SO) : this.crash(KO, `net-out record at ${HO} is kind ${IO}, not a frame`)
+        }))
+      }
+      forEachWorkerOut(OO) {
+        this.forEachOut(UO, "worker-out", TO.gb.WorkerOutPtr, TO.gb.WorkerOutLen, TO.Fd, 4, ((DO, MO, SO, HO) => {
+          const IO = 255 & DO,
+            uO = IO === TO.Wd.Init ? this.initOf(SO, HO) : SO;
+          null !== uO && OO(IO, DO >>> 8 & 16777215, uO)
+        }))
+      }
+      initOf(OO, DO) {
+        const MO = this.memory().buffer;
+        if (OO.byteLength !== TO.kb) return this.crash(UO, `worker-out Init record at ${DO} is ${OO.byteLength} bytes, not a view`), null;
+        const SO = new DataView(OO.buffer, OO.byteOffset, TO.kb),
+          HO = SO.getUint32(0, !0),
+          IO = SO.getUint32(4, !0);
+        return HO + IO > MO.byteLength ? (this.crash(UO, `worker-out Init record at ${DO} names ${IO} bytes at ${HO} outside ${MO.byteLength} bytes of memory`), null) : new Uint8Array(MO, HO, IO)
+      }
+      forEachOut(OO, DO, MO, SO, HO, IO, uO) {
+        if (!this.headerReadable()) return;
+        const kO = this.headerView(),
+          aO = kO[MO],
+          QO = kO[SO];
+        if (0 === QO) return;
+        const LO = this.memory().buffer;
+        if (aO % 4 !== 0 || aO + QO > LO.byteLength) return void this.crash(OO, `${DO} of ${QO} bytes at ${aO} outside ${LO.byteLength} bytes of memory`);
+        const gO = new DataView(LO, aO, QO);
+        let zO = 0;
+        for (; zO < QO;) {
+          const MO = zO + HO,
+            SO = MO <= QO ? gO.getUint32(zO + IO, !0) : -1;
+          if (SO < 0 || SO > QO - MO) return void this.crash(OO, `${DO} record at ${zO} overruns its ${QO} bytes`);
+          if (uO(gO.getUint32(zO, !0), gO.getUint32(zO + 4, !0), new Uint8Array(LO, aO + MO, SO), zO), this.stopped) return;
+          zO = MO + (0, TO.re)(SO)
+        }
+      }
+      forEachEvent(OO) {
+        if (this.stopped || null === this.lastHeader) return;
+        const DO = this.headerView(),
+          MO = DO[TO.gb.EventsPtr],
+          SO = DO[TO.gb.EventsLen];
+        if (0 === SO) return;
+        const HO = this.memory().buffer;
+        if (MO % 4 !== 0 || MO + SO > HO.byteLength) return void this.crash(rO, `events of ${SO} bytes at ${MO} outside ${HO.byteLength} bytes of memory`);
+        const IO = new DataView(HO, MO, SO);
+        let uO = 0;
+        for (; uO < SO;) {
+          const DO = uO + TO.W,
+            MO = DO <= SO ? IO.getUint32(uO, !0) : -1,
+            HO = MO >>> 16;
+          if (MO < 0 || HO > SO - DO) return void this.crash(rO, `event record at ${uO} overruns its ${SO} bytes`);
+          OO(65535 & MO, IO, DO, HO), uO = DO + (0, TO.re)(HO)
+        }
+      }
+      crashOn(OO, DO) {
+        DO instanceof SO.d ? this.crash(rO, DO.message) : this.crash(OO, DO)
+      }
+      retire() {
+        this.stopped = !0
+      }
+      crash(OO, DO) {
+        this.stopped || (this.stopped = !0, this.handlers.onCrash({
+          site: OO,
+          error: DO,
+          header: this.lastHeader
+        }))
+      }
+      headerWord(OO) {
+        return this.headerReadable() ? this.headerView()[OO] : 0
+      }
+      headerReadable() {
+        return !this.stopped && (null !== this.lastHeader || this.atSendsStop)
+      }
+      readLoadCounts(OO) {
+        const DO = this.loadCountWords();
+        return null !== DO && (OO.chunksReceived = DO[TO.Ib.ChunksReceived], OO.chunksCancelled = this.headerView()[TO.gb.ChunksCancelled], OO.chunksStored = DO[TO.Ib.ChunksStored], OO.jobsSent = DO[TO.Ib.JobsSent], OO.jobsDone = DO[TO.Ib.JobsDone], OO.jobsInFlight = DO[TO.Ib.JobsInFlight], OO.workersLive = DO[TO.Ib.WorkersLive], OO.workersRetired = DO[TO.Ib.WorkersRetired], !0)
+      }
+      readViewQueuedPrograms() {
+        var OO, DO;
+        const MO = null !== (OO = null === (DO = this.loadCountWords()) || void 0 === DO ? void 0 : DO[TO.Ib.ViewQueuedPrograms]) && void 0 !== OO ? OO : 0;
+        return 0 === MO ? null : MO - 1
+      }
+      readFirstViewWait(OO, DO) {
+        const MO = this.loadCountWords();
+        return null === MO ? null : [MO[TO.Ib.FirstViewLinkMs], MO[TO.Ib.FirstViewTerrainMs], MO[TO.Ib.FirstViewHeldMs], MO[TO.Ib.FirstViewOtherMs], MO[TO.Ib.FirstViewGaps], MO[TO.Ib.FirstViewGapMs], OO, DO]
+      }
+      loadCountWords() {
+        if (this.stopped || null === this.lastHeader) return null;
+        const OO = this.core.Yg();
+        if (0 === OO) return null;
+        const DO = this.memory().buffer;
+        return DO !== this.loadCountsBuffer && (this.loadCountsBuffer = DO, this.loadCounts = new Uint32Array(DO, OO, TO.Ab)), this.loadCounts
+      }
+      headerView() {
+        const OO = this.memory().buffer;
+        return OO !== this.headerBuffer && (this.headerBuffer = OO, this.header = new Uint32Array(OO, this.core.CP(), TO.db)), this.header
+      }
     }
   },
-  44464: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => pw
+  41509: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => IO,
+      f: () => HO
     });
-    var Fw = Uw(4498),
-      Dw = Uw(4506);
+    var TO = MO(7561);
+    let SO = null;
 
-    function uw(ww, Pw) {
-      var Uw, uw;
-      const jw = (0, Fw.l)(Pw),
-        pw = jw && ww.getAchievementSet(jw.scope),
-        ow = null === (Uw = ww.getDefinition(Pw)) || void 0 === Uw || null === (uw = Uw.progress) || void 0 === uw ? void 0 : uw.counter;
-      return pw && void 0 !== ow ? (0, Dw.Y)(pw, ow).map((ww => (0, Fw.f)(pw.scope, ww))) : []
+    function HO(OO) {
+      SO = {
+        scanned: !1
+      };
+      try {
+        return OO()
+      } finally {
+        SO = null
+      }
     }
 
-    function jw(ww, Pw, Uw) {
-      const Fw = ww.indexOf(Pw);
-      return Fw >= 0 && Fw < ww.indexOf(Uw) ? Uw : Pw
+    function IO() {
+      const OO = SO;
+      if (null === OO) return (0, TO.b)();
+      const DO = (0, TO.b)(!OO.scanned);
+      return OO.scanned = !0, DO
+    }
+  },
+  41627: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => TO
+    });
+    const TO = {
+      webgpu: "rust_webgpu",
+      webgl: "rust_webgl2",
+      webgl1: "rust_webgl1"
+    }
+  },
+  41574: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => kO,
+      e: () => HO,
+      i: () => IO
+    });
+    var TO = MO(5660),
+      SO = MO(5653);
+
+    function HO(OO, DO) {
+      if (void 0 === OO.builtIn) return function(OO, DO) {
+        const MO = OO.filter((OO => (0, TO.o)([OO], DO))),
+          SO = OO => MO.some((DO => DO[OO]));
+        return {
+          sceneDepth: SO("sceneDepth"),
+          sunShadow: SO("sunShadow"),
+          airShadow: SO("airShadow")
+        }
+      }(OO.variants, DO);
+      return {
+        sceneDepth: (0, SO.m)(DO) && SO.c[OO.builtIn].sceneDepth,
+        sunShadow: !1,
+        airShadow: !1
+      }
     }
 
-    function pw(ww, Pw, Uw) {
-      const Fw = uw(ww, Pw),
-        Dw = Uw.map((ww => jw(Fw, ww, Pw)));
-      return [...new Set(Dw)]
+    function IO(OO, DO) {
+      return DO && function(OO) {
+        return uO.test(OO)
+      }(OO) ? `${OO}_spot` : OO
+    }
+    const uO = new RegExp(`^(${["builtin","builtin_plantless"].join("|")})_levers\\d+$`);
+
+    function kO(OO) {
+      if (void 0 === OO.builtIn) return "compiled";
+      const DO = OO.plantless ? "builtin_plantless" : "builtin",
+        MO = (0, SO.j)(OO.builtIn);
+      return 0 === MO ? DO : `${DO}_levers${MO}`
+    }
+  },
+  41164: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => uO,
+      h: () => HO,
+      l: () => aO
+    });
+    var TO = MO(6);
+    const SO = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
+
+    function HO(OO) {
+      if (OO instanceof WebAssembly.RuntimeError) return !0;
+      const DO = OO instanceof Error ? OO.stack : void 0;
+      return "string" === typeof DO && SO.test(DO)
+    }
+    const IO = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
+
+    function uO(OO) {
+      var DO;
+      let MO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
+      if (!(OO instanceof Error) || !IO.test(OO.message)) return {};
+      if (!("detached" in MO)) return {
+        arrayBufferDetached: "absent"
+      };
+      return {
+        arrayBufferDetached: (0, TO.T)(null === (DO = (0, TO.K)(MO, "detached")) || void 0 === DO ? void 0 : DO.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
+      }
+    }
+    const kO = 500;
+
+    function aO(OO) {
+      let DO = "[object Object]";
+      try {
+        DO = String(OO)
+      } catch {}
+      if ("[object Object]" !== DO) return DO;
+      try {
+        var MO, TO;
+        return null !== (MO = null === (TO = JSON.stringify(OO)) || void 0 === TO ? void 0 : TO.slice(0, kO)) && void 0 !== MO ? MO : DO
+      } catch {
+        return DO
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

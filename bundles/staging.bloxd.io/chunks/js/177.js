@@ -1,504 +1,360 @@
 export const id = 177;
 export const ids = [177];
 export const modules = {
-  9519: (ww, Pw, Uw) => {
-    Uw.r(Pw), Uw.d(Pw, {
-      default: () => sw
+  44725: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      openMobLineupPreview: () => mO,
+      openMobPreview: () => BO,
+      openPetPreview: () => FO
     });
-    var Fw = Uw(76),
-      Dw = Uw(2030),
-      uw = Uw(821),
-      jw = Uw(2629),
-      pw = Uw(1392),
-      ow = Uw(9498),
-      Lw = Uw(1527),
-      Kw = Uw(1853),
-      tw = Uw(1951),
-      ew = Uw(2014),
-      Qw = Uw(1943),
-      hw = Uw(7016),
-      Ew = Uw(1455),
-      Zw = Uw(9522),
-      gw = Uw(9538),
-      Ww = Uw(1428);
-    const nw = (0, Fw.lazy)((() => (0, gw.d)().then((ww => ({
-      default: ww.FriendsFeedList
-    })))));
+    var TO = MO(43017),
+      SO = MO(43310),
+      HO = MO(44728),
+      IO = MO(43621),
+      uO = MO(43627),
+      kO = MO(43497),
+      aO = MO(44733),
+      QO = MO(45634),
+      LO = MO(45637),
+      gO = MO(41766),
+      zO = MO(44742),
+      EO = MO(44756),
+      PO = MO(44772),
+      xO = MO(44777),
+      XO = MO(44944),
+      pO = MO(44788),
+      wO = MO(3320),
+      CO = MO(45646),
+      ZO = MO(3269);
+    const KO = new Map;
 
-    function sw() {
-      const {
-        t: ww
-      } = (0, Lw.F)(), Pw = (0, ew.useNavigatePreserveSearch)(), Uw = (0, Dw.t)(), {
-        userContext: Zw,
-        isUserContextUpdating: nw
-      } = (0, Ew.b)(), {
-        feed: sw,
-        answer: Aw,
-        refetch: lw
-      } = (0, gw.g)(Zw, nw ? null : gw.f);
-      (0, Fw.useEffect)((() => {
-        jw.gameBridge.send("leaveGame", {
-          reloadPath: null
-        }), pw.b.close({
-          gameState: "landingPage"
-        })
-      }), [Uw.key]);
-      const dw = (0, uw.j)({
-          name: Zw.getPlayerName()
-        }),
-        Hw = () => {
-          const ww = (0, ew.getPreviousLocation)();
-          nw ? (0, ew.navigateToHomePage)() : null === ww || ww.startsWith("/play") ? Pw(dw) : Pw(-1)
-        };
-      (0, hw.e)(Hw);
-      const qw = "answered" === Aw && (null === sw || 0 === sw.entries.length);
-      return (0, Fw.useEffect)((() => {
-        qw && Pw(dw, {
-          replace: !0
-        })
-      }), [qw, Pw, dw]), (0, Ww.jsxs)("div", {
-        className: "FriendsFeedPage",
-        children: [(0, Ww.jsx)("div", {
-          className: "FriendsFeedPageBackground",
-          children: (0, Ww.jsx)("div", {
-            className: "FriendsFeedPageBackgroundTexture",
-            style: {
-              backgroundImage: `url(${ow})`
-            }
-          })
-        }), (0, Ww.jsx)("div", {
-          className: "FriendsFeedPageHeader",
-          children: (0, Ww.jsx)(Qw.e, {
-            onClick: Hw,
-            children: ww("general:back")
-          })
-        }), (0, Ww.jsxs)("div", {
-          className: "FriendsFeedPageBody",
-          children: [(0, Ww.jsx)("h1", {
-            className: "FriendsFeedPageTitle FullyFancyText",
-            children: ww("friendsFeed:title")
-          }), "failed" === Aw && (0, Ww.jsxs)("div", {
-            className: "FriendsFeedPageMessage",
-            children: [(0, Ww.jsx)(Kw.b, {
-              name: "face-dizzy"
-            }), (0, Ww.jsx)("div", {
-              children: ww("friendsFeed:loadFailed")
-            }), (0, Ww.jsx)(Qw.g, {
-              onClick: () => {
-                lw()
-              },
-              children: ww("general:tryAgain")
-            })]
-          }), "waiting" === Aw && (0, Ww.jsx)("div", {
-            className: "FriendsFeedPageMessage",
-            children: (0, Ww.jsx)(tw.d, {})
-          }), sw && sw.entries.length > 0 && (0, Ww.jsx)(aw, {
-            feed: sw
-          })]
-        })]
-      })
+    function UO(OO, DO) {
+      const MO = function(OO) {
+        return OO.flatMap((OO => {
+          var DO;
+          let [MO, TO] = OO;
+          const SO = void 0 === TO || null === (DO = (0, ZO.e)(MO, TO)) || void 0 === DO ? void 0 : DO.attachments;
+          return null !== SO && void 0 !== SO ? SO : []
+        }))
+      }(DO).map((DO => function(OO, DO) {
+        const {
+          modelGlb: MO,
+          texture: TO
+        } = DO, SO = (0, XO.g)(DO), HO = `${(0,pO.i)(MO,TO)}|${SO.keepTransforms}`;
+        let IO = KO.get(HO);
+        return IO || (IO = (0, CO.h)(OO, MO, TO, SO).then(CO.l, (OO => {
+          throw KO.delete(HO), OO
+        })), KO.set(HO, IO)), IO
+      }(OO, DO).then((OO => ({
+        attachment: DO,
+        nodes: OO
+      })), (OO => (console.error(`Mob preview: could not load ${DO.modelGlb}`, OO), null)))));
+      return Promise.all(MO).then((OO => OO.filter((OO => null !== OO))))
     }
+    var sO = MO(7180),
+      AO = MO(45238),
+      RO = MO(45190),
+      jO = MO(45244),
+      eO = MO(45171);
+    MO(45655), MO(43692), MO(45663);
+    const yO = Math.PI - Math.PI / 16,
+      iO = 6,
+      YO = Math.PI / 4;
+    let WO = null;
+    const fO = {},
+      NO = new Map;
 
-    function aw(ww) {
-      let {
-        feed: Pw
-      } = ww;
-      const Uw = (0, Fw.useMemo)((() => (0, Zw.o)(Pw.entries)), [Pw]);
-      return (0, Ww.jsx)(Fw.Suspense, {
-        fallback: (0, Ww.jsx)(tw.d, {}),
-        children: (0, Ww.jsx)(nw, {
-          feed: Pw,
-          entries: Uw,
-          expanded: !0
-        })
-      })
-    }
-  },
-  9522: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => uw,
-      g: () => hw,
-      j: () => jw,
-      k: () => Qw,
-      o: () => ew,
-      s: () => ow
-    });
-    var Fw = Uw(9530),
-      Dw = Uw(472);
-    const uw = {
-      published: "hammer",
-      achievements: "trophy",
-      played: "gamepad",
-      streakMilestone: "fire",
-      streakLost: "heart-crack"
-    };
-
-    function jw(ww, Pw, Uw, Fw) {
-      switch (Pw.ffKind) {
-        case "published": {
-          const ww = Fw.customGamePath({
-            schematicId: Pw.ffSchematicId,
-            urlId: Pw.ffGameUrlId,
-            name: Pw.ffGameName
-          });
-          return {
-            key: "friendsFeed:published",
-            values: {},
-            game: {
-              name: Pw.ffGameName,
-              path: ww
-            }
-          }
-        }
-        case "achievements": {
-          const ww = Pw.ffKeys.map(Fw.achievementTitle).find((ww => null !== ww));
-          if (ww) {
-            const Uw = Pw.ffCount - 1;
-            return Uw > 0 ? {
-              key: "friendsFeed:achievementAndMore",
-              values: {
-                achievement: ww,
-                count: Uw
-              },
-              game: null
-            } : {
-              key: "friendsFeed:achievement",
-              values: {
-                achievement: ww
-              },
-              game: null
-            }
-          }
-          return 1 === Pw.ffCount ? {
-            key: "friendsFeed:achievementsOne",
-            values: {},
-            game: null
-          } : {
-            key: "friendsFeed:achievementsMany",
-            values: {
-              count: Pw.ffCount
-            },
-            game: null
-          }
-        }
-        case "played": {
-          const Uw = Pw.ffPlayed;
-          let uw;
-          var Dw;
-          if ("ffGame" in Uw) uw = null !== (Dw = Fw.bloxdGame(Uw.ffGame)) && void 0 !== Dw ? Dw : {
-            name: ww("friendsFeed:aGame"),
-            path: null
-          };
-          else uw = null === Uw.ffGameName || null === Uw.ffSchematicId ? {
-            name: ww("friendsFeed:aWorld"),
-            path: null
-          } : {
-            name: Uw.ffGameName,
-            path: Fw.customGamePath({
-              schematicId: Uw.ffSchematicId,
-              urlId: Uw.ffGameUrlId,
-              name: Uw.ffGameName
-            })
-          };
-          return null === Pw.ffMinutes ? {
-            key: "friendsFeed:played",
-            values: {},
-            game: uw
-          } : {
-            key: "friendsFeed:playedFor",
-            values: {
-              time: Fw.formatMinutes(Pw.ffMinutes)
-            },
-            game: uw
-          }
-        }
-        case "streakMilestone":
-          return {
-            key: "friendsFeed:streakMilestone", values: {
-              count: Pw.ffDays
-            }, game: null
-          };
-        case "streakLost":
-          return {
-            key: Uw ? "friendsFeed:streakLostYou" : "friendsFeed:streakLost", values: {
-              count: Pw.ffDays
-            }, game: null
-          }
-      }
-    }
-    const pw = "\0";
-
-    function ow(ww, Pw) {
-      return ww(Pw.key, {
-        ...Pw.values,
-        player: `${pw}player${pw}`,
-        game: `${pw}game${pw}`,
-        more: `${pw}more${pw}`
-      }).split(pw).map(((ww, Pw) => Pw % 2 === 1 ? {
-        ffSlot: ww
-      } : {
-        ffText: ww
-      })).filter((ww => !("ffText" in ww) || "" !== ww.ffText))
-    }
-
-    function Lw(ww) {
-      const Pw = new Date(ww);
-      return Pw.setHours(0, 0, 0, 0), Pw.getTime()
-    }
-
-    function Kw(ww) {
-      switch (ww.ffKind) {
-        case "played": {
-          const Pw = ww.ffPlayed;
-          if (!("ffGame" in Pw) && null === Pw.ffSchematicId) return null;
-          const Uw = "ffGame" in Pw ? `g${Pw.ffGame}` : `c${Pw.ffSchematicId}`;
-          return `${ww.ffPlayer}|played|${Uw}|${Lw(ww.ffAt)}`
-        }
-        case "achievements":
-          return `${ww.ffPlayer}|achievements|${Lw(ww.ffAt)}`;
-        default:
-          return null
-      }
-    }
-
-    function tw(ww, Pw) {
-      if ("played" === ww.ffKind && "played" === Pw.ffKind) {
-        const Uw = null === ww.ffMinutes || null === Pw.ffMinutes ? null : ww.ffMinutes + Pw.ffMinutes;
-        return {
-          ...ww,
-          ffAt: Math.max(ww.ffAt, Pw.ffAt),
-          ffMinutes: Uw
-        }
-      }
-      if ("achievements" === ww.ffKind && "achievements" === Pw.ffKind) {
-        const Uw = Array.from(new Set([...ww.ffKeys, ...Pw.ffKeys])).slice(0, Fw.e);
-        return {
-          ...ww,
-          ffAt: Math.max(ww.ffAt, Pw.ffAt),
-          ffKeys: Uw,
-          ffCount: ww.ffCount + Pw.ffCount
-        }
-      }
-      return ww
-    }
-
-    function ew(ww) {
-      const Pw = [],
-        Uw = new Map;
-      for (const Fw of function(ww) {
-          return ww.map((ww => {
-            if ("streakMilestone" !== ww.ffKind && "streakLost" !== ww.ffKind || ww.ffAt % Dw.f !== Dw.f - 1) return ww;
-            const Pw = new Date(ww.ffAt),
-              Uw = new Date(Pw.getUTCFullYear(), Pw.getUTCMonth(), Pw.getUTCDate(), 12).getTime();
-            return {
-              ...ww,
-              ffAt: Math.min(ww.ffAt, Uw)
-            }
-          })).sort(((ww, Pw) => Pw.ffAt - ww.ffAt))
-        }(ww)) {
-        const ww = Kw(Fw),
-          Dw = null === ww ? void 0 : Uw.get(ww);
-        void 0 === Dw ? (null !== ww && Uw.set(ww, Pw.length), Pw.push(Fw)) : Pw[Dw] = tw(Pw[Dw], Fw)
-      }
-      return Pw
-    }
-
-    function Qw(ww) {
-      const Pw = [];
-      for (const Uw of ww) {
-        const ww = Lw(Uw.ffAt),
-          Fw = Pw[Pw.length - 1];
-        (null === Fw || void 0 === Fw ? void 0 : Fw.dayStart) === ww ? Fw.entries.push(Uw) : Pw.push({
-          dayStart: ww,
-          entries: [Uw]
-        })
-      }
-      return Pw
-    }
-
-    function hw(ww, Pw, Uw, Fw) {
-      const Dw = Lw(Fw);
-      if (Uw >= Dw) return ww("friendsFeed:today");
-      const uw = new Date(Dw);
-      return uw.setDate(uw.getDate() - 1), Uw >= uw.getTime() ? ww("friendsFeed:yesterday") : new Date(Uw).toLocaleDateString(Pw, {
-        weekday: "short",
-        month: "short",
-        day: "numeric"
-      })
-    }
-  },
-  9538: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => jw,
-      f: () => pw,
-      g: () => Lw
-    });
-    var Fw = Uw(76),
-      Dw = Uw(1998),
-      uw = Uw(9545);
-
-    function jw() {
-      return Uw.e(178).then((() => Uw(43605)))
-    }
-    const pw = "own";
-
-    function ow(ww, Pw, Uw) {
-      return Dw.e.setFriendsFeedPrivacy(ww, Pw, Uw)
-    }
-
-    function Lw(ww, Pw) {
-      var Uw;
-      const [Lw, Kw] = (0, Fw.useState)(null), [tw, ew] = (0, Fw.useState)(null), Qw = (0, Fw.useRef)({
-        userContext: ww,
-        target: Pw
+    function lO() {
+      if (null !== WO) return WO;
+      const OO = document.createElement("canvas");
+      OO.classList.add("MobPreviewCanvas");
+      const DO = new TO.d(OO, !0, {
+        preserveDrawingBuffer: !0
       });
-      Qw.current = {
-        userContext: ww,
-        target: Pw
-      };
-      const hw = (0, Fw.useRef)(0),
-        Ew = (0, Fw.useCallback)(((ww, Pw) => {
-          const Uw = () => Qw.current.userContext === ww && Qw.current.target === Pw;
-          if (!Uw()) return Promise.resolve(!1);
-          const Fw = ++hw.current;
-          return ew(null), Dw.e.getFriendsFeed(ww, Pw === pw ? null : Pw).then((Dw => {
-            if (Fw !== hw.current || !Uw()) return !1;
-            const uw = null === Dw.ffEntries ? null : {
-              entries: Dw.ffEntries,
-              players: Dw.ffPlayers,
-              isOwn: Pw === pw,
-              viewerName: ww.getPlayerName(),
-              fetchedAt: Date.now()
-            };
-            return Kw({
-              userContext: ww,
-              target: Pw,
-              feed: uw,
-              privacy: Dw.ffPrivacy
-            }), ew(null), !0
-          }), (Dw => (console.error("Failed to get the friends feed", Dw), Fw === hw.current && Uw() && ew({
-            userContext: ww,
-            target: Pw
-          }), !1)))
-        }), []),
-        Zw = (0, Fw.useCallback)((() => {
-          hw.current++
-        }), []),
-        gw = (0, Fw.useCallback)((() => null === Pw ? Promise.resolve(!1) : Ew(ww, Pw)), [ww, Pw, Ew]),
-        {
-          picks: Ww,
-          setPick: nw
-        } = (0, uw.e)(ww, Pw, ow, gw, "Failed to set friends feed privacy");
-      (0, Fw.useEffect)((() => {
-        if (null !== Pw) return jw(), Ew(ww, Pw), Zw
-      }), [ww, Pw, Ew, Zw]);
-      const sw = (null === Lw || void 0 === Lw ? void 0 : Lw.target) === Pw && Lw.userContext === ww ? Lw : null,
-        aw = (0, Fw.useMemo)((() => null !== sw && void 0 !== sw && sw.privacy ? {
-          ...sw.privacy,
-          ...Ww
-        } : null), [sw, Ww]);
-      let Aw = "waiting";
-      return sw ? Aw = "answered" : (null === tw || void 0 === tw ? void 0 : tw.target) === Pw && tw.userContext === ww && (Aw = "failed"), {
-        feed: null !== (Uw = null === sw || void 0 === sw ? void 0 : sw.feed) && void 0 !== Uw ? Uw : null,
-        privacy: aw,
-        answer: Aw,
-        setPrivacy: nw,
-        refetch: gw
-      }
-    }
-  },
-  9545: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => jw
-    });
-    var Fw = Uw(76),
-      Dw = Uw(1813);
-
-    function uw(ww, Pw, Uw) {
-      const Fw = {
-        ...ww
-      };
-      return Fw[Pw] = Uw, Fw
+      DO.YF = (0, wO.f)().YL.engine.YF;
+      const MO = new SO.e(DO);
+      MO.clearColor = new IO.e(0, 0, 0, 0), MO.ambientColor = new IO.d(1, 1, 1);
+      const aO = new HO.d("lg", Math.PI / 2, Math.PI / 2, 1, uO.k.Zero(), MO),
+        QO = new kO.c("light", new uO.k(-.1, 1, -.3), MO);
+      return QO.diffuse = new IO.d(1, 1, 1), QO.specular = new IO.d(1, 1, 1), QO.groundColor = new IO.d(.5, .5, .5), MO.onBeforeCameraRenderObservable.add((() => {
+        const OO = (0, wO.f)();
+        OO.WL && OO.YL.jF.flushWithoutCulling()
+      })), WO = {
+        engine: DO,
+        TO: MO,
+        canvas: OO,
+        camera: aO
+      }, WO
     }
 
-    function jw(ww, Pw, Uw, jw, pw) {
-      const [ow, Lw] = (0, Fw.useState)(null), [Kw, tw] = (0, Fw.useState)(Pw);
-      Kw !== Pw && (tw(Pw), Lw(null));
-      const ew = (0, Fw.useRef)({}),
-        Qw = (0, Fw.useRef)(0),
-        hw = (0, Fw.useRef)(null),
-        Ew = (0, Fw.useRef)({}),
-        Zw = (0, Fw.useRef)(!0);
-      (0, Fw.useEffect)((() => (Zw.current = !0, () => {
-        Zw.current = !1
-      })), []);
-      const gw = (0, Fw.useCallback)(((ww, Pw, Uw) => {
-          Lw((Fw => {
-            const Dw = (null === Fw || void 0 === Fw ? void 0 : Fw.userContext) === ww ? Fw.bySection : {};
-            return {
-              userContext: ww,
-              bySection: uw(Dw, Pw, Uw)
-            }
-          }))
-        }), []),
-        Ww = (0, Fw.useCallback)(((Pw, Fw) => {
-          var ow;
-          const Lw = ++Qw.current;
-          ew.current[Pw] = Lw, gw(ww, Pw, Fw);
-          const Kw = () => ew.current[Pw] === Lw;
-          Ew.current[Pw] = (null !== (ow = Ew.current[Pw]) && void 0 !== ow ? ow : Promise.resolve()).then((() => Uw(ww, Pw, Fw))).then((() => {
-            var Uw;
-            const Dw = (null === (Uw = hw.current) || void 0 === Uw ? void 0 : Uw.userContext) === ww ? hw.current.bySection : {};
-            hw.current = {
-              userContext: ww,
-              bySection: uw(Dw, Pw, Fw)
-            }, Kw() && jw(Pw)
-          }), (Uw => {
-            if (console.error(pw, Pw, Uw), Kw()) {
-              if (Zw.current) {
-                gw(ww, Pw, (() => {
-                  var Uw;
-                  return (null === (Uw = hw.current) || void 0 === Uw ? void 0 : Uw.userContext) === ww ? hw.current.bySection[Pw] : void 0
-                })());
-                const Fw = null === Uw || void 0 === Uw ? void 0 : Uw.errorMessageForUser;
-                Dw.NotificationProvider.showAlertPopup({
-                  title: null !== Fw && void 0 !== Fw ? Fw : "general:error",
-                  confirmText: "general:ok"
-                })
+    function dO(OO) {
+      return fO[OO] ??= (0, xO.l)(OO, lO().TO, !0).catch((DO => {
+        throw delete fO[OO], DO
+      })), fO[OO]
+    }
+
+    function qO(OO) {
+      let DO = NO.get(OO);
+      return DO || (DO = jO.o[OO].loadModel(lO().TO, !1).then((OO => (OO.eZ(!1), OO)), (DO => {
+        throw NO.delete(OO), DO
+      })), NO.set(OO, DO)), DO
+    }
+
+    function hO(OO) {
+      var DO, MO, TO;
+      let {
+        mobType: SO,
+        variation: HO,
+        animation: IO
+      } = OO, kO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, XO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, ZO = arguments.length > 3 ? arguments[3] : void 0;
+      const KO = null !== (DO = null === kO || void 0 === kO ? void 0 : kO.size) && void 0 !== DO ? DO : 1,
+        iO = null !== (MO = null === kO || void 0 === kO ? void 0 : kO.cosmetics) && void 0 !== MO ? MO : [],
+        YO = null !== (TO = null === kO || void 0 === kO ? void 0 : kO.lK) && void 0 !== TO ? TO : null;
+      let WO = !1,
+        fO = null,
+        NO = null;
+      const {
+        engine: hO,
+        TO: rO
+      } = lO(), cO = rO.onBeforeRenderObservable.add((() => {
+        var OO;
+        null === (OO = NO) || void 0 === OO || OO.render(hO.getDeltaTime())
+      })), JO = null === YO ? null : qO(YO).catch((OO => (console.error(`Mob preview: could not load ${YO}`, OO), null)));
+      return Promise.all([dO(SO), JO, UO(lO().TO, iO)]).then((OO => {
+        var DO, MO, TO, UO;
+        let [dO, qO, hO] = OO;
+        if (WO) return;
+        const rO = (0, wO.f)().YL.jF,
+          {
+            hitBoxDimensions: cO
+          } = (0, QO.e)(SO),
+          JO = sO.e / Math.max(cO.height, cO.width);
+        if (fO = (0, xO.f)(SO, JO * KO, !0, !0), rO.setPosition(fO, XO, -cO.height * JO / 2 + (null !== (DO = null === kO || void 0 === kO ? void 0 : kO.lift) && void 0 !== DO ? DO : 0) * sO.f, 0), rO.setRotationEulerY(fO, yO), dO.meshApi instanceof RO.b && iO.length > 0) {
+          for (const [OO, DO] of iO) dO.meshApi.updatePlayerCosmetic(null, fO, OO, DO, !0);
+          ! function(OO, DO) {
+            const MO = (0, wO.f)().YL.jF;
+            for (const {
+                attachment: HO,
+                nodes: IO
               }
-              jw(Pw).then((Uw => {
-                Uw && Zw.current && Kw() && gw(ww, Pw, void 0)
-              }))
+              of OO) {
+              const OO = IO.get(HO.modelNode);
+              if (!OO) {
+                console.error(`Mob preview: attachment node ${HO.modelNode} not found in ${HO.modelGlb}`);
+                continue
+              }
+              let uO = null;
+              try {
+                uO = (0, pO.d)(OO, `${OO.name}Worn`), (0, CO.r)(uO, HO, MO, DO)
+              } catch (SO) {
+                var TO;
+                console.error(`Mob preview: could not wear ${HO.modelNode} of ${HO.modelGlb}`, SO), null === (TO = uO) || void 0 === TO || TO.dispose()
+              }
             }
-          }))
-        }), [ww, Uw, jw, pw, gw]);
-      return {
-        picks: (0, Fw.useMemo)((() => {
-          const Pw = {},
-            Uw = (null === ow || void 0 === ow ? void 0 : ow.userContext) === ww ? ow.bySection : {};
-          for (const ww of Object.keys(Uw)) {
-            const Fw = Uw[ww];
-            void 0 !== Fw && (Pw[ww] = Fw)
-          }
-          return Pw
-        }), [ow, ww]),
-        setPick: Ww
+          }(hO, fO)
+        } else dO.meshApi.updateVariation(fO, SO, null !== HO && void 0 !== HO ? HO : "default");
+        null !== YO && null !== qO && function(OO, DO, MO, TO) {
+          var SO;
+          const HO = jO.o[OO],
+            IO = (0, EO.m)();
+          (0, EO.h)(HO, null === (SO = (0, AO.e)(MO).meshMetadata.heldItemPositionParams) || void 0 === SO ? void 0 : SO.itemOffset, IO);
+          const kO = eO.d * IO.yL.y,
+            QO = IO.usesQuaternion ? IO.quaternion : uO.g.FromEulerVector(IO.rotation),
+            LO = new aO.d(`${DO.name}Hand`, lO().TO);
+          LO.position.lF((0, PO.c)(IO.position, QO, kO, HO.heldModelOffsetY())), LO.rotationQuaternion = QO, LO.yL.set(IO.yL.x, kO, IO.yL.z), DO.clone(`${DO.name}Held`, LO).eZ(!0);
+          const gO = (0, wO.f)().YL.jF;
+          gO.attachTransformNode(LO, TO, gO.getNamedNode(TO, "ArmRightMesh"))
+        }(YO, qO, SO, fO), rO.set(fO, "aOpacity", 1);
+        const BO = null !== (MO = (0, AO.e)(SO).meshMetadata.lifeformTypeForModelOverride) && void 0 !== MO ? MO : SO;
+        NO = new zO.e, NO.thinInstMgr = rO, NO.kF = fO, NO.dF = rO.fW(fO, 0), NO.modelLifeformType = BO, NO.nodeNameAliases = null !== (TO = null === (UO = (0, LO.c)(BO)) || void 0 === UO ? void 0 : UO.nodeNameAliases) && void 0 !== TO ? TO : null, NO.startAnimation(IO, gO.d.Movement), null === ZO || void 0 === ZO || ZO()
+      })).catch((OO => {
+        console.error(`Mob preview: could not load ${SO}`, OO)
+      })), () => {
+        WO = !0, rO.onBeforeRenderObservable.remove(cO), null !== fO && (0, wO.f)().YL.jF.delete(fO)
       }
     }
+
+    function rO(OO) {
+      let {
+        mobType: DO,
+        variation: MO,
+        metaInfo: TO,
+        tamed: SO
+      } = OO, HO = !1, IO = null, uO = 0;
+      const kO = (0, wO.f)(),
+        aO = kO.YL.jF,
+        QO = OO => {
+          uO += YO * (OO / 1e3) % (2 * Math.PI), aO.setRotationEulerY(IO, uO)
+        };
+      return dO(DO).then((OO => {
+        if (HO) return;
+        IO = (0, xO.f)(DO, iO, !0, !0), aO.setPosition(IO, 0, -iO, 0), OO.meshApi.updateVariation(IO, DO, MO);
+        const uO = {
+          wool: "Sheared" !== TO,
+          saddle: "Saddled" === TO,
+          antlers: "Antlers" === TO,
+          collar: SO
+        };
+        for (const [DO, MO] of Object.entries(uO)) aO.hasGroup(IO, DO) && OO.meshApi.setMeshGroupVisibility(IO, DO, MO);
+        aO.set(IO, "aOpacity", 1), kO.on("renderTickBegin", QO)
+      })).catch((OO => {
+        console.error(`Pet preview: could not load ${DO}`, OO)
+      })), () => {
+        HO = !0, kO.off("renderTickBegin", QO), null !== IO && aO.delete(IO)
+      }
+    }
+    class cO {
+      constructor(OO, DO) {
+        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .8;
+        this.place = DO, this.remove = null;
+        const {
+          engine: TO,
+          TO: SO,
+          canvas: HO,
+          camera: IO
+        } = lO();
+        OO.appendChild(HO), IO.fov = MO, IO.radius = sO.f / (2 * Math.tan(MO / 2)), TO.resize(), TO.runRenderLoop((() => {
+          SO.render()
+        }))
+      }
+      show(OO) {
+        var DO;
+        null === (DO = this.remove) || void 0 === DO || DO.call(this), this.remove = this.place(OO)
+      }
+      resize(OO, DO) {
+        const {
+          engine: MO,
+          canvas: TO
+        } = lO();
+        TO.width = OO, TO.height = DO, MO.resize()
+      }
+      close() {
+        var OO;
+        lO().engine.stopRenderLoop(), null === (OO = this.remove) || void 0 === OO || OO.call(this), this.remove = null
+      }
+    }
+    class JO {
+      constructor(OO) {
+        this.preview = void 0, this.view = {
+          figures: [],
+          shown: []
+        }, this.aspect = 1, this.placed = [], this.drawnView = null, this.preview = new cO(OO, (() => () => {}), .3)
+      }
+      show(OO) {
+        OO.figures !== this.view.figures && this.preload(OO.figures), this.view = OO, this.place()
+      }
+      resize(OO, DO) {
+        this.preview.resize(OO, DO), this.aspect = OO / DO, this.place()
+      }
+      close() {
+        this.preview.close();
+        for (const OO of this.placed) null === OO || void 0 === OO || OO.remove();
+        this.placed = [], this.drawnView = null
+      }
+      preload(OO) {
+        const DO = () => {};
+        dO("NPC").catch(DO);
+        for (const {
+            lK: MO,
+            cosmetics: TO
+          }
+          of OO) null !== MO && qO(MO).catch(DO), UO(lO().TO, TO).catch(DO)
+      }
+      place() {
+        const {
+          figures: OO,
+          shown: DO
+        } = this.view, MO = OO.map(((MO, TO) => {
+          var SO;
+          const HO = null !== (SO = this.placed[TO]) && void 0 !== SO ? SO : null;
+          if (!DO[TO]) return null === HO || void 0 === HO || HO.remove(), null;
+          const IO = (uO = (TO + .5) / OO.length, kO = this.aspect, (.5 - uO) * sO.f * kO);
+          var uO, kO;
+          if (null !== HO && HO.figure === MO && HO.x === IO) return HO;
+          null === HO || void 0 === HO || HO.remove();
+          const aO = {
+            figure: MO,
+            x: IO,
+            placed: !1,
+            remove: () => {}
+          };
+          return aO.remove = function(OO, DO, MO) {
+            return hO({
+              mobType: "NPC",
+              variation: null,
+              animation: OO.animation
+            }, OO, DO, MO)
+          }(MO, IO, (() => {
+            aO.placed = !0, this.checkDrawn()
+          })), aO
+        }));
+        for (const TO of this.placed.slice(OO.length)) null === TO || void 0 === TO || TO.remove();
+        this.placed = MO, this.checkDrawn()
+      }
+      checkDrawn() {
+        const {
+          view: OO
+        } = this;
+        this.placed.every(((DO, MO) => !OO.shown[MO] || !0 === (null === DO || void 0 === DO ? void 0 : DO.placed))) && this.drawnView !== OO && (this.drawnView = OO, lO().TO.onAfterRenderObservable.addOnce((() => {
+          var DO;
+          this.view === OO && this.drawnView === OO && (null === (DO = OO.onDrawn) || void 0 === DO || DO.call(OO))
+        })))
+      }
+    }
+
+    function BO(OO) {
+      return new cO(OO, hO)
+    }
+
+    function mO(OO) {
+      return new JO(OO)
+    }
+
+    function FO(OO) {
+      return new cO(OO, rO)
+    }
   },
-  9530: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => Fw,
-      h: () => Dw,
-      k: () => uw
+  9569: (OO, DO, MO) => {
+    function TO(OO) {
+      let DO = HO[OO];
+      const MO = OO.split(" ");
+      if (MO.splice(MO.length - 2, 2), MO.length > 0) {
+        const OO = MO.join(" "),
+          TO = SO[OO];
+        TO && (DO = TO)
+      }
+      return DO
+    }
+    MO.d(DO, {
+      d: () => HO,
+      f: () => TO
     });
-    const Fw = 3,
-      Dw = ["gameAndTime", "gameOnly", "hidden"],
-      uw = ["shown", "hidden"]
-  },
-  9498: ww => {
-    ww.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGOws7P7D8Kmpqb/NTU1wTQymwGbAhANwwzIOmAYxQRkCXNzczBGtgrFBGQFKFZgsxtuAi67YY5HMQGbAgCIxWSBYHJzHAAAAABJRU5ErkJggg=="
+    const SO = {
+        Black: [29, 29, 33],
+        Red: [176, 46, 38],
+        Green: [94, 124, 22],
+        Brown: [131, 84, 50],
+        Blue: [60, 68, 170],
+        Purple: [137, 50, 184],
+        Cyan: [22, 156, 156],
+        "Light Gray": [157, 157, 151],
+        Gray: [71, 79, 82],
+        Pink: [243, 139, 170],
+        Lime: [128, 199, 31],
+        Yellow: [254, 216, 61],
+        "Light Blue": [58, 179, 218],
+        Magenta: [199, 78, 189],
+        Orange: [249, 128, 29],
+        White: [249, 255, 254]
+      },
+      HO = {
+        "Wood Helmet": [163, 120, 69],
+        "Wood Chestplate": [163, 120, 69],
+        "Wood Leggings": [163, 120, 69],
+        "Wood Boots": [163, 120, 69],
+        "Wood Gauntlets": [163, 120, 69]
+      }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

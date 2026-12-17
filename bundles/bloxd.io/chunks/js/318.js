@@ -1,304 +1,326 @@
 export const id = 318;
-export const ids = [318];
+export const ids = [92, 318];
 export const modules = {
-  41358: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => fw,
-      f: () => rw,
-      h: () => Vw,
-      l: () => Jw,
-      p: () => Gw,
-      q: () => Tw,
-      s: () => Rw
+  42409: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => LO,
+      e: () => IO,
+      i: () => gO,
+      k: () => QO,
+      o: () => aO,
+      q: () => kO
     });
-    var Fw = Uw(958),
-      Dw = Uw(127),
-      uw = Uw(868),
-      jw = Uw(1002),
-      pw = Uw(5915),
-      ow = Uw(6826),
-      Lw = Uw(1227),
-      Kw = Uw(1659),
-      tw = Uw(6829),
-      ew = Uw(3142),
-      Qw = Uw(6842),
-      hw = Uw(41367),
-      Ew = Uw(41372),
-      Zw = Uw(41380);
-    const gw = 1048576,
-      Ww = 1024 * gw,
-      nw = 400 * gw,
-      sw = 147456,
-      aw = .5,
-      Aw = 2048,
-      lw = 1.5 * Ww,
-      dw = 768 * gw,
-      Hw = 560 * gw;
-
-    function qw(ww, Pw) {
-      const {
-        os: Uw,
-        deviceMemory: Fw
-      } = ww;
-      if (ww.oldIosLowMem) return {
-        footprintBytes: Hw,
-        basis: "ios-old",
-        namesLimit: !0
-      };
-      if ("ios" === Uw) switch ((0, jw.f)(ww)) {
-        case "ipad_m":
-          return {
-            footprintBytes: mw(hw.b, Pw), basis: "ipad-m", namesLimit: !1
-          };
-        case "ipad":
-          return {
-            footprintBytes: dw, basis: "ipad", namesLimit: !0
-          };
-        case "iphone_6gb":
-          return {
-            footprintBytes: lw, basis: "iphone-6gb", namesLimit: !0
-          };
-        case "iphone":
-          return {
-            footprintBytes: dw, basis: "iphone", namesLimit: !0
-          }
+    var TO = MO(63),
+      SO = MO(888);
+    const HO = {
+      frame: OO => {
+        const DO = requestAnimationFrame((() => {
+          OO()
+        }));
+        return () => {
+          cancelAnimationFrame(DO)
+        }
+      },
+      afterFrame: OO => {
+        const DO = setTimeout(OO, 0);
+        return () => {
+          clearTimeout(DO)
+        }
+      },
+      hidden: () => "hidden" === document.visibilityState
+    };
+    class IO {
+      constructor() {
+        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : SO.d,
+          DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : HO,
+          MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => {};
+        this.idle = OO, this.page = DO, this.onHiddenMount = MO, this.waiting = [], this.cancelIdle = null, this.cancelFrame = null, this.cancelAfterFrame = null, this.starvedFrames = 0, this.starvedFramesToMount = 4, this.shown = !1, this.allMounted = [], this.finishing = !1
       }
-      return "number" === typeof Fw && Number.isFinite(Fw) && Fw > 0 ? {
-        footprintBytes: Fw * Ww * aw,
-        basis: `memory-${Fw}`,
-        namesLimit: !0
-      } : "android" === Uw ? {
-        footprintBytes: dw,
-        basis: "android",
-        namesLimit: !0
-      } : {
-        footprintBytes: mw(hw.f, Pw),
-        basis: "unreported",
-        namesLimit: !1
+      request(OO) {
+        let DO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this.shown ? (OO(), () => {}) : (DO ? this.waiting.unshift(OO) : this.waiting.push(OO), this.schedule(), () => {
+          const DO = this.waiting.indexOf(OO);
+          DO >= 0 && (this.waiting.splice(DO, 1), this.settle())
+        })
+      }
+      show() {
+        this.shown = !0, this.allMounted.length = 0, this.mountWhile((() => !0))
+      }
+      finish(OO) {
+        this.finishing = !0, this.allMounted.length = 0;
+        const DO = () => {
+          this.mountWhile((() => this.page.hidden())), this.shown || 0 === this.waiting.length ? OO() : (this.mountForTask((() => !this.shown)), this.page.afterFrame(DO))
+        };
+        this.shown || 0 === this.waiting.length || this.page.hidden() ? DO() : this.page.afterFrame(DO)
+      }
+      whenAllMounted(OO) {
+        return this.shown || this.finishing ? () => {} : 0 === this.waiting.length ? (OO(), () => {}) : (this.allMounted.push(OO), () => {
+          const DO = this.allMounted.indexOf(OO);
+          DO >= 0 && this.allMounted.splice(DO, 1)
+        })
+      }
+      hurry() {
+        1 !== this.starvedFramesToMount && (this.starvedFramesToMount = 1, this.schedule())
+      }
+      mountForTask() {
+        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : () => !0;
+        const DO = performance.now();
+        for (; this.waiting.length > 0 && OO() && (this.mountNext(), !(performance.now() - DO >= 30)););
+      }
+      mountWhile(OO) {
+        for (; this.waiting.length > 0 && OO();) this.mountNext()
+      }
+      schedule() {
+        0 !== this.waiting.length && (this.cancelIdle ??= this.idle((OO => {
+          this.cancelIdle = null, this.mountForTask((() => OO.timeRemaining() >= 8)), this.schedule()
+        })), this.cancelFrame ??= this.page.frame((() => {
+          this.cancelFrame = null, this.starvedFrames++, this.starvedFrames >= this.starvedFramesToMount && (this.cancelAfterFrame ??= this.page.afterFrame((() => {
+            this.cancelAfterFrame = null, this.mountForTask(), this.schedule()
+          }))), this.schedule()
+        })))
+      }
+      mountNext() {
+        this.starvedFrames = 0;
+        const OO = this.waiting.shift(),
+          DO = !this.shown,
+          MO = performance.now();
+        try {
+          OO()
+        } finally {
+          DO && this.onHiddenMount(performance.now() - MO), this.settle()
+        }
+      }
+      settle() {
+        if (0 === this.waiting.length) {
+          this.stop();
+          for (const OO of this.allMounted.splice(0)) OO()
+        }
+      }
+      stop() {
+        var OO, DO, MO;
+        null === (OO = this.cancelIdle) || void 0 === OO || OO.call(this), this.cancelIdle = null, null === (DO = this.cancelFrame) || void 0 === DO || DO.call(this), this.cancelFrame = null, null === (MO = this.cancelAfterFrame) || void 0 === MO || MO.call(this), this.cancelAfterFrame = null
+      }
+    }
+    let uO = null;
+
+    function kO(OO) {
+      return uO = OO, () => {
+        uO === OO && (uO = null)
       }
     }
 
-    function Mw(ww) {
-      var Pw;
-      return nw + (0, Ew.i)(null !== (Pw = ww.jsFloor) && void 0 !== Pw ? Pw : null) - Ew.g
+    function aO() {
+      var OO;
+      null === (OO = uO) || void 0 === OO || OO.hurry()
     }
 
-    function mw(ww) {
-      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : nw) + ww * sw
+    function QO(OO) {
+      null !== uO ? uO.finish(OO) : OO()
     }
+    const LO = (0, TO.createContext)(null);
 
-    function fw() {
-      let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : kw(),
-        Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : uw.siteUsed;
-      if ("android" !== ww.os || "mobileAndroid" === Pw) return !0;
-      const {
-        footprintBytes: Uw,
-        basis: Fw
-      } = qw(ww, Mw(ww));
-      return "android" === Fw || Uw > 2 * Ww
-    }
-
-    function Bw(ww, Pw) {
-      const Uw = Math.min(ww, mw(hw.b, Pw));
-      return Pw + Math.max(0, Uw - Pw) / 2
-    }
-
-    function zw(ww, Pw, Uw) {
-      var Dw, uw, jw, ow, Lw;
-      let Kw = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const ew = Mw(ww);
+    function gO(OO) {
       let {
-        footprintBytes: Ew,
-        basis: Zw,
-        namesLimit: gw
-      } = qw(ww, ew);
-      Uw && (Ew = Bw(Ew, ew), Zw += "+killed", gw = !0), null !== Pw && mw(Pw, ew) < Ew && (Ew = mw(Pw, ew), Zw += "+learned", gw = !0), Zw += (0, Qw.y)(null !== (Dw = ww.x32) && void 0 !== Dw ? Dw : null) + (0, tw.g)(null !== (uw = ww.lowRam) && void 0 !== uw ? uw : null) + (0, pw.f)(null !== (jw = ww.jsFloor) && void 0 !== jw ? jw : null), "fix" === ww.x32 && mw(Aw, ew) < Ew && (Ew = mw(Aw, ew), gw = !0), Kw && (Ew = Bw(Ew, ew), Zw += "+refused", gw = !0);
-      const Ww = function(ww) {
-          let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : nw;
-          const Uw = Math.floor((ww - Pw) / sw);
-          return Math.min(hw.b, Math.max(hw.e, Uw))
-        }(Ew, ew),
-        aw = gw && Ww < hw.b ? Math.min(Ww, hw.c) : Ww,
-        lw = (0, hw.i)(aw);
-      return {
-        footprintBytes: Ew,
-        shedFootprintBytes: gw ? Math.max(Ew, mw(aw, ew)) : null,
-        chunkCap: aw,
-        maxHorizDistance: null !== (ow = null === lw || void 0 === lw ? void 0 : lw.horizontal) && void 0 !== ow ? ow : Fw.h.maxChunkHorizAddDistance,
-        maxVertDistance: null !== (Lw = null === lw || void 0 === lw ? void 0 : lw.vertical) && void 0 !== Lw ? Lw : Fw.h.maxChunkVertAddDistance,
-        basis: Zw
-      }
-    }
-    let Yw = null,
-      Sw = null,
-      iw = null;
-
-    function kw() {
-      var ww, Pw, Uw;
-      return Yw ??= {
-        os: (0, Dw.getOperatingSystem)(),
-        deviceMemory: navigator.deviceMemory,
-        ...(0, jw.j)(),
-        oldIosLowMem: (0, ew.m)()
-      }, {
-        ...Yw,
-        x32: null !== (ww = (0, Qw.w)()) && void 0 !== ww ? ww : void 0,
-        lowRam: null !== (Pw = (0, tw.d)()) && void 0 !== Pw ? Pw : void 0,
-        jsFloor: null !== (Uw = (0, pw.b)()) && void 0 !== Uw ? Uw : void 0
-      }
-    }
-
-    function xw() {
-      return zw(kw(), (0, ow.e)(), (0, Lw.U)("wasm").length > 0, Rw())
-    }
-
-    function Gw() {
-      return iw ??= (0, Zw.k)(zw(kw(), null, !1, Rw()).chunkCap), iw
-    }
-    const vw = "wasmMemoryRecord",
-      Cw = {
-        halvedAt: null,
-        reloadSpent: !1
-      };
-
-    function yw() {
-      let ww = null;
-      try {
-        var Pw;
-        ww = JSON.parse(null !== (Pw = (0, Kw.w)((0, Kw.A)(), vw)) && void 0 !== Pw ? Pw : "null")
-      } catch {
-        return Cw
-      }
-      if ("object" !== typeof ww || null === ww) return Cw;
-      const {
-        halvedAt: Uw,
-        reloadSpent: Fw
-      } = ww;
-      return {
-        halvedAt: "number" === typeof Uw && Number.isFinite(Uw) ? Uw : null,
-        reloadSpent: !0 === Fw
-      }
-    }
-
-    function Rw() {
-      return null !== yw().halvedAt
-    }
-
-    function Ow(ww) {
-      const Pw = (0, Kw.A)(),
-        Uw = JSON.stringify(ww);
-      try {
-        null === Pw || void 0 === Pw || Pw.setItem(vw, Uw)
-      } catch {
-        return !1
-      }
-      return (0, Kw.w)(Pw, vw) === Uw
-    }
-
-    function Tw() {
-      let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
-        Pw = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const Uw = yw();
-      return null === Uw.halvedAt ? Ow({
-        halvedAt: ww,
-        reloadSpent: Pw
-      }) ? (iw = null, Sw = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : Uw.reloadSpent ? "spent" : Ow({
-        ...Uw,
-        reloadSpent: !0
-      }) ? "reload" : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent")
-    }
-
-    function Jw() {
-      return Sw ??= xw(), Sw
-    }
-
-    function Vw() {
-      var ww;
-      return (null !== (ww = Sw) && void 0 !== ww ? ww : xw()).basis
-    }
-
-    function rw(ww, Pw) {
-      return ww.setChunkCap(Pw.chunkCap)
+        children: DO,
+        first: MO = !1
+      } = OO;
+      const SO = (0, TO.useContext)(LO),
+        [HO, IO] = (0, TO.useState)(null === SO);
+      return (0, TO.useEffect)((() => {
+        if (!HO && null !== SO) return SO.request((() => {
+          IO(!0)
+        }), MO)
+      }), [MO, HO, SO]), HO ? (0, TO.createElement)(TO.Fragment, null, DO) : null
     }
   },
-  41372: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => tw,
-      g: () => jw,
-      i: () => Kw,
-      j: () => Lw
+  41813: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => uO,
+      f: () => IO,
+      i: () => kO,
+      l: () => aO
     });
-    var Fw = Uw(41112);
-    const Dw = 216 * Fw.f,
-      uw = 92 * Fw.e,
-      jw = 64 * Fw.f,
-      pw = 136 * Fw.f,
-      ow = 16 * Fw.f;
+    let TO = 0;
+    const SO = new Set;
 
-    function Lw() {
-      var ww, Pw;
-      return null !== (ww = null === (Pw = performance.memory) || void 0 === Pw ? void 0 : Pw.iW) && void 0 !== ww ? ww : null
+    function HO() {
+      for (const OO of [...SO]) OO()
     }
 
-    function Kw(ww) {
-      return "floor" === ww ? pw : jw
+    function IO(OO) {
+      let DO = !0;
+      TO++, 1 === TO && HO();
+      const MO = () => {
+        DO && (DO = !1, null === OO || void 0 === OO || OO.removeEventListener("abort", MO), TO--, 0 === TO && HO())
+      };
+      return null !== OO && void 0 !== OO && OO.aborted ? MO() : null === OO || void 0 === OO || OO.addEventListener("abort", MO, {
+        once: !0
+      }), MO
     }
-    class tw {
-      constructor(ww, Pw) {
-        this.budgetBytes = ww, this.reads = Pw, this.estimate = null, this.shedAt = null, this.peak = null
+
+    function uO(OO, DO) {
+      const MO = IO(DO);
+      return OO.then(MO, MO), OO
+    }
+
+    function kO() {
+      return TO > 0
+    }
+
+    function aO(OO) {
+      return SO.add(OO), () => {
+        SO.delete(OO)
       }
-      read(ww) {
-        var Pw, Uw;
-        const Fw = this.reads.storedChunks(),
-          jw = this.reads.gpuBytes(),
-          pw = Math.max(null !== (Pw = this.reads.jsHeapBytes()) && void 0 !== Pw ? Pw : 0, this.reads.jsHeapFloorBytes),
-          ow = Dw + ww + pw + jw + Fw * uw;
-        this.estimate = {
-          wasmBytes: ww,
-          jsHeapBytes: pw,
-          gpuBytes: jw,
-          storedChunks: Fw,
-          totalBytes: ow
-        }, this.peak = Math.max(null !== (Uw = this.peak) && void 0 !== Uw ? Uw : 0, ow)
+    }
+  },
+  42209: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => IO,
+      h: () => HO
+    });
+    var TO = MO(41394);
+    let SO = null;
+
+    function HO(OO) {
+      SO = OO
+    }
+
+    function IO() {
+      const OO = SO;
+      if (void 0 === (null === OO || void 0 === OO ? void 0 : OO.LJ)) return null;
+      if ((0, TO.g)(OO)) return !1;
+      try {
+        return OO.LJ()
+      } catch (DO) {
+        return (0, TO.k)(OO, DO), !1
       }
-      peakBytes() {
-        return this.peak
+    }
+  },
+  41194: (OO, DO, MO) => {
+    MO.d(DO, {
+      B: () => KO,
+      E: () => sO,
+      d: () => YO,
+      f: () => wO,
+      j: () => iO,
+      k: () => AO,
+      o: () => ZO,
+      p: () => UO,
+      r: () => CO,
+      u: () => WO,
+      x: () => RO,
+      z: () => jO
+    });
+    var TO = MO(7162);
+    const SO = 30,
+      HO = 4,
+      IO = 10,
+      uO = 5,
+      kO = 3;
+    let aO = 0,
+      QO = [],
+      LO = !1,
+      gO = !1,
+      zO = null,
+      EO = !1,
+      PO = Number.NEGATIVE_INFINITY,
+      xO = [],
+      XO = [],
+      pO = [];
+
+    function wO() {
+      0 === aO && (LO = !1, gO = !1, zO = null, EO = !1), aO++;
+      let OO = !1;
+      return () => {
+        OO || (OO = !0, aO--)
       }
-      last() {
-        return this.estimate
+    }
+
+    function CO() {
+      var OO;
+      let DO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : SO,
+        MO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      aO + QO.length === 0 && (LO = !1);
+      const TO = {
+        fps: DO,
+        costAware: null !== (OO = MO.costAware) && void 0 !== OO && OO
+      };
+      return TO.costAware && !QO.some(eO) && (XO = []), QO.push(TO), () => {
+        const OO = QO.indexOf(TO);
+        OO >= 0 && QO.splice(OO, 1)
       }
-      takeShed() {
-        const {
-          estimate: ww,
-          budgetBytes: Pw,
-          shedAt: Uw
-        } = this;
-        return !(null === ww || null === Pw || ww.totalBytes < Pw || null !== Uw && ww.totalBytes < Uw + ow) && (this.shedAt = ww.totalBytes, !0)
+    }
+
+    function ZO(OO) {
+      OO && !gO && (gO = !0, zO = performance.now())
+    }
+
+    function KO() {
+      return zO
+    }
+
+    function UO(OO) {
+      EO = OO
+    }
+
+    function sO() {
+      return EO
+    }
+
+    function AO(OO) {
+      LO = OO
+    }
+
+    function RO() {
+      return aO > 0
+    }
+
+    function jO(OO) {
+      if ((0, TO.b)(OO), aO + QO.length > 0) {
+        const DO = yO() ? XO.length < kO ? 0 : Math.min(...XO) : 0;
+        if (LO || OO - PO < function(OO, DO) {
+            return Math.max(1e3 / OO, IO * DO)
+          }(Math.min(aO > 0 ? SO : 1 / 0, ...QO.map((OO => OO.fps))), DO) - HO) return !1
       }
-      describe() {
-        const {
-          estimate: ww,
-          budgetBytes: Pw
-        } = this;
-        return null === ww ? null : `estimate ${(0,Fw.g)(ww.totalBytes)} MiB of budget ${null===Pw?"none":(0,Fw.g)(Pw)}: wasm ${(0,Fw.g)(ww.wasmBytes)} js ${(0,Fw.g)(ww.jsHeapBytes)} gpu ${(0,Fw.g)(ww.gpuBytes)} chunks ${ww.storedChunks}`
+      return PO = OO, !0
+    }
+
+    function eO(OO) {
+      return OO.costAware
+    }
+
+    function yO() {
+      return 0 === aO && QO.length > 0 && QO.every(eO)
+    }
+
+    function iO() {
+      const OO = {
+        draws: 0,
+        costMs: 0,
+        maxMs: 0
+      };
+      return pO.push(OO), () => (pO = pO.filter((DO => DO !== OO)), OO)
+    }
+
+    function YO(OO) {
+      return xO.push(OO), () => {
+        xO = xO.filter((DO => DO !== OO))
       }
-      snapshot() {
-        const {
-          estimate: ww,
-          budgetBytes: Pw
-        } = this;
-        return {
-          ...null === ww ? {} : {
-            footprintMiB: Number((0, Fw.g)(ww.totalBytes)),
-            footprintJsMiB: Number((0, Fw.g)(ww.jsHeapBytes)),
-            gpuMiB: Number((0, Fw.g)(ww.gpuBytes)),
-            storedChunks: ww.storedChunks
-          },
-          footprintBudgetMiB: null === Pw ? -1 : Number((0, Fw.g)(Pw))
-        }
+    }
+
+    function WO(OO) {
+      yO() && (XO.push(OO), XO.length > uO && XO.shift());
+      for (const TO of pO) TO.draws++, TO.costMs += OO, TO.maxMs = Math.max(TO.maxMs, OO);
+      if (0 === xO.length) return;
+      const DO = xO;
+      xO = [];
+      for (const TO of DO) try {
+        TO()
+      } catch (MO) {
+        console.warn("[bloxd-previews] an after-draw callback threw", MO)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

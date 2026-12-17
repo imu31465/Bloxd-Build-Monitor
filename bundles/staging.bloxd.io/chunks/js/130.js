@@ -1,1033 +1,892 @@
 export const id = 130;
-export const ids = [130, 298, 316];
+export const ids = [130];
 export const modules = {
-  41283: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => pw,
-      g: () => jw
+  9523: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => kO
     });
-    var Fw = Uw(6190);
-    let Dw = null,
-      uw = null;
+    MO(9531);
+    var TO = MO(1489),
+      SO = MO(2248),
+      HO = MO(1386);
+    const IO = "help@bloxd.io";
 
-    function jw() {
-      return uw ??= Uw.e(311).then((() => Uw(41131))).then((ww => {
-        let {
-          ITEM_SPRITES: Pw,
-          ITEM_SPRITES_WITHOUT_FILE: Uw,
-          ITEM_FILES_WITHOUT_SPRITE: uw
-        } = ww;
-        Dw = function(ww, Pw, Uw) {
-          const Dw = new Set,
-            uw = (0, Fw.A)(Pw);
-          let jw = 0;
-          for (const [Fw, pw] of ww.entries()) Fw === uw[jw] ? jw++ : Dw.add(pw);
-          if ("" !== Uw)
-            for (const pw of Uw.split(Fw.y)) Dw.add(pw);
-          return Dw
-        }(Pw.split(Fw.y), Uw, uw)
-      }), (ww => {
-        throw uw = null, ww
-      })), uw
-    }
-
-    function pw(ww) {
-      var Pw, Uw;
-      return null !== (Pw = null === (Uw = Dw) || void 0 === Uw ? void 0 : Uw.has(ww)) && void 0 !== Pw && Pw
-    }
-  },
-  41202: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => Aw,
-      h: () => Mw,
-      j: () => mw,
-      n: () => fw
-    });
-    var Fw = Uw(41208),
-      Dw = Uw(9984),
-      uw = Uw(10082),
-      jw = Uw(41213),
-      pw = Uw(41218),
-      ow = Uw(41224),
-      Lw = Uw(10409),
-      Kw = Uw(10531),
-      tw = Uw(41228),
-      ew = Uw(10757),
-      Qw = Uw(9843),
-      hw = Uw(11032),
-      Ew = Uw(41233),
-      Zw = Uw(41235),
-      gw = Uw(11063),
-      Ww = Uw(41239),
-      nw = Uw(41242),
-      sw = Uw(472);
-    const aw = {
-        redTeam: uw.i,
-        blueTeam: Zw.g,
-        greenTeam: nw.h,
-        yellowTeam: gw.d,
-        cyanTeam: ow.e,
-        whiteTeam: Qw.faPlus,
-        pinkTeam: Kw.f,
-        grayTeam: tw.e,
-        blackTeam: Ew.h,
-        orangeTeam: Ww.e,
-        lilacTeam: jw.f,
-        purpleTeam: ew.e,
-        magentaTeam: pw.c,
-        brownTeam: Fw.h,
-        limeTeam: Dw.faBolt,
-        lightGrayTeam: Lw.c,
-        lightBlueTeam: hw.f
-      },
-      Aw = Object.fromEntries(Object.values(aw).map((ww => [lw(ww), ww])));
-
-    function lw(ww) {
-      return `team-${ww.iconName}`
-    }
-    const dw = new Map;
-    for (const [Bw, zw] of Object.entries(aw)) {
-      const ww = lw(zw),
-        Pw = sw.z[Bw];
-      Pw && dw.set(Pw.toLowerCase(), {
-        icon: ww,
-        mainRGB: "transparent",
-        chatTag: [],
-        nameTag: {
-          iconRGB: "white",
-          iconShadowRGB: "black"
-        },
-        visible: !0
+    function uO(OO, DO, MO) {
+      return "deletionPending" === MO.reason ? OO("creatorMonetise:heldDeletionPending") : null === MO.until ? OO("creatorMonetise:heldBanned") : OO("creatorMonetise:heldBannedUntil", {
+        date: (0, TO.g)(DO, "creatorMonetise:heldBannedUntil", MO.until, {
+          dateStyle: "medium"
+        })
       })
     }
-    let Hw = !1;
-    const qw = new Set;
 
-    function Mw(ww) {
-      if (ww !== Hw) {
-        Hw = ww;
-        for (const ww of qw) ww()
-      }
-    }
-
-    function mw(ww) {
-      var Pw;
-      return "string" === typeof ww && Hw && null !== (Pw = dw.get(ww.toLowerCase())) && void 0 !== Pw ? Pw : null
-    }
-
-    function fw(ww) {
-      return qw.add(ww), () => {
-        qw.delete(ww)
-      }
-    }
-  },
-  41185: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      b: () => jw,
-      c: () => ow,
-      d: () => tw,
-      g: () => Kw,
-      h: () => ew
-    });
-    var Fw = Uw(11162);
-    var Dw = Uw(41190),
-      uw = Uw(1866);
-
-    function jw(ww) {
-      const [Pw, Uw, , , Fw] = ww.icon;
-      return {
-        width: Pw,
-        height: Uw,
-        path: "string" === typeof Fw ? Fw : Fw.join(" ")
-      }
-    }
-    const pw = new Map([
-      ["trophy", jw(Fw.e)]
-    ]);
-
-    function ow(ww) {
-      var Pw;
-      return null !== (Pw = pw.get(ww)) && void 0 !== Pw ? Pw : null
-    }
-    const Lw = new Set(["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "minus", "minus-square", "mitten", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"].filter((ww => ww !== Dw.e)));
-
-    function Kw(ww, Pw) {
-      return Lw.has(ww) && !Pw(ww)
-    }
-
-    function tw() {
-      return void 0 !== (0, uw.k)("brands") && void 0 !== (0, uw.k)("solid")
-    }
-
-    function ew(ww) {
-      const Pw = (0, uw.g)(ww, (0, uw.n)(ww));
-      return Pw ? jw(Pw) : null
-    }
-  },
-  41258: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      b: () => Kw,
-      c: () => ow,
-      d: () => pw,
-      g: () => Lw
-    });
-    var Fw = Uw(2640);
-    let Dw = null,
-      uw = 0;
-    const jw = new Set;
-
-    function pw() {
-      return Dw
-    }
-
-    function ow() {
-      return uw
-    }
-
-    function Lw(ww) {
-      Dw = ww, uw++, (0, Fw.c)();
-      for (const Pw of jw) Pw()
-    }
-
-    function Kw(ww) {
-      jw.add(ww)
-    }
-  },
-  41278: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      b: () => jw,
-      d: () => pw
-    });
-    var Fw = Uw(41283);
-    let Dw = null,
-      uw = null;
-
-    function jw() {
-      return Dw ??= Uw.e(89).then((() => Uw(45728))).catch((ww => {
-        throw Dw = null, ww
-      })), Dw
-    }
-
-    function pw() {
-      return uw ??= Promise.all([jw(), (0, Fw.g)()]).then((ww => {
-        let [Pw] = ww;
-        return Pw
-      }), (ww => {
-        throw uw = null, ww
-      })), uw
-    }
-  },
-  41199: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => Hw
-    });
-    var Fw = Uw(7818),
-      Dw = Uw(1591),
-      uw = Uw(769),
-      jw = Uw(2826),
-      pw = Uw(2820);
-    const ow = "#22283b",
-      Lw = "#1a1e2d",
-      Kw = 10,
-      tw = 3,
-      ew = 3;
-    var Qw = Uw(2695),
-      hw = Uw(41202),
-      Ew = Uw(41181);
-    const Zw = [{
-        healthFraction: .25,
-        colour: "#ff0000"
-      }, {
-        healthFraction: .5,
-        colour: "#ffaa00"
-      }, {
-        healthFraction: 1,
-        colour: "#00ff00"
-      }],
-      gw = 64,
-      Ww = 69;
-
-    function nw(ww) {
-      return "object" !== typeof ww || null === ww || Array.isArray(ww) ? void 0 : ww
-    }
-    const sw = new Set(Fw.e);
-
-    function aw(ww, Pw) {
-      return "string" === typeof ww ? (0, Ew.r)(ww, Pw) : Pw
-    }
-
-    function Aw(ww) {
-      return aw(ww.width, tw)
-    }
-
-    function lw(ww, Pw) {
-      var Uw;
-      const Fw = null !== (Uw = ww.applyTo) && void 0 !== Uw ? Uw : "both";
-      return "both" === Fw || Fw === Pw
-    }
-
-    function dw(ww) {
-      const Pw = Aw(ww);
-      return "glow" === ww.style ? Pw * ew : Math.ceil(Pw / 2) + 1
-    }
-
-    function Hw(ww, Pw, Uw) {
-      var Fw, tw;
-      const Hw = null !== (Fw = nw(ww.info)) && void 0 !== Fw ? Fw : {},
-        qw = "string" === typeof ww.name ? ww.name : "",
-        Mw = Hw.subtitle;
-      if (Array.isArray(Hw.content) && 0 === Hw.content.length && !(Array.isArray(Mw) && Mw.length > 0)) return null;
-      const mw = "number" === typeof ww.hideNameSeed ? ww.hideNameSeed : null,
-        fw = "" === qw || !0 === ww.mesh ? qw : (0, Dw.d)(qw, !Uw.canSeeRealPlayerNames, mw);
-      if (!fw && !Hw.content) return null;
-      const Bw = "string" === typeof ww.colour ? ww.colour : "default",
-        zw = Object.hasOwn(uw.v, Bw) ? uw.v[Bw] : void 0,
-        Yw = Hw.content ? (0, Ew.h)(Hw.content, Ew.e.DEFAULT_FONT_SIZE, Uw, zw) : [{
-          kind: "text",
-          text: fw,
-          size: Ew.e.DEFAULT_FONT_SIZE,
-          colour: zw
-        }],
-        Sw = [],
-        iw = "boolean" === typeof ww.player ? ww.player : Array.isArray(ww.ranks),
-        kw = iw ? (0, hw.j)(Hw.backgroundColor) : null;
-      kw && Sw.push({
-        kind: "rank",
-        rank: kw
+    function kO(OO) {
+      let {
+        status: DO
+      } = OO;
+      const {
+        t: MO,
+        selectedLanguage: kO
+      } = (0, TO.E)();
+      if (null === DO.revokedAt && null !== DO.hold) return (0, HO.jsx)("div", {
+        className: "StudioPageMessage",
+        children: uO(MO, kO.code, DO.hold)
       });
-      for (const Dw of Array.isArray(ww.ranks) ? ww.ranks : []) {
-        const ww = (0, Ew.t)(Dw);
-        null !== ww && void 0 !== ww && ww.nameTag && ww.visible && Sw.push({
-          kind: "rank",
-          rank: ww
-        })
-      }
-      Sw.push(...Yw);
-      const xw = iw && "" !== qw ? Uw.socialBadge(qw) : null;
-      null !== xw && Sw.push({
-        kind: "rank",
-        rank: Qw.j[xw]
-      }), "number" === typeof ww.rK && Sw.push({
-        kind: "text",
-        text: ` ${ww.rK}m`,
-        size: Ew.e.DEFAULT_FONT_SIZE,
-        colour: "#cef3ff"
-      });
-      const Gw = Mw ? (0, Ew.h)(Mw, Ew.e.DEFAULT_SUBTITLE_FONT_SIZE, Uw) : null,
-        vw = nw(Hw.healthbar),
-        Cw = nw(Hw.border),
-        yw = Array.isArray(ww.effects) ? ww.effects.filter((ww => "string" === typeof ww && sw.has(ww))) : [],
-        Rw = "number" === typeof ww.health ? Math.max(0, Math.min(1, ww.health)) : null,
-        Ow = (0, Ew.g)(Sw, Pw, Uw),
-        Tw = (0, Ew.g)(null !== Gw && void 0 !== Gw ? Gw : [], Pw, Uw),
-        Jw = {
-          width: Ew.e.EFFECT_ICON_SIZE * yw.length,
-          height: yw.length > 0 ? Ew.e.EFFECT_ICON_SIZE : 0
-        },
-        Vw = Cw && lw(Cw, "nametag") ? dw(Cw) : 0,
-        rw = aw(null === vw || void 0 === vw ? void 0 : vw.height, Kw),
-        Iw = Cw && lw(Cw, "healthbar") ? dw(Cw) : 0,
-        Xw = "never" === (null !== (tw = null === vw || void 0 === vw ? void 0 : vw.display) && void 0 !== tw ? tw : "onDamage") ? 0 : rw + Iw,
-        Nw = Math.max(Jw.height, Vw),
-        bw = Math.max(Ew.e.VERTICAL_PADDING, Xw, Vw);
-      let wP = Math.max(Ow.width, Tw.width, Jw.width);
-      if (Cw) {
-        const ww = dw(Cw) + Ew.e.HORIZONTAL_PADDING / 2;
-        wP = Math.max(wP, Math.max(Ow.width, Tw.width) + Ew.e.HORIZONTAL_PADDING + 2 * ww)
-      }
-      const PP = Ow.height + Tw.height + Nw + bw,
-        UP = Ow.width + Ew.e.HORIZONTAL_PADDING,
-        FP = Tw.width + Ew.e.HORIZONTAL_PADDING,
-        DP = Math.max(UP, FP),
-        uP = (wP - DP) / 2,
-        jP = Math.max(Jw.height, Vw);
-      return {
-        width: wP,
-        height: PP,
-        draw: ww => {
-          const Pw = [],
-            Fw = {
-              x: uP,
-              y: jP,
-              width: DP,
-              height: Ow.height
-            };
-          if ((0, pw.w)(ww, Hw.backgroundColor, Fw, ow), (0, Ew.n)(Sw, (wP - UP) / 2 + Ew.e.HORIZONTAL_PADDING / 2, jP, Ow.height, ww, Uw, Pw), Gw) {
-            const Fw = jP + Ow.height,
-              Dw = {
-                x: uP,
-                y: Fw,
-                width: DP,
-                height: Tw.height
-              };
-            (0, pw.w)(ww, Hw.subtitleBackgroundColor, Dw, Lw), (0, Ew.n)(Gw, (wP - FP) / 2 + Ew.e.HORIZONTAL_PADDING / 2, Fw, Tw.height, ww, Uw, Pw)
-          }
-          let Dw = null;
-          if (null !== Rw) {
-            const Pw = PP - rw - Iw;
-            null !== vw && void 0 !== vw && vw.backgroundColour && (ww.fillStyle = vw.backgroundColour, ww.fillRect(uP, Pw, DP, rw)), ww.fillStyle = function(ww, Pw) {
-              const Uw = null === ww || void 0 === ww ? void 0 : ww.foregroundColour;
-              if ("string" === typeof Uw) return Uw;
-              const Fw = [...Array.isArray(Uw) && Uw.length > 0 ? Uw : Zw].sort(((ww, Pw) => ww.healthFraction - Pw.healthFraction)),
-                Dw = Fw.find((ww => Pw <= ww.healthFraction));
-              return (null !== Dw && void 0 !== Dw ? Dw : Fw[Fw.length - 1]).colour
-            }(vw, Rw), ww.fillRect(uP, Pw, Math.round(DP * Rw), rw), Dw = {
-              x: uP,
-              y: Pw,
-              width: DP,
-              height: rw
-            }
-          }
-          if (Cw) {
-            const Pw = [];
-            lw(Cw, "nametag") && Pw.push({
-              x: uP,
-              y: jP,
-              width: DP,
-              height: Ow.height + (Gw ? Tw.height : 0)
-            }), Dw && lw(Cw, "healthbar") && Pw.push(Dw), Pw.length > 0 && function(ww, Pw, Uw) {
-              const Fw = Aw(Pw),
-                Dw = Fw / 2,
-                uw = ww => ww.width > 0 && ww.height > 0,
-                ow = Uw.map((ww => ({
-                  x: ww.x + Dw,
-                  y: ww.y + Dw,
-                  width: ww.width - Fw,
-                  height: ww.height - Fw
-                }))).filter(uw);
-              if (0 === ow.length) return;
-              const Lw = Pw => {
-                const Uw = Pw.filter(uw);
-                if (0 !== Uw.length) {
-                  ww.beginPath();
-                  for (const Pw of Uw) ww.rect(Pw.x, Pw.y, Pw.width, Pw.height);
-                  ww.stroke()
-                }
-              };
-              if (ww.save(), (0, pw.E)(ww, "strokeStyle", (0, pw.l)(ww, Pw.colour, (0, pw.f)(ow), "black"), "black"), ww.lineWidth = Fw, ww.lineJoin = "round", "glow" === Pw.style) {
-                var Kw;
-                (0, pw.E)(ww, "shadowColor", null !== (Kw = (0, jw.h)(Pw.colour)) && void 0 !== Kw ? Kw : "black", "black"), ww.shadowBlur = Fw * ew, Lw(ow), Lw(ow)
-              } else if ("double" === Pw.style) {
-                Lw(ow);
-                const ww = Fw + 2;
-                Lw(ow.map((Pw => ({
-                  x: Pw.x + ww,
-                  y: Pw.y + ww,
-                  width: Pw.width - 2 * ww,
-                  height: Pw.height - 2 * ww
-                }))))
-              } else Lw(ow);
-              ww.restore()
-            }(ww, Cw, Pw)
-          }(0, Ew.i)(Pw, ww);
-          for (let uw = 0; uw < yw.length; uw++) {
-            const Pw = Uw.effectImage(yw[uw]);
-            Pw && (ww.imageSmoothingEnabled = !1, ww.drawImage(Pw, 5 + Ww * uw, 5, gw, gw))
-          }
-        }
-      }
+      null === DO.revokedAt && console.warn("Monetise tab off with neither a revoke nor a hold", DO.dbId);
+      const [aO, QO] = (0, SO.e)(MO, "creatorMonetise:revokedLine", "email");
+      return (0, HO.jsxs)("div", {
+        className: "StudioPageMessage",
+        children: [aO, (0, HO.jsx)("a", {
+          className: "StudioMonetiseLink",
+          href: `mailto:${IO}`,
+          children: IO
+        }), QO]
+      })
     }
   },
-  41181: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => ow,
-      g: () => aw,
-      h: () => Zw,
-      i: () => dw,
-      j: () => lw,
-      n: () => Aw,
-      r: () => ew,
-      t: () => hw
+  9790: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => kO
     });
-    var Fw = Uw(769),
-      Dw = Uw(459),
-      uw = Uw(2820),
-      jw = Uw(2814),
-      pw = Uw(41185);
-    const ow = {
-        DEFAULT_FONT_SIZE: 47,
-        DEFAULT_SUBTITLE_FONT_SIZE: 30,
-        HORIZONTAL_PADDING: 30,
-        VERTICAL_PADDING: 22,
-        TEXT_SHADOW_WIDTH: 2,
-        LINE_SPACING: 8,
-        EFFECT_ICON_SIZE: 70
-      },
-      Lw = 41;
+    var TO = MO(63),
+      SO = MO(9552),
+      HO = MO(1844),
+      IO = MO(2765),
+      uO = MO(1386);
+    const kO = (0, TO.memo)((function(OO) {
+      var DO;
+      let {
+        name: MO,
+        assets: kO
+      } = OO;
+      const aO = (0, SO.h)(MO),
+        QO = aO ? null : null !== (DO = null === kO || void 0 === kO ? void 0 : kO.getItemIconUrl(MO)) && void 0 !== DO ? DO : null,
+        LO = (0, SO.g)(MO),
+        [gO, zO] = (0, TO.useState)(null),
+        EO = null !== QO && QO !== gO ? QO : null,
+        PO = () => {
+          console.warn(`Creator product icon: could not load ${MO}'s texture`), zO(EO)
+        };
+      return (0, uO.jsxs)("span", {
+        className: "CreatorProductIcon",
+        children: [aO && (0, uO.jsx)(HO.b, {
+          name: MO
+        }), null !== EO && null !== LO && (0, uO.jsx)(IO.c, {
+          url: EO,
+          colour: `rgb(${LO.join(", ")})`,
+          alt: "",
+          onError: PO
+        }), null !== EO && null === LO && (0, uO.jsx)("img", {
+          src: EO,
+          alt: "",
+          loading: "lazy",
+          onError: PO
+        })]
+      })
+    }))
+  },
+  9796: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => HO,
+      c: () => IO
+    });
+    var TO = MO(4203),
+      SO = MO(1386);
 
-    function Kw(ww) {
-      return (0, uw.p)(ww.size, ww.face)
+    function HO(OO) {
+      let {
+        kind: DO
+      } = OO;
+      return "product" === DO ? (0, SO.jsx)(TO.k, {}) : (0, SO.jsx)(TO.f, {})
     }
 
-    function tw(ww) {
-      return "object" === typeof ww && null !== ww
+    function IO(OO) {
+      let {
+        kind: DO,
+        price: MO
+      } = OO;
+      return (0, SO.jsxs)("span", {
+        className: "CreatorProductPrice",
+        children: [(0, SO.jsx)(HO, {
+          kind: DO
+        }), MO.toLocaleString()]
+      })
+    }
+  },
+  9777: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => ZO
+    });
+    var TO = MO(1348),
+      SO = MO.n(TO),
+      HO = MO(63),
+      IO = MO(9543),
+      uO = MO(1489),
+      kO = MO(1844),
+      aO = MO(1564),
+      QO = MO(1940),
+      LO = MO(1410),
+      gO = MO(9779),
+      zO = MO(9790),
+      EO = MO(9796),
+      PO = MO(9802),
+      xO = MO(9782),
+      XO = MO(9810),
+      pO = MO(1386);
+
+    function wO(OO) {
+      var DO;
+      let {
+        listing: MO,
+        sku: TO
+      } = OO;
+      const {
+        t: SO
+      } = (0, uO.E)();
+      return (0, pO.jsxs)("div", {
+        className: "CreatorProductRowText",
+        children: [(0, pO.jsx)("div", {
+          className: "CreatorProductRowName",
+          children: null !== (DO = null === MO || void 0 === MO ? void 0 : MO.name) && void 0 !== DO ? DO : TO
+        }), null !== MO && "" !== MO.description && (0, pO.jsx)("div", {
+          className: "CreatorProductRowDescription",
+          children: MO.description
+        }), (0, pO.jsx)("div", {
+          className: "CreatorProductRowSku",
+          children: SO("creatorMonetise:skuShort", {
+            sku: TO
+          })
+        })]
+      })
     }
 
-    function ew(ww, Pw) {
-      const Uw = "number" === typeof ww ? ww : "string" === typeof ww ? Number(ww.replace("px", "")) : NaN;
-      return Number.isFinite(Uw) && Uw > 0 ? Uw : Pw
-    }
-
-    function Qw(ww) {
-      return tw(ww) ? ww : void 0
-    }
-
-    function hw(ww) {
-      const Pw = "number" === typeof ww ? Fw.y[ww] : ww;
-      return "string" === typeof Pw && Object.hasOwn(Fw.h, Pw) ? Fw.h[Pw] : void 0
-    }
-
-    function Ew(ww, Pw) {
-      return "string" === typeof ww ? ww : tw(ww) ? "string" === typeof ww.translationKey ? Pw.translate(ww.translationKey, ww.params).map((ww => "string" === typeof ww ? ww : ww.icon)).join("") : "string" === typeof ww.entityName ? Pw.shownPlayerName(ww.entityName) : "" : void 0 === ww || null === ww ? "" : String(ww)
-    }
-
-    function Zw(ww, Pw, Uw, Fw) {
-      if (!Array.isArray(ww)) return [];
-      const jw = [];
-      for (const gw of ww) {
-        var pw, Lw, Kw, hw, Zw;
-        if (tw(gw) && "chatTag" in gw) {
-          jw.push({
-            kind: "rank",
-            rank: gw
-          });
-          continue
-        }
-        if (tw(gw) && "icon" in gw && !("mainRGB" in gw)) {
-          const ww = Qw(gw.style);
-          jw.push({
-            kind: "icon",
-            icon: String(gw.icon),
-            size: ew(null === ww || void 0 === ww ? void 0 : ww.fontSize, ow.DEFAULT_FONT_SIZE),
-            colour: (0, Dw.nc)(ww),
-            opacity: (0, uw.j)(null === ww || void 0 === ww ? void 0 : ww.opacity)
-          });
-          continue
-        }
-        if (tw(gw) && (0, Dw.Ib)(gw)) {
-          const ww = gw;
-          jw.push({
-            kind: "bar",
-            bar: ww,
-            ...(0, uw.A)(ww, Pw)
-          });
-          continue
-        }
-        let ww, Ww;
-        tw(gw) && (0, Dw.Gb)(gw) ? (ww = Uw.keyBindingText(String(gw.action)), Ww = Qw(gw.style)) : tw(gw) && "str" in gw ? (ww = gw.str, Ww = Qw(gw.style)) : (ww = gw, Ww = tw(gw) && "entityName" in gw ? {
-          color: (0, Dw.nc)(Qw(gw.style))
-        } : void 0);
-        const nw = ew(null === (pw = Ww) || void 0 === pw ? void 0 : pw.fontSize, Pw),
-          sw = null !== (Lw = (0, Dw.nc)(Ww)) && void 0 !== Lw ? Lw : Fw,
-          aw = {
-            fontWeight: null === (Kw = Ww) || void 0 === Kw ? void 0 : Kw.fontWeight,
-            fontStyle: null === (hw = Ww) || void 0 === hw ? void 0 : hw.fontStyle
+    function CO(OO) {
+      let {
+        product: DO,
+        assets: MO,
+        withSaleActions: TO,
+        onProduct: SO
+      } = OO;
+      const {
+        t: aO
+      } = (0, uO.E)(), {
+        userContext: PO
+      } = (0, LO.d)(), [CO, ZO] = (0, HO.useState)(!1), [KO, UO] = (0, HO.useState)(!1);
+      if (!(0, XO.i)(DO, TO)) return null;
+      const sO = TO && (0, XO.d)(DO),
+        AO = (0, IO.c)(DO),
+        RO = OO => {
+          ZO(!0), OO.then((OO => {
+            let {
+              product: DO,
+              problemKey: MO
+            } = OO;
+            ZO(!1), null !== DO && SO(DO), null !== MO && (0, xO.e)(MO)
+          }))
+        };
+      return (0, pO.jsxs)("div", {
+        className: "CreatorProductDev",
+        children: [null !== DO.draft && null !== DO.live && (0, pO.jsxs)("div", {
+          className: "CreatorProductDevChange",
+          children: [(0, pO.jsx)("span", {
+            className: "CreatorProductDevChangeLabel",
+            children: aO("creatorMonetise:devChange")
+          }), (0, pO.jsx)(zO.b, {
+            name: DO.draft.icon,
+            assets: MO
+          }), (0, pO.jsx)(wO, {
+            listing: DO.draft,
+            sku: DO.sku
+          }), (0, pO.jsx)(EO.c, {
+            kind: DO.kind,
+            price: DO.draft.price
+          })]
+        }), AO && (0, pO.jsxs)("div", {
+          className: "CreatorProductDevButtons",
+          children: [(0, pO.jsxs)(QO.m, {
+            loading: CO,
+            disabled: KO,
+            onClick: () => {
+              RO((0, xO.r)(PO, DO, "approve"))
+            },
+            children: [(0, pO.jsx)(kO.b, {
+              name: "check"
+            }), aO("creatorMonetise:approve")]
+          }), (0, pO.jsxs)(QO.R, {
+            disabled: CO || KO,
+            onClick: () => {
+              UO(!0), (0, xO.g)(DO).then((OO => {
+                UO(!1), null !== OO && RO((0, xO.r)(PO, DO, "reject", OO))
+              }))
+            },
+            children: [(0, pO.jsx)(kO.b, {
+              name: "xmark"
+            }), aO("creatorMonetise:reject")]
+          })]
+        }), sO && (0, pO.jsx)(gO.d, {
+          product: DO,
+          disabled: CO || KO,
+          asDeveloper: !0,
+          askStop: () => {
+            UO(!0), (0, xO.k)(DO).then((OO => {
+              UO(!1), OO && RO((0, xO.u)(PO, DO, !1))
+            }))
           },
-          Aw = (0, uw.j)(null === (Zw = Ww) || void 0 === Zw ? void 0 : Zw.opacity);
-        if (tw(ww) && "string" === typeof ww.translationKey) {
-          const Pw = Uw.translate(ww.translationKey, ww.params);
-          if (Pw.some((ww => "string" !== typeof ww))) {
-            for (const ww of Pw) jw.push("string" === typeof ww ? {
-              kind: "text",
-              text: ww,
-              size: nw,
-              colour: sw,
-              face: aw,
-              opacity: Aw
-            } : {
-              kind: "icon",
-              icon: ww.icon,
-              size: nw,
-              opacity: Aw
-            });
-            continue
+          act: RO
+        })]
+      })
+    }
+    const ZO = (0, HO.memo)((function(OO) {
+      var DO;
+      let {
+        product: MO,
+        assets: TO,
+        isDeveloper: HO,
+        onEdit: LO,
+        onProduct: gO,
+        inReviewQueue: xO = !1
+      } = OO;
+      const {
+        t: XO
+      } = (0, uO.E)(), ZO = null !== (DO = MO.live) && void 0 !== DO ? DO : MO.draft;
+      return (0, pO.jsxs)(aO.b, {
+        level: 2,
+        surface: "card",
+        as: "li",
+        className: SO()("CreatorProductRow", {
+          CreatorProductRowReviewing: HO && (0, IO.c)(MO)
+        }),
+        children: [(0, pO.jsxs)("div", {
+          className: "CreatorProductRowMain",
+          children: [null !== ZO && (0, pO.jsx)(zO.b, {
+            name: ZO.icon,
+            assets: TO
+          }), (0, pO.jsx)(wO, {
+            listing: ZO,
+            sku: MO.sku
+          }), (0, pO.jsxs)("div", {
+            className: "CreatorProductRowSide",
+            children: [null !== ZO && (0, pO.jsx)(EO.c, {
+              kind: MO.kind,
+              price: ZO.price
+            }), (0, pO.jsx)(PO.d, {
+              product: MO,
+              inReviewQueue: xO
+            })]
+          }), void 0 !== LO && (0, pO.jsxs)(QO.X, {
+            className: "CreatorProductRowEdit",
+            onClick: () => {
+              LO(MO.sku)
+            },
+            children: [(0, pO.jsx)(kO.b, {
+              name: "pen"
+            }), XO("general:edit")]
+          })]
+        }), (0, pO.jsx)(PO.h, {
+          product: MO
+        }), HO && (0, pO.jsx)(CO, {
+          product: MO,
+          assets: TO,
+          withSaleActions: !xO && (void 0 === LO || MO.disabledByDeveloper),
+          onProduct: gO
+        })]
+      })
+    }))
+  },
+  9779: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => aO,
+      h: () => QO
+    });
+    var TO = MO(1489),
+      SO = MO(1809),
+      HO = MO(1940),
+      IO = MO(1410),
+      uO = MO(9782),
+      kO = MO(1386);
+
+    function aO(OO) {
+      let {
+        product: DO,
+        disabled: MO,
+        asDeveloper: SO,
+        askStop: aO,
+        act: QO
+      } = OO;
+      const {
+        t: LO
+      } = (0, TO.E)(), {
+        userContext: gO
+      } = (0, IO.d)(), zO = "disabled" === DO.status && !DO.disabledByDeveloper;
+      return (0, kO.jsxs)("div", {
+        className: "CreatorProductSaleActions",
+        children: ["approved" === DO.status && (0, kO.jsx)(HO.U, {
+          disabled: MO,
+          padDestructive: !0,
+          onClick: aO,
+          children: LO("creatorMonetise:stop")
+        }), "disabled" === DO.status && (SO || zO) && (0, kO.jsx)(HO.f, {
+          disabled: MO,
+          onClick: () => {
+            QO((0, uO.u)(gO, DO, !0))
+          },
+          children: LO("creatorMonetise:sellAgain")
+        }), SO && zO && (0, kO.jsx)(HO.U, {
+          disabled: MO,
+          padDestructive: !0,
+          onClick: () => {
+            QO((0, uO.u)(gO, DO, !1))
+          },
+          children: LO("creatorMonetise:lockOffSale")
+        })]
+      })
+    }
+
+    function QO(OO) {
+      let {
+        product: DO,
+        saving: MO,
+        answer: TO,
+        act: HO,
+        onKeep: aO
+      } = OO;
+      const {
+        userContext: QO
+      } = (0, IO.d)(), {
+        confirmText: LO,
+        cancelText: gO,
+        ...zO
+      } = (0, uO.n)(DO);
+      return (0, kO.jsx)(SO.g, {
+        close: aO,
+        disablePressBackgroundToClose: MO,
+        className: "CreatorProductEditorStop",
+        ...zO,
+        confirm: {
+          text: LO,
+          loading: MO,
+          onClick: () => {
+            HO((0, uO.u)(QO, DO, !1))
           }
+        },
+        cancel: {
+          text: gO,
+          disabled: MO,
+          onClick: aO
+        },
+        footer: TO
+      })
+    }
+  },
+  9802: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => aO,
+      h: () => LO,
+      j: () => gO
+    });
+    var TO = MO(1348),
+      SO = MO.n(TO),
+      HO = MO(1489),
+      IO = MO(9810),
+      uO = MO(9796),
+      kO = MO(1386);
+
+    function aO(OO) {
+      let {
+        product: DO,
+        inReviewQueue: MO
+      } = OO;
+      const {
+        t: TO
+      } = (0, HO.E)();
+      return (0, kO.jsx)("span", {
+        className: "CreatorProductBadges",
+        children: (0, IO.g)(DO, MO).map((OO => (0, kO.jsx)("span", {
+          className: SO()("CreatorProductBadge", `CreatorProductBadge_${OO}`),
+          children: TO(`creatorMonetise:badge_${OO}`)
+        }, OO)))
+      })
+    }
+
+    function QO(OO) {
+      return "approved" === OO.status ? null === OO.draft ? "creatorMonetise:statusLine_approved" : "creatorMonetise:statusLine_editPending" : "disabled" === OO.status ? OO.disabledByDeveloper ? "creatorMonetise:statusLine_disabledByDeveloper" : "creatorMonetise:statusLine_disabled" : `creatorMonetise:statusLine_${OO.status}`
+    }
+
+    function LO(OO) {
+      let {
+        product: DO
+      } = OO;
+      const {
+        t: MO
+      } = (0, HO.E)();
+      return null === DO.rejectionReason ? null : (0, kO.jsx)("div", {
+        className: "CreatorProductRejection",
+        children: "" === DO.rejectionReason ? MO("creatorMonetise:rejectedNoReason") : MO("creatorMonetise:rejectedBecause", {
+          reason: DO.rejectionReason
+        })
+      })
+    }
+
+    function gO(OO) {
+      let {
+        product: DO
+      } = OO;
+      const {
+        t: MO
+      } = (0, HO.E)();
+      return (0, kO.jsxs)("div", {
+        className: "CreatorProductStatusLine",
+        children: [(0, kO.jsx)(aO, {
+          product: DO,
+          inReviewQueue: !1
+        }), (0, kO.jsx)("span", {
+          className: "CreatorProductStatusLineText",
+          children: MO(QO(DO))
+        }), null !== DO.draft && null !== DO.live && (0, kO.jsxs)("span", {
+          className: "CreatorProductStatusLineLive",
+          children: [MO("creatorMonetise:sellingNow", {
+            name: DO.live.name
+          }), (0, kO.jsx)(uO.c, {
+            kind: DO.kind,
+            price: DO.live.price
+          })]
+        }), (0, kO.jsx)(LO, {
+          product: DO
+        })]
+      })
+    }
+  },
+  9782: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => gO,
+      g: () => aO,
+      k: () => LO,
+      n: () => QO,
+      r: () => kO,
+      u: () => uO
+    });
+    var TO = MO(1804),
+      SO = MO(9545),
+      HO = MO(9533);
+    async function IO(OO, DO) {
+      try {
+        const OO = await DO();
+        return "saved" === OO.outcome ? {
+          product: OO.product,
+          problemKey: null
+        } : {
+          product: "conflict" === OO.outcome ? OO.product : null,
+          problemKey: (0, SO.k)(OO)
         }
-        jw.push({
-          kind: "text",
-          text: Ew(ww, Uw),
-          size: nw,
-          colour: sw,
-          face: aw,
-          opacity: Aw
-        })
+      } catch (MO) {
+        return console.error(`Failed to ${OO} a creator product`, MO), {
+          product: null,
+          problemKey: "creatorMonetise:saveFailed"
+        }
       }
-      return jw
+    }
+    async function uO(OO, DO, MO) {
+      return await IO("turn on or off", (() => (0, HO.j)(OO, {
+        schematicId: DO.schematicId,
+        sku: DO.sku,
+        enabled: MO,
+        expectedVersion: DO.version
+      })))
+    }
+    async function kO(OO, DO, MO, TO) {
+      return await IO(MO, (() => (0, HO.g)(OO, {
+        schematicId: DO.schematicId,
+        sku: DO.sku,
+        decision: MO,
+        reason: TO,
+        expectedVersion: DO.version
+      })))
+    }
+    async function aO(OO) {
+      var DO, MO;
+      const SO = await TO.NotificationProvider.showInputPopup({
+        title: "creatorMonetise:rejectTitle",
+        subtitle: "creatorMonetise:rejectLine",
+        textOpts: {
+          title: {
+            name: null !== (DO = null === (MO = OO.draft) || void 0 === MO ? void 0 : MO.name) && void 0 !== DO ? DO : OO.sku
+          }
+        },
+        maxLength: 500,
+        multiline: !0,
+        submitText: "creatorMonetise:reject",
+        secondaryButtonText: "general:cancel",
+        tone: "destructive",
+        disableExitButton: !0
+      }).getResult();
+      return "object" === typeof SO && "submit" === (null === SO || void 0 === SO ? void 0 : SO.type) ? SO.value.trim() : null
     }
 
-    function gw(ww) {
-      return void 0 !== ww && "rank" !== ww.kind
-    }
-
-    function Ww(ww, Pw) {
-      const Uw = gw(ww),
-        Fw = gw(Pw);
-      return void 0 === ww && !Fw || !Uw && void 0 === Pw ? 0 : Uw !== Fw ? .5 * ow.HORIZONTAL_PADDING : 0
-    }
-
-    function nw(ww) {
-      return "bar" === ww.kind ? ww.height : "rank" === ww.kind ? ow.DEFAULT_FONT_SIZE : ww.size
-    }
-
-    function sw(ww, Pw, Uw) {
-      return "icon" === ww.kind ? ww.size : "bar" === ww.kind ? ww.width : "rank" === ww.kind ? ww.rank.icon === Fw.l ? jw.b + ow.HORIZONTAL_PADDING : function(ww, Pw) {
-        const Uw = Pw.rankIcon(ww.rank.icon);
-        return Uw ? Lw * (Uw.width / Uw.height) : Lw
-      }(ww, Uw) + ow.HORIZONTAL_PADDING : (Uw.glyphsShown(ww.text), Pw.font = Kw(ww), Pw.measureText(ww.text).width)
-    }
-
-    function aw(ww, Pw, Uw) {
-      if (0 === ww.length) return {
-        width: 0,
-        height: 0,
-        sizes: []
-      };
-      let Fw = 0;
-      for (const jw of ww) Fw = Math.max(Fw, nw(jw));
-      const Dw = [];
-      let uw = Ww(void 0, ww[0]);
-      for (let jw = 0; jw < ww.length; jw++) {
-        const Fw = uw;
-        uw += sw(ww[jw], Pw, Uw), uw += Ww(ww[jw], ww[jw + 1]), Dw.push({
-          x: Fw,
-          width: uw - Fw
-        })
-      }
+    function QO(OO) {
+      var DO, MO;
       return {
-        width: uw,
-        height: Fw + ow.VERTICAL_PADDING,
-        sizes: Dw
+        title: "creatorMonetise:stopTitle",
+        subtitle: `creatorMonetise:stopLine_${OO.kind}`,
+        textOpts: {
+          title: {
+            name: null !== (DO = null === (MO = OO.live) || void 0 === MO ? void 0 : MO.name) && void 0 !== DO ? DO : OO.sku
+          }
+        },
+        confirmText: "creatorMonetise:stop",
+        cancelText: "creatorMonetise:keepSelling",
+        tone: "destructive"
       }
     }
-
-    function Aw(ww, Pw, Uw, Fw, Dw, uw, jw) {
-      Pw += Ww(void 0, ww[0]);
-      for (let pw = 0; pw < ww.length; pw++) {
-        const ow = lw(ww[pw], Pw, Uw, Fw, Dw, uw, jw);
-        Pw += 0 === ow ? 0 : ow + Ww(ww[pw], ww[pw + 1])
-      }
+    async function LO(OO) {
+      return !0 === await TO.NotificationProvider.showPromptPopup(QO(OO)).getResult()
     }
 
-    function lw(ww, Pw, Uw, Dw, tw, ew, Qw, hw) {
-      var Ew;
-      if ("icon" === ww.kind) {
-        var Zw;
-        const Fw = Uw + ow.VERTICAL_PADDING / 2,
-          Dw = null !== (Zw = ww.opacity) && void 0 !== Zw ? Zw : 1,
-          uw = (0, pw.c)(ww.icon);
-        var gw;
-        if (uw) return Hw(uw, Pw, Fw, ww.size, null !== (gw = ww.colour) && void 0 !== gw ? gw : "white", Dw, tw), ww.size;
-        if ((0, pw.g)(ww.icon, ew.isItemName)) {
-          const Uw = ew.rankIcon(ww.icon);
-          var Ww;
-          if (Uw) Hw(Uw, Pw, Fw, ww.size, null !== (Ww = ww.colour) && void 0 !== Ww ? Ww : "white", Dw, tw);
-          return ww.size
-        }
-        const jw = ew.iconImage(ww.icon);
-        return jw && Qw.push({
-          image: jw,
-          x: Pw,
-          y: Fw,
-          size: ww.size,
-          opacity: Dw
-        }), ww.size
-      }
-      if ("bar" === ww.kind) return (0, uw.s)(tw, ww.bar, {
-        x: Pw,
-        y: Uw + (Dw - ww.height) / 2,
-        width: ww.width,
-        height: ww.height
-      }), ww.width;
-      if ("rank" === ww.kind) {
-        const uw = null !== hw && void 0 !== hw ? hw : sw(ww, tw, ew);
-        return function(ww, Pw, Uw, Dw, uw, pw, ow) {
-          var Kw, tw;
-          const {
-            rank: ew
-          } = ww;
-          if (ew.icon === Fw.l) return void(0, jw.i)(pw, Pw, Uw, Dw, uw, ((ww, Pw, Uw, Fw, Dw, uw) => {
-            qw(pw, ww, Pw, Uw, Fw, Dw, uw)
-          }));
-          pw.fillStyle = ew.mainRGB, pw.fillRect(Pw, Uw, Dw, uw);
-          const Qw = ow.rankIcon(ew.icon);
-          if (!Qw) return;
-          const hw = Lw / Qw.height,
-            Ew = Pw + (Dw - Qw.width * hw) / 2,
-            Zw = Uw + (uw - Lw) / 2;
-          qw(pw, new Path2D(Qw.path), Ew, Zw, hw, (null === (Kw = ew.nameTag) || void 0 === Kw ? void 0 : Kw.iconRGB) || "white", (null === (tw = ew.nameTag) || void 0 === tw ? void 0 : tw.iconShadowRGB) || "black")
-        }(ww, Pw, Uw, uw, Dw, tw, ew), uw
-      }
-      if (0 === ww.text.length) return 0;
-      const nw = Kw(ww);
-      tw.font = nw;
-      const aw = null !== hw && void 0 !== hw ? hw : tw.measureText(ww.text).width;
-      return (0, uw.F)(tw, null !== (Ew = ww.opacity) && void 0 !== Ew ? Ew : 1, (() => {
-        var Fw;
-        ! function(ww, Pw, Uw, Fw, Dw, uw) {
-          const jw = ow.TEXT_SHADOW_WIDTH;
-          uw.font = Fw, uw.fillStyle = "black";
-          for (const pw of [-1, 1])
-            for (const Fw of [-1, 1]) uw.fillText(ww, Pw + jw * pw, Uw + jw * Fw);
-          uw.fillStyle = Dw, uw.fillText(ww, Pw, Uw)
-        }(ww.text, Pw, Uw + Dw - ow.VERTICAL_PADDING + 5, nw, null !== (Fw = ww.colour) && void 0 !== Fw ? Fw : "white", tw)
-      })), aw
-    }
-
-    function dw(ww, Pw) {
-      for (const {
-          image: Uw,
-          x: Fw,
-          y: Dw,
-          size: jw,
-          opacity: pw
-        }
-        of ww) Pw.imageSmoothingEnabled = !1, (0, uw.F)(Pw, pw, (() => {
-        Pw.drawImage(Uw, Fw, Dw, jw, jw)
-      }))
-    }
-
-    function Hw(ww, Pw, Uw, Fw, Dw, jw, pw) {
-      const ow = Fw / Math.max(ww.width, ww.height);
-      (0, uw.F)(pw, jw, (() => {
-        qw(pw, new Path2D(ww.path), Pw + (Fw - ww.width * ow) / 2, Uw + (Fw - ww.height * ow) / 2, ow, Dw, "black")
-      }))
-    }
-
-    function qw(ww, Pw, Uw, Fw, Dw, uw, jw) {
-      const pw = ow.TEXT_SHADOW_WIDTH;
-      for (const ow of [-1, 1])
-        for (const uw of [-1, 1]) Mw(ww, Pw, Uw + pw * ow, Fw + pw * uw, Dw, jw);
-      Mw(ww, Pw, Uw, Fw, Dw, uw)
-    }
-
-    function Mw(ww, Pw, Uw, Fw, Dw, uw) {
-      ww.save(), ww.translate(Uw, Fw), ww.scale(Dw, Dw), ww.fillStyle = uw, ww.fill(Pw), ww.restore()
+    function gO(OO) {
+      TO.NotificationProvider.showAlertPopup({
+        title: OO
+      })
     }
   },
-  41250: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      b: () => UP,
-      f: () => oP,
-      i: () => Xw,
-      k: () => bw,
-      o: () => wP,
-      q: () => PP,
-      s: () => tP,
-      v: () => Nw,
-      y: () => rw
+  9545: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => aO,
+      e: () => HO,
+      g: () => zO,
+      h: () => gO,
+      k: () => PO,
+      o: () => QO,
+      s: () => xO,
+      w: () => EO,
+      z: () => uO
     });
-    var Fw = Uw(7818),
-      Dw = Uw(41286),
-      uw = Uw(38707),
-      jw = Uw(6183),
-      pw = Uw(6179),
-      ow = Uw(1866),
-      Lw = Uw(41179),
-      Kw = Uw(127),
-      tw = Uw(1587),
-      ew = Uw(41202),
-      Qw = Uw(41258),
-      hw = Uw(472),
-      Ew = Uw(41261);
-    const Zw = "Jetbrains Mono",
-      gw = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
-      Ww = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
+    var TO = MO(9543),
+      SO = MO(9552);
+    const HO = {
+        nameMax: TO.k,
+        descriptionMax: TO.d,
+        productMin: TO.n.product.min.toLocaleString(),
+        productMax: TO.n.product.max.toLocaleString(),
+        membershipMin: TO.n.membership.min,
+        membershipMax: TO.n.membership.max,
+        skusMax: TO.j,
+        pendingMax: TO.g
+      },
+      IO = {
+        product: "Gold Coin",
+        membership: "Gold Trophy"
+      };
 
-    function nw(ww) {
-      return ww.split(",").map((ww => {
-        const [Pw, Uw = Pw] = ww.slice(2).split("-");
-        return [parseInt(Pw, 16), parseInt(Uw, 16)]
+    function uO(OO) {
+      return {
+        sku: "",
+        name: "",
+        description: "",
+        icon: IO[OO],
+        price: String(TO.n[OO].min)
+      }
+    }
+
+    function kO(OO) {
+      var DO;
+      return null !== (DO = OO.draft) && void 0 !== DO ? DO : OO.live
+    }
+
+    function aO(OO) {
+      const DO = kO(OO);
+      return null === DO ? {
+        ...uO(OO.kind),
+        sku: OO.sku
+      } : {
+        sku: OO.sku,
+        name: DO.name,
+        description: DO.description,
+        icon: DO.icon,
+        price: String(DO.price)
+      }
+    }
+
+    function QO(OO) {
+      return OO.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_+|_+$/g, "").slice(0, TO.o).replace(/_+$/, "")
+    }
+
+    function LO(OO) {
+      const DO = OO.replace(/\s/g, "");
+      return /^\d+$|^\d{1,3}([,.']\d{3})+$/.test(DO) ? Number(DO.replace(/[,.']/g, "")) : NaN
+    }
+
+    function gO(OO) {
+      return {
+        name: OO.name.trim(),
+        description: OO.description.trim(),
+        icon: OO.icon,
+        price: LO(OO.price)
+      }
+    }
+
+    function zO(OO, DO, MO) {
+      const HO = {};
+      null !== MO && ((0, TO.r)(DO.sku) ? MO.some((OO => OO.sku === DO.sku)) && (HO.sku = "creatorMonetise:skuTaken") : HO.sku = "" === DO.sku ? "creatorMonetise:skuMissing" : "creatorMonetise:skuFormat");
+      const IO = DO.name.trim();
+      "" === IO ? HO.name = "creatorMonetise:nameMissing" : IO.length > TO.k && (HO.name = "creatorMonetise:nameTooLong"), DO.description.trim().length > TO.d && (HO.description = "creatorMonetise:descriptionTooLong");
+      const {
+        min: uO,
+        max: kO
+      } = TO.n[OO], aO = LO(DO.price);
+      return aO >= uO && aO <= kO || (HO.price = `creatorMonetise:priceRange_${OO}`), (0, SO.j)(DO.icon) || (HO.icon = "creatorMonetise:iconMissing"), HO
+    }
+
+    function EO(OO, DO) {
+      const MO = OO && kO(OO);
+      if (!MO) return !1;
+      const TO = gO(DO);
+      return TO.name === MO.name && TO.description === MO.description && TO.icon === MO.icon && TO.price === MO.price
+    }
+
+    function PO(OO) {
+      switch (OO.outcome) {
+        case "conflict":
+          return "creatorMonetise:saveConflict";
+        case "limit":
+          return `creatorMonetise:limit_${OO.limit}`;
+        case "notAllowed":
+          return "creatorMonetise:saveNotAllowed";
+        case "failed":
+          return "creatorMonetise:saveFailed"
+      }
+      return console.warn("Unknown creator product write outcome", OO), "creatorMonetise:saveFailed"
+    }
+
+    function xO(OO, DO) {
+      if ("invalid" === OO.outcome) switch (OO.problem) {
+        case "name":
+        case "description":
+        case "price":
+        case "icon":
+        case "sku":
+          return {
+            field: OO.problem, key: `creatorMonetise:invalid_${OO.problem}`
+          };
+        case "membershipPrice":
+          return {
+            field: "price", key: "creatorMonetise:membershipPriceLocked"
+          };
+        case "kindChange":
+          return {
+            field: null, key: "creatorMonetise:saveConflict"
+          }
+      }
+      return "conflict" === OO.outcome && DO ? {
+        field: "sku",
+        key: "creatorMonetise:skuTaken"
+      } : {
+        field: null,
+        key: PO(OO)
+      }
+    }
+  },
+  9539: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => HO,
+      g: () => SO
+    });
+    var TO = MO(9543);
+
+    function SO(OO, DO) {
+      return OO.some((OO => OO.sku === DO.sku)) ? OO.map((OO => OO.sku === DO.sku ? DO : OO)) : [...OO, DO]
+    }
+
+    function HO(OO) {
+      return OO.reduce(((OO, DO) => OO + DO.products.filter(TO.c).length), 0)
+    }
+  },
+  9810: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => HO,
+      g: () => SO,
+      i: () => IO,
+      j: () => kO
+    });
+    var TO = MO(9543);
+
+    function SO(OO, DO) {
+      const MO = [];
+      return "disabled" === OO.status ? MO.push(OO.disabledByDeveloper ? "disabledByDeveloper" : "disabled") : ("rejected" === OO.status || "pendingReview" === OO.status && !DO) && MO.push(OO.status), null === OO.draft || null === OO.live || DO || MO.push("editPending"), MO
+    }
+
+    function HO(OO) {
+      return "approved" === OO.status || "disabled" === OO.status
+    }
+
+    function IO(OO, DO) {
+      return (0, TO.c)(OO) || DO && HO(OO)
+    }
+    const uO = {
+      rejected: 0,
+      pendingReview: 1,
+      approved: 2,
+      disabled: 3
+    };
+
+    function kO(OO) {
+      return [...OO].sort(((OO, DO) => {
+        const MO = (0, TO.c)(OO) ? 0 : 1,
+          SO = (0, TO.c)(DO) ? 0 : 1;
+        return uO[OO.status] - uO[DO.status] || MO - SO
       }))
     }
-    const sw = {
-        latin: nw(gw),
-        rest: nw(Ww)
-      },
-      aw = new RegExp(`[${sw.rest.map((ww=>{let[Pw,Uw]=ww;return`\\u{${Pw.toString(16)}}-\\u{${Uw.toString(16)}}`})).join("")}]`, "u");
-
-    function Aw(ww) {
-      return Pw => {
-        console.warn(`[bloxd-wasm-client] the text font's ${ww} file did not load`, Pw)
-      }
-    }
-    const lw = ["latin", "rest"];
-    const dw = new Set,
-      Hw = new Set;
-    let qw = !1;
-    var Mw = Uw(41278),
-      mw = Uw(11502),
-      fw = Uw(10850),
-      Bw = Uw(11040),
-      zw = Uw(11192),
-      Yw = Uw(11317),
-      Sw = Uw(11337),
-      iw = Uw(11357),
-      kw = Uw(41185);
-    const xw = {
-        youtube: mw.g,
-        "person-military-pointing": fw.d,
-        sparkle: Bw.f,
-        user: zw.d,
-        wifi: Yw.faWifi,
-        wrench: Sw.i,
-        zap: iw.g,
-        ...ew.e
-      },
-      Gw = new Map(Object.entries(xw).map((ww => {
-        let [Pw, Uw] = ww;
-        return [Pw, (0, kw.b)(Uw)]
-      })));
-    let vw = !1;
-    const Cw = new Set;
-    const yw = 397,
-      Rw = 1,
-      Ow = {
-        translate: ww => [ww],
-        keyBindingText: ww => ww,
-        socialBadge: () => null,
-        hiddenNames: {},
-        loadsFontRest: !1
-      };
-    let Tw = null,
-      Jw = 0,
-      Vw = "none";
-
-    function rw() {
-      return Jw
-    }
-    const Iw = new Set;
-
-    function Xw(ww) {
-      return Iw.add(ww), () => {
-        Iw.delete(ww)
-      }
-    }
-
-    function Nw() {
-      Jw++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? (dw.clear(), Hw.clear(), qw = !1, Vw = "all") : "none" === Vw && (Vw = "notBoards");
-      for (const ww of Iw) ww()
-    }(0, ew.n)((() => {
-      Nw(!1)
-    })), (0, ow.s)((() => {
-      (function() {
-        const ww = vw;
-        return vw = !1, ww
-      })() && Nw(!1)
-    }));
-    const bw = new class {
-      constructor(ww) {
-        this.loaded = ww, this.latin = null, this.landed = new Set, this.rest = null, this.restWanted = !1
-      }
-      load() {
-        if (null === this.latin) {
-          this.latin = new FontFace(Zw, `url(${(0,Ew.d)()}) format("woff2")`, {
-            unicodeRange: gw
-          }).load().then((ww => {
-            document.fonts.add(ww), this.land("latin")
-          }), Aw("Latin"));
-          const ww = new FontFace(Zw, `url(${(0,Ew.e)()}) format("woff2")`, {
-            unicodeRange: Ww,
-            display: "swap"
-          });
-          document.fonts.add(ww), ww.loaded.then((() => {
-            this.land("rest")
-          }), Aw("rest")), this.rest = ww, this.restWanted && ww.load()
-        }
-        return this.latin
-      }
-      land(ww) {
-        this.landed.add(ww), this.loaded(ww)
-      }
-      drawsWithout(ww, Pw) {
-        return !this.landed.has(ww) && ("latin" === ww || aw.test(Pw) || Pw.includes("\\u"))
-      }
-      loadRest() {
-        var ww;
-        this.restWanted || (this.restWanted = !0, null === (ww = this.rest) || void 0 === ww || ww.load())
-      }
-      async untilLoadedFor(ww) {
-        await this.load(), this.loadFor(ww), await document.fonts.load(`16px '${Zw}'`, ww).catch((Pw => {
-          console.warn("[bloxd-wasm-client] the text font did not load for", ww, Pw)
-        }))
-      }
-      loadFor(ww) {
-        !this.restWanted && aw.test(ww) && this.loadRest()
-      }
-    }((ww => {
-      Nw(function(ww) {
-        return dw.has(ww)
-      }(ww))
-    }));
-
-    function wP(ww) {
-      Object.assign(Ow, ww), Ow.loadsFontRest && bw.loadRest(), Nw(!1)
-    }
-
-    function PP(ww) {
-      if (ww === Tw) return;
-      const Pw = Tw;
-      Tw = ww,
-        function(ww) {
-          if (qw) return !0;
-          const Pw = ww.flatMap((ww => null === ww ? [] : [(0, hw.tc)(ww)]));
-          for (const Uw of Hw)
-            for (const ww of Pw)
-              if (Uw.includes(ww)) return !0;
-          return !1
-        }([Pw, ww]) && Nw()
-    }
-
-    function UP(ww) {
-      if ("none" === Vw || null === ww) return;
-      ww(yw, "all" === Vw ? 0 : Rw, new Uint8Array(0)) && (Vw = "none")
-    }
-    const FP = new Map,
-      DP = new Map;
-
-    function uP(ww, Pw, Uw) {
-      var Fw;
-      const Dw = Uw ? `${ww}#${Uw.join(",")}` : ww,
-        uw = FP.get(Dw);
-      if (uw) return uw.image;
-      const jw = {
-        image: null !== (Fw = DP.get(Dw)) && void 0 !== Fw ? Fw : null
-      };
-      return FP.set(Dw, jw), Pw().then((async ww => {
-        if (null === ww) return null;
-        const Pw = new Image;
-        Pw.crossOrigin = "anonymous", Pw.src = ww, await Pw.decode();
-        const Fw = await createImageBitmap(Pw);
-        if (!Uw) return Fw;
-        try {
-          return function(ww, Pw) {
-            let [Uw, Fw, Dw] = Pw;
-            const uw = (0, Lw.c)(ww.width, ww.height),
-              {
-                canvas: jw
-              } = uw;
-            return uw.drawImage(ww, 0, 0), uw.globalCompositeOperation = "multiply", uw.fillStyle = `rgb(${Uw}, ${Fw}, ${Dw})`, uw.fillRect(0, 0, jw.width, jw.height), uw.globalCompositeOperation = "destination-in", uw.drawImage(ww, 0, 0), jw
-          }(Fw, Uw)
-        } finally {
-          Fw.close()
-        }
-      })).then((ww => {
-        FP.get(Dw) === jw && DP.delete(Dw), ww !== jw.image && (jw.image = ww, Nw(!1))
-      }), (Pw => {
-        console.warn(`[bloxd-wasm-client] text icon ${ww} did not load`, Pw), FP.get(Dw) === jw && (FP.delete(Dw), DP.delete(Dw), null !== jw.image && Nw(!1))
-      })), jw.image
-    }(0, Qw.b)((() => {
-      DP.clear();
-      for (const [ww, {
-          image: Pw
-        }] of FP) null !== Pw && DP.set(ww, Pw);
-      FP.clear(), Nw(!1)
-    }));
-    const jP = new Set(Fw.e),
-      pP = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
-
-    function oP() {
-      (0, Mw.d)().catch((() => {}))
-    }
-
-    function LP(ww) {
-      return jP.has(ww) ? uP(`icon:${ww}`, (async () => {
-        var Pw, Uw;
-        return null !== (Pw = null === (Uw = (0, Qw.d)()) || void 0 === Uw ? void 0 : Uw.textureUrl(ww)) && void 0 !== Pw ? Pw : (await (0, Mw.b)()).ingameIconUrl(ww)
-      })) : null
-    }
-    let KP = "unasked";
-    const tP = {
-      get canSeeRealPlayerNames() {
-        return Kw.featureFlags.canSeeRealPlayerNames
-      },
-      get canSeePlayerWrittenText() {
-        return Kw.featureFlags.canSeePlayerWrittenText
-      },
-      get localPlayerDbId() {
-        return Tw
-      },
-      shownPlayerName: ww => (0, tw.g)(ww, Ow.hiddenNames),
-      translate: (ww, Pw) => {
-        const Uw = "object" === typeof Pw && null !== Pw ? Pw : void 0;
-        return Ow.translate(ww, (0, tw.j)(Uw, Ow.hiddenNames))
-      },
-      keyBindingText: ww => Ow.keyBindingText(ww),
-      socialBadge: ww => Ow.socialBadge(ww, Ow.hiddenNames),
-      iconImage: function(ww) {
-        if (jP.has(ww)) return LP(ww);
-        if ("unasked" === KP && (KP = "loading", (0, pw.f)().then((() => {
-            KP = "in", Nw(!1)
-          }), (ww => {
-            KP = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", ww)
-          }))), "in" !== KP) return null;
-        const Pw = (0, jw.d)(ww),
-          Uw = void 0 === Pw ? void 0 : (0, uw.itemTypeNameOf)(Pw);
-        if ("Gun" === Uw) return null;
-        const Fw = (0, pw.c)(ww),
-          ow = void 0 !== Uw && pP.has(Uw);
-        if (ow && void 0 === Fw) return null;
-        const Lw = void 0 !== Pw && "GrayscaleArmour" === (0, uw.itemTypeOf)(Pw) || Object.hasOwn(Dw.e, ww),
-          Kw = null !== Fw && void 0 !== Fw ? Fw : ww;
-        return uP(ow ? `block:${Kw}` : `item:${Kw}`, (async () => {
-          var ww, Pw;
-          const Uw = (0, Qw.d)(),
-            Fw = await (0, Mw.d)();
-          return null !== (ww = null !== (Pw = null === Uw || void 0 === Uw ? void 0 : Uw.textureUrl(Kw)) && void 0 !== Pw ? Pw : Fw.itemSpriteUrl(Kw)) && void 0 !== ww ? ww : ow ? null : Fw.notFoundUrl()
-        }), Lw ? (0, Dw.i)(ww) : void 0)
-      },
-      effectImage: LP,
-      rankIcon: function(ww) {
-        const Pw = Gw.get(ww);
-        if (Pw) return Pw;
-        const Uw = (0, kw.h)(ww);
-        return Uw ? (Gw.set(ww, Uw), Uw) : ((0, kw.d)() ? Cw.has(ww) || (Cw.add(ww), console.warn(`[bloxd-wasm-client] unknown rank icon "${ww}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : vw = !0, null)
-      },
-      isItemName: ww => void 0 !== (0, jw.d)(ww),
-      glyphsShown: ww => {
-        bw.loadFor(ww)
-      },
-      boardDrawn: (ww, Pw) => {
-        ! function(ww, Pw, Uw) {
-          for (const Fw of lw) Uw.drawsWithout(Fw, ww) && dw.add(Fw);
-          !Pw || qw || Hw.has(ww) || (Hw.add(ww), Hw.size > 64 && (Hw.clear(), qw = !0))
-        }(ww, Pw, bw)
-      }
-    }
   },
-  41261: (ww, Pw, Uw) => {
-    function Fw() {
-      return Uw(41270)
-    }
-
-    function Dw() {
-      return Uw(41274)
-    }
-
-    function uw(ww) {
-      return ["pl", "ru", "tr", "uk", "vi"].includes(ww)
-    }
-    Uw.d(Pw, {
-      c: () => uw,
-      d: () => Fw,
-      e: () => Dw
-    })
-  },
-  41286: (ww, Pw, Uw) => {
-    function Fw(ww) {
-      let Pw = uw[ww];
-      const Uw = ww.split(" ");
-      if (Uw.splice(Uw.length - 2, 2), Uw.length > 0) {
-        const ww = Uw.join(" "),
-          Fw = Dw[ww];
-        Fw && (Pw = Fw)
-      }
-      return Pw
-    }
-    Uw.d(Pw, {
-      e: () => uw,
-      i: () => Fw
+  9533: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => LO,
+      d: () => gO,
+      g: () => QO,
+      j: () => aO,
+      k: () => kO,
+      n: () => zO,
+      q: () => EO
     });
-    const Dw = {
+    var TO = MO(63),
+      SO = MO(1989),
+      HO = MO(1410),
+      IO = MO(9398),
+      uO = MO(9539);
+    async function kO(OO, DO) {
+      return await SO.d.makeSocialApiRequest("/social/creator-products/upsert", OO, DO)
+    }
+    async function aO(OO, DO) {
+      return await SO.d.makeSocialApiRequest("/social/creator-products/set-enabled", OO, DO)
+    }
+    async function QO(OO, DO) {
+      return await SO.d.makeSocialApiRequest("/social/creator-products/review", OO, DO)
+    }
+    async function LO(OO, DO) {
+      const MO = await SO.d.makeSocialApiRequest("/social/creator-products/review-queue", OO, {
+        cursor: DO
+      }, {
+        retries: 2
+      });
+      if ("ok" !== MO.outcome) throw new Error(`Creator product review queue answered ${MO.outcome}`);
+      return {
+        items: MO.items,
+        cursor: MO.cursor
+      }
+    }
+    async function gO(OO, DO) {
+      return await SO.d.makeSocialApiRequest("/social/creator-sales/summary", OO, {
+        schematicId: DO
+      }, {
+        retries: 2
+      })
+    }
+
+    function zO(OO) {
+      const {
+        userContext: DO,
+        isUserContextUpdating: MO
+      } = (0, HO.d)(), [kO, aO] = (0, IO.h)((async () => await async function(OO, DO) {
+        const MO = await SO.d.makeSocialApiRequest("/social/creator-products/list", OO, {
+          schematicId: DO
+        }, {
+          retries: 2
+        });
+        if ("ok" !== MO.outcome) throw new Error(`Creator products answered ${MO.outcome}`);
+        return {
+          schematicId: DO,
+          ownerDbId: MO.ownerDbId,
+          products: MO.products
+        }
+      }(DO, OO)), [DO, OO], !MO, "Failed to load creator products", {
+        keepOnReload: DO => DO.schematicId === OO
+      });
+      return {
+        state: kO,
+        onProduct: (0, TO.useCallback)((OO => {
+          aO((DO => ({
+            ...DO,
+            products: (0, uO.g)(DO.products, OO)
+          })))
+        }), [aO])
+      }
+    }
+
+    function EO(OO, DO) {
+      const {
+        userContext: MO,
+        isUserContextUpdating: kO
+      } = (0, HO.d)(), [aO, QO] = (0, IO.h)((async () => await async function(OO, DO) {
+        const MO = await SO.d.makeSocialApiRequest("/social/creator-products/games", OO, void 0 === DO ? {} : {
+          ownerDbId: DO
+        }, {
+          retries: 2
+        });
+        if ("ok" !== MO.outcome) throw new Error(`Creator product games answered ${MO.outcome}`);
+        return MO.games
+      }(MO, OO)), [MO, OO], DO && !kO, "Failed to load creator products");
+      return {
+        state: aO,
+        onProduct: (0, TO.useCallback)((OO => {
+          QO((DO => DO.map((DO => DO.schematicId !== OO.schematicId ? DO : {
+            ...DO,
+            products: (0, uO.g)(DO.products, OO)
+          }))))
+        }), [QO])
+      }
+    }
+  },
+  9770: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => IO,
+      d: () => HO,
+      e: () => uO
+    });
+    var TO = MO(1309),
+      SO = MO(2028);
+
+    function HO(OO) {
+      return (0, SO.r)((0, TO.e)(OO), "monetise")
+    }
+
+    function IO(OO) {
+      return `${SO.v.monetise}/${encodeURIComponent(OO)}`
+    }
+    const uO = "/docs/how-to-monetise-your-game"
+  },
+  7753: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => HO
+    });
+    var TO = MO(63);
+    let SO = null;
+
+    function HO() {
+      const [OO, DO] = (0, TO.useState)(null);
+      return (0, TO.useEffect)((() => {
+        let OO = !1;
+        return SO ??= Promise.all([MO.e(104), MO.e(105), MO.e(107), MO.e(106), MO.e(108), MO.e(103), MO.e(178), MO.e(40), MO.e(181)]).then((() => MO(42724))), SO.then((MO => {
+          OO || DO(MO)
+        }), (OO => {
+          console.error("Could not load the default textures", OO), SO = null
+        })), () => {
+          OO = !0
+        }
+      }), []), OO
+    }
+  },
+  9569: (OO, DO, MO) => {
+    function TO(OO) {
+      let DO = HO[OO];
+      const MO = OO.split(" ");
+      if (MO.splice(MO.length - 2, 2), MO.length > 0) {
+        const OO = MO.join(" "),
+          TO = SO[OO];
+        TO && (DO = TO)
+      }
+      return DO
+    }
+    MO.d(DO, {
+      d: () => HO,
+      f: () => TO
+    });
+    const SO = {
         Black: [29, 29, 33],
         Red: [176, 46, 38],
         Green: [94, 124, 22],
@@ -1045,7 +904,7 @@ export const modules = {
         Orange: [249, 128, 29],
         White: [249, 255, 254]
       },
-      uw = {
+      HO = {
         "Wood Helmet": [163, 120, 69],
         "Wood Chestplate": [163, 120, 69],
         "Wood Leggings": [163, 120, 69],
@@ -1053,95 +912,267 @@ export const modules = {
         "Wood Gauntlets": [163, 120, 69]
       }
   },
-  41190: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => Dw,
-      e: () => Ew,
-      g: () => hw,
-      h: () => tw
+  9758: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => TO
     });
-    var Fw = Uw(38945);
-    const Dw = !1,
-      uw = 12e3,
-      jw = 101,
-      pw = Fw.b,
-      ow = (() => {
-        const ww = (uw / 1e3) ** (1 / (jw - 2)),
-          Pw = 1e3 / pw,
-          Uw = [0, 0];
-        for (let Fw = 2; Fw <= jw; Fw++) Uw.push(Uw[Fw - 1] + Math.round(Pw * ww ** (Fw - 2)) * pw);
-        return Uw
-      })();
-
-    function Lw(ww) {
-      return ww < jw ? ow[ww + 1] - ow[ww] : uw
-    }
-
-    function Kw(ww) {
-      return ww <= jw ? ow[Math.max(ww, 1)] : ow[jw] + (ww - jw) * uw
-    }
-
-    function tw(ww) {
-      let Pw;
-      if (ww >= ow[jw]) Pw = jw + Math.floor((ww - ow[jw]) / uw);
-      else
-        for (Pw = 1; ow[Pw + 1] <= ww;) Pw++;
-      return {
-        level: Pw,
-        xpIntoLevel: ww - Kw(Pw),
-        xpForNextLevel: Lw(Pw)
+    const TO = {
+      "skyblock:forged:astral-astral-astral": {
+        name: "Heart of the Cosmos",
+        lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
+        damageMultiplier: 1.8,
+        cooldownMultiplier: .8,
+        ability: "starfall"
+      },
+      "skyblock:forged:astral-moonstone-sanguine": {
+        name: "Eclipse Edge",
+        lore: "Moonlight over starlight over blood: the sky goes dark wherever it is drawn.",
+        damageMultiplier: 1.7,
+        cooldownMultiplier: .81,
+        ability: "eclipseField"
+      },
+      "skyblock:forged:astral-diamond-moonstone": {
+        name: "Starcutter",
+        lore: "A blade so sharp the Forge Mother swears it once cut a falling star in two.",
+        damageMultiplier: 1.65,
+        cooldownMultiplier: .83,
+        ability: "starfall"
+      },
+      "skyblock:forged:astral-sanguine-magmasteel": {
+        name: "Triune Flame",
+        lore: "Each of Lord Vulcan's three faces, bound into one burning edge.",
+        damageMultiplier: 1.65,
+        cooldownMultiplier: .83,
+        ability: "magmaWave"
+      },
+      "skyblock:forged:magmasteel-magmasteel-magmasteel": {
+        name: "Vulcan's Bane",
+        lore: "Forged in the heat of his own rift. It remembers the way down.",
+        damageMultiplier: 1.56,
+        cooldownMultiplier: .83,
+        ability: "magmaWave"
+      },
+      "skyblock:forged:magmasteel-astral-sanguine": {
+        name: "Comet's Wake",
+        lore: "It leaves a trail of fire through the air, like something falling from very far up.",
+        damageMultiplier: 1.56,
+        cooldownMultiplier: .83,
+        ability: "starfall"
+      },
+      "skyblock:forged:magmasteel-sanguine-astral": {
+        name: "Vulcan's Ruin",
+        lore: "The Forge Mother made only one, then sat down for a long while.",
+        damageMultiplier: 1.6,
+        cooldownMultiplier: .83,
+        ability: "warcry"
+      },
+      "skyblock:forged:magmasteel-iron-stone": {
+        name: "Forgehand",
+        lore: "A smith's sword: plain to look at, and it hits like a hammer.",
+        damageMultiplier: 1.4,
+        cooldownMultiplier: .9,
+        ability: "quake"
+      },
+      "skyblock:forged:sanguine-sanguine-sanguine": {
+        name: "Crimson Covenant",
+        lore: "It drinks, and so do you.",
+        damageMultiplier: 1.53,
+        cooldownMultiplier: .83,
+        ability: "bloodPact"
+      },
+      "skyblock:forged:sanguine-astral-moonstone": {
+        name: "Nightbloom",
+        lore: "A red flower that only opens after dark.",
+        damageMultiplier: 1.56,
+        cooldownMultiplier: .83,
+        ability: "eclipseField"
+      },
+      "skyblock:forged:sanguine-iron-wood": {
+        name: "Butcher's Oath",
+        lore: "Heavy, honest and always hungry.",
+        damageMultiplier: 1.35,
+        cooldownMultiplier: .95,
+        ability: "bloodPact"
+      },
+      "skyblock:forged:moonstone-moonstone-moonstone": {
+        name: "Lunar Requiem",
+        lore: "Swung, it leaves a pale arc that lingers like a second moon.",
+        damageMultiplier: 1.35,
+        cooldownMultiplier: .85,
+        ability: "moonDash"
+      },
+      "skyblock:forged:moonstone-astral-moonstone": {
+        name: "Silver Tide",
+        lore: "Pulled by the same moon that pulls the sea.",
+        damageMultiplier: 1.4,
+        cooldownMultiplier: .84,
+        ability: "moonDash"
+      },
+      "skyblock:forged:diamond-diamond-diamond": {
+        name: "Prism Fang",
+        lore: "Every facet catches a different light, and every strike finds a different weakness.",
+        damageMultiplier: 1.29,
+        cooldownMultiplier: .88,
+        ability: "gildedEdge",
+        traits: {
+          crit: 1.8
+        }
+      },
+      "skyblock:forged:diamond-moonstone-gold": {
+        name: "Jeweller's Pride",
+        lore: "Too pretty to fight with. Fight with it anyway.",
+        damageMultiplier: 1.24,
+        cooldownMultiplier: .91,
+        ability: "gildedEdge"
+      },
+      "skyblock:forged:gold-gold-gold": {
+        name: "King's Ransom",
+        lore: "Worth more than the treasure it guards.",
+        damageMultiplier: 1.18,
+        cooldownMultiplier: .91,
+        ability: "gildedEdge",
+        traits: {
+          coins: 2.5
+        }
+      },
+      "skyblock:forged:gold-moonstone-gold": {
+        name: "Midas Moon",
+        lore: "Mobs it fells seem to rattle with coins.",
+        damageMultiplier: 1.18,
+        cooldownMultiplier: .92,
+        ability: "gildedEdge",
+        traits: {
+          coins: 2,
+          bossBane: .6
+        }
+      },
+      "skyblock:forged:iron-iron-iron": {
+        name: "Old Faithful",
+        lore: "It has never let anyone down. It never will.",
+        damageMultiplier: 1.15,
+        cooldownMultiplier: .94,
+        ability: "warcry"
+      },
+      "skyblock:forged:iron-wood-wood": {
+        name: "Militia Blade",
+        lore: "Handed out at the outpost gate when the rift first opened.",
+        damageMultiplier: 1.09,
+        cooldownMultiplier: .97,
+        ability: "warcry"
+      },
+      "skyblock:forged:stone-stone-stone": {
+        name: "Quarryman's Cleaver",
+        lore: "Chipped from one block of stone, handle and all.",
+        damageMultiplier: 1.09,
+        cooldownMultiplier: .97,
+        ability: "quake"
+      },
+      "skyblock:forged:wood-wood-wood": {
+        name: "Lorenzo's Lesson",
+        lore: "Courage matters more than the blade. This one is mostly courage.",
+        damageMultiplier: 1.06,
+        cooldownMultiplier: .97,
+        ability: "warcry"
       }
     }
-    const ew = [
-        ["plain", 1],
-        ["bronze", 10],
-        ["silver", 20],
-        ["gold", 30],
-        ["diamond", 40],
-        ["emerald", 60],
-        ["amethyst", 80],
-        ["ruby", 100]
-      ],
-      Qw = {
-        plain: "#959eab",
-        bronze: "#e3965a",
-        silver: "#aac6ea",
-        gold: "#f5d142",
-        diamond: "#66e6f5",
-        emerald: "#5fe08a",
-        amethyst: "#c79bff",
-        ruby: "#ff6b81"
-      };
+  },
+  9552: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => EO,
+      g: () => PO,
+      h: () => LO,
+      j: () => gO
+    });
+    var TO = MO(9561),
+      SO = MO(9572),
+      HO = MO(9569),
+      IO = MO(115);
+    const uO = new Set(["Air", "Unloaded", "temp"]),
+      kO = /[|_]|^Caught Mob |^Reserved|^UNUSED |Projectile$|placeholder/i,
+      aO = new Set(TO.c);
 
-    function hw(ww) {
-      return Qw[function(ww) {
-        var Pw;
-        return (null !== (Pw = ew.findLast((Pw => {
-          let [, Uw] = Pw;
-          return ww >= Uw
-        }))) && void 0 !== Pw ? Pw : ew[0])[0]
-      }(ww)]
+    function QO(OO) {
+      var DO;
+      return !uO.has(OO) && !kO.test(OO) && (null === (DO = (0, IO.e)(SO.l, OO)) || void 0 === DO ? void 0 : DO.name) === OO
     }
-    const Ew = "trophy"
+
+    function LO(OO) {
+      return aO.has(OO)
+    }
+
+    function gO(OO) {
+      return QO(OO) || LO(OO)
+    }
+    let zO = null;
+
+    function EO() {
+      return zO ??= Object.keys(SO.l).filter(QO).sort(((OO, DO) => Number(void 0 === SO.l[OO].type) - Number(void 0 === SO.l[DO].type))), zO
+    }
+
+    function PO(OO) {
+      var DO, MO;
+      return ("GrayscaleArmour" === (null === (DO = (0, IO.e)(SO.l, OO)) || void 0 === DO ? void 0 : DO.type) || Object.hasOwn(HO.d, OO)) && null !== (MO = (0, HO.f)(OO)) && void 0 !== MO ? MO : null
+    }
   },
-  38945: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      b: () => Fw
+  9543: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => gO,
+      d: () => uO,
+      g: () => LO,
+      h: () => aO,
+      j: () => QO,
+      k: () => IO,
+      n: () => kO,
+      o: () => TO,
+      r: () => HO
     });
-    const Fw = 10
+    const TO = 32,
+      SO = new RegExp(`^[a-z0-9_]{1,${TO}}$`);
+
+    function HO(OO) {
+      return "string" === typeof OO && SO.test(OO)
+    }
+    const IO = 40,
+      uO = 200,
+      kO = {
+        product: {
+          min: 250,
+          max: 1e4
+        },
+        membership: {
+          min: 1,
+          max: 10
+        }
+      },
+      aO = {
+        product: 30,
+        membership: 5
+      },
+      QO = 100,
+      LO = 20;
+
+    function gO(OO) {
+      return void 0 !== OO.draft && null !== OO.draft && "rejected" !== OO.status
+    }
   },
-  7818: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => Fw
+  9561: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => TO,
+      c: () => SO
     });
-    const Fw = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
+    const TO = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "minus", "minus-square", "mitten", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
+      SO = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "minus", "mitten", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wifi", "wrench", "x", "xmark"]
   },
-  41270: (ww, Pw, Uw) => {
-    ww.exports = Uw.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  9713: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => SO,
+      h: () => HO
+    });
+    var TO = MO(9620);
+    const SO = "Air",
+      HO = Object.freeze(new TO.h(SO, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   },
-  41274: (ww, Pw, Uw) => {
-    ww.exports = Uw.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
-  }
+  9531: () => {}
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

@@ -1,2093 +1,7452 @@
 export const id = 369;
 export const ids = [369];
 export const modules = {
-  55379: (ww, Pw, Uw) => {
-    Uw.r(Pw), Uw.d(Pw, {
-      default: () => DF
+  55554: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => TO
     });
-    var Fw = Uw(55383),
-      Dw = Uw(55427),
-      uw = Uw(55431),
-      jw = Uw(76),
-      pw = Uw(97),
-      ow = Uw(55453),
-      Lw = Uw(55461),
-      Kw = Uw(7743),
-      tw = Uw(55469),
-      ew = Uw(2581),
-      Qw = Uw(55477),
-      hw = Uw(55495),
-      Ew = Uw.n(hw),
-      Zw = Uw(55439),
-      gw = Uw(55444),
-      Ww = Uw(1951),
-      nw = Uw(42156),
-      sw = Uw(824),
-      aw = Uw(4323),
-      Aw = Uw(41247),
-      lw = Uw(1938),
-      dw = Uw(797),
-      Hw = Uw(1573),
-      qw = Uw(55553),
-      Mw = Uw(55385),
-      mw = Uw(55391),
-      fw = Uw(2629),
-      Bw = Uw(3474),
-      zw = Uw(25),
-      Yw = Uw(1462),
-      Sw = Uw(42243);
-    const iw = 1e4,
-      kw = 250,
-      xw = 250;
-    var Gw = Uw(55407);
-    const vw = 50,
-      Cw = 100;
-    const yw = 2e3,
-      Rw = Mw.H.define(),
-      Ow = Mw.H.define(),
-      Tw = Mw.H.define();
-    class Jw extends mw.q {
-      constructor(ww, Pw, Uw) {
-        super(), this.colour = ww, this.playerName = Pw, this.showName = Uw
-      }
-      toDOM() {
-        const ww = document.createElement("span");
-        ww.className = "cm-remote-cursor-wrapper", ww.style.borderLeftColor = this.colour;
-        const Pw = document.createElement("span");
-        if (Pw.className = "cm-remote-cursor", Pw.style.borderLeftColor = this.colour, ww.appendChild(Pw), this.showName) {
-          const Pw = document.createElement("span");
-          Pw.className = "cm-remote-cursor-name", Pw.style.backgroundColor = this.colour, Pw.textContent = this.playerName, ww.appendChild(Pw)
-        }
-        return ww
-      }
-      eq(ww) {
-        return this.colour === ww.colour && this.playerName === ww.playerName && this.showName === ww.showName
-      }
-      get estimatedHeight() {
-        return -1
-      }
-      ignoreEvent() {
-        return !0
-      }
-    }
+    const TO = String.raw`interface Map<K, V> {
+    clear(): void;
+    /**
+     * @returns true if an element in the Map existed and has been removed, or false if the element does not exist.
+     */
+    delete(key: K): boolean;
+    /**
+     * Executes a provided function once per each key/value pair in the Map, in insertion order.
+     */
+    forEach(callbackfn: (value: V, key: K, map: Map<K, V>) => void, thisArg?: any): void;
+    /**
+     * Returns a specified element from the Map object. If the value that is associated to the provided key is an object, then you will get a reference to that object and any change made to that object will effectively modify it inside the Map.
+     * @returns Returns the element associated with the specified key. If no element is associated with the specified key, undefined is returned.
+     */
+    get(key: K): V | undefined;
+    /**
+     * @returns boolean indicating whether an element with the specified key exists or not.
+     */
+    has(key: K): boolean;
+    /**
+     * Adds a new element with a specified key and value to the Map. If an element with the same key already exists, the element will be updated.
+     */
+    set(key: K, value: V): this;
+    /**
+     * @returns the number of elements in the Map.
+     */
+    readonly size: number;
+}
 
-    function Vw(ww, Pw) {
-      const Uw = [],
-        Fw = [];
-      for (const [, jw] of ww) {
-        const ww = Pw - jw.lastMoved < yw;
-        if (Uw.push({
-            pos: jw.head,
-            decoration: mw.e.widget({
-              widget: new Jw(jw.colour, jw.playerName, ww),
-              side: 1
-            })
-          }), jw.anchor !== jw.head) {
-          const ww = Math.min(jw.anchor, jw.head),
-            Pw = Math.max(jw.anchor, jw.head);
-          Fw.push({
-            from: ww,
-            to: Pw,
-            decoration: mw.e.mark({
-              class: "cm-remote-selection",
-              attributes: {
-                style: `background-color: ${jw.colour}33`
-              }
-            })
-          })
-        }
-      }
-      const Dw = new Mw.y,
-        uw = [];
-      for (const jw of Uw) uw.push({
-        bias: 1,
-        deco: jw.decoration,
-        from: jw.pos,
-        to: jw.pos
-      });
-      for (const jw of Fw) uw.push({
-        bias: 0,
-        deco: jw.decoration,
-        from: jw.from,
-        to: jw.to
-      });
-      uw.sort(((ww, Pw) => ww.from - Pw.from || ww.deco.startSide - Pw.deco.startSide || ww.bias - Pw.bias));
-      for (const jw of uw) Dw.add(jw.from, jw.to, jw.deco);
-      return Dw.finish()
-    }
-    const rw = Mw.K.define({
-      create: () => ({
-        cursors: new Map,
-        cD: mw.e.none
-      }),
-      update(ww, Pw) {
-        let Uw = ww.cursors,
-          Fw = !1;
-        if (Pw.docChanged) {
-          const ww = new Map;
-          for (const [Fw, Dw] of Uw) ww.set(Fw, {
-            ...Dw,
-            anchor: Pw.changes.mapPos(Dw.anchor, 1),
-            head: Pw.changes.mapPos(Dw.head, 1)
-          });
-          Uw = ww, Fw = !0
-        }
-        for (const Dw of Pw.effects)
-          if (Dw.is(Rw)) {
-            if (!Number.isInteger(Dw.value.anchor) || !Number.isInteger(Dw.value.head)) {
-              console.warn(`Code Editor: ignored player ${Dw.value.playerId}'s cursor at ${Dw.value.anchor}-${Dw.value.head}`);
-              continue
-            }
-            const uw = Pw.state.doc.length,
-              jw = {
-                ...Dw.value,
-                anchor: Math.min(Dw.value.anchor, uw),
-                head: Math.min(Dw.value.head, uw)
-              };
-            Uw === ww.cursors && (Uw = new Map(Uw)), Uw.set(jw.playerId, jw), Fw = !0
-          } else Dw.is(Ow) ? Uw.has(Dw.value) && (Uw === ww.cursors && (Uw = new Map(Uw)), Uw.delete(Dw.value), Fw = !0) : Dw.is(Tw) && (Fw = !0);
-        return Fw ? {
-          cursors: Uw,
-          cD: Vw(Uw, Date.now())
-        } : ww
-      },
-      provide: ww => mw.l.cD.from(ww, (ww => ww.cD))
+interface MapConstructor {
+    new (): Map<any, any>;
+    new <K, V>(entries?: readonly (readonly [K, V])[] | null): Map<K, V>;
+    readonly prototype: Map<any, any>;
+}
+
+interface Set<T> {
+    /**
+     * Appends a new element with a specified value to the end of the Set.
+     */
+    add(value: T): this;
+
+    clear(): void;
+    /**
+     * Removes a specified value from the Set.
+     * @returns Returns true if an element in the Set existed and has been removed, or false if the element does not exist.
+     */
+    delete(value: T): boolean;
+    /**
+     * Executes a provided function once per each value in the Set object, in insertion order.
+     */
+    forEach(callbackfn: (value: T, value2: T, set: Set<T>) => void, thisArg?: any): void;
+    /**
+     * @returns a boolean indicating whether an element with the specified value exists in the Set or not.
+     */
+    has(value: T): boolean;
+    /**
+     * @returns the number of (unique) elements in Set.
+     */
+    readonly size: number;
+}
+
+interface SetConstructor {
+    new <T = any>(values?: readonly T[] | null): Set<T>;
+    readonly prototype: Set<any>;
+}
+
+declare var Map: MapConstructor;
+
+declare var Set: SetConstructor;
+
+interface Array<T> {
+    /**
+     * Returns the value of the first element in the array where predicate is true, and undefined
+     * otherwise.
+     * @param predicate find calls predicate once for each element of the array, in ascending
+     * order, until it finds one where predicate returns true. If such an element is found, find
+     * immediately returns that element value. Otherwise, find returns undefined.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    find<S extends T>(predicate: (value: T, index: number, obj: T[]) => value is S, thisArg?: any): S | undefined;
+    find(predicate: (value: T, index: number, obj: T[]) => unknown, thisArg?: any): T | undefined;
+
+    /**
+     * Returns the index of the first element in the array where predicate is true, and -1
+     * otherwise.
+     * @param predicate find calls predicate once for each element of the array, in ascending
+     * order, until it finds one where predicate returns true. If such an element is found,
+     * findIndex immediately returns that element index. Otherwise, findIndex returns -1.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findIndex(predicate: (value: T, index: number, obj: T[]) => unknown, thisArg?: any): number;
+
+    /**
+     * Changes all array elements from \`start\` to \`end\` index to a static \`value\` and returns the modified array
+     * @param value value to fill array section with
+     * @param start index to start filling the array at. If start is negative, it is treated as
+     * length+start where length is the length of the array.
+     * @param end index to stop filling the array at. If end is negative, it is treated as
+     * length+end.
+     */
+    fill(value: T, start?: number, end?: number): this;
+
+    /**
+     * Returns the this object after copying a section of the array identified by start and end
+     * to the same array starting at position target
+     * @param target If target is negative, it is treated as length+target where length is the
+     * length of the array.
+     * @param start If start is negative, it is treated as length+start. If end is negative, it
+     * is treated as length+end.
+     * @param end If not specified, length of the this object is used as its default value.
+     */
+    copyWithin(target: number, start: number, end?: number): this;
+
+    toLocaleString(locales: string | string[], options?: Intl.NumberFormatOptions & Intl.DateTimeFormatOptions): string;
+}
+
+interface ArrayConstructor {
+    /**
+     * Creates an array from an array-like object.
+     * @param arrayLike An array-like object to convert to an array.
+     */
+    from<T>(arrayLike: ArrayLike<T>): T[];
+
+    /**
+     * Creates an array from an iterable object.
+     * @param arrayLike An array-like object to convert to an array.
+     * @param mapfn A mapping function to call on every element of the array.
+     * @param thisArg Value of 'this' used to invoke the mapfn.
+     */
+    from<T, U>(arrayLike: ArrayLike<T>, mapfn: (v: T, k: number) => U, thisArg?: any): U[];
+
+    /**
+     * Returns a new array from a set of elements.
+     * @param items A set of elements to include in the new array object.
+     */
+    of<T>(...items: T[]): T[];
+}
+
+interface Function {
+    /**
+     * Returns the name of the function. Function names are read-only and can not be changed.
+     */
+    readonly name: string;
+}
+
+interface Math {
+    /**
+     * Returns the number of leading zero bits in the 32-bit binary representation of a number.
+     * @param x A numeric expression.
+     */
+    clz32(x: number): number;
+
+    /**
+     * Returns the result of 32-bit multiplication of two numbers.
+     * @param x First number
+     * @param y Second number
+     */
+    imul(x: number, y: number): number;
+
+    /**
+     * Returns the sign of the x, indicating whether x is positive, negative or zero.
+     * @param x The numeric expression to test
+     */
+    sign(x: number): number;
+
+    /**
+     * Returns the base 10 logarithm of a number.
+     * @param x A numeric expression.
+     */
+    log10(x: number): number;
+
+    /**
+     * Returns the base 2 logarithm of a number.
+     * @param x A numeric expression.
+     */
+    log2(x: number): number;
+
+    /**
+     * Returns the natural logarithm of 1 + x.
+     * @param x A numeric expression.
+     */
+    log1p(x: number): number;
+
+    /**
+     * Returns the result of (e^x - 1), which is an implementation-dependent approximation to
+     * subtracting 1 from the exponential function of x (e raised to the power of x, where e
+     * is the base of the natural logarithms).
+     * @param x A numeric expression.
+     */
+    expm1(x: number): number;
+
+    /**
+     * Returns the hyperbolic cosine of a number.
+     * @param x A numeric expression that contains an angle measured in radians.
+     */
+    cosh(x: number): number;
+
+    /**
+     * Returns the hyperbolic sine of a number.
+     * @param x A numeric expression that contains an angle measured in radians.
+     */
+    sinh(x: number): number;
+
+    /**
+     * Returns the hyperbolic tangent of a number.
+     * @param x A numeric expression that contains an angle measured in radians.
+     */
+    tanh(x: number): number;
+
+    /**
+     * Returns the inverse hyperbolic cosine of a number.
+     * @param x A numeric expression that contains an angle measured in radians.
+     */
+    acosh(x: number): number;
+
+    /**
+     * Returns the inverse hyperbolic sine of a number.
+     * @param x A numeric expression that contains an angle measured in radians.
+     */
+    asinh(x: number): number;
+
+    /**
+     * Returns the inverse hyperbolic tangent of a number.
+     * @param x A numeric expression that contains an angle measured in radians.
+     */
+    atanh(x: number): number;
+
+    /**
+     * Returns the square root of the sum of squares of its arguments.
+     * @param values Values to compute the square root for.
+     *     If no arguments are passed, the result is +0.
+     *     If there is only one argument, the result is the absolute value.
+     *     If any argument is +Infinity or -Infinity, the result is +Infinity.
+     *     If any argument is NaN, the result is NaN.
+     *     If all arguments are either +0 or −0, the result is +0.
+     */
+    hypot(...values: number[]): number;
+
+    /**
+     * Returns the integral part of the a numeric expression, x, removing any fractional digits.
+     * If x is already an integer, the result is x.
+     * @param x A numeric expression.
+     */
+    trunc(x: number): number;
+
+    /**
+     * Returns the nearest single precision float representation of a number.
+     * @param x A numeric expression.
+     */
+    fround(x: number): number;
+
+    /**
+     * Returns an implementation-dependent approximation to the cube root of number.
+     * @param x A numeric expression.
+     */
+    cbrt(x: number): number;
+}
+
+interface NumberConstructor {
+    /**
+     * The value of Number.EPSILON is the difference between 1 and the smallest value greater than 1
+     * that is representable as a Number value, which is approximately:
+     * 2.2204460492503130808472633361816 x 10‍−‍16.
+     */
+    readonly EPSILON: number;
+
+    /**
+     * Returns true if passed value is finite.
+     * Unlike the global isFinite, Number.isFinite doesn't forcibly convert the parameter to a
+     * number. Only finite values of the type number, result in true.
+     * @param number A numeric value.
+     */
+    isFinite(number: unknown): boolean;
+
+    /**
+     * Returns true if the value passed is an integer, false otherwise.
+     * @param number A numeric value.
+     */
+    isInteger(number: unknown): boolean;
+
+    /**
+     * Returns a Boolean value that indicates whether a value is the reserved value NaN (not a
+     * number). Unlike the global isNaN(), Number.isNaN() doesn't forcefully convert the parameter
+     * to a number. Only values of the type number, that are also NaN, result in true.
+     * @param number A numeric value.
+     */
+    isNaN(number: unknown): boolean;
+
+    /**
+     * Returns true if the value passed is a safe integer.
+     * @param number A numeric value.
+     */
+    isSafeInteger(number: unknown): boolean;
+
+    /**
+     * The value of the largest integer n such that n and n + 1 are both exactly representable as
+     * a Number value.
+     * The value of Number.MAX_SAFE_INTEGER is 9007199254740991 2^53 − 1.
+     */
+    readonly MAX_SAFE_INTEGER: number;
+
+    /**
+     * The value of the smallest integer n such that n and n − 1 are both exactly representable as
+     * a Number value.
+     * The value of Number.MIN_SAFE_INTEGER is −9007199254740991 (−(2^53 − 1)).
+     */
+    readonly MIN_SAFE_INTEGER: number;
+
+    /**
+     * Converts a string to a floating-point number.
+     * @param string A string that contains a floating-point number.
+     */
+    parseFloat(string: string): number;
+
+    /**
+     * Converts A string to an integer.
+     * @param string A string to convert into a number.
+     * @param radix A value between 2 and 36 that specifies the base of the number in \`string\`.
+     * If this argument is not supplied, strings with a prefix of '0x' are considered hexadecimal.
+     * All other strings are considered decimal.
+     */
+    parseInt(string: string, radix?: number): number;
+}
+
+interface ObjectConstructor {
+    /**
+     * Copy the values of all of the enumerable own properties from one or more source objects to a
+     * target object. Returns the target object.
+     * @param target The target object to copy to.
+     * @param source The source object from which to copy properties.
+     */
+    assign<T extends {}, U>(target: T, source: U): T & U;
+
+    /**
+     * Copy the values of all of the enumerable own properties from one or more source objects to a
+     * target object. Returns the target object.
+     * @param target The target object to copy to.
+     * @param source1 The first source object from which to copy properties.
+     * @param source2 The second source object from which to copy properties.
+     */
+    assign<T extends {}, U, V>(target: T, source1: U, source2: V): T & U & V;
+
+    /**
+     * Copy the values of all of the enumerable own properties from one or more source objects to a
+     * target object. Returns the target object.
+     * @param target The target object to copy to.
+     * @param source1 The first source object from which to copy properties.
+     * @param source2 The second source object from which to copy properties.
+     * @param source3 The third source object from which to copy properties.
+     */
+    assign<T extends {}, U, V, W>(target: T, source1: U, source2: V, source3: W): T & U & V & W;
+
+    /**
+     * Copy the values of all of the enumerable own properties from one or more source objects to a
+     * target object. Returns the target object.
+     * @param target The target object to copy to.
+     * @param sources One or more source objects from which to copy properties
+     */
+    assign(target: object, ...sources: any[]): any;
+
+    /**
+     * Returns an array of all symbol properties found directly on object o.
+     * @param o Object to retrieve the symbols from.
+     */
+    getOwnPropertySymbols(o: any): symbol[];
+
+    /**
+     * Returns the names of the enumerable string properties and methods of an object.
+     * @param o Object that contains the properties and methods. This can be an object that you created or an existing Document Object Model (DOM) object.
+     */
+    keys(o: {}): string[];
+
+    /**
+     * Returns true if the values are the same value, false otherwise.
+     * @param value1 The first value.
+     * @param value2 The second value.
+     */
+    is(value1: any, value2: any): boolean;
+
+    /**
+     * Sets the prototype of a specified object o to object proto or null. Returns the object o.
+     * @param o The object to change its prototype.
+     * @param proto The value of the new prototype or null.
+     */
+    setPrototypeOf(o: any, proto: object | null): any;
+}
+
+interface ReadonlyArray<T> {
+    /**
+     * Returns the value of the first element in the array where predicate is true, and undefined
+     * otherwise.
+     * @param predicate find calls predicate once for each element of the array, in ascending
+     * order, until it finds one where predicate returns true. If such an element is found, find
+     * immediately returns that element value. Otherwise, find returns undefined.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    find<S extends T>(predicate: (value: T, index: number, obj: readonly T[]) => value is S, thisArg?: any): S | undefined;
+    find(predicate: (value: T, index: number, obj: readonly T[]) => unknown, thisArg?: any): T | undefined;
+
+    /**
+     * Returns the index of the first element in the array where predicate is true, and -1
+     * otherwise.
+     * @param predicate find calls predicate once for each element of the array, in ascending
+     * order, until it finds one where predicate returns true. If such an element is found,
+     * findIndex immediately returns that element index. Otherwise, findIndex returns -1.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findIndex(predicate: (value: T, index: number, obj: readonly T[]) => unknown, thisArg?: any): number;
+
+    toLocaleString(locales: string | string[], options?: Intl.NumberFormatOptions & Intl.DateTimeFormatOptions): string;
+}
+
+interface RegExp {
+    /**
+     * Returns a string indicating the flags of the regular expression in question. This field is read-only.
+     * The characters in this string are sequenced and concatenated in the following order:
+     *
+     *    - "g" for global
+     *    - "i" for ignoreCase
+     *    - "m" for multiline
+     *    - "u" for unicode
+     *    - "y" for sticky
+     *
+     * If no flags are set, the value is the empty string.
+     */
+    readonly flags: string;
+
+    /**
+     * Returns a Boolean value indicating the state of the sticky flag (y) used with a regular
+     * expression. Default is false. Read-only.
+     */
+    readonly sticky: boolean;
+
+    /**
+     * Returns a Boolean value indicating the state of the Unicode flag (u) used with a regular
+     * expression. Default is false. Read-only.
+     */
+    readonly unicode: boolean;
+}
+
+interface RegExpConstructor {
+    new (pattern: RegExp | string, flags?: string): RegExp;
+    (pattern: RegExp | string, flags?: string): RegExp;
+}
+
+interface String {
+    /**
+     * Returns a nonnegative integer Number less than 1114112 (0x110000) that is the code point
+     * value of the UTF-16 encoded code point starting at the string element at position pos in
+     * the String resulting from converting this object to a String.
+     * If there is no element at that position, the result is undefined.
+     * If a valid UTF-16 surrogate pair does not begin at pos, the result is the code unit at pos.
+     */
+    codePointAt(pos: number): number | undefined;
+
+    /**
+     * Returns true if searchString appears as a substring of the result of converting this
+     * object to a String, at one or more positions that are
+     * greater than or equal to position; otherwise, returns false.
+     * @param searchString search string
+     * @param position If position is undefined, 0 is assumed, so as to search all of the String.
+     */
+    includes(searchString: string, position?: number): boolean;
+
+    /**
+     * Returns true if the sequence of elements of searchString converted to a String is the
+     * same as the corresponding elements of this object (converted to a String) starting at
+     * endPosition – length(this). Otherwise returns false.
+     */
+    endsWith(searchString: string, endPosition?: number): boolean;
+
+    /**
+     * Returns the String value result of normalizing the string into the normalization form
+     * named by form as specified in Unicode Standard Annex #15, Unicode Normalization Forms.
+     * @param form Applicable values: "NFC", "NFD", "NFKC", or "NFKD", If not specified default
+     * is "NFC"
+     */
+    normalize(form: "NFC" | "NFD" | "NFKC" | "NFKD"): string;
+
+    /**
+     * Returns the String value result of normalizing the string into the normalization form
+     * named by form as specified in Unicode Standard Annex #15, Unicode Normalization Forms.
+     * @param form Applicable values: "NFC", "NFD", "NFKC", or "NFKD", If not specified default
+     * is "NFC"
+     */
+    normalize(form?: string): string;
+
+    /**
+     * Returns a String value that is made from count copies appended together. If count is 0,
+     * the empty string is returned.
+     * @param count number of copies to append
+     */
+    repeat(count: number): string;
+
+    /**
+     * Returns true if the sequence of elements of searchString converted to a String is the
+     * same as the corresponding elements of this object (converted to a String) starting at
+     * position. Otherwise returns false.
+     */
+    startsWith(searchString: string, position?: number): boolean;
+
+    /**
+     * Returns an \`<a>\` HTML anchor element and sets the name attribute to the text value
+     * @deprecated A legacy feature for browser compatibility
+     * @param name
+     */
+    anchor(name: string): string;
+
+    /**
+     * Returns a \`<big>\` HTML element
+     * @deprecated A legacy feature for browser compatibility
+     */
+    big(): string;
+
+    /**
+     * Returns a \`<blink>\` HTML element
+     * @deprecated A legacy feature for browser compatibility
+     */
+    blink(): string;
+
+    /**
+     * Returns a \`<b>\` HTML element
+     * @deprecated A legacy feature for browser compatibility
+     */
+    bold(): string;
+
+    /**
+     * Returns a \`<tt>\` HTML element
+     * @deprecated A legacy feature for browser compatibility
+     */
+    fixed(): string;
+
+    /**
+     * Returns a \`<font>\` HTML element and sets the color attribute value
+     * @deprecated A legacy feature for browser compatibility
+     */
+    fontcolor(color: string): string;
+
+    /**
+     * Returns a \`<font>\` HTML element and sets the size attribute value
+     * @deprecated A legacy feature for browser compatibility
+     */
+    fontsize(size: number): string;
+
+    /**
+     * Returns a \`<font>\` HTML element and sets the size attribute value
+     * @deprecated A legacy feature for browser compatibility
+     */
+    fontsize(size: string): string;
+
+    /**
+     * Returns an \`<i>\` HTML element
+     * @deprecated A legacy feature for browser compatibility
+     */
+    italics(): string;
+
+    /**
+     * Returns an \`<a>\` HTML element and sets the href attribute value
+     * @deprecated A legacy feature for browser compatibility
+     */
+    link(url: string): string;
+
+    /**
+     * Returns a \`<small>\` HTML element
+     * @deprecated A legacy feature for browser compatibility
+     */
+    small(): string;
+
+    /**
+     * Returns a \`<strike>\` HTML element
+     * @deprecated A legacy feature for browser compatibility
+     */
+    strike(): string;
+
+    /**
+     * Returns a \`<sub>\` HTML element
+     * @deprecated A legacy feature for browser compatibility
+     */
+    sub(): string;
+
+    /**
+     * Returns a \`<sup>\` HTML element
+     * @deprecated A legacy feature for browser compatibility
+     */
+    sup(): string;
+}
+
+interface StringConstructor {
+    /**
+     * Return the String value whose elements are, in order, the elements in the List elements.
+     * If length is 0, the empty string is returned.
+     */
+    fromCodePoint(...codePoints: number[]): string;
+
+    /**
+     * String.raw is usually used as a tag function of a Tagged Template String. When called as
+     * such, the first argument will be a well formed template call site object and the rest
+     * parameter will contain the substitution values. It can also be called directly, for example,
+     * to interleave strings and values from your own tag function, and in this case the only thing
+     * it needs from the first argument is the raw property.
+     * @param template A well-formed template string call site representation.
+     * @param substitutions A set of substitution values.
+     */
+    raw(template: { raw: readonly string[] | ArrayLike<string>; }, ...substitutions: any[]): string;
+}
+
+interface Int8Array<TArrayBuffer extends ArrayBufferLike> {
+    toLocaleString(locales: string | string[], options?: Intl.NumberFormatOptions): string;
+}
+
+interface Uint8Array<TArrayBuffer extends ArrayBufferLike> {
+    toLocaleString(locales: string | string[], options?: Intl.NumberFormatOptions): string;
+}
+
+interface Int16Array<TArrayBuffer extends ArrayBufferLike> {
+    toLocaleString(locales: string | string[], options?: Intl.NumberFormatOptions): string;
+}
+
+interface Uint16Array<TArrayBuffer extends ArrayBufferLike> {
+    toLocaleString(locales: string | string[], options?: Intl.NumberFormatOptions): string;
+}
+
+interface Int32Array<TArrayBuffer extends ArrayBufferLike> {
+    toLocaleString(locales: string | string[], options?: Intl.NumberFormatOptions): string;
+}
+
+interface Uint32Array<TArrayBuffer extends ArrayBufferLike> {
+    toLocaleString(locales: string | string[], options?: Intl.NumberFormatOptions): string;
+}
+
+interface Float32Array<TArrayBuffer extends ArrayBufferLike> {
+    toLocaleString(locales: string | string[], options?: Intl.NumberFormatOptions): string;
+}
+
+interface Float64Array<TArrayBuffer extends ArrayBufferLike> {
+    toLocaleString(locales: string | string[], options?: Intl.NumberFormatOptions): string;
+}
+
+interface Generator<T = unknown, TReturn = any, TNext = any> extends IteratorObject<T, TReturn, TNext> {
+    // NOTE: 'next' is defined using a tuple to ensure we report the correct assignability errors in all places.
+    next(...[value]: [] | [TNext]): IteratorResult<T, TReturn>;
+    return(value: TReturn): IteratorResult<T, TReturn>;
+    throw(e: any): IteratorResult<T, TReturn>;
+    [Symbol.iterator](): Generator<T, TReturn, TNext>;
+}
+
+interface GeneratorFunction {
+    /**
+     * Creates a new Generator object.
+     * @param args A list of arguments the function accepts.
+     */
+    new (...args: any[]): Generator;
+    /**
+     * Creates a new Generator object.
+     * @param args A list of arguments the function accepts.
+     */
+    (...args: any[]): Generator;
+    /**
+     * The length of the arguments.
+     */
+    readonly length: number;
+    /**
+     * Returns the name of the function.
+     */
+    readonly name: string;
+    /**
+     * A reference to the prototype.
+     */
+    readonly prototype: Generator;
+}
+
+interface GeneratorFunctionConstructor {
+    /**
+     * Creates a new Generator function.
+     * @param args A list of arguments the function accepts.
+     */
+    new (...args: string[]): GeneratorFunction;
+    /**
+     * Creates a new Generator function.
+     * @param args A list of arguments the function accepts.
+     */
+    (...args: string[]): GeneratorFunction;
+    /**
+     * The length of the arguments.
+     */
+    readonly length: number;
+    /**
+     * Returns the name of the function.
+     */
+    readonly name: string;
+    /**
+     * A reference to the prototype.
+     */
+    readonly prototype: GeneratorFunction;
+}
+
+interface SymbolConstructor {
+    /**
+     * A method that returns the default iterator for an object. Called by the semantics of the
+     * for-of statement.
+     */
+    readonly iterator: unique symbol;
+}
+
+interface IteratorYieldResult<TYield> {
+    done?: false;
+    value: TYield;
+}
+
+interface IteratorReturnResult<TReturn> {
+    done: true;
+    value: TReturn;
+}
+
+interface Iterator<T, TReturn = any, TNext = any> {
+    // NOTE: 'next' is defined using a tuple to ensure we report the correct assignability errors in all places.
+    next(...[value]: [] | [TNext]): IteratorResult<T, TReturn>;
+    return?(value?: TReturn): IteratorResult<T, TReturn>;
+    throw?(e?: any): IteratorResult<T, TReturn>;
+}
+
+interface Iterable<T, TReturn = any, TNext = any> {
+    [Symbol.iterator](): Iterator<T, TReturn, TNext>;
+}
+
+/**
+ * Describes a user-defined {@link Iterator} that is also iterable.
+ */
+interface IterableIterator<T, TReturn = any, TNext = any> extends Iterator<T, TReturn, TNext> {
+    [Symbol.iterator](): IterableIterator<T, TReturn, TNext>;
+}
+
+/**
+ * Describes an {@link Iterator} produced by the runtime that inherits from the intrinsic \`Iterator.prototype\`.
+ */
+interface IteratorObject<T, TReturn = unknown, TNext = unknown> extends Iterator<T, TReturn, TNext> {
+    [Symbol.iterator](): IteratorObject<T, TReturn, TNext>;
+}
+
+interface ArrayIterator<T> extends IteratorObject<T, BuiltinIteratorReturn, unknown> {
+    [Symbol.iterator](): ArrayIterator<T>;
+}
+
+interface Array<T> {
+    /** Iterator */
+    [Symbol.iterator](): ArrayIterator<T>;
+
+    /**
+     * Returns an iterable of key, value pairs for every entry in the array
+     */
+    entries(): ArrayIterator<[number, T]>;
+
+    /**
+     * Returns an iterable of keys in the array
+     */
+    keys(): ArrayIterator<number>;
+
+    /**
+     * Returns an iterable of values in the array
+     */
+    values(): ArrayIterator<T>;
+}
+
+interface ArrayConstructor {
+    /**
+     * Creates an array from an iterable object.
+     * @param iterable An iterable object to convert to an array.
+     */
+    from<T>(iterable: Iterable<T> | ArrayLike<T>): T[];
+
+    /**
+     * Creates an array from an iterable object.
+     * @param iterable An iterable object to convert to an array.
+     * @param mapfn A mapping function to call on every element of the array.
+     * @param thisArg Value of 'this' used to invoke the mapfn.
+     */
+    from<T, U>(iterable: Iterable<T> | ArrayLike<T>, mapfn: (v: T, k: number) => U, thisArg?: any): U[];
+}
+
+interface ReadonlyArray<T> {
+    /** Iterator of values in the array. */
+    [Symbol.iterator](): ArrayIterator<T>;
+
+    /**
+     * Returns an iterable of key, value pairs for every entry in the array
+     */
+    entries(): ArrayIterator<[number, T]>;
+
+    /**
+     * Returns an iterable of keys in the array
+     */
+    keys(): ArrayIterator<number>;
+
+    /**
+     * Returns an iterable of values in the array
+     */
+    values(): ArrayIterator<T>;
+}
+
+interface IArguments {
+    /** Iterator */
+    [Symbol.iterator](): ArrayIterator<any>;
+}
+
+interface MapIterator<T> extends IteratorObject<T, BuiltinIteratorReturn, unknown> {
+    [Symbol.iterator](): MapIterator<T>;
+}
+
+interface Map<K, V> {
+    /** Returns an iterable of entries in the map. */
+    [Symbol.iterator](): MapIterator<[K, V]>;
+
+    /**
+     * Returns an iterable of key, value pairs for every entry in the map.
+     */
+    entries(): MapIterator<[K, V]>;
+
+    /**
+     * Returns an iterable of keys in the map
+     */
+    keys(): MapIterator<K>;
+
+    /**
+     * Returns an iterable of values in the map
+     */
+    values(): MapIterator<V>;
+}
+
+interface MapConstructor {
+    new (): Map<any, any>;
+    new <K, V>(iterable?: Iterable<readonly [K, V]> | null): Map<K, V>;
+}
+
+interface SetIterator<T> extends IteratorObject<T, BuiltinIteratorReturn, unknown> {
+    [Symbol.iterator](): SetIterator<T>;
+}
+
+interface Set<T> {
+    /** Iterates over values in the set. */
+    [Symbol.iterator](): SetIterator<T>;
+
+    /**
+     * Returns an iterable of [v,v] pairs for every value \`v\` in the set.
+     */
+    entries(): SetIterator<[T, T]>;
+
+    /**
+     * Despite its name, returns an iterable of the values in the set.
+     */
+    keys(): SetIterator<T>;
+
+    /**
+     * Returns an iterable of values in the set.
+     */
+    values(): SetIterator<T>;
+}
+
+interface SetConstructor {
+    new <T>(iterable?: Iterable<T> | null): Set<T>;
+}
+
+interface StringIterator<T> extends IteratorObject<T, BuiltinIteratorReturn, unknown> {
+    [Symbol.iterator](): StringIterator<T>;
+}
+
+interface String {
+    /** Iterator */
+    [Symbol.iterator](): StringIterator<string>;
+}
+
+interface Int8Array<TArrayBuffer extends ArrayBufferLike> {
+    [Symbol.iterator](): ArrayIterator<number>;
+
+    /**
+     * Returns an array of key, value pairs for every entry in the array
+     */
+    entries(): ArrayIterator<[number, number]>;
+
+    /**
+     * Returns an list of keys in the array
+     */
+    keys(): ArrayIterator<number>;
+
+    /**
+     * Returns an list of values in the array
+     */
+    values(): ArrayIterator<number>;
+}
+
+interface Int8ArrayConstructor {
+    new (elements: Iterable<number>): Int8Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param elements An iterable object to convert to an array.
+     */
+    from(elements: Iterable<number>): Int8Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param elements An iterable object to convert to an array.
+     * @param mapfn A mapping function to call on every element of the array.
+     * @param thisArg Value of 'this' used to invoke the mapfn.
+     */
+    from<T>(elements: Iterable<T>, mapfn?: (v: T, k: number) => number, thisArg?: any): Int8Array<ArrayBuffer>;
+}
+
+interface Uint8Array<TArrayBuffer extends ArrayBufferLike> {
+    [Symbol.iterator](): ArrayIterator<number>;
+
+    /**
+     * Returns an array of key, value pairs for every entry in the array
+     */
+    entries(): ArrayIterator<[number, number]>;
+
+    /**
+     * Returns an list of keys in the array
+     */
+    keys(): ArrayIterator<number>;
+
+    /**
+     * Returns an list of values in the array
+     */
+    values(): ArrayIterator<number>;
+}
+
+interface Uint8ArrayConstructor {
+    new (elements: Iterable<number>): Uint8Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param elements An iterable object to convert to an array.
+     */
+    from(elements: Iterable<number>): Uint8Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param elements An iterable object to convert to an array.
+     * @param mapfn A mapping function to call on every element of the array.
+     * @param thisArg Value of 'this' used to invoke the mapfn.
+     */
+    from<T>(elements: Iterable<T>, mapfn?: (v: T, k: number) => number, thisArg?: any): Uint8Array<ArrayBuffer>;
+}
+
+interface Int16Array<TArrayBuffer extends ArrayBufferLike> {
+    [Symbol.iterator](): ArrayIterator<number>;
+    /**
+     * Returns an array of key, value pairs for every entry in the array
+     */
+    entries(): ArrayIterator<[number, number]>;
+
+    /**
+     * Returns an list of keys in the array
+     */
+    keys(): ArrayIterator<number>;
+
+    /**
+     * Returns an list of values in the array
+     */
+    values(): ArrayIterator<number>;
+}
+
+interface Int16ArrayConstructor {
+    new (elements: Iterable<number>): Int16Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param elements An iterable object to convert to an array.
+     */
+    from(elements: Iterable<number>): Int16Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param elements An iterable object to convert to an array.
+     * @param mapfn A mapping function to call on every element of the array.
+     * @param thisArg Value of 'this' used to invoke the mapfn.
+     */
+    from<T>(elements: Iterable<T>, mapfn?: (v: T, k: number) => number, thisArg?: any): Int16Array<ArrayBuffer>;
+}
+
+interface Uint16Array<TArrayBuffer extends ArrayBufferLike> {
+    [Symbol.iterator](): ArrayIterator<number>;
+
+    /**
+     * Returns an array of key, value pairs for every entry in the array
+     */
+    entries(): ArrayIterator<[number, number]>;
+
+    /**
+     * Returns an list of keys in the array
+     */
+    keys(): ArrayIterator<number>;
+
+    /**
+     * Returns an list of values in the array
+     */
+    values(): ArrayIterator<number>;
+}
+
+interface Uint16ArrayConstructor {
+    new (elements: Iterable<number>): Uint16Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param elements An iterable object to convert to an array.
+     */
+    from(elements: Iterable<number>): Uint16Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param elements An iterable object to convert to an array.
+     * @param mapfn A mapping function to call on every element of the array.
+     * @param thisArg Value of 'this' used to invoke the mapfn.
+     */
+    from<T>(elements: Iterable<T>, mapfn?: (v: T, k: number) => number, thisArg?: any): Uint16Array<ArrayBuffer>;
+}
+
+interface Int32Array<TArrayBuffer extends ArrayBufferLike> {
+    [Symbol.iterator](): ArrayIterator<number>;
+
+    /**
+     * Returns an array of key, value pairs for every entry in the array
+     */
+    entries(): ArrayIterator<[number, number]>;
+
+    /**
+     * Returns an list of keys in the array
+     */
+    keys(): ArrayIterator<number>;
+
+    /**
+     * Returns an list of values in the array
+     */
+    values(): ArrayIterator<number>;
+}
+
+interface Int32ArrayConstructor {
+    new (elements: Iterable<number>): Int32Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param elements An iterable object to convert to an array.
+     */
+    from(elements: Iterable<number>): Int32Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param elements An iterable object to convert to an array.
+     * @param mapfn A mapping function to call on every element of the array.
+     * @param thisArg Value of 'this' used to invoke the mapfn.
+     */
+    from<T>(elements: Iterable<T>, mapfn?: (v: T, k: number) => number, thisArg?: any): Int32Array<ArrayBuffer>;
+}
+
+interface Uint32Array<TArrayBuffer extends ArrayBufferLike> {
+    [Symbol.iterator](): ArrayIterator<number>;
+
+    /**
+     * Returns an array of key, value pairs for every entry in the array
+     */
+    entries(): ArrayIterator<[number, number]>;
+
+    /**
+     * Returns an list of keys in the array
+     */
+    keys(): ArrayIterator<number>;
+
+    /**
+     * Returns an list of values in the array
+     */
+    values(): ArrayIterator<number>;
+}
+
+interface Uint32ArrayConstructor {
+    new (elements: Iterable<number>): Uint32Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param elements An iterable object to convert to an array.
+     */
+    from(elements: Iterable<number>): Uint32Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param elements An iterable object to convert to an array.
+     * @param mapfn A mapping function to call on every element of the array.
+     * @param thisArg Value of 'this' used to invoke the mapfn.
+     */
+    from<T>(elements: Iterable<T>, mapfn?: (v: T, k: number) => number, thisArg?: any): Uint32Array<ArrayBuffer>;
+}
+
+interface Float32Array<TArrayBuffer extends ArrayBufferLike> {
+    [Symbol.iterator](): ArrayIterator<number>;
+
+    /**
+     * Returns an array of key, value pairs for every entry in the array
+     */
+    entries(): ArrayIterator<[number, number]>;
+
+    /**
+     * Returns an list of keys in the array
+     */
+    keys(): ArrayIterator<number>;
+
+    /**
+     * Returns an list of values in the array
+     */
+    values(): ArrayIterator<number>;
+}
+
+interface Float32ArrayConstructor {
+    new (elements: Iterable<number>): Float32Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param elements An iterable object to convert to an array.
+     */
+    from(elements: Iterable<number>): Float32Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param elements An iterable object to convert to an array.
+     * @param mapfn A mapping function to call on every element of the array.
+     * @param thisArg Value of 'this' used to invoke the mapfn.
+     */
+    from<T>(elements: Iterable<T>, mapfn?: (v: T, k: number) => number, thisArg?: any): Float32Array<ArrayBuffer>;
+}
+
+interface Float64Array<TArrayBuffer extends ArrayBufferLike> {
+    [Symbol.iterator](): ArrayIterator<number>;
+
+    /**
+     * Returns an array of key, value pairs for every entry in the array
+     */
+    entries(): ArrayIterator<[number, number]>;
+
+    /**
+     * Returns an list of keys in the array
+     */
+    keys(): ArrayIterator<number>;
+
+    /**
+     * Returns an list of values in the array
+     */
+    values(): ArrayIterator<number>;
+}
+
+interface Float64ArrayConstructor {
+    new (elements: Iterable<number>): Float64Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param elements An iterable object to convert to an array.
+     */
+    from(elements: Iterable<number>): Float64Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param elements An iterable object to convert to an array.
+     * @param mapfn A mapping function to call on every element of the array.
+     * @param thisArg Value of 'this' used to invoke the mapfn.
+     */
+    from<T>(elements: Iterable<T>, mapfn?: (v: T, k: number) => number, thisArg?: any): Float64Array<ArrayBuffer>;
+}
+
+type IteratorResult<T, TReturn = any> = IteratorYieldResult<T> | IteratorReturnResult<TReturn>;
+
+/**
+ * Defines the \`TReturn\` type used for built-in iterators produced by \`Array\`, \`Map\`, \`Set\`, and others.
+ * This is \`undefined\` when \`strictBuiltInIteratorReturn\` is \`true\`; otherwise, this is \`any\`.
+ */
+type BuiltinIteratorReturn = intrinsic;
+
+interface ProxyHandler<T extends object> {
+    /**
+     * A trap method for a function call.
+     * @param target The original callable object which is being proxied.
+     */
+    apply?(target: T, thisArg: any, argArray: any[]): any;
+
+    /**
+     * A trap for the \`new\` operator.
+     * @param target The original object which is being proxied.
+     * @param newTarget The constructor that was originally called.
+     */
+    construct?(target: T, argArray: any[], newTarget: Function): object;
+
+    /**
+     * A trap for \`Object.defineProperty()\`.
+     * @param target The original object which is being proxied.
+     * @returns A \`Boolean\` indicating whether or not the property has been defined.
+     */
+    defineProperty?(target: T, property: string | symbol, attributes: PropertyDescriptor): boolean;
+
+    /**
+     * A trap for the \`delete\` operator.
+     * @param target The original object which is being proxied.
+     * @param p The name or \`Symbol\` of the property to delete.
+     * @returns A \`Boolean\` indicating whether or not the property was deleted.
+     */
+    deleteProperty?(target: T, p: string | symbol): boolean;
+
+    /**
+     * A trap for getting a property value.
+     * @param target The original object which is being proxied.
+     * @param p The name or \`Symbol\` of the property to get.
+     * @param receiver The proxy or an object that inherits from the proxy.
+     */
+    get?(target: T, p: string | symbol, receiver: any): any;
+
+    /**
+     * A trap for \`Object.getOwnPropertyDescriptor()\`.
+     * @param target The original object which is being proxied.
+     * @param p The name of the property whose description should be retrieved.
+     */
+    getOwnPropertyDescriptor?(target: T, p: string | symbol): PropertyDescriptor | undefined;
+
+    /**
+     * A trap for the \`[[GetPrototypeOf]]\` internal method.
+     * @param target The original object which is being proxied.
+     */
+    getPrototypeOf?(target: T): object | null;
+
+    /**
+     * A trap for the \`in\` operator.
+     * @param target The original object which is being proxied.
+     * @param p The name or \`Symbol\` of the property to check for existence.
+     */
+    has?(target: T, p: string | symbol): boolean;
+
+    /**
+     * A trap for \`Object.isExtensible()\`.
+     * @param target The original object which is being proxied.
+     */
+    isExtensible?(target: T): boolean;
+
+    /**
+     * A trap for \`Reflect.ownKeys()\`.
+     * @param target The original object which is being proxied.
+     */
+    ownKeys?(target: T): ArrayLike<string | symbol>;
+
+    /**
+     * A trap for \`Object.preventExtensions()\`.
+     * @param target The original object which is being proxied.
+     */
+    preventExtensions?(target: T): boolean;
+
+    /**
+     * A trap for setting a property value.
+     * @param target The original object which is being proxied.
+     * @param p The name or \`Symbol\` of the property to set.
+     * @param receiver The object to which the assignment was originally directed.
+     * @returns A \`Boolean\` indicating whether or not the property was set.
+     */
+    set?(target: T, p: string | symbol, newValue: any, receiver: any): boolean;
+
+    /**
+     * A trap for \`Object.setPrototypeOf()\`.
+     * @param target The original object which is being proxied.
+     * @param newPrototype The object's new prototype or \`null\`.
+     */
+    setPrototypeOf?(target: T, v: object | null): boolean;
+}
+
+interface ProxyConstructor {
+    /**
+     * Creates a revocable Proxy object.
+     * @param target A target object to wrap with Proxy.
+     * @param handler An object whose properties define the behavior of Proxy when an operation is attempted on it.
+     */
+    revocable<T extends object>(target: T, handler: ProxyHandler<T>): { proxy: T; revoke: () => void; };
+
+    /**
+     * Creates a Proxy object. The Proxy object allows you to create an object that can be used in place of the
+     * original object, but which may redefine fundamental Object operations like getting, setting, and defining
+     * properties. Proxy objects are commonly used to log property accesses, validate, format, or sanitize inputs.
+     * @param target A target object to wrap with Proxy.
+     * @param handler An object whose properties define the behavior of Proxy when an operation is attempted on it.
+     */
+    new <T extends object>(target: T, handler: ProxyHandler<T>): T;
+}
+
+declare var Proxy: ProxyConstructor;
+
+interface SymbolConstructor {
+    /**
+     * A reference to the prototype.
+     */
+    readonly prototype: Symbol;
+
+    /**
+     * Returns a new unique Symbol value.
+     * @param  description Description of the new Symbol object.
+     */
+    (description?: string | number): symbol;
+
+    /**
+     * Returns a Symbol object from the global symbol registry matching the given key if found.
+     * Otherwise, returns a new symbol with this key.
+     * @param key key to search for.
+     */
+    for(key: string): symbol;
+
+    /**
+     * Returns a key from the global symbol registry matching the given Symbol if found.
+     * Otherwise, returns a undefined.
+     * @param sym Symbol to find the key for.
+     */
+    keyFor(sym: symbol): string | undefined;
+}
+
+declare var Symbol: SymbolConstructor;
+
+interface SymbolConstructor {
+    /**
+     * A method that determines if a constructor object recognizes an object as one of the
+     * constructor’s instances. Called by the semantics of the instanceof operator.
+     */
+    readonly hasInstance: unique symbol;
+
+    /**
+     * A Boolean value that if true indicates that an object should flatten to its array elements
+     * by Array.prototype.concat.
+     */
+    readonly isConcatSpreadable: unique symbol;
+
+    /**
+     * A regular expression method that matches the regular expression against a string. Called
+     * by the String.prototype.match method.
+     */
+    readonly match: unique symbol;
+
+    /**
+     * A regular expression method that replaces matched substrings of a string. Called by the
+     * String.prototype.replace method.
+     */
+    readonly replace: unique symbol;
+
+    /**
+     * A regular expression method that returns the index within a string that matches the
+     * regular expression. Called by the String.prototype.search method.
+     */
+    readonly search: unique symbol;
+
+    /**
+     * A function valued property that is the constructor function that is used to create
+     * derived objects.
+     */
+    readonly species: unique symbol;
+
+    /**
+     * A regular expression method that splits a string at the indices that match the regular
+     * expression. Called by the String.prototype.split method.
+     */
+    readonly split: unique symbol;
+
+    /**
+     * A method that converts an object to a corresponding primitive value.
+     * Called by the ToPrimitive abstract operation.
+     */
+    readonly toPrimitive: unique symbol;
+
+    /**
+     * A String value that is used in the creation of the default string description of an object.
+     * Called by the built-in method Object.prototype.toString.
+     */
+    readonly toStringTag: unique symbol;
+
+    /**
+     * An Object whose truthy properties are properties that are excluded from the 'with'
+     * environment bindings of the associated objects.
+     */
+    readonly unscopables: unique symbol;
+}
+
+interface Symbol {
+    /**
+     * Converts a Symbol object to a symbol.
+     */
+    [Symbol.toPrimitive](hint: string): symbol;
+
+    readonly [Symbol.toStringTag]: string;
+}
+
+interface Array<T> {
+    /**
+     * Is an object whose properties have the value 'true'
+     * when they will be absent when used in a 'with' statement.
+     */
+    readonly [Symbol.unscopables]: {
+        [K in keyof any[]]?: boolean;
+    };
+}
+
+interface ReadonlyArray<T> {
+    /**
+     * Is an object whose properties have the value 'true'
+     * when they will be absent when used in a 'with' statement.
+     */
+    readonly [Symbol.unscopables]: {
+        [K in keyof readonly any[]]?: boolean;
+    };
+}
+
+interface Map<K, V> {
+    readonly [Symbol.toStringTag]: string;
+}
+
+interface Set<T> {
+    readonly [Symbol.toStringTag]: string;
+}
+
+interface JSON {
+    readonly [Symbol.toStringTag]: string;
+}
+
+interface Function {
+    /**
+     * Determines whether the given value inherits from this function if this function was used
+     * as a constructor function.
+     *
+     * A constructor function can control which objects are recognized as its instances by
+     * 'instanceof' by overriding this method.
+     */
+    [Symbol.hasInstance](value: any): boolean;
+}
+
+interface GeneratorFunction {
+    readonly [Symbol.toStringTag]: string;
+}
+
+interface Math {
+    readonly [Symbol.toStringTag]: string;
+}
+
+interface RegExp {
+    /**
+     * Matches a string with this regular expression, and returns an array containing the results of
+     * that search.
+     * @param string A string to search within.
+     */
+    [Symbol.match](string: string): RegExpMatchArray | null;
+
+    /**
+     * Replaces text in a string, using this regular expression.
+     * @param string A String object or string literal whose contents matching against
+     *               this regular expression will be replaced
+     * @param replaceValue A String object or string literal containing the text to replace for every
+     *                     successful match of this regular expression.
+     */
+    [Symbol.replace](string: string, replaceValue: string): string;
+
+    /**
+     * Replaces text in a string, using this regular expression.
+     * @param string A String object or string literal whose contents matching against
+     *               this regular expression will be replaced
+     * @param replacer A function that returns the replacement text.
+     */
+    [Symbol.replace](string: string, replacer: (substring: string, ...args: any[]) => string): string;
+
+    /**
+     * Finds the position beginning first substring match in a regular expression search
+     * using this regular expression.
+     *
+     * @param string The string to search within.
+     */
+    [Symbol.search](string: string): number;
+
+    /**
+     * Returns an array of substrings that were delimited by strings in the original input that
+     * match against this regular expression.
+     *
+     * If the regular expression contains capturing parentheses, then each time this
+     * regular expression matches, the results (including any undefined results) of the
+     * capturing parentheses are spliced.
+     *
+     * @param string string value to split
+     * @param limit if not undefined, the output array is truncated so that it contains no more
+     * than 'limit' elements.
+     */
+    [Symbol.split](string: string, limit?: number): string[];
+}
+
+interface RegExpConstructor {
+    readonly [Symbol.species]: RegExpConstructor;
+}
+
+interface String {
+    /**
+     * Matches a string or an object that supports being matched against, and returns an array
+     * containing the results of that search, or null if no matches are found.
+     * @param matcher An object that supports being matched against.
+     */
+    match(matcher: { [Symbol.match](string: string): RegExpMatchArray | null; }): RegExpMatchArray | null;
+
+    /**
+     * Passes a string and {@linkcode replaceValue} to the \`[Symbol.replace]\` method on {@linkcode searchValue}. This method is expected to implement its own replacement algorithm.
+     * @param searchValue An object that supports searching for and replacing matches within a string.
+     * @param replaceValue The replacement text.
+     */
+    replace(searchValue: { [Symbol.replace](string: string, replaceValue: string): string; }, replaceValue: string): string;
+
+    /**
+     * Replaces text in a string, using an object that supports replacement within a string.
+     * @param searchValue A object can search for and replace matches within a string.
+     * @param replacer A function that returns the replacement text.
+     */
+    replace(searchValue: { [Symbol.replace](string: string, replacer: (substring: string, ...args: any[]) => string): string; }, replacer: (substring: string, ...args: any[]) => string): string;
+
+    /**
+     * Finds the first substring match in a regular expression search.
+     * @param searcher An object which supports searching within a string.
+     */
+    search(searcher: { [Symbol.search](string: string): number; }): number;
+
+    /**
+     * Split a string into substrings using the specified separator and return them as an array.
+     * @param splitter An object that can split a string.
+     * @param limit A value used to limit the number of elements returned in the array.
+     */
+    split(splitter: { [Symbol.split](string: string, limit?: number): string[]; }, limit?: number): string[];
+}
+
+interface ArrayBuffer {
+    readonly [Symbol.toStringTag]: "ArrayBuffer";
+}
+
+interface Int8Array<TArrayBuffer extends ArrayBufferLike> {
+    readonly [Symbol.toStringTag]: "Int8Array";
+}
+
+interface Uint8Array<TArrayBuffer extends ArrayBufferLike> {
+    readonly [Symbol.toStringTag]: "Uint8Array";
+}
+
+interface Int16Array<TArrayBuffer extends ArrayBufferLike> {
+    readonly [Symbol.toStringTag]: "Int16Array";
+}
+
+interface Uint16Array<TArrayBuffer extends ArrayBufferLike> {
+    readonly [Symbol.toStringTag]: "Uint16Array";
+}
+
+interface Int32Array<TArrayBuffer extends ArrayBufferLike> {
+    readonly [Symbol.toStringTag]: "Int32Array";
+}
+
+interface Uint32Array<TArrayBuffer extends ArrayBufferLike> {
+    readonly [Symbol.toStringTag]: "Uint32Array";
+}
+
+interface Float32Array<TArrayBuffer extends ArrayBufferLike> {
+    readonly [Symbol.toStringTag]: "Float32Array";
+}
+
+interface Float64Array<TArrayBuffer extends ArrayBufferLike> {
+    readonly [Symbol.toStringTag]: "Float64Array";
+}
+
+interface ArrayConstructor {
+    readonly [Symbol.species]: ArrayConstructor;
+}
+
+interface MapConstructor {
+    readonly [Symbol.species]: MapConstructor;
+}
+
+interface SetConstructor {
+    readonly [Symbol.species]: SetConstructor;
+}
+
+interface ArrayBufferConstructor {
+    readonly [Symbol.species]: ArrayBufferConstructor;
+}
+
+interface Array<T> {
+    /**
+     * Determines whether an array includes a certain element, returning true or false as appropriate.
+     * @param searchElement The element to search for.
+     * @param fromIndex The position in this array at which to begin searching for searchElement.
+     */
+    includes(searchElement: T, fromIndex?: number): boolean;
+}
+
+interface ReadonlyArray<T> {
+    /**
+     * Determines whether an array includes a certain element, returning true or false as appropriate.
+     * @param searchElement The element to search for.
+     * @param fromIndex The position in this array at which to begin searching for searchElement.
+     */
+    includes(searchElement: T, fromIndex?: number): boolean;
+}
+
+interface Int8Array<TArrayBuffer extends ArrayBufferLike> {
+    /**
+     * Determines whether an array includes a certain element, returning true or false as appropriate.
+     * @param searchElement The element to search for.
+     * @param fromIndex The position in this array at which to begin searching for searchElement.
+     */
+    includes(searchElement: number, fromIndex?: number): boolean;
+}
+
+interface Uint8Array<TArrayBuffer extends ArrayBufferLike> {
+    /**
+     * Determines whether an array includes a certain element, returning true or false as appropriate.
+     * @param searchElement The element to search for.
+     * @param fromIndex The position in this array at which to begin searching for searchElement.
+     */
+    includes(searchElement: number, fromIndex?: number): boolean;
+}
+
+interface Int16Array<TArrayBuffer extends ArrayBufferLike> {
+    /**
+     * Determines whether an array includes a certain element, returning true or false as appropriate.
+     * @param searchElement The element to search for.
+     * @param fromIndex The position in this array at which to begin searching for searchElement.
+     */
+    includes(searchElement: number, fromIndex?: number): boolean;
+}
+
+interface Uint16Array<TArrayBuffer extends ArrayBufferLike> {
+    /**
+     * Determines whether an array includes a certain element, returning true or false as appropriate.
+     * @param searchElement The element to search for.
+     * @param fromIndex The position in this array at which to begin searching for searchElement.
+     */
+    includes(searchElement: number, fromIndex?: number): boolean;
+}
+
+interface Int32Array<TArrayBuffer extends ArrayBufferLike> {
+    /**
+     * Determines whether an array includes a certain element, returning true or false as appropriate.
+     * @param searchElement The element to search for.
+     * @param fromIndex The position in this array at which to begin searching for searchElement.
+     */
+    includes(searchElement: number, fromIndex?: number): boolean;
+}
+
+interface Uint32Array<TArrayBuffer extends ArrayBufferLike> {
+    /**
+     * Determines whether an array includes a certain element, returning true or false as appropriate.
+     * @param searchElement The element to search for.
+     * @param fromIndex The position in this array at which to begin searching for searchElement.
+     */
+    includes(searchElement: number, fromIndex?: number): boolean;
+}
+
+interface Float32Array<TArrayBuffer extends ArrayBufferLike> {
+    /**
+     * Determines whether an array includes a certain element, returning true or false as appropriate.
+     * @param searchElement The element to search for.
+     * @param fromIndex The position in this array at which to begin searching for searchElement.
+     */
+    includes(searchElement: number, fromIndex?: number): boolean;
+}
+
+interface Float64Array<TArrayBuffer extends ArrayBufferLike> {
+    /**
+     * Determines whether an array includes a certain element, returning true or false as appropriate.
+     * @param searchElement The element to search for.
+     * @param fromIndex The position in this array at which to begin searching for searchElement.
+     */
+    includes(searchElement: number, fromIndex?: number): boolean;
+}
+
+interface ArrayBufferConstructor {
+    new (): ArrayBuffer;
+}
+
+interface ObjectConstructor {
+    /**
+     * Returns an array of values of the enumerable own properties of an object
+     * @param o Object that contains the properties and methods. This can be an object that you created or an existing Document Object Model (DOM) object.
+     */
+    values<T>(o: { [s: string]: T; } | ArrayLike<T>): T[];
+
+    /**
+     * Returns an array of values of the enumerable own properties of an object
+     * @param o Object that contains the properties and methods. This can be an object that you created or an existing Document Object Model (DOM) object.
+     */
+    values(o: {}): any[];
+
+    /**
+     * Returns an array of key/values of the enumerable own properties of an object
+     * @param o Object that contains the properties and methods. This can be an object that you created or an existing Document Object Model (DOM) object.
+     */
+    entries<T>(o: { [s: string]: T; } | ArrayLike<T>): [string, T][];
+
+    /**
+     * Returns an array of key/values of the enumerable own properties of an object
+     * @param o Object that contains the properties and methods. This can be an object that you created or an existing Document Object Model (DOM) object.
+     */
+    entries(o: {}): [string, any][];
+
+    /**
+     * Returns an object containing all own property descriptors of an object
+     * @param o Object that contains the properties and methods. This can be an object that you created or an existing Document Object Model (DOM) object.
+     */
+    getOwnPropertyDescriptors<T>(o: T): { [P in keyof T]: TypedPropertyDescriptor<T[P]>; } & { [x: string]: PropertyDescriptor; };
+}
+
+interface ArrayBufferTypes {
+    SharedArrayBuffer: SharedArrayBuffer;
+}
+
+interface String {
+    /**
+     * Pads the current string with a given string (possibly repeated) so that the resulting string reaches a given length.
+     * The padding is applied from the start (left) of the current string.
+     *
+     * @param maxLength The length of the resulting string once the current string has been padded.
+     *        If this parameter is smaller than the current string's length, the current string will be returned as it is.
+     *
+     * @param fillString The string to pad the current string with.
+     *        If this string is too long, it will be truncated and the left-most part will be applied.
+     *        The default value for this parameter is " " (U+0020).
+     */
+    padStart(maxLength: number, fillString?: string): string;
+
+    /**
+     * Pads the current string with a given string (possibly repeated) so that the resulting string reaches a given length.
+     * The padding is applied from the end (right) of the current string.
+     *
+     * @param maxLength The length of the resulting string once the current string has been padded.
+     *        If this parameter is smaller than the current string's length, the current string will be returned as it is.
+     *
+     * @param fillString The string to pad the current string with.
+     *        If this string is too long, it will be truncated and the left-most part will be applied.
+     *        The default value for this parameter is " " (U+0020).
+     */
+    padEnd(maxLength: number, fillString?: string): string;
+}
+
+interface Int8ArrayConstructor {
+    new (): Int8Array<ArrayBuffer>;
+}
+
+interface Uint8ArrayConstructor {
+    new (): Uint8Array<ArrayBuffer>;
+}
+
+interface Int16ArrayConstructor {
+    new (): Int16Array<ArrayBuffer>;
+}
+
+interface Uint16ArrayConstructor {
+    new (): Uint16Array<ArrayBuffer>;
+}
+
+interface Int32ArrayConstructor {
+    new (): Int32Array<ArrayBuffer>;
+}
+
+interface Uint32ArrayConstructor {
+    new (): Uint32Array<ArrayBuffer>;
+}
+
+interface Float32ArrayConstructor {
+    new (): Float32Array<ArrayBuffer>;
+}
+
+interface Float64ArrayConstructor {
+    new (): Float64Array<ArrayBuffer>;
+}
+
+interface RegExpMatchArray {
+    groups?: {
+        [key: string]: string;
+    };
+}
+
+interface RegExpExecArray {
+    groups?: {
+        [key: string]: string;
+    };
+}
+
+interface RegExp {
+    /**
+     * Returns a Boolean value indicating the state of the dotAll flag (s) used with a regular expression.
+     * Default is false. Read-only.
+     */
+    readonly dotAll: boolean;
+}
+
+interface ReadonlyArray<T> {
+    /**
+     * Calls a defined callback function on each element of an array. Then, flattens the result into
+     * a new array.
+     * This is identical to a map followed by flat with depth 1.
+     *
+     * @param callback A function that accepts up to three arguments. The flatMap method calls the
+     * callback function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the callback function. If
+     * thisArg is omitted, undefined is used as the this value.
+     */
+    flatMap<U, This = undefined>(
+        callback: (this: This, value: T, index: number, array: T[]) => U | ReadonlyArray<U>,
+        thisArg?: This,
+    ): U[];
+
+    /**
+     * Returns a new array with all sub-array elements concatenated into it recursively up to the
+     * specified depth.
+     *
+     * @param depth The maximum recursion depth
+     */
+    flat<A, D extends number = 1>(
+        this: A,
+        depth?: D,
+    ): FlatArray<A, D>[];
+}
+
+interface Array<T> {
+    /**
+     * Calls a defined callback function on each element of an array. Then, flattens the result into
+     * a new array.
+     * This is identical to a map followed by flat with depth 1.
+     *
+     * @param callback A function that accepts up to three arguments. The flatMap method calls the
+     * callback function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the callback function. If
+     * thisArg is omitted, undefined is used as the this value.
+     */
+    flatMap<U, This = undefined>(
+        callback: (this: This, value: T, index: number, array: T[]) => U | ReadonlyArray<U>,
+        thisArg?: This,
+    ): U[];
+
+    /**
+     * Returns a new array with all sub-array elements concatenated into it recursively up to the
+     * specified depth.
+     *
+     * @param depth The maximum recursion depth
+     */
+    flat<A, D extends number = 1>(
+        this: A,
+        depth?: D,
+    ): FlatArray<A, D>[];
+}
+
+interface ObjectConstructor {
+    /**
+     * Returns an object created by key-value entries for properties and methods
+     * @param entries An iterable object that contains key-value entries for properties and methods.
+     */
+    fromEntries<T = any>(entries: Iterable<readonly [PropertyKey, T]>): { [k: string]: T; };
+
+    /**
+     * Returns an object created by key-value entries for properties and methods
+     * @param entries An iterable object that contains key-value entries for properties and methods.
+     */
+    fromEntries(entries: Iterable<readonly any[]>): any;
+}
+
+interface String {
+    /** Removes the trailing white space and line terminator characters from a string. */
+    trimEnd(): string;
+
+    /** Removes the leading white space and line terminator characters from a string. */
+    trimStart(): string;
+
+    /**
+     * Removes the leading white space and line terminator characters from a string.
+     * @deprecated A legacy feature for browser compatibility. Use \`trimStart\` instead
+     */
+    trimLeft(): string;
+
+    /**
+     * Removes the trailing white space and line terminator characters from a string.
+     * @deprecated A legacy feature for browser compatibility. Use \`trimEnd\` instead
+     */
+    trimRight(): string;
+}
+
+interface Symbol {
+    /**
+     * Expose the [[Description]] internal slot of a symbol directly.
+     */
+    readonly description: string | undefined;
+}
+
+interface Number {
+    /**
+     * Converts a number to a string by using the current or specified locale.
+     * @param locales A locale string, array of locale strings, Intl.Locale object, or array of Intl.Locale objects that contain one or more language or locale tags. If you include more than one locale string, list them in descending order of priority so that the first entry is the preferred locale. If you omit this parameter, the default locale of the JavaScript runtime is used.
+     * @param options An object that contains one or more properties that specify comparison options.
+     */
+    toLocaleString(locales?: Intl.LocalesArgument, options?: Intl.NumberFormatOptions): string;
+}
+
+interface String {
+    /**
+     * Matches a string with a regular expression, and returns an iterable of matches
+     * containing the results of that search.
+     * @param regexp A variable name or string literal containing the regular expression pattern and flags.
+     */
+    matchAll(regexp: RegExp): RegExpStringIterator<RegExpExecArray>;
+
+    /** Converts all alphabetic characters to lowercase, taking into account the host environment's current locale. */
+    toLocaleLowerCase(locales?: Intl.LocalesArgument): string;
+
+    /** Returns a string where all alphabetic characters have been converted to uppercase, taking into account the host environment's current locale. */
+    toLocaleUpperCase(locales?: Intl.LocalesArgument): string;
+
+    /**
+     * Determines whether two strings are equivalent in the current or specified locale.
+     * @param that String to compare to target string
+     * @param locales A locale string or array of locale strings that contain one or more language or locale tags. If you include more than one locale string, list them in descending order of priority so that the first entry is the preferred locale. If you omit this parameter, the default locale of the JavaScript runtime is used. This parameter must conform to BCP 47 standards; see the Intl.Collator object for details.
+     * @param options An object that contains one or more properties that specify comparison options. see the Intl.Collator object for details.
+     */
+    localeCompare(that: string, locales?: Intl.LocalesArgument, options?: Intl.CollatorOptions): number;
+}
+
+interface SymbolConstructor {
+    /**
+     * A regular expression method that matches the regular expression against a string. Called
+     * by the String.prototype.matchAll method.
+     */
+    readonly matchAll: unique symbol;
+}
+
+interface RegExpStringIterator<T> extends IteratorObject<T, BuiltinIteratorReturn, unknown> {
+    [Symbol.iterator](): RegExpStringIterator<T>;
+}
+
+interface RegExp {
+    /**
+     * Matches a string with this regular expression, and returns an iterable of matches
+     * containing the results of that search.
+     * @param string A string to search within.
+     */
+    [Symbol.matchAll](str: string): RegExpStringIterator<RegExpMatchArray>;
+}
+
+interface String {
+    /**
+     * Replace all instances of a substring in a string, using a regular expression or search string.
+     * @param searchValue A string to search for.
+     * @param replaceValue A string containing the text to replace for every successful match of searchValue in this string.
+     */
+    replaceAll(searchValue: string | RegExp, replaceValue: string): string;
+
+    /**
+     * Replace all instances of a substring in a string, using a regular expression or search string.
+     * @param searchValue A string to search for.
+     * @param replacer A function that returns the replacement text.
+     */
+    replaceAll(searchValue: string | RegExp, replacer: (substring: string, ...args: any[]) => string): string;
+}
+
+interface Array<T> {
+    /**
+     * Returns the item located at the specified index.
+     * @param index The zero-based index of the desired code unit. A negative index will count back from the last item.
+     */
+    at(index: number): T | undefined;
+}
+
+interface ReadonlyArray<T> {
+    /**
+     * Returns the item located at the specified index.
+     * @param index The zero-based index of the desired code unit. A negative index will count back from the last item.
+     */
+    at(index: number): T | undefined;
+}
+
+interface Int8Array<TArrayBuffer extends ArrayBufferLike> {
+    /**
+     * Returns the item located at the specified index.
+     * @param index The zero-based index of the desired code unit. A negative index will count back from the last item.
+     */
+    at(index: number): number | undefined;
+}
+
+interface Uint8Array<TArrayBuffer extends ArrayBufferLike> {
+    /**
+     * Returns the item located at the specified index.
+     * @param index The zero-based index of the desired code unit. A negative index will count back from the last item.
+     */
+    at(index: number): number | undefined;
+}
+
+interface Int16Array<TArrayBuffer extends ArrayBufferLike> {
+    /**
+     * Returns the item located at the specified index.
+     * @param index The zero-based index of the desired code unit. A negative index will count back from the last item.
+     */
+    at(index: number): number | undefined;
+}
+
+interface Uint16Array<TArrayBuffer extends ArrayBufferLike> {
+    /**
+     * Returns the item located at the specified index.
+     * @param index The zero-based index of the desired code unit. A negative index will count back from the last item.
+     */
+    at(index: number): number | undefined;
+}
+
+interface Int32Array<TArrayBuffer extends ArrayBufferLike> {
+    /**
+     * Returns the item located at the specified index.
+     * @param index The zero-based index of the desired code unit. A negative index will count back from the last item.
+     */
+    at(index: number): number | undefined;
+}
+
+interface Uint32Array<TArrayBuffer extends ArrayBufferLike> {
+    /**
+     * Returns the item located at the specified index.
+     * @param index The zero-based index of the desired code unit. A negative index will count back from the last item.
+     */
+    at(index: number): number | undefined;
+}
+
+interface Float32Array<TArrayBuffer extends ArrayBufferLike> {
+    /**
+     * Returns the item located at the specified index.
+     * @param index The zero-based index of the desired code unit. A negative index will count back from the last item.
+     */
+    at(index: number): number | undefined;
+}
+
+interface Float64Array<TArrayBuffer extends ArrayBufferLike> {
+    /**
+     * Returns the item located at the specified index.
+     * @param index The zero-based index of the desired code unit. A negative index will count back from the last item.
+     */
+    at(index: number): number | undefined;
+}
+
+interface Error {
+    cause?: unknown;
+}
+
+interface ErrorConstructor {
+    new (message?: string, options?: ErrorOptions): Error;
+    (message?: string, options?: ErrorOptions): Error;
+}
+
+interface ObjectConstructor {
+    /**
+     * Determines whether an object has a property with the specified name.
+     * @param o An object.
+     * @param v A property name.
+     */
+    hasOwn(o: object, v: PropertyKey): boolean;
+}
+
+interface RegExpMatchArray {
+    indices?: RegExpIndicesArray;
+}
+
+interface RegExpExecArray {
+    indices?: RegExpIndicesArray;
+}
+
+interface RegExp {
+    /**
+     * Returns a Boolean value indicating the state of the hasIndices flag (d) used with a regular expression.
+     * Default is false. Read-only.
+     */
+    readonly hasIndices: boolean;
+}
+
+interface String {
+    /**
+     * Returns a new String consisting of the single UTF-16 code unit located at the specified index.
+     * @param index The zero-based index of the desired code unit. A negative index will count back from the last item.
+     */
+    at(index: number): string | undefined;
+}
+
+interface Array<T> {
+    /**
+     * Returns the value of the last element in the array where predicate is true, and undefined
+     * otherwise.
+     * @param predicate findLast calls predicate once for each element of the array, in descending
+     * order, until it finds one where predicate returns true. If such an element is found, findLast
+     * immediately returns that element value. Otherwise, findLast returns undefined.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findLast<S extends T>(predicate: (value: T, index: number, array: T[]) => value is S, thisArg?: any): S | undefined;
+    findLast(predicate: (value: T, index: number, array: T[]) => unknown, thisArg?: any): T | undefined;
+
+    /**
+     * Returns the index of the last element in the array where predicate is true, and -1
+     * otherwise.
+     * @param predicate findLastIndex calls predicate once for each element of the array, in descending
+     * order, until it finds one where predicate returns true. If such an element is found,
+     * findLastIndex immediately returns that element index. Otherwise, findLastIndex returns -1.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findLastIndex(predicate: (value: T, index: number, array: T[]) => unknown, thisArg?: any): number;
+
+    /**
+     * Returns a copy of an array with its elements reversed.
+     */
+    toReversed(): T[];
+
+    /**
+     * Returns a copy of an array with its elements sorted.
+     * @param compareFn Function used to determine the order of the elements. It is expected to return
+     * a negative value if the first argument is less than the second argument, zero if they're equal, and a positive
+     * value otherwise. If omitted, the elements are sorted in ascending, UTF-16 code unit order.
+     * \`\`\`ts
+     * [11, 2, 22, 1].toSorted((a, b) => a - b) // [1, 2, 11, 22]
+     * \`\`\`
+     */
+    toSorted(compareFn?: (a: T, b: T) => number): T[];
+
+    /**
+     * Copies an array and removes elements and, if necessary, inserts new elements in their place. Returns the copied array.
+     * @param start The zero-based location in the array from which to start removing elements.
+     * @param deleteCount The number of elements to remove.
+     * @param items Elements to insert into the copied array in place of the deleted elements.
+     * @returns The copied array.
+     */
+    toSpliced(start: number, deleteCount: number, ...items: T[]): T[];
+
+    /**
+     * Copies an array and removes elements while returning the remaining elements.
+     * @param start The zero-based location in the array from which to start removing elements.
+     * @param deleteCount The number of elements to remove.
+     * @returns A copy of the original array with the remaining elements.
+     */
+    toSpliced(start: number, deleteCount?: number): T[];
+
+    /**
+     * Copies an array, then overwrites the value at the provided index with the
+     * given value. If the index is negative, then it replaces from the end
+     * of the array.
+     * @param index The index of the value to overwrite. If the index is
+     * negative, then it replaces from the end of the array.
+     * @param value The value to write into the copied array.
+     * @returns The copied array with the updated value.
+     */
+    with(index: number, value: T): T[];
+}
+
+interface ReadonlyArray<T> {
+    /**
+     * Returns the value of the last element in the array where predicate is true, and undefined
+     * otherwise.
+     * @param predicate findLast calls predicate once for each element of the array, in descending
+     * order, until it finds one where predicate returns true. If such an element is found, findLast
+     * immediately returns that element value. Otherwise, findLast returns undefined.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findLast<S extends T>(
+        predicate: (value: T, index: number, array: readonly T[]) => value is S,
+        thisArg?: any,
+    ): S | undefined;
+    findLast(
+        predicate: (value: T, index: number, array: readonly T[]) => unknown,
+        thisArg?: any,
+    ): T | undefined;
+
+    /**
+     * Returns the index of the last element in the array where predicate is true, and -1
+     * otherwise.
+     * @param predicate findLastIndex calls predicate once for each element of the array, in descending
+     * order, until it finds one where predicate returns true. If such an element is found,
+     * findLastIndex immediately returns that element index. Otherwise, findLastIndex returns -1.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findLastIndex(
+        predicate: (value: T, index: number, array: readonly T[]) => unknown,
+        thisArg?: any,
+    ): number;
+
+    /**
+     * Copies the array and returns the copied array with all of its elements reversed.
+     */
+    toReversed(): T[];
+
+    /**
+     * Copies and sorts the array.
+     * @param compareFn Function used to determine the order of the elements. It is expected to return
+     * a negative value if the first argument is less than the second argument, zero if they're equal, and a positive
+     * value otherwise. If omitted, the elements are sorted in ascending, UTF-16 code unit order.
+     * \`\`\`ts
+     * [11, 2, 22, 1].toSorted((a, b) => a - b) // [1, 2, 11, 22]
+     * \`\`\`
+     */
+    toSorted(compareFn?: (a: T, b: T) => number): T[];
+
+    /**
+     * Copies an array and removes elements while, if necessary, inserting new elements in their place, returning the remaining elements.
+     * @param start The zero-based location in the array from which to start removing elements.
+     * @param deleteCount The number of elements to remove.
+     * @param items Elements to insert into the copied array in place of the deleted elements.
+     * @returns A copy of the original array with the remaining elements.
+     */
+    toSpliced(start: number, deleteCount: number, ...items: T[]): T[];
+
+    /**
+     * Copies an array and removes elements while returning the remaining elements.
+     * @param start The zero-based location in the array from which to start removing elements.
+     * @param deleteCount The number of elements to remove.
+     * @returns A copy of the original array with the remaining elements.
+     */
+    toSpliced(start: number, deleteCount?: number): T[];
+
+    /**
+     * Copies an array, then overwrites the value at the provided index with the
+     * given value. If the index is negative, then it replaces from the end
+     * of the array
+     * @param index The index of the value to overwrite. If the index is
+     * negative, then it replaces from the end of the array.
+     * @param value The value to insert into the copied array.
+     * @returns A copy of the original array with the inserted value.
+     */
+    with(index: number, value: T): T[];
+}
+
+interface Int8Array<TArrayBuffer extends ArrayBufferLike> {
+    /**
+     * Returns the value of the last element in the array where predicate is true, and undefined
+     * otherwise.
+     * @param predicate findLast calls predicate once for each element of the array, in descending
+     * order, until it finds one where predicate returns true. If such an element is found, findLast
+     * immediately returns that element value. Otherwise, findLast returns undefined.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findLast<S extends number>(
+        predicate: (
+            value: number,
+            index: number,
+            array: this,
+        ) => value is S,
+        thisArg?: any,
+    ): S | undefined;
+    findLast(
+        predicate: (value: number, index: number, array: this) => unknown,
+        thisArg?: any,
+    ): number | undefined;
+
+    /**
+     * Returns the index of the last element in the array where predicate is true, and -1
+     * otherwise.
+     * @param predicate findLastIndex calls predicate once for each element of the array, in descending
+     * order, until it finds one where predicate returns true. If such an element is found,
+     * findLastIndex immediately returns that element index. Otherwise, findLastIndex returns -1.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findLastIndex(
+        predicate: (value: number, index: number, array: this) => unknown,
+        thisArg?: any,
+    ): number;
+
+    /**
+     * Copies the array and returns the copy with the elements in reverse order.
+     */
+    toReversed(): Int8Array<ArrayBuffer>;
+
+    /**
+     * Copies and sorts the array.
+     * @param compareFn Function used to determine the order of the elements. It is expected to return
+     * a negative value if the first argument is less than the second argument, zero if they're equal, and a positive
+     * value otherwise. If omitted, the elements are sorted in ascending order.
+     * \`\`\`ts
+     * const myNums = Int8Array.from([11, 2, 22, 1]);
+     * myNums.toSorted((a, b) => a - b) // Int8Array(4) [1, 2, 11, 22]
+     * \`\`\`
+     */
+    toSorted(compareFn?: (a: number, b: number) => number): Int8Array<ArrayBuffer>;
+
+    /**
+     * Copies the array and inserts the given number at the provided index.
+     * @param index The index of the value to overwrite. If the index is
+     * negative, then it replaces from the end of the array.
+     * @param value The value to insert into the copied array.
+     * @returns A copy of the original array with the inserted value.
+     */
+    with(index: number, value: number): Int8Array<ArrayBuffer>;
+}
+
+interface Uint8Array<TArrayBuffer extends ArrayBufferLike> {
+    /**
+     * Returns the value of the last element in the array where predicate is true, and undefined
+     * otherwise.
+     * @param predicate findLast calls predicate once for each element of the array, in descending
+     * order, until it finds one where predicate returns true. If such an element is found, findLast
+     * immediately returns that element value. Otherwise, findLast returns undefined.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findLast<S extends number>(
+        predicate: (
+            value: number,
+            index: number,
+            array: this,
+        ) => value is S,
+        thisArg?: any,
+    ): S | undefined;
+    findLast(
+        predicate: (value: number, index: number, array: this) => unknown,
+        thisArg?: any,
+    ): number | undefined;
+
+    /**
+     * Returns the index of the last element in the array where predicate is true, and -1
+     * otherwise.
+     * @param predicate findLastIndex calls predicate once for each element of the array, in descending
+     * order, until it finds one where predicate returns true. If such an element is found,
+     * findLastIndex immediately returns that element index. Otherwise, findLastIndex returns -1.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findLastIndex(
+        predicate: (value: number, index: number, array: this) => unknown,
+        thisArg?: any,
+    ): number;
+
+    /**
+     * Copies the array and returns the copy with the elements in reverse order.
+     */
+    toReversed(): Uint8Array<ArrayBuffer>;
+
+    /**
+     * Copies and sorts the array.
+     * @param compareFn Function used to determine the order of the elements. It is expected to return
+     * a negative value if the first argument is less than the second argument, zero if they're equal, and a positive
+     * value otherwise. If omitted, the elements are sorted in ascending order.
+     * \`\`\`ts
+     * const myNums = Uint8Array.from([11, 2, 22, 1]);
+     * myNums.toSorted((a, b) => a - b) // Uint8Array(4) [1, 2, 11, 22]
+     * \`\`\`
+     */
+    toSorted(compareFn?: (a: number, b: number) => number): Uint8Array<ArrayBuffer>;
+
+    /**
+     * Copies the array and inserts the given number at the provided index.
+     * @param index The index of the value to overwrite. If the index is
+     * negative, then it replaces from the end of the array.
+     * @param value The value to insert into the copied array.
+     * @returns A copy of the original array with the inserted value.
+     */
+    with(index: number, value: number): Uint8Array<ArrayBuffer>;
+}
+
+interface Int16Array<TArrayBuffer extends ArrayBufferLike> {
+    /**
+     * Returns the value of the last element in the array where predicate is true, and undefined
+     * otherwise.
+     * @param predicate findLast calls predicate once for each element of the array, in descending
+     * order, until it finds one where predicate returns true. If such an element is found, findLast
+     * immediately returns that element value. Otherwise, findLast returns undefined.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findLast<S extends number>(
+        predicate: (
+            value: number,
+            index: number,
+            array: this,
+        ) => value is S,
+        thisArg?: any,
+    ): S | undefined;
+    findLast(
+        predicate: (value: number, index: number, array: this) => unknown,
+        thisArg?: any,
+    ): number | undefined;
+
+    /**
+     * Returns the index of the last element in the array where predicate is true, and -1
+     * otherwise.
+     * @param predicate findLastIndex calls predicate once for each element of the array, in descending
+     * order, until it finds one where predicate returns true. If such an element is found,
+     * findLastIndex immediately returns that element index. Otherwise, findLastIndex returns -1.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findLastIndex(
+        predicate: (value: number, index: number, array: this) => unknown,
+        thisArg?: any,
+    ): number;
+
+    /**
+     * Copies the array and returns the copy with the elements in reverse order.
+     */
+    toReversed(): Int16Array<ArrayBuffer>;
+
+    /**
+     * Copies and sorts the array.
+     * @param compareFn Function used to determine the order of the elements. It is expected to return
+     * a negative value if the first argument is less than the second argument, zero if they're equal, and a positive
+     * value otherwise. If omitted, the elements are sorted in ascending order.
+     * \`\`\`ts
+     * const myNums = Int16Array.from([11, 2, -22, 1]);
+     * myNums.toSorted((a, b) => a - b) // Int16Array(4) [-22, 1, 2, 11]
+     * \`\`\`
+     */
+    toSorted(compareFn?: (a: number, b: number) => number): Int16Array<ArrayBuffer>;
+
+    /**
+     * Copies the array and inserts the given number at the provided index.
+     * @param index The index of the value to overwrite. If the index is
+     * negative, then it replaces from the end of the array.
+     * @param value The value to insert into the copied array.
+     * @returns A copy of the original array with the inserted value.
+     */
+    with(index: number, value: number): Int16Array<ArrayBuffer>;
+}
+
+interface Uint16Array<TArrayBuffer extends ArrayBufferLike> {
+    /**
+     * Returns the value of the last element in the array where predicate is true, and undefined
+     * otherwise.
+     * @param predicate findLast calls predicate once for each element of the array, in descending
+     * order, until it finds one where predicate returns true. If such an element is found, findLast
+     * immediately returns that element value. Otherwise, findLast returns undefined.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findLast<S extends number>(
+        predicate: (
+            value: number,
+            index: number,
+            array: this,
+        ) => value is S,
+        thisArg?: any,
+    ): S | undefined;
+    findLast(
+        predicate: (
+            value: number,
+            index: number,
+            array: this,
+        ) => unknown,
+        thisArg?: any,
+    ): number | undefined;
+
+    /**
+     * Returns the index of the last element in the array where predicate is true, and -1
+     * otherwise.
+     * @param predicate findLastIndex calls predicate once for each element of the array, in descending
+     * order, until it finds one where predicate returns true. If such an element is found,
+     * findLastIndex immediately returns that element index. Otherwise, findLastIndex returns -1.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findLastIndex(
+        predicate: (
+            value: number,
+            index: number,
+            array: this,
+        ) => unknown,
+        thisArg?: any,
+    ): number;
+
+    /**
+     * Copies the array and returns the copy with the elements in reverse order.
+     */
+    toReversed(): Uint16Array<ArrayBuffer>;
+
+    /**
+     * Copies and sorts the array.
+     * @param compareFn Function used to determine the order of the elements. It is expected to return
+     * a negative value if the first argument is less than the second argument, zero if they're equal, and a positive
+     * value otherwise. If omitted, the elements are sorted in ascending order.
+     * \`\`\`ts
+     * const myNums = Uint16Array.from([11, 2, 22, 1]);
+     * myNums.toSorted((a, b) => a - b) // Uint16Array(4) [1, 2, 11, 22]
+     * \`\`\`
+     */
+    toSorted(compareFn?: (a: number, b: number) => number): Uint16Array<ArrayBuffer>;
+
+    /**
+     * Copies the array and inserts the given number at the provided index.
+     * @param index The index of the value to overwrite. If the index is
+     * negative, then it replaces from the end of the array.
+     * @param value The value to insert into the copied array.
+     * @returns A copy of the original array with the inserted value.
+     */
+    with(index: number, value: number): Uint16Array<ArrayBuffer>;
+}
+
+interface Int32Array<TArrayBuffer extends ArrayBufferLike> {
+    /**
+     * Returns the value of the last element in the array where predicate is true, and undefined
+     * otherwise.
+     * @param predicate findLast calls predicate once for each element of the array, in descending
+     * order, until it finds one where predicate returns true. If such an element is found, findLast
+     * immediately returns that element value. Otherwise, findLast returns undefined.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findLast<S extends number>(
+        predicate: (
+            value: number,
+            index: number,
+            array: this,
+        ) => value is S,
+        thisArg?: any,
+    ): S | undefined;
+    findLast(
+        predicate: (value: number, index: number, array: this) => unknown,
+        thisArg?: any,
+    ): number | undefined;
+
+    /**
+     * Returns the index of the last element in the array where predicate is true, and -1
+     * otherwise.
+     * @param predicate findLastIndex calls predicate once for each element of the array, in descending
+     * order, until it finds one where predicate returns true. If such an element is found,
+     * findLastIndex immediately returns that element index. Otherwise, findLastIndex returns -1.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findLastIndex(
+        predicate: (value: number, index: number, array: this) => unknown,
+        thisArg?: any,
+    ): number;
+
+    /**
+     * Copies the array and returns the copy with the elements in reverse order.
+     */
+    toReversed(): Int32Array<ArrayBuffer>;
+
+    /**
+     * Copies and sorts the array.
+     * @param compareFn Function used to determine the order of the elements. It is expected to return
+     * a negative value if the first argument is less than the second argument, zero if they're equal, and a positive
+     * value otherwise. If omitted, the elements are sorted in ascending order.
+     * \`\`\`ts
+     * const myNums = Int32Array.from([11, 2, -22, 1]);
+     * myNums.toSorted((a, b) => a - b) // Int32Array(4) [-22, 1, 2, 11]
+     * \`\`\`
+     */
+    toSorted(compareFn?: (a: number, b: number) => number): Int32Array<ArrayBuffer>;
+
+    /**
+     * Copies the array and inserts the given number at the provided index.
+     * @param index The index of the value to overwrite. If the index is
+     * negative, then it replaces from the end of the array.
+     * @param value The value to insert into the copied array.
+     * @returns A copy of the original array with the inserted value.
+     */
+    with(index: number, value: number): Int32Array<ArrayBuffer>;
+}
+
+interface Uint32Array<TArrayBuffer extends ArrayBufferLike> {
+    /**
+     * Returns the value of the last element in the array where predicate is true, and undefined
+     * otherwise.
+     * @param predicate findLast calls predicate once for each element of the array, in descending
+     * order, until it finds one where predicate returns true. If such an element is found, findLast
+     * immediately returns that element value. Otherwise, findLast returns undefined.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findLast<S extends number>(
+        predicate: (
+            value: number,
+            index: number,
+            array: this,
+        ) => value is S,
+        thisArg?: any,
+    ): S | undefined;
+    findLast(
+        predicate: (
+            value: number,
+            index: number,
+            array: this,
+        ) => unknown,
+        thisArg?: any,
+    ): number | undefined;
+
+    /**
+     * Returns the index of the last element in the array where predicate is true, and -1
+     * otherwise.
+     * @param predicate findLastIndex calls predicate once for each element of the array, in descending
+     * order, until it finds one where predicate returns true. If such an element is found,
+     * findLastIndex immediately returns that element index. Otherwise, findLastIndex returns -1.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findLastIndex(
+        predicate: (
+            value: number,
+            index: number,
+            array: this,
+        ) => unknown,
+        thisArg?: any,
+    ): number;
+
+    /**
+     * Copies the array and returns the copy with the elements in reverse order.
+     */
+    toReversed(): Uint32Array<ArrayBuffer>;
+
+    /**
+     * Copies and sorts the array.
+     * @param compareFn Function used to determine the order of the elements. It is expected to return
+     * a negative value if the first argument is less than the second argument, zero if they're equal, and a positive
+     * value otherwise. If omitted, the elements are sorted in ascending order.
+     * \`\`\`ts
+     * const myNums = Uint32Array.from([11, 2, 22, 1]);
+     * myNums.toSorted((a, b) => a - b) // Uint32Array(4) [1, 2, 11, 22]
+     * \`\`\`
+     */
+    toSorted(compareFn?: (a: number, b: number) => number): Uint32Array<ArrayBuffer>;
+
+    /**
+     * Copies the array and inserts the given number at the provided index.
+     * @param index The index of the value to overwrite. If the index is
+     * negative, then it replaces from the end of the array.
+     * @param value The value to insert into the copied array.
+     * @returns A copy of the original array with the inserted value.
+     */
+    with(index: number, value: number): Uint32Array<ArrayBuffer>;
+}
+
+interface Float32Array<TArrayBuffer extends ArrayBufferLike> {
+    /**
+     * Returns the value of the last element in the array where predicate is true, and undefined
+     * otherwise.
+     * @param predicate findLast calls predicate once for each element of the array, in descending
+     * order, until it finds one where predicate returns true. If such an element is found, findLast
+     * immediately returns that element value. Otherwise, findLast returns undefined.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findLast<S extends number>(
+        predicate: (
+            value: number,
+            index: number,
+            array: this,
+        ) => value is S,
+        thisArg?: any,
+    ): S | undefined;
+    findLast(
+        predicate: (
+            value: number,
+            index: number,
+            array: this,
+        ) => unknown,
+        thisArg?: any,
+    ): number | undefined;
+
+    /**
+     * Returns the index of the last element in the array where predicate is true, and -1
+     * otherwise.
+     * @param predicate findLastIndex calls predicate once for each element of the array, in descending
+     * order, until it finds one where predicate returns true. If such an element is found,
+     * findLastIndex immediately returns that element index. Otherwise, findLastIndex returns -1.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findLastIndex(
+        predicate: (
+            value: number,
+            index: number,
+            array: this,
+        ) => unknown,
+        thisArg?: any,
+    ): number;
+
+    /**
+     * Copies the array and returns the copy with the elements in reverse order.
+     */
+    toReversed(): Float32Array<ArrayBuffer>;
+
+    /**
+     * Copies and sorts the array.
+     * @param compareFn Function used to determine the order of the elements. It is expected to return
+     * a negative value if the first argument is less than the second argument, zero if they're equal, and a positive
+     * value otherwise. If omitted, the elements are sorted in ascending order.
+     * \`\`\`ts
+     * const myNums = Float32Array.from([11.25, 2, -22.5, 1]);
+     * myNums.toSorted((a, b) => a - b) // Float32Array(4) [-22.5, 1, 2, 11.5]
+     * \`\`\`
+     */
+    toSorted(compareFn?: (a: number, b: number) => number): Float32Array<ArrayBuffer>;
+
+    /**
+     * Copies the array and inserts the given number at the provided index.
+     * @param index The index of the value to overwrite. If the index is
+     * negative, then it replaces from the end of the array.
+     * @param value The value to insert into the copied array.
+     * @returns A copy of the original array with the inserted value.
+     */
+    with(index: number, value: number): Float32Array<ArrayBuffer>;
+}
+
+interface Float64Array<TArrayBuffer extends ArrayBufferLike> {
+    /**
+     * Returns the value of the last element in the array where predicate is true, and undefined
+     * otherwise.
+     * @param predicate findLast calls predicate once for each element of the array, in descending
+     * order, until it finds one where predicate returns true. If such an element is found, findLast
+     * immediately returns that element value. Otherwise, findLast returns undefined.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findLast<S extends number>(
+        predicate: (
+            value: number,
+            index: number,
+            array: this,
+        ) => value is S,
+        thisArg?: any,
+    ): S | undefined;
+    findLast(
+        predicate: (
+            value: number,
+            index: number,
+            array: this,
+        ) => unknown,
+        thisArg?: any,
+    ): number | undefined;
+
+    /**
+     * Returns the index of the last element in the array where predicate is true, and -1
+     * otherwise.
+     * @param predicate findLastIndex calls predicate once for each element of the array, in descending
+     * order, until it finds one where predicate returns true. If such an element is found,
+     * findLastIndex immediately returns that element index. Otherwise, findLastIndex returns -1.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findLastIndex(
+        predicate: (
+            value: number,
+            index: number,
+            array: this,
+        ) => unknown,
+        thisArg?: any,
+    ): number;
+
+    /**
+     * Copies the array and returns the copy with the elements in reverse order.
+     */
+    toReversed(): Float64Array<ArrayBuffer>;
+
+    /**
+     * Copies and sorts the array.
+     * @param compareFn Function used to determine the order of the elements. It is expected to return
+     * a negative value if the first argument is less than the second argument, zero if they're equal, and a positive
+     * value otherwise. If omitted, the elements are sorted in ascending order.
+     * \`\`\`ts
+     * const myNums = Float64Array.from([11.25, 2, -22.5, 1]);
+     * myNums.toSorted((a, b) => a - b) // Float64Array(4) [-22.5, 1, 2, 11.5]
+     * \`\`\`
+     */
+    toSorted(compareFn?: (a: number, b: number) => number): Float64Array<ArrayBuffer>;
+
+    /**
+     * Copies the array and inserts the given number at the provided index.
+     * @param index The index of the value to overwrite. If the index is
+     * negative, then it replaces from the end of the array.
+     * @param value The value to insert into the copied array.
+     * @returns A copy of the original array with the inserted value.
+     */
+    with(index: number, value: number): Float64Array<ArrayBuffer>;
+}
+
+interface ArrayBuffer {
+    /**
+     * If this ArrayBuffer is resizable, returns the maximum byte length given during construction; returns the byte length if not.
+     *
+     * [MDN](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/ArrayBuffer/maxByteLength)
+     */
+    get maxByteLength(): number;
+
+    /**
+     * Returns true if this ArrayBuffer can be resized.
+     *
+     * [MDN](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/ArrayBuffer/resizable)
+     */
+    get resizable(): boolean;
+
+    /**
+     * Resizes the ArrayBuffer to the specified size (in bytes).
+     *
+     * [MDN](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/ArrayBuffer/resize)
+     */
+    resize(newByteLength?: number): void;
+
+    /**
+     * Returns a boolean indicating whether or not this buffer has been detached (transferred).
+     *
+     * [MDN](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/ArrayBuffer/detached)
+     */
+    get detached(): boolean;
+
+    /**
+     * Creates a new ArrayBuffer with the same byte content as this buffer, then detaches this buffer.
+     *
+     * [MDN](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/ArrayBuffer/transfer)
+     */
+    transfer(newByteLength?: number): ArrayBuffer;
+
+    /**
+     * Creates a new non-resizable ArrayBuffer with the same byte content as this buffer, then detaches this buffer.
+     *
+     * [MDN](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/ArrayBuffer/transferToFixedLength)
+     */
+    transferToFixedLength(newByteLength?: number): ArrayBuffer;
+}
+
+interface ArrayBufferConstructor {
+    new (byteLength: number, options?: { maxByteLength?: number; }): ArrayBuffer;
+}
+
+interface MapConstructor {
+    /**
+     * Groups members of an iterable according to the return value of the passed callback.
+     * @param items An iterable.
+     * @param keySelector A callback which will be invoked for each item in items.
+     */
+    groupBy<K, T>(
+        items: Iterable<T>,
+        keySelector: (item: T, index: number) => K,
+    ): Map<K, T[]>;
+}
+
+interface ObjectConstructor {
+    /**
+     * Groups members of an iterable according to the return value of the passed callback.
+     * @param items An iterable.
+     * @param keySelector A callback which will be invoked for each item in items.
+     */
+    groupBy<K extends PropertyKey, T>(
+        items: Iterable<T>,
+        keySelector: (item: T, index: number) => K,
+    ): Partial<Record<K, T[]>>;
+}
+
+interface RegExp {
+    /**
+     * Returns a Boolean value indicating the state of the unicodeSets flag (v) used with a regular expression.
+     * Default is false. Read-only.
+     */
+    readonly unicodeSets: boolean;
+}
+
+interface String {
+    /**
+     * Returns true if all leading surrogates and trailing surrogates appear paired and in order.
+     */
+    isWellFormed(): boolean;
+
+    /**
+     * Returns a string where all lone or out-of-order surrogates have been replaced by the Unicode replacement character (U+FFFD).
+     */
+    toWellFormed(): string;
+}
+
+interface Symbol {
+    /** Returns a string representation of an object. */
+    toString(): string;
+
+    /** Returns the primitive value of the specified object. */
+    valueOf(): symbol;
+}
+
+interface PropertyDescriptor {
+    configurable?: boolean;
+    enumerable?: boolean;
+    value?: any;
+    writable?: boolean;
+    get?(): any;
+    set?(v: any): void;
+}
+
+interface Object {
+    /** The initial value of Object.prototype.constructor is the standard built-in Object constructor. */
+    constructor: Function;
+
+    /** Returns a string representation of an object. */
+    toString(): string;
+
+    /** Returns a date converted to a string using the current locale. */
+    toLocaleString(): string;
+
+    /** Returns the primitive value of the specified object. */
+    valueOf(): Object;
+
+    /**
+     * Determines whether an object has a property with the specified name.
+     * @param v A property name.
+     */
+    hasOwnProperty(v: PropertyKey): boolean;
+
+    /**
+     * Determines whether an object exists in another object's prototype chain.
+     * @param v Another object whose prototype chain is to be checked.
+     */
+    isPrototypeOf(v: Object): boolean;
+
+    /**
+     * Determines whether a specified property is enumerable.
+     * @param v A property name.
+     */
+    propertyIsEnumerable(v: PropertyKey): boolean;
+}
+
+interface ObjectConstructor {
+    new (value?: any): Object;
+    (): any;
+    (value: any): any;
+
+    /** A reference to the prototype for a class of objects. */
+    readonly prototype: Object;
+
+    /**
+     * Returns the prototype of an object.
+     * @param o The object that references the prototype.
+     */
+    getPrototypeOf(o: any): any;
+
+    /**
+     * Gets the own property descriptor of the specified object.
+     * An own property descriptor is one that is defined directly on the object and is not inherited from the object's prototype.
+     * @param o Object that contains the property.
+     * @param p Name of the property.
+     */
+    getOwnPropertyDescriptor(o: any, p: PropertyKey): PropertyDescriptor | undefined;
+
+    /**
+     * Returns the names of the own properties of an object. The own properties of an object are those that are defined directly
+     * on that object, and are not inherited from the object's prototype. The properties of an object include both fields (objects) and functions.
+     * @param o Object that contains the own properties.
+     */
+    getOwnPropertyNames(o: any): string[];
+
+    /**
+     * Creates an object that has the specified prototype or that has null prototype.
+     * @param o Object to use as a prototype. May be null.
+     */
+    create(o: object | null): any;
+
+    /**
+     * Creates an object that has the specified prototype, and that optionally contains specified properties.
+     * @param o Object to use as a prototype. May be null
+     * @param properties JavaScript object that contains one or more property descriptors.
+     */
+    create(o: object | null, properties: PropertyDescriptorMap & ThisType<any>): any;
+
+    /**
+     * Adds a property to an object, or modifies attributes of an existing property.
+     * @param o Object on which to add or modify the property. This can be a native JavaScript object (that is, a user-defined object or a built in object) or a DOM object.
+     * @param p The property name.
+     * @param attributes Descriptor for the property. It can be for a data property or an accessor property.
+     */
+    defineProperty<T>(o: T, p: PropertyKey, attributes: PropertyDescriptor & ThisType<any>): T;
+
+    /**
+     * Adds one or more properties to an object, and/or modifies attributes of existing properties.
+     * @param o Object on which to add or modify the properties. This can be a native JavaScript object or a DOM object.
+     * @param properties JavaScript object that contains one or more descriptor objects. Each descriptor object describes a data property or an accessor property.
+     */
+    defineProperties<T>(o: T, properties: PropertyDescriptorMap & ThisType<any>): T;
+
+    /**
+     * Prevents the modification of attributes of existing properties, and prevents the addition of new properties.
+     * @param o Object on which to lock the attributes.
+     */
+    seal<T>(o: T): T;
+
+    /**
+     * Prevents the modification of existing property attributes and values, and prevents the addition of new properties.
+     * @param f Object on which to lock the attributes.
+     */
+    freeze<T extends Function>(f: T): T;
+
+    /**
+     * Prevents the modification of existing property attributes and values, and prevents the addition of new properties.
+     * @param o Object on which to lock the attributes.
+     */
+    freeze<T extends { [idx: string]: U | null | undefined | object; }, U extends string | bigint | number | boolean | symbol>(o: T): Readonly<T>;
+
+    /**
+     * Prevents the modification of existing property attributes and values, and prevents the addition of new properties.
+     * @param o Object on which to lock the attributes.
+     */
+    freeze<T>(o: T): Readonly<T>;
+
+    /**
+     * Prevents the addition of new properties to an object.
+     * @param o Object to make non-extensible.
+     */
+    preventExtensions<T>(o: T): T;
+
+    /**
+     * Returns true if existing property attributes cannot be modified in an object and new properties cannot be added to the object.
+     * @param o Object to test.
+     */
+    isSealed(o: any): boolean;
+
+    /**
+     * Returns true if existing property attributes and values cannot be modified in an object, and new properties cannot be added to the object.
+     * @param o Object to test.
+     */
+    isFrozen(o: any): boolean;
+
+    /**
+     * Returns a value that indicates whether new properties can be added to an object.
+     * @param o Object to test.
+     */
+    isExtensible(o: any): boolean;
+
+    /**
+     * Returns the names of the enumerable string properties and methods of an object.
+     * @param o Object that contains the properties and methods. This can be an object that you created or an existing Document Object Model (DOM) object.
+     */
+    keys(o: object): string[];
+}
+
+/**
+ * Creates a new function.
+ */
+interface Function {
+    /**
+     * Calls the function, substituting the specified object for the this value of the function, and the specified array for the arguments of the function.
+     * @param thisArg The object to be used as the this object.
+     * @param argArray A set of arguments to be passed to the function.
+     */
+    apply(this: Function, thisArg: any, argArray?: any): any;
+
+    /**
+     * Calls a method of an object, substituting another object for the current object.
+     * @param thisArg The object to be used as the current object.
+     * @param argArray A list of arguments to be passed to the method.
+     */
+    call(this: Function, thisArg: any, ...argArray: any[]): any;
+
+    /**
+     * For a given function, creates a bound function that has the same body as the original function.
+     * The this object of the bound function is associated with the specified object, and has the specified initial parameters.
+     * @param thisArg An object to which the this keyword can refer inside the new function.
+     * @param argArray A list of arguments to be passed to the new function.
+     */
+    bind(this: Function, thisArg: any, ...argArray: any[]): any;
+
+    /** Returns a string representation of a function. */
+    toString(): string;
+
+    prototype: any;
+    readonly length: number;
+
+    // Non-standard extensions
+    arguments: any;
+    caller: Function;
+}
+
+interface FunctionConstructor {
+    /**
+     * Creates a new function.
+     * @param args A list of arguments the function accepts.
+     */
+    new (...args: string[]): Function;
+    (...args: string[]): Function;
+    readonly prototype: Function;
+}
+
+interface CallableFunction extends Function {
+    /**
+     * Calls the function with the specified object as the this value and the elements of specified array as the arguments.
+     * @param thisArg The object to be used as the this object.
+     */
+    apply<T, R>(this: (this: T) => R, thisArg: T): R;
+
+    /**
+     * Calls the function with the specified object as the this value and the elements of specified array as the arguments.
+     * @param thisArg The object to be used as the this object.
+     * @param args An array of argument values to be passed to the function.
+     */
+    apply<T, A extends any[], R>(this: (this: T, ...args: A) => R, thisArg: T, args: A): R;
+
+    /**
+     * Calls the function with the specified object as the this value and the specified rest arguments as the arguments.
+     * @param thisArg The object to be used as the this object.
+     * @param args Argument values to be passed to the function.
+     */
+    call<T, A extends any[], R>(this: (this: T, ...args: A) => R, thisArg: T, ...args: A): R;
+
+    /**
+     * For a given function, creates a bound function that has the same body as the original function.
+     * The this object of the bound function is associated with the specified object, and has the specified initial parameters.
+     * @param thisArg The object to be used as the this object.
+     */
+    bind<T>(this: T, thisArg: ThisParameterType<T>): OmitThisParameter<T>;
+
+    /**
+     * For a given function, creates a bound function that has the same body as the original function.
+     * The this object of the bound function is associated with the specified object, and has the specified initial parameters.
+     * @param thisArg The object to be used as the this object.
+     * @param args Arguments to bind to the parameters of the function.
+     */
+    bind<T, A extends any[], B extends any[], R>(this: (this: T, ...args: [...A, ...B]) => R, thisArg: T, ...args: A): (...args: B) => R;
+}
+
+interface NewableFunction extends Function {
+    /**
+     * Calls the function with the specified object as the this value and the elements of specified array as the arguments.
+     * @param thisArg The object to be used as the this object.
+     */
+    apply<T>(this: new () => T, thisArg: T): void;
+    /**
+     * Calls the function with the specified object as the this value and the elements of specified array as the arguments.
+     * @param thisArg The object to be used as the this object.
+     * @param args An array of argument values to be passed to the function.
+     */
+    apply<T, A extends any[]>(this: new (...args: A) => T, thisArg: T, args: A): void;
+
+    /**
+     * Calls the function with the specified object as the this value and the specified rest arguments as the arguments.
+     * @param thisArg The object to be used as the this object.
+     * @param args Argument values to be passed to the function.
+     */
+    call<T, A extends any[]>(this: new (...args: A) => T, thisArg: T, ...args: A): void;
+
+    /**
+     * For a given function, creates a bound function that has the same body as the original function.
+     * The this object of the bound function is associated with the specified object, and has the specified initial parameters.
+     * @param thisArg The object to be used as the this object.
+     */
+    bind<T>(this: T, thisArg: any): T;
+
+    /**
+     * For a given function, creates a bound function that has the same body as the original function.
+     * The this object of the bound function is associated with the specified object, and has the specified initial parameters.
+     * @param thisArg The object to be used as the this object.
+     * @param args Arguments to bind to the parameters of the function.
+     */
+    bind<A extends any[], B extends any[], R>(this: new (...args: [...A, ...B]) => R, thisArg: any, ...args: A): new (...args: B) => R;
+}
+
+interface IArguments {
+    [index: number]: any;
+    length: number;
+    callee: Function;
+}
+
+interface String {
+    /** Returns a string representation of a string. */
+    toString(): string;
+
+    /**
+     * Returns the character at the specified index.
+     * @param pos The zero-based index of the desired character.
+     */
+    charAt(pos: number): string;
+
+    /**
+     * Returns the Unicode value of the character at the specified location.
+     * @param index The zero-based index of the desired character. If there is no character at the specified index, NaN is returned.
+     */
+    charCodeAt(index: number): number;
+
+    /**
+     * Returns a string that contains the concatenation of two or more strings.
+     * @param strings The strings to append to the end of the string.
+     */
+    concat(...strings: string[]): string;
+
+    /**
+     * Returns the position of the first occurrence of a substring.
+     * @param searchString The substring to search for in the string
+     * @param position The index at which to begin searching the String object. If omitted, search starts at the beginning of the string.
+     */
+    indexOf(searchString: string, position?: number): number;
+
+    /**
+     * Returns the last occurrence of a substring in the string.
+     * @param searchString The substring to search for.
+     * @param position The index at which to begin searching. If omitted, the search begins at the end of the string.
+     */
+    lastIndexOf(searchString: string, position?: number): number;
+
+    /**
+     * Determines whether two strings are equivalent in the current locale.
+     * @param that String to compare to target string
+     */
+    localeCompare(that: string): number;
+
+    /**
+     * Matches a string with a regular expression, and returns an array containing the results of that search.
+     * @param regexp A variable name or string literal containing the regular expression pattern and flags.
+     */
+    match(regexp: string | RegExp): RegExpMatchArray | null;
+
+    /**
+     * Replaces text in a string, using a regular expression or search string.
+     * @param searchValue A string or regular expression to search for.
+     * @param replaceValue A string containing the text to replace. When the {@linkcode searchValue} is a \`RegExp\`, all matches are replaced if the \`g\` flag is set (or only those matches at the beginning, if the \`y\` flag is also present). Otherwise, only the first match of {@linkcode searchValue} is replaced.
+     */
+    replace(searchValue: string | RegExp, replaceValue: string): string;
+
+    /**
+     * Replaces text in a string, using a regular expression or search string.
+     * @param searchValue A string to search for.
+     * @param replacer A function that returns the replacement text.
+     */
+    replace(searchValue: string | RegExp, replacer: (substring: string, ...args: any[]) => string): string;
+
+    /**
+     * Finds the first substring match in a regular expression search.
+     * @param regexp The regular expression pattern and applicable flags.
+     */
+    search(regexp: string | RegExp): number;
+
+    /**
+     * Returns a section of a string.
+     * @param start The index to the beginning of the specified portion of stringObj.
+     * @param end The index to the end of the specified portion of stringObj. The substring includes the characters up to, but not including, the character indicated by end.
+     * If this value is not specified, the substring continues to the end of stringObj.
+     */
+    slice(start?: number, end?: number): string;
+
+    /**
+     * Split a string into substrings using the specified separator and return them as an array.
+     * @param separator A string that identifies character or characters to use in separating the string. If omitted, a single-element array containing the entire string is returned.
+     * @param limit A value used to limit the number of elements returned in the array.
+     */
+    split(separator: string | RegExp, limit?: number): string[];
+
+    /**
+     * Returns the substring at the specified location within a String object.
+     * @param start The zero-based index number indicating the beginning of the substring.
+     * @param end Zero-based index number indicating the end of the substring. The substring includes the characters up to, but not including, the character indicated by end.
+     * If end is omitted, the characters from start through the end of the original string are returned.
+     */
+    substring(start: number, end?: number): string;
+
+    /** Converts all the alphabetic characters in a string to lowercase. */
+    toLowerCase(): string;
+
+    /** Converts all alphabetic characters to lowercase, taking into account the host environment's current locale. */
+    toLocaleLowerCase(locales?: string | string[]): string;
+
+    /** Converts all the alphabetic characters in a string to uppercase. */
+    toUpperCase(): string;
+
+    /** Returns a string where all alphabetic characters have been converted to uppercase, taking into account the host environment's current locale. */
+    toLocaleUpperCase(locales?: string | string[]): string;
+
+    /** Removes the leading and trailing white space and line terminator characters from a string. */
+    trim(): string;
+
+    /** Returns the length of a String object. */
+    readonly length: number;
+
+    // IE extensions
+    /**
+     * Gets a substring beginning at the specified location and having the specified length.
+     * @deprecated A legacy feature for browser compatibility
+     * @param from The starting position of the desired substring. The index of the first character in the string is zero.
+     * @param length The number of characters to include in the returned substring.
+     */
+    substr(from: number, length?: number): string;
+
+    /** Returns the primitive value of the specified object. */
+    valueOf(): string;
+
+    readonly [index: number]: string;
+}
+
+interface StringConstructor {
+    new (value?: any): String;
+    (value?: any): string;
+    readonly prototype: String;
+    fromCharCode(...codes: number[]): string;
+}
+
+interface Boolean {
+    /** Returns the primitive value of the specified object. */
+    valueOf(): boolean;
+}
+
+interface BooleanConstructor {
+    new (value?: any): Boolean;
+    <T>(value?: T): boolean;
+    readonly prototype: Boolean;
+}
+
+interface Number {
+    /**
+     * Returns a string representation of an object.
+     * @param radix Specifies a radix for converting numeric values to strings. This value is only used for numbers.
+     */
+    toString(radix?: number): string;
+
+    /**
+     * Returns a string representing a number in fixed-point notation.
+     * @param fractionDigits Number of digits after the decimal point. Must be in the range 0 - 20, inclusive.
+     */
+    toFixed(fractionDigits?: number): string;
+
+    /**
+     * Returns a string containing a number represented in exponential notation.
+     * @param fractionDigits Number of digits after the decimal point. Must be in the range 0 - 20, inclusive.
+     */
+    toExponential(fractionDigits?: number): string;
+
+    /**
+     * Returns a string containing a number represented either in exponential or fixed-point notation with a specified number of digits.
+     * @param precision Number of significant digits. Must be in the range 1 - 21, inclusive.
+     */
+    toPrecision(precision?: number): string;
+
+    /** Returns the primitive value of the specified object. */
+    valueOf(): number;
+}
+
+interface NumberConstructor {
+    new (value?: any): Number;
+    (value?: any): number;
+    readonly prototype: Number;
+
+    /** The largest number that can be represented in JavaScript. Equal to approximately 1.79E+308. */
+    readonly MAX_VALUE: number;
+
+    /** The closest number to zero that can be represented in JavaScript. Equal to approximately 5.00E-324. */
+    readonly MIN_VALUE: number;
+
+    /**
+     * A value that is not a number.
+     * In equality comparisons, NaN does not equal any value, including itself. To test whether a value is equivalent to NaN, use the isNaN function.
+     */
+    readonly NaN: number;
+
+    /**
+     * A value that is less than the largest negative number that can be represented in JavaScript.
+     * JavaScript displays NEGATIVE_INFINITY values as -infinity.
+     */
+    readonly NEGATIVE_INFINITY: number;
+
+    /**
+     * A value greater than the largest number that can be represented in JavaScript.
+     * JavaScript displays POSITIVE_INFINITY values as infinity.
+     */
+    readonly POSITIVE_INFINITY: number;
+}
+
+interface Math {
+    /** The mathematical constant e. This is Euler's number, the base of natural logarithms. */
+    readonly E: number;
+    /** The natural logarithm of 10. */
+    readonly LN10: number;
+    /** The natural logarithm of 2. */
+    readonly LN2: number;
+    /** The base-2 logarithm of e. */
+    readonly LOG2E: number;
+    /** The base-10 logarithm of e. */
+    readonly LOG10E: number;
+    /** Pi. This is the ratio of the circumference of a circle to its diameter. */
+    readonly PI: number;
+    /** The square root of 0.5, or, equivalently, one divided by the square root of 2. */
+    readonly SQRT1_2: number;
+    /** The square root of 2. */
+    readonly SQRT2: number;
+    /**
+     * Returns the absolute value of a number (the value without regard to whether it is positive or negative).
+     * For example, the absolute value of -5 is the same as the absolute value of 5.
+     * @param x A numeric expression for which the absolute value is needed.
+     */
+    abs(x: number): number;
+    /**
+     * Returns the arc cosine (or inverse cosine) of a number.
+     * @param x A numeric expression.
+     */
+    acos(x: number): number;
+    /**
+     * Returns the arcsine of a number.
+     * @param x A numeric expression.
+     */
+    asin(x: number): number;
+    /**
+     * Returns the arctangent of a number.
+     * @param x A numeric expression for which the arctangent is needed.
+     */
+    atan(x: number): number;
+    /**
+     * Returns the angle (in radians) between the X axis and the line going through both the origin and the given point.
+     * @param y A numeric expression representing the cartesian y-coordinate.
+     * @param x A numeric expression representing the cartesian x-coordinate.
+     */
+    atan2(y: number, x: number): number;
+    /**
+     * Returns the smallest integer greater than or equal to its numeric argument.
+     * @param x A numeric expression.
+     */
+    ceil(x: number): number;
+    /**
+     * Returns the cosine of a number.
+     * @param x A numeric expression that contains an angle measured in radians.
+     */
+    cos(x: number): number;
+    /**
+     * Returns e (the base of natural logarithms) raised to a power.
+     * @param x A numeric expression representing the power of e.
+     */
+    exp(x: number): number;
+    /**
+     * Returns the greatest integer less than or equal to its numeric argument.
+     * @param x A numeric expression.
+     */
+    floor(x: number): number;
+    /**
+     * Returns the natural logarithm (base e) of a number.
+     * @param x A numeric expression.
+     */
+    log(x: number): number;
+    /**
+     * Returns the larger of a set of supplied numeric expressions.
+     * @param values Numeric expressions to be evaluated.
+     */
+    max(...values: number[]): number;
+    /**
+     * Returns the smaller of a set of supplied numeric expressions.
+     * @param values Numeric expressions to be evaluated.
+     */
+    min(...values: number[]): number;
+    /**
+     * Returns the value of a base expression taken to a specified power.
+     * @param x The base value of the expression.
+     * @param y The exponent value of the expression.
+     */
+    pow(x: number, y: number): number;
+    /** Returns a pseudorandom number between 0 and 1. */
+    random(): number;
+    /**
+     * Returns a supplied numeric expression rounded to the nearest integer.
+     * @param x The value to be rounded to the nearest integer.
+     */
+    round(x: number): number;
+    /**
+     * Returns the sine of a number.
+     * @param x A numeric expression that contains an angle measured in radians.
+     */
+    sin(x: number): number;
+    /**
+     * Returns the square root of a number.
+     * @param x A numeric expression.
+     */
+    sqrt(x: number): number;
+    /**
+     * Returns the tangent of a number.
+     * @param x A numeric expression that contains an angle measured in radians.
+     */
+    tan(x: number): number;
+}
+
+interface RegExpMatchArray extends Array<string> {
+    /**
+     * The index of the search at which the result was found.
+     */
+    index?: number;
+    /**
+     * A copy of the search string.
+     */
+    input?: string;
+    /**
+     * The first match. This will always be present because \`null\` will be returned if there are no matches.
+     */
+    0: string;
+}
+
+interface RegExpExecArray extends Array<string> {
+    /**
+     * The index of the search at which the result was found.
+     */
+    index: number;
+    /**
+     * A copy of the search string.
+     */
+    input: string;
+    /**
+     * The first match. This will always be present because \`null\` will be returned if there are no matches.
+     */
+    0: string;
+}
+
+interface RegExp {
+    /**
+     * Executes a search on a string using a regular expression pattern, and returns an array containing the results of that search.
+     * @param string The String object or string literal on which to perform the search.
+     */
+    exec(string: string): RegExpExecArray | null;
+
+    /**
+     * Returns a Boolean value that indicates whether or not a pattern exists in a searched string.
+     * @param string String on which to perform the search.
+     */
+    test(string: string): boolean;
+
+    /** Returns a copy of the text of the regular expression pattern. Read-only. The regExp argument is a Regular expression object. It can be a variable name or a literal. */
+    readonly source: string;
+
+    /** Returns a Boolean value indicating the state of the global flag (g) used with a regular expression. Default is false. Read-only. */
+    readonly global: boolean;
+
+    /** Returns a Boolean value indicating the state of the ignoreCase flag (i) used with a regular expression. Default is false. Read-only. */
+    readonly ignoreCase: boolean;
+
+    /** Returns a Boolean value indicating the state of the multiline flag (m) used with a regular expression. Default is false. Read-only. */
+    readonly multiline: boolean;
+
+    lastIndex: number;
+
+    // Non-standard extensions
+    /** @deprecated A legacy feature for browser compatibility */
+    compile(pattern: string, flags?: string): this;
+}
+
+interface RegExpConstructor {
+    new (pattern: RegExp | string): RegExp;
+    new (pattern: string, flags?: string): RegExp;
+    (pattern: RegExp | string): RegExp;
+    (pattern: string, flags?: string): RegExp;
+    readonly "prototype": RegExp;
+
+    // Non-standard extensions
+    /** @deprecated A legacy feature for browser compatibility */
+    "$1": string;
+    /** @deprecated A legacy feature for browser compatibility */
+    "$2": string;
+    /** @deprecated A legacy feature for browser compatibility */
+    "$3": string;
+    /** @deprecated A legacy feature for browser compatibility */
+    "$4": string;
+    /** @deprecated A legacy feature for browser compatibility */
+    "$5": string;
+    /** @deprecated A legacy feature for browser compatibility */
+    "$6": string;
+    /** @deprecated A legacy feature for browser compatibility */
+    "$7": string;
+    /** @deprecated A legacy feature for browser compatibility */
+    "$8": string;
+    /** @deprecated A legacy feature for browser compatibility */
+    "$9": string;
+    /** @deprecated A legacy feature for browser compatibility */
+    "input": string;
+    /** @deprecated A legacy feature for browser compatibility */
+    "$_": string;
+    /** @deprecated A legacy feature for browser compatibility */
+    "lastMatch": string;
+    /** @deprecated A legacy feature for browser compatibility */
+    "$&": string;
+    /** @deprecated A legacy feature for browser compatibility */
+    "lastParen": string;
+    /** @deprecated A legacy feature for browser compatibility */
+    "$+": string;
+    /** @deprecated A legacy feature for browser compatibility */
+    "leftContext": string;
+    /** @deprecated A legacy feature for browser compatibility */
+    "$\`": string;
+    /** @deprecated A legacy feature for browser compatibility */
+    "rightContext": string;
+    /** @deprecated A legacy feature for browser compatibility */
+    "$'": string;
+}
+
+interface Error {
+    name: string;
+    message: string;
+    stack?: string;
+}
+
+interface ErrorConstructor {
+    new (message?: string): Error;
+    (message?: string): Error;
+    readonly prototype: Error;
+}
+
+interface JSON {
+    /**
+     * Converts a JavaScript Object Notation (JSON) string into an object.
+     * @param text A valid JSON string.
+     * @param reviver A function that transforms the results. This function is called for each member of the object.
+     * If a member contains nested objects, the nested objects are transformed before the parent object is.
+     * @throws {SyntaxError} If \`text\` is not valid JSON.
+     */
+    parse(text: string, reviver?: (this: any, key: string, value: any) => any): any;
+    /**
+     * Converts a JavaScript value to a JavaScript Object Notation (JSON) string.
+     * @param value A JavaScript value, usually an object or array, to be converted.
+     * @param replacer A function that transforms the results.
+     * @param space Adds indentation, white space, and line break characters to the return-value JSON text to make it easier to read.
+     * @throws {TypeError} If a circular reference or a BigInt value is found.
+     */
+    stringify(value: any, replacer?: (this: any, key: string, value: any) => any, space?: string | number): string;
+    /**
+     * Converts a JavaScript value to a JavaScript Object Notation (JSON) string.
+     * @param value A JavaScript value, usually an object or array, to be converted.
+     * @param replacer An array of strings and numbers that acts as an approved list for selecting the object properties that will be stringified.
+     * @param space Adds indentation, white space, and line break characters to the return-value JSON text to make it easier to read.
+     * @throws {TypeError} If a circular reference or a BigInt value is found.
+     */
+    stringify(value: any, replacer?: (number | string)[] | null, space?: string | number): string;
+}
+
+interface ReadonlyArray<T> {
+    /**
+     * Gets the length of the array. This is a number one higher than the highest element defined in an array.
+     */
+    readonly length: number;
+    /**
+     * Returns a string representation of an array.
+     */
+    toString(): string;
+    /**
+     * Returns a string representation of an array. The elements are converted to string using their toLocaleString methods.
+     */
+    toLocaleString(): string;
+    /**
+     * Combines two or more arrays.
+     * @param items Additional items to add to the end of array1.
+     */
+    concat(...items: ConcatArray<T>[]): T[];
+    /**
+     * Combines two or more arrays.
+     * @param items Additional items to add to the end of array1.
+     */
+    concat(...items: (T | ConcatArray<T>)[]): T[];
+    /**
+     * Adds all the elements of an array separated by the specified separator string.
+     * @param separator A string used to separate one element of an array from the next in the resulting String. If omitted, the array elements are separated with a comma.
+     */
+    join(separator?: string): string;
+    /**
+     * Returns a section of an array.
+     * @param start The beginning of the specified portion of the array.
+     * @param end The end of the specified portion of the array. This is exclusive of the element at the index 'end'.
+     */
+    slice(start?: number, end?: number): T[];
+    /**
+     * Returns the index of the first occurrence of a value in an array.
+     * @param searchElement The value to locate in the array.
+     * @param fromIndex The array index at which to begin the search. If fromIndex is omitted, the search starts at index 0.
+     */
+    indexOf(searchElement: T, fromIndex?: number): number;
+    /**
+     * Returns the index of the last occurrence of a specified value in an array.
+     * @param searchElement The value to locate in the array.
+     * @param fromIndex The array index at which to begin the search. If fromIndex is omitted, the search starts at the last index in the array.
+     */
+    lastIndexOf(searchElement: T, fromIndex?: number): number;
+    /**
+     * Determines whether all the members of an array satisfy the specified test.
+     * @param predicate A function that accepts up to three arguments. The every method calls
+     * the predicate function for each element in the array until the predicate returns a value
+     * which is coercible to the Boolean value false, or until the end of the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    every<S extends T>(predicate: (value: T, index: number, array: readonly T[]) => value is S, thisArg?: any): this is readonly S[];
+    /**
+     * Determines whether all the members of an array satisfy the specified test.
+     * @param predicate A function that accepts up to three arguments. The every method calls
+     * the predicate function for each element in the array until the predicate returns a value
+     * which is coercible to the Boolean value false, or until the end of the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    every(predicate: (value: T, index: number, array: readonly T[]) => unknown, thisArg?: any): boolean;
+    /**
+     * Determines whether the specified callback function returns true for any element of an array.
+     * @param predicate A function that accepts up to three arguments. The some method calls
+     * the predicate function for each element in the array until the predicate returns a value
+     * which is coercible to the Boolean value true, or until the end of the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    some(predicate: (value: T, index: number, array: readonly T[]) => unknown, thisArg?: any): boolean;
+    /**
+     * Performs the specified action for each element in an array.
+     * @param callbackfn A function that accepts up to three arguments. forEach calls the callbackfn function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the callbackfn function. If thisArg is omitted, undefined is used as the this value.
+     */
+    forEach(callbackfn: (value: T, index: number, array: readonly T[]) => void, thisArg?: any): void;
+    /**
+     * Calls a defined callback function on each element of an array, and returns an array that contains the results.
+     * @param callbackfn A function that accepts up to three arguments. The map method calls the callbackfn function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the callbackfn function. If thisArg is omitted, undefined is used as the this value.
+     */
+    map<U>(callbackfn: (value: T, index: number, array: readonly T[]) => U, thisArg?: any): U[];
+    /**
+     * Returns the elements of an array that meet the condition specified in a callback function.
+     * @param predicate A function that accepts up to three arguments. The filter method calls the predicate function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function. If thisArg is omitted, undefined is used as the this value.
+     */
+    filter<S extends T>(predicate: (value: T, index: number, array: readonly T[]) => value is S, thisArg?: any): S[];
+    /**
+     * Returns the elements of an array that meet the condition specified in a callback function.
+     * @param predicate A function that accepts up to three arguments. The filter method calls the predicate function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function. If thisArg is omitted, undefined is used as the this value.
+     */
+    filter(predicate: (value: T, index: number, array: readonly T[]) => unknown, thisArg?: any): T[];
+    /**
+     * Calls the specified callback function for all the elements in an array. The return value of the callback function is the accumulated result, and is provided as an argument in the next call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduce method calls the callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start the accumulation. The first call to the callbackfn function provides this value as an argument instead of an array value.
+     */
+    reduce(callbackfn: (previousValue: T, currentValue: T, currentIndex: number, array: readonly T[]) => T): T;
+    reduce(callbackfn: (previousValue: T, currentValue: T, currentIndex: number, array: readonly T[]) => T, initialValue: T): T;
+    /**
+     * Calls the specified callback function for all the elements in an array. The return value of the callback function is the accumulated result, and is provided as an argument in the next call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduce method calls the callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start the accumulation. The first call to the callbackfn function provides this value as an argument instead of an array value.
+     */
+    reduce<U>(callbackfn: (previousValue: U, currentValue: T, currentIndex: number, array: readonly T[]) => U, initialValue: U): U;
+    /**
+     * Calls the specified callback function for all the elements in an array, in descending order. The return value of the callback function is the accumulated result, and is provided as an argument in the next call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduceRight method calls the callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start the accumulation. The first call to the callbackfn function provides this value as an argument instead of an array value.
+     */
+    reduceRight(callbackfn: (previousValue: T, currentValue: T, currentIndex: number, array: readonly T[]) => T): T;
+    reduceRight(callbackfn: (previousValue: T, currentValue: T, currentIndex: number, array: readonly T[]) => T, initialValue: T): T;
+    /**
+     * Calls the specified callback function for all the elements in an array, in descending order. The return value of the callback function is the accumulated result, and is provided as an argument in the next call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduceRight method calls the callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start the accumulation. The first call to the callbackfn function provides this value as an argument instead of an array value.
+     */
+    reduceRight<U>(callbackfn: (previousValue: U, currentValue: T, currentIndex: number, array: readonly T[]) => U, initialValue: U): U;
+
+    readonly [n: number]: T;
+}
+
+interface ConcatArray<T> {
+    readonly length: number;
+    readonly [n: number]: T;
+    join(separator?: string): string;
+    slice(start?: number, end?: number): T[];
+}
+
+interface Array<T> {
+    /**
+     * Gets or sets the length of the array. This is a number one higher than the highest index in the array.
+     */
+    length: number;
+    /**
+     * Returns a string representation of an array.
+     */
+    toString(): string;
+    /**
+     * Returns a string representation of an array. The elements are converted to string using their toLocaleString methods.
+     */
+    toLocaleString(): string;
+    /**
+     * Removes the last element from an array and returns it.
+     * If the array is empty, undefined is returned and the array is not modified.
+     */
+    pop(): T | undefined;
+    /**
+     * Appends new elements to the end of an array, and returns the new length of the array.
+     * @param items New elements to add to the array.
+     */
+    push(...items: T[]): number;
+    /**
+     * Combines two or more arrays.
+     * This method returns a new array without modifying any existing arrays.
+     * @param items Additional arrays and/or items to add to the end of the array.
+     */
+    concat(...items: ConcatArray<T>[]): T[];
+    /**
+     * Combines two or more arrays.
+     * This method returns a new array without modifying any existing arrays.
+     * @param items Additional arrays and/or items to add to the end of the array.
+     */
+    concat(...items: (T | ConcatArray<T>)[]): T[];
+    /**
+     * Adds all the elements of an array into a string, separated by the specified separator string.
+     * @param separator A string used to separate one element of the array from the next in the resulting string. If omitted, the array elements are separated with a comma.
+     */
+    join(separator?: string): string;
+    /**
+     * Reverses the elements in an array in place.
+     * This method mutates the array and returns a reference to the same array.
+     */
+    reverse(): T[];
+    /**
+     * Removes the first element from an array and returns it.
+     * If the array is empty, undefined is returned and the array is not modified.
+     */
+    shift(): T | undefined;
+    /**
+     * Returns a copy of a section of an array.
+     * For both start and end, a negative index can be used to indicate an offset from the end of the array.
+     * For example, -2 refers to the second to last element of the array.
+     * @param start The beginning index of the specified portion of the array.
+     * If start is undefined, then the slice begins at index 0.
+     * @param end The end index of the specified portion of the array. This is exclusive of the element at the index 'end'.
+     * If end is undefined, then the slice extends to the end of the array.
+     */
+    slice(start?: number, end?: number): T[];
+    /**
+     * Sorts an array in place.
+     * This method mutates the array and returns a reference to the same array.
+     * @param compareFn Function used to determine the order of the elements. It is expected to return
+     * a negative value if the first argument is less than the second argument, zero if they're equal, and a positive
+     * value otherwise. If omitted, the elements are sorted in ascending, UTF-16 code unit order.
+     * \`\`\`ts
+     * [11,2,22,1].sort((a, b) => a - b)
+     * \`\`\`
+     */
+    sort(compareFn?: (a: T, b: T) => number): this;
+    /**
+     * Removes elements from an array and, if necessary, inserts new elements in their place, returning the deleted elements.
+     * @param start The zero-based location in the array from which to start removing elements.
+     * @param deleteCount The number of elements to remove. Omitting this argument will remove all elements from the start
+     * paramater location to end of the array. If value of this argument is either a negative number, zero, undefined, or a type
+     * that cannot be converted to an integer, the function will evaluate the argument as zero and not remove any elements.
+     * @returns An array containing the elements that were deleted.
+     */
+    splice(start: number, deleteCount?: number): T[];
+    /**
+     * Removes elements from an array and, if necessary, inserts new elements in their place, returning the deleted elements.
+     * @param start The zero-based location in the array from which to start removing elements.
+     * @param deleteCount The number of elements to remove. If value of this argument is either a negative number, zero,
+     * undefined, or a type that cannot be converted to an integer, the function will evaluate the argument as zero and
+     * not remove any elements.
+     * @param items Elements to insert into the array in place of the deleted elements.
+     * @returns An array containing the elements that were deleted.
+     */
+    splice(start: number, deleteCount: number, ...items: T[]): T[];
+    /**
+     * Inserts new elements at the start of an array, and returns the new length of the array.
+     * @param items Elements to insert at the start of the array.
+     */
+    unshift(...items: T[]): number;
+    /**
+     * Returns the index of the first occurrence of a value in an array, or -1 if it is not present.
+     * @param searchElement The value to locate in the array.
+     * @param fromIndex The array index at which to begin the search. If fromIndex is omitted, the search starts at index 0.
+     */
+    indexOf(searchElement: T, fromIndex?: number): number;
+    /**
+     * Returns the index of the last occurrence of a specified value in an array, or -1 if it is not present.
+     * @param searchElement The value to locate in the array.
+     * @param fromIndex The array index at which to begin searching backward. If fromIndex is omitted, the search starts at the last index in the array.
+     */
+    lastIndexOf(searchElement: T, fromIndex?: number): number;
+    /**
+     * Determines whether all the members of an array satisfy the specified test.
+     * @param predicate A function that accepts up to three arguments. The every method calls
+     * the predicate function for each element in the array until the predicate returns a value
+     * which is coercible to the Boolean value false, or until the end of the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    every<S extends T>(predicate: (value: T, index: number, array: T[]) => value is S, thisArg?: any): this is S[];
+    /**
+     * Determines whether all the members of an array satisfy the specified test.
+     * @param predicate A function that accepts up to three arguments. The every method calls
+     * the predicate function for each element in the array until the predicate returns a value
+     * which is coercible to the Boolean value false, or until the end of the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    every(predicate: (value: T, index: number, array: T[]) => unknown, thisArg?: any): boolean;
+    /**
+     * Determines whether the specified callback function returns true for any element of an array.
+     * @param predicate A function that accepts up to three arguments. The some method calls
+     * the predicate function for each element in the array until the predicate returns a value
+     * which is coercible to the Boolean value true, or until the end of the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    some(predicate: (value: T, index: number, array: T[]) => unknown, thisArg?: any): boolean;
+    /**
+     * Performs the specified action for each element in an array.
+     * @param callbackfn A function that accepts up to three arguments. forEach calls the callbackfn function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the callbackfn function. If thisArg is omitted, undefined is used as the this value.
+     */
+    forEach(callbackfn: (value: T, index: number, array: T[]) => void, thisArg?: any): void;
+    /**
+     * Calls a defined callback function on each element of an array, and returns an array that contains the results.
+     * @param callbackfn A function that accepts up to three arguments. The map method calls the callbackfn function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the callbackfn function. If thisArg is omitted, undefined is used as the this value.
+     */
+    map<U>(callbackfn: (value: T, index: number, array: T[]) => U, thisArg?: any): U[];
+    /**
+     * Returns the elements of an array that meet the condition specified in a callback function.
+     * @param predicate A function that accepts up to three arguments. The filter method calls the predicate function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function. If thisArg is omitted, undefined is used as the this value.
+     */
+    filter<S extends T>(predicate: (value: T, index: number, array: T[]) => value is S, thisArg?: any): S[];
+    /**
+     * Returns the elements of an array that meet the condition specified in a callback function.
+     * @param predicate A function that accepts up to three arguments. The filter method calls the predicate function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function. If thisArg is omitted, undefined is used as the this value.
+     */
+    filter(predicate: (value: T, index: number, array: T[]) => unknown, thisArg?: any): T[];
+    /**
+     * Calls the specified callback function for all the elements in an array. The return value of the callback function is the accumulated result, and is provided as an argument in the next call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduce method calls the callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start the accumulation. The first call to the callbackfn function provides this value as an argument instead of an array value.
+     */
+    reduce(callbackfn: (previousValue: T, currentValue: T, currentIndex: number, array: T[]) => T): T;
+    reduce(callbackfn: (previousValue: T, currentValue: T, currentIndex: number, array: T[]) => T, initialValue: T): T;
+    /**
+     * Calls the specified callback function for all the elements in an array. The return value of the callback function is the accumulated result, and is provided as an argument in the next call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduce method calls the callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start the accumulation. The first call to the callbackfn function provides this value as an argument instead of an array value.
+     */
+    reduce<U>(callbackfn: (previousValue: U, currentValue: T, currentIndex: number, array: T[]) => U, initialValue: U): U;
+    /**
+     * Calls the specified callback function for all the elements in an array, in descending order. The return value of the callback function is the accumulated result, and is provided as an argument in the next call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduceRight method calls the callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start the accumulation. The first call to the callbackfn function provides this value as an argument instead of an array value.
+     */
+    reduceRight(callbackfn: (previousValue: T, currentValue: T, currentIndex: number, array: T[]) => T): T;
+    reduceRight(callbackfn: (previousValue: T, currentValue: T, currentIndex: number, array: T[]) => T, initialValue: T): T;
+    /**
+     * Calls the specified callback function for all the elements in an array, in descending order. The return value of the callback function is the accumulated result, and is provided as an argument in the next call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduceRight method calls the callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start the accumulation. The first call to the callbackfn function provides this value as an argument instead of an array value.
+     */
+    reduceRight<U>(callbackfn: (previousValue: U, currentValue: T, currentIndex: number, array: T[]) => U, initialValue: U): U;
+
+    [n: number]: T;
+}
+
+interface ArrayConstructor {
+    new (arrayLength?: number): any[];
+    new <T>(arrayLength: number): T[];
+    new <T>(...items: T[]): T[];
+    (arrayLength?: number): any[];
+    <T>(arrayLength: number): T[];
+    <T>(...items: T[]): T[];
+    isArray(arg: any): arg is any[];
+    readonly prototype: any[];
+}
+
+interface ArrayLike<T> {
+    readonly length: number;
+    readonly [n: number]: T;
+}
+
+/**
+ * Represents a raw buffer of binary data, which is used to store data for the
+ * different typed arrays. ArrayBuffers cannot be read from or written to directly,
+ * but can be passed to a typed array or DataView Object to interpret the raw
+ * buffer as needed.
+ */
+interface ArrayBuffer {
+    /**
+     * Read-only. The length of the ArrayBuffer (in bytes).
+     */
+    readonly byteLength: number;
+
+    /**
+     * Returns a section of an ArrayBuffer.
+     */
+    slice(begin?: number, end?: number): ArrayBuffer;
+}
+
+/**
+ * Allowed ArrayBuffer types for the buffer of an ArrayBufferView and related Typed Arrays.
+ */
+interface ArrayBufferTypes {
+    ArrayBuffer: ArrayBuffer;
+}
+
+interface ArrayBufferConstructor {
+    readonly prototype: ArrayBuffer;
+    new (byteLength: number): ArrayBuffer;
+    isView(arg: any): arg is ArrayBufferView;
+}
+
+interface ArrayBufferView<TArrayBuffer extends ArrayBufferLike = ArrayBufferLike> {
+    /**
+     * The ArrayBuffer instance referenced by the array.
+     */
+    readonly buffer: TArrayBuffer;
+
+    /**
+     * The length in bytes of the array.
+     */
+    readonly byteLength: number;
+
+    /**
+     * The offset in bytes of the array.
+     */
+    readonly byteOffset: number;
+}
+
+/**
+ * A typed array of 8-bit integer values. The contents are initialized to 0. If the requested
+ * number of bytes could not be allocated an exception is raised.
+ */
+interface Int8Array<TArrayBuffer extends ArrayBufferLike = ArrayBufferLike> {
+    /**
+     * The size in bytes of each element in the array.
+     */
+    readonly BYTES_PER_ELEMENT: number;
+
+    /**
+     * The ArrayBuffer instance referenced by the array.
+     */
+    readonly buffer: TArrayBuffer;
+
+    /**
+     * The length in bytes of the array.
+     */
+    readonly byteLength: number;
+
+    /**
+     * The offset in bytes of the array.
+     */
+    readonly byteOffset: number;
+
+    /**
+     * Returns the this object after copying a section of the array identified by start and end
+     * to the same array starting at position target
+     * @param target If target is negative, it is treated as length+target where length is the
+     * length of the array.
+     * @param start If start is negative, it is treated as length+start. If end is negative, it
+     * is treated as length+end.
+     * @param end If not specified, length of the this object is used as its default value.
+     */
+    copyWithin(target: number, start: number, end?: number): this;
+
+    /**
+     * Determines whether all the members of an array satisfy the specified test.
+     * @param predicate A function that accepts up to three arguments. The every method calls
+     * the predicate function for each element in the array until the predicate returns a value
+     * which is coercible to the Boolean value false, or until the end of the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    every(predicate: (value: number, index: number, array: this) => unknown, thisArg?: any): boolean;
+
+    /**
+     * Changes all array elements from \`start\` to \`end\` index to a static \`value\` and returns the modified array
+     * @param value value to fill array section with
+     * @param start index to start filling the array at. If start is negative, it is treated as
+     * length+start where length is the length of the array.
+     * @param end index to stop filling the array at. If end is negative, it is treated as
+     * length+end.
+     */
+    fill(value: number, start?: number, end?: number): this;
+
+    /**
+     * Returns the elements of an array that meet the condition specified in a callback function.
+     * @param predicate A function that accepts up to three arguments. The filter method calls
+     * the predicate function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    filter(predicate: (value: number, index: number, array: this) => any, thisArg?: any): Int8Array<ArrayBuffer>;
+
+    /**
+     * Returns the value of the first element in the array where predicate is true, and undefined
+     * otherwise.
+     * @param predicate find calls predicate once for each element of the array, in ascending
+     * order, until it finds one where predicate returns true. If such an element is found, find
+     * immediately returns that element value. Otherwise, find returns undefined.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    find(predicate: (value: number, index: number, obj: this) => boolean, thisArg?: any): number | undefined;
+
+    /**
+     * Returns the index of the first element in the array where predicate is true, and -1
+     * otherwise.
+     * @param predicate find calls predicate once for each element of the array, in ascending
+     * order, until it finds one where predicate returns true. If such an element is found,
+     * findIndex immediately returns that element index. Otherwise, findIndex returns -1.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findIndex(predicate: (value: number, index: number, obj: this) => boolean, thisArg?: any): number;
+
+    /**
+     * Performs the specified action for each element in an array.
+     * @param callbackfn A function that accepts up to three arguments. forEach calls the
+     * callbackfn function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the callbackfn function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    forEach(callbackfn: (value: number, index: number, array: this) => void, thisArg?: any): void;
+
+    /**
+     * Returns the index of the first occurrence of a value in an array.
+     * @param searchElement The value to locate in the array.
+     * @param fromIndex The array index at which to begin the search. If fromIndex is omitted, the
+     * search starts at index 0.
+     */
+    indexOf(searchElement: number, fromIndex?: number): number;
+
+    /**
+     * Adds all the elements of an array separated by the specified separator string.
+     * @param separator A string used to separate one element of an array from the next in the
+     * resulting String. If omitted, the array elements are separated with a comma.
+     */
+    join(separator?: string): string;
+
+    /**
+     * Returns the index of the last occurrence of a value in an array.
+     * @param searchElement The value to locate in the array.
+     * @param fromIndex The array index at which to begin the search. If fromIndex is omitted, the
+     * search starts at index 0.
+     */
+    lastIndexOf(searchElement: number, fromIndex?: number): number;
+
+    /**
+     * The length of the array.
+     */
+    readonly length: number;
+
+    /**
+     * Calls a defined callback function on each element of an array, and returns an array that
+     * contains the results.
+     * @param callbackfn A function that accepts up to three arguments. The map method calls the
+     * callbackfn function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the callbackfn function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    map(callbackfn: (value: number, index: number, array: this) => number, thisArg?: any): Int8Array<ArrayBuffer>;
+
+    /**
+     * Calls the specified callback function for all the elements in an array. The return value of
+     * the callback function is the accumulated result, and is provided as an argument in the next
+     * call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduce method calls the
+     * callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an argument
+     * instead of an array value.
+     */
+    reduce(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number): number;
+    reduce(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number, initialValue: number): number;
+
+    /**
+     * Calls the specified callback function for all the elements in an array. The return value of
+     * the callback function is the accumulated result, and is provided as an argument in the next
+     * call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduce method calls the
+     * callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an argument
+     * instead of an array value.
+     */
+    reduce<U>(callbackfn: (previousValue: U, currentValue: number, currentIndex: number, array: this) => U, initialValue: U): U;
+
+    /**
+     * Calls the specified callback function for all the elements in an array, in descending order.
+     * The return value of the callback function is the accumulated result, and is provided as an
+     * argument in the next call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduceRight method calls
+     * the callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an
+     * argument instead of an array value.
+     */
+    reduceRight(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number): number;
+    reduceRight(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number, initialValue: number): number;
+
+    /**
+     * Calls the specified callback function for all the elements in an array, in descending order.
+     * The return value of the callback function is the accumulated result, and is provided as an
+     * argument in the next call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduceRight method calls
+     * the callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an argument
+     * instead of an array value.
+     */
+    reduceRight<U>(callbackfn: (previousValue: U, currentValue: number, currentIndex: number, array: this) => U, initialValue: U): U;
+
+    /**
+     * Reverses the elements in an Array.
+     */
+    reverse(): this;
+
+    /**
+     * Sets a value or an array of values.
+     * @param array A typed or untyped array of values to set.
+     * @param offset The index in the current array at which the values are to be written.
+     */
+    set(array: ArrayLike<number>, offset?: number): void;
+
+    /**
+     * Returns a section of an array.
+     * @param start The beginning of the specified portion of the array.
+     * @param end The end of the specified portion of the array. This is exclusive of the element at the index 'end'.
+     */
+    slice(start?: number, end?: number): Int8Array<ArrayBuffer>;
+
+    /**
+     * Determines whether the specified callback function returns true for any element of an array.
+     * @param predicate A function that accepts up to three arguments. The some method calls
+     * the predicate function for each element in the array until the predicate returns a value
+     * which is coercible to the Boolean value true, or until the end of the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    some(predicate: (value: number, index: number, array: this) => unknown, thisArg?: any): boolean;
+
+    /**
+     * Sorts an array.
+     * @param compareFn Function used to determine the order of the elements. It is expected to return
+     * a negative value if first argument is less than second argument, zero if they're equal and a positive
+     * value otherwise. If omitted, the elements are sorted in ascending order.
+     * \`\`\`ts
+     * [11,2,22,1].sort((a, b) => a - b)
+     * \`\`\`
+     */
+    sort(compareFn?: (a: number, b: number) => number): this;
+
+    /**
+     * Gets a new Int8Array view of the ArrayBuffer store for this array, referencing the elements
+     * at begin, inclusive, up to end, exclusive.
+     * @param begin The index of the beginning of the array.
+     * @param end The index of the end of the array.
+     */
+    subarray(begin?: number, end?: number): Int8Array<TArrayBuffer>;
+
+    /**
+     * Converts a number to a string by using the current locale.
+     */
+    toLocaleString(): string;
+
+    /**
+     * Returns a string representation of an array.
+     */
+    toString(): string;
+
+    /** Returns the primitive value of the specified object. */
+    valueOf(): this;
+
+    [index: number]: number;
+}
+
+interface Int8ArrayConstructor {
+    readonly prototype: Int8Array<ArrayBufferLike>;
+    new (length: number): Int8Array<ArrayBuffer>;
+    new (array: ArrayLike<number>): Int8Array<ArrayBuffer>;
+    new <TArrayBuffer extends ArrayBufferLike = ArrayBuffer>(buffer: TArrayBuffer, byteOffset?: number, length?: number): Int8Array<TArrayBuffer>;
+    new (buffer: ArrayBuffer, byteOffset?: number, length?: number): Int8Array<ArrayBuffer>;
+    new (array: ArrayLike<number> | ArrayBuffer): Int8Array<ArrayBuffer>;
+
+    /**
+     * The size in bytes of each element in the array.
+     */
+    readonly BYTES_PER_ELEMENT: number;
+
+    /**
+     * Returns a new array from a set of elements.
+     * @param items A set of elements to include in the new array object.
+     */
+    of(...items: number[]): Int8Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param arrayLike An array-like object to convert to an array.
+     */
+    from(arrayLike: ArrayLike<number>): Int8Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param arrayLike An array-like object to convert to an array.
+     * @param mapfn A mapping function to call on every element of the array.
+     * @param thisArg Value of 'this' used to invoke the mapfn.
+     */
+    from<T>(arrayLike: ArrayLike<T>, mapfn: (v: T, k: number) => number, thisArg?: any): Int8Array<ArrayBuffer>;
+}
+
+/**
+ * A typed array of 8-bit unsigned integer values. The contents are initialized to 0. If the
+ * requested number of bytes could not be allocated an exception is raised.
+ */
+interface Uint8Array<TArrayBuffer extends ArrayBufferLike = ArrayBufferLike> {
+    /**
+     * The size in bytes of each element in the array.
+     */
+    readonly BYTES_PER_ELEMENT: number;
+
+    /**
+     * The ArrayBuffer instance referenced by the array.
+     */
+    readonly buffer: TArrayBuffer;
+
+    /**
+     * The length in bytes of the array.
+     */
+    readonly byteLength: number;
+
+    /**
+     * The offset in bytes of the array.
+     */
+    readonly byteOffset: number;
+
+    /**
+     * Returns the this object after copying a section of the array identified by start and end
+     * to the same array starting at position target
+     * @param target If target is negative, it is treated as length+target where length is the
+     * length of the array.
+     * @param start If start is negative, it is treated as length+start. If end is negative, it
+     * is treated as length+end.
+     * @param end If not specified, length of the this object is used as its default value.
+     */
+    copyWithin(target: number, start: number, end?: number): this;
+
+    /**
+     * Determines whether all the members of an array satisfy the specified test.
+     * @param predicate A function that accepts up to three arguments. The every method calls
+     * the predicate function for each element in the array until the predicate returns a value
+     * which is coercible to the Boolean value false, or until the end of the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    every(predicate: (value: number, index: number, array: this) => unknown, thisArg?: any): boolean;
+
+    /**
+     * Changes all array elements from \`start\` to \`end\` index to a static \`value\` and returns the modified array
+     * @param value value to fill array section with
+     * @param start index to start filling the array at. If start is negative, it is treated as
+     * length+start where length is the length of the array.
+     * @param end index to stop filling the array at. If end is negative, it is treated as
+     * length+end.
+     */
+    fill(value: number, start?: number, end?: number): this;
+
+    /**
+     * Returns the elements of an array that meet the condition specified in a callback function.
+     * @param predicate A function that accepts up to three arguments. The filter method calls
+     * the predicate function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    filter(predicate: (value: number, index: number, array: this) => any, thisArg?: any): Uint8Array<ArrayBuffer>;
+
+    /**
+     * Returns the value of the first element in the array where predicate is true, and undefined
+     * otherwise.
+     * @param predicate find calls predicate once for each element of the array, in ascending
+     * order, until it finds one where predicate returns true. If such an element is found, find
+     * immediately returns that element value. Otherwise, find returns undefined.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    find(predicate: (value: number, index: number, obj: this) => boolean, thisArg?: any): number | undefined;
+
+    /**
+     * Returns the index of the first element in the array where predicate is true, and -1
+     * otherwise.
+     * @param predicate find calls predicate once for each element of the array, in ascending
+     * order, until it finds one where predicate returns true. If such an element is found,
+     * findIndex immediately returns that element index. Otherwise, findIndex returns -1.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findIndex(predicate: (value: number, index: number, obj: this) => boolean, thisArg?: any): number;
+
+    /**
+     * Performs the specified action for each element in an array.
+     * @param callbackfn A function that accepts up to three arguments. forEach calls the
+     * callbackfn function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the callbackfn function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    forEach(callbackfn: (value: number, index: number, array: this) => void, thisArg?: any): void;
+
+    /**
+     * Returns the index of the first occurrence of a value in an array.
+     * @param searchElement The value to locate in the array.
+     * @param fromIndex The array index at which to begin the search. If fromIndex is omitted, the
+     * search starts at index 0.
+     */
+    indexOf(searchElement: number, fromIndex?: number): number;
+
+    /**
+     * Adds all the elements of an array separated by the specified separator string.
+     * @param separator A string used to separate one element of an array from the next in the
+     * resulting String. If omitted, the array elements are separated with a comma.
+     */
+    join(separator?: string): string;
+
+    /**
+     * Returns the index of the last occurrence of a value in an array.
+     * @param searchElement The value to locate in the array.
+     * @param fromIndex The array index at which to begin the search. If fromIndex is omitted, the
+     * search starts at index 0.
+     */
+    lastIndexOf(searchElement: number, fromIndex?: number): number;
+
+    /**
+     * The length of the array.
+     */
+    readonly length: number;
+
+    /**
+     * Calls a defined callback function on each element of an array, and returns an array that
+     * contains the results.
+     * @param callbackfn A function that accepts up to three arguments. The map method calls the
+     * callbackfn function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the callbackfn function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    map(callbackfn: (value: number, index: number, array: this) => number, thisArg?: any): Uint8Array<ArrayBuffer>;
+
+    /**
+     * Calls the specified callback function for all the elements in an array. The return value of
+     * the callback function is the accumulated result, and is provided as an argument in the next
+     * call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduce method calls the
+     * callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an argument
+     * instead of an array value.
+     */
+    reduce(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number): number;
+    reduce(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number, initialValue: number): number;
+
+    /**
+     * Calls the specified callback function for all the elements in an array. The return value of
+     * the callback function is the accumulated result, and is provided as an argument in the next
+     * call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduce method calls the
+     * callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an argument
+     * instead of an array value.
+     */
+    reduce<U>(callbackfn: (previousValue: U, currentValue: number, currentIndex: number, array: this) => U, initialValue: U): U;
+
+    /**
+     * Calls the specified callback function for all the elements in an array, in descending order.
+     * The return value of the callback function is the accumulated result, and is provided as an
+     * argument in the next call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduceRight method calls
+     * the callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an
+     * argument instead of an array value.
+     */
+    reduceRight(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number): number;
+    reduceRight(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number, initialValue: number): number;
+
+    /**
+     * Calls the specified callback function for all the elements in an array, in descending order.
+     * The return value of the callback function is the accumulated result, and is provided as an
+     * argument in the next call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduceRight method calls
+     * the callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an argument
+     * instead of an array value.
+     */
+    reduceRight<U>(callbackfn: (previousValue: U, currentValue: number, currentIndex: number, array: this) => U, initialValue: U): U;
+
+    /**
+     * Reverses the elements in an Array.
+     */
+    reverse(): this;
+
+    /**
+     * Sets a value or an array of values.
+     * @param array A typed or untyped array of values to set.
+     * @param offset The index in the current array at which the values are to be written.
+     */
+    set(array: ArrayLike<number>, offset?: number): void;
+
+    /**
+     * Returns a section of an array.
+     * @param start The beginning of the specified portion of the array.
+     * @param end The end of the specified portion of the array. This is exclusive of the element at the index 'end'.
+     */
+    slice(start?: number, end?: number): Uint8Array<ArrayBuffer>;
+
+    /**
+     * Determines whether the specified callback function returns true for any element of an array.
+     * @param predicate A function that accepts up to three arguments. The some method calls
+     * the predicate function for each element in the array until the predicate returns a value
+     * which is coercible to the Boolean value true, or until the end of the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    some(predicate: (value: number, index: number, array: this) => unknown, thisArg?: any): boolean;
+
+    /**
+     * Sorts an array.
+     * @param compareFn Function used to determine the order of the elements. It is expected to return
+     * a negative value if first argument is less than second argument, zero if they're equal and a positive
+     * value otherwise. If omitted, the elements are sorted in ascending order.
+     * \`\`\`ts
+     * [11,2,22,1].sort((a, b) => a - b)
+     * \`\`\`
+     */
+    sort(compareFn?: (a: number, b: number) => number): this;
+
+    /**
+     * Gets a new Uint8Array view of the ArrayBuffer store for this array, referencing the elements
+     * at begin, inclusive, up to end, exclusive.
+     * @param begin The index of the beginning of the array.
+     * @param end The index of the end of the array.
+     */
+    subarray(begin?: number, end?: number): Uint8Array<TArrayBuffer>;
+
+    /**
+     * Converts a number to a string by using the current locale.
+     */
+    toLocaleString(): string;
+
+    /**
+     * Returns a string representation of an array.
+     */
+    toString(): string;
+
+    /** Returns the primitive value of the specified object. */
+    valueOf(): this;
+
+    [index: number]: number;
+}
+
+interface Uint8ArrayConstructor {
+    readonly prototype: Uint8Array<ArrayBufferLike>;
+    new (length: number): Uint8Array<ArrayBuffer>;
+    new (array: ArrayLike<number>): Uint8Array<ArrayBuffer>;
+    new <TArrayBuffer extends ArrayBufferLike = ArrayBuffer>(buffer: TArrayBuffer, byteOffset?: number, length?: number): Uint8Array<TArrayBuffer>;
+    new (buffer: ArrayBuffer, byteOffset?: number, length?: number): Uint8Array<ArrayBuffer>;
+    new (array: ArrayLike<number> | ArrayBuffer): Uint8Array<ArrayBuffer>;
+
+    /**
+     * The size in bytes of each element in the array.
+     */
+    readonly BYTES_PER_ELEMENT: number;
+
+    /**
+     * Returns a new array from a set of elements.
+     * @param items A set of elements to include in the new array object.
+     */
+    of(...items: number[]): Uint8Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param arrayLike An array-like object to convert to an array.
+     */
+    from(arrayLike: ArrayLike<number>): Uint8Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param arrayLike An array-like object to convert to an array.
+     * @param mapfn A mapping function to call on every element of the array.
+     * @param thisArg Value of 'this' used to invoke the mapfn.
+     */
+    from<T>(arrayLike: ArrayLike<T>, mapfn: (v: T, k: number) => number, thisArg?: any): Uint8Array<ArrayBuffer>;
+}
+
+/**
+ * A typed array of 16-bit signed integer values. The contents are initialized to 0. If the
+ * requested number of bytes could not be allocated an exception is raised.
+ */
+interface Int16Array<TArrayBuffer extends ArrayBufferLike = ArrayBufferLike> {
+    /**
+     * The size in bytes of each element in the array.
+     */
+    readonly BYTES_PER_ELEMENT: number;
+
+    /**
+     * The ArrayBuffer instance referenced by the array.
+     */
+    readonly buffer: TArrayBuffer;
+
+    /**
+     * The length in bytes of the array.
+     */
+    readonly byteLength: number;
+
+    /**
+     * The offset in bytes of the array.
+     */
+    readonly byteOffset: number;
+
+    /**
+     * Returns the this object after copying a section of the array identified by start and end
+     * to the same array starting at position target
+     * @param target If target is negative, it is treated as length+target where length is the
+     * length of the array.
+     * @param start If start is negative, it is treated as length+start. If end is negative, it
+     * is treated as length+end.
+     * @param end If not specified, length of the this object is used as its default value.
+     */
+    copyWithin(target: number, start: number, end?: number): this;
+
+    /**
+     * Determines whether all the members of an array satisfy the specified test.
+     * @param predicate A function that accepts up to three arguments. The every method calls
+     * the predicate function for each element in the array until the predicate returns a value
+     * which is coercible to the Boolean value false, or until the end of the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    every(predicate: (value: number, index: number, array: this) => unknown, thisArg?: any): boolean;
+
+    /**
+     * Changes all array elements from \`start\` to \`end\` index to a static \`value\` and returns the modified array
+     * @param value value to fill array section with
+     * @param start index to start filling the array at. If start is negative, it is treated as
+     * length+start where length is the length of the array.
+     * @param end index to stop filling the array at. If end is negative, it is treated as
+     * length+end.
+     */
+    fill(value: number, start?: number, end?: number): this;
+
+    /**
+     * Returns the elements of an array that meet the condition specified in a callback function.
+     * @param predicate A function that accepts up to three arguments. The filter method calls
+     * the predicate function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    filter(predicate: (value: number, index: number, array: this) => any, thisArg?: any): Int16Array<ArrayBuffer>;
+
+    /**
+     * Returns the value of the first element in the array where predicate is true, and undefined
+     * otherwise.
+     * @param predicate find calls predicate once for each element of the array, in ascending
+     * order, until it finds one where predicate returns true. If such an element is found, find
+     * immediately returns that element value. Otherwise, find returns undefined.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    find(predicate: (value: number, index: number, obj: this) => boolean, thisArg?: any): number | undefined;
+
+    /**
+     * Returns the index of the first element in the array where predicate is true, and -1
+     * otherwise.
+     * @param predicate find calls predicate once for each element of the array, in ascending
+     * order, until it finds one where predicate returns true. If such an element is found,
+     * findIndex immediately returns that element index. Otherwise, findIndex returns -1.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findIndex(predicate: (value: number, index: number, obj: this) => boolean, thisArg?: any): number;
+
+    /**
+     * Performs the specified action for each element in an array.
+     * @param callbackfn A function that accepts up to three arguments. forEach calls the
+     * callbackfn function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the callbackfn function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    forEach(callbackfn: (value: number, index: number, array: this) => void, thisArg?: any): void;
+    /**
+     * Returns the index of the first occurrence of a value in an array.
+     * @param searchElement The value to locate in the array.
+     * @param fromIndex The array index at which to begin the search. If fromIndex is omitted, the
+     * search starts at index 0.
+     */
+    indexOf(searchElement: number, fromIndex?: number): number;
+
+    /**
+     * Adds all the elements of an array separated by the specified separator string.
+     * @param separator A string used to separate one element of an array from the next in the
+     * resulting String. If omitted, the array elements are separated with a comma.
+     */
+    join(separator?: string): string;
+
+    /**
+     * Returns the index of the last occurrence of a value in an array.
+     * @param searchElement The value to locate in the array.
+     * @param fromIndex The array index at which to begin the search. If fromIndex is omitted, the
+     * search starts at index 0.
+     */
+    lastIndexOf(searchElement: number, fromIndex?: number): number;
+
+    /**
+     * The length of the array.
+     */
+    readonly length: number;
+
+    /**
+     * Calls a defined callback function on each element of an array, and returns an array that
+     * contains the results.
+     * @param callbackfn A function that accepts up to three arguments. The map method calls the
+     * callbackfn function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the callbackfn function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    map(callbackfn: (value: number, index: number, array: this) => number, thisArg?: any): Int16Array<ArrayBuffer>;
+
+    /**
+     * Calls the specified callback function for all the elements in an array. The return value of
+     * the callback function is the accumulated result, and is provided as an argument in the next
+     * call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduce method calls the
+     * callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an argument
+     * instead of an array value.
+     */
+    reduce(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number): number;
+    reduce(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number, initialValue: number): number;
+
+    /**
+     * Calls the specified callback function for all the elements in an array. The return value of
+     * the callback function is the accumulated result, and is provided as an argument in the next
+     * call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduce method calls the
+     * callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an argument
+     * instead of an array value.
+     */
+    reduce<U>(callbackfn: (previousValue: U, currentValue: number, currentIndex: number, array: this) => U, initialValue: U): U;
+
+    /**
+     * Calls the specified callback function for all the elements in an array, in descending order.
+     * The return value of the callback function is the accumulated result, and is provided as an
+     * argument in the next call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduceRight method calls
+     * the callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an
+     * argument instead of an array value.
+     */
+    reduceRight(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number): number;
+    reduceRight(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number, initialValue: number): number;
+
+    /**
+     * Calls the specified callback function for all the elements in an array, in descending order.
+     * The return value of the callback function is the accumulated result, and is provided as an
+     * argument in the next call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduceRight method calls
+     * the callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an argument
+     * instead of an array value.
+     */
+    reduceRight<U>(callbackfn: (previousValue: U, currentValue: number, currentIndex: number, array: this) => U, initialValue: U): U;
+
+    /**
+     * Reverses the elements in an Array.
+     */
+    reverse(): this;
+
+    /**
+     * Sets a value or an array of values.
+     * @param array A typed or untyped array of values to set.
+     * @param offset The index in the current array at which the values are to be written.
+     */
+    set(array: ArrayLike<number>, offset?: number): void;
+
+    /**
+     * Returns a section of an array.
+     * @param start The beginning of the specified portion of the array.
+     * @param end The end of the specified portion of the array. This is exclusive of the element at the index 'end'.
+     */
+    slice(start?: number, end?: number): Int16Array<ArrayBuffer>;
+
+    /**
+     * Determines whether the specified callback function returns true for any element of an array.
+     * @param predicate A function that accepts up to three arguments. The some method calls
+     * the predicate function for each element in the array until the predicate returns a value
+     * which is coercible to the Boolean value true, or until the end of the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    some(predicate: (value: number, index: number, array: this) => unknown, thisArg?: any): boolean;
+
+    /**
+     * Sorts an array.
+     * @param compareFn Function used to determine the order of the elements. It is expected to return
+     * a negative value if first argument is less than second argument, zero if they're equal and a positive
+     * value otherwise. If omitted, the elements are sorted in ascending order.
+     * \`\`\`ts
+     * [11,2,22,1].sort((a, b) => a - b)
+     * \`\`\`
+     */
+    sort(compareFn?: (a: number, b: number) => number): this;
+
+    /**
+     * Gets a new Int16Array view of the ArrayBuffer store for this array, referencing the elements
+     * at begin, inclusive, up to end, exclusive.
+     * @param begin The index of the beginning of the array.
+     * @param end The index of the end of the array.
+     */
+    subarray(begin?: number, end?: number): Int16Array<TArrayBuffer>;
+
+    /**
+     * Converts a number to a string by using the current locale.
+     */
+    toLocaleString(): string;
+
+    /**
+     * Returns a string representation of an array.
+     */
+    toString(): string;
+
+    /** Returns the primitive value of the specified object. */
+    valueOf(): this;
+
+    [index: number]: number;
+}
+
+interface Int16ArrayConstructor {
+    readonly prototype: Int16Array<ArrayBufferLike>;
+    new (length: number): Int16Array<ArrayBuffer>;
+    new (array: ArrayLike<number>): Int16Array<ArrayBuffer>;
+    new <TArrayBuffer extends ArrayBufferLike = ArrayBuffer>(buffer: TArrayBuffer, byteOffset?: number, length?: number): Int16Array<TArrayBuffer>;
+    new (buffer: ArrayBuffer, byteOffset?: number, length?: number): Int16Array<ArrayBuffer>;
+    new (array: ArrayLike<number> | ArrayBuffer): Int16Array<ArrayBuffer>;
+
+    /**
+     * The size in bytes of each element in the array.
+     */
+    readonly BYTES_PER_ELEMENT: number;
+
+    /**
+     * Returns a new array from a set of elements.
+     * @param items A set of elements to include in the new array object.
+     */
+    of(...items: number[]): Int16Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param arrayLike An array-like object to convert to an array.
+     */
+    from(arrayLike: ArrayLike<number>): Int16Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param arrayLike An array-like object to convert to an array.
+     * @param mapfn A mapping function to call on every element of the array.
+     * @param thisArg Value of 'this' used to invoke the mapfn.
+     */
+    from<T>(arrayLike: ArrayLike<T>, mapfn: (v: T, k: number) => number, thisArg?: any): Int16Array<ArrayBuffer>;
+}
+
+/**
+ * A typed array of 16-bit unsigned integer values. The contents are initialized to 0. If the
+ * requested number of bytes could not be allocated an exception is raised.
+ */
+interface Uint16Array<TArrayBuffer extends ArrayBufferLike = ArrayBufferLike> {
+    /**
+     * The size in bytes of each element in the array.
+     */
+    readonly BYTES_PER_ELEMENT: number;
+
+    /**
+     * The ArrayBuffer instance referenced by the array.
+     */
+    readonly buffer: TArrayBuffer;
+
+    /**
+     * The length in bytes of the array.
+     */
+    readonly byteLength: number;
+
+    /**
+     * The offset in bytes of the array.
+     */
+    readonly byteOffset: number;
+
+    /**
+     * Returns the this object after copying a section of the array identified by start and end
+     * to the same array starting at position target
+     * @param target If target is negative, it is treated as length+target where length is the
+     * length of the array.
+     * @param start If start is negative, it is treated as length+start. If end is negative, it
+     * is treated as length+end.
+     * @param end If not specified, length of the this object is used as its default value.
+     */
+    copyWithin(target: number, start: number, end?: number): this;
+
+    /**
+     * Determines whether all the members of an array satisfy the specified test.
+     * @param predicate A function that accepts up to three arguments. The every method calls
+     * the predicate function for each element in the array until the predicate returns a value
+     * which is coercible to the Boolean value false, or until the end of the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    every(predicate: (value: number, index: number, array: this) => unknown, thisArg?: any): boolean;
+
+    /**
+     * Changes all array elements from \`start\` to \`end\` index to a static \`value\` and returns the modified array
+     * @param value value to fill array section with
+     * @param start index to start filling the array at. If start is negative, it is treated as
+     * length+start where length is the length of the array.
+     * @param end index to stop filling the array at. If end is negative, it is treated as
+     * length+end.
+     */
+    fill(value: number, start?: number, end?: number): this;
+
+    /**
+     * Returns the elements of an array that meet the condition specified in a callback function.
+     * @param predicate A function that accepts up to three arguments. The filter method calls
+     * the predicate function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    filter(predicate: (value: number, index: number, array: this) => any, thisArg?: any): Uint16Array<ArrayBuffer>;
+
+    /**
+     * Returns the value of the first element in the array where predicate is true, and undefined
+     * otherwise.
+     * @param predicate find calls predicate once for each element of the array, in ascending
+     * order, until it finds one where predicate returns true. If such an element is found, find
+     * immediately returns that element value. Otherwise, find returns undefined.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    find(predicate: (value: number, index: number, obj: this) => boolean, thisArg?: any): number | undefined;
+
+    /**
+     * Returns the index of the first element in the array where predicate is true, and -1
+     * otherwise.
+     * @param predicate find calls predicate once for each element of the array, in ascending
+     * order, until it finds one where predicate returns true. If such an element is found,
+     * findIndex immediately returns that element index. Otherwise, findIndex returns -1.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findIndex(predicate: (value: number, index: number, obj: this) => boolean, thisArg?: any): number;
+
+    /**
+     * Performs the specified action for each element in an array.
+     * @param callbackfn A function that accepts up to three arguments. forEach calls the
+     * callbackfn function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the callbackfn function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    forEach(callbackfn: (value: number, index: number, array: this) => void, thisArg?: any): void;
+
+    /**
+     * Returns the index of the first occurrence of a value in an array.
+     * @param searchElement The value to locate in the array.
+     * @param fromIndex The array index at which to begin the search. If fromIndex is omitted, the
+     * search starts at index 0.
+     */
+    indexOf(searchElement: number, fromIndex?: number): number;
+
+    /**
+     * Adds all the elements of an array separated by the specified separator string.
+     * @param separator A string used to separate one element of an array from the next in the
+     * resulting String. If omitted, the array elements are separated with a comma.
+     */
+    join(separator?: string): string;
+
+    /**
+     * Returns the index of the last occurrence of a value in an array.
+     * @param searchElement The value to locate in the array.
+     * @param fromIndex The array index at which to begin the search. If fromIndex is omitted, the
+     * search starts at index 0.
+     */
+    lastIndexOf(searchElement: number, fromIndex?: number): number;
+
+    /**
+     * The length of the array.
+     */
+    readonly length: number;
+
+    /**
+     * Calls a defined callback function on each element of an array, and returns an array that
+     * contains the results.
+     * @param callbackfn A function that accepts up to three arguments. The map method calls the
+     * callbackfn function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the callbackfn function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    map(callbackfn: (value: number, index: number, array: this) => number, thisArg?: any): Uint16Array<ArrayBuffer>;
+
+    /**
+     * Calls the specified callback function for all the elements in an array. The return value of
+     * the callback function is the accumulated result, and is provided as an argument in the next
+     * call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduce method calls the
+     * callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an argument
+     * instead of an array value.
+     */
+    reduce(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number): number;
+    reduce(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number, initialValue: number): number;
+
+    /**
+     * Calls the specified callback function for all the elements in an array. The return value of
+     * the callback function is the accumulated result, and is provided as an argument in the next
+     * call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduce method calls the
+     * callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an argument
+     * instead of an array value.
+     */
+    reduce<U>(callbackfn: (previousValue: U, currentValue: number, currentIndex: number, array: this) => U, initialValue: U): U;
+
+    /**
+     * Calls the specified callback function for all the elements in an array, in descending order.
+     * The return value of the callback function is the accumulated result, and is provided as an
+     * argument in the next call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduceRight method calls
+     * the callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an
+     * argument instead of an array value.
+     */
+    reduceRight(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number): number;
+    reduceRight(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number, initialValue: number): number;
+
+    /**
+     * Calls the specified callback function for all the elements in an array, in descending order.
+     * The return value of the callback function is the accumulated result, and is provided as an
+     * argument in the next call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduceRight method calls
+     * the callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an argument
+     * instead of an array value.
+     */
+    reduceRight<U>(callbackfn: (previousValue: U, currentValue: number, currentIndex: number, array: this) => U, initialValue: U): U;
+
+    /**
+     * Reverses the elements in an Array.
+     */
+    reverse(): this;
+
+    /**
+     * Sets a value or an array of values.
+     * @param array A typed or untyped array of values to set.
+     * @param offset The index in the current array at which the values are to be written.
+     */
+    set(array: ArrayLike<number>, offset?: number): void;
+
+    /**
+     * Returns a section of an array.
+     * @param start The beginning of the specified portion of the array.
+     * @param end The end of the specified portion of the array. This is exclusive of the element at the index 'end'.
+     */
+    slice(start?: number, end?: number): Uint16Array<ArrayBuffer>;
+
+    /**
+     * Determines whether the specified callback function returns true for any element of an array.
+     * @param predicate A function that accepts up to three arguments. The some method calls
+     * the predicate function for each element in the array until the predicate returns a value
+     * which is coercible to the Boolean value true, or until the end of the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    some(predicate: (value: number, index: number, array: this) => unknown, thisArg?: any): boolean;
+
+    /**
+     * Sorts an array.
+     * @param compareFn Function used to determine the order of the elements. It is expected to return
+     * a negative value if first argument is less than second argument, zero if they're equal and a positive
+     * value otherwise. If omitted, the elements are sorted in ascending order.
+     * \`\`\`ts
+     * [11,2,22,1].sort((a, b) => a - b)
+     * \`\`\`
+     */
+    sort(compareFn?: (a: number, b: number) => number): this;
+
+    /**
+     * Gets a new Uint16Array view of the ArrayBuffer store for this array, referencing the elements
+     * at begin, inclusive, up to end, exclusive.
+     * @param begin The index of the beginning of the array.
+     * @param end The index of the end of the array.
+     */
+    subarray(begin?: number, end?: number): Uint16Array<TArrayBuffer>;
+
+    /**
+     * Converts a number to a string by using the current locale.
+     */
+    toLocaleString(): string;
+
+    /**
+     * Returns a string representation of an array.
+     */
+    toString(): string;
+
+    /** Returns the primitive value of the specified object. */
+    valueOf(): this;
+
+    [index: number]: number;
+}
+
+interface Uint16ArrayConstructor {
+    readonly prototype: Uint16Array<ArrayBufferLike>;
+    new (length: number): Uint16Array<ArrayBuffer>;
+    new (array: ArrayLike<number>): Uint16Array<ArrayBuffer>;
+    new <TArrayBuffer extends ArrayBufferLike = ArrayBuffer>(buffer: TArrayBuffer, byteOffset?: number, length?: number): Uint16Array<TArrayBuffer>;
+    new (buffer: ArrayBuffer, byteOffset?: number, length?: number): Uint16Array<ArrayBuffer>;
+    new (array: ArrayLike<number> | ArrayBuffer): Uint16Array<ArrayBuffer>;
+
+    /**
+     * The size in bytes of each element in the array.
+     */
+    readonly BYTES_PER_ELEMENT: number;
+
+    /**
+     * Returns a new array from a set of elements.
+     * @param items A set of elements to include in the new array object.
+     */
+    of(...items: number[]): Uint16Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param arrayLike An array-like object to convert to an array.
+     */
+    from(arrayLike: ArrayLike<number>): Uint16Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param arrayLike An array-like object to convert to an array.
+     * @param mapfn A mapping function to call on every element of the array.
+     * @param thisArg Value of 'this' used to invoke the mapfn.
+     */
+    from<T>(arrayLike: ArrayLike<T>, mapfn: (v: T, k: number) => number, thisArg?: any): Uint16Array<ArrayBuffer>;
+}
+
+/**
+ * A typed array of 32-bit signed integer values. The contents are initialized to 0. If the
+ * requested number of bytes could not be allocated an exception is raised.
+ */
+interface Int32Array<TArrayBuffer extends ArrayBufferLike = ArrayBufferLike> {
+    /**
+     * The size in bytes of each element in the array.
+     */
+    readonly BYTES_PER_ELEMENT: number;
+
+    /**
+     * The ArrayBuffer instance referenced by the array.
+     */
+    readonly buffer: TArrayBuffer;
+
+    /**
+     * The length in bytes of the array.
+     */
+    readonly byteLength: number;
+
+    /**
+     * The offset in bytes of the array.
+     */
+    readonly byteOffset: number;
+
+    /**
+     * Returns the this object after copying a section of the array identified by start and end
+     * to the same array starting at position target
+     * @param target If target is negative, it is treated as length+target where length is the
+     * length of the array.
+     * @param start If start is negative, it is treated as length+start. If end is negative, it
+     * is treated as length+end.
+     * @param end If not specified, length of the this object is used as its default value.
+     */
+    copyWithin(target: number, start: number, end?: number): this;
+
+    /**
+     * Determines whether all the members of an array satisfy the specified test.
+     * @param predicate A function that accepts up to three arguments. The every method calls
+     * the predicate function for each element in the array until the predicate returns a value
+     * which is coercible to the Boolean value false, or until the end of the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    every(predicate: (value: number, index: number, array: this) => unknown, thisArg?: any): boolean;
+
+    /**
+     * Changes all array elements from \`start\` to \`end\` index to a static \`value\` and returns the modified array
+     * @param value value to fill array section with
+     * @param start index to start filling the array at. If start is negative, it is treated as
+     * length+start where length is the length of the array.
+     * @param end index to stop filling the array at. If end is negative, it is treated as
+     * length+end.
+     */
+    fill(value: number, start?: number, end?: number): this;
+
+    /**
+     * Returns the elements of an array that meet the condition specified in a callback function.
+     * @param predicate A function that accepts up to three arguments. The filter method calls
+     * the predicate function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    filter(predicate: (value: number, index: number, array: this) => any, thisArg?: any): Int32Array<ArrayBuffer>;
+
+    /**
+     * Returns the value of the first element in the array where predicate is true, and undefined
+     * otherwise.
+     * @param predicate find calls predicate once for each element of the array, in ascending
+     * order, until it finds one where predicate returns true. If such an element is found, find
+     * immediately returns that element value. Otherwise, find returns undefined.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    find(predicate: (value: number, index: number, obj: this) => boolean, thisArg?: any): number | undefined;
+
+    /**
+     * Returns the index of the first element in the array where predicate is true, and -1
+     * otherwise.
+     * @param predicate find calls predicate once for each element of the array, in ascending
+     * order, until it finds one where predicate returns true. If such an element is found,
+     * findIndex immediately returns that element index. Otherwise, findIndex returns -1.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findIndex(predicate: (value: number, index: number, obj: this) => boolean, thisArg?: any): number;
+
+    /**
+     * Performs the specified action for each element in an array.
+     * @param callbackfn A function that accepts up to three arguments. forEach calls the
+     * callbackfn function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the callbackfn function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    forEach(callbackfn: (value: number, index: number, array: this) => void, thisArg?: any): void;
+
+    /**
+     * Returns the index of the first occurrence of a value in an array.
+     * @param searchElement The value to locate in the array.
+     * @param fromIndex The array index at which to begin the search. If fromIndex is omitted, the
+     * search starts at index 0.
+     */
+    indexOf(searchElement: number, fromIndex?: number): number;
+
+    /**
+     * Adds all the elements of an array separated by the specified separator string.
+     * @param separator A string used to separate one element of an array from the next in the
+     * resulting String. If omitted, the array elements are separated with a comma.
+     */
+    join(separator?: string): string;
+
+    /**
+     * Returns the index of the last occurrence of a value in an array.
+     * @param searchElement The value to locate in the array.
+     * @param fromIndex The array index at which to begin the search. If fromIndex is omitted, the
+     * search starts at index 0.
+     */
+    lastIndexOf(searchElement: number, fromIndex?: number): number;
+
+    /**
+     * The length of the array.
+     */
+    readonly length: number;
+
+    /**
+     * Calls a defined callback function on each element of an array, and returns an array that
+     * contains the results.
+     * @param callbackfn A function that accepts up to three arguments. The map method calls the
+     * callbackfn function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the callbackfn function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    map(callbackfn: (value: number, index: number, array: this) => number, thisArg?: any): Int32Array<ArrayBuffer>;
+
+    /**
+     * Calls the specified callback function for all the elements in an array. The return value of
+     * the callback function is the accumulated result, and is provided as an argument in the next
+     * call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduce method calls the
+     * callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an argument
+     * instead of an array value.
+     */
+    reduce(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number): number;
+    reduce(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number, initialValue: number): number;
+
+    /**
+     * Calls the specified callback function for all the elements in an array. The return value of
+     * the callback function is the accumulated result, and is provided as an argument in the next
+     * call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduce method calls the
+     * callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an argument
+     * instead of an array value.
+     */
+    reduce<U>(callbackfn: (previousValue: U, currentValue: number, currentIndex: number, array: this) => U, initialValue: U): U;
+
+    /**
+     * Calls the specified callback function for all the elements in an array, in descending order.
+     * The return value of the callback function is the accumulated result, and is provided as an
+     * argument in the next call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduceRight method calls
+     * the callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an
+     * argument instead of an array value.
+     */
+    reduceRight(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number): number;
+    reduceRight(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number, initialValue: number): number;
+
+    /**
+     * Calls the specified callback function for all the elements in an array, in descending order.
+     * The return value of the callback function is the accumulated result, and is provided as an
+     * argument in the next call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduceRight method calls
+     * the callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an argument
+     * instead of an array value.
+     */
+    reduceRight<U>(callbackfn: (previousValue: U, currentValue: number, currentIndex: number, array: this) => U, initialValue: U): U;
+
+    /**
+     * Reverses the elements in an Array.
+     */
+    reverse(): this;
+
+    /**
+     * Sets a value or an array of values.
+     * @param array A typed or untyped array of values to set.
+     * @param offset The index in the current array at which the values are to be written.
+     */
+    set(array: ArrayLike<number>, offset?: number): void;
+
+    /**
+     * Returns a section of an array.
+     * @param start The beginning of the specified portion of the array.
+     * @param end The end of the specified portion of the array. This is exclusive of the element at the index 'end'.
+     */
+    slice(start?: number, end?: number): Int32Array<ArrayBuffer>;
+
+    /**
+     * Determines whether the specified callback function returns true for any element of an array.
+     * @param predicate A function that accepts up to three arguments. The some method calls
+     * the predicate function for each element in the array until the predicate returns a value
+     * which is coercible to the Boolean value true, or until the end of the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    some(predicate: (value: number, index: number, array: this) => unknown, thisArg?: any): boolean;
+
+    /**
+     * Sorts an array.
+     * @param compareFn Function used to determine the order of the elements. It is expected to return
+     * a negative value if first argument is less than second argument, zero if they're equal and a positive
+     * value otherwise. If omitted, the elements are sorted in ascending order.
+     * \`\`\`ts
+     * [11,2,22,1].sort((a, b) => a - b)
+     * \`\`\`
+     */
+    sort(compareFn?: (a: number, b: number) => number): this;
+
+    /**
+     * Gets a new Int32Array view of the ArrayBuffer store for this array, referencing the elements
+     * at begin, inclusive, up to end, exclusive.
+     * @param begin The index of the beginning of the array.
+     * @param end The index of the end of the array.
+     */
+    subarray(begin?: number, end?: number): Int32Array<TArrayBuffer>;
+
+    /**
+     * Converts a number to a string by using the current locale.
+     */
+    toLocaleString(): string;
+
+    /**
+     * Returns a string representation of an array.
+     */
+    toString(): string;
+
+    /** Returns the primitive value of the specified object. */
+    valueOf(): this;
+
+    [index: number]: number;
+}
+
+interface Int32ArrayConstructor {
+    readonly prototype: Int32Array<ArrayBufferLike>;
+    new (length: number): Int32Array<ArrayBuffer>;
+    new (array: ArrayLike<number>): Int32Array<ArrayBuffer>;
+    new <TArrayBuffer extends ArrayBufferLike = ArrayBuffer>(buffer: TArrayBuffer, byteOffset?: number, length?: number): Int32Array<TArrayBuffer>;
+    new (buffer: ArrayBuffer, byteOffset?: number, length?: number): Int32Array<ArrayBuffer>;
+    new (array: ArrayLike<number> | ArrayBuffer): Int32Array<ArrayBuffer>;
+
+    /**
+     * The size in bytes of each element in the array.
+     */
+    readonly BYTES_PER_ELEMENT: number;
+
+    /**
+     * Returns a new array from a set of elements.
+     * @param items A set of elements to include in the new array object.
+     */
+    of(...items: number[]): Int32Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param arrayLike An array-like object to convert to an array.
+     */
+    from(arrayLike: ArrayLike<number>): Int32Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param arrayLike An array-like object to convert to an array.
+     * @param mapfn A mapping function to call on every element of the array.
+     * @param thisArg Value of 'this' used to invoke the mapfn.
+     */
+    from<T>(arrayLike: ArrayLike<T>, mapfn: (v: T, k: number) => number, thisArg?: any): Int32Array<ArrayBuffer>;
+}
+
+/**
+ * A typed array of 32-bit unsigned integer values. The contents are initialized to 0. If the
+ * requested number of bytes could not be allocated an exception is raised.
+ */
+interface Uint32Array<TArrayBuffer extends ArrayBufferLike = ArrayBufferLike> {
+    /**
+     * The size in bytes of each element in the array.
+     */
+    readonly BYTES_PER_ELEMENT: number;
+
+    /**
+     * The ArrayBuffer instance referenced by the array.
+     */
+    readonly buffer: TArrayBuffer;
+
+    /**
+     * The length in bytes of the array.
+     */
+    readonly byteLength: number;
+
+    /**
+     * The offset in bytes of the array.
+     */
+    readonly byteOffset: number;
+
+    /**
+     * Returns the this object after copying a section of the array identified by start and end
+     * to the same array starting at position target
+     * @param target If target is negative, it is treated as length+target where length is the
+     * length of the array.
+     * @param start If start is negative, it is treated as length+start. If end is negative, it
+     * is treated as length+end.
+     * @param end If not specified, length of the this object is used as its default value.
+     */
+    copyWithin(target: number, start: number, end?: number): this;
+
+    /**
+     * Determines whether all the members of an array satisfy the specified test.
+     * @param predicate A function that accepts up to three arguments. The every method calls
+     * the predicate function for each element in the array until the predicate returns a value
+     * which is coercible to the Boolean value false, or until the end of the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    every(predicate: (value: number, index: number, array: this) => unknown, thisArg?: any): boolean;
+
+    /**
+     * Changes all array elements from \`start\` to \`end\` index to a static \`value\` and returns the modified array
+     * @param value value to fill array section with
+     * @param start index to start filling the array at. If start is negative, it is treated as
+     * length+start where length is the length of the array.
+     * @param end index to stop filling the array at. If end is negative, it is treated as
+     * length+end.
+     */
+    fill(value: number, start?: number, end?: number): this;
+
+    /**
+     * Returns the elements of an array that meet the condition specified in a callback function.
+     * @param predicate A function that accepts up to three arguments. The filter method calls
+     * the predicate function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    filter(predicate: (value: number, index: number, array: this) => any, thisArg?: any): Uint32Array<ArrayBuffer>;
+
+    /**
+     * Returns the value of the first element in the array where predicate is true, and undefined
+     * otherwise.
+     * @param predicate find calls predicate once for each element of the array, in ascending
+     * order, until it finds one where predicate returns true. If such an element is found, find
+     * immediately returns that element value. Otherwise, find returns undefined.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    find(predicate: (value: number, index: number, obj: this) => boolean, thisArg?: any): number | undefined;
+
+    /**
+     * Returns the index of the first element in the array where predicate is true, and -1
+     * otherwise.
+     * @param predicate find calls predicate once for each element of the array, in ascending
+     * order, until it finds one where predicate returns true. If such an element is found,
+     * findIndex immediately returns that element index. Otherwise, findIndex returns -1.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findIndex(predicate: (value: number, index: number, obj: this) => boolean, thisArg?: any): number;
+
+    /**
+     * Performs the specified action for each element in an array.
+     * @param callbackfn A function that accepts up to three arguments. forEach calls the
+     * callbackfn function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the callbackfn function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    forEach(callbackfn: (value: number, index: number, array: this) => void, thisArg?: any): void;
+    /**
+     * Returns the index of the first occurrence of a value in an array.
+     * @param searchElement The value to locate in the array.
+     * @param fromIndex The array index at which to begin the search. If fromIndex is omitted, the
+     * search starts at index 0.
+     */
+    indexOf(searchElement: number, fromIndex?: number): number;
+
+    /**
+     * Adds all the elements of an array separated by the specified separator string.
+     * @param separator A string used to separate one element of an array from the next in the
+     * resulting String. If omitted, the array elements are separated with a comma.
+     */
+    join(separator?: string): string;
+
+    /**
+     * Returns the index of the last occurrence of a value in an array.
+     * @param searchElement The value to locate in the array.
+     * @param fromIndex The array index at which to begin the search. If fromIndex is omitted, the
+     * search starts at index 0.
+     */
+    lastIndexOf(searchElement: number, fromIndex?: number): number;
+
+    /**
+     * The length of the array.
+     */
+    readonly length: number;
+
+    /**
+     * Calls a defined callback function on each element of an array, and returns an array that
+     * contains the results.
+     * @param callbackfn A function that accepts up to three arguments. The map method calls the
+     * callbackfn function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the callbackfn function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    map(callbackfn: (value: number, index: number, array: this) => number, thisArg?: any): Uint32Array<ArrayBuffer>;
+
+    /**
+     * Calls the specified callback function for all the elements in an array. The return value of
+     * the callback function is the accumulated result, and is provided as an argument in the next
+     * call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduce method calls the
+     * callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an argument
+     * instead of an array value.
+     */
+    reduce(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number): number;
+    reduce(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number, initialValue: number): number;
+
+    /**
+     * Calls the specified callback function for all the elements in an array. The return value of
+     * the callback function is the accumulated result, and is provided as an argument in the next
+     * call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduce method calls the
+     * callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an argument
+     * instead of an array value.
+     */
+    reduce<U>(callbackfn: (previousValue: U, currentValue: number, currentIndex: number, array: this) => U, initialValue: U): U;
+
+    /**
+     * Calls the specified callback function for all the elements in an array, in descending order.
+     * The return value of the callback function is the accumulated result, and is provided as an
+     * argument in the next call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduceRight method calls
+     * the callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an
+     * argument instead of an array value.
+     */
+    reduceRight(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number): number;
+    reduceRight(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number, initialValue: number): number;
+
+    /**
+     * Calls the specified callback function for all the elements in an array, in descending order.
+     * The return value of the callback function is the accumulated result, and is provided as an
+     * argument in the next call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduceRight method calls
+     * the callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an argument
+     * instead of an array value.
+     */
+    reduceRight<U>(callbackfn: (previousValue: U, currentValue: number, currentIndex: number, array: this) => U, initialValue: U): U;
+
+    /**
+     * Reverses the elements in an Array.
+     */
+    reverse(): this;
+
+    /**
+     * Sets a value or an array of values.
+     * @param array A typed or untyped array of values to set.
+     * @param offset The index in the current array at which the values are to be written.
+     */
+    set(array: ArrayLike<number>, offset?: number): void;
+
+    /**
+     * Returns a section of an array.
+     * @param start The beginning of the specified portion of the array.
+     * @param end The end of the specified portion of the array. This is exclusive of the element at the index 'end'.
+     */
+    slice(start?: number, end?: number): Uint32Array<ArrayBuffer>;
+
+    /**
+     * Determines whether the specified callback function returns true for any element of an array.
+     * @param predicate A function that accepts up to three arguments. The some method calls
+     * the predicate function for each element in the array until the predicate returns a value
+     * which is coercible to the Boolean value true, or until the end of the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    some(predicate: (value: number, index: number, array: this) => unknown, thisArg?: any): boolean;
+
+    /**
+     * Sorts an array.
+     * @param compareFn Function used to determine the order of the elements. It is expected to return
+     * a negative value if first argument is less than second argument, zero if they're equal and a positive
+     * value otherwise. If omitted, the elements are sorted in ascending order.
+     * \`\`\`ts
+     * [11,2,22,1].sort((a, b) => a - b)
+     * \`\`\`
+     */
+    sort(compareFn?: (a: number, b: number) => number): this;
+
+    /**
+     * Gets a new Uint32Array view of the ArrayBuffer store for this array, referencing the elements
+     * at begin, inclusive, up to end, exclusive.
+     * @param begin The index of the beginning of the array.
+     * @param end The index of the end of the array.
+     */
+    subarray(begin?: number, end?: number): Uint32Array<TArrayBuffer>;
+
+    /**
+     * Converts a number to a string by using the current locale.
+     */
+    toLocaleString(): string;
+
+    /**
+     * Returns a string representation of an array.
+     */
+    toString(): string;
+
+    /** Returns the primitive value of the specified object. */
+    valueOf(): this;
+
+    [index: number]: number;
+}
+
+interface Uint32ArrayConstructor {
+    readonly prototype: Uint32Array<ArrayBufferLike>;
+    new (length: number): Uint32Array<ArrayBuffer>;
+    new (array: ArrayLike<number>): Uint32Array<ArrayBuffer>;
+    new <TArrayBuffer extends ArrayBufferLike = ArrayBuffer>(buffer: TArrayBuffer, byteOffset?: number, length?: number): Uint32Array<TArrayBuffer>;
+    new (buffer: ArrayBuffer, byteOffset?: number, length?: number): Uint32Array<ArrayBuffer>;
+    new (array: ArrayLike<number> | ArrayBuffer): Uint32Array<ArrayBuffer>;
+
+    /**
+     * The size in bytes of each element in the array.
+     */
+    readonly BYTES_PER_ELEMENT: number;
+
+    /**
+     * Returns a new array from a set of elements.
+     * @param items A set of elements to include in the new array object.
+     */
+    of(...items: number[]): Uint32Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param arrayLike An array-like object to convert to an array.
+     */
+    from(arrayLike: ArrayLike<number>): Uint32Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param arrayLike An array-like object to convert to an array.
+     * @param mapfn A mapping function to call on every element of the array.
+     * @param thisArg Value of 'this' used to invoke the mapfn.
+     */
+    from<T>(arrayLike: ArrayLike<T>, mapfn: (v: T, k: number) => number, thisArg?: any): Uint32Array<ArrayBuffer>;
+}
+
+/**
+ * A typed array of 32-bit float values. The contents are initialized to 0. If the requested number
+ * of bytes could not be allocated an exception is raised.
+ */
+interface Float32Array<TArrayBuffer extends ArrayBufferLike = ArrayBufferLike> {
+    /**
+     * The size in bytes of each element in the array.
+     */
+    readonly BYTES_PER_ELEMENT: number;
+
+    /**
+     * The ArrayBuffer instance referenced by the array.
+     */
+    readonly buffer: TArrayBuffer;
+
+    /**
+     * The length in bytes of the array.
+     */
+    readonly byteLength: number;
+
+    /**
+     * The offset in bytes of the array.
+     */
+    readonly byteOffset: number;
+
+    /**
+     * Returns the this object after copying a section of the array identified by start and end
+     * to the same array starting at position target
+     * @param target If target is negative, it is treated as length+target where length is the
+     * length of the array.
+     * @param start If start is negative, it is treated as length+start. If end is negative, it
+     * is treated as length+end.
+     * @param end If not specified, length of the this object is used as its default value.
+     */
+    copyWithin(target: number, start: number, end?: number): this;
+
+    /**
+     * Determines whether all the members of an array satisfy the specified test.
+     * @param predicate A function that accepts up to three arguments. The every method calls
+     * the predicate function for each element in the array until the predicate returns a value
+     * which is coercible to the Boolean value false, or until the end of the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    every(predicate: (value: number, index: number, array: this) => unknown, thisArg?: any): boolean;
+
+    /**
+     * Changes all array elements from \`start\` to \`end\` index to a static \`value\` and returns the modified array
+     * @param value value to fill array section with
+     * @param start index to start filling the array at. If start is negative, it is treated as
+     * length+start where length is the length of the array.
+     * @param end index to stop filling the array at. If end is negative, it is treated as
+     * length+end.
+     */
+    fill(value: number, start?: number, end?: number): this;
+
+    /**
+     * Returns the elements of an array that meet the condition specified in a callback function.
+     * @param predicate A function that accepts up to three arguments. The filter method calls
+     * the predicate function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    filter(predicate: (value: number, index: number, array: this) => any, thisArg?: any): Float32Array<ArrayBuffer>;
+
+    /**
+     * Returns the value of the first element in the array where predicate is true, and undefined
+     * otherwise.
+     * @param predicate find calls predicate once for each element of the array, in ascending
+     * order, until it finds one where predicate returns true. If such an element is found, find
+     * immediately returns that element value. Otherwise, find returns undefined.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    find(predicate: (value: number, index: number, obj: this) => boolean, thisArg?: any): number | undefined;
+
+    /**
+     * Returns the index of the first element in the array where predicate is true, and -1
+     * otherwise.
+     * @param predicate find calls predicate once for each element of the array, in ascending
+     * order, until it finds one where predicate returns true. If such an element is found,
+     * findIndex immediately returns that element index. Otherwise, findIndex returns -1.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findIndex(predicate: (value: number, index: number, obj: this) => boolean, thisArg?: any): number;
+
+    /**
+     * Performs the specified action for each element in an array.
+     * @param callbackfn A function that accepts up to three arguments. forEach calls the
+     * callbackfn function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the callbackfn function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    forEach(callbackfn: (value: number, index: number, array: this) => void, thisArg?: any): void;
+
+    /**
+     * Returns the index of the first occurrence of a value in an array.
+     * @param searchElement The value to locate in the array.
+     * @param fromIndex The array index at which to begin the search. If fromIndex is omitted, the
+     * search starts at index 0.
+     */
+    indexOf(searchElement: number, fromIndex?: number): number;
+
+    /**
+     * Adds all the elements of an array separated by the specified separator string.
+     * @param separator A string used to separate one element of an array from the next in the
+     * resulting String. If omitted, the array elements are separated with a comma.
+     */
+    join(separator?: string): string;
+
+    /**
+     * Returns the index of the last occurrence of a value in an array.
+     * @param searchElement The value to locate in the array.
+     * @param fromIndex The array index at which to begin the search. If fromIndex is omitted, the
+     * search starts at index 0.
+     */
+    lastIndexOf(searchElement: number, fromIndex?: number): number;
+
+    /**
+     * The length of the array.
+     */
+    readonly length: number;
+
+    /**
+     * Calls a defined callback function on each element of an array, and returns an array that
+     * contains the results.
+     * @param callbackfn A function that accepts up to three arguments. The map method calls the
+     * callbackfn function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the callbackfn function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    map(callbackfn: (value: number, index: number, array: this) => number, thisArg?: any): Float32Array<ArrayBuffer>;
+
+    /**
+     * Calls the specified callback function for all the elements in an array. The return value of
+     * the callback function is the accumulated result, and is provided as an argument in the next
+     * call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduce method calls the
+     * callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an argument
+     * instead of an array value.
+     */
+    reduce(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number): number;
+    reduce(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number, initialValue: number): number;
+
+    /**
+     * Calls the specified callback function for all the elements in an array. The return value of
+     * the callback function is the accumulated result, and is provided as an argument in the next
+     * call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduce method calls the
+     * callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an argument
+     * instead of an array value.
+     */
+    reduce<U>(callbackfn: (previousValue: U, currentValue: number, currentIndex: number, array: this) => U, initialValue: U): U;
+
+    /**
+     * Calls the specified callback function for all the elements in an array, in descending order.
+     * The return value of the callback function is the accumulated result, and is provided as an
+     * argument in the next call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduceRight method calls
+     * the callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an
+     * argument instead of an array value.
+     */
+    reduceRight(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number): number;
+    reduceRight(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number, initialValue: number): number;
+
+    /**
+     * Calls the specified callback function for all the elements in an array, in descending order.
+     * The return value of the callback function is the accumulated result, and is provided as an
+     * argument in the next call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduceRight method calls
+     * the callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an argument
+     * instead of an array value.
+     */
+    reduceRight<U>(callbackfn: (previousValue: U, currentValue: number, currentIndex: number, array: this) => U, initialValue: U): U;
+
+    /**
+     * Reverses the elements in an Array.
+     */
+    reverse(): this;
+
+    /**
+     * Sets a value or an array of values.
+     * @param array A typed or untyped array of values to set.
+     * @param offset The index in the current array at which the values are to be written.
+     */
+    set(array: ArrayLike<number>, offset?: number): void;
+
+    /**
+     * Returns a section of an array.
+     * @param start The beginning of the specified portion of the array.
+     * @param end The end of the specified portion of the array. This is exclusive of the element at the index 'end'.
+     */
+    slice(start?: number, end?: number): Float32Array<ArrayBuffer>;
+
+    /**
+     * Determines whether the specified callback function returns true for any element of an array.
+     * @param predicate A function that accepts up to three arguments. The some method calls
+     * the predicate function for each element in the array until the predicate returns a value
+     * which is coercible to the Boolean value true, or until the end of the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    some(predicate: (value: number, index: number, array: this) => unknown, thisArg?: any): boolean;
+
+    /**
+     * Sorts an array.
+     * @param compareFn Function used to determine the order of the elements. It is expected to return
+     * a negative value if first argument is less than second argument, zero if they're equal and a positive
+     * value otherwise. If omitted, the elements are sorted in ascending order.
+     * \`\`\`ts
+     * [11,2,22,1].sort((a, b) => a - b)
+     * \`\`\`
+     */
+    sort(compareFn?: (a: number, b: number) => number): this;
+
+    /**
+     * Gets a new Float32Array view of the ArrayBuffer store for this array, referencing the elements
+     * at begin, inclusive, up to end, exclusive.
+     * @param begin The index of the beginning of the array.
+     * @param end The index of the end of the array.
+     */
+    subarray(begin?: number, end?: number): Float32Array<TArrayBuffer>;
+
+    /**
+     * Converts a number to a string by using the current locale.
+     */
+    toLocaleString(): string;
+
+    /**
+     * Returns a string representation of an array.
+     */
+    toString(): string;
+
+    /** Returns the primitive value of the specified object. */
+    valueOf(): this;
+
+    [index: number]: number;
+}
+
+interface Float32ArrayConstructor {
+    readonly prototype: Float32Array<ArrayBufferLike>;
+    new (length: number): Float32Array<ArrayBuffer>;
+    new (array: ArrayLike<number>): Float32Array<ArrayBuffer>;
+    new <TArrayBuffer extends ArrayBufferLike = ArrayBuffer>(buffer: TArrayBuffer, byteOffset?: number, length?: number): Float32Array<TArrayBuffer>;
+    new (buffer: ArrayBuffer, byteOffset?: number, length?: number): Float32Array<ArrayBuffer>;
+    new (array: ArrayLike<number> | ArrayBuffer): Float32Array<ArrayBuffer>;
+
+    /**
+     * The size in bytes of each element in the array.
+     */
+    readonly BYTES_PER_ELEMENT: number;
+
+    /**
+     * Returns a new array from a set of elements.
+     * @param items A set of elements to include in the new array object.
+     */
+    of(...items: number[]): Float32Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param arrayLike An array-like object to convert to an array.
+     */
+    from(arrayLike: ArrayLike<number>): Float32Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param arrayLike An array-like object to convert to an array.
+     * @param mapfn A mapping function to call on every element of the array.
+     * @param thisArg Value of 'this' used to invoke the mapfn.
+     */
+    from<T>(arrayLike: ArrayLike<T>, mapfn: (v: T, k: number) => number, thisArg?: any): Float32Array<ArrayBuffer>;
+}
+
+/**
+ * A typed array of 64-bit float values. The contents are initialized to 0. If the requested
+ * number of bytes could not be allocated an exception is raised.
+ */
+interface Float64Array<TArrayBuffer extends ArrayBufferLike = ArrayBufferLike> {
+    /**
+     * The size in bytes of each element in the array.
+     */
+    readonly BYTES_PER_ELEMENT: number;
+
+    /**
+     * The ArrayBuffer instance referenced by the array.
+     */
+    readonly buffer: TArrayBuffer;
+
+    /**
+     * The length in bytes of the array.
+     */
+    readonly byteLength: number;
+
+    /**
+     * The offset in bytes of the array.
+     */
+    readonly byteOffset: number;
+
+    /**
+     * Returns the this object after copying a section of the array identified by start and end
+     * to the same array starting at position target
+     * @param target If target is negative, it is treated as length+target where length is the
+     * length of the array.
+     * @param start If start is negative, it is treated as length+start. If end is negative, it
+     * is treated as length+end.
+     * @param end If not specified, length of the this object is used as its default value.
+     */
+    copyWithin(target: number, start: number, end?: number): this;
+
+    /**
+     * Determines whether all the members of an array satisfy the specified test.
+     * @param predicate A function that accepts up to three arguments. The every method calls
+     * the predicate function for each element in the array until the predicate returns a value
+     * which is coercible to the Boolean value false, or until the end of the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    every(predicate: (value: number, index: number, array: this) => unknown, thisArg?: any): boolean;
+
+    /**
+     * Changes all array elements from \`start\` to \`end\` index to a static \`value\` and returns the modified array
+     * @param value value to fill array section with
+     * @param start index to start filling the array at. If start is negative, it is treated as
+     * length+start where length is the length of the array.
+     * @param end index to stop filling the array at. If end is negative, it is treated as
+     * length+end.
+     */
+    fill(value: number, start?: number, end?: number): this;
+
+    /**
+     * Returns the elements of an array that meet the condition specified in a callback function.
+     * @param predicate A function that accepts up to three arguments. The filter method calls
+     * the predicate function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    filter(predicate: (value: number, index: number, array: this) => any, thisArg?: any): Float64Array<ArrayBuffer>;
+
+    /**
+     * Returns the value of the first element in the array where predicate is true, and undefined
+     * otherwise.
+     * @param predicate find calls predicate once for each element of the array, in ascending
+     * order, until it finds one where predicate returns true. If such an element is found, find
+     * immediately returns that element value. Otherwise, find returns undefined.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    find(predicate: (value: number, index: number, obj: this) => boolean, thisArg?: any): number | undefined;
+
+    /**
+     * Returns the index of the first element in the array where predicate is true, and -1
+     * otherwise.
+     * @param predicate find calls predicate once for each element of the array, in ascending
+     * order, until it finds one where predicate returns true. If such an element is found,
+     * findIndex immediately returns that element index. Otherwise, findIndex returns -1.
+     * @param thisArg If provided, it will be used as the this value for each invocation of
+     * predicate. If it is not provided, undefined is used instead.
+     */
+    findIndex(predicate: (value: number, index: number, obj: this) => boolean, thisArg?: any): number;
+
+    /**
+     * Performs the specified action for each element in an array.
+     * @param callbackfn A function that accepts up to three arguments. forEach calls the
+     * callbackfn function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the callbackfn function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    forEach(callbackfn: (value: number, index: number, array: this) => void, thisArg?: any): void;
+
+    /**
+     * Returns the index of the first occurrence of a value in an array.
+     * @param searchElement The value to locate in the array.
+     * @param fromIndex The array index at which to begin the search. If fromIndex is omitted, the
+     * search starts at index 0.
+     */
+    indexOf(searchElement: number, fromIndex?: number): number;
+
+    /**
+     * Adds all the elements of an array separated by the specified separator string.
+     * @param separator A string used to separate one element of an array from the next in the
+     * resulting String. If omitted, the array elements are separated with a comma.
+     */
+    join(separator?: string): string;
+
+    /**
+     * Returns the index of the last occurrence of a value in an array.
+     * @param searchElement The value to locate in the array.
+     * @param fromIndex The array index at which to begin the search. If fromIndex is omitted, the
+     * search starts at index 0.
+     */
+    lastIndexOf(searchElement: number, fromIndex?: number): number;
+
+    /**
+     * The length of the array.
+     */
+    readonly length: number;
+
+    /**
+     * Calls a defined callback function on each element of an array, and returns an array that
+     * contains the results.
+     * @param callbackfn A function that accepts up to three arguments. The map method calls the
+     * callbackfn function one time for each element in the array.
+     * @param thisArg An object to which the this keyword can refer in the callbackfn function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    map(callbackfn: (value: number, index: number, array: this) => number, thisArg?: any): Float64Array<ArrayBuffer>;
+
+    /**
+     * Calls the specified callback function for all the elements in an array. The return value of
+     * the callback function is the accumulated result, and is provided as an argument in the next
+     * call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduce method calls the
+     * callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an argument
+     * instead of an array value.
+     */
+    reduce(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number): number;
+    reduce(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number, initialValue: number): number;
+
+    /**
+     * Calls the specified callback function for all the elements in an array. The return value of
+     * the callback function is the accumulated result, and is provided as an argument in the next
+     * call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduce method calls the
+     * callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an argument
+     * instead of an array value.
+     */
+    reduce<U>(callbackfn: (previousValue: U, currentValue: number, currentIndex: number, array: this) => U, initialValue: U): U;
+
+    /**
+     * Calls the specified callback function for all the elements in an array, in descending order.
+     * The return value of the callback function is the accumulated result, and is provided as an
+     * argument in the next call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduceRight method calls
+     * the callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an
+     * argument instead of an array value.
+     */
+    reduceRight(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number): number;
+    reduceRight(callbackfn: (previousValue: number, currentValue: number, currentIndex: number, array: this) => number, initialValue: number): number;
+
+    /**
+     * Calls the specified callback function for all the elements in an array, in descending order.
+     * The return value of the callback function is the accumulated result, and is provided as an
+     * argument in the next call to the callback function.
+     * @param callbackfn A function that accepts up to four arguments. The reduceRight method calls
+     * the callbackfn function one time for each element in the array.
+     * @param initialValue If initialValue is specified, it is used as the initial value to start
+     * the accumulation. The first call to the callbackfn function provides this value as an argument
+     * instead of an array value.
+     */
+    reduceRight<U>(callbackfn: (previousValue: U, currentValue: number, currentIndex: number, array: this) => U, initialValue: U): U;
+
+    /**
+     * Reverses the elements in an Array.
+     */
+    reverse(): this;
+
+    /**
+     * Sets a value or an array of values.
+     * @param array A typed or untyped array of values to set.
+     * @param offset The index in the current array at which the values are to be written.
+     */
+    set(array: ArrayLike<number>, offset?: number): void;
+
+    /**
+     * Returns a section of an array.
+     * @param start The beginning of the specified portion of the array.
+     * @param end The end of the specified portion of the array. This is exclusive of the element at the index 'end'.
+     */
+    slice(start?: number, end?: number): Float64Array<ArrayBuffer>;
+
+    /**
+     * Determines whether the specified callback function returns true for any element of an array.
+     * @param predicate A function that accepts up to three arguments. The some method calls
+     * the predicate function for each element in the array until the predicate returns a value
+     * which is coercible to the Boolean value true, or until the end of the array.
+     * @param thisArg An object to which the this keyword can refer in the predicate function.
+     * If thisArg is omitted, undefined is used as the this value.
+     */
+    some(predicate: (value: number, index: number, array: this) => unknown, thisArg?: any): boolean;
+
+    /**
+     * Sorts an array.
+     * @param compareFn Function used to determine the order of the elements. It is expected to return
+     * a negative value if first argument is less than second argument, zero if they're equal and a positive
+     * value otherwise. If omitted, the elements are sorted in ascending order.
+     * \`\`\`ts
+     * [11,2,22,1].sort((a, b) => a - b)
+     * \`\`\`
+     */
+    sort(compareFn?: (a: number, b: number) => number): this;
+
+    /**
+     * Gets a new Float64Array view of the ArrayBuffer store for this array, referencing the elements
+     * at begin, inclusive, up to end, exclusive.
+     * @param begin The index of the beginning of the array.
+     * @param end The index of the end of the array.
+     */
+    subarray(begin?: number, end?: number): Float64Array<TArrayBuffer>;
+
+    /**
+     * Converts a number to a string by using the current locale.
+     */
+    toLocaleString(): string;
+
+    /**
+     * Returns a string representation of an array.
+     */
+    toString(): string;
+
+    /** Returns the primitive value of the specified object. */
+    valueOf(): this;
+
+    [index: number]: number;
+}
+
+interface Float64ArrayConstructor {
+    readonly prototype: Float64Array<ArrayBufferLike>;
+    new (length: number): Float64Array<ArrayBuffer>;
+    new (array: ArrayLike<number>): Float64Array<ArrayBuffer>;
+    new <TArrayBuffer extends ArrayBufferLike = ArrayBuffer>(buffer: TArrayBuffer, byteOffset?: number, length?: number): Float64Array<TArrayBuffer>;
+    new (buffer: ArrayBuffer, byteOffset?: number, length?: number): Float64Array<ArrayBuffer>;
+    new (array: ArrayLike<number> | ArrayBuffer): Float64Array<ArrayBuffer>;
+
+    /**
+     * The size in bytes of each element in the array.
+     */
+    readonly BYTES_PER_ELEMENT: number;
+
+    /**
+     * Returns a new array from a set of elements.
+     * @param items A set of elements to include in the new array object.
+     */
+    of(...items: number[]): Float64Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param arrayLike An array-like object to convert to an array.
+     */
+    from(arrayLike: ArrayLike<number>): Float64Array<ArrayBuffer>;
+
+    /**
+     * Creates an array from an array-like or iterable object.
+     * @param arrayLike An array-like object to convert to an array.
+     * @param mapfn A mapping function to call on every element of the array.
+     * @param thisArg Value of 'this' used to invoke the mapfn.
+     */
+    from<T>(arrayLike: ArrayLike<T>, mapfn: (v: T, k: number) => number, thisArg?: any): Float64Array<ArrayBuffer>;
+}
+
+interface String {
+    /**
+     * Determines whether two strings are equivalent in the current or specified locale.
+     * @param that String to compare to target string
+     * @param locales A locale string or array of locale strings that contain one or more language or locale tags. If you include more than one locale string, list them in descending order of priority so that the first entry is the preferred locale. If you omit this parameter, the default locale of the JavaScript runtime is used. This parameter must conform to BCP 47 standards; see the Intl.Collator object for details.
+     * @param options An object that contains one or more properties that specify comparison options. see the Intl.Collator object for details.
+     */
+    localeCompare(that: string, locales?: string | string[], options?: Intl.CollatorOptions): number;
+}
+
+interface Number {
+    /**
+     * Converts a number to a string by using the current or specified locale.
+     * @param locales A locale string or array of locale strings that contain one or more language or locale tags. If you include more than one locale string, list them in descending order of priority so that the first entry is the preferred locale. If you omit this parameter, the default locale of the JavaScript runtime is used.
+     * @param options An object that contains one or more properties that specify comparison options.
+     */
+    toLocaleString(locales?: string | string[], options?: Intl.NumberFormatOptions): string;
+}
+
+declare type PropertyKey = string | number | symbol;
+
+/**
+ * Extracts the type of the 'this' parameter of a function type, or 'unknown' if the function type has no 'this' parameter.
+ */
+type ThisParameterType<T> = T extends (this: infer U, ...args: never) => any ? U : unknown;
+
+/**
+ * Removes the 'this' parameter from a function type.
+ */
+type OmitThisParameter<T> = unknown extends ThisParameterType<T> ? T : T extends (...args: infer A) => infer R ? (...args: A) => R : T;
+
+/**
+ * Make all properties in T optional
+ */
+type Partial<T> = {
+    [P in keyof T]?: T[P];
+};
+
+/**
+ * Make all properties in T required
+ */
+type Required<T> = {
+    [P in keyof T]-?: T[P];
+};
+
+/**
+ * Make all properties in T readonly
+ */
+type Readonly<T> = {
+    readonly [P in keyof T]: T[P];
+};
+
+/**
+ * From T, pick a set of properties whose keys are in the union K
+ */
+type Pick<T, K extends keyof T> = {
+    [P in K]: T[P];
+};
+
+/**
+ * Construct a type with a set of properties K of type T
+ */
+type Record<K extends keyof any, T> = {
+    [P in K]: T;
+};
+
+/**
+ * Exclude from T those types that are assignable to U
+ */
+type Exclude<T, U> = T extends U ? never : T;
+
+/**
+ * Extract from T those types that are assignable to U
+ */
+type Extract<T, U> = T extends U ? T : never;
+
+/**
+ * Construct a type with the properties of T except for those in type K.
+ */
+type Omit<T, K extends keyof any> = Pick<T, Exclude<keyof T, K>>;
+
+type ArrayBufferLike = ArrayBufferTypes[keyof ArrayBufferTypes];
+
+declare var NaN: number;
+
+declare var Infinity: number;
+
+/**
+ * Provides functionality common to all JavaScript objects.
+ */
+declare var Object: ObjectConstructor;
+
+declare var Function: FunctionConstructor;
+
+/**
+ * Allows manipulation and formatting of text strings and determination and location of substrings within strings.
+ */
+declare var String: StringConstructor;
+
+declare var Boolean: BooleanConstructor;
+
+/** An object that represents a number of any kind. All JavaScript numbers are 64-bit floating-point numbers. */
+declare var Number: NumberConstructor;
+
+/** An intrinsic object that provides basic mathematics functionality and constants. */
+declare var Math: Math;
+
+declare var RegExp: RegExpConstructor;
+
+declare var Error: ErrorConstructor;
+
+/**
+ * An intrinsic object that provides functions to convert JavaScript values to and from the JavaScript Object Notation (JSON) format.
+ */
+declare var JSON: JSON;
+
+declare var Array: ArrayConstructor;
+
+declare var ArrayBuffer: ArrayBufferConstructor;
+
+declare var Int8Array: Int8ArrayConstructor;
+
+declare var Uint8Array: Uint8ArrayConstructor;
+
+declare var Int16Array: Int16ArrayConstructor;
+
+declare var Uint16Array: Uint16ArrayConstructor;
+
+declare var Int32Array: Int32ArrayConstructor;
+
+declare var Uint32Array: Uint32ArrayConstructor;
+
+declare var Float32Array: Float32ArrayConstructor;
+
+declare var Float64Array: Float64ArrayConstructor;
+
+/**
+ * Evaluates JavaScript code and executes it.
+ * @param x A String value that contains valid JavaScript code.
+ */
+declare function eval(x: string): any;
+
+interface ErrorConstructor {
+    /**
+     * Indicates whether the argument provided is a built-in Error instance or not.
+     */
+    isError(error: unknown): error is Error;
+}
+
+interface Math {
+    /**
+     * Returns the nearest half precision float representation of a number.
+     * @param x A numeric expression.
+     */
+    f16round(x: number): number;
+}`
+  },
+  55551: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => TO
     });
-    const Iw = Mw.H.define(),
-      Xw = mw.e.mark({
-        class: "CodeInsertFlash"
-      }),
-      Nw = Mw.K.define({
-        create: () => mw.e.none,
-        update(ww, Pw) {
-          let Uw = ww.map(Pw.changes);
-          for (const Fw of Pw.effects) Fw.is(Iw) && (Uw = Fw.value ? mw.e.set(Xw.range(Fw.value.from, Fw.value.to)) : mw.e.none);
-          return Uw
-        },
-        provide: ww => mw.l.cD.from(ww)
-      }),
-      bw = Mw.K.define({
-        create: () => !1,
-        update: (ww, Pw) => ww || void 0 !== Pw.annotation(Mw.Q.userEvent) && !Pw.annotation(Mw.Q.remote)
-      }),
-      wP = [Nw, bw];
+    const TO = String.raw`import type {
+	GameApi,
+	Console,
+	EntityId,
+	Pos,
+	LifeformId,
+	PlayerId,
+	PlayerDbId,
+	LifeformBodyPart,
+	PlayerAttemptDamageOtherPlayerOpts,
+	HittingSoundOverride,
+	DamageCause,
+	ItemName,
+	EnchantmentAttributes,
+	EnchantmentPerk,
+	EnchantmentTier,
+	CustomTextStyling,
+	TranslatedText,
+	EntityName,
+	Rank,
+	StyledIcon,
+	FontSize,
+	StyledText,
+	TextStyle,
+	ProgressBar,
+	StyledKeyBinding,
+	NoaAction,
+	ClientOption,
+	EarthSkyBox,
+	Vec3,
+	LobbyLeaderboardInfo,
+	TextWithDisplayOptions,
+	CustomButtonsType,
+	CustomButtonType,
+	HeaderChip,
+	DialogueText,
+	SpeechVoice,
+	SpeechVoicePreset,
+	SpeechSynth,
+	SpeechSynthWaveform,
+	SpeechIntonation,
+	GunshotOrigin,
+	CameraSettings,
+	DefaultCameraSettings,
+	FixedCameraSettings,
+	FollowCameraSettings,
+	PathCameraSettings,
+	FrameCameraSettings,
+	CameraSettingsBase,
+	CameraEasing,
+	CameraTransition,
+	CameraPlayerFacing,
+	CameraPlayerLook,
+	CameraTarget,
+	CameraFollowAnchor,
+	CameraOffsetSpace,
+	CameraPathKeyframe,
+	ShopCategoryKey,
+	ShopItemKey,
+	ShopItem,
+	ShopItemUserInput,
+	SmpShopItemMeta,
+	SmpListingFeeRule,
+	LoadoutShopItemMeta,
+	LoadoutGunClass,
+	BedwarsShopItemMeta,
+	BedwarsBoardStat,
+	SchematicId,
+	ShopItemBadgeType,
+	ShopCategoryConfig,
+	SmpShopCategoryKind,
+	LoadoutShopCategory,
+	BedwarsShopCategory,
+	BedwarsShopTab,
+	OtherEntitySetting,
+	EntityMeshScalingMap,
+	EntityNamedNode,
+	PlayerMeshNamedNode,
+	ColourOrGradient,
+	LinearGradient,
+	LobbyLeaderboardValues,
+	ChatTags,
+	NameTagInfo,
+	RankInfo,
+	HealthbarInfo,
+	NameTagBorder,
+	HealthbarDisplay,
+	HealthbarColourGradient,
+	NameTagBorderStyle,
+	NameTagBorderTarget,
+	MultilineTextBox,
+	TempParticleSystemOpts,
+	ParticlePresetOpts,
+	ParticleSystemOpts,
+	VelocityGradient,
+	TimeColorGradient,
+	RandomColorGradient,
+	ParticlePresetId,
+	AnimationSchema,
+	BlockbenchAnimationSchema,
+	LoopModeSchema,
+	AnimationTimelineSchema,
+	KeyframeSchema,
+	LerpPointSchema,
+	Point,
+	LerpModeSchema,
+	BlockbenchLoopModeSchema,
+	BlockbenchAnimationTimelineSchema,
+	TimestampString,
+	BlockbenchAnimationFrameSchema,
+	BlockbenchLerpModeSchema,
+	NodeSkeletonAnimationSchema,
+	NodeName,
+	NodeAnimationSchema,
+	BlockbenchBonesAnimationSchema,
+	BlockbenchBoneAnimationSchema,
+	MobId,
+	MobDbId,
+	BlockName,
+	BlockId,
+	WorldBlockChangedInfo,
+	WorldBlockChangedCause,
+	GameChunk,
+	PersistedExtraInfo,
+	StairsCorner,
+	MobType,
+	ItemAttributes,
+	ItemDropOptions,
+	AudioEntityOpts,
+	AnimParams,
+	HarvestType,
+	BlockMetadataModelType,
+	SpecialToolDrop,
+	RecursiveReadonly,
+	Primitive,
+	SoundType,
+	GunStatsOverride,
+	GunMetadata,
+	NonOverridableStats,
+	GunCategory,
+	WeaponComboInfo,
+	AnyMetadataItem,
+	CustomItemStat,
+	InvenItem,
+	RecipesForItem,
+	EntityType,
+	NetworkedEntityType,
+	LifeformType,
+	ThrowableItem,
+	MobHerdId,
+	MobSpawnOpts,
+	MobVariation,
+	MobSetting,
+	MobSettings,
+	MobItemDrop,
+	MobBurstAttackInfo,
+	MobArmour,
+	MobWarpTargetSpecialAttackInfo,
+	MobCombatTetherCombatInfo,
+	MobEvadeInfo,
+	MobChargeSpecialAttackInfo,
+	MobTameInfo,
+	MobPetInfo,
+	MobHealthRegenSettings,
+	MobBridgeInfo,
+	MobSlideInfo,
+	MobJumpInfo,
+	MobRandomFacingInfo,
+	ArmourPart,
+	MobArmourPiece,
+	TempMobParticleOpts,
+	MobParticleOpts,
+	MeshParticleSystemOpts,
+	CommonMeshEntityOpts,
+	PlayerPose,
+	ItemNameWithEffects,
+	LevelUpBonuses,
+	EffectOpts,
+	PotionEffect,
+	MobFeedLevelUpLevels,
+	MobLevelUpBonus,
+	MobFeedLevel,
+	InclusiveRange,
+	Bounds,
+	MutableBounds,
+	MobAiState,
+	MobAiStateParams,
+	MobWorldView,
+	MobAiStateOptions,
+	MeshEntityType,
+	MeshEntityOpts,
+	MeshEntityPhysicsOpts,
+	BlockNameOrId,
+	Cosmetics,
+	LeaderboardMeshOpts,
+	CosmeticType,
+	CosmeticName,
+	LeaderboardWindow,
+	QTEType,
+	QTEClientParameters,
+	QTEParametersForType,
+	QTEDefinitions,
+	ProgressBarQteParams,
+	ProgressBarQteState,
+	TimedClickQteParams,
+	TimedClickQteState,
+	GravityBarQteParams,
+	GravityBarQteState,
+	PrecisionBarQteParams,
+	PrecisionBarQteState,
+	RhythmClickQteParams,
+	RhythmClickQteState,
+	QTERequestId,
+	UiRequestId,
+	IngameIconName,
+	InbuiltEffectInfo,
+	PlayerPhysicsState,
+	PhysicsTier,
+	PhysicsTiers,
+	VehicleSeat,
+	SettableVehicleSetting,
+	SettableVehicleSettingValue,
+	VehicleSetting,
+	BlockVehicleSetting,
+	ResolvedPhysicsSettings,
+	ByBlockRecordKey,
+	DefaultPhysicsTypeSettings,
+	AllPhysicsSettings,
+	ImpactCameraShakeOpts,
+	SteeringOpts,
+	FluidSkipOpts,
+	AirborneModeOpts,
+	AirborneMovementOpts,
+	FallSpeedLimitOpts,
+	HeadingAirborneMovement,
+	CameraDirectionAirborneMovement,
+	PerBlockVehicleSetting,
+	VehicleSettingValue,
+	BlockVehicleSettingValue,
+	PerBlockVehicleSettingValue,
+	MeshEntityVehicleType,
+	VehicleSpawnOpts,
+	AngleDir,
+	BlockRaycastResult,
+	MeshParticleSystemUpdates,
+	MeshParticleSystemUpdate,
+	UgcCurrencyInfo,
+	UserCallbacks,
+	WorldGamemode,
+	QueuedCommandId,
+	QueuedStatusString,
+	UiRequestClientParameters,
+	CreatorProductInfo,
+	CreatorMembershipInfo,
+	MultiBlockInfo,
+	DamageInfo,
+	BoughtShopItem,
+	CreatorPurchasePromptOutcome,
+	OnPlayerChatObjectResponse,
+	ChatMessageObject,
+	FishingAttemptOptions,
+	_TypeOf,
+	ItemMetaInfo,
+	BlockMetadataItem,
+	NonBlockMetadataItem,
+	LoadedChunk,
+	Song,
+	ParticleSystemBlendMode,
+	HalfblockPlacement,
+	WalkThroughType,
+	LobbyType,
+	PhysicsType,
+	BoatTier,
+	GliderTier,
+	BalloonTier,
+	SleepingTier,
+	CarTier,
+	MovementType,
+	ExplosionType,
+	ClientOptions,
+	OtherEntitySettings,
+} from "@bloxd"
 
-    function PP(ww) {
-      return ww.field(bw)
-    }
-    const UP = Mw.H.define(),
-      FP = ["CodeLineFlash", "CodeLineFlashAgain"].map((ww => mw.e.line({
-        class: "CodeLineFlash",
-        attributes: {
-          style: `animation: ${ww} 1500ms ease-out`
-        }
-      }))),
-      DP = [Mw.K.define({
-        create: () => mw.e.none,
-        update(ww, Pw) {
-          let Uw = ww.map(Pw.changes);
-          for (const Fw of Pw.effects)
-            if (Fw.is(UP)) {
-              const ww = FP[Uw.iter().value === FP[0] ? 1 : 0];
-              Uw = null === Fw.value ? mw.e.none : mw.e.set(ww.range(Fw.value))
-            } return Uw
-        },
-        provide: ww => mw.l.cD.from(ww)
-      }), mw.p.fromClass(class {
-        constructor(ww) {
-          this.view = ww, this.timer = void 0
-        }
-        update(ww) {
-          ww.transactions.some((ww => ww.effects.some((ww => ww.is(UP) && null !== ww.value)))) && (window.clearTimeout(this.timer), this.timer = window.setTimeout((() => {
-            this.view.dispatch({
-              effects: UP.of(null)
-            })
-          }), 1500))
-        }
-        destroy() {
-          window.clearTimeout(this.timer)
-        }
-      })],
-      uP = 3e4;
+declare global {
+	/** The ID of the player running the code.
+	 *
+	 * Lobby code usually has nobody running it, so this is null.
+	 */
+	const myId: string | null
+	/** The position of the code block or press to code board */
+	const thisPos: [number, number, number]
+	/** The owner of the current custom lobby */
+	const lobbyOwnerId: string | null
+	const console: Console
+	/** Game API */
+	const api: GameApi
 
-    function jP(ww, Pw) {
-      const Uw = (0, jw.useRef)(null);
-      (0, jw.useEffect)((() => {
-        var ww;
-        (null === (ww = Uw.current) || void 0 === ww ? void 0 : ww.path) !== Pw && (Uw.current = null)
-      }), [Pw]);
-      const Fw = ww => {
-        var Fw;
-        const Dw = Uw.current;
-        if (null === ww || void 0 === ww || !ww.dom.isConnected || !Dw || Dw.path !== Pw) return;
-        Uw.current = null;
-        const {
-          Qt: jw
-        } = Dw;
-        if (jw && null !== jw.text && performance.now() - jw.at < uP) {
-          const Pw = function(ww, Pw) {
-            if (ww === Pw) return null;
-            const Uw = Math.min(ww.length, Pw.length);
-            let Fw = 0;
-            for (; Fw < Uw && ww[Fw] === Pw[Fw];) Fw++;
-            let Dw = 0;
-            for (; Dw < Uw - Fw && ww[ww.length - 1 - Dw] === Pw[Pw.length - 1 - Dw];) Dw++;
-            return {
-              from: Fw,
-              to: ww.length - Dw,
-              insert: Pw.slice(Fw, Pw.length - Dw)
-            }
-          }(ww.state.doc.toString(), jw.text);
-          null !== Pw && ww.dispatch({
-            changes: Pw,
-            userEvent: jw.placed ? "input" : void 0
-          })
-        }
-        const {
-          doc: pw
-        } = ww.state, ow = pw.line(Math.min(Math.max(Dw.line, 1), pw.lines)), Lw = ow.from + Math.min(null !== (Fw = Dw.column) && void 0 !== Fw ? Fw : 0, ow.length), Kw = [uw.e.scrollIntoView(Lw, {
-          y: "center"
-        }), ...jw ? [] : [UP.of(ow.from)]];
-        ww.dispatch({
-          selection: {
-            anchor: Lw
-          },
-          effects: Kw,
-          userEvent: null !== jw && void 0 !== jw && jw.placed ? "select" : void 0
-        }), !1 !== (null === jw || void 0 === jw ? void 0 : jw.focused) && ww.focus()
-      };
-      return (0, lw.i)("CodeEditorGoToLine", (Pw => {
-        Uw.current = Pw, Fw(ww.current)
-      })), (0, lw.i)("CodeEditorKeepEdits", (() => {
-        const Fw = ww.current;
-        if (null === Fw || !Fw.dom.isConnected || null === Pw) return;
-        const {
-          doc: Dw,
-          selection: uw
-        } = Fw.state, {
-          head: jw
-        } = uw.main, pw = Dw.lineAt(jw), ow = {
-          text: (0, qw.k)(Fw.state).length > 0 ? Dw.toString() : null,
-          at: performance.now(),
-          focused: Fw.hasFocus,
-          placed: PP(Fw.state)
-        };
-        Uw.current = {
-          path: Pw,
-          line: pw.number,
-          column: jw - pw.from,
-          Qt: ow
-        }
-      })), ww => {
-        var Dw;
-        const uw = Uw.current;
-        !1 === (null === uw || void 0 === uw || null === (Dw = uw.Qt) || void 0 === Dw ? void 0 : Dw.focused) && uw.path === Pw || ww.focus(), Fw(ww)
-      }
-    }
-    var pP = Uw(5363),
-      oP = Uw(1527);
+	/**
+	 * Called every tick, 20 times per second
+	 * @param ms - The fixed timestep, can be used as "milliseconds since last tick"
+	 */
+	var tick: (ms: number) => void
 
-    function LP(ww, Pw) {
-      const {
-        t: Uw
-      } = (0, oP.F)();
-      (0, lw.i)("CodeEditorInsertText", (Fw => {
-        let {
-          text: Dw,
-          focus: uw
-        } = Fw;
-        const jw = ww.current,
-          pw = null !== jw && void 0 !== jw && jw.dom.isConnected ? function(ww, Pw) {
-            if (!PP(ww)) return null;
-            const {
-              from: Uw,
-              to: Fw
-            } = ww.selection.main, Dw = Uw + Pw.length;
-            return {
-              changes: {
-                from: Uw,
-                to: Fw,
-                insert: Pw
-              },
-              selection: {
-                anchor: Dw
-              },
-              effects: [mw.l.scrollIntoView(Dw, {
-                y: "center"
-              }), Iw.of({
-                from: Uw,
-                to: Dw
-              })],
-              userEvent: "input"
-            }
-          }(jw.state, Dw) : null;
-        null !== jw && null !== pw ? (jw.dispatch(pw), uw && jw.focus(), setTimeout((() => {
-          jw.dom.isConnected && jw.dispatch({
-            effects: Iw.of(null)
-          })
-        }), 1500)) : (0, pP.g)(Dw).then((() => {
-          Pw({
-            message: Uw("codeEditorWorld:pickCopied", {
-              coords: Dw
-            }),
-            type: "success"
-          })
-        }), (ww => {
-          console.error("Pick could not copy the coordinates", ww), Pw({
-            message: Uw("codeEditorWorld:pickPlaceCursor", {
-              coords: Dw
-            }),
-            type: "warning"
-          })
-        }))
-      }))
-    }
-    var KP = Uw(42239);
+	/**
+	 * Called when the lobby is shutting down
+	 * @param serverIsShuttingDown - Whether the server is shutting down
+	 */
+	var onClose: (serverIsShuttingDown: boolean) => void
 
-    function tP(ww, Pw) {
-      var Uw;
-      if ("ExportDeclaration" === ww.name) {
-        var Fw;
-        const Uw = null !== (Fw = ww.getChild("FunctionDeclaration")) && void 0 !== Fw ? Fw : ww.getChild("VariableDeclaration");
-        return Uw ? tP(Uw, Pw) : []
-      }
-      if ("FunctionDeclaration" === ww.name || "VariableDeclaration" === ww.name) return ww.getChildren("VariableDefinition");
-      const Dw = "ExpressionStatement" === ww.name ? null === (Uw = ww.getChild("AssignmentExpression")) || void 0 === Uw ? void 0 : Uw.firstChild : null;
-      return "VariableName" === (null === Dw || void 0 === Dw ? void 0 : Dw.name) ? [Dw] : "MemberExpression" === (null === Dw || void 0 === Dw ? void 0 : Dw.name) && "globalThis." === Pw(Dw.from, Dw.from + 11) && Dw.lastChild ? [Dw.lastChild] : []
-    }
-    var eP = Uw(42147);
-    const QP = 3e3;
+	/**
+	 * Called when a player joins the lobby. A player shown an ad as they join holds their place in the lobby during it, but only joins, and is only in getPlayerIds, once it ends, unless the game turns that off (api.setJoinsWaitForAds)
+	 * @param playerId - The id of the player that joined
+	 * @param fromGameReset - Whether this call is from a game reset (used by SessionBasedGame)
+	 */
+	var onPlayerJoin: (playerId: string, fromGameReset: boolean) => void
 
-    function hP(ww) {
-      return ww >= 10 ? 5 * Math.round(ww / 5) : Math.max(1, Math.round(ww))
-    }
+	/**
+	 * Called when a player leaves the lobby
+	 * @param playerId - The id of the player that left
+	 * @param serverIsShuttingDown - Whether the server is shutting down
+	 */
+	var onPlayerLeave: (playerId: string, serverIsShuttingDown: boolean) => void
 
-    function EP(ww) {
-      return ww < 10 ? Math.round(10 * ww) / 10 : ww < 1e3 ? Math.round(ww) : 100 * Math.round(ww / 100)
-    }
+	/**
+	 * Called when a player jumps
+	 * @param playerId - The id of the player that jumped
+	 */
+	var onPlayerJump: (playerId: string) => void
 
-    function ZP(ww) {
-      const Pw = Math.floor(ww / 1e3);
-      return Pw < 60 ? {
-        unit: "s",
-        count: Pw
-      } : {
-        unit: "min",
-        count: Math.floor(Pw / 60)
-      }
-    }
-    var gP = Uw(9388),
-      WP = Uw(1577);
+	/**
+	 * Called when a player requests to respawn.
+	 * Optionally return the respawn location. Defaults to [0, 0, 0].
+	 * Return true to handle yourself (good for async,
+	 * but be careful that the player isn't at the place they died,
+	 * as they could pick up their old items or hit the player they were fighting).
+	 * @param playerId - The id of the player that requested to respawn
+	 */
+	var onRespawnRequest: (playerId: string) => true | void | number[]
 
-    function nP(ww, Pw) {
-      return (0, oP.A)(WP.i.get().getCurrentLanguageCode(), ww, Pw)
-    }
+	/**
+	 * Called when a player sends a command, except staff in admin mode, whose commands world code never sees
+	 * Return true when the command was handled. Return nothing for any other: any value, false too, stops the game's own commands (e.g. /spawn) running.
+	 * A message world code sends while handling the command that ends with the player's name and then the command, its arguments or what follows its first argument, e.g. "[Whisper] Bob: hi" for "msg Alice hi", counts as their chat, as for onPlayerChat. So does one holding their name and, anywhere, what follows the first argument when that is two or more words and 8+ characters, e.g. "hi there - Bob".
+	 * While it handles a command holding a link, messages it sends other players are withheld (a broadcast reaches only the sender), and the sender is told not to post links.
+	 * @param playerId - The id of the player that sent the command
+	 * @param command - The command that the player sent
+	 */
+	var playerCommand: (playerId: string, command: string) => boolean
 
-    function sP() {
-      return WP.i.get().getCurrentLanguageCode() === WP.e.ENGLISH ? gP.n : new Map
-    }
+	/**
+	 * Called when a player sends a chat message
+	 * Return false or null to prevent the broadcast of the message.
+	 * Return a string or CustomTextStyling to add a prefix to message.
+	 * Return for most flexibility: an object where keys are playerIds -
+	 * the value for a playerId being false means that player won't receive the message. Every player needs a key: one left out doesn't receive it either, so give the players who should see it {} (or a prefixContent).
+	 * Otherwise playerId values should be an object with (optional) keys
+	 * prefixContent and chatContent to modify the prefix and the chat.
+	 * CustomTextStyling[] prefixContent is expected, e.g. [["prefix"]] or [[{ str: "prefix" }]]. A colour goes inside style: [[{ str: "[Red]", style: { color: "red" } }]]; any other key makes the whole return value invalid, and the message goes to everyone.
+	 * World code is not permitted to specify chatContent, it will be ignored.
+	 * A message world code sends while handling the chat that shows the player's name and their message, e.g. "Bob: hi" or "hi there - Bob", counts as their chat: players who ignore them don't get it, and others can report it as their chat or as the game's message. Text of two or more words and 8+ characters can sit anywhere in it; shorter text must end it, straight after the name.
+	 * @param playerId - The id of the player that sent the message
+	 * @param chatMessage - The message that the player sent
+	 * @param channelName - The name of the channel that the message was sent in
+	 */
+	var onPlayerChat: (playerId: PlayerId, chatMessage: string, channelName?: string) => boolean | void | ChatTags | OnPlayerChatObjectResponse
 
-    function aP(ww, Pw) {
-      let {
-        agoMs: Uw
-      } = ww;
-      if (null === Uw || Uw < 1e3) return Pw("codeEditorWhatRan:justNow");
-      const {
-        unit: Fw,
-        count: Dw
-      } = ZP(Uw);
-      return Pw("s" === Fw ? "codeEditorWhatRan:secondsAgo" : "codeEditorWhatRan:minutesAgo", {
-        count: String(Dw)
-      })
-    }
+	/**
+	 * Called before a player changes a block.
+	 * Return "preventChange" to stop it. Then onPlayerChangeBlock will not run.
+	 * Growing EZ placements validate at request time and again at completion; keep validation free of rewards or charges.
+	 * When placing, fromBlock is Air, or the slab a matching slab completes. When breaking, toBlock is Air.
+	 */
+	var onPlayerAttemptChangeBlock: (playerId: PlayerId, x: number, y: number, z: number, fromBlock: BlockName, toBlock: BlockName, droppedItem: BlockName | null, fromBlockInfo: MultiBlockInfo, toBlockInfo: MultiBlockInfo) => void | "preventChange"
 
-    function AP(ww, Pw) {
-      let {
-        errors: Uw
-      } = ww;
-      return 1 === Uw ? Pw("codeEditorConsole:activityErrorsOne") : Pw("codeEditorConsole:activityErrors", {
-        count: String(Uw)
-      })
-    }
+	/**
+	 * In World Code, called once after all attempt callbacks allow a player block change, before the block is set.
+	 * The current block and its data are still available. Return "preventChange" to cancel the request.
+	 * Return "preventDrop" to stop the engine item drop, or [x, y, z] to set its position.
+	 * Drop returns do not skip built-in validation or change notifications; any "preventDrop" takes precedence over a position.
+	 * A block written here with api.setBlock is preserved, with normal drops/inventory charges unless the request is cancelled.
+	 * Cancellation does not undo your own script effects. Built-in change effects run after this callback.
+	 * For growing EZ placements this runs at request time only; completion validates again without repeating this callback.
+	 * Writing the target yourself completes that EZ request immediately, without delayed growth or a growth refund.
+	 * Native games/plugins receive uninterrupted before-commit notifications and must veto in onPlayerAttemptChangeBlock.
+	 * When placing, fromBlock is Air, or the slab a matching slab completes. When breaking, toBlock is Air.
+	 */
+	var onPlayerChangeBlock: (playerId: PlayerId, x: number, y: number, z: number, fromBlock: BlockName, toBlock: BlockName, droppedItem: BlockName | null, fromBlockInfo: MultiBlockInfo, toBlockInfo: MultiBlockInfo, dropsPrevented: boolean) => void | "preventChange" | "preventDrop" | [number, number, number]
 
-    function lP(ww, Pw) {
-      let {
-        ms: Uw
-      } = ww;
-      const Fw = EP(Uw);
-      return Fw < 1e3 ? Pw("codeEditorWhatRan:msTotal", {
-        ms: String(Fw)
-      }) : Pw("codeEditorWhatRan:secondsTotal", {
-        seconds: (Fw / 1e3).toFixed(1)
-      })
-    }
+	/**
+	 * Called when a player drops an item
+	 * Return "preventDrop" to prevent the player from dropping the item at all.
+	 * Return "allowButNoDroppedItemCreated" to allow discarding items without dropping them.
+	 * If api.setItemSlot, here or in onItemDropCreated for this drop, leaves the dropping player's slot at fromIdx holding something other than it held when the drop began, the slot stays as you set it and the dropped item is not removed from it.
+	 * If that slot ends up holding what it held when the drop began, or you only set another slot or another player's slot, the dropped item is still removed from it.
+	 * With "allowButNoDroppedItemCreated", any api.setItemSlot on that slot leaves it as you set it.
+	 */
+	var onPlayerDropItem: (playerId: PlayerId, x: number, y: number, z: number, itemName: ItemName, itemAmount: number, fromIdx: number) => void | "preventDrop" | "allowButNoDroppedItemCreated"
 
-    function dP(ww, Pw) {
-      let Uw;
-      return "waiting" === ww.state ? Pw("codeEditorWhatRan:notYet") : (Uw = "running" === ww.state ? Pw("codeEditorWhatRan:running", {
-        count: String(hP(ww.perSecond))
-      }) : 1 === ww.runs ? Pw("codeEditorWhatRan:ranOnce", {
-        ago: aP(ww, Pw)
-      }) : Pw("codeEditorWhatRan:ranTimes", {
-        count: String(ww.runs),
-        ago: aP(ww, Pw)
-      }), Uw = Pw("codeEditorWhatRan:withTotal", {
-        label: Uw,
-        total: lP(ww, Pw)
-      }), ww.errors > 0 ? Pw("codeEditorWhatRan:withErrors", {
-        label: Uw,
-        errors: AP(ww, Pw)
-      }) : Uw)
-    }
+	/**
+	 * Called when a player picks up an item
+	 * @param playerId - The id of the player that picked up the item
+	 * @param itemName - The name of the item that was picked up
+	 * @param itemAmount - The amount of the item that was picked up
+	 * @param itemEntityId - The entityId of the item that was picked up
+	 */
+	var onPlayerPickedUpItem: (playerId: PlayerId, itemName: string, itemAmount: number, itemEntityId: EntityId) => void
 
-    function HP(ww, Pw, Uw) {
-      const Fw = Uw.get(ww);
-      return void 0 === Fw ? Pw("codeEditorWhatRan:waitsForUnknown") : Pw("codeEditorWhatRan:waitsFor", {
-        when: Fw
-      })
-    }
-    const qP = 1e3,
-      MP = 3e3,
-      mP = Mw.H.define(),
-      fP = Mw.K.define({
-        create: () => null,
-        update(ww, Pw) {
-          for (const Uw of Pw.effects) Uw.is(mP) && (ww = Uw.value);
-          return ww
-        }
-      });
+	/**
+	 * Called when a player selects a different inventory slot.
+	 * This will be called eventually when you have already set the slot using
+	 * api.setSelectedInventorySlotI so be careful not to cause an infinite loop doing this.
+	 * @param playerId - The id of the player that selected the inventory slot
+	 * @param slotIndex - The index of the inventory slot that was selected
+	 */
+	var onPlayerSelectInventorySlot: (playerId: PlayerId, slotIndex: number) => void
 
-    function BP(ww) {
-      var Pw;
-      return JSON.stringify(null !== (Pw = null === ww || void 0 === ww ? void 0 : ww.map((ww => {
-        let {
-          callback: Pw,
-          state: Uw,
-          runs: Fw,
-          errors: Dw,
-          ms: uw,
-          fresh: jw,
-          perSecond: pw,
-          agoMs: ow
-        } = ww;
-        return [Pw, Uw, Fw, Dw, EP(uw), jw, hP(pw), null === ow ? null : ZP(ow)]
-      }))) && void 0 !== Pw ? Pw : null)
-    }
+	/**
+	 * Called when a player stands on a block
+	 * @param playerId - The id of the player that stood on the block
+	 * @param x - The x coordinate of the block that was stood on
+	 * @param y - The y coordinate of the block that was stood on
+	 * @param z - The z coordinate of the block that was stood on
+	 * @param blockName - The name of the block that was stood on
+	 */
+	var onBlockStand: (playerId: PlayerId, x: number, y: number, z: number, blockName: BlockName) => void
 
-    function zP(ww) {
-      var Pw;
-      let {
-        source: Uw,
-        now: Fw
-      } = ww;
-      const {
-        activity: Dw,
-        runs: uw
-      } = Uw.getState();
-      return null === Dw || "notStarted" === (null === (Pw = (0, KP.n)(uw)) || void 0 === Pw ? void 0 : Pw.verdict) ? null : function(ww, Pw) {
-        const Uw = Math.max(1, ww.windowMs / 1e3);
-        return ww.callbacks.filter((ww => {
-          let {
-            callback: Pw
-          } = ww;
-          return Pw !== eP.m
-        })).map((ww => {
-          let {
-            callback: Fw,
-            runs: Dw,
-            recentRuns: uw,
-            errors: jw,
-            ms: pw,
-            lastRanAt: ow
-          } = ww;
-          const Lw = null === ow ? null : Math.max(0, Pw - ow),
-            Kw = uw / Uw;
-          let tw = "waiting";
-          return null !== Lw && (tw = Kw > 1 ? "running" : "ran"), {
-            callback: Fw,
-            state: tw,
-            runs: Dw,
-            errors: jw,
-            ms: pw,
-            fresh: null !== Lw && Lw <= QP,
-            perSecond: Kw,
-            agoMs: Lw
-          }
-        }))
-      }(Dw, Fw())
-    }
+	/**
+	 * Called when a player enters a block. Only called once per block until the player leaves the block.
+	 * @param playerId - The id of the player that entered the block
+	 * @param x - The x coordinate of the block that was entered
+	 * @param y - The y coordinate of the block that was entered
+	 * @param z - The z coordinate of the block that was entered
+	 * @param blockName - The name of the block that was entered
+	 */
+	var onBlockStandStart: (playerId: PlayerId, x: number, y: number, z: number, blockName: BlockName) => void
 
-    function YP(ww) {
-      return mw.p.fromClass(class {
-        constructor(Pw) {
-          this.view = Pw, this.shown = void 0, this.clearedAt = null, this.unsubscribe = void 0, this.clock = void 0, this.shown = BP(Pw.state.field(fP)), this.unsubscribe = ww.source.subscribe((() => {
-            this.refresh()
-          })), this.clock = window.setInterval((() => {
-            this.refresh()
-          }), qP)
-        }
-        refresh() {
-          let Pw = zP(ww);
-          const Uw = this.view.state.field(fP);
-          null === Pw && null !== Uw ? (this.clearedAt ??= ww.now(), ww.now() - this.clearedAt < MP && (Pw = Uw)) : this.clearedAt = null;
-          const Fw = BP(Pw);
-          Fw !== this.shown && (this.shown = Fw, this.view.dispatch({
-            effects: mP.of(Pw)
-          }))
-        }
-        destroy() {
-          this.unsubscribe(), window.clearInterval(this.clock)
-        }
-      })
-    }
-    class SP extends mw.q {
-      constructor(ww, Pw) {
-        super(), this.text = ww, this.className = Pw
-      }
-      eq(ww) {
-        return ww.text === this.text && ww.className === this.className
-      }
-      toDOM() {
-        const ww = document.createElement("span");
-        return ww.className = this.className, ww.textContent = this.text, ww
-      }
-    }
-    class iP extends mw.q {
-      constructor(ww, Pw) {
-        super(), this.title = ww, this.text = Pw
-      }
-      eq(ww) {
-        return ww.title === this.title && ww.text === this.text
-      }
-      toDOM() {
-        const ww = document.createElement("div");
-        ww.className = "WhatRanWaitingBox";
-        const Pw = document.createElement("strong");
-        return Pw.textContent = this.title, ww.append(Pw, ` ${this.text}`), ww
-      }
-    }
+	/**
+	 * Called when a player leaves a block. Stepping from one block onto another calls onBlockStandStart for the new block first and onBlockStandStop for the old one after it, so check blockName (or x, y, z) before undoing what onBlockStandStart did, or stepping onto the block you care about cancels it at once.
+	 * @param playerId - The id of the player that left the block
+	 * @param x - The x coordinate of the block that was left
+	 * @param y - The y coordinate of the block that was left
+	 * @param z - The z coordinate of the block that was left
+	 * @param blockName - The name of the block that was left
+	 */
+	var onBlockStandStop: (playerId: PlayerId, x: number, y: number, z: number, blockName: BlockName) => void
 
-    function kP(ww) {
-      let {
-        state: Pw,
-        fresh: Uw,
-        errors: Fw
-      } = ww;
-      return `WhatRan-${Pw}${Uw?" WhatRanFresh":""}${Fw>0?" WhatRanErrors":""}`
-    }
+	/**
+	 * Called when a player attempts to craft an item
+	 * Return "preventCraft" to prevent a craft from happening
+	 * @param playerId - The id of the player that is attempting to craft the item
+	 * @param itemName - The name of the item that is being crafted
+	 * @param craftingIdx - The index of the used recipe in the item's recipe list
+	 * @param craftTimes - The number of times the craft recipe is used at once (e.g. shift held while crafting)
+	 */
+	var onPlayerAttemptCraft: (playerId: PlayerId, itemName: string, craftingIdx: number, craftTimes: number) => void | "preventCraft"
 
-    function xP(ww, Pw) {
-      let {
-        translate: Uw,
-        plainWords: Fw
-      } = Pw;
-      const Dw = ww.field(fP);
-      if (null === Dw) return mw.e.none;
-      const uw = new Map(Dw.map((ww => [ww.callback, ww]))),
-        jw = (Pw, Uw) => ww.sliceDoc(Pw, Uw),
-        pw = Fw(),
-        ow = [];
-      for (const {
-          callback: Lw,
-          from: Kw,
-          to: tw
-        }
-        of
-        function(ww, Pw, Uw) {
-          const Fw = new Map;
-          for (let Dw = ww.topNode.firstChild; null !== Dw; Dw = Dw.nextSibling)
-            for (const ww of tP(Dw, Pw)) {
-              const uw = Pw(ww.from, ww.to);
-              Uw.has(uw) && (Fw.delete(uw), Fw.set(uw, {
-                callback: uw,
-                from: Dw.from,
-                to: Dw.to
-              }))
-            }
-          return [...Fw.values()]
-        }((0, Gw.sb)(ww), jw, new Set(uw.keys()))) {
-        const Pw = uw.get(Lw),
-          Fw = kP(Pw),
-          Dw = mw.e.line({
-            class: `WhatRanLine ${Fw}`
-          }),
-          jw = ww.doc.lineAt(Kw),
-          ew = ww.doc.lineAt(tw);
-        for (let Uw = jw.number; Uw <= ew.number; Uw++) ow.push(Dw.range(ww.doc.line(Uw).from));
-        const Qw = new SP(dP(Pw, Uw), `WhatRanLabel ${Fw}`);
-        if (ow.push(mw.e.widget({
-            widget: Qw,
-            side: 1
-          }).range(jw.to)), "waiting" === Pw.state) {
-          const ww = new iP(Uw("codeEditorWhatRan:waitingTitle"), HP(Lw, Uw, pw));
-          ow.push(mw.e.widget({
-            widget: ww,
-            block: !0,
-            side: 2
-          }).range(jw.to))
-        }
-      }
-      return mw.e.set(ow, !0)
-    }
+	/**
+	 * Called when a player crafts an item
+	 * @param playerId - The id of the player that crafted the item
+	 * @param itemName - The name of the item that was crafted
+	 * @param craftingIdx - The index of the used recipe in the item's recipe list
+	 * @param recipe - The recipe that was used to craft the item
+	 * @param craftTimes - The number of times the craft recipe is used at once (e.g. shift held while crafting)
+	 */
+	var onPlayerCraft: (playerId: PlayerId, itemName: string, craftingIdx: number, recipe: RecipesForItem[number], craftTimes: number) => void
 
-    function GP(ww) {
-      return Mw.K.define({
-        create: Pw => xP(Pw, ww),
-        update: (Pw, Uw) => Uw.state.field(fP) !== Uw.startState.field(fP, !1) || Uw.docChanged || (0, Gw.sb)(Uw.state) !== (0, Gw.sb)(Uw.startState) ? xP(Uw.state, ww) : Pw,
-        provide: ww => mw.l.cD.from(ww)
-      })
-    }
-    var vP = Uw(55420);
-    const CP = "#e45649",
-      yP = "#383a42",
-      RP = "#696c77",
-      OP = "#986801",
-      cP = "#e5e5e6",
-      TP = "#fafafa",
-      JP = "#eaeaeb",
-      VP = "#526fff",
-      rP = mw.l.theme({
-        "&": {
-          color: yP,
-          backgroundColor: TP
-        },
-        ".cm-content": {
-          caretColor: VP
-        },
-        ".cm-cursor, .cm-dropCursor": {
-          borderLeftColor: VP
-        },
-        "&.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground, .cm-selectionBackground, .cm-content ::selection": {
-          backgroundColor: "#d7d8de"
-        },
-        ".cm-panels": {
-          backgroundColor: "#f0f0f1",
-          color: yP
-        },
-        ".cm-panels.cm-panels-top": {
-          borderBottom: "2px solid #d4d4d6"
-        },
-        ".cm-panels.cm-panels-bottom": {
-          borderTop: "2px solid #d4d4d6"
-        },
-        ".cm-searchMatch": {
-          backgroundColor: "#72a1ff40",
-          outline: "1px solid #457dff"
-        },
-        ".cm-searchMatch.cm-searchMatch-selected": {
-          backgroundColor: "#6199ff2f"
-        },
-        ".cm-activeLine": {
-          backgroundColor: "#383a420a"
-        },
-        ".cm-selectionMatch": {
-          backgroundColor: "#50a14f26"
-        },
-        "&.cm-focused .cm-matchingBracket, &.cm-focused .cm-nonmatchingBracket": {
-          backgroundColor: "#4078f233"
-        },
-        ".cm-gutters": {
-          backgroundColor: TP,
-          color: RP,
-          border: "none"
-        },
-        ".cm-activeLineGutter": {
-          backgroundColor: cP
-        },
-        ".cm-foldPlaceholder": {
-          backgroundColor: "transparent",
-          border: "none",
-          color: "#555"
-        },
-        ".cm-tooltip": {
-          border: "none",
-          backgroundColor: JP
-        },
-        ".cm-tooltip .cm-tooltip-arrow:before": {
-          borderTopColor: "transparent",
-          borderBottomColor: "transparent"
-        },
-        ".cm-tooltip .cm-tooltip-arrow:after": {
-          borderTopColor: JP,
-          borderBottomColor: JP
-        },
-        ".cm-tooltip-autocomplete": {
-          "& > ul > li[aria-selected]": {
-            backgroundColor: cP,
-            color: yP
-          }
-        }
-      }, {
-        dark: !1
-      }),
-      IP = Gw.b.define([{
-        tag: vP.m.keyword,
-        color: "#a626a4"
-      }, {
-        tag: [vP.m.name, vP.m.deleted, vP.m.character, vP.m.propertyName, vP.m.macroName],
-        color: CP
-      }, {
-        tag: [vP.m.function(vP.m.variableName), vP.m.labelName],
-        color: "#4078f2"
-      }, {
-        tag: [vP.m.color, vP.m.constant(vP.m.name), vP.m.standard(vP.m.name)],
-        color: OP
-      }, {
-        tag: [vP.m.definition(vP.m.name), vP.m.separator],
-        color: yP
-      }, {
-        tag: [vP.m.typeName, vP.m.className, vP.m.number, vP.m.changed, vP.m.annotation, vP.m.modifier, vP.m.self, vP.m.namespace],
-        color: "#c18401"
-      }, {
-        tag: [vP.m.operator, vP.m.operatorKeyword, vP.m.url, vP.m.escape, vP.m.regexp, vP.m.link, vP.m.special(vP.m.string)],
-        color: "#0184bc"
-      }, {
-        tag: [vP.m.meta, vP.m.comment],
-        color: RP
-      }, {
-        tag: vP.m.strong,
-        fontWeight: "bold"
-      }, {
-        tag: vP.m.emphasis,
-        fontStyle: "italic"
-      }, {
-        tag: vP.m.strikethrough,
-        textDecoration: "line-through"
-      }, {
-        tag: vP.m.link,
-        color: RP,
-        textDecoration: "underline"
-      }, {
-        tag: vP.m.heading,
-        fontWeight: "bold",
-        color: CP
-      }, {
-        tag: [vP.m.atom, vP.m.bool, vP.m.special(vP.m.variableName)],
-        color: OP
-      }, {
-        tag: [vP.m.processingInstruction, vP.m.string, vP.m.inserted],
-        color: "#50a14f"
-      }, {
-        tag: vP.m.invalid,
-        color: "#000000"
-      }]),
-      XP = [rP, (0, Gw.mb)(IP)];
-    var NP = Uw(42262),
-      bP = Uw(55558);
-    const wU = uw.j.define(),
-      PU = uw.l.define({
-        create: () => !1,
-        update(ww, Pw) {
-          for (const Uw of Pw.effects) Uw.is(wU) && (ww = Uw.value);
-          return ww
-        }
-      }),
-      UU = [{
-        action: "explain",
-        label: "Explain this"
-      }, {
-        action: "fix",
-        label: "Fix this"
-      }, {
-        action: "change",
-        label: "Change this\u2026"
-      }];
+	/**
+	 * Called when a player attempts to open a chest
+	 * Return "preventOpen" to prevent the player from opening the chest
+	 */
+	var onPlayerAttemptOpenChest: (playerId: PlayerId, x: number, y: number, z: number, isMoonstoneChest: boolean, isIronChest: boolean) => void | "preventOpen"
 
-    function FU(ww, Pw) {
-      return [PU, uw.o.fromClass(class {
-        constructor(ww) {
-          this.view = ww, this.onDown = ww => {
-            const Pw = ww.target instanceof Element && null !== ww.target.closest(".cm-tooltip");
-            0 !== ww.button || Pw || this.view.state.field(PU) || this.view.dispatch({
-              effects: wU.of(!0)
-            })
-          }, this.onUp = () => {
-            this.view.state.field(PU) && this.view.dispatch({
-              effects: wU.of(!1)
-            })
-          }, ww.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
-        }
-        destroy() {
-          this.view.dom.removeEventListener("mousedown", this.onDown), document.removeEventListener("mouseup", this.onUp), window.removeEventListener("blur", this.onUp)
-        }
-      }), uw.y.compute(["selection", PU], (Uw => function(ww, Pw, Uw) {
-        const Fw = ww.selection.main;
-        return Fw.empty || ww.field(PU) || ww.sliceDoc(Fw.from, Fw.to).trim().length < 2 ? null : {
-          pos: Fw.from,
-          above: !0,
-          create: ww => {
-            const Fw = document.createElement("div");
-            Fw.className = "CodeSelectionActions", Fw.setAttribute("role", "toolbar"), Fw.setAttribute("aria-label", "AI Helper: picked code");
-            for (const {
-                action: Dw,
-                label: uw
-              }
-              of UU) {
-              if (!Uw && "explain" !== Dw) continue;
-              const jw = document.createElement("button");
-              jw.type = "button", jw.textContent = uw, "change" !== Dw && (jw.title = bP.e, jw.dataset.asksAi = "true"), jw.addEventListener("mousedown", (ww => {
-                ww.preventDefault()
-              })), jw.addEventListener("click", (() => {
-                const Uw = ww.state.selection.main;
-                if (Uw.empty) return;
-                const Fw = {
-                  action: Dw,
-                  path: Pw,
-                  fromLine: ww.state.doc.lineAt(Uw.from).number,
-                  toLine: ww.state.doc.lineAt(Uw.to > Uw.from && ww.state.doc.lineAt(Uw.to).from === Uw.to ? Uw.to - 1 : Uw.to).number,
-                  text: ww.state.sliceDoc(Uw.from, Uw.to)
-                };
-                zw.l.Kt("WorldCodeAiSelection", Fw), ww.dispatch({
-                  selection: {
-                    anchor: Uw.to
-                  }
-                })
-              })), Fw.appendChild(jw)
-            }
-            return {
-              dom: Fw
-            }
-          }
-        }
-      }(Uw, ww, Pw)))]
-    }
-    var DU = Uw(42233);
-    const uU = /(?:api|console)\s*\.\s*log\s*\(\s*/y,
-      jU = {
-        n: "\n",
-        t: "\t",
-        r: "\r"
-      };
+	/**
+	 * Called when a player opens a chest
+	 */
+	var onPlayerOpenedChest: (playerId: PlayerId, x: number, y: number, z: number, isMoonstoneChest: boolean, isIronChest: boolean) => void
 
-    function pU(ww, Pw) {
-      const Uw = ww[Pw];
-      let Fw = "",
-        Dw = !1,
-        uw = Pw + 1;
-      for (; uw < ww.length && ww[uw] !== Uw && ("`" === Uw || "\n" !== ww[uw]);)
-        if ("\\" !== ww[uw]) "`" === Uw && "$" === ww[uw] && "{" === ww[uw + 1] && (Dw = !0), Dw || (Fw += ww[uw]), uw++;
-        else {
-          var jw;
-          const Pw = null !== (jw = ww[uw + 1]) && void 0 !== jw ? jw : "";
-          var pw;
-          Dw || (Fw += null !== (pw = jU[Pw]) && void 0 !== pw ? pw : Pw), uw += 2
-        } return {
-        end: uw + 1,
-        text: Fw,
-        dynamic: Dw
-      }
-    }
+	/**
+	 * Called when a player moves an item out of their inventory
+	 * Return "preventChange" to prevent the movement
+	 */
+	var onPlayerMoveItemOutOfInventory: (playerId: PlayerId, itemName: string, itemAmount: number, fromIdx: number, movementType: string) => void | "preventChange"
 
-    function oU(ww) {
-      const Pw = [],
-        Uw = new Map,
-        Fw = [];
-      let Dw = 1,
-        uw = 0;
-      for (; uw < ww.length;) {
-        const pw = ww[uw];
-        if ("\n" === pw) Dw++, uw++;
-        else if ("/" === pw && "/" === ww[uw + 1]) uw = ww.indexOf("\n", uw), uw = -1 === uw ? ww.length : uw;
-        else if ("/" === pw && "*" === ww[uw + 1]) {
-          const Pw = ww.indexOf("*/", uw + 2),
-            Uw = -1 === Pw ? ww.length : Pw + 2;
-          Dw += ww.slice(uw, Uw).split("\n").length - 1, uw = Uw
-        } else if ("'" === pw || '"' === pw || "`" === pw) {
-          const {
-            end: Pw
-          } = pU(ww, uw);
-          Dw += ww.slice(uw, Pw).split("\n").length - 1, uw = Pw
-        } else if ("{" === pw) Fw.push(uw++);
-        else if ("}" === pw) {
-          const ww = Fw.pop();
-          void 0 !== ww && Uw.set(ww, uw), uw++
-        } else {
-          var jw;
-          uU.lastIndex = uw;
-          if (!(/[\w$.]/.test(null !== (jw = ww[uw - 1]) && void 0 !== jw ? jw : "") ? null : uU.exec(ww))) {
-            uw++;
-            continue
-          }
-          const Uw = uU.lastIndex,
-            Fw = ww[Uw],
-            pw = "'" === Fw || '"' === Fw || "`" === Fw ? pU(ww, Uw).text : "";
-          Pw.push({
-            pos: uw,
-            line: Dw,
-            literal: "" === pw ? null : pw
-          }), uw = Uw
-        }
-      }
-      return {
-        code: ww,
-        logCalls: Pw,
-        closingBrace: Uw
-      }
-    }
+	/**
+	 * Called for all types of inventory item movement.
+	 * Certain methods of moving item can result in splitting a stack
+	 * into multiple slots. (e.g. shift-click).
+	 * toStartIdx and toEndIdx provide the min and max idxs moved into.
+	 * Return "preventChange" to prevent item movement.
+	 */
+	var onPlayerMoveInvenItem: (playerId: PlayerId, fromIdx: number, toStartIdx: number, toEndIdx: number, amt: number) => void | "preventChange"
 
-    function LU(ww, Pw) {
-      const Uw = new RegExp(`^[ \\t]*(?:export[ \\t]+)?(?:(?:const|let|var|function)[ \\t]+|globalThis[ \\t]*\\.[ \\t]*)?${Fw=Pw,Fw.replace(/[$.*+?^()[\]{}|\\]/g,"\\$&")}[ \\t]*(?:=(?!=)|\\()`, "gm");
-      var Fw;
-      const Dw = [...ww.matchAll(Uw)];
-      if (1 !== Dw.length) return;
-      const {
-        index: uw
-      } = Dw[0];
-      return {
-        line: ww.slice(0, uw).split("\n").length,
-        index: uw,
-        end: uw + Dw[0][0].length
-      }
-    }
+	/**
+	 * Called when a player moves an item into an index within a range of inventory slots
+	 * Return "preventChange" to prevent the movement
+	 */
+	var onPlayerMoveItemIntoIdxs: (playerId: PlayerId, start: number, end: number, moveIdx: number, itemAmount: number) => void | "preventChange"
 
-    function KU(ww, Pw) {
-      var Uw;
-      return null === (Uw = LU(ww, Pw)) || void 0 === Uw ? void 0 : Uw.line
-    }
+	/**
+	 * Return "preventChange" to prevent the swap
+	 * @param playerId - The id of the player swapping the inventory slots
+	 * @param i - The index of the first slot
+	 * @param j - The index of the second slot
+	 */
+	var onPlayerSwapInvenSlots: (playerId: PlayerId, i: number, j: number) => void | "preventChange"
 
-    function tU(ww, Pw) {
-      const Uw = LU(ww.code, Pw);
-      if (!Uw) return;
-      const Fw = ww.code.indexOf("\n", ww.code.indexOf("\n", Uw.end) + 1),
-        Dw = -1 === Fw ? ww.code.length : Fw;
-      for (const [uw, jw] of ww.closingBrace)
-        if (uw >= Uw.end && uw < Dw) return {
-          from: uw,
-          to: jw
-        }
-    }
+	/**
+	 * Return "preventChange" to prevent the movement
+	 * @param playerId - The id of the player moving the item
+	 * @param i - The index of the first slot
+	 * @param j - The index of the second slot
+	 * @param amt - The amount of the item being moved
+	 */
+	var onPlayerMoveInvenItemWithAmt: (playerId: PlayerId, i: number, j: number, amt: number) => void | "preventChange"
 
-    function eU(ww, Pw, Uw, Fw) {
-      const Dw = new Map;
-      for (const jw of new Set([...Fw, Uw])) {
-        const Pw = tU(ww, jw);
-        Pw && Dw.set(jw, Pw)
-      }
-      if (Uw !== eP.m && !Dw.has(Uw)) return;
-      const uw = ww.logCalls.filter((ww => {
-        if (null !== ww.literal && !Pw.startsWith(`"${ww.literal}`)) return !1;
-        for (const [Pw, Fw] of Dw)
-          if (Pw !== Uw && ww.pos > Fw.from && ww.pos < Fw.to) return !1;
-        return !0
-      }));
-      return 1 === uw.length ? uw[0].line : void 0
-    }
+	/**
+	 * Called when player alt actions (right click on pc).
+	 * The co-ordinates will be undefined if there is no targeted block (and block will be "Air")
+	 * Some actions can be prevented by returning "preventAction",
+	 * but this may not work as well for certain actions which the game client predicts to succeed -
+	 * test it to see if it works for your use case, feel free to report any broken ones.
+	 */
+	var onPlayerAttemptAltAction: (playerId: PlayerId, x: number, y: number, z: number, block: BlockName, targetEId: EntityId | null) => void | "preventAction"
 
-    function QU(ww) {
-      var Pw;
-      const Uw = ww.runs.at(-1);
-      return "pending" === (null === Uw || void 0 === Uw ? void 0 : Uw.verdict) ? null : null !== (Pw = null === Uw || void 0 === Uw ? void 0 : Uw.id) && void 0 !== Pw ? Pw : 0
-    }
+	/**
+	 * Called when player completes an alt action. Right click, the interact bind (E by default) and a mobile tap all arrive here; a left click does not, so this is the callback to use for anything a player should have to choose to do rather than trigger by swinging.
+	 * Keeps firing while the input is held, roughly every 50-150ms. That is harmless for anything idempotent, but an interaction that grants an item, charges a currency or advances a conversation has to swallow the repeats itself - open shops with toggle off, and debounce the rest per player.
+	 * The co-ordinates will be undefined if there is no targeted block (and block will be "Air")
+	 */
+	var onPlayerAltAction: (playerId: PlayerId, x: number, y: number, z: number, block: BlockName, targetEId: EntityId | null) => void
 
-    function hU(ww, Pw) {
-      return "notStarted" === ww.kind || "notStarted" !== (null === Pw || void 0 === Pw ? void 0 : Pw.verdict) && ("error" === ww.kind || "log" === ww.kind)
-    }
+	/**
+	 * Called when a player clicks
+	 * Don't have important functionality depending on wasAltClick,
+	 * as it'll always be false for touchscreen players.
+	 */
+	var onPlayerClick: (playerId: PlayerId, wasAltClick: boolean, x: number, y: number, z: number, block: BlockName, targetEId: EntityId | null) => void
 
-    function EU(ww, Pw, Uw) {
-      const Fw = (0, KP.h)(ww.kind);
-      return {
-        line: Pw,
-        kind: Fw ? "error" : "log",
-        anchor: Uw,
-        ...void 0 !== ww.callback ? {
-          callback: ww.callback
-        } : {},
-        text: Fw ? (0, DU.d)(ww.text).text : ww.text,
-        raw: ww.text,
-        count: ww.count,
-        lastAt: ww.lastAt,
-        emptyValue: Fw && /\b(?:undefined|null)\b/.test(ww.text),
-        entryIds: [ww.id]
-      }
-    }
+	/**
+	 * Called when a player releases a click (mouse-up on desktop, touch-end on mobile).
+	 * Fires for both primary and secondary click releases.
+	 * Keep in mind wasAltClick will always be false for touchscreen players.
+	 */
+	var onPlayerClickUp: (playerId: PlayerId, wasAltClick: boolean, x: number, y: number, z: number, block: BlockName, targetEId: EntityId | null) => void
 
-    function ZU(ww) {
-      return ("error" === ww.kind ? 2 : 0) + ("line" === ww.anchor ? 1 : 0)
-    }
+	/**
+	 * Called when a client option is updated
+	 * @param playerId - The id of the player whose option was updated
+	 * @param option - The option that was updated
+	 * @param value - The new value of the option, always null for custom code
+	 */
+	var onClientOptionUpdated: (playerId: PlayerId, option: ClientOption, value: any) => void
 
-    function gU(ww, Pw, Uw, Fw) {
-      var Dw;
-      const uw = ww.runs.at(-1),
-        jw = null !== (Dw = null === uw || void 0 === uw ? void 0 : uw.callbacks) && void 0 !== Dw ? Dw : [],
-        pw = new Map,
-        ow = ww => {
-          const Pw = pw.get(ww.line);
-          pw.set(ww.line, Pw ? function(ww, Pw) {
-            const [Uw, Fw] = ZU(Pw) > ZU(ww) || ZU(Pw) === ZU(ww) && Pw.lastAt >= ww.lastAt ? [Pw, ww] : [ww, Pw];
-            return {
-              ...Uw,
-              count: Uw.kind === Fw.kind ? Uw.count + Fw.count : Uw.count,
-              lastAt: Math.max(Uw.lastAt, Fw.lastAt),
-              entryIds: [...Uw.entryIds, ...Fw.entryIds]
-            }
-          }(Pw, ww) : ww)
-        };
-      let Lw;
-      for (const Kw of function(ww) {
-          const Pw = QU(ww);
-          return ww.entries.filter((ww => ww.runId === Pw))
-        }(ww)) {
-        if (!hU(Kw, uw) || !((0, KP.h)(Kw.kind) ? Fw.errors : Fw.logs)) continue;
-        if (Kw.location) {
-          Kw.location.path === Pw && ow(EU(Kw, Kw.location.line, "line"));
-          continue
-        }
-        const ww = Kw.codeBlock && Pw === NP.d ? eP.m : Kw.callback;
-        if (void 0 === ww) continue;
-        if ("log" === Kw.kind) {
-          Lw ??= oU(Uw);
-          const Pw = eU(Lw, Kw.text, ww, jw);
-          void 0 !== Pw && ow(EU(Kw, Pw, "line"));
-          continue
-        }
-        const Dw = ww === eP.m ? void 0 : KU(Uw, ww);
-        void 0 !== Dw && ow(EU(Kw, Dw, "callback"))
-      }
-      return [...pw.values()].sort(((ww, Pw) => ww.line - Pw.line))
-    }
+	/**
+	 * Called when a mob setting is updated
+	 * @param mobId - The id of the mob whose setting was updated
+	 * @param setting - The setting that was updated
+	 * @param value - The new value of the setting
+	 */
+	var onMobSettingUpdated: (mobId: MobId, setting: MobSetting, value: any) => void
 
-    function WU(ww, Pw) {
-      return (0, oP.A)(WP.i.get().getCurrentLanguageCode(), `codeEditorConsoleNotes:${ww}`, Pw)
-    }
+	/**
+	 * Called when a player's inventory is updated
+	 * @param playerId - The id of the player whose inventory was updated
+	 */
+	var onInventoryUpdated: (playerId: PlayerId) => void
 
-    function nU(ww, Pw, Uw) {
-      const Fw = document.createElement(ww);
-      return Fw.className = Pw, Uw.appendChild(Fw), Fw
-    }
-    class sU {
-      constructor(ww) {
-        this.dom = document.createElement("div"), this.title = void 0, this.value = void 0, this.count = void 0, this.where = void 0, this.stale = void 0, this.raw = void 0, this.rawText = void 0, this.dom.className = "cm-codeNotePopover", this.dom.setAttribute("role", "dialog");
-        const Pw = nU("div", "cm-codeNotePopoverHeader", this.dom);
-        this.title = nU("strong", "cm-codeNotePopoverTitle", Pw);
-        const Uw = nU("button", "cm-codeNotePopoverClose", Pw);
-        Uw.type = "button", Uw.textContent = "\xd7", Uw.setAttribute("aria-label", WU("close")), Uw.addEventListener("mousedown", (ww => {
-          ww.preventDefault()
-        })), Uw.addEventListener("click", ww), this.value = nU("pre", "cm-codeNotePopoverValue", this.dom), this.count = nU("div", "cm-codeNotePopoverCount", this.dom), this.where = nU("div", "cm-codeNotePopoverWhere", this.dom), this.stale = nU("div", "cm-codeNotePopoverStale", this.dom), this.stale.textContent = WU("stale"), this.raw = nU("details", "cm-codeNotePopoverRaw", this.dom), nU("summary", "", this.raw).textContent = WU("raw"), this.rawText = nU("pre", "", this.raw)
-      }
-      show(ww) {
-        var Pw;
-        const Uw = "error" === ww.kind;
-        this.dom.classList.toggle("cm-codeNotePopoverError", Uw), this.title.textContent = Uw ? ww.text : WU("logTitle"), this.value.hidden = Uw, this.value.textContent = Uw ? "" : ww.text, this.count.hidden = ww.count < 2, this.count.textContent = WU(Uw ? "happened" : "printed", {
-          count: String(ww.count)
-        }), this.where.textContent = WU(function(ww) {
-          return "log" === ww.kind ? "whereLog" : "callback" === ww.anchor ? "whereCallback" : ww.emptyValue ? "whereEmpty" : "whereLine"
-        }(ww), {
-          callback: null !== (Pw = ww.callback) && void 0 !== Pw ? Pw : ""
-        }), this.stale.hidden = !ww.stale, this.raw.hidden = !Uw || ww.raw === ww.text, this.rawText.textContent = ww.raw
-      }
-    }
-    const aU = 3,
-      AU = 250,
-      lU = new WeakMap,
-      dU = Mw.H.define(),
-      HU = Mw.H.define();
+	/**
+	 * Called when a chest is updated by a player
+	 * x, y, z, will be null if isMoonstoneChest is true
+	 */
+	var onChestUpdated: (initiatorEId: PlayerId, isMoonstoneChest: boolean, x: number | null, y: number | null, z: number | null) => void
 
-    function qU(ww, Pw, Uw) {
-      return Pw.notes.flatMap((Fw => {
-        const Dw = function(ww, Pw, Uw) {
-          if (Uw < 1 || Uw > ww.lines) return null;
-          const {
-            from: Fw,
-            to: Dw
-          } = ww.line(Uw);
-          return {
-            pos: Pw.mapPos(Fw, 1),
-            stale: !1 !== Pw.touchesRange(Fw, Dw)
-          }
-        }(Pw.ran, Pw.changes, Fw.line);
-        return Dw ? [{
-          ...Fw,
-          path: ww,
-          lineNow: Uw.lineAt(Dw.pos).number,
-          stale: Dw.stale || Pw.lostEdits
-        }] : []
-      }))
-    }
+	/**
+	 * Called before the world changes a block.
+	 * Return "preventChange" to stop it. Then onWorldChangeBlock will not run.
+	 */
+	var onWorldAttemptChangeBlock: (x: number, y: number, z: number, fromBlock: BlockName, toBlock: BlockName, initiatorDbId: string | null, extraInfo: WorldBlockChangedInfo) => void | "preventChange"
 
-    function MU(ww) {
-      return JSON.stringify(ww.map((ww => {
-        let {
-          line: Pw,
-          kind: Uw,
-          anchor: Fw,
-          count: Dw,
-          text: uw
-        } = ww;
-        return [Pw, Uw, Fw, Dw, uw]
-      })))
-    }
-    class mU extends mw.q {
-      constructor(ww, Pw) {
-        super(), this.note = ww, this.toggle = Pw
-      }
-      eq(ww) {
-        const [Pw, Uw] = [this.note, ww.note];
-        return Pw.line === Uw.line && Pw.kind === Uw.kind && Pw.anchor === Uw.anchor && Pw.text === Uw.text && Pw.count === Uw.count && Pw.stale === Uw.stale
-      }
-      toDOM() {
-        const {
-          note: ww
-        } = this, Pw = document.createElement("span");
-        Pw.className = `cm-codeNoteChip cm-codeNote-${ww.kind}`, Pw.classList.toggle("cm-codeNoteSomewhere", "callback" === ww.anchor), Pw.classList.toggle("cm-codeNoteStale", ww.stale), Pw.setAttribute("role", "button"), Pw.title = ww.text;
-        const Uw = document.createElement("span");
-        if (Uw.className = "cm-codeNoteChipText", Uw.textContent = function(ww) {
-            return "log" === ww.kind ? ww.text : (0, DU.d)(ww.raw, void 0, !1).text.replace(/^Your code hit an error: /, "")
-          }(ww), Pw.appendChild(Uw), ww.count > 1) {
-          const Uw = document.createElement("span");
-          Uw.className = "cm-codeNoteChipCount", Uw.textContent = `\xd7${ww.count}`, Pw.appendChild(Uw)
-        }
-        return Pw.addEventListener("mousedown", (ww => {
-          ww.preventDefault()
-        })), Pw.addEventListener("click", (() => {
-          this.toggle(ww.line)
-        })), Pw
-      }
-    }
-    class fU extends mw.n {
-      constructor(ww) {
-        super(), this.note = ww
-      }
-      eq(ww) {
-        var Pw, Uw, Fw, Dw, uw, jw;
-        return (null === (Pw = this.note) || void 0 === Pw ? void 0 : Pw.kind) === (null === (Uw = ww.note) || void 0 === Uw ? void 0 : Uw.kind) && (null === (Fw = this.note) || void 0 === Fw ? void 0 : Fw.anchor) === (null === (Dw = ww.note) || void 0 === Dw ? void 0 : Dw.anchor) && (null === (uw = this.note) || void 0 === uw ? void 0 : uw.stale) === (null === (jw = ww.note) || void 0 === jw ? void 0 : jw.stale)
-      }
-      toDOM() {
-        const ww = document.createElement("span"),
-          {
-            note: Pw
-          } = this;
-        return ww.className = Pw ? `cm-codeNoteDot cm-codeNote-${Pw.kind}` : "cm-codeNoteDot", ww.classList.toggle("cm-codeNoteSomewhere", "callback" === (null === Pw || void 0 === Pw ? void 0 : Pw.anchor)), ww.classList.toggle("cm-codeNoteStale", !0 === (null === Pw || void 0 === Pw ? void 0 : Pw.stale)), ww
-      }
-    }
+	/**
+	 * In World Code, called after all attempt callbacks allow a world block change, before the block is set.
+	 * Read the old block/data here; return "preventChange" to cancel the request, or "preventDrop" to stop its engine item drop.
+	 * Drop prevention does not skip built-in validation or change notifications.
+	 * Blocks/data written here are preserved. Cancelling the original request does not undo your script effects.
+	 * Native games/plugins receive uninterrupted before-commit notifications and must veto in onWorldAttemptChangeBlock.
+	 * initiatorDbId is null for game code, such as a growing sapling.
+	 */
+	var onWorldChangeBlock: (x: number, y: number, z: number, fromBlock: BlockName, toBlock: BlockName, initiatorDbId: string | null, extraInfo: WorldBlockChangedInfo, dropsPrevented: boolean) => void | "preventChange" | "preventDrop"
 
-    function BU(ww, Pw, Uw) {
-      var Fw;
-      if (!Pw.errors && !Pw.logs) return [];
-      const Dw = null !== (Fw = lU.get(Uw)) && void 0 !== Fw ? Fw : new Map;
-      lU.set(Uw, Dw);
-      const uw = Mw.K.define({
-          create(Fw) {
-            const uw = Uw.getState(),
-              jw = QU(uw),
-              pw = Dw.get(ww),
-              ow = {
-                ran: Fw.doc,
-                changes: Mw.ChangeSet.empty(Fw.doc.length),
-                lostEdits: !1
-              };
-            let Lw = ow;
-            pw && pw.runKey === jw && (Lw = pw.changes.apply(pw.ran).eq(Fw.doc) ? pw : {
-              ...ow,
-              lostEdits: !0
-            });
-            const Kw = null === jw ? [] : gU(uw, ww, Lw.ran.toString(), Pw),
-              tw = {
-                runKey: jw,
-                ran: Lw.ran,
-                changes: Lw.changes,
-                lostEdits: Lw.lostEdits,
-                notes: Kw,
-                openLine: null
-              };
-            return {
-              ...tw,
-              placed: qU(ww, tw, Fw.doc)
-            }
-          },
-          update(Pw, Uw) {
-            let Fw = Pw;
-            Uw.docChanged && (Fw = {
-              ...Fw,
-              changes: Fw.changes.compose(Uw.changes)
-            });
-            for (const ww of Uw.effects)
-              if (ww.is(dU)) {
-                const {
-                  runKey: Pw,
-                  notes: Dw
-                } = ww.value, uw = Pw !== Fw.runKey;
-                uw && null !== Fw.runKey && (Fw = {
-                  ...Fw,
-                  ran: Uw.state.doc,
-                  changes: Mw.ChangeSet.empty(Uw.state.doc.length),
-                  lostEdits: !1
-                }), Fw = {
-                  ...Fw,
-                  runKey: Pw,
-                  notes: Dw,
-                  openLine: uw ? null : Fw.openLine
-                }
-              } else ww.is(HU) && (Fw = {
-                ...Fw,
-                openLine: ww.value
-              });
-            return Fw === Pw ? Pw : {
-              ...Fw,
-              placed: qU(ww, Fw, Uw.state.doc)
-            }
-          },
-          provide: ww => mw.nb.compute([ww], (Pw => {
-            const {
-              openLine: Uw,
-              placed: Fw
-            } = Pw.field(ww), Dw = Fw.find((ww => ww.line === Uw));
-            return Dw ? {
-              pos: Pw.doc.line(Dw.lineNow).to,
-              above: !1,
-              create: pw(Dw.line)
-            } : null
-          }))
-        }),
-        jw = new Map;
+	/**
+	 * Called when a mesh entity is created
+	 * @param eId - The id of the mesh entity
+	 * @param type - The type of mesh entity
+	 * @param initiatorId - The id of the entity that created the mesh entity, if any
+	 */
+	var onCreateBloxdMeshEntity: (eId: EntityId, type: string, initiatorId: EntityId | null) => void
 
-      function pw(ww) {
-        let Pw = jw.get(ww);
-        return Pw || (Pw = Pw => {
-          const Uw = new sU((() => {
-              Pw.dispatch({
-                effects: HU.of(null)
-              })
-            })),
-            Fw = Pw => {
-              const Fw = Pw.field(uw).placed.find((Pw => Pw.line === ww));
-              Fw && Uw.show(Fw)
-            };
-          return Fw(Pw.state), {
-            dom: Uw.dom,
-            update: ww => {
-              Fw(ww.state)
-            }
-          }
-        }, jw.set(ww, Pw)), Pw
-      }
-      const ow = mw.p.fromClass(class {
-        constructor(ww) {
-          this.view = ww, this.cD = void 0, this.timer = null, this.unsubscribe = void 0, this.toggle = ww => {
-            const Pw = this.view.state.field(uw).openLine;
-            this.view.dispatch({
-              effects: HU.of(Pw === ww ? null : ww)
-            })
-          }, this.cD = this.chips(), this.unsubscribe = Uw.subscribe((() => {
-            this.schedule()
-          }))
-        }
-        update(Pw) {
-          const Uw = Pw.state.field(uw);
-          (Pw.docChanged || Pw.viewportChanged || Pw.startState.field(uw) !== Uw) && (this.cD = this.chips()), Pw.docChanged && this.schedule(), Dw.set(ww, Uw)
-        }
-        destroy() {
-          var ww;
-          window.clearTimeout(null !== (ww = this.timer) && void 0 !== ww ? ww : void 0), this.unsubscribe()
-        }
-        chips() {
-          const {
-            state: ww
-          } = this.view, Pw = [... function(ww, Pw, Uw) {
-            const Fw = ww.filter(Pw).sort(((ww, Pw) => ZU(Pw) - ZU(ww) || ww.line - Pw.line));
-            return new Set(Fw.slice(0, Uw))
-          }(ww.field(uw).placed, (Pw => {
-            const {
-              from: Uw,
-              to: Fw
-            } = ww.doc.line(Pw.lineNow);
-            return this.view.gUw.some((ww => ww.from <= Fw && ww.to >= Uw))
-          }), aU)].map((Pw => mw.e.widget({
-            widget: new mU(Pw, this.toggle),
-            side: 1
-          }).range(ww.doc.line(Pw.lineNow).to)));
-          return mw.e.set(Pw, !0)
-        }
-        schedule() {
-          null === this.timer && (this.timer = window.setTimeout((() => {
-            this.timer = null, this.refresh()
-          }), AU))
-        }
-        refresh() {
-          const Fw = Uw.getState(),
-            Dw = QU(Fw),
-            jw = this.view.state.field(uw),
-            pw = Dw !== jw.runKey && null !== jw.runKey ? this.view.state.doc : jw.ran,
-            ow = null === Dw ? [] : gU(Fw, ww, pw.toString(), Pw);
-          Dw === jw.runKey && MU(ow) === MU(jw.notes) || this.view.dispatch({
-            effects: dU.of({
-              runKey: Dw,
-              notes: ow
-            })
-          })
-        }
-      }, {
-        provide: ww => mw.l.cD.of((Pw => {
-          var Uw, Fw;
-          return null !== (Uw = null === (Fw = Pw.plugin(ww)) || void 0 === Fw ? void 0 : Fw.cD) && void 0 !== Uw ? Uw : mw.e.none
-        }))
-      });
-      return [uw, ow, (0, mw.F)({
-        class: "cm-codeNotesGutter",
-        markers: ww => {
-          const {
-            doc: Pw
-          } = ww.state, Uw = ww.state.field(uw).placed.map((ww => new fU(ww).range(Pw.line(ww.lineNow).from)));
-          return Mw.A.of(Uw, !0)
-        },
-        initialSpacer: () => new fU(null),
-        domEventHandlers: {
-          mousedown: (ww, Pw, Uw) => {
-            const Fw = ((ww, Pw) => {
-              const {
-                placed: Uw,
-                openLine: Fw
-              } = ww.state.field(uw), Dw = Uw.find((ww => ww.lineNow === Pw));
-              return !!Dw && (ww.dispatch({
-                effects: HU.of(Fw === Dw.line ? null : Dw.line)
-              }), !0)
-            })(ww, ww.state.doc.lineAt(Pw.from).number);
-            return Fw && Uw.preventDefault(), Fw
-          }
-        }
-      })]
-    }
-    var zU = Uw(42208);
+	/**
+	 * Called when a entity collides with another entity
+	 * @param eId - The id of the entity
+	 * @param otherEId - The id of the other entity
+	 */
+	var onEntityCollision: (eId: EntityId, otherEId: EntityId) => void
 
-    function YU(ww, Pw, Uw) {
-      const Fw = Uw || "\n",
-        Dw = ww.getSourceFile(Pw);
-      (null === Dw || void 0 === Dw ? void 0 : Dw.text) !== Fw && (Dw && ww.deleteFile(Pw), ww.createFile(Pw, Fw))
-    }
-    const SU = new WeakMap;
+	/**
+	 * Called when a player attempts to spawn a mob, e.g. using a spawn orb.
+	 * Return "preventSpawn" to prevent the mob from spawning.
+	 */
+	var onPlayerAttemptSpawnMob: (playerId: PlayerId, mobType: MobType, x: number, y: number, z: number) => void | "preventSpawn"
 
-    function iU(ww, Pw) {
-      let Uw;
-      const Fw = new Map;
-      return Dw => {
-        var uw, jw, pw;
-        null === (uw = Uw) || void 0 === uw || uw.disconnect(), Uw = new xU;
-        const ow = Uw.whenVisible,
-          Lw = ww.languageService.getCompletionsAtPosition(Pw, Dw.pos, {}),
-          Kw = ww.getSourceFile(Pw);
-        if (!Lw) return {
-          from: Dw.pos,
-          options: []
-        };
-        let tw = null !== (jw = null === (pw = Lw.optionalReplacementSpan) || void 0 === pw ? void 0 : pw.start) && void 0 !== jw ? jw : Dw.pos;
-        if (!Lw.optionalReplacementSpan) {
-          const ww = Dw.state.doc.sliceString(0, Dw.pos);
-          for (; tw > 0 && /[\w$]/.test(ww[tw - 1]);) tw--
-        }
-        const ew = Lw.entries.filter((ww => ww.kind !== Ew().ScriptElementKind.warning));
-        return {
-          from: tw,
-          options: ew.map((Uw => {
-            var uw, jw, pw, Lw;
-            const ew = null !== (uw = null === (jw = Uw.replacementSpan) || void 0 === jw ? void 0 : jw.start) && void 0 !== uw ? uw : tw,
-              Qw = Uw.replacementSpan ? Uw.replacementSpan.start + Uw.replacementSpan.length : Dw.pos,
-              hw = null !== (pw = Uw.insertText) && void 0 !== pw ? pw : Uw.name;
-            let Zw;
-            const gw = () => (Zw || ww.getSourceFile(Pw) !== Kw || (Zw = ww.languageService.getCompletionEntryDetails(Pw, Dw.pos, Uw.name, {}, Uw.source, {}, Uw.data)), Zw),
-              Ww = {
-                label: Uw.name,
-                info: () => {
-                  var ww;
-                  const Pw = Ew().displayPartsToString(null === (ww = gw()) || void 0 === ww ? void 0 : ww.documentation);
-                  return Pw ? document.createTextNode(Pw) : null
-                },
-                apply: ww => {
-                  ww.dispatch({
-                    changes: {
-                      from: ew,
-                      to: Qw,
-                      insert: hw
-                    },
-                    selection: {
-                      anchor: ew + hw.length
-                    }
-                  })
-                }
-              };
-            return SU.set(Ww, {
-              details: gw,
-              whenVisible: ow,
-              knownType: Fw,
-              typeKey: `${Uw.name}\0${null!==(Lw=Uw.source)&&void 0!==Lw?Lw:""}`
-            }), Ww
-          }))
-        }
-      }
-    }
-    const kU = {
-      position: 80,
-      render(ww) {
-        const Pw = SU.get(ww);
-        if (!Pw) return null;
-        const Uw = document.createElement("span");
-        return Uw.className = "cm-completionDetail", Uw.textContent = Pw.knownType.get(Pw.typeKey) || "\xa0", Pw.whenVisible(Uw, (() => {
-          const ww = Pw.details();
-          if (ww) {
-            const Fw = Ew().displayPartsToString(ww.displayParts);
-            Pw.knownType.set(Pw.typeKey, Fw), Uw.textContent = Fw || "\xa0"
-          }
-        })), Uw
-      }
-    };
-    class xU {
-      constructor() {
-        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((ww => {
-          for (const Fw of ww) {
-            var Pw, Uw;
-            if (Fw.isIntersecting) null === (Pw = this.observer) || void 0 === Pw || Pw.unobserve(Fw.target), null === (Uw = this.callbacks.get(Fw.target)) || void 0 === Uw || Uw()
-          }
-        })), this.whenVisible = (ww, Pw) => {
-          this.observer ? (this.callbacks.set(ww, Pw), this.observer.observe(ww)) : Pw()
-        }
-      }
-      disconnect() {
-        var ww;
-        null === (ww = this.observer) || void 0 === ww || ww.disconnect()
-      }
-    }
-    var GU = Uw(1428);
-    const vU = new Set(["(", "{", "[", "<"]),
-      CU = new Set([")", "}", "]", ">"]),
-      yU = {
-        text: "var(--codeTooltipText, white)",
-        parameterName: "var(--codeTooltipParameterName, orange)",
-        parameter: "var(--codeTooltipParameter, cyan)",
-        suffix: "var(--codeTooltipSuffix, pink)",
-        docs: "var(--codeTooltipDocs, gray)"
-      };
+	/**
+	 * Called when the world attempts to spawn a mob.
+	 * Return "preventSpawn" to prevent the mob from spawning.
+	 * @param mobType - The type of mob
+	 * @param x - The potential x coordinate of the mob
+	 * @param y - The potential y coordinate of the mob
+	 * @param z - The potential z coordinate of the mob
+	 */
+	var onWorldAttemptSpawnMob: (mobType: MobType, x: number, y: number, z: number) => void | "preventSpawn"
 
-    function RU(ww) {
-      let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+	/**
+	 * Called when a mob is spawned by a player
+	 */
+	var onPlayerSpawnMob: (playerId: PlayerId, mobId: MobId, mobType: MobType, x: number, y: number, z: number, mobHerdId: MobHerdId, playSoundOnSpawn: boolean) => void
 
-      function Uw(ww, Pw) {
-        let Uw = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const Fw = [];
-        for (const Dw of ww) {
-          let ww;
-          ww = "punctuation" === Dw.kind ? yU.text : "parameterName" === Dw.kind ? yU.parameterName : Pw, Fw.push({
-            str: Dw.text,
-            style: {
-              color: ww,
-              opacity: Uw ? .5 : void 0
-            }
-          })
-        }
-        return Fw
-      }
-      const Fw = [];
-      if (Fw.push(...Uw(ww.prefixDisplayParts, yU.text)), ww.parameters.length > 0) {
-        Fw.push("\n");
-        for (let Dw = 0; Dw < ww.parameters.length; Dw++) {
-          const uw = ww.parameters[Dw];
-          Fw.push("\t"), Fw.push(...Uw(uw.displayParts, yU.parameter, null !== Pw && Dw !== Pw)), Fw.push("\n")
-        }
-      }
-      return Fw.push(...Uw(ww.suffixDisplayParts, yU.suffix)), ww.documentation && (Fw.push("\n\n"), Fw.push(...Uw(ww.documentation, yU.docs))), Fw
-    }
-    var OU = function(ww) {
-      return ww[ww.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", ww[ww.DuplicateIdentifier = 2300] = "DuplicateIdentifier", ww
-    }(OU || {});
-    const cU = new Set([OU.DuplicateIdentifier]),
-      TU = new Set([OU.VariableDefinedElsewhere]),
-      JU = new Set([]),
-      VU = "/index.js";
+	/**
+	 * Called when a mob is spawned by the world
+	 */
+	var onWorldSpawnMob: (mobId: MobId, mobType: MobType, x: number, y: number, z: number, mobHerdId: MobHerdId, playSoundOnSpawn: boolean) => void
 
-    function rU(ww) {
-      return "/" + ww
-    }
+	/**
+	 * Called when the world tries to despawn a mob, e.g. one far from every player. Not called when a mob is killed: use onMobDespawned for that.
+	 * Return "preventDespawn" to prevent the mob from despawning.
+	 * @param mobId - The id of the mob despawned
+	 */
+	var onWorldAttemptDespawnMob: (mobId: MobId) => void | "preventDespawn"
 
-    function IU(ww) {
-      return !!ww && ((0, aw.l)(ww) || (0, aw.k)(ww))
-    }
+	/**
+	 * Called when a mob is gone for any reason: killed, despawned by the world, or removed by code. Use it to know when mobs you spawned are dead.
+	 * @param mobId - The id of the mob despawned
+	 */
+	var onMobDespawned: (mobId: MobId) => void
 
-    function XU(ww, Pw, Uw) {
-      return () => {
-        let Fw = [...Pw.languageService.getSemanticDiagnostics(Uw), ...Pw.languageService.getSyntacticDiagnostics(Uw)];
-        return Fw = Fw.filter((ww => !(0, dw.C)(ww.start) && !(0, dw.C)(ww.length) && !cU.has(ww.code))), ww || (Fw = Fw.filter((ww => !TU.has(ww.code)))), Fw.map((ww => ({
-          from: ww.start,
-          to: ww.start + ww.length,
-          message: "string" === typeof ww.messageText ? ww.messageText : ww.messageText.messageText,
-          severity: JU.has(ww.code) ? "warning" : "error"
-        })))
-      }
-    }
+	/**
+	 * Called when a vehicle is spawned on a player's behalf.
+	 * Return "preventSpawn" to prevent the vehicle from spawning.
+	 */
+	var onPlayerAttemptSpawnVehicle: (playerId: PlayerId, vehicleType: MeshEntityVehicleType, x: number, y: number, z: number) => void | "preventSpawn"
 
-    function NU(ww) {
-      return Pw => {
-        const Uw = document.createElement("div");
-        Uw.className = "CodeEditorTooltip";
-        let Fw = !1;
-        return queueMicrotask((() => {
-          Fw || (pw.render((0, GU.jsx)(ew.d, {
-            text: ww
-          }), Uw), Pw.requestMeasure())
-        })), {
-          dom: Uw,
-          destroy() {
-            Fw = !0, queueMicrotask((() => {
-              pw.unmountComponentAtNode(Uw)
-            }))
-          }
-        }
-      }
-    }
+	/**
+	 * Called when the world attempts to spawn a vehicle.
+	 * Return "preventSpawn" to prevent the vehicle from spawning.
+	 * @param vehicleType - The type of vehicle
+	 * @param x - The potential x coordinate of the vehicle
+	 * @param y - The potential y coordinate of the vehicle
+	 * @param z - The potential z coordinate of the vehicle
+	 */
+	var onWorldAttemptSpawnVehicle: (vehicleType: MeshEntityVehicleType, x: number, y: number, z: number) => void | "preventSpawn"
 
-    function bU(ww, Pw, Uw) {
-      return Fw => {
-        var Dw;
-        if (!Pw) return [];
-        const uw = null === (Dw = Fw.selection.Le[0]) || void 0 === Dw ? void 0 : Dw.head;
-        if (void 0 === uw) return [];
-        const jw = ww.languageService.getSignatureHelpItems(Uw, uw, {});
-        if (!jw || !jw.items.length) return [];
-        const pw = jw.applicableSpan.start - jw.items[0].prefixDisplayParts.map((ww => ww.text)).join("").length,
-          ow = jw.applicableSpan.start,
-          Lw = Fw.doc.lineAt(uw),
-          Kw = Lw.from,
-          tw = Math.min(Lw.to, uw);
-        let ew, Qw;
-        return pw < Kw ? (ew = Kw, Qw = tw) : (ew = pw, Qw = ow), [{
-          pos: ew,
-          end: Qw,
-          above: !1,
-          create: NU(RU(jw.items[0], jw.argumentIndex))
-        }]
-      }
-    }
+	/**
+	 * Called when a vehicle is spawned by a player, e.g. by placing a boat
+	 */
+	var onPlayerSpawnVehicle: (playerId: PlayerId, vehicleEId: EntityId, vehicleType: MeshEntityVehicleType, x: number, y: number, z: number) => void
 
-    function wF(ww, Pw) {
-      return (Uw, Fw, Dw) => {
-        const uw = ww.languageService.getQuickInfoAtPosition(Pw, Fw);
-        if (!uw) return [];
-        const jw = uw.textSpan.start,
-          pw = uw.textSpan.start + uw.textSpan.length;
-        if (Fw < jw || Fw >= pw) return [];
-        if (uw.kind === Ew().ScriptElementKind.memberFunctionElement || uw.kind === Ew().ScriptElementKind.variableElement && "declare" === uw.kindModifiers) {
-          const ww = uw.displayParts.findIndex((ww => "space" === ww.kind)); - 1 !== ww && (uw.displayParts = uw.displayParts.slice(ww));
-          const Pw = {
-              prefixDisplayParts: [],
-              parameters: [],
-              suffixDisplayParts: [],
-              documentation: []
-            },
-            Uw = uw.displayParts.findIndex((ww => "punctuation" === ww.kind && "(" === ww.text)); - 1 !== Uw && (Pw.prefixDisplayParts = uw.displayParts.slice(0, Uw + 1), uw.displayParts = uw.displayParts.slice(Uw + 1));
-          const Fw = uw.displayParts.findLastIndex((ww => "punctuation" === ww.kind && ")" === ww.text)); - 1 !== Fw && (Pw.suffixDisplayParts = uw.displayParts.slice(Fw), uw.displayParts = uw.displayParts.slice(0, Fw));
-          let Dw = 0,
-            ow = [];
-          for (const jw of uw.displayParts)
-            if (vU.has(jw.text) ? Dw++ : CU.has(jw.text) && Dw--, "lineBreak" !== jw.kind) {
-              if ("space" === jw.kind) {
-                if (0 === ow.length) continue;
-                ow.push({
-                  kind: "space",
-                  text: " "
-                })
-              } else ow.push(jw);
-              0 === Dw && "," === jw.text && (Pw.parameters.push({
-                displayParts: ow
-              }), ow = [])
-            } return ow.length > 0 && Pw.parameters.push({
-            displayParts: ow
-          }), Pw.documentation = uw.documentation, [{
-            pos: jw,
-            end: pw,
-            above: !0,
-            create: NU(RU(Pw))
-          }]
-        }
-        const ow = [];
-        for (const ww of uw.displayParts) ow.push({
-          str: ww.text,
-          style: {
-            color: yU.text
-          }
-        });
-        if (uw.documentation) {
-          ow.push("\n\n");
-          for (const ww of uw.documentation) ow.push({
-            str: ww.text,
-            style: {
-              color: yU.docs
-            }
-          })
-        }
-        return [{
-          pos: jw,
-          end: pw,
-          above: !0,
-          create: NU(ow)
-        }]
-      }
-    }
-    const PF = {
-      indentSize: 4,
-      tabSize: 4,
-      newLineCharacter: "\n",
-      convertTabsToSpaces: !0,
-      insertSpaceAfterCommaDelimiter: !0,
-      insertSpaceAfterSemicolonInForStatements: !0,
-      insertSpaceBeforeAndAfterBinaryOperators: !0,
-      insertSpaceAfterKeywordsInControlFlowStatements: !0,
-      insertSpaceAfterFunctionKeywordForAnonymousFunctions: !0,
-      insertSpaceBeforeFunctionParenthesis: !1,
-      insertSpaceAfterOpeningAndBeforeClosingNonemptyParenthesis: !1,
-      insertSpaceAfterOpeningAndBeforeClosingNonemptyBrackets: !1,
-      insertSpaceAfterOpeningAndBeforeClosingNonemptyBraces: !0,
-      insertSpaceAfterOpeningAndBeforeClosingTemplateStringBraces: !1,
-      insertSpaceAfterOpeningAndBeforeClosingJsxExpressionBraces: !1,
-      insertSpaceAfterTypeAssertion: !1,
-      placeOpenBraceOnNewLineForFunctions: !1,
-      placeOpenBraceOnNewLineForControlBlocks: !1,
-      semicolons: Ew().SemicolonPreference.Insert
-    };
-    const UF = uw.j.define(),
-      FF = {
-        lineNumbers: !0,
-        tabSize: 4
-      };
+	/**
+	 * Called when a vehicle is spawned by the world
+	 */
+	var onWorldSpawnVehicle: (vehicleEId: EntityId, vehicleType: MeshEntityVehicleType, x: number, y: number, z: number) => void
 
-    function DF(ww) {
-      let {
-        isLobbyCode: Pw,
-        code: Uw,
-        onChange: pw,
-        canEditCode: ew,
-        setTemporaryMessage: hw,
-        onEscape: dw,
-        showTooltips: Jw,
-        lightMode: Vw,
-        collabState: Iw,
-        onRemoteDocChange: Xw,
-        files: Nw,
-        activePath: bw,
-        pluginName: PP,
-        pluginFile: UP,
-        pluginSource: FP,
-        setActiveDocReplacer: uP,
-        showAiHints: pP,
-        canAiChangeCode: oP = ew,
-        consoleStore: KP
-      } = ww;
-      const [tP, eP] = (0, jw.useState)(null), QP = null === Iw || void 0 === Iw ? void 0 : Iw.version, hP = null === Iw || void 0 === Iw ? void 0 : Iw.clientID, EP = (0, jw.useRef)({
-        isLobbyCode: Pw,
-        files: Nw,
-        code: Uw,
-        activePath: bw
-      }), ZP = (0, jw.useRef)(Xw);
-      ZP.current = Xw;
-      const gP = (0, jw.useRef)(null),
-        WP = (0, jw.useRef)(Iw);
-      WP.current = Iw;
-      const aP = (0, jw.useRef)(null),
-        AP = (0, jw.useRef)(null),
-        lP = (0, jw.useRef)(null),
-        dP = (0, jw.useRef)(dw);
-      dP.current = dw;
-      const HP = (0, jw.useRef)(Uw);
-      HP.current = Uw;
-      const qP = (0, jw.useRef)(FP);
-      qP.current = FP;
-      const [MP] = (0, zU.v)(zU.j), [mP] = (0, zU.v)(zU.o), [BP] = (0, zU.v)(zU.r), SP = function(ww, Pw, Uw, Fw) {
-        return Uw ? `/plugin-preview/${Uw}/${null!==Fw&&void 0!==Fw?Fw:"index.ts"}` : ww ? rU(null !== Pw && void 0 !== Pw ? Pw : sw.g) : VU
-      }(Pw, bw, PP, UP);
-      (0, jw.useEffect)((() => {
-        !async function() {
-          const {
-            isLobbyCode: ww,
-            files: Pw,
-            code: Uw,
-            activePath: Fw
-          } = EP.current, Dw = {
-            allowJs: !0,
-            checkJs: !1,
-            noLib: !0,
-            strict: !1,
-            module: Ew().ModuleKind.ESNext,
-            moduleResolution: Ew().ModuleResolutionKind.Bundler,
-            target: Ew().ScriptTarget.ES2015,
-            paths: {
-              "@bloxd": ["/node_modules/@bloxd/index.d.ts"],
-              ...Object.fromEntries(Object.values(nw.g).map((ww => [ww.specifier, [ww.typesVfsPath]])))
-            }
-          }, uw = new Map, jw = [];
-          if (ww) {
-            const ww = null !== Pw && void 0 !== Pw ? Pw : {
-              [sw.g]: Uw || "\n"
-            };
-            for (const [Pw, Uw] of Object.entries(ww)) {
-              const ww = rU(Pw);
-              uw.set(ww, Uw || "\n"), jw.push(ww)
-            }
-            const Dw = rU(null !== Fw && void 0 !== Fw ? Fw : sw.g);
-            uw.has(Dw) ? uw.set(Dw, Uw || "\n") : (uw.set(Dw, Uw || "\n"), jw.push(Dw)), uw.set("/node_modules/@bloxd/index.d.ts", Kw.default), jw.push("/node_modules/@bloxd/index.d.ts");
-            for (const Pw of Object.values(nw.g)) {
-              uw.set(Pw.typesVfsPath, Pw.types), jw.push(Pw.typesVfsPath);
-              for (const [ww, Uw] of Object.entries(Pw.files)) {
-                const Fw = `/plugin-preview/${Pw.name}/${ww}`;
-                uw.set(Fw, Uw || "\n"), jw.push(Fw)
-              }
-            }
-          } else uw.set(VU, Uw || "\n"), jw.push(VU);
-          uw.set("/globals.d.ts", ww ? Lw.e : ow.c), uw.set("/lib.d.ts", tw.d), jw.push("/globals.d.ts", "/lib.d.ts");
-          const pw = Qw.c(uw),
-            ew = Qw.g(pw, jw, Ew(), Dw);
-          eP({
-            Yt: ew,
-            fsMap: uw
-          })
-        }()
-      }), []), (0, jw.useEffect)((() => {
-        var ww, Fw;
-        if (!tP || !Pw) return;
-        const {
-          Yt: Dw,
-          fsMap: uw
-        } = tP;
-        if (function(ww, Pw, Uw) {
-            const Fw = new Set;
-            for (const [Dw, uw] of Object.entries(Uw)) {
-              const Uw = rU(Dw);
-              Fw.add(Uw);
-              const jw = uw || "\n";
-              Pw.get(Uw) !== jw && (Pw.set(Uw, jw), YU(ww, Uw, jw))
-            }
-            for (const Dw of [...Pw.keys()]) "/globals.d.ts" === Dw || "/lib.d.ts" === Dw || Dw.startsWith("/node_modules/") || Dw.startsWith("/plugin-preview/") || Fw.has(Dw) || (Pw.delete(Dw), ww.getSourceFile(Dw) && ww.deleteFile(Dw))
-          }(Dw, uw, null !== Nw && void 0 !== Nw ? Nw : {
-            [sw.g]: Uw || "\n"
-          }), PP) return void YU(Dw, SP, FP || "\n");
-        const jw = null !== (ww = null === (Fw = gP.current) || void 0 === Fw ? void 0 : Fw.state.doc.toString()) && void 0 !== ww ? ww : Uw;
-        YU(Dw, SP, jw || "\n")
-      }), [Nw, bw, tP, PP, FP, SP, Uw, Pw]), (0, jw.useEffect)((() => {
-        if (!tP) return;
-        const {
-          Yt: ww
-        } = tP;
-        YU(ww, SP, (PP ? FP : Uw) || "\n")
-      }), [Uw, PP, FP, SP, tP]), (0, jw.useEffect)((() => () => {
-        AP.current && (AP.current(), AP.current = null)
-      }), []), (0, jw.useEffect)((() => (uP(((ww, Pw) => {
-        if (PP) return !1;
-        const Uw = gP.current,
-          Fw = WP.current,
-          Dw = Fw ? (0, aw.r)(Fw.docKey) : null;
-        if (!Uw || !Fw || aP.current !== Fw.clientID || ww !== Dw) return !1;
-        const uw = Uw.state.doc.toString();
-        return uw !== Pw && Uw.dispatch({
-          changes: {
-            from: 0,
-            to: uw.length,
-            insert: Pw
-          }
-        }), !0
-      })), () => {
-        gP.current = null, aP.current = null, uP(null)
-      })), [uP, PP]);
-      const iP = Pw ? PP ? null : null !== bw && void 0 !== bw ? bw : sw.g : NP.d,
-        kP = jP(gP, iP);
-      LP(gP, hw), (0, lw.i)("FormatCode", (() => {
-        if (!tP || !gP.current || PP) return;
-        const {
-          Yt: ww,
-          fsMap: Uw
-        } = tP, Fw = ww.getSourceFile(SP).getFullText();
-        let Dw = 0;
-        if (Pw && Nw)
-          for (const [Pw, pw] of Object.entries(Nw)) Pw !== (null !== bw && void 0 !== bw ? bw : sw.g) && (Dw += pw.length);
-        const uw = function(ww, Pw, Uw, Fw, Dw) {
-          const uw = ww.languageService.getFormattingEditsForDocument(Fw, PF);
-          if (!uw.length) return Hw.e.error("Code is already formatted.");
-          uw.sort(((ww, Pw) => Pw.span.start - ww.span.start));
-          let jw = ww.getSourceFile(Fw).getFullText();
-          for (const pw of uw) jw = jw.slice(0, pw.span.start) + pw.Hj + jw.slice(pw.span.start + pw.span.length);
-          return jw !== (Uw ? (0, Aw.l)(jw, Dw) : (0, Aw.k)(jw)) ? Hw.e.error("Formatting the code will go beyond the character limit.") : Hw.e.value(jw)
-        }(ww, 0, Pw, SP, Dw);
-        if (uw.isError()) return void hw({
-          message: uw.asError().message,
-          type: "warning"
-        });
-        const jw = uw.getValue();
-        jw && (gP.current.dispatch({
-          changes: {
-            from: 0,
-            to: Fw.length,
-            insert: jw
-          },
-          selection: {
-            anchor: jw.length
-          }
-        }), YU(ww, SP, jw), pw(jw))
-      }));
-      const xP = (0, jw.useMemo)((() => {
-        if (!tP) return [];
-        const {
-          Yt: ww,
-          fsMap: Uw
-        } = tP;
-        ! function(ww, Pw, Uw, Fw) {
-          if (ww.getSourceFile(Uw)) return;
-          const Dw = Fw || "\n";
-          Pw.set(Uw, Dw), ww.createFile(Uw, Dw)
-        }(ww, Uw, SP, (PP ? qP.current : HP.current) || "\n");
-        const jw = Pw && IU(PP ? null !== UP && void 0 !== UP ? UP : "index.ts" : bw),
-          pw = [(0, Dw.d)({
-            jsx: !1,
-            typescript: jw
-          }), uw.i.highest(uw.e.domEventHandlers({
-            keydown: ww => (ww.stopPropagation(), !1)
-          })), uw.i.lowest(uw.e.domEventHandlers({
-            keydown: ww => "Escape" === ww.key && (dP.current(), !0)
-          })), (0, Fw.e)({
-            override: [iU(ww, SP)],
-            addToOptions: [kU]
-          }), mw.p.fromClass(class {
-            constructor(ww) {
-              this.view = ww, this.timeout = null, this.scheduleParse()
-            }
-            update(ww) {
-              (ww.docChanged || ww.viewportChanged) && this.scheduleParse()
-            }
-            destroy() {
-              null !== this.timeout && (clearTimeout(this.timeout), this.timeout = null)
-            }
-            scheduleParse() {
-              null === this.timeout && (this.timeout = setTimeout((() => {
-                this.timeout = null;
-                const ww = this.view.viewport.to;
-                (0, Gw.ob)(this.view.state, ww) || (0, Gw.R)(this.view, ww, vw) || this.scheduleParse()
-              }), Cw))
-            }
-          }), ...wP, ...DP, uw.e.lineWrapping, uw.l.define({
-            create: bU(ww, Jw, SP),
-            update(Pw, Uw) {
-              const Fw = Uw.effects.some((ww => ww.is(UF)));
-              return Uw.docChanged || Uw.selection || Fw ? (YU(ww, SP, Uw.state.doc.toString()), bU(ww, Jw, SP)(Uw.state)) : Pw
-            },
-            provide: ww => uw.y.computeN([ww], (Pw => Pw.field(ww)))
-          }), (0, uw.u)(wF(ww, SP)), (0, gw.h)(XU(Pw, ww, SP)), uw.o.fromClass(class {
-            constructor(ww) {
-              this.view = ww, this.searchPanel = null
-            }
-            update(ww) {
-              const Pw = ww.view.dom.querySelector(".cm-search");
-              if (Pw !== this.searchPanel) {
-                if (this.searchPanel = Pw, !this.searchPanel) return;
-                this.searchPanel.addEventListener("keydown", (ww => {
-                  "Escape" === ww.key && (0, Zw.e)(this.view), ww.stopPropagation()
-                }))
-              }
-            }
-          })];
-        var ow;
-        Pw && !PP && BP && pw.push((ow = {
-          source: Sw.g,
-          now: Date.now,
-          translate: nP,
-          plainWords: sP
-        }, [fP.init((() => zP(ow))), YP(ow), GP(ow)])), pP && !PP && pw.push(FU(Pw ? null !== bw && void 0 !== bw ? bw : sw.g : NP.d, oP)), KP && !PP && pw.push(BU(Pw ? null !== bw && void 0 !== bw ? bw : sw.g : NP.d, {
-          errors: MP,
-          logs: mP
-        }, KP));
-        const Lw = WP.current;
-        if (Lw && !PP) {
-          pw.push(... function(ww, Pw, Uw, Fw, Dw) {
-            let uw = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-            const jw = (0, aw.r)(Uw),
-              pw = mw.p.fromClass(class {
-                constructor(ww) {
-                  this.view = ww, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.queuedRuns = [], this.runToken = void 0, this.subToken = zw.l.subscribe("codeCollab", (ww => {
-                    ww.docKey === jw && ww.type === aw.e.Updates && (ww.updates ? this.applyUpdates(ww.updates) : this.pull())
-                  })), this.runToken = zw.l.subscribe("codeCollabRun", (ww => {
-                    ww.docKey === jw && (this.queuedRuns.push({
-                      runId: ww.runId,
-                      queuedAt: Date.now()
-                    }), this.sendRuns())
-                  })), this.pull()
-                }
-                sendRuns() {
-                  if ((0, qw.k)(this.view.state).length > 0) return;
-                  const ww = Date.now() - Sw.d / 2;
-                  for (const {
-                      runId: Pw,
-                      queuedAt: Uw
-                    }
-                    of this.queuedRuns) Uw >= ww && fw.gameBridge.send("sendCodeCollab", {
-                    sF: aw.b.Run,
-                    aF: jw,
-                    AF: Pw
-                  });
-                  this.queuedRuns = []
-                }
-                applyUpdates(ww) {
-                  const Pw = JSON.parse(ww).map((ww => ({
-                    clientID: ww.clientID,
-                    changes: Mw.ChangeSet.fromJSON(ww.changes)
-                  })));
-                  Pw.length > 0 && (this.view.dispatch((0, qw.h)(this.view.state, Pw)), Dw && Dw(this.view.state.doc.toString())), this.clearPushState(), this.push(), this.sendRuns()
-                }
-                clearPushState() {
-                  this.pushing = !1, this.pushTimeout && (clearTimeout(this.pushTimeout), this.pushTimeout = null), this.pushDelayTimeout && (clearTimeout(this.pushDelayTimeout), this.pushDelayTimeout = null)
-                }
-                update(ww) {
-                  uw && (ww.docChanged && this.push(), this.sendCursor())
-                }
-                push() {
-                  const ww = (0, qw.k)(this.view.state);
-                  if (this.pushing || !ww.length) return;
-                  const Pw = Date.now() - this.lastPushTime;
-                  if (Pw < xw) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
-                    this.pushDelayTimeout = null, this.push()
-                  }), xw - Pw)));
-                  this.pushing = !0, this.lastPushTime = Date.now(), this.pushTimeout = setTimeout((() => {
-                    this.clearPushState(), this.push()
-                  }), iw);
-                  const Uw = (0, qw.g)(this.view.state),
-                    Dw = ww.map((ww => ({
-                      clientID: ww.clientID,
-                      changes: ww.changes.toJSON()
-                    }))),
-                    uw = JSON.stringify(Dw);
-                  uw.length <= aw.g ? fw.gameBridge.send("sendCodeCollab", {
-                    sF: aw.b.Push,
-                    aF: jw,
-                    AF: Uw,
-                    HF: uw
-                  }) : (0, Yw.postJsonWithMetricsCookiesAndJsonResponse)(`${Fw.gsUrl}/code/collab-push`, Bw.i["collab-push"].toBuffer({
-                    gameNameWithVariation: Fw.gameNameWithVariation,
-                    lobbyName: Fw.lobbyName,
-                    docKey: jw,
-                    version: Uw,
-                    updates: uw
-                  }), {
-                    retries: 0
-                  }).catch((ww => {
-                    console.error("[CodeCollab] HTTP push failed", ww)
-                  }))
-                }
-                pull() {
-                  if (this.destroyed) return;
-                  if (this.pulling) return void(this.pullPending = !0);
-                  this.pulling = !0, this.pullPending = !1;
-                  const ww = (0, qw.g)(this.view.state);
-                  (0, Yw.postJsonWithMetricsCookiesAndJsonResponse)(`${Fw.gsUrl}/code/collab-pull`, Bw.i["collab-pull"].toBuffer({
-                    gameNameWithVariation: Fw.gameNameWithVariation,
-                    lobbyName: Fw.lobbyName,
-                    docKey: jw,
-                    fromVersion: ww
-                  }), {
-                    retries: 1
-                  }).then((ww => {
-                    this.destroyed || (ww.fullDoc ? zw.l.Kt("codeCollabRejoin", {
-                      docKey: jw,
-                      doc: ww.fullDoc,
-                      version: ww.version
-                    }) : this.applyUpdates(ww.updates))
-                  })).catch((ww => {
-                    console.error("[CodeCollab] Pull failed", ww)
-                  })).finally((() => {
-                    this.pulling = !1, this.pullPending && this.pull()
-                  }))
-                }
-                sendCursor() {
-                  const ww = Date.now();
-                  if (ww - this.lastCursorSent < kw) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
-                    this.cursorTimeout = null, this.sendCursor()
-                  }), kw)));
-                  this.lastCursorSent = ww;
-                  const Pw = this.view.state.selection.main;
-                  fw.gameBridge.send("sendCodeCollab", {
-                    sF: aw.b.Cursor,
-                    aF: jw,
-                    fF: Pw.anchor,
-                    BF: Pw.head
-                  })
-                }
-                destroy() {
-                  this.destroyed = !0, zw.l.unsubscribe(this.subToken), zw.l.unsubscribe(this.runToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
-                }
-              });
-            return [(0, qw.c)({
-              startVersion: ww,
-              clientID: Pw
-            }), pw]
-          }(QP, hP, Lw.docKey, Lw.httpConfig, (ww => {
-            var Pw;
-            null === (Pw = ZP.current) || void 0 === Pw || Pw.call(ZP, ww)
-          }), ew));
-          const ww = function(ww, Pw) {
-            const Uw = (0, aw.r)(ww);
-            return {
-              extensions: [rw],
-              connect(ww) {
-                if (Pw) {
-                  const Uw = Pw.map((ww => Rw.of({
-                    playerId: ww.playerId,
-                    playerName: ww.playerName,
-                    colour: ww.colour,
-                    anchor: ww.anchor,
-                    head: ww.head,
-                    lastMoved: Date.now()
-                  })));
-                  Uw.length > 0 && ww.dispatch({
-                    effects: Uw
-                  })
-                }
-                const Fw = zw.l.subscribe("codeCollab", (Pw => {
-                    if (Pw.docKey === Uw)
-                      if (Pw.type === aw.e.RemoteCursor) ww.dispatch({
-                        effects: Rw.of({
-                          playerId: Pw.playerId,
-                          playerName: Pw.playerName,
-                          colour: Pw.colour,
-                          anchor: Pw.anchor,
-                          head: Pw.head,
-                          lastMoved: Date.now()
-                        })
-                      });
-                      else if (Pw.type === aw.e.Presence) {
-                      const Uw = JSON.parse(Pw.peers),
-                        Fw = new Set(Uw.map((ww => ww.playerId))),
-                        Dw = ww.state.field(rw),
-                        uw = [];
-                      for (const [ww] of Dw.cursors) Fw.has(ww) || uw.push(Ow.of(ww));
-                      uw.length > 0 && ww.dispatch({
-                        effects: uw
-                      })
-                    }
-                  })),
-                  Dw = setInterval((() => {
-                    ww.dom.isConnected ? ww.dispatch({
-                      effects: Tw.of(Date.now())
-                    }) : clearInterval(Dw)
-                  }), yw);
-                return () => {
-                  zw.l.unsubscribe(Fw), clearInterval(Dw)
-                }
-              }
-            }
-          }(Lw.docKey, Lw.existingCursors);
-          pw.push(...ww.extensions), lP.current = ww.connect
-        } else lP.current = null;
-        return pw
-      }), [Pw, tP, Jw, QP, hP, SP, bw, PP, UP, ew, pP, oP, MP, mP, BP, KP]);
-      if (!tP || !Iw && !PP) return (0, GU.jsx)("div", {
-        className: "CodeEditorContent",
-        children: (0, GU.jsx)(Ww.d, {})
-      });
-      const vP = PP ? `plugin-${PP}-${null!==UP&&void 0!==UP?UP:"index.ts"}` : Iw ? `collab-${Iw.clientID}` : `local-${Pw}`;
-      return (0, GU.jsx)(uw.r, {
-        value: PP ? null !== FP && void 0 !== FP ? FP : "" : Uw,
-        onChange: pw,
-        extensions: xP,
-        className: "CodeEditorContent",
-        theme: Vw ? XP : "dark",
-        editable: ew && !PP,
-        basicSetup: FF,
-        onCreateEditor: ww => {
-          var Pw;
-          gP.current = ww, aP.current = null !== (Pw = null === Iw || void 0 === Iw ? void 0 : Iw.clientID) && void 0 !== Pw ? Pw : null, kP(ww), AP.current && AP.current(), lP.current && (AP.current = lP.current(ww))
-        }
-      }, vP)
-    }
+	/**
+	 * Called when a vehicle is despawned
+	 * @param vehicleEId - The id of the vehicle despawned
+	 * @param vehicleType - The type of vehicle despawned
+	 */
+	var onVehicleDespawned: (vehicleEId: EntityId, vehicleType: MeshEntityVehicleType) => void
+
+	/**
+	 * Called when any non-player entity is deleted, after any type specific callback such as "onMobDespawned".
+	 * Not called when an item drop is picked up or expires, or when a throwable expires or hits something.
+	 * @param eId - The id of the entity deleted
+	 * @param entityType - What the entity was: for a mob, its mob type (e.g. "Draugr Zombie"), never "mob"; "Item" for an item drop
+	 */
+	var onEntityDeleted: (eId: EntityId, entityType: EntityType) => void
+
+	/**
+	 * Called when a player attacks another player
+	 * @param playerId - The id of the player attacking
+	 */
+	var onPlayerAttack: (playerId: string) => void
+
+	/**
+	 * Called when a player is damaging another player
+	 * Return "preventDamage" to prevent damage
+	 * Return number to change damage dealt to that amount
+	 * Sometimes the damager will have left the game (e.g. spikes placer);
+	 * in this case, attackingPlayer will be the damagedPlayer,
+	 * but we pass damagerDbId for use cases where it's important.
+	 */
+	var onPlayerDamagingOtherPlayer: (attackingPlayer: PlayerId, damagedPlayer: PlayerId, damageDealt: number, withItem: string, bodyPartHit: LifeformBodyPart, damagerDbId: PlayerDbId, damageInfo: DamageInfo) => number | void | "preventDamage"
+
+	/**
+	 * Called when a player is damaging a mob
+	 * Return "preventDamage" to prevent damage
+	 * Return number to change damage dealt to that amount
+	 */
+	var onPlayerDamagingMob: (playerId: PlayerId, mobId: MobId, damageDealt: number, withItem: string, damagerDbId: PlayerDbId, damageInfo: DamageInfo) => number | void | "preventDamage"
+
+	/**
+	 * Called when a mob is damaging a player
+	 * Return "preventDamage" to prevent damage
+	 * Return number to change damage dealt to that amount
+	 * @param attackingMob the id of the mob damaging the player
+	 * @param damagedPlayer the id of the player being damaged
+	 * @param damageDealt the amount of damage dealt
+	 * @param withItem the item used to attack
+	 * @param damageInfo what dealt the hit: a melee swing, an explosion, a projectile, etc.
+	 */
+	var onMobDamagingPlayer: (attackingMob: MobId, damagedPlayer: PlayerId, damageDealt: number, withItem: string, damageInfo: DamageInfo) => number | void | "preventDamage"
+
+	/**
+	 * Called when a mob is damaging another mob
+	 * Return "preventDamage" to prevent damage
+	 * Return number to change damage dealt to that amount
+	 * @param attackingMob the id of the mob attacking
+	 * @param damagedMob the id of the mob being damaged
+	 * @param damageDealt the amount of damage dealt
+	 * @param withItem the item used to attack
+	 * @param damageInfo what dealt the hit: a melee swing, an explosion, a projectile, etc.
+	 */
+	var onMobDamagingOtherMob: (attackingMob: MobId, damagedMob: MobId, damageDealt: number, withItem: string, damageInfo: DamageInfo) => number | void | "preventDamage"
+
+	/**
+	 * Called when a player is about to be killed
+	 * Return "preventDeath" to prevent the player from being killed
+	 * @param killedPlayer - The id of the player being killed
+	 * @param attackingLifeform - The optional id of the lifeform attacking the player
+	 */
+	var onAttemptKillPlayer: (killedPlayer: PlayerId, attackingLifeform?: LifeformId) => void | "preventDeath"
+
+	/**
+	 * Called when a player kills another player
+	 * Return "keepInventory" to not drop the player's inventory
+	 * @param attackingPlayer - The id of the player attacking
+	 * @param killedPlayer - The id of the player killed
+	 * @param damageDealt - The amount of damage dealt
+	 * @param withItem - The item used to attack
+	 */
+	var onPlayerKilledOtherPlayer: (attackingPlayer: string, killedPlayer: string, damageDealt: number, withItem: string) => void | "keepInventory"
+
+	/**
+	 * Called when a mob kills a player
+	 * Return "keepInventory" to not drop the player's inventory
+	 * @param attackingMob - The id of the mob attacking
+	 * @param killedPlayer - The id of the player killed
+	 * @param damageDealt - The amount of damage dealt
+	 * @param withItem - The item used to attack
+	 */
+	var onMobKilledPlayer: (attackingMob: any, killedPlayer: any, damageDealt: any, withItem: any) => void | "keepInventory"
+
+	/**
+	 * Called when a player kills a mob
+	 * Return "preventDrop" to prevent the mob from dropping items
+	 */
+	var onPlayerKilledMob: (playerId: PlayerId, mobId: MobId, damageDealt: number, withItem: string) => void | "preventDrop"
+
+	/**
+	 * Called when a mob kills another mob
+	 * Return "preventDrop" to prevent the mob from dropping items
+	 * @param attackingMob - The id of the mob attacking
+	 * @param killedMob - The id of the mob killed
+	 * @param damageDealt - The amount of damage dealt
+	 * @param withItem - The item used to attack
+	 */
+	var onMobKilledOtherMob: (attackingMob: MobId, killedMob: MobId, damageDealt: number, withItem: string) => void | "preventDrop"
+
+	/**
+	 * Called when a player is affected by a new potion effect
+	 * @param initiatorId - The id of the player who initiated the potion effect
+	 * @param targetId - The id of the player who has started being affected
+	 * @param effectName - The name of the potion effect
+	 */
+	var onPlayerPotionEffect: (initiatorId: string, targetId: string, effectName: "Damage" | "Speed" | "Damage Reduction" | "Invisible" | "Jump Boost" | "Knockback" | "Poisoned" | "Slowness" | "Weakness" | "Cleansed" | "Instant Damage" | "Health Regen" | "Healing Pulse" | "Instant Health" | "Haste" | "Shield" | "Double Jump" | "Heat Resistance" | "Thief" | "X-Ray Vision" | "Mining Yield" | "Brain Rot" | "Aura" | "Wall Climbing" | "Air Walk" | "Pickpocketer" | "Lifesteal" | "Bounciness" | "Blindness" | "Poopy" | "Glowing" | "Night Vision") => void | "preventEffect"
+
+	/**
+	 * Called before a player takes knockback from a lifeform's hit (withItem: the held item or throwable) or from an Arrow of Knockback's effect
+	 * @returns A multiplier for that knockback; anything but a finite number of 0 or more leaves it unchanged
+	 */
+	var onPlayerReceivingKnockback: (attackingId: string, knockedPlayer: string, withItem: string) => number | void
+
+	/**
+	 * Called when a player is damaging a mesh entity. A melee hit only counts on one the player's canAttack setting allows
+	 */
+	var onPlayerDamagingMeshEntity: (playerId: PlayerId, damagedId: EntityId, damageDealt: number, withItem: string) => void
+
+	/**
+	 * Called when a player breaks a mesh entity, only one the player's canAttack setting allows
+	 * @param playerId - The id of the player breaking the mesh entity
+	 * @param entityId - The id of the mesh entity being broken
+	 */
+	var onPlayerBreakMeshEntity: (playerId: PlayerId, entityId: EntityId) => void
+
+	/**
+	 * Called when a player uses a throwable item
+	 */
+	var onPlayerUsedThrowable: (playerId: PlayerId, throwableName: ThrowableItem, thrownEntityId: EntityId) => void
+
+	/**
+	 * Called when a player's thrown projectile hits the terrain
+	 */
+	var onPlayerThrowableHitTerrain: (playerId: PlayerId, throwableName: ThrowableItem, thrownEntityId: EntityId) => void
+
+	/**
+	 * Set client option \`touchscreenActionButton\` to take effect
+	 * Called when a player presses the touchscreen action button
+	 * Called for both touchDown and touchUp
+	 * @param playerId - The id of the player pressing the touchscreen action button
+	 * @param touchDown - Whether the touchscreen action button was pressed or released
+	 */
+	var onTouchscreenActionButton: (playerId: PlayerId, touchDown: boolean) => void
+
+	/**
+	 * Called when a player claims a task
+	 * @param playerId - The id of the player claiming the task
+	 * @param taskId - The id of the task being claimed
+	 * @param isPromoTask - Whether the task is a promo task
+	 * @param claimedRewards - The rewards claimed by the player
+	 */
+	var onTaskClaimed: (playerId: string, taskId: any, isPromoTask: any, claimedRewards: any) => any
+
+	/**
+	 * Called when a chunk is first loaded
+	 * API Methods that modify the chunk like setBlock cannot be used here to make
+	 * persisted changes, and will introduce client-server desync most cases,
+	 * but might have some creative uses if you know what you're doing.
+	 * For most use cases, consider using another callback e.g. tick.
+	 * @param chunkId - The id of the chunk being loaded
+	 * @param chunk - The chunk being loaded, which can be modified by this callback
+	 * For world code callbacks this value will always be null.
+	 * @param wasPersistedChunk - Whether the chunk was persisted
+	 */
+	var onChunkLoaded: (chunkId: string, chunk: LoadedChunk, wasPersistedChunk: boolean) => void
+
+	/**
+	 * Called when a player requests a chunk
+	 */
+	var onPlayerRequestChunk: (playerId: PlayerId, chunkX: number, chunkY: number, chunkZ: number, chunkId: string) => void
+
+	/**
+	 * Called when an item drop is created
+	 */
+	var onItemDropCreated: (itemEId: EntityId, itemName: string, itemAmount: number, x: number, y: number, z: number) => void
+
+	/**
+	 * Called when a player starts charging an item
+	 * @param playerId - The id of the player charging the item
+	 * @param itemName - The name of the item being charged
+	 */
+	var onPlayerStartChargingItem: (playerId: PlayerId, itemName: string) => void | "preventCharge"
+
+	/**
+	 * Called when a player finishes charging an item
+	 */
+	var onPlayerFinishChargingItem: (playerId: PlayerId, used: boolean, itemName: string, duration: number) => void
+
+	/**
+	 * Called once when a fishing hook first enters water. Coordinates are the bob's position at water entry.
+	 * Return "preventFish" to cancel, or { caughtItemName?, biteDelayMs?, qte? } to select the fish and override the rod's bite delay
+	 * and nine-second timed-click QTE. Default delays are Rusty 7–9 seconds, Sturdy 5–7, and Carbon/other rods 2–4.
+	 * The selected fish is fixed for the attempt; omitting caughtItemName uses the engine's default fish selection.
+	 */
+	var onPlayerAttemptFish: (playerId: PlayerId, rodName: string, x: number, y: number, z: number) => void | FishingAttemptOptions | "preventFish"
+
+	/**
+	 * Called after the fishing QTE succeeds and the bob/session have been removed.
+	 * Coordinates are the fishing position captured at water entry. caughtItemName is the item selected for the attempt.
+	 * Returning nothing gives one of that item, or drops it if the inventory is full.
+	 * Return "preventDrop" to suppress the default reward and award custom catches here instead.
+	 * Return "preventItemGrant" to deliver the item yourself while keeping the default catch effects.
+	 */
+	var onPlayerSucceededFishCatch: (playerId: PlayerId, rodName: string, x: number, y: number, z: number, caughtItemName: ItemName) => void | "preventDrop" | "preventItemGrant"
+
+	/**
+	 * Called after the fishing QTE fails or its time window expires, after removing the bob/session.
+	 * Coordinates are the fishing position captured at water entry. Retracting, switching rods, dying, and leaving cancel silently.
+	 * caughtItemName is the item selected for the failed attempt; no reward is given.
+	 */
+	var onPlayerFailedFishCatch: (playerId: PlayerId, rodName: string, x: number, y: number, z: number, caughtItemName: ItemName) => void
+
+	
+	var onPlayerFinishQTE: (playerId: PlayerId, qteId: QTERequestId, result: boolean) => void
+
+	/**
+	 * Called when a player opens or closes the shop menu
+	 * @param playerId - The id of the player whose shop menu changed
+	 * @param isOpen - Whether the shop menu is now open
+	 */
+	var onPlayerToggledShopMenu: (playerId: PlayerId, isOpen: boolean) => void
+
+	/** Called after a player plays an emote from the emote wheel. */
+	var onPlayerPlayedEmote: (playerId: PlayerId, emoteId: string) => void
+
+	/**
+	 * Called when a player enters a vehicle
+	 * @param playerId - The id of the player that entered the vehicle
+	 * @param vehicleType - The type of the vehicle
+	 * @param vehicleEId - The id of the vehicle
+	 */
+	var onPlayerEnteredVehicle: (playerId: PlayerId, vehicleType: MeshEntityVehicleType, vehicleEId: EntityId) => void
+
+	/**
+	 * Called when a player exits a vehicle
+	 * @param playerId - The id of the player that exited the vehicle
+	 * @param vehicleType - The type of the vehicle
+	 * @param vehicleEId - The id of the vehicle
+	 */
+	var onPlayerExitedVehicle: (playerId: PlayerId, vehicleType: MeshEntityVehicleType, vehicleEId: EntityId) => void
+
+	/**
+	 * Called after a player successfully buys a shop item
+	 * @param playerId - The id of the player that bought the item
+	 * @param categoryKey - The shop category key
+	 * @param itemKey - The shop item key
+	 * @param item - The resolved shop item (with per-player overrides applied, internal properties stripped)
+	 * @param userInput - The user input provided, if the item has a userInput config
+	 */
+	var onPlayerBoughtShopItem: (playerId: PlayerId, categoryKey: ShopCategoryKey, itemKey: ShopItemKey, item: BoughtShopItem, userInput?: string) => void
+
+	/**
+	 * Called when a player presses a custom button
+	 * @param playerId - The id of the player pressing the button
+	 * @param buttonId - The id of the button pressed
+	 */
+	var onPlayerPressedButton: (playerId: PlayerId, buttonId: string) => void
+
+	/**
+	 * Called when a player releases a custom button
+	 * @param playerId - The id of the player releasing the button
+	 * @param buttonId - The id of the button released
+	 */
+	var onPlayerReleasedButton: (playerId: PlayerId, buttonId: string) => void
+
+	/**
+	 * Called when a player responds to a UI request.
+	 *
+	 * @param playerId - The id of the player responding to the UI request.
+	 * @param id - The id of the UI request.
+	 * @param response - The response to the UI request.
+	 */
+	var onUiRequestResponded: (playerId: PlayerId, id: UiRequestId, response: boolean) => void
+
+	/**
+	 * Called when a player has paid for one of your game's products through \`api.promptProductPurchase\`, while they are still in your game: give them what they bought here. Called once per purchase; \`onPurchasePromptClosed\` follows.
+	 *
+	 * @param playerId - The player who bought it
+	 * @param productId - The product's ID for World Code
+	 * @param promptId - The id \`api.promptProductPurchase\` returned
+	 * @param isTest - A test purchase, in the world you export your game from: nothing was charged
+	 */
+	var onPlayerProductPurchased: (playerId: PlayerId, productId: string, promptId: string, isTest: boolean) => void
+
+	/**
+	 * Called when a player becomes or stops being a member of one of your game's memberships. Give members their perks here. It is called only while the player is in your game, at these times:
+	 * - after \`onPlayerJoin\`, once for each membership they have, and again for each when your code restarts.
+	 * - when they join one through \`api.promptMembershipPurchase\`, before \`onPurchasePromptClosed\`. A join can still go through when the prompt ended "failed". If they left the game before it went through, it comes when they next join.
+	 * - with \`isActive\` false when one ends while they are here, usually within seconds.
+	 *
+	 * A membership ends when:
+	 * - the player ends it in My MemberCores, which they can do once its 30-day lock is over.
+	 * - their MemberCore plan ends. This can be an hour or more after their paid time is up.
+	 * - their plan moves to a smaller one that doesn't cover it.
+	 * - their plan is refunded.
+	 *
+	 * A membership doesn't end when you stop selling it, Bloxd takes it off sale, you unpublish your game or you can't sell. Members keep it. In the first three cases, or if Bloxd takes away your right to sell, they can end it straight away, before its 30-day lock is over.
+	 *
+	 * A test membership, joined in the world you export your game from, ends the second time its player leaves, so you can check its perks come back when they rejoin. It also ends if they don't rejoin within a day.
+	 *
+	 * This isn't called when a player leaves, even for a test membership. It isn't called either when a membership ends while they are away, or if its end call is missed: it just isn't announced at their next join. So never save who is a member: give perks only from this callback or \`api.getPlayerMemberships\`.
+	 *
+	 * \`\`\`js
+	 * onPlayerMembershipChanged = (playerId, membershipId, isActive, isTest) => {
+	 *   if (membershipId !== "vip") {
+	 *     return
+	 *   }
+	 *   // For this visit only: never save who is a member
+	 *   api.setClientOption(playerId, "speedMultiplier", isActive ? 1.5 : 1)
+	 *   if (!isActive) {
+	 *     api.sendMessage(playerId, "Your VIP membership has ended.")
+	 *   }
+	 * }
+	 * \`\`\`
+	 *
+	 * @param playerId - The player
+	 * @param membershipId - The membership's ID for World Code
+	 * @param isActive - Whether they are a member now
+	 * @param isTest - A test membership, joined in the world you export your game from: it uses no MemberCores and ends the second time its player leaves
+	 */
+	var onPlayerMembershipChanged: (playerId: PlayerId, membershipId: string, isActive: boolean, isTest: boolean) => void
+
+	/**
+	 * Called once for every purchase prompt when it ends, after \`onPlayerProductPurchased\` or \`onPlayerMembershipChanged\` for a purchase, and after \`onPlayerLeave\` for a prompt still open when its player leaves. Not called for prompts open when the game resets.
+	 *
+	 * \`\`\`js
+	 * onPurchasePromptClosed = (playerId, promptId, outcome) => {
+	 *   if (outcome === "purchased") {
+	 *     api.playSound(playerId, "levelup", 0.6, 1)
+	 *   }
+	 * }
+	 * \`\`\`
+	 *
+	 * @param playerId - The player who was prompted
+	 * @param promptId - The id the prompt method returned
+	 * @param outcome - "purchased"; "declined" (closed it); "failed" (not charged, or refunded; a membership may still join); "unavailable" (not charged, or refunded: it went off sale or changed price, they're a member already, they were prompted too often, or your code no longer defines onPlayerProductPurchased or onPlayerMembershipChanged); "left" (left the game first)
+	 */
+	var onPurchasePromptClosed: (playerId: PlayerId, promptId: string, outcome: CreatorPurchasePromptOutcome) => void
+
+	/**
+	 * Called every so often.
+	 * You should save custom db values/s3 objects here.
+	 * Persisted items ARE saved on graceful shutdown (e.g. uncaught error, update, etc),
+	 * but this helps prevent large data-loss on non-graceful shutdowns.
+	 */
+	var doPeriodicSave: () => void
+
+	/** Load another world-code file by relative path (./ or ../).
+	 * Does not work at runtime - Code is bundled before being run.
+	 * index.js/index.ts cannot be required: they hold the callbacks the engine runs.
+	 * No typing is available for the required file — use \`import\` and \`export\` syntax for full typing support.
+	 */
+	function require(id: string): any
+}
+
+export {}
+`
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

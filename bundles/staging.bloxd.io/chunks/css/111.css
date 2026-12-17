@@ -21,6 +21,10 @@
   width: calc(100% + var(--notchRight))
 }
 
+.FullScreenMenu.FullScreenMenuClearFoot {
+  padding-bottom: calc(var(--notchBottom) + var(--menuFootClear, 0px))
+}
+
 .TabbedMenu {
   --tabbedMenuCornerClear: calc(var(--menuCornerBottom) - var(--notchTop));
   align-self: stretch;
@@ -84,13 +88,22 @@
   padding: var(--notchTop) 0 var(--notchBottom)
 }
 
+.TabbedMenu.TabbedMenuTabsInBar,
+.TabbedMenu.TabbedMenuUnderBar {
+  --tabbedMenuCornerClear: 0px
+}
+
+.TabbedMenu.TabbedMenuTabsInBar .TabbedMenuContent,
+.TabbedMenu.TabbedMenuUnderBar .TabbedMenuContent {
+  padding-top: 0
+}
+
 .TabbedMenu.TabbedMenuTabsInBar {
-  --tabbedMenuCornerClear: 0px;
   padding-left: var(--notchLeft)
 }
 
-.TabbedMenu.TabbedMenuTabsInBar .TabbedMenuContent {
-  padding-top: 0
+.TabbedMenu.TabbedMenuUnderBar .TabbedMenuSide .TabbedMenuTabs {
+  padding-top: 1rem
 }
 
 .MenuBarTabs {
@@ -119,16 +132,13 @@
   align-items: center;
   box-shadow: inset 0 -.2rem 0 #d2d2d2;
   color: #fff;
+  cursor: pointer;
   display: flex;
   font-weight: 800;
   justify-content: center;
   min-width: 4em;
   padding: 0 1.2em;
   transition: background-color .12s, color .12s, box-shadow .12s
-}
-
-.MenuBarTabs .SegmentedToggle .SegmentedToggleOption:not(:first-child) {
-  border-left: none
 }
 
 @media(hover:hover) {
@@ -156,14 +166,20 @@
 .MenuBarTabs .SegmentedToggle .SegmentedToggleOption.SegmentedToggleOptionSelected {
   background-color: #3c4b68;
   box-shadow: inset 0 -.3rem 0 #ffb914;
-  color: #ffb914
+  color: #ffb914;
+  cursor: default
 }
 
-.MenuBarTabs .SegmentedToggle .SegmentedToggleOption:active {
+.MenuBarTabs .SegmentedToggle .SegmentedToggleOption:active,
+.MenuBarTabs .SegmentedToggle .SegmentedToggleOption[data-pressing] {
   background-color: #2d384e;
   box-shadow: inset 0 -.3rem 0 #ffb914;
   color: #ffb914;
   transition: none
+}
+
+.MenuBarTabs .SegmentedToggle .SegmentedToggleOption:not(:first-child) {
+  border-left: none
 }
 
 @media(max-width:600px) {
@@ -260,9 +276,12 @@
 
 @media(max-width:600px), (orientation:portrait) {
   .MenuPageLeave.MenuPageLeaveInBar .LeaveLobbyText {
+    border: 0;
     clip-path: inset(50%);
     height: 1px;
+    margin: -1px;
     overflow: hidden;
+    padding: 0;
     position: absolute;
     white-space: nowrap;
     width: 1px
@@ -365,6 +384,82 @@
   }
 }
 
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup {
+  display: flex;
+  gap: .5rem;
+  max-height: 75vh;
+  max-width: 55rem;
+  min-width: 40rem;
+  text-align: left
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicPopupBody {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  overflow-y: auto
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicPopupSubtitle {
+  color: #d2d2d2;
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 1rem 0 0
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicPopupSubtitle.Hidden {
+  display: none
+}
+
+.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicPopupSchematicListContainer {
+  --boxEdgeColour: #2e3a66;
+  border-width: 2px;
+  box-sizing: border-box;
+  overflow-y: auto;
+  padding: .5rem;
+  width: 100%
+}
+
+.SchematicImageContainer {
+  align-items: center;
+  display: flex;
+  font-size: 2rem;
+  height: 100%;
+  justify-content: center;
+  left: 0;
+  top: 0;
+  width: 100%;
+  z-index: 1
+}
+
+.SchematicImageContainer .LogoLoaderOuter {
+  border-color: #a4a4a4 #f6f6f6 #f6f6f6
+}
+
+.SchematicImageContainer .SchematicImage {
+  background-position: 50%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%
+}
+
+.SchematicImageContainer .SchematicImage.SchematicImageFadeIn {
+  animation-duration: .3s;
+  animation-fill-mode: backwards;
+  animation-iteration-count: 1;
+  animation-name: fadeIn;
+  isolation: isolate
+}
+
+.SchematicImageContainer .SchematicImageError {
+  color: #d2d2d2;
+  opacity: .4
+}
+
 .SettingsMenu {
   box-sizing: border-box;
   display: flex;
@@ -372,12 +467,12 @@
   flex-direction: column;
   min-height: 0;
   overflow-y: auto;
-  padding: 2rem
+  padding: 2rem 2rem calc(2rem + var(--menuFootClear, 0px))
 }
 
 @media(max-height:500px), (max-width:700px), (orientation:portrait) {
   .SettingsMenu {
-    padding: 1rem
+    padding: 1rem 1rem calc(1rem + var(--menuFootClear, 0px))
   }
 }
 
@@ -927,6 +1022,15 @@
   font-size: max(1.3rem, 18px)
 }
 
+.CrosshairPressSwap {
+  left: 0;
+  pointer-events: none;
+  position: fixed;
+  top: 0;
+  will-change: opacity;
+  z-index: 1
+}
+
 .GunCrosshairWrapper {
   transition: opacity .2s
 }
@@ -1223,82 +1327,6 @@
   50% {
     opacity: .3
   }
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup {
-  display: flex;
-  gap: .5rem;
-  max-height: 75vh;
-  max-width: 55rem;
-  min-width: 40rem;
-  text-align: left
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicPopupBody {
-  display: flex;
-  flex-direction: column;
-  gap: .5rem;
-  overflow-y: auto
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicPopupSubtitle {
-  color: #d2d2d2;
-  font-size: 1rem;
-  font-weight: 700;
-  margin: 1rem 0 0
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicPopupSubtitle.Hidden {
-  display: none
-}
-
-.MiddleScreenPopupBackground .MiddleScreenPopup.SchematicPopup .SchematicPopupSchematicListContainer {
-  --boxEdgeColour: #2e3a66;
-  border-width: 2px;
-  box-sizing: border-box;
-  overflow-y: auto;
-  padding: .5rem;
-  width: 100%
-}
-
-.SchematicImageContainer {
-  align-items: center;
-  display: flex;
-  font-size: 2rem;
-  height: 100%;
-  justify-content: center;
-  left: 0;
-  top: 0;
-  width: 100%;
-  z-index: 1
-}
-
-.SchematicImageContainer .LogoLoaderOuter {
-  border-color: #a4a4a4 #f6f6f6 #f6f6f6
-}
-
-.SchematicImageContainer .SchematicImage {
-  background-position: 50%;
-  background-repeat: no-repeat;
-  background-size: cover;
-  height: 100%;
-  left: 0;
-  position: absolute;
-  top: 0;
-  width: 100%
-}
-
-.SchematicImageContainer .SchematicImage.SchematicImageFadeIn {
-  animation-duration: .3s;
-  animation-fill-mode: backwards;
-  animation-iteration-count: 1;
-  animation-name: fadeIn;
-  isolation: isolate
-}
-
-.SchematicImageContainer .SchematicImageError {
-  color: #d2d2d2;
-  opacity: .4
 }
 
 @keyframes rainbowShimmer {

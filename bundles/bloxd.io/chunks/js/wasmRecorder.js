@@ -1,413 +1,413 @@
 export const id = 94;
 export const ids = [94];
 export const modules = {
-  66239: (ww, Pw, Uw) => {
-    ww.exports = Uw.p + "static/media/bloxd_wasm_recorder_bg.74842d81da1f4f228258.wasm"
+  66452: (OO, DO, MO) => {
+    OO.exports = MO.p + "static/media/bloxd_wasm_recorder_bg.9a28d6e2ad3be7a59ec1.wasm"
   },
-  66232: (ww, Pw, Uw) => {
-    Uw.r(Pw), Uw.d(Pw, {
-      BloxdRecorderWasmError: () => xw,
-      RECORDER_MODULE_ID: () => kw,
-      loadRecorderModule: () => Cw,
-      markRecorderTrapped: () => Rw,
-      prefetchRecorderModule: () => yw,
-      recorderMemoryBytes: () => Tw,
-      unloadRecorderModule: () => Ow
+  66449: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      BloxdRecorderWasmError: () => dO,
+      RECORDER_MODULE_ID: () => lO,
+      loadRecorderModule: () => rO,
+      markRecorderTrapped: () => JO,
+      prefetchRecorderModule: () => cO,
+      recorderMemoryBytes: () => mO,
+      unloadRecorderModule: () => BO
     });
-    var Fw = {};
-    Uw.r(Fw), Uw.d(Fw, {
-      PUw: () => Dw,
-      fe: () => Yw,
-      VP: () => uw,
-      default: () => zw,
-      initSync: () => Bw,
-      FD: () => jw,
-      Yww: () => pw,
-      IPw: () => ow
+    var TO = {};
+    MO.r(TO), MO.d(TO, {
+      cDO: () => SO,
+      pg: () => WO,
+      ID: () => HO,
+      default: () => YO,
+      initSync: () => iO,
+      FD: () => IO,
+      xOO: () => uO,
+      lDO: () => kO
     });
-    class Dw {
+    class SO {
       __destroy_into_raw() {
-        this.__wbg_generation !== Kw && ew("PUw");
-        const ww = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, Qw.unregister(this), ww
+        this.__wbg_generation !== QO && gO("cDO");
+        const OO = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, zO.unregister(this), OO
       }
       free() {
-        if (this.__wbg_generation !== Kw) return void(this.__wbg_ptr = 0);
-        const ww = this.__destroy_into_raw();
-        Mw.Z52D(ww, 0)
+        if (this.__wbg_generation !== QO) return void(this.__wbg_ptr = 0);
+        const OO = this.__destroy_into_raw();
+        jO.Sex6(OO, 0)
       }
       busy() {
-        this.__wbg_generation !== Kw && ew("PUw");
-        return 0 !== Mw.Au7N(this.__wbg_ptr)
+        this.__wbg_generation !== QO && gO("cDO");
+        return 0 !== jO.NegP(this.__wbg_ptr)
       }
-      command(ww, Pw) {
-        this.__wbg_generation !== Kw && ew("PUw");
-        return 0 !== Mw.gn1N(this.__wbg_ptr, ww, Pw)
+      command(OO, DO) {
+        this.__wbg_generation !== QO && gO("cDO");
+        return 0 !== jO.zJTq(this.__wbg_ptr, OO, DO)
       }
-      XPw(ww) {
-        this.__wbg_generation !== Kw && ew("PUw");
-        return Mw.XSFu(this.__wbg_ptr, ww) >>> 0
+      dDO(OO) {
+        this.__wbg_generation !== QO && gO("cDO");
+        return jO.KDQU(this.__wbg_ptr, OO) >>> 0
       }
-      rPw() {
-        this.__wbg_generation !== Kw && ew("PUw"), Mw.o7CN(this.__wbg_ptr)
+      NDO() {
+        this.__wbg_generation !== QO && gO("cDO"), jO.LEIO(this.__wbg_ptr)
       }
-      VPw() {
-        this.__wbg_generation !== Kw && ew("PUw");
-        return Mw.E33P(this.__wbg_ptr) >>> 0
+      fDO() {
+        this.__wbg_generation !== QO && gO("cDO");
+        return jO.M0V8(this.__wbg_ptr) >>> 0
       }
-      JPw() {
-        this.__wbg_generation !== Kw && ew("PUw");
-        return Mw.VWDc(this.__wbg_ptr)
+      WDO() {
+        this.__wbg_generation !== QO && gO("cDO");
+        return jO.kMFT(this.__wbg_ptr)
       }
-      bPw() {
-        this.__wbg_generation !== Kw && ew("PUw");
-        return Mw.OpL4(this.__wbg_ptr) >>> 0
+      hDO() {
+        this.__wbg_generation !== QO && gO("cDO");
+        return jO.xBcX(this.__wbg_ptr) >>> 0
       }
-      wUw() {
-        this.__wbg_generation !== Kw && ew("PUw");
-        return Mw.ZYfw(this.__wbg_ptr) >>> 0
+      rDO() {
+        this.__wbg_generation !== QO && gO("cDO");
+        return jO.pEL0(this.__wbg_ptr) >>> 0
       }
-      feed(ww) {
-        this.__wbg_generation !== Kw && ew("PUw");
-        return Mw.jbsG(this.__wbg_ptr, ww) >>> 0
+      feed(OO) {
+        this.__wbg_generation !== QO && gO("cDO");
+        return jO.IOA6(this.__wbg_ptr, OO) >>> 0
       }
       constructor() {
-        const ww = Mw.ULVR();
-        return this.__wbg_ptr = ww, this.__wbg_generation = Kw, Qw.register(this, this.__wbg_ptr, this), this
+        const OO = jO.rp09();
+        return this.__wbg_ptr = OO, this.__wbg_generation = QO, zO.register(this, this.__wbg_ptr, this), this
       }
-      NPw() {
-        this.__wbg_generation !== Kw && ew("PUw");
-        return Mw.QaMh(this.__wbg_ptr) >>> 0
+      qDO() {
+        this.__wbg_generation !== QO && gO("cDO");
+        return jO.PqK7(this.__wbg_ptr) >>> 0
       }
-      YFw() {
-        this.__wbg_generation !== Kw && ew("PUw");
-        return Mw.Yfaa(this.__wbg_ptr) >>> 0
+      sTO() {
+        this.__wbg_generation !== QO && gO("cDO");
+        return jO.A0RZ(this.__wbg_ptr) >>> 0
       }
-      TPw(ww, Pw, Uw) {
-        this.__wbg_generation !== Kw && ew("PUw");
-        return 0 !== Mw.sg3I(this.__wbg_ptr, ww, Pw, Uw)
+      YDO(OO, DO, MO) {
+        this.__wbg_generation !== QO && gO("cDO");
+        return 0 !== jO.cQ0G(this.__wbg_ptr, OO, DO, MO)
       }
-      stage(ww) {
-        this.__wbg_generation !== Kw && ew("PUw");
-        return Mw.vUZs(this.__wbg_ptr, ww) >>> 0
+      stage(OO) {
+        this.__wbg_generation !== QO && gO("cDO");
+        return jO.OQT1(this.__wbg_ptr, OO) >>> 0
       }
       step() {
-        this.__wbg_generation !== Kw && ew("PUw");
-        return Mw.veUL(this.__wbg_ptr) >>> 0
+        this.__wbg_generation !== QO && gO("cDO");
+        return jO.nSQa(this.__wbg_ptr) >>> 0
       }
     }
 
-    function uw(ww, Pw) {
-      const Uw = function(ww, Pw, Uw) {
-          if (void 0 === Uw) {
-            const Uw = dw.encode(ww),
-              Fw = Pw(Uw.length, 1) >>> 0;
-            return gw().subarray(Fw, Fw + Uw.length).set(Uw), mw = Uw.length, Fw
+    function HO(OO, DO) {
+      const MO = function(OO, DO, MO) {
+          if (void 0 === MO) {
+            const MO = sO.encode(OO),
+              TO = DO(MO.length, 1) >>> 0;
+            return XO().subarray(TO, TO + MO.length).set(MO), eO = MO.length, TO
           }
-          let Fw = ww.length,
-            Dw = Pw(Fw, 1) >>> 0;
-          const uw = gw();
-          let jw = 0;
-          for (; jw < Fw; jw++) {
-            const Pw = ww.charCodeAt(jw);
-            if (Pw > 127) break;
-            uw[Dw + jw] = Pw
+          let TO = OO.length,
+            SO = DO(TO, 1) >>> 0;
+          const HO = XO();
+          let IO = 0;
+          for (; IO < TO; IO++) {
+            const DO = OO.charCodeAt(IO);
+            if (DO > 127) break;
+            HO[SO + IO] = DO
           }
-          if (jw !== Fw) {
-            0 !== jw && (ww = ww.slice(jw)), Dw = Uw(Dw, Fw, Fw = jw + 3 * ww.length, 1) >>> 0;
-            const Pw = gw().subarray(Dw + jw, Dw + Fw);
-            jw += dw.encodeInto(ww, Pw).written, Dw = Uw(Dw, Fw, jw, 1) >>> 0
+          if (IO !== TO) {
+            0 !== IO && (OO = OO.slice(IO)), SO = MO(SO, TO, TO = IO + 3 * OO.length, 1) >>> 0;
+            const DO = XO().subarray(SO + IO, SO + TO);
+            IO += sO.encodeInto(OO, DO).written, SO = MO(SO, TO, IO, 1) >>> 0
           }
-          return mw = jw, Dw
-        }(ww, Mw.kLVs, Mw.wH19),
-        Fw = mw,
-        Dw = Mw.RsRm(Uw, Fw, Pw);
-      if (Dw[1]) throw sw(Dw[0])
+          return eO = IO, SO
+        }(OO, jO.MkD3, jO.tf9A),
+        TO = eO,
+        SO = jO.eKUC(MO, TO, DO);
+      if (SO[1]) throw CO(SO[0])
     }
 
-    function jw() {
-      Mw.RbAV()
+    function IO() {
+      jO.fO3l()
     }
 
-    function pw() {
-      return Mw.Asrf() >>> 0
+    function uO() {
+      return jO.fLKe() >>> 0
     }
 
-    function ow() {
-      return sw(Mw.UOep())
+    function kO() {
+      return CO(jO.F3y1())
     }
 
-    function Lw() {
+    function aO() {
       return {
         __proto__: null,
-        yYYR: {
+        WdNJ: {
           __proto__: null,
-          tWiM: function(ww, Pw) {
-            return hw(Error(Ew(ww, Pw)))
+          nFDl: function(OO, DO) {
+            return EO(Error(PO(OO, DO)))
           },
-          qJqZ: function() {
-            return hw(Mw.memory)
+          o43o: function() {
+            return EO(jO.memory)
           },
-          b2fo: function(ww, Pw) {
-            throw new Error(Ew(ww, Pw))
+          wt6h: function(OO, DO) {
+            throw new Error(PO(OO, DO))
           },
-          LnKw: function(ww, Pw) {
-            console.error(Ew(ww, Pw))
+          Yvsy: function(OO, DO) {
+            console.error(PO(OO, DO))
           },
-          ThZR: function() {
+          GDaV: function() {
             return performance.now()
           }
         }
       }
     }
-    Symbol.dispose && (Dw.prototype[Symbol.dispose] = Dw.prototype.free);
-    let Kw = 0;
+    Symbol.dispose && (SO.prototype[Symbol.dispose] = SO.prototype.free);
+    let QO = 0;
 
-    function tw(ww) {
+    function LO(OO) {
       if ("undefined" === typeof FinalizationRegistry) return {
         register: () => {},
         unregister: () => {}
       };
-      const Pw = Kw;
-      return new FinalizationRegistry((Uw => {
-        Pw === Kw && void 0 !== Mw && ww(Uw)
+      const DO = QO;
+      return new FinalizationRegistry((MO => {
+        DO === QO && void 0 !== jO && OO(MO)
       }))
     }
 
-    function ew(ww) {
-      throw new Error(`@bloxd/wasm: bloxd_wasm_recorder's ${ww} was used after its instance was recycled (__wbg_reset)`)
+    function gO(OO) {
+      throw new Error(`@bloxd/wasm: bloxd_wasm_recorder's ${OO} was used after its instance was recycled (__wbg_reset)`)
     }
-    let Qw = tw((ww => Mw.Z52D(ww, 1)));
+    let zO = LO((OO => jO.Sex6(OO, 1)));
 
-    function hw(ww) {
-      nw === Ww.length && Ww.push(Ww.length + 1);
-      const Pw = nw;
-      return nw = Ww[Pw], Ww[Pw] = ww, Pw
+    function EO(OO) {
+      wO === pO.length && pO.push(pO.length + 1);
+      const DO = wO;
+      return wO = pO[DO], pO[DO] = OO, DO
     }
 
-    function Ew(ww, Pw) {
-      return function(ww, Pw) {
-        lw += Pw, lw >= Aw && (aw = new TextDecoder("utf-8", {
+    function PO(OO, DO) {
+      return function(OO, DO) {
+        UO += DO, UO >= KO && (ZO = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), aw.decode(), lw = Pw);
-        return aw.decode(gw().subarray(ww, ww + Pw))
-      }(ww >>> 0, Pw)
+        }), ZO.decode(), UO = DO);
+        return ZO.decode(XO().subarray(OO, OO + DO))
+      }(OO >>> 0, DO)
     }
-    let Zw = null;
+    let xO = null;
 
-    function gw() {
-      return null !== Zw && 0 !== Zw.byteLength || (Zw = new Uint8Array(Mw.memory.buffer)), Zw
+    function XO() {
+      return null !== xO && 0 !== xO.byteLength || (xO = new Uint8Array(jO.memory.buffer)), xO
     }
-    let Ww = new Array(1024).fill(void 0);
-    Ww.push(void 0, null, !0, !1);
-    let nw = Ww.length;
+    let pO = new Array(1024).fill(void 0);
+    pO.push(void 0, null, !0, !1);
+    let wO = pO.length;
 
-    function sw(ww) {
-      const Pw = function(ww) {
-        return Ww[ww]
-      }(ww);
-      return function(ww) {
-        ww < 1028 || (Ww[ww] = nw, nw = ww)
-      }(ww), Pw
+    function CO(OO) {
+      const DO = function(OO) {
+        return pO[OO]
+      }(OO);
+      return function(OO) {
+        OO < 1028 || (pO[OO] = wO, wO = OO)
+      }(OO), DO
     }
-    let aw = new TextDecoder("utf-8", {
+    let ZO = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    aw.decode();
-    const Aw = 2146435072;
-    let lw = 0;
-    const dw = new TextEncoder;
-    "encodeInto" in dw || (dw.encodeInto = function(ww, Pw) {
-      const Uw = dw.encode(ww);
-      return Pw.set(Uw), {
-        read: ww.length,
-        written: Uw.length
+    ZO.decode();
+    const KO = 2146435072;
+    let UO = 0;
+    const sO = new TextEncoder;
+    "encodeInto" in sO || (sO.encodeInto = function(OO, DO) {
+      const MO = sO.encode(OO);
+      return DO.set(MO), {
+        read: OO.length,
+        written: MO.length
       }
     });
-    let Hw, qw, Mw, mw = 0;
+    let AO, RO, jO, eO = 0;
 
-    function fw(ww, Pw) {
-      return qw = ww, Mw = ww.exports, Hw = Pw, Zw = null, Mw.Uh7c(), Mw
+    function yO(OO, DO) {
+      return RO = OO, jO = OO.exports, AO = DO, xO = null, jO.znfn(), jO
     }
 
-    function Bw(ww) {
-      if (void 0 !== Mw) return Mw;
-      void 0 !== ww && (Object.getPrototypeOf(ww) === Object.prototype ? ({
-        module: ww
-      } = ww) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const Pw = Lw();
-      ww instanceof WebAssembly.Module || (ww = new WebAssembly.Module(ww));
-      return fw(new WebAssembly.Instance(ww, Pw), ww)
+    function iO(OO) {
+      if (void 0 !== jO) return jO;
+      void 0 !== OO && (Object.getPrototypeOf(OO) === Object.prototype ? ({
+        module: OO
+      } = OO) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const DO = aO();
+      OO instanceof WebAssembly.Module || (OO = new WebAssembly.Module(OO));
+      return yO(new WebAssembly.Instance(OO, DO), OO)
     }
-    async function zw(ww) {
-      if (void 0 !== Mw) return Mw;
-      void 0 !== ww && (Object.getPrototypeOf(ww) === Object.prototype ? ({
-        module_or_path: ww
-      } = ww) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const Pw = Lw();
-      ("string" === typeof ww || "function" === typeof Request && ww instanceof Request || "function" === typeof URL && ww instanceof URL) && (ww = fetch(ww));
+    async function YO(OO) {
+      if (void 0 !== jO) return jO;
+      void 0 !== OO && (Object.getPrototypeOf(OO) === Object.prototype ? ({
+        module_or_path: OO
+      } = OO) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const DO = aO();
+      ("string" === typeof OO || "function" === typeof Request && OO instanceof Request || "function" === typeof URL && OO instanceof URL) && (OO = fetch(OO));
       const {
-        instance: Uw,
-        module: Fw
-      } = await async function(ww, Pw) {
-        if ("function" === typeof Response && ww instanceof Response) {
-          if (!ww.ok) throw new Error(`failed to fetch Wasm: ${ww.status} ${ww.statusText} fetching '${ww.url}'`);
+        instance: MO,
+        module: TO
+      } = await async function(OO, DO) {
+        if ("function" === typeof Response && OO instanceof Response) {
+          if (!OO.ok) throw new Error(`failed to fetch Wasm: ${OO.status} ${OO.statusText} fetching '${OO.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(ww, Pw)
-          } catch (Uw) {
-            if (! function(ww) {
-                switch (ww) {
+            return await WebAssembly.instantiateStreaming(OO, DO)
+          } catch (MO) {
+            if (! function(OO) {
+                switch (OO) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(ww.type) || "application/wasm" === ww.headers.get("Content-Type")) throw Uw;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", Uw)
+              }(OO.type) || "application/wasm" === OO.headers.get("Content-Type")) throw MO;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", MO)
           }
-          const Fw = await ww.arrayBuffer();
-          return await WebAssembly.instantiate(Fw, Pw)
+          const TO = await OO.arrayBuffer();
+          return await WebAssembly.instantiate(TO, DO)
         } {
-          const Uw = await WebAssembly.instantiate(ww, Pw);
-          return Uw instanceof WebAssembly.Instance ? {
-            instance: Uw,
-            module: ww
-          } : Uw
+          const MO = await WebAssembly.instantiate(OO, DO);
+          return MO instanceof WebAssembly.Instance ? {
+            instance: MO,
+            module: OO
+          } : MO
         }
-      }(await ww, Pw);
-      return fw(Uw, Fw)
+      }(await OO, DO);
+      return yO(MO, TO)
     }
 
-    function Yw() {
-      Mw = void 0, qw = void 0, Zw = null, Ww = new Array(1024).fill(void 0), Ww.push(void 0, null, !0, !1), nw = Ww.length, Kw++, Qw = tw((ww => Mw.Z52D(ww, 1)))
+    function WO() {
+      jO = void 0, RO = void 0, xO = null, pO = new Array(1024).fill(void 0), pO.push(void 0, null, !0, !1), wO = pO.length, QO++, zO = LO((OO => jO.Sex6(OO, 1)))
     }
-    var Sw = Uw(3395),
-      iw = Uw(9644);
-    const kw = 2;
-    class xw extends Error {
+    var fO = MO(3338),
+      NO = MO(10066);
+    const lO = 2;
+    class dO extends Error {
       stage;
-      constructor(ww, Pw) {
-        super((0, Sw.t)(ww, Pw), {
-          cause: Pw
-        }), this.name = "BloxdRecorderWasmError", this.stage = ww
+      constructor(OO, DO) {
+        super((0, fO.B)(OO, DO), {
+          cause: DO
+        }), this.name = "BloxdRecorderWasmError", this.stage = OO
       }
     }
-    let Gw = null;
-    const vw = function(ww) {
-      let Pw = null,
-        Uw = null,
-        Fw = null,
-        Dw = null;
-      const uw = async () => {
-        let Uw = null;
+    let qO = null;
+    const hO = function(OO) {
+      let DO = null,
+        MO = null,
+        TO = null,
+        SO = null;
+      const HO = async () => {
+        let MO = null;
         try {
-          return Uw = Pw ??= (0, Sw.v)(ww.url(), (0, iw.b)(ww.name, "optional")), await Uw
-        } catch (Fw) {
-          throw Pw === Uw && (Pw = null), ww.error((0, Sw.A)(Fw), Fw)
+          return MO = DO ??= (0, fO.C)(OO.url(), (0, NO.d)(OO.name, "optional")), await MO
+        } catch (TO) {
+          throw DO === MO && (DO = null), OO.error((0, fO.I)(TO), TO)
         }
       };
       return {
         load: () => {
-          if (Dw) return Promise.reject(Dw);
-          if (Uw) return Uw;
-          const Pw = (async () => {
-            const Pw = await uw();
+          if (SO) return Promise.reject(SO);
+          if (MO) return MO;
+          const DO = (async () => {
+            const DO = await HO();
             try {
-              await ww.init(Pw)
-            } catch (Uw) {
-              throw ww.error("instantiate", Uw)
+              await OO.init(DO)
+            } catch (MO) {
+              throw OO.error("instantiate", MO)
             }
-            return ww.bindings
+            return OO.bindings
           })();
-          Uw = Pw, Fw = Pw;
-          const jw = () => {
-            Fw === Pw && (Fw = null)
+          MO = DO, TO = DO;
+          const IO = () => {
+            TO === DO && (TO = null)
           };
-          return Pw.then(jw, (() => {
-            jw(), Uw === Pw && (Uw = null)
-          })), Pw
+          return DO.then(IO, (() => {
+            IO(), MO === DO && (MO = null)
+          })), DO
         },
         prefetch: async () => {
-          Dw || Uw || await uw()
+          SO || MO || await HO()
         },
-        markTrapped: Pw => (Dw ??= ww.error("call", Pw), Dw),
+        markTrapped: DO => (SO ??= OO.error("call", DO), SO),
         unload: () => {
-          Dw || !ww.reset || Fw || (ww.reset(), Uw = null)
+          SO || !OO.reset || TO || (OO.reset(), MO = null)
         }
       }
     }({
       name: "bloxd_wasm_recorder",
-      url: () => new Uw.U(Uw(66239)),
-      init: async ww => {
-        await zw({
-          module_or_path: ww
-        }), Gw = ow()
+      url: () => new MO.U(MO(66452)),
+      init: async OO => {
+        await YO({
+          module_or_path: OO
+        }), qO = kO()
       },
-      bindings: Fw,
-      error: (ww, Pw) => new xw(ww, Pw),
+      bindings: TO,
+      error: (OO, DO) => new dO(OO, DO),
       reset: () => {
-        Yw(), Gw = null
+        WO(), qO = null
       }
     });
 
-    function Cw() {
-      return vw.load()
+    function rO() {
+      return hO.load()
     }
 
-    function yw() {
-      return vw.prefetch()
+    function cO() {
+      return hO.prefetch()
     }
 
-    function Rw(ww) {
-      return vw.markTrapped(ww)
+    function JO(OO) {
+      return hO.markTrapped(OO)
     }
 
-    function Ow() {
-      vw.unload()
+    function BO() {
+      hO.unload()
     }
 
-    function Tw() {
-      return Gw?.buffer.byteLength ?? 0
+    function mO() {
+      return qO?.buffer.byteLength ?? 0
     }
   },
-  9644: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      b: () => jw
+  10066: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => IO
     });
-    var Fw = Uw(3395);
-    const Dw = {
-      bloxd_wasm: () => "7074ae63d6c9ec38ee872b10dd79eb9120b2be7e35aa48d5bbe7b12df58bc635",
-      bloxd_wasm_client: () => "bfb99498daddad2e13a03c72019a68bcf1c537ed164549832020ef1048b52ec4",
-      bloxd_wasm_workers: () => "07bc295ec6f91079f166b04f7835867c3c5c7f5dc0b5133c259b3079debe9bfb",
-      bloxd_wasm_models: () => "0a1c68bc6e3d4bdd8eacb695d19cd4d627b24bff11386a971bf0ab82d037cce7",
-      bloxd_wasm_webgpu: () => "0741be0c4d90c45bc2fb09b211141fc13fee5fac60dd80be010e83b182dca05c",
-      bloxd_wasm_webgl: () => "b3c71fe291f2170e46dd2ea2091a92482aac007d97edd1d6313c2ee1917f46bd",
-      bloxd_wasm_webgl1: () => "5f86128f25138d73277e87d69c0095e73d70f0077e2e8cc43f9294b9b0b686cd",
-      bloxd_wasm_replay: () => "32c02a4cc56270f5f270b9d764f52b02bbd4d32ec3038bd98e3bc18188dfb656",
-      bloxd_wasm_recorder: () => "393ff6a5a7953d49769fe3674d2a00cea10062f0ae465a59ea57136e71e3aab6",
-      bloxd_wasm_anim: () => "f344121c33e513bb01818419f3ae5b080ee28cb66292efc2f35e9c8cbb5ed90a",
-      bloxd_wasm_textures: () => "238f357e47c91b6ba8456fb5eac6db4223ad3dc7f6f3bc37f456235119420355",
-      bloxd_wasm_shader_pack: () => "366f5ec761f0433a3fda722e0d74c7c5423a191e030109632149abd49ccfb6b2"
+    var TO = MO(3338);
+    const SO = {
+      bloxd_wasm: () => "ac1745b812854f0245e4dcaecd6c4517fd34a0e5cbeae62ae3e5cec2370aef3a",
+      bloxd_wasm_client: () => "b1c62058b6a79b6b6644665e1932d10904aa00b788782516418e1ff72c8403bc",
+      bloxd_wasm_workers: () => "9853c6fa86f7854c166d9d9e5a39c811b2f80ab8466d7158e2fad80ea8bbe1e8",
+      bloxd_wasm_models: () => "0d3fbdd92dc27435d571b4b74c5849530612d424ea837582d540e6c81e273d56",
+      bloxd_wasm_webgpu: () => "67f3d75cfd8aaea5f644c931408cf25c9f5881d164f4b76ffc151d3c0f37b330",
+      bloxd_wasm_webgl: () => "ff98888c91b51657836efeeb58e2e156a8f03b1c854ae285d72b6e318b3f271b",
+      bloxd_wasm_webgl1: () => "fd9a6fc279e51830e6dcfff114425a93a87333cce9e041a85543f48c69f21bea",
+      bloxd_wasm_replay: () => "9b458f53173693283834334c54eec1452c8b1ab08b5037ab7e0bb63432e448dd",
+      bloxd_wasm_recorder: () => "ed4d8434053a4a196614a191a1205d787e6fbd104524fa8ea6471a7ef73a27b8",
+      bloxd_wasm_anim: () => "09f46ac75827827d12893959684881e172a509d0a94435ed90fe37d6b26d4e79",
+      bloxd_wasm_textures: () => "d8e9d184ecdfe946d645e3db58b025e2ec122932639ce3af04d7ffab2d4b6052",
+      bloxd_wasm_shader_pack: () => "ebe393651b15beec8c3cf5761f276cfafe08920002ee98b58dda610998232c77"
     };
-    var uw = Uw(7592);
+    var HO = MO(7561);
 
-    function jw(ww, Pw) {
-      const Uw = Object.prototype.hasOwnProperty.call(Dw, ww) ? Dw[ww]() : void 0;
-      if (void 0 !== Uw) return {
-        sha256: Uw,
+    function IO(OO, DO) {
+      const MO = Object.prototype.hasOwnProperty.call(SO, OO) ? SO[OO]() : void 0;
+      if (void 0 !== MO) return {
+        sha256: MO,
         onMismatch: () => {
-          (0, uw.m)(ww, Pw)
+          (0, HO.l)(OO, DO)
         },
         onReloaded: () => {
-          (0, uw.m)(ww, "reload")
+          (0, HO.l)(OO, "reload")
         }
       };
-      throw new Fw.i(`${ww} has no release digest, so this build refuses it`)
+      throw new TO.k(`${OO} has no release digest, so this build refuses it`)
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

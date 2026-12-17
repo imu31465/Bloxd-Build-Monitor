@@ -1,331 +1,331 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var ww = __webpack_require__.u,
-        Pw = __webpack_require__.e,
-        Uw = {},
-        Fw = {};
-      __webpack_require__.u = function(Pw) {
-        return ww(Pw) + (Uw.hasOwnProperty(Pw) ? "?" + Uw[Pw] : "")
-      }, __webpack_require__.e = function(Dw) {
-        return Pw(Dw).catch((function(Pw) {
-          var uw = Fw.hasOwnProperty(Dw) ? Fw[Dw] : 4;
-          if (uw < 1) {
-            var jw = ww(Dw);
-            if (Pw.message = "Loading chunk " + Dw + " failed after 4 retries.\n(" + jw + ")", Pw.request = jw, Uw[Dw] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete Fw[Dw]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === Pw.code) {
-              var pw = __webpack_require__.miniCssF(Dw);
-              Pw.message = Pw.message.replace("Loading chunk", "Loading CSS chunk").replace(jw, pw), Pw.request = pw, "function" === typeof reportError ? reportError(Pw) : console.error(Pw);
-              var ow = [];
-              return __webpack_require__.f.j(Dw, ow), Promise.all(ow)
+      var OO = __webpack_require__.u,
+        DO = __webpack_require__.e,
+        MO = {},
+        TO = {};
+      __webpack_require__.u = function(DO) {
+        return OO(DO) + (MO.hasOwnProperty(DO) ? "?" + MO[DO] : "")
+      }, __webpack_require__.e = function(SO) {
+        return DO(SO).catch((function(DO) {
+          var HO = TO.hasOwnProperty(SO) ? TO[SO] : 4;
+          if (HO < 1) {
+            var IO = OO(SO);
+            if (DO.message = "Loading chunk " + SO + " failed after 4 retries.\n(" + IO + ")", DO.request = IO, MO[SO] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete TO[SO]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === DO.code) {
+              var uO = __webpack_require__.miniCssF(SO);
+              DO.message = DO.message.replace("Loading chunk", "Loading CSS chunk").replace(IO, uO), DO.request = uO, "function" === typeof reportError ? reportError(DO) : console.error(DO);
+              var kO = [];
+              return __webpack_require__.f.j(SO, kO), Promise.all(kO)
             }
-            throw Pw
+            throw DO
           }
-          return new Promise((function(ww) {
-            var Pw = 4 - uw + 1;
+          return new Promise((function(OO) {
+            var DO = 4 - HO + 1;
             setTimeout((function() {
-              var Pw = "cache-bust=" + Date.now();
-              Uw[Dw] = Pw, Fw[Dw] = uw - 1, ww(__webpack_require__.e(Dw))
-            }), function(ww) {
-              return 500 * Math.pow(2, ww)
-            }(Pw))
+              var DO = "cache-bust=" + Date.now();
+              MO[SO] = DO, TO[SO] = HO - 1, OO(__webpack_require__.e(SO))
+            }), function(OO) {
+              return 500 * Math.pow(2, OO)
+            }(DO))
           }))
         }))
       }
     }
   })();
-  const ww = Math.SQRT1_2,
-    Pw = Math.SQRT1_2 / 2,
-    Uw = Math.sqrt(3) / 2,
-    Fw = 2 * ww,
-    Dw = 2 * Pw + Uw;
+  const OO = Math.SQRT1_2,
+    DO = Math.SQRT1_2 / 2,
+    MO = Math.sqrt(3) / 2,
+    TO = 2 * OO,
+    SO = 2 * DO + MO;
 
-  function uw(Pw, Uw) {
-    const Fw = Uw > 0 ? Uw + 1 : 0,
-      uw = .6 * Pw - Uw / ww;
-    return Math.max(0, Math.min(uw, (Pw - 2 * Fw) / Dw))
+  function HO(DO, MO) {
+    const TO = MO > 0 ? MO + 1 : 0,
+      HO = .6 * DO - MO / OO;
+    return Math.max(0, Math.min(HO, (DO - 2 * TO) / SO))
   }
-  const jw = [15, 15, 15],
-    pw = {
+  const IO = [15, 15, 15],
+    uO = {
       top: 1,
       left: .85,
       right: .7
     };
 
-  function ow(ww, Pw, Uw, jw) {
+  function kO(OO, DO, MO, IO) {
     const {
-      vertices: pw,
-      uvs: ow,
-      indices: Lw,
-      shades: Kw
-    } = ww, ew = function(ww, Pw) {
-      const Uw = uw(ww, Pw),
-        jw = Fw * Uw,
-        pw = Dw * Uw;
+      vertices: uO,
+      uvs: kO,
+      indices: aO,
+      shades: QO
+    } = OO, gO = function(OO, DO) {
+      const MO = HO(OO, DO),
+        IO = TO * MO,
+        uO = SO * MO;
       return {
-        left: (ww - jw) / 2,
-        top: (ww - pw) / 2,
-        width: jw,
-        height: pw
+        left: (OO - IO) / 2,
+        top: (OO - uO) / 2,
+        width: IO,
+        height: uO
       }
-    }(Uw, jw), Qw = new Float32Array(pw.length);
-    for (let Fw = 0; Fw < pw.length; Fw += 3) Qw[Fw] = ew.left + pw[Fw] * ew.width, Qw[Fw + 1] = ew.top + pw[Fw + 1] * ew.height, Qw[Fw + 2] = pw[Fw + 2];
-    const hw = new Float32Array(Uw * Uw).fill(-1 / 0),
-      Ew = new Uint8ClampedArray(Uw * Uw * 4),
-      Zw = 255 * ww.alphaCutoff;
-    for (let Fw = 0; Fw < Lw.length; Fw += 3) {
-      const [ww, Dw, uw] = [Lw[Fw], Lw[Fw + 1], Lw[Fw + 2]], [jw, pw, tw] = [3 * ww, 3 * Dw, 3 * uw], [ew, gw, Ww, nw, sw, aw] = [Qw[jw], Qw[jw + 1], Qw[pw], Qw[pw + 1], Qw[tw], Qw[tw + 1]], Aw = (Ww - ew) * (aw - gw) - (sw - ew) * (nw - gw);
-      if (Math.abs(Aw) < 1e-9) continue;
-      const lw = Kw[Fw / 3],
-        [dw, Hw, qw, Mw, mw, fw] = [ow[2 * ww], ow[2 * ww + 1], ow[2 * Dw], ow[2 * Dw + 1], ow[2 * uw], ow[2 * uw + 1]],
-        Bw = Math.max(0, Math.floor(Math.min(ew, Ww, sw))),
-        zw = Math.min(Uw - 1, Math.ceil(Math.max(ew, Ww, sw))),
-        Yw = Math.max(0, Math.floor(Math.min(gw, nw, aw))),
-        Sw = Math.min(Uw - 1, Math.ceil(Math.max(gw, nw, aw)));
-      for (let Fw = Yw; Fw <= Sw; Fw++)
-        for (let ww = Bw; ww <= zw; ww++) {
-          const [Dw, uw] = [ww + .5, Fw + .5], ow = ((Dw - ew) * (aw - gw) - (sw - ew) * (uw - gw)) / Aw, Lw = ((Ww - ew) * (uw - gw) - (Dw - ew) * (nw - gw)) / Aw, Kw = 1 - ow - Lw;
-          if (Kw < 0 || ow < 0 || Lw < 0) continue;
-          const Bw = Kw * Qw[jw + 2] + ow * Qw[pw + 2] + Lw * Qw[tw + 2],
-            zw = Fw * Uw + ww;
-          if (Bw <= hw[zw]) continue;
-          const Yw = Math.max(0, Math.min(Pw.width - 1, Math.floor((Kw * dw + ow * qw + Lw * mw) * Pw.width))),
-            Sw = 4 * (Math.max(0, Math.min(Pw.height - 1, Math.floor((Kw * Hw + ow * Mw + Lw * fw) * Pw.height))) * Pw.width + Yw);
-          Pw.pixels[Sw + 3] < Zw || (hw[zw] = Bw, Ew[4 * zw] = Pw.pixels[Sw] * lw, Ew[4 * zw + 1] = Pw.pixels[Sw + 1] * lw, Ew[4 * zw + 2] = Pw.pixels[Sw + 2] * lw, Ew[4 * zw + 3] = 255)
+    }(MO, IO), zO = new Float32Array(uO.length);
+    for (let TO = 0; TO < uO.length; TO += 3) zO[TO] = gO.left + uO[TO] * gO.width, zO[TO + 1] = gO.top + uO[TO + 1] * gO.height, zO[TO + 2] = uO[TO + 2];
+    const EO = new Float32Array(MO * MO).fill(-1 / 0),
+      PO = new Uint8ClampedArray(MO * MO * 4),
+      xO = 255 * OO.alphaCutoff;
+    for (let TO = 0; TO < aO.length; TO += 3) {
+      const [OO, SO, HO] = [aO[TO], aO[TO + 1], aO[TO + 2]], [IO, uO, LO] = [3 * OO, 3 * SO, 3 * HO], [gO, XO, pO, wO, CO, ZO] = [zO[IO], zO[IO + 1], zO[uO], zO[uO + 1], zO[LO], zO[LO + 1]], KO = (pO - gO) * (ZO - XO) - (CO - gO) * (wO - XO);
+      if (Math.abs(KO) < 1e-9) continue;
+      const UO = QO[TO / 3],
+        [sO, AO, RO, jO, eO, yO] = [kO[2 * OO], kO[2 * OO + 1], kO[2 * SO], kO[2 * SO + 1], kO[2 * HO], kO[2 * HO + 1]],
+        iO = Math.max(0, Math.floor(Math.min(gO, pO, CO))),
+        YO = Math.min(MO - 1, Math.ceil(Math.max(gO, pO, CO))),
+        WO = Math.max(0, Math.floor(Math.min(XO, wO, ZO))),
+        fO = Math.min(MO - 1, Math.ceil(Math.max(XO, wO, ZO)));
+      for (let TO = WO; TO <= fO; TO++)
+        for (let OO = iO; OO <= YO; OO++) {
+          const [SO, HO] = [OO + .5, TO + .5], kO = ((SO - gO) * (ZO - XO) - (CO - gO) * (HO - XO)) / KO, aO = ((pO - gO) * (HO - XO) - (SO - gO) * (wO - XO)) / KO, QO = 1 - kO - aO;
+          if (QO < 0 || kO < 0 || aO < 0) continue;
+          const iO = QO * zO[IO + 2] + kO * zO[uO + 2] + aO * zO[LO + 2],
+            YO = TO * MO + OO;
+          if (iO <= EO[YO]) continue;
+          const WO = Math.max(0, Math.min(DO.width - 1, Math.floor((QO * sO + kO * RO + aO * eO) * DO.width))),
+            fO = 4 * (Math.max(0, Math.min(DO.height - 1, Math.floor((QO * AO + kO * jO + aO * yO) * DO.height))) * DO.width + WO);
+          DO.pixels[fO + 3] < xO || (EO[YO] = iO, PO[4 * YO] = DO.pixels[fO] * UO, PO[4 * YO + 1] = DO.pixels[fO + 1] * UO, PO[4 * YO + 2] = DO.pixels[fO + 2] * UO, PO[4 * YO + 3] = 255)
         }
     }
-    return tw(Ew, Uw, jw), Ew
+    return LO(PO, MO, IO), PO
   }
-  let Lw = NaN,
-    Kw = new Int32Array(0);
+  let aO = NaN,
+    QO = new Int32Array(0);
 
-  function tw(ww, Pw, Uw) {
-    let Fw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Pw => 0 !== ww[4 * Pw + 3];
-    const Dw = new Uint8Array(Pw * Pw);
-    for (let jw = 0; jw < Pw * Pw; jw++) Dw[jw] = Fw(jw) ? 1 : 0;
-    const uw = (ww, Uw) => ww >= 0 && Uw >= 0 && ww < Pw && Uw < Pw && 0 === Dw[Uw * Pw + ww],
-      pw = new Float32Array(Pw * Pw).fill(1 / 0),
-      ow = function(ww) {
-        if (ww !== Lw) {
-          const Pw = Math.ceil(ww + 1),
-            Uw = [];
-          for (let Fw = -Pw; Fw <= Pw; Fw++)
-            for (let Dw = -Pw; Dw <= Pw; Dw++) {
-              const Pw = Dw * Dw + Fw * Fw;
-              Pw > 0 && Pw < (ww + 1) ** 2 && Uw.push(Dw, Fw, Pw)
+  function LO(OO, DO, MO) {
+    let TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : DO => 0 !== OO[4 * DO + 3];
+    const SO = new Uint8Array(DO * DO);
+    for (let IO = 0; IO < DO * DO; IO++) SO[IO] = TO(IO) ? 1 : 0;
+    const HO = (OO, MO) => OO >= 0 && MO >= 0 && OO < DO && MO < DO && 0 === SO[MO * DO + OO],
+      uO = new Float32Array(DO * DO).fill(1 / 0),
+      kO = function(OO) {
+        if (OO !== aO) {
+          const DO = Math.ceil(OO + 1),
+            MO = [];
+          for (let TO = -DO; TO <= DO; TO++)
+            for (let SO = -DO; SO <= DO; SO++) {
+              const DO = SO * SO + TO * TO;
+              DO > 0 && DO < (OO + 1) ** 2 && MO.push(SO, TO, DO)
             }
-          Lw = ww, Kw = Int32Array.from(Uw)
+          aO = OO, QO = Int32Array.from(MO)
         }
-        return Kw
-      }(Uw);
-    for (let jw = 0; jw < Pw; jw++)
-      for (let ww = 0; ww < Pw; ww++) {
-        if (1 === Dw[jw * Pw + ww] && (uw(ww - 1, jw) || uw(ww + 1, jw) || uw(ww, jw - 1) || uw(ww, jw + 1)))
-          for (let Uw = 0; Uw < ow.length; Uw += 3) {
-            const Fw = ww + ow[Uw],
-              Dw = jw + ow[Uw + 1];
-            if (Fw >= 0 && Dw >= 0 && Fw < Pw && Dw < Pw) {
-              const ww = Dw * Pw + Fw;
-              pw[ww] = Math.min(pw[ww], ow[Uw + 2])
+        return QO
+      }(MO);
+    for (let IO = 0; IO < DO; IO++)
+      for (let OO = 0; OO < DO; OO++) {
+        if (1 === SO[IO * DO + OO] && (HO(OO - 1, IO) || HO(OO + 1, IO) || HO(OO, IO - 1) || HO(OO, IO + 1)))
+          for (let MO = 0; MO < kO.length; MO += 3) {
+            const TO = OO + kO[MO],
+              SO = IO + kO[MO + 1];
+            if (TO >= 0 && SO >= 0 && TO < DO && SO < DO) {
+              const OO = SO * DO + TO;
+              uO[OO] = Math.min(uO[OO], kO[MO + 2])
             }
           }
       }
-    for (let Lw = 0; Lw < Pw * Pw; Lw++) 1 !== Dw[Lw] && pw[Lw] !== 1 / 0 && (ww.set(jw, 4 * Lw), ww[4 * Lw + 3] = Math.round(255 * Math.min(1, Uw + 1 - Math.sqrt(pw[Lw]))))
+    for (let aO = 0; aO < DO * DO; aO++) 1 !== SO[aO] && uO[aO] !== 1 / 0 && (OO.set(IO, 4 * aO), OO[4 * aO + 3] = Math.round(255 * Math.min(1, MO + 1 - Math.sqrt(uO[aO]))))
   }
-  const ew = {
+  const gO = {
       boxes: [
         [0, 0, 0, 1, 1, 1]
       ],
       cropFaces: !1
     },
-    Qw = {
+    zO = {
       boxes: [
         [0, 0, 0, 1, .5, 1]
       ],
       cropFaces: !1
     },
-    hw = {
+    EO = {
       boxes: [
         [0, 0, 0, 1, .5, 1],
         [0, .5, 0, .5, 1, 1]
       ],
       cropFaces: !0
     };
-  const Ew = 1e-6;
+  const PO = 1e-6;
 
-  function Zw(ww, Pw, Uw, Fw) {
+  function xO(OO, DO, MO, TO) {
     let {
-      origin: Dw,
-      across: uw,
-      down: jw,
-      texture: pw,
-      rect: [ow, Lw, Kw, tw],
-      shade: ew
-    } = Fw;
-    const Qw = uw.x * jw.y - uw.y * jw.x;
-    if (Math.abs(Qw) < 1e-9) return;
-    const hw = [Dw.x, Dw.x + uw.x, Dw.x + jw.x, Dw.x + uw.x + jw.x],
-      Zw = [Dw.y, Dw.y + uw.y, Dw.y + jw.y, Dw.y + uw.y + jw.y],
-      gw = Math.max(0, Math.floor(Math.min(...hw))),
-      Ww = Math.min(Uw - 1, Math.ceil(Math.max(...hw))),
-      nw = Math.max(0, Math.floor(Math.min(...Zw))),
-      sw = Math.min(Uw - 1, Math.ceil(Math.max(...Zw)));
-    for (let aw = nw; aw <= sw; aw++)
-      for (let Fw = gw; Fw <= Ww; Fw++) {
-        const hw = Fw + .5 - Dw.x,
-          Zw = aw + .5 - Dw.y,
-          gw = (hw * jw.y - Zw * jw.x) / Qw,
-          Ww = (uw.x * Zw - uw.y * hw) / Qw;
-        if (gw < -Ew || gw > 1 + Ew || Ww < -Ew || Ww > 1 + Ew) continue;
-        const nw = aw * Uw + Fw;
-        Pw[nw] = 1;
-        const sw = ow + Math.min(Math.max(gw, 0), 1) * (Kw - ow),
-          Aw = Lw + Math.min(Math.max(Ww, 0), 1) * (tw - Lw),
-          lw = Math.min(pw.width - 1, Math.floor(sw * pw.width)),
-          dw = 4 * (Math.min(pw.height - 1, Math.floor(Aw * pw.height)) * pw.width + lw),
-          Hw = pw.pixels[dw + 3] / 255;
-        if (0 === Hw) continue;
-        const qw = 4 * nw,
-          Mw = ww[qw + 3] / 255 * (1 - Hw),
-          mw = Hw + Mw;
-        for (let Pw = 0; Pw < 3; Pw++) ww[qw + Pw] = (pw.pixels[dw + Pw] * ew * Hw + ww[qw + Pw] * Mw) / mw;
-        ww[qw + 3] = 255 * mw
+      origin: SO,
+      across: HO,
+      down: IO,
+      texture: uO,
+      rect: [kO, aO, QO, LO],
+      shade: gO
+    } = TO;
+    const zO = HO.x * IO.y - HO.y * IO.x;
+    if (Math.abs(zO) < 1e-9) return;
+    const EO = [SO.x, SO.x + HO.x, SO.x + IO.x, SO.x + HO.x + IO.x],
+      xO = [SO.y, SO.y + HO.y, SO.y + IO.y, SO.y + HO.y + IO.y],
+      XO = Math.max(0, Math.floor(Math.min(...EO))),
+      pO = Math.min(MO - 1, Math.ceil(Math.max(...EO))),
+      wO = Math.max(0, Math.floor(Math.min(...xO))),
+      CO = Math.min(MO - 1, Math.ceil(Math.max(...xO)));
+    for (let ZO = wO; ZO <= CO; ZO++)
+      for (let TO = XO; TO <= pO; TO++) {
+        const EO = TO + .5 - SO.x,
+          xO = ZO + .5 - SO.y,
+          XO = (EO * IO.y - xO * IO.x) / zO,
+          pO = (HO.x * xO - HO.y * EO) / zO;
+        if (XO < -PO || XO > 1 + PO || pO < -PO || pO > 1 + PO) continue;
+        const wO = ZO * MO + TO;
+        DO[wO] = 1;
+        const CO = kO + Math.min(Math.max(XO, 0), 1) * (QO - kO),
+          KO = aO + Math.min(Math.max(pO, 0), 1) * (LO - aO),
+          UO = Math.min(uO.width - 1, Math.floor(CO * uO.width)),
+          sO = 4 * (Math.min(uO.height - 1, Math.floor(KO * uO.height)) * uO.width + UO),
+          AO = uO.pixels[sO + 3] / 255;
+        if (0 === AO) continue;
+        const RO = 4 * wO,
+          jO = OO[RO + 3] / 255 * (1 - AO),
+          eO = AO + jO;
+        for (let DO = 0; DO < 3; DO++) OO[RO + DO] = (uO.pixels[sO + DO] * gO * AO + OO[RO + DO] * jO) / eO;
+        OO[RO + 3] = 255 * eO
       }
   }
 
-  function gw(ww, Pw, Uw) {
-    const Fw = ww.get(Pw);
-    if (void 0 === Fw) throw new Error(`no ${Uw} was sent for ${Pw.slice(0,100)}`);
-    return Fw
+  function XO(OO, DO, MO) {
+    const TO = OO.get(DO);
+    if (void 0 === TO) throw new Error(`no ${MO} was sent for ${DO.slice(0,100)}`);
+    return TO
   }
-  const Ww = {
-      pixelsOf(ww) {
-        const Pw = new OffscreenCanvas(ww.width, ww.height),
-          Uw = Pw.getContext("2d");
-        if (!Uw) throw new Error("no 2D context");
-        return Uw.drawImage(ww, 0, 0), ww.close(), {
-          width: Pw.width,
-          height: Pw.height,
-          pixels: Uw.getImageData(0, 0, Pw.width, Pw.height).data
+  const pO = {
+      pixelsOf(OO) {
+        const DO = new OffscreenCanvas(OO.width, OO.height),
+          MO = DO.getContext("2d");
+        if (!MO) throw new Error("no 2D context");
+        return MO.drawImage(OO, 0, 0), OO.close(), {
+          width: DO.width,
+          height: DO.height,
+          pixels: MO.getImageData(0, 0, DO.width, DO.height).data
         }
       },
-      async encode(ww, Pw) {
-        const Uw = new OffscreenCanvas(Pw, Pw),
-          Fw = Uw.getContext("2d");
-        if (!Fw) throw new Error("no 2D context");
-        Fw.putImageData(new ImageData(ww, Pw, Pw), 0, 0);
-        const Dw = await Uw.convertToBlob();
-        return new Promise(((ww, Pw) => {
-          const Uw = new FileReader;
-          Uw.onload = () => {
-            ww(Uw.result)
-          }, Uw.onerror = () => {
-            var ww;
-            Pw(null !== (ww = Uw.error) && void 0 !== ww ? ww : new Error("the icon did not encode"))
-          }, Uw.readAsDataURL(Dw)
+      async encode(OO, DO) {
+        const MO = new OffscreenCanvas(DO, DO),
+          TO = MO.getContext("2d");
+        if (!TO) throw new Error("no 2D context");
+        TO.putImageData(new ImageData(OO, DO, DO), 0, 0);
+        const SO = await MO.convertToBlob();
+        return new Promise(((OO, DO) => {
+          const MO = new FileReader;
+          MO.onload = () => {
+            OO(MO.result)
+          }, MO.onerror = () => {
+            var OO;
+            DO(null !== (OO = MO.error) && void 0 !== OO ? OO : new Error("the icon did not encode"))
+          }, MO.readAsDataURL(SO)
         }))
       }
     },
-    nw = globalThis.WorkerGlobalScope;
-  void 0 !== nw && globalThis instanceof nw && function(Fw, Dw) {
-    const jw = new Map,
-      Lw = new Map,
-      Kw = (ww, Pw, Uw) => {
+    wO = globalThis.WorkerGlobalScope;
+  void 0 !== wO && globalThis instanceof wO && function(TO, SO) {
+    const IO = new Map,
+      aO = new Map,
+      QO = (OO, DO, MO) => {
         (async () => {
           try {
-            Fw.postMessage({
+            TO.postMessage({
               type: "drawn",
-              id: ww,
-              url: await Dw.encode(Uw(), Pw)
+              id: OO,
+              url: await SO.encode(MO(), DO)
             })
-          } catch (uw) {
-            Fw.postMessage({
+          } catch (HO) {
+            TO.postMessage({
               type: "failed",
-              message: String(uw)
+              message: String(HO)
             })
           }
         })()
       };
-    Fw.onmessage = Fw => {
+    TO.onmessage = TO => {
       let {
-        data: Ew
-      } = Fw;
-      if ("texture" === Ew.type) jw.set(Ew.url, Dw.pixelsOf(Ew.bitmap));
-      else if ("model" === Ew.type) Lw.set(Ew.name, {
-        geometry: Ew.geometry,
-        texture: Dw.pixelsOf(Ew.bitmap)
+        data: PO
+      } = TO;
+      if ("texture" === PO.type) IO.set(PO.url, SO.pixelsOf(PO.bitmap));
+      else if ("model" === PO.type) aO.set(PO.name, {
+        geometry: PO.geometry,
+        texture: SO.pixelsOf(PO.bitmap)
       });
-      else if ("draw" === Ew.type) {
+      else if ("draw" === PO.type) {
         const {
-          id: Fw,
-          top: Dw,
-          left: ow,
-          right: Lw,
-          itemType: Ww,
-          size: nw,
-          outlineWidth: sw
-        } = Ew;
-        Kw(Fw, nw, (() => function(Fw, Dw, jw, ow) {
-          const Lw = uw(jw, ow),
-            Kw = Lw * ww,
-            ew = Lw * Pw,
-            Qw = Lw * Uw,
-            hw = Math.max(...Dw.boxes.map((ww => ww[4]))),
-            Ew = jw / 2,
-            gw = ew + (jw - ew - ew - hw * Qw) / 2,
-            Ww = (ww, Pw, Uw) => ({
-              x: Ew + (ww - Uw) * Kw,
-              y: gw - ew + (ww + Uw) * ew + (hw - Pw) * Qw
+          id: TO,
+          top: SO,
+          left: kO,
+          right: aO,
+          itemType: pO,
+          size: wO,
+          outlineWidth: CO
+        } = PO;
+        QO(TO, wO, (() => function(TO, SO, IO, kO) {
+          const aO = HO(IO, kO),
+            QO = aO * OO,
+            gO = aO * DO,
+            zO = aO * MO,
+            EO = Math.max(...SO.boxes.map((OO => OO[4]))),
+            PO = IO / 2,
+            XO = gO + (IO - gO - gO - EO * zO) / 2,
+            pO = (OO, DO, MO) => ({
+              x: PO + (OO - MO) * QO,
+              y: XO - gO + (OO + MO) * gO + (EO - DO) * zO
             }),
-            nw = (ww, Pw, Uw, Fw, uw, jw) => ({
-              origin: ww,
+            wO = (OO, DO, MO, TO, HO, IO) => ({
+              origin: OO,
               across: {
-                x: Pw.x - ww.x,
-                y: Pw.y - ww.y
+                x: DO.x - OO.x,
+                y: DO.y - OO.y
               },
               down: {
-                x: Uw.x - ww.x,
-                y: Uw.y - ww.y
+                x: MO.x - OO.x,
+                y: MO.y - OO.y
               },
-              texture: Fw,
-              rect: Dw.cropFaces ? uw : [0, 0, 1, 1],
-              shade: jw
+              texture: TO,
+              rect: SO.cropFaces ? HO : [0, 0, 1, 1],
+              shade: IO
             }),
-            sw = new Uint8ClampedArray(jw * jw * 4),
-            aw = new Uint8Array(jw * jw),
-            Aw = pw;
-          for (const [ww, Pw, Uw, uw, pw, tw] of Dw.boxes) {
-            const Dw = nw(Ww(uw, pw, tw), Ww(uw, pw, Uw), Ww(uw, Pw, tw), Fw.right, [1 - tw, 1 - pw, 1 - Uw, 1 - Pw], Aw.right),
-              ow = nw(Ww(ww, pw, tw), Ww(uw, pw, tw), Ww(ww, Pw, tw), Fw.left, [ww, 1 - pw, uw, 1 - Pw], Aw.left),
-              Lw = nw(Ww(ww, pw, Uw), Ww(uw, pw, Uw), Ww(ww, pw, tw), Fw.top, [ww, Uw, uw, tw], Aw.top);
-            for (const ww of [Dw, ow, Lw]) Zw(sw, aw, jw, ww)
+            CO = new Uint8ClampedArray(IO * IO * 4),
+            ZO = new Uint8Array(IO * IO),
+            KO = uO;
+          for (const [OO, DO, MO, HO, uO, LO] of SO.boxes) {
+            const SO = wO(pO(HO, uO, LO), pO(HO, uO, MO), pO(HO, DO, LO), TO.right, [1 - LO, 1 - uO, 1 - MO, 1 - DO], KO.right),
+              kO = wO(pO(OO, uO, LO), pO(HO, uO, LO), pO(OO, DO, LO), TO.left, [OO, 1 - uO, HO, 1 - DO], KO.left),
+              aO = wO(pO(OO, uO, MO), pO(HO, uO, MO), pO(OO, uO, LO), TO.top, [OO, MO, HO, LO], KO.top);
+            for (const OO of [SO, kO, aO]) xO(CO, ZO, IO, OO)
           }
-          return tw(sw, jw, ow, (ww => 1 === aw[ww])), sw
+          return LO(CO, IO, kO, (OO => 1 === ZO[OO])), CO
         }({
-          top: gw(jw, Dw, "texture"),
-          left: gw(jw, ow, "texture"),
-          right: gw(jw, Lw, "texture")
-        }, function(ww) {
-          return "SlabBlock" === ww ? Qw : "StairsBlock" === ww ? hw : ew
-        }(Ww), nw, sw)))
+          top: XO(IO, SO, "texture"),
+          left: XO(IO, kO, "texture"),
+          right: XO(IO, aO, "texture")
+        }, function(OO) {
+          return "SlabBlock" === OO ? zO : "StairsBlock" === OO ? EO : gO
+        }(pO), wO, CO)))
       } else {
         const {
-          id: ww,
-          name: Pw,
-          size: Uw,
-          outlineWidth: Fw
-        } = Ew;
-        Kw(ww, Uw, (() => {
+          id: OO,
+          name: DO,
+          size: MO,
+          outlineWidth: TO
+        } = PO;
+        QO(OO, MO, (() => {
           const {
-            geometry: ww,
-            texture: Dw
-          } = gw(Lw, Pw, "model");
-          return ow(ww, Dw, Uw, Fw)
+            geometry: OO,
+            texture: SO
+          } = XO(aO, DO, "model");
+          return kO(OO, SO, MO, TO)
         }))
       }
-    }, Fw.postMessage({
+    }, TO.postMessage({
       type: "started"
     })
-  }(globalThis, Ww)
+  }(globalThis, pO)
 })();

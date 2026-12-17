@@ -1,1217 +1,504 @@
 export const id = 185;
 export const ids = [185];
 export const modules = {
-  9697: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => Ew,
-      f: () => aw,
-      j: () => Zw,
-      n: () => sw
+  9940: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      default: () => CO
     });
-    var Fw = Uw(76),
-      Dw = Uw(9699),
-      uw = Uw(6783),
-      jw = Uw(1825),
-      pw = Uw(5074),
-      ow = Uw(1390),
-      Lw = Uw.n(ow),
-      Kw = Uw(1813),
-      tw = Uw(2360),
-      ew = Uw(9694),
-      Qw = Uw(9719),
-      hw = Uw(1428);
-
-    function Ew(ww) {
-      let {
-        label: Pw,
-        onClick: Uw,
-        checked: Fw,
-        circleInfoText: Dw,
-        className: pw,
-        disabled: ow,
-        note: Kw
-      } = ww;
-      return (0, hw.jsxs)("div", {
-        "aria-disabled": ow || void 0,
-        "data-pad-focusable": !0,
-        className: Lw()("SettingBox CheckboxContainer", {
-          [pw]: pw,
-          SettingBoxDisabled: ow
-        }),
-        onClick: () => {
-          ow || Uw(!Fw)
-        },
-        children: [(0, hw.jsxs)("div", {
-          className: "CheckboxInputAndText",
-          children: [(0, hw.jsx)("label", {
-            className: "CheckboxClickableLabel",
-            children: (0, hw.jsx)(uw.b, {
-              className: "SettingsCheckbox",
-              checked: Fw,
-              disabled: ow,
-              onChange: () => {}
-            })
-          }), (0, hw.jsxs)("div", {
-            className: "CheckboxText",
-            children: [Pw, Dw && (0, hw.jsx)("span", {
-              onClick: ww => ww.stopPropagation(),
-              children: (0, hw.jsx)(jw.b, {
-                className: "SettingsTextInputCircleInfo",
-                hoverInfo: Dw
-              })
-            })]
-          })]
-        }), Kw && (0, hw.jsx)("div", {
-          className: "SettingNote",
-          children: Kw
-        })]
-      })
-    }
-
-    function Zw(ww) {
-      let {
-        name: Pw,
-        onChange: Uw,
-        min: Dw,
-        max: uw,
-        step: pw,
-        initValue: ow,
-        circleInfoText: Kw,
-        format: tw,
-        formatLabel: ew = tw,
-        className: Qw,
-        padStep: Ew,
-        disabled: Zw = !1,
-        selectableMax: gw,
-        cappedNote: Ww,
-        cappedNoteOnPush: sw = !1,
-        note: aw,
-        onChangeComplete: Aw,
-        labelAction: lw
-      } = ww;
-      const [dw, Hw] = (0, Fw.useState)(ow), qw = (0, Fw.useRef)(ow), [Mw, mw] = (0, Fw.useState)(!1);
-      (0, Fw.useEffect)((() => {
-        ow !== qw.current && mw(!1), qw.current = ow, Hw(ow)
-      }), [ow]), (0, Fw.useEffect)((() => {
-        mw(!1)
-      }), [gw]);
-      const fw = void 0 !== gw && gw < uw,
-        Bw = fw ? {
-          "--slider-selectable": (gw - Dw) / (uw - Dw)
-        } : void 0,
-        zw = fw && Ww && (!sw || Mw) ? Ww : aw,
-        Yw = (0, hw.jsxs)("div", {
-          className: "SliderText",
-          children: [`${Pw}: ${ew?ew(dw):dw}`, Kw && (0, hw.jsx)(jw.b, {
-            className: "SettingsTextInputCircleInfo",
-            hoverInfo: Kw
-          })]
-        });
-      return (0, hw.jsxs)("div", {
-        className: Lw()("SettingBox SettingsSliderDiv", {
-          [Qw]: Qw,
-          SettingBoxDisabled: Zw,
-          SliderCapped: fw
-        }),
-        style: Bw,
-        children: [void 0 === lw && Yw, void 0 !== lw && (0, hw.jsxs)("div", {
-          className: "SliderHeader",
-          children: [Yw, lw]
-        }), (0, hw.jsx)("div", {
-          className: "SliderDiv",
-          children: (0, hw.jsx)(nw, {
-            value: dw,
-            min: Dw,
-            max: uw,
-            step: pw,
-            onChange: ww => {
-              if (fw && ww > gw && mw(!0), fw && ww >= gw && dw === gw) return;
-              const Pw = fw ? Math.min(ww, gw) : ww;
-              fw && Pw < gw && mw(!1), qw.current = Pw, Hw(Pw), Uw(Pw)
-            },
-            onChangeComplete: Aw && (() => {
-              Aw(qw.current)
-            }),
-            format: tw,
-            padStep: Ew,
-            disabled: Zw
-          })
-        }), zw && (0, hw.jsx)("div", {
-          className: "SettingNote",
-          children: zw
-        })]
-      })
-    }
-    const gw = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
-
-    function Ww(ww) {
-      var Pw;
-      return (null !== (Pw = String(ww).split(".")[1]) && void 0 !== Pw ? Pw : "").length
-    }
-
-    function nw(ww) {
-      let {
-        value: Pw,
-        min: Uw,
-        max: uw,
-        step: jw,
-        onChange: pw,
-        orientation: ow,
-        reverse: Lw,
-        setIsChanging: Kw,
-        tooltip: tw,
-        labels: Ew,
-        handleLabel: Zw,
-        format: nw,
-        onChangeStart: sw,
-        onChangeComplete: aw,
-        padStep: Aw,
-        disabled: lw = !1
-      } = ww;
-      const dw = (0, Fw.useRef)(null),
-        Hw = (0, Fw.useRef)(null);
-      (0, Fw.useLayoutEffect)((() => {
-        var ww, Pw, Uw;
-        const Fw = null !== (ww = null === (Pw = dw.current) || void 0 === Pw ? void 0 : Pw.querySelector(".rangeslider")) && void 0 !== ww ? ww : null;
-        null === Fw || void 0 === Fw || Fw.setAttribute("data-pad-slider", ""), null === Fw || void 0 === Fw || Fw.setAttribute("data-pad-focusable", ""), null === Fw || void 0 === Fw || null === (Uw = Fw.querySelector(".rangeslider__handle")) || void 0 === Uw || Uw.setAttribute("data-pad-slider-handle", ""), Hw.current = Fw
-      }), []), (0, Fw.useLayoutEffect)((() => {
-        var ww, Pw;
-        lw ? null === (ww = Hw.current) || void 0 === ww || ww.setAttribute("aria-disabled", "true") : null === (Pw = Hw.current) || void 0 === Pw || Pw.removeAttribute("aria-disabled")
-      }), [lw]);
-      const qw = Math.max(Ww(jw), Ww(Uw)),
-        Mw = ww => {
-          if (ww >= uw) return uw;
-          if (ww <= Uw) return Uw;
-          const Pw = Number((Math.round((ww - Uw) / jw) * jw + Uw).toFixed(qw));
-          return Math.min(uw, Math.max(Uw, Pw))
-        },
-        mw = (0, Fw.useRef)(aw);
-      mw.current = aw, (0, Fw.useEffect)((() => {
-        const ww = dw.current;
-        if (!ww) return;
-        const Pw = ww => {
-          var Pw;
-          gw.has(ww.key) && (null === (Pw = mw.current) || void 0 === Pw || Pw.call(mw))
-        };
-        return ww.addEventListener("keyup", Pw), () => {
-          ww.removeEventListener("keyup", Pw)
-        }
-      }), []);
-      const fw = (0, Fw.useRef)(null),
-        Bw = (0, Fw.useRef)((() => {}));
-      Bw.current = () => {
-        null === Kw || void 0 === Kw || Kw(!1), null === aw || void 0 === aw || aw()
-      }, (0, Fw.useLayoutEffect)((() => {
-        const ww = fw.current,
-          Pw = dw.current;
-        let Uw = !1;
-        const Fw = () => {
-            ww.state.active && ww.handleEnd()
-          },
-          Dw = ww => {
-            Uw = Array.from(ww.touches).some((ww => ww.target instanceof Node && Pw.contains(ww.target))), "touchcancel" !== ww.type || Uw || Fw()
-          },
-          uw = () => {
-            Uw || document.hasFocus() || Fw()
-          },
-          jw = ww => {
-            Uw || ww.buttons !== 1 << [0, 2, 1][ww.button] || Fw()
-          };
-        return Pw.addEventListener("touchstart", Dw, !0), Pw.addEventListener("touchend", Dw, !0), Pw.addEventListener("touchcancel", Dw, !0), window.addEventListener("blur", uw), document.addEventListener("mousedown", jw, !0), () => {
-          Pw.removeEventListener("touchstart", Dw, !0), Pw.removeEventListener("touchend", Dw, !0), Pw.removeEventListener("touchcancel", Dw, !0), window.removeEventListener("blur", uw), document.removeEventListener("mousedown", jw, !0), document.removeEventListener("mousemove", ww.handleDrag), document.removeEventListener("mouseup", ww.handleEnd), ww.state.active && Bw.current()
-        }
-      }), []);
-      const zw = (0, Fw.useRef)(!1);
-      return (0, ew.h)(Hw, {
-        adjust: ww => {
-          if (lw) return;
-          const Fw = null !== Aw && void 0 !== Aw ? Aw : Math.max(jw, Math.round((uw - Uw) / 20 / jw) * jw),
-            Dw = Mw(Pw + ww * Fw * (Lw ? -1 : 1));
-          Dw !== Pw && (null === sw || void 0 === sw || sw(), pw(Dw), null === aw || void 0 === aw || aw())
-        },
-        setFraction: ww => {
-          if (lw) return;
-          const Fw = Mw(Uw + (Lw ? 1 - ww : ww) * (uw - Uw));
-          Fw !== Pw && (zw.current || (zw.current = !0, null === sw || void 0 === sw || sw()), pw(Fw))
-        },
-        endDrag: () => {
-          zw.current && (zw.current = !1, null === aw || void 0 === aw || aw())
-        }
-      }), (0, hw.jsx)("div", {
-        ref: dw,
-        style: {
-          display: "contents"
-        },
-        ...Qw.d,
-        children: (0, hw.jsx)(Dw.c, {
-          ref: fw,
-          value: Pw,
-          min: Uw,
-          max: uw,
-          step: jw,
-          onChange: (ww, Pw) => {
-            if ("keydown" !== Pw.type) {
-              if ("mousemove" === Pw.type && 0 === Pw.buttons) return void fw.current.handleEnd();
-              if (fw.current.state.limit <= 0) return
-            }
-            pw(Mw(ww))
-          },
-          orientation: ow,
-          reverse: Lw,
-          tooltip: tw,
-          labels: Ew,
-          handleLabel: Zw,
-          format: nw,
-          onChangeStart: () => {
-            null === sw || void 0 === sw || sw(), null === Kw || void 0 === Kw || Kw(!0)
-          },
-          onChangeComplete: () => {
-            Bw.current()
-          }
-        })
-      })
-    }
-    async function sw() {
-      const ww = Kw.NotificationProvider.showPromptPopup({
-        title: "settingsMenu:reloadPagePopupTitle",
-        subtitle: "settingsMenu:reloadPagePopupSubtitle",
-        confirmText: "settingsMenu:reloadPagePopupConfirm",
-        confirmTooltip: "",
-        cancelText: "general:cancel",
-        cancelTooltip: ""
-      });
-      !0 === await ww.getResult() && (0, tw.reloadBloxd)()
-    }
-
-    function aw(ww) {
-      let {
-        label: Pw,
-        options: Uw,
-        value: Fw,
-        onChange: Dw,
-        circleInfoText: uw
-      } = ww;
-      return (0, hw.jsxs)("div", {
-        className: "SettingBox SegmentedSettingRow",
-        children: [(0, hw.jsxs)("div", {
-          className: "SliderText",
-          children: [Pw, uw && (0, hw.jsx)(jw.b, {
-            className: "SettingsTextInputCircleInfo",
-            hoverInfo: uw
-          })]
-        }), (0, hw.jsx)(pw.c, {
-          ariaLabel: Pw,
-          options: Uw,
-          value: Fw,
-          onChange: Dw
-        })]
-      })
-    }
-  },
-  9679: (ww, Pw, Uw) => {
-    Uw.r(Pw), Uw.d(Pw, {
-      default: () => PP
-    });
-    var Fw = Uw(76),
-      Dw = Uw(2030),
-      uw = Uw(7877),
-      jw = Uw(448),
-      pw = Uw(472),
-      ow = Uw(2050),
-      Lw = Uw(1951),
-      Kw = Uw(2014),
-      tw = Uw(1943),
-      ew = Uw(6524),
-      Qw = Uw(1825),
-      hw = Uw(2140),
-      Ew = Uw(4950),
-      Zw = Uw(5527),
-      gw = Uw(7016),
-      Ww = Uw(1455),
-      nw = Uw(1998),
-      sw = Uw(127),
-      aw = Uw(1527);
-    const Aw = Uw.p + "static/media/bloxdhubLogo.6a6c367af2ad6e6f1eb3.webp";
-    var lw = Uw(1390),
-      dw = Uw.n(lw),
-      Hw = Uw(1853),
-      qw = Uw(1813),
-      Mw = Uw(7875),
-      mw = Uw(1428);
-    const fw = (0, Fw.lazy)((() => Promise.all([Uw.e(156), Uw.e(110), Uw.e(187), Uw.e(186), Uw.e(163), Uw.e(730)]).then((() => Uw(9609))).then((ww => ({
-      default: ww.ShaderPackPublishForm
+    var TO = MO(63),
+      SO = MO(2014),
+      HO = MO(702),
+      IO = MO(2601),
+      uO = MO(1357),
+      kO = MO(9827),
+      aO = MO(1489),
+      QO = MO(1844),
+      LO = MO(1951),
+      gO = MO(2005),
+      zO = MO(1940),
+      EO = MO(7008),
+      PO = MO(1410),
+      xO = MO(9942),
+      XO = MO(9954),
+      pO = MO(1386);
+    const wO = (0, TO.lazy)((() => (0, XO.b)().then((OO => ({
+      default: OO.FriendsFeedList
     })))));
 
-    function Bw(ww) {
-      let {
-        details: Pw,
-        owner: Uw,
-        onChanged: Dw
-      } = ww;
+    function CO() {
       const {
-        t: jw
-      } = (0, aw.F)(), pw = (0, Kw.useNavigatePreserveSearch)(), {
-        userContext: ow
-      } = (0, Ww.b)(), [ew, Qw] = (0, Fw.useState)(!1), [hw, Ew] = (0, Fw.useState)(null), [Zw, gw] = (0, Fw.useState)(!1), {
-        packId: sw,
-        name: Aw,
-        description: lw,
-        live: Bw
-      } = Pw;
-      async function zw(ww) {
-        let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Dw;
-        Qw(!0), Ew(null);
-        try {
-          await ww(), Pw()
-        } catch (Uw) {
-          console.error("Failed to change a shader pack", Uw), Ew((0, Mw.C)(Uw, jw, "shaderPackListing:ownerActionFailed"))
-        } finally {
-          Qw(!1)
-        }
-      }
-      const Yw = (0, Mw.v)(ow);
-      return (0, mw.jsxs)("section", {
-        className: "ShaderPackOwnerPanel",
-        children: [(0, mw.jsx)("h2", {
-          className: "ShaderPackSectionTitle",
-          children: jw("general:manage")
-        }), (0, Mw.ab)(Uw, !(null === Bw || void 0 === Bw || !Bw.renderId), Date.now(), jw).map((ww => (0, mw.jsxs)("div", {
-          className: dw()("ShaderPackOwnerNotice", {
-            Warning: "warning" === ww.tone
-          }),
-          children: [(0, mw.jsx)(Hw.b, {
-            name: "warning" === ww.tone ? "triangle-exclamation" : "circle-info"
-          }), (0, mw.jsxs)("div", {
-            children: [ww.text, ww.detail && (0, mw.jsx)("pre", {
-              className: "ShaderPackOwnerNoticeDetail",
-              children: ww.detail
-            })]
-          })]
-        }, ww.text))), Pw.ban && (0, mw.jsxs)("div", {
-          className: "ShaderPackOwnerNotice Warning",
-          children: [(0, mw.jsx)(Hw.b, {
-            name: "ban"
-          }), (0, mw.jsxs)("div", {
-            children: ["Banned by ", Pw.ban.byName, " on ", new Date(Pw.ban.at).toLocaleString()]
-          })]
-        }), hw && (0, mw.jsx)("div", {
-          className: "ShaderPackOwnerError",
-          children: hw
-        }), (0, mw.jsxs)("div", {
-          className: "ShaderPackOwnerActions",
-          children: [(0, mw.jsxs)(tw.W, {
-            disabled: ew,
-            onClick: () => {
-              !async function() {
-                const ww = await qw.NotificationProvider.showInputPopup({
-                  title: "shaderPackListing:renameTitle",
-                  initialValue: Aw,
-                  maxLength: uw.E,
-                  submitText: "general:save",
-                  validate: ww => ww.trim().length < uw.F ? jw("shaderPackListing:nameTooShort", {
-                    min: String(uw.F)
-                  }) : null
-                }).getResult();
-                "notificationTornDown" !== ww && "submit" === (null === ww || void 0 === ww ? void 0 : ww.type) && ww.value.trim() !== Aw && await zw((() => nw.e.updateShaderPack(ow, {
-                  packId: sw,
-                  name: ww.value.trim()
-                })))
-              }()
-            },
-            children: [(0, mw.jsx)(Hw.b, {
-              name: "pen"
-            }), " ", jw("shaderPackListing:rename")]
-          }), (0, mw.jsxs)(tw.W, {
-            disabled: ew,
-            onClick: () => {
-              !async function() {
-                const ww = await qw.NotificationProvider.showInputPopup({
-                  title: "shaderPackListing:editDescription",
-                  initialValue: lw,
-                  maxLength: uw.u,
-                  multiline: !0,
-                  allowEmptySubmit: !0,
-                  submitText: "general:save"
-                }).getResult();
-                "notificationTornDown" !== ww && "submit" === (null === ww || void 0 === ww ? void 0 : ww.type) && ww.value.trim() !== lw && await zw((() => nw.e.updateShaderPack(ow, {
-                  packId: sw,
-                  description: ww.value.trim()
-                })))
-              }()
-            },
-            children: [(0, mw.jsx)(Hw.b, {
-              name: "file-lines"
-            }), " ", jw("shaderPackListing:editDescription")]
-          }), (0, mw.jsxs)(tw.W, {
-            disabled: ew || Uw.isBanned && !Uw.listed,
-            onClick: () => {
-              zw((() => nw.e.updateShaderPack(ow, {
-                packId: sw,
-                listed: !Uw.listed
-              })))
-            },
-            children: [(0, mw.jsx)(Hw.b, {
-              name: Uw.listed ? "eye-slash" : "eye"
-            }), " ", jw(Uw.listed ? "shaderPackListing:unlist" : "shaderPackListing:relist")]
-          }), !Uw.isBanned && (0, mw.jsxs)(tw.g, {
-            disabled: ew,
-            onClick: () => {
-              gw(!Zw)
-            },
-            children: [(0, mw.jsx)(Hw.b, {
-              name: "upload"
-            }), " ", jw("shaderPackListing:uploadVersion")]
-          }), (0, mw.jsxs)(tw.T, {
-            disabled: ew || Uw.isBanned,
-            onClick: () => {
-              !async function() {
-                !0 === await qw.NotificationProvider.showPromptPopup({
-                  title: "shaderPackListing:deleteTitle",
-                  subtitle: "shaderPackListing:deleteSubtitle",
-                  confirmText: "general:delete",
-                  cancelText: "general:cancel",
-                  destructive: !0
-                }).getResult() && await zw((() => nw.e.deleteShaderPack(ow, sw)), (() => {
-                  pw(`${Mw.Z}?section=mine`, {
-                    replace: !0
-                  })
-                }))
-              }()
-            },
-            children: [(0, mw.jsx)(Hw.b, {
-              name: "trash-can"
-            }), " ", jw("general:delete")]
-          }), Yw && (0, mw.jsxs)(tw.T, {
-            disabled: ew,
-            onClick: () => {
-              zw((() => nw.e.setShaderPackBanned(ow, sw, !Uw.isBanned)))
-            },
-            children: [(0, mw.jsx)(Hw.b, {
-              name: Uw.isBanned ? "circle-check" : "ban"
-            }), " ", Uw.isBanned ? "Unban" : "Ban"]
-          })]
-        }), Zw && (0, mw.jsx)(Fw.Suspense, {
-          fallback: (0, mw.jsx)(Lw.d, {}),
-          children: (0, mw.jsx)(fw, {
-            existing: {
-              packId: sw,
-              name: Aw,
-              description: lw
-            },
-            onPublished: () => {
-              gw(!1), Dw()
+        t: OO
+      } = (0, aO.E)(), DO = (0, gO.useNavigatePreserveSearch)(), MO = (0, SO.s)(), {
+        userContext: xO,
+        isUserContextUpdating: wO
+      } = (0, PO.d)(), {
+        feed: CO,
+        answer: KO,
+        refetch: UO
+      } = (0, XO.g)(xO, wO ? null : XO.f);
+      (0, TO.useEffect)((() => {
+        IO.gameBridge.send("leaveGame", {
+          reloadPath: null
+        }), uO.i.close({
+          gameState: "landingPage"
+        })
+      }), [MO.key]);
+      const sO = (0, HO.l)({
+          name: xO.getPlayerName()
+        }),
+        AO = () => {
+          const OO = (0, gO.getPreviousLocation)();
+          wO ? (0, gO.navigateToHomePage)() : null === OO || OO.startsWith("/play") ? DO(sO) : DO(-1)
+        };
+      (0, EO.e)(AO);
+      const RO = "answered" === KO && (null === CO || 0 === CO.entries.length);
+      return (0, TO.useEffect)((() => {
+        RO && DO(sO, {
+          replace: !0
+        })
+      }), [RO, DO, sO]), (0, pO.jsxs)("div", {
+        className: "FriendsFeedPage",
+        children: [(0, pO.jsx)("div", {
+          className: "FriendsFeedPageBackground",
+          children: (0, pO.jsx)("div", {
+            className: "FriendsFeedPageBackgroundTexture",
+            style: {
+              backgroundImage: `url(${kO})`
             }
           })
-        })]
-      })
-    }
-    var zw = Uw(97),
-      Yw = Uw(2577),
-      Sw = Uw(1612),
-      iw = Uw(9694),
-      kw = Uw(1538),
-      xw = Uw(9587),
-      Gw = Uw(9579),
-      vw = Uw(9599),
-      Cw = Uw(1597);
-
-    function yw(ww) {
-      let {
-        item: Pw
-      } = ww;
-      const {
-        t: Uw
-      } = (0, aw.F)(), [Dw] = (0, xw.g)(), [jw, pw] = (0, Fw.useState)(Dw), [ow, Lw] = (0, Fw.useState)(!1), [Kw, tw] = (0, Fw.useState)(!1), {
-        s3Url: ew
-      } = kw.clientSideServerUrls, {
-        width: Qw,
-        height: hw
-      } = uw.y.large, Ew = (0, uw.z)(ew, Pw, jw, "large"), {
-        renderVersion: Zw
-      } = Pw;
-      return (0, mw.jsxs)("div", {
-        className: "ShaderPackPreviews",
-        children: [(0, mw.jsx)(vw.d, {
-          selected: jw,
-          onSelect: ww => {
-            pw(ww), Lw(!1)
-          },
-          imageUrl: ww => (0, uw.z)(ew, Pw, ww, "thumb")
-        }), (0, mw.jsxs)("div", {
-          className: "ShaderPackPreviewStage",
-          children: [!ow && (0, mw.jsxs)(Cw.d, {
-            as: "button",
-            level: 3,
-            surface: "raised",
-            type: "button",
-            className: "ShaderPackPreviewMain",
-            title: null === Zw ? void 0 : Uw("shaderPackListing:fullSize"),
-            disabled: null === Zw,
-            onClick: () => {
-              tw(!0)
-            },
-            children: [(0, mw.jsx)("img", {
-              src: Ew,
-              width: Qw,
-              height: hw,
-              alt: Uw(Mw.kb[jw]),
-              draggable: !1
-            }), (0, mw.jsx)(Gw.b, {
-              item: Pw
+        }), (0, pO.jsx)("div", {
+          className: "FriendsFeedPageHeader",
+          children: (0, pO.jsx)(zO.b, {
+            onClick: AO,
+            children: OO("general:back")
+          })
+        }), (0, pO.jsxs)("div", {
+          className: "FriendsFeedPageBody",
+          children: [(0, pO.jsx)("h1", {
+            className: "FriendsFeedPageTitle FullyFancyText",
+            children: OO("friendsFeed:title")
+          }), "failed" === KO && (0, pO.jsxs)("div", {
+            className: "FriendsFeedPageMessage",
+            children: [(0, pO.jsx)(QO.b, {
+              name: "face-dizzy"
+            }), (0, pO.jsx)("div", {
+              children: OO("friendsFeed:loadFailed")
+            }), (0, pO.jsx)(zO.f, {
+              onClick: () => {
+                UO()
+              },
+              children: OO("general:tryAgain")
             })]
-          }), !ow && null !== Zw && (0, mw.jsxs)(Jw, {
-            side: "Right",
-            onClick: () => {
-              Lw(!0)
-            },
-            children: [(0, mw.jsx)(Hw.b, {
-              name: "arrows-left-right"
-            }), " ", Uw("shaderPackListing:compare")]
-          }), ow && null !== Zw && (0, mw.jsx)(Tw, {
-            item: Pw,
-            packUrl: Ew,
-            baselineUrl: (0, uw.t)(ew, Zw, jw, "large")
-          }), ow && (0, mw.jsx)(Jw, {
-            side: "Left",
-            onClick: () => {
-              Lw(!1)
-            },
-            children: Uw("shaderPackListing:withPack")
-          }), ow && (0, mw.jsx)(Jw, {
-            side: "Right",
-            onClick: () => {
-              Lw(!1)
-            },
-            children: Uw("shaderPackListing:withoutPack")
+          }), "waiting" === KO && (0, pO.jsx)("div", {
+            className: "FriendsFeedPageMessage",
+            children: (0, pO.jsx)(LO.c, {})
+          }), CO && CO.entries.length > 0 && (0, pO.jsx)(ZO, {
+            feed: CO
           })]
-        }), Kw && (0, mw.jsx)(Rw, {
-          fullUrl: (0, uw.z)(ew, Pw, jw, "full"),
-          largeUrl: Ew,
-          alt: Uw(Mw.kb[jw]),
-          onClose: () => {
-            tw(!1)
-          }
         })]
       })
     }
 
-    function Rw(ww) {
+    function ZO(OO) {
       let {
-        fullUrl: Pw,
-        largeUrl: Uw,
-        alt: Dw,
-        onClose: uw
-      } = ww;
-      const jw = (0, Fw.useRef)(null);
-      return (0, Sw.r)("popup", jw, uw), (0, Fw.useEffect)((() => {
-        function ww(ww) {
-          "Escape" === ww.key && (ww.stopPropagation(), uw())
-        }
-        return window.addEventListener("keydown", ww, !0), () => {
-          window.removeEventListener("keydown", ww, !0)
-        }
-      }), [uw]), (0, zw.createPortal)((0, mw.jsxs)("div", {
-        ref: jw,
-        className: "ShaderPackFullSize",
-        onClick: uw,
-        children: [(0, mw.jsx)("img", {
-          className: "ShaderPackFullSizeImage",
-          src: Pw,
-          alt: Dw,
-          draggable: !1,
-          style: {
-            backgroundImage: `url(${Uw})`
-          }
-        }), (0, mw.jsx)(tw.l, {
-          className: "ShaderPackFullSizeClose",
-          onClick: uw
-        })]
-      }), document.body)
-    }
-    const Ow = 5;
-
-    function Tw(ww) {
-      let {
-        item: Pw,
-        packUrl: Uw,
-        baselineUrl: Dw
-      } = ww;
-      const {
-        t: jw
-      } = (0, aw.F)(), [pw, ow] = (0, Fw.useState)(50), Lw = (0, Fw.useRef)(!1), Kw = (0, Fw.useRef)(null), {
-        width: tw,
-        height: ew
-      } = uw.y.large;
-
-      function Qw(ww) {
-        ow((Pw => (0, Yw.d)(Pw + ww, 0, 100)))
-      }
-
-      function hw(ww) {
-        const Pw = ww.currentTarget.getBoundingClientRect();
-        ow((0, Yw.d)((ww.clientX - Pw.left) / Pw.width * 100, 0, 100))
-      }
-      return (0, iw.h)(Kw, {
-        adjust: ww => {
-          Qw(ww * Ow)
-        },
-        setFraction: ww => {
-          ow(100 * ww)
-        },
-        endDrag: () => {}
-      }), (0, mw.jsxs)(Cw.d, {
-        level: 3,
-        surface: "raised",
-        ref: Kw,
-        className: "ShaderPackCompare",
-        "data-pad-slider": "",
-        "data-pad-focusable": "",
-        role: "slider",
-        tabIndex: 0,
-        "aria-label": jw("shaderPackListing:compare"),
-        "aria-valuemin": 0,
-        "aria-valuemax": 100,
-        "aria-valuenow": Math.round(pw),
-        style: {
-          "--split": `${pw}%`
-        },
-        onKeyDown: function(ww) {
-          const Pw = "ArrowLeft" === ww.key ? -Ow : "ArrowRight" === ww.key ? Ow : 0;
-          0 !== Pw && (ww.preventDefault(), Qw(Pw))
-        },
-        onPointerDown: ww => {
-          Lw.current = !0, ww.currentTarget.setPointerCapture(ww.pointerId), hw(ww)
-        },
-        onPointerMove: ww => {
-          Lw.current && hw(ww)
-        },
-        onPointerUp: () => {
-          Lw.current = !1
-        },
-        onPointerCancel: () => {
-          Lw.current = !1
-        },
-        children: [(0, mw.jsx)("img", {
-          className: "ShaderPackCompareBaseline",
-          src: Dw,
-          width: tw,
-          height: ew,
-          alt: "",
-          draggable: !1,
-          style: {
-            backgroundImage: `url(${Uw})`
-          }
-        }), (0, mw.jsx)("div", {
-          className: "ShaderPackCompareLine"
-        }), (0, mw.jsx)("img", {
-          className: "ShaderPackComparePack",
-          src: Uw,
-          width: tw,
-          height: ew,
-          alt: "",
-          draggable: !1
-        }), (0, mw.jsx)(Gw.b, {
-          item: Pw,
-          className: "ShaderPackCompareNotice"
-        })]
-      })
-    }
-
-    function Jw(ww) {
-      let {
-        side: Pw,
-        onClick: Uw,
-        children: Fw
-      } = ww;
-      return (0, mw.jsx)("button", {
-        type: "button",
-        className: `ShaderPackStageButton ${Pw}`,
-        onClick: Uw,
-        children: (0, mw.jsx)("span", {
-          className: "ShaderPackStageButtonFace SmallTextBold",
-          children: Fw
+        feed: DO
+      } = OO;
+      const MO = (0, TO.useMemo)((() => (0, xO.k)(DO.entries)), [DO]);
+      return (0, pO.jsx)(TO.Suspense, {
+        fallback: (0, pO.jsx)(LO.c, {}),
+        children: (0, pO.jsx)(wO, {
+          feed: DO,
+          entries: MO,
+          expanded: !0
         })
       })
     }
-    var Vw = Uw(9697),
-      rw = Uw(1045),
-      Iw = Uw(1110),
-      Xw = Uw(5749);
-    const Nw = {
-      compiler: "shaderPack:compilerUnavailable",
-      download: "shaderPackListing:useDownloadFailed",
-      apiVersion: "shaderPackListing:useOtherApiVersion",
-      invalid: "shaderPackListing:useInvalid",
-      errors: "shaderPackListing:useFailsHere",
-      save: "shaderPack:saveFailed"
+  },
+  9942: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => HO,
+      f: () => EO,
+      g: () => IO,
+      i: () => zO,
+      k: () => gO,
+      l: () => kO
+    });
+    var TO = MO(9951),
+      SO = MO(390);
+    const HO = {
+      published: "hammer",
+      achievements: "trophy",
+      played: "gamepad",
+      streakMilestone: "fire",
+      streakLost: "heart-crack"
     };
 
-    function bw(ww) {
-      const {
-        userContext: Pw
-      } = (0, Ww.b)(), [Dw, uw] = (0, Fw.useState)(null), [jw, pw] = (0, Fw.useState)(!1), [ow, Lw] = (0, Fw.useState)(!1), [Kw, tw] = (0, Fw.useState)(null), ew = null === ww || void 0 === ww ? void 0 : ww.packId, Qw = null === ww || void 0 === ww ? void 0 : ww.sourceHash;
-      return (0, Fw.useEffect)((() => {
-        if (pw(!1), tw(null), void 0 === ew) return;
-        let ww = !1;
-        return Promise.all([(0, sw.hasUsableWebGpuAdapter)(), (0, Xw.g)()]).then((Pw => {
-          let [Uw, Fw] = Pw;
-          var Dw;
-          ww || (uw(Uw), pw((null === Fw || void 0 === Fw || null === (Dw = Fw.listing) || void 0 === Dw ? void 0 : Dw.packId) === ew && Fw.listing.sourceHash === Qw))
-        })).catch((Pw => {
-          console.error("Failed to check whether this shader pack can be used", Pw), ww || uw(!1)
-        })), () => {
-          ww = !0
-        }
-      }), [ew, Qw]), {
-        webGpuUsable: Dw,
-        inUse: jw,
-        busy: ow,
-        errorKey: Kw,
-        use: () => {
-          null !== ww && async function(ww) {
-            Lw(!0), tw(null);
-            try {
-              const {
-                installListedShaderPack: Fw
-              } = await Promise.all([Uw.e(110), Uw.e(187), Uw.e(186), Uw.e(193)]).then((() => Uw(43609))), Dw = await Fw({
-                packId: ww.packId,
-                sourceHash: ww.sourceHash,
-                name: ww.name,
-                ownerName: ww.ownerName,
-                description: ww.description
-              });
-              if ("failed" === Dw.kind) return void tw(Nw[Dw.reason]);
-              pw(!0), nw.e.recordShaderPackDownload(Pw, ww.packId).catch((ww => {
-                console.error("Failed to count a shader pack's download", ww)
-              })), (0, Vw.n)()
-            } catch (Fw) {
-              console.error("Failed to use the shader pack", Fw), tw("shaderPack:unexpectedError")
-            } finally {
-              Lw(!1)
+    function IO(OO, DO, MO, TO) {
+      switch (DO.ffKind) {
+        case "published": {
+          const OO = TO.customGamePath({
+            schematicId: DO.ffSchematicId,
+            urlId: DO.ffGameUrlId,
+            name: DO.ffGameName
+          });
+          return {
+            key: "friendsFeed:published",
+            values: {},
+            game: {
+              name: DO.ffGameName,
+              path: OO
             }
-          }(ww)
+          }
         }
-      }
-    }
-
-    function wP(ww) {
-      let {
-        packUse: Pw
-      } = ww;
-      const {
-        t: Uw
-      } = (0, aw.F)(), {
-        webGpuUsable: Fw,
-        inUse: Dw,
-        busy: uw,
-        errorKey: jw,
-        use: pw
-      } = Pw, ow = (0, Iw.e)(), Lw = Dw && !ow;
-      return (0, mw.jsxs)("div", {
-        className: "ShaderPackUse",
-        children: [(0, mw.jsxs)(tw.n, {
-          disabled: !0 !== Fw || Dw || ow,
-          loading: uw,
-          onClick: pw,
-          children: [(0, mw.jsx)(Hw.b, {
-            name: Lw ? "check" : "download"
-          }), " ", Uw(Lw ? "shaderPackListing:inUse" : "shaderPackListing:use")]
-        }), ow && (0, mw.jsx)("div", {
-          className: "ShaderPackUseNote",
-          children: Uw("shaderPack:pausedOnIos")
-        }), !ow && !1 === Fw && (0, mw.jsx)("div", {
-          className: "ShaderPackUseNote",
-          children: Uw((0, rw.m)() ? "shaderPack:needsWebGpuDisabledUntilRestart" : "shaderPack:needsWebGpu")
-        }), jw && (0, mw.jsx)("div", {
-          className: "ShaderPackUseNote Error",
-          children: Uw(jw)
-        })]
-      })
-    }
-
-    function PP() {
-      var ww;
-      const {
-        t: Pw
-      } = (0, aw.F)(), Uw = (0, Kw.useNavigatePreserveSearch)(), {
-        packId: uw
-      } = (0, Dw.A)(), {
-        userContext: jw,
-        isUserContextUpdating: pw
-      } = (0, Ww.b)(), [Qw, Ew] = (0, Fw.useState)(null), [Zw, sw] = (0, Fw.useState)(null), [Aw, lw] = (0, Fw.useState)(0), dw = (0, Fw.useRef)(0);
-
-      function Hw() {
-        var ww;
-        null !== (ww = (0, Kw.getPreviousLocation)()) && void 0 !== ww && ww.startsWith(Mw.Z) ? Uw(-1) : Uw(Mw.Z)
-      }(0, gw.e)(Hw), (0, xw.c)(), (0, Fw.useEffect)((() => {
-        if (pw || void 0 === uw) return;
-        const ww = ++dw.current;
-        sw(null), nw.e.getShaderPack(jw, uw).then((Pw => {
-          dw.current === ww && Ew(Pw)
-        })).catch((Pw => {
-          dw.current === ww && (console.error("Failed to get the shader pack", Pw), Ew(null), sw({
-            error: Pw
-          }))
-        }))
-      }), [uw, jw, pw, Aw]);
-      const qw = () => {
-          lw((ww => ww + 1))
-        },
-        fw = (null === Qw || void 0 === Qw ? void 0 : Qw.packId) === uw ? Qw : null,
-        zw = (0, xw.k)(),
-        Yw = bw(null !== (ww = null === fw || void 0 === fw ? void 0 : fw.live) && void 0 !== ww ? ww : null),
-        Sw = null !== fw && void 0 !== fw && fw.live ? (0, mw.jsx)(UP, {
-          item: fw.live,
-          favourites: zw,
-          packUse: Yw
-        }) : null;
-      return (0, mw.jsxs)("article", {
-        className: "ShaderPackInformation AnimFadeIn",
-        children: [null !== fw && (0, mw.jsx)(hw.b, {
-          meta: (0, ow.T)(fw.name)
-        }), (0, mw.jsx)(ew.b, {
-          onClick: Hw,
-          children: Pw("shaderPackListing:backToPacks")
-        }), null === fw && null === Zw && (0, mw.jsx)("div", {
-          className: "ShaderPackInformationMessage",
-          children: (0, mw.jsx)(Lw.d, {})
-        }), null !== Zw && (0, mw.jsxs)("div", {
-          className: "ShaderPackInformationMessage",
-          children: [(0, Mw.C)(Zw.error, Pw, "shaderPackListing:loadPackFailed"), (0, mw.jsx)(tw.g, {
-            onClick: qw,
-            children: Pw("general:tryAgain")
-          })]
-        }), null !== fw && null === Zw && (0, mw.jsxs)("div", {
-          className: "ShaderPackInformationBody",
-          children: [(0, mw.jsxs)("header", {
-            className: "ShaderPackInformationHeader",
-            children: [(0, mw.jsx)("h1", {
-              className: "FullyFancyText",
-              children: fw.name
-            }), Sw]
-          }), fw.live && (0, mw.jsx)(yw, {
-            item: fw.live
-          }), fw.live && (0, mw.jsx)(FP, {
-            item: fw.live,
-            ownerPreview: fw.ownerPreview,
-            bloxdhubSlug: fw.bloxdhubSlug,
-            actions: Sw
-          }), fw.owner && (0, mw.jsx)(Bw, {
-            details: fw,
-            owner: fw.owner,
-            onChanged: qw
-          })]
-        })]
-      })
-    }
-
-    function UP(ww) {
-      let {
-        item: Pw,
-        favourites: Uw,
-        packUse: Fw
-      } = ww;
-      const Dw = Uw.isFavourite(Pw.packId);
-      return (0, mw.jsxs)("div", {
-        className: "ShaderPackInformationActions",
-        children: [sw.featureFlags.settings.canUseShaderPacks && (0, mw.jsx)(wP, {
-          packUse: Fw
-        }), (0, mw.jsx)(tw.A, {
-          className: "ShaderPackInformationLike",
-          onClick: () => {
-            Uw.toggle(Pw.packId)
-          },
-          isLiked: !0 === Dw,
-          isLoading: null === Dw
-        })]
-      })
-    }
-
-    function FP(ww) {
-      let {
-        item: Pw,
-        ownerPreview: Uw,
-        bloxdhubSlug: Fw,
-        actions: Dw
-      } = ww;
-      const {
-        t: pw
-      } = (0, aw.F)(), ow = (0, Zw.q)(), Lw = null === Fw ? null : (0, uw.i)(Fw);
-      return (0, mw.jsxs)("div", {
-        className: "ShaderPackFacts",
-        children: [Pw.description && (0, mw.jsx)("p", {
-          className: "ShaderPackDescription",
-          children: Pw.description
-        }), (0, mw.jsxs)("div", {
-          className: "ShaderPackFeatureList",
-          children: [(null !== Uw || null !== Lw) && (0, mw.jsx)("div", {
-            className: "ShaderPackAuthor",
-            children: null !== Uw ? (0, mw.jsxs)(mw.Fragment, {
-              children: [(0, mw.jsx)(Ew.c, {
-                playerSocialPreview: Uw,
-                showLocation: !1,
-                linkToProfile: !0
-              }), null !== Lw && (0, mw.jsx)("a", {
-                className: "ShaderPackBloxdhubLogo",
-                href: Lw,
-                target: "_blank",
-                rel: "noopener noreferrer",
-                children: (0, mw.jsx)("img", {
-                  src: Aw,
-                  alt: uw.e
-                })
-              })]
-            }) : (0, mw.jsxs)("a", {
-              className: "ShaderPackBloxdhubName",
-              href: Lw,
-              target: "_blank",
-              rel: "noopener noreferrer",
-              children: [uw.e, (0, mw.jsx)("img", {
-                src: Aw,
-                alt: ""
-              })]
-            })
-          }), Mw.E.filter((ww => Pw.features.includes(ww))).map((ww => (0, mw.jsx)(Kw.LinkPreserveSearch, {
-            className: "ShaderPackFeature",
-            to: (0, Mw.P)(ww),
-            children: pw(Mw.Q[ww])
-          }, ww)))]
-        }), Dw, (0, mw.jsxs)("dl", {
-          className: "ShaderPackFactList",
-          children: [(0, mw.jsxs)("div", {
-            children: [(0, mw.jsx)("dt", {
-              children: pw("shaderPackListing:downloads")
-            }), (0, mw.jsx)("dd", {
-              children: (0, jw.O)(Pw.downloads)
-            })]
-          }), (0, mw.jsx)(DP, {
-            label: pw("shaderPackListing:updated"),
-            time: Pw.listedUpdatedAt,
-            now: ow
-          }), (0, mw.jsx)(DP, {
-            label: pw("shaderPackListing:created"),
-            time: Pw.publishedAt,
-            now: ow
-          }), null !== Pw.gpuCost && (0, mw.jsxs)("div", {
-            children: [(0, mw.jsx)("dt", {
-              children: pw("shaderPackListing:lag")
-            }), (0, mw.jsx)("dd", {
-              children: pw("shaderPackListing:lagPercent", {
-                percent: String((0, Mw.W)(Pw.gpuCost))
-              })
-            })]
-          }), (0, mw.jsxs)("div", {
-            children: [(0, mw.jsx)("dt", {
-              children: pw("shaderPackListing:size")
-            }), (0, mw.jsx)("dd", {
-              children: pw("shaderPackListing:sizeValue", {
-                kilobytes: String((0, Mw.T)(Pw.sourceBytes))
-              })
-            })]
-          }), (0, mw.jsxs)("div", {
-            children: [(0, mw.jsx)("dt", {
-              children: pw("shaderPackListing:files")
-            }), (0, mw.jsx)("dd", {
-              children: Pw.fileCount
-            })]
-          })]
-        })]
-      })
-    }
-
-    function DP(ww) {
-      let {
-        label: Pw,
-        time: Uw,
-        now: Fw
-      } = ww;
-      const {
-        t: Dw,
-        selectedLanguage: uw
-      } = (0, aw.F)(), jw = new Date(Uw);
-      let ow = jw.toLocaleDateString();
-      if (Fw - Uw <= 30 * pw.f) {
-        const ww = (0, aw.r)(uw.code, "shaderPackListing:timeAgo");
-        ow = Dw("shaderPackListing:timeAgo", {
-          time: (0, pw.fb)(ww, Uw, Fw)
-        })
-      }
-      return (0, mw.jsx)(Qw.f, {
-        tooltipInner: jw.toLocaleString(),
-        children: (0, mw.jsxs)("div", {
-          children: [(0, mw.jsx)("dt", {
-            children: Pw
-          }), (0, mw.jsx)("dd", {
-            children: ow
-          })]
-        })
-      })
-    }
-  },
-  9579: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      b: () => pw
-    });
-    var Fw = Uw(1390),
-      Dw = Uw.n(Fw),
-      uw = Uw(1527),
-      jw = Uw(1428);
-
-    function pw(ww) {
-      let {
-        item: Pw,
-        className: Uw
-      } = ww;
-      const {
-        t: Fw
-      } = (0, uw.F)();
-      return null === Pw.renderId || Pw.previewsOutdated ? (0, jw.jsx)("div", {
-        className: Dw()("ShaderPackPreviewsNotice", Uw),
-        children: (0, jw.jsx)("span", {
-          children: Fw(null === Pw.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
-        })
-      }) : null
-    }
-  },
-  9599: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => Lw
-    });
-    var Fw = Uw(1390),
-      Dw = Uw.n(Fw),
-      uw = Uw(7877),
-      jw = Uw(1527),
-      pw = Uw(7875),
-      ow = Uw(1428);
-
-    function Lw(ww) {
-      let {
-        selected: Pw,
-        onSelect: Uw,
-        imageUrl: Fw
-      } = ww;
-      const {
-        t: Lw
-      } = (0, jw.F)();
-      return (0, ow.jsx)("div", {
-        className: "ShaderPackViewPicker",
-        children: uw.G.map((ww => {
-          const uw = Fw(ww);
-          return (0, ow.jsxs)("button", {
-            type: "button",
-            "aria-pressed": ww === Pw,
-            className: Dw()("ShaderPackViewOption", {
-              Selected: ww === Pw
-            }),
-            onClick: () => {
-              Uw(ww)
+        case "achievements": {
+          const OO = DO.ffKeys.map(TO.achievementTitle).find((OO => null !== OO));
+          if (OO) {
+            const MO = DO.ffCount - 1;
+            return MO > 0 ? {
+              key: "friendsFeed:achievementAndMore",
+              values: {
+                achievement: OO,
+                count: MO
+              },
+              game: null
+            } : {
+              key: "friendsFeed:achievement",
+              values: {
+                achievement: OO
+              },
+              game: null
+            }
+          }
+          return 1 === DO.ffCount ? {
+            key: "friendsFeed:achievementsOne",
+            values: {},
+            game: null
+          } : {
+            key: "friendsFeed:achievementsMany",
+            values: {
+              count: DO.ffCount
             },
-            children: [null !== uw && (0, ow.jsx)("img", {
-              src: uw,
-              alt: "",
-              loading: "lazy",
-              draggable: !1
-            }), (0, ow.jsx)("span", {
-              className: "SmallTextBold",
-              children: Lw(pw.kb[ww])
-            })]
-          }, ww)
-        }))
-      })
-    }
-  },
-  9719: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => uw,
-      g: () => tw
-    });
-    var Fw = Uw(76);
-    const Dw = "data-tab-swipe-ignore",
-      uw = {
-        [Dw]: ""
-      },
-      jw = 60,
-      pw = 2.5,
-      ow = 700,
-      Lw = 24,
-      Kw = `input, textarea, select, [contenteditable], [${Dw}]`;
-
-    function tw(ww, Pw, Uw) {
-      const Dw = (0, Fw.useRef)(Uw);
-      Dw.current = Uw, (0, Fw.useEffect)((() => {
-        const Uw = ww.current;
-        if (!Pw || null === Uw) return;
-        let Fw = null;
-        const uw = ww => {
-            Fw = null;
-            const Pw = ww.touches[0];
-            1 !== ww.touches.length || !(ww.target instanceof Element) || Pw.clientX < Lw || Pw.clientX > window.innerWidth - Lw || null !== ww.target.closest(Kw) || (Fw = {
-              x: Pw.clientX,
-              y: Pw.clientY,
-              time: ww.timeStamp,
-              target: ww.target
-            })
-          },
-          tw = ww => {
-            const Pw = Fw;
-            if (Fw = null, null === Pw || ww.touches.length > 0 || ww.timeStamp - Pw.time > ow) return;
-            const uw = ww.changedTouches[0],
-              Lw = uw.clientX - Pw.x,
-              Kw = uw.clientY - Pw.y;
-            Math.abs(Lw) >= jw && Math.abs(Lw) >= pw * Math.abs(Kw) && ! function(ww, Pw) {
-              for (let Uw = ww; null !== Uw && Uw !== Pw; Uw = Uw.parentElement)
-                if (Uw.scrollWidth > Uw.clientWidth + 1) {
-                  const ww = getComputedStyle(Uw).overflowX;
-                  if ("auto" === ww || "scroll" === ww) return !0
-                } return !1
-            }(Pw.target, Uw) && Dw.current(Lw < 0 ? 1 : -1)
-          },
-          ew = () => {
-            Fw = null
+            game: null
+          }
+        }
+        case "played": {
+          const MO = DO.ffPlayed;
+          let HO;
+          var SO;
+          if ("ffGame" in MO) HO = null !== (SO = TO.bloxdGame(MO.ffGame)) && void 0 !== SO ? SO : {
+            name: OO("friendsFeed:aGame"),
+            path: null
           };
-        return Uw.addEventListener("touchstart", uw, {
-          passive: !0
-        }), Uw.addEventListener("touchend", tw, {
-          passive: !0
-        }), Uw.addEventListener("touchcancel", ew, {
-          passive: !0
-        }), () => {
-          Uw.removeEventListener("touchstart", uw), Uw.removeEventListener("touchend", tw), Uw.removeEventListener("touchcancel", ew)
+          else HO = null === MO.ffGameName || null === MO.ffSchematicId ? {
+            name: OO("friendsFeed:aWorld"),
+            path: null
+          } : {
+            name: MO.ffGameName,
+            path: TO.customGamePath({
+              schematicId: MO.ffSchematicId,
+              urlId: MO.ffGameUrlId,
+              name: MO.ffGameName
+            })
+          };
+          return null === DO.ffMinutes ? {
+            key: "friendsFeed:played",
+            values: {},
+            game: HO
+          } : {
+            key: "friendsFeed:playedFor",
+            values: {
+              time: TO.formatMinutes(DO.ffMinutes)
+            },
+            game: HO
+          }
         }
-      }), [ww, Pw])
+        case "streakMilestone":
+          return {
+            key: "friendsFeed:streakMilestone", values: {
+              count: DO.ffDays
+            }, game: null
+          };
+        case "streakLost":
+          return {
+            key: MO ? "friendsFeed:streakLostYou" : "friendsFeed:streakLost", values: {
+              count: DO.ffDays
+            }, game: null
+          }
+      }
+    }
+    const uO = "\0";
+
+    function kO(OO, DO) {
+      return OO(DO.key, {
+        ...DO.values,
+        player: `${uO}player${uO}`,
+        game: `${uO}game${uO}`,
+        more: `${uO}more${uO}`
+      }).split(uO).map(((OO, DO) => DO % 2 === 1 ? {
+        ffSlot: OO
+      } : {
+        ffText: OO
+      })).filter((OO => !("ffText" in OO) || "" !== OO.ffText))
+    }
+
+    function aO(OO) {
+      const DO = new Date(OO);
+      return DO.setHours(0, 0, 0, 0), DO.getTime()
+    }
+
+    function QO(OO) {
+      switch (OO.ffKind) {
+        case "played": {
+          const DO = OO.ffPlayed;
+          if (!("ffGame" in DO) && null === DO.ffSchematicId) return null;
+          const MO = "ffGame" in DO ? `g${DO.ffGame}` : `c${DO.ffSchematicId}`;
+          return `${OO.ffPlayer}|played|${MO}|${aO(OO.ffAt)}`
+        }
+        case "achievements":
+          return `${OO.ffPlayer}|achievements|${aO(OO.ffAt)}`;
+        default:
+          return null
+      }
+    }
+
+    function LO(OO, DO) {
+      if ("played" === OO.ffKind && "played" === DO.ffKind) {
+        const MO = null === OO.ffMinutes || null === DO.ffMinutes ? null : OO.ffMinutes + DO.ffMinutes;
+        return {
+          ...OO,
+          ffAt: Math.max(OO.ffAt, DO.ffAt),
+          ffMinutes: MO
+        }
+      }
+      if ("achievements" === OO.ffKind && "achievements" === DO.ffKind) {
+        const MO = Array.from(new Set([...OO.ffKeys, ...DO.ffKeys])).slice(0, TO.c);
+        return {
+          ...OO,
+          ffAt: Math.max(OO.ffAt, DO.ffAt),
+          ffKeys: MO,
+          ffCount: OO.ffCount + DO.ffCount
+        }
+      }
+      return OO
+    }
+
+    function gO(OO) {
+      const DO = [],
+        MO = new Map;
+      for (const TO of function(OO) {
+          return OO.map((OO => {
+            if ("streakMilestone" !== OO.ffKind && "streakLost" !== OO.ffKind || OO.ffAt % SO.l !== SO.l - 1) return OO;
+            const DO = new Date(OO.ffAt),
+              MO = new Date(DO.getUTCFullYear(), DO.getUTCMonth(), DO.getUTCDate(), 12).getTime();
+            return {
+              ...OO,
+              ffAt: Math.min(OO.ffAt, MO)
+            }
+          })).sort(((OO, DO) => DO.ffAt - OO.ffAt))
+        }(OO)) {
+        const OO = QO(TO),
+          SO = null === OO ? void 0 : MO.get(OO);
+        void 0 === SO ? (null !== OO && MO.set(OO, DO.length), DO.push(TO)) : DO[SO] = LO(DO[SO], TO)
+      }
+      return DO
+    }
+
+    function zO(OO) {
+      const DO = [];
+      for (const MO of OO) {
+        const OO = aO(MO.ffAt),
+          TO = DO[DO.length - 1];
+        (null === TO || void 0 === TO ? void 0 : TO.dayStart) === OO ? TO.entries.push(MO) : DO.push({
+          dayStart: OO,
+          entries: [MO]
+        })
+      }
+      return DO
+    }
+
+    function EO(OO, DO, MO, TO) {
+      const SO = aO(TO);
+      if (MO >= SO) return OO("friendsFeed:today");
+      const HO = new Date(SO);
+      return HO.setDate(HO.getDate() - 1), MO >= HO.getTime() ? OO("friendsFeed:yesterday") : new Date(MO).toLocaleDateString(DO, {
+        weekday: "short",
+        month: "short",
+        day: "numeric"
+      })
     }
   },
-  9694: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => uw,
-      h: () => jw
+  9954: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => IO,
+      f: () => uO,
+      g: () => aO
     });
-    var Fw = Uw(76);
-    const Dw = new WeakMap,
-      uw = ww => {
-        var Pw;
-        const Uw = ww.closest("[data-pad-slider]");
-        return Uw && null !== (Pw = Dw.get(Uw)) && void 0 !== Pw ? Pw : null
-      },
-      jw = (ww, Pw) => {
-        const Uw = (0, Fw.useRef)(Pw);
-        Uw.current = Pw, (0, Fw.useEffect)((() => {
-          if (ww.current) return ((ww, Pw) => (Dw.set(ww, Pw), () => {
-            Dw.get(ww) === Pw && Dw.delete(ww)
-          }))(ww.current, {
-            adjust: ww => {
-              Uw.current.adjust(ww)
-            },
-            setFraction: ww => {
-              Uw.current.setFraction(ww)
-            },
-            endDrag: () => {
-              Uw.current.endDrag()
-            }
-          })
-        }), [ww])
+    var TO = MO(63),
+      SO = MO(1989),
+      HO = MO(9960);
+
+    function IO() {
+      return MO.e(188).then((() => MO(43718)))
+    }
+    const uO = "own";
+
+    function kO(OO, DO, MO) {
+      return SO.d.setFriendsFeedPrivacy(OO, DO, MO)
+    }
+
+    function aO(OO, DO) {
+      var MO;
+      const [aO, QO] = (0, TO.useState)(null), [LO, gO] = (0, TO.useState)(null), zO = (0, TO.useRef)({
+        userContext: OO,
+        target: DO
+      });
+      zO.current = {
+        userContext: OO,
+        target: DO
+      };
+      const EO = (0, TO.useRef)(0),
+        PO = (0, TO.useCallback)(((OO, DO) => {
+          const MO = () => zO.current.userContext === OO && zO.current.target === DO;
+          if (!MO()) return Promise.resolve(!1);
+          const TO = ++EO.current;
+          return gO(null), SO.d.getFriendsFeed(OO, DO === uO ? null : DO).then((SO => {
+            if (TO !== EO.current || !MO()) return !1;
+            const HO = null === SO.ffEntries ? null : {
+              entries: SO.ffEntries,
+              players: SO.ffPlayers,
+              isOwn: DO === uO,
+              viewerName: OO.getPlayerName(),
+              fetchedAt: Date.now()
+            };
+            return QO({
+              userContext: OO,
+              target: DO,
+              feed: HO,
+              privacy: SO.ffPrivacy
+            }), gO(null), !0
+          }), (SO => (console.error("Failed to get the friends feed", SO), TO === EO.current && MO() && gO({
+            userContext: OO,
+            target: DO
+          }), !1)))
+        }), []),
+        xO = (0, TO.useCallback)((() => {
+          EO.current++
+        }), []),
+        XO = (0, TO.useCallback)((() => null === DO ? Promise.resolve(!1) : PO(OO, DO)), [OO, DO, PO]),
+        {
+          picks: pO,
+          setPick: wO
+        } = (0, HO.e)(OO, DO, kO, XO, "Failed to set friends feed privacy");
+      (0, TO.useEffect)((() => {
+        if (null !== DO) return IO(), PO(OO, DO), xO
+      }), [OO, DO, PO, xO]);
+      const CO = (null === aO || void 0 === aO ? void 0 : aO.target) === DO && aO.userContext === OO ? aO : null,
+        ZO = (0, TO.useMemo)((() => null !== CO && void 0 !== CO && CO.privacy ? {
+          ...CO.privacy,
+          ...pO
+        } : null), [CO, pO]);
+      let KO = "waiting";
+      return CO ? KO = "answered" : (null === LO || void 0 === LO ? void 0 : LO.target) === DO && LO.userContext === OO && (KO = "failed"), {
+        feed: null !== (MO = null === CO || void 0 === CO ? void 0 : CO.feed) && void 0 !== MO ? MO : null,
+        privacy: ZO,
+        answer: KO,
+        setPrivacy: wO,
+        refetch: XO
       }
+    }
+  },
+  9960: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => IO
+    });
+    var TO = MO(63),
+      SO = MO(1804);
+
+    function HO(OO, DO, MO) {
+      const TO = {
+        ...OO
+      };
+      return TO[DO] = MO, TO
+    }
+
+    function IO(OO, DO, MO, IO, uO) {
+      const [kO, aO] = (0, TO.useState)(null), [QO, LO] = (0, TO.useState)(DO);
+      QO !== DO && (LO(DO), aO(null));
+      const gO = (0, TO.useRef)({}),
+        zO = (0, TO.useRef)(0),
+        EO = (0, TO.useRef)(null),
+        PO = (0, TO.useRef)({}),
+        xO = (0, TO.useRef)(!0);
+      (0, TO.useEffect)((() => (xO.current = !0, () => {
+        xO.current = !1
+      })), []);
+      const XO = (0, TO.useCallback)(((OO, DO, MO) => {
+          aO((TO => {
+            const SO = (null === TO || void 0 === TO ? void 0 : TO.userContext) === OO ? TO.bySection : {};
+            return {
+              userContext: OO,
+              bySection: HO(SO, DO, MO)
+            }
+          }))
+        }), []),
+        pO = (0, TO.useCallback)(((DO, TO) => {
+          var kO;
+          const aO = ++zO.current;
+          gO.current[DO] = aO, XO(OO, DO, TO);
+          const QO = () => gO.current[DO] === aO;
+          PO.current[DO] = (null !== (kO = PO.current[DO]) && void 0 !== kO ? kO : Promise.resolve()).then((() => MO(OO, DO, TO))).then((() => {
+            var MO;
+            const SO = (null === (MO = EO.current) || void 0 === MO ? void 0 : MO.userContext) === OO ? EO.current.bySection : {};
+            EO.current = {
+              userContext: OO,
+              bySection: HO(SO, DO, TO)
+            }, QO() && IO(DO)
+          }), (MO => {
+            if (console.error(uO, DO, MO), QO()) {
+              if (xO.current) {
+                XO(OO, DO, (() => {
+                  var MO;
+                  return (null === (MO = EO.current) || void 0 === MO ? void 0 : MO.userContext) === OO ? EO.current.bySection[DO] : void 0
+                })());
+                const TO = null === MO || void 0 === MO ? void 0 : MO.errorMessageForUser;
+                SO.NotificationProvider.showAlertPopup({
+                  title: null !== TO && void 0 !== TO ? TO : "general:error",
+                  confirmText: "general:ok"
+                })
+              }
+              IO(DO).then((MO => {
+                MO && xO.current && QO() && XO(OO, DO, void 0)
+              }))
+            }
+          }))
+        }), [OO, MO, IO, uO, XO]);
+      return {
+        picks: (0, TO.useMemo)((() => {
+          const DO = {},
+            MO = (null === kO || void 0 === kO ? void 0 : kO.userContext) === OO ? kO.bySection : {};
+          for (const OO of Object.keys(MO)) {
+            const TO = MO[OO];
+            void 0 !== TO && (DO[OO] = TO)
+          }
+          return DO
+        }), [kO, OO]),
+        setPick: pO
+      }
+    }
+  },
+  9951: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => TO,
+      g: () => SO,
+      h: () => HO
+    });
+    const TO = 3,
+      SO = ["gameAndTime", "gameOnly", "hidden"],
+      HO = ["shown", "hidden"]
+  },
+  9827: OO => {
+    OO.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGOws7P7D8Kmpqb/NTU1wTQymwGbAhANwwzIOmAYxQRkCXNzczBGtgrFBGQFKFZgsxtuAi67YY5HMQGbAgCIxWSBYHJzHAAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

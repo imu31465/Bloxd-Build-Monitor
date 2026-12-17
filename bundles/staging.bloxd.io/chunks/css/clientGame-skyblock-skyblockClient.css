@@ -4330,6 +4330,10 @@
   position: relative
 }
 
+.SkyblockKeepersChairPanel .SkyblockKeepersChairTabPanel {
+  display: contents
+}
+
 .SkyblockKeepersChairPanel.SkyblockSkillsPanel {
   background: linear-gradient(180deg, rgba(40, 51, 90, .98), #171d33);
   border-color: rgba(60, 225, 195, .6);

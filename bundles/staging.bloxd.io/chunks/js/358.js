@@ -1,1248 +1,2150 @@
 export const id = 358;
 export const ids = [358];
 export const modules = {
-  44485: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      b: () => tw,
-      e: () => Kw,
-      i: () => Lw
+  44630: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => WD
     });
-    var Fw = Uw(76),
-      Dw = Uw(1527),
-      uw = Uw(1943),
-      jw = Uw(44480),
-      pw = Uw(41606),
-      ow = Uw(1428);
+    var TO = MO(63),
+      SO = MO(80),
+      HO = MO(1348),
+      IO = MO.n(HO),
+      uO = MO(4412),
+      kO = MO(41661),
+      aO = MO(1489),
+      QO = MO(4464),
+      LO = MO(38733),
+      gO = MO(7035),
+      zO = MO(44632),
+      EO = MO(44301),
+      PO = MO(1940),
+      xO = MO(1812),
+      XO = MO(1844),
+      pO = MO(44636),
+      wO = MO(44296),
+      CO = MO(654),
+      ZO = MO(115);
+    const KO = 5;
 
-    function Lw(ww) {
-      const [Pw, Uw] = (0, Fw.useState)(null), [Dw, uw] = (0, Fw.useState)(null);
-      return {
-        claiming: Pw === ww,
-        failed: Dw === ww,
-        send: Pw => {
-          Uw(ww), uw(null), Pw().catch((Pw => {
-            console.warn("Couldn't claim achievements", Pw), uw(ww)
-          })).finally((() => {
-            Uw((Pw => Pw === ww ? null : Pw))
-          }))
-        }
-      }
+    function UO(OO, DO) {
+      return null !== DO && OO.achName.toLowerCase() === DO.toLowerCase()
     }
+    var sO = MO(5443),
+      AO = MO(4853),
+      RO = MO(1410),
+      jO = MO(2160),
+      eO = MO(44643),
+      yO = MO(1386);
 
-    function Kw(ww) {
+    function iO(OO) {
       let {
-        badge: Pw,
-        claims: Uw,
-        className: Fw,
-        failedClassName: Kw
-      } = ww;
+        friends: DO,
+        achievementKey: MO,
+        companion: SO
+      } = OO;
       const {
-        t: tw,
-        selectedLanguage: ew
-      } = (0, Dw.F)(), Qw = Lw(Pw.key), hw = (0, jw.j)(Pw);
-      return hw ? hw.here ? (0, ow.jsxs)(ow.Fragment, {
-        children: [(0, ow.jsx)(uw.n, {
-          className: Fw,
-          disabled: Qw.claiming,
-          onClick: () => {
-            Qw.send((() => Uw.claim(hw.keys)))
-          },
-          children: [tw("achievements:claim"), ...(0, pw.N)(tw, ew.code, hw.xp, hw.rewards)].join(" \xb7 ")
-        }), Qw.failed && (0, ow.jsx)("span", {
-          className: Kw,
-          children: tw("achievements:claimFailed")
-        })]
-      }) : (0, ow.jsx)(uw.n, {
-        className: Fw,
-        disabled: !0,
-        children: tw("achievements:claimIn", {
-          game: (0, pw.y)(tw, Pw.face.scope)
-        })
-      }) : null
-    }
-
-    function tw(ww) {
-      let {
-        snapshot: Pw,
-        claims: Uw,
-        className: Fw,
-        failedClassName: jw
-      } = ww;
-      const {
-        t: pw,
-        selectedLanguage: Kw
-      } = (0, Dw.F)(), tw = Lw("all"), ew = Pw.claimable.length;
-      return 0 === ew ? null : (0, ow.jsxs)(ow.Fragment, {
-        children: [(0, ow.jsx)(uw.n, {
-          className: Fw,
-          disabled: tw.claiming,
-          analyticsClick: {
-            id: "achievements.claim_all",
-            value: String(ew)
-          },
-          onClick: () => {
-            tw.send(Uw.claimAll)
-          },
-          children: pw("achievements:claimAll", {
-            count: ew.toLocaleString(Kw.code)
-          })
-        }), tw.failed && (0, ow.jsx)("span", {
-          className: jw,
-          children: pw("achievements:claimFailed")
-        })]
-      })
-    }
-  },
-  44530: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => Ew,
-      e: () => Qw
-    });
-    Uw(44536);
-    var Fw = Uw(76),
-      Dw = Uw(1390),
-      uw = Uw.n(Dw),
-      jw = Uw(1527),
-      pw = Uw(1597),
-      ow = Uw(38027),
-      Lw = Uw(44524),
-      Kw = Uw(41606),
-      tw = Uw(44542),
-      ew = Uw(1428);
-
-    function Qw() {
-      const {
-        t: ww
-      } = (0, jw.F)();
-      return (0, ew.jsx)("span", {
-        className: "AchievementUnverifiedBadge",
-        title: ww("achievements:unverifiedHint"),
-        children: ww("achievements:unverified")
-      })
-    }
-
-    function hw(ww) {
-      let {
-        snapshot: Pw
-      } = ww;
-      const {
-        t: Uw,
-        selectedLanguage: Fw
-      } = (0, jw.F)(), Dw = Fw.code, pw = (0, tw.g)(Pw);
-      return (0, ew.jsxs)("div", {
-        className: "AchievementCreatorGames",
-        children: [(0, ew.jsx)("p", {
-          className: "AchievementCreatorGamesNotice",
-          children: 0 === pw.length ? Uw("achievements:creatorGamesEmpty") : Uw((0, Kw.bb)() ? "achievements:creatorGamesNotice" : "achievements:creatorGamesNoticeNoXp")
-        }), pw.map((ww => (0, ew.jsxs)("section", {
-          className: uw()("AchievementCreatorGame", {
-            Current: ww.current
-          }),
-          children: [(0, ew.jsxs)("div", {
-            className: "AchievementCreatorGameHeading",
-            children: [(0, ew.jsx)("span", {
-              className: "AchievementCreatorGameName",
-              children: ww.name
-            }), (0, ew.jsx)(Qw, {}), (0, ew.jsx)("span", {
-              className: "AchievementCreatorGameCount",
-              children: null === ww.total ? Uw("achievements:creatorUnlockedCount", {
-                count: ww.unlocked.toLocaleString(Dw)
-              }) : Uw("achievements:unlockedCount", {
-                unlocked: ww.unlocked.toLocaleString(Dw),
-                total: ww.total.toLocaleString(Dw)
-              })
-            })]
-          }), ww.achievements.map((ww => (0, ew.jsx)(Zw, {
-            view: ww
-          }, ww.key)))]
-        }, ww.scope)))]
-      })
-    }
-    const Ew = (0, Fw.memo)((function(ww) {
-      let {
-        snapshot: Pw
-      } = ww;
-      const {
-        t: Uw
-      } = (0, jw.F)();
-      return 0 === (0, tw.g)(Pw).length ? null : (0, ew.jsxs)("section", {
-        className: "AchievementCreatorGamesSection",
-        children: [(0, ew.jsx)("h3", {
-          className: "AchievementCreatorGamesSectionTitle",
-          children: Uw("achievements:creatorGames")
-        }), (0, ew.jsx)(hw, {
-          snapshot: Pw
-        })]
-      })
-    }));
-
-    function Zw(ww) {
-      let {
-        view: Pw
-      } = ww;
-      const {
-        t: Uw,
-        selectedLanguage: Fw
-      } = (0, jw.F)(), Dw = null === Pw.unlockedAt;
-      return (0, ew.jsxs)(pw.d, {
-        level: 2,
-        surface: Dw ? "panel" : "card",
-        className: uw()("AchievementRow", {
-          Locked: Dw
-        }),
-        children: [(0, ew.jsx)(ow.d, {
-          className: "AchievementRowIcon",
-          scope: Pw.scope,
-          id: Pw.id,
-          locked: Dw
-        }), (0, ew.jsxs)("div", {
-          className: "AchievementRowBody",
-          children: [(0, ew.jsx)("span", {
-            className: "AchievementRowTitle",
-            children: Pw.title
-          }), (0, ew.jsx)("span", {
-            className: "AchievementRowDescription",
-            children: Pw.description
-          }), (0, ew.jsxs)("div", {
-            className: "AchievementRowMeta",
-            children: [Pw.progress && (0, ew.jsx)(Lw.d, {
-              value: Pw.progress.value,
-              target: Pw.progress.target
-            }), null !== Pw.unlockedAt && (0, ew.jsx)("span", {
-              children: Uw("achievements:unlockedOn", {
-                date: (0, Kw.e)(Fw.code, Pw.unlockedAt)
-              })
-            })]
-          })]
-        })]
-      })
-    }
-  },
-  44497: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      b: () => Ww
-    });
-    var Fw = Uw(1390),
-      Dw = Uw.n(Fw),
-      uw = Uw(76),
-      jw = Uw(769),
-      pw = Uw(1527),
-      ow = Uw(1853),
-      Lw = Uw(166);
-    const Kw = 5;
-
-    function tw(ww, Pw) {
-      return null !== Pw && ww.achName.toLowerCase() === Pw.toLowerCase()
-    }
-    var ew = Uw(5488),
-      Qw = Uw(4957),
-      hw = Uw(1455),
-      Ew = Uw(2191),
-      Zw = Uw(44502),
-      gw = Uw(1428);
-
-    function Ww(ww) {
-      let {
-        friends: Pw,
-        achievementKey: Uw,
-        companion: Fw
-      } = ww;
-      const {
-        t: jw,
-        selectedLanguage: ew
-      } = (0, pw.F)(), {
-        userContext: Qw
-      } = (0, hw.b)(), [Ww, aw] = (0, uw.useState)(null), [Aw, lw] = (0, uw.useState)(null), dw = (0, uw.useRef)(!0);
-      (0, uw.useEffect)((() => (dw.current = !0, () => {
-        dw.current = !1
+        t: HO,
+        selectedLanguage: uO
+      } = (0, aO.E)(), {
+        userContext: kO
+      } = (0, RO.d)(), [QO, LO] = (0, TO.useState)(null), [gO, zO] = (0, TO.useState)(null), EO = (0, TO.useRef)(!0);
+      (0, TO.useEffect)((() => (EO.current = !0, () => {
+        EO.current = !1
       })), []);
-      const Hw = function(ww, Pw, Uw) {
-        const Fw = (0, Lw.e)(ww.achHeld, Pw);
-        if (!Fw) return null;
-        const Dw = Fw.achNamed.map((Pw => ww.achFriends[Pw]));
-        null !== Fw.achWith && (Dw.push(ww.achFriends[Fw.achWith]), Dw.sort(((ww, Pw) => ww.achName.localeCompare(Pw.achName))));
-        const uw = ww => tw(ww, Uw),
-          jw = Dw.some(uw),
-          pw = jw ? Fw.achCount - 1 : Fw.achCount;
-        return 0 === pw ? null : {
-          count: pw,
-          named: Dw.filter((ww => !uw(ww))).slice(0, Kw),
-          others: jw
+      const PO = function(OO, DO, MO) {
+        const TO = (0, ZO.e)(OO.achHeld, DO);
+        if (!TO) return null;
+        const SO = TO.achNamed.map((DO => OO.achFriends[DO]));
+        null !== TO.achWith && (SO.push(OO.achFriends[TO.achWith]), SO.sort(((OO, DO) => OO.achName.localeCompare(DO.achName))));
+        const HO = OO => UO(OO, MO),
+          IO = SO.some(HO),
+          uO = IO ? TO.achCount - 1 : TO.achCount;
+        return 0 === uO ? null : {
+          count: uO,
+          named: SO.filter((OO => !HO(OO))).slice(0, KO),
+          others: IO
         }
-      }(Pw, Uw, Fw);
-      if (!Hw) return null;
-      const qw = (null === Ww || void 0 === Ww ? void 0 : Ww.key) === Uw ? function(ww, Pw) {
-          return ww.filter((ww => !tw(ww, Pw)))
-        }(Ww.friends, Fw) : null,
-        Mw = qw && qw.length > 0 ? qw : null,
-        mw = null !== Mw && void 0 !== Mw ? Mw : Hw.named,
-        fw = Mw ? 0 : Hw.count - Hw.named.length,
-        Bw = Mw ? Mw.length : Hw.count;
-      return (0, gw.jsxs)("div", {
+      }(DO, MO, SO);
+      if (!PO) return null;
+      const xO = (null === QO || void 0 === QO ? void 0 : QO.key) === MO ? function(OO, DO) {
+          return OO.filter((OO => !UO(OO, DO)))
+        }(QO.friends, SO) : null,
+        pO = xO && xO.length > 0 ? xO : null,
+        wO = null !== pO && void 0 !== pO ? pO : PO.named,
+        CO = pO ? 0 : PO.count - PO.named.length,
+        sO = pO ? pO.length : PO.count;
+      return (0, yO.jsxs)("div", {
         className: "AchievementFriendsLine",
-        children: [(0, gw.jsxs)("span", {
+        children: [(0, yO.jsxs)("span", {
           className: "AchievementFriendsLineCount",
-          children: [(0, gw.jsx)(ow.b, {
+          children: [(0, yO.jsx)(XO.b, {
             name: "user-group"
-          }), nw(jw, Bw.toLocaleString(ew.code), 1 === Bw, Hw.others)]
-        }), mw.length > 0 && (0, gw.jsxs)("span", {
-          className: Dw()("AchievementFriendsLineNames", {
-            AchievementFriendsLineEveryone: null !== Mw
+          }), YO(HO, sO.toLocaleString(uO.code), 1 === sO, PO.others)]
+        }), wO.length > 0 && (0, yO.jsxs)("span", {
+          className: IO()("AchievementFriendsLineNames", {
+            AchievementFriendsLineEveryone: null !== pO
           }),
-          children: [mw.map((ww => (0, gw.jsx)(sw, {
-            friend: ww
-          }, ww.achName))), fw > 0 && (0, gw.jsx)("button", {
+          children: [wO.map((OO => (0, yO.jsx)(WO, {
+            friend: OO
+          }, OO.achName))), CO > 0 && (0, yO.jsx)("button", {
             type: "button",
             className: "AchievementFriendsLineMore",
-            disabled: Aw === Uw,
+            disabled: gO === MO,
             onClick: () => {
-              if (Aw === Uw) return;
-              const ww = Uw;
-              lw(ww), (0, Zw.e)(Qw, ww).then((Pw => {
-                dw.current && Pw && Pw.length > 0 && aw({
-                  key: ww,
-                  friends: Pw
+              if (gO === MO) return;
+              const OO = MO;
+              zO(OO), (0, eO.b)(kO, OO).then((DO => {
+                EO.current && DO && DO.length > 0 && LO({
+                  key: OO,
+                  friends: DO
                 })
-              })).catch((ww => {
-                console.error("Failed to load an achievement's friends", ww), dw.current && Ew.d.showMessage({
+              })).catch((OO => {
+                console.error("Failed to load an achievement's friends", OO), EO.current && jO.g.showMessage({
                   translationKey: "achievements:friendsMoreFailed"
                 })
               })).finally((() => {
-                dw.current && lw((Pw => Pw === ww ? null : Pw))
+                EO.current && zO((DO => DO === OO ? null : DO))
               }))
             },
-            children: jw("achievements:friendsMore", {
-              count: fw.toLocaleString(ew.code)
+            children: HO("achievements:friendsMore", {
+              count: CO.toLocaleString(uO.code)
             })
           })]
         })]
       })
     }
 
-    function nw(ww, Pw, Uw, Fw) {
-      return Fw ? Uw ? ww("achievements:otherFriendsHaveOne") : ww("achievements:otherFriendsHaveMany", {
-        count: Pw
-      }) : Uw ? ww("achievements:friendsHaveOne") : ww("achievements:friendsHaveMany", {
-        count: Pw
+    function YO(OO, DO, MO, TO) {
+      return TO ? MO ? OO("achievements:otherFriendsHaveOne") : OO("achievements:otherFriendsHaveMany", {
+        count: DO
+      }) : MO ? OO("achievements:friendsHaveOne") : OO("achievements:friendsHaveMany", {
+        count: DO
       })
     }
 
-    function sw(ww) {
+    function WO(OO) {
       let {
-        friend: Pw
-      } = ww;
-      const Uw = (0, uw.useRef)(null);
-      return (0, uw.useEffect)((() => () => {
-        Qw.c.release(Uw)
-      }), []), (0, gw.jsx)("button", {
-        ref: Uw,
+        friend: DO
+      } = OO;
+      const MO = (0, TO.useRef)(null);
+      return (0, TO.useEffect)((() => () => {
+        AO.c.release(MO)
+      }), []), (0, yO.jsx)("button", {
+        ref: MO,
         type: "button",
         className: "AchievementFriendName",
-        [Qw.e]: !0,
+        [AO.g]: !0,
         onClick: () => {
-          const ww = (0, ew.e)(Pw.achName);
-          Qw.c.toggle(Uw, {
-            playerSocialPreview: null !== ww && void 0 !== ww ? ww : aw(Pw),
+          const OO = (0, sO.c)(DO.achName);
+          AO.c.toggle(MO, {
+            playerSocialPreview: null !== OO && void 0 !== OO ? OO : fO(DO),
             isFriend: !0,
-            showLocation: void 0 !== ww,
-            anchor: Uw.current
+            showLocation: void 0 !== OO,
+            anchor: MO.current
           })
         },
-        children: Pw.achName
+        children: DO.achName
       })
     }
 
-    function aw(ww) {
+    function fO(OO) {
       return {
         isError: !1,
-        name: ww.achName,
-        urlId: ww.achUrlId,
+        name: OO.achName,
+        urlId: OO.achUrlId,
         ranks: [],
         cosmetics: {},
-        nameColour: jw.d,
+        nameColour: CO.c,
         location: {
           status: "offline"
         }
       }
     }
-  },
-  44550: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => Kw
-    });
-    var Fw = Uw(1390),
-      Dw = Uw.n(Fw),
-      uw = Uw(41190),
-      jw = Uw(1527),
-      pw = Uw(1853),
-      ow = Uw(41606),
-      Lw = Uw(1428);
+    var NO = MO(38485),
+      lO = MO(44299),
+      dO = MO(44649),
+      qO = MO(44284),
+      hO = MO(44309),
+      rO = MO(41655),
+      cO = MO(1564);
 
-    function Kw(ww) {
+    function JO(OO) {
       let {
-        level: Pw,
-        totalXp: Uw,
-        wide: Fw = !1
-      } = ww;
+        badge: DO,
+        snapshot: MO,
+        context: SO,
+        shownKey: HO,
+        onShowTier: uO,
+        onClose: kO,
+        nowMs: QO
+      } = OO;
       const {
-        t: Kw,
-        selectedLanguage: tw
-      } = (0, jw.F)();
-      if (!uw.d) return null;
-      const ew = tw.code,
-        Qw = (0, ow.$)(Kw, ew, Pw);
-      let hw;
-      return Fw ? hw = Qw : void 0 !== Uw && (hw = Kw("achievements:xp", {
-        xp: Uw.toLocaleString(ew)
-      })), (0, Lw.jsxs)("div", {
-        className: Dw()("AchievementLevelChip", {
-          Wide: Fw
+        t: LO,
+        selectedLanguage: zO
+      } = (0, aO.E)(), xO = (0, EO.A)(DO, HO), CO = (0, EO.v)(DO, xO), ZO = null === xO.unlockedAt, KO = (0, rO.m)(LO, xO), UO = ZO ? xO : DO.next, sO = null === UO || null === UO.countsIn || UO.hidden ? null : (0, rO.j)(LO, UO.countsIn, UO.scope, UO.countsInMaxPerMinute), AO = SO.rarities.get(xO.key), RO = ZO || xO.toClaim ? (0, rO.W)(LO, zO.code, xO.xp) : null, jO = (0, lO.k)(LO, zO.code, xO, QO), eO = (0, TO.useRef)(null), YO = (0, TO.useRef)(null), {
+        after: WO
+      } = (0, gO.e)(eO, "y", xO.key), fO = (0, TO.useRef)(!0);
+      return (0, TO.useEffect)((() => {
+        var OO;
+        null === HO || fO.current || (null === (OO = YO.current) || void 0 === OO || OO.focus());
+        fO.current = !1
+      }), [HO]), (0, yO.jsxs)(cO.b, {
+        level: 3,
+        size: "medium",
+        surface: "panel",
+        ref: eO,
+        className: IO()("AchievementCabinetDetail", (0, wO.d)(xO.difficulty), {
+          MoreBelow: WO
         }),
-        title: Qw,
-        children: [(0, Lw.jsxs)("span", {
-          className: "AchievementLevelChipBadge",
-          style: {
-            color: (0, uw.g)(Pw.level)
-          },
-          children: [(0, Lw.jsx)(pw.b, {
-            name: "trophy"
-          }), Kw("achievements:accountLevel", {
-            level: Pw.level.toLocaleString(ew)
+        children: [(0, yO.jsx)(PO.R, {
+          className: "AchievementCabinetDetailClose",
+          ariaLabel: LO("notifications:close"),
+          onClick: kO,
+          children: (0, yO.jsx)(XO.b, {
+            name: "xmark"
+          })
+        }), (0, yO.jsxs)("div", {
+          ref: YO,
+          className: "AchievementCabinetDetailHead",
+          tabIndex: -1,
+          children: [(0, yO.jsx)(NO.c, {
+            className: "AchievementCabinetDetailIcon",
+            scope: xO.scope,
+            id: xO.id,
+            locked: ZO,
+            hidden: xO.hidden
+          }), (0, yO.jsxs)("div", {
+            className: "AchievementCabinetDetailHeading",
+            children: [(0, yO.jsx)("span", {
+              className: "AchievementCabinetDetailTitle",
+              children: (0, rO.I)(LO, xO)
+            }), (0, yO.jsxs)("span", {
+              className: "AchievementCabinetDetailSub",
+              children: [(0, yO.jsx)("span", {
+                children: (0, rO.z)(LO, xO.scope)
+              }), xO.tier && (0, yO.jsx)("span", {
+                children: (0, rO.C)(LO, xO.tier)
+              }), (0, yO.jsx)(wO.c, {
+                difficulty: xO.difficulty
+              }), null !== RO && (0, yO.jsx)("span", {
+                children: RO
+              }), xO.toClaim && (0, yO.jsx)("span", {
+                className: "AchievementCabinetDetailClaimTag",
+                children: LO("achievements:toClaimTag")
+              }), null !== jO && (0, yO.jsx)("span", {
+                children: jO
+              })]
+            })]
           })]
-        }), (Fw || void 0 !== hw) && (0, Lw.jsxs)("span", {
-          className: "AchievementLevelChipBody",
-          children: [Fw && (0, Lw.jsx)("span", {
-            className: "AchievementLevelChipBar",
-            children: (0, Lw.jsx)("span", {
-              className: "AchievementLevelChipFill",
-              style: {
-                width: 100 * Pw.xpIntoLevel / Pw.xpForNextLevel + "%"
+        }), (KO || null !== sO) && (0, yO.jsxs)("p", {
+          className: "AchievementCabinetDetailDescription",
+          children: [KO, null !== sO && (0, yO.jsx)(FO, {
+            text: sO
+          })]
+        }), (0, yO.jsx)(BO, {
+          view: xO
+        }), AO && (0, yO.jsx)(hO.b, {
+          rarity: AO
+        }), null !== xO.companion && (0, yO.jsxs)("span", {
+          className: "AchievementCabinetDetailCompanion",
+          children: [(0, yO.jsx)(XO.b, {
+            name: "user-group"
+          }), LO("achievements:earnedWith", {
+            name: xO.companion
+          })]
+        }), SO.friends && (0, yO.jsx)(iO, {
+          friends: SO.friends,
+          achievementKey: xO.key,
+          companion: xO.companion
+        }), (SO.claims || SO.saveShowcase) && (0, yO.jsxs)("div", {
+          className: IO()("AchievementCabinetDetailActions", {
+            Hidden: ZO
+          }),
+          children: [SO.claims && (0, yO.jsx)(pO.c, {
+            badge: DO,
+            claims: SO.claims,
+            className: "AchievementCabinetDetailAction",
+            failedClassName: "AchievementCabinetDetailActionFailed"
+          }), null !== DO.face.unlockedAt && SO.saveShowcase && (0, yO.jsx)(tO, {
+            badge: DO,
+            snapshot: MO,
+            save: SO.saveShowcase
+          })]
+        }), CO.length > 0 && (0, yO.jsx)("ol", {
+          className: "AchievementCabinetTiers",
+          children: CO.map((OO => (0, yO.jsx)("li", {
+            children: (0, yO.jsx)(mO, {
+              view: OO,
+              next: OO === DO.next,
+              onPick: () => {
+                uO(OO.key)
               }
             })
-          }), void 0 !== hw && (0, Lw.jsx)("span", {
-            className: "AchievementLevelChipText",
-            children: hw
+          }, OO.key)))
+        })]
+      })
+    }
+
+    function BO(OO) {
+      let {
+        view: DO
+      } = OO;
+      const {
+        t: MO,
+        selectedLanguage: TO
+      } = (0, aO.E)();
+      return null !== DO.unlockedAt ? (0, yO.jsx)("span", {
+        className: "AchievementCabinetDetailDate",
+        children: DO.undated ? MO("achievements:earned") : MO("achievements:unlockedOn", {
+          date: (0, rO.e)(TO.code, DO.unlockedAt)
+        })
+      }) : DO.hidden ? (0, yO.jsx)("span", {
+        className: "AchievementCabinetDetailSecret",
+        children: MO("achievements:secretProgress")
+      }) : DO.progress && (0, yO.jsx)(qO.b, {
+        value: DO.progress.value,
+        target: DO.progress.target
+      })
+    }
+
+    function mO(OO) {
+      let {
+        view: DO,
+        next: MO,
+        onPick: TO
+      } = OO;
+      const {
+        t: SO,
+        selectedLanguage: HO
+      } = (0, aO.E)(), uO = null === DO.unlockedAt, kO = uO ? (0, rO.W)(SO, HO.code, DO.xp) : DO.undated ? SO("achievements:earned") : (0, rO.e)(HO.code, DO.unlockedAt);
+      return (0, yO.jsxs)("button", {
+        type: "button",
+        className: IO()("AchievementCabinetTier", (0, wO.d)(DO.difficulty), {
+          Locked: uO,
+          Next: MO
+        }),
+        onClick: TO,
+        children: [(0, yO.jsx)(NO.c, {
+          scope: DO.scope,
+          id: DO.id,
+          locked: uO,
+          hidden: DO.hidden,
+          lockBadge: !1
+        }), (0, yO.jsxs)("span", {
+          className: "AchievementCabinetTierBody",
+          children: [(0, yO.jsxs)("span", {
+            className: "AchievementCabinetTierTitle",
+            children: [(0, yO.jsx)("span", {
+              children: (0, rO.I)(SO, DO)
+            }), (0, yO.jsxs)("span", {
+              className: "AchievementCabinetTierMeta",
+              children: [(0, yO.jsx)(wO.c, {
+                difficulty: DO.difficulty
+              }), null !== kO && (0, yO.jsxs)("span", {
+                children: [kO, DO.toClaim && (0, yO.jsxs)(yO.Fragment, {
+                  children: [" \xb7 ", (0, yO.jsx)("span", {
+                    className: "AchievementCabinetTierClaim",
+                    children: SO("achievements:toClaimTag")
+                  })]
+                })]
+              })]
+            })]
+          }), (0, yO.jsx)("span", {
+            className: "AchievementCabinetTierDescription",
+            children: (0, rO.m)(SO, DO)
+          }), MO && (0, yO.jsx)(BO, {
+            view: DO
           })]
         })]
       })
     }
-  },
-  44561: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      b: () => ow
-    });
-    const Fw = 64;
-    var Dw = Uw(1998),
-      uw = Uw(1462),
-      jw = Uw(5321),
-      pw = Uw(41613);
-    async function ow(ww) {
-      const Pw = await uw.userContextManager.getCurrentUserContext(),
-        Uw = [];
-      try {
-        for (let uw = 0; uw < ww.length; uw += Fw) {
-          const pw = {
-              achKeys: ww.slice(uw, uw + Fw)
-            },
-            ow = await Dw.e.makeSocialApiRequest("/social/claim-achievements", Pw, pw, {
-              retries: 0
-            });
-          if (Uw.push(...ow.achClaimed), ow.achPass) {
-            const {
-              achPassSeasonId: ww,
-              achPassXp: Uw,
-              achPassGainedXp: Fw
-            } = ow.achPass;
-            jw.d.noteClaimedXp(Pw, ww, Uw, Fw)
-          }
-        }
-      } finally {
-        (0, pw.c)()
-      }
-      return Uw
-    }
-  },
-  44516: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => tw,
-      e: () => Kw
-    });
-    var Fw = Uw(76),
-      Dw = Uw(1998),
-      uw = Uw(1462),
-      jw = Uw(41613);
-    let pw = 0;
-    const ow = new Set;
 
-    function Lw(ww) {
-      pw = ww;
-      for (const Pw of ow) Pw()
-    }
-
-    function Kw() {
-      const [ww, Pw] = (0, Fw.useState)(pw > 0);
-      return (0, Fw.useEffect)((() => {
-        const ww = () => {
-          Pw(pw > 0)
-        };
-        return ww(), ow.add(ww), () => {
-          ow.delete(ww)
-        }
-      }), []), ww
-    }
-    async function tw(ww) {
-      Lw(pw + 1);
-      try {
-        const Pw = {
-            achKeys: [...ww]
-          },
-          Uw = await Dw.e.makeSocialApiRequest("/social/set-achievement-showcase", await uw.userContextManager.getCurrentUserContext(), Pw, {
-            retries: 0
-          });
-        return (0, jw.c)(), Uw.achShowcase
-      } finally {
-        Lw(pw - 1)
-      }
-    }
-  },
-  44542: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => jw,
-      g: () => uw
-    });
-    var Fw = Uw(4498);
-
-    function Dw(ww, Pw) {
-      let Uw = 0;
-      for (const uw in ww.unlocks) {
-        var Dw;
-        (null === (Dw = (0, Fw.l)(uw)) || void 0 === Dw ? void 0 : Dw.scope) === Pw && Uw++
-      }
-      return Uw
-    }
-
-    function uw(ww) {
-      const {
-        creatorSet: Pw
-      } = ww, Uw = [];
-      if (Pw) {
-        const {
-          scope: uw,
-          name: jw
-        } = Pw.game, pw = Pw.achievements.map((Pw => {
-          const Uw = (0, Fw.f)(uw, Pw.id),
-            Dw = Object.hasOwn(ww.unlocks, Uw) ? ww.unlocks[Uw] : null,
-            jw = Object.hasOwn(ww.counters, Uw) ? ww.counters[Uw] : 0;
-          return {
-            key: Uw,
-            scope: uw,
-            id: Pw.id,
-            title: Pw.title,
-            description: Pw.description,
-            unlockedAt: Dw,
-            progress: null === Dw && void 0 !== Pw.target ? {
-              value: Math.min(jw, Pw.target),
-              target: Pw.target
-            } : null
-          }
-        }));
-        Uw.push({
-          scope: uw,
-          name: jw,
-          current: !0,
-          unlocked: Dw(ww, uw),
-          total: pw.length,
-          achievements: [...pw.filter((ww => null !== ww.unlockedAt)), ...pw.filter((ww => null === ww.unlockedAt))]
+    function FO(OO) {
+      let {
+        text: DO
+      } = OO;
+      return (0, yO.jsx)(xO.d, {
+        delayShow: 0,
+        tapToggles: !0,
+        edgeGap: 8,
+        tooltipInner: (0, yO.jsx)("div", {
+          className: "CircleInfoTooltip",
+          children: DO
+        }),
+        children: (0, yO.jsx)("button", {
+          type: "button",
+          className: "AchievementCabinetDetailCountsIn",
+          "aria-label": DO,
+          children: (0, yO.jsx)(XO.b, {
+            name: "circle-question"
+          })
         })
-      }
-      for (const Fw of ww.creatorGames) Fw.scope !== (null === Pw || void 0 === Pw ? void 0 : Pw.game.scope) && Uw.push({
-        scope: Fw.scope,
-        name: Fw.name,
-        current: !1,
-        unlocked: Dw(ww, Fw.scope),
-        total: null,
-        achievements: []
-      });
-      return Uw
+      })
     }
 
-    function jw(ww, Pw) {
-      const Uw = (0, Fw.l)(Pw);
-      if (!Uw || !(0, Fw.j)(Uw.scope)) return null;
-      const [Dw] = uw(ww), jw = null !== Dw && void 0 !== Dw && Dw.current && Dw.scope === Uw.scope ? Dw.achievements.find((ww => ww.key === Pw)) : void 0;
-      return jw ? {
-        ...jw,
-        gameName: Dw.name
-      } : null
-    }
-  },
-  44502: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => Kw,
-      f: () => ow
-    });
-    var Fw = Uw(76),
-      Dw = Uw(1998),
-      uw = Uw(1455);
-    const jw = 6e4;
-    let pw = null;
-
-    function ow() {
+    function tO(OO) {
+      let {
+        badge: DO,
+        snapshot: MO,
+        save: SO
+      } = OO;
       const {
-        userContext: ww,
-        isUserContextUpdating: Pw
-      } = (0, uw.b)(), [Uw, ow] = (0, Fw.useState)(null);
-      return (0, Fw.useEffect)((() => {
-        if (Pw) return;
-        let Uw = !0;
-        return ow(null),
-          function(ww, Pw) {
-            var Uw;
-            if ((null === (Uw = pw) || void 0 === Uw ? void 0 : Uw.userContext) === ww && Pw - pw.requestedAtMs < jw) return pw.response;
-            const Fw = Dw.e.makeSocialApiRequest("/social/get-friends-achievements", ww, {}),
-              uw = {
-                userContext: ww,
-                response: Fw,
-                requestedAtMs: Pw
-              };
-            return pw = uw, Fw.catch((() => {
-              pw === uw && (pw = null)
-            })), Fw
-          }(ww, Date.now()).then((ww => {
-            Uw && null !== ww.achHeld && ow(ww)
-          })).catch((ww => {
-            console.error("Failed to load friends' achievements", ww)
-          })), () => {
-            Uw = !1
-          }
-      }), [Pw, ww]), Uw
+        t: HO
+      } = (0, aO.E)(), [IO, uO] = (0, TO.useState)(!1), QO = (0, dO.f)(), [LO, gO] = (0, TO.useState)(null), zO = OO => (0, EO.b)(DO, OO), pO = MO.showcase.some(zO), wO = !pO && MO.showcase.length >= kO.d;
+      return (0, yO.jsxs)(yO.Fragment, {
+        children: [(0, yO.jsx)(xO.d, {
+          tooltipInner: HO("achievements:showcaseFull"),
+          hideTooltip: !wO,
+          children: (0, yO.jsxs)(PO.X, {
+            className: "AchievementCabinetDetailAction",
+            active: pO,
+            disabled: wO || IO || QO,
+            onClick: () => {
+              const OO = DO.face.key;
+              uO(!0), gO(null), SO(pO ? MO.showcase.filter((OO => !zO(OO))) : [...MO.showcase, OO]).catch((DO => {
+                console.warn("Couldn't save the achievement showcase", DO), gO(OO)
+              })).finally((() => {
+                uO(!1)
+              }))
+            },
+            children: [(0, yO.jsx)(XO.b, {
+              name: "star"
+            }), HO(pO ? "achievements:showcaseRemove" : "achievements:showcaseAdd")]
+          })
+        }), LO === DO.face.key && (0, yO.jsx)("span", {
+          className: "AchievementCabinetDetailActionFailed",
+          children: HO("achievements:showcaseFailed")
+        })]
+      })
     }
-    let Lw = null;
-
-    function Kw(ww, Pw) {
-      if (Lw) return Lw(Pw);
-      const Uw = {
-        achKey: Pw
-      };
-      return Dw.e.makeSocialApiRequest("/social/get-achievement-friends", ww, Uw).then((ww => ww.achFriends))
-    }
-  },
-  44555: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      b: () => Kw,
-      f: () => tw,
-      i: () => ew
-    });
-    var Fw = Uw(76),
-      Dw = Uw(38034),
-      uw = Uw(44444),
-      jw = Uw(44561),
-      pw = Uw(44516),
-      ow = Uw(44483),
-      Lw = Uw(44565);
-    const Kw = {
-        saveShowcase: pw.d,
-        claim: jw.b
-      },
-      tw = {
-        achAll: !0
-      };
-
-    function ew(ww, Pw) {
-      const [Uw, jw] = (0, Fw.useState)(null), pw = (0, Fw.useRef)(ww);
-      (0, Fw.useEffect)((() => {
-        pw.current = ww
-      }), [ww]);
-      const Kw = (0, Lw.c)(),
-        tw = (0, Fw.useMemo)((() => {
-          var Pw;
-          if (null === ww || void 0 === ww || !ww.achView || !ww.achAll) return null;
-          const Fw = (null === Uw || void 0 === Uw ? void 0 : Uw.over) === ww ? Uw : null,
-            jw = null === (Pw = ww.achOwnClaimable) || void 0 === Pw ? void 0 : Pw.filter((ww => !(null !== Fw && void 0 !== Fw && Fw.claimed.includes(ww))));
-          let pw;
-          if (jw && ww.achOwnAll) pw = function(ww, Pw, Uw, Fw) {
-            var jw;
-            const pw = {
-              ...Pw.achClaims
-            };
-            for (const Dw of Object.keys(Pw.achUnlocks)) Object.hasOwn(pw, Dw) || Uw.includes(Dw) || (pw[Dw] = 0);
-            return (0, uw.b)({
-              hasRecord: (null !== (jw = ww.achView.achXp) && void 0 !== jw ? jw : 0) > 0 || Object.keys(Pw.achUnlocks).length > 0,
-              releasedScopes: ww.achReleasedScopes,
-              scopes: [],
-              rewardScopes: [],
-              unlocks: Pw.achUnlocks,
-              claims: pw,
-              counters: Pw.achCounters,
-              showcase: ww.achView.achShowcase,
-              creatorGames: [],
-              creatorSet: null,
-              companions: {}
-            }, Dw.f, Fw)
-          }(ww, ww.achOwnAll, jw, Kw);
-          else {
-            const Pw = (0, ow.c)(ww.achView, ww.achAll, ww.achReleasedScopes);
-            pw = jw ? function(ww, Pw, Uw) {
-              const Fw = {
-                ...ww.claims
-              };
-              for (const Dw of Pw) delete Fw[Dw];
-              const uw = Pw.filter((ww => Dw.f.givesClaimAt(ww, Uw))),
-                jw = uw.filter((ww => Dw.f.isClaimableIn(ww, [])));
-              return {
-                ...ww,
-                hasRecord: ww.xp > 0 || Object.keys(ww.unlocks).length > 0,
-                claims: Fw,
-                unclaimed: uw,
-                claimable: jw
-              }
-            }(Pw, jw, Kw) : Pw
-          }
-          return null !== Fw && void 0 !== Fw && Fw.showcase ? {
-            ...pw,
-            showcase: Fw.showcase
-          } : pw
-        }), [ww, Uw, Kw]);
-      if (!Pw) return {
-        snapshot: tw,
-        saveShowcase: null,
-        claims: null
-      };
-      const ew = ww => {
-          const Pw = pw.current;
-          Pw && jw((Uw => ww((null === Uw || void 0 === Uw ? void 0 : Uw.over) === Pw ? Uw : {
-            over: Pw,
-            showcase: null,
-            claimed: []
-          })))
+    var oO = MO(390);
+    const vO = (0, TO.memo)((function(OO) {
+      let {
+        badge: DO,
+        rarities: MO,
+        picked: TO,
+        onPick: SO,
+        dragProps: HO,
+        endsIn: uO = null,
+        caption: kO = null
+      } = OO;
+      const {
+        t: QO,
+        selectedLanguage: LO
+      } = (0, aO.E)(), {
+        face: gO
+      } = DO, zO = DO.tiers.length > 1, PO = MO.get(gO.key), xO = (0, EO.j)(DO), XO = null !== xO, pO = [(0, rO.I)(QO, gO), ...PO ? [(0, rO.x)(QO, LO.code, PO)] : [], ...XO ? [QO("achievements:toClaimTag")] : [], ...uO ? [(0, rO.s)(QO, LO.code, uO)] : [], ...null !== kO ? [kO] : []].join(" \xb7 ");
+      return (0, yO.jsxs)("button", {
+        ...HO,
+        type: "button",
+        className: IO()("AchievementCabinetBadge", {
+          Picked: TO,
+          ToClaim: XO
+        }),
+        "aria-pressed": TO,
+        title: pO,
+        onClick: OO => {
+          SO(DO.key, OO.currentTarget)
         },
-        Qw = async ww => {
-          if (ww.length > 0) {
-            const Uw = await Pw.claim(ww);
-            ew((ww => ({
-              ...ww,
-              claimed: [...ww.claimed, ...Uw]
-            })))
-          }
+        children: [(0, yO.jsxs)("span", {
+          className: "AchievementCabinetBadgeTile",
+          children: [(0, yO.jsx)(NO.c, {
+            scope: gO.scope,
+            id: gO.id,
+            locked: null === gO.unlockedAt,
+            hidden: gO.hidden,
+            lockBadge: !1
+          }), xO && (0, yO.jsx)("span", {
+            className: IO()("AchievementCabinetBadgeClaim", {
+              Here: xO.here
+            })
+          }), uO && (0, yO.jsx)("span", {
+            className: "AchievementCabinetBadgeEndsIn",
+            children: (0, rO.F)(QO, LO.code, uO)
+          }), zO && (0, yO.jsx)("span", {
+            className: "AchievementCabinetBadgeTiers",
+            children: DO.tiers.map((OO => (0, yO.jsx)("span", {
+              className: IO()("AchievementCabinetBadgeTier", {
+                Earned: null !== OO.unlockedAt,
+                ToClaim: OO.toClaim
+              })
+            }, OO.key)))
+          })]
+        }), null !== kO && (0, yO.jsx)("span", {
+          className: "AchievementCabinetBadgeCaption",
+          children: kO
+        })]
+      })
+    }), VO);
+
+    function VO(OO, DO) {
+      let {
+        endsIn: MO = null,
+        ...TO
+      } = OO, {
+        endsIn: SO = null,
+        ...HO
+      } = DO;
+      return (0, oO.Ad)(TO, HO) && (0, oO.Ad)(MO, SO)
+    }
+    var bO = MO(44304);
+
+    function GO(OO) {
+      let {
+        snapshot: DO,
+        set: MO,
+        badges: TO,
+        summary: SO,
+        retiresAtMs: HO,
+        nowMs: uO,
+        rarities: kO,
+        picked: QO,
+        onPick: LO,
+        dragProps: gO,
+        sectionRef: zO
+      } = OO;
+      const {
+        t: EO,
+        selectedLanguage: PO
+      } = (0, aO.E)(), xO = PO.code, pO = (0, bO.t)(DO, MO.scope), wO = null === HO || SO.mastered ? null : (0, lO.b)(HO, uO), CO = EO("achievements:toClaim", {
+        count: SO.toClaim.toLocaleString(xO)
+      });
+      return (0, yO.jsxs)("section", {
+        ref: zO,
+        className: "AchievementCabinetShelf",
+        children: [(0, yO.jsxs)("div", {
+          className: "AchievementCabinetShelfLabel",
+          children: [SO.mastered && (0, yO.jsx)(XO.b, {
+            name: "crown"
+          }), (0, yO.jsx)("span", {
+            children: (0, rO.z)(EO, MO.scope)
+          }), pO > 0 && (0, yO.jsx)("span", {
+            className: "AchievementCabinetShelfSecrets",
+            children: 1 === pO ? EO("achievements:secretsEarnedOne") : EO("achievements:secretsEarnedMany", {
+              count: pO.toLocaleString(xO)
+            })
+          }), wO && (0, yO.jsx)("span", {
+            className: "AchievementCabinetShelfEndsIn",
+            children: (0, rO.s)(EO, xO, wO)
+          }), (0, yO.jsx)("span", {
+            className: IO()("AchievementCabinetShelfCount", {
+              Mastered: SO.mastered
+            }),
+            children: EO("achievements:unlockedCount", {
+              unlocked: SO.unlocked,
+              total: SO.total
+            })
+          }), SO.toClaim > 0 && (0, yO.jsx)("span", {
+            className: "AchievementCabinetShelfClaim",
+            title: CO,
+            "aria-label": CO,
+            children: SO.toClaim.toLocaleString(xO)
+          })]
+        }), (0, yO.jsx)(cO.b, {
+          level: 3,
+          surface: "panel",
+          className: "AchievementCabinetShelfItems",
+          children: TO.map((OO => {
+            const DO = (0, lO.e)(OO, uO);
+            return (0, yO.jsx)(vO, {
+              badge: OO,
+              rarities: kO,
+              picked: OO === QO,
+              onPick: LO,
+              dragProps: gO(OO),
+              endsIn: null === DO || DO === HO ? null : (0, lO.b)(DO, uO)
+            }, OO.key)
+          }))
+        })]
+      })
+    }
+
+    function nO(OO) {
+      let {
+        groups: DO,
+        rarities: MO,
+        picked: TO,
+        onPick: SO,
+        dragProps: HO
+      } = OO;
+      const {
+        t: IO,
+        selectedLanguage: uO
+      } = (0, aO.E)();
+      return (0, yO.jsxs)("section", {
+        className: "AchievementCabinetShelf AchievementCabinetLimitedTime",
+        children: [(0, yO.jsx)("div", {
+          className: "AchievementCabinetShelfLabel",
+          children: (0, yO.jsx)("span", {
+            children: IO("achievements:limitedTime")
+          })
+        }), DO.map((OO => {
+          var DO;
+          let {
+            set: kO,
+            badges: aO
+          } = OO;
+          return (0, yO.jsxs)("div", {
+            className: "AchievementCabinetLimitedTimeGroup",
+            children: [kO && (0, yO.jsx)("span", {
+              className: "AchievementCabinetLimitedTimeGame",
+              children: (0, rO.z)(IO, kO.scope)
+            }), (0, yO.jsx)(cO.b, {
+              level: 3,
+              surface: "panel",
+              className: "AchievementCabinetShelfItems",
+              children: aO.map((OO => {
+                const DO = (0, lO.n)(OO.face.definition);
+                return (0, yO.jsx)(vO, {
+                  badge: OO,
+                  rarities: MO,
+                  picked: OO === TO,
+                  onPick: SO,
+                  dragProps: HO(OO),
+                  caption: null === DO ? null : (0, rO.f)(uO.code, DO)
+                }, OO.key)
+              }))
+            })]
+          }, null !== (DO = null === kO || void 0 === kO ? void 0 : kO.scope) && void 0 !== DO ? DO : "")
+        }))]
+      })
+    }
+    var OD = MO(44656),
+      DD = MO(38739);
+
+    function MD(OO) {
+      let {
+        tabs: DO,
+        onPick: MO
+      } = OO;
+      const SO = (0, TO.useRef)(null),
+        HO = DO.map((OO => OO.value)).join(),
+        {
+          before: uO,
+          after: kO
+        } = (0, gO.e)(SO, "x", HO),
+        aO = (OO, DO) => {
+          const MO = SO.current,
+            TO = OO * MO.clientWidth * .75,
+            HO = (0, gO.c)(MO, "x", MO.scrollLeft + TO),
+            IO = OO < 0 ? MO.firstElementChild : MO.lastElementChild;
+          (OO < 0 ? !HO.before : !HO.after) && IO instanceof HTMLElement && document.activeElement === DO && DO.matches(":focus-visible") && IO.focus({
+            preventScroll: !0
+          }), MO.scrollBy({
+            left: TO,
+            behavior: "smooth"
+          })
         };
-      return {
-        snapshot: tw,
-        saveShowcase: async ww => {
-          const Uw = await Pw.saveShowcase(ww);
-          ew((ww => ({
-            ...ww,
-            showcase: Uw
-          })))
+      return (0, yO.jsxs)("div", {
+        className: "AchievementSetPickerFrame",
+        children: [uO && (0, yO.jsx)(TD, {
+          direction: -1,
+          onClick: aO
+        }), (0, yO.jsx)("div", {
+          ref: SO,
+          className: IO()("AchievementSetPicker", {
+            FadeBefore: uO,
+            FadeAfter: kO
+          }),
+          children: DO.map((OO => (0, yO.jsxs)("button", {
+            type: "button",
+            className: "AchievementSetPickerChip",
+            onMouseDown: PO.gb,
+            onClick: () => {
+              MO(OO.value)
+            },
+            children: [(0, yO.jsx)(DD.b, {
+              icon: OO.icon
+            }), OO.label]
+          }, OO.value)))
+        }), kO && (0, yO.jsx)(TD, {
+          direction: 1,
+          onClick: aO
+        })]
+      })
+    }
+
+    function TD(OO) {
+      let {
+        direction: DO,
+        onClick: MO
+      } = OO;
+      const {
+        t: TO
+      } = (0, aO.E)();
+      return (0, yO.jsx)("button", {
+        type: "button",
+        className: IO()("AchievementSetPickerArrow", DO < 0 ? "AchievementSetPickerArrowBefore" : "AchievementSetPickerArrowAfter"),
+        "aria-label": TO(DO < 0 ? "achievements:setsBack" : "achievements:setsMore"),
+        "data-pad-ignore": !0,
+        onClick: OO => {
+          MO(DO, OO.currentTarget)
         },
-        claims: {
-          claim: Qw,
-          claimAll: () => {
-            var ww;
-            return Qw(null !== (ww = null === tw || void 0 === tw ? void 0 : tw.claimable) && void 0 !== ww ? ww : [])
-          }
-        }
-      }
+        children: (0, yO.jsx)(XO.b, {
+          name: DO < 0 ? "caret-left" : "caret-right"
+        })
+      })
     }
-  },
-  44565: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => jw
-    });
-    var Fw = Uw(76),
-      Dw = Uw(44437),
-      uw = Uw(5144);
+    var SD = MO(44665);
 
-    function jw() {
-      const [ww, Pw] = (0, Fw.useState)(uw.A);
-      return (0, Fw.useEffect)((() => (0, Dw.c)((() => {
-        Pw((0, uw.A)())
-      }))), []), ww
-    }
-  },
-  44544: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      b: () => Mw
-    });
-    var Fw = Uw(76),
-      Dw = Uw(41611),
-      uw = Uw(44480);
-
-    function jw(ww, Pw, Uw) {
-      const Fw = [...ww];
-      return Uw < Fw.length ? [Fw[Pw], Fw[Uw]] = [Fw[Uw], Fw[Pw]] : Fw.push(...Fw.splice(Pw, 1)), Fw
+    function HD(OO, DO, MO) {
+      const TO = [...OO];
+      return MO < TO.length ? [TO[DO], TO[MO]] = [TO[MO], TO[DO]] : TO.push(...TO.splice(DO, 1)), TO
     }
 
-    function pw(ww, Pw, Uw) {
-      let Fw;
-      if ("shelf" === Pw.from) {
-        if (null === Pw.badge.face.unlockedAt || "off" === Uw) return null;
-        Fw = function(ww, Pw, Uw) {
-          const Fw = ww.findIndex((ww => (0, uw.b)(Pw, ww))),
-            Dw = [...ww];
-          return -1 !== Fw ? (Dw[Fw] = Pw.face.key, jw(Dw, Fw, Uw)) : (Uw < Dw.length ? Dw[Uw] = Pw.face.key : Dw.push(Pw.face.key), Dw)
-        }(ww, Pw.badge, Uw)
+    function ID(OO, DO, MO) {
+      let TO;
+      if ("shelf" === DO.from) {
+        if (null === DO.badge.face.unlockedAt || "off" === MO) return null;
+        TO = function(OO, DO, MO) {
+          const TO = OO.findIndex((OO => (0, EO.b)(DO, OO))),
+            SO = [...OO];
+          return -1 !== TO ? (SO[TO] = DO.face.key, HD(SO, TO, MO)) : (MO < SO.length ? SO[MO] = DO.face.key : SO.push(DO.face.key), SO)
+        }(OO, DO.badge, MO)
       } else {
-        if (Pw.index < 0 || Pw.index >= ww.length) return null;
+        if (DO.index < 0 || DO.index >= OO.length) return null;
         const {
-          index: Dw
-        } = Pw;
-        Fw = "off" === Uw ? ww.filter(((ww, Pw) => Pw !== Dw)) : jw(ww, Dw, Uw)
+          index: SO
+        } = DO;
+        TO = "off" === MO ? OO.filter(((OO, DO) => DO !== SO)) : HD(OO, SO, MO)
       }
-      return Fw.length === ww.length && Fw.every(((Pw, Uw) => Pw === ww[Uw])) || Fw.length > Dw.d ? null : Fw
+      return TO.length === OO.length && TO.every(((DO, MO) => DO === OO[MO])) || TO.length > kO.d ? null : TO
     }
-    const ow = 400,
-      Lw = 8,
-      Kw = 24,
-      tw = 48,
-      ew = .84,
-      Qw = 50,
-      hw = "data-achievement-drop",
-      Ew = {
+    const uD = 400,
+      kD = 8,
+      aD = 24,
+      QD = 48,
+      LD = .84,
+      gD = 50,
+      zD = "data-achievement-drop",
+      ED = {
         phase: "idle"
       },
-      Zw = {
+      PD = {
         type: "none"
       };
 
-    function gw(ww, Pw) {
+    function xD(OO, DO) {
       return {
-        state: ww,
-        effect: Pw
+        state: OO,
+        effect: DO
       }
     }
 
-    function Ww(ww) {
-      return gw(Ew, "dragging" === ww.phase ? {
+    function XD(OO) {
+      return xD(ED, "dragging" === OO.phase ? {
         type: "cancel"
-      } : "pending" === ww.phase ? {
+      } : "pending" === OO.phase ? {
         type: "release"
-      } : Zw)
+      } : PD)
     }
 
-    function nw(ww, Pw, Uw) {
-      return Math.hypot(Pw - ww.startX, Uw - ww.startY) > Lw
+    function pD(OO, DO, MO) {
+      return Math.hypot(DO - OO.startX, MO - OO.startY) > kD
     }
 
-    function sw(ww) {
-      return String(ww)
+    function wD(OO) {
+      return String(OO)
     }
-    var aw = Uw(12322);
-    const Aw = 600,
-      lw = 150;
+    var CD = MO(12777);
+    const ZD = 600,
+      KD = 150;
 
-    function dw(ww, Pw) {
-      var Uw, Fw, Dw;
-      return "off" === (Dw = null === (Uw = document.elementFromPoint(ww, Pw)) || void 0 === Uw || null === (Fw = Uw.closest(`[${hw}]`)) || void 0 === Fw ? void 0 : Fw.getAttribute(hw)) || "row" === Dw ? Dw : null !== Dw && void 0 !== Dw && /^\d+$/.test(Dw) ? Number(Dw) : null
+    function UD(OO, DO) {
+      var MO, TO, SO;
+      return "off" === (SO = null === (MO = document.elementFromPoint(OO, DO)) || void 0 === MO || null === (TO = MO.closest(`[${zD}]`)) || void 0 === TO ? void 0 : TO.getAttribute(zD)) || "row" === SO ? SO : null !== SO && void 0 !== SO && /^\d+$/.test(SO) ? Number(SO) : null
     }
 
-    function Hw(ww) {
-      const Pw = new AbortController;
-      window.addEventListener("click", (Uw => {
-        Uw.target instanceof Node && ww.contains(Uw.target) && (Uw.preventDefault(), Uw.stopPropagation()), Pw.abort()
+    function sD(OO) {
+      const DO = new AbortController;
+      window.addEventListener("click", (MO => {
+        MO.target instanceof Node && OO.contains(MO.target) && (MO.preventDefault(), MO.stopPropagation()), DO.abort()
       }), {
         capture: !0,
-        signal: Pw.signal
+        signal: DO.signal
       }), setTimeout((() => {
-        Pw.abort()
-      }), Aw)
+        DO.abort()
+      }), ZD)
     }
 
-    function qw(ww, Pw, Uw, Fw, Dw, uw, jw) {
-      let pw, Lw = Ew,
-        hw = 0,
-        sw = 0,
-        Aw = null,
-        lw = {
-          x: ww.clientX,
-          y: ww.clientY
+    function AD(OO, DO, MO, TO, SO, HO, IO) {
+      let uO, kO = ED,
+        aO = 0,
+        QO = 0,
+        LO = null,
+        gO = {
+          x: OO.clientX,
+          y: OO.clientY
         },
-        qw = !1,
-        Mw = !1;
-      const mw = new AbortController,
-        fw = ww.target instanceof Node && ww.target !== Pw ? ww.target : null;
-      null === fw || void 0 === fw || fw.addEventListener("touchmove", Dw, {
+        zO = !1,
+        EO = !1;
+      const PO = new AbortController,
+        xO = OO.target instanceof Node && OO.target !== DO ? OO.target : null;
+      null === xO || void 0 === xO || xO.addEventListener("touchmove", SO, {
         passive: !1,
-        signal: mw.signal
+        signal: PO.signal
       });
-      const Bw = () => {
-          if (null === Aw) return null;
-          const ww = (Pw = lw.x, Uw = lw.y, Fw = Aw.height, {
-            x: Pw,
-            y: Uw - Kw - Fw / 2
+      const XO = () => {
+          if (null === LO) return null;
+          const OO = (DO = gO.x, MO = gO.y, TO = LO.height, {
+            x: DO,
+            y: MO - aD - TO / 2
           });
-          var Pw, Uw, Fw;
-          Aw.moveTo(ww.x, ww.y);
-          const Dw = dw(ww.x, ww.y);
-          return Mw = "number" === typeof Dw || "row" === Dw, "row" === Dw ? null : Dw
+          var DO, MO, TO;
+          LO.moveTo(OO.x, OO.y);
+          const SO = UD(OO.x, OO.y);
+          return EO = "number" === typeof SO || "row" === SO, "row" === SO ? null : SO
         },
-        zw = (ww, Pw) => {
-          lw = {
-            x: ww,
-            y: Pw
-          }, uw().over(Uw, Bw())
+        pO = (OO, DO) => {
+          gO = {
+            x: OO,
+            y: DO
+          }, HO().over(MO, XO())
         },
-        Yw = ww => {
-          const Pw = ww - sw;
-          if (sw = ww, hw = requestAnimationFrame(Yw), null === Fw || !qw || Mw) return;
-          const Uw = Fw.getBoundingClientRect(),
-            Dw = Fw.scrollTop;
-          Fw.scrollTop += function(ww, Pw, Uw, Fw) {
-            const Dw = Math.min(tw, (Uw - Pw) / 3);
-            if (Dw <= 0) return 0;
-            const uw = ww < Pw + Dw ? -(Pw + Dw - ww) : ww > Uw - Dw ? ww - (Uw - Dw) : 0;
-            if (0 === uw) return 0;
-            const jw = Math.ceil(ew * Math.min(Fw, Qw) * Math.min(1, Math.abs(uw) / Dw));
-            return Math.sign(uw) * jw
-          }(lw.y, Uw.top, Uw.bottom, Pw), Fw.scrollTop !== Dw && zw(lw.x, lw.y)
+        wO = OO => {
+          const DO = OO - QO;
+          if (QO = OO, aO = requestAnimationFrame(wO), null === TO || !zO || EO) return;
+          const MO = TO.getBoundingClientRect(),
+            SO = TO.scrollTop;
+          TO.scrollTop += function(OO, DO, MO, TO) {
+            const SO = Math.min(QD, (MO - DO) / 3);
+            if (SO <= 0) return 0;
+            const HO = OO < DO + SO ? -(DO + SO - OO) : OO > MO - SO ? OO - (MO - SO) : 0;
+            if (0 === HO) return 0;
+            const IO = Math.ceil(LD * Math.min(TO, gD) * Math.min(1, Math.abs(HO) / SO));
+            return Math.sign(HO) * IO
+          }(gO.y, MO.top, MO.bottom, DO), TO.scrollTop !== SO && pO(gO.x, gO.y)
         },
-        Sw = ww => {
-          var Uw;
-          clearTimeout(pw), cancelAnimationFrame(hw), mw.abort(), null === (Uw = Aw) || void 0 === Uw || Uw.remove(), Aw = null, ww && Hw(Pw), jw()
+        CO = OO => {
+          var MO;
+          clearTimeout(uO), cancelAnimationFrame(aO), PO.abort(), null === (MO = LO) || void 0 === MO || MO.remove(), LO = null, OO && sD(DO), IO()
         },
-        iw = ww => {
-          switch (ww.type) {
+        ZO = OO => {
+          switch (OO.type) {
             case "none":
               return;
             case "wait":
-              return void(pw = setTimeout((() => {
-                kw({
+              return void(uO = setTimeout((() => {
+                KO({
                   type: "hold"
                 })
-              }), ow));
+              }), uD));
             case "release":
-              return void Sw(!1);
+              return void CO(!1);
             case "pickUp":
-              return aw.h.play("badgePickedUp"), Aw = function(ww) {
-                var Pw, Uw;
-                const Fw = null !== (Pw = ww.querySelector(".AchievementIcon")) && void 0 !== Pw ? Pw : ww,
-                  Dw = document.createElement("div");
-                Dw.className = "AchievementShowcaseTouchDragBadge", Dw.style.fontSize = getComputedStyle(ww).fontSize, Dw.append(Fw.cloneNode(!0)), (null !== (Uw = ww.closest(".AchievementCabinetView")) && void 0 !== Uw ? Uw : document.body).append(Dw);
-                const uw = Dw.getBoundingClientRect();
+              return CD.f.play("badgePickedUp"), LO = function(OO) {
+                var DO, MO;
+                const TO = null !== (DO = OO.querySelector(".AchievementIcon")) && void 0 !== DO ? DO : OO,
+                  SO = document.createElement("div");
+                SO.className = "AchievementShowcaseTouchDragBadge", SO.style.fontSize = getComputedStyle(OO).fontSize, SO.append(TO.cloneNode(!0)), (null !== (MO = OO.closest(".AchievementCabinetView")) && void 0 !== MO ? MO : document.body).append(SO);
+                const HO = SO.getBoundingClientRect();
                 return {
-                  height: uw.height,
-                  moveTo: (ww, Pw) => {
-                    Dw.style.transform = `translate(${ww-uw.left-uw.width/2}px, ${Pw-uw.top-uw.height/2}px)`
+                  height: HO.height,
+                  moveTo: (OO, DO) => {
+                    SO.style.transform = `translate(${OO-HO.left-HO.width/2}px, ${DO-HO.top-HO.height/2}px)`
                   },
                   remove: () => {
-                    Dw.remove()
+                    SO.remove()
                   }
                 }
-              }(Pw), uw().pickUp(Uw), zw(ww.x, ww.y), void(hw = requestAnimationFrame((ww => {
-                sw = ww, Yw(ww)
+              }(DO), HO().pickUp(MO), pO(OO.x, OO.y), void(aO = requestAnimationFrame((OO => {
+                QO = OO, wO(OO)
               })));
             case "drag":
-              return qw = ww.moved, void zw(ww.x, ww.y);
+              return zO = OO.moved, void pO(OO.x, OO.y);
             case "drop": {
-              lw = {
-                x: ww.x,
-                y: ww.y
+              gO = {
+                x: OO.x,
+                y: OO.y
               };
-              const Pw = Bw();
-              return Sw(!0), void uw().drop(Uw, Pw)
+              const DO = XO();
+              return CO(!0), void HO().drop(MO, DO)
             }
             case "cancel":
-              return Sw(!0), void uw().cancel();
+              return CO(!0), void HO().cancel();
             case "tap":
-              return Sw(!1), uw().cancel(), Pw.click(), void Hw(Pw)
+              return CO(!1), HO().cancel(), DO.click(), void sD(DO)
           }
         },
-        kw = ww => {
-          const Pw = function(ww, Pw) {
-            switch (Pw.type) {
+        KO = OO => {
+          const DO = function(OO, DO) {
+            switch (DO.type) {
               case "press": {
-                if ("idle" !== ww.phase) return gw(ww, Zw);
+                if ("idle" !== OO.phase) return xD(OO, PD);
                 const {
-                  pointerId: Uw,
-                  x: Fw,
-                  y: Dw
-                } = Pw;
-                return gw({
+                  pointerId: MO,
+                  x: TO,
+                  y: SO
+                } = DO;
+                return xD({
                   phase: "pending",
-                  pointerId: Uw,
-                  startX: Fw,
-                  startY: Dw,
-                  x: Fw,
-                  y: Dw
+                  pointerId: MO,
+                  startX: TO,
+                  startY: SO,
+                  x: TO,
+                  y: SO
                 }, {
                   type: "wait"
                 })
               }
               case "pointerDown":
-                return "idle" === ww.phase || Pw.pointerId === ww.pointerId ? gw(ww, Zw) : Ww(ww);
+                return "idle" === OO.phase || DO.pointerId === OO.pointerId ? xD(OO, PD) : XD(OO);
               case "move": {
-                if ("idle" === ww.phase || Pw.pointerId !== ww.pointerId) return gw(ww, Zw);
+                if ("idle" === OO.phase || DO.pointerId !== OO.pointerId) return xD(OO, PD);
                 const {
-                  x: Uw,
-                  y: Fw
-                } = Pw;
-                if ("pending" === ww.phase) return nw(ww, Uw, Fw) ? Ww(ww) : gw({
-                  ...ww,
-                  x: Uw,
-                  y: Fw
-                }, Zw);
-                const Dw = ww.moved || nw(ww, Uw, Fw);
-                return gw({
-                  ...ww,
-                  moved: Dw
+                  x: MO,
+                  y: TO
+                } = DO;
+                if ("pending" === OO.phase) return pD(OO, MO, TO) ? XD(OO) : xD({
+                  ...OO,
+                  x: MO,
+                  y: TO
+                }, PD);
+                const SO = OO.moved || pD(OO, MO, TO);
+                return xD({
+                  ...OO,
+                  moved: SO
                 }, {
                   type: "drag",
-                  x: Uw,
-                  y: Fw,
-                  moved: Dw
+                  x: MO,
+                  y: TO,
+                  moved: SO
                 })
               }
               case "hold":
-                return "pending" !== ww.phase ? gw(ww, Zw) : gw({
+                return "pending" !== OO.phase ? xD(OO, PD) : xD({
                   phase: "dragging",
-                  pointerId: ww.pointerId,
-                  startX: ww.startX,
-                  startY: ww.startY,
+                  pointerId: OO.pointerId,
+                  startX: OO.startX,
+                  startY: OO.startY,
                   moved: !1
                 }, {
                   type: "pickUp",
-                  x: ww.x,
-                  y: ww.y
+                  x: OO.x,
+                  y: OO.y
                 });
               case "up":
-                return "idle" === ww.phase || Pw.pointerId !== ww.pointerId ? gw(ww, Zw) : "pending" === ww.phase ? gw(Ew, {
+                return "idle" === OO.phase || DO.pointerId !== OO.pointerId ? xD(OO, PD) : "pending" === OO.phase ? xD(ED, {
                   type: "release"
-                }) : gw(Ew, ww.moved || nw(ww, Pw.x, Pw.y) ? {
+                }) : xD(ED, OO.moved || pD(OO, DO.x, DO.y) ? {
                   type: "drop",
-                  x: Pw.x,
-                  y: Pw.y
+                  x: DO.x,
+                  y: DO.y
                 } : {
                   type: "tap"
                 });
               case "cancel":
-                return "idle" === ww.phase || void 0 !== Pw.pointerId && Pw.pointerId !== ww.pointerId ? gw(ww, Zw) : Ww(ww)
+                return "idle" === OO.phase || void 0 !== DO.pointerId && DO.pointerId !== OO.pointerId ? xD(OO, PD) : XD(OO)
             }
-          }(Lw, ww);
-          Lw = Pw.state, iw(Pw.effect)
+          }(kO, OO);
+          kO = DO.state, ZO(DO.effect)
         },
         {
-          signal: xw
-        } = mw;
-      return window.addEventListener("pointerdown", (ww => {
-        kw({
+          signal: UO
+        } = PO;
+      return window.addEventListener("pointerdown", (OO => {
+        KO({
           type: "pointerDown",
-          pointerId: ww.pointerId
+          pointerId: OO.pointerId
         })
       }), {
         capture: !0,
-        signal: xw
-      }), window.addEventListener("pointermove", (ww => {
-        kw({
+        signal: UO
+      }), window.addEventListener("pointermove", (OO => {
+        KO({
           type: "move",
-          pointerId: ww.pointerId,
-          x: ww.clientX,
-          y: ww.clientY
+          pointerId: OO.pointerId,
+          x: OO.clientX,
+          y: OO.clientY
         })
       }), {
-        signal: xw
-      }), window.addEventListener("pointerup", (ww => {
-        kw({
+        signal: UO
+      }), window.addEventListener("pointerup", (OO => {
+        KO({
           type: "up",
-          pointerId: ww.pointerId,
-          x: ww.clientX,
-          y: ww.clientY
+          pointerId: OO.pointerId,
+          x: OO.clientX,
+          y: OO.clientY
         })
       }), {
-        signal: xw
-      }), window.addEventListener("pointercancel", (ww => {
-        kw({
+        signal: UO
+      }), window.addEventListener("pointercancel", (OO => {
+        KO({
           type: "cancel",
-          pointerId: ww.pointerId
+          pointerId: OO.pointerId
         })
       }), {
-        signal: xw
-      }), window.addEventListener("contextmenu", (ww => {
-        ww.preventDefault()
+        signal: UO
+      }), window.addEventListener("contextmenu", (OO => {
+        OO.preventDefault()
       }), {
         capture: !0,
-        signal: xw
+        signal: UO
       }), window.addEventListener("visibilitychange", (() => {
-        document.hidden && kw({
+        document.hidden && KO({
           type: "cancel"
         })
       }), {
-        signal: xw
+        signal: UO
       }), window.addEventListener("blur", (() => {
-        kw({
+        KO({
           type: "cancel"
         })
       }), {
-        signal: xw
-      }), kw({
+        signal: UO
+      }), KO({
         type: "press",
-        pointerId: ww.pointerId,
-        x: ww.clientX,
-        y: ww.clientY
+        pointerId: OO.pointerId,
+        x: OO.clientX,
+        y: OO.clientY
       }), {
-        dispatch: kw,
-        dragging: () => "dragging" === Lw.phase
+        dispatch: KO,
+        dragging: () => "dragging" === kO.phase
       }
     }
 
-    function Mw(ww, Pw, Uw) {
-      const [Dw, uw] = (0, Fw.useState)(null), [jw, ow] = (0, Fw.useState)(null), [Lw, Kw] = (0, Fw.useState)((() => window.matchMedia("(pointer: fine)").matches)), tw = (0, Fw.useRef)(void 0), ew = (0, Fw.useCallback)((() => {
-        clearTimeout(tw.current), uw(null), ow(null)
-      }), []), Qw = function(ww, Pw) {
-        const Uw = (0, Fw.useRef)(Pw);
-        Uw.current = Pw;
-        const Dw = (0, Fw.useRef)(null),
-          uw = (0, Fw.useCallback)((() => {
-            var ww;
-            null === (ww = Dw.current) || void 0 === ww || ww.dispatch({
+    function RD(OO, DO, MO) {
+      const [SO, HO] = (0, TO.useState)(null), [IO, uO] = (0, TO.useState)(null), [kO, aO] = (0, TO.useState)((() => window.matchMedia("(pointer: fine)").matches)), QO = (0, TO.useRef)(void 0), LO = (0, TO.useCallback)((() => {
+        clearTimeout(QO.current), HO(null), uO(null)
+      }), []), gO = function(OO, DO) {
+        const MO = (0, TO.useRef)(DO);
+        MO.current = DO;
+        const SO = (0, TO.useRef)(null),
+          HO = (0, TO.useCallback)((() => {
+            var OO;
+            null === (OO = SO.current) || void 0 === OO || OO.dispatch({
               type: "cancel"
             })
           }), []);
-        (0, Fw.useEffect)((() => uw), [uw]);
-        const jw = (0, Fw.useRef)({
+        (0, TO.useEffect)((() => HO), [HO]);
+        const IO = (0, TO.useRef)({
           swiped: !1,
           lastScrollAt: -1 / 0
         });
-        (0, Fw.useEffect)((() => {
-          const Pw = ww.current;
-          if (null === Pw) return;
-          const Uw = new AbortController,
+        (0, TO.useEffect)((() => {
+          const DO = OO.current;
+          if (null === DO) return;
+          const MO = new AbortController,
             {
-              signal: Fw
-            } = Uw;
-          return Pw.addEventListener("scroll", (() => {
-            jw.current.lastScrollAt = performance.now()
+              signal: TO
+            } = MO;
+          return DO.addEventListener("scroll", (() => {
+            IO.current.lastScrollAt = performance.now()
           }), {
             passive: !0,
-            signal: Fw
-          }), Pw.addEventListener("pointercancel", (() => {
-            jw.current.swiped = !0
+            signal: TO
+          }), DO.addEventListener("pointercancel", (() => {
+            IO.current.swiped = !0
           }), {
-            signal: Fw
+            signal: TO
           }), window.addEventListener("pointerup", (() => {
-            jw.current.swiped = !1
+            IO.current.swiped = !1
           }), {
-            signal: Fw
+            signal: TO
           }), () => {
-            Uw.abort()
+            MO.abort()
           }
-        }), [ww]);
-        const pw = (0, Fw.useCallback)((ww => {
-            var Pw;
-            null !== (Pw = Dw.current) && void 0 !== Pw && Pw.dragging() && ww.cancelable && ww.preventDefault()
+        }), [OO]);
+        const uO = (0, TO.useCallback)((OO => {
+            var DO;
+            null !== (DO = SO.current) && void 0 !== DO && DO.dragging() && OO.cancelable && OO.preventDefault()
           }), []),
-          ow = (0, Fw.useCallback)((ww => {
-            null === ww || void 0 === ww || ww.addEventListener("touchmove", pw, {
+          kO = (0, TO.useCallback)((OO => {
+            null === OO || void 0 === OO || OO.addEventListener("touchmove", uO, {
               passive: !1
             })
-          }), [pw]);
+          }), [uO]);
         return {
-          press: (0, Fw.useCallback)(((Pw, Fw, uw) => {
-            if (!Pw.isPrimary || null !== Dw.current) return;
-            if (jw.current.swiped && performance.now() - jw.current.lastScrollAt < lw) return;
-            const ow = qw(Pw, Fw, uw, ww.current, pw, (() => Uw.current), (() => {
-              Dw.current === ow && (Dw.current = null)
+          press: (0, TO.useCallback)(((DO, TO, HO) => {
+            if (!DO.isPrimary || null !== SO.current) return;
+            if (IO.current.swiped && performance.now() - IO.current.lastScrollAt < KD) return;
+            const kO = AD(DO, TO, HO, OO.current, uO, (() => MO.current), (() => {
+              SO.current === kO && (SO.current = null)
             }));
-            Dw.current = ow
-          }), [ww, pw]),
-          cancel: uw,
-          scrollBlocker: ow
+            SO.current = kO
+          }), [OO, uO]),
+          cancel: HO,
+          scrollBlocker: kO
         }
-      }(Uw, {
-        pickUp: uw,
-        over: (Pw, Uw) => {
-          ow(null !== Uw && null !== pw(ww, Pw, Uw) ? Uw : null)
+      }(MO, {
+        pickUp: HO,
+        over: (DO, MO) => {
+          uO(null !== MO && null !== ID(OO, DO, MO) ? MO : null)
         },
-        drop: (Uw, Fw) => {
-          const Dw = null === Fw ? null : pw(ww, Uw, Fw);
-          ew(), null !== Dw && (null === Pw || void 0 === Pw || Pw(Dw))
+        drop: (MO, TO) => {
+          const SO = null === TO ? null : ID(OO, MO, TO);
+          LO(), null !== SO && (null === DO || void 0 === DO || DO(SO))
         },
-        cancel: ew
-      }), Ew = ww.join("\n"), {
-        cancel: Zw
-      } = Qw;
-      (0, Fw.useEffect)((() => {
-        Zw(), clearTimeout(tw.current), uw(null), ow(null)
-      }), [Ew, Zw]);
-      const gw = Pw => null === Dw ? null : pw(ww, Dw, Pw),
-        Ww = ww => ({
-          [hw]: sw(ww),
-          onDragOver: Pw => {
-            Pw.currentTarget.contains(Pw.target) && (Pw.stopPropagation(), null !== gw(ww) ? (Pw.preventDefault(), Pw.dataTransfer.dropEffect = "move", ow(ww)) : ow(null))
+        cancel: LO
+      }), zO = OO.join("\n"), {
+        cancel: EO
+      } = gO;
+      (0, TO.useEffect)((() => {
+        EO(), clearTimeout(QO.current), HO(null), uO(null)
+      }), [zO, EO]);
+      const PO = DO => null === SO ? null : ID(OO, SO, DO),
+        xO = OO => ({
+          [zD]: wD(OO),
+          onDragOver: DO => {
+            DO.currentTarget.contains(DO.target) && (DO.stopPropagation(), null !== PO(OO) ? (DO.preventDefault(), DO.dataTransfer.dropEffect = "move", uO(OO)) : uO(null))
           },
-          onDragLeave: Pw => {
-            (function(ww) {
+          onDragLeave: DO => {
+            (function(OO) {
               const {
-                relatedTarget: Pw,
-                currentTarget: Uw,
-                clientX: Fw,
-                clientY: Dw
-              } = ww;
-              if (Pw instanceof Node) return !Uw.contains(Pw);
-              const uw = Uw.getBoundingClientRect();
-              return Fw < uw.left || Fw >= uw.right || Dw < uw.top || Dw >= uw.bottom
-            })(Pw) && ow((Pw => Pw === ww ? null : Pw))
+                relatedTarget: DO,
+                currentTarget: MO,
+                clientX: TO,
+                clientY: SO
+              } = OO;
+              if (DO instanceof Node) return !MO.contains(DO);
+              const HO = MO.getBoundingClientRect();
+              return TO < HO.left || TO >= HO.right || SO < HO.top || SO >= HO.bottom
+            })(DO) && uO((DO => DO === OO ? null : DO))
           },
-          onDrop: Uw => {
-            Uw.preventDefault(), Uw.stopPropagation();
-            const Fw = gw(ww);
-            ew(), null !== Fw && (null === Pw || void 0 === Pw || Pw(Fw))
+          onDrop: MO => {
+            MO.preventDefault(), MO.stopPropagation();
+            const TO = PO(OO);
+            LO(), null !== TO && (null === DO || void 0 === DO || DO(TO))
           }
         }),
         {
-          press: nw,
-          scrollBlocker: aw
-        } = Qw,
-        Aw = (0, Fw.useCallback)((ww => ({
-          ref: aw,
-          draggable: Lw,
-          onPointerDown: Pw => {
-            Kw("mouse" === Pw.pointerType), "mouse" !== Pw.pointerType && nw(Pw.nativeEvent, Pw.currentTarget, ww)
+          press: XO,
+          scrollBlocker: pO
+        } = gO,
+        wO = (0, TO.useCallback)((OO => ({
+          ref: pO,
+          draggable: kO,
+          onPointerDown: DO => {
+            aO("mouse" === DO.pointerType), "mouse" !== DO.pointerType && XO(DO.nativeEvent, DO.currentTarget, OO)
           },
-          onDragStart: Pw => {
-            ! function(ww) {
-              ww.dataTransfer.effectAllowed = "move", ww.dataTransfer.setData("text/plain", "")
-            }(Pw), clearTimeout(tw.current), tw.current = setTimeout((() => {
-              uw(ww)
+          onDragStart: DO => {
+            ! function(OO) {
+              OO.dataTransfer.effectAllowed = "move", OO.dataTransfer.setData("text/plain", "")
+            }(DO), clearTimeout(QO.current), QO.current = setTimeout((() => {
+              HO(OO)
             }))
           },
-          onDragEnd: ew
-        })), [aw, Lw, nw, ew]),
-        dw = (0, Fw.useMemo)((() => {
-          const ww = new WeakMap;
-          return Pw => {
-            let Uw = ww.get(Pw);
-            return void 0 === Uw && (Uw = Aw({
+          onDragEnd: LO
+        })), [pO, kO, XO, LO]),
+        CO = (0, TO.useMemo)((() => {
+          const OO = new WeakMap;
+          return DO => {
+            let MO = OO.get(DO);
+            return void 0 === MO && (MO = wO({
               from: "shelf",
-              badge: Pw
-            }), ww.set(Pw, Uw)), Uw
+              badge: DO
+            }), OO.set(DO, MO)), MO
           }
-        }), [Aw]);
+        }), [wO]);
       return {
-        shelfBadge: ww => null !== Pw && null !== ww.face.unlockedAt ? dw(ww) : void 0,
-        slot: (ww, Uw) => ({
-          props: null === Pw ? {} : {
-            ...Uw ? Aw({
+        shelfBadge: OO => null !== DO && null !== OO.face.unlockedAt ? CO(OO) : void 0,
+        slot: (OO, MO) => ({
+          props: null === DO ? {} : {
+            ...MO ? wO({
               from: "showcase",
-              index: ww
+              index: OO
             }) : {},
-            ...Ww(ww)
+            ...xO(OO)
           },
-          dragged: "showcase" === (null === Dw || void 0 === Dw ? void 0 : Dw.from) && Dw.index === ww,
-          target: null !== gw(ww),
-          over: jw === ww
+          dragged: "showcase" === (null === SO || void 0 === SO ? void 0 : SO.from) && SO.index === OO,
+          target: null !== PO(OO),
+          over: IO === OO
         }),
-        row: () => null === Pw ? {} : {
-          [hw]: sw("row"),
-          onDragOver: ww => {
-            ww.stopPropagation(), ow(null)
+        row: () => null === DO ? {} : {
+          [zD]: wD("row"),
+          onDragOver: OO => {
+            OO.stopPropagation(), uO(null)
           },
-          onDrop: ww => {
-            ww.stopPropagation()
+          onDrop: OO => {
+            OO.stopPropagation()
           }
         },
-        off: () => null === Pw ? {} : Ww("off")
+        off: () => null === DO ? {} : xO("off")
+      }
+    }
+    const jD = "(max-width: 600px), (orientation: portrait) and (max-width: 700px)",
+      eD = .6,
+      yD = 120,
+      iD = "creatorGames";
+
+    function YD(OO, DO) {
+      return DO.offsetHeight + (parseFloat(getComputedStyle(OO).rowGap) || 0)
+    }
+
+    function WD(OO) {
+      let {
+        snapshot: DO,
+        context: MO,
+        openOnKey: HO = null,
+        tabsInMenuBar: PO
+      } = OO;
+      const {
+        t: xO
+      } = (0, aO.E)(), [XO, pO] = (0, TO.useState)(null), wO = (0, TO.useRef)(null), CO = (0, TO.useRef)(null), ZO = (0, TO.useRef)(null), KO = (0, TO.useRef)(null), UO = (0, TO.useRef)(null), sO = (0, TO.useRef)(null), AO = (0, lO.r)(DO.shown.sets), RO = (0, TO.useMemo)((() => (0, EO.m)(DO, AO)), [DO, AO]), jO = RO.map((OO => OO.scope)).join(), eO = void 0 === DO.otherPlayer || null !== MO.saveShowcase, iO = function(OO, DO) {
+        const [MO, SO] = (0, TO.useState)(null), HO = DO && !1 !== MO, {
+          cabinet: IO,
+          column: uO,
+          showcase: kO,
+          shelves: aO
+        } = OO;
+        (0, TO.useLayoutEffect)((() => {
+          const OO = IO.current,
+            DO = uO.current,
+            MO = kO.current;
+          if (null === OO || null === DO || null === MO) return;
+          const TO = () => {
+            const TO = window.matchMedia(jD).matches ? OO.clientHeight * eD : 0;
+            SO(DO.clientHeight - TO - YD(DO, MO) >= yD)
+          };
+          TO();
+          const HO = new ResizeObserver(TO);
+          return HO.observe(DO), HO.observe(MO), () => {
+            HO.disconnect()
+          }
+        }), [IO, uO, kO, HO]);
+        const QO = (0, TO.useRef)(null);
+        return (0, TO.useLayoutEffect)((() => {
+          if (null === MO) return;
+          const OO = QO.current;
+          if (QO.current = HO, !1 !== OO || !HO) return;
+          const DO = uO.current,
+            TO = kO.current,
+            SO = aO.current,
+            IO = null === SO || void 0 === SO ? void 0 : SO.querySelector(".AchievementCabinetBadge.Picked");
+          if (DO && TO && SO && IO) {
+            const OO = IO.getBoundingClientRect(),
+              MO = SO.getBoundingClientRect().top - OO.top;
+            MO > 0 && MO < YD(DO, TO) + OO.height && (SO.scrollTop -= MO)
+          }
+        }), [uO, kO, aO, HO, MO]), HO
+      }({
+        cabinet: UO,
+        column: ZO,
+        showcase: KO,
+        shelves: wO
+      }, eO && DO.showcase.length > 0), YO = (0, TO.useMemo)((() => (0, lO.i)(DO, AO)), [DO, AO]), {
+        after: WO
+      } = (0, gO.e)(wO, "y", `${jO}|${iO}|${YO.length>0}`), {
+        saveShowcase: fO
+      } = MO, qO = (0, dO.f)(), hO = RD(DO.showcase, fO && !qO ? OO => {
+        fO(OO).catch((OO => {
+          console.warn("Couldn't save the achievement showcase", OO)
+        }))
+      } : null, wO), cO = (0, TO.useMemo)((() => RO.map((OO => ({
+        set: OO,
+        badges: (0, EO.y)(DO, OO, AO),
+        summary: (0, bO.w)(DO, OO, AO),
+        retiresAtMs: (0, lO.o)(OO)
+      })))), [DO, RO, AO]), BO = (0, TO.useMemo)((() => [...cO, ...YO].flatMap((OO => OO.badges))), [cO, YO]), [mO] = (0, TO.useState)((() => null !== HO && (0, EO.f)(BO, HO) ? HO : null)), [FO, tO] = (0, TO.useState)((() => {
+        const OO = null === mO ? null : (0, EO.f)(BO, mO);
+        return null === mO || null === OO || OO.face.key === mO ? null : {
+          badgeKey: OO.key,
+          tierKey: mO
+        }
+      })), [oO, vO] = (0, TO.useState)(null !== mO), [VO, DD] = (0, TO.useState)((() => ({
+        withRecord: DO.hasRecord,
+        key: null !== mO && void 0 !== mO ? mO : (0, EO.r)(DO, cO[0].badges)
+      })));
+      !VO.withRecord && DO.hasRecord && DD({
+        withRecord: !0,
+        key: null !== mO && void 0 !== mO ? mO : (0, EO.r)(DO, cO[0].badges)
+      }), (0, TO.useEffect)((() => {
+        if (null === mO) return;
+        const OO = requestAnimationFrame((() => {
+          var OO;
+          const DO = null === (OO = wO.current) || void 0 === OO ? void 0 : OO.querySelector(".AchievementCabinetBadge.Picked");
+          null === DO || void 0 === DO || DO.scrollIntoView({
+            block: window.matchMedia(jD).matches ? "start" : "nearest"
+          })
+        }));
+        return () => {
+          cancelAnimationFrame(OO)
+        }
+      }), []);
+      const TD = null !== XO && void 0 !== XO ? XO : VO.key,
+        HD = null === TD ? null : (0, EO.f)(BO, TD),
+        ID = (0, TO.useCallback)(((OO, DO) => {
+          pO(OO), tO(null), vO(!0), null !== DO && window.matchMedia(jD).matches && requestAnimationFrame((() => {
+            var OO;
+            !0 === (null === (OO = (0, QO.n)()) || void 0 === OO ? void 0 : OO.badgePickScrollsOnlyUnderSheet) ? function(OO, DO) {
+              const MO = null === DO || void 0 === DO ? void 0 : DO.querySelector(".AchievementCabinetDetail");
+              if (!DO || !MO) return void console.warn("Achievement cabinet: no sheet to lift the picked badge clear of");
+              const TO = DO.getBoundingClientRect().bottom - MO.offsetHeight,
+                SO = OO.getBoundingClientRect().bottom + 8 - TO;
+              var HO;
+              SO > 0 && (null === (HO = OO.closest(".AchievementCabinetShelves")) || void 0 === HO || HO.scrollBy({
+                top: SO,
+                behavior: "smooth"
+              }))
+            }(DO, UO.current) : DO.scrollIntoView({
+              block: "start",
+              behavior: "smooth"
+            })
+          }))
+        }), []),
+        uD = cO.map((OO => {
+          let {
+            set: DO,
+            summary: MO
+          } = OO;
+          return {
+            value: DO.scope,
+            icon: MO.mastered ? "crown" : DO.scope === uO.ab ? "user" : "gamepad",
+            label: (0, rO.z)(xO, DO.scope)
+          }
+        }));
+      (0, SD.c)(DO).length > 0 && uD.push({
+        value: iD,
+        icon: "hammer",
+        label: xO("achievements:creatorGames")
+      });
+      const kD = (0, zO.e)({
+          pages: uD.map((OO => OO.value)),
+          bodyRef: wO,
+          innerRef: CO,
+          tabsRef: sO,
+          mountedCount: uD.length,
+          lastMounted: null
+        }),
+        aD = OO => {
+          if (OO !== iD) {
+            var DO, MO;
+            const TO = cO.find((DO => DO.set.scope === OO)).badges,
+              SO = null !== (DO = (0, EO.p)(TO)) && void 0 !== DO ? DO : null === (MO = TO[0]) || void 0 === MO ? void 0 : MO.key;
+            SO && (pO(SO), tO(null))
+          }(0, SO.flushSync)((() => {
+            vO(!1)
+          })), kD.jumpTo(OO)
+        },
+        QD = eO && (0, yO.jsxs)("div", {
+          ...hO.row(),
+          ref: KO,
+          className: "AchievementCabinetShowcase",
+          children: [Array.from({
+            length: kO.d
+          }, ((OO, MO) => {
+            const TO = MO < DO.showcase.length ? (0, bO.h)(DO, DO.showcase[MO]) : null,
+              SO = hO.slot(MO, null !== TO),
+              HO = {
+                ...SO.props,
+                className: IO()("AchievementCabinetShowcaseSlot", {
+                  Dragged: SO.dragged,
+                  DropTarget: SO.target,
+                  DropOver: SO.over
+                })
+              };
+            return TO ? (0, yO.jsx)("button", {
+              ...HO,
+              type: "button",
+              onClick: OO => {
+                ID(TO.key, iO ? null : OO.currentTarget)
+              },
+              children: (0, yO.jsx)(NO.c, {
+                scope: TO.scope,
+                id: TO.id,
+                locked: !1
+              })
+            }, MO) : (0, yO.jsx)("span", {
+              ...HO
+            }, MO)
+          })), (0, yO.jsx)("span", {
+            className: "AchievementCabinetShowcaseLabel",
+            children: xO("achievements:showcaseLabel")
+          })]
+        });
+      return (0, yO.jsxs)("div", {
+        ref: UO,
+        className: IO()("AchievementCabinetView", {
+          SheetOpen: oO && null !== HD
+        }),
+        children: [!PO && (0, yO.jsx)(MD, {
+          tabs: uD,
+          onPick: aD
+        }), (0, yO.jsxs)("div", {
+          className: "AchievementCabinetPanes",
+          children: [(0, yO.jsxs)("div", {
+            ...hO.off(),
+            ref: ZO,
+            className: "AchievementCabinetShelvesColumn",
+            children: [iO && QD, (0, yO.jsx)("div", {
+              ...kD.scrollerProps,
+              ref: wO,
+              className: IO()("AchievementCabinetShelves", {
+                MoreBelow: WO
+              }),
+              children: (0, yO.jsxs)("div", {
+                ref: CO,
+                className: "AchievementCabinetShelvesInner",
+                children: [PO && (0, yO.jsx)(LO.b, {
+                  tabs: uD,
+                  value: kD.lit,
+                  ariaLabel: xO("achievements:tab"),
+                  reselectable: !0,
+                  onChange: aD,
+                  rowRef: sO
+                }), !iO && QD, cO.map((OO => {
+                  let {
+                    set: TO,
+                    badges: SO,
+                    summary: HO,
+                    retiresAtMs: IO
+                  } = OO;
+                  return (0, yO.jsx)(GO, {
+                    snapshot: DO,
+                    set: TO,
+                    badges: SO,
+                    summary: HO,
+                    retiresAtMs: IO,
+                    nowMs: AO,
+                    rarities: MO.rarities,
+                    picked: HD,
+                    onPick: ID,
+                    dragProps: hO.shelfBadge,
+                    sectionRef: kD.sectionRef(TO.scope)
+                  }, TO.scope)
+                })), YO.length > 0 && (0, yO.jsx)(nO, {
+                  groups: YO,
+                  rarities: MO.rarities,
+                  picked: HD,
+                  onPick: ID,
+                  dragProps: hO.shelfBadge
+                }), (0, yO.jsx)("div", {
+                  ref: kD.sectionRef(iD),
+                  children: (0, yO.jsx)(OD.c, {
+                    snapshot: DO
+                  })
+                }), (0, yO.jsx)("div", {
+                  className: "AchievementCabinetSheetSpace"
+                })]
+              })
+            })]
+          }), HD && (0, yO.jsx)(JO, {
+            badge: HD,
+            snapshot: DO,
+            context: MO,
+            shownKey: (null === FO || void 0 === FO ? void 0 : FO.badgeKey) === HD.key ? FO.tierKey : null,
+            onShowTier: OO => {
+              tO({
+                badgeKey: HD.key,
+                tierKey: OO
+              })
+            },
+            onClose: () => {
+              vO(!1)
+            },
+            nowMs: AO
+          }, HD.key)]
+        })]
+      })
+    }
+  },
+  44636: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => LO,
+      c: () => QO,
+      f: () => aO
+    });
+    var TO = MO(63),
+      SO = MO(1489),
+      HO = MO(1940),
+      IO = MO(44301),
+      uO = MO(41655),
+      kO = MO(1386);
+
+    function aO(OO) {
+      const [DO, MO] = (0, TO.useState)(null), [SO, HO] = (0, TO.useState)(null);
+      return {
+        claiming: DO === OO,
+        failed: SO === OO,
+        send: DO => {
+          MO(OO), HO(null), DO().catch((DO => {
+            console.warn("Couldn't claim achievements", DO), HO(OO)
+          })).finally((() => {
+            MO((DO => DO === OO ? null : DO))
+          }))
+        }
+      }
+    }
+
+    function QO(OO) {
+      let {
+        badge: DO,
+        claims: MO,
+        className: TO,
+        failedClassName: QO
+      } = OO;
+      const {
+        t: LO,
+        selectedLanguage: gO
+      } = (0, SO.E)(), zO = aO(DO.key), EO = (0, IO.j)(DO);
+      return EO ? EO.here ? (0, kO.jsxs)(kO.Fragment, {
+        children: [(0, kO.jsx)(HO.m, {
+          className: TO,
+          disabled: zO.claiming,
+          onClick: () => {
+            zO.send((() => MO.claim(EO.keys)))
+          },
+          children: [LO("achievements:claim"), ...(0, uO.O)(LO, gO.code, EO.xp, EO.rewards)].join(" \xb7 ")
+        }), zO.failed && (0, kO.jsx)("span", {
+          className: QO,
+          children: LO("achievements:claimFailed")
+        })]
+      }) : (0, kO.jsx)(HO.m, {
+        className: TO,
+        disabled: !0,
+        children: LO("achievements:claimIn", {
+          game: (0, uO.z)(LO, DO.face.scope)
+        })
+      }) : null
+    }
+
+    function LO(OO) {
+      let {
+        snapshot: DO,
+        claims: MO,
+        className: TO,
+        failedClassName: IO
+      } = OO;
+      const {
+        t: uO,
+        selectedLanguage: QO
+      } = (0, SO.E)(), LO = aO("all"), gO = DO.claimable.length;
+      return 0 === gO ? null : (0, kO.jsxs)(kO.Fragment, {
+        children: [(0, kO.jsx)(HO.m, {
+          className: TO,
+          disabled: LO.claiming,
+          analyticsClick: {
+            id: "achievements.claim_all",
+            value: String(gO)
+          },
+          onClick: () => {
+            LO.send(MO.claimAll)
+          },
+          children: uO("achievements:claimAll", {
+            count: gO.toLocaleString(QO.code)
+          })
+        }), LO.failed && (0, kO.jsx)("span", {
+          className: IO,
+          children: uO("achievements:claimFailed")
+        })]
+      })
+    }
+  },
+  44656: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => PO,
+      e: () => zO
+    });
+    MO(44287);
+    var TO = MO(63),
+      SO = MO(1348),
+      HO = MO.n(SO),
+      IO = MO(1489),
+      uO = MO(1564),
+      kO = MO(38485),
+      aO = MO(44284),
+      QO = MO(41655),
+      LO = MO(44665),
+      gO = MO(1386);
+
+    function zO() {
+      const {
+        t: OO
+      } = (0, IO.E)();
+      return (0, gO.jsx)("span", {
+        className: "AchievementUnverifiedBadge",
+        title: OO("achievements:unverifiedHint"),
+        children: OO("achievements:unverified")
+      })
+    }
+
+    function EO(OO) {
+      let {
+        snapshot: DO
+      } = OO;
+      const {
+        t: MO,
+        selectedLanguage: TO
+      } = (0, IO.E)(), SO = TO.code, uO = (0, LO.c)(DO);
+      return (0, gO.jsxs)("div", {
+        className: "AchievementCreatorGames",
+        children: [(0, gO.jsx)("p", {
+          className: "AchievementCreatorGamesNotice",
+          children: 0 === uO.length ? MO("achievements:creatorGamesEmpty") : MO((0, QO.$)() ? "achievements:creatorGamesNotice" : "achievements:creatorGamesNoticeNoXp")
+        }), uO.map((OO => (0, gO.jsxs)("section", {
+          className: HO()("AchievementCreatorGame", {
+            Current: OO.current
+          }),
+          children: [(0, gO.jsxs)("div", {
+            className: "AchievementCreatorGameHeading",
+            children: [(0, gO.jsx)("span", {
+              className: "AchievementCreatorGameName",
+              children: OO.name
+            }), (0, gO.jsx)(zO, {}), (0, gO.jsx)("span", {
+              className: "AchievementCreatorGameCount",
+              children: null === OO.total ? MO("achievements:creatorUnlockedCount", {
+                count: OO.unlocked.toLocaleString(SO)
+              }) : MO("achievements:unlockedCount", {
+                unlocked: OO.unlocked.toLocaleString(SO),
+                total: OO.total.toLocaleString(SO)
+              })
+            })]
+          }), OO.achievements.map((OO => (0, gO.jsx)(xO, {
+            view: OO
+          }, OO.key)))]
+        }, OO.scope)))]
+      })
+    }
+    const PO = (0, TO.memo)((function(OO) {
+      let {
+        snapshot: DO
+      } = OO;
+      const {
+        t: MO
+      } = (0, IO.E)();
+      return 0 === (0, LO.c)(DO).length ? null : (0, gO.jsxs)("section", {
+        className: "AchievementCreatorGamesSection",
+        children: [(0, gO.jsx)("h3", {
+          className: "AchievementCreatorGamesSectionTitle",
+          children: MO("achievements:creatorGames")
+        }), (0, gO.jsx)(EO, {
+          snapshot: DO
+        })]
+      })
+    }));
+
+    function xO(OO) {
+      let {
+        view: DO
+      } = OO;
+      const {
+        t: MO,
+        selectedLanguage: TO
+      } = (0, IO.E)(), SO = null === DO.unlockedAt;
+      return (0, gO.jsxs)(uO.b, {
+        level: 2,
+        surface: SO ? "panel" : "card",
+        className: HO()("AchievementRow", {
+          Locked: SO
+        }),
+        children: [(0, gO.jsx)(kO.c, {
+          className: "AchievementRowIcon",
+          scope: DO.scope,
+          id: DO.id,
+          locked: SO
+        }), (0, gO.jsxs)("div", {
+          className: "AchievementRowBody",
+          children: [(0, gO.jsx)("span", {
+            className: "AchievementRowTitle",
+            children: DO.title
+          }), (0, gO.jsx)("span", {
+            className: "AchievementRowDescription",
+            children: DO.description
+          }), (0, gO.jsxs)("div", {
+            className: "AchievementRowMeta",
+            children: [DO.progress && (0, gO.jsx)(aO.b, {
+              value: DO.progress.value,
+              target: DO.progress.target
+            }), null !== DO.unlockedAt && (0, gO.jsx)("span", {
+              children: MO("achievements:unlockedOn", {
+                date: (0, QO.e)(TO.code, DO.unlockedAt)
+              })
+            })]
+          })]
+        })]
+      })
+    }
+  },
+  44670: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => QO
+    });
+    var TO = MO(1348),
+      SO = MO.n(TO),
+      HO = MO(41257),
+      IO = MO(1489),
+      uO = MO(1844),
+      kO = MO(41655),
+      aO = MO(1386);
+
+    function QO(OO) {
+      let {
+        level: DO,
+        totalXp: MO,
+        wide: TO = !1
+      } = OO;
+      const {
+        t: QO,
+        selectedLanguage: LO
+      } = (0, IO.E)();
+      if (!HO.b) return null;
+      const gO = LO.code,
+        zO = (0, kO.Z)(QO, gO, DO);
+      let EO;
+      return TO ? EO = zO : void 0 !== MO && (EO = QO("achievements:xp", {
+        xp: MO.toLocaleString(gO)
+      })), (0, aO.jsxs)("div", {
+        className: SO()("AchievementLevelChip", {
+          Wide: TO
+        }),
+        title: zO,
+        children: [(0, aO.jsxs)("span", {
+          className: "AchievementLevelChipBadge",
+          style: {
+            color: (0, HO.i)(DO.level)
+          },
+          children: [(0, aO.jsx)(uO.b, {
+            name: "trophy"
+          }), QO("achievements:accountLevel", {
+            level: DO.level.toLocaleString(gO)
+          })]
+        }), (TO || void 0 !== EO) && (0, aO.jsxs)("span", {
+          className: "AchievementLevelChipBody",
+          children: [TO && (0, aO.jsx)("span", {
+            className: "AchievementLevelChipBar",
+            children: (0, aO.jsx)("span", {
+              className: "AchievementLevelChipFill",
+              style: {
+                width: 100 * DO.xpIntoLevel / DO.xpForNextLevel + "%"
+              }
+            })
+          }), void 0 !== EO && (0, aO.jsx)("span", {
+            className: "AchievementLevelChipText",
+            children: EO
+          })]
+        })]
+      })
+    }
+  },
+  44678: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => kO
+    });
+    const TO = 64;
+    var SO = MO(1989),
+      HO = MO(1415),
+      IO = MO(5257),
+      uO = MO(41666);
+    async function kO(OO) {
+      const DO = await HO.userContextManager.getCurrentUserContext(),
+        MO = [];
+      try {
+        for (let HO = 0; HO < OO.length; HO += TO) {
+          const uO = {
+              achKeys: OO.slice(HO, HO + TO)
+            },
+            kO = await SO.d.makeSocialApiRequest("/social/claim-achievements", DO, uO, {
+              retries: 0
+            });
+          if (MO.push(...kO.achClaimed), kO.achPass) {
+            const {
+              achPassSeasonId: OO,
+              achPassXp: MO,
+              achPassGainedXp: TO
+            } = kO.achPass;
+            IO.c.noteClaimedXp(DO, OO, MO, TO)
+          }
+        }
+      } finally {
+        (0, uO.g)()
+      }
+      return MO
+    }
+  },
+  44649: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => LO,
+      f: () => QO
+    });
+    var TO = MO(63),
+      SO = MO(1989),
+      HO = MO(1415),
+      IO = MO(41666);
+    let uO = 0;
+    const kO = new Set;
+
+    function aO(OO) {
+      uO = OO;
+      for (const DO of kO) DO()
+    }
+
+    function QO() {
+      const [OO, DO] = (0, TO.useState)(uO > 0);
+      return (0, TO.useEffect)((() => {
+        const OO = () => {
+          DO(uO > 0)
+        };
+        return OO(), kO.add(OO), () => {
+          kO.delete(OO)
+        }
+      }), []), OO
+    }
+    async function LO(OO) {
+      aO(uO + 1);
+      try {
+        const DO = {
+            achKeys: [...OO]
+          },
+          MO = await SO.d.makeSocialApiRequest("/social/set-achievement-showcase", await HO.userContextManager.getCurrentUserContext(), DO, {
+            retries: 0
+          });
+        return (0, IO.g)(), MO.achShowcase
+      } finally {
+        aO(uO - 1)
+      }
+    }
+  },
+  44665: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => IO,
+      c: () => HO
+    });
+    var TO = MO(4406);
+
+    function SO(OO, DO) {
+      let MO = 0;
+      for (const HO in OO.unlocks) {
+        var SO;
+        (null === (SO = (0, TO.m)(HO)) || void 0 === SO ? void 0 : SO.scope) === DO && MO++
+      }
+      return MO
+    }
+
+    function HO(OO) {
+      const {
+        creatorSet: DO
+      } = OO, MO = [];
+      if (DO) {
+        const {
+          scope: HO,
+          name: IO
+        } = DO.game, uO = DO.achievements.map((DO => {
+          const MO = (0, TO.g)(HO, DO.id),
+            SO = Object.hasOwn(OO.unlocks, MO) ? OO.unlocks[MO] : null,
+            IO = Object.hasOwn(OO.counters, MO) ? OO.counters[MO] : 0;
+          return {
+            key: MO,
+            scope: HO,
+            id: DO.id,
+            title: DO.title,
+            description: DO.description,
+            unlockedAt: SO,
+            progress: null === SO && void 0 !== DO.target ? {
+              value: Math.min(IO, DO.target),
+              target: DO.target
+            } : null
+          }
+        }));
+        MO.push({
+          scope: HO,
+          name: IO,
+          current: !0,
+          unlocked: SO(OO, HO),
+          total: uO.length,
+          achievements: [...uO.filter((OO => null !== OO.unlockedAt)), ...uO.filter((OO => null === OO.unlockedAt))]
+        })
+      }
+      for (const TO of OO.creatorGames) TO.scope !== (null === DO || void 0 === DO ? void 0 : DO.game.scope) && MO.push({
+        scope: TO.scope,
+        name: TO.name,
+        current: !1,
+        unlocked: SO(OO, TO.scope),
+        total: null,
+        achievements: []
+      });
+      return MO
+    }
+
+    function IO(OO, DO) {
+      const MO = (0, TO.m)(DO);
+      if (!MO || !(0, TO.j)(MO.scope)) return null;
+      const [SO] = HO(OO), IO = null !== SO && void 0 !== SO && SO.current && SO.scope === MO.scope ? SO.achievements.find((OO => OO.key === DO)) : void 0;
+      return IO ? {
+        ...IO,
+        gameName: SO.name
+      } : null
+    }
+  },
+  44643: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => QO,
+      e: () => kO
+    });
+    var TO = MO(63),
+      SO = MO(1989),
+      HO = MO(1410);
+    const IO = 6e4;
+    let uO = null;
+
+    function kO() {
+      const {
+        userContext: OO,
+        isUserContextUpdating: DO
+      } = (0, HO.d)(), [MO, kO] = (0, TO.useState)(null);
+      return (0, TO.useEffect)((() => {
+        if (DO) return;
+        let MO = !0;
+        return kO(null),
+          function(OO, DO) {
+            var MO;
+            if ((null === (MO = uO) || void 0 === MO ? void 0 : MO.userContext) === OO && DO - uO.requestedAtMs < IO) return uO.response;
+            const TO = SO.d.makeSocialApiRequest("/social/get-friends-achievements", OO, {}),
+              HO = {
+                userContext: OO,
+                response: TO,
+                requestedAtMs: DO
+              };
+            return uO = HO, TO.catch((() => {
+              uO === HO && (uO = null)
+            })), TO
+          }(OO, Date.now()).then((OO => {
+            MO && null !== OO.achHeld && kO(OO)
+          })).catch((OO => {
+            console.error("Failed to load friends' achievements", OO)
+          })), () => {
+            MO = !1
+          }
+      }), [DO, OO]), MO
+    }
+    let aO = null;
+
+    function QO(OO, DO) {
+      if (aO) return aO(DO);
+      const MO = {
+        achKey: DO
+      };
+      return SO.d.makeSocialApiRequest("/social/get-achievement-friends", OO, MO).then((OO => OO.achFriends))
+    }
+  },
+  44673: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => QO,
+      i: () => LO,
+      m: () => gO
+    });
+    var TO = MO(63),
+      SO = MO(38497),
+      HO = MO(44231),
+      IO = MO(44678),
+      uO = MO(44649),
+      kO = MO(44304),
+      aO = MO(44684);
+    const QO = {
+        saveShowcase: uO.e,
+        claim: IO.c
+      },
+      LO = {
+        achAll: !0
+      };
+
+    function gO(OO, DO) {
+      const [MO, IO] = (0, TO.useState)(null), uO = (0, TO.useRef)(OO);
+      (0, TO.useEffect)((() => {
+        uO.current = OO
+      }), [OO]);
+      const QO = (0, aO.e)(),
+        LO = (0, TO.useMemo)((() => {
+          var DO;
+          if (null === OO || void 0 === OO || !OO.achView || !OO.achAll) return null;
+          const TO = (null === MO || void 0 === MO ? void 0 : MO.over) === OO ? MO : null,
+            IO = null === (DO = OO.achOwnClaimable) || void 0 === DO ? void 0 : DO.filter((OO => !(null !== TO && void 0 !== TO && TO.claimed.includes(OO))));
+          let uO;
+          if (IO && OO.achOwnAll) uO = function(OO, DO, MO, TO) {
+            var IO;
+            const uO = {
+              ...DO.achClaims
+            };
+            for (const SO of Object.keys(DO.achUnlocks)) Object.hasOwn(uO, SO) || MO.includes(SO) || (uO[SO] = 0);
+            return (0, HO.b)({
+              hasRecord: (null !== (IO = OO.achView.achXp) && void 0 !== IO ? IO : 0) > 0 || Object.keys(DO.achUnlocks).length > 0,
+              releasedScopes: OO.achReleasedScopes,
+              scopes: [],
+              rewardScopes: [],
+              unlocks: DO.achUnlocks,
+              claims: uO,
+              counters: DO.achCounters,
+              showcase: OO.achView.achShowcase,
+              creatorGames: [],
+              creatorSet: null,
+              companions: {}
+            }, SO.d, TO)
+          }(OO, OO.achOwnAll, IO, QO);
+          else {
+            const DO = (0, kO.c)(OO.achView, OO.achAll, OO.achReleasedScopes);
+            uO = IO ? function(OO, DO, MO) {
+              const TO = {
+                ...OO.claims
+              };
+              for (const SO of DO) delete TO[SO];
+              const HO = DO.filter((OO => SO.d.givesClaimAt(OO, MO))),
+                IO = HO.filter((OO => SO.d.isClaimableIn(OO, [])));
+              return {
+                ...OO,
+                hasRecord: OO.xp > 0 || Object.keys(OO.unlocks).length > 0,
+                claims: TO,
+                unclaimed: HO,
+                claimable: IO
+              }
+            }(DO, IO, QO) : DO
+          }
+          return null !== TO && void 0 !== TO && TO.showcase ? {
+            ...uO,
+            showcase: TO.showcase
+          } : uO
+        }), [OO, MO, QO]);
+      if (!DO) return {
+        snapshot: LO,
+        saveShowcase: null,
+        claims: null
+      };
+      const gO = OO => {
+          const DO = uO.current;
+          DO && IO((MO => OO((null === MO || void 0 === MO ? void 0 : MO.over) === DO ? MO : {
+            over: DO,
+            showcase: null,
+            claimed: []
+          })))
+        },
+        zO = async OO => {
+          if (OO.length > 0) {
+            const MO = await DO.claim(OO);
+            gO((OO => ({
+              ...OO,
+              claimed: [...OO.claimed, ...MO]
+            })))
+          }
+        };
+      return {
+        snapshot: LO,
+        saveShowcase: async OO => {
+          const MO = await DO.saveShowcase(OO);
+          gO((OO => ({
+            ...OO,
+            showcase: MO
+          })))
+        },
+        claims: {
+          claim: zO,
+          claimAll: () => {
+            var OO;
+            return zO(null !== (OO = null === LO || void 0 === LO ? void 0 : LO.claimable) && void 0 !== OO ? OO : [])
+          }
+        }
+      }
+    }
+  },
+  44684: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => IO
+    });
+    var TO = MO(63),
+      SO = MO(44277),
+      HO = MO(5044);
+
+    function IO() {
+      const [OO, DO] = (0, TO.useState)(HO.t);
+      return (0, TO.useEffect)((() => (0, SO.b)((() => {
+        DO((0, HO.t)())
+      }))), []), OO
+    }
+  },
+  44632: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => SO
+    });
+    var TO = MO(63);
+
+    function SO(OO) {
+      let {
+        pages: DO,
+        bodyRef: MO,
+        innerRef: SO,
+        tabsRef: HO,
+        mountedCount: IO,
+        lastMounted: uO,
+        placeFocused: kO
+      } = OO;
+      const aO = (0, TO.useRef)(new Map),
+        [QO, LO] = (0, TO.useState)(null),
+        gO = (0, TO.useRef)(QO),
+        zO = (0, TO.useRef)(0),
+        [EO, PO] = (0, TO.useState)(DO[0]),
+        xO = null !== QO && void 0 !== QO ? QO : DO.includes(EO) ? EO : DO[0],
+        XO = (0, TO.useRef)(kO);
+      XO.current = kO;
+      const pO = OO => {
+          gO.current = OO, LO(OO)
+        },
+        wO = OO => {
+          var DO;
+          const TO = MO.current,
+            SO = aO.current.get(OO);
+          void 0 !== SO && (!0 !== (null === (DO = XO.current) || void 0 === DO ? void 0 : DO.call(XO, SO)) && (null === SO.previousElementSibling ? TO.scrollTop = 0 : SO.scrollIntoView({
+            block: "start"
+          })), zO.current = TO.scrollTop)
+        },
+        CO = () => {
+          null !== gO.current && wO(gO.current)
+        },
+        ZO = () => {
+          const OO = MO.current,
+            TO = OO.getBoundingClientRect().top,
+            SO = DO.map((OO => {
+              var DO, MO;
+              return (null !== (DO = null === (MO = aO.current.get(OO)) || void 0 === MO ? void 0 : MO.getBoundingClientRect().top) && void 0 !== DO ? DO : 1 / 0) - TO
+            })),
+            HO = null === uO && OO.scrollTop + OO.clientHeight >= OO.scrollHeight - 1;
+          PO(DO[function(OO, DO) {
+            if (DO) return OO.length - 1;
+            const MO = OO.findLastIndex((OO => OO <= 1));
+            return Math.max(0, MO)
+          }(SO, HO)])
+        },
+        KO = () => {
+          null !== gO.current && (pO(null), ZO())
+        };
+      (0, TO.useLayoutEffect)((() => {
+        null === gO.current || DO.includes(gO.current) || KO()
+      })), (0, TO.useLayoutEffect)((() => {
+        const OO = gO.current;
+        null !== OO && (null === uO || DO.indexOf(uO) < DO.indexOf(OO)) && wO(OO)
+      }), [IO]), (0, TO.useEffect)((() => {
+        const OO = new ResizeObserver(CO);
+        return OO.observe(MO.current), OO.observe(SO.current), () => {
+          OO.disconnect()
+        }
+      }), []);
+      const UO = (0, TO.useRef)(new Map);
+      return {
+        lit: xO,
+        held: QO,
+        jumpTo: OO => {
+          pO(OO), wO(OO)
+        },
+        placeHeld: CO,
+        sectionRef: OO => {
+          let DO = UO.current.get(OO);
+          return void 0 === DO && (DO = DO => {
+            DO ? aO.current.set(OO, DO) : aO.current.delete(OO)
+          }, UO.current.set(OO, DO)), DO
+        },
+        scrollerProps: {
+          onScroll: () => {
+            null === gO.current ? ZO() : Math.abs(MO.current.scrollTop - zO.current) > 1 && KO()
+          },
+          onClick: OO => {
+            var DO;
+            null !== (DO = HO.current) && void 0 !== DO && DO.contains(OO.target) || KO()
+          },
+          onFocus: OO => {
+            var DO;
+            const MO = null === gO.current ? null : aO.current.get(gO.current);
+            !MO || MO.contains(OO.target) || null !== (DO = HO.current) && void 0 !== DO && DO.contains(OO.target) || KO()
+          }
+        }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

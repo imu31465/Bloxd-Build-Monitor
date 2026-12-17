@@ -1,318 +1,318 @@
 export const id = 21;
 export const ids = [21];
 export const modules = {
-  41992: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => Zw,
-      f: () => Ww,
-      g: () => Qw,
-      k: () => sw,
-      m: () => ew,
-      q: () => nw,
-      u: () => gw
+  42057: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => xO,
+      h: () => pO,
+      j: () => zO,
+      l: () => CO,
+      m: () => gO,
+      o: () => wO,
+      p: () => XO
     });
-    var Fw = Uw(38667),
-      Dw = Uw(4349),
-      uw = Uw(4355),
-      jw = Uw(12061),
-      pw = Uw(1938),
-      ow = Uw(6620),
-      Lw = Uw(76),
-      Kw = Uw(97),
-      tw = Uw(1428);
+    var TO = MO(38945),
+      SO = MO(4260),
+      HO = MO(4269),
+      IO = MO(12540),
+      uO = MO(1926),
+      kO = MO(6643),
+      aO = MO(63),
+      QO = MO(80),
+      LO = MO(1386);
 
-    function ew() {
-      var ww;
-      return (0, pw.m)(Dw.h, (0, Dw.I)()), (0, tw.jsx)(tw.Fragment, {
-        children: null === (ww = (0, Dw.I)()) || void 0 === ww ? void 0 : ww.content
+    function gO() {
+      var OO;
+      return (0, uO.g)(SO.d, (0, SO.B)()), (0, LO.jsx)(LO.Fragment, {
+        children: null === (OO = (0, SO.B)()) || void 0 === OO ? void 0 : OO.content
       })
     }
 
-    function Qw(ww) {
-      var Pw;
+    function zO(OO) {
+      var DO;
       let {
-        show: Uw
-      } = ww;
-      (0, pw.m)(Dw.h, (0, Dw.I)());
-      const ow = null === (Pw = (0, Dw.I)()) || void 0 === Pw ? void 0 : Pw.menu;
-      return (0, Lw.useEffect)((() => {
-        var ww;
-        Uw || (null === ow || void 0 === ow || null === (ww = ow.onClose) || void 0 === ww || ww.call(ow), (0, uw.n)())
-      }), [Uw, ow]), (0, Lw.useEffect)((() => Uw ? (0, jw.h)(uw.v, uw.f) : void 0), [Uw]), (0, tw.jsx)(Fw.d, {
-        showing: Uw,
+        show: MO
+      } = OO;
+      (0, uO.g)(SO.d, (0, SO.B)());
+      const kO = null === (DO = (0, SO.B)()) || void 0 === DO ? void 0 : DO.menu;
+      return (0, aO.useEffect)((() => {
+        var OO;
+        MO || (null === kO || void 0 === kO || null === (OO = kO.onClose) || void 0 === OO || OO.call(kO), (0, HO.p)())
+      }), [MO, kO]), (0, aO.useEffect)((() => MO ? (0, IO.f)(HO.v, HO.h) : void 0), [MO]), (0, LO.jsx)(TO.b, {
+        showing: MO,
         globallyUniqueKey: "clientGameMenu",
-        children: null === ow || void 0 === ow ? void 0 : ow.content
+        children: null === kO || void 0 === kO ? void 0 : kO.content
       })
     }
-    const hw = new Map;
+    const EO = new Map;
 
-    function Ew(ww) {
-      let Pw = hw.get(ww);
-      return Pw || (Pw = new ow.c, hw.set(ww, Pw)), Pw
+    function PO(OO) {
+      let DO = EO.get(OO);
+      return DO || (DO = new kO.e, EO.set(OO, DO)), DO
     }
 
-    function Zw(ww) {
+    function xO(OO) {
       let {
-        placement: Pw = "bottom"
-      } = ww;
-      const Uw = (0, Lw.useRef)(null);
-      return (0, Lw.useLayoutEffect)((() => Ew(Pw).claim(Uw.current)), [Pw]), (0, tw.jsx)("div", {
-        ref: Uw,
-        id: `clientGameHud-${Pw}`,
+        placement: DO = "bottom"
+      } = OO;
+      const MO = (0, aO.useRef)(null);
+      return (0, aO.useLayoutEffect)((() => PO(DO).claim(MO.current)), [DO]), (0, LO.jsx)("div", {
+        ref: MO,
+        id: `clientGameHud-${DO}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function gw(ww) {
-      return (0, ow.e)(Ew(ww))
+    function XO(OO) {
+      return (0, kO.i)(PO(OO))
     }
 
-    function Ww(ww) {
+    function pO(OO) {
       let {
-        children: Pw,
-        placement: Uw = "bottom"
-      } = ww;
-      const Fw = gw(Uw);
-      return Fw ? (0, Kw.createPortal)(Pw, Fw) : null
+        children: DO,
+        placement: MO = "bottom"
+      } = OO;
+      const TO = XO(MO);
+      return TO ? (0, QO.createPortal)(DO, TO) : null
     }
-    const nw = new ow.c;
+    const wO = new kO.e;
 
-    function sw() {
-      const ww = (0, ow.e)(nw);
-      return (0, tw.jsx)("div", {
+    function CO() {
+      const OO = (0, kO.i)(wO);
+      return (0, LO.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === ww ? void 0 : {
-          "--top-hud-floor": `${ww}px`
+        style: null === OO ? void 0 : {
+          "--top-hud-floor": `${OO}px`
         },
-        children: (0, tw.jsx)(Zw, {
+        children: (0, LO.jsx)(xO, {
           placement: "topCentre"
         })
       })
     }
   },
-  38667: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => uw
+  38945: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => HO
     });
-    var Fw = Uw(6987),
-      Dw = Uw(6968);
+    var TO = MO(6977),
+      SO = MO(6963);
 
-    function uw(ww) {
+    function HO(OO) {
       let {
-        children: Pw,
-        showing: Uw,
-        globallyUniqueKey: uw,
-        alwaysMountChildren: jw = !1,
-        doGameplayStartStopOnShow: pw = !0,
-        keepsMovement: ow = !1
-      } = ww;
-      return (0, Dw.d)(!0, Uw, uw, ow), (0, Fw.e)(pw, Uw), Uw || jw ? Pw : null
+        children: DO,
+        showing: MO,
+        globallyUniqueKey: HO,
+        alwaysMountChildren: IO = !1,
+        doGameplayStartStopOnShow: uO = !0,
+        keepsMovement: kO = !1
+      } = OO;
+      return (0, SO.e)(!0, MO, HO, kO), (0, TO.d)(uO, MO), MO || IO ? DO : null
     }
   },
-  42038: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      A: () => Hw,
-      b: () => Ww,
-      d: () => gw,
-      h: () => Ew,
-      i: () => Zw,
-      j: () => ow,
-      l: () => Lw,
-      o: () => Kw,
-      p: () => tw,
-      s: () => nw,
-      t: () => sw,
-      x: () => aw,
-      y: () => ew
+  42099: (OO, DO, MO) => {
+    MO.d(DO, {
+      B: () => gO,
+      C: () => AO,
+      e: () => pO,
+      i: () => XO,
+      j: () => PO,
+      k: () => xO,
+      l: () => kO,
+      n: () => aO,
+      o: () => QO,
+      q: () => LO,
+      u: () => wO,
+      y: () => CO,
+      z: () => ZO
     });
-    var Fw = Uw(76),
-      Dw = Uw(5033),
-      uw = Uw(4447),
-      jw = Uw(25),
-      pw = Uw(6600);
-    const ow = 8,
-      Lw = "InGameHeaderContainer",
-      Kw = "TopRightElements",
-      tw = "TopRightAlerts";
+    var TO = MO(63),
+      SO = MO(4935),
+      HO = MO(4370),
+      IO = MO(18),
+      uO = MO(6626);
+    const kO = 8,
+      aO = "InGameHeaderContainer",
+      QO = "TopRightElements",
+      LO = "TopRightAlerts";
 
-    function ew(ww) {
-      const [Pw] = (0, Dw.d)(), [Uw, uw] = (0, Fw.useState)(!1);
-      return (0, Fw.useLayoutEffect)((() => {
-        if (!ww) return;
-        const Pw = document.querySelector(`.${Lw}`),
-          Uw = document.querySelector(`.${Kw}`),
-          Fw = () => {
-            const Fw = ww.getBoundingClientRect(),
-              Dw = Pw ? Pw.getBoundingClientRect().right : 0,
-              jw = Uw ? Uw.getBoundingClientRect().left : window.innerWidth,
-              pw = Fw.left < Dw + ow,
-              Lw = Fw.right > jw - ow;
-            uw(pw || Lw)
+    function gO(OO) {
+      const [DO] = (0, SO.b)(), [MO, HO] = (0, TO.useState)(!1);
+      return (0, TO.useLayoutEffect)((() => {
+        if (!OO) return;
+        const DO = document.querySelector(`.${aO}`),
+          MO = document.querySelector(`.${QO}`),
+          TO = () => {
+            const TO = OO.getBoundingClientRect(),
+              SO = DO ? DO.getBoundingClientRect().right : 0,
+              IO = MO ? MO.getBoundingClientRect().left : window.innerWidth,
+              uO = TO.left < SO + kO,
+              aO = TO.right > IO - kO;
+            HO(uO || aO)
           };
-        Fw();
-        const Dw = new ResizeObserver(Fw);
-        return Dw.observe(ww), Pw && Dw.observe(Pw), Uw && Dw.observe(Uw), () => {
-          Dw.disconnect()
+        TO();
+        const SO = new ResizeObserver(TO);
+        return SO.observe(OO), DO && SO.observe(DO), MO && SO.observe(MO), () => {
+          SO.disconnect()
         }
-      }), [ww, Pw]), Uw
+      }), [OO, DO]), MO
     }
-    const Qw = `.InGameUi .${Lw}`,
-      hw = [Qw, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      Ew = `.InGameUi .${Kw}`,
-      Zw = `${Ew} .${pw.e}`,
-      gw = "cornerPushed",
-      Ww = 1e3;
+    const zO = `.InGameUi .${aO}`,
+      EO = [zO, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      PO = `.InGameUi .${QO}`,
+      xO = `${PO} .${uO.e}`,
+      XO = "cornerPushed",
+      pO = 1e3;
 
-    function nw(ww, Pw, Uw) {
-      for (const Fw of Uw) Pw.includes(Fw) || ww.observe(Fw);
-      for (const Fw of Pw) Uw.includes(Fw) || ww.unobserve(Fw);
-      return Uw
-    }
-
-    function sw(ww, Pw) {
-      return Aw(ww).some((ww => lw(ww, Pw)))
+    function wO(OO, DO, MO) {
+      for (const TO of MO) DO.includes(TO) || OO.observe(TO);
+      for (const TO of DO) MO.includes(TO) || OO.unobserve(TO);
+      return MO
     }
 
-    function aw(ww, Pw) {
-      return Aw(ww).some((ww => {
-        var Uw;
-        return ww.getBoundingClientRect().bottom > Pw.top && 0 !== (null === (Uw = ww.closest(`.${pw.k}-exit`)) || void 0 === Uw ? void 0 : Uw.getBoundingClientRect().height) && lw(ww, Pw)
+    function CO(OO, DO) {
+      return KO(OO).some((OO => UO(OO, DO)))
+    }
+
+    function ZO(OO, DO) {
+      return KO(OO).some((OO => {
+        var MO;
+        return OO.getBoundingClientRect().bottom > DO.top && 0 !== (null === (MO = OO.closest(`.${uO.j}-exit`)) || void 0 === MO ? void 0 : MO.getBoundingClientRect().height) && UO(OO, DO)
       }))
     }
 
-    function Aw(ww) {
-      return Array.from(ww.querySelectorAll(`:scope > .${pw.k} .NotificationToast`))
+    function KO(OO) {
+      return Array.from(OO.querySelectorAll(`:scope > .${uO.j} .NotificationToast`))
     }
 
-    function lw(ww, Pw) {
-      const Uw = ww.getBoundingClientRect(),
-        Fw = new DOMMatrixReadOnly(getComputedStyle(ww).transform).m41;
-      return Uw.width > 0 && Pw.left < Uw.right - Fw + ow && Pw.right > Uw.left - Fw - ow
+    function UO(OO, DO) {
+      const MO = OO.getBoundingClientRect(),
+        TO = new DOMMatrixReadOnly(getComputedStyle(OO).transform).m41;
+      return MO.width > 0 && DO.left < MO.right - TO + kO && DO.right > MO.left - TO - kO
     }
-    const dw = {
+    const sO = {
       top: null,
       bottom: null,
       belowToasts: null
     };
 
-    function Hw(ww) {
-      let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ww,
-        Uw = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        Dw = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const [pw, Lw] = (0, Fw.useState)(dw), Kw = (0, Fw.useRef)(null);
-      return (0, Fw.useLayoutEffect)((() => {
-        if (!ww) return;
-        const Fw = new ResizeObserver((() => {
-          Aw()
+    function AO(OO) {
+      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : OO,
+        MO = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        SO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const [uO, aO] = (0, TO.useState)(sO), QO = (0, TO.useRef)(null);
+      return (0, TO.useLayoutEffect)((() => {
+        if (!OO) return;
+        const TO = new ResizeObserver((() => {
+          KO()
         }));
-        Fw.observe(ww), Pw && Pw !== ww && Fw.observe(Pw);
-        let pw = [],
-          ew = null;
+        TO.observe(OO), DO && DO !== OO && TO.observe(DO);
+        let uO = [],
+          gO = null;
 
-        function gw(ww, Pw, Uw) {
-          Lw((Fw => Fw.top === ww && Fw.bottom === Pw && Fw.belowToasts === Uw ? Fw : {
-            top: ww,
-            bottom: Pw,
-            belowToasts: Uw
+        function XO(OO, DO, MO) {
+          aO((TO => TO.top === OO && TO.bottom === DO && TO.belowToasts === MO ? TO : {
+            top: OO,
+            bottom: DO,
+            belowToasts: MO
           }))
         }
 
-        function aw(ww) {
-          var Uw, Fw;
-          const Dw = null !== (Uw = null === Pw || void 0 === Pw || null === (Fw = Pw.offsetParent) || void 0 === Fw ? void 0 : Fw.getBoundingClientRect().top) && void 0 !== Uw ? Uw : 0;
-          return Math.ceil(ww + ow / 2) - Math.round(Dw)
+        function ZO(OO) {
+          var MO, TO;
+          const SO = null !== (MO = null === DO || void 0 === DO || null === (TO = DO.offsetParent) || void 0 === TO ? void 0 : TO.getBoundingClientRect().top) && void 0 !== MO ? MO : 0;
+          return Math.ceil(OO + kO / 2) - Math.round(SO)
         }
 
-        function Aw() {
-          var Pw;
-          const uw = ww.getBoundingClientRect(),
-            jw = Math.ceil(uw.bottom),
-            Lw = function() {
-              var ww, Pw;
-              const Uw = hw.map((ww => document.querySelector(ww))).filter((ww => null !== ww));
-              ew = Dw ? document.querySelector(Zw) : null;
-              const uw = null === (ww = ew) || void 0 === ww ? void 0 : ww.closest(Ew),
-                jw = null === (Pw = ew) || void 0 === Pw ? void 0 : Pw.closest(`.${tw}`);
-              return pw = nw(Fw, pw, ew && uw && jw ? [...Uw, ew, uw, jw] : Uw), Uw
+        function KO() {
+          var DO;
+          const HO = OO.getBoundingClientRect(),
+            IO = Math.ceil(HO.bottom),
+            aO = function() {
+              var OO, DO;
+              const MO = EO.map((OO => document.querySelector(OO))).filter((OO => null !== OO));
+              gO = SO ? document.querySelector(xO) : null;
+              const HO = null === (OO = gO) || void 0 === OO ? void 0 : OO.closest(PO),
+                IO = null === (DO = gO) || void 0 === DO ? void 0 : DO.closest(`.${LO}`);
+              return uO = wO(TO, uO, gO && HO && IO ? [...MO, gO, HO, IO] : MO), MO
             }(),
-            Kw = function(ww) {
-              if (!ew) return null;
-              const Pw = ew.getBoundingClientRect();
-              return Pw.height <= 0 ? null : sw(ew, ww) ? aw(Pw.bottom) : null
-            }(uw),
-            Ww = Lw.filter((ww => {
-              const Pw = ww.getBoundingClientRect();
-              return Pw.width > 0 && Pw.height > 0 && uw.left < Pw.right + ow && uw.right > Pw.left - ow
+            QO = function(OO) {
+              if (!gO) return null;
+              const DO = gO.getBoundingClientRect();
+              return DO.height <= 0 ? null : CO(gO, OO) ? ZO(DO.bottom) : null
+            }(HO),
+            pO = aO.filter((OO => {
+              const DO = OO.getBoundingClientRect();
+              return DO.width > 0 && DO.height > 0 && HO.left < DO.right + kO && HO.right > DO.left - kO
             }));
-          if (0 === Ww.length && !Uw) return void gw(null, jw, Kw);
-          const Aw = Lw.find((ww => ww.matches(Qw)));
-          gw(aw(Math.max(null !== (Pw = null === Aw || void 0 === Aw ? void 0 : Aw.getBoundingClientRect().bottom) && void 0 !== Pw ? Pw : 0, ...Ww.map((ww => ww.getBoundingClientRect().bottom)))), jw, Kw)
+          if (0 === pO.length && !MO) return void XO(null, IO, QO);
+          const KO = aO.find((OO => OO.matches(zO)));
+          XO(ZO(Math.max(null !== (DO = null === KO || void 0 === KO ? void 0 : KO.getBoundingClientRect().bottom) && void 0 !== DO ? DO : 0, ...pO.map((OO => OO.getBoundingClientRect().bottom)))), IO, QO)
         }
-        Kw.current = Aw;
-        const lw = setInterval(Aw, Ww);
-        Aw(), window.addEventListener("resize", Aw);
-        const dw = (0, jw.o)(uw.f, Aw);
+        QO.current = KO;
+        const UO = setInterval(KO, pO);
+        KO(), window.addEventListener("resize", KO);
+        const sO = (0, IO.o)(HO.f, KO);
         return () => {
-          Kw.current = null, Fw.disconnect(), clearInterval(lw), window.removeEventListener("resize", Aw), dw()
+          QO.current = null, TO.disconnect(), clearInterval(UO), window.removeEventListener("resize", KO), sO()
         }
-      }), [ww, Pw, Uw, Dw]), (0, Fw.useLayoutEffect)((() => {
-        var ww;
-        null === (ww = Kw.current) || void 0 === ww || ww.call(Kw)
-      }), [pw.top, pw.belowToasts]), pw
+      }), [OO, DO, MO, SO]), (0, TO.useLayoutEffect)((() => {
+        var OO;
+        null === (OO = QO.current) || void 0 === OO || OO.call(QO)
+      }), [uO.top, uO.belowToasts]), uO
     }
   },
-  42019: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => jw,
-      e: () => Dw,
-      f: () => uw
+  42081: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => IO,
+      f: () => SO,
+      i: () => HO
     });
-    var Fw = Uw(76);
+    var TO = MO(63);
 
-    function Dw(ww) {
-      return pw(ww, ow)
+    function SO(OO) {
+      return uO(OO, kO)
     }
 
-    function uw(ww) {
-      return pw(ww, Lw)
+    function HO(OO) {
+      return uO(OO, aO)
     }
 
-    function jw(ww) {
-      return `${Math.floor(ww/60)}:${String(ww%60).padStart(2,"0")}`
+    function IO(OO) {
+      return `${Math.floor(OO/60)}:${String(OO%60).padStart(2,"0")}`
     }
 
-    function pw(ww, Pw) {
-      const [, Uw] = (0, Fw.useState)(null);
-      return (0, Fw.useEffect)((() => {
-        if (0 === ww) return;
-        const Fw = window.setInterval((() => {
-          const Fw = Pw(ww);
-          Uw((Pw => (null === Pw || void 0 === Pw ? void 0 : Pw.endsAt) === ww && Pw.value === Fw ? Pw : {
-            endsAt: ww,
-            value: Fw
+    function uO(OO, DO) {
+      const [, MO] = (0, TO.useState)(null);
+      return (0, TO.useEffect)((() => {
+        if (0 === OO) return;
+        const TO = window.setInterval((() => {
+          const TO = DO(OO);
+          MO((DO => (null === DO || void 0 === DO ? void 0 : DO.endsAt) === OO && DO.value === TO ? DO : {
+            endsAt: OO,
+            value: TO
           }))
         }), 250);
         return () => {
-          window.clearInterval(Fw)
+          window.clearInterval(TO)
         }
-      }), [ww, Pw]), Pw(ww)
+      }), [OO, DO]), DO(OO)
     }
 
-    function ow(ww) {
-      return (ww - performance.now()) / 1e3
+    function kO(OO) {
+      return (OO - performance.now()) / 1e3
     }
 
-    function Lw(ww) {
-      return Math.max(0, Math.ceil(ow(ww)))
+    function aO(OO) {
+      return Math.max(0, Math.ceil(kO(OO)))
     }
   },
-  42051: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => Dw
+  42115: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => SO
     });
-    const Fw = [{
+    const TO = [{
       maxDist: 30,
       timeBetweenSoftChecks: 1e3,
       softUpdateDist: 2,
@@ -329,152 +329,152 @@ export const modules = {
       hardUpdateDist: 100
     }];
 
-    function Dw(ww, Pw, Uw) {
-      const Dw = Math.abs(ww - Pw),
-        uw = Date.now() - Uw;
-      for (const jw of Fw)
-        if (ww < jw.maxDist) return Dw >= jw.hardUpdateDist || uw > jw.timeBetweenSoftChecks && Dw >= jw.softUpdateDist;
+    function SO(OO, DO, MO) {
+      const SO = Math.abs(OO - DO),
+        HO = Date.now() - MO;
+      for (const IO of TO)
+        if (OO < IO.maxDist) return SO >= IO.hardUpdateDist || HO > IO.timeBetweenSoftChecks && SO >= IO.softUpdateDist;
       return !1
     }
   },
-  12061: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => uw,
-      h: () => Dw
+  12540: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => HO,
+      f: () => SO
     });
-    let Fw = null;
-    const Dw = function(ww) {
-        const Pw = {
-          cycle: ww,
+    let TO = null;
+    const SO = function(OO) {
+        const DO = {
+          cycle: OO,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return Fw = Pw, () => {
-          Fw === Pw && (Fw = null)
+        return TO = DO, () => {
+          TO === DO && (TO = null)
         }
       },
-      uw = () => {
-        var ww;
-        return null !== (ww = Fw) && void 0 !== ww && ww.canCycle() ? Fw.cycle : null
+      HO = () => {
+        var OO;
+        return null !== (OO = TO) && void 0 !== OO && OO.canCycle() ? TO.cycle : null
       }
   },
-  66640: (ww, Pw, Uw) => {
-    function Fw(ww, Pw, Uw) {
-      var Fw;
+  66825: (OO, DO, MO) => {
+    function TO(OO, DO, MO) {
+      var TO;
       const {
-        width: Dw,
-        height: uw
-      } = Uw, jw = null !== (Fw = ww.text) && void 0 !== Fw ? Fw : ww, pw = (jw.x / 100 - .5) * Dw, ow = (jw.y / 100 - .5) * uw, Lw = Dw / 2 - Pw.x;
-      if (null !== ww.text && Math.abs(pw) <= Lw && ow >= Pw.top - uw / 2 && ow <= uw / 2 - Pw.bottom) return {
-        x: jw.x,
-        y: jw.y
+        width: SO,
+        height: HO
+      } = MO, IO = null !== (TO = OO.text) && void 0 !== TO ? TO : OO, uO = (IO.x / 100 - .5) * SO, kO = (IO.y / 100 - .5) * HO, aO = SO / 2 - DO.x;
+      if (null !== OO.text && Math.abs(uO) <= aO && kO >= DO.top - HO / 2 && kO <= HO / 2 - DO.bottom) return {
+        x: IO.x,
+        y: IO.y
       };
-      const Kw = Math.min(0 === pw ? 1 / 0 : Lw / Math.abs(pw), ow > 0 ? (uw / 2 - Pw.bottom) / ow : ow < 0 ? (Pw.top - uw / 2) / ow : 1 / 0);
-      return !Number.isFinite(Kw) || Kw < 0 ? {
+      const QO = Math.min(0 === uO ? 1 / 0 : aO / Math.abs(uO), kO > 0 ? (HO / 2 - DO.bottom) / kO : kO < 0 ? (DO.top - HO / 2) / kO : 1 / 0);
+      return !Number.isFinite(QO) || QO < 0 ? {
         x: 50,
         y: 50
       } : {
-        x: 50 + pw * Kw / Dw * 100,
-        y: 50 + ow * Kw / uw * 100
+        x: 50 + uO * QO / SO * 100,
+        y: 50 + kO * QO / HO * 100
       }
     }
-    Uw.d(Pw, {
-      b: () => Fw
+    MO.d(DO, {
+      b: () => TO
     })
   },
-  66318: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => Dw
+  66515: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => SO
     });
-    const Fw = 1e3;
+    const TO = 1e3;
 
-    function Dw(ww, Pw) {
-      const Uw = performance.now() + ww;
-      return 0 !== Pw && Math.abs(Uw - Pw) < Fw ? Pw : Uw
+    function SO(OO, DO) {
+      const MO = performance.now() + OO;
+      return 0 !== DO && Math.abs(MO - DO) < TO ? DO : MO
     }
   },
-  66636: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => ow
+  66821: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => kO
     });
-    var Fw = Uw(42051),
-      Dw = Uw(1527),
-      uw = Uw(1577),
-      jw = Uw(66406),
-      pw = Uw(66640);
-    class ow {
-      constructor(ww, Pw) {
-        var Uw;
-        this.classes = ww, this.distanceKey = Pw, this.markers = new Map, this.refs = new Map, this.viewport = {
+    var TO = MO(42115),
+      SO = MO(1489),
+      HO = MO(1540),
+      IO = MO(66611),
+      uO = MO(66825);
+    class kO {
+      constructor(OO, DO) {
+        var MO;
+        this.classes = OO, this.distanceKey = DO, this.markers = new Map, this.refs = new Map, this.viewport = {
           width: window.innerWidth,
           height: window.innerHeight
-        }, this.render = null, this.oQ = !1, this.zW = () => {
+        }, this.render = null, this.Vg = !1, this.Mw = () => {
           this.viewport = {
             width: window.innerWidth,
             height: window.innerHeight
           }
-        }, window.addEventListener("resize", this.zW), null === (Uw = window.visualViewport) || void 0 === Uw || Uw.addEventListener("resize", this.zW)
+        }, window.addEventListener("resize", this.Mw), null === (MO = window.visualViewport) || void 0 === MO || MO.addEventListener("resize", this.Mw)
       }
-      bindMarker(ww) {
-        const Pw = this.refs.get(ww);
-        if (Pw) return Pw;
-        const Uw = Pw => {
-          var Fw;
-          null === (Fw = this.markers.get(ww)) || void 0 === Fw || Fw.stopObserving(), this.markers.delete(ww), Pw && !this.oQ ? (this.markers.set(ww, this.mount(Pw)), this.refs.set(ww, Uw)) : this.refs.delete(ww)
+      bindMarker(OO) {
+        const DO = this.refs.get(OO);
+        if (DO) return DO;
+        const MO = DO => {
+          var TO;
+          null === (TO = this.markers.get(OO)) || void 0 === TO || TO.stopObserving(), this.markers.delete(OO), DO && !this.Vg ? (this.markers.set(OO, this.mount(DO)), this.refs.set(OO, MO)) : this.refs.delete(OO)
         };
-        return this.refs.set(ww, Uw), Uw
+        return this.refs.set(OO, MO), MO
       }
       hasMarkers() {
         return this.markers.size > 0
       }
-      setRender(ww) {
-        this.render = ww
+      setRender(OO) {
+        this.render = OO
       }
-      update(ww, Pw, Uw, Fw, Dw) {
-        const uw = this.markers.get(ww);
-        uw && (uw.target ??= [0, 0, 0], uw.target[0] = Pw, uw.target[1] = Uw, uw.target[2] = Fw, this.place(uw), this.RP(uw, Dw && Math.hypot(Pw - Dw[0], Uw - Dw[1], Fw - Dw[2])))
+      update(OO, DO, MO, TO, SO) {
+        const HO = this.markers.get(OO);
+        HO && (HO.target ??= [0, 0, 0], HO.target[0] = DO, HO.target[1] = MO, HO.target[2] = TO, this.place(HO), this.HI(HO, SO && Math.hypot(DO - SO[0], MO - SO[1], TO - SO[2])))
       }
-      toggleClass(ww, Pw, Uw) {
-        var Fw;
-        null === (Fw = this.markers.get(ww)) || void 0 === Fw || Fw.root.classList.toggle(Pw, Uw)
+      toggleClass(OO, DO, MO) {
+        var TO;
+        null === (TO = this.markers.get(OO)) || void 0 === TO || TO.root.classList.toggle(DO, MO)
       }
       dispose() {
-        var ww;
-        this.oQ = !0, window.removeEventListener("resize", this.zW), null === (ww = window.visualViewport) || void 0 === ww || ww.removeEventListener("resize", this.zW);
-        for (const Pw of this.markers.values()) Pw.stopObserving();
+        var OO;
+        this.Vg = !0, window.removeEventListener("resize", this.Mw), null === (OO = window.visualViewport) || void 0 === OO || OO.removeEventListener("resize", this.Mw);
+        for (const DO of this.markers.values()) DO.stopObserving();
         this.markers.clear(), this.refs.clear(), this.render = null
       }
-      place(ww) {
+      place(OO) {
         const {
-          render: Pw,
-          viewport: Uw
+          render: DO,
+          viewport: MO
         } = this;
-        if (!Pw || !ww.target) return;
-        const Fw = (50 - Pw.screenBandPct.y) / 100 * Uw.height,
-          Dw = {
-            x: ww.halfSize.width + 8,
-            top: ww.halfSize.height + 8,
-            bottom: ww.halfSize.height + ww.labelsBelow + Fw
+        if (!DO || !OO.target) return;
+        const TO = (50 - DO.screenBandPct.y) / 100 * MO.height,
+          SO = {
+            x: OO.halfSize.width + 8,
+            top: OO.halfSize.height + 8,
+            bottom: OO.halfSize.height + OO.labelsBelow + TO
           },
-          uw = Pw.projectWorldPosToViewport(ww.target),
-          ow = null !== uw && void 0 !== uw ? uw : Pw.projectWorldPosToScreenPos(ww.target),
-          Lw = (0, pw.b)({
-            x: ow.x,
-            y: ow.y,
-            text: uw
-          }, Dw, Uw);
-        (0, jw.e)(ww.root, Math.round(100 * Lw.x) / 100, Math.round(100 * Lw.y) / 100)
+          HO = DO.projectWorldPosToViewport(OO.target),
+          kO = null !== HO && void 0 !== HO ? HO : DO.projectWorldPosToScreenPos(OO.target),
+          aO = (0, uO.b)({
+            x: kO.x,
+            y: kO.y,
+            text: HO
+          }, SO, MO);
+        (0, IO.d)(OO.root, Math.round(100 * aO.x) / 100, Math.round(100 * aO.y) / 100)
       }
-      RP(ww, Pw) {
-        if (null === Pw) return void(null !== ww.metres && (ww.metres = null, ww.distance.textContent = ""));
-        const Uw = Date.now();
-        (null === ww.metres || (0, Fw.d)(Pw, ww.metres, ww.metresShownAt)) && (ww.metres = Math.round(Pw), ww.metresShownAt = Uw, ww.distance.textContent = (0, Dw.A)(uw.i.get().getCurrentLanguageCode(), this.distanceKey, {
-          distance: String(ww.metres)
+      HI(OO, DO) {
+        if (null === DO) return void(null !== OO.metres && (OO.metres = null, OO.distance.textContent = ""));
+        const MO = Date.now();
+        (null === OO.metres || (0, TO.e)(DO, OO.metres, OO.metresShownAt)) && (OO.metres = Math.round(DO), OO.metresShownAt = MO, OO.distance.textContent = (0, SO.z)(HO.d.get().getCurrentLanguageCode(), this.distanceKey, {
+          distance: String(OO.metres)
         }))
       }
-      mount(ww) {
-        const Pw = {
-            root: ww,
-            distance: ww.querySelector(`.${this.classes.distance}`),
+      mount(OO) {
+        const DO = {
+            root: OO,
+            distance: OO.querySelector(`.${this.classes.distance}`),
             halfSize: {
               width: 0,
               height: 0
@@ -485,36 +485,36 @@ export const modules = {
             metresShownAt: 0,
             stopObserving: () => {}
           },
-          Uw = ww.querySelector(`.${this.classes.labels}`),
-          Fw = new ResizeObserver((() => {
-            Pw.halfSize = {
-              width: Math.max(ww.offsetWidth, Uw.offsetWidth) / 2,
-              height: ww.offsetHeight / 2
-            }, Pw.labelsBelow = Uw.offsetTop + Uw.offsetHeight - ww.offsetHeight, this.place(Pw)
+          MO = OO.querySelector(`.${this.classes.labels}`),
+          TO = new ResizeObserver((() => {
+            DO.halfSize = {
+              width: Math.max(OO.offsetWidth, MO.offsetWidth) / 2,
+              height: OO.offsetHeight / 2
+            }, DO.labelsBelow = MO.offsetTop + MO.offsetHeight - OO.offsetHeight, this.place(DO)
           }));
-        return Fw.observe(ww, {
+        return TO.observe(OO, {
           box: "border-box"
-        }), Fw.observe(Uw, {
+        }), TO.observe(MO, {
           box: "border-box"
-        }), Pw.stopObserving = () => {
-          Fw.disconnect()
-        }, Pw
+        }), DO.stopObserving = () => {
+          TO.disconnect()
+        }, DO
       }
     }
   },
-  66615: (ww, Pw, Uw) => {
-    Uw.r(Pw), Uw.d(Pw, {
-      default: () => KP
+  66812: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      default: () => aD
     });
-    const Fw = ["skin", "head", "body", "legs", "shoes", "eyebrows", "eyes", "hat", "back", "hands"];
-    var Dw = Uw(76),
-      uw = Uw(4349),
-      jw = Uw(66624),
-      pw = Uw(42591),
-      ow = Uw(42031),
-      Lw = Uw(2360),
-      Kw = Uw(25);
-    const tw = {
+    const TO = ["skin", "head", "body", "legs", "shoes", "eyebrows", "eyes", "hat", "back", "hands"];
+    var SO = MO(63),
+      HO = MO(4260),
+      IO = MO(66817),
+      uO = MO(9572),
+      kO = MO(42088),
+      aO = MO(2341),
+      QO = MO(18);
+    const LO = {
       M1911: "pistol",
       Deagle: "pistol",
       "Block-19": "pistol",
@@ -540,187 +540,187 @@ export const modules = {
       "Splash Instant Healing Potion": "throwable",
       Snowdash: "throwable"
     };
-    const ew = 32;
+    const gO = 32;
 
-    function Qw(ww, Pw, Uw, Fw) {
+    function zO(OO, DO, MO, TO) {
       return {
         tag: "line",
         attrs: {
-          x1: ww,
-          y1: Pw,
-          x2: Uw,
-          y2: Fw,
+          x1: OO,
+          y1: DO,
+          x2: MO,
+          y2: TO,
           "stroke-width": arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 2
         }
       }
     }
 
-    function hw(ww) {
+    function EO(OO) {
       return {
         tag: "circle",
         attrs: {
-          cx: ew,
-          cy: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ew,
-          r: ww,
+          cx: gO,
+          cy: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : gO,
+          r: OO,
           class: "Fill"
         }
       }
     }
 
-    function Ew(ww, Pw) {
+    function PO(OO, DO) {
       return {
         tag: "path",
         attrs: {
-          d: ww,
-          "stroke-width": Pw
+          d: OO,
+          "stroke-width": DO
         }
       }
     }
 
-    function Zw(ww, Pw, Uw) {
+    function xO(OO, DO, MO) {
       return {
         tag: "circle",
         attrs: {
-          cx: ew,
-          cy: ew,
-          r: ww,
-          "stroke-width": Pw,
-          class: Uw
+          cx: gO,
+          cy: gO,
+          r: OO,
+          "stroke-width": DO,
+          class: MO
         }
       }
     }
 
-    function gw(ww, Pw, Uw) {
+    function XO(OO, DO, MO) {
       return {
         tag: "text",
         attrs: {
-          x: ww,
-          y: Pw,
+          x: OO,
+          y: DO,
           class: "Fill Label"
         },
-        text: Uw
+        text: MO
       }
     }
-    const Ww = {
-      pistol: ww => [Qw(ew, ew - ww - 5, ew, ew - ww), Qw(ew - ww - 5, ew, ew - ww, ew), Qw(ew + ww, ew, ew + ww + 5, ew), hw(1.4)],
-      rifle: ww => [Qw(ew, ew - ww - 8, ew, ew - ww), Qw(ew, ew + ww, ew, ew + ww + 8), Qw(ew - ww - 8, ew, ew - ww, ew), Qw(ew + ww, ew, ew + ww + 8, ew), hw(1)],
-      smg: ww => {
-        const Pw = Math.PI / 2,
-          Uw = [];
-        for (let jw = 0; jw < 4; jw++) Uw.push((Dw = jw * Pw + .35, uw = (jw + 1) * Pw - .35, Ew(`M${ew+(Fw=6+ww)*Math.cos(Dw)} ${ew+Fw*Math.sin(Dw)} A${Fw} ${Fw} 0 0 1 ${ew+Fw*Math.cos(uw)} ${ew+Fw*Math.sin(uw)}`, 2)));
-        var Fw, Dw, uw;
-        return [...Uw, hw(1.4)]
+    const pO = {
+      pistol: OO => [zO(gO, gO - OO - 5, gO, gO - OO), zO(gO - OO - 5, gO, gO - OO, gO), zO(gO + OO, gO, gO + OO + 5, gO), EO(1.4)],
+      rifle: OO => [zO(gO, gO - OO - 8, gO, gO - OO), zO(gO, gO + OO, gO, gO + OO + 8), zO(gO - OO - 8, gO, gO - OO, gO), zO(gO + OO, gO, gO + OO + 8, gO), EO(1)],
+      smg: OO => {
+        const DO = Math.PI / 2,
+          MO = [];
+        for (let IO = 0; IO < 4; IO++) MO.push((SO = IO * DO + .35, HO = (IO + 1) * DO - .35, PO(`M${gO+(TO=6+OO)*Math.cos(SO)} ${gO+TO*Math.sin(SO)} A${TO} ${TO} 0 0 1 ${gO+TO*Math.cos(HO)} ${gO+TO*Math.sin(HO)}`, 2)));
+        var TO, SO, HO;
+        return [...MO, EO(1.4)]
       },
-      shotgun: ww => [Zw(ww, 3, "Ring Outline"), Zw(ww, 1.5, "Ring")],
-      marksman: ww => [Ew(`M${26-ww/2} ${39+ww/2} L32 33 L${38+ww/2} ${39+ww/2}`, 2), Qw(14 - ww, ew, 24 - ww, ew, 1.5), Qw(40 + ww, ew, 50 + ww, ew, 1.5), Qw(14 - ww, 30, 14 - ww, 34, 1.5), Qw(50 + ww, 30, 50 + ww, 34, 1.5)],
-      machineGun: ww => {
-        const Pw = 10 + ww,
-          Uw = [];
-        for (const [Fw, Dw] of [
+      shotgun: OO => [xO(OO, 3, "Ring Outline"), xO(OO, 1.5, "Ring")],
+      marksman: OO => [PO(`M${26-OO/2} ${39+OO/2} L32 33 L${38+OO/2} ${39+OO/2}`, 2), zO(14 - OO, gO, 24 - OO, gO, 1.5), zO(40 + OO, gO, 50 + OO, gO, 1.5), zO(14 - OO, 30, 14 - OO, 34, 1.5), zO(50 + OO, 30, 50 + OO, 34, 1.5)],
+      machineGun: OO => {
+        const DO = 10 + OO,
+          MO = [];
+        for (const [TO, SO] of [
             [-1, -1],
             [1, -1],
             [-1, 1],
             [1, 1]
-          ]) Uw.push(Ew(`M${ew+Fw*Pw} ${ew+Dw*(Pw-5)} L${ew+Fw*Pw} ${ew+Dw*Pw} L${ew+Fw*(Pw-5)} ${ew+Dw*Pw}`, 2));
-        return [...Uw, Qw(ew, 28, ew, 36, 1.5), Qw(28, ew, 36, ew, 1.5)]
+          ]) MO.push(PO(`M${gO+TO*DO} ${gO+SO*(DO-5)} L${gO+TO*DO} ${gO+SO*DO} L${gO+TO*(DO-5)} ${gO+SO*DO}`, 2));
+        return [...MO, zO(gO, 28, gO, 36, 1.5), zO(28, gO, 36, gO, 1.5)]
       },
-      launcher: () => [Qw(14, 30, 50, 30, 1.5), Qw(ew, 24, ew, 52, 1.5), Qw(28, 38, 36, 38, 1.5), Qw(29, 44, 35, 44, 1.5), Qw(30, 50, 34, 50, 1.5), gw(38, 40, "100"), gw(37, 46, "200"), hw(1.4, 30)],
-      melee: () => [Ew("M32 26 L38 32 L32 38 L26 32 Z", 1.5), hw(1.2)],
-      throwable: () => [hw(1.6)]
+      launcher: () => [zO(14, 30, 50, 30, 1.5), zO(gO, 24, gO, 52, 1.5), zO(28, 38, 36, 38, 1.5), zO(29, 44, 35, 44, 1.5), zO(30, 50, 34, 50, 1.5), XO(38, 40, "100"), XO(37, 46, "200"), EO(1.4, 30)],
+      melee: () => [PO("M32 26 L38 32 L32 38 L26 32 Z", 1.5), EO(1.2)],
+      throwable: () => [EO(1.6)]
     };
 
-    function nw(ww) {
+    function wO(OO) {
       let {
-        tag: Pw,
-        attrs: Uw,
-        text: Fw
-      } = ww, Dw = `<${Pw}`;
-      for (const [uw, jw] of Object.entries(Uw)) Dw += ` ${uw}="${jw}"`;
-      return void 0 === Fw ? `${Dw}/>` : `${Dw}>${Fw}</${Pw}>`
+        tag: DO,
+        attrs: MO,
+        text: TO
+      } = OO, SO = `<${DO}`;
+      for (const [HO, IO] of Object.entries(MO)) SO += ` ${HO}="${IO}"`;
+      return void 0 === TO ? `${SO}/>` : `${SO}>${TO}</${DO}>`
     }
-    class sw {
-      constructor(ww, Pw) {
-        this.api = ww, this.localPlayerId = Pw, this.element = null, this.drawnFamily = null, this.shapes = [], this.drawnGap = 0, this.coneDrawn = !1, this.drawnVisible = null, this.drawnPressed = null, this.shownRadius = 0, this.ownsCrosshair = !1, this.enabled = !0, this.sniperOverlay = !1, this.mouseDown = !1, this.gapPerVh = 0, this.tokens = void 0, this.bindElement = ww => {
-          this.element = ww, this.drawnFamily = null, this.drawnVisible = null, this.drawnPressed = null, ww && !this.enabled && (ww.style.display = "none")
+    class CO {
+      constructor(OO, DO) {
+        this.api = OO, this.localPlayerId = DO, this.element = null, this.drawnFamily = null, this.shapes = [], this.drawnGap = 0, this.coneDrawn = !1, this.drawnVisible = null, this.drawnPressed = null, this.shownRadius = 0, this.ownsCrosshair = !1, this.enabled = !0, this.sniperOverlay = !1, this.mouseDown = !1, this.gapPerVh = 0, this.tokens = void 0, this.bindElement = OO => {
+          this.element = OO, this.drawnFamily = null, this.drawnVisible = null, this.drawnPressed = null, OO && !this.enabled && (OO.style.display = "none")
         }, this.measure = () => {
-          this.gapPerVh = window.innerHeight / 100 * (64 / (4 * (0, Lw.getRemInPx)()))
-        }, this.tokens = [Kw.l.subscribe("aimingOverlay", (ww => {
-          this.sniperOverlay = "sniper" === ww
-        })), Kw.l.subscribe("mouseState", (ww => {
+          this.gapPerVh = window.innerHeight / 100 * (64 / (4 * (0, aO.getRemInPx)()))
+        }, this.tokens = [QO.k.subscribe("aimingOverlay", (OO => {
+          this.sniperOverlay = "sniper" === OO
+        })), QO.k.subscribe("mouseState", (OO => {
           let {
-            isDown: Pw
-          } = ww;
-          this.mouseDown = Pw
+            isDown: DO
+          } = OO;
+          this.mouseDown = DO
         }))], window.addEventListener("resize", this.measure), this.measure()
       }
-      XM(ww) {
-        ww !== this.enabled && (this.enabled = ww, this.drawnVisible = null, ww || (this.setOwnsCrosshair(!1), this.element && (this.element.style.display = "none")))
+      eZ(OO) {
+        OO !== this.enabled && (this.enabled = OO, this.drawnVisible = null, OO || (this.setOwnsCrosshair(!1), this.element && (this.element.style.display = "none")))
       }
-      frame(ww, Pw) {
-        var Uw, Fw;
+      frame(OO, DO) {
+        var MO, TO;
         if (!this.enabled) return;
         const {
-          api: Dw
-        } = this, uw = Dw.isAlive(this.localPlayerId) && null !== (Uw = null === (Fw = Dw.oR(this.localPlayerId)) || void 0 === Fw ? void 0 : Fw.name) && void 0 !== Uw ? Uw : null, jw = (pw = uw) && tw[pw] || null;
-        var pw;
-        if (this.setOwnsCrosshair(null !== jw), !this.element) return;
-        const ow = Dw.getHeldGunInaccuracy(),
-          Lw = null !== ow,
-          Kw = null !== jw && !this.sniperOverlay && Dw.isCrosshairShown();
-        if (Kw !== this.drawnVisible && (this.drawnVisible = Kw, this.element.style.display = Kw ? "block" : "none"), !Kw) return;
-        const ew = Lw ? function(ww) {
-            return "launcher" === ww || "melee" === ww || "throwable" === ww ? "none" : "shotgun" === ww ? "cone" : "offset"
-          }(jw) : "none",
-          Qw = null !== ow && void 0 !== ow ? ow : 0;
-        "cone" === ew ? this.drawCone(jw, this.coneRadiusVh(Qw, Pw) * this.gapPerVh, ww) : (this.coneDrawn = !1, this.draw(jw, "none" === ew ? 2 : this.offsetGap(Qw)));
-        const hw = !Lw && this.mouseDown;
-        hw !== this.drawnPressed && (this.drawnPressed = hw, this.element.classList.toggle("Pressed", hw))
+          api: SO
+        } = this, HO = SO.isAlive(this.localPlayerId) && null !== (MO = null === (TO = SO.lN(this.localPlayerId)) || void 0 === TO ? void 0 : TO.name) && void 0 !== MO ? MO : null, IO = (uO = HO) && LO[uO] || null;
+        var uO;
+        if (this.setOwnsCrosshair(null !== IO), !this.element) return;
+        const kO = SO.getHeldGunInaccuracy(),
+          aO = null !== kO,
+          QO = null !== IO && !this.sniperOverlay && SO.isCrosshairShown();
+        if (QO !== this.drawnVisible && (this.drawnVisible = QO, this.element.style.display = QO ? "block" : "none"), !QO) return;
+        const gO = aO ? function(OO) {
+            return "launcher" === OO || "melee" === OO || "throwable" === OO ? "none" : "shotgun" === OO ? "cone" : "offset"
+          }(IO) : "none",
+          zO = null !== kO && void 0 !== kO ? kO : 0;
+        "cone" === gO ? this.drawCone(IO, this.coneRadiusVh(zO, DO) * this.gapPerVh, OO) : (this.coneDrawn = !1, this.draw(IO, "none" === gO ? 2 : this.offsetGap(zO)));
+        const EO = !aO && this.mouseDown;
+        EO !== this.drawnPressed && (this.drawnPressed = EO, this.element.classList.toggle("Pressed", EO))
       }
       dispose() {
-        for (const ww of this.tokens) Kw.l.unsubscribe(ww);
+        for (const OO of this.tokens) QO.k.unsubscribe(OO);
         window.removeEventListener("resize", this.measure), this.setOwnsCrosshair(!1)
       }
-      draw(ww, Pw) {
-        var Uw, Fw;
-        ww !== this.drawnFamily ? (this.drawnFamily = ww, this.drawnGap = Pw, this.element.innerHTML = function(ww, Pw) {
-          return `<svg viewBox="0 0 64 64">${Ww[ww](Pw).map(nw).join("")}</svg>`
-        }(ww, Pw), this.shapes = Array.from(null !== (Uw = null === (Fw = this.element.firstElementChild) || void 0 === Fw ? void 0 : Fw.children) && void 0 !== Uw ? Uw : [])) : Pw !== this.drawnGap && (this.drawnGap = Pw, function(ww, Pw, Uw) {
-          const Fw = Ww[Pw](Uw);
-          for (let Dw = 0; Dw < Fw.length; Dw++)
-            for (const [Pw, Uw] of Object.entries(Fw[Dw].attrs)) {
-              const Fw = String(Uw);
-              ww[Dw].getAttribute(Pw) !== Fw && ww[Dw].setAttribute(Pw, Fw)
+      draw(OO, DO) {
+        var MO, TO;
+        OO !== this.drawnFamily ? (this.drawnFamily = OO, this.drawnGap = DO, this.element.innerHTML = function(OO, DO) {
+          return `<svg viewBox="0 0 64 64">${pO[OO](DO).map(wO).join("")}</svg>`
+        }(OO, DO), this.shapes = Array.from(null !== (MO = null === (TO = this.element.firstElementChild) || void 0 === TO ? void 0 : TO.children) && void 0 !== MO ? MO : [])) : DO !== this.drawnGap && (this.drawnGap = DO, function(OO, DO, MO) {
+          const TO = pO[DO](MO);
+          for (let SO = 0; SO < TO.length; SO++)
+            for (const [DO, MO] of Object.entries(TO[SO].attrs)) {
+              const TO = String(MO);
+              OO[SO].getAttribute(DO) !== TO && OO[SO].setAttribute(DO, TO)
             }
-        }(this.shapes, ww, Pw))
+        }(this.shapes, OO, DO))
       }
-      drawCone(ww, Pw, Uw) {
-        ww === this.drawnFamily && this.coneDrawn ? this.shownRadius += (Pw - this.shownRadius) * (1 - Math.exp(-Uw / 80)) : this.shownRadius = Pw, this.coneDrawn = !0, this.draw(ww, Math.round(4 * this.shownRadius) / 4)
+      drawCone(OO, DO, MO) {
+        OO === this.drawnFamily && this.coneDrawn ? this.shownRadius += (DO - this.shownRadius) * (1 - Math.exp(-MO / 80)) : this.shownRadius = DO, this.coneDrawn = !0, this.draw(OO, Math.round(4 * this.shownRadius) / 4)
       }
-      coneRadiusVh(ww, Pw) {
-        if (!(Pw > 0)) return 1;
-        const Uw = ww * pw.f / 2;
-        return Math.max(50 * Math.tan(Uw) / Pw, 1)
+      coneRadiusVh(OO, DO) {
+        if (!(DO > 0)) return 1;
+        const MO = OO * uO.i / 2;
+        return Math.max(50 * Math.tan(MO) / DO, 1)
       }
-      offsetGap(ww) {
-        const Pw = 2 + ((0, ow.f)(ww) - 1) * this.gapPerVh;
-        return Math.min(24, Math.round(2 * Pw) / 2)
+      offsetGap(OO) {
+        const DO = 2 + ((0, kO.f)(OO) - 1) * this.gapPerVh;
+        return Math.min(24, Math.round(2 * DO) / 2)
       }
-      setOwnsCrosshair(ww) {
-        ww !== this.ownsCrosshair && (this.ownsCrosshair = ww, document.body.classList.toggle("FrontlineCustomCrosshair", ww))
+      setOwnsCrosshair(OO) {
+        OO !== this.ownsCrosshair && (this.ownsCrosshair = OO, document.body.classList.toggle("FrontlineCustomCrosshair", OO))
       }
     }
-    var aw = Uw(1390),
-      Aw = Uw.n(aw),
-      lw = Uw(41992),
-      dw = Uw(42038),
-      Hw = Uw(1527),
-      qw = Uw(1938),
-      Mw = Uw(42019),
-      mw = Uw(66627),
-      fw = Uw(66318);
-    const Bw = "frontlineHudChanged",
-      zw = "frontlineScoreboardChanged";
-    class Yw {
+    var ZO = MO(1348),
+      KO = MO.n(ZO),
+      UO = MO(42057),
+      sO = MO(42099),
+      AO = MO(1489),
+      RO = MO(1926),
+      jO = MO(42081),
+      eO = MO(66819),
+      yO = MO(66515);
+    const iO = "frontlineHudChanged",
+      YO = "frontlineScoreboardChanged";
+    class WO {
       constructor() {
         this.wire = ["none"], this.scoreboard = {
           wire: ["none"],
@@ -733,85 +733,85 @@ export const modules = {
       getScoreboard() {
         return this.scoreboard
       }
-      Gt(ww) {
-        this.wire = ww, Kw.l.Kt(Bw, ww, !0)
+      iL(OO) {
+        this.wire = OO, QO.k.kL(iO, OO, !0)
       }
-      receiveScoreboard(ww) {
-        const Pw = "scoreboard" === ww[0] ? (0, fw.c)(ww[5], this.scoreboard.endsAt) : 0;
+      receiveScoreboard(OO) {
+        const DO = "scoreboard" === OO[0] ? (0, yO.e)(OO[5], this.scoreboard.endsAt) : 0;
         this.scoreboard = {
-          wire: ww,
-          endsAt: Pw
-        }, Kw.l.Kt(zw, this.scoreboard, !0)
+          wire: OO,
+          endsAt: DO
+        }, QO.k.kL(YO, this.scoreboard, !0)
       }
     }
-    var Sw = Uw(1428);
-    const iw = {
+    var fO = MO(1386);
+    const NO = {
       Red: "frontlineHud:teamRed",
       Blue: "frontlineHud:teamBlue"
     };
 
-    function kw(ww) {
+    function lO(OO) {
       let {
-        className: Pw,
-        point: Uw
-      } = ww;
-      const [Fw, Dw, uw, jw, pw, ow] = Uw;
-      return (0, Sw.jsxs)("div", {
-        className: Aw()(Pw, `Owner-${Dw||"None"}`, `Leader-${jw||"None"}`, {
-          Contested: pw,
-          Here: ow
+        className: DO,
+        point: MO
+      } = OO;
+      const [TO, SO, HO, IO, uO, kO] = MO;
+      return (0, fO.jsxs)("div", {
+        className: KO()(DO, `Owner-${SO||"None"}`, `Leader-${IO||"None"}`, {
+          Contested: uO,
+          Here: kO
         }),
-        children: [(0, Sw.jsx)("span", {
+        children: [(0, fO.jsx)("span", {
           className: "FrontlinePointLetter",
-          children: Fw
-        }), (0, Sw.jsx)("i", {
+          children: TO
+        }), (0, fO.jsx)("i", {
           className: "FrontlinePointFill",
           style: {
-            width: `${uw}%`
+            width: `${HO}%`
           }
         })]
       })
     }
-    const xw = (0, Dw.memo)((function(ww) {
+    const dO = (0, SO.memo)((function(OO) {
         let {
-          points: Pw,
-          markers: Uw
-        } = ww;
+          points: DO,
+          markers: MO
+        } = OO;
         const {
-          t: Fw
-        } = (0, Hw.F)();
-        return Pw ? (0, Sw.jsx)("div", {
+          t: TO
+        } = (0, AO.E)();
+        return DO ? (0, fO.jsx)("div", {
           className: "FrontlinePointMarkers",
-          children: Pw.map((ww => {
-            const [Pw, , , , , , , Dw] = ww;
-            return (0, Sw.jsxs)("div", {
-              ref: Uw.points.bindMarker(Pw),
+          children: DO.map((OO => {
+            const [DO, , , , , , , SO] = OO;
+            return (0, fO.jsxs)("div", {
+              ref: MO.points.bindMarker(DO),
               className: "FrontlinePointMarker",
-              children: [(0, Sw.jsx)(kw, {
+              children: [(0, fO.jsx)(lO, {
                 className: "FrontlinePointMarkerTile",
-                point: ww
-              }), (0, Sw.jsxs)("div", {
+                point: OO
+              }), (0, fO.jsxs)("div", {
                 className: "FrontlinePointMarkerLabels",
-                children: [Dw && (0, Sw.jsx)("span", {
-                  className: Aw()("FrontlinePointMarkerHomeTurf", `Team-${Dw}`),
-                  children: Fw("frontlineHud:homeTurf", {
-                    team: Fw(iw[Dw])
+                children: [SO && (0, fO.jsx)("span", {
+                  className: KO()("FrontlinePointMarkerHomeTurf", `Team-${SO}`),
+                  children: TO("frontlineHud:homeTurf", {
+                    team: TO(NO[SO])
                   })
-                }), (0, Sw.jsx)("span", {
+                }), (0, fO.jsx)("span", {
                   className: "FrontlinePointMarkerDistance"
                 })]
               })]
-            }, Pw)
+            }, DO)
           }))
         }) : null
       })),
-      Gw = {
+      qO = {
         capturing: "frontlineHud:capturing",
         contesting: "frontlineHud:contesting",
         defending: "frontlineHud:defending",
         captured: "frontlineHud:captured"
       },
-      vw = {
+      hO = {
         captured: "frontlineHud:capturedTag",
         lost: "frontlineHud:lostTag",
         milestone: "frontlineHud:milestoneTag",
@@ -819,252 +819,252 @@ export const modules = {
         reinforcements: "frontlineHud:reinforcementsTag"
       };
 
-    function Cw(ww) {
+    function rO(OO) {
       let {
-        hud: Pw,
-        crosshair: Uw,
-        damage: Fw,
-        markers: Dw
-      } = ww;
-      const uw = (0, qw.m)(Bw, Pw.getWire()),
-        jw = (0, qw.m)(zw, Pw.getScoreboard());
-      return (0, Sw.jsxs)(Sw.Fragment, {
-        children: [(0, Sw.jsx)(mw.d, {
-          controller: Fw
-        }), (0, Sw.jsx)(xw, {
-          points: "scoreboard" === jw.wire[0] ? jw.wire[6] : null,
-          markers: Dw
-        }), (0, Sw.jsx)(Rw, {
-          view: jw
-        }), (0, Sw.jsx)("div", {
+        hud: DO,
+        crosshair: MO,
+        damage: TO,
+        markers: SO
+      } = OO;
+      const HO = (0, RO.g)(iO, DO.getWire()),
+        IO = (0, RO.g)(YO, DO.getScoreboard());
+      return (0, fO.jsxs)(fO.Fragment, {
+        children: [(0, fO.jsx)(eO.e, {
+          controller: TO
+        }), (0, fO.jsx)(dO, {
+          points: "scoreboard" === IO.wire[0] ? IO.wire[6] : null,
+          markers: SO
+        }), (0, fO.jsx)(JO, {
+          view: IO
+        }), (0, fO.jsx)("div", {
           className: "FrontlineReticle",
-          ref: Uw.bindElement
-        }), (0, Sw.jsx)(lw.f, {
-          children: (0, Sw.jsx)(yw, {
-            wire: uw
+          ref: MO.bindElement
+        }), (0, fO.jsx)(UO.h, {
+          children: (0, fO.jsx)(cO, {
+            wire: HO
           })
         })]
       })
     }
-    const yw = (0, Dw.memo)((function(ww) {
+    const cO = (0, SO.memo)((function(OO) {
         let {
-          wire: Pw
-        } = ww;
+          wire: DO
+        } = OO;
         const {
-          t: Uw
-        } = (0, Hw.F)();
-        if ("capture" === Pw[0]) {
-          const [, ww, Fw, Dw, uw, jw, pw] = Pw, ow = Math.round(Dw / 100 * 24);
-          return (0, Sw.jsxs)("div", {
-            className: Aw()("FrontlinePlate", `Status-${Fw}`, `Leader-${uw||"None"}`),
-            children: [(0, Sw.jsx)(Vw, {}), (0, Sw.jsxs)("div", {
+          t: MO
+        } = (0, AO.E)();
+        if ("capture" === DO[0]) {
+          const [, OO, TO, SO, HO, IO, uO] = DO, kO = Math.round(SO / 100 * 24);
+          return (0, fO.jsxs)("div", {
+            className: KO()("FrontlinePlate", `Status-${TO}`, `Leader-${HO||"None"}`),
+            children: [(0, fO.jsx)(tO, {}), (0, fO.jsxs)("div", {
               className: "FrontlinePlateRow",
-              children: [(0, Sw.jsx)("span", {
+              children: [(0, fO.jsx)("span", {
                 className: "FrontlineObjective",
-                children: ww
-              }), (0, Sw.jsxs)("div", {
+                children: OO
+              }), (0, fO.jsxs)("div", {
                 className: "FrontlinePlateMiddle",
-                children: [(0, Sw.jsx)("div", {
+                children: [(0, fO.jsx)("div", {
                   className: "FrontlinePlateMeta",
-                  children: Uw("frontlineHud:objective", {
-                    point: ww,
-                    friendly: jw,
-                    enemy: pw
+                  children: MO("frontlineHud:objective", {
+                    point: OO,
+                    friendly: IO,
+                    enemy: uO
                   })
-                }), (0, Sw.jsx)("div", {
+                }), (0, fO.jsx)("div", {
                   className: "FrontlinePlateStatus",
-                  children: Uw(Gw[Fw])
+                  children: MO(qO[TO])
                 })]
-              }), (0, Sw.jsxs)("span", {
+              }), (0, fO.jsxs)("span", {
                 className: "FrontlinePercent",
-                children: [String(Dw).padStart(3, "0"), (0, Sw.jsx)("small", {
+                children: [String(SO).padStart(3, "0"), (0, fO.jsx)("small", {
                   children: "%"
                 })]
               })]
-            }), (0, Sw.jsx)(Tw, {
+            }), (0, fO.jsx)(mO, {
               segments: 24,
-              lit: ow
+              lit: kO
             })]
           })
         }
-        if ("alert" === Pw[0]) {
-          const [, ww, Fw, Dw] = Pw;
-          return (0, Sw.jsxs)("div", {
-            className: Aw()("FrontlinePlate", "FrontlineAlert", `Tone-${Dw}`),
-            children: [(0, Sw.jsx)(Vw, {}), (0, Sw.jsx)("div", {
+        if ("alert" === DO[0]) {
+          const [, OO, TO, SO] = DO;
+          return (0, fO.jsxs)("div", {
+            className: KO()("FrontlinePlate", "FrontlineAlert", `Tone-${SO}`),
+            children: [(0, fO.jsx)(tO, {}), (0, fO.jsx)("div", {
               className: "FrontlinePlateMeta",
-              children: Uw(vw[ww])
-            }), (0, Sw.jsx)("div", {
+              children: MO(hO[OO])
+            }), (0, fO.jsx)("div", {
               className: "FrontlinePlateStatus",
-              children: Fw
+              children: TO
             })]
           })
         }
         return null
       })),
-      Rw = (0, Dw.memo)((function(ww) {
+      JO = (0, SO.memo)((function(OO) {
         let {
-          view: Pw
-        } = ww;
+          view: DO
+        } = OO;
         const {
-          t: Uw
-        } = (0, Hw.F)(), Fw = (0, Dw.useRef)(null), uw = function(ww, Pw) {
-          const [Uw, Fw] = (0, Dw.useState)(!1);
-          return (0, Dw.useLayoutEffect)((() => {
-            const Pw = ww.current;
-            if (!Pw) return;
-            const Uw = document.querySelector(`.${dw.l}`),
-              Dw = document.querySelector(`.${dw.o}`),
-              uw = () => {
-                var ww;
-                const uw = Pw.querySelector(".FrontlineTeamTrack"),
-                  jw = (0, Lw.getRemInPx)(),
-                  pw = Pw.getBoundingClientRect().width - 2 * (null !== (ww = null === uw || void 0 === uw ? void 0 : uw.getBoundingClientRect().width) && void 0 !== ww ? ww : 0),
-                  ow = window.innerWidth / 2,
-                  Kw = Uw ? Uw.getBoundingClientRect().right : 0,
-                  tw = Dw ? Dw.getBoundingClientRect().left : window.innerWidth,
-                  ew = Math.min(ow - Kw, tw - ow) - dw.j - pw / 2,
-                  Qw = ew < 6 * jw,
-                  hw = Qw ? (window.innerWidth - pw) / 2 - dw.j : ew;
-                Pw.style.setProperty("--frontlineTrackWidth", `${Math.max(0,Math.floor(Math.min(hw,14*jw)))}px`), Fw(Qw)
+          t: MO
+        } = (0, AO.E)(), TO = (0, SO.useRef)(null), HO = function(OO, DO) {
+          const [MO, TO] = (0, SO.useState)(!1);
+          return (0, SO.useLayoutEffect)((() => {
+            const DO = OO.current;
+            if (!DO) return;
+            const MO = document.querySelector(`.${sO.n}`),
+              SO = document.querySelector(`.${sO.o}`),
+              HO = () => {
+                var OO;
+                const HO = DO.querySelector(".FrontlineTeamTrack"),
+                  IO = (0, aO.getRemInPx)(),
+                  uO = DO.getBoundingClientRect().width - 2 * (null !== (OO = null === HO || void 0 === HO ? void 0 : HO.getBoundingClientRect().width) && void 0 !== OO ? OO : 0),
+                  kO = window.innerWidth / 2,
+                  QO = MO ? MO.getBoundingClientRect().right : 0,
+                  LO = SO ? SO.getBoundingClientRect().left : window.innerWidth,
+                  gO = Math.min(kO - QO, LO - kO) - sO.l - uO / 2,
+                  zO = gO < 6 * IO,
+                  EO = zO ? (window.innerWidth - uO) / 2 - sO.l : gO;
+                DO.style.setProperty("--frontlineTrackWidth", `${Math.max(0,Math.floor(Math.min(EO,14*IO)))}px`), TO(zO)
               };
-            uw();
-            const jw = new ResizeObserver(uw);
-            for (const ww of [Pw, Uw, Dw]) ww && jw.observe(ww);
-            return window.addEventListener("resize", uw), () => {
-              jw.disconnect(), window.removeEventListener("resize", uw)
+            HO();
+            const IO = new ResizeObserver(HO);
+            for (const OO of [DO, MO, SO]) OO && IO.observe(OO);
+            return window.addEventListener("resize", HO), () => {
+              IO.disconnect(), window.removeEventListener("resize", HO)
             }
-          }), [ww, Pw]), Uw
-        }(Fw, "scoreboard" === Pw.wire[0]);
-        if ("scoreboard" !== Pw.wire[0]) return null;
-        const [, jw, pw, ow, Kw, , tw] = Pw.wire, ew = "Red" === jw ? "Blue" : "Red";
-        return (0, Sw.jsxs)("div", {
-          className: Aw()("FrontlineScoreboardContainer", {
-            Below: uw
+          }), [OO, DO]), MO
+        }(TO, "scoreboard" === DO.wire[0]);
+        if ("scoreboard" !== DO.wire[0]) return null;
+        const [, IO, uO, kO, QO, , LO] = DO.wire, gO = "Red" === IO ? "Blue" : "Red";
+        return (0, fO.jsxs)("div", {
+          className: KO()("FrontlineScoreboardContainer", {
+            Below: HO
           }),
-          children: [(0, Sw.jsxs)("div", {
-            ref: Fw,
+          children: [(0, fO.jsxs)("div", {
+            ref: TO,
             className: "FrontlineScoreboard",
-            children: [(0, Sw.jsx)(Vw, {}), (0, Sw.jsx)(Ow, {
-              team: jw,
-              tickets: pw,
-              goal: Kw,
+            children: [(0, fO.jsx)(tO, {}), (0, fO.jsx)(BO, {
+              team: IO,
+              tickets: uO,
+              goal: QO,
               side: "Friendly"
-            }), (0, Sw.jsx)("div", {
+            }), (0, fO.jsx)("div", {
               className: "FrontlinePoints",
-              children: tw.map((ww => (0, Sw.jsx)(kw, {
+              children: LO.map((OO => (0, fO.jsx)(lO, {
                 className: "FrontlinePoint",
-                point: ww
-              }, ww[0])))
-            }), (0, Sw.jsx)(Ow, {
-              team: ew,
-              tickets: ow,
-              goal: Kw,
+                point: OO
+              }, OO[0])))
+            }), (0, fO.jsx)(BO, {
+              team: gO,
+              tickets: kO,
+              goal: QO,
               side: "Enemy"
             })]
-          }), (0, Sw.jsxs)("div", {
+          }), (0, fO.jsxs)("div", {
             className: "FrontlineClockTab",
-            children: [(0, Sw.jsx)(Jw, {
-              endsAt: Pw.endsAt
-            }), (0, Sw.jsx)("div", {
+            children: [(0, fO.jsx)(FO, {
+              endsAt: DO.endsAt
+            }), (0, fO.jsx)("div", {
               className: "FrontlinePlateMeta",
-              children: Uw("frontlineHud:ticketGoal", {
-                goal: Kw
+              children: MO("frontlineHud:ticketGoal", {
+                goal: QO
               })
             })]
           })]
         })
       }));
 
-    function Ow(ww) {
+    function BO(OO) {
       let {
-        team: Pw,
-        tickets: Uw,
-        goal: Fw,
-        side: Dw
-      } = ww;
+        team: DO,
+        tickets: MO,
+        goal: TO,
+        side: SO
+      } = OO;
       const {
-        t: uw
-      } = (0, Hw.F)(), jw = String(Uw).padStart(3, "0"), pw = jw.search(/[1-9]/), ow = -1 === pw ? jw : jw.slice(0, pw), Lw = Math.min(20, Math.floor(Uw / Fw * 20));
-      return (0, Sw.jsxs)("div", {
-        className: Aw()("FrontlineTeamScore", Dw, `Team-${Pw}`),
-        children: [(0, Sw.jsxs)("div", {
+        t: HO
+      } = (0, AO.E)(), IO = String(MO).padStart(3, "0"), uO = IO.search(/[1-9]/), kO = -1 === uO ? IO : IO.slice(0, uO), aO = Math.min(20, Math.floor(MO / TO * 20));
+      return (0, fO.jsxs)("div", {
+        className: KO()("FrontlineTeamScore", SO, `Team-${DO}`),
+        children: [(0, fO.jsxs)("div", {
           className: "FrontlineTickets",
-          children: [(0, Sw.jsx)("span", {
+          children: [(0, fO.jsx)("span", {
             className: "Lead",
-            children: ow
-          }), -1 !== pw && jw.slice(pw)]
-        }), (0, Sw.jsxs)("div", {
+            children: kO
+          }), -1 !== uO && IO.slice(uO)]
+        }), (0, fO.jsxs)("div", {
           className: "FrontlineTeamTrack",
-          children: [(0, Sw.jsx)("div", {
+          children: [(0, fO.jsx)("div", {
             className: "FrontlinePlateMeta",
-            children: uw(iw[Pw])
-          }), (0, Sw.jsx)(Tw, {
+            children: HO(NO[DO])
+          }), (0, fO.jsx)(mO, {
             segments: 20,
-            lit: Lw
+            lit: aO
           })]
         })]
       })
     }
 
-    function Tw(ww) {
+    function mO(OO) {
       let {
-        segments: Pw,
-        lit: Uw
-      } = ww;
-      return (0, Sw.jsx)("div", {
+        segments: DO,
+        lit: MO
+      } = OO;
+      return (0, fO.jsx)("div", {
         className: "FrontlineBar",
         children: Array.from({
-          length: Pw
-        }, ((ww, Pw) => (0, Sw.jsx)("i", {
-          className: Aw()({
-            Lit: Pw < Uw
+          length: DO
+        }, ((OO, DO) => (0, fO.jsx)("i", {
+          className: KO()({
+            Lit: DO < MO
           })
-        }, Pw)))
+        }, DO)))
       })
     }
 
-    function Jw(ww) {
+    function FO(OO) {
       let {
-        endsAt: Pw
-      } = ww;
-      const Uw = (0, Mw.f)(Pw);
-      return (0, Sw.jsx)("div", {
-        className: Aw()("FrontlineClock", {
-          Urgent: Uw <= 60
+        endsAt: DO
+      } = OO;
+      const MO = (0, jO.i)(DO);
+      return (0, fO.jsx)("div", {
+        className: KO()("FrontlineClock", {
+          Urgent: MO <= 60
         }),
-        children: (0, Mw.d)(Uw)
+        children: (0, jO.d)(MO)
       })
     }
 
-    function Vw() {
-      return (0, Sw.jsxs)(Sw.Fragment, {
-        children: [(0, Sw.jsx)("i", {
+    function tO() {
+      return (0, fO.jsxs)(fO.Fragment, {
+        children: [(0, fO.jsx)("i", {
           className: "FrontlineBracket TopRight"
-        }), (0, Sw.jsx)("i", {
+        }), (0, fO.jsx)("i", {
           className: "FrontlineBracket BottomLeft"
         })]
       })
     }
-    var rw = Uw(66636);
-    class Iw {
-      constructor(ww) {
-        this.hud = ww, this.points = new rw.d({
+    var oO = MO(66821);
+    class vO {
+      constructor(OO) {
+        this.hud = OO, this.points = new oO.b({
           labels: "FrontlinePointMarkerLabels",
           distance: "FrontlinePointMarkerDistance"
         }, "frontlineHud:markerDistance")
       }
-      frame(ww, Pw) {
-        this.points.setRender(ww);
-        const Uw = this.hud.getScoreboard().wire;
-        if ("scoreboard" === Uw[0] && this.points.hasMarkers())
-          for (const [Fw, , , , , , Dw] of Uw[6]) Dw && this.points.update(Fw, Dw[0], Dw[1] + 2.5, Dw[2], Pw)
+      frame(OO, DO) {
+        this.points.setRender(OO);
+        const MO = this.hud.getScoreboard().wire;
+        if ("scoreboard" === MO[0] && this.points.hasMarkers())
+          for (const [TO, , , , , , SO] of MO[6]) SO && this.points.update(TO, SO[0], SO[1] + 2.5, SO[2], DO)
       }
     }
-    var Xw = Uw(9342),
-      Nw = Uw(4933);
-    const bw = "frontlineRoundEndChanged";
-    class wP {
+    var VO = MO(9405),
+      bO = MO(4832);
+    const GO = "frontlineRoundEndChanged";
+    class nO {
       constructor() {
         this.view = {
           wire: ["none"],
@@ -1075,360 +1075,360 @@ export const modules = {
       getView() {
         return this.view
       }
-      Gt(ww) {
-        const Pw = "roundEnd" === ww[0] ? performance.now() + ww[5] : 0;
+      iL(OO) {
+        const DO = "roundEnd" === OO[0] ? performance.now() + OO[5] : 0;
         this.view = {
-          wire: ww,
+          wire: OO,
           key: this.view.key + 1,
-          endsAt: Pw
-        }, Kw.l.Kt(bw, this.view, !0)
+          endsAt: DO
+        }, QO.k.kL(GO, this.view, !0)
       }
     }
-    var PP = Uw(4084);
-    const UP = (0, Dw.lazy)((() => (0, Nw.d)(Promise.all([Uw.e(325), Uw.e(295)]).then((() => Uw(68865))), (ww => ww.FrontlineMvpLineup)))),
-      FP = [4800, 4e3, 3200],
-      DP = [1, 0, 2],
-      uP = {
+    var OD = MO(3966);
+    const DD = (0, SO.lazy)((() => (0, bO.e)(Promise.all([MO.e(328), MO.e(299)]).then((() => MO(68964))), (OO => OO.FrontlineMvpLineup)))),
+      MD = [4800, 4e3, 3200],
+      TD = [1, 0, 2],
+      SD = {
         victory: "frontlineRoundEnd:victory",
         defeat: "frontlineRoundEnd:defeat",
         draw: "frontlineRoundEnd:draw"
       },
-      jP = ["frontlineRoundEnd:mvp", "frontlineRoundEnd:second", "frontlineRoundEnd:third"];
+      HD = ["frontlineRoundEnd:mvp", "frontlineRoundEnd:second", "frontlineRoundEnd:third"];
 
-    function pP(ww) {
+    function ID(OO) {
       let {
-        controller: Pw
-      } = ww;
-      const Uw = (0, qw.m)(bw, Pw.getView()),
-        Fw = (0, Mw.e)(Uw.endsAt);
-      return "roundEnd" !== Uw.wire[0] || 1e3 * Fw < -2e3 ? null : (0, Sw.jsx)(oP, {
-        wire: Uw.wire,
-        secondsLeft: Math.max(0, Math.ceil(Fw))
-      }, Uw.key)
+        controller: DO
+      } = OO;
+      const MO = (0, RO.g)(GO, DO.getView()),
+        TO = (0, jO.f)(MO.endsAt);
+      return "roundEnd" !== MO.wire[0] || 1e3 * TO < -2e3 ? null : (0, fO.jsx)(uD, {
+        wire: MO.wire,
+        secondsLeft: Math.max(0, Math.ceil(TO))
+      }, MO.key)
     }
-    const oP = (0, Dw.memo)((function(ww) {
+    const uD = (0, SO.memo)((function(OO) {
       let {
-        wire: Pw,
-        secondsLeft: Uw
-      } = ww;
+        wire: DO,
+        secondsLeft: MO
+      } = OO;
       const {
-        t: uw
-      } = (0, Hw.F)();
-      (0, Dw.useEffect)((() => (0, PP.h)()), []);
-      const [, jw, pw, ow, Lw, , Kw, tw] = Pw, ew = (0, Dw.useMemo)((() => DP.filter((ww => ww < tw.length))), [tw]), Qw = (0, Dw.useMemo)((() => ew.map((ww => {
-        const [, , , , , Pw, Uw] = tw[ww];
+        t: HO
+      } = (0, AO.E)();
+      (0, SO.useEffect)((() => (0, OD.e)()), []);
+      const [, IO, uO, kO, aO, , QO, LO] = DO, gO = (0, SO.useMemo)((() => TD.filter((OO => OO < LO.length))), [LO]), zO = (0, SO.useMemo)((() => gO.map((OO => {
+        const [, , , , , DO, MO] = LO[OO];
         return {
-          cosmetics: Fw.map(((ww, Uw) => [ww, Pw[Uw]])),
-          size: 0 === ww ? 1.15 : .85,
+          cosmetics: TO.map(((OO, MO) => [OO, DO[MO]])),
+          size: 0 === OO ? 1.15 : .85,
           heldGun: {
-            name: Uw,
-            aimed: 0 === ww
+            name: MO,
+            aimed: 0 === OO
           },
-          showAfterMs: FP[ww]
+          showAfterMs: MD[OO]
         }
-      }))), [tw, ew]);
-      return (0, Sw.jsxs)("div", {
-        className: Aw()("FrontlineRoundEnd", `Result-${jw}`),
+      }))), [LO, gO]);
+      return (0, fO.jsxs)("div", {
+        className: KO()("FrontlineRoundEnd", `Result-${IO}`),
         style: {
           "--titleRiseMs": "2600ms"
         },
-        children: [(0, Sw.jsx)("div", {
+        children: [(0, fO.jsx)("div", {
           className: "FrontlineRoundEndVeil"
-        }), (0, Sw.jsxs)("div", {
+        }), (0, fO.jsxs)("div", {
           className: "FrontlineRoundEndTitle",
-          children: [(0, Sw.jsxs)("div", {
+          children: [(0, fO.jsxs)("div", {
             className: "FrontlineRoundEndResult",
-            children: [(0, Sw.jsx)("i", {
+            children: [(0, fO.jsx)("i", {
               className: "FrontlineBracket TopLeft"
-            }), (0, Sw.jsx)("i", {
+            }), (0, fO.jsx)("i", {
               className: "FrontlineBracket BottomRight"
-            }), (hw = uw(uP[jw]), /\p{Script=Arabic}/u.test(hw) ? [hw] : (0, Xw.d)(hw)).map(((ww, Pw) => (0, Sw.jsx)("span", {
+            }), (EO = HO(SD[IO]), /\p{Script=Arabic}/u.test(EO) ? [EO] : (0, VO.c)(EO)).map(((OO, DO) => (0, fO.jsx)("span", {
               style: {
-                "--letter": Pw
+                "--letter": DO
               },
-              children: ww
-            }, Pw)))]
-          }), (0, Sw.jsxs)("div", {
+              children: OO
+            }, DO)))]
+          }), (0, fO.jsxs)("div", {
             className: "FrontlineRoundEndScore",
-            children: [pw && "victory" === jw && (0, Sw.jsx)("span", {
+            children: [uO && "victory" === IO && (0, fO.jsx)("span", {
               className: "FrontlineRoundEndComeback",
-              children: uw("frontlineRoundEnd:comeback")
-            }), (0, Sw.jsxs)("span", {
+              children: HO("frontlineRoundEnd:comeback")
+            }), (0, fO.jsxs)("span", {
               className: "FrontlineRoundEndTickets",
-              children: [(0, Sw.jsx)("b", {
+              children: [(0, fO.jsx)("b", {
                 className: "Friendly",
-                children: ow
-              }), " \u2013 ", (0, Sw.jsx)("b", {
+                children: kO
+              }), " \u2013 ", (0, fO.jsx)("b", {
                 className: "Enemy",
-                children: Lw
+                children: aO
               })]
             })]
           })]
-        }), ew.length > 0 && (0, Sw.jsxs)("div", {
+        }), gO.length > 0 && (0, fO.jsxs)("div", {
           className: "FrontlineRoundEndMvps",
           style: {
-            "--columns": ew.length
+            "--columns": gO.length
           },
-          children: [(0, Sw.jsx)(Dw.Suspense, {
+          children: [(0, fO.jsx)(SO.Suspense, {
             fallback: null,
-            children: (0, Sw.jsx)(UP, {
+            children: (0, fO.jsx)(DD, {
               className: "FrontlineRoundEndLineup",
-              players: Qw
+              players: zO
             })
-          }), ew.map((ww => (0, Sw.jsx)(LP, {
-            mvp: tw[ww],
-            place: ww
-          }, ww)))]
-        }), (0, Sw.jsx)("div", {
+          }), gO.map((OO => (0, fO.jsx)(kD, {
+            mvp: LO[OO],
+            place: OO
+          }, OO)))]
+        }), (0, fO.jsx)("div", {
           className: "FrontlineRoundEndNext",
-          children: uw("frontlineRoundEnd:nextFront", {
-            map: Kw,
-            seconds: String(Uw)
+          children: HO("frontlineRoundEnd:nextFront", {
+            map: QO,
+            seconds: String(MO)
           })
         })]
       });
-      var hw
+      var EO
     }));
 
-    function LP(ww) {
+    function kD(OO) {
       let {
-        mvp: Pw,
-        place: Uw
-      } = ww;
+        mvp: DO,
+        place: MO
+      } = OO;
       const {
-        t: Fw
-      } = (0, Hw.F)(), [Dw, uw, jw, pw, ow] = Pw, [Lw, Kw] = Fw(function(ww, Pw) {
-        return 1 === Pw && "damage" !== ww ? `frontlineRoundEnd:${ww}One` : `frontlineRoundEnd:${ww}`
-      }(jw, pw), {
+        t: TO
+      } = (0, AO.E)(), [SO, HO, IO, uO, kO] = DO, [aO, QO] = TO(function(OO, DO) {
+        return 1 === DO && "damage" !== OO ? `frontlineRoundEnd:${OO}One` : `frontlineRoundEnd:${OO}`
+      }(IO, uO), {
         name: "\0",
-        count: pw.toLocaleString()
+        count: uO.toLocaleString()
       }).split("\0");
-      return (0, Sw.jsxs)("div", {
-        className: Aw()("FrontlineMvpCard", `Place-${Uw+1}`, `Team-${uw}`),
+      return (0, fO.jsxs)("div", {
+        className: KO()("FrontlineMvpCard", `Place-${MO+1}`, `Team-${HO}`),
         style: {
-          "--revealMs": `${FP[Uw]}ms`
+          "--revealMs": `${MD[MO]}ms`
         },
-        children: [(0, Sw.jsx)("i", {
+        children: [(0, fO.jsx)("i", {
           className: "FrontlineBracket TopRight"
-        }), (0, Sw.jsx)("i", {
+        }), (0, fO.jsx)("i", {
           className: "FrontlineBracket BottomLeft"
-        }), (0, Sw.jsx)("div", {
+        }), (0, fO.jsx)("div", {
           className: "FrontlineMvpPlace",
-          children: Fw(jP[Uw])
-        }), (0, Sw.jsxs)("div", {
+          children: TO(HD[MO])
+        }), (0, fO.jsxs)("div", {
           className: "FrontlineMvpLine",
-          children: [Lw, (0, Sw.jsx)("span", {
+          children: [aO, (0, fO.jsx)("span", {
             className: "FrontlineMvpName",
-            children: Dw
-          }), Kw]
-        }), (0, Sw.jsx)("div", {
+            children: SO
+          }), QO]
+        }), (0, fO.jsx)("div", {
           className: "FrontlineMvpKit",
-          children: ow
+          children: kO
         })]
       })
     }
-    const KP = function(ww, Pw, Uw, Fw) {
+    const aD = function(OO, DO, MO, TO) {
       let {
-        localPlayerId: pw
-      } = Fw;
-      const ow = new Yw,
-        Lw = new wP;
-      let Kw = null,
-        tw = null,
-        ew = null,
-        Qw = null,
-        hw = null,
-        Ew = [!1, !1];
-      const Zw = () => {
-        var ww, Pw;
-        const [Uw, Fw] = Ew;
-        null === (ww = tw) || void 0 === ww || ww.XM(!Uw), null === (Pw = ew) || void 0 === Pw || Pw.XM(!Fw)
+        localPlayerId: uO
+      } = TO;
+      const kO = new WO,
+        aO = new nO;
+      let QO = null,
+        LO = null,
+        gO = null,
+        zO = null,
+        EO = null,
+        PO = [!1, !1];
+      const xO = () => {
+        var OO, DO;
+        const [MO, TO] = PO;
+        null === (OO = LO) || void 0 === OO || OO.eZ(!MO), null === (DO = gO) || void 0 === DO || DO.eZ(!TO)
       };
       return {
-        onCreate: ww => {
-          Kw = ww, tw = new sw(ww, pw), ew = new jw.e(ww, pw), Qw = new Iw(ow), Zw(), hw = (0, uw.W)((0, Dw.createElement)(Dw.Fragment, null, (0, Dw.createElement)(Cw, {
-            hud: ow,
-            crosshair: tw,
-            damage: ew,
-            markers: Qw
-          }), (0, Dw.createElement)(pP, {
-            controller: Lw
+        onCreate: OO => {
+          QO = OO, LO = new CO(OO, uO), gO = new IO.b(OO, uO), zO = new vO(kO), xO(), EO = (0, HO.P)((0, SO.createElement)(SO.Fragment, null, (0, SO.createElement)(rO, {
+            hud: kO,
+            crosshair: LO,
+            damage: gO,
+            markers: zO
+          }), (0, SO.createElement)(ID, {
+            controller: aO
           })))
         },
         onClose: () => {
-          var ww, Pw, Uw, Fw;
-          null === (ww = hw) || void 0 === ww || ww(), null === (Pw = tw) || void 0 === Pw || Pw.dispose(), tw = null, null === (Uw = ew) || void 0 === Uw || Uw.dispose(), ew = null, null === (Fw = Qw) || void 0 === Fw || Fw.points.dispose(), Qw = null, Kw = null
+          var OO, DO, MO, TO;
+          null === (OO = EO) || void 0 === OO || OO(), null === (DO = LO) || void 0 === DO || DO.dispose(), LO = null, null === (MO = gO) || void 0 === MO || MO.dispose(), gO = null, null === (TO = zO) || void 0 === TO || TO.points.dispose(), zO = null, QO = null
         },
-        onAfterRender: (ww, Pw) => {
-          var Uw, Fw, Dw, uw, jw;
-          null === (Uw = tw) || void 0 === Uw || Uw.frame(ww, Pw.tanHalfFovY), null === (Fw = ew) || void 0 === Fw || Fw.frame(Pw.cameraHeading), null === (Dw = Qw) || void 0 === Dw || Dw.frame(Pw, null !== (uw = null === (jw = Kw) || void 0 === jw ? void 0 : jw.getPositionView(pw)) && void 0 !== uw ? uw : null)
+        onAfterRender: (OO, DO) => {
+          var MO, TO, SO, HO, IO;
+          null === (MO = LO) || void 0 === MO || MO.frame(OO, DO.tanHalfFovY), null === (TO = gO) || void 0 === TO || TO.frame(DO.cameraHeading), null === (SO = zO) || void 0 === SO || SO.frame(DO, null !== (HO = null === (IO = QO) || void 0 === IO ? void 0 : IO.getPositionView(uO)) && void 0 !== HO ? HO : null)
         },
-        onReceivedMessageFromServer: (ww, Pw) => {
-          "frontlineHud" === ww ? ow.Gt(Pw) : "frontlineScoreboard" === ww ? ow.receiveScoreboard(Pw) : "frontlineRoundEnd" === ww ? Lw.Gt(Pw) : "frontlinePrefs" === ww && (Ew = Pw, Zw())
+        onReceivedMessageFromServer: (OO, DO) => {
+          "frontlineHud" === OO ? kO.iL(DO) : "frontlineScoreboard" === OO ? kO.receiveScoreboard(DO) : "frontlineRoundEnd" === OO ? aO.iL(DO) : "frontlinePrefs" === OO && (PO = DO, xO())
         }
       }
     }
   },
-  66627: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => uw
+  66819: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => HO
     });
-    var Fw = Uw(76),
-      Dw = Uw(1428);
-    const uw = (0, Fw.memo)((function(ww) {
+    var TO = MO(63),
+      SO = MO(1386);
+    const HO = (0, TO.memo)((function(OO) {
       let {
-        controller: Pw
-      } = ww;
-      return (0, Dw.jsxs)("div", {
+        controller: DO
+      } = OO;
+      return (0, SO.jsxs)("div", {
         className: "DamageFeedback",
-        ref: Pw.bindElement,
-        children: [(0, Dw.jsx)("div", {
+        ref: DO.bindElement,
+        children: [(0, SO.jsx)("div", {
           className: "DamageFeedbackLow",
-          children: (0, Dw.jsx)("div", {
+          children: (0, SO.jsx)("div", {
             className: "DamageFeedbackShade"
           })
-        }), (0, Dw.jsx)("div", {
+        }), (0, SO.jsx)("div", {
           className: "DamageFeedbackArcs"
         })]
       })
     }))
   },
-  66624: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => Lw
+  66817: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => aO
     });
-    var Fw = Uw(4332),
-      Dw = Uw(25);
-    const uw = "DamageFeedbackArcsShown",
-      jw = "DamageFeedbackLowShown",
-      pw = .45,
-      ow = .2;
-    class Lw {
-      constructor(ww, Pw) {
+    var TO = MO(4245),
+      SO = MO(18);
+    const HO = "DamageFeedbackArcsShown",
+      IO = "DamageFeedbackLowShown",
+      uO = .45,
+      kO = .2;
+    class aO {
+      constructor(OO, DO) {
         let {
-          arcs: Uw = !0,
-          edgeGlow: Fw = !0,
-          lowHealthShade: uw = !0,
-          enabled: jw = !0
+          arcs: MO = !0,
+          edgeGlow: TO = !0,
+          lowHealthShade: HO = !0,
+          enabled: IO = !0
         } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.api = ww, this.localPlayerId = Pw, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
+        this.api = OO, this.localPlayerId = DO, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
           frac: 0,
           at: -1 / 0
-        }, this.maxHealth = null, this.ku = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.readWatching = void 0, this.bindElement = ww => {
-          var Pw, Uw;
-          this.clearHits(), this.root = ww, this.lowLayer = null !== (Pw = null === ww || void 0 === ww ? void 0 : ww.querySelector(".DamageFeedbackLow")) && void 0 !== Pw ? Pw : null, this.arcLayer = null !== (Uw = null === ww || void 0 === ww ? void 0 : ww.querySelector(".DamageFeedbackArcs")) && void 0 !== Uw ? Uw : null, this.showRoot(), this.drawLow()
+        }, this.maxHealth = null, this.vM = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.readWatching = void 0, this.bindElement = OO => {
+          var DO, MO;
+          this.clearHits(), this.root = OO, this.lowLayer = null !== (DO = null === OO || void 0 === OO ? void 0 : OO.querySelector(".DamageFeedbackLow")) && void 0 !== DO ? DO : null, this.arcLayer = null !== (MO = null === OO || void 0 === OO ? void 0 : OO.querySelector(".DamageFeedbackArcs")) && void 0 !== MO ? MO : null, this.showRoot(), this.drawLow()
         }, this.parts = {
-          arcs: Uw,
-          edgeGlow: Fw,
-          lowHealthShade: uw
-        }, this.enabled = jw, this.token = Dw.l.subscribe("damagedByOtherPlayer", (ww => {
+          arcs: MO,
+          edgeGlow: TO,
+          lowHealthShade: HO
+        }, this.enabled = IO, this.token = SO.k.subscribe("damagedByOtherPlayer", (OO => {
           let {
-            direction: Pw,
-            Su: Uw
-          } = ww;
-          this.onHurt(Pw, Uw)
+            direction: DO,
+            tM: MO
+          } = OO;
+          this.onHurt(DO, MO)
         })), this.syncHealth(), this.showBodyClasses()
       }
-      XM(ww) {
-        ww !== this.enabled && (this.enabled = ww, this.showBodyClasses(), ww || this.clearHits(), this.showRoot())
+      eZ(OO) {
+        OO !== this.enabled && (this.enabled = OO, this.showBodyClasses(), OO || this.clearHits(), this.showRoot())
       }
-      frame(ww) {
-        this.syncHealth(), this.cameraHeading = ww;
-        for (const Pw of this.arcs) this.drawArcAngle(Pw)
+      frame(OO) {
+        this.syncHealth(), this.cameraHeading = OO;
+        for (const DO of this.arcs) this.drawArcAngle(DO)
       }
       dispose() {
-        Dw.l.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(uw, jw)
+        SO.k.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(HO, IO)
       }
       showBodyClasses() {
-        document.body.classList.toggle(uw, this.enabled && this.parts.arcs), document.body.classList.toggle(jw, this.enabled && this.parts.lowHealthShade)
+        document.body.classList.toggle(HO, this.enabled && this.parts.arcs), document.body.classList.toggle(IO, this.enabled && this.parts.lowHealthShade)
       }
       showRoot() {
         this.root && (this.root.style.display = this.enabled ? "" : "none")
       }
       syncHealth() {
-        var ww;
-        const Pw = this.api.getClientOption(this.localPlayerId, "_spectatorHud"),
-          Uw = null !== (ww = null === Pw || void 0 === Pw ? void 0 : Pw.watchingId) && void 0 !== ww ? ww : null;
-        Uw !== this.readWatching && (void 0 !== this.readWatching && (this.readHealth = NaN, this.lastHealthPool = null, this.lastDrop = {
+        var OO;
+        const DO = this.api.getClientOption(this.localPlayerId, "_spectatorHud"),
+          MO = null !== (OO = null === DO || void 0 === DO ? void 0 : DO.watchingId) && void 0 !== OO ? OO : null;
+        MO !== this.readWatching && (void 0 !== this.readWatching && (this.readHealth = NaN, this.lastHealthPool = null, this.lastDrop = {
           frac: 0,
           at: -1 / 0
-        }, this.clearHits()), this.readWatching = Uw);
-        const Dw = (0, Fw.f)(Pw, "_health", this.api.getClientOption(this.localPlayerId, "_health")),
-          uw = (0, Fw.f)(Pw, "_shield", this.api.getClientOption(this.localPlayerId, "_shield")),
-          jw = (0, Fw.f)(Pw, "_totalMaxHealth", this.api.getClientOption(this.localPlayerId, "_totalMaxHealth"));
-        if (Object.is(Dw, this.readHealth) && Object.is(uw, this.readShield) && Object.is(jw, this.readMaxHealth)) return;
-        if (this.readHealth = Dw, this.readShield = uw, this.readMaxHealth = jw, null === Dw || void 0 === Dw || !jw) return this.lastHealthPool = null, this.maxHealth = null, this.ku = 1, this.dead = !1, void this.drawLow();
-        const pw = Dw + (null !== uw && void 0 !== uw ? uw : 0);
-        if (null !== this.lastHealthPool && pw < this.lastHealthPool) {
-          const ww = performance.now(),
-            Pw = (this.lastHealthPool - pw) / jw;
-          this.lastDrop = ww - this.lastDrop.at < 300 ? {
-            frac: this.lastDrop.frac + Pw,
+        }, this.clearHits()), this.readWatching = MO);
+        const SO = (0, TO.c)(DO, "_health", this.api.getClientOption(this.localPlayerId, "_health")),
+          HO = (0, TO.c)(DO, "_shield", this.api.getClientOption(this.localPlayerId, "_shield")),
+          IO = (0, TO.c)(DO, "_totalMaxHealth", this.api.getClientOption(this.localPlayerId, "_totalMaxHealth"));
+        if (Object.is(SO, this.readHealth) && Object.is(HO, this.readShield) && Object.is(IO, this.readMaxHealth)) return;
+        if (this.readHealth = SO, this.readShield = HO, this.readMaxHealth = IO, null === SO || void 0 === SO || !IO) return this.lastHealthPool = null, this.maxHealth = null, this.vM = 1, this.dead = !1, void this.drawLow();
+        const uO = SO + (null !== HO && void 0 !== HO ? HO : 0);
+        if (null !== this.lastHealthPool && uO < this.lastHealthPool) {
+          const OO = performance.now(),
+            DO = (this.lastHealthPool - uO) / IO;
+          this.lastDrop = OO - this.lastDrop.at < 300 ? {
+            frac: this.lastDrop.frac + DO,
             at: this.lastDrop.at
           } : {
-            frac: Pw,
-            at: ww
+            frac: DO,
+            at: OO
           }
         }
-        this.dead = Dw <= 0, this.dead && this.clearHits(), this.lastHealthPool = pw, this.maxHealth = jw, this.ku = Dw > 0 ? Dw / jw : 1, this.drawLow()
+        this.dead = SO <= 0, this.dead && this.clearHits(), this.lastHealthPool = uO, this.maxHealth = IO, this.vM = SO > 0 ? SO / IO : 1, this.drawLow()
       }
-      onHurt(ww, Pw) {
+      onHurt(OO, DO) {
         if (this.syncHealth(), this.dead || !this.enabled) return;
-        const Uw = Math.min(1, this.takeDamageFrac(Pw) / .3);
-        null !== ww && this.parts.arcs && this.showArc(ww, Uw), this.parts.edgeGlow && this.flashEdge(null === ww ? null : ww - this.cameraHeading, .4 + .6 * Uw)
+        const MO = Math.min(1, this.takeDamageFrac(DO) / .3);
+        null !== OO && this.parts.arcs && this.showArc(OO, MO), this.parts.edgeGlow && this.flashEdge(null === OO ? null : OO - this.cameraHeading, .4 + .6 * MO)
       }
-      takeDamageFrac(ww) {
-        if (void 0 !== ww && this.maxHealth) return ww / this.maxHealth;
+      takeDamageFrac(OO) {
+        if (void 0 !== OO && this.maxHealth) return OO / this.maxHealth;
         if (performance.now() - this.lastDrop.at >= 300) return .12;
         const {
-          frac: Pw
+          frac: DO
         } = this.lastDrop;
         return this.lastDrop = {
           frac: 0,
           at: -1 / 0
-        }, Pw
+        }, DO
       }
       drawLow() {
         if (!this.lowLayer || !this.parts.lowHealthShade) return;
-        const ww = tw((pw - this.ku) / .25),
-          Pw = tw((ow - this.ku) / .15000000000000002),
-          Uw = this.ku < pw;
-        this.lowLayer.classList.toggle("Active", Uw), this.lowLayer.classList.toggle("Critical", this.ku < ow), this.lowLayer.style.opacity = String(Uw ? .55 + .3 * ww + .15 * Pw : 0)
+        const OO = LO((uO - this.vM) / .25),
+          DO = LO((kO - this.vM) / .15000000000000002),
+          MO = this.vM < uO;
+        this.lowLayer.classList.toggle("Active", MO), this.lowLayer.classList.toggle("Critical", this.vM < kO), this.lowLayer.style.opacity = String(MO ? .55 + .3 * OO + .15 * DO : 0)
       }
-      showArc(ww, Pw) {
-        var Uw, Fw;
+      showArc(OO, DO) {
+        var MO, TO;
         if (!this.arcLayer) return;
-        let Dw = this.arcs.find((Pw => Kw(Pw.direction, ww) < .6));
-        if (!Dw) {
-          const Pw = document.createElement("div");
-          Pw.className = "DamageFeedbackArc", Pw.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(Pw), Dw = {
-            element: Pw,
-            direction: ww,
+        let SO = this.arcs.find((DO => QO(DO.direction, OO) < .6));
+        if (!SO) {
+          const DO = document.createElement("div");
+          DO.className = "DamageFeedbackArc", DO.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(DO), SO = {
+            element: DO,
+            direction: OO,
             drawnAngle: null,
             fade: null,
             pop: null
-          }, this.arcs.push(Dw)
+          }, this.arcs.push(SO)
         }
-        Dw.direction = ww, this.drawArcAngle(Dw);
-        const uw = Dw.fade ? Number(getComputedStyle(Dw.element).opacity) : 0;
-        null === (Uw = Dw.fade) || void 0 === Uw || Uw.cancel(), null === (Fw = Dw.pop) || void 0 === Fw || Fw.cancel(), Dw.element.style.opacity = "1";
-        const jw = Dw.element.animate([{
-          opacity: uw
+        SO.direction = OO, this.drawArcAngle(SO);
+        const HO = SO.fade ? Number(getComputedStyle(SO.element).opacity) : 0;
+        null === (MO = SO.fade) || void 0 === MO || MO.cancel(), null === (TO = SO.pop) || void 0 === TO || TO.cancel(), SO.element.style.opacity = "1";
+        const IO = SO.element.animate([{
+          opacity: HO
         }, {
           opacity: 1
         }], 144);
-        Dw.fade = jw, Dw.pop = Dw.element.animate([{
-          scale: 1.1 + (1.16 - 1.1) * Pw
+        SO.fade = IO, SO.pop = SO.element.animate([{
+          scale: 1.1 + (1.16 - 1.1) * DO
         }, {
           scale: 1
         }], {
           duration: 160,
           easing: "cubic-bezier(0.2, 0.7, 0.3, 1)"
         });
-        const pw = Dw;
-        jw.onfinish = () => {
-          if (pw.fade !== jw) return;
-          const ww = pw.element.animate([{
+        const uO = SO;
+        IO.onfinish = () => {
+          if (uO.fade !== IO) return;
+          const OO = uO.element.animate([{
             opacity: 1
           }, {
             opacity: 0
@@ -1438,168 +1438,168 @@ export const modules = {
             easing: "cubic-bezier(0.4, 0, 0.7, 1)",
             fill: "forwards"
           });
-          ww.startTime = jw.startTime, pw.fade = ww, ww.onfinish = () => {
-            pw.fade === ww && (pw.element.remove(), ew(this.arcs, pw))
+          OO.startTime = IO.startTime, uO.fade = OO, OO.onfinish = () => {
+            uO.fade === OO && (uO.element.remove(), gO(this.arcs, uO))
           }
         }
       }
-      drawArcAngle(ww) {
-        const Pw = ww.direction - this.cameraHeading;
-        (null === ww.drawnAngle || Math.abs(Pw - ww.drawnAngle) > .005) && (ww.drawnAngle = Pw, ww.element.style.rotate = `${Pw}rad`)
+      drawArcAngle(OO) {
+        const DO = OO.direction - this.cameraHeading;
+        (null === OO.drawnAngle || Math.abs(DO - OO.drawnAngle) > .005) && (OO.drawnAngle = DO, OO.element.style.rotate = `${DO}rad`)
       }
-      flashEdge(ww, Pw) {
-        var Uw, Fw, Dw;
+      flashEdge(OO, DO) {
+        var MO, TO, SO;
         if (!this.root) return;
-        let uw = this.flashes.find((Pw => null === Pw.angle || null === ww ? Pw.angle === ww : Kw(Pw.angle, ww) < .5));
-        if (!uw) {
-          const Pw = document.createElement("div");
-          Pw.className = "DamageFeedbackFlash";
-          const Uw = Pw.appendChild(document.createElement("div"));
-          Uw.className = "DamageFeedbackFlashGlow", this.root.insertBefore(Pw, this.arcLayer), uw = {
-            element: Pw,
-            glow: Uw,
-            angle: ww,
+        let HO = this.flashes.find((DO => null === DO.angle || null === OO ? DO.angle === OO : QO(DO.angle, OO) < .5));
+        if (!HO) {
+          const DO = document.createElement("div");
+          DO.className = "DamageFeedbackFlash";
+          const MO = DO.appendChild(document.createElement("div"));
+          MO.className = "DamageFeedbackFlashGlow", this.root.insertBefore(DO, this.arcLayer), HO = {
+            element: DO,
+            glow: MO,
+            angle: OO,
             level: 0,
             animation: null
-          }, this.flashes.push(uw)
+          }, this.flashes.push(HO)
         }
-        const jw = null === (Uw = uw.animation) || void 0 === Uw || null === (Fw = Uw.effect) || void 0 === Fw ? void 0 : Fw.getComputedTiming().progress,
-          pw = null === jw || void 0 === jw ? 0 : uw.level * (1 - jw);
-        uw.level = Math.min(1, Math.max(Pw, pw + .6 * Pw)), uw.angle = ww;
+        const IO = null === (MO = HO.animation) || void 0 === MO || null === (TO = MO.effect) || void 0 === TO ? void 0 : TO.getComputedTiming().progress,
+          uO = null === IO || void 0 === IO ? 0 : HO.level * (1 - IO);
+        HO.level = Math.min(1, Math.max(DO, uO + .6 * DO)), HO.angle = OO;
         const {
-          x: ow,
-          y: Lw,
-          rx: tw,
-          ry: Qw
-        } = function(ww, Pw) {
-          const Uw = window.innerWidth,
-            Fw = window.innerHeight;
-          if (null === ww) return {
-            x: Uw / 2,
-            y: Fw / 2,
+          x: kO,
+          y: aO,
+          rx: LO,
+          ry: zO
+        } = function(OO, DO) {
+          const MO = window.innerWidth,
+            TO = window.innerHeight;
+          if (null === OO) return {
+            x: MO / 2,
+            y: TO / 2,
             rx: 0,
             ry: 0
           };
-          const Dw = Math.sin(ww),
-            uw = -Math.cos(ww),
-            jw = Uw / 2 / Math.max(1e-6, Math.abs(Dw)),
-            pw = Fw / 2 / Math.max(1e-6, Math.abs(uw)),
-            ow = Math.min(jw, pw),
-            Lw = Math.round(Uw / 2 + Dw * ow),
-            Kw = Math.round(Fw / 2 + uw * ow),
-            tw = Fw / 100 * (.85 + .25 * Pw),
-            ew = jw <= pw,
-            Qw = Math.round((ew ? 30 : 74) * tw),
-            hw = Math.round((ew ? 58 : 26) * tw);
+          const SO = Math.sin(OO),
+            HO = -Math.cos(OO),
+            IO = MO / 2 / Math.max(1e-6, Math.abs(SO)),
+            uO = TO / 2 / Math.max(1e-6, Math.abs(HO)),
+            kO = Math.min(IO, uO),
+            aO = Math.round(MO / 2 + SO * kO),
+            QO = Math.round(TO / 2 + HO * kO),
+            LO = TO / 100 * (.85 + .25 * DO),
+            gO = IO <= uO,
+            zO = Math.round((gO ? 30 : 74) * LO),
+            EO = Math.round((gO ? 58 : 26) * LO);
           return {
-            x: Lw,
-            y: Kw,
-            rx: Qw,
-            ry: hw
+            x: aO,
+            y: QO,
+            rx: zO,
+            ry: EO
           }
-        }(ww, uw.level), {
-          style: hw
-        } = uw.glow;
-        uw.glow.classList.toggle("Everywhere", null === ww), hw.setProperty("--glowX", `${ow}px`), hw.setProperty("--glowY", `${Lw}px`), hw.setProperty("--glowRx", `${tw}px`), hw.setProperty("--glowRy", `${Qw}px`), uw.element.style.transformOrigin = `${ow}px ${Lw}px`, null === (Dw = uw.animation) || void 0 === Dw || Dw.cancel();
-        const Ew = uw.element.animate([{
+        }(OO, HO.level), {
+          style: EO
+        } = HO.glow;
+        HO.glow.classList.toggle("Everywhere", null === OO), EO.setProperty("--glowX", `${kO}px`), EO.setProperty("--glowY", `${aO}px`), EO.setProperty("--glowRx", `${LO}px`), EO.setProperty("--glowRy", `${zO}px`), HO.element.style.transformOrigin = `${kO}px ${aO}px`, null === (SO = HO.animation) || void 0 === SO || SO.cancel();
+        const PO = HO.element.animate([{
           opacity: 0,
           scale: .82,
           easing: "cubic-bezier(0.2, 0.8, 0.3, 1)"
         }, {
-          opacity: uw.level,
+          opacity: HO.level,
           scale: 1,
           offset: .12,
           easing: "linear"
         }, {
-          opacity: .8 * uw.level,
+          opacity: .8 * HO.level,
           offset: .38,
           easing: "cubic-bezier(0.4, 0, 0.7, 1)"
         }, {
           opacity: 0,
           scale: .92
         }], {
-          duration: 520 + 180 * uw.level
+          duration: 520 + 180 * HO.level
         });
-        uw.animation = Ew;
-        const Zw = uw;
-        Ew.onfinish = () => {
-          Zw.animation === Ew && (Zw.element.remove(), ew(this.flashes, Zw))
+        HO.animation = PO;
+        const xO = HO;
+        PO.onfinish = () => {
+          xO.animation === PO && (xO.element.remove(), gO(this.flashes, xO))
         }
       }
       clearHits() {
-        for (const Fw of this.arcs) {
-          var ww, Pw;
-          null === (ww = Fw.fade) || void 0 === ww || ww.cancel(), Fw.fade = null, null === (Pw = Fw.pop) || void 0 === Pw || Pw.cancel(), Fw.element.remove()
+        for (const TO of this.arcs) {
+          var OO, DO;
+          null === (OO = TO.fade) || void 0 === OO || OO.cancel(), TO.fade = null, null === (DO = TO.pop) || void 0 === DO || DO.cancel(), TO.element.remove()
         }
         this.arcs.length = 0;
-        for (const Fw of this.flashes) {
-          var Uw;
-          null === (Uw = Fw.animation) || void 0 === Uw || Uw.cancel(), Fw.element.remove()
+        for (const TO of this.flashes) {
+          var MO;
+          null === (MO = TO.animation) || void 0 === MO || MO.cancel(), TO.element.remove()
         }
         this.flashes.length = 0
       }
     }
 
-    function Kw(ww, Pw) {
-      return Math.abs(Math.atan2(Math.sin(ww - Pw), Math.cos(ww - Pw)))
+    function QO(OO, DO) {
+      return Math.abs(Math.atan2(Math.sin(OO - DO), Math.cos(OO - DO)))
     }
 
-    function tw(ww) {
-      return Math.max(0, Math.min(1, ww))
+    function LO(OO) {
+      return Math.max(0, Math.min(1, OO))
     }
 
-    function ew(ww, Pw) {
-      const Uw = ww.indexOf(Pw); - 1 !== Uw && ww.splice(Uw, 1)
+    function gO(OO, DO) {
+      const MO = OO.indexOf(DO); - 1 !== MO && OO.splice(MO, 1)
     }
   },
-  9342: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => Dw
+  9405: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => SO
     });
-    const Fw = "function" === typeof Intl.Segmenter ? new Intl.Segmenter(void 0, {
+    const TO = "function" === typeof Intl.Segmenter ? new Intl.Segmenter(void 0, {
       granularity: "grapheme"
     }) : null;
 
-    function Dw(ww) {
-      return null === Fw ? Array.from(ww) : Array.from(Fw.segment(ww), (ww => {
+    function SO(OO) {
+      return null === TO ? Array.from(OO) : Array.from(TO.segment(OO), (OO => {
         let {
-          segment: Pw
-        } = ww;
-        return Pw
+          segment: DO
+        } = OO;
+        return DO
       }))
     }
   },
-  66406: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => jw,
-      f: () => uw
+  66611: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => IO,
+      g: () => HO
     });
-    const Fw = new WeakMap;
+    const TO = new WeakMap;
 
-    function Dw(ww) {
-      let Pw = Fw.get(ww);
-      return Pw || (Pw = {
-        hidden: ww.hidden,
+    function SO(OO) {
+      let DO = TO.get(OO);
+      return DO || (DO = {
+        hidden: OO.hidden,
         x: NaN,
         y: NaN
-      }, Fw.set(ww, Pw)), Pw
+      }, TO.set(OO, DO)), DO
     }
 
-    function uw(ww, Pw) {
-      const Uw = Dw(ww);
-      Uw.hidden !== Pw && (Uw.hidden = Pw, ww.hidden = Pw)
+    function HO(OO, DO) {
+      const MO = SO(OO);
+      MO.hidden !== DO && (MO.hidden = DO, OO.hidden = DO)
     }
 
-    function jw(ww, Pw, Uw) {
-      const Fw = Dw(ww);
-      Fw.x === Pw && Fw.y === Uw || (Fw.x = Pw, Fw.y = Uw, ww.style.translate = `${Pw}vw ${Uw}vh`)
+    function IO(OO, DO, MO) {
+      const TO = SO(OO);
+      TO.x === DO && TO.y === MO || (TO.x = DO, TO.y = MO, OO.style.translate = `${DO}vw ${MO}vh`)
     }
   },
-  42622: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      b: () => Fw
+  9758: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => TO
     });
-    const Fw = {
+    const TO = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -1761,4 +1761,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

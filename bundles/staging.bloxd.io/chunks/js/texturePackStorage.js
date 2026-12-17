@@ -1,72 +1,72 @@
 export const id = 82;
 export const ids = [82];
 export const modules = {
-  39093: (ww, Pw, Uw) => {
-    Uw.r(Pw), Uw.d(Pw, {
-      announceStoredTexturePack: () => Dw.e,
-      takeOneShotTexturePack: () => Fw.h
+  39216: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      announceStoredTexturePack: () => SO.d,
+      takeOneShotTexturePack: () => TO.h
     });
-    var Fw = Uw(39102),
-      Dw = Uw(39107)
+    var TO = MO(39222),
+      SO = MO(39231)
   },
-  39107: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => Dw,
-      g: () => uw
+  39231: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => SO,
+      e: () => HO
     });
-    var Fw = Uw(6167);
+    var TO = MO(6173);
 
-    function Dw() {
+    function SO() {
       if ("undefined" === typeof BroadcastChannel) return null;
-      const ww = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
+      const OO = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
       try {
-        const Pw = new BroadcastChannel(Fw.l);
-        Pw.postMessage({
-          stored: ww
-        }), Pw.close()
+        const DO = new BroadcastChannel(TO.l);
+        DO.postMessage({
+          stored: OO
+        }), DO.close()
       } catch {
         return null
       }
-      return ww
+      return OO
     }
 
-    function uw(ww) {
-      const Pw = "object" === typeof ww && null !== ww ? ww.stored : null;
-      return "string" === typeof Pw ? Pw : null
+    function HO(OO) {
+      const DO = "object" === typeof OO && null !== OO ? OO.stored : null;
+      return "string" === typeof DO ? DO : null
     }
   },
-  39102: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => jw,
-      f: () => Dw,
-      h: () => uw
+  39222: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => IO,
+      g: () => SO,
+      h: () => HO
     });
-    var Fw = Uw(6167);
-    async function Dw(ww, Pw, Uw) {
-      let Dw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
-      const uw = jw(await ww.getItem(Fw.h, Pw));
-      if (null === uw || Dw()) return null;
-      const pw = await ww.getItem(Fw.j, Pw);
-      return Dw() ? null : (await async function(ww) {
-        await Promise.all([ww.removeItem(Fw.h), ww.removeItem(Fw.j)])
-      }(ww).catch(Uw), {
-        pack: uw,
-        source: "string" === typeof pw ? pw : null
+    var TO = MO(6173);
+    async function SO(OO, DO, MO) {
+      let SO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
+      const HO = IO(await OO.getItem(TO.h, DO));
+      if (null === HO || SO()) return null;
+      const uO = await OO.getItem(TO.k, DO);
+      return SO() ? null : (await async function(OO) {
+        await Promise.all([OO.removeItem(TO.h), OO.removeItem(TO.k)])
+      }(OO).catch(MO), {
+        pack: HO,
+        source: "string" === typeof uO ? uO : null
       })
     }
 
-    function uw(ww) {
-      return (0, Fw.r)() ? Promise.resolve(null) : Dw(ww, !1, (ww => {
-        console.error("Error removing temporary texture pack: ", ww)
-      }), Fw.r)
+    function HO(OO) {
+      return (0, TO.s)() ? Promise.resolve(null) : SO(OO, !1, (OO => {
+        console.error("Error removing temporary texture pack: ", OO)
+      }), TO.s)
     }
 
-    function jw(ww) {
-      if ("object" !== typeof ww || null === ww) return null;
-      const Pw = ww.metaData;
-      return "object" !== typeof Pw || null === Pw || "string" !== typeof Pw.id ? null : ww
+    function IO(OO) {
+      if ("object" !== typeof OO || null === OO) return null;
+      const DO = OO.metaData;
+      return "object" !== typeof DO || null === DO || "string" !== typeof DO.id ? null : OO
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

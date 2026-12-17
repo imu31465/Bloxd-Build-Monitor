@@ -1,23 +1,23 @@
 export const id = 27;
 export const ids = [27];
 export const modules = {
-  66769: (ww, Pw, Uw) => {
-    Uw.r(Pw), Uw.d(Pw, {
-      default: () => Dw
+  66952: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      default: () => SO
     });
-    var Fw = Uw(1392);
-    const Dw = function(ww, Pw, Uw) {
-      let Dw;
+    var TO = MO(1357);
+    const SO = function(OO, DO, MO) {
+      let SO;
       return {
-        onCreate: ww => {
-          Dw = ww
+        onCreate: OO => {
+          SO = OO
         },
-        onPlayerClick: (ww, Pw, Uw, uw, jw, pw) => {
-          Pw || "Workbench" !== Dw.getMetaInfo(pw).rootName || Fw.b.toggleDialog("inventory", "Workbench")
+        onPlayerClick: (OO, DO, MO, HO, IO, uO) => {
+          DO || "Workbench" !== SO.getMetaInfo(uO).rootName || TO.i.toggleDialog("inventory", "Workbench")
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

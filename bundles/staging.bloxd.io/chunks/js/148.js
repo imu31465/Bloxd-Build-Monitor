@@ -1,684 +1,489 @@
 export const id = 148;
 export const ids = [148];
 export const modules = {
-  39079: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => Zw,
-      d: () => gw,
-      g: () => ow,
-      k: () => Kw,
-      n: () => ew,
-      q: () => Ew
+  7848: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => gO
     });
-    var Fw = Uw(76),
-      Dw = Uw(1637),
-      uw = Uw(18);
-    let jw = !1;
-    const pw = new Dw.e;
+    var TO = MO(1348),
+      SO = MO.n(TO),
+      HO = MO(1844),
+      IO = MO(1951),
+      uO = MO(5102),
+      kO = MO(761),
+      aO = MO(5038),
+      QO = MO(6510),
+      LO = MO(1386);
 
-    function ow() {
-      const [ww, Pw] = (0, Fw.useState)(jw);
-      return (0, Fw.useEffect)((() => (Pw(jw), pw.add(Pw))), []), ww
-    }
-    const Lw = 800;
-
-    function Kw(ww) {
-      return nw(ww + Lw)
-    }
-    const tw = 600;
-
-    function ew(ww) {
-      return nw(ww + tw)
-    }
-    let Qw = 0,
-      hw = 0;
-
-    function Ew(ww) {
-      (0, Fw.useEffect)((() => {
-        if (ww) return Ww(Qw + 1, hw), () => {
-          Ww(Qw - 1, hw)
-        }
-      }), [ww])
-    }
-
-    function Zw(ww) {
-      (0, Fw.useEffect)((() => {
-        if (ww) return uw.d.set({
-          isChatFoldedByPostMatch: !0
-        }), () => {
-          uw.d.set({
-            isChatFoldedByPostMatch: !1
-          })
-        }
-      }), [ww])
-    }
-
-    function gw(ww) {
-      (0, Fw.useEffect)((() => {
-        if (ww) return Ww(Qw, hw + 1), () => {
-          Ww(Qw, hw - 1)
-        }
-      }), [ww])
-    }
-
-    function Ww(ww, Pw) {
-      Qw = ww, hw = Pw, uw.d.set({
-        isUiHiddenByPostMatch: ww > 0
-      });
-      const Uw = ww + Pw > 0;
-      Uw !== jw && (jw = Uw, pw.forEach((ww => {
-        ww(Uw)
-      })))
-    }
-
-    function nw(ww) {
-      const [Pw, Uw] = (0, Fw.useState)(null);
-      return (0, Fw.useEffect)((() => {
-        const Pw = ww - performance.now();
-        if (Pw <= 0) return void Uw(ww);
-        const Fw = window.setTimeout((() => {
-          Uw(ww)
-        }), Pw);
-        return () => {
-          window.clearTimeout(Fw)
-        }
-      }), [ww]), Pw === ww || performance.now() >= ww
-    }
-  },
-  39055: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => Dw
-    });
-    var Fw = Uw(39059);
-
-    function Dw() {
-      return (0, Fw.d)("Leave current game and play recording?")
-    }
-  },
-  39070: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => uw,
-      g: () => pw,
-      i: () => jw
-    });
-    var Fw = Uw(1813),
-      Dw = Uw(12450);
-    const uw = "Failed to load recording";
-
-    function jw(ww, Pw, Uw) {
-      var uw;
-      console.error(Pw), Fw.NotificationProvider.showAlertPopup({
-        title: ww,
-        subtitle: null !== (uw = (0, Dw.m)(Pw)) && void 0 !== uw ? uw : Uw,
-        confirmText: "OK"
-      })
-    }
-
-    function pw(ww) {
-      jw(uw, ww, Dw.d.cantOpen.text)
-    }
-  },
-  39042: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => ew,
-      h: () => tw,
-      k: () => Qw
-    });
-    var Fw = Uw(76),
-      Dw = Uw(2629),
-      uw = Uw(39051),
-      jw = Uw(472);
-    const pw = "Someone";
-    class ow {
-      constructor(ww, Pw) {
-        this.found = ww, this.scope = Pw, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = ww.me, this.myTeam = null === ww.me ? void 0 : ww.teams.get(ww.me), this.subject = ww.ownRecording || "me" === Pw ? ww.me : null
-      }
-      shows(ww) {
-        const {
-          me: Pw,
-          myTeam: Uw
-        } = this, Fw = "me" === this.scope;
-        switch (ww.kind) {
-          case "kill":
-            return !Fw || ww.killer === Pw || ww.victim === Pw;
-          case "death":
-            return !Fw || ww.victim === Pw;
-          case "bed":
-            return !Fw || ww.breaker === Pw || ww.team === Uw;
-          case "feed":
-            return !Fw || ww.actor === Pw || ww.targetId === Pw;
-          case "armour":
-            return !Fw && !this.found.ownRecording || ww.player === Pw;
-          case "upgrade":
-            return !Fw && !this.found.ownRecording || ww.team === Uw
-        }
-      }
-      marker(ww) {
-        const {
-          subject: Pw
-        } = this, Uw = null === Pw ? void 0 : this.myTeam;
-        switch (ww.kind) {
-          case "kill": {
-            const Uw = ww.streak > 0 ? ` \xb7 ${ww.streak} kill streak` : "",
-              Fw = `${ww.finalKill?"Final kill: ":""}${this.name(ww.killer)} eliminated ${this.name(ww.victim,"you")}${Uw}`;
-            if (ww.victim === Pw) return {
-              yt: ww.yt,
-              icon: "skull",
-              tone: "bad",
-              label: Fw
-            };
-            const Dw = ww.finalKill ? "star" : ww.streak > 0 ? "fire" : "swords";
-            return {
-              yt: ww.yt,
-              icon: Dw,
-              tone: ww.killer === Pw ? "good" : "neutral",
-              label: Fw
-            }
-          }
-          case "death":
-            return {
-              yt: ww.yt, icon: "skull", tone: ww.victim === Pw ? "bad" : "neutral", label: `${this.name(ww.victim)} died`
-            };
-          case "bed": {
-            var Fw;
-            const Dw = null === ww.breaker ? null !== (Fw = ww.breakerName) && void 0 !== Fw ? Fw : "Something" : this.name(ww.breaker),
-              uw = ww.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,jw.G)(ww.team)} bed`,
-              pw = ww.team === Uw ? "bad" : ww.breaker === Pw && null !== Pw ? "good" : "neutral";
-            return {
-              yt: ww.yt,
-              icon: "hammer",
-              tone: pw,
-              label: `${Dw} broke ${uw}`
-            }
-          }
-          case "feed": {
-            const Pw = null === ww.targetId ? ww.targetName : this.name(ww.targetId, "you"),
-              Uw = null === Pw ? "" : ` \u2192 ${Pw}`,
-              Fw = "" === ww.withItem ? "" : ` (${ww.withItem})`;
-            return {
-              yt: ww.yt,
-              icon: "flag",
-              tone: "neutral",
-              label: `${this.name(ww.actor)}${Uw}${Fw}`
-            }
-          }
-          case "armour":
-            return {
-              yt: ww.yt, icon: "shield", tone: ww.player === Pw ? "good" : "neutral", label: `${this.name(ww.player)} got ${ww.material} armour`
-            };
-          case "upgrade": {
-            const Pw = ww.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,jw.G)(ww.team)} team`;
-            return {
-              yt: ww.yt,
-              icon: "angles-up",
-              tone: ww.team === Uw ? "good" : "neutral",
-              label: `${Pw} upgraded armour to ${ww.tier}`
-            }
-          }
-        }
-      }
-      name(ww) {
-        let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
-        return ww === this.me && this.found.ownRecording ? Pw : this.found.names.get(ww) || pw
-      }
-    }
-    var Lw = Uw(1637);
-    const Kw = new class {
-      constructor(ww, Pw, Uw) {
-        this.scan = ww, this.replayId = Pw, this.playbackMark = Uw, this.listeners = new Lw.e, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
-      }
-      async open(ww, Pw) {
-        var Uw, Fw;
-        const Dw = ++this.opens;
-        this.opening.add(Dw), this.crop = null;
-        const uw = this.startScan(ww, Dw);
-        try {
-          await Pw()
-        } catch (Lw) {
-          var jw;
-          throw this.opening.delete(Dw), null === (jw = this.scanning.get(Dw)) || void 0 === jw || jw.abort(), this.showSettled(), Lw
-        }
-        this.opening.delete(Dw);
-        const pw = this.replayId(),
-          ow = this.playbackMark();
-        null !== pw && Dw > (null !== (Uw = null === (Fw = this.settled) || void 0 === Fw ? void 0 : Fw.open) && void 0 !== Uw ? Uw : this.shownOpen) && (this.settled = {
-          open: Dw,
-          replayId: pw,
-          scan: uw,
-          openedMark: ow
-        }), this.showSettled()
-      }
-      noteCrop(ww, Pw, Uw) {
-        var Fw;
-        const Dw = (null === (Fw = this.shown) || void 0 === Fw ? void 0 : Fw.replayId) === ww ? this.shown : null;
-        this.crop = Dw && {
-          fromId: ww,
-          scan: Dw.scan,
-          crops: [...Dw.crops, {
-            start: Pw,
-            end: Uw
-          }]
-        }, this.noteReplayId(this.replayId())
-      }
-      noteReplayId(ww) {
-        const {
-          crop: Pw
-        } = this;
-        null !== Pw && null !== ww && ww !== Pw.fromId && (this.crop = null, this.show(ww, Pw.scan, Pw.crops, null))
-      }
-      momentsFor(ww) {
-        return null !== this.shown && this.shown.replayId === ww ? this.shown.moments : null
-      }
-      scopeFor(ww) {
-        return null !== this.shown && this.shown.replayId === ww ? this.shown.scan.scope : null
-      }
-      openedMarkFor(ww) {
-        return null !== this.shown && this.shown.replayId === ww ? this.shown.openedMark : null
-      }
-      chooseScope(ww, Pw) {
-        var Uw;
-        (null === (Uw = this.shown) || void 0 === Uw ? void 0 : Uw.replayId) === ww && (this.shown.scan.scope = Pw, this.changed())
-      }
-      subscribe(ww) {
-        return this.listeners.add(ww)
-      }
-      startScan(ww, Pw) {
-        const Uw = {
-            found: null,
-            scope: null
-          },
-          Fw = new AbortController;
-        return this.scanning.set(Pw, Fw), this.scan(ww, Fw.signal).then((ww => {
-          var Pw;
-          Uw.found = ww, (null === (Pw = this.shown) || void 0 === Pw ? void 0 : Pw.scan) === Uw && this.show(this.shown.replayId, Uw, this.shown.crops, this.shown.openedMark)
-        }), (ww => {
-          console.error(ww)
-        })).finally((() => {
-          this.scanning.delete(Pw)
-        })), Uw
-      }
-      showSettled() {
-        const {
-          settled: ww
-        } = this;
-        if (null !== ww && ![...this.opening].some((Pw => Pw > ww.open)) && (this.settled = null, this.replayId() === ww.replayId)) {
-          for (const [Pw, Uw] of this.scanning) Pw < ww.open && Uw.abort();
-          this.shownOpen = ww.open, this.show(ww.replayId, ww.scan, [], ww.openedMark)
-        }
-      }
-      show(ww, Pw, Uw, Fw) {
-        const Dw = Pw.found && Uw.reduce(((ww, Pw) => function(ww, Pw, Uw) {
-          const Fw = ww.moments.filter((ww => ww.yt >= Pw && ww.yt <= Uw)).map((ww => ({
-            ...ww,
-            yt: ww.yt - Pw
-          })));
-          return {
-            ...ww,
-            moments: Fw
-          }
-        }(ww, Pw.start, Pw.end)), Pw.found);
-        this.shown = {
-          replayId: ww,
-          scan: Pw,
-          crops: Uw,
-          moments: Dw,
-          openedMark: Fw
-        }, this.changed()
-      }
-      changed() {
-        this.listeners.forEach((ww => {
-          ww()
-        }))
-      }
-    }((async function(ww, Pw) {
-      var Fw;
-      if (ww.byteLength > (null !== (Fw = (0, uw.b)().maxBytes) && void 0 !== Fw ? Fw : 1 / 0)) return null;
-      const Dw = ww.slice(),
-        jw = await Uw.e(307).then((() => Uw(45689)));
-      if (Pw.aborted) return null;
-      const pw = new jw.default;
-      return new Promise(((ww, Uw) => {
-        Pw.addEventListener("abort", (() => {
-          pw.terminate(), ww(null)
-        })), pw.onmessage = Pw => {
-          pw.terminate(), ww(Pw.data)
-        }, pw.onerror = ww => {
-          pw.terminate(), Uw(new Error(`Reading the replay's moments failed: ${ww.message}`))
-        }, pw.postMessage(Dw, [Dw.buffer])
-      }))
-    }), (() => {
-      var ww, Pw;
-      return null !== (ww = null === (Pw = Dw.gameBridge.latest("replay")) || void 0 === Pw ? void 0 : Pw.id) && void 0 !== ww ? ww : null
-    }), (() => {
-      var ww, Pw;
-      return null !== (ww = null === (Pw = Dw.gameBridge.latest("replayEdits")) || void 0 === Pw ? void 0 : Pw.playbackMark) && void 0 !== ww ? ww : null
-    }));
-
-    function tw(ww, Pw) {
-      return Kw.open(ww, (() => (0, uw.b)().open(ww, Pw)))
-    }
-
-    function ew(ww, Pw, Uw) {
-      Kw.noteCrop(ww, Pw, Uw)
-    }
-
-    function Qw(ww) {
-      const [, Pw] = (0, Fw.useReducer)((ww => ww + 1), 0);
-      (0, Fw.useEffect)((() => (Pw(), Kw.subscribe(Pw))), []), (0, Fw.useEffect)((() => {
-        Kw.noteReplayId(ww)
-      }), [ww]);
-      const Uw = Kw.momentsFor(ww),
-        Dw = Kw.openedMarkFor(ww),
-        uw = Kw.scopeFor(ww),
-        jw = null === Uw || null === Uw.me ? "all" : null !== uw && void 0 !== uw ? uw : Uw.ownRecording ? "me" : "all",
-        Lw = (0, Fw.useMemo)((() => null === Uw ? [] : function(ww, Pw) {
-          const Uw = new ow(ww, null === ww.me ? "all" : Pw);
-          return ww.moments.filter((ww => Uw.shows(ww))).map((ww => Uw.marker(ww)))
-        }(Uw, jw)), [Uw, jw]),
-        tw = (0, Fw.useCallback)((Pw => {
-          null !== ww && Kw.chooseScope(ww, Pw)
-        }), [ww]);
-      return (0, Fw.useMemo)((() => {
-        if (null === Uw || 0 === Uw.moments.length) return null;
-        const ww = null === Uw.me ? null : Uw.ownRecording ? "Me" : Uw.names.get(Uw.me) || pw,
-          Pw = Uw.ownRecording ? null : Dw;
-        return {
-          markers: Lw,
-          followed: ww,
-          scope: jw,
-          onScopeChange: tw,
-          gameMark: Pw
-        }
-      }), [Uw, Lw, tw, Dw, jw])
-    }
-  },
-  39027: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => uw
-    });
-    var Fw = Uw(2683),
-      Dw = Uw(6568);
-
-    function uw() {
-      const ww = (0, Dw.h)(),
-        Pw = (0, Fw.h)("replay", (ww => null !== ww));
-      return ww || Pw
-    }
-  },
-  39034: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => hw,
-      e: () => Ew,
-      f: () => Zw
-    });
-    var Fw = Uw(2629),
-      Dw = Uw(2654),
-      uw = Uw(12444),
-      jw = Uw(12450),
-      pw = Uw(6568),
-      ow = Uw(39042),
-      Lw = Uw(39055),
-      Kw = Uw(39064),
-      tw = Uw(2162);
-    let ew = !1;
-    const Qw = new Set;
-
-    function hw(ww) {
-      return Qw.has(ww)
-    }
-    async function Ew(ww) {
-      await nw(await (0, uw.c)(ww))
-    }
-    async function Zw(ww, Pw) {
-      if (!ew && gw(ww)) {
-        ew = !0;
-        try {
-          if (!await (0, Lw.c)() || !gw(ww)) return;
-          const Fw = await (0, uw.c)(ww).catch((Pw => {
-            var Uw;
-            Pw instanceof Error && Pw.message === jw.d.matchNotKept.text && (Qw.add(ww), (null === (Uw = Dw.b.values.matchReplay) || void 0 === Uw ? void 0 : Uw.key) === ww && Dw.b.apply({
-              matchReplay: null
-            }));
-            throw Pw
-          }));
-          if (!gw(ww)) return;
-          (0, tw.i)();
-          const {
-            pathname: pw,
-            search: ow
-          } = window.location;
-          pw.startsWith("/play/") && (0, Kw.g)(pw + ow);
-          try {
-            await nw({
-              bytes: Fw.bytes,
-              source: {
-                ...Fw.source,
-                followEntityId: Pw
-              }
-            })
-          } catch (Uw) {
-            throw Ww() && (0, Kw.g)("/"), Uw
-          }
-        } finally {
-          ew = !1
-        }
-      }
-    }
-
-    function gw(ww) {
-      var Pw;
-      return (null === (Pw = Dw.b.values.matchReplay) || void 0 === Pw ? void 0 : Pw.key) === ww && Ww() && !(0, pw.e)()
-    }
-
-    function Ww() {
-      const {
-        websocketUrl: ww,
-        replay: Pw
-      } = Fw.gameBridge.latest("connectedGame");
-      return null !== ww && !Pw
-    }
-    async function nw(ww) {
-      (0, pw.g)(!0), await (0, ow.h)(ww.bytes, ww.source), Fw.gameBridge.send("setReplayPlaying", !0)
-    }
-  },
-  7903: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => ew
-    });
-    var Fw = Uw(1390),
-      Dw = Uw.n(Fw),
-      uw = Uw(1853),
-      jw = Uw(1951),
-      pw = Uw(5190),
-      ow = Uw(868),
-      Lw = Uw(5130),
-      Kw = Uw(6469),
-      tw = Uw(1428);
-
-    function ew(ww) {
+    function gO(OO) {
       let {
-        game: Pw
-      } = ww;
-      const Uw = (0, ow.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        Fw = (0, Lw.h)(Pw, Uw),
-        ew = (0, pw.h)(Fw),
-        Qw = void 0 !== ew.blurhash;
-      return (0, tw.jsxs)("div", {
+        game: DO
+      } = OO;
+      const MO = (0, kO.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        TO = (0, aO.f)(DO, MO),
+        gO = (0, uO.h)(TO),
+        zO = void 0 !== gO.blurhash;
+      return (0, LO.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [ew.isLoading && !Qw && (0, tw.jsx)(jw.d, {
+        children: [gO.isLoading && !zO && (0, LO.jsx)(IO.c, {
           loaderType: "Secondary"
-        }), !ew.failed && (null !== ew.src || Qw) && (0, tw.jsx)("div", {
-          className: Dw()("SchematicImage", Kw.g, {
-            SchematicImageFadeIn: ew.fadeIn && !Qw
+        }), !gO.failed && (null !== gO.src || zO) && (0, LO.jsx)("div", {
+          className: SO()("SchematicImage", QO.i, {
+            SchematicImageFadeIn: gO.fadeIn && !zO
           }),
-          style: (0, Kw.f)(ew),
-          children: (0, tw.jsx)(Kw.e, {
-            image: ew
+          style: (0, QO.e)(gO),
+          children: (0, LO.jsx)(QO.d, {
+            image: gO
           })
-        }), ew.failed && (0, tw.jsx)("div", {
+        }), gO.failed && (0, LO.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, tw.jsx)(uw.b, {
+          children: (0, LO.jsx)(HO.b, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  38667: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => uw
+  9514: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      default: () => qO
     });
-    var Fw = Uw(6987),
-      Dw = Uw(6968);
+    MO(7846);
+    var TO = MO(63),
+      SO = MO(1348),
+      HO = MO.n(SO),
+      IO = MO(383),
+      uO = MO(1309),
+      kO = MO(372),
+      aO = MO(1301),
+      QO = MO(1489),
+      LO = MO(1989),
+      gO = MO(6529),
+      zO = MO(1410),
+      EO = MO(7848),
+      PO = MO(4848),
+      xO = MO(1940),
+      XO = MO(7018),
+      pO = MO(7851),
+      wO = MO(1951),
+      CO = MO(2005),
+      ZO = MO(7012),
+      KO = MO(4432),
+      UO = MO(7853),
+      sO = MO(9380),
+      AO = MO(2028),
+      RO = MO(1386);
+    const jO = [{
+        scope: "customGames",
+        title: "studio:leaderboardCustomGames"
+      }, {
+        scope: "allGames",
+        title: "studio:leaderboardAllGames"
+      }, {
+        scope: "dormantGames",
+        title: "studio:leaderboardDormantGames"
+      }],
+      eO = 25,
+      yO = "scope",
+      iO = "category",
+      YO = "customGames";
+    const WO = 7,
+      fO = {
+        playsPerDay: null,
+        avgPlaytimeMinutes: null,
+        retention: null
+      };
 
-    function uw(ww) {
+    function NO(OO) {
       let {
-        children: Pw,
-        showing: Uw,
-        globallyUniqueKey: uw,
-        alwaysMountChildren: jw = !1,
-        doGameplayStartStopOnShow: pw = !0,
-        keepsMovement: ow = !1
-      } = ww;
-      return (0, Dw.d)(!0, Uw, uw, ow), (0, Fw.e)(pw, Uw), Uw || jw ? Pw : null
-    }
-  },
-  12444: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => Ew,
-      e: () => hw,
-      g: () => Qw,
-      k: () => ew
-    });
-    const Fw = {
-      reason: "matchNotKept"
-    };
-    const Dw = "replays/m/",
-      uw = "A-Za-z0-9_",
-      jw = new RegExp(`^${Dw.replace(/\//g,"\\/")}\\d{8}\\/[${uw}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
-    var pw = Uw(776),
-      ow = Uw(1998),
-      Lw = Uw(142),
-      Kw = Uw(1462),
-      tw = Uw(12450);
-
-    function ew() {
-      const ww = Lw.currentUrl.getSearchParam(Lw.MATCH_REPLAY_PARAM);
-      return null === ww ? null : (Lw.currentUrl.removeSearchParam(Lw.MATCH_REPLAY_PARAM), function(ww) {
-        return "string" === typeof ww && jw.test(ww)
-      }(ww) ? ww : null)
+        position: DO
+      } = OO;
+      const MO = sO.b[DO];
+      return (0, RO.jsxs)("td", {
+        className: HO()("StudioLeaderboardPosition", {
+          StudioLeaderboardTopPosition: void 0 !== MO,
+          [`StudioLeaderboardTopPosition${DO}`]: void 0 !== MO
+        }),
+        children: [void 0 !== MO && (0, RO.jsx)("img", {
+          className: "StudioLeaderboardPositionItem",
+          src: MO,
+          alt: ""
+        }), DO]
+      })
     }
 
-    function Qw() {
-      return Lw.currentUrl.getSearchParam(Lw.MATCH_REPLAY_PARAM)
+    function lO(OO) {
+      let {
+        discoverability: DO
+      } = OO;
+      const {
+        playsPerDay: MO,
+        avgPlaytimeMinutes: SO,
+        retention: HO
+      } = null === DO ? fO : (0, gO.j)(DO);
+      return (0, RO.jsxs)(TO.Fragment, {
+        children: [(0, RO.jsx)("td", {
+          children: null !== MO ? (0, gO.d)(MO) : "-"
+        }), (0, RO.jsx)("td", {
+          children: null !== SO ? (0, gO.f)(SO) : "-"
+        }), (0, RO.jsx)("td", {
+          children: null !== HO ? (0, gO.h)(HO) : "-"
+        })]
+      })
     }
 
-    function hw(ww) {
-      let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Qw();
-      if (null === Pw) return ww;
-      const Uw = new URL(ww, window.location.origin);
-      return Uw.searchParams.set(Lw.MATCH_REPLAY_PARAM, Pw), Uw.pathname + Uw.search + Uw.hash
+    function dO(OO) {
+      let {
+        discoverability: DO
+      } = OO;
+      return (0, RO.jsx)("td", {
+        className: "StudioLeaderboardEngagementScore",
+        children: void 0 !== (null === DO || void 0 === DO ? void 0 : DO.engagementScore) ? (0, kO.M)(Math.round(DO.engagementScore)) : "-"
+      })
     }
-    async function Ew(ww) {
-      (0, tw.j)(tw.d.matchDownloading);
-      try {
-        return {
-          bytes: await ow.e.getMatchReplay(await Kw.userContextManager.getCurrentUserContext(), ww),
-          source: {
-            fileName: ww.slice(ww.lastIndexOf("/") + 1)
+
+    function qO() {
+      var OO, DO;
+      const {
+        t: MO
+      } = (0, QO.E)(), SO = (0, CO.useNavigatePreserveSearch)(), {
+        userContext: HO,
+        isUserContextUpdating: sO
+      } = (0, zO.d)(), fO = (0, KO.j)(), [qO, hO] = (0, ZO.j)(), rO = (cO = qO.get(yO), jO.some((OO => OO.scope === cO)) ? cO : YO);
+      var cO;
+      const JO = function(OO) {
+          return IO.jb.includes(OO) ? OO : null
+        }(qO.get(iO)),
+        BO = (0, ZO.d)(qO.get(ZO.b)),
+        [mO, FO] = (0, TO.useState)(null),
+        [tO, oO] = (0, TO.useState)(!1);
+
+      function vO(OO) {
+        hO((DO => {
+          (0, ZO.g)(DO, yO, OO.scope === YO ? null : OO.scope), (0, ZO.g)(DO, iO, OO.category), (0, ZO.i)(DO, OO.page)
+        }))
+      }
+      const VO = !sO && HO.playerHasRank("developer"),
+        bO = VO && "allGames" === rO,
+        GO = VO && "dormantGames" === rO;
+      (0, TO.useEffect)((() => {
+        if (sO) return;
+        let OO = !1;
+        return FO(null), oO(!1), LO.d.getPublishedGamePreviews(HO, {
+          searchQuery: null,
+          pageNumber: BO,
+          pageSize: eO,
+          onlyFavouriteGames: !1,
+          onlyOwnedGames: !1,
+          onlyApprovedGames: !1,
+          schematicIdsToExclude: [],
+          gameCategories: null !== JO ? [JO] : [],
+          upAndComing: !1,
+          dormantGames: GO,
+          sortByEngagementScore: !0,
+          firstPartyGameNames: bO ? aO.d : void 0,
+          includeOwners: !0
+        }).then((DO => {
+          OO || FO(DO)
+        })).catch((DO => {
+          console.error("Failed to load the studio leaderboard", DO), OO || oO(!0)
+        })), () => {
+          OO = !0
+        }
+      }), [sO, bO, GO, JO, BO, HO]);
+      const nO = null !== (OO = null === mO || void 0 === mO ? void 0 : mO.results) && void 0 !== OO ? OO : null,
+        OD = function(OO, DO, MO) {
+          const [SO, HO] = (0, TO.useState)({}), IO = MO ? (null !== OO && void 0 !== OO ? OO : []).flatMap((OO => "firstPartyGame" === OO.type ? [(0, uO.i)(OO.gameNameWithVariation, !0)] : [])).join(",") : "", kO = (0, TO.useMemo)((() => "" === IO ? [] : IO.split(",")), [IO]);
+          return (0, TO.useEffect)((() => {
+            if (0 === kO.length) return void HO({});
+            let OO = !1;
+            return LO.d.getGamesByAnalyticsIds(DO, kO).then((DO => {
+              OO || HO(DO)
+            })).catch((OO => {
+              console.error("Failed to load first party discoverability for the studio leaderboard", OO)
+            })), () => {
+              OO = !0
+            }
+          }), [kO, DO]), SO
+        }(nO, HO, VO),
+        DD = null !== nO ? function(OO, DO, MO, TO, SO) {
+          return OO.map(((OO, HO) => {
+            var IO;
+            const kO = TO + HO + 1;
+            if ("customGame" === OO.type) {
+              const DO = OO.preview;
+              return {
+                key: DO.schematicId,
+                position: kO,
+                thumbnail: (0, RO.jsx)(EO.e, {
+                  game: DO
+                }),
+                name: DO.name,
+                owner: OO.owner,
+                category: DO.gameCategory,
+                ccu: DO.ccu,
+                favourites: DO.favourites,
+                discoverability: (0, gO.m)(DO) ? DO : null,
+                url: (0, AO.r)((0, uO.e)(DO.schematicId))
+              }
+            }
+            const aO = OO.gameNameWithVariation,
+              QO = (0, uO.i)(aO, !0);
+            return {
+              key: aO,
+              position: kO,
+              thumbnail: (0, RO.jsx)(UO.e, {
+                game: aO
+              }),
+              name: (0, AO.q)(aO, SO),
+              owner: null,
+              category: (0, AO.g)(aO),
+              ccu: (0, KO.c)(aO, DO),
+              favourites: null,
+              discoverability: null !== (IO = MO[QO]) && void 0 !== IO ? IO : null,
+              url: (0, AO.r)(QO)
+            }
+          }))
+        }(nO, fO, OD, (BO - 1) * eO, MO) : [],
+        MD = !tO && null === mO,
+        TD = !MD && !tO && 0 === DD.length,
+        SD = null !== (DO = null === mO || void 0 === mO ? void 0 : mO.totalPages) && void 0 !== DO ? DO : 1;
+      return (0, RO.jsxs)("div", {
+        className: "StudioPage StudioLeaderboard",
+        children: [(0, RO.jsx)("div", {
+          className: "StudioPageHeader",
+          children: (0, RO.jsx)("h1", {
+            className: "StudioPageTitle",
+            children: MO("studio:leaderboard")
+          })
+        }), (0, RO.jsxs)("div", {
+          className: "StudioLeaderboardBanner",
+          children: [!GO && (0, RO.jsx)("div", {
+            children: MO("studio:leaderboardBanner")
+          }), GO && (0, RO.jsx)("div", {
+            children: MO("studio:leaderboardDormantBanner")
+          }), (0, RO.jsx)("div", {
+            children: MO("studio:leaderboardMetricsBanner", {
+              days: WO
+            })
+          })]
+        }), VO && (0, RO.jsx)("div", {
+          className: "StudioLeaderboardScopes",
+          children: jO.map((OO => (0, RO.jsx)(xO.X, {
+            active: rO === OO.scope,
+            onClick: () => {
+              vO({
+                scope: OO.scope,
+                category: JO,
+                page: 1
+              })
+            },
+            children: MO(OO.title)
+          }, OO.scope)))
+        }), (0, RO.jsxs)("div", {
+          className: "StudioLeaderboardCategories",
+          children: [(0, RO.jsx)(xO.X, {
+            active: null === JO,
+            onClick: () => {
+              vO({
+                scope: rO,
+                category: null,
+                page: 1
+              })
+            },
+            children: MO("studio:leaderboardAllCategories")
+          }), IO.jb.map((OO => (0, RO.jsx)(xO.X, {
+            active: JO === OO,
+            onClick: () => {
+              vO({
+                scope: rO,
+                category: OO,
+                page: 1
+              })
+            },
+            children: (0, IO.zb)(OO)
+          }, OO)))]
+        }), MD && (0, RO.jsx)("div", {
+          className: "StudioPageLoader AnimFadeIn",
+          children: (0, RO.jsx)(wO.c, {})
+        }), tO && (0, RO.jsx)("div", {
+          className: "StudioPageMessage AnimFadeIn",
+          children: MO("studio:failedToLoadLeaderboard")
+        }), TD && (0, RO.jsx)("div", {
+          className: "StudioPageMessage AnimFadeIn",
+          children: MO("studio:leaderboardEmpty")
+        }), !MD && !tO && !TD && (0, RO.jsx)("div", {
+          className: "StudioLeaderboardTableScroll AnimFadeIn",
+          children: (0, RO.jsx)(pO.b, {
+            className: "StudioTable",
+            columns: [{
+              key: "position",
+              header: "#"
+            }, {
+              key: "game",
+              header: MO("general:game")
+            }, {
+              key: "owner",
+              header: MO("general:owner")
+            }, ...null === JO ? [{
+              key: "category",
+              header: MO("general:category")
+            }] : [], ...VO ? [{
+              key: "engagementScore",
+              header: "engagementScore"
+            }] : [], {
+              key: "playsPerDay",
+              header: MO("studio:leaderboardPlaysPerDay")
+            }, {
+              key: "sessionLength",
+              header: MO("studio:leaderboardSessionLength")
+            }, {
+              key: "retention",
+              header: MO("studio:leaderboardSessionsPerPlayer")
+            }, ...GO ? [] : [{
+              key: "ccu",
+              header: MO("studio:metricCcu")
+            }], {
+              key: "favourites",
+              header: MO("general:favourites")
+            }],
+            rows: DD,
+            getRowKey: OO => OO.key,
+            renderRow: OO => (0, RO.jsxs)("tr", {
+              onClick: () => {
+                SO(OO.url)
+              },
+              children: [(0, RO.jsx)(NO, {
+                position: OO.position
+              }), (0, RO.jsx)("td", {
+                children: (0, RO.jsx)(UO.i, {
+                  thumbnail: OO.thumbnail,
+                  name: OO.name
+                })
+              }), (0, RO.jsxs)("td", {
+                className: "StudioLeaderboardOwner",
+                children: [null === OO.owner && "-", null !== OO.owner && (0, RO.jsx)(PO.h, {
+                  playerSocialPreview: OO.owner,
+                  showLocation: !1,
+                  opensProfileCard: !1
+                })]
+              }), null === JO && (0, RO.jsx)("td", {
+                children: (0, IO.zb)(OO.category)
+              }), VO && (0, RO.jsx)(dO, {
+                discoverability: OO.discoverability
+              }), (0, RO.jsx)(lO, {
+                discoverability: OO.discoverability
+              }), !GO && (0, RO.jsx)("td", {
+                children: null !== OO.ccu ? (0, kO.M)(OO.ccu) : "-"
+              }), (0, RO.jsx)("td", {
+                children: null !== OO.favourites ? (0, kO.M)(OO.favourites) : "-"
+              })]
+            })
+          })
+        }), !tO && (0, RO.jsx)(XO.b, {
+          className: "AnimFadeIn",
+          page: BO,
+          totalPages: SD,
+          onSetPage: OO => {
+            vO({
+              scope: rO,
+              category: JO,
+              page: OO
+            })
           }
-        }
-      } catch (Uw) {
-        const ww = Uw instanceof pw.d && 435 === Uw.httpCode && ("object" === typeof(Pw = Uw.responseBody) && null !== Pw && Pw.reason === Fw.reason) ? tw.d.matchNotKept : tw.d.matchDownloadFailed;
-        throw new Error(ww.text, {
-          cause: Uw
-        })
-      } finally {
-        (0, tw.g)(tw.d.matchDownloading)
-      }
-      var Pw
+        })]
+      })
     }
   },
-  12235: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      b: () => ow
+  7853: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => IO,
+      i: () => HO
     });
-    var Fw = Uw(18),
-      Dw = Uw(3018),
-      uw = Uw(1813),
-      jw = Uw(1869),
-      pw = Uw(6648);
-    const ow = async () => {
-      if ((0, jw.j)()) {
-        if (!0 !== await uw.NotificationProvider.showPromptPopup({
-            title: "controller:menusLeaveGameTitle",
-            confirmText: "controller:menusLeaveGameLeave",
-            cancelText: "controller:menusLeaveGameStay",
-            destructive: !0
-          }).getResult() || "inGame" !== Fw.d.get("gameState")) return
-      }
-      const ww = await (0, pw.d)();
-      "stay" !== ww && "inGame" === Fw.d.get("gameState") && ("save" === ww && (0, pw.h)(), (0, Dw.g)())
-    }
-  },
-  39064: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      b: () => pw,
-      e: () => uw,
-      g: () => Dw
-    });
-    let Fw = "/";
+    var TO = MO(2028),
+      SO = MO(1386);
 
-    function Dw(ww) {
-      Fw = ww
+    function HO(OO) {
+      let {
+        thumbnail: DO,
+        name: MO
+      } = OO;
+      return (0, SO.jsxs)("div", {
+        className: "StudioTableGameCell",
+        children: [(0, SO.jsx)("div", {
+          className: "StudioTableThumbnail",
+          children: DO
+        }), (0, SO.jsx)("span", {
+          className: "StudioTableGameName",
+          children: MO
+        })]
+      })
     }
 
-    function uw() {
-      return Fw
-    }
-    let jw = !1;
-    async function pw(ww, Pw) {
-      if (!jw) {
-        jw = !0;
-        try {
-          const [{
-            reloadBloxd: Fw
-          }, {
-            NotificationProvider: Dw
-          }] = await Promise.all([Promise.resolve().then((() => Uw(2360))), Promise.resolve().then((() => Uw(1813)))]);
-          if (!ww || !0 === await Dw.showPromptPopup({
-              title: "Unsaved changes",
-              subtitle: "Exit and lose your unsaved changes?",
-              confirmText: "Exit",
-              destructive: !0,
-              cancelText: "Cancel",
-              unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void Fw(Pw)
-        } catch (Fw) {
-          console.error("Leaving the replay failed", Fw)
-        }
-        jw = !1
-      }
+    function IO(OO) {
+      let {
+        game: DO
+      } = OO;
+      return (0, SO.jsx)("img", {
+        className: "StudioTableThumbnailImage",
+        src: (0, TO.n)(DO),
+        alt: ""
+      })
     }
   },
-  39059: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      b: () => uw,
-      d: () => jw
+  9380: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => TO
     });
-    var Fw = Uw(2629),
-      Dw = Uw(1813);
-    async function uw(ww) {
-      return !0 === await Dw.NotificationProvider.showPromptPopup({
-        title: ww,
-        confirmText: "general:yes",
-        cancelText: "general:no"
-      }).getResult()
+    const TO = {
+      1: MO(9385),
+      2: MO(9387),
+      3: MO(9395)
     }
-    async function jw(ww) {
-      return null === Fw.gameBridge.latest("connectedGame").websocketUrl || uw(ww)
+  },
+  7851: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => uO
+    });
+    var TO = MO(63),
+      SO = MO(1348),
+      HO = MO.n(SO),
+      IO = MO(1386);
+
+    function uO(OO) {
+      let {
+        columns: DO,
+        rows: MO,
+        getRowKey: SO,
+        renderRow: uO,
+        className: kO
+      } = OO;
+      return (0, IO.jsxs)("table", {
+        className: HO()("Table", kO),
+        children: [(0, IO.jsx)("thead", {
+          children: (0, IO.jsx)("tr", {
+            children: DO.map((OO => (0, IO.jsx)("th", {
+              children: OO.header
+            }, OO.key)))
+          })
+        }), (0, IO.jsx)("tbody", {
+          children: MO.map(((OO, DO) => (0, IO.jsx)(TO.Fragment, {
+            children: uO(OO, DO)
+          }, SO(OO))))
+        })]
+      })
     }
+  },
+  7846: () => {},
+  9385: OO => {
+    OO.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGVJREFUGJVjYKAZ4LF0YGBgYPiPhrErsn9/8v/Tv5//P/37+b/9+5NYFaMowqaYCaby2Z4fDAwMDAwO684xOKw7hyLGwMDAwIhmKlxSyoWD4aCgOVwNskK4YgYGBhRFuAB2HxMLAPX+QYFf3uJZAAAAAElFTkSuQmCC"
+  },
+  9387: OO => {
+    OO.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAKhJREFUOI1jYBhxgJGQAntrHgYGBgaGg0e//EcWDw0NZWRgYGBYvXo1inom6rkNAjBciMtFv18bQhhCEBexMqtgdSlNXYjXRbgAzKUws6juQhZ0AUIu+7HWA6+BtA9DuAthLtr/GatG3rA7WM2iXRiG+AkwMjAwMLCKnsfqUnQX2WhxMjIwMDAcufYdRZz2OSXET4CBgYGBYc2mDyjpEpeL0AHVXTgCAQAJXjDPnoKDuAAAAABJRU5ErkJggg=="
+  },
+  9395: OO => {
+    OO.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAK9JREFUOI3l0zEKwjAYhuE3QY+hWEWQ4lwovYE4WY+pDg7iBURwlrYgWtGD1EGCtk3aJZn6jV9+fh5CAp2LaBuY+zMArklW/PfreCUANttdaV7as31TE5pEyf0BwNQbAdCXUit1KmwUmaKkapd1Ya9atMn2h2PjQvdClVv+BCBNM+15vFxoe3fCKAwEgD8ZF/C7S5PIGw4EQP56uxXWfkoUBgCczpfSuzSJqrEu7GA+v28v0x7vVwcAAAAASUVORK5CYII="
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

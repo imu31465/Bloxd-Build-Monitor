@@ -1,688 +1,675 @@
 export const id = 151;
 export const ids = [151];
 export const modules = {
-  41822: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => gw
+  9858: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      default: () => JO
     });
-    var Fw = Uw(1597),
-      Dw = Uw(76),
-      uw = Uw(97),
-      jw = Uw(1527),
-      pw = Uw(1390),
-      ow = Uw.n(pw),
-      Lw = Uw(2360),
-      Kw = Uw(1853),
-      tw = Uw(1612),
-      ew = Uw(1972),
-      Qw = Uw(2274),
-      hw = Uw(1966),
-      Ew = Uw(1428);
-    const Zw = 14;
+    var TO = MO(63),
+      SO = MO(2685),
+      HO = MO(9867),
+      IO = MO(9873),
+      uO = MO(9876),
+      kO = MO(9883),
+      aO = MO(9827),
+      QO = MO(1489),
+      LO = MO(1844),
+      gO = MO(1951),
+      zO = MO(9899),
+      EO = MO(1940),
+      PO = MO(9835),
+      xO = MO(1410),
+      XO = MO(9909),
+      pO = MO(4203),
+      wO = MO(9918),
+      CO = MO(9925),
+      ZO = MO(4792),
+      KO = MO(1348),
+      UO = MO.n(KO),
+      sO = MO(2712),
+      AO = MO(4937),
+      RO = MO(4970),
+      jO = MO(5216),
+      eO = MO(1386);
 
-    function gw(ww) {
+    function yO(OO) {
+      var DO, MO, SO;
       let {
-        className: Pw,
-        triggerElementRef: Uw,
-        options: pw
-      } = ww;
-      const {
-        t: gw
-      } = (0, jw.F)(), [Ww, nw] = (0, Dw.useState)(!1), [sw, aw] = (0, Dw.useState)({
-        x: 0,
-        y: 0
-      }), Aw = (0, Dw.useRef)(null);
-      (0, Dw.useEffect)((() => {
-        let ww = null;
-        const Pw = Pw => {
-            ww = {
-              x: Pw.clientX,
-              y: Pw.clientY
-            }
+        plans: HO,
+        loadingLevels: IO = sO.j,
+        actionLabel: uO,
+        busy: kO,
+        notice: aO,
+        analyticsClick: QO,
+        quiet: LO = !1,
+        startOnLargest: gO = !1,
+        onChoose: zO
+      } = OO;
+      const PO = LO ? EO.f : EO.m,
+        [xO, XO] = (0, TO.useState)(null),
+        pO = null !== (DO = null !== (MO = null === HO || void 0 === HO ? void 0 : HO.find((OO => OO.cores === xO))) && void 0 !== MO ? MO : gO ? null === HO || void 0 === HO ? void 0 : HO.at(-1) : null === HO || void 0 === HO ? void 0 : HO[0]) && void 0 !== DO ? DO : null,
+        wO = null === pO ? "\u2026" : (0, AO.e)(pO.pkg),
+        CO = null !== (SO = null === HO || void 0 === HO ? void 0 : HO.map((OO => ({
+          cores: OO.cores,
+          price: (0, AO.e)(OO.pkg)
+        })))) && void 0 !== SO ? SO : IO.map((OO => ({
+          cores: OO,
+          price: null
+        })));
+      return (0, eO.jsxs)(eO.Fragment, {
+        children: [(0, eO.jsx)("div", {
+          className: "MemberCorePlans",
+          children: CO.map((OO => {
+            let {
+              cores: DO,
+              price: MO
+            } = OO;
+            return (0, eO.jsx)(iO, {
+              cores: DO,
+              price: MO,
+              picked: DO === (null === pO || void 0 === pO ? void 0 : pO.cores),
+              disabled: null === HO || kO,
+              onPick: XO
+            }, DO)
+          }))
+        }), (0, eO.jsx)(PO, {
+          className: "MemberCoresButton MemberCorePlanAction",
+          disabled: null === pO,
+          loading: kO,
+          onClick: () => {
+            zO(pO)
           },
-          Fw = Pw => {
-            if (null === ww || !(0, hw.e)(ww, Pw)) return;
-            ww = null;
-            const Uw = Zw * (0, Lw.getRemInPx)();
-            aw({
-              x: Math.min(Pw.clientX, window.innerWidth - Uw - 5),
-              y: Pw.clientY
-            }), nw((ww => !ww))
-          },
-          Dw = ww => {
-            var Pw;
-            null !== (Pw = Aw.current) && void 0 !== Pw && Pw.contains(ww.relatedTarget) || nw(!1)
-          },
-          uw = Uw.current;
-        return uw.addEventListener("pointerdown", Pw), uw.addEventListener("pointerup", Fw), uw.addEventListener("mouseleave", Dw), () => {
-          uw.removeEventListener("pointerdown", Pw), uw.removeEventListener("pointerup", Fw), uw.removeEventListener("mouseleave", Dw)
-        }
-      }), [Uw]), (0, Dw.useEffect)((() => {
-        if (Ww) return (0, Qw.d)("pointerdown", (ww => {
-          !Aw.current || Aw.current.contains(ww.target) || Uw.current.contains(ww.target) || nw(!1)
-        }))
-      }), [Ww, Uw]), (0, Dw.useLayoutEffect)((() => {
-        if (!Ww || !Aw.current) return;
-        const ww = Aw.current.getBoundingClientRect().height,
-          Pw = Math.max(5, window.innerHeight - ww - 5);
-        sw.y > Pw && aw({
-          x: sw.x,
-          y: Pw
-        })
-      }), [Ww, sw]), (0, tw.r)("popup", Aw, (() => {
-        nw(!1)
-      }), Ww);
-      const lw = pw.filter((ww => !1 !== ww.show));
-      return Ww && 0 !== lw.length ? (0, uw.createPortal)((0, Ew.jsx)(Fw.d, {
-        level: 3,
-        surface: "raised",
-        ref: Aw,
-        className: ow()("FloatingActions", {
-          [Pw]: Pw
-        }),
-        style: {
-          width: `${Zw}rem`,
-          top: sw.y,
-          left: sw.x
-        },
-        children: lw.map((ww => {
-          let {
-            icon: Pw,
-            text: Uw,
-            onPointerDown: Fw,
-            analyticsClick: Dw
-          } = ww;
-          return (0, Ew.jsxs)("div", {
-            className: "FloatingAction",
-            "data-pad-focusable": !0,
-            onPointerUp: ww => {
-              void 0 !== Dw && (0, ew.reportAnalyticsClick)(Dw), Fw(ww), nw(!1), ww.stopPropagation()
-            },
-            children: [(0, Ew.jsx)(Kw.b, {
-              name: Pw
-            }), (0, Ew.jsx)("div", {
-              children: gw(Uw)
-            })]
-          }, Uw)
-        }))
-      }), function() {
-        var ww;
-        return null !== (ww = document.querySelector(".WholeAppWrapperInner")) && void 0 !== ww ? ww : document.body
-      }()) : null
-    }
-  },
-  41824: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => tw
-    });
-    var Fw = Uw(2654),
-      Dw = Uw(4341),
-      uw = Uw(41830),
-      jw = Uw(41836);
-    const pw = {
-      kick: "lobbyManageEntry:kicked",
-      ban: "lobbyManageEntry:banned",
-      unban: "lobbyManageEntry:unbanned"
-    };
-
-    function ow(ww, Pw) {
-      return async () => function(ww, Pw, Uw) {
-        return null === Pw ? {
-          message: {
-            key: "lobbyManageEntry:noAnswer"
-          },
-          next: null
-        } : Pw.ok ? {
-          message: {
-            key: pw[ww.type]
-          },
-          next: Uw
-        } : {
-          message: {
-            fromServer: Pw.message
-          },
-          next: null
-        }
-      }(ww, await (0, uw.g)(ww), Pw())
-    }
-
-    function Lw(ww) {
-      return {
-        kind: "act",
-        icon: "gavel",
-        text: "lobbyManageEntry:ban",
-        destructive: !0,
-        confirm: "lobbyManageEntry:banConfirm",
-        analyticsClick: {
-          id: "lobby_manage.ban",
-          value: "profile_card"
-        },
-        run: ow({
-          type: "ban",
-          name: ww
-        }, (() => function(ww) {
-          return {
-            kind: "act",
-            icon: "user-unlock",
-            text: "lobbyManageEntry:unban",
-            destructive: !1,
-            confirm: null,
-            analyticsClick: {
-              id: "lobby_manage.unban",
-              value: "profile_card"
-            },
-            run: ow({
-              type: "unban",
-              name: ww
-            }, (() => null))
-          }
-        }(ww)))
-      }
-    }
-
-    function Kw(ww, Pw) {
-      if (null === ww) return [];
-      const Uw = [],
-        Fw = function(ww, Pw) {
-          var Uw, Fw;
-          return null !== (Uw = null !== (Fw = ww.here.find((ww => ww.name === Pw))) && void 0 !== Fw ? Fw : ww.away.find((ww => ww.name === Pw))) && void 0 !== Uw ? Uw : null
-        }(ww, Pw);
-      var uw, pw;
-      null !== Fw && void 0 !== Fw && Fw.can.kick && Uw.push((uw = Pw, pw = Fw.can.ban, {
-        kind: "act",
-        icon: "person-falling-burst",
-        text: "lobbyManageEntry:kick",
-        destructive: !1,
-        confirm: null,
-        analyticsClick: {
-          id: "lobby_manage.kick",
-          value: "profile_card"
-        },
-        run: ow({
-          type: "kick",
-          name: uw
-        }, (() => pw ? Lw(uw) : null))
-      })), null !== Fw && void 0 !== Fw && Fw.can.ban && Uw.push(Lw(Pw));
-      const Kw = null !== Fw && (0, jw.h)(Fw).length > 0;
-      let tw = "lobbyManageEntry:manageLobby";
-      return Kw && (tw = "none" === Fw.role ? "lobbyManageEntry:giveRole" : "lobbyManageEntry:changeRole"), Uw.push({
-        kind: "leave",
-        icon: "users-gear",
-        text: tw,
-        destructive: !1,
-        onClick: () => {
-          (0, Dw.h)({
-            page: "players",
-            focusName: Pw,
-            source: Kw ? "profile_card_role" : "profile_card"
+          analyticsClick: QO,
+          children: (0, eO.jsx)(jO.b, {
+            label: uO(wO),
+            price: wO
           })
-        }
-      }), Uw
-    }
-
-    function tw(ww) {
-      var Pw;
-      return Kw(null !== (Pw = Fw.b.get("lobbyManage")) && void 0 !== Pw ? Pw : null, ww)
-    }
-  },
-  41830: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => Kw,
-      g: () => ow
-    });
-    var Fw = Uw(1972),
-      Dw = Uw(2654),
-      uw = Uw(2629);
-    const jw = 1e4;
-    let pw = 0;
-
-    function ow(ww) {
-      const Pw = ++pw;
-      return new Promise((Uw => {
-        const pw = Pw => {
-            ow(), clearTimeout(Lw), !1 === (null === Pw || void 0 === Pw ? void 0 : Pw.ok) && (0, Fw.reportAnalyticsClick)({
-              id: "lobby_manage.refused",
-              value: ww.type
-            }), Uw(Pw)
-          },
-          ow = Dw.b.subscribe("lobbyManage", (ww => {
-            const Uw = function(ww, Pw) {
-              var Uw;
-              return null !== (Uw = null === ww || void 0 === ww ? void 0 : ww.results.find((ww => ww.requestId === Pw))) && void 0 !== Uw ? Uw : null
-            }(ww, Pw);
-            null !== Uw && pw(Uw)
-          })),
-          Lw = setTimeout((() => {
-            pw(null)
-          }), jw);
-        uw.gameBridge.send("lobbyManage", {
-          ...ww,
-          requestId: Pw
-        })
-      }))
-    }
-    const Lw = [{
-      translationKey: "lobbyManageEntry:noAnswer"
-    }];
-    class Kw {
-      constructor(ww) {
-        let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ow;
-        this.onChange = ww, this.sendAction = Pw, this.pending = new Map, this.statuses = new Map
-      }
-      send(ww, Pw, Uw) {
-        var Fw;
-        return this.statuses.delete(Pw), this.pending.set(Pw, (null !== (Fw = this.pending.get(Pw)) && void 0 !== Fw ? Fw : 0) + 1), this.sendAction(ww).then((ww => {
-          var Fw;
-          const Dw = null !== ww && void 0 !== ww ? ww : {
-              requestId: -1,
-              ok: !1,
-              message: Lw
-            },
-            uw = (null !== (Fw = this.pending.get(Pw)) && void 0 !== Fw ? Fw : 1) - 1;
-          uw > 0 ? this.pending.set(Pw, uw) : this.pending.delete(Pw);
-          const jw = !Dw.ok || Dw.message.length > 0 ? Dw.message : null === Uw ? null : [Uw];
-          return null !== jw && this.statuses.set(Pw, {
-            ok: Dw.ok,
-            text: jw,
-            until: Date.now() + 4e3
-          }), this.onChange(), Dw
-        }))
-      }
-      show(ww, Pw) {
-        this.statuses.set(ww, {
-          ...Pw,
-          until: Date.now() + 4e3
-        }), this.onChange()
-      }
-      expire(ww) {
-        for (const [Pw, Uw] of this.statuses) Uw.until <= ww && this.statuses.delete(Pw)
-      }
-      nextDeadline() {
-        let ww = null;
-        for (const Uw of this.statuses.values()) {
-          var Pw;
-          ww = Math.min(null !== (Pw = ww) && void 0 !== Pw ? Pw : 1 / 0, Uw.until)
-        }
-        return ww
-      }
-      statusOf(ww, Pw) {
-        const Uw = this.statuses.get(ww);
-        return !Uw || Uw.until <= Pw ? null : {
-          ok: Uw.ok,
-          text: Uw.text
-        }
-      }
-      isPending(ww) {
-        return this.pending.has(ww)
-      }
-    }
-  },
-  41836: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      b: () => pw,
-      c: () => tw,
-      g: () => Kw,
-      h: () => Lw,
-      j: () => jw,
-      n: () => Fw,
-      p: () => uw
-    });
-    const Fw = 2;
-
-    function Dw(ww, Pw, Uw) {
-      const Fw = ww.filter((ww => ww.name !== Pw)),
-        Dw = Fw.filter((ww => "none" === ww.role)).sort(((ww, Pw) => Pw.at - ww.at)),
-        uw = Fw.filter((ww => "none" !== ww.role)).sort(((ww, Pw) => Uw.indexOf(ww.role) - Uw.indexOf(Pw.role) || Pw.at - ww.at));
-      return [...ww.some((ww => ww.name === Pw)) && null !== Pw ? [Pw] : [], ...[...Dw, ...uw].map((ww => ww.name))]
-    }
-
-    function uw(ww, Pw) {
-      const Uw = ww.banned.map((ww => ww.name)),
-        Fw = new Set(Uw);
-      return {
-        here: Dw(ww.here, Pw, ww.roles.map((ww => ww.role))),
-        away: ww.away.filter((ww => !Fw.has(ww.name))).map((ww => ww.name)),
-        banned: Uw
-      }
-    }
-
-    function jw(ww, Pw, Uw) {
-      const Fw = new Set([...ww.here, ...ww.away, ...ww.banned]),
-        Dw = uw(Pw, Uw),
-        jw = Pw => {
-          const Uw = Dw[Pw].filter((ww => !Fw.has(ww)));
-          for (const ww of Uw) Fw.add(ww);
-          return [...ww[Pw], ...Uw]
-        };
-      return {
-        here: jw("here"),
-        away: jw("away"),
-        banned: jw("banned")
-      }
-    }
-
-    function pw(ww, Pw) {
-      const Uw = ww.here.find((ww => ww.name === Pw));
-      if (Uw) return {
-        section: "here",
-        player: Uw
-      };
-      const Fw = ww.banned.find((ww => ww.name === Pw));
-      if (Fw) return {
-        section: "banned",
-        bannedAt: Fw.at
-      };
-      const Dw = ww.away.find((ww => ww.name === Pw));
-      return Dw ? {
-        section: "away",
-        player: Dw
-      } : {
-        section: "gone"
-      }
-    }
-    const ow = {
-      gamemode: !1,
-      roles: [],
-      fixedRole: null,
-      kick: !1,
-      ban: !1,
-      unban: !1
-    };
-
-    function Lw(ww) {
-      const Pw = ww.can.roles.filter((Pw => "none" !== Pw || "none" !== ww.role));
-      return Pw.some((Pw => Pw !== ww.role)) ? Pw : []
-    }
-
-    function Kw(ww, Pw) {
-      if ("banned" === ww.section) return {
-        ...ow,
-        unban: !0
-      };
-      if ("gone" === ww.section) return ow;
-      const {
-        player: Uw
-      } = ww, Fw = "here" === ww.section, Dw = Lw(Uw), uw = Fw && Pw && null !== Uw.gamemode && Uw.can.gamemode;
-      return {
-        gamemode: uw,
-        roles: Dw,
-        fixedRole: 0 !== Dw.length || "none" === Uw.role && !uw ? null : Uw.role,
-        kick: Fw && Uw.can.kick,
-        ban: Uw.can.ban,
-        unban: !1
-      }
-    }
-
-    function tw(ww, Pw) {
-      return ww.here.filter((ww => ww.name !== Pw && "none" === ww.role && ww.can.kick)).length
-    }
-  },
-  7910: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => pw
-    });
-    var Fw = Uw(76),
-      Dw = Uw(1390),
-      uw = Uw.n(Dw),
-      jw = Uw(1428);
-
-    function pw(ww) {
-      let {
-        columns: Pw,
-        rows: Uw,
-        getRowKey: Dw,
-        renderRow: pw,
-        className: ow
-      } = ww;
-      return (0, jw.jsxs)("table", {
-        className: uw()("Table", ow),
-        children: [(0, jw.jsx)("thead", {
-          children: (0, jw.jsx)("tr", {
-            children: Pw.map((ww => (0, jw.jsx)("th", {
-              children: ww.header
-            }, ww.key)))
-          })
-        }), (0, jw.jsx)("tbody", {
-          children: Uw.map(((ww, Pw) => (0, jw.jsx)(Fw.Fragment, {
-            children: pw(ww, Pw)
-          }, Dw(ww))))
+        }), (0, eO.jsx)(RO.b, {
+          notice: aO,
+          className: "SmallTextBold MemberCorePlansNotice"
         })]
       })
     }
-  },
-  42349: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      b: () => uw
-    });
-    var Fw = Uw(76),
-      Dw = Uw(4325);
-
-    function uw() {
-      const ww = (0, Dw.n)("lobbyLeaderboardInfo");
-      return (0, Fw.useMemo)((() => function(ww) {
-        if (null === ww) return null;
-        const Pw = Object.entries(ww),
-          Uw = Pw.filter((ww => {
-            let [, Pw] = ww;
-            return void 0 !== Pw
-          }));
-        if (Uw.length === Pw.length) return ww;
-        const Fw = Object.fromEntries(Uw),
-          Dw = Object.keys(ww).filter((ww => !Object.hasOwn(Fw, ww)));
-        return console.warn(`lobbyLeaderboardInfo left out its undefined columns: ${Dw.join(", ")}`), Fw
-      }(ww)), [ww])
-    }
-  },
-  45719: (ww, Pw, Uw) => {
-    Uw.r(Pw), Uw.d(Pw, {
-      LegacyLobbyLeaderboard: () => Hw
-    });
-    var Fw = Uw(76),
-      Dw = Uw(42349),
-      uw = Uw(2581),
-      jw = Uw(769),
-      pw = Uw(25),
-      ow = Uw(1390),
-      Lw = Uw.n(ow),
-      Kw = Uw(41822),
-      tw = Uw(4957),
-      ew = Uw(5488),
-      Qw = Uw(4978),
-      hw = Uw(4964),
-      Ew = Uw(6545),
-      Zw = Uw(41824),
-      gw = Uw(18),
-      Ww = Uw(2687),
-      nw = Uw(4290),
-      sw = Uw(448),
-      aw = Uw(7910),
-      Aw = Uw(2683),
-      lw = Uw(127),
-      dw = Uw(1428);
-    const Hw = (0, Fw.memo)((function() {
-      const ww = (0, Dw.b)(),
-        Pw = (0, Aw.i)("players"),
-        Uw = (0, Aw.i)("lobbyLeaderboardRows"),
-        pw = (0, Aw.i)("hiddenPlayerNames"),
-        ow = (0, Fw.useRef)(null),
-        [Lw, Kw] = (0, Fw.useReducer)((ww => ww + 1), 0);
-      return (0, Fw.useEffect)((() => (0, Ww.c)((() => {
-        Kw()
-      }))), []), (0, dw.jsx)("div", {
-        className: "LegacyLobbyLeaderboardContainer Menu",
-        children: (0, dw.jsx)("div", {
-          className: "MenuBody",
-          children: function() {
-            if (!ww) return (0, dw.jsx)(dw.Fragment, {});
-            const Fw = [...Pw.ids],
-              Dw = {},
-              Lw = {};
-            for (const ww of Fw) {
-              var Kw, tw;
-              Dw[ww] = null === (Kw = Uw[ww]) || void 0 === Kw ? void 0 : Kw.colour;
-              const Pw = null === (tw = Uw[ww]) || void 0 === tw ? void 0 : tw.values;
-              Pw && (Lw[ww] = {
-                ...Pw
-              })
-            }
-            const Qw = Object.keys(ww);
-            Qw.sort(((Pw, Uw) => ww[Pw].sortPriority - ww[Uw].sortPriority)), Fw.sort(((Pw, Uw) => {
-              if (!Lw[Pw] || !Lw[Uw]) return 0;
-              for (const Fw of Qw) {
-                const Dw = Lw[Pw][Fw],
-                  uw = Lw[Uw][Fw];
-                let jw = 0;
-                if ("string" == typeof Dw && "string" == typeof uw ? jw = Dw.localeCompare(uw) : "number" == typeof Dw && "number" == typeof uw ? jw = Dw - uw : "number" == typeof Dw && "string" == typeof uw ? jw = 1 : "string" == typeof Dw && "number" == typeof uw && (jw = -1), jw) return jw * ("ascending" === ww[Fw].sortOrder ? 1 : -1)
-              }
-              return 0
-            }));
-            for (const ww of Fw) {
-              var hw, Ew, Zw;
-              const {
-                name: Fw,
-                ranks: Dw,
-                cosmetics: uw
-              } = Pw.byId[ww], pw = [], ow = null !== (hw = null === (Ew = Uw[ww]) || void 0 === Ew || null === (Zw = Ew.tags) || void 0 === Zw ? void 0 : Zw.flatMap((ww => 0 === ww.length ? ww : [...ww, String.fromCharCode(8198)]))) && void 0 !== hw ? hw : [];
-              pw.push(...ow), pw.push(...(0, sw.v)(Dw, Fw, (null === uw || void 0 === uw ? void 0 : uw.nameColour) === jw.d || null === uw || void 0 === uw ? void 0 : uw.nameColour)), Lw[ww] ??= {}, Lw[ww].name = pw
-            }
-
-            function gw(ww, Uw) {
-              if (Lw[ww] && void 0 !== Lw[ww][Uw]) {
-                if ("name" === Uw) {
-                  const {
-                    name: Fw,
-                    cosmetics: Dw
-                  } = Pw.byId[ww];
-                  return (0, dw.jsxs)("div", {
-                    className: "PlayerPfpAndName",
-                    children: [Dw && (0, dw.jsx)(nw.d, {
-                      cosmetics: Dw
-                    }), " ", (0, dw.jsx)(uw.d, {
-                      text: Lw[ww][Uw],
-                      friendBadgeFor: (0, Ww.g)(Fw, pw) ? Fw : void 0
-                    })]
-                  })
-                }
-                return (0, dw.jsx)(uw.d, {
-                  text: Lw[ww][Uw]
-                })
-              }
-              return ""
-            }
-            const Aw = Object.keys(ww).filter((Pw => !0 !== ww[Pw].hidden)).map((Pw => {
-              var Uw;
-              return {
-                key: Pw,
-                header: (0, dw.jsx)("div", {
-                  className: "LobbyLeaderboardHeaderText",
-                  children: (0, dw.jsx)(uw.d, {
-                    text: null !== (Uw = ww[Pw].displayName) && void 0 !== Uw ? Uw : ""
-                  })
-                })
-              }
-            }));
-            return (0, dw.jsx)("div", {
-              ref: ow,
-              className: "LegacyLobbyLeaderboard",
-              children: (0, dw.jsx)(aw.e, {
-                columns: Aw,
-                rows: Fw,
-                getRowKey: ww => ww,
-                renderRow: Uw => {
-                  const Fw = Uw !== Pw.localId;
-                  return (0, dw.jsx)(qw, {
-                    playerId: Uw,
-                    playerName: Pw.byId[Uw].name,
-                    isOtherPlayer: Fw,
-                    opensProfileCard: (0, ew.m)(Fw, Pw.byId[Uw].name, pw),
-                    lobbyLeaderboardInfo: ww,
-                    getPlayerValue: gw,
-                    playerColors: Dw
-                  })
-                }
-              })
-            })
-          }()
+    const iO = (0, TO.memo)((function(OO) {
+      let {
+        cores: DO,
+        price: MO,
+        picked: TO,
+        disabled: SO,
+        onPick: HO
+      } = OO;
+      const {
+        t: IO
+      } = (0, QO.E)(), uO = null === MO ? null : {
+        price: MO,
+        label: IO("store:pricePerMonth", {
+          price: MO
         })
+      };
+      return (0, eO.jsxs)("button", {
+        type: "button",
+        className: UO()("MemberCorePlan", {
+          Selected: TO
+        }),
+        "aria-pressed": TO,
+        "aria-label": null === uO ? (0, sO.q)(DO) : `${(0,sO.q)(DO)}, ${uO.label}`,
+        disabled: SO,
+        onClick: () => {
+          HO(DO)
+        },
+        children: [(0, eO.jsx)(pO.e, {
+          amount: DO,
+          className: "MemberCorePlanCount"
+        }), (0, eO.jsxs)("span", {
+          className: "MemberCorePlanPrice",
+          children: [null === uO && "\u2026", null !== uO && (0, eO.jsx)(jO.b, {
+            ...uO
+          })]
+        })]
       })
     }));
 
-    function qw(ww) {
+    function YO(OO) {
       let {
-        playerId: Pw,
-        playerName: Uw,
-        isOtherPlayer: Dw,
-        opensProfileCard: uw,
-        lobbyLeaderboardInfo: jw,
-        getPlayerValue: ow,
-        playerColors: Ww
-      } = ww;
-      const nw = (0, Fw.useRef)(null);
-      (0, Fw.useEffect)((() => () => {
-        tw.c.closeIfOwner(nw)
-      }), []);
-      const sw = {
-          icon: "flag",
-          text: "Report",
-          onClick: () => {
-            pw.l.Kt("OpenReportMenu", {
-              playerEId: Pw,
-              playerName: Uw,
-              Uj: null,
-              serverChatMsgId: null
-            })
-          }
-        },
-        aw = () => ({
-          ...(0, ew.j)(Pw, Uw),
-          showLocation: !1,
-          status: null,
-          extraActions: [sw],
-          moderationActions: null === Uw ? [] : (0, Zw.c)(Uw),
-          friendRequestSource: "leaderboard"
-        });
-      return (0, dw.jsxs)("tr", {
-        ref: nw,
-        "data-pad-focusable": uw || void 0,
-        [tw.e]: uw || void 0,
-        onClick: uw ? () => {
-          var ww;
-          tw.c.toggle(nw, {
-            ...aw(),
-            anchor: null !== (ww = nw.current.querySelector(".PlayerPfpAndName")) && void 0 !== ww ? ww : nw.current
-          })
-        } : void 0,
-        onContextMenu: uw ? ww => {
-          (0, Qw.d)(nw, ww, aw(), gw.d.get("isTouchScreen"))
-        } : void 0,
-        onPointerDown: uw ? ww => {
-          (0, hw.e)(ww, (() => (0, ew.j)(Pw, Uw).playerSocialPreview))
-        } : void 0,
-        children: [Object.keys(jw).map((ww => !0 === jw[ww].hidden ? null : (0, dw.jsxs)("td", {
-          className: Lw()("LobbyLeaderboardValue SmallTextBold", {
-            LobbyLeaderboardValueHighlighted: !Dw
+        retry: DO
+      } = OO;
+      return (0, eO.jsx)("section", {
+        className: "MemberCoresSection",
+        children: (0, eO.jsx)(RO.e, {
+          messageKey: "memberCores:plansLoadFailed",
+          retry: DO,
+          unwrapped: !0,
+          noticeClassName: "MemberCoresError",
+          buttonClassName: "MemberCoresButton MemberCorePlansRetry"
+        })
+      })
+    }
+
+    function WO(OO) {
+      let {
+        noneSold: DO
+      } = OO;
+      const {
+        t: MO
+      } = (0, QO.E)(), {
+        plans: TO,
+        loadFailed: SO,
+        retry: HO,
+        purchaseUnderWay: IO,
+        notice: kO,
+        subscribePlan: aO
+      } = (0, uO.e)(ZO.c);
+      return SO ? (0, eO.jsx)(YO, {
+        retry: HO
+      }) : 0 === (null === TO || void 0 === TO ? void 0 : TO.length) ? DO : (0, eO.jsxs)("section", {
+        className: "MemberCoresSection",
+        children: [(0, eO.jsx)("div", {
+          className: "MemberCoresNote",
+          children: MO("memberCores:getNote")
+        }), (0, eO.jsx)(yO, {
+          plans: TO,
+          actionLabel: OO => MO("payments:subscribe", {
+            price: OO
           }),
-          children: [(0, dw.jsx)("div", {
-            className: "LobbyLeaderboardValueText",
-            children: ow(Pw, ww)
-          }), (0, dw.jsx)("div", {
-            className: "LobbyLeaderboardValueBg",
-            style: {
-              backgroundColor: Ww[Pw]
-            }
-          })]
-        }, ww))), Dw && !uw && (0, dw.jsx)(Kw.e, {
-          className: "LobbyLeaderboardRowFloatingActions",
-          triggerElementRef: nw,
-          options: [{
-            icon: sw.icon,
-            text: sw.text,
-            onPointerDown: sw.onClick
-          }, ...null === Uw || lw.featureFlags.useSocialFeatures ? [] : (0, Ew.c)(null, Uw)]
+          busy: IO,
+          notice: kO,
+          analyticsClick: {
+            id: "store.buy",
+            value: "memberCores"
+          },
+          onChoose: OO => {
+            aO(OO, "memberCores")
+          }
         })]
       })
     }
+    var fO = MO(1804),
+      NO = MO(2918);
+    const lO = {
+      year: "numeric",
+      month: "short",
+      day: "numeric"
+    };
+
+    function dO(OO) {
+      let {
+        management: DO,
+        renewalMoves: MO,
+        ownedCores: SO,
+        delegatedCores: HO
+      } = OO;
+      const {
+        t: kO,
+        selectedLanguage: aO
+      } = (0, QO.E)(), [LO, gO] = (0, TO.useState)(!1), {
+        plans: zO,
+        loadFailed: EO,
+        retry: PO
+      } = (0, uO.e)(ZO.c), {
+        subscription: xO,
+        levels: XO,
+        movingTo: pO
+      } = MO, {
+        busy: wO,
+        change: CO
+      } = DO, KO = (0, QO.g)(aO.code, "memberCores:movingTo", xO.info.currentPeriodEnd, lO), UO = null === zO ? null : (0, IO.g)(zO, XO), RO = XO.every((OO => OO < SO));
+      return (0, eO.jsxs)("section", {
+        className: "MemberCoresSection",
+        children: [null !== pO && (0, eO.jsxs)("div", {
+          className: "MemberCoresNote",
+          children: [kO("memberCores:movingTo", {
+            cores: (0, sO.q)(pO),
+            date: KO
+          }), xO.actions.cancelChangeAtRenewal && (0, eO.jsxs)(eO.Fragment, {
+            children: [" ", (0, eO.jsx)(NO.b, {
+              disabled: wO,
+              analyticsClick: {
+                id: "store.member_cores_renewal",
+                value: "keep"
+              },
+              onClick: () => {
+                CO({
+                  changeAtRenewalTo: null
+                })
+              },
+              children: kO("memberCores:keepPlan", {
+                cores: (0, sO.q)(SO)
+              })
+            })]
+          })]
+        }), !LO && XO.length > 0 && 0 !== (null === UO || void 0 === UO ? void 0 : UO.length) && (0, eO.jsx)(NO.b, {
+          className: "MemberCoresRenewalLink",
+          disabled: wO,
+          onClick: () => {
+            gO(!0)
+          },
+          children: RO ? kO("memberCores:moveDown") : kO("memberCores:changeAtRenewal", {
+            date: KO
+          })
+        }), LO && EO && (0, eO.jsx)(YO, {
+          retry: PO
+        }), LO && !EO && (0, eO.jsx)(yO, {
+          plans: UO,
+          loadingLevels: XO,
+          actionLabel: () => kO("memberCores:moveOn", {
+            date: KO
+          }),
+          busy: wO,
+          notice: null,
+          analyticsClick: {
+            id: "store.member_cores_renewal",
+            value: "move"
+          },
+          quiet: !0,
+          startOnLargest: !0,
+          onChoose: OO => {
+            CO({
+              changeAtRenewalTo: OO.pkg.productId
+            }, (() => async function(OO, DO, MO, TO) {
+              const SO = (0, sO.q)(OO.cores),
+                HO = (0, sO.q)(DO),
+                IO = MO > OO.cores;
+              return !0 === await fO.NotificationProvider.showPromptPopup({
+                title: "memberCores:moveTitle",
+                subtitle: IO ? "memberCores:moveEnds" : "memberCores:moveKeeps",
+                textOpts: {
+                  title: {
+                    cores: SO,
+                    date: TO
+                  },
+                  subtitle: {
+                    owned: HO,
+                    cores: SO,
+                    price: (0, AO.e)(OO.pkg)
+                  },
+                  confirmText: {
+                    cores: SO
+                  },
+                  cancelText: {
+                    cores: HO
+                  }
+                },
+                confirmText: "memberCores:moveConfirm",
+                confirmTooltip: "",
+                cancelText: "memberCores:keepPlan",
+                cancelTooltip: "",
+                tone: IO ? "destructive" : "neutral",
+                unlockPointerKey: "memberCoresRenewalMove"
+              }).getResult()
+            }(OO, SO, HO, KO))).then((OO => {
+              gO(OO)
+            }))
+          }
+        })]
+      })
+    }
+    var qO = MO(4696);
+
+    function hO(OO) {
+      let {
+        upgrading: DO
+      } = OO;
+      const {
+        t: MO
+      } = (0, QO.E)(), {
+        plans: TO,
+        loadFailed: SO,
+        retry: HO,
+        purchaseUnderWay: kO,
+        notice: aO,
+        changePlan: LO
+      } = (0, uO.e)(ZO.c), gO = null === TO ? null : (0, IO.g)(TO, DO.levels);
+      return SO ? (0, eO.jsx)(YO, {
+        retry: HO
+      }) : 0 === (null === gO || void 0 === gO ? void 0 : gO.length) ? null : (0, eO.jsx)("section", {
+        className: "MemberCoresSection",
+        children: (0, eO.jsx)(yO, {
+          plans: gO,
+          loadingLevels: DO.levels,
+          actionLabel: OO => MO("payments:upgrade", {
+            price: OO
+          }),
+          busy: kO,
+          notice: aO,
+          analyticsClick: {
+            id: "store.buy",
+            value: "memberCores_upgrade"
+          },
+          onChoose: OO => {
+            LO(DO, OO, "memberCores").then((OO => {
+              "failed" === (null === OO || void 0 === OO ? void 0 : OO.kind) && OO.errorKey === qO.n && DO.reload()
+            }))
+          }
+        })
+      })
+    }
+    var rO = MO(5517);
+
+    function cO(OO) {
+      var DO;
+      let {
+        whereToLook: MO
+      } = OO;
+      const {
+        t: TO
+      } = (0, QO.E)(), SO = null !== (DO = (0, wO.f)()) && void 0 !== DO ? DO : [];
+      return 0 !== SO.length || MO ? (0, eO.jsxs)("section", {
+        className: "MemberCoresSection",
+        children: [0 === SO.length && (0, eO.jsx)("div", {
+          className: "MemberCoresNote",
+          children: TO("memberCores:emptyNote")
+        }), SO.length > 0 && (0, eO.jsxs)(eO.Fragment, {
+          children: [(0, eO.jsx)("h2", {
+            className: "MemberCoresSectionTitle",
+            children: TO("memberCores:storePitch")
+          }), (0, eO.jsx)(XO.d, {
+            games: SO,
+            layout: "page",
+            analyticsValue: "page_game"
+          })]
+        })]
+      }) : null
+    }
+
+    function JO() {
+      var OO, DO;
+      const {
+        t: MO
+      } = (0, QO.E)(), {
+        isUserContextUpdating: XO
+      } = (0, xO.d)(), {
+        data: wO,
+        failed: ZO
+      } = (0, HO.g)(), KO = (0, kO.b)(IO.n, !0), UO = (0, uO.j)(KO), sO = (0, uO.g)(KO), AO = (0, rO.f)(), RO = (0, PO.d)(null !== (OO = null === AO || void 0 === AO ? void 0 : AO.gamePath) && void 0 !== OO ? OO : null), [jO, yO] = (0, TO.useState)(!1), iO = null !== (DO = null === wO || void 0 === wO ? void 0 : wO.active) && void 0 !== DO ? DO : [], YO = KO.loaded && null === KO.subscription, fO = (0, SO.useMemberCorePlansSold)(), NO = (0, HO.f)(wO, KO), lO = null === wO && (!ZO || XO), qO = null !== wO && 0 === wO.ownedCores && 0 === iO.length, JO = null !== AO && null !== wO && wO.freeCores >= AO.cores, BO = (0, eO.jsx)("div", {
+        className: "MemberCoresPageMessage",
+        children: (0, eO.jsx)("div", {
+          className: "MemberCoresPageMessageText",
+          children: MO("memberCores:noCores")
+        })
+      });
+      return (0, eO.jsxs)("div", {
+        className: "MemberCoresPage",
+        children: [(0, eO.jsx)("div", {
+          className: "MemberCoresPageBackground",
+          children: (0, eO.jsx)("div", {
+            className: "MemberCoresPageBackgroundTexture",
+            style: {
+              backgroundImage: `url(${aO})`
+            }
+          })
+        }), (0, eO.jsx)("div", {
+          className: "MemberCoresPageHeader",
+          children: (0, eO.jsx)(EO.b, {
+            onClick: RO,
+            children: null === AO ? MO("general:back") : MO("memberCores:backToGame", {
+              game: AO.gameName
+            })
+          })
+        }), (0, eO.jsxs)("div", {
+          className: "MemberCoresPageBody",
+          children: [(0, eO.jsx)("h1", {
+            className: "MemberCoresPageTitle FullyFancyText",
+            children: MO("memberCores:title")
+          }), lO && (0, eO.jsx)("div", {
+            className: "MemberCoresPageMessage",
+            children: (0, eO.jsx)(gO.c, {})
+          }), null === wO && !lO && (0, eO.jsxs)("div", {
+            className: "MemberCoresPageMessage",
+            children: [(0, eO.jsx)(LO.b, {
+              name: "face-dizzy"
+            }), (0, eO.jsx)("div", {
+              className: "MemberCoresPageMessageText",
+              children: MO("memberCores:loadFailed")
+            }), (0, eO.jsx)(EO.f, {
+              className: "MemberCoresButton",
+              loading: jO,
+              onClick: () => {
+                yO(!0), HO.e.refresh().finally((() => {
+                  yO(!1)
+                }))
+              },
+              children: MO("general:tryAgain")
+            })]
+          }), null !== wO && (0, eO.jsxs)(eO.Fragment, {
+            children: [(wO.ownedCores > 0 || null !== KO.subscription || KO.loadFailed) && (0, eO.jsxs)("section", {
+              className: "MemberCoresSummary",
+              children: [wO.ownedCores > 0 && (0, eO.jsxs)("div", {
+                className: "MemberCoresCount",
+                children: [(0, eO.jsx)(pO.e, {
+                  amount: wO.freeCores,
+                  className: "MemberCoresCountFree"
+                }), MO(1 === wO.ownedCores ? "memberCores:freeOf_one" : "memberCores:freeOf_other", {
+                  owned: String(wO.ownedCores)
+                })]
+              }), (0, eO.jsx)(zO.b, {
+                management: KO,
+                backsMemberships: iO.length > 0
+              })]
+            }), JO && (0, eO.jsxs)("div", {
+              className: "MemberCoresReturn",
+              children: [(0, eO.jsx)(EO.m, {
+                className: "MemberCoresButton MemberCoresReturnToJoin",
+                analyticsClick: {
+                  id: "creator_purchase.back_to_join",
+                  value: AO.sku
+                },
+                onClick: RO,
+                children: MO("memberCores:backToGame", {
+                  game: AO.gameName
+                })
+              }), (0, eO.jsx)("div", {
+                className: "MemberCoresNote",
+                children: MO("memberCores:joinOnReturn", {
+                  membership: AO.membership
+                })
+              })]
+            }), null !== UO && (0, eO.jsx)(hO, {
+              upgrading: UO
+            }), null !== sO && (0, eO.jsx)(dO, {
+              management: KO,
+              renewalMoves: sO,
+              ownedCores: wO.ownedCores,
+              delegatedCores: wO.ownedCores - wO.freeCores
+            }), YO && (0, eO.jsx)(WO, {
+              noneSold: qO ? BO : null
+            }), qO && !YO && BO, iO.length > 0 && (0, eO.jsxs)("section", {
+              className: "MemberCoresSection",
+              children: [(0, eO.jsx)("h2", {
+                className: "MemberCoresSectionTitle",
+                children: MO("memberCores:memberships")
+              }), NO && (0, eO.jsx)("div", {
+                className: "MemberCoresNote",
+                children: MO("memberCores:coresEnded")
+              }), (0, eO.jsx)("div", {
+                className: "MemberCoresList",
+                children: iO.map((OO => (0, eO.jsx)(CO.c, {
+                  delegation: OO
+                }, OO.delegationId)))
+              })]
+            }), (YO && fO || wO.freeCores > 0) && !JO && (0, eO.jsx)(cO, {
+              whereToLook: wO.freeCores > 0
+            })]
+          })]
+        })]
+      })
+    }
+  },
+  7848: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => gO
+    });
+    var TO = MO(1348),
+      SO = MO.n(TO),
+      HO = MO(1844),
+      IO = MO(1951),
+      uO = MO(5102),
+      kO = MO(761),
+      aO = MO(5038),
+      QO = MO(6510),
+      LO = MO(1386);
+
+    function gO(OO) {
+      let {
+        game: DO
+      } = OO;
+      const MO = (0, kO.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        TO = (0, aO.f)(DO, MO),
+        gO = (0, uO.h)(TO),
+        zO = void 0 !== gO.blurhash;
+      return (0, LO.jsxs)("div", {
+        className: "SchematicImageContainer",
+        children: [gO.isLoading && !zO && (0, LO.jsx)(IO.c, {
+          loaderType: "Secondary"
+        }), !gO.failed && (null !== gO.src || zO) && (0, LO.jsx)("div", {
+          className: SO()("SchematicImage", QO.i, {
+            SchematicImageFadeIn: gO.fadeIn && !zO
+          }),
+          style: (0, QO.e)(gO),
+          children: (0, LO.jsx)(QO.d, {
+            image: gO
+          })
+        }), gO.failed && (0, LO.jsx)("div", {
+          className: "SchematicImageError",
+          children: (0, LO.jsx)(HO.b, {
+            name: "face-dizzy"
+          })
+        })]
+      })
+    }
+  },
+  9839: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => uO
+    });
+    var TO = MO(63),
+      SO = MO(2014),
+      HO = MO(2601),
+      IO = MO(1357);
+
+    function uO() {
+      const OO = (0, SO.s)();
+      (0, TO.useEffect)((() => {
+        HO.gameBridge.send("leaveGame", {
+          reloadPath: null
+        }), IO.i.close({
+          gameState: "landingPage"
+        })
+      }), [OO.key])
+    }
+  },
+  9835: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => kO
+    });
+    var TO = MO(702),
+      SO = MO(2005),
+      HO = MO(7008),
+      IO = MO(9839),
+      uO = MO(1410);
+
+    function kO() {
+      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+      const DO = (0, SO.useNavigatePreserveSearch)(),
+        {
+          userContext: MO
+        } = (0, uO.d)();
+      (0, IO.e)();
+      const kO = () => {
+        const HO = (0, SO.getPreviousLocation)();
+        null !== OO ? DO(HO === OO ? -1 : OO) : null === HO || HO.startsWith("/play") ? DO((0, TO.l)({
+          name: MO.getPlayerName()
+        })) : DO(-1)
+      };
+      return (0, HO.e)(kO), kO
+    }
+  },
+  9876: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => zO,
+      g: () => LO,
+      j: () => QO
+    });
+    var TO = MO(63),
+      SO = MO(2712),
+      HO = MO(2685),
+      IO = MO(9873),
+      uO = MO(5203);
+
+    function kO(OO) {
+      return null !== OO && OO.info.store === (0, HO.getBillingStore)()
+    }
+
+    function aO(OO) {
+      return (0, TO.useMemo)((() => null === OO ? [] : (0, IO.e)(OO)), [OO])
+    }
+
+    function QO(OO) {
+      let {
+        subscription: DO,
+        reload: MO
+      } = OO;
+      const TO = aO(kO(DO) ? DO.actions.changeTo : null);
+      return null === DO || 0 === TO.length ? null : {
+        subscription: DO,
+        levels: TO,
+        reload: MO
+      }
+    }
+
+    function LO(OO) {
+      var DO;
+      let {
+        subscription: MO
+      } = OO;
+      const TO = kO(MO),
+        HO = aO(TO ? MO.actions.changeAtRenewalTo : null),
+        IO = TO ? MO.info.pendingProductId : null,
+        uO = null === IO ? null : null !== (DO = (0, SO.r)(IO)) && void 0 !== DO ? DO : null;
+      return null === MO || 0 === HO.length && null === uO ? null : {
+        subscription: MO,
+        levels: HO,
+        movingTo: uO
+      }
+    }
+    const gO = {
+      placementId: SO.s,
+      plan: {
+        item: SO.s
+      },
+      loadPreview: null
+    };
+
+    function zO(OO) {
+      const DO = (0, HO.useMemberCorePlansSold)(),
+        {
+          offer: MO,
+          purchaseUnderWay: TO,
+          notice: SO,
+          subscribeHeld: kO,
+          mountedRef: aO,
+          checkOut: QO,
+          retry: LO
+        } = (0, uO.h)(gO, OO);
+      let zO = null;
+      return DO && "unavailable" !== (null === MO || void 0 === MO ? void 0 : MO.kind) ? "loaded" === (null === MO || void 0 === MO ? void 0 : MO.kind) && (zO = (0, IO.j)(MO.packages)) : zO = [], {
+        plans: zO,
+        loadFailed: DO && "loadFailed" === (null === MO || void 0 === MO ? void 0 : MO.kind),
+        retry: LO,
+        purchaseUnderWay: TO || kO,
+        notice: SO,
+        subscribePlan: function(OO, DO) {
+          return QO(OO.pkg, DO)
+        },
+        changePlan: async function(OO, DO, MO) {
+          const TO = await QO(DO.pkg, MO, OO.subscription.key);
+          return aO.current && "completed" === (null === TO || void 0 === TO ? void 0 : TO.kind) && OO.reload(), TO
+        }
+      }
+    }
+  },
+  9827: OO => {
+    OO.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGOws7P7D8Kmpqb/NTU1wTQymwGbAhANwwzIOmAYxQRkCXNzczBGtgrFBGQFKFZgsxtuAi67YY5HMQGbAgCIxWSBYHJzHAAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

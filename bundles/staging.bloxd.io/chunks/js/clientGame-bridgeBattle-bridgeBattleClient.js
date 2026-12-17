@@ -1,22 +1,22 @@
 export const id = 12;
 export const ids = [12];
 export const modules = {
-  66383: (ww, Pw, Uw) => {
-    Uw.r(Pw), Uw.d(Pw, {
-      default: () => Fw
+  66589: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      default: () => TO
     });
-    const Fw = function(ww, Pw, Uw) {
-      let Fw;
+    const TO = function(OO, DO, MO) {
+      let TO;
       return {
-        onCreate: ww => {
-          Fw = ww
+        onCreate: OO => {
+          TO = OO
         },
-        onPlayerAltAction: (ww, Pw, Uw, Dw, uw, jw) => {
-          jw && "Mesh" === Fw.getEntityType(jw) && ("Permanent Upgrades" === Fw.getEntityName(jw) ? Fw.openShop(ww, !1, "Upgrades") : "Items" === Fw.getEntityName(jw) ? Fw.openShop(ww, !1, "Items") : "Prestige" === Fw.getEntityName(jw) && Fw.openShop(ww, !1, "Prestige"))
+        onPlayerAltAction: (OO, DO, MO, SO, HO, IO) => {
+          IO && "Mesh" === TO.getEntityType(IO) && ("Permanent Upgrades" === TO.getEntityName(IO) ? TO.openShop(OO, !1, "Upgrades") : "Items" === TO.getEntityName(IO) ? TO.openShop(OO, !1, "Items") : "Prestige" === TO.getEntityName(IO) && TO.openShop(OO, !1, "Prestige"))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

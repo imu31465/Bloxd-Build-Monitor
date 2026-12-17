@@ -1,85 +1,85 @@
 export const id = 37;
 export const ids = [37];
 export const modules = {
-  45500: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => tw,
-      e: () => Fw,
-      h: () => Lw,
-      k: () => Dw,
-      m: () => jw,
-      n: () => pw,
-      p: () => ow
+  45565: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => LO,
+      i: () => TO,
+      l: () => aO,
+      m: () => SO,
+      n: () => IO,
+      q: () => uO,
+      t: () => kO
     });
-    const Fw = 1.001,
-      Dw = .501,
-      uw = .025,
-      jw = .75,
-      pw = .375,
-      ow = 1 - (1 - jw) / (1 - pw);
-    const Lw = .08,
-      Kw = 4;
+    const TO = 1.001,
+      SO = .501,
+      HO = .025,
+      IO = .75,
+      uO = .375,
+      kO = 1 - (1 - IO) / (1 - uO);
+    const aO = .08,
+      QO = 4;
 
-    function tw() {
-      const ww = Dw,
-        Pw = uw,
-        Uw = ww - Pw / 2,
-        Fw = (2 * ww - 2 * Pw) / (2 * Kw - 1),
-        jw = [];
-      for (const Dw of [-Uw, Uw])
-        for (const uw of [-Uw, Uw])
-          for (let Uw = 0; Uw < Kw; Uw++) {
-            const pw = -ww + Pw + Fw * (2 * Uw + .5);
-            jw.push([Fw, Pw, Pw, pw, Dw, uw]), jw.push([Pw, Fw, Pw, Dw, pw, uw]), jw.push([Pw, Pw, Fw, Dw, uw, pw])
+    function LO() {
+      const OO = SO,
+        DO = HO,
+        MO = OO - DO / 2,
+        TO = (2 * OO - 2 * DO) / (2 * QO - 1),
+        IO = [];
+      for (const SO of [-MO, MO])
+        for (const HO of [-MO, MO])
+          for (let MO = 0; MO < QO; MO++) {
+            const uO = -OO + DO + TO * (2 * MO + .5);
+            IO.push([TO, DO, DO, uO, SO, HO]), IO.push([DO, TO, DO, SO, uO, HO]), IO.push([DO, DO, TO, SO, HO, uO])
           }
-      for (const Dw of [-Uw, Uw])
-        for (const ww of [-Uw, Uw])
-          for (const Fw of [-Uw, Uw]) jw.push([Pw, Pw, Pw, Dw, ww, Fw]);
-      return jw
+      for (const SO of [-MO, MO])
+        for (const OO of [-MO, MO])
+          for (const TO of [-MO, MO]) IO.push([DO, DO, DO, SO, OO, TO]);
+      return IO
     }
   },
-  45667: (ww, Pw, Uw) => {
-    function Fw(ww) {
-      return void 0 === ww ? void 0 : [ww[0], ww[1], ww[2]]
+  45730: (OO, DO, MO) => {
+    function TO(OO) {
+      return void 0 === OO ? void 0 : [OO[0], OO[1], OO[2]]
     }
 
-    function Dw(ww) {
-      const Pw = ww.particles;
+    function SO(OO) {
+      const DO = OO.particles;
       return {
         opts: {
-          texture: Pw.texture,
-          capacity: Pw.capacity,
-          minLifeTime: Pw.minLifeTime,
-          maxLifeTime: Pw.maxLifeTime,
-          minSize: Pw.minSize,
-          maxSize: Pw.maxSize,
-          minEmitPower: Pw.minEmitPower,
-          maxEmitPower: Pw.maxEmitPower,
-          emitRate: Pw.emitRate,
-          gravity: Fw(Pw.gravity),
-          dir1: Fw(Pw.dir1),
-          dir2: Fw(Pw.dir2),
-          colorGradients: Pw.colorGradients,
-          blendMode: Pw.blendMode
+          texture: DO.texture,
+          capacity: DO.capacity,
+          minLifeTime: DO.minLifeTime,
+          maxLifeTime: DO.maxLifeTime,
+          minSize: DO.minSize,
+          maxSize: DO.maxSize,
+          minEmitPower: DO.minEmitPower,
+          maxEmitPower: DO.maxEmitPower,
+          emitRate: DO.emitRate,
+          gravity: TO(DO.gravity),
+          dir1: TO(DO.dir1),
+          dir2: TO(DO.dir2),
+          colorGradients: DO.colorGradients,
+          blendMode: DO.blendMode
         },
-        half: [Pw.width / 2, Pw.height / 2, Pw.depth / 2]
+        half: [DO.width / 2, DO.height / 2, DO.depth / 2]
       }
     }
-    Uw.d(Pw, {
-      e: () => Dw
+    MO.d(DO, {
+      b: () => SO
     })
   },
-  45664: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => ow,
-      g: () => Kw,
-      k: () => Lw,
-      m: () => ew
+  45727: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => kO,
+      e: () => QO,
+      i: () => aO,
+      j: () => gO
     });
-    var Fw = Uw(166),
-      Dw = Uw(3313),
-      uw = Uw(4918);
-    const jw = {
+    var TO = MO(115),
+      SO = MO(3269),
+      HO = MO(4820);
+    const IO = {
         hat: {
           hat_0_0: 132,
           hat_0_1: 132,
@@ -203,224 +203,224 @@ export const modules = {
           head_21_4: 131
         }
       },
-      pw = ["hat", "head"];
-    class ow {
+      uO = ["hat", "head"];
+    class kO {
       constructor() {
-        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = ww, this.pose = {
+        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
+        this.random = OO, this.pose = {
           pos: [0, 0, 0],
           yaw: 0,
           mode: "flying",
           seated: !1,
           moving: !1,
           clip: void 0
-        }, this.jZ = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
+        }, this.Tx = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
       }
-      step(ww) {
-        var Pw;
+      step(OO) {
+        var DO;
         const {
-          feet: Uw,
-          heading: Fw,
-          tuning: Dw
-        } = ww, uw = Math.min(Math.max(ww.dt, 0), .1), {
-          pose: jw,
-          jZ: pw,
-          target: ow
+          feet: MO,
+          heading: TO,
+          tuning: SO
+        } = OO, HO = Math.min(Math.max(OO.dt, 0), .1), {
+          pose: IO,
+          Tx: uO,
+          target: kO
         } = this;
-        if (this.started && uw > 0) {
-          const ww = Math.hypot(Uw[0] - this.lastFeet[0], Uw[1] - this.lastFeet[1], Uw[2] - this.lastFeet[2]);
-          this.speed += (ww / uw - this.speed) * Math.min(uw / .15, 1)
+        if (this.started && HO > 0) {
+          const OO = Math.hypot(MO[0] - this.lastFeet[0], MO[1] - this.lastFeet[1], MO[2] - this.lastFeet[2]);
+          this.speed += (OO / HO - this.speed) * Math.min(HO / .15, 1)
         }
-        this.lastFeet[0] = Uw[0], this.lastFeet[1] = Uw[1], this.lastFeet[2] = Uw[2];
-        const Kw = this.speed > .3;
-        this.stillS = Kw ? 0 : this.stillS + uw;
-        const tw = this.stillS >= .6 && !this.tricking(Dw) ? "perched" : "flying";
-        "flying" === tw && "perched" === jw.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += uw, this.stepTrick(Dw, "flying" === tw && Kw && this.sinceTakeOffS >= .4, uw), jw.mode = tw, jw.moving = Kw;
-        const Qw = Math.sin(Fw),
-          hw = Math.cos(Fw);
-        "perched" === tw ? (ew(ow, Uw, Dw.perchOffset, Qw, hw), ow[1] += ww.headTopY - Uw[1]) : (ew(ow, Uw, Dw.followOffset, Qw, hw), ow[1] += Lw(Dw, ww.timeS));
+        this.lastFeet[0] = MO[0], this.lastFeet[1] = MO[1], this.lastFeet[2] = MO[2];
+        const QO = this.speed > .3;
+        this.stillS = QO ? 0 : this.stillS + HO;
+        const LO = this.stillS >= .6 && !this.tricking(SO) ? "perched" : "flying";
+        "flying" === LO && "perched" === IO.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += HO, this.stepTrick(SO, "flying" === LO && QO && this.sinceTakeOffS >= .4, HO), IO.mode = LO, IO.moving = QO;
+        const zO = Math.sin(TO),
+          EO = Math.cos(TO);
+        "perched" === LO ? (gO(kO, MO, SO.perchOffset, zO, EO), kO[1] += OO.headTopY - MO[1]) : (gO(kO, MO, SO.followOffset, zO, EO), kO[1] += aO(SO, OO.timeS));
         const {
-          pos: Ew
-        } = jw, Zw = Math.hypot(ow[0] - Ew[0], ow[1] - Ew[1], ow[2] - Ew[2]);
-        if (!this.started || Zw > 8 || "perched" === tw && (this.perchLocked || Zw < .05)) this.perchLocked = this.started && "perched" === tw, Ew[0] = ow[0], Ew[1] = ow[1], Ew[2] = ow[2], pw[0] = pw[1] = pw[2] = 0;
+          pos: PO
+        } = IO, xO = Math.hypot(kO[0] - PO[0], kO[1] - PO[1], kO[2] - PO[2]);
+        if (!this.started || xO > 8 || "perched" === LO && (this.perchLocked || xO < .05)) this.perchLocked = this.started && "perched" === LO, PO[0] = kO[0], PO[1] = kO[1], PO[2] = kO[2], uO[0] = uO[1] = uO[2] = 0;
         else {
-          const ww = Dw.followStiffness;
-          for (let Pw = 0; Pw < 3; Pw++) pw[Pw] += (ww * ww * (ow[Pw] - Ew[Pw]) - 2 * ww * pw[Pw]) * uw, Ew[Pw] += pw[Pw] * uw
+          const OO = SO.followStiffness;
+          for (let DO = 0; DO < 3; DO++) uO[DO] += (OO * OO * (kO[DO] - PO[DO]) - 2 * OO * uO[DO]) * HO, PO[DO] += uO[DO] * HO
         }
-        const gw = Fw + Dw.yawOffset;
-        var Ww;
-        return this.started ? jw.yaw += ((Ww = gw - jw.yaw) - 2 * Math.PI * Math.round(Ww / (2 * Math.PI))) * Math.min(8 * uw, 1) : jw.yaw = gw, this.started = !0, jw.seated = "perched" === tw && this.perchLocked, jw.clip = null === (Pw = Dw.clips) || void 0 === Pw ? void 0 : Pw[this.gU(tw, Dw)], jw
+        const XO = TO + SO.yawOffset;
+        var pO;
+        return this.started ? IO.yaw += ((pO = XO - IO.yaw) - 2 * Math.PI * Math.round(pO / (2 * Math.PI))) * Math.min(8 * HO, 1) : IO.yaw = XO, this.started = !0, IO.seated = "perched" === LO && this.perchLocked, IO.clip = null === (DO = SO.clips) || void 0 === DO ? void 0 : DO[this.ST(LO, SO)], IO
       }
       reset() {
         this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
       }
-      tricking(ww) {
-        return void 0 !== ww.trick && this.trickS < ww.trick.lengthS
+      tricking(OO) {
+        return void 0 !== OO.trick && this.trickS < OO.trick.lengthS
       }
-      stepTrick(ww, Pw, Uw) {
-        var Fw;
-        this.trickS += Uw;
+      stepTrick(OO, DO, MO) {
+        var TO;
+        this.trickS += MO;
         const {
-          trick: Dw
-        } = ww;
-        Dw && void 0 !== (null === (Fw = ww.clips) || void 0 === Fw ? void 0 : Fw.trick) && Pw && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(Dw)), this.untilTrickS -= Uw, this.untilTrickS <= 0 && !this.tricking(ww) && (this.trickS = 0, this.untilTrickS = this.trickGap(Dw)))
+          trick: SO
+        } = OO;
+        SO && void 0 !== (null === (TO = OO.clips) || void 0 === TO ? void 0 : TO.trick) && DO && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(SO)), this.untilTrickS -= MO, this.untilTrickS <= 0 && !this.tricking(OO) && (this.trickS = 0, this.untilTrickS = this.trickGap(SO)))
       }
-      trickGap(ww) {
+      trickGap(OO) {
         let {
-          minGapS: Pw,
-          maxGapS: Uw
-        } = ww;
-        return Pw + (Uw - Pw) * this.random()
+          minGapS: DO,
+          maxGapS: MO
+        } = OO;
+        return DO + (MO - DO) * this.random()
       }
-      gU(ww, Pw) {
-        return "perched" === ww ? this.perchLocked ? "perch" : "land" : this.tricking(Pw) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      ST(OO, DO) {
+        return "perched" === OO ? this.perchLocked ? "perch" : "land" : this.tricking(DO) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function Lw(ww, Pw) {
-      return ww.bobAmplitude * Math.sin(2 * Math.PI * ww.bobHz * Pw)
+    function aO(OO, DO) {
+      return OO.bobAmplitude * Math.sin(2 * Math.PI * OO.bobHz * DO)
     }
 
-    function Kw(ww, Pw) {
-      let Uw = uw.h;
-      for (const uw of pw) {
-        const pw = ww[uw];
-        if (void 0 === pw) continue;
-        const ow = (0, Fw.e)(jw[uw], pw);
-        void 0 !== ow && ow > Uw && !tw((0, Fw.e)(Dw.i[uw], pw), Pw) && (Uw = ow)
+    function QO(OO, DO) {
+      let MO = HO.g;
+      for (const HO of uO) {
+        const uO = OO[HO];
+        if (void 0 === uO) continue;
+        const kO = (0, TO.e)(IO[HO], uO);
+        void 0 !== kO && kO > MO && !LO((0, TO.e)(SO.c[HO], uO), DO) && (MO = kO)
       }
-      return (Uw - uw.h) / 64
+      return (MO - HO.g) / 64
     }
 
-    function tw(ww, Pw) {
-      var Uw;
-      const Fw = null !== (Uw = null === ww || void 0 === ww ? void 0 : ww.attachments) && void 0 !== Uw ? Uw : [];
-      return Fw.length > 0 && Fw.every((ww => {
-        var Uw, Fw;
-        return null !== (Uw = null === (Fw = ww.hideOnArmourPartsEquip) || void 0 === Fw ? void 0 : Fw.some(Pw)) && void 0 !== Uw && Uw
+    function LO(OO, DO) {
+      var MO;
+      const TO = null !== (MO = null === OO || void 0 === OO ? void 0 : OO.attachments) && void 0 !== MO ? MO : [];
+      return TO.length > 0 && TO.every((OO => {
+        var MO, TO;
+        return null !== (MO = null === (TO = OO.hideOnArmourPartsEquip) || void 0 === TO ? void 0 : TO.some(DO)) && void 0 !== MO && MO
       }))
     }
 
-    function ew(ww, Pw, Uw, Fw, Dw) {
-      const [uw, jw, pw] = Uw;
-      ww[0] = Pw[0] + uw * Dw + pw * Fw, ww[1] = Pw[1] + jw, ww[2] = Pw[2] - uw * Fw + pw * Dw
+    function gO(OO, DO, MO, TO, SO) {
+      const [HO, IO, uO] = MO;
+      OO[0] = DO[0] + HO * SO + uO * TO, OO[1] = DO[1] + IO, OO[2] = DO[2] - HO * TO + uO * SO
     }
   },
-  7850: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => Kw,
-      e: () => tw
+  7792: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => QO,
+      c: () => LO
     });
-    var Fw = Uw(7858),
-      Dw = Uw(18);
-    const uw = .25,
-      jw = .85,
-      pw = .02,
-      ow = .01;
+    var TO = MO(7799),
+      SO = MO(13);
+    const HO = .25,
+      IO = .85,
+      uO = .02,
+      kO = .01;
 
-    function Lw(ww, Pw, Uw, Fw, Dw, uw, pw) {
+    function aO(OO, DO, MO, TO, SO, HO, uO) {
       const {
-        waveform: ow,
-        pitchHz: Lw,
-        attackMs: Kw,
-        releaseMs: tw,
-        lowpassHz: ew
-      } = Uw, Qw = Dw + Fw.durationMs / 1e3, hw = Lw * 2 ** (Fw.semitones / 12), Ew = ww.createOscillator();
-      Ew.type = ow, Ew.frequency.setValueAtTime(hw, Dw), Ew.frequency.exponentialRampToValueAtTime(hw * 2 ** (Fw.glideSemitones / 12), Qw);
-      const Zw = Dw + Math.min(Kw, Fw.durationMs) / 1e3,
-        gw = ww.createGain();
-      gw.gain.setValueAtTime(0, Dw), gw.gain.linearRampToValueAtTime(uw, Zw), gw.gain.linearRampToValueAtTime(uw * jw, Math.max(Zw, Qw - tw / 1e3)), gw.gain.linearRampToValueAtTime(0, Qw);
-      const Ww = [Ew];
-      if (null !== ew) {
-        const Pw = ww.createBiquadFilter();
-        Pw.type = "lowpass", Pw.frequency.value = ew, Ww.push(Pw)
+        waveform: kO,
+        pitchHz: aO,
+        attackMs: QO,
+        releaseMs: LO,
+        lowpassHz: gO
+      } = MO, zO = SO + TO.durationMs / 1e3, EO = aO * 2 ** (TO.semitones / 12), PO = OO.createOscillator();
+      PO.type = kO, PO.frequency.setValueAtTime(EO, SO), PO.frequency.exponentialRampToValueAtTime(EO * 2 ** (TO.glideSemitones / 12), zO);
+      const xO = SO + Math.min(QO, TO.durationMs) / 1e3,
+        XO = OO.createGain();
+      XO.gain.setValueAtTime(0, SO), XO.gain.linearRampToValueAtTime(HO, xO), XO.gain.linearRampToValueAtTime(HO * IO, Math.max(xO, zO - LO / 1e3)), XO.gain.linearRampToValueAtTime(0, zO);
+      const pO = [PO];
+      if (null !== gO) {
+        const DO = OO.createBiquadFilter();
+        DO.type = "lowpass", DO.frequency.value = gO, pO.push(DO)
       }
-      Ww.push(gw, Pw);
-      for (let jw = 1; jw < Ww.length; jw++) Ww[jw - 1].connect(Ww[jw]);
-      return Ew.onended = () => {
-        for (const ww of Ww.slice(0, -1)) ww.disconnect();
-        pw()
-      }, Ew.start(Dw), Ew.stop(Qw), Ew
+      pO.push(XO, DO);
+      for (let IO = 1; IO < pO.length; IO++) pO[IO - 1].connect(pO[IO]);
+      return PO.onended = () => {
+        for (const OO of pO.slice(0, -1)) OO.disconnect();
+        uO()
+      }, PO.start(SO), PO.stop(zO), PO
     }
 
-    function Kw(ww, Pw, Uw, Fw, Dw, jw) {
-      if (0 === Fw.length) return jw(), () => {};
-      const Kw = uw * Uw.volume * Dw,
-        tw = ww.createGain();
-      tw.connect(Pw);
-      const ew = ww.currentTime + pw,
-        Qw = new Set;
-      for (const uw of Fw) {
-        const Pw = Lw(ww, tw, Uw, uw, ew + uw.atMs / 1e3, Kw * uw.level, (() => {
-          Qw.delete(Pw), 0 === Qw.size && (tw.disconnect(), jw())
+    function QO(OO, DO, MO, TO, SO, IO) {
+      if (0 === TO.length) return IO(), () => {};
+      const QO = HO * MO.volume * SO,
+        LO = OO.createGain();
+      LO.connect(DO);
+      const gO = OO.currentTime + uO,
+        zO = new Set;
+      for (const HO of TO) {
+        const DO = aO(OO, LO, MO, HO, gO + HO.atMs / 1e3, QO * HO.level, (() => {
+          zO.delete(DO), 0 === zO.size && (LO.disconnect(), IO())
         }));
-        Qw.add(Pw)
+        zO.add(DO)
       }
       return () => {
-        const Pw = ww.currentTime;
-        tw.gain.setTargetAtTime(0, Pw, ow);
-        for (const ww of Qw) try {
-          ww.stop(Pw + 5 * ow)
+        const DO = OO.currentTime;
+        LO.gain.setTargetAtTime(0, DO, kO);
+        for (const OO of zO) try {
+          OO.stop(DO + 5 * kO)
         } catch {}
       }
     }
 
-    function tw(ww, Pw) {
-      var Uw;
-      const uw = Fw.Howler.ctx,
-        jw = Fw.Howler.masterGain;
-      if (!uw || !jw || !Dw.d.get("soundOnFromAd")) return () => {};
-      const pw = Fw.Howler;
-      return null === (Uw = pw._autoResume) || void 0 === Uw || Uw.call(pw), Kw(uw, jw, ww, Pw, Dw.d.get("soundVolume"), (() => {
-        var ww;
-        null === (ww = pw._autoSuspend) || void 0 === ww || ww.call(pw)
+    function LO(OO, DO) {
+      var MO;
+      const HO = TO.Howler.ctx,
+        IO = TO.Howler.masterGain;
+      if (!HO || !IO || !SO.e.get("soundOnFromAd")) return () => {};
+      const uO = TO.Howler;
+      return null === (MO = uO._autoResume) || void 0 === MO || MO.call(uO), QO(HO, IO, OO, DO, SO.e.get("soundVolume"), (() => {
+        var OO;
+        null === (OO = uO._autoSuspend) || void 0 === OO || OO.call(uO)
       }))
     }
   },
-  66210: (ww, Pw, Uw) => {
-    Uw.r(Pw), Uw.d(Pw, {
-      closeClientGame: () => mP,
-      createDefaultClientPlugins: () => MP
+  66425: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      closeClientGame: () => jD,
+      createDefaultClientPlugins: () => RD
     });
-    var Fw = Uw(472);
+    var TO = MO(390);
 
-    function Dw() {
-      let ww;
+    function SO() {
+      let OO;
       return {
-        onCreate(Pw) {
-          ww = Pw
+        onCreate(DO) {
+          OO = DO
         },
         altVetoBlocks: ["Iron Chest"],
-        onPlayerAttemptAltAction(Pw, Uw, Dw, uw, jw, pw) {
-          var ow, Lw;
-          if ("Iron Chest" !== ww.getMetaInfo(jw).rootName) return;
-          if (!ww.hasEffect(Pw, "Thief")) return;
-          const Kw = ww.getBlockData(Uw, Dw, uw);
-          return ww.getPlayerDbId(Pw) !== (null === Kw || void 0 === Kw || null === (ow = Kw.persisted) || void 0 === ow || null === (Lw = ow.shared) || void 0 === Lw ? void 0 : Lw.ownerDbId) ? (ww.sendMessage(Pw, [{
+        onPlayerAttemptAltAction(DO, MO, SO, HO, IO, uO) {
+          var kO, aO;
+          if ("Iron Chest" !== OO.getMetaInfo(IO).rootName) return;
+          if (!OO.hasEffect(DO, "Thief")) return;
+          const QO = OO.getBlockData(MO, SO, HO);
+          return OO.getPlayerDbId(DO) !== (null === QO || void 0 === QO || null === (kO = QO.persisted) || void 0 === kO || null === (aO = kO.shared) || void 0 === aO ? void 0 : aO.ownerDbId) ? (OO.sendMessage(DO, [{
             str: {
               translationKey: "ironChest:thievesCannotOpen"
             },
             style: {
-              color: Fw.z.redUiText
+              color: TO.H.redUiText
             }
           }]), "preventAction") : void 0
         }
       }
     }
-    var uw = Uw(4014),
-      jw = Uw(824);
-    const pw = 8.4,
-      ow = 1e-4,
-      Lw = .15,
-      Kw = .04,
-      tw = [.12, .04, .12],
-      ew = 26,
-      Qw = {
+    var HO = MO(3911),
+      IO = MO(706);
+    const uO = 8.4,
+      kO = 1e-4,
+      aO = .15,
+      QO = .04,
+      LO = [.12, .04, .12],
+      gO = 26,
+      zO = {
         texture: "fishingFishSilhouette",
         mipmaps: !1,
         capacity: 1,
-        minLifeTime: ow,
-        maxLifeTime: ow,
+        minLifeTime: kO,
+        maxLifeTime: kO,
         minSize: .55,
         maxSize: .55,
         minEmitPower: 0,
@@ -433,9 +433,9 @@ export const modules = {
           timeFraction: 1,
           minColor: [0, 0, 0, 1]
         }],
-        blendMode: uw.g.Standard
+        blendMode: HO.h.Standard
       },
-      hw = {
+      EO = {
         texture: "bubble",
         mipmaps: !1,
         capacity: 96,
@@ -445,7 +445,7 @@ export const modules = {
         maxSize: .19,
         minEmitPower: .2,
         maxEmitPower: .55,
-        emitRate: ew,
+        emitRate: gO,
         gravity: [0, .3, 0],
         dir1: [-.3, .3, -.3],
         dir2: [.3, .7, .3],
@@ -459,159 +459,159 @@ export const modules = {
           timeFraction: 1,
           minColor: [178.5, 229.5, 255, 0]
         }],
-        blendMode: uw.g.Standard
+        blendMode: HO.h.Standard
       },
-      Ew = [0, 0, 0],
-      Zw = [0, 0, 0];
+      PO = [0, 0, 0],
+      xO = [0, 0, 0];
 
-    function gw(ww) {
-      const Pw = new Map;
-      let Uw = null;
+    function XO(OO) {
+      const DO = new Map;
+      let MO = null;
 
-      function Fw(ww) {
-        var Pw, Uw;
-        null === (Pw = ww.bubbles) || void 0 === Pw || Pw.stop(), null === (Uw = ww.fish) || void 0 === Uw || Uw.stop()
+      function TO(OO) {
+        var DO, MO;
+        null === (DO = OO.bubbles) || void 0 === DO || DO.stop(), null === (MO = OO.fish) || void 0 === MO || MO.stop()
       }
 
-      function Dw(Uw) {
-        if (!Uw.readDrawnPosition(ww, Zw)) {
-          for (const ww of Pw.values()) {
-            var Fw;
-            null === (Fw = ww.bubbles) || void 0 === Fw || Fw.setEmitRate(0)
+      function SO(MO) {
+        if (!MO.readDrawnPosition(OO, xO)) {
+          for (const OO of DO.values()) {
+            var TO;
+            null === (TO = OO.bubbles) || void 0 === TO || TO.setEmitRate(0)
           }
           return
         }
-        const Dw = performance.now();
-        for (const [ww, jw] of Pw) {
-          var uw;
-          if (null === (uw = jw.bubbles) || void 0 === uw || uw.setEmitRate(0), !Uw.readDrawnPosition(ww, Ew)) continue;
-          if (!((Ew[0] - Zw[0]) ** 2 + (Ew[1] - Zw[1]) ** 2 + (Ew[2] - Zw[2]) ** 2 < 900)) continue;
-          const Pw = Math.max(0, jw.biteAt - Dw),
-            Fw = jw.approachDurationMs > 0 ? Math.min(1, 1 - Pw / jw.approachDurationMs) : 1,
-            ow = (jw.approachDurationMs - Pw) / 1e3,
-            gw = jw.phase + .25 * Math.sin(1.7 * ow + jw.phase),
-            Ww = Math.min(jw.approachDurationMs / 3e3 * 2.8, pw) * (1 - Fw) * (1 + .15 * Math.sin(2.1 * ow + jw.phase)),
-            nw = Math.min(1, 4 * (1 - Fw)),
-            sw = (.45 * Math.sin(4.1 * ow + jw.phase) + .18 * Math.sin(9.7 * ow + 2 * jw.phase)) * nw,
-            aw = Ew[0] + Math.cos(gw) * Ww - Math.sin(gw) * sw,
-            Aw = Math.ceil(jw.surfaceY),
-            lw = Ew[2] + Math.sin(gw) * Ww + Math.cos(gw) * sw,
+        const SO = performance.now();
+        for (const [OO, IO] of DO) {
+          var HO;
+          if (null === (HO = IO.bubbles) || void 0 === HO || HO.setEmitRate(0), !MO.readDrawnPosition(OO, PO)) continue;
+          if (!((PO[0] - xO[0]) ** 2 + (PO[1] - xO[1]) ** 2 + (PO[2] - xO[2]) ** 2 < 900)) continue;
+          const DO = Math.max(0, IO.biteAt - SO),
+            TO = IO.approachDurationMs > 0 ? Math.min(1, 1 - DO / IO.approachDurationMs) : 1,
+            kO = (IO.approachDurationMs - DO) / 1e3,
+            XO = IO.phase + .25 * Math.sin(1.7 * kO + IO.phase),
+            pO = Math.min(IO.approachDurationMs / 3e3 * 2.8, uO) * (1 - TO) * (1 + .15 * Math.sin(2.1 * kO + IO.phase)),
+            wO = Math.min(1, 4 * (1 - TO)),
+            CO = (.45 * Math.sin(4.1 * kO + IO.phase) + .18 * Math.sin(9.7 * kO + 2 * IO.phase)) * wO,
+            ZO = PO[0] + Math.cos(XO) * pO - Math.sin(XO) * CO,
+            KO = Math.ceil(IO.surfaceY),
+            UO = PO[2] + Math.sin(XO) * pO + Math.cos(XO) * CO,
             {
-              fishAt: dw,
-              bubblesAt: Hw
-            } = jw;
-          dw[0] = Hw[0] = aw, dw[1] = Aw + Lw, Hw[1] = Aw + Kw, dw[2] = Hw[2] = lw, jw.fish ??= Uw.createParticles(Qw, {
-            pos: dw
-          }), jw.fish.moveTo(dw), jw.fish.emit(1), jw.bubbles ??= Uw.createParticles(hw, {
-            pos: Hw,
-            half: tw
-          }), jw.bubbles.moveTo(Hw), jw.bubbles.setEmitRate(ew + 32 * (.5 + .5 * Math.sin(9 * ow + jw.phase)) ** 4 + 13 * Fw)
+              fishAt: sO,
+              bubblesAt: AO
+            } = IO;
+          sO[0] = AO[0] = ZO, sO[1] = KO + aO, AO[1] = KO + QO, sO[2] = AO[2] = UO, IO.fish ??= MO.createParticles(zO, {
+            pos: sO
+          }), IO.fish.moveTo(sO), IO.fish.emit(1), IO.bubbles ??= MO.createParticles(EO, {
+            pos: AO,
+            half: LO
+          }), IO.bubbles.moveTo(AO), IO.bubbles.setEmitRate(gO + 32 * (.5 + .5 * Math.sin(9 * kO + IO.phase)) ** 4 + 13 * TO)
         }
       }
       return {
-        onCreate(ww) {
-          Uw = ww
+        onCreate(OO) {
+          MO = OO
         },
         onAfterRender() {
-          Uw && Dw(Uw)
+          MO && SO(MO)
         },
         onClose() {
-          for (const ww of Pw.values()) Fw(ww);
-          Pw.clear(), Uw = null
+          for (const OO of DO.values()) TO(OO);
+          DO.clear(), MO = null
         },
-        onReceivedMessageFromServer(ww, Uw) {
-          if (ww !== jw.s) return;
+        onReceivedMessageFromServer(OO, MO) {
+          if (OO !== IO.z) return;
           const {
-            hookId: Dw,
-            waiting: uw
-          } = Uw;
-          if (uw) Pw.has(Dw) || Pw.set(Dw, {
+            hookId: SO,
+            waiting: HO
+          } = MO;
+          if (HO) DO.has(SO) || DO.set(SO, {
             bubbles: null,
             fish: null,
             fishAt: [0, 0, 0],
             bubblesAt: [0, 0, 0],
-            biteAt: performance.now() + uw.remainingMs,
-            approachDurationMs: uw.durationMs,
-            surfaceY: uw.surfaceY,
+            biteAt: performance.now() + HO.remainingMs,
+            approachDurationMs: HO.durationMs,
+            surfaceY: HO.surfaceY,
             phase: Math.random() * Math.PI * 2
           });
           else {
-            const ww = Pw.get(Dw);
-            ww && Fw(ww), Pw.delete(Dw)
+            const OO = DO.get(SO);
+            OO && TO(OO), DO.delete(SO)
           }
         }
       }
     }
-    var Ww = Uw(7850),
-      nw = Uw(7836);
+    var pO = MO(7792),
+      wO = MO(7782);
 
-    function sw(ww) {
-      let Pw, Uw = null,
-        Fw = null;
-      const Dw = () => {
-        var ww;
-        null === (ww = Fw) || void 0 === ww || ww(), Fw = null
+    function CO(OO) {
+      let DO, MO = null,
+        TO = null;
+      const SO = () => {
+        var OO;
+        null === (OO = TO) || void 0 === OO || OO(), TO = null
       };
       return {
-        onCreate(Fw) {
-          Pw = Fw, Uw = Pw.getClientOption(ww, "dialogue")
+        onCreate(TO) {
+          DO = TO, MO = DO.getClientOption(OO, "dialogue")
         },
         onAfterRender() {
-          if (!Pw) return;
-          const uw = Pw.getClientOption(ww, "dialogue");
-          if (uw === Uw) return;
-          if (Uw = uw, Dw(), !uw || !1 === uw.animateIn) return;
+          if (!DO) return;
+          const HO = DO.getClientOption(OO, "dialogue");
+          if (HO === MO) return;
+          if (MO = HO, SO(), !HO || !1 === HO.animateIn) return;
           const {
-            plan: jw,
-            synth: pw
-          } = (0, nw.f)(uw);
-          pw && (Fw = (0, Ww.e)(pw, jw.blips))
+            plan: IO,
+            synth: uO
+          } = (0, wO.f)(HO);
+          uO && (TO = (0, pO.c)(uO, IO.blips))
         },
-        onClose: Dw
+        onClose: SO
       }
     }
-    var aw = Uw(66214);
-    const Aw = [
+    var ZO = MO(66430);
+    const KO = [
         [-.3125, -.25],
         [.3125, -.25],
         [.3125, .25],
         [-.3125, .25]
       ],
-      lw = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
-      dw = [0, 1, 2, 0, 2, 3];
+      UO = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
+      sO = [0, 1, 2, 0, 2, 3];
 
-    function Hw(ww, Pw, Uw) {
-      var Fw;
-      let [Dw, uw, jw] = Pw;
-      if (ww.hasPackModel("Furnace")) return null;
-      const pw = ((null !== (Fw = ww.getMetaInfo(Uw).rot) && void 0 !== Fw ? Fw : 1) - 1) * Math.PI / 2,
-        ow = Math.PI + pw,
-        Lw = Math.cos(ow),
-        Kw = Math.sin(ow),
-        tw = [];
-      for (const [hw, Ew] of Aw) tw.push(hw * Lw, Ew, -hw * Kw);
-      const ew = {
-          positions: tw,
-          indices: dw,
-          uvs: lw
+    function AO(OO, DO, MO) {
+      var TO;
+      let [SO, HO, IO] = DO;
+      if (OO.hasPackModel("Furnace")) return null;
+      const uO = ((null !== (TO = OO.getMetaInfo(MO).rot) && void 0 !== TO ? TO : 1) - 1) * Math.PI / 2,
+        kO = Math.PI + uO,
+        aO = Math.cos(kO),
+        QO = Math.sin(kO),
+        LO = [];
+      for (const [EO, PO] of KO) LO.push(EO * aO, PO, -EO * QO);
+      const gO = {
+          positions: LO,
+          indices: sO,
+          uvs: UO
         },
-        Qw = [Dw + .5 + .51 * Math.sin(pw), uw + .375, jw + .5 + .51 * Math.cos(pw)];
-      return ww.createGameMesh(ew, {
+        zO = [SO + .5 + .51 * Math.sin(uO), HO + .375, IO + .5 + .51 * Math.cos(uO)];
+      return OO.createGameMesh(gO, {
         kind: "furnaceFire"
-      }, Qw)
+      }, zO)
     }
 
-    function qw(ww) {
-      return Math.floor(ww / 200) % 3
+    function RO(OO) {
+      return Math.floor(OO / 200) % 3
     }
 
-    function Mw(ww, Pw, Uw) {
-      ww.setGameMesh(Pw, {
-        uvOffset: [0, Uw / 3]
+    function jO(OO, DO, MO) {
+      OO.setGameMesh(DO, {
+        uvOffset: [0, MO / 3]
       })
     }
-    const mw = [.12, .025, .12],
-      fw = [{
+    const eO = [.12, .025, .12],
+      yO = [{
         style: {
           colours: [
             [176, 176, 182],
@@ -624,7 +624,7 @@ export const modules = {
           lift: .12,
           spread: .12,
           count: 6,
-          blendMode: uw.g.Standard,
+          blendMode: HO.h.Standard,
           soft: !0
         },
         perSecond: 7
@@ -641,145 +641,145 @@ export const modules = {
           lift: -.6,
           spread: .35,
           count: 10,
-          blendMode: uw.g.Add,
+          blendMode: HO.h.Add,
           soft: !1
         },
         perSecond: 6
       }];
-    class Bw {
+    class iO {
       constructor() {
         this.puffers = null, this.smokes = [], this.renderFrame = 0, this.shownFireFrame = -1, this.centre = [0, 0, 0]
       }
-      start(ww, Pw) {
-        const Uw = ww.getBlockId(Pw[0], Pw[1], Pw[2]);
-        if ("Furnace" !== ww.getMetaInfo(Uw).rootName) return;
-        const Fw = performance.now();
-        let Dw = this.smokes.find((ww => ww.pos[0] === Pw[0] && ww.pos[1] === Pw[1] && ww.pos[2] === Pw[2] && ww.Kj === Uw));
-        if (Dw || (Dw = {
-            pos: [Pw[0], Pw[1], Pw[2]],
-            Kj: Uw,
-            endMs: Fw,
+      start(OO, DO) {
+        const MO = OO.getBlockId(DO[0], DO[1], DO[2]);
+        if ("Furnace" !== OO.getMetaInfo(MO).rootName) return;
+        const TO = performance.now();
+        let SO = this.smokes.find((OO => OO.pos[0] === DO[0] && OO.pos[1] === DO[1] && OO.pos[2] === DO[2] && OO.dQ === MO));
+        if (SO || (SO = {
+            pos: [DO[0], DO[1], DO[2]],
+            dQ: MO,
+            endMs: TO,
             lastBurstMs: -1 / 0,
-            pending: new Array(fw.length).fill(0),
-            fire: Hw(ww, Pw, Uw)
-          }, this.smokes.push(Dw), null !== Dw.fire && (Mw(ww, Dw.fire, qw(Fw)), this.shownFireFrame = -1)), Dw.endMs = Fw + 6e3, this.smokes.length > 4) {
-          const Pw = this.smokes.reduce(((ww, Pw) => Pw.endMs < ww.endMs ? Pw : ww));
-          zw(ww, Pw), this.smokes.splice(this.smokes.indexOf(Pw), 1)
+            pending: new Array(yO.length).fill(0),
+            fire: AO(OO, DO, MO)
+          }, this.smokes.push(SO), null !== SO.fire && (jO(OO, SO.fire, RO(TO)), this.shownFireFrame = -1)), SO.endMs = TO + 6e3, this.smokes.length > 4) {
+          const DO = this.smokes.reduce(((OO, DO) => DO.endMs < OO.endMs ? DO : OO));
+          YO(OO, DO), this.smokes.splice(this.smokes.indexOf(DO), 1)
         }
-        Fw - Dw.lastBurstMs >= 300 && (Dw.lastBurstMs = Fw, fw.forEach(((ww, Pw) => {
-          Dw.pending[Pw] += ww.style.count
+        TO - SO.lastBurstMs >= 300 && (SO.lastBurstMs = TO, yO.forEach(((OO, DO) => {
+          SO.pending[DO] += OO.style.count
         })))
       }
-      onAfterRender(ww, Pw) {
+      onAfterRender(OO, DO) {
         if (0 === this.smokes.length) return;
         this.renderFrame++;
-        const Uw = performance.now();
-        this.smokes = this.smokes.filter((Pw => {
-          const [Fw, Dw, uw] = Pw.pos, jw = Uw < Pw.endMs && ww.getBlockId(Fw, Dw, uw) === Pw.Kj;
-          return jw || zw(ww, Pw), jw
+        const MO = performance.now();
+        this.smokes = this.smokes.filter((DO => {
+          const [TO, SO, HO] = DO.pos, IO = MO < DO.endMs && OO.getBlockId(TO, SO, HO) === DO.dQ;
+          return IO || YO(OO, DO), IO
         }));
-        const Fw = qw(Uw);
-        if (Fw !== this.shownFireFrame) {
-          this.shownFireFrame = Fw;
-          for (const Pw of this.smokes) null !== Pw.fire && Mw(ww, Pw.fire, Fw)
+        const TO = RO(MO);
+        if (TO !== this.shownFireFrame) {
+          this.shownFireFrame = TO;
+          for (const DO of this.smokes) null !== DO.fire && jO(OO, DO.fire, TO)
         }
-        if (!ww.particlesEnabled()) {
-          for (const ww of this.smokes) ww.pending.fill(0);
+        if (!OO.particlesEnabled()) {
+          for (const OO of this.smokes) OO.pending.fill(0);
           return
         }
-        const Dw = Math.min(Pw, 250) / 1e3;
-        for (const uw of this.smokes) {
-          const [Pw, Fw, jw] = uw.pos;
-          if (0 !== ww.getBlockId(Pw, Fw + 1, jw)) {
-            uw.pending.fill(0);
+        const SO = Math.min(DO, 250) / 1e3;
+        for (const HO of this.smokes) {
+          const [DO, TO, IO] = HO.pos;
+          if (0 !== OO.getBlockId(DO, TO + 1, IO)) {
+            HO.pending.fill(0);
             continue
           }
-          const pw = (uw.endMs - Uw) / 6e3,
-            ow = this.centre;
-          ow[0] = Pw + .5, ow[1] = Fw + 1.275, ow[2] = jw + .5, fw.forEach(((Pw, Uw) => {
-            uw.pending[Uw] += Pw.perSecond * pw * Dw;
-            const Fw = Math.floor(uw.pending[Uw]);
-            Fw > 0 && this.emit(ww, Uw, ow, Fw) && (uw.pending[Uw] -= Fw)
+          const uO = (HO.endMs - MO) / 6e3,
+            kO = this.centre;
+          kO[0] = DO + .5, kO[1] = TO + 1.275, kO[2] = IO + .5, yO.forEach(((DO, MO) => {
+            HO.pending[MO] += DO.perSecond * uO * SO;
+            const TO = Math.floor(HO.pending[MO]);
+            TO > 0 && this.emit(OO, MO, kO, TO) && (HO.pending[MO] -= TO)
           }))
         }
       }
-      dispose(ww) {
-        for (const Uw of this.smokes) zw(ww, Uw);
+      dispose(OO) {
+        for (const MO of this.smokes) YO(OO, MO);
         this.smokes = [];
-        for (const Uw of null !== (Pw = this.puffers) && void 0 !== Pw ? Pw : []) {
-          var Pw;
-          Uw.dispose()
+        for (const MO of null !== (DO = this.puffers) && void 0 !== DO ? DO : []) {
+          var DO;
+          MO.dispose()
         }
         this.puffers = null
       }
-      emit(ww, Pw, Uw, Fw) {
-        return this.puffers ??= fw.map((ww => {
+      emit(OO, DO, MO, TO) {
+        return this.puffers ??= yO.map((OO => {
           let {
-            style: Pw,
-            perSecond: Uw
-          } = ww;
-          const Fw = (Pw.count / .3 + Uw) * Pw.life[1];
-          return new aw.c(Pw, Math.ceil(4 * Fw), mw)
-        })), this.puffers[Pw].emit(ww, Uw, this.renderFrame, Fw)
+            style: DO,
+            perSecond: MO
+          } = OO;
+          const TO = (DO.count / .3 + MO) * DO.life[1];
+          return new ZO.d(DO, Math.ceil(4 * TO), eO)
+        })), this.puffers[DO].emit(OO, MO, this.renderFrame, TO)
       }
     }
 
-    function zw(ww, Pw) {
-      null !== Pw.fire && (ww.disposeGameMesh(Pw.fire), Pw.fire = null)
+    function YO(OO, DO) {
+      null !== DO.fire && (OO.disposeGameMesh(DO.fire), DO.fire = null)
     }
 
-    function Yw() {
-      let ww;
-      const Pw = new Bw;
+    function WO() {
+      let OO;
+      const DO = new iO;
       return {
-        onCreate(Pw) {
-          ww = Pw
+        onCreate(DO) {
+          OO = DO
         },
-        onReceivedMessageFromServer(Uw, Fw) {
-          Uw === jw.u && Pw.start(ww, Fw)
+        onReceivedMessageFromServer(MO, TO) {
+          MO === IO.B && DO.start(OO, TO)
         },
-        onAfterRender(Uw) {
-          Pw.onAfterRender(ww, Uw)
+        onAfterRender(MO) {
+          DO.onAfterRender(OO, MO)
         },
         onClose() {
-          Pw.dispose(ww)
+          DO.dispose(OO)
         }
       }
     }
-    var Sw = Uw(958),
-      iw = Uw(5775),
-      kw = Uw(44838),
-      xw = Uw(45664),
-      Gw = Uw(45667);
-    class vw {
-      constructor(ww, Pw, Uw) {
-        this.api = ww, this.wearer = Pw, this.name = Uw, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new xw.c, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new Cw(ww, {
+    var fO = MO(861),
+      NO = MO(5719),
+      lO = MO(44901),
+      dO = MO(45727),
+      qO = MO(45730);
+    class hO {
+      constructor(OO, DO, MO) {
+        this.api = OO, this.wearer = DO, this.name = MO, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new dO.c, this.trail = void 0, this.trailAllowed = !1, this.shown = !1, this.raised = 0, this.rise = 0, this.trail = new rO(OO, {
           local: !1
         })
       }
-      update(ww) {
-        var Pw;
-        const Uw = (0, kw.i)(this.name);
-        if (!Uw) return void this.dispose();
-        if (!this.madeFrom || this.madeFrom.model === Uw.model && this.madeFrom.scale === Uw.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(Uw.model, Uw.scale), this.madeFrom = Uw, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
-        if (!ww.petShown) return this.trail.update(this.trailOf(Uw), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
-        const Fw = this.motion.step({
-          dt: ww.dt,
-          feet: ww.feet,
-          heading: ww.heading,
-          headTopY: ww.headTopY + this.rise,
-          tuning: Uw,
-          timeS: ww.timeS
+      update(OO) {
+        var DO;
+        const MO = (0, lO.h)(this.name);
+        if (!MO) return void this.dispose();
+        if (!this.madeFrom || this.madeFrom.model === MO.model && this.madeFrom.scale === MO.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(MO.model, MO.scale), this.madeFrom = MO, !this.model)) return this.trail.stop(), void this.raiseNametag(0);
+        if (!OO.petShown) return this.trail.update(this.trailOf(MO), null, 0), this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
+        const TO = this.motion.step({
+          dt: OO.dt,
+          feet: OO.feet,
+          heading: OO.heading,
+          headTopY: OO.headTopY + this.rise,
+          tuning: MO,
+          timeS: OO.timeS
         });
-        this.model.setPose(Fw.pos, Fw.yaw + Math.PI), this.model.setClip(null !== (Pw = Fw.clip) && void 0 !== Pw ? Pw : null);
-        const Dw = Fw.seated && ww.onDrawnHead ? Uw : null;
-        Dw !== this.perchedWith && (this.perchedWith = Dw, this.setPerch()), this.setShown(!0), this.raiseNametag(Uw.nametagRaise + this.rise), this.trail.update(this.trailOf(Uw), "flying" === Fw.mode && Fw.moving ? Fw.pos : null, Fw.yaw)
+        this.model.setPose(TO.pos, TO.yaw + Math.PI), this.model.setClip(null !== (DO = TO.clip) && void 0 !== DO ? DO : null);
+        const SO = TO.seated && OO.onDrawnHead ? MO : null;
+        SO !== this.perchedWith && (this.perchedWith = SO, this.setPerch()), this.setShown(!0), this.raiseNametag(MO.nametagRaise + this.rise), this.trail.update(this.trailOf(MO), "flying" === TO.mode && TO.moving ? TO.pos : null, TO.yaw)
       }
-      allowTrail(ww) {
-        this.trailAllowed = ww
+      allowTrail(OO) {
+        this.trailAllowed = OO
       }
-      wearOver(ww) {
-        ww !== this.rise && (this.rise = ww, this.setPerch())
+      wearOver(OO) {
+        OO !== this.rise && (this.rise = OO, this.setPerch())
       }
       refreshNametag() {
         0 !== this.raised && this.api.setNametagOffset(this.wearer, this.raised)
@@ -787,104 +787,104 @@ export const modules = {
       dispose() {
         this.freeModel(), this.trail.stop(), this.raiseNametag(0)
       }
-      trailOf(ww) {
-        var Pw;
-        return this.trailAllowed && null !== (Pw = ww.trail) && void 0 !== Pw ? Pw : null
+      trailOf(OO) {
+        var DO;
+        return this.trailAllowed && null !== (DO = OO.trail) && void 0 !== DO ? DO : null
       }
-      raiseNametag(ww) {
-        ww !== this.raised && (this.raised = ww, this.api.setNametagOffset(this.wearer, ww))
+      raiseNametag(OO) {
+        OO !== this.raised && (this.raised = OO, this.api.setNametagOffset(this.wearer, OO))
       }
       freeModel() {
-        var ww;
-        null === (ww = this.model) || void 0 === ww || ww.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
+        var OO;
+        null === (OO = this.model) || void 0 === OO || OO.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
       }
       setPerch() {
-        var ww;
-        const Pw = this.perchedWith;
-        var Uw;
-        if (!Pw) return void(null === (Uw = this.model) || void 0 === Uw || Uw.setPerch(null));
-        const [Fw, Dw, uw] = Pw.perchOffset;
-        null === (ww = this.model) || void 0 === ww || ww.setPerch({
-          QU: this.wearer,
-          offset: [Fw, Dw + this.rise, uw],
-          yaw: Pw.yawOffset
+        var OO;
+        const DO = this.perchedWith;
+        var MO;
+        if (!DO) return void(null === (MO = this.model) || void 0 === MO || MO.setPerch(null));
+        const [TO, SO, HO] = DO.perchOffset;
+        null === (OO = this.model) || void 0 === OO || OO.setPerch({
+          OT: this.wearer,
+          offset: [TO, SO + this.rise, HO],
+          yaw: DO.yawOffset
         })
       }
-      setShown(ww) {
-        this.model && ww !== this.shown && (this.shown = ww, this.model.setVisible(ww))
+      setShown(OO) {
+        this.model && OO !== this.shown && (this.shown = OO, this.model.setVisible(OO))
       }
     }
-    class Cw {
-      constructor(ww, Pw) {
-        this.api = ww, this.opts = Pw, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
+    class rO {
+      constructor(OO, DO) {
+        this.api = OO, this.opts = DO, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !1, this.centre = [0, 0, 0]
       }
-      update(ww, Pw, Uw) {
-        let Fw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== Pw;
-        if (ww !== this.madeFrom && this.stop(), !ww) return;
-        const Dw = Fw && null !== Pw;
-        if (Pw) {
+      update(OO, DO, MO) {
+        let TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null !== DO;
+        if (OO !== this.madeFrom && this.stop(), !OO) return;
+        const SO = TO && null !== DO;
+        if (DO) {
           const {
-            centre: Fw
+            centre: TO
           } = this;
-          if ((0, xw.m)(Fw, Pw, ww.offset, Math.sin(Uw), Math.cos(Uw)), this.particles) this.particles.moveTo(Fw, this.half);
-          else if (Dw) {
-            const Pw = (0, Gw.e)(ww);
-            this.half = Pw.half, this.particles = this.api.createParticles({
-              ...Pw.opts,
+          if ((0, dO.j)(TO, DO, OO.offset, Math.sin(MO), Math.cos(MO)), this.particles) this.particles.moveTo(TO, this.half);
+          else if (SO) {
+            const DO = (0, qO.b)(OO);
+            this.half = DO.half, this.particles = this.api.createParticles({
+              ...DO.opts,
               isLocal: this.opts.local
             }, {
-              pos: Fw,
-              half: Pw.half
-            }), this.madeFrom = ww, this.emitting = !0
+              pos: TO,
+              half: DO.half
+            }), this.madeFrom = OO, this.emitting = !0
           }
         }
-        this.particles && Dw !== this.emitting && (this.emitting = Dw, this.particles.setEmitRate(Dw ? ww.particles.emitRate : 0))
+        this.particles && SO !== this.emitting && (this.emitting = SO, this.particles.setEmitRate(SO ? OO.particles.emitRate : 0))
       }
       stop() {
-        var ww;
-        null === (ww = this.particles) || void 0 === ww || ww.stop(), this.particles = null, this.madeFrom = null
+        var OO;
+        null === (OO = this.particles) || void 0 === OO || OO.stop(), this.particles = null, this.madeFrom = null
       }
     }
-    class yw {
-      constructor(ww, Pw) {
-        this.name = Pw, this.particles = void 0, this.particles = new Cw(ww, {
+    class cO {
+      constructor(OO, DO) {
+        this.name = DO, this.particles = void 0, this.particles = new rO(OO, {
           local: !0
         })
       }
-      update(ww) {
-        const Pw = (0, kw.f)(this.name),
-          Uw = null !== Pw && ww.auraShown;
-        this.particles.update(Pw, ww.placed ? ww.feet : null, ww.heading, Uw)
+      update(OO) {
+        const DO = (0, lO.d)(this.name),
+          MO = null !== DO && OO.auraShown;
+        this.particles.update(DO, OO.placed ? OO.feet : null, OO.heading, MO)
       }
       stop() {
         this.particles.stop()
       }
     }
-    const Rw = .25,
-      Ow = 48,
-      Tw = 4,
-      Jw = 24,
-      Vw = 12,
-      rw = 12,
-      Iw = .6,
-      Xw = 1 / Sw.h.playerEyeToHeightRatio;
+    const JO = .25,
+      BO = 48,
+      mO = 4,
+      FO = 24,
+      tO = 12,
+      oO = 12,
+      vO = .6,
+      VO = 1 / fO.g.playerEyeToHeightRatio;
 
-    function Nw(ww, Pw, Uw) {
-      const Fw = ww.filter((ww => ww[Pw] <= Ow));
-      return Fw.sort(((ww, Uw) => ww[Pw] - Uw[Pw])), new Set(Fw.slice(0, Uw).map((ww => ww.id)))
+    function bO(OO, DO, MO) {
+      const TO = OO.filter((OO => OO[DO] <= BO));
+      return TO.sort(((OO, MO) => OO[DO] - MO[DO])), new Set(TO.slice(0, MO).map((OO => OO.id)))
     }
 
-    function bw() {
-      let ww;
-      const Pw = new Map;
-      let Uw = 0,
-        Fw = 0;
-      const Dw = [0, 0, 0],
-        uw = (0, iw.d)();
-      let jw = !1,
-        pw = 0;
-      const ow = {
-        feet: Dw,
+    function GO() {
+      let OO;
+      const DO = new Map;
+      let MO = 0,
+        TO = 0;
+      const SO = [0, 0, 0],
+        HO = (0, NO.g)();
+      let IO = !1,
+        uO = 0;
+      const kO = {
+        feet: SO,
         placed: !1,
         heading: 0,
         headTopY: 0,
@@ -895,106 +895,106 @@ export const modules = {
         timeS: 0
       };
 
-      function Lw(ww) {
-        var Pw, Uw;
-        null === (Pw = ww.pet) || void 0 === Pw || Pw.dispose(), null === (Uw = ww.aura) || void 0 === Uw || Uw.stop()
+      function aO(OO) {
+        var DO, MO;
+        null === (DO = OO.pet) || void 0 === DO || DO.dispose(), null === (MO = OO.aura) || void 0 === MO || MO.stop()
       }
 
-      function Kw(Pw, Uw) {
-        var Fw, uw;
+      function QO(DO, MO) {
+        var TO, HO;
         const {
-          id: jw
-        } = Pw, Lw = ww.readDrawnPosition(jw, Dw) ? ww.getDrawnHeading(jw) : null, Kw = null === Lw ? null : ww.getDrawnEyeHeight(jw);
-        if (ow.placed = null !== Lw && null !== Kw, ow.petShown = !1, ow.auraShown = !1, null !== Lw && null !== Kw) {
-          const Fw = Uw.cameraPosition;
-          ow.heading = Lw, ow.headTopY = Dw[1] + Kw * Xw;
-          const uw = ww.isAlive(jw),
-            pw = uw && ww.isLocalPlayer(jw) && Math.hypot(Fw[0] - Dw[0], Fw[1] - Dw[1] - Kw, Fw[2] - Dw[2]) < Iw;
-          ow.onDrawnHead = !pw, pw ? (ow.heading = Uw.cameraHeading, ow.petShown = null !== Pw.pet && ww.showOwnInFirstPerson(Pw.pet.name), ow.auraShown = null !== Pw.aura && ww.showOwnInFirstPerson(Pw.aura.name)) : ow.petShown = ow.auraShown = uw && ww.isEntityDrawn(jw)
+          id: IO
+        } = DO, aO = OO.readDrawnPosition(IO, SO) ? OO.getDrawnHeading(IO) : null, QO = null === aO ? null : OO.getDrawnEyeHeight(IO);
+        if (kO.placed = null !== aO && null !== QO, kO.petShown = !1, kO.auraShown = !1, null !== aO && null !== QO) {
+          const TO = MO.cameraPosition;
+          kO.heading = aO, kO.headTopY = SO[1] + QO * VO;
+          const HO = OO.isAlive(IO),
+            uO = HO && OO.isLocalPlayer(IO) && Math.hypot(TO[0] - SO[0], TO[1] - SO[1] - QO, TO[2] - SO[2]) < vO;
+          kO.onDrawnHead = !uO, uO ? (kO.heading = MO.cameraHeading, kO.petShown = null !== DO.pet && OO.showOwnInFirstPerson(DO.pet.name), kO.auraShown = null !== DO.aura && OO.showOwnInFirstPerson(DO.aura.name)) : kO.petShown = kO.auraShown = HO && OO.isEntityDrawn(IO)
         }
-        null === (Fw = Pw.pet) || void 0 === Fw || Fw.update(ow), null === (uw = Pw.aura) || void 0 === uw || uw.update(ow), pw += (Pw.pet && ow.petShown ? 1 : 0) + (Pw.aura && ow.auraShown ? 1 : 0)
+        null === (TO = DO.pet) || void 0 === TO || TO.update(kO), null === (HO = DO.aura) || void 0 === HO || HO.update(kO), uO += (DO.pet && kO.petShown ? 1 : 0) + (DO.aura && kO.auraShown ? 1 : 0)
       }
       return {
-        onCreate(Pw) {
-          ww = Pw
+        onCreate(DO) {
+          OO = DO
         },
-        onAfterRender(tw, ew) {
-          const Qw = tw / 1e3;
-          Fw += Qw, Uw -= Qw, Uw <= 0 && (Uw = Rw, function(Uw) {
-            const Fw = [];
-            (0, iw.b)(uw);
-            for (const jw of ww.getPlayerIds()) {
-              const pw = ww.getPlayerCosmetics(jw);
-              if (!pw || !ww.readDrawnPosition(jw, Dw)) continue;
-              const ow = (0, kw.d)(pw, "pet"),
-                Lw = (0, kw.d)(pw, "aura"),
-                Kw = Math.hypot(Dw[0] - Uw[0], Dw[1] - Uw[1], Dw[2] - Uw[2]);
-              if (Kw <= Ow && ww.isAlive(jw) && (ww.isLocalPlayer(jw) || ww.isEntityDrawn(jw)) && (0, iw.o)(uw, pw, null !== Lw, null !== ow), null === ow && null === Lw) continue;
-              const tw = Pw.get(jw);
-              Fw.push({
-                id: jw,
-                pet: ow,
-                aura: Lw,
-                rise: null === ow ? 0 : (0, xw.g)(pw, (Pw => ww.isArmourPartWorn(jw, Pw))),
-                petDist: null === ow ? 1 / 0 : Kw - (null !== tw && void 0 !== tw && tw.pet ? Tw : 0),
-                auraDist: null === Lw ? 1 / 0 : Kw - (null !== tw && void 0 !== tw && tw.aura ? Tw : 0)
+        onAfterRender(LO, gO) {
+          const zO = LO / 1e3;
+          TO += zO, MO -= zO, MO <= 0 && (MO = JO, function(MO) {
+            const TO = [];
+            (0, NO.c)(HO);
+            for (const IO of OO.getPlayerIds()) {
+              const uO = OO.getPlayerCosmetics(IO);
+              if (!uO || !OO.readDrawnPosition(IO, SO)) continue;
+              const kO = (0, lO.b)(uO, "pet"),
+                aO = (0, lO.b)(uO, "aura"),
+                QO = Math.hypot(SO[0] - MO[0], SO[1] - MO[1], SO[2] - MO[2]);
+              if (QO <= BO && OO.isAlive(IO) && (OO.isLocalPlayer(IO) || OO.isEntityDrawn(IO)) && (0, NO.p)(HO, uO, null !== aO, null !== kO), null === kO && null === aO) continue;
+              const LO = DO.get(IO);
+              TO.push({
+                id: IO,
+                pet: kO,
+                aura: aO,
+                rise: null === kO ? 0 : (0, dO.e)(uO, (DO => OO.isArmourPartWorn(IO, DO))),
+                petDist: null === kO ? 1 / 0 : QO - (null !== LO && void 0 !== LO && LO.pet ? mO : 0),
+                auraDist: null === aO ? 1 / 0 : QO - (null !== LO && void 0 !== LO && LO.aura ? mO : 0)
               })
             }
-            const pw = Nw(Fw, "petDist", Jw),
-              ow = ww.particlesEnabled(),
-              Kw = ow ? Nw(Fw, "auraDist", Vw) : new Set,
-              tw = ow ? Nw(Fw.filter((ww => {
-                var Pw;
-                return null !== ww.pet && pw.has(ww.id) && void 0 !== (null === (Pw = (0, kw.i)(ww.pet)) || void 0 === Pw ? void 0 : Pw.trail)
-              })), "petDist", rw) : new Set,
-              ew = new Set;
+            const uO = bO(TO, "petDist", FO),
+              kO = OO.particlesEnabled(),
+              QO = kO ? bO(TO, "auraDist", tO) : new Set,
+              LO = kO ? bO(TO.filter((OO => {
+                var DO;
+                return null !== OO.pet && uO.has(OO.id) && void 0 !== (null === (DO = (0, lO.h)(OO.pet)) || void 0 === DO ? void 0 : DO.trail)
+              })), "petDist", oO) : new Set,
+              gO = new Set;
             for (const {
-                id: Dw,
-                pet: uw,
-                aura: jw,
-                rise: Lw
+                id: SO,
+                pet: HO,
+                aura: IO,
+                rise: aO
               }
-              of Fw) {
-              var Qw, hw, Ew, Zw, gw;
-              const Uw = null !== (Qw = Pw.get(Dw)) && void 0 !== Qw ? Qw : {
-                  id: Dw,
+              of TO) {
+              var zO, EO, PO, xO, XO;
+              const MO = null !== (zO = DO.get(SO)) && void 0 !== zO ? zO : {
+                  id: SO,
                   pet: null,
                   aura: null
                 },
-                Fw = pw.has(Dw) ? uw : null,
-                ow = Kw.has(Dw) ? jw : null;
-              var Ww, nw, sw;
-              (null === (hw = Uw.pet) || void 0 === hw ? void 0 : hw.name) !== Fw ? (null === (Ww = Uw.pet) || void 0 === Ww || Ww.dispose(), Uw.pet = null === Fw ? null : new vw(ww, Dw, Fw)) : null === (nw = Uw.pet) || void 0 === nw || nw.refreshNametag(), null === (Ew = Uw.pet) || void 0 === Ew || Ew.wearOver(Lw), null === (Zw = Uw.pet) || void 0 === Zw || Zw.allowTrail(tw.has(Dw)), (null === (gw = Uw.aura) || void 0 === gw ? void 0 : gw.name) !== ow && (null === (sw = Uw.aura) || void 0 === sw || sw.stop(), Uw.aura = null === ow ? null : new yw(ww, ow)), (Uw.pet || Uw.aura) && (Pw.set(Dw, Uw), ew.add(Dw))
+                TO = uO.has(SO) ? HO : null,
+                kO = QO.has(SO) ? IO : null;
+              var pO, wO, CO;
+              (null === (EO = MO.pet) || void 0 === EO ? void 0 : EO.name) !== TO ? (null === (pO = MO.pet) || void 0 === pO || pO.dispose(), MO.pet = null === TO ? null : new hO(OO, SO, TO)) : null === (wO = MO.pet) || void 0 === wO || wO.refreshNametag(), null === (PO = MO.pet) || void 0 === PO || PO.wearOver(aO), null === (xO = MO.pet) || void 0 === xO || xO.allowTrail(LO.has(SO)), (null === (XO = MO.aura) || void 0 === XO ? void 0 : XO.name) !== kO && (null === (CO = MO.aura) || void 0 === CO || CO.stop(), MO.aura = null === kO ? null : new cO(OO, kO)), (MO.pet || MO.aura) && (DO.set(SO, MO), gO.add(SO))
             }
-            for (const [ww, Dw] of Pw) ew.has(ww) || (Lw(Dw), Pw.delete(ww));
-            jw = !0
-          }(ew.cameraPosition)), ow.dt = Qw, ow.timeS = Fw, pw = 0;
-          for (const ww of Pw.values()) Kw(ww, ew);
-          jw && (jw = !1, (0, iw.h)(uw, pw))
+            for (const [OO, SO] of DO) gO.has(OO) || (aO(SO), DO.delete(OO));
+            IO = !0
+          }(gO.cameraPosition)), kO.dt = zO, kO.timeS = TO, uO = 0;
+          for (const OO of DO.values()) QO(OO, gO);
+          IO && (IO = !1, (0, NO.i)(HO, uO))
         },
         onClose() {
-          for (const ww of Pw.values()) Lw(ww);
-          Pw.clear()
+          for (const OO of DO.values()) aO(OO);
+          DO.clear()
         }
       }
     }
-    var wP = Uw(12084);
-    const PP = "skyblockLoot",
-      UP = "autoPickupClick";
-    var FP = Uw(2265);
+    var nO = MO(12565);
+    const OD = "skyblockLoot",
+      DD = "autoPickupClick";
+    var MD = MO(2218);
 
-    function DP(ww, Pw) {
+    function TD(OO, DO) {
       return [{
         timeFraction: 0,
-        minColor: [255 * ww[0], 255 * ww[1], 255 * ww[2], 1],
-        maxColor: [255 * Pw[0], 255 * Pw[1], 255 * Pw[2], 1]
+        minColor: [255 * OO[0], 255 * OO[1], 255 * OO[2], 1],
+        maxColor: [255 * DO[0], 255 * DO[1], 255 * DO[2], 1]
       }, {
         timeFraction: 1,
         minColor: [0, 0, 0, 1]
       }]
     }
-    const uP = [0, 0, 0],
-      jP = {
+    const SD = [0, 0, 0],
+      HD = {
         texture: "glint",
         mipmaps: !1,
         capacity: 24,
@@ -1005,20 +1005,20 @@ export const modules = {
         minEmitPower: 0,
         maxEmitPower: 0,
         emitRate: 12,
-        dir1: uP,
-        dir2: uP,
-        blendMode: uw.g.OneOne
+        dir1: SD,
+        dir2: SD,
+        blendMode: HO.h.OneOne
       },
-      pP = {
-        ...jP,
-        colorGradients: DP([1, .88, .38], [1, .65, .15])
+      ID = {
+        ...HD,
+        colorGradients: TD([1, .88, .38], [1, .65, .15])
       },
-      oP = {
-        ...jP,
-        colorGradients: DP([.55, .95, 1], [.9, 1, 1])
+      uD = {
+        ...HD,
+        colorGradients: TD([.55, .95, 1], [.9, 1, 1])
       },
-      LP = [.5, .5, .5],
-      KP = {
+      kD = [.5, .5, .5],
+      aD = {
         texture: "glint",
         mipmaps: !1,
         capacity: 24,
@@ -1029,24 +1029,24 @@ export const modules = {
         minEmitPower: .5,
         maxEmitPower: 1.5,
         emitRate: 0,
-        colorGradients: DP([1, .12, .12], [1, .35, .2]),
-        blendMode: uw.g.OneOne
+        colorGradients: TD([1, .12, .12], [1, .35, .2]),
+        blendMode: HO.h.OneOne
       };
-    class tP {
+    class QD {
       constructor() {
         this.drops = new Map
       }
-      Gt(ww, Pw) {
-        if ("overflowFlash" === Pw.kind) {
-          const [Uw, Fw, Dw] = Pw.position, uw = ww.createParticles(KP, {
-            pos: [Uw, Fw, Dw],
-            half: LP
+      iL(OO, DO) {
+        if ("overflowFlash" === DO.kind) {
+          const [MO, TO, SO] = DO.position, HO = OO.createParticles(aD, {
+            pos: [MO, TO, SO],
+            half: kD
           });
-          return uw.emit(18), void uw.stop()
+          return HO.emit(18), void HO.stop()
         }
-        this.drops.has(Pw.itemId) || this.drops.set(Pw.itemId, {
-          owner: Pw.owner,
-          cosmetic: Pw.cosmetic,
+        this.drops.has(DO.itemId) || this.drops.set(DO.itemId, {
+          owner: DO.owner,
+          cosmetic: DO.cosmetic,
           pickupDelayCleared: !1,
           seen: !1,
           markedAt: performance.now(),
@@ -1055,280 +1055,280 @@ export const modules = {
           particles: null
         })
       }
-      yt(ww) {
+      fL(OO) {
         if (0 === this.drops.size) return;
-        const Pw = performance.now(),
-          Uw = ww.getCameraPosition();
-        let Fw = 0;
-        for (const uw of this.drops.values()) null !== uw.particles && Fw++;
-        for (const [uw, jw] of this.drops) {
-          const pw = ww.getPositionView(uw);
-          if (null === pw) {
-            var Dw;
-            if (jw.seen || Pw - jw.markedAt > 5e3) null !== jw.particles && Fw--, null === (Dw = jw.particles) || void 0 === Dw || Dw.stop(), this.drops.delete(uw);
+        const DO = performance.now(),
+          MO = OO.getCameraPosition();
+        let TO = 0;
+        for (const HO of this.drops.values()) null !== HO.particles && TO++;
+        for (const [HO, IO] of this.drops) {
+          const uO = OO.getPositionView(HO);
+          if (null === uO) {
+            var SO;
+            if (IO.seen || DO - IO.markedAt > 5e3) null !== IO.particles && TO--, null === (SO = IO.particles) || void 0 === SO || SO.stop(), this.drops.delete(HO);
             continue
           }
-          jw.cosmetic || !ww.isLocalPlayer(jw.owner) || jw.pickupDelayCleared || (ww.clearPickupDelay(uw), jw.pickupDelayCleared = !0);
-          const ow = jw.lastPosition,
-            Lw = jw.seen && (pw[0] - ow[0]) ** 2 + (pw[1] - ow[1]) ** 2 + (pw[2] - ow[2]) ** 2 > 4e-4,
-            Kw = (pw[0] - Uw[0]) ** 2 + (pw[1] - Uw[1]) ** 2 + (pw[2] - Uw[2]) ** 2 < 2025;
-          jw.seen = !0, ow[0] = pw[0], ow[1] = pw[1], ow[2] = pw[2], Lw && (jw.lastMovingAt = Pw), null !== jw.particles && (!Kw || Pw - jw.lastMovingAt > 500) && (jw.particles.stop(), jw.particles = null, Fw--), Lw && Kw && null === jw.particles && Fw < 32 && (jw.particles = ww.createParticles(jw.cosmetic ? oP : pP, {
-            pos: pw
-          }), Fw++), null !== jw.particles && (jw.particles.moveTo(pw), jw.particles.setEmitRate(Lw ? 12 : 0)), !Lw && null === jw.particles && Pw - Math.max(jw.lastMovingAt, jw.markedAt) > 2e3 && this.drops.delete(uw)
+          IO.cosmetic || !OO.isLocalPlayer(IO.owner) || IO.pickupDelayCleared || (OO.clearPickupDelay(HO), IO.pickupDelayCleared = !0);
+          const kO = IO.lastPosition,
+            aO = IO.seen && (uO[0] - kO[0]) ** 2 + (uO[1] - kO[1]) ** 2 + (uO[2] - kO[2]) ** 2 > 4e-4,
+            QO = (uO[0] - MO[0]) ** 2 + (uO[1] - MO[1]) ** 2 + (uO[2] - MO[2]) ** 2 < 2025;
+          IO.seen = !0, kO[0] = uO[0], kO[1] = uO[1], kO[2] = uO[2], aO && (IO.lastMovingAt = DO), null !== IO.particles && (!QO || DO - IO.lastMovingAt > 500) && (IO.particles.stop(), IO.particles = null, TO--), aO && QO && null === IO.particles && TO < 32 && (IO.particles = OO.createParticles(IO.cosmetic ? uD : ID, {
+            pos: uO
+          }), TO++), null !== IO.particles && (IO.particles.moveTo(uO), IO.particles.setEmitRate(aO ? 12 : 0)), !aO && null === IO.particles && DO - Math.max(IO.lastMovingAt, IO.markedAt) > 2e3 && this.drops.delete(HO)
         }
       }
       dispose() {
-        for (const Pw of this.drops.values()) {
-          var ww;
-          null === (ww = Pw.particles) || void 0 === ww || ww.stop()
+        for (const DO of this.drops.values()) {
+          var OO;
+          null === (OO = DO.particles) || void 0 === OO || OO.stop()
         }
         this.drops.clear()
       }
     }
-    const eP = new Set;
+    const LD = new Set;
 
-    function QP() {
-      let ww;
-      const Pw = new tP;
+    function gD() {
+      let OO;
+      const DO = new QD;
       return {
-        onCreate(Pw) {
-          ww = Pw
+        onCreate(DO) {
+          OO = DO
         },
-        onReceivedMessageFromServer(Uw, Fw) {
-          if (Uw === PP) Pw.Gt(ww, Fw);
-          else if (Uw === UP) {
-            const ww = Fw,
-              Pw = `${ww.id}|${ww.value}`;
-            eP.has(Pw) || (eP.add(Pw), (0, FP.g)({
-              id: ww.id,
-              value: ww.value
+        onReceivedMessageFromServer(MO, TO) {
+          if (MO === OD) DO.iL(OO, TO);
+          else if (MO === DD) {
+            const OO = TO,
+              DO = `${OO.id}|${OO.value}`;
+            LD.has(DO) || (LD.add(DO), (0, MD.e)({
+              id: OO.id,
+              value: OO.value
             }))
           }
         },
-        yt() {
-          Pw.yt(ww)
+        fL() {
+          DO.fL(OO)
         },
         onClose() {
-          Pw.dispose()
+          DO.dispose()
         }
       }
     }
-    var hP = Uw(66221),
-      EP = Uw(42225);
-    const ZP = "worldBuilderSelection";
-    var gP = Uw(45500),
-      WP = Uw(66223);
-    const nP = .06,
-      sP = .02,
-      aP = {
+    var zD = MO(66437),
+      ED = MO(42317);
+    const PD = "worldBuilderSelection";
+    var xD = MO(45565),
+      XD = MO(66441);
+    const pD = .06,
+      wD = .02,
+      CD = {
         rgb: [1, 1, 1],
         alpha: .8,
         onTop: !0
       },
-      AP = {
+      ZD = {
         rgb: [1, 1, 1],
         alpha: .06
       },
-      lP = (gP.k + sP) / gP.k,
-      dP = (0, gP.d)().map((ww => {
-        let [Pw, Uw, Fw, Dw, uw, jw] = ww;
-        return [Pw * lP, Uw * lP, Fw * lP, Dw * lP, uw * lP, jw * lP]
+      KD = (xD.m + wD) / xD.m,
+      UD = (0, xD.e)().map((OO => {
+        let [DO, MO, TO, SO, HO, IO] = OO;
+        return [DO * KD, MO * KD, TO * KD, SO * KD, HO * KD, IO * KD]
       })),
-      HP = [{
+      sD = [{
         rgb: [1, .45, .35],
-        alpha: gP.m
+        alpha: xD.n
       }, {
         rgb: [.35, .65, 1],
-        alpha: gP.m
+        alpha: xD.n
       }];
 
-    function qP() {
-      let ww, Pw = [];
-      const Uw = [null, null];
+    function AD() {
+      let OO, DO = [];
+      const MO = [null, null];
 
-      function Dw(Pw, Fw) {
-        const Dw = Uw[Pw];
-        null !== Dw ? ww.setGameMesh(Dw, Fw ? {
-          anchor: Fw,
+      function SO(DO, TO) {
+        const SO = MO[DO];
+        null !== SO ? OO.setGameMesh(SO, TO ? {
+          anchor: TO,
           visible: !0
         } : {
           visible: !1
-        }) : Fw && (Uw[Pw] = (0, WP.q)(ww, dP, HP[Pw], Fw))
+        }) : TO && (MO[DO] = (0, XD.n)(OO, UD, sD[DO], TO))
       }
       return {
-        onCreate(Pw) {
-          ww = Pw
+        onCreate(DO) {
+          OO = DO
         },
-        onReceivedMessageFromServer(Uw, uw) {
-          Uw === ZP && function(Uw) {
-            let [uw, jw] = Uw;
-            for (const Fw of Pw) ww.disposeGameMesh(Fw);
-            if (Pw = [], uw && jw) {
+        onReceivedMessageFromServer(MO, HO) {
+          MO === PD && function(MO) {
+            let [HO, IO] = MO;
+            for (const TO of DO) OO.disposeGameMesh(TO);
+            if (DO = [], HO && IO) {
               const {
-                low: Uw,
-                high: Dw
-              } = (0, Fw._b)(uw, jw), pw = [Dw[0] + 1, Dw[1] + 1, Dw[2] + 1], ow = [(Uw[0] + pw[0]) / 2, (Uw[1] + pw[1]) / 2, (Uw[2] + pw[2]) / 2], Lw = [pw[0] - Uw[0] + 2 * sP, pw[1] - Uw[1] + 2 * sP, pw[2] - Uw[2] + 2 * sP];
-              Pw = [(0, WP.n)(ww, [
-                [ow, Lw]
-              ], AP), (0, WP.n)(ww, (0, WP.r)(Uw, pw, nP), aP)]
+                low: MO,
+                high: SO
+              } = (0, TO.$b)(HO, IO), uO = [SO[0] + 1, SO[1] + 1, SO[2] + 1], kO = [(MO[0] + uO[0]) / 2, (MO[1] + uO[1]) / 2, (MO[2] + uO[2]) / 2], aO = [uO[0] - MO[0] + 2 * wD, uO[1] - MO[1] + 2 * wD, uO[2] - MO[2] + 2 * wD];
+              DO = [(0, XD.m)(OO, [
+                [kO, aO]
+              ], ZD), (0, XD.m)(OO, (0, XD.p)(MO, uO, pD), CD)]
             }
-            Dw(0, uw), Dw(1, (0, EP.i)(uw, jw) ? null : jw)
-          }(uw)
+            SO(0, HO), SO(1, (0, ED.e)(HO, IO) ? null : IO)
+          }(HO)
         }
       }
     }
 
-    function MP(ww, Pw, Uw, Fw) {
+    function RD(OO, DO, MO, TO) {
       return {
-        cosmeticCompanions: bw(),
-        dialogue: sw(Fw.localPlayerId),
-        fishing: gw(Fw.localPlayerId),
-        furnaceSmoke: Yw(),
-        ironChest: Dw(),
-        lavaParticles: (0, hP.c)(Fw.localPlayerId),
-        localBlockBroken: (0, wP.b)(),
-        magnetLoot: QP(),
-        worldBuilderSelection: qP()
+        cosmeticCompanions: GO(),
+        dialogue: CO(TO.localPlayerId),
+        fishing: XO(TO.localPlayerId),
+        furnaceSmoke: WO(),
+        ironChest: SO(),
+        lavaParticles: (0, zD.d)(TO.localPlayerId),
+        localBlockBroken: (0, nO.d)(),
+        magnetLoot: gD(),
+        worldBuilderSelection: AD()
       }
     }
 
-    function mP(ww, Pw) {
-      for (const Dw of [ww, ...null !== Pw && void 0 !== Pw ? Pw : []]) try {
-        var Uw;
-        null === Dw || void 0 === Dw || null === (Uw = Dw.onClose) || void 0 === Uw || Uw.call(Dw)
-      } catch (Fw) {
-        console.error("Error in client onClose callback", Fw)
+    function jD(OO, DO) {
+      for (const SO of [OO, ...null !== DO && void 0 !== DO ? DO : []]) try {
+        var MO;
+        null === SO || void 0 === SO || null === (MO = SO.onClose) || void 0 === MO || MO.call(SO)
+      } catch (TO) {
+        console.error("Error in client onClose callback", TO)
       }
     }
   },
-  66223: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => ow,
-      e: () => jw,
-      i: () => pw,
-      j: () => Lw,
-      n: () => tw,
-      q: () => ew,
-      r: () => Kw
+  66441: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => kO,
+      g: () => IO,
+      i: () => uO,
+      k: () => aO,
+      m: () => LO,
+      n: () => gO,
+      p: () => QO
     });
-    const Fw = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      Dw = [0, 1, 2, 0, 2, 3],
-      uw = [4, 5];
+    const TO = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
+      SO = [0, 1, 2, 0, 2, 3],
+      HO = [4, 5];
 
-    function jw(ww, Pw, Uw, Fw, Dw) {
-      for (let jw = 0; jw < 6; jw++) uw.includes(jw) === Dw && Qw(ww, Pw, Uw, Fw, jw)
+    function IO(OO, DO, MO, TO, SO) {
+      for (let IO = 0; IO < 6; IO++) HO.includes(IO) === SO && zO(OO, DO, MO, TO, IO)
     }
 
-    function pw(ww, Pw, Uw, Fw) {
-      for (let Dw = 0; Dw < 6; Dw++) Qw(ww, Pw, Uw, Fw, Dw)
+    function uO(OO, DO, MO, TO) {
+      for (let SO = 0; SO < 6; SO++) zO(OO, DO, MO, TO, SO)
     }
 
-    function ow(ww, Pw, Uw, Fw, Dw) {
-      for (let uw = 0; uw < 3; uw++) {
-        const [jw, ow] = [(uw + 1) % 3, (uw + 2) % 3];
-        for (const Lw of [-1, 1])
-          for (const Kw of [-1, 1]) {
-            const tw = [Uw[0], Uw[1], Uw[2]];
-            tw[jw] += Lw * Fw[jw] / 2, tw[ow] += Kw * Fw[ow] / 2;
-            const ew = [Dw, Dw, Dw];
-            ew[uw] = Fw[uw] + Dw, pw(ww, Pw, tw, ew)
+    function kO(OO, DO, MO, TO, SO) {
+      for (let HO = 0; HO < 3; HO++) {
+        const [IO, kO] = [(HO + 1) % 3, (HO + 2) % 3];
+        for (const aO of [-1, 1])
+          for (const QO of [-1, 1]) {
+            const LO = [MO[0], MO[1], MO[2]];
+            LO[IO] += aO * TO[IO] / 2, LO[kO] += QO * TO[kO] / 2;
+            const gO = [SO, SO, SO];
+            gO[HO] = TO[HO] + SO, uO(OO, DO, LO, gO)
           }
       }
     }
 
-    function Lw(ww, Pw, Uw, uw, jw) {
-      for (let pw = 0; pw < 6; pw++)
-        for (const ow of [0, 1]) {
-          const [Lw, Kw, tw] = [ow + 2, ow + 1, (ow + 3) % 4], ew = ww.length / 3;
-          for (const [Pw, Dw] of [
-              [ow, Kw],
-              [Lw, Kw],
-              [Lw, tw],
-              [ow, tw]
+    function aO(OO, DO, MO, HO, IO) {
+      for (let uO = 0; uO < 6; uO++)
+        for (const kO of [0, 1]) {
+          const [aO, QO, LO] = [kO + 2, kO + 1, (kO + 3) % 4], gO = OO.length / 3;
+          for (const [DO, SO] of [
+              [kO, QO],
+              [aO, QO],
+              [aO, LO],
+              [kO, LO]
             ])
-            for (let ow = 0; ow < 3; ow++) {
-              const Lw = Fw[3 * (4 * pw + Pw) + ow],
-                Kw = Fw[3 * (4 * pw + Dw) + ow];
-              ww.push((Lw + (Kw - Lw) * jw) * uw / 2 + Uw[ow])
+            for (let kO = 0; kO < 3; kO++) {
+              const aO = TO[3 * (4 * uO + DO) + kO],
+                QO = TO[3 * (4 * uO + SO) + kO];
+              OO.push((aO + (QO - aO) * IO) * HO / 2 + MO[kO])
             }
-          for (const ww of Dw) Pw.push(ew + ww)
+          for (const OO of SO) DO.push(gO + OO)
         }
     }
 
-    function Kw(ww, Pw, Uw) {
-      const Fw = [Pw[0] - ww[0], Pw[1] - ww[1], Pw[2] - ww[2]],
-        Dw = [(ww[0] + Pw[0]) / 2, (ww[1] + Pw[1]) / 2, (ww[2] + Pw[2]) / 2],
-        uw = [];
-      for (let jw = 0; jw < 3; jw++) {
-        const pw = (jw + 1) % 3,
-          ow = (jw + 2) % 3;
-        for (const Lw of [ww[pw], Pw[pw]])
-          for (const Kw of [ww[ow], Pw[ow]]) {
-            const ww = [0, 0, 0],
-              Pw = [Uw, Uw, Uw];
-            ww[jw] = Dw[jw], Pw[jw] = Fw[jw] + Uw, ww[pw] = Lw, ww[ow] = Kw, uw.push([ww, Pw])
+    function QO(OO, DO, MO) {
+      const TO = [DO[0] - OO[0], DO[1] - OO[1], DO[2] - OO[2]],
+        SO = [(OO[0] + DO[0]) / 2, (OO[1] + DO[1]) / 2, (OO[2] + DO[2]) / 2],
+        HO = [];
+      for (let IO = 0; IO < 3; IO++) {
+        const uO = (IO + 1) % 3,
+          kO = (IO + 2) % 3;
+        for (const aO of [OO[uO], DO[uO]])
+          for (const QO of [OO[kO], DO[kO]]) {
+            const OO = [0, 0, 0],
+              DO = [MO, MO, MO];
+            OO[IO] = SO[IO], DO[IO] = TO[IO] + MO, OO[uO] = aO, OO[kO] = QO, HO.push([OO, DO])
           }
       }
-      return uw
+      return HO
     }
 
-    function tw(ww, Pw, Uw) {
-      const Fw = Pw[0][0],
-        Dw = [],
-        uw = [];
-      for (const [jw, ow] of Pw) pw(Dw, uw, [jw[0] - Fw[0], jw[1] - Fw[1], jw[2] - Fw[2]], ow);
-      return ww.createGameMesh({
-        positions: Dw,
-        indices: uw
-      }, Uw, Fw)
+    function LO(OO, DO, MO) {
+      const TO = DO[0][0],
+        SO = [],
+        HO = [];
+      for (const [IO, kO] of DO) uO(SO, HO, [IO[0] - TO[0], IO[1] - TO[1], IO[2] - TO[2]], kO);
+      return OO.createGameMesh({
+        positions: SO,
+        indices: HO
+      }, MO, TO)
     }
 
-    function ew(ww, Pw, Uw, Fw) {
-      const Dw = [],
-        uw = [];
-      for (const [jw, ow, Lw, Kw, tw, ew] of Pw) pw(Dw, uw, [Kw + .5, tw + .5, ew + .5], [jw, ow, Lw]);
-      return ww.createGameMesh({
-        positions: Dw,
-        indices: uw
-      }, Uw, Fw)
+    function gO(OO, DO, MO, TO) {
+      const SO = [],
+        HO = [];
+      for (const [IO, kO, aO, QO, LO, gO] of DO) uO(SO, HO, [QO + .5, LO + .5, gO + .5], [IO, kO, aO]);
+      return OO.createGameMesh({
+        positions: SO,
+        indices: HO
+      }, MO, TO)
     }
 
-    function Qw(ww, Pw, Uw, uw, jw) {
-      let [pw, ow, Lw] = Uw, [Kw, tw, ew] = uw;
-      const Qw = ww.length / 3;
-      for (let Dw = 4 * jw; Dw < 4 * jw + 4; Dw++) ww.push(Fw[3 * Dw] * Kw / 2 + pw, Fw[3 * Dw + 1] * tw / 2 + ow, Fw[3 * Dw + 2] * ew / 2 + Lw);
-      for (const Fw of Dw) Pw.push(Qw + Fw)
+    function zO(OO, DO, MO, HO, IO) {
+      let [uO, kO, aO] = MO, [QO, LO, gO] = HO;
+      const zO = OO.length / 3;
+      for (let SO = 4 * IO; SO < 4 * IO + 4; SO++) OO.push(TO[3 * SO] * QO / 2 + uO, TO[3 * SO + 1] * LO / 2 + kO, TO[3 * SO + 2] * gO / 2 + aO);
+      for (const TO of SO) DO.push(zO + TO)
     }
   },
-  12084: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      b: () => uw,
-      f: () => Dw
+  12565: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => HO,
+      g: () => SO
     });
-    var Fw = Uw(25);
-    const Dw = "localBlockBroken";
+    var TO = MO(18);
+    const SO = "localBlockBroken";
 
-    function uw() {
+    function HO() {
       return {
-        onPlayerChangeBlock(ww, Pw, Uw, uw, jw, pw) {
-          "Air" === pw && Fw.l.Kt(Dw)
+        onPlayerChangeBlock(OO, DO, MO, HO, IO, uO) {
+          "Air" === uO && TO.k.kL(SO)
         }
       }
     }
   },
-  42225: (ww, Pw, Uw) => {
-    function Fw(ww, Pw) {
-      return null === ww || null === Pw ? ww === Pw : ww[0] === Pw[0] && ww[1] === Pw[1] && ww[2] === Pw[2]
+  42317: (OO, DO, MO) => {
+    function TO(OO, DO) {
+      return null === OO || null === DO ? OO === DO : OO[0] === DO[0] && OO[1] === DO[1] && OO[2] === DO[2]
     }
 
-    function Dw(ww) {
-      return [ww[0] + .5, ww[1] + .5, ww[2] + .5]
+    function SO(OO) {
+      return [OO[0] + .5, OO[1] + .5, OO[2] + .5]
     }
-    Uw.d(Pw, {
-      e: () => Dw,
-      i: () => Fw
+    MO.d(DO, {
+      c: () => SO,
+      e: () => TO
     })
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

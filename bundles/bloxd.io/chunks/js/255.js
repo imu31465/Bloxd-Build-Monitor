@@ -1,222 +1,37 @@
 export const id = 255;
 export const ids = [255];
 export const modules = {
-  12789: (ww, Pw, Uw) => {
-    Uw.r(Pw), Uw.d(Pw, {
-      openRankBenefitPopup: () => Cw
+  13063: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      pageBody: () => TO
     });
-    var Fw = Uw(1390),
-      Dw = Uw.n(Fw),
-      uw = Uw(76),
-      jw = Uw(4236),
-      pw = Uw(4733),
-      ow = Uw(756),
-      Lw = Uw(2078),
-      Kw = Uw(1972),
-      tw = Uw(2725),
-      ew = Uw(4887),
-      Qw = Uw(1632),
-      hw = Uw(1527),
-      Ew = Uw(1813),
-      Zw = Uw(4670),
-      gw = Uw(1817),
-      Ww = Uw(4742),
-      nw = Uw(4297),
-      sw = Uw(1943),
-      aw = Uw(1455),
-      Aw = Uw(5263),
-      lw = Uw(5203),
-      dw = Uw(2718),
-      Hw = Uw(2808),
-      qw = Uw(4047),
-      Mw = Uw(4881),
-      mw = Uw(4883),
-      fw = Uw(12797),
-      Bw = Uw(2654),
-      zw = Uw(5552);
-    let Yw = null;
-    var Sw = Uw(1428);
-    let iw = null;
-    const kw = 4,
-      xw = "rankBenefitBuy";
-    let Gw = !1;
-
-    function vw(ww) {
-      var Pw, Uw;
-      let {
-        popup: Fw,
-        placement: fw,
-        closePopup: Bw
-      } = ww;
-      const {
-        t: zw
-      } = (0, hw.F)(), {
-        userContext: Yw
-      } = (0, aw.b)(), iw = (0, dw.e)(), vw = Yw.getPlayerRanks().includes(ow.e.rank), Cw = (0, uw.useRef)(vw), [yw, Rw] = (0, uw.useState)(tw.subscriptionsSold), Ow = iw && (0, tw.subscriptionsSold)() && yw, Tw = null !== (Pw = Fw.noteKey) && void 0 !== Pw ? Pw : iw ? function(ww) {
-        return "homes" !== ww.benefit ? null : "rankBenefit:homeLockedTitle" === ww.titleKey ? "rankBenefit:homeLockedHint" : ww.lapsed ? "rankBenefit:homesOverHint" : "rankBenefit:homesHint"
-      }(Fw) : null, Jw = iw && (0, Lw.f)(ow.e.id, Date.now()), Vw = (0, lw.h)(Jw && Ow), rw = (0, lw.g)(iw), Iw = function(ww, Pw) {
-        return null === Pw ? `rankBenefitPopup:${ww}` : `rankBenefitPopup:${ww}:${Pw}`
-      }(Fw.benefit, fw), Xw = iw ? Ow || !Jw ? "cancel" : "content" : "confirm";
-
-      function Nw() {
-        Gw ? Bw() : ((0, Qw.y)(xw), Bw(), async function(ww, Pw) {
-          Gw = !0;
-          try {
-            const Uw = jw.o.id,
-              Fw = await (0, Ww.f)(Uw, null, ww, Pw);
-            if (!Fw) return;
-            const Dw = await Zw.premiumCurrencyWalletStore.purchase(Uw, null, Fw, Pw);
-            if (null !== Dw) return Dw === pw.f.rankTierNotSold && (0, Mw.d)(Uw), void Ew.NotificationProvider.showAlertPopup({
-              title: Dw,
-              confirmText: "general:ok",
-              unlockPointerKey: "rankBenefitBuyFailed"
-            });
-            (0, Kw.reportAnalyticsClick)({
-              id: "store.purchase_done",
-              value: "self:superRank"
-            }), (0, mw.b)(Uw)
-          } finally {
-            Gw = !1, (0, Qw.w)(xw)
-          }
-        }(((ww, Pw) => {
-          (0, qw.s)(Fw.benefit, Iw), (0, ew.e)(ww, Pw)
-        }), Iw))
-      }
-      return (0, uw.useEffect)((() => {
-        vw && !Cw.current && Bw(), Cw.current = vw
-      }), [vw, Bw]), (0, Sw.jsxs)(gw.g, {
-        className: "RankBenefitPopup",
-        title: Fw.titleKey,
-        subtitle: iw ? Fw.textKey : null !== (Uw = Fw.textKeyNoPurchase) && void 0 !== Uw ? Uw : Fw.textKey,
-        textOpts: {
-          title: Fw.params,
-          subtitle: Fw.params
-        },
-        confirm: iw ? void 0 : {
-          text: "general:ok",
-          onClick: Bw
-        },
-        padStartsOn: Xw,
-        cancel: iw ? {
-          text: "rankBenefit:notNow",
-          onClick: Bw
-        } : void 0,
-        footer: iw && (0, Sw.jsx)("button", {
-          type: "button",
-          className: "RankBenefitPopupAllBenefits",
-          onClick: () => {
-            Bw(), (0, qw.s)(Fw.benefit, Iw)
-          },
-          children: zw("rankBenefit:seeAllBenefits")
-        }),
-        children: [(0, Sw.jsx)(Hw.e, {
-          className: "RankBenefitPopupLogo"
-        }), Fw.details && (0, Sw.jsx)("ul", {
-          className: Dw()("RankBenefitPopupDetails", {
-            RankBenefitPopupDetailsColumns: Fw.details.length > kw
-          }),
-          children: Fw.details.map((ww => (0, Sw.jsx)("li", {
-            children: ww
-          }, ww)))
-        }), Tw && (0, Sw.jsx)("p", {
-          className: "RankBenefitPopupNote",
-          children: zw(Tw, Fw.params)
-        }), iw && (0, Sw.jsxs)("div", {
-          className: "RankBenefitPopupSubscribe",
-          children: [(0, Sw.jsx)(Aw.d, {
-            onOfferedChange: Rw,
-            gold: !0,
-            source: Iw,
-            inPopup: !0,
-            lapsed: Fw.lapsed
-          }), Vw && (0, Sw.jsx)("div", {
-            className: "RankBenefitPopupOneOff",
-            children: (0, Sw.jsx)(lw.c, {
-              days: jw.o.product.days,
-              price: jw.o.price,
-              onClick: Nw
-            })
-          }), Jw && !Vw && (0, Sw.jsx)("div", {
-            className: "StoreCta RankBenefitPopupBuy",
-            children: (0, Sw.jsxs)(sw.k, {
-              className: Dw()({
-                GemSalientB: rw
-              }),
-              padDefaultFocus: "content" === Xw,
-              touchPressOn: "pointerup",
-              analyticsClick: {
-                id: "store.buy",
-                value: "superRank"
-              },
-              onClick: Nw,
-              children: [(0, Sw.jsx)("span", {
-                className: "StoreCtaLabel",
-                children: zw("store:buyDays", {
-                  days: jw.o.product.days
-                })
-              }), (0, Sw.jsxs)("span", {
-                className: "StoreCtaPrice",
-                children: ["\xb7", (0, Sw.jsx)(nw.e, {
-                  amount: jw.o.price
-                })]
-              })]
-            })
-          })]
-        })]
-      })
-    }
-
-    function Cw(ww) {
-      let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const Uw = function(ww, Pw, Uw) {
-        return null !== Pw || ww.onlyWhereSold && !Uw() ? void 0 !== ww.limitLine && Pw !== ww.benefit ? {
-          kind: "line",
-          line: ww.limitLine
-        } : {
-          kind: "drop"
-        } : {
-          kind: "open"
-        }
-      }(ww, iw, dw.b);
-      if ("open" !== Uw.kind) return void("line" === Uw.kind && function(ww) {
-        var Pw;
-        zw.d.addMessage({
-          content: [ww]
-        });
-        const Uw = null !== (Pw = Bw.b.get("middleTextLower")) && void 0 !== Pw ? Pw : "";
-        let Fw = Uw;
-        null !== Yw && (clearTimeout(Yw.timer), Uw === Yw.line && (Fw = Yw.replaced)), Bw.b.apply({
-          middleTextLower: ww
-        });
-        const Dw = setTimeout((() => {
-          Yw = null, Bw.b.get("middleTextLower") === ww && Bw.b.apply({
-            middleTextLower: Fw
-          })
-        }), fw.f);
-        Yw = {
-          line: ww,
-          replaced: Fw,
-          timer: Dw
-        }
-      }(Uw.line));
-      iw = ww.benefit, (0, Kw.reportAnalyticsClick)({
-        id: "rank_benefit.shown",
-        value: ww.benefit
-      });
-      Ew.NotificationProvider.showCustomPopup({
-        body: Uw => (0, Sw.jsx)(vw, {
-          popup: ww,
-          placement: Pw,
-          closePopup: Uw
-        }),
-        middleScreenPopupClassName: "RankBenefitPopupPanel",
-        disableExitButton: !0,
-        unlockPointerKey: "rankBenefitPopup"
-      }).getResult().finally((() => {
-        iw = null
-      }))
+    const TO = {
+      whatIs: ["Something's broken loose in an abandoned research lab, and your squad has been sent in to deal with it. Bloxd Containment Breach is a co-op PvE survival horror shooter. You fight through the infested halls, contain the anomaly before the breach spreads, and then try to get out alive. Grab some friends and see if you can make it."],
+      howToPlay: ["Get your squad together in the lobby and visit the Loadout NPC. That's where you choose a primary gun, a secondary, throwables, healing items, armour and a perk. Then step onto a queue pad: Normal takes up to 6 players and Hard takes up to 4. You need at least 2 to start. Every run builds a fresh chain of lab rooms full of infected scientists and failed experiments. Sealed doors open as you push on, and an objective arrow shows you the way.", "Clear each room, open the loot chests and track down the anomaly. Each anomaly is a different boss.", "Go down and you turn into a ghost. Mobs ignore ghosts and ghosts can't shoot, but you can still help out with ghost actions like Open Path. A teammate can revive you with a splash healing potion, and you'll get your inventory back. If the whole squad ends up as ghosts, the run's over. Contain the anomaly and you earn a boss part, which you can spend along with the gold from your kills on better gear."],
+      features: ["Normal (Up to 6 Players) and Hard (Up to 4 Players) Difficulties", "A New Chain of Lab Rooms Every Run", "9 Anomaly Bosses to Find and Contain", "Encounters That Adapt as You Play", "Loadouts with Guns, Throwables, Healing, Armour and Perks", "Upgrade Your Gear with Gold and Boss Parts", "Ghost Mode and Team Revives", "Locators to Choose Which Anomaly You Face", "A Codex to Track Every Anomaly You've Met and Contained"],
+      tips: ["Stick with your squad. Being alone in the dark is how you go down", "Carry splash healing potions so you can revive teammates", "Open every loot chest you come across", "Turned into a ghost? Use Open Path to help your team", "Contain anomalies to earn boss parts for higher-tier gear", "Arm a Locator before deploying if you need parts from a particular anomaly", "Try Normal before you take on Hard"],
+      similarGames: ["ninetyNineNights", "horrorHotel", "infection", "backrooms"],
+      faq: [{
+        question: "What is Bloxd Containment Breach?",
+        answer: "A co-op PvE horror shooter. Your squad fights through an abandoned research lab to find and contain a dangerous anomaly."
+      }, {
+        question: "How many players can play Containment Breach?",
+        answer: "Up to 6 on Normal, or up to 4 on Hard."
+      }, {
+        question: "Can I play Containment Breach solo?",
+        answer: "Not on your own, sorry. A run needs at least 2 players, so bring a friend or team up with someone in the lobby."
+      }, {
+        question: "What happens when you go down in Containment Breach?",
+        answer: "You become a ghost until a teammate revives you with a splash healing potion. If everyone ends up as a ghost, the run is lost."
+      }, {
+        question: "How do I upgrade guns in Containment Breach?",
+        answer: "Go to the Loadout NPC and spend gold and boss parts there. Gold comes from kills, and your squad gets a boss part every time it contains an anomaly."
+      }, {
+        question: "Can I choose which anomaly I fight?",
+        answer: "Yes. Buy a Locator from the Locator NPC and arm it before you deploy. It shatters after one use."
+      }]
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

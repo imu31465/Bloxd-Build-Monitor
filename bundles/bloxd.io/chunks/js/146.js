@@ -1,1240 +1,845 @@
 export const id = 146;
 export const ids = [146];
 export const modules = {
-  7971: (ww, Pw, Uw) => {
-    var Fw = Uw(7974);
-
-    function Dw() {}
-
-    function uw() {}
-    uw.resetWarningCache = Dw, ww.exports = function() {
-      function ww(ww, Pw, Uw, Dw, uw, jw) {
-        if (jw !== Fw) {
-          var pw = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw pw.name = "Invariant Violation", pw
-        }
-      }
-
-      function Pw() {
-        return ww
-      }
-      ww.isRequired = ww;
-      var Uw = {
-        array: ww,
-        bigint: ww,
-        bool: ww,
-        func: ww,
-        number: ww,
-        object: ww,
-        string: ww,
-        symbol: ww,
-        any: ww,
-        arrayOf: Pw,
-        element: ww,
-        elementType: ww,
-        instanceOf: Pw,
-        node: ww,
-        objectOf: Pw,
-        oneOf: Pw,
-        oneOfType: Pw,
-        shape: Pw,
-        exact: Pw,
-        checkPropTypes: uw,
-        resetWarningCache: Dw
-      };
-      return Uw.PropTypes = Uw, Uw
-    }
-  },
-  7966: (ww, Pw, Uw) => {
-    ww.exports = Uw(7971)()
-  },
-  7974: ww => {
-    ww.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
-  },
-  37947: (ww, Pw, Uw) => {
-    Uw.r(Pw), Uw.d(Pw, {
-      CreateCustomLobby: () => zw
+  9520: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      default: () => vO
     });
-    var Fw = Uw(1597),
-      Dw = (Uw(37956), Uw(7080)),
-      uw = Uw(76),
-      jw = Uw(2289),
-      pw = Uw(1390),
-      ow = Uw.n(pw),
-      Lw = Uw(5241),
-      Kw = Uw(1462),
-      tw = Uw(1538),
-      ew = Uw(3096),
-      Qw = Uw(1943),
-      hw = Uw(37959),
-      Ew = Uw(1527),
-      Zw = Uw(148),
-      gw = Uw(2014),
-      Ww = Uw(18),
-      nw = Uw(1947),
-      sw = Uw(797),
-      aw = Uw(7931),
-      Aw = Uw(157),
-      lw = Uw(824),
-      dw = Uw(448),
-      Hw = Uw(7939),
-      qw = Uw(1853),
-      Mw = Uw(37961),
-      mw = Uw(37969),
-      fw = Uw(1629),
-      Bw = Uw(1428);
+    MO(7846);
+    var TO = MO(63),
+      SO = MO(2014),
+      HO = MO(1489),
+      IO = MO(1951),
+      uO = MO(1410),
+      kO = MO(9523),
+      aO = MO(7836),
+      QO = MO(9533),
+      LO = (MO(9531), MO(9543)),
+      gO = MO(1844),
+      zO = MO(2005),
+      EO = MO(1564),
+      PO = MO(2028),
+      xO = MO(9545),
+      XO = MO(9539),
+      pO = MO(9770),
+      wO = MO(1386);
+    const CO = LO.g - 5;
 
-    function zw(ww) {
-      var Pw, Uw, pw, zw;
+    function ZO(OO) {
       let {
-        gameNameWithVariation: Yw,
-        close: Sw,
-        initialDefaultGamemode: iw
-      } = ww;
+        canEdit: DO
+      } = OO;
       const {
-        t: kw
-      } = (0, Ew.F)(), xw = (0, gw.useNavigatePreserveSearch)(), [Gw, vw] = (0, uw.useState)("Enter"), [Cw, yw] = (0, uw.useState)(""), Rw = uw.useRef(null), Ow = null === (Pw = Aw.b[Yw]) || void 0 === Pw ? void 0 : Pw.showWorldsInsteadOfCustomLobbies, Tw = Ow ? 1 : null === (Uw = Aw.b[Yw]) || void 0 === Uw ? void 0 : Uw.customLobbyCustomSchematicLimit, [Jw, Vw] = (0, uw.useState)(!Ow);
-      iw || (iw = "classic_creative" === Yw || "classic_creativeFlat" === Yw ? "creative" : "classic" === Yw ? "peaceful" : "survival");
-      const rw = {
-        baseOptions: {
-          gameNameWithVariation: Ow ? "classic" : Yw,
-          name: "",
-          visibility: "unlisted"
+        t: MO
+      } = (0, HO.E)();
+      return (0, wO.jsxs)(EO.b, {
+        level: 2,
+        surface: "panel",
+        className: "StudioMonetiseSection StudioMonetiseNoGames",
+        children: [(0, wO.jsx)(gO.b, {
+          name: "gamepad"
+        }), (0, wO.jsx)("p", {
+          children: MO(DO ? "creatorMonetise:noGames" : "creatorMonetise:noGamesDev")
+        }), DO && (0, wO.jsxs)(zO.LinkPreserveSearch, {
+          className: "StudioMonetiseLink StudioMonetiseNoGamesLink",
+          to: PO.v.myGames,
+          children: [MO("creatorMonetise:noGamesLink"), (0, wO.jsx)(gO.b, {
+            name: "arrow-right"
+          })]
+        })]
+      })
+    }
+
+    function KO(OO) {
+      let {
+        game: DO
+      } = OO;
+      const {
+        t: MO
+      } = (0, HO.E)(), TO = DO.products.filter((OO => "membership" === OO.kind)).length, SO = DO.products.filter(LO.c).length;
+      return (0, wO.jsx)("li", {
+        children: (0, wO.jsxs)(zO.LinkPreserveSearch, {
+          className: "StudioMonetiseGame",
+          to: (0, pO.d)(DO.schematicId),
+          children: [(0, wO.jsxs)("span", {
+            className: "StudioMonetiseGameText",
+            children: [(0, wO.jsx)("span", {
+              className: "StudioMonetiseGameTitle",
+              children: DO.published ? DO.name : MO("creatorMonetise:gameDraft", {
+                name: DO.name
+              })
+            }), (0, wO.jsxs)("span", {
+              className: "StudioMonetiseGameCounts",
+              children: [MO("creatorMonetise:gameCounts", {
+                products: DO.products.length - TO,
+                memberships: TO
+              }), SO > 0 && (0, wO.jsx)("span", {
+                className: "StudioMonetiseGameInReview",
+                children: MO("creatorMonetise:gameInReview", {
+                  count: SO
+                })
+              })]
+            })]
+          }), (0, wO.jsx)(gO.b, {
+            name: "arrow-right"
+          })]
+        })
+      })
+    }
+
+    function UO(OO) {
+      let {
+        owner: DO,
+        justAccepted: MO,
+        state: TO
+      } = OO;
+      const {
+        t: SO
+      } = (0, HO.E)(), uO = null === DO, kO = "loaded" === TO.status ? TO.data : null, QO = null === kO ? 0 : (0, XO.e)(kO);
+      return (0, wO.jsxs)(wO.Fragment, {
+        children: [(0, wO.jsx)("div", {
+          className: "StudioPageHeader",
+          children: (0, wO.jsx)("h1", {
+            className: "StudioPageTitle",
+            children: null === DO ? SO("creatorMonetise:tab") : (0, aO.i)(SO, DO)
+          })
+        }), MO && (0, wO.jsxs)("div", {
+          className: "StudioMonetiseNotice StudioMonetiseNoticeSuccess",
+          children: [(0, wO.jsx)(gO.b, {
+            name: "circle-check"
+          }), SO("creatorMonetise:accepted")]
+        }), "monetiseRevoked" === (null === DO || void 0 === DO ? void 0 : DO.tab) && (0, wO.jsxs)("div", {
+          className: "StudioMonetiseNotice",
+          children: [(0, wO.jsx)(gO.b, {
+            name: "ban"
+          }), SO("creatorMonetise:offForCreator")]
+        }), "loading" === TO.status && (0, wO.jsx)("div", {
+          className: "StudioPageLoader",
+          children: (0, wO.jsx)(IO.c, {})
+        }), "error" === TO.status && (0, wO.jsx)("div", {
+          className: "StudioPageMessage",
+          children: SO("creatorMonetise:productsFailed")
+        }), null !== kO && 0 === kO.length && (0, wO.jsx)(ZO, {
+          canEdit: uO
+        }), null !== kO && kO.length > 0 && (0, wO.jsxs)(EO.b, {
+          level: 2,
+          surface: "panel",
+          as: "section",
+          className: "StudioMonetiseSection",
+          children: [(0, wO.jsxs)("h2", {
+            className: "StudioMonetiseSectionTitle",
+            children: [(0, wO.jsx)(gO.b, {
+              name: "gamepad"
+            }), SO(uO ? "creatorMonetise:gamesTitle" : "creatorMonetise:gamesTitleDev")]
+          }), uO && QO >= CO && (0, wO.jsxs)("div", {
+            className: "StudioMonetiseNotice",
+            children: [(0, wO.jsx)(gO.b, {
+              name: "hourglass"
+            }), SO("creatorMonetise:reviewCap", {
+              ...xO.e,
+              count: QO
+            })]
+          }), (0, wO.jsx)("ul", {
+            className: "StudioMonetiseGames",
+            children: kO.map((OO => (0, wO.jsx)(KO, {
+              game: OO
+            }, OO.schematicId)))
+          })]
+        })]
+      })
+    }
+    var sO = MO(1348),
+      AO = MO.n(sO);
+    const RO = !1;
+    var jO = MO(1357),
+      eO = MO(2895),
+      yO = MO(4203),
+      iO = MO(3208),
+      YO = MO(1940),
+      WO = MO(1809),
+      fO = MO(7884);
+
+    function NO(OO) {
+      let {
+        close: DO,
+        onAccepted: MO
+      } = OO;
+      const {
+        t: SO
+      } = (0, HO.E)(), {
+        userContext: kO
+      } = (0, uO.d)(), [QO, LO] = (0, TO.useState)(null), [gO, zO] = (0, TO.useState)(0), [EO, PO] = (0, TO.useState)(null), [xO, XO] = (0, TO.useState)(!1), [pO, CO] = (0, TO.useState)(null), ZO = "ok" === (null === QO || void 0 === QO ? void 0 : QO.outcome) ? QO.agreement.version : null, KO = null !== ZO && ZO === EO, UO = (0, TO.useCallback)((() => {
+        PO(ZO)
+      }), [ZO]), sO = () => {
+        zO((OO => OO + 1))
+      }, AO = "refused" === (null === pO || void 0 === pO ? void 0 : pO.kind) ? "ok" === (null === QO || void 0 === QO ? void 0 : QO.outcome) && (QO.agreement.version === pO.version ? "creatorMonetise:acceptFailed" : "creatorMonetise:agreementReplaced") : pO && "creatorMonetise:acceptFailed";
+      (0, TO.useEffect)((() => {
+        let OO = !0;
+        return LO(null), aO.f.load(kO).then((DO => {
+          OO && LO(DO)
+        })).catch((() => {
+          OO && LO({
+            outcome: "failed"
+          })
+        })), () => {
+          OO = !1
+        }
+      }), [kO, gO]);
+      return (0, wO.jsxs)(WO.g, {
+        close: DO,
+        className: "CreatorAgreementPopup",
+        title: "creatorMonetise:agreementTitle",
+        padStartsOn: "content",
+        confirm: {
+          text: KO ? "creatorMonetise:agreementAccept" : "creatorMonetise:agreementScrollToAccept",
+          disabled: !KO || xO,
+          loading: xO,
+          onClick: () => {
+            "ok" === (null === QO || void 0 === QO ? void 0 : QO.outcome) && (XO(!0), CO(null), (0, aO.d)(kO, QO.agreement.version).then((OO => {
+              "accepted" === OO.outcome ? (MO(), DO()) : "refused" === OO.outcome ? (CO({
+                kind: "refused",
+                version: QO.agreement.version
+              }), XO(!1), sO()) : (CO({
+                kind: "failed"
+              }), XO(!1)), "failed" !== OO.outcome && aO.h.answered(kO, OO.status)
+            })).catch((OO => {
+              console.error("Failed to accept the creator agreement", OO), CO({
+                kind: "failed"
+              }), XO(!1)
+            })))
+          }
         },
-        listedOptions: {
-          description: "",
-          color: "",
-          emojis: ""
+        cancel: {
+          text: "general:cancel",
+          onClick: DO
         },
-        mapOptions: {
-          mapType: "classic_creativeFlat" === Yw ? "flat" : "default",
-          schematicIdList: []
-        },
-        worldOptions: null
-      };
-      Ow && (rw.worldOptions = {
-        defaultGamemode: iw,
-        disableProtectors: !1,
-        spawnProtection: !0,
-        disableTpRequests: !1,
-        disableTribeCreation: !1,
-        disableLobbySpawn: !1,
-        voidDeathHeight: -1e4,
-        worldBorder: null,
-        disableFallDamage: !0,
-        disableMobs: !1,
-        disableReplays: !1,
-        worldGenSeed: "",
-        enableSmpMarketplace: !1,
-        enableSurvivalGuns: !1,
-        enableSpawnReset: !1,
-        enableDayNight: !0
-      });
-      const [Iw, Xw] = (0, uw.useState)(rw), [Nw, bw] = (0, uw.useState)(null);
-
-      function wP(ww, Pw) {
-        Xw({
-          ...Iw,
-          baseOptions: {
-            ...Iw.baseOptions,
-            [ww]: Pw
-          }
-        })
-      }
-
-      function PP(ww, Pw) {
-        Xw({
-          ...Iw,
-          listedOptions: {
-            ...Iw.listedOptions,
-            [ww]: Pw
-          }
-        })
-      }
-
-      function UP(ww, Pw) {
-        Xw({
-          ...Iw,
-          worldOptions: {
-            ...Iw.worldOptions,
-            [ww]: Pw
-          }
-        })
-      }
-
-      function FP(ww) {
-        Xw({
-          ...Iw,
-          mapOptions: {
-            ...Iw.mapOptions,
-            ...ww
-          }
-        })
-      }(0, uw.useEffect)((() => {
-        ew.d.getNewStarterName().then((ww => {
-          Xw((Pw => "" !== Pw.baseOptions.name ? Pw : {
-            ...Pw,
-            baseOptions: {
-              ...Pw.baseOptions,
-              name: ww
-            }
+        footer: AO && (0, wO.jsx)("div", {
+          className: "CreatorAgreementError",
+          children: SO(AO)
+        }),
+        children: ["ok" === (null === QO || void 0 === QO ? void 0 : QO.outcome) && (0, wO.jsx)(fO.d, {
+          className: "CreatorAgreementText",
+          padDefaultFocus: !0,
+          onScrolledToEnd: UO,
+          children: QO.agreement.sections.map((OO => {
+            let {
+              title: DO,
+              paragraphs: MO
+            } = OO;
+            return (0, wO.jsxs)("section", {
+              children: [(0, wO.jsx)("h3", {
+                children: DO
+              }), MO.map(((OO, DO) => (0, wO.jsx)("p", {
+                children: OO
+              }, DO)))]
+            }, DO)
           }))
-        })).catch((ww => {
-          console.error("Error getting new starter name:", ww)
-        }))
-      }), []), (0, uw.useEffect)((() => {
-        "customSchematic" === Iw.mapOptions.mapType && null === Nw && (0, Kw.postJsonWithMetricsCookiesAndJsonResponse)(`${tw.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
-          retries: 0,
-          minTimeout: 3e3
-        }).then((ww => {
-          bw(ww)
-        }))
-      }), [Iw.mapOptions.mapType, Nw]);
-      const DP = {
-          tpRequests: {
-            isEnabled: () => !Iw.worldOptions.disableTpRequests,
-            XM: ww => {
-              UP("disableTpRequests", !ww)
-            }
-          },
-          spawnProtection: {
-            isEnabled: () => Iw.worldOptions.spawnProtection,
-            XM: ww => {
-              UP("spawnProtection", ww)
-            }
-          },
-          spawnReset: {
-            isEnabled: () => Iw.worldOptions.enableSpawnReset,
-            XM: ww => {
-              UP("enableSpawnReset", ww)
-            }
-          },
-          smpMarketplace: {
-            isEnabled: () => Iw.worldOptions.enableSmpMarketplace,
-            XM: ww => {
-              UP("enableSmpMarketplace", ww)
-            }
-          },
-          survivalGuns: {
-            isEnabled: () => Iw.worldOptions.enableSurvivalGuns,
-            XM: ww => {
-              UP("enableSurvivalGuns", ww)
-            }
-          },
-          fallDamage: {
-            isEnabled: () => !Iw.worldOptions.disableFallDamage,
-            XM: ww => {
-              UP("disableFallDamage", !ww)
-            }
-          },
-          dayNight: {
-            isEnabled: () => Iw.worldOptions.enableDayNight,
-            XM: ww => {
-              UP("enableDayNight", ww)
-            }
-          }
-        },
-        uP = "Enter" !== Gw,
-        jP = (0, Bw.jsx)(aw.g, {
-          className: "NameInput",
-          label: "general:name",
-          disabled: "Enter" !== Gw,
-          children: (0, Bw.jsx)(jw.e, {
-            domRef: Rw,
-            onValueChange: (ww, Pw) => {
-              const Uw = (0, dw.wb)(ww);
-              wP("name", Uw), Rw.current.value = Uw
-            },
-            maxLength: dw.N,
-            defaultValue: Iw.baseOptions.name
-          })
-        });
-      return (0, Bw.jsxs)("div", {
-        className: ow()("CreateCustomLobby", {
-          CreateCustomLobbySuccess: "Success" === Gw,
-          AdvancedMode: Jw
-        }),
-        children: [(0, Bw.jsx)(fw.c, {
-          children: kw(Ow ? "homePage:createWorld" : "homePage:createCustomLobby")
-        }), "Success" === Gw && (0, Bw.jsxs)("div", {
-          className: "CreateCustomLobbySuccessOverlay",
-          children: [(0, Bw.jsxs)("div", {
-            className: "CreateCustomLobbySuccessTitle FullyFancyText AnimFadeInScaleUp",
-            children: [(0, Bw.jsx)(qw.b, {
-              name: "check"
-            }), (0, Bw.jsx)(nw.b, {})]
-          }), (0, Bw.jsx)("div", {
-            className: "CreateCustomLobbySuccessButtons AnimFadeInScaleUp",
-            children: (0, Bw.jsx)(Qw.n, {
+        }), "ok" !== (null === QO || void 0 === QO ? void 0 : QO.outcome) && (0, wO.jsxs)("div", {
+          className: "CreatorAgreementText CreatorAgreementTextPending",
+          children: [null === QO && (0, wO.jsx)(IO.c, {}), "refused" === (null === QO || void 0 === QO ? void 0 : QO.outcome) && SO("creatorMonetise:acceptRefused"), "failed" === (null === QO || void 0 === QO ? void 0 : QO.outcome) && (0, wO.jsxs)(wO.Fragment, {
+            children: [SO("creatorMonetise:agreementFailed"), (0, wO.jsx)(YO.f, {
               padDefaultFocus: !0,
-              onClick: () => {
-                (0, Ww.m)("worldCreation"), xw((0, Zw.b)(Yw, Iw.baseOptions.name))
-              },
-              children: kw("homePage:joinLobbyName", {
-                lobbyName: Iw.baseOptions.name
-              })
-            })
-          })]
-        }), (0, Bw.jsx)(mw.d, {
-          locked: uP,
-          children: (0, Bw.jsxs)("div", {
-            className: "CreateCustomLobbyFields",
-            children: [!Jw && jP, Jw && (0, Bw.jsxs)("div", {
-              className: "BloxdForm",
-              children: [(0, Bw.jsx)("div", {
-                className: "SectionTitle",
-                children: kw("customLobby:generalOptions")
-              }), (0, Bw.jsxs)(Fw.d, {
-                level: 2,
-                className: "SectionBody",
-                children: [jP, (0, Bw.jsx)(aw.g, {
-                  label: "customLobby:visibility",
-                  circleInfoText: kw("customLobby:visibilityDescription"),
-                  disabled: "Enter" !== Gw,
-                  children: (0, Bw.jsx)(Lw.b, {
-                    options: Dw.s.map((ww => ({
-                      value: ww,
-                      label: Dw.f[ww]
-                    }))),
-                    value: Iw.baseOptions.visibility,
-                    onChange: ww => {
-                      wP("visibility", ww.value)
-                    }
-                  })
-                })]
-              })]
-            }), Ow && (0, Bw.jsx)(Mw.d, {
-              value: Iw.worldOptions.defaultGamemode,
-              onChange: ww => {
-                UP("defaultGamemode", ww)
-              },
-              showAll: Jw,
-              disabled: uP
-            }), (Ow || !(0, sw.C)(Tw) && Tw > 0) && (0, Bw.jsx)(Mw.f, {
-              mapTypes: Ow ? Dw.G : Dw.r,
-              value: Iw.mapOptions.mapType,
-              onChange: ww => {
-                const Pw = {
-                  mapType: ww
-                };
-                "customSchematic" !== ww && (Pw.schematicIdList = []), FP(Pw)
-              },
-              showAll: Jw,
-              disabled: uP,
-              children: "customSchematic" === Iw.mapOptions.mapType && (0, Bw.jsxs)(Bw.Fragment, {
-                children: [(0, Bw.jsxs)("div", {
-                  className: "SchematicListTitle AnimFadeIn",
-                  children: [Ow && kw("customLobby:selectWorldSchematic"), !Ow && kw("customLobby:selectCustomLobbySchematics", {
-                    schematicLimit: Tw
-                  })]
-                }), (0, Bw.jsx)("div", {
-                  className: ow()("SchematicListContainer AnimFadeIn", {
-                    SchematicListContainerDisabled: "Enter" !== Gw
-                  }),
-                  children: (0, Bw.jsx)(hw.e, {
-                    loading: null === Nw,
-                    schematics: null !== Nw && void 0 !== Nw ? Nw : [],
-                    onSchematicPicked: function(ww) {
-                      const Pw = Iw.mapOptions.schematicIdList;
-                      if (Pw.includes(ww.schematicId)) FP({
-                        schematicIdList: Pw.filter((Pw => Pw !== ww.schematicId))
-                      });
-                      else {
-                        if (Tw && Iw.mapOptions.schematicIdList.length >= Tw) return;
-                        FP({
-                          schematicIdList: [...Iw.mapOptions.schematicIdList, ww.schematicId]
-                        })
-                      }
-                    },
-                    selectedSchematicIdList: Iw.mapOptions.schematicIdList,
-                    disableAutoExport: !0
-                  })
-                })]
-              })
-            }), Jw && (0, Bw.jsxs)("div", {
-              className: "BloxdForm",
-              children: [(0, Bw.jsx)("div", {
-                className: "SectionTitle",
-                children: kw("customLobby:listedOptions")
-              }), (0, Bw.jsxs)(Fw.d, {
-                level: 2,
-                className: "SectionBody",
-                children: [(0, Bw.jsx)(aw.g, {
-                  label: "general:description",
-                  className: "CustomLobbyDescription",
-                  disabled: "Enter" !== Gw,
-                  children: (0, Bw.jsx)(jw.e, {
-                    onValueChange: (ww, Pw) => {
-                      PP("description", ww)
-                    },
-                    maxLength: 100,
-                    defaultValue: Iw.listedOptions.description
-                  })
-                }), (0, Bw.jsx)(aw.g, {
-                  label: "general:color",
-                  circleInfoText: "customLobby:lobbyColorDescription",
-                  disabled: "Enter" !== Gw,
-                  children: (0, Bw.jsx)(Fw.d, {
-                    level: 2,
-                    surface: "panel",
-                    className: "OtherInput",
-                    children: (0, Bw.jsx)("input", {
-                      type: "color",
-                      value: Iw.listedOptions.color,
-                      onChange: ww => {
-                        PP("color", ww.target.value)
-                      }
-                    })
-                  })
-                }), (0, Bw.jsx)(aw.g, {
-                  label: "general:emojis",
-                  circleInfoText: "customLobby:lobbyEmojisDescription",
-                  disabled: "Enter" !== Gw,
-                  children: (0, Bw.jsx)(jw.e, {
-                    onValueChange: (ww, Pw) => {
-                      PP("emojis", ww)
-                    },
-                    maxLength: 6,
-                    defaultValue: Iw.listedOptions.emojis
-                  })
-                })]
-              })]
-            }), Jw && Ow && (0, Bw.jsxs)("div", {
-              className: "BloxdForm",
-              children: [(0, Bw.jsx)("div", {
-                className: "SectionTitle",
-                children: kw("customLobby:advancedOptions")
-              }), (0, Bw.jsxs)(Fw.d, {
-                level: 2,
-                className: "SectionBody",
-                children: [(0, Bw.jsx)(aw.g, {
-                  label: "classic:worldGenSeed",
-                  disabled: "Enter" !== Gw,
-                  children: (0, Bw.jsx)(jw.e, {
-                    onValueChange: (ww, Pw) => {
-                      UP("worldGenSeed", ww)
-                    },
-                    maxLength: dw.N
-                  })
-                }), (0, Bw.jsx)(aw.g, {
-                  label: "classic:disableProtectors",
-                  disabled: "Enter" !== Gw,
-                  children: (0, Bw.jsx)(aw.e, {
-                    checked: Iw.worldOptions.disableProtectors,
-                    setChecked: ww => {
-                      UP("disableProtectors", ww)
-                    }
-                  })
-                }), (0, Bw.jsx)(aw.g, {
-                  label: "classic:disableTribeCreation",
-                  disabled: "Enter" !== Gw,
-                  children: (0, Bw.jsx)(aw.e, {
-                    checked: Iw.worldOptions.disableTribeCreation,
-                    setChecked: ww => {
-                      UP("disableTribeCreation", ww)
-                    }
-                  })
-                }), (0, Bw.jsx)(aw.g, {
-                  label: "classic:voidDeathHeight",
-                  circleInfoText: "classic:voidDeathHeightDescription",
-                  disabled: "Enter" !== Gw,
-                  children: (0, Bw.jsx)("input", {
-                    type: "number",
-                    max: lw.A,
-                    value: null !== (pw = Iw.worldOptions.voidDeathHeight) && void 0 !== pw ? pw : "",
-                    onChange: ww => {
-                      const Pw = parseInt(ww.target.value);
-                      UP("voidDeathHeight", isNaN(Pw) ? null : Pw)
-                    }
-                  })
-                }), (0, Bw.jsx)(aw.g, {
-                  label: "classic:disableLobbySpawn",
-                  disabled: "Enter" !== Gw,
-                  children: (0, Bw.jsx)(aw.e, {
-                    checked: Iw.worldOptions.disableLobbySpawn,
-                    setChecked: ww => {
-                      UP("disableLobbySpawn", ww)
-                    }
-                  })
-                }), (0, Bw.jsx)(aw.g, {
-                  label: "classic:worldBorder",
-                  circleInfoText: "classic:worldBorderDescription",
-                  disabled: "Enter" !== Gw,
-                  children: (0, Bw.jsx)("input", {
-                    type: "number",
-                    min: lw.H,
-                    max: lw.C,
-                    value: null !== (zw = Iw.worldOptions.worldBorder) && void 0 !== zw ? zw : "",
-                    onChange: ww => {
-                      const Pw = parseInt(ww.target.value);
-                      UP("worldBorder", isNaN(Pw) ? null : Pw)
-                    }
-                  })
-                }), (0, Bw.jsx)(aw.g, {
-                  label: "classic:disableMobs",
-                  disabled: "Enter" !== Gw,
-                  children: (0, Bw.jsx)(aw.e, {
-                    checked: Iw.worldOptions.disableMobs,
-                    setChecked: ww => {
-                      UP("disableMobs", ww)
-                    }
-                  })
-                }), (0, Bw.jsx)(aw.g, {
-                  label: "classic:disableReplays",
-                  circleInfoText: "classic:disableReplaysDescription",
-                  disabled: "Enter" !== Gw,
-                  children: (0, Bw.jsx)(aw.e, {
-                    checked: !0 === Iw.worldOptions.disableReplays,
-                    setChecked: ww => {
-                      UP("disableReplays", ww)
-                    }
-                  })
-                })]
-              })]
-            }), Ow && (0, Bw.jsx)(Hw.d, {
-              callbacks: DP,
-              disabled: "Enter" !== Gw,
-              advancedMode: Jw
+              onClick: sO,
+              children: SO("general:tryAgain")
             })]
-          })
-        }), (0, Bw.jsxs)("div", {
-          className: "CreateCustomLobbyFooter",
-          children: [(0, Bw.jsx)(Qw.n, {
-            className: "CreateCustomLobbyButton",
-            padDefaultFocus: !0,
-            loading: "Enter" !== Gw,
-            onClick: () => {
-              !async function() {
-                if ("Enter" === Gw) {
-                  vw("Loading"), yw("");
-                  try {
-                    await ew.d.createCustomLobby(Iw), vw("Success")
-                  } catch (ww) {
-                    yw(ww.message), console.error(ww.message), vw("Enter")
-                  }
-                }
-              }()
-            },
-            children: kw("general:create")
-          }), Ow && (0, Bw.jsx)("div", {
-            className: "CreateCustomLobbyAdvancedToggle",
-            "data-pad-ignore": uP || void 0,
-            children: (0, Bw.jsx)(aw.g, {
-              label: "customLobby:showAdvancedOptions",
-              disabled: uP,
-              onLabelClick: () => {
-                Vw(!Jw)
-              },
-              children: (0, Bw.jsx)(aw.e, {
-                checked: Jw,
-                setChecked: Vw
-              })
-            })
-          }), Cw && (0, Bw.jsx)("div", {
-            className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: Cw
           })]
         })]
       })
     }
-  },
-  37969: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => ow
-    });
-    var Fw = Uw(1390),
-      Dw = Uw.n(Fw),
-      uw = Uw(76),
-      jw = Uw(7036),
-      pw = Uw(1428);
-
-    function ow(ww) {
-      let {
-        locked: Pw,
-        children: Uw
-      } = ww;
-      const Fw = (0, uw.useRef)(null),
-        ow = (0, jw.g)(Fw, "y");
-      return (0, pw.jsx)("div", {
-        ref: Fw,
-        className: Dw()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: ow.before,
-          CreateCustomLobbyBodyMoreBelow: ow.after
+    const lO = [{
+        id: "Products",
+        icon: (0, wO.jsx)("img", {
+          src: iO.b[0],
+          alt: "",
+          draggable: !1
         }),
-        "data-pad-ignore": Pw || void 0,
-        children: Uw
-      })
-    }
-  },
-  37959: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => ew,
-      f: () => hw
-    });
-    var Fw = Uw(76),
-      Dw = Uw(1813),
-      uw = Uw(1527),
-      jw = Uw(1951),
-      pw = Uw(6436),
-      ow = Uw(7923),
-      Lw = Uw(1597),
-      Kw = Uw(1629),
-      tw = Uw(1428);
+        titleKey: "creatorMonetise:productsTitle",
+        bodyKey: "creatorMonetise:productsBody"
+      }, {
+        id: "Memberships",
+        icon: (0, wO.jsx)(yO.f, {}),
+        titleKey: "creatorMonetise:membershipsTitle",
+        bodyKey: "creatorMonetise:membershipsBody"
+      }],
+      dO = ["accountLogin", "creatorRank"];
 
-    function ew(ww) {
-      let {
-        loading: Pw,
-        schematics: Uw,
-        onSchematicPicked: Fw,
-        selectedSchematicIdList: Dw = [],
-        disableAutoExport: ow
-      } = ww;
+    function qO() {
       const {
-        t: Lw
-      } = (0, uw.F)();
-      return (0, tw.jsxs)("div", {
-        className: "SchematicList",
-        children: [Pw && (0, tw.jsx)(jw.d, {}), !Pw && 0 === Uw.length && (0, tw.jsx)("div", {
-          className: "NoSchematicsText",
-          children: Lw("worldBuilder:noSavedSchematic")
-        }), !Pw && Uw.map((ww => (0, tw.jsx)(pw.h, {
-          source: {
-            type: "schematic",
-            schematic: ww
-          },
-          gameWidth: "25%",
-          useLongRatio: !0,
-          onClick: () => {
-            Fw(ww)
-          },
-          isSelected: Dw.includes(ww.schematicId),
-          hideCcu: !0,
-          hideFavourites: !0,
-          showPublishedChip: !0,
-          hideUnpublishedChip: !0,
-          disabled: ww.isAutoExported && ow,
-          disabledReason: "worldBuilder:autoExportDisabled"
-        }, ww.schematicId)))]
-      })
-    }
-
-    function Qw(ww) {
-      let {
-        ownedSchematics: Pw,
-        currentWorldSchematicId: Uw,
-        onClose: Dw
-      } = ww;
-      const {
-        t: jw
-      } = (0, uw.F)(), [pw, Qw] = (0, Fw.useState)(null);
-      return (0, tw.jsxs)("div", {
-        className: "SchematicListWindow",
-        children: [null === pw && (0, tw.jsxs)(tw.Fragment, {
-          children: [(0, tw.jsx)(Kw.c, {
-            role: "heading",
-            "aria-level": 1,
-            children: jw("worldBuilder:schematicList")
-          }), (0, tw.jsxs)("div", {
-            className: "SchematicPopupBody",
-            children: [(0, tw.jsx)("h2", {
-              className: "SchematicPopupSubtitle",
-              children: jw("worldBuilder:clickSchematicForOptions")
-            }), (0, tw.jsx)(Lw.d, {
-              level: 2,
-              className: "SchematicPopupSchematicListContainer",
-              children: (0, tw.jsx)(ew, {
-                loading: !1,
-                schematics: Pw,
-                onSchematicPicked: ww => {
-                  Qw(ww)
-                },
-                disableAutoExport: !1
-              })
-            })]
-          })]
-        }), null !== pw && (0, tw.jsx)(ow.k, {
-          schematic: pw,
-          inSourceWorld: pw.schematicId === Uw,
-          onSchematicUpdate: ww => {
-            Qw(ww)
-          },
-          onClose: () => {
-            Qw(null), Dw()
-          }
-        })]
-      })
-    }
-
-    function hw(ww) {
-      let {
-        ownedSchematics: Pw,
-        currentWorldSchematicId: Uw,
-        onClose: Fw
-      } = ww;
-      Dw.NotificationProvider.showCustomPopup({
-        body: ww => (0, tw.jsx)(Qw, {
-          ownedSchematics: Pw,
-          currentWorldSchematicId: Uw,
-          onClose: ww
-        }),
-        middleScreenPopupClassName: "SchematicPopup",
-        onClose: Fw,
-        unlockPointerKey: "schematicListPopup"
-      })
-    }
-  },
-  7903: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => ew
-    });
-    var Fw = Uw(1390),
-      Dw = Uw.n(Fw),
-      uw = Uw(1853),
-      jw = Uw(1951),
-      pw = Uw(5190),
-      ow = Uw(868),
-      Lw = Uw(5130),
-      Kw = Uw(6469),
-      tw = Uw(1428);
-
-    function ew(ww) {
-      let {
-        game: Pw
-      } = ww;
-      const Uw = (0, ow.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        Fw = (0, Lw.h)(Pw, Uw),
-        ew = (0, pw.h)(Fw),
-        Qw = void 0 !== ew.blurhash;
-      return (0, tw.jsxs)("div", {
-        className: "SchematicImageContainer",
-        children: [ew.isLoading && !Qw && (0, tw.jsx)(jw.d, {
-          loaderType: "Secondary"
-        }), !ew.failed && (null !== ew.src || Qw) && (0, tw.jsx)("div", {
-          className: Dw()("SchematicImage", Kw.g, {
-            SchematicImageFadeIn: ew.fadeIn && !Qw
-          }),
-          style: (0, Kw.f)(ew),
-          children: (0, tw.jsx)(Kw.e, {
-            image: ew
-          })
-        }), ew.failed && (0, tw.jsx)("div", {
-          className: "SchematicImageError",
-          children: (0, tw.jsx)(uw.b, {
-            name: "face-dizzy"
-          })
-        })]
-      })
-    }
-  },
-  8003: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => Zw
-    });
-    var Fw = Uw(76),
-      Dw = Uw(1390),
-      uw = Uw.n(Dw),
-      jw = Uw(7963),
-      pw = Uw(1951),
-      ow = Uw(1527),
-      Lw = Uw(6063),
-      Kw = Uw(6193),
-      tw = Uw(1853),
-      ew = Uw(6067),
-      Qw = Uw(8007),
-      hw = Uw(8010),
-      Ew = Uw(1428);
-
-    function Zw(ww) {
-      let {
-        folderName: Pw,
-        onTexturePackUpdated: Dw,
-        disabled: Zw = !1,
-        maxFileSizeMb: gw,
-        packOwner: Ww
-      } = ww;
-      const {
-        t: nw
-      } = (0, ow.F)(), [sw, aw] = (0, Fw.useState)(!1), [Aw, lw] = (0, Fw.useState)(null), [dw, Hw] = (0, Fw.useState)(null), qw = (0, Fw.useRef)(null);
-      async function Mw(ww) {
-        aw(!0);
-        try {
-          const Pw = await (0, Lw.o)(ww);
-          if ("customGame" === Ww && (0, Kw.n)(Pw)) return void lw(nw(Kw.d));
-          if (void 0 !== gw) {
-            const ww = JSON.stringify(Pw).length / 1048576;
-            if (ww > gw) return void lw(nw("customTexturePack:packTooBig", {
-              size: ww.toFixed(1),
-              max: gw
-            }))
-          }
-          lw(null), Hw(null), Dw(Pw), qw.current = Pw,
-            function(ww, Pw) {
-              const Fw = ww.modelOverrides;
-              Fw && Uw.e(305).then((() => Uw(39113))).then((Uw => {
-                let {
-                  packDisplayName: Dw,
-                  refusedPackModels: uw,
-                  packModelSummary: jw
-                } = Uw;
-                const pw = Dw(ww.metaData);
-                Pw(jw(pw, uw(pw, Fw, !1)))
-              })).catch((ww => {
-                console.error("Checking the texture pack's models failed:", ww)
-              }))
-            }(Pw, (ww => {
-              qw.current === Pw && Hw(ww)
-            }))
-        } catch (Pw) {
-          if (Pw instanceof ew.c) {
-            const ww = "customTexturePack:invalidPack" !== Pw.translationKey || (0, hw.h)() ? Pw.translationKey : "customTexturePack:invalidPackZip";
-            lw((0, Qw.j)(nw, ww, Pw.params))
-          } else console.error("Couldn't read the texture pack", Pw), lw(nw("customTexturePack:errorTitle"))
-        } finally {
-          aw(!1)
-        }
-      }
-      const {
-        getRootProps: mw,
-        getInputProps: fw,
-        isDragActive: Bw,
-        open: zw
-      } = (0, jw.b)({
-        onDrop: Mw,
-        noClick: !0,
-        noKeyboard: !0,
-        useFsAccessApi: !1,
-        disabled: Zw
-      });
-      return (0, Ew.jsxs)("div", {
-        className: "CustomTexturePackContainer",
-        children: [(0, Ew.jsxs)("div", {
-          className: "CustomTextureWarning",
-          children: [nw("settingsMenu:customTextureWarning"), ".", (0, Ew.jsx)("br", {}), nw("settingsMenu:viewDocumentation"), ":", " ", (0, Ew.jsx)("a", {
-            href: "https://github.com/Bloxdy/texturePacks",
-            target: "_blank",
-            rel: "noreferrer",
-            children: "github.com/Bloxdy/texturePacks"
-          })]
-        }), Aw && (0, Ew.jsxs)("div", {
-          className: "CustomTextureError",
-          children: [nw("general:error"), ": ", Aw]
-        }), dw && (0, Ew.jsx)("div", {
-          className: "CustomTextureError",
-          children: dw
-        }), (0, Ew.jsxs)("div", {
-          ...mw({
-            className: uw()("CustomTextureFolderUpload", {
-              ActiveDrag: Bw,
-              Disabled: Zw
-            })
-          }),
-          children: [(0, Ew.jsx)("input", {
-            ...fw({
-              webkitdirectory: "true"
-            })
-          }), sw && (0, Ew.jsx)("div", {
-            className: "CustomTextureFolderUploadLoading",
-            children: (0, Ew.jsx)(pw.d, {})
-          }), !sw && !Bw && Pw && (0, Ew.jsxs)(Ew.Fragment, {
-            children: [(0, Ew.jsx)("div", {
-              className: "CustomTextureFolderUploadIcon Active",
-              children: (0, Ew.jsx)(tw.b, {
-                name: "folder-image"
-              })
-            }), (0, Ew.jsx)("div", {
-              className: "CustomTextureFolderUploadInstructions Active",
-              children: Pw
-            })]
-          }), !sw && (Bw || !Pw) && (0, Ew.jsxs)(Ew.Fragment, {
-            children: [(0, Ew.jsx)("div", {
-              className: "CustomTextureFolderUploadIcon",
-              children: (0, Ew.jsx)(tw.b, {
-                name: "up-from-bracket"
-              })
-            }), (0, Ew.jsx)("div", {
-              className: "CustomTextureFolderUploadInstructions",
-              children: nw((0, hw.h)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
-            })]
-          }), !sw && (0, Ew.jsx)(hw.e, {
-            disabled: Zw,
-            openFolderPicker: zw,
-            onFiles: ww => {
-              Mw(ww)
-            }
-          })]
-        })]
-      })
-    }
-  },
-  8010: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => Kw,
-      h: () => Lw
-    });
-    var Fw = Uw(76),
-      Dw = Uw(1943),
-      uw = Uw(1527),
-      jw = Uw(127),
-      pw = Uw(6022),
-      ow = Uw(1428);
-
-    function Lw() {
-      return !(0, jw.isMobile)()
-    }
-
-    function Kw(ww) {
-      let {
-        disabled: Pw,
-        openFolderPicker: Uw,
-        onFiles: jw
-      } = ww;
-      const {
-        t: Kw
-      } = (0, uw.F)(), tw = (0, Fw.useRef)(null);
-      return (0, ow.jsxs)("div", {
-        className: "PackPickButtons",
-        "data-pad-mouse-only": !0,
-        children: [(0, ow.jsx)("input", {
-          ref: tw,
-          type: "file",
-          accept: ".zip,application/zip",
-          hidden: !0,
-          onChange: function(ww) {
-            const Pw = Array.from(ww.target.files);
-            ww.target.value = "", jw(Pw)
-          }
-        }), Lw() && (0, ow.jsx)(Dw.g, {
-          disabled: Pw,
-          onClick: Uw,
-          children: Kw("general:chooseFolder")
-        }), (0, ow.jsx)(Dw.g, {
-          disabled: Pw,
-          onClick: () => {
-            (0, pw.f)(tw.current)
-          },
-          children: Kw("general:chooseZip")
-        })]
-      })
-    }
-  },
-  7994: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => Ew,
-      d: () => Zw
-    });
-    var Fw = Uw(6063),
-      Dw = Uw(3040),
-      uw = Uw(76),
-      jw = Uw(1390),
-      pw = Uw.n(jw),
-      ow = Uw(1597),
-      Lw = Uw(1951),
-      Kw = Uw(6061),
-      tw = Uw(1813),
-      ew = Uw(8003),
-      Qw = Uw(8012),
-      hw = Uw(1428);
-
-    function Ew() {
-      var ww;
-      const [, Pw] = (0, uw.useReducer)((ww => ww + 1), 0);
-
-      function Uw(ww) {
-        Kw.c.setFromJson(ww, "player");
-        const Uw = Kw.c.saveTexturePack(),
-          Fw = Kw.c.toJson();
-        Uw.then((ww => {
-          ww && (0, Qw.e)(Fw)
-        })), Pw()
-      }
-      async function jw(ww) {
-        if (Kw.c.getId() !== ww.metaData.id) {
-          if (Kw.c.getId() === Dw.o.CUSTOM && Kw.c.getFromFolderName()) {
-            const ww = tw.NotificationProvider.showPromptPopup({
-              title: "settingsMenu:loseChangesTitle",
-              subtitle: "settingsMenu:loseChangesSubtitle",
-              confirmText: "general:continue",
-              destructive: !0,
-              confirmTooltip: "",
-              cancelText: "general:cancel",
-              cancelTooltip: ""
-            });
-            if (!0 !== await ww.getResult()) return
-          }
-          Uw(ww)
-        }
-      }
-      const pw = Fw.c,
-        ow = [pw, ...Object.values(Dw.o).filter((ww => ww !== pw))];
-      return (0, hw.jsx)(hw.Fragment, {
-        children: (0, hw.jsxs)("div", {
-          className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, hw.jsx)("div", {
-            className: "TexturePackList",
-            children: ow.map((ww => (0, hw.jsx)(Zw, {
-              id: ww,
-              isSelected: ww === Kw.c.getId(),
-              setSelected: jw
-            }, ww)))
-          }), Kw.c.getId() === Dw.o.CUSTOM && (0, hw.jsx)(ew.d, {
-            folderName: null !== (ww = Kw.c.getFromFolderName()) && void 0 !== ww ? ww : null,
-            onTexturePackUpdated: function(ww) {
-              Uw(ww)
-            },
-            packOwner: "player"
-          })]
-        })
-      })
-    }
-
-    function Zw(ww) {
-      let {
-        id: Pw,
-        isSelected: Uw,
-        setSelected: jw,
-        disabled: Kw = !1
-      } = ww;
-      const [tw, ew] = (0, uw.useState)(!0), [Qw, Ew] = (0, uw.useState)(""), [Zw, gw] = (0, uw.useState)(""), [Ww, nw] = (0, uw.useState)(""), sw = (0, uw.useRef)({});
-      return (0, uw.useEffect)((() => {
-        (0, Fw.m)(Pw).then((ww => {
-          var Pw;
-          ww && (sw.current = ww, ew(!1), Ew(sw.current.metaData.name), gw(sw.current.metaData.author), nw(null !== (Pw = sw.current.metaData.previewImage) && void 0 !== Pw ? Pw : ""))
-        })).catch((ww => {
-          console.warn(`Failed to fetch texture pack ${Pw}`, ww)
-        }))
-      }), [Pw]), (0, hw.jsxs)(ow.d, {
-        level: 3,
-        "data-pad-focusable": !0,
-        "aria-disabled": Kw || void 0,
-        className: pw()("TexturePack", {
-          Selected: Uw,
-          Custom: Pw === Dw.o.CUSTOM,
-          Disabled: Kw
-        }),
+        t: OO
+      } = (0, HO.E)(), {
+        userContext: DO
+      } = (0, uO.d)(), MO = DO.isLoggedIn();
+      return (0, wO.jsx)(YO.X, {
+        className: "StudioMonetiseFix",
         onClick: () => {
-          tw || Kw || jw(sw.current)
+          MO ? jO.i.openAccountSettings() : (0, eO.f)({
+            titleKey: "creatorMonetise:logInTitle"
+          })
         },
-        children: [(0, hw.jsx)("div", {
-          className: "TexturePackBg",
-          style: {
-            backgroundImage: Ww ? `url(${Ww})` : void 0
+        children: OO(MO ? "creatorMonetise:accountLoginLink" : "creatorMonetise:accountLoginLogIn")
+      })
+    }
+
+    function hO(OO) {
+      let {
+        status: DO,
+        isOwn: MO
+      } = OO;
+      const {
+        t: TO
+      } = (0, HO.E)();
+      return (0, wO.jsx)("ul", {
+        className: "StudioMonetiseRequirementList",
+        children: dO.map((OO => {
+          const SO = DO.requirements[OO];
+          return (0, wO.jsxs)(EO.b, {
+            level: 2,
+            surface: "card",
+            as: "li",
+            className: AO()("StudioMonetiseRequirement", {
+              StudioMonetiseRequirementMet: SO
+            }),
+            children: [(0, wO.jsx)("span", {
+              className: "StudioMonetiseRequirementIcon",
+              children: (0, wO.jsx)(gO.b, {
+                name: SO ? "check" : "xmark"
+              })
+            }), (0, wO.jsxs)("div", {
+              className: "StudioMonetiseRequirementText",
+              children: [(0, wO.jsx)("div", {
+                className: "StudioMonetiseRequirementTitle",
+                children: TO(`creatorMonetise:${OO}`)
+              }), !SO && (0, wO.jsx)("div", {
+                className: "StudioMonetiseRequirementHow",
+                children: TO(`creatorMonetise:${OO}How`)
+              })]
+            }), !SO && MO && "accountLogin" === OO && (0, wO.jsx)(qO, {})]
+          }, OO)
+        }))
+      })
+    }
+
+    function rO(OO) {
+      let {
+        status: DO,
+        isOwn: MO,
+        onAccepted: SO
+      } = OO;
+      const {
+        t: IO
+      } = (0, HO.E)(), [kO, QO] = (0, TO.useState)(!1), [LO, zO] = (0, TO.useState)(!1), [PO, xO] = (0, TO.useState)(!1), XO = null !== DO.agreement, pO = function(OO) {
+        return 0 === OO ? null : 1 === OO ? "creatorMonetise:acceptNeedsOne" : "creatorMonetise:acceptNeedsBoth"
+      }(XO ? 0 : dO.filter((OO => !DO.requirements[OO])).length), {
+        userContext: CO
+      } = (0, uO.d)(), ZO = MO && null === pO;
+      (0, TO.useEffect)((() => {
+        if (ZO && RO) return aO.f.prefetch(CO)
+      }), [ZO, CO]);
+      return (0, wO.jsxs)(wO.Fragment, {
+        children: [(0, wO.jsxs)(EO.b, {
+          level: 2,
+          surface: "panel",
+          as: "section",
+          className: "StudioMonetiseOnboarding",
+          children: [(0, wO.jsx)(YO.J, {}), (0, wO.jsxs)("header", {
+            className: "StudioMonetiseHero",
+            children: [(0, wO.jsx)("span", {
+              className: "StudioMonetiseHeroIcon",
+              children: (0, wO.jsx)(gO.b, {
+                name: "sparkle"
+              })
+            }), (0, wO.jsx)("h1", {
+              className: "StudioMonetiseHeroTitle",
+              children: MO ? IO("creatorMonetise:onboardingTitle") : (0, aO.i)(IO, DO)
+            })]
+          }), (0, wO.jsx)("ul", {
+            className: "StudioMonetisePerks",
+            children: lO.map((OO => {
+              let {
+                id: DO,
+                icon: MO,
+                titleKey: TO,
+                bodyKey: SO
+              } = OO;
+              return (0, wO.jsxs)(EO.b, {
+                level: 2,
+                surface: "card",
+                as: "li",
+                className: "StudioMonetisePerk",
+                children: [(0, wO.jsx)("span", {
+                  className: "StudioMonetisePerkIcon",
+                  children: MO
+                }), (0, wO.jsx)("h2", {
+                  className: "StudioMonetisePerkTitle",
+                  children: IO(TO)
+                }), (0, wO.jsx)("p", {
+                  className: "StudioMonetisePerkBody",
+                  children: IO(SO)
+                })]
+              }, DO)
+            }))
+          }), !XO && (0, wO.jsx)(hO, {
+            status: DO,
+            isOwn: MO
+          }), MO && (0, wO.jsxs)("div", {
+            className: "StudioMonetiseAcceptRow",
+            children: [(0, wO.jsxs)(YO.m, {
+              className: "StudioMonetiseAccept",
+              disabled: !ZO,
+              loading: LO,
+              onClick: () => {
+                RO ? QO(!0) : (zO(!0), xO(!1), (0, aO.d)(CO, void 0).then((OO => {
+                  "accepted" === OO.outcome && SO(), xO("accepted" !== OO.outcome), zO(!1), "failed" !== OO.outcome && aO.h.answered(CO, OO.status)
+                })).catch((OO => {
+                  console.error("Failed to enable creator monetisation", OO), xO(!0), zO(!1)
+                })))
+              },
+              children: [(0, wO.jsx)(gO.b, {
+                name: ZO ? RO ? "file-lines" : "sparkle" : "lock"
+              }), IO(null !== pO && void 0 !== pO ? pO : RO ? "creatorMonetise:accept" : "creatorMonetise:enableButton")]
+            }), PO && (0, wO.jsx)("div", {
+              className: "StudioMonetiseAcceptError",
+              children: IO("creatorMonetise:enableFailed")
+            })]
+          })]
+        }), kO && (0, wO.jsx)(NO, {
+          close: () => {
+            QO(!1)
+          },
+          onAccepted: SO
+        })]
+      })
+    }
+    var cO = MO(1804),
+      JO = MO(7753),
+      BO = MO(9398),
+      mO = MO(9777);
+
+    function FO(OO, DO) {
+      const MO = new Set(OO);
+      for (const TO of DO) MO.add(TO.product.schematicId);
+      return [...MO]
+    }
+
+    function tO(OO) {
+      let {
+        game: {
+          schematicId: DO,
+          items: MO
+        },
+        assets: TO,
+        onProduct: SO
+      } = OO;
+      const {
+        t: IO
+      } = (0, HO.E)(), [{
+        product: uO,
+        gameName: kO,
+        ownerName: aO
+      }] = MO;
+      return (0, wO.jsxs)("li", {
+        className: "StudioMonetiseQueueGame",
+        children: [(0, wO.jsxs)(zO.LinkPreserveSearch, {
+          className: "StudioMonetiseLink StudioMonetiseArrowLink",
+          to: (0, pO.d)(DO),
+          children: [IO("creatorMonetise:queueOpen", {
+            game: null !== kO && void 0 !== kO ? kO : DO,
+            creator: null !== aO && void 0 !== aO ? aO : uO.ownerDbId
+          }), (0, wO.jsx)(gO.b, {
+            name: "arrow-right"
+          })]
+        }), (0, wO.jsx)("ul", {
+          className: "CreatorProductRows",
+          children: MO.map((OO => (0, wO.jsx)(mO.e, {
+            product: OO.product,
+            assets: TO,
+            isDeveloper: !0,
+            onProduct: SO,
+            inReviewQueue: !0
+          }, OO.product.sku)))
+        })]
+      })
+    }
+
+    function oO(OO) {
+      let {
+        load: {
+          state: DO,
+          loadingMore: MO,
+          loadMore: SO,
+          onProduct: uO
+        }
+      } = OO;
+      const {
+        t: kO
+      } = (0, HO.E)(), aO = (0, JO.b)(), QO = "loaded" === DO.status ? DO.data : null, LO = (0, TO.useMemo)((() => null === QO ? [] : function(OO) {
+        let {
+          items: DO,
+          games: MO
+        } = OO;
+        return MO.flatMap((OO => {
+          const MO = DO.filter((DO => DO.product.schematicId === OO));
+          return 0 === MO.length ? [] : [{
+            schematicId: OO,
+            items: MO
+          }]
+        }))
+      }(QO)), [QO]);
+      return (0, wO.jsxs)(EO.b, {
+        level: 2,
+        surface: "panel",
+        as: "section",
+        className: "StudioMonetiseSection StudioMonetiseReviewQueue",
+        children: [(0, wO.jsxs)("h2", {
+          className: "StudioMonetiseSectionTitle",
+          children: [(0, wO.jsx)(gO.b, {
+            name: "shield-halved"
+          }), kO("creatorMonetise:queueTitle")]
+        }), (0, wO.jsx)("div", {
+          className: "StudioMonetiseDevNote SmallTextLight",
+          children: kO("creatorMonetise:devOnly")
+        }), "loading" === DO.status && (0, wO.jsx)("div", {
+          className: "StudioPageLoader",
+          children: (0, wO.jsx)(IO.c, {})
+        }), "error" === DO.status && (0, wO.jsx)("div", {
+          className: "StudioMonetiseSectionNone",
+          children: kO("creatorMonetise:queueFailed")
+        }), null !== QO && 0 === LO.length && (0, wO.jsx)("div", {
+          className: "StudioMonetiseSectionNone",
+          children: kO("creatorMonetise:queueEmpty")
+        }), LO.length > 0 && (0, wO.jsx)("ul", {
+          className: "StudioMonetiseQueueGames",
+          children: LO.map((OO => (0, wO.jsx)(tO, {
+            game: OO,
+            assets: aO,
+            onProduct: uO
+          }, OO.schematicId)))
+        }), null !== QO && null !== QO.cursor && (0, wO.jsx)(YO.f, {
+          loading: MO,
+          onClick: () => {
+            null !== QO.cursor && SO(QO.cursor)
+          },
+          children: kO("creatorMonetise:queueMore")
+        })]
+      })
+    }
+
+    function vO() {
+      const {
+        t: OO
+      } = (0, HO.E)(), {
+        dbId: DO
+      } = (0, SO.z)(), {
+        userContext: MO
+      } = (0, uO.d)(), gO = (0, aO.l)(DO, {
+        refresh: !0
+      }), [zO, EO] = (0, TO.useState)(!1), PO = void 0 === DO, xO = "loaded" === gO.kind && ("monetiseManage" === gO.status.tab || "monetiseRevoked" === gO.status.tab && !PO), XO = (0, QO.q)(DO, xO), pO = PO && MO.playerHasRank("developer"), CO = function(OO, DO) {
+        const {
+          userContext: MO,
+          isUserContextUpdating: SO
+        } = (0, uO.d)(), [HO, IO] = (0, BO.h)((async () => {
+          const OO = await (0, QO.c)(MO, null);
+          return {
+            ...OO,
+            games: FO([], OO.items)
           }
-        }), tw && (0, hw.jsx)("div", {
-          className: "TexturePackName",
-          children: (0, hw.jsx)(Lw.d, {})
-        }), !tw && Qw && (0, hw.jsx)("div", {
-          className: "TexturePackName",
-          children: Qw
-        }), !tw && Zw && (0, hw.jsx)("div", {
-          className: "TexturePackAuthor",
-          children: Zw
-        })]
-      })
-    }
-  },
-  8007: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => pw,
-      g: () => jw,
-      j: () => uw
-    });
-    var Fw = Uw(5732);
-    const Dw = [ww => ww.strict ? "strict" : "nonStrict", ww => ww.program];
-
-    function uw(ww, Pw) {
-      let Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const Fw = {};
-      for (const Dw in Uw) Fw[Dw] = `\0${Dw}\0`;
-      return ww(Pw, Fw).replace(/\0(\w+)\0/g, ((ww, Pw) => Uw[Pw]))
-    }
-
-    function jw(ww) {
-      return null === ww.file ? null : ww.line > 0 ? `${ww.file}:${ww.line}` : ww.file
-    }
-
-    function pw(ww) {
-      const Pw = new Map(ww.map((ww => [ow(ww).join("."), ww])));
-      if (0 === Pw.size) return [];
-      const Uw = Kw([...Pw.values()]);
-      return 0 === Uw[0].length ? [] : Uw
-    }
-
-    function ow(ww) {
-      return Dw.map((Pw => Pw(ww)))
-    }
-    const Lw = Dw.map((ww => new Set(Fw.f.map(ww)).size));
-
-    function Kw(ww) {
-      const Pw = Dw.map((Pw => new Set(ww.map(Pw)))),
-        Uw = Pw.reduce(((ww, Pw) => ww * Pw.size), 1),
-        Fw = Pw.every(((ww, Pw) => 1 === ww.size || ww.size === Lw[Pw]));
-      if (Uw === ww.length && Fw) return [Dw.filter(((ww, Uw) => 1 === Pw[Uw].size)).map((Pw => Pw(ww[0])))];
-      let uw = null;
-      for (let jw = 0; jw < Dw.length; jw++) {
-        if (1 === Pw[jw].size) continue;
-        const Uw = tw(ww, Dw[jw]).flatMap(Kw);
-        (null === uw || Uw.length < uw.length) && (uw = Uw)
-      }
-      return uw
-    }
-
-    function tw(ww, Pw) {
-      const Uw = new Map;
-      for (const Dw of ww) {
-        var Fw;
-        const ww = Pw(Dw);
-        Uw.set(ww, [...null !== (Fw = Uw.get(ww)) && void 0 !== Fw ? Fw : [], Dw])
-      }
-      return [...Uw.values()]
-    }
-  },
-  37961: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => Kw,
-      f: () => tw
-    });
-    var Fw = Uw(1597),
-      Dw = (Uw(76), Uw(1390)),
-      uw = Uw.n(Dw),
-      jw = Uw(7080),
-      pw = Uw(459),
-      ow = Uw(1527),
-      Lw = Uw(1428);
-
-    function Kw(ww) {
-      let {
-        value: Pw,
-        onChange: Uw,
-        showAll: Dw,
-        disabled: Kw = !1
-      } = ww;
+        }), [MO], OO && !SO, "Failed to load the creator product review queue", {
+          keepOnReload: () => !0
+        }), [kO, aO] = (0, TO.useState)(!1);
+        return {
+          state: HO,
+          loadingMore: kO,
+          loadMore: OO => {
+            aO(!0), (0, QO.c)(MO, OO).then((OO => {
+              IO((DO => ({
+                items: [...DO.items, ...OO.items],
+                cursor: OO.cursor,
+                games: FO(DO.games, OO.items)
+              })))
+            })).catch((OO => {
+              console.error("Failed to load more of the creator product review queue", OO), cO.NotificationProvider.showAlertPopup({
+                title: "creatorMonetise:queueFailed"
+              })
+            })).finally((() => {
+              aO(!1)
+            }))
+          },
+          onProduct: (0, TO.useCallback)((OO => {
+            IO((DO => {
+              const MO = DO.items.flatMap((DO => DO.product.schematicId !== OO.schematicId || DO.product.sku !== OO.sku ? [DO] : (0, LO.c)(OO) ? [{
+                ...DO,
+                product: OO
+              }] : []));
+              return {
+                ...DO,
+                items: MO
+              }
+            })), DO(OO)
+          }), [IO, DO])
+        }
+      }(pO, XO.onProduct), [ZO, KO] = (0, TO.useState)(!1);
+      if (!ZO && "loaded" === CO.state.status && CO.state.data.games.length > 0 && KO(!0), "loading" === gO.kind || pO && "loading" === CO.state.status) return (0, wO.jsx)("div", {
+        className: "StudioPage",
+        children: (0, wO.jsx)("div", {
+          className: "StudioPageLoader AnimFadeIn",
+          children: (0, wO.jsx)(IO.c, {})
+        })
+      });
+      if ("error" === gO.kind) return (0, wO.jsx)("div", {
+        className: "StudioPage",
+        children: (0, wO.jsx)("div", {
+          className: "StudioPageMessage AnimFadeIn",
+          children: OO("creatorMonetise:failedToLoad")
+        })
+      });
       const {
-        t: tw
-      } = (0, ow.F)();
-      return (0, Lw.jsxs)("div", {
-        className: uw()("BloxdForm GamemodeForm", {
-          BasicOptions: !Dw
-        }),
-        children: [(0, Lw.jsx)("div", {
-          className: "SectionTitle",
-          children: tw("classic:defaultGamemode")
-        }), (0, Lw.jsx)(Fw.d, {
-          level: 2,
-          className: "SectionBody",
-          children: jw.C.map((ww => Dw || (0, jw.u)(ww) ? (0, Lw.jsx)("button", {
-            type: "button",
-            className: uw()("WorldGamemode", {
-              Selected: Pw === ww
-            }),
-            disabled: Kw,
-            onClick: () => {
-              Uw(ww)
-            },
-            style: {
-              "--background-image": `url(${pw.x[ww]})`
-            },
-            children: pw.v[ww]
-          }, ww) : null))
-        })]
-      })
-    }
-
-    function tw(ww) {
-      let {
-        mapTypes: Pw,
-        value: Uw,
-        onChange: Dw,
-        showAll: Kw,
-        disabled: tw = !1,
-        children: ew
-      } = ww;
-      const {
-        t: Qw
-      } = (0, ow.F)();
-      return (0, Lw.jsxs)("div", {
-        className: uw()("BloxdForm MapTypeForm", {
-          BasicOptions: !Kw
-        }),
-        children: [(0, Lw.jsx)("div", {
-          className: "SectionTitle",
-          children: Qw("customLobby:mapType")
-        }), (0, Lw.jsx)(Fw.d, {
-          level: 2,
-          className: "SectionBody",
-          children: Pw.map((ww => Kw || (0, jw.x)(ww) ? (0, Lw.jsx)("button", {
-            type: "button",
-            className: uw()("MapType", {
-              Selected: Uw === ww
-            }),
-            disabled: tw,
-            onClick: () => {
-              Dw(ww)
-            },
-            style: {
-              "--background-image": `url(${pw.l[ww]})`
-            },
-            children: pw.i[ww]
-          }, ww) : null))
-        }), ew]
+        status: sO
+      } = gO, AO = (0, wO.jsx)(oO, {
+        load: CO
+      });
+      return (0, wO.jsxs)("div", {
+        className: "StudioPage StudioMonetise AnimFadeIn",
+        children: [pO && ZO && AO, "monetiseOnboarding" === sO.tab && (0, wO.jsx)(rO, {
+          status: sO,
+          isOwn: PO,
+          onAccepted: () => {
+            EO(!0)
+          }
+        }), "monetiseRevoked" === sO.tab && PO && (0, wO.jsx)(kO.b, {
+          status: sO
+        }), xO && (0, wO.jsx)(UO, {
+          owner: PO ? null : sO,
+          justAccepted: PO && zO,
+          state: XO.state
+        }), null === sO.tab && !pO && (0, wO.jsx)("div", {
+          className: "StudioPageMessage",
+          children: OO("creatorMonetise:notOpenYet")
+        }), pO && !ZO && AO]
       })
     }
   },
-  8017: (ww, Pw, Uw) => {
-    function Fw(ww, Pw) {
-      return jw(ww, Pw)
-    }
-
-    function Dw(ww, Pw) {
-      return jw(uw(ww), uw(Pw))
-    }
-
-    function uw(ww) {
-      var Pw, Uw, Fw, Dw, uw;
-      return {
-        textureOverrides: null !== (Pw = ww.textureOverrides) && void 0 !== Pw ? Pw : {},
-        modelOverrides: null !== (Uw = ww.modelOverrides) && void 0 !== Uw ? Uw : {},
-        skyBoxes: null !== (Fw = ww.skyBoxes) && void 0 !== Fw ? Fw : {},
-        customCss: null !== (Dw = ww.customCss) && void 0 !== Dw ? Dw : {
-          fontFaces: [],
-          classStyles: {}
-        },
-        animations: null !== (uw = ww.animations) && void 0 !== uw ? uw : {}
-      }
-    }
-
-    function jw(ww, Pw) {
-      if (ww === Pw) return !0;
-      if ("object" !== typeof ww || "object" !== typeof Pw || null === ww || null === Pw || Array.isArray(ww) !== Array.isArray(Pw)) return !1;
-      const Uw = ww,
-        Fw = Pw,
-        Dw = Object.keys(Uw);
-      return Dw.length === Object.keys(Fw).length && Dw.every((ww => Object.prototype.hasOwnProperty.call(Fw, ww) && jw(Uw[ww], Fw[ww])))
-    }
-    Uw.d(Pw, {
-      c: () => Dw,
-      f: () => Fw
-    })
-  },
-  8012: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => jw,
-      h: () => pw
+  7836: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => EO,
+      f: () => gO,
+      h: () => aO,
+      i: () => zO,
+      l: () => QO,
+      p: () => LO
     });
-    var Fw = Uw(3040),
-      Dw = Uw(8017);
-    let uw = null;
-
-    function jw(ww) {
-      uw = {
-        pack: ww.metaData.id === Fw.c ? null : ww
+    var TO = MO(63),
+      SO = MO(1989),
+      HO = MO(4750),
+      IO = MO(1410);
+    const uO = {
+        kind: "loading"
+      },
+      kO = "own";
+    const aO = new class {
+      constructor() {
+        this.states = new Map, this.listeners = new Set, this.fetching = new Set, this.generations = new Map, this.userContext = null
       }
+      getState() {
+        return this.states
+      }
+      subscribe(OO) {
+        return this.listeners.add(OO), () => {
+          this.listeners.delete(OO)
+        }
+      }
+      load(OO, DO, MO) {
+        OO !== this.userContext && (this.userContext = OO, this.states = new Map, this.fetching.clear(), this.generations.clear());
+        const TO = this.states.get(DO);
+        if (this.fetching.has(DO) || "loaded" === (null === TO || void 0 === TO ? void 0 : TO.kind) && !MO) return;
+        this.fetching.add(DO), "loaded" !== (null === TO || void 0 === TO ? void 0 : TO.kind) && this.set(DO, uO);
+        const HO = DO === kO ? {} : {
+            dbId: DO
+          },
+          IO = this.generations.get(DO),
+          aO = MO => {
+            var TO;
+            OO === this.userContext && (this.fetching.delete(DO), IO === this.generations.get(DO) && ("loaded" !== MO.kind && "loaded" === (null === (TO = this.states.get(DO)) || void 0 === TO ? void 0 : TO.kind) || this.set(DO, MO)))
+          };
+        SO.d.makeSocialApiRequest("/social/creator-monetisation/status", OO, HO, {
+          retries: 2
+        }).then((OO => {
+          aO("ok" === OO.outcome ? {
+            kind: "loaded",
+            status: OO.status
+          } : {
+            kind: "error"
+          })
+        })).catch((OO => {
+          console.error("Failed to load creator monetisation status", OO), aO({
+            kind: "error"
+          })
+        }))
+      }
+      answered(OO, DO) {
+        OO === this.userContext && (this.setAnswer(DO.dbId, DO), this.setAnswer(kO, DO))
+      }
+      setAnswer(OO, DO) {
+        var MO;
+        this.generations.set(OO, (null !== (MO = this.generations.get(OO)) && void 0 !== MO ? MO : 0) + 1), this.set(OO, {
+          kind: "loaded",
+          status: DO
+        })
+      }
+      set(OO, DO) {
+        this.states = new Map(this.states).set(OO, DO);
+        for (const MO of this.listeners) MO()
+      }
+    };
+
+    function QO(OO) {
+      var DO;
+      let {
+        refresh: MO = !1
+      } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      const {
+        userContext: SO,
+        isUserContextUpdating: QO
+      } = (0, IO.d)(), LO = null !== OO && void 0 !== OO ? OO : kO, gO = (0, HO.b)(aO);
+      return (0, TO.useEffect)((() => {
+        QO || aO.load(SO, LO, MO)
+      }), [SO, QO, LO, MO]), null !== (DO = gO.get(LO)) && void 0 !== DO ? DO : uO
     }
 
-    function pw(ww) {
-      return !(null === uw || !(0, Dw.f)(uw.pack, ww)) && (uw = null, !0)
+    function LO(OO, DO) {
+      const MO = QO();
+      return DO || !OO ? DO : "loaded" === MO.kind ? null !== MO.status.tab : null
+    }
+    const gO = new class {
+      constructor() {
+        this.prefetched = null
+      }
+      prefetch(OO) {
+        const DO = {
+          userContext: OO,
+          response: this.fetch(OO)
+        };
+        this.prefetched = DO;
+        const MO = () => {
+          this.prefetched === DO && (this.prefetched = null)
+        };
+        return DO.response.then((OO => {
+          "ok" !== OO.outcome && MO()
+        }), MO), MO
+      }
+      load(OO) {
+        const DO = this.prefetched;
+        return this.prefetched = null, (null === DO || void 0 === DO ? void 0 : DO.userContext) === OO ? DO.response : this.fetch(OO)
+      }
+      fetch(OO) {
+        const DO = SO.d.makeSocialApiRequest("/social/creator-monetisation/agreement", OO, {}, {
+          retries: 2
+        });
+        return DO.catch((OO => {
+          console.error("Failed to load the creator agreement", OO)
+        })), DO
+      }
+    };
+
+    function zO(OO, DO) {
+      var MO;
+      return OO("creatorMonetise:creatorTitle", {
+        name: null !== (MO = DO.name) && void 0 !== MO ? MO : DO.dbId
+      })
+    }
+    async function EO(OO, DO) {
+      return await SO.d.makeSocialApiRequest("/social/creator-monetisation/accept", OO, {
+        agreementVersion: DO
+      }, {
+        retries: 1
+      })
     }
   },
-  37956: () => {}
+  9398: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => IO,
+      f: () => HO,
+      h: () => SO
+    });
+    var TO = MO(63);
+
+    function SO(OO, DO, MO, SO) {
+      let {
+        keepOnReload: HO
+      } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+      const [IO, uO] = (0, TO.useState)({
+        status: "loading"
+      });
+      (0, TO.useEffect)((() => {
+        if (!MO) return;
+        let DO = !1;
+        return uO((OO => "loaded" === OO.status && !0 === (null === HO || void 0 === HO ? void 0 : HO(OO.data)) ? OO : {
+          status: "loading"
+        })), OO().then((OO => {
+          DO || uO({
+            status: "loaded",
+            data: OO
+          })
+        })).catch((OO => {
+          console.error(SO, OO), DO || uO({
+            status: "error"
+          })
+        })), () => {
+          DO = !0
+        }
+      }), [MO, ...DO]);
+      return [IO, (0, TO.useCallback)((OO => {
+        uO((DO => "loaded" === DO.status ? {
+          status: "loaded",
+          data: OO(DO.data)
+        } : DO))
+      }), [])]
+    }
+
+    function HO(OO, DO, MO, TO) {
+      return SO(OO, DO, MO, TO)[0]
+    }
+
+    function IO() {
+      for (var OO = arguments.length, DO = new Array(OO), MO = 0; MO < OO; MO++) DO[MO] = arguments[MO];
+      return DO.some((OO => "error" === OO.status)) ? "error" : DO.some((OO => "loading" === OO.status)) ? "loading" : "ready"
+    }
+  },
+  7884: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => kO
+    });
+    var TO = MO(63),
+      SO = MO(1348),
+      HO = MO.n(SO),
+      IO = MO(7035),
+      uO = MO(1386);
+
+    function kO(OO) {
+      let {
+        children: DO,
+        className: MO,
+        padDefaultFocus: SO = !1,
+        onScrolledToEnd: kO
+      } = OO;
+      const aO = (0, TO.useRef)(null),
+        {
+          after: QO
+        } = (0, IO.e)(aO, "y");
+      return (0, TO.useEffect)((() => {
+        QO || null === kO || void 0 === kO || kO()
+      }), [QO, kO]), (0, uO.jsx)("div", {
+        ref: aO,
+        className: HO()("ScrollToEndText", MO, {
+          ScrollToEndTextMoreBelow: QO
+        }),
+        tabIndex: 0,
+        "data-pad-focusable": !0,
+        "data-pad-default-focus": SO || void 0,
+        children: DO
+      })
+    }
+  },
+  7846: () => {}
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

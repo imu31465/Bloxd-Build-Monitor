@@ -1,18 +1,18 @@
 export const id = 107;
 export const ids = [107];
 export const modules = {
-  42613: (ww, Pw, Uw) => {
-    if (Uw.d(Pw, {
-        c: () => ow,
-        d: () => Dw,
-        e: () => jw,
-        i: () => uw,
-        j: () => aw,
-        m: () => gw
-      }), 57 == Uw.j) var Fw = Uw(42622);
-    const Dw = ["Wood", "Stone", "Iron", "Gold", "Diamond", "Moonstone", "Magmasteel", "Sanguine", "Astral"],
-      uw = ["Blade", "Guard", "Handle"],
-      jw = {
+  9755: (OO, DO, MO) => {
+    if (MO.d(DO, {
+        e: () => kO,
+        i: () => SO,
+        m: () => IO,
+        n: () => HO,
+        r: () => ZO,
+        u: () => XO
+      }), 57 == MO.j) var TO = MO(9758);
+    const SO = ["Wood", "Stone", "Iron", "Gold", "Diamond", "Moonstone", "Magmasteel", "Sanguine", "Astral"],
+      HO = ["Blade", "Guard", "Handle"],
+      IO = {
         Wood: {
           material: "Wood",
           baseSword: "Wood Sword",
@@ -131,59 +131,59 @@ export const modules = {
           handleReach: .5
         }
       },
-      pw = 4,
-      ow = "Coal",
-      Lw = {
+      uO = 4,
+      kO = "Coal",
+      aO = {
         Blade: 1,
         Guard: .6,
         Handle: .4
       },
-      Kw = 1.15,
-      tw = 1.35,
-      ew = .06,
-      Qw = {
+      QO = 1.15,
+      LO = 1.35,
+      gO = .06,
+      zO = {
         defence: {
           name: "Bulwark",
           amount: .06,
-          describe: ww => `${dw(.06*ww)} less damage taken`
+          describe: OO => `${sO(.06*OO)} less damage taken`
         },
         coins: {
           name: "Midas",
           amount: 4,
-          describe: ww => `Mobs you slay drop ${Math.round(4*ww)}+ extra coins`
+          describe: OO => `Mobs you slay drop ${Math.round(4*OO)}+ extra coins`
         },
         crit: {
           name: "Keen Edge",
           chance: .12,
           amount: .6,
-          describe: ww => `${dw(.12*ww)} chance to strike for +60% damage`
+          describe: OO => `${sO(.12*OO)} chance to strike for +60% damage`
         },
         bossBane: {
           name: "Bossbane",
           amount: .2,
-          describe: ww => `+${dw(.2*ww)} damage to bosses`
+          describe: OO => `+${sO(.2*OO)} damage to bosses`
         },
         firePool: {
           name: "Magma Pool",
           chance: .15,
           amount: .12,
           cooldownMs: 3e3,
-          describe: ww => `${dw(.15*ww)} chance to leave a fire pool under the mob that burns for 3s`
+          describe: OO => `${sO(.15*OO)} chance to leave a fire pool under the mob that burns for 3s`
         },
         lifesteal: {
           name: "Bloodthirst",
           amount: .06,
-          describe: ww => `Heal ${dw(.06*ww)} of the damage you deal`
+          describe: OO => `Heal ${sO(.06*OO)} of the damage you deal`
         },
         starfall: {
           name: "Starfall",
           chance: .1,
           amount: .6,
           cooldownMs: 4e3,
-          describe: ww => `${dw(.1*ww)} chance to call a falling star that hits nearby mobs and slows them`
+          describe: OO => `${sO(.1*OO)} chance to call a falling star that hits nearby mobs and slows them`
         }
       },
-      hw = {
+      EO = {
         eclipseField: {
           name: "Eclipse Field",
           description: "Right-click: slow every mob within 6 blocks for 3s",
@@ -225,120 +225,120 @@ export const modules = {
           cooldownMs: 25e3
         }
       },
-      Ew = 57 == Uw.j ? Fw.b : null,
-      Zw = "skyblock:forged:";
+      PO = 57 == MO.j ? TO.e : null,
+      xO = "skyblock:forged:";
 
-    function gw(ww, Pw) {
-      return `${ww} ${Pw}`
+    function XO(OO, DO) {
+      return `${OO} ${DO}`
     }
-    Dw.flatMap((ww => uw.map((Pw => gw(ww, Pw)))));
+    SO.flatMap((OO => HO.map((DO => XO(OO, DO)))));
 
-    function Ww(ww) {
+    function pO(OO) {
       let {
-        blade: Pw,
-        guard: Uw,
-        handle: Fw
-      } = ww;
-      return `${Zw}${Pw.toLowerCase()}-${Uw.toLowerCase()}-${Fw.toLowerCase()}`
+        blade: DO,
+        guard: MO,
+        handle: TO
+      } = OO;
+      return `${xO}${DO.toLowerCase()}-${MO.toLowerCase()}-${TO.toLowerCase()}`
     }
 
-    function nw(ww) {
-      if (! function(ww) {
-          return "string" === typeof ww && ww.startsWith(Zw)
-        }(ww)) return null;
-      const Pw = ww.slice(Zw.length).split("-").map((ww => Dw.find((Pw => Pw.toLowerCase() === ww))));
-      return 3 !== Pw.length || Pw.includes(void 0) ? null : {
-        blade: Pw[0],
-        guard: Pw[1],
-        handle: Pw[2]
+    function wO(OO) {
+      if (! function(OO) {
+          return "string" === typeof OO && OO.startsWith(xO)
+        }(OO)) return null;
+      const DO = OO.slice(xO.length).split("-").map((OO => SO.find((DO => DO.toLowerCase() === OO))));
+      return 3 !== DO.length || DO.includes(void 0) ? null : {
+        blade: DO[0],
+        guard: DO[1],
+        handle: DO[2]
       }
     }
-    const sw = new Map;
+    const CO = new Map;
 
-    function aw(ww) {
-      var Pw;
-      let Uw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ew;
-      const Fw = "string" === typeof ww ? nw(ww) : ww;
-      if (null === Fw) return null;
-      const Dw = Ww(Fw),
-        ow = Uw === Ew ? sw.get(Dw) : void 0;
-      if (void 0 !== ow) return ow;
-      const Zw = function(ww, Pw) {
-        var Uw, Fw, Dw, ow, Ew, Zw, gw, nw, sw;
+    function ZO(OO) {
+      var DO;
+      let MO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : PO;
+      const TO = "string" === typeof OO ? wO(OO) : OO;
+      if (null === TO) return null;
+      const SO = pO(TO),
+        kO = MO === PO ? CO.get(SO) : void 0;
+      if (void 0 !== kO) return kO;
+      const xO = function(OO, DO) {
+        var MO, TO, SO, kO, PO, xO, XO, wO, CO;
         const {
-          blade: aw,
-          guard: qw,
-          handle: Mw
-        } = ww, mw = jw, fw = aw === qw && qw === Mw, Bw = lw((1 + mw[aw].bladeDamage) * (fw ? 1 + ew : 1)), zw = null !== (Uw = Pw.damageMultiplier) && void 0 !== Uw ? Uw : Bw, Yw = null !== (Fw = Pw.cooldownMultiplier) && void 0 !== Fw ? Fw : mw[Mw].handleCooldown, Sw = null !== (Dw = Pw.knockbackMultiplier) && void 0 !== Dw ? Dw : lw(1 + mw[Mw].handleKnockback), iw = null !== (ow = Pw.reachBonus) && void 0 !== ow ? ow : mw[Mw].handleReach, kw = null !== (Ew = Pw.damageReduction) && void 0 !== Ew ? Ew : mw[qw].guardReduction, xw = null !== (Zw = Pw.traits) && void 0 !== Zw ? Zw : function(ww) {
-          const Pw = {},
-            Uw = {};
-          for (const pw of uw) {
-            var Fw, Dw;
-            const uw = jw[Aw(ww, pw)].trait;
-            null !== uw && (Pw[uw] = (null !== (Fw = Pw[uw]) && void 0 !== Fw ? Fw : 0) + Lw[pw], Uw[uw] = (null !== (Dw = Uw[uw]) && void 0 !== Dw ? Dw : 0) + 1)
+          blade: ZO,
+          guard: RO,
+          handle: jO
+        } = OO, eO = IO, yO = ZO === RO && RO === jO, iO = UO((1 + eO[ZO].bladeDamage) * (yO ? 1 + gO : 1)), YO = null !== (MO = DO.damageMultiplier) && void 0 !== MO ? MO : iO, WO = null !== (TO = DO.cooldownMultiplier) && void 0 !== TO ? TO : eO[jO].handleCooldown, fO = null !== (SO = DO.knockbackMultiplier) && void 0 !== SO ? SO : UO(1 + eO[jO].handleKnockback), NO = null !== (kO = DO.reachBonus) && void 0 !== kO ? kO : eO[jO].handleReach, lO = null !== (PO = DO.damageReduction) && void 0 !== PO ? PO : eO[RO].guardReduction, dO = null !== (xO = DO.traits) && void 0 !== xO ? xO : function(OO) {
+          const DO = {},
+            MO = {};
+          for (const uO of HO) {
+            var TO, SO;
+            const HO = IO[KO(OO, uO)].trait;
+            null !== HO && (DO[HO] = (null !== (TO = DO[HO]) && void 0 !== TO ? TO : 0) + aO[uO], MO[HO] = (null !== (SO = MO[HO]) && void 0 !== SO ? SO : 0) + 1)
           }
-          for (const uw of Object.keys(Pw)) {
-            const ww = 3 === Uw[uw] ? tw : 2 === Uw[uw] ? Kw : 1;
-            Pw[uw] = lw(Pw[uw] * ww)
+          for (const HO of Object.keys(DO)) {
+            const OO = 3 === MO[HO] ? LO : 2 === MO[HO] ? QO : 1;
+            DO[HO] = UO(DO[HO] * OO)
           }
-          return Pw
-        }(ww), Gw = null !== (gw = Pw.ability) && void 0 !== gw ? gw : null, vw = void 0 !== Pw.name, Cw = null !== (nw = Pw.name) && void 0 !== nw ? nw : fw ? `Pure ${aw} Sword` : `${mw[qw].epithet} ${aw} Sword`, yw = null !== (sw = Pw.lore) && void 0 !== sw ? sw : `Forged by the Forge Mother from a ${aw.toLowerCase()} blade, ${qw.toLowerCase()} guard and ${Mw.toLowerCase()} handle.`, Rw = function(ww) {
+          return DO
+        }(OO), qO = null !== (XO = DO.ability) && void 0 !== XO ? XO : null, hO = void 0 !== DO.name, rO = null !== (wO = DO.name) && void 0 !== wO ? wO : yO ? `Pure ${ZO} Sword` : `${eO[RO].epithet} ${ZO} Sword`, cO = null !== (CO = DO.lore) && void 0 !== CO ? CO : `Forged by the Forge Mother from a ${ZO.toLowerCase()} blade, ${RO.toLowerCase()} guard and ${jO.toLowerCase()} handle.`, JO = function(OO) {
           let {
-            blade: Pw,
-            guard: Uw,
-            handle: Fw
-          } = ww;
-          const Dw = jw;
-          return pw * (Dw[Pw].value + Dw[Uw].value + Dw[Fw].value)
-        }(ww), Ow = mw[aw].value + mw[qw].value + mw[Mw].value, Tw = vw ? "Tier 5" : Ow <= 4 ? "Tier 1" : Ow <= 8 ? "Tier 2" : Ow <= 14 ? "Tier 3" : Ow <= 22 ? "Tier 4" : "Tier 5", Jw = [];
-        1 !== zw && Jw.push(`${Hw(zw-1)} damage`);
-        1 !== Yw && Jw.push(`${dw(1/Yw-1)} faster strikes`);
-        1 !== Sw && Jw.push(`${Hw(Sw-1)} knockback`);
-        iw > 0 && Jw.push(`+${iw} reach`);
-        kw > 0 && Jw.push(`${dw(kw)} less damage taken while held`);
-        const Vw = [];
-        for (const uw of Object.keys(xw)) Vw.push(`${Qw[uw].name}: ${Qw[uw].describe(xw[uw])}`);
-        null !== Gw && Vw.push(`${hw[Gw].name}: ${hw[Gw].description}`);
-        return Jw.push(...Vw), {
-          id: Ww(ww),
-          parts: ww,
-          baseSword: mw[aw].baseSword,
-          displayName: Cw,
-          lore: yw,
-          properties: Jw,
-          effects: Vw,
-          named: vw,
-          damageMultiplier: zw,
-          cooldownMultiplier: Yw,
-          knockbackMultiplier: Sw,
-          reachBonus: iw,
-          damageReduction: kw,
-          traits: xw,
-          ability: Gw,
-          coalCost: Rw,
-          enchantmentTier: Tw,
-          powerMultiplier: lw(zw / Yw)
+            blade: DO,
+            guard: MO,
+            handle: TO
+          } = OO;
+          const SO = IO;
+          return uO * (SO[DO].value + SO[MO].value + SO[TO].value)
+        }(OO), BO = eO[ZO].value + eO[RO].value + eO[jO].value, mO = hO ? "Tier 5" : BO <= 4 ? "Tier 1" : BO <= 8 ? "Tier 2" : BO <= 14 ? "Tier 3" : BO <= 22 ? "Tier 4" : "Tier 5", FO = [];
+        1 !== YO && FO.push(`${AO(YO-1)} damage`);
+        1 !== WO && FO.push(`${sO(1/WO-1)} faster strikes`);
+        1 !== fO && FO.push(`${AO(fO-1)} knockback`);
+        NO > 0 && FO.push(`+${NO} reach`);
+        lO > 0 && FO.push(`${sO(lO)} less damage taken while held`);
+        const tO = [];
+        for (const HO of Object.keys(dO)) tO.push(`${zO[HO].name}: ${zO[HO].describe(dO[HO])}`);
+        null !== qO && tO.push(`${EO[qO].name}: ${EO[qO].description}`);
+        return FO.push(...tO), {
+          id: pO(OO),
+          parts: OO,
+          baseSword: eO[ZO].baseSword,
+          displayName: rO,
+          lore: cO,
+          properties: FO,
+          effects: tO,
+          named: hO,
+          damageMultiplier: YO,
+          cooldownMultiplier: WO,
+          knockbackMultiplier: fO,
+          reachBonus: NO,
+          damageReduction: lO,
+          traits: dO,
+          ability: qO,
+          coalCost: JO,
+          enchantmentTier: mO,
+          powerMultiplier: UO(YO / WO)
         }
-      }(Fw, null !== (Pw = Uw[Dw]) && void 0 !== Pw ? Pw : {});
-      return Uw === Ew && sw.set(Dw, Zw), Zw
+      }(TO, null !== (DO = MO[SO]) && void 0 !== DO ? DO : {});
+      return MO === PO && CO.set(SO, xO), xO
     }
 
-    function Aw(ww, Pw) {
-      return "Blade" === Pw ? ww.blade : "Guard" === Pw ? ww.guard : ww.handle
+    function KO(OO, DO) {
+      return "Blade" === DO ? OO.blade : "Guard" === DO ? OO.guard : OO.handle
     }
 
-    function lw(ww) {
-      return Math.round(100 * ww) / 100
+    function UO(OO) {
+      return Math.round(100 * OO) / 100
     }
 
-    function dw(ww) {
-      return `${Math.round(100*ww)}%`
+    function sO(OO) {
+      return `${Math.round(100*OO)}%`
     }
 
-    function Hw(ww) {
-      return `${ww>=0?"+":""}${dw(ww)}`
+    function AO(OO) {
+      return `${OO>=0?"+":""}${sO(OO)}`
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

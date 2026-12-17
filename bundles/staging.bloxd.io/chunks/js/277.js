@@ -1,427 +1,739 @@
 export const id = 277;
-export const ids = [277];
+export const ids = [277, 278];
 export const modules = {
-  38142: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      encode: () => iw
+  38514: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      GemsBought: () => mO
     });
-    var Fw = (ww => (ww[ww.Border = -1] = "Border", ww[ww.Data = 0] = "Data", ww[ww.Function = 1] = "Function", ww[ww.Position = 2] = "Position", ww[ww.Timing = 3] = "Timing", ww[ww.Alignment = 4] = "Alignment", ww))(Fw || {});
-    const Dw = [1, 0],
-      uw = [2, 3],
-      jw = [3, 2],
-      pw = {
-        L: [0, 1],
-        M: Dw,
-        Q: uw,
-        H: jw
-      },
-      ow = /^\d*$/,
-      Lw = /^[A-Z0-9 $%*+./:-]*$/,
-      Kw = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
-      tw = 1,
-      ew = 40,
-      Qw = [
-        [-1, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28, 28, 28, 30, 30, 26, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
-        [-1, 10, 16, 26, 18, 24, 16, 18, 22, 22, 26, 30, 22, 22, 24, 24, 28, 28, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28],
-        [-1, 13, 22, 18, 26, 18, 24, 18, 22, 20, 24, 28, 26, 24, 20, 30, 24, 28, 28, 26, 30, 28, 30, 30, 30, 30, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
-        [-1, 17, 28, 22, 16, 22, 28, 26, 26, 24, 28, 24, 28, 22, 24, 24, 30, 28, 28, 26, 28, 30, 24, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]
-      ],
-      hw = [
-        [-1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8, 8, 9, 9, 10, 12, 12, 12, 13, 14, 15, 16, 17, 18, 19, 19, 20, 21, 22, 24, 25],
-        [-1, 1, 1, 1, 2, 2, 4, 4, 4, 5, 5, 5, 8, 9, 9, 10, 10, 11, 13, 14, 16, 17, 17, 18, 20, 21, 23, 25, 26, 28, 29, 31, 33, 35, 37, 38, 40, 43, 45, 47, 49],
-        [-1, 1, 1, 2, 2, 4, 4, 6, 6, 8, 8, 8, 10, 12, 16, 12, 17, 16, 18, 21, 20, 23, 23, 25, 27, 29, 34, 34, 35, 38, 40, 43, 45, 48, 51, 53, 56, 59, 62, 65, 68],
-        [-1, 1, 1, 2, 4, 4, 4, 5, 6, 8, 8, 11, 11, 16, 16, 18, 16, 19, 21, 25, 25, 25, 34, 30, 32, 35, 37, 40, 42, 45, 48, 51, 54, 57, 60, 63, 66, 70, 74, 77, 81]
-      ];
-    class Ew {
-      constructor(ww, Pw, Uw, Fw) {
-        if (this.version = ww, this.ecc = Pw, ww < tw || ww > ew) throw new RangeError("Version value out of range");
-        if (Fw < -1 || Fw > 7) throw new RangeError("Mask value out of range");
-        this.size = 4 * ww + 17;
-        const Dw = Array.from({
-          length: this.size
-        }).fill(!1);
-        for (let jw = 0; jw < this.size; jw++) this.modules.push(Dw.slice()), this.types.push(Dw.map((() => 0)));
-        this.drawFunctionPatterns();
-        const uw = this.addEccAndInterleave(Uw);
-        if (this.drawCodewords(uw), -1 === Fw) {
-          let ww = 1e9;
-          for (let Pw = 0; Pw < 8; Pw++) {
-            this.applyMask(Pw), this.drawFormatBits(Pw);
-            const Uw = this.getPenaltyScore();
-            Uw < ww && (Fw = Pw, ww = Uw), this.applyMask(Pw)
-          }
-        }
-        this.mask = Fw, this.applyMask(Fw), this.drawFormatBits(Fw)
+    var TO = MO(63),
+      SO = MO(1348),
+      HO = MO.n(SO),
+      IO = MO(1489),
+      uO = MO(4733),
+      kO = MO(38521),
+      aO = MO(6974),
+      QO = MO(4203),
+      LO = MO(4968),
+      gO = MO(3208),
+      zO = MO(6029),
+      EO = MO(4688),
+      PO = MO(4575),
+      xO = MO(4571),
+      XO = MO(4584),
+      pO = MO(1386);
+    const wO = (0, TO.forwardRef)((function(OO, DO) {
+        var MO, TO;
+        let {
+          counting: SO
+        } = OO;
+        const HO = null !== (MO = null === (TO = (0, PO.f)(xO.premiumCurrencyWalletStore, !1).data) || void 0 === TO ? void 0 : TO.balance) && void 0 !== MO ? MO : null,
+          IO = (0, XO.o)(XO.e, null !== HO && void 0 !== HO ? HO : 0, SO);
+        return (0, pO.jsx)("div", {
+          ref: DO,
+          className: "GemsBoughtWallet",
+          children: (0, pO.jsx)(QO.j, {
+            className: "PremiumCurrencyAmountBalance",
+            amount: null === HO ? null : IO
+          })
+        })
+      })),
+      CO = 520,
+      ZO = 220,
+      KO = 100;
+
+    function UO(OO, DO) {
+      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      try {
+        const TO = kO.soundManager.play(OO, DO);
+        1 !== MO && TO.rate(MO)
+      } catch (TO) {
+        console.warn("[gems-bought] a sound failed to play", TO)
       }
-      size;
-      mask;
-      modules = [];
-      types = [];
-      getModule(ww, Pw) {
-        return ww >= 0 && ww < this.size && Pw >= 0 && Pw < this.size && this.modules[Pw][ww]
-      }
-      drawFunctionPatterns() {
-        for (let Uw = 0; Uw < this.size; Uw++) this.setFunctionModule(6, Uw, Uw % 2 === 0, Fw.Timing), this.setFunctionModule(Uw, 6, Uw % 2 === 0, Fw.Timing);
-        this.drawFinderPattern(3, 3), this.drawFinderPattern(this.size - 4, 3), this.drawFinderPattern(3, this.size - 4);
-        const ww = this.getAlignmentPatternPositions(),
-          Pw = ww.length;
-        for (let Uw = 0; Uw < Pw; Uw++)
-          for (let Fw = 0; Fw < Pw; Fw++) 0 === Uw && 0 === Fw || 0 === Uw && Fw === Pw - 1 || Uw === Pw - 1 && 0 === Fw || this.drawAlignmentPattern(ww[Uw], ww[Fw]);
-        this.drawFormatBits(0), this.drawVersion()
-      }
-      drawFormatBits(ww) {
-        const Pw = this.ecc[1] << 3 | ww;
-        let Uw = Pw;
-        for (let Dw = 0; Dw < 10; Dw++) Uw = Uw << 1 ^ 1335 * (Uw >>> 9);
-        const Fw = 21522 ^ (Pw << 10 | Uw);
-        for (let Dw = 0; Dw <= 5; Dw++) this.setFunctionModule(8, Dw, gw(Fw, Dw));
-        this.setFunctionModule(8, 7, gw(Fw, 6)), this.setFunctionModule(8, 8, gw(Fw, 7)), this.setFunctionModule(7, 8, gw(Fw, 8));
-        for (let Dw = 9; Dw < 15; Dw++) this.setFunctionModule(14 - Dw, 8, gw(Fw, Dw));
-        for (let Dw = 0; Dw < 8; Dw++) this.setFunctionModule(this.size - 1 - Dw, 8, gw(Fw, Dw));
-        for (let Dw = 8; Dw < 15; Dw++) this.setFunctionModule(8, this.size - 15 + Dw, gw(Fw, Dw));
-        this.setFunctionModule(8, this.size - 8, !0)
-      }
-      drawVersion() {
-        if (this.version < 7) return;
-        let ww = this.version;
-        for (let Uw = 0; Uw < 12; Uw++) ww = ww << 1 ^ 7973 * (ww >>> 11);
-        const Pw = this.version << 12 | ww;
-        for (let Uw = 0; Uw < 18; Uw++) {
-          const ww = gw(Pw, Uw),
-            Fw = this.size - 11 + Uw % 3,
-            Dw = Math.floor(Uw / 3);
-          this.setFunctionModule(Fw, Dw, ww), this.setFunctionModule(Dw, Fw, ww)
-        }
-      }
-      drawFinderPattern(ww, Pw) {
-        for (let Uw = -4; Uw <= 4; Uw++)
-          for (let Dw = -4; Dw <= 4; Dw++) {
-            const uw = Math.max(Math.abs(Dw), Math.abs(Uw)),
-              jw = ww + Dw,
-              pw = Pw + Uw;
-            jw >= 0 && jw < this.size && pw >= 0 && pw < this.size && this.setFunctionModule(jw, pw, 2 !== uw && 4 !== uw, Fw.Position)
-          }
-      }
-      drawAlignmentPattern(ww, Pw) {
-        for (let Uw = -2; Uw <= 2; Uw++)
-          for (let Dw = -2; Dw <= 2; Dw++) this.setFunctionModule(ww + Dw, Pw + Uw, 1 !== Math.max(Math.abs(Dw), Math.abs(Uw)), Fw.Alignment)
-      }
-      setFunctionModule(ww, Pw, Uw) {
-        let Dw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Fw.Function;
-        this.modules[Pw][ww] = Uw, this.types[Pw][ww] = Dw
-      }
-      addEccAndInterleave(ww) {
-        const Pw = this.version,
-          Uw = this.ecc;
-        if (ww.length !== zw(Pw, Uw)) throw new RangeError("Invalid argument");
-        const Fw = hw[Uw[0]][Pw],
-          Dw = Qw[Uw[0]][Pw],
-          uw = Math.floor(Bw(Pw) / 8),
-          jw = Fw - uw % Fw,
-          pw = Math.floor(uw / Fw),
-          ow = [],
-          Lw = function(ww) {
-            if (ww < 1 || ww > 255) throw new RangeError("Degree out of range");
-            const Pw = [];
-            for (let Fw = 0; Fw < ww - 1; Fw++) Pw.push(0);
-            Pw.push(1);
-            let Uw = 1;
-            for (let Fw = 0; Fw < ww; Fw++) {
-              for (let ww = 0; ww < Pw.length; ww++) Pw[ww] = Sw(Pw[ww], Uw), ww + 1 < Pw.length && (Pw[ww] ^= Pw[ww + 1]);
-              Uw = Sw(Uw, 2)
-            }
-            return Pw
-          }(Dw);
-        for (let tw = 0, ew = 0; tw < Fw; tw++) {
-          const Pw = ww.slice(ew, ew + pw - Dw + (tw < jw ? 0 : 1));
-          ew += Pw.length;
-          const Uw = Yw(Pw, Lw);
-          tw < jw && Pw.push(0), ow.push(Pw.concat(Uw))
-        }
-        const Kw = [];
-        for (let tw = 0; tw < ow[0].length; tw++) ow.forEach(((ww, Pw) => {
-          (tw !== pw - Dw || Pw >= jw) && Kw.push(ww[tw])
+    }
+
+    function sO(OO) {
+      const DO = OO.getBoundingClientRect();
+      if (0 === DO.width || 0 === DO.height) return !1;
+      for (const MO of document.elementsFromPoint(DO.left + DO.width / 2, DO.top + DO.height / 2))
+        if (null === MO.closest(".GemsBoughtScreen")) {
+          if (OO.contains(MO)) return !0;
+          if (!RO(MO)) return !1
+        } return !1
+    }
+    const AO = .9;
+
+    function RO(OO) {
+      return !(OO instanceof HTMLImageElement || OO instanceof HTMLCanvasElement || OO instanceof HTMLVideoElement || OO instanceof HTMLIFrameElement || OO instanceof SVGElement) && [null, "::before", "::after"].every((DO => function(OO) {
+        var DO;
+        if ("none" !== OO.backgroundImage) return !1;
+        const MO = null === (DO = /rgba?\(([^)]*)\)/.exec(OO.backgroundColor)) || void 0 === DO ? void 0 : DO[1].split(/[\s,/]+/).filter(Boolean)[3];
+        return "transparent" === OO.backgroundColor || void 0 !== MO && Number(MO) < AO
+      }(getComputedStyle(OO, DO))))
+    }
+
+    function jO(OO) {
+      let {
+        flight: DO,
+        count: MO,
+        total: SO,
+        endAfterMs: HO = KO,
+        takeHeld: IO,
+        onDone: uO
+      } = OO;
+      const kO = (0, TO.useRef)([]),
+        aO = (0, TO.useRef)(uO);
+      aO.current = uO;
+      const LO = (0, TO.useRef)(IO);
+      LO.current = IO;
+      const gO = (0, TO.useRef)(null);
+      return (0, TO.useEffect)((() => {
+        if (null === DO) return;
+        const {
+          landing: OO,
+          fromX: TO,
+          fromY: IO
+        } = DO, uO = OO.getBoundingClientRect(), QO = uO.left + uO.width / 2, zO = uO.top + uO.height / 2, EO = null === gO.current;
+        gO.current ??= LO.current();
+        const PO = gO.current > 0 ? gO.current : SO,
+          xO = Math.floor(PO / MO);
+        let pO, wO = PO;
+        XO.i.addInFlight(XO.e, EO ? PO - gO.current : PO);
+        const KO = kO.current.slice(0, MO).map(((DO, SO) => {
+          const uO = (120 * SO / Math.max(1, MO - 1) - 150) * Math.PI / 180,
+            kO = 70 + 37 * SO % 41,
+            LO = TO + Math.cos(uO) * kO,
+            gO = IO + Math.sin(uO) * kO,
+            EO = SO === MO - 1,
+            PO = DO.animate([{
+              transform: `translate(${TO}px, ${IO}px) scale(0.6)`,
+              opacity: 0,
+              easing: "ease-out"
+            }, {
+              transform: `translate(${LO}px, ${gO}px) scale(1.15)`,
+              opacity: 1,
+              offset: .18,
+              easing: "ease-out"
+            }, {
+              transform: `translate(${LO}px, ${gO+4}px) scale(1)`,
+              opacity: 1,
+              offset: .4,
+              easing: "cubic-bezier(0.55, 0, 1, 0.45)"
+            }, {
+              transform: `translate(${QO}px, ${zO}px) scale(0.55)`,
+              opacity: 1
+            }], {
+              duration: CO,
+              delay: MO > 1 ? ZO * SO / (MO - 1) : 0,
+              fill: "both"
+            });
+          return PO.onfinish = () => {
+            DO.style.visibility = "hidden";
+            const TO = EO ? wO : xO;
+            wO -= TO, XO.i.addInFlight(XO.e, -TO), OO.animate([{
+              scale: EO ? "1.22" : "1.12"
+            }, {
+              scale: "1"
+            }], {
+              duration: EO ? 380 : 140,
+              easing: "ease-out"
+            }), UO(EO ? "rpgHandleCoins1" : "pickUp", EO ? .45 : .3, EO ? 1 : 1 + .5 * SO / Math.max(1, MO - 1)), EO && (pO = setTimeout((() => {
+              aO.current()
+            }), HO))
+          }, PO
         }));
-        return Kw
-      }
-      drawCodewords(ww) {
-        if (ww.length !== Math.floor(Bw(this.version) / 8)) throw new RangeError("Invalid argument");
-        let Pw = 0;
-        for (let Uw = this.size - 1; Uw >= 1; Uw -= 2) {
-          6 === Uw && (Uw = 5);
-          for (let Fw = 0; Fw < this.size; Fw++)
-            for (let Dw = 0; Dw < 2; Dw++) {
-              const uw = Uw - Dw,
-                jw = 0 === (Uw + 1 & 2) ? this.size - 1 - Fw : Fw;
-              !this.types[jw][uw] && Pw < 8 * ww.length && (this.modules[jw][uw] = gw(ww[Pw >>> 3], 7 - (7 & Pw)), Pw++)
-            }
+        return () => {
+          clearTimeout(pO);
+          for (const OO of KO) OO.onfinish = null, OO.cancel();
+          XO.i.addInFlight(XO.e, -wO)
         }
-      }
-      applyMask(ww) {
-        if (ww < 0 || ww > 7) throw new RangeError("Mask value out of range");
-        for (let Pw = 0; Pw < this.size; Pw++)
-          for (let Uw = 0; Uw < this.size; Uw++) {
-            let Fw;
-            switch (ww) {
-              case 0:
-                Fw = (Uw + Pw) % 2 === 0;
-                break;
-              case 1:
-                Fw = Pw % 2 === 0;
-                break;
-              case 2:
-                Fw = Uw % 3 === 0;
-                break;
-              case 3:
-                Fw = (Uw + Pw) % 3 === 0;
-                break;
-              case 4:
-                Fw = (Math.floor(Uw / 3) + Math.floor(Pw / 2)) % 2 === 0;
-                break;
-              case 5:
-                Fw = Uw * Pw % 2 + Uw * Pw % 3 === 0;
-                break;
-              case 6:
-                Fw = (Uw * Pw % 2 + Uw * Pw % 3) % 2 === 0;
-                break;
-              case 7:
-                Fw = ((Uw + Pw) % 2 + Uw * Pw % 3) % 2 === 0;
-                break;
-              default:
-                throw new Error("Unreachable")
-            }!this.types[Pw][Uw] && Fw && (this.modules[Pw][Uw] = !this.modules[Pw][Uw])
-          }
-      }
-      getPenaltyScore() {
-        let ww = 0;
-        for (let Fw = 0; Fw < this.size; Fw++) {
-          let Pw = !1,
-            Uw = 0;
-          const Dw = [0, 0, 0, 0, 0, 0, 0];
-          for (let uw = 0; uw < this.size; uw++) this.modules[Fw][uw] === Pw ? (Uw++, 5 === Uw ? ww += 3 : Uw > 5 && ww++) : (this.finderPenaltyAddHistory(Uw, Dw), Pw || (ww += 40 * this.finderPenaltyCountPatterns(Dw)), Pw = this.modules[Fw][uw], Uw = 1);
-          ww += 40 * this.finderPenaltyTerminateAndCount(Pw, Uw, Dw)
-        }
-        for (let Fw = 0; Fw < this.size; Fw++) {
-          let Pw = !1,
-            Uw = 0;
-          const Dw = [0, 0, 0, 0, 0, 0, 0];
-          for (let uw = 0; uw < this.size; uw++) this.modules[uw][Fw] === Pw ? (Uw++, 5 === Uw ? ww += 3 : Uw > 5 && ww++) : (this.finderPenaltyAddHistory(Uw, Dw), Pw || (ww += 40 * this.finderPenaltyCountPatterns(Dw)), Pw = this.modules[uw][Fw], Uw = 1);
-          ww += 40 * this.finderPenaltyTerminateAndCount(Pw, Uw, Dw)
-        }
-        for (let Fw = 0; Fw < this.size - 1; Fw++)
-          for (let Pw = 0; Pw < this.size - 1; Pw++) {
-            const Uw = this.modules[Fw][Pw];
-            Uw === this.modules[Fw][Pw + 1] && Uw === this.modules[Fw + 1][Pw] && Uw === this.modules[Fw + 1][Pw + 1] && (ww += 3)
-          }
-        let Pw = 0;
-        for (const Fw of this.modules) Pw = Fw.reduce(((ww, Pw) => ww + (Pw ? 1 : 0)), Pw);
-        const Uw = this.size * this.size;
-        return ww += 10 * (Math.ceil(Math.abs(20 * Pw - 10 * Uw) / Uw) - 1), ww
-      }
-      getAlignmentPatternPositions() {
-        if (1 === this.version) return [];
-        {
-          const ww = Math.floor(this.version / 7) + 2,
-            Pw = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * ww - 2)),
-            Uw = [6];
-          for (let Fw = this.size - 7; Uw.length < ww; Fw -= Pw) Uw.splice(1, 0, Fw);
-          return Uw
-        }
-      }
-      finderPenaltyCountPatterns(ww) {
-        const Pw = ww[1],
-          Uw = Pw > 0 && ww[2] === Pw && ww[3] === 3 * Pw && ww[4] === Pw && ww[5] === Pw;
-        return (Uw && ww[0] >= 4 * Pw && ww[6] >= Pw ? 1 : 0) + (Uw && ww[6] >= 4 * Pw && ww[0] >= Pw ? 1 : 0)
-      }
-      finderPenaltyTerminateAndCount(ww, Pw, Uw) {
-        return ww && (this.finderPenaltyAddHistory(Pw, Uw), Pw = 0), Pw += this.size, this.finderPenaltyAddHistory(Pw, Uw), this.finderPenaltyCountPatterns(Uw)
-      }
-      finderPenaltyAddHistory(ww, Pw) {
-        0 === Pw[0] && (ww += this.size), Pw.pop(), Pw.unshift(ww)
-      }
+      }), [DO, MO, SO, HO]), (0, pO.jsx)(pO.Fragment, {
+        children: Array.from({
+          length: MO
+        }, ((OO, DO) => (0, pO.jsx)("div", {
+          ref: OO => {
+            kO.current[DO] = OO
+          },
+          className: "GemsBoughtFlyingGem",
+          children: (0, pO.jsx)(QO.k, {})
+        }, DO)))
+      })
     }
+    var eO = MO(4683);
+    const yO = 2600,
+      iO = 1900,
+      YO = 260,
+      WO = 600,
+      fO = 600,
+      NO = 600,
+      lO = new Set(["Escape", "Enter", " "]),
+      dO = 240,
+      qO = 250,
+      hO = 580,
+      rO = 920,
+      cO = 1200,
+      JO = [
+        [-90, 1],
+        [-150, .9],
+        [-30, .9],
+        [-120, 1],
+        [-60, 1],
+        [180, .85],
+        [0, .85],
+        [-165, .95],
+        [-15, .95],
+        [-105, .6],
+        [-75, .6],
+        [-135, .7],
+        [-45, .7],
+        [165, .8],
+        [15, .8],
+        [-90, .5]
+      ],
+      BO = [{
+        shards: 6,
+        reach: .8,
+        stampFrom: 1.4,
+        sting: "exp_levelup",
+        big: !1,
+        walletGems: 5
+      }, {
+        shards: 8,
+        reach: .9,
+        stampFrom: 1.4,
+        sting: "exp_levelup",
+        big: !1,
+        walletGems: 6
+      }, {
+        shards: 10,
+        reach: 1,
+        stampFrom: 1.6,
+        sting: "trumpetFlare",
+        big: !1,
+        walletGems: 7
+      }, {
+        shards: 12,
+        reach: 1,
+        stampFrom: 1.6,
+        sting: "trumpetFlare",
+        big: !1,
+        walletGems: 8
+      }, {
+        shards: 14,
+        reach: 1.15,
+        stampFrom: 1.8,
+        sting: "trumpetFlare",
+        big: !0,
+        walletGems: 9
+      }, {
+        shards: 16,
+        reach: 1.15,
+        stampFrom: 1.8,
+        sting: "trumpetFlare",
+        big: !0,
+        walletGems: 10
+      }];
 
-    function Zw(ww, Pw, Uw) {
-      if (Pw < 0 || Pw > 31 || ww >>> Pw !== 0) throw new RangeError("Value out of range");
-      for (let Fw = Pw - 1; Fw >= 0; Fw--) Uw.push(ww >>> Fw & 1)
-    }
-
-    function gw(ww, Pw) {
-      return 0 !== (ww >>> Pw & 1)
-    }
-    class Ww {
-      constructor(ww, Pw, Uw) {
-        if (this.mode = ww, this.numChars = Pw, this.bitData = Uw, Pw < 0) throw new RangeError("Invalid argument");
-        this.bitData = Uw.slice()
-      }
-      getData() {
-        return this.bitData.slice()
-      }
-    }
-    const nw = [1, 10, 12, 14],
-      sw = [2, 9, 11, 13],
-      aw = [4, 8, 16, 16];
-
-    function Aw(ww, Pw) {
-      return ww[Math.floor((Pw + 7) / 17) + 1]
-    }
-
-    function lw(ww) {
-      const Pw = [];
-      for (const Uw of ww) Zw(Uw, 8, Pw);
-      return new Ww(aw, ww.length, Pw)
-    }
-
-    function dw(ww) {
-      if (!qw(ww)) throw new RangeError("String contains non-numeric characters");
-      const Pw = [];
-      for (let Uw = 0; Uw < ww.length;) {
-        const Fw = Math.min(ww.length - Uw, 3);
-        Zw(Number.parseInt(ww.substring(Uw, Uw + Fw), 10), 3 * Fw + 1, Pw), Uw += Fw
-      }
-      return new Ww(nw, ww.length, Pw)
-    }
-
-    function Hw(ww) {
-      if (!Mw(ww)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
-      const Pw = [];
-      let Uw;
-      for (Uw = 0; Uw + 2 <= ww.length; Uw += 2) {
-        let Fw = 45 * Kw.indexOf(ww.charAt(Uw));
-        Fw += Kw.indexOf(ww.charAt(Uw + 1)), Zw(Fw, 11, Pw)
-      }
-      return Uw < ww.length && Zw(Kw.indexOf(ww.charAt(Uw)), 6, Pw), new Ww(sw, ww.length, Pw)
-    }
-
-    function qw(ww) {
-      return ow.test(ww)
-    }
-
-    function Mw(ww) {
-      return Lw.test(ww)
-    }
-
-    function mw(ww, Pw) {
-      let Uw = 0;
-      for (const Fw of ww) {
-        const ww = Aw(Fw.mode, Pw);
-        if (Fw.numChars >= 1 << ww) return Number.POSITIVE_INFINITY;
-        Uw += 4 + ww + Fw.bitData.length
-      }
-      return Uw
-    }
-
-    function fw(ww) {
-      ww = encodeURI(ww);
-      const Pw = [];
-      for (let Uw = 0; Uw < ww.length; Uw++) "%" !== ww.charAt(Uw) ? Pw.push(ww.charCodeAt(Uw)) : (Pw.push(Number.parseInt(ww.substring(Uw + 1, Uw + 3), 16)), Uw += 2);
-      return Pw
-    }
-
-    function Bw(ww) {
-      if (ww < tw || ww > ew) throw new RangeError("Version number out of range");
-      let Pw = (16 * ww + 128) * ww + 64;
-      if (ww >= 2) {
-        const Uw = Math.floor(ww / 7) + 2;
-        Pw -= (25 * Uw - 10) * Uw - 55, ww >= 7 && (Pw -= 36)
-      }
-      return Pw
-    }
-
-    function zw(ww, Pw) {
-      return Math.floor(Bw(ww) / 8) - Qw[Pw[0]][ww] * hw[Pw[0]][ww]
-    }
-
-    function Yw(ww, Pw) {
-      const Uw = Pw.map((ww => 0));
-      for (const Fw of ww) {
-        const ww = Fw ^ Uw.shift();
-        Uw.push(0), Pw.forEach(((Pw, Fw) => Uw[Fw] ^= Sw(Pw, ww)))
-      }
-      return Uw
-    }
-
-    function Sw(ww, Pw) {
-      if (ww >>> 8 !== 0 || Pw >>> 8 !== 0) throw new RangeError("Byte out of range");
-      let Uw = 0;
-      for (let Fw = 7; Fw >= 0; Fw--) Uw = Uw << 1 ^ 285 * (Uw >>> 7), Uw ^= (Pw >>> Fw & 1) * ww;
-      return Uw
-    }
-
-    function iw(ww, Pw) {
+    function mO(OO) {
+      var DO;
+      let {
+        bought: MO
+      } = OO;
       const {
-        ecc: Uw = "L",
-        boostEcc: ow = !1,
-        minVersion: Lw = 1,
-        maxVersion: Kw = 40,
-        maskPattern: Qw = -1,
-        border: hw = 1
-      } = Pw || {}, gw = "string" === typeof ww ? "" === (Ww = ww) ? [] : qw(Ww) ? [dw(Ww)] : Mw(Ww) ? [Hw(Ww)] : [lw(fw(Ww))] : Array.isArray(ww) ? [lw(ww)] : void 0;
-      var Ww;
-      if (!gw) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof ww);
-      const nw = function(ww, Pw) {
-          let Uw, Fw, pw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-            ow = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
-            Lw = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-            Kw = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-          if (!(tw <= pw && pw <= ow && ow <= ew) || Lw < -1 || Lw > 7) throw new RangeError("Invalid value");
-          for (Uw = pw;; Uw++) {
-            const Dw = 8 * zw(Uw, Pw),
-              uw = mw(ww, Uw);
-            if (uw <= Dw) {
-              Fw = uw;
-              break
+        t: SO
+      } = (0, IO.E)(), [PO, xO] = (0, TO.useState)("load"), [CO, ZO] = (0, TO.useState)(null), [KO, AO] = (0, TO.useState)(!1), [RO] = (0, TO.useState)(uO.c), mO = (0, TO.useRef)(null), FO = (0, TO.useRef)(null), tO = (0, TO.useRef)(PO);
+      tO.current = PO;
+      const oO = null !== (DO = BO[MO.tier]) && void 0 !== DO ? DO : BO[0],
+        vO = gO.b[MO.tier],
+        VO = MO.bonus > 0 && null !== MO.bonusTrack,
+        [bO, GO] = (0, TO.useState)(RO);
+      (0, zO.c)(bO ? "unseen" : null), (0, TO.useEffect)((() => {
+        const OO = setTimeout((() => {
+          GO(!0)
+        }), qO + 100);
+        return () => {
+          clearTimeout(OO)
+        }
+      }), []);
+      const nO = !RO && void 0 !== MO.heldInWallet,
+        OD = (0, TO.useRef)(null),
+        [DD, MD] = (0, TO.useState)(!1);
+
+      function TD() {
+        var OO;
+        let DO = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        if ("show" !== tO.current) return;
+        const MO = nO ? function() {
+          for (const OO of XO.i.getLandings(XO.e))
+            if (sO(OO)) return OO;
+          return null
+        }() : null;
+        if (nO && null === MO && null === OD.current && !DO) return AO(!0), void setTimeout((() => {
+          ID.current(!0)
+        }));
+        const TO = null !== MO && void 0 !== MO ? MO : nO ? OD.current : null,
+          SO = null === (OO = mO.current) || void 0 === OO ? void 0 : OO.getBoundingClientRect();
+        null !== TO && void 0 !== SO ? (MD(null === MO), ZO({
+          landing: TO,
+          fromX: SO.left + SO.width / 2,
+          fromY: SO.top + SO.height / 2
+        }), xO("fly")) : xO("exit")
+      }
+
+      function SD() {
+        const OO = FO.current;
+        "fly" === tO.current ? (0, EO.i)(MO) : "show" === tO.current && null !== OO && performance.now() - OO >= NO && TD()
+      }
+      const HD = (0, TO.useRef)(SD);
+      HD.current = SD;
+      const ID = (0, TO.useRef)(TD);
+      ID.current = TD, (0, TO.useEffect)((() => {
+        const OO = document.activeElement;
+        OO instanceof HTMLElement && !OO.matches("input, textarea, [contenteditable]") && OO.blur();
+        const DO = OO => {
+          (lO.has(OO.key) || "Tab" === OO.key) && (OO.preventDefault(), OO.stopImmediatePropagation(), lO.has(OO.key) && !OO.repeat && HD.current())
+        };
+        return window.addEventListener("keydown", DO, {
+          capture: !0
+        }), () => {
+          window.removeEventListener("keydown", DO, {
+            capture: !0
+          })
+        }
+      }), []);
+      const [uD, kD] = (0, TO.useState)(!1);
+      (0, TO.useEffect)((() => {
+        let OO = !0;
+        const DO = () => {
+            OO && kD(!0)
+          },
+          MO = setTimeout(DO, fO),
+          TO = mO.current;
+        TO && TO.decode().then(DO, DO);
+        for (const SO of eO.c) kO.soundManager.preload(SO);
+        return () => {
+          OO = !1, clearTimeout(MO)
+        }
+      }), []), (0, TO.useEffect)((() => {
+        uD && bO && xO((OO => "load" === OO ? "show" : OO))
+      }), [uD, bO]), (0, TO.useEffect)((() => {
+        if ("show" === PO) {
+          FO.current = performance.now();
+          const OO = [setTimeout((() => {
+            UO(oO.sting, .7)
+          }), dO), setTimeout((() => {
+            UO("exp_collect", .4)
+          }), hO), setTimeout((() => {
+            AO(!0)
+          }), cO), setTimeout((() => {
+            VO && UO("harp_pling", .35)
+          }), rO), setTimeout((() => {
+            nO && ID.current()
+          }), iO), setTimeout((() => {
+            xO("exit")
+          }), yO)];
+          return () => {
+            for (const DO of OO) clearTimeout(DO)
+          }
+        }
+        if ("exit" === PO) {
+          const OO = setTimeout((() => {
+            (0, EO.i)(MO)
+          }), RO ? 0 : YO);
+          return () => {
+            clearTimeout(OO)
+          }
+        }
+      }), [PO, oO, VO, MO, RO, nO]);
+      const aD = MO.amount + MO.bonus;
+      return (0, pO.jsx)(aO.b, {
+        className: "GemsBoughtScreen",
+        close: SD,
+        togglePointerLock: !0,
+        forcePointerUnlock: !0,
+        globallyUniqueKey: "gemsBought",
+        closeOnPressBackground: !1,
+        escDoesExit: !1,
+        children: (0, pO.jsxs)("div", {
+          className: HO()("GemsBought", `GemsBought_${PO}`, `GemsBought_tier${MO.tier}`, {
+            GemsBoughtBig: oO.big,
+            GemsBoughtOwnWallet: DD
+          }),
+          style: {
+            "--reachScale": oO.reach,
+            "--stampFrom": oO.stampFrom
+          },
+          role: "dialog",
+          "aria-modal": "true",
+          "aria-label": SO("gemsBought:label", {
+            amount: aD.toLocaleString()
+          }),
+          children: [(0, pO.jsx)("div", {
+            className: "GemsBoughtBackdrop",
+            onAnimationEnd: OO => {
+              OO.target === OO.currentTarget && GO(!0)
             }
-            if (Uw >= ow) throw new RangeError("Data too long")
+          }), (0, pO.jsxs)("div", {
+            className: "GemsBoughtStage",
+            children: [(0, pO.jsx)("div", {
+              className: "GemsBoughtRays"
+            }), (0, pO.jsx)("div", {
+              className: "GemsBoughtGlow"
+            }), (0, pO.jsx)("div", {
+              className: "GemsBoughtRing"
+            }), oO.big && (0, pO.jsx)("div", {
+              className: "GemsBoughtRing GemsBoughtRingSecond"
+            }), (0, pO.jsx)("div", {
+              className: "GemsBoughtShards",
+              children: JO.slice(0, oO.shards).map(((OO, DO) => {
+                let [MO, TO] = OO;
+                return (0, pO.jsx)("div", {
+                  className: "GemsBoughtShard",
+                  style: {
+                    "--angle": `${MO}deg`,
+                    "--reach": TO,
+                    "--delay": DO % 4 * 25 + "ms"
+                  },
+                  children: (0, pO.jsx)(QO.k, {})
+                }, DO)
+              }))
+            }), (0, pO.jsx)("div", {
+              className: "GemsBoughtPileDrop",
+              children: (0, pO.jsx)("img", {
+                ref: mO,
+                className: "GemsBoughtPile",
+                src: vO,
+                alt: "",
+                draggable: !1
+              })
+            })]
+          }), (0, pO.jsxs)("div", {
+            className: "GemsBoughtText",
+            children: [(0, pO.jsx)("div", {
+              className: "GemsBoughtTitle SmallTextBold",
+              children: SO("gemsBought:title")
+            }), (0, pO.jsxs)("div", {
+              className: "GemsBoughtAmount",
+              children: [(0, pO.jsx)("div", {
+                className: "GemsBoughtAmountFlash"
+              }), (0, pO.jsx)(QO.k, {}), (0, pO.jsx)("span", {
+                children: MO.amount.toLocaleString()
+              })]
+            }), (0, pO.jsx)("div", {
+              className: "GemsBoughtName SmallTextBold",
+              children: SO("gemsBought:superGems")
+            }), VO && (0, pO.jsx)("div", {
+              className: "GemsBoughtBonus",
+              children: (0, pO.jsx)(LO.b, {
+                track: MO.bonusTrack,
+                compact: !0,
+                kicker: SO("seasonPass:title"),
+                name: SO("superGemBonuses:bonus", {
+                  bonus: MO.bonus.toLocaleString()
+                })
+              })
+            })]
+          }), nO && (KO || null !== CO) && (0, pO.jsxs)(pO.Fragment, {
+            children: [(0, pO.jsx)(wO, {
+              ref: OD,
+              counting: DD
+            }), (0, pO.jsx)(jO, {
+              flight: CO,
+              count: oO.walletGems,
+              total: aD,
+              endAfterMs: DD ? WO : void 0,
+              takeHeld: () => (0, EO.L)(MO),
+              onDone: () => {
+                DD ? xO("exit") : (0, EO.i)(MO)
+              }
+            })]
+          }), (0, pO.jsx)("button", {
+            type: "button",
+            className: "GemsBoughtTap",
+            "data-pad-default-focus": !0,
+            "aria-label": SO("gemsBought:tapToContinue"),
+            onClick: SD
+          })]
+        })
+      })
+    }
+  },
+  38531: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => SO
+    });
+    var TO = MO(3320);
+
+    function SO(OO) {
+      return OO === (0, TO.f)().pW ? (0, TO.f)().wW : OO
+    }
+  },
+  38521: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      soundManager: () => jO,
+      soundVolumes: () => sO
+    });
+    var TO = MO(13260),
+      SO = MO(861),
+      HO = MO(7799),
+      IO = MO(13258),
+      uO = MO(38528),
+      kO = MO(38587),
+      aO = MO(38531),
+      QO = MO(398),
+      LO = MO.n(QO),
+      gO = MO(3320),
+      zO = MO(38582),
+      EO = MO(18),
+      PO = MO(13),
+      xO = MO(38538),
+      XO = MO(38543),
+      pO = MO(38551),
+      wO = MO(38559),
+      CO = MO(38565),
+      ZO = MO(38572),
+      KO = MO(38579);
+    const UO = new Set(["note"]),
+      sO = {
+        gunHeadshot: .96,
+        bulletShellBounce: .18,
+        firstPersonReload: .24,
+        thirdPersonReload: .08,
+        gunShot: .4
+      };
+    const AO = {
+      stop: () => AO,
+      fade: () => AO,
+      rate: () => AO,
+      stopsAtOnce: () => !1,
+      isAlive: () => !1,
+      getDurationMs: () => 0,
+      getVolume: () => 0,
+      getRelativeVolume: () => 0,
+      setRelativeVolume: () => AO,
+      setPannerAttr: () => AO,
+      setPosition: () => AO,
+      setMuffle: () => AO
+    };
+    class RO {
+      constructor(OO, DO) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new kO.f, this._volumeMultiplier.setMultiplierType("globalVolume", DO), this._howl = (0, uO.countDecodesAs)(new HO.Howl({
+          src: [...(0, TO.x)(OO).src],
+          pool: 15
+        }), "sound"), this._howl.once("loaderror", (() => {
+          this._loadFailed = !0
+        }))
+      }
+      play() {
+        let OO = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const DO = this._howl.play(IO.e);
+        OO && this._howl.loop(!0, DO);
+        let MO = 1;
+        (0, IO.h)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), DO);
+        const TO = {
+          stop: () => {
+            var OO;
+            return null === (OO = this.liveHowl()) || void 0 === OO || OO.stop(DO), TO
+          },
+          fade: (OO, MO, SO) => {
+            var HO;
+            return null === (HO = this.liveHowl()) || void 0 === HO || HO.fade(OO, MO, SO, DO), TO
+          },
+          rate: OO => {
+            var MO;
+            return null === (MO = this.liveHowl()) || void 0 === MO || MO.rate(OO, DO), TO
+          },
+          stopsAtOnce: () => this._howl.playing(DO) && !this._howl._playLock,
+          isAlive: () => {
+            const OO = this._howl._soundById(DO);
+            return !this._loadFailed && !!OO && !OO._ended
+          },
+          getDurationMs: () => this._howl._soundById(DO) ? 1e3 * this._howl.duration(DO) / this._howl.rate(DO) : 0,
+          getVolume: () => MO * this._volumeMultiplier.getTotalMultipliedVal(),
+          getRelativeVolume: () => MO,
+          setRelativeVolume: OO => {
+            if (OO > 1) throw new Error("Volume should be <= 1");
+            MO = PO.e.get("soundOnFromAd") ? OO : 0;
+            const SO = this.liveHowl();
+            return SO && (0, IO.h)(SO, Math.min(1, MO * this._volumeMultiplier.getTotalMultipliedVal()), DO), TO
+          },
+          setPannerAttr: OO => {
+            let {
+              coneInnerAngle: MO,
+              coneOuterAngle: SO = 360,
+              coneOuterGain: HO,
+              distanceModel: IO,
+              maxDistance: uO,
+              panningModel: kO,
+              refDistance: aO,
+              rolloffFactor: QO
+            } = OO;
+            return this._setPannerAttr({
+              id: DO,
+              coneInnerAngle: MO,
+              coneOuterAngle: SO,
+              coneOuterGain: HO,
+              distanceModel: IO,
+              maxDistance: uO,
+              panningModel: kO,
+              refDistance: aO,
+              rolloffFactor: QO
+            }), TO
+          },
+          setPosition: OO => {
+            var MO;
+            return null === (MO = this.liveHowl()) || void 0 === MO || MO.pos(OO[2], OO[1], OO[0], DO), TO
+          },
+          setMuffle: OO => {
+            const MO = this.liveHowl();
+            return MO && (0, KO.e)(MO, DO, OO), TO
           }
-          for (const tw of [Dw, uw, jw]) Kw && Fw <= 8 * zw(Uw, tw) && (Pw = tw);
-          const Qw = [];
-          for (const Dw of ww) {
-            Zw(Dw.mode[0], 4, Qw), Zw(Dw.numChars, Aw(Dw.mode, Uw), Qw);
-            for (const ww of Dw.getData()) Qw.push(ww)
+        };
+        return TO
+      }
+      liveHowl() {
+        return this._unloaded ? null : this._howl
+      }
+      loaded() {
+        return "loaded" === this._howl.state()
+      }
+      unloadOnceIdle() {
+        (0, IO.k)(this._howl, (() => {
+          this._unloaded = !0
+        }))
+      }
+      setGlobalVolume(OO) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", OO), this._howl.volume(OO)
+      }
+      _setPannerAttr(OO) {
+        let {
+          id: DO,
+          coneInnerAngle: MO = 360,
+          coneOuterAngle: TO = 360,
+          coneOuterGain: SO = 0,
+          distanceModel: HO = "inverse",
+          maxDistance: IO = 1e3,
+          panningModel: uO = "HRTF",
+          refDistance: kO = zO.h,
+          rolloffFactor: aO = 1
+        } = OO;
+        const QO = this.liveHowl();
+        if (null === QO) return;
+        QO.pannerAttr({
+          coneOuterAngle: TO
+        }, DO);
+        const LO = {
+          coneInnerAngle: MO,
+          coneOuterAngle: TO,
+          coneOuterGain: SO,
+          distanceModel: HO,
+          maxDistance: IO,
+          panningModel: uO,
+          refDistance: kO,
+          rolloffFactor: aO
+        };
+        QO.pannerAttr(LO, DO)
+      }
+    }
+    const jO = new class {
+      constructor() {
+        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new xO.d, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, EO.k.subscribe("appManagerUpdated|soundVolume", (OO => {
+          const DO = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
+          for (const MO of DO) MO.setGlobalVolume(OO)
+        }))
+      }
+      play(OO, DO) {
+        var MO;
+        let HO, IO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (MO = (0, gO.f)()) || void 0 === MO ? void 0 : MO.wW,
+          uO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : zO.e,
+          kO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : zO.h,
+          QO = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        var EO;
+        (0, gO.f)() ? HO = !!Array.isArray(IO) || (0, aO.e)(IO) !== (null === (EO = (0, gO.f)()) || void 0 === EO ? void 0 : EO.wW): HO = !1;
+        const PO = (0, TO.o)(OO),
+          XO = this.loadSound(HO ? this.spatialSounds : this.stereoSounds, OO);
+        if (!HO) {
+          const OO = XO.play(QO);
+          return OO.setRelativeVolume(DO), OO
+        }
+        const pO = (0, gO.f)(),
+          wO = Array.isArray(IO) ? IO : pO.pU.gC(IO),
+          CO = pO.pU.gC(pO.wW);
+        if (!wO || LO().sqrDist(wO, CO) > uO * uO) return AO;
+        let KO;
+        if (!QO) {
+          if (!this.spatialVoices.admit({
+              group: UO.has(PO) ? null : (0, xO.j)(OO),
+              loudness: (0, xO.g)(DO, LO().KQ(wO, CO), kO),
+              startMs: performance.now(),
+              getDurationMs: () => {
+                var OO, DO;
+                return null !== (OO = null === (DO = KO) || void 0 === DO ? void 0 : DO.getDurationMs()) && void 0 !== OO ? OO : 0
+              },
+              isAlive: () => {
+                var OO, DO;
+                return null !== (OO = null === (DO = KO) || void 0 === DO ? void 0 : DO.isAlive()) && void 0 !== OO && OO
+              },
+              canStop: () => {
+                var OO, DO;
+                return null !== (OO = null === (DO = KO) || void 0 === DO ? void 0 : DO.stopsAtOnce()) && void 0 !== OO && OO
+              },
+              stop: () => {
+                var OO;
+                null === (OO = KO) || void 0 === OO || OO.stop()
+              }
+            })) return AO
+        }
+        return KO = XO.play(QO), KO.setRelativeVolume(DO), KO.setPannerAttr({
+          refDistance: kO
+        }), KO.setPosition([wO[0], wO[1] + SO.g.mg * SO.g.playerEyeToHeightRatio, wO[2]]), !QO && (0, ZO.j)() && (0, ZO.f)(PO, OO, wO[0] - CO[0], wO[2] - CO[2]), KO
+      }
+      preload(OO) {
+        const DO = (0, TO.u)(OO) ? [OO] : (0, TO.B)(OO);
+        if (0 === DO.length) throw new Error(`Invalid sound name ${OO} (no sound has it or starts with it)`);
+        for (const MO of DO) this.loadSound(this.stereoSounds, MO)
+      }
+      preloadAtIdle(OO) {
+        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : wO.b;
+        const MO = OO.filter((OO => !this.idlePreloads.has(OO)));
+        for (const SO of MO) this.idlePreloads.add(SO);
+        const TO = this.idlePreloadGeneration;
+        (0, pO.e)(MO, {
+          ...DO,
+          WO: () => TO !== this.idlePreloadGeneration,
+          fetchFile: OO => {
+            this.idlePreloads.delete(OO);
+            try {
+              return this.preload(OO), Promise.resolve()
+            } catch (DO) {
+              return Promise.reject(DO)
+            }
           }
-          const hw = 8 * zw(Uw, Pw);
-          Zw(0, Math.min(4, hw - Qw.length), Qw), Zw(0, (8 - Qw.length % 8) % 8, Qw);
-          for (let Dw = 236; Qw.length < hw; Dw ^= 253) Zw(Dw, 8, Qw);
-          const gw = Array.from({
-            length: Math.ceil(Qw.length / 8)
-          }, (() => 0));
-          return Qw.forEach(((ww, Pw) => gw[Pw >>> 3] |= ww << 7 - (7 & Pw))), new Ew(Uw, Pw, gw, Lw)
-        }(gw, pw[Uw], Lw, Kw, Qw, ow),
-        sw = function(ww) {
-          let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-          if (!Pw) return ww;
-          const {
-            size: Uw
-          } = ww, Dw = Uw + 2 * Pw;
-          ww.size = Dw, ww.data.forEach((ww => {
-            for (let Uw = 0; Uw < Pw; Uw++) ww.unshift(!1), ww.push(!1)
-          }));
-          for (let Fw = 0; Fw < Pw; Fw++) ww.data.unshift(Array.from({
-            length: Dw
-          }, (ww => !1))), ww.data.push(Array.from({
-            length: Dw
-          }, (ww => !1)));
-          const uw = Fw.Border;
-          ww.types.forEach((ww => {
-            for (let Uw = 0; Uw < Pw; Uw++) ww.unshift(uw), ww.push(uw)
-          }));
-          for (let Fw = 0; Fw < Pw; Fw++) ww.types.unshift(Array.from({
-            length: Dw
-          }, (ww => uw))), ww.types.push(Array.from({
-            length: Dw
-          }, (ww => uw)));
-          return ww
-        }({
-          version: nw.version,
-          maskPattern: nw.mask,
-          size: nw.size,
-          data: nw.modules,
-          types: nw.types
-        }, hw);
-      return Pw?.invert && (sw.data = sw.data.map((ww => ww.map((ww => !ww))))), Pw?.onEncoded?.(sw), sw
+        })
+      }
+      loadSound(OO, DO) {
+        const MO = OO[DO];
+        if (MO) return MO;
+        const SO = this.makeSound(OO, DO);
+        for (const IO of null !== (HO = (0, TO.v)(DO)) && void 0 !== HO ? HO : []) {
+          var HO;
+          OO[IO] || this.makeSound(OO, IO)
+        }
+        return SO
+      }
+      makeSound(OO, DO) {
+        (0, wO.e)(DO);
+        const MO = new RO(DO, PO.e.get("soundVolume"));
+        return OO[DO] = MO, MO
+      }
+      freeSoundsAfterGame() {
+        (0, CO.b)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+      }
+      freeSounds() {
+        for (const OO of [this.stereoSounds, this.spatialSounds])
+          for (const [DO, MO] of Object.entries(OO)) !XO.c.has((0, TO.o)(DO)) && MO.loaded() && (MO.unloadOnceIdle(), delete OO[DO])
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

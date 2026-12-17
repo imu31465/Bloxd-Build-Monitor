@@ -1,512 +1,689 @@
 export const id = 184;
 export const ids = [184];
 export const modules = {
-  9572: (ww, Pw, Uw) => {
-    Uw.r(Pw), Uw.d(Pw, {
-      default: () => Gw
+  38680: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      MetaInventoryTutorial: () => WO
     });
-    var Fw = Uw(76),
-      Dw = Uw(2030),
-      uw = Uw(1390),
-      jw = Uw.n(uw),
-      pw = Uw(459),
-      ow = Uw(7877),
-      Lw = Uw(1853),
-      Kw = Uw(2014),
-      tw = Uw(7023),
-      ew = Uw(1943),
-      Qw = Uw(6524),
-      hw = Uw(5241),
-      Ew = Uw(7027),
-      Zw = Uw(2289),
-      gw = Uw(7016),
-      Ww = Uw(1455),
-      nw = Uw(1392),
-      sw = Uw(1998),
-      aw = Uw(1538),
-      Aw = Uw(127),
-      lw = Uw(1527),
-      dw = Uw(1951),
-      Hw = Uw(448),
-      qw = Uw(7875),
-      Mw = Uw(9579),
-      mw = Uw(1597),
-      fw = Uw(1428);
+    MO(9822);
+    var TO = MO(63),
+      SO = MO(80),
+      HO = MO(2014),
+      IO = MO(13),
+      uO = MO(12551),
+      kO = MO(1489),
+      aO = MO(1940),
+      QO = MO(1812),
+      LO = MO(38687),
+      gO = MO(1410),
+      zO = MO(6648),
+      EO = MO(383),
+      PO = MO(1357),
+      xO = MO(1372),
+      XO = MO(1804),
+      pO = MO(5254);
 
-    function Bw(ww) {
-      let {
-        pack: Pw,
-        view: Uw,
-        favourite: Fw,
-        notice: Dw
-      } = ww;
-      const {
-        width: uw,
-        height: pw
-      } = ow.y.thumb, {
-        live: tw
-      } = Pw;
-      return (0, fw.jsx)("div", {
-        className: "ShaderPackCard",
-        children: (0, fw.jsx)(mw.d, {
-          level: 3,
-          size: "medium",
-          interactive: !0,
-          surface: "raised",
-          className: "ShaderPackCardTile",
-          children: (0, fw.jsxs)("div", {
-            className: "ShaderPackCardClip",
-            children: [(0, fw.jsxs)(Kw.LinkPreserveSearch, {
-              to: (0, qw.eb)(Pw.packId),
-              className: "ShaderPackCardLink",
-              children: [tw && (0, fw.jsx)("img", {
-                className: "ShaderPackCardImage",
-                src: (0, ow.z)(aw.clientSideServerUrls.s3Url, tw, Uw, "thumb"),
-                width: uw,
-                height: pw,
-                loading: "lazy",
-                alt: "",
-                draggable: !1
-              }), tw && (0, fw.jsx)(Mw.b, {
-                item: tw
-              }), !tw && (0, fw.jsx)("div", {
-                className: "ShaderPackCardImage ShaderPackCardImagePending",
-                children: (0, fw.jsx)(Lw.b, {
-                  name: "hourglass"
-                })
-              }), (0, fw.jsxs)("div", {
-                className: "ShaderPackCardText",
-                children: [Dw && (0, fw.jsx)("div", {
-                  className: jw()("ShaderPackCardNotice", {
-                    Warning: "warning" === Dw.tone
-                  }),
-                  children: Dw.text
-                }), (0, fw.jsx)("div", {
-                  className: "ShaderPackCardName SmallTextBold",
-                  children: Pw.name
-                })]
-              })]
-            }), tw && (0, fw.jsxs)("div", {
-              className: "ShaderPackCardStats",
-              children: [(0, fw.jsxs)("div", {
-                className: "ShaderPackCardUses SmallTextBold",
-                children: [(0, fw.jsx)(Lw.b, {
-                  name: "download"
-                }), (0, Hw.O)(tw.downloads)]
-              }), Fw && (0, fw.jsx)(ew.A, {
-                onClick: Fw.onToggle,
-                isLiked: !0 === Fw.isFavourite,
-                isLoading: null === Fw.isFavourite
-              })]
-            })]
-          })
-        })
-      })
+    function wO() {
+      const OO = (0, PO.n)();
+      if (function() {
+          const [OO, DO] = (0, TO.useState)((() => XO.NotificationProvider.hasPopup()));
+          return (0, TO.useEffect)((() => {
+            const OO = () => {
+              DO(XO.NotificationProvider.hasPopup())
+            };
+            return OO(), XO.NotificationProvider.subscribePopupChanges(OO)
+          }), []), OO
+        }()) return "other";
+      if (0 === OO.length) return null;
+      if ((0, xO.j)(OO)) return "hub";
+      const DO = (0, xO.q)(OO);
+      return DO === EO.s.SETTINGS ? "settings" : DO === EO.s.SEASON_PASS && (0, pO.C)() ? "blockPass" : "other"
     }
-    var zw = Uw(9587);
+    var CO = MO(7530),
+      ZO = MO(1386);
+    const KO = {
+        giftVoucher: "metaInventory:tutorialVoucher",
+        xpBoost: "metaInventory:tutorialBoost",
+        gameGold: "metaInventory:tutorialGold"
+      },
+      UO = ".OwnProfilePreviewCard, .HomeHeaderTopPortrait .MinimalAccountButton, .HomeHeaderAccountIdentity .PlayerNamePreview",
+      sO = ".PauseMenuHub .PauseMenuSettings",
+      AO = ".EverythingMenuCloseButton",
+      RO = ".AccountSettingsViewProfile",
+      jO = '[data-menu-tab="account"]',
+      eO = ".MenuBarTabsDropdown",
+      yO = "[data-meta-inventory-row]";
+    let iO = !1;
 
-    function Yw(ww) {
-      let {
-        results: Pw,
-        loading: Uw,
-        failed: Fw,
-        onRetry: Dw,
-        view: uw,
-        previewView: pw
-      } = ww;
+    function YO(OO) {
+      let DO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      for (const MO of document.querySelectorAll(OO)) {
+        const OO = MO.getBoundingClientRect(),
+          TO = OO.width > 0 && OO.height > 0 && (DO || OO.bottom > 0 && OO.right > 0 && OO.top < window.innerHeight && OO.left < window.innerWidth),
+          SO = "function" !== typeof MO.checkVisibility || MO.checkVisibility({
+            opacityProperty: !0,
+            visibilityProperty: !0
+          });
+        if (TO && SO) return MO
+      }
+      return null
+    }
+
+    function WO() {
+      var OO;
       const {
-        t: ow
-      } = (0, lw.F)(), Lw = (0, zw.k)(), Kw = Date.now(), tw = null === Pw ? 0 : "owned" === Pw.kind ? Pw.packs.length : Pw.page.results.length;
-      return (0, fw.jsxs)("div", {
-        className: jw()("ShaderPackBrowseResults", {
-          Loading: Uw && null !== Pw
-        }),
-        children: [Uw && null === Pw && (0, fw.jsx)("div", {
-          className: "ShaderPackBrowseMessage",
-          children: (0, fw.jsx)(dw.d, {})
-        }), Fw && (0, fw.jsxs)("div", {
-          className: "ShaderPackBrowseMessage",
-          children: [ow("shaderPackListing:loadFailed"), (0, fw.jsx)(ew.g, {
-            onClick: Dw,
-            children: ow("general:tryAgain")
-          })]
-        }), "listing" === (null === Pw || void 0 === Pw ? void 0 : Pw.kind) && tw > 0 && (0, fw.jsx)("div", {
-          className: "ShaderPackBrowseGrid",
-          children: Pw.page.results.map((ww => (0, fw.jsx)(Bw, {
-            pack: {
-              packId: ww.packId,
-              name: ww.name,
-              live: ww
-            },
-            view: pw,
-            favourite: {
-              isFavourite: Lw.isFavourite(ww.packId),
-              onToggle: () => {
-                Lw.toggle(ww.packId)
+        t: DO
+      } = (0, kO.E)(), {
+        userContext: MO
+      } = (0, gO.d)(), EO = (0, pO.A)(MO), {
+        pathname: PO
+      } = (0, HO.s)(), {
+        gameState: xO
+      } = (0, IO.n)(["gameState"]), XO = wO(), [WO, fO] = (0, TO.useState)(null), [NO, lO] = (0, TO.useState)(!1), dO = (0, TO.useRef)(null), [qO, hO] = (0, TO.useState)(iO), rO = null !== (OO = null === EO || void 0 === EO ? void 0 : EO.items[EO.items.length - 1]) && void 0 !== OO ? OO : null, cO = !qO && null !== EO && !EO.tutorialSeen && null !== rO && "landingPage" === xO && PO !== CO.d && "other" !== XO;
+      (0, TO.useEffect)((() => {
+        if (fO(null), lO(!1), !cO) return;
+        let OO = 0;
+        const DO = () => {
+          const DO = function(OO) {
+            if ("blockPass" === OO) {
+              const OO = YO(AO, !0);
+              return OO && {
+                element: OO,
+                step: "blockPassExit"
               }
             }
-          }, ww.packId)))
-        }), "owned" === (null === Pw || void 0 === Pw ? void 0 : Pw.kind) && tw > 0 && (0, fw.jsx)("div", {
-          className: "ShaderPackBrowseGrid",
-          children: Pw.packs.map((ww => {
-            var Pw;
-            return (0, fw.jsx)(Bw, {
-              pack: ww,
-              view: pw,
-              notice: ww.owner ? (0, qw.ab)(ww.owner, !(null === (Pw = ww.live) || void 0 === Pw || !Pw.renderId), Kw, ow)[0] : void 0
-            }, ww.packId)
-          }))
-        }), null !== Pw && 0 === tw && (0, fw.jsx)("div", {
-          className: "ShaderPackBrowseMessage",
-          children: ow(Sw(uw))
-        })]
-      })
-    }
-
-    function Sw(ww) {
-      return "mine" === ww.section ? "shaderPackListing:noOwnPacks" : (0, qw.y)(ww) ? "general:noResults" : "favourites" === ww.section ? "shaderPackListing:noFavourites" : "general:noResults"
-    }
-    var iw = Uw(9599);
-    const kw = 24,
-      xw = {
-        favourites: "general:favourites",
-        mine: "shaderPackListing:mine"
-      };
-
-    function Gw() {
-      var ww, Pw, Uw, uw;
-      const {
-        t: dw
-      } = (0, lw.F)(), Hw = (0, Kw.useNavigatePreserveSearch)(), Mw = (0, Dw.t)(), {
-        userContext: mw,
-        isUserContextUpdating: Bw
-      } = (0, Ww.b)(), [Sw, Gw] = (0, zw.g)(), [vw, Cw] = (0, zw.e)(), yw = (0, Fw.useRef)(!1), [Rw, Ow] = (0, tw.o)(), Tw = (0, qw.J)(Rw), [Jw, Vw] = (0, Fw.useState)(null !== (ww = Tw.searchQuery) && void 0 !== ww ? ww : ""), rw = (0, Fw.useRef)(null), {
-        searchQuery: Iw
-      } = Tw;
-      (0, Fw.useEffect)((() => {
-        Vw(null !== Iw && void 0 !== Iw ? Iw : ""), rw.current && (rw.current.value = null !== Iw && void 0 !== Iw ? Iw : "")
-      }), [Iw]);
-      const [Xw, Nw] = (0, Fw.useState)(null), [bw, wP] = (0, Fw.useState)(!1), [PP, UP] = (0, Fw.useState)(!1), [FP, DP] = (0, Fw.useState)(0), uP = (0, Fw.useRef)(0), jP = JSON.stringify(Tw), pP = (0, qw.q)();
-
-      function oP() {
-        null !== pP ? (Hw(pP), nw.b.openPage(pw.p.SETTINGS, {
-          openSettingsCategory: "me"
-        })) : Hw("/")
-      }
-
-      function LP(ww) {
-        Ow((Pw => {
-          (0, qw.pb)(Pw, {
-            ...Tw,
-            pageNumber: 1,
-            ...ww
-          })
-        }))
-      }
-
-      function KP() {
-        const ww = Jw.trim() || null;
-        LP({
-          searchQuery: ww,
-          ...null !== ww && !yw.current && (0, qw.r)(Tw) && {
-            withFeatures: [],
-            withoutFeatures: []
-          }
-        })
-      }(0, gw.e)(oP), (0, zw.c)(), (0, Fw.useEffect)((() => {
-        if (Bw) return;
-        const ww = ++uP.current,
-          Pw = JSON.parse(jP);
-        wP(!0), UP(!1), async function(ww) {
-          if ("mine" === ww.section) return {
-            kind: "owned",
-            packs: await sw.e.getOwnedShaderPacks(mw)
-          };
-          const Pw = "favourites" === ww.section,
-            Uw = Pw && (0, qw.r)(ww),
-            Fw = await sw.e.getShaderPacks(mw, {
-              sort: Pw ? qw.h : ww.sort,
-              features: Uw ? [] : ww.withFeatures,
-              withoutFeatures: Uw ? [] : ww.withoutFeatures,
-              searchQuery: ww.searchQuery,
-              pageNumber: ww.pageNumber,
-              pageSize: kw,
-              onlyFavourites: Pw,
-              banned: (0, qw.v)(mw) ? (0, qw.f)(ww.banned) : void 0
-            });
-          return {
-            kind: "listing",
-            page: Fw
-          }
-        }(Pw).then((Pw => {
-          uP.current === ww && Nw(Pw)
-        })).catch((Pw => {
-          uP.current === ww && (console.error("Failed to get shader packs", Pw), Nw(null), UP(!0))
-        })).finally((() => {
-          uP.current === ww && wP(!1)
-        }))
-      }), [jP, mw, Bw, FP]);
-      const [tP, eP] = (0, Fw.useState)(null), QP = null !== (Uw = null === (uw = ("listing" === (null === Xw || void 0 === Xw ? void 0 : Xw.kind) ? Xw.page.results : (null !== (Pw = null === Xw || void 0 === Xw ? void 0 : Xw.packs) && void 0 !== Pw ? Pw : []).flatMap((ww => ww.live ? [ww.live] : [])))[0]) || void 0 === uw ? void 0 : uw.baselineVersion) && void 0 !== Uw ? Uw : null;
-      (0, Fw.useEffect)((() => {
-        null !== QP && eP(QP)
-      }), [QP]);
-      const hP = "mine" === Tw.section,
-        EP = (0, qw.v)(mw),
-        ZP = ww => {
-          "explore" !== Tw.section && (ww.stopPropagation(), ww.preventDefault(), LP({
-            section: "explore"
-          }))
+            if ("hub" === OO) {
+              const OO = YO(sO, !0);
+              return OO && {
+                element: OO,
+                step: "hubSettings"
+              }
+            }
+            if ("settings" === OO) {
+              var DO;
+              const OO = YO(RO, !0);
+              if (OO) return {
+                element: OO,
+                step: "viewProfile"
+              };
+              const MO = null !== (DO = YO(jO, !0)) && void 0 !== DO ? DO : YO(eO, !0);
+              return MO && {
+                element: MO,
+                step: "accountTab"
+              }
+            }
+            const MO = YO(yO, !0);
+            if (MO) return {
+              element: MO,
+              step: "row"
+            };
+            const TO = YO(UO);
+            return TO && {
+              element: TO,
+              step: "opener"
+            }
+          }(XO);
+          fO((OO => null !== OO && null !== DO && OO.element === DO.element && OO.step === DO.step ? OO : DO)), OO++, null === DO && OO >= 6 && lO(!0)
         };
-      return (0, fw.jsxs)("div", {
-        className: "ShaderPackBrowse AnimFadeIn",
-        children: [(0, fw.jsx)(Qw.b, {
-          onClick: oP,
-          children: dw(null === pP ? "homePage:backToGames" : "shaderPackListing:backToSettings")
-        }), (0, fw.jsxs)("div", {
-          className: "ShaderPackBrowseHeader",
-          children: [(0, fw.jsxs)("div", {
-            className: "ShaderPackBrowseHeaderRow",
-            children: [(0, fw.jsx)("h1", {
-              className: "VisuallyHidden",
-              children: dw("shaderPackListing:title")
-            }), (0, fw.jsxs)("div", {
-              className: "ShaderPackBrowseTabs",
-              children: [(0, fw.jsx)("div", {
-                className: jw()("ShaderPackBrowseSort", {
-                  Active: "explore" === Tw.section
-                }),
-                onMouseDownCapture: ZP,
-                onTouchEndCapture: ZP,
-                children: (0, fw.jsx)(hw.b, {
-                  options: ow.A.map((ww => ({
-                    value: ww,
-                    label: dw(qw.jb[ww])
-                  }))),
-                  value: Tw.sort,
-                  onChange: ww => {
-                    LP({
-                      section: "explore",
-                      sort: ww.value
-                    })
-                  }
-                })
-              }), Object.keys(xw).map((ww => (0, fw.jsx)(ew.W, {
-                active: Tw.section === ww,
-                onClick: () => {
-                  LP({
-                    section: ww
-                  })
-                },
-                children: dw(xw[ww])
-              }, ww)))]
-            }), !hP && (0, fw.jsx)("div", {
-              className: "ShaderPackBrowseDivider"
-            }), !hP && (0, fw.jsxs)("div", {
-              className: "ShaderPackBrowseSearch",
-              children: [(0, fw.jsx)("div", {
-                className: "ShaderPackBrowseSearchIcon",
-                children: (0, fw.jsx)(Lw.b, {
-                  name: "magnifying-glass"
-                })
-              }), (0, fw.jsx)(Zw.e, {
-                className: "ShaderPackBrowseSearchInput",
-                placeholderText: dw("shaderPackListing:searchPlaceholder"),
-                maxLength: ow.J,
-                defaultValue: Jw,
-                domRef: rw,
-                onValueChange: Vw,
-                onEnter: KP
-              }), (0, fw.jsx)(ew.g, {
-                onClick: KP,
-                children: dw("general:search")
-              })]
-            }), !hP && (0, fw.jsxs)(ew.W, {
-              className: jw()("ShaderPackBrowseFilterToggle", {
-                Open: vw
-              }),
-              pressed: vw,
-              onClick: () => {
-                Cw(!vw)
-              },
-              children: [dw("shaderPackListing:filter"), " ", (0, fw.jsx)(Lw.b, {
-                name: vw ? "angle-up" : "angle-down"
-              })]
-            }), (0, fw.jsx)("div", {
-              className: "ShaderPackBrowseSpace"
-            }), Aw.featureFlags.settings.canUseShaderPacks && (0, fw.jsxs)(ew.n, {
-              onClick: () => {
-                Hw(qw.ib)
-              },
-              children: [(0, fw.jsx)(Lw.b, {
-                name: "upload"
-              }), " ", dw("shaderPackListing:publish")]
-            })]
-          }), !hP && vw && (0, fw.jsxs)("div", {
-            className: "ShaderPackBrowseFeatures",
-            children: [qw.E.map((ww => {
-              const Pw = (0, qw.l)(Tw, ww),
-                Uw = dw(qw.Q[ww]);
-              return (0, fw.jsx)(ew.W, {
-                className: jw()("ShaderPackBrowseFeature", {
-                  Without: "without" === Pw
-                }),
-                active: "with" === Pw,
-                pressed: null !== Pw,
-                onClick: () => {
-                  yw.current = !0, LP((0, qw.mb)(Tw, ww))
-                },
-                children: (0, fw.jsxs)("span", {
-                  className: "ShaderPackBrowseFeatureLabel",
-                  children: [(0, fw.jsxs)("span", {
-                    className: "ShaderPackBrowseFeatureReserve",
-                    children: [(0, fw.jsx)(Lw.b, {
-                      name: "check"
-                    }), " ", Uw]
-                  }), (0, fw.jsxs)("span", {
-                    children: [null !== Pw && (0, fw.jsx)(Lw.b, {
-                      name: "with" === Pw ? "check" : "xmark"
-                    }), " ", Uw]
-                  })]
-                })
-              }, ww)
-            })), EP && (0, fw.jsx)(ew.W, {
-              className: jw()("ShaderPackBrowseFeature", {
-                Without: "without" === Tw.banned
-              }),
-              active: "with" === Tw.banned,
-              pressed: null !== Tw.banned,
-              onClick: () => {
-                const ww = "without" === Tw.banned && !yw.current && (0, qw.r)(Tw);
-                LP({
-                  banned: (0, qw.F)(Tw.banned),
-                  ...ww && {
-                    withFeatures: [],
-                    withoutFeatures: []
-                  }
-                })
-              },
-              children: (0, fw.jsxs)("span", {
-                className: "ShaderPackBrowseFeatureLabel",
-                children: [(0, fw.jsxs)("span", {
-                  className: "ShaderPackBrowseFeatureReserve",
-                  children: [(0, fw.jsx)(Lw.b, {
-                    name: "check"
-                  }), " BANNED"]
-                }), (0, fw.jsxs)("span", {
-                  children: [null !== Tw.banned && (0, fw.jsx)(Lw.b, {
-                    name: "with" === Tw.banned ? "check" : "xmark"
-                  }), " BANNED"]
-                })]
-              })
-            })]
+        DO();
+        const MO = setInterval(DO, 500);
+        return () => {
+          clearInterval(MO)
+        }
+      }), [cO, XO, PO]);
+      const JO = cO && null !== rO && (null !== WO || null === WO && NO && null === XO),
+        BO = null === WO || "row" === WO.step,
+        mO = BO ? () => {
+          (0, pO.n)(MO, !0)
+        } : () => {
+          iO = !0, hO(!0)
+        },
+        FO = null !== WO && "blockPassExit" === WO.step;
+      if ((0, uO.r)("popup", dO, mO, JO && !FO), !JO) return null;
+      let tO;
+      tO = null === WO ? `${DO(KO[rO.kind])} ${DO("metaInventory:tutorialWhere")}` : "opener" === WO.step ? `${DO(KO[rO.kind])} ${DO("metaInventory:tutorialOpener")}` : "blockPassExit" === WO.step ? `${DO(KO.xpBoost)} ${DO("metaInventory:tutorialOpener")}` : "hubSettings" === WO.step ? DO("metaInventory:tutorialOpener") : "accountTab" === WO.step ? DO("metaInventory:tutorialAccount") : "viewProfile" === WO.step ? DO("metaInventory:tutorialViewProfile") : DO("metaInventory:tutorialRow");
+      const oO = (0, ZO.jsxs)(ZO.Fragment, {
+        children: [(0, ZO.jsxs)("div", {
+          className: "TutorialStepText MetaInventoryTutorialText",
+          children: [null !== WO && (0, ZO.jsx)(zO.c, {}), (0, ZO.jsx)("span", {
+            children: tO
           })]
-        }), (!hP || null !== tP) && (0, fw.jsx)("div", {
-          className: "ShaderPackBrowseScenes",
-          children: (0, fw.jsx)(iw.d, {
-            selected: Sw,
-            onSelect: Gw,
-            imageUrl: ww => null === tP ? null : (0, ow.t)(aw.clientSideServerUrls.s3Url, tP, ww, "thumb")
+        }), (0, ZO.jsx)("div", {
+          className: "TutorialStepButtons",
+          children: (0, ZO.jsx)(aO.i, {
+            className: "TutorialStepButton",
+            padDefaultFocus: !0,
+            onClick: mO,
+            children: DO(BO ? "tutorial:done" : "metaInventory:later")
           })
-        }), (0, fw.jsx)(Yw, {
-          results: Xw,
-          loading: bw,
-          failed: PP,
-          onRetry: () => {
-            DP((ww => ww + 1))
-          },
-          view: Tw,
-          previewView: Sw
-        }), "listing" === (null === Xw || void 0 === Xw ? void 0 : Xw.kind) && (0, fw.jsx)(Ew.b, {
-          className: "ShaderPackBrowsePagination",
-          page: Xw.page.pageNumber,
-          totalPages: Xw.page.totalPages,
-          onSetPage: ww => {
-            Ow((Pw => {
-              (0, tw.k)(Pw, ww)
-            }))
-          },
-          getPageHref: function(ww) {
-            const Pw = new URLSearchParams(Rw);
-            (0, tw.k)(Pw, ww);
-            const Uw = Pw.toString();
-            return Uw ? `${Mw.pathname}?${Uw}` : Mw.pathname
+        })]
+      });
+      return null === WO ? (0, SO.createPortal)((0, ZO.jsx)("div", {
+        className: "TutorialCentreBackdrop",
+        children: (0, ZO.jsxs)("div", {
+          ref: dO,
+          className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
+          children: [(0, ZO.jsx)(zO.c, {
+            className: "MetaInventoryTutorialIcon"
+          }), oO]
+        })
+      }), (0, QO.g)()) : (0, ZO.jsx)(LO.f, {
+        target: WO.element,
+        placement: "row" === WO.step ? "top" : "accountTab" === WO.step ? "bottom-start" : "bottom",
+        boxRef: dO,
+        spotlight: !FO,
+        children: oO
+      })
+    }
+  },
+  38687: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => sO,
+      f: () => KO,
+      i: () => UO,
+      j: () => EO
+    });
+    var TO = MO(1348),
+      SO = MO.n(TO),
+      HO = MO(63),
+      IO = MO(80),
+      uO = MO(1821),
+      kO = MO(1940),
+      aO = MO(1812),
+      QO = MO(1579),
+      LO = MO(1489),
+      gO = MO(38696),
+      zO = MO(1386);
+
+    function EO(OO) {
+      const [DO, MO] = (0, HO.useState)((() => (0, gO.l)(OO)));
+      return (0, HO.useEffect)((() => (MO((0, gO.l)(OO)), (0, gO.P)((() => {
+        MO((0, gO.l)(OO))
+      })))), [OO]), DO
+    }
+
+    function PO(OO, DO) {
+      "function" === typeof OO ? OO(DO) : OO && (OO.current = DO)
+    }
+
+    function xO(OO) {
+      let {
+        tutorial: DO,
+        step: MO,
+        enabled: TO = !0
+      } = OO;
+      const SO = EO(DO);
+      return TO && SO === MO
+    }
+
+    function XO(OO, DO) {
+      const MO = (0, gO.p)(OO),
+        TO = MO.indexOf(DO);
+      return !MO.slice(TO + 1).some((DO => (0, gO.w)(OO, DO)))
+    }
+
+    function pO(OO, DO, MO, TO) {
+      let {
+        tutorial: SO,
+        step: HO,
+        waitForClick: IO = !1,
+        onPrevious: uO
+      } = OO;
+      const kO = DO && (0, gO.u)(SO, HO),
+        aO = DO && !XO(SO, HO),
+        LO = IO ? TO : MO;
+      let zO = null;
+      kO ? zO = () => {
+        null === uO || void 0 === uO || uO(), (0, gO.t)(SO, HO)
+      } : aO && (zO = () => {
+        (0, gO.h)(SO)
+      }), (0, QO.r)("popup", null !== LO && void 0 !== LO ? LO : MO, zO, DO && null !== LO, null, kO ? void 0 : "controller:menusSkipTutorial")
+    }
+
+    function wO(OO) {
+      let {
+        tutorial: DO,
+        step: MO,
+        text: TO,
+        waitForClick: SO = !1,
+        onPrevious: HO
+      } = OO;
+      const {
+        t: IO
+      } = (0, LO.E)(), uO = XO(DO, MO);
+      return (0, zO.jsxs)(zO.Fragment, {
+        children: [(0, zO.jsx)("div", {
+          className: "TutorialStepText",
+          children: TO
+        }), (0, zO.jsxs)("div", {
+          className: "TutorialStepButtons",
+          children: [(0, gO.u)(DO, MO) && (0, zO.jsx)(kO.i, {
+            className: "TutorialStepButton",
+            onClick: () => {
+              null === HO || void 0 === HO || HO(), (0, gO.t)(DO, MO)
+            },
+            children: IO("tutorial:back")
+          }), !SO && (0, zO.jsx)(kO.f, {
+            className: "TutorialStepButton",
+            onClick: () => {
+              (0, gO.e)(MO)
+            },
+            padDefaultFocus: !0,
+            children: IO(uO ? "tutorial:done" : "tutorial:next")
+          }), !uO && (0, zO.jsx)(kO.i, {
+            className: "TutorialStepButton",
+            onClick: () => {
+              (0, gO.h)(DO)
+            },
+            children: IO("tutorial:skip")
+          })]
+        })]
+      })
+    }
+    const CO = 6;
+
+    function ZO(OO) {
+      let {
+        rect: DO,
+        margin: MO
+      } = OO;
+      const TO = Math.max(0, DO.top - MO),
+        SO = DO.bottom + MO,
+        HO = Math.max(0, DO.left - MO),
+        IO = DO.right + MO;
+      return (0, zO.jsxs)(zO.Fragment, {
+        children: [(0, zO.jsx)("div", {
+          className: "TutorialSpotlightBackdrop",
+          style: {
+            top: 0,
+            left: 0,
+            right: 0,
+            height: TO
+          }
+        }), (0, zO.jsx)("div", {
+          className: "TutorialSpotlightBackdrop",
+          style: {
+            top: SO,
+            left: 0,
+            right: 0,
+            bottom: 0
+          }
+        }), (0, zO.jsx)("div", {
+          className: "TutorialSpotlightBackdrop",
+          style: {
+            top: TO,
+            left: 0,
+            width: HO,
+            height: SO - TO
+          }
+        }), (0, zO.jsx)("div", {
+          className: "TutorialSpotlightBackdrop",
+          style: {
+            top: TO,
+            left: IO,
+            right: 0,
+            height: SO - TO
           }
         })]
       })
     }
-  },
-  9579: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      b: () => pw
-    });
-    var Fw = Uw(1390),
-      Dw = Uw.n(Fw),
-      uw = Uw(1527),
-      jw = Uw(1428);
 
-    function pw(ww) {
+    function KO(OO) {
       let {
-        item: Pw,
-        className: Uw
-      } = ww;
+        target: DO,
+        placement: MO,
+        boxRef: TO,
+        className: kO,
+        spotlight: QO = !0,
+        spotlightMargin: LO = CO,
+        children: gO
+      } = OO;
       const {
-        t: Fw
-      } = (0, uw.F)();
-      return null === Pw.renderId || Pw.previewsOutdated ? (0, jw.jsx)("div", {
-        className: Dw()("ShaderPackPreviewsNotice", Uw),
-        children: (0, jw.jsx)("span", {
-          children: Fw(null === Pw.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
-        })
-      }) : null
-    }
-  },
-  9599: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => Lw
-    });
-    var Fw = Uw(1390),
-      Dw = Uw.n(Fw),
-      uw = Uw(7877),
-      jw = Uw(1527),
-      pw = Uw(7875),
-      ow = Uw(1428);
-
-    function Lw(ww) {
-      let {
-        selected: Pw,
-        onSelect: Uw,
-        imageUrl: Fw
-      } = ww;
-      const {
-        t: Lw
-      } = (0, jw.F)();
-      return (0, ow.jsx)("div", {
-        className: "ShaderPackViewPicker",
-        children: uw.G.map((ww => {
-          const uw = Fw(ww);
-          return (0, ow.jsxs)("button", {
-            type: "button",
-            "aria-pressed": ww === Pw,
-            className: Dw()("ShaderPackViewOption", {
-              Selected: ww === Pw
-            }),
-            onClick: () => {
-              Uw(ww)
-            },
-            children: [null !== uw && (0, ow.jsx)("img", {
-              src: uw,
-              alt: "",
-              loading: "lazy",
-              draggable: !1
-            }), (0, ow.jsx)("span", {
-              className: "SmallTextBold",
-              children: Lw(pw.kb[ww])
-            })]
-          }, ww)
+        getArrowProps: EO,
+        getTooltipProps: PO,
+        setTooltipRef: xO,
+        setTriggerRef: XO,
+        update: pO
+      } = (0, uO.d)({
+        placement: MO,
+        trigger: null,
+        visible: !0,
+        interactive: !0,
+        closeOnOutsideClick: !1,
+        offset: [0, LO]
+      });
+      (0, HO.useLayoutEffect)((() => {
+        XO(DO)
+      }), [DO, XO]);
+      const wO = function(OO, DO) {
+        const [MO, TO] = (0, HO.useState)(null);
+        return (0, HO.useEffect)((() => {
+          if (!DO || !OO) return void TO(null);
+          let MO = 0,
+            SO = null;
+          const HO = () => {
+            const DO = OO.getBoundingClientRect();
+            SO && DO.left === SO.left && DO.top === SO.top && DO.width === SO.width && DO.height === SO.height || (SO = DO, TO(DO)), MO = requestAnimationFrame(HO)
+          };
+          return HO(), () => {
+            cancelAnimationFrame(MO)
+          }
+        }), [OO, DO]), MO
+      }(DO, QO);
+      (0, HO.useEffect)((() => {
+        null === pO || void 0 === pO || pO()
+      }), [wO, pO]), (0, HO.useEffect)((() => {
+        if (QO || !DO || !pO) return;
+        const OO = new ResizeObserver((() => {
+          pO()
+        }));
+        return OO.observe(DO), DO.parentElement && OO.observe(DO.parentElement), () => {
+          OO.disconnect()
+        }
+      }), [DO, QO, pO]), (0, HO.useEffect)((() => {
+        QO && (null === DO || void 0 === DO || DO.scrollIntoView({
+          block: "nearest",
+          inline: "nearest"
         }))
-      })
+      }), [DO, QO]);
+      const KO = (0, HO.useCallback)((OO => {
+        xO(OO), TO && (TO.current = OO)
+      }), [xO, TO]);
+      return (0, IO.createPortal)((0, zO.jsxs)(zO.Fragment, {
+        children: [wO && (0, zO.jsx)(ZO, {
+          rect: wO,
+          margin: LO
+        }), (0, zO.jsxs)("div", {
+          ref: KO,
+          ...PO({
+            className: SO()("tooltip-container SmallTextLight TutorialStep", kO)
+          }),
+          children: [gO, (0, zO.jsx)("div", {
+            ...EO({
+              className: "tooltip-arrow"
+            })
+          })]
+        })]
+      }), (0, aO.g)())
     }
-  }
+    const UO = (0, HO.forwardRef)((function(OO, DO) {
+      let {
+        placement: MO = "right",
+        children: TO,
+        ...SO
+      } = OO;
+      const IO = xO(SO),
+        uO = (0, HO.useRef)(null),
+        kO = (0, HO.useRef)(null);
+      pO(SO, IO, uO, kO);
+      const [aO, QO] = (0, HO.useState)(null), LO = TO.ref, gO = (0, HO.useCallback)((OO => {
+        kO.current = OO, QO(OO), PO(DO, OO), PO(LO, OO)
+      }), [DO, LO]);
+      return (0, zO.jsxs)(zO.Fragment, {
+        children: [(0, HO.cloneElement)(TO, {
+          ref: gO
+        }), IO && (0, zO.jsx)(KO, {
+          target: aO,
+          placement: MO,
+          boxRef: uO,
+          children: (0, zO.jsx)(wO, {
+            ...SO
+          })
+        })]
+      })
+    }));
+
+    function sO(OO) {
+      const DO = xO(OO),
+        MO = (0, HO.useRef)(null);
+      return pO(OO, DO, MO, null), DO ? (0, IO.createPortal)((0, zO.jsx)("div", {
+        className: "TutorialCentreBackdrop",
+        children: (0, zO.jsx)("div", {
+          ref: MO,
+          className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
+          children: (0, zO.jsx)(wO, {
+            ...OO
+          })
+        })
+      }), (0, aO.g)()) : null
+    }
+  },
+  12551: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => zO,
+      g: () => gO,
+      h: () => SO.k,
+      k: () => SO.n,
+      o: () => SO.q,
+      r: () => SO.r
+    });
+    var TO = MO(3137),
+      SO = MO(1579);
+    const HO = OO => {
+        const DO = [];
+        let MO = OO;
+        for (; MO && MO !== document.body;) {
+          const OO = getComputedStyle(MO).zIndex;
+          "auto" !== OO && DO.push(Number(OO) || 0), MO = MO.parentElement
+        }
+        return DO.reverse()
+      },
+      IO = (OO, DO) => {
+        const MO = ((OO, DO) => {
+          const MO = Math.max(OO.length, DO.length);
+          for (let HO = 0; HO < MO; HO++) {
+            var TO, SO;
+            const MO = (null !== (TO = OO[HO]) && void 0 !== TO ? TO : 0) - (null !== (SO = DO[HO]) && void 0 !== SO ? SO : 0);
+            if (0 !== MO) return MO
+          }
+          return 0
+        })(HO(OO), HO(DO));
+        if (0 !== MO) return MO > 0;
+        if (OO.contains(DO)) return !1;
+        if (DO.contains(OO)) return !0;
+        const TO = OO.compareDocumentPosition(DO);
+        return !!(TO & Node.DOCUMENT_POSITION_PRECEDING) || !(TO & Node.DOCUMENT_POSITION_FOLLOWING) && null
+      },
+      uO = (OO, DO) => {
+        var MO;
+        return null !== (MO = IO(OO.root, DO.root)) && void 0 !== MO ? MO : OO.order > DO.order
+      },
+      kO = (OO, DO) => DO.some((DO => !DO.contains(OO) && !OO.contains(DO) && !0 === IO(DO, OO)));
+    let aO = null,
+      QO = null,
+      LO = -1;
+    const gO = () => {
+        var OO;
+        const DO = null === (OO = document.timeline) || void 0 === OO ? void 0 : OO.currentTime,
+          MO = "number" === typeof DO ? DO : null;
+        if (null !== MO && MO === QO && LO === (0, SO.d)()) return aO;
+        let HO = null;
+        const IO = [],
+          gO = [...document.querySelectorAll("[data-pad-covers]")].filter(TO.r);
+        for (const aO of (0, SO.h)()) {
+          const OO = aO.getRoot(),
+            DO = !!OO && (0, TO.r)(OO) && !kO(OO, gO);
+          if (aO.shown && !DO && IO.push(aO), aO.shown = DO, !OO || !DO) continue;
+          const MO = {
+            layer: aO,
+            root: OO,
+            order: aO.order
+          };
+          HO && !uO(MO, HO) || (HO = MO)
+        }
+        aO = HO, QO = MO, LO = (0, SO.d)();
+        for (const TO of IO)(0, SO.j)(TO);
+        return aO
+      },
+      zO = () => {
+        const OO = gO();
+        return !(null === OO || void 0 === OO || !OO.layer.close) && (OO.layer.close(), QO = null, !0)
+      }
+  },
+  38696: (OO, DO, MO) => {
+    MO.d(DO, {
+      D: () => lO,
+      H: () => dO,
+      L: () => fO,
+      P: () => qO,
+      c: () => kO,
+      e: () => eO,
+      g: () => uO,
+      h: () => WO,
+      l: () => RO,
+      p: () => KO,
+      t: () => YO,
+      u: () => iO,
+      w: () => AO,
+      z: () => NO
+    });
+    var TO = MO(27);
+    const SO = {
+        codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
+        worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
+      },
+      HO = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      IO = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      uO = HO.filter((OO => "docsButton" !== OO)),
+      kO = IO.filter((OO => "aiHelperButton" !== OO)),
+      aO = "codeEditorTutorials",
+      QO = {
+        codeBlockIntro: "codeBlockIntroShown",
+        worldCodeIntro: "worldCodeIntroShown"
+      },
+      LO = {
+        welcome: "welcomeComplete",
+        docsOverview: "docsOverviewComplete",
+        aiHelperOverview: "aiHelperOverviewComplete"
+      };
+    let gO = null,
+      zO = null;
+    const EO = new Set,
+      PO = new Set;
+    let xO = null;
+    const XO = new Set,
+      pO = new Set;
+
+    function wO() {
+      pO.forEach((OO => {
+        OO()
+      }))
+    }
+
+    function CO() {
+      if (!gO) {
+        const OO = TO.g.getItem(aO);
+        gO = {
+          codeBlockIntroShown: !1,
+          worldCodeIntroShown: !1,
+          welcomeComplete: !1,
+          docsOverviewComplete: !1,
+          aiHelperOverviewComplete: !1,
+          ..."object" === typeof OO && null !== OO ? OO : {}
+        }
+      }
+      return gO
+    }
+
+    function ZO(OO) {
+      const DO = CO();
+      DO[OO] || (gO = {
+        ...DO,
+        [OO]: !0
+      }, TO.g.setItem(aO, gO))
+    }
+
+    function KO(OO) {
+      return "docsOverview" === OO ? HO : "aiHelperOverview" === OO ? IO : zO ? SO[zO] : []
+    }
+
+    function UO(OO) {
+      return ("worldCodeButton" !== OO || !CO().worldCodeIntroShown) && !XO.has(OO)
+    }
+
+    function sO(OO) {
+      var DO;
+      return (null === (DO = xO) || void 0 === DO ? void 0 : DO.name) === OO ? xO.stepsDone : EO
+    }
+
+    function AO(OO, DO) {
+      if (! function(OO) {
+          return xO ? xO.name === OO : "welcome" === OO
+        }(OO) || !UO(DO) || sO(OO).has(DO)) return !1;
+      if (xO) return !0;
+      const MO = QO[DO];
+      return MO ? !CO()[MO] || PO.has(DO) : !CO()[LO[OO]]
+    }
+
+    function RO(OO) {
+      var DO;
+      return null !== (DO = KO(OO).find((DO => AO(OO, DO)))) && void 0 !== DO ? DO : null
+    }
+
+    function jO(OO) {
+      var DO;
+      ZO(LO[OO]), (null === (DO = xO) || void 0 === DO ? void 0 : DO.name) === OO && (xO = null)
+    }
+
+    function eO(OO) {
+      const DO = (xO ? [xO.name] : ["welcome", "docsOverview"]).find((DO => RO(DO) === OO));
+      if (!DO) return;
+      sO(DO).add(OO);
+      const MO = QO[OO];
+      MO && (ZO(MO), xO || PO.add(OO)), null === RO(DO) && jO(DO), wO()
+    }
+
+    function yO(OO, DO) {
+      const MO = KO(OO),
+        TO = sO(OO);
+      for (let SO = MO.indexOf(DO) - 1; SO >= 0; SO--)
+        if (TO.has(MO[SO]) && UO(MO[SO])) return MO[SO];
+      return null
+    }
+
+    function iO(OO, DO) {
+      return null !== yO(OO, DO)
+    }
+
+    function YO(OO, DO) {
+      const MO = yO(OO, DO);
+      MO && (sO(OO).delete(MO), wO())
+    }
+
+    function WO(OO) {
+      jO(OO), "welcome" === OO && KO("welcome").forEach((OO => {
+        const DO = QO[OO];
+        DO && ZO(DO)
+      })), wO()
+    }
+
+    function fO(OO) {
+      xO = {
+        name: OO,
+        stepsDone: new Set
+      }, wO()
+    }
+
+    function NO() {
+      (xO || 0 !== EO.size || 0 !== PO.size) && (xO = null, EO.clear(), PO.clear(), wO())
+    }
+
+    function lO(OO, DO) {
+      const MO = DO ? OO : zO === OO ? null : zO;
+      MO !== zO && (zO = MO, wO())
+    }
+
+    function dO(OO, DO) {
+      XO.has(OO) === DO && (DO ? XO.delete(OO) : XO.add(OO), wO())
+    }
+
+    function qO(OO) {
+      return pO.add(OO), () => {
+        pO.delete(OO)
+      }
+    }
+  },
+  9822: () => {}
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

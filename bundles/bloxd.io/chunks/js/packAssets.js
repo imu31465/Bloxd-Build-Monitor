@@ -1,293 +1,293 @@
 export const id = 64;
-export const ids = [64, 305];
+export const ids = [64, 309];
 export const modules = {
-  39113: (ww, Pw, Uw) => {
-    Uw.r(Pw), Uw.d(Pw, {
-      packDisplayName: () => Ew,
-      packModelMessage: () => Zw,
-      packModelSummary: () => Ww,
-      refusedPackModels: () => gw
+  39233: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      packDisplayName: () => PO,
+      packModelMessage: () => xO,
+      packModelSummary: () => pO,
+      refusedPackModels: () => XO
     });
-    var Fw = Uw(6097),
-      Dw = Uw(6103);
-    const uw = "DRACO",
-      jw = 0,
-      pw = 1,
-      ow = 0,
-      Lw = 1,
-      Kw = 32768;
+    var TO = MO(6105),
+      SO = MO(6113);
+    const HO = "DRACO",
+      IO = 0,
+      uO = 1,
+      kO = 0,
+      aO = 1,
+      QO = 32768;
 
-    function tw(ww) {
-      const Pw = new DataView(ww.buffer, ww.byteOffset, ww.byteLength);
-      let Uw = 0;
-      const Fw = () => {
-          if (Uw >= ww.byteLength) throw new RangeError("past the stream");
-          return ww[Uw++]
+    function LO(OO) {
+      const DO = new DataView(OO.buffer, OO.byteOffset, OO.byteLength);
+      let MO = 0;
+      const TO = () => {
+          if (MO >= OO.byteLength) throw new RangeError("past the stream");
+          return OO[MO++]
         },
-        Dw = () => {
-          if (Uw + 4 > ww.byteLength) throw new RangeError("past the stream");
-          const Fw = Pw.getUint32(Uw, !0);
-          return Uw += 4, Fw
+        SO = () => {
+          if (MO + 4 > OO.byteLength) throw new RangeError("past the stream");
+          const TO = DO.getUint32(MO, !0);
+          return MO += 4, TO
         },
-        tw = () => {
-          let ww = 0;
-          for (let Pw = 0; Pw < 35; Pw += 7) {
-            const Uw = Fw();
-            if (ww += (127 & Uw) * 2 ** Pw, 0 === (128 & Uw)) return ww
+        LO = () => {
+          let OO = 0;
+          for (let DO = 0; DO < 35; DO += 7) {
+            const MO = TO();
+            if (OO += (127 & MO) * 2 ** DO, 0 === (128 & MO)) return OO
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let ww = 0; ww < uw.length; ww++)
-          if (Fw() !== uw.charCodeAt(ww)) return null;
-        const Pw = Fw(),
-          ew = Fw(),
-          Qw = Fw(),
-          hw = Fw(),
-          Ew = Fw() | Fw() << 8;
-        if (2 !== Pw) return null;
-        0 !== (Ew & Kw) && function(ww, Pw, Uw) {
-          const Fw = () => {
-              Pw(Uw())
+        for (let OO = 0; OO < HO.length; OO++)
+          if (TO() !== HO.charCodeAt(OO)) return null;
+        const DO = TO(),
+          gO = TO(),
+          zO = TO(),
+          EO = TO(),
+          PO = TO() | TO() << 8;
+        if (2 !== DO) return null;
+        0 !== (PO & QO) && function(OO, DO, MO) {
+          const TO = () => {
+              DO(MO())
             },
-            Dw = () => {
-              let Uw = 1,
-                Dw = !0;
-              for (; Uw > 0;) {
-                Uw--, Dw || Fw(), Dw = !1;
-                const uw = ww();
-                for (let Uw = 0; Uw < uw; Uw++) Fw(), Pw(ww());
-                Uw += ww()
+            SO = () => {
+              let MO = 1,
+                SO = !0;
+              for (; MO > 0;) {
+                MO--, SO || TO(), SO = !1;
+                const HO = OO();
+                for (let MO = 0; MO < HO; MO++) TO(), DO(OO());
+                MO += OO()
               }
             },
-            uw = ww();
-          for (let jw = 0; jw < uw; jw++) ww(), Dw();
-          Dw()
-        }(tw, (Pw => {
-          if (Uw + Pw > ww.byteLength) throw new RangeError("past the stream");
-          Uw += Pw
-        }), Fw);
-        const Zw = ew < 2 ? Dw : tw;
-        if (Qw === jw) return {
+            HO = OO();
+          for (let IO = 0; IO < HO; IO++) OO(), SO();
+          SO()
+        }(LO, (DO => {
+          if (MO + DO > OO.byteLength) throw new RangeError("past the stream");
+          MO += DO
+        }), TO);
+        const xO = gO < 2 ? SO : LO;
+        if (zO === IO) return {
           faces: 0,
-          vertices: Dw(),
-          minor: ew
+          vertices: SO(),
+          minor: gO
         };
-        if (Qw !== pw) return null;
-        if (hw === ow) {
+        if (zO !== uO) return null;
+        if (EO === kO) {
           return {
-            faces: Zw(),
-            vertices: Zw(),
-            minor: ew
+            faces: xO(),
+            vertices: xO(),
+            minor: gO
           }
         }
-        if (hw !== Lw) return null;
-        Fw(), ew < 2 && tw();
-        const gw = tw();
+        if (EO !== aO) return null;
+        TO(), gO < 2 && LO();
+        const XO = LO();
         return {
-          faces: tw(),
-          vertices: gw,
-          minor: ew
+          faces: LO(),
+          vertices: XO,
+          minor: gO
         }
       } catch {
         return null
       }
     }
 
-    function ew(ww, Pw, Uw) {
-      var Fw, Dw;
-      if (null === (Fw = null === (Dw = ww.extensionsUsed) || void 0 === Dw ? void 0 : Dw.includes("KHR_draco_mesh_compression")) || void 0 === Fw || !Fw) return null;
-      for (const Ew of null !== (uw = ww.meshes) && void 0 !== uw ? uw : []) {
-        var uw;
-        for (const Fw of Ew.primitives) {
-          var jw, pw, ow, Lw, Kw, ew;
-          const Dw = null === (jw = Fw.extensions) || void 0 === jw ? void 0 : jw.KHR_draco_mesh_compression;
-          if ("object" !== typeof Dw || null === Dw) continue;
-          const uw = null === (pw = ww.bufferViews) || void 0 === pw ? void 0 : pw[Dw.bufferView];
-          if (null === Pw || void 0 === uw) return Qw;
-          const Ew = null !== (ow = uw.byteOffset) && void 0 !== ow ? ow : 0,
-            Zw = tw(Pw.subarray(Ew, Ew + uw.byteLength));
-          if (null === Zw && !Uw) continue;
-          const gw = null !== (Lw = ww.accessors) && void 0 !== Lw ? Lw : [],
-            Ww = null === (Kw = gw[Fw.attributes.POSITION]) || void 0 === Kw ? void 0 : Kw.count,
-            nw = void 0 === Fw.indices ? 0 : null === (ew = gw[Fw.indices]) || void 0 === ew ? void 0 : ew.count;
-          if (null === Zw || void 0 === Ww || void 0 === nw || 3 * Zw.faces !== nw || Zw.vertices > Ww) return Qw;
-          if (Uw && Zw.minor < 2) return hw
+    function gO(OO, DO, MO) {
+      var TO, SO;
+      if (null === (TO = null === (SO = OO.extensionsUsed) || void 0 === SO ? void 0 : SO.includes("KHR_draco_mesh_compression")) || void 0 === TO || !TO) return null;
+      for (const PO of null !== (HO = OO.meshes) && void 0 !== HO ? HO : []) {
+        var HO;
+        for (const TO of PO.primitives) {
+          var IO, uO, kO, aO, QO, gO;
+          const SO = null === (IO = TO.extensions) || void 0 === IO ? void 0 : IO.KHR_draco_mesh_compression;
+          if ("object" !== typeof SO || null === SO) continue;
+          const HO = null === (uO = OO.bufferViews) || void 0 === uO ? void 0 : uO[SO.bufferView];
+          if (null === DO || void 0 === HO) return zO;
+          const PO = null !== (kO = HO.byteOffset) && void 0 !== kO ? kO : 0,
+            xO = LO(DO.subarray(PO, PO + HO.byteLength));
+          if (null === xO && !MO) continue;
+          const XO = null !== (aO = OO.accessors) && void 0 !== aO ? aO : [],
+            pO = null === (QO = XO[TO.attributes.POSITION]) || void 0 === QO ? void 0 : QO.count,
+            wO = void 0 === TO.indices ? 0 : null === (gO = XO[TO.indices]) || void 0 === gO ? void 0 : gO.count;
+          if (null === xO || void 0 === pO || void 0 === wO || 3 * xO.faces !== wO || xO.vertices > pO) return zO;
+          if (MO && xO.minor < 2) return EO
         }
       }
       return null
     }
-    const Qw = "has a Draco stream whose counts don't match its accessors",
-      hw = "has a Draco stream too old to decode: export it again";
+    const zO = "has a Draco stream whose counts don't match its accessors",
+      EO = "has a Draco stream too old to decode: export it again";
 
-    function Ew(ww) {
-      var Pw;
-      return null !== (Pw = ww.name) && void 0 !== Pw ? Pw : ww.fromFolderName || ww.id
+    function PO(OO) {
+      var DO;
+      return null !== (DO = OO.name) && void 0 !== DO ? DO : OO.fromFolderName || OO.id
     }
 
-    function Zw(ww, Pw, Uw) {
-      return `Texture pack "${ww}": model "${Pw}" was not loaded because it ${Uw}. The default model is used instead.`
+    function xO(OO, DO, MO) {
+      return `Texture pack "${OO}": model "${DO}" was not loaded because it ${MO}. The default model is used instead.`
     }
 
-    function gw(ww, Pw, Uw) {
+    function XO(OO, DO, MO) {
       let {
-        strictDraco: uw = !1
+        strictDraco: HO = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const jw = {};
-      for (const [pw, ow] of Object.entries(Pw)) {
-        let Pw;
-        if (ow.startsWith("data:")) try {
-          const ww = new Uint8Array((0, Dw.t)(ow));
-          if (Pw = (0, Fw.c)(ww), null === Pw) {
+      const IO = {};
+      for (const [uO, kO] of Object.entries(DO)) {
+        let DO;
+        if (kO.startsWith("data:")) try {
+          const OO = new Uint8Array((0, SO.t)(kO));
+          if (DO = (0, TO.c)(OO), null === DO) {
             const {
-              json: Uw,
-              bin: Fw
-            } = (0, Dw.x)(ww);
-            Pw = ew(Uw, Fw, uw)
+              json: MO,
+              bin: TO
+            } = (0, SO.A)(OO);
+            DO = gO(MO, TO, HO)
           }
         } catch {
-          Pw = "is not a binary glTF 2.0 file"
-        } else Pw = "loads data from outside the file";
-        Pw && (jw[pw] = Pw, Uw && console.warn(Zw(ww, pw, Pw)))
+          DO = "is not a binary glTF 2.0 file"
+        } else DO = "loads data from outside the file";
+        DO && (IO[uO] = DO, MO && console.warn(xO(OO, uO, DO)))
       }
-      return jw
+      return IO
     }
 
-    function Ww(ww, Pw) {
-      const Uw = Object.keys(Pw);
-      if (0 === Uw.length) return null;
-      if (1 === Uw.length) return Zw(ww, Uw[0], Pw[Uw[0]]);
-      const Fw = Uw.map((ww => `"${ww}" ${Pw[ww]}`)).join("; ");
-      return `Texture pack "${ww}": ${Uw.length} models were not loaded (${Fw}). The default models are used instead.`
+    function pO(OO, DO) {
+      const MO = Object.keys(DO);
+      if (0 === MO.length) return null;
+      if (1 === MO.length) return xO(OO, MO[0], DO[MO[0]]);
+      const TO = MO.map((OO => `"${OO}" ${DO[OO]}`)).join("; ");
+      return `Texture pack "${OO}": ${MO.length} models were not loaded (${TO}). The default models are used instead.`
     }
   },
-  67106: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      packAssets: () => Ww
+  67277: (OO, DO, MO) => {
+    MO.d(DO, {
+      packAssets: () => pO
     });
-    var Fw = Uw(3040),
-      Dw = Uw(3022),
-      uw = Uw(6092),
-      jw = Uw(39113),
-      pw = Uw(6125),
-      ow = Uw(6153);
+    var TO = MO(2988),
+      SO = MO(2978),
+      HO = MO(6103),
+      IO = MO(39233),
+      uO = MO(6139),
+      kO = MO(6162);
 
-    function Lw(ww, Pw, Uw, Fw) {
-      const Dw = `${(0,pw.d)(ww,Pw)}|sheets${Uw}`;
-      return Fw === ow.c ? Dw : `${Dw}|layers${Fw}`
+    function aO(OO, DO, MO, TO) {
+      const SO = `${(0,uO.b)(OO,DO)}|sheets${MO}`;
+      return TO === kO.c ? SO : `${SO}|layers${TO}`
     }
-    var Kw = Uw(6161),
-      tw = Uw(6078),
-      ew = Uw(6070),
-      Qw = Uw(6131);
-    var hw = Uw(56436);
-    const Ew = 256;
-    let Zw = null,
-      gw = null;
+    var QO = MO(6166),
+      LO = MO(6091),
+      gO = MO(6082),
+      zO = MO(6146);
+    var EO = MO(56543);
+    const PO = 256;
+    let xO = null,
+      XO = null;
 
-    function Ww(ww) {
-      var Pw;
-      let Uw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ow.c;
-      if ((null === (Pw = Zw) || void 0 === Pw ? void 0 : Pw.pack) === ww.pack && Zw.maxLayerWidth === Uw) return Zw.assets;
-      const Ww = (0, hw.f)(ww.pack, (0, hw.k)(ww));
-      if (null === Ww || !(0, Dw.k)(Ww)) return Promise.resolve(null);
-      const sw = async function(ww, Pw, Uw) {
-        var hw;
-        const Zw = null !== (hw = ww.textureOverrides) && void 0 !== hw ? hw : {},
+    function pO(OO) {
+      var DO;
+      let MO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kO.c;
+      if ((null === (DO = xO) || void 0 === DO ? void 0 : DO.pack) === OO.pack && xO.maxLayerWidth === MO) return xO.assets;
+      const pO = (0, EO.e)(OO.pack, (0, EO.i)(OO));
+      if (null === pO || !(0, SO.h)(pO)) return Promise.resolve(null);
+      const CO = async function(OO, DO, MO) {
+        var EO;
+        const xO = null !== (EO = OO.textureOverrides) && void 0 !== EO ? EO : {},
           {
-            id: Ww,
-            version: sw
-          } = ww.metaData,
-          aw = Pw && Ww !== Fw.o.CUSTOM,
-          Aw = {};
-        aw && (gw = Aw);
-        let lw, dw, Hw = aw ? await async function(ww, Pw, Uw, Fw) {
-          const Dw = Lw(ww, Pw, Uw, ow.c),
-            uw = Lw(ww, Pw, Uw, Fw),
-            jw = await (0, pw.k)((ww => ww === Dw || ww === uw));
-          return null !== jw && (Fw === ow.c || jw.blockAtlasWidth <= Fw) ? jw : null
-        }(Ww, sw, Ew, Uw): null;
-        if (null === Hw) {
+            id: pO,
+            version: CO
+          } = OO.metaData,
+          ZO = DO && pO !== TO.n.CUSTOM,
+          KO = {};
+        ZO && (XO = KO);
+        let UO, sO, AO = ZO ? await async function(OO, DO, MO, TO) {
+          const SO = aO(OO, DO, MO, kO.c),
+            HO = aO(OO, DO, MO, TO),
+            IO = await (0, uO.i)((OO => OO === SO || OO === HO));
+          return null !== IO && (TO === kO.c || IO.blockAtlasWidth <= TO) ? IO : null
+        }(pO, CO, PO, MO): null;
+        if (null === AO) {
           const {
-            blockMetadata: ww,
-            getDefaultTexture: Pw,
-            textureNameToIndex: uw
-          } = await (0, Dw.p)(), jw = (0, tw.e)(ww, ((ww, Uw) => ({
-            url: nw(Zw, Pw, ww, "block" === Uw ? ew.i.BLOCK : ew.i.ITEM)
-          }))), ow = await
-          function(ww, Pw, Uw, Fw, Dw, uw) {
-            return (0, Qw.b)((jw => jw.WasmTextureWorker.generateRequired(ww, Pw, Uw, Fw, Dw, uw)))
-          }(ww, uw, jw, Ww === Fw.c, Uw, Ew), Kw = ow.assets;
-          Hw = {
-            ...Kw,
+            blockMetadata: OO,
+            getDefaultTexture: DO,
+            textureNameToIndex: HO
+          } = await (0, SO.m)(), IO = (0, LO.d)(OO, ((OO, MO) => ({
+            url: wO(xO, DO, OO, "block" === MO ? gO.d.BLOCK : gO.d.ITEM)
+          }))), kO = await
+          function(OO, DO, MO, TO, SO, HO) {
+            return (0, zO.c)((IO => IO.WasmTextureWorker.generateRequired(OO, DO, MO, TO, SO, HO)))
+          }(OO, HO, IO, pO === TO.d, MO, PO), QO = kO.assets;
+          AO = {
+            ...QO,
             averageColors: {}
-          }, lw = ow.averageColors(), aw && (dw = lw.then((async ww => {
-            null !== ww && gw === Aw && await
-            function(ww, Pw, Uw, Fw, Dw) {
-              return (0, pw.p)(Lw(ww, Pw, Fw, Dw), Uw)
-            }(Ww, sw, {
-              ...Kw,
-              averageColors: ww
-            }, Ew, ow.layerCap)
+          }, UO = kO.averageColors(), ZO && (sO = UO.then((async OO => {
+            null !== OO && XO === KO && await
+            function(OO, DO, MO, TO, SO) {
+              return (0, uO.m)(aO(OO, DO, TO, SO), MO)
+            }(pO, CO, {
+              ...QO,
+              averageColors: OO
+            }, PO, kO.layerCap)
           })))
         }
-        return function(ww, Pw) {
-          var Uw, Fw;
-          let Dw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((ow = ww.averageColors, 0 === Object.keys(null !== ow && void 0 !== ow ? ow : {}).length ? null : ww.averageColors)),
-            pw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
-          var ow;
-          const Lw = null !== (Uw = Pw.textureOverrides) && void 0 !== Uw ? Uw : {},
-            tw = null !== (Fw = Pw.modelOverrides) && void 0 !== Fw ? Fw : {},
-            ew = 0 === Object.keys(tw).length ? {} : (0, jw.refusedPackModels)((0, jw.packDisplayName)(Pw.metaData), tw, !0, {
+        return function(OO, DO) {
+          var MO, TO;
+          let SO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((kO = OO.averageColors, 0 === Object.keys(null !== kO && void 0 !== kO ? kO : {}).length ? null : OO.averageColors)),
+            uO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
+          var kO;
+          const aO = null !== (MO = DO.textureOverrides) && void 0 !== MO ? MO : {},
+            LO = null !== (TO = DO.modelOverrides) && void 0 !== TO ? TO : {},
+            gO = 0 === Object.keys(LO).length ? {} : (0, IO.refusedPackModels)((0, IO.packDisplayName)(DO.metaData), LO, !0, {
               strictDraco: !0
             }),
             {
-              animatedBlockTextures: Qw,
-              rotatedBlockTextures: hw
-            } = ww,
-            Ew = (0, uw.b)((ww => void 0 === ew[ww] && tw[ww] || null)),
-            Zw = ww => {
-              var Pw, Uw;
-              return null !== (Pw = null !== (Uw = Qw[ww]) && void 0 !== Uw ? Uw : hw[ww]) && void 0 !== Pw ? Pw : null
+              animatedBlockTextures: zO,
+              rotatedBlockTextures: EO
+            } = OO,
+            PO = (0, HO.d)((OO => void 0 === gO[OO] && LO[OO] || null)),
+            xO = OO => {
+              var DO, MO;
+              return null !== (DO = null !== (MO = zO[OO]) && void 0 !== MO ? MO : EO[OO]) && void 0 !== DO ? DO : null
             };
           return {
             terrain: {
-              atlasSheets: ww.blockAtlasArr,
-              texture: Zw
+              atlasSheets: OO.blockAtlasArr,
+              texture: xO
             },
-            sheetPixels: [...ww.blockAtlasPixels],
-            heldUntil: pw,
-            sheetLayout: ww.imagesPerAtlas,
-            sheetWidth: ww.blockAtlasWidth,
-            armourAtlasUrl: ww.armourAtlas,
-            texture: ww => {
-              var Pw, Uw;
-              return null !== (Pw = null !== (Uw = Zw(ww)) && void 0 !== Uw ? Uw : (0, Kw.f)(Lw, ww)) && void 0 !== Pw ? Pw : null
+            sheetPixels: [...OO.blockAtlasPixels],
+            heldUntil: uO,
+            sheetLayout: OO.imagesPerAtlas,
+            sheetWidth: OO.blockAtlasWidth,
+            armourAtlasUrl: OO.armourAtlas,
+            texture: OO => {
+              var DO, MO;
+              return null !== (DO = null !== (MO = xO(OO)) && void 0 !== MO ? MO : (0, QO.f)(aO, OO)) && void 0 !== DO ? DO : null
             },
-            model: Ew,
-            averageColours: Dw
+            model: PO,
+            averageColours: SO
           }
-        }(Hw, ww, lw, dw)
-      }(Ww, null === ww.gameSource, Uw), aw = {
-        pack: ww.pack,
-        maxLayerWidth: Uw,
-        assets: sw
+        }(AO, OO, UO, sO)
+      }(pO, null === OO.gameSource, MO), ZO = {
+        pack: OO.pack,
+        maxLayerWidth: MO,
+        assets: CO
       };
-      return Zw = aw, sw.catch((() => {
-        Zw === aw && (Zw = null)
-      })), sw
+      return xO = ZO, CO.catch((() => {
+        xO === ZO && (xO = null)
+      })), CO
     }
 
-    function nw(ww, Pw, Fw, Dw) {
-      const uw = (0, Kw.b)(ww, Fw);
-      if (uw) return uw;
+    function wO(OO, DO, TO, SO) {
+      const HO = (0, QO.b)(OO, TO);
+      if (HO) return HO;
       try {
-        return Pw(Fw, Dw).url
+        return DO(TO, SO).url
       } catch {
-        return Uw(6203)
+        return MO(6223)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

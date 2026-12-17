@@ -1,1063 +1,681 @@
 export const id = 169;
-export const ids = [169];
+export const ids = [169, 278];
 export const modules = {
-  9767: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => jw,
-      f: () => pw
+  42084: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => xO,
+      f: () => sO
     });
-    var Fw = Uw(127);
-    const Dw = "AW-16469618203",
-      uw = !(0, Fw.isMobileApp)();
-
-    function jw() {
-      uw && window.gtag("config", Dw)
-    }
-
-    function pw() {
-      uw && (window.gtag ? window.gtag("event", "conversion", {
-        send_to: `${Dw}/ipUBCJKWoJUZEJvcqa09`
-      }) : console.error("window.gtag not defined"))
-    }
-  },
-  41767: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      b: () => uw,
-      f: () => jw,
-      g: () => pw
-    });
-    let Fw = !1;
-    const Dw = [];
-
-    function uw() {
-      return Fw
-    }
-
-    function jw(ww) {
-      if (Fw === ww) return !1;
-      Fw = ww;
-      for (const Pw of Dw) Pw();
-      return !0
-    }
-
-    function pw(ww) {
-      Dw.push(ww)
-    }
-  },
-  41749: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => pw,
-      h: () => jw,
-      j: () => ow
-    });
-    var Fw = Uw(41758);
-    let Dw = 0;
-    const uw = new Set;
-
-    function jw(ww) {
-      Dw++;
-      const Pw = (0, Fw.g)(),
-        Uw = () => {
-          if (Pw(), Dw--, 0 === Dw)
-            for (const ww of [...uw]) ww()
-        };
-      return ww.then(Uw, Uw), ww
-    }
-
-    function pw() {
-      return Dw > 0
-    }
-
-    function ow(ww) {
-      return new Promise((Pw => {
-        let Uw = !1;
-        const Fw = () => {
-            Uw || (Uw = !0, clearTimeout(jw), uw.delete(Fw), setTimeout(Pw, 0))
-          },
-          jw = setTimeout(Fw, ww);
-        0 !== Dw ? uw.add(Fw) : Fw()
-      }))
-    }
-  },
-  41730: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => jw,
-      g: () => uw
-    });
-    const Fw = 2;
-
-    function Dw(ww) {
-      var Pw;
-      return !0 !== (null === ww || void 0 === ww ? void 0 : ww.saveData) && !/2g$/.test(null !== (Pw = null === ww || void 0 === ww ? void 0 : ww.effectiveType) && void 0 !== Pw ? Pw : "")
-    }
-
-    function uw() {
-      return Dw(navigator.connection)
-    }
-
-    function jw(ww) {
-      return function(ww, Pw, Uw) {
-        return void 0 !== ww && Dw(ww) && "cellular" !== ww.type && (Uw || void 0 !== Pw && Pw > 0 && Pw <= Fw)
-      }(navigator.connection, navigator.hardwareConcurrency, ww)
-    }
-  },
-  41725: (ww, Pw, Uw) => {
-    Uw.r(Pw), Uw.d(Pw, {
-      loadCharacterCustomisationUI: () => kP,
-      loadCharacterPreview: () => xP,
-      loadGameAheadOfCode: () => iP,
-      matchmakeAndPlay: () => yP,
-      matchmakeForAhead: () => jP,
-      setUpGame: () => GP
-    });
-    var Fw = Uw(1573),
-      Dw = Uw(776),
-      uw = Uw(18),
-      jw = Uw(7241),
-      pw = Uw(41730),
-      ow = Uw(1037),
-      Lw = Uw(6478),
-      Kw = Uw(5724),
-      tw = Uw(5742),
-      ew = Uw(5685),
-      Qw = Uw(5758);
-    var hw = Uw(127),
-      Ew = Uw(36),
-      Zw = Uw(5749);
-    const gw = "shaderPackListingCheckedAt",
-      Ww = 36e5;
-    var nw = Uw(797),
-      sw = Uw(457),
-      aw = Uw(9426),
-      Aw = Uw(448),
-      lw = Uw(41760),
-      dw = Uw(25),
-      Hw = Uw(1555),
-      qw = Uw(2441),
-      Mw = Uw(2253),
-      mw = Uw(2489),
-      fw = Uw(5969),
-      Bw = Uw(1768),
-      zw = Uw(1784),
-      Yw = Uw(1998),
-      Sw = Uw(1538),
-      iw = Uw(41738),
-      kw = Uw(9421),
-      xw = Uw(2337),
-      Gw = Uw(9767),
-      vw = Uw(6415),
-      Cw = Uw(12471),
-      yw = Uw(41749),
-      Rw = Uw(12477),
-      Ow = Uw(958),
-      Tw = Uw(1020),
-      Jw = Uw(12464),
-      Vw = Uw(1739),
-      rw = Uw(2410);
-    const Iw = {
-        timeout: {
-          ok: "retry_ok:timeout",
-          failed: "retry_failed:timeout",
-          unreadable: "retry_skipped_flag_unreadable:timeout"
-        },
-        network: {
-          ok: "retry_ok:network",
-          failed: "retry_failed:network",
-          unreadable: "retry_skipped_flag_unreadable:network"
-        },
-        matchmake: {
-          ok: "retry_ok:matchmake",
-          failed: "retry_failed:matchmake",
-          unreadable: "retry_skipped_flag_unreadable:matchmake"
-        },
-        place_gone: {
-          ok: "retry_ok:place_gone",
-          failed: "retry_failed:place_gone",
-          unreadable: "retry_skipped_flag_unreadable:place_gone"
-        }
-      },
-      Xw = new Set([...kw.e, "seat_timeout"]);
-
-    function Nw(ww, Pw) {
-      if (!ww.isError() || Pw.direct || Pw.review) return null;
+    MO(38915);
+    var TO = MO(63),
+      SO = MO(1926),
+      HO = MO(2601),
+      IO = MO(2654),
+      uO = MO(13),
+      kO = MO(4238),
+      aO = MO(42088),
+      QO = MO(42095),
+      LO = MO(38897),
+      gO = MO(38906),
+      zO = MO(38926),
+      EO = MO(38917);
+    var PO = MO(1386);
+    const xO = (0, TO.memo)((function() {
+      var OO;
       const {
-        code: Uw,
-        debugResult: Fw
-      } = ww.asError(), {
-        bP: uw,
-        gameRefused: jw,
-        rematch: pw,
-        gameServerUnreachable: ow,
-        joinFailure: Lw,
-        error: Kw
-      } = Fw;
-      return !0 === uw || !0 === jw || !0 === pw ? null : Uw === Dw.n.REQUEST_TO_MATCHMAKING ? (0, rw.d)(Kw) && !Pw.updateRejoin && !0 !== Fw.serverWaitEnded ? "matchmake" : null : Uw !== Dw.n.CONNECT_TO_GAME_SERVER || void 0 === Lw ? null : "refused" === Lw.at ? Lw.code === Ow.e.lobbyIsFull.code && Pw.quickPlay ? "place_gone" : null : void 0 !== ow && Xw.has(Lw.at) ? "timedOut" === ow ? "timeout" : "network" : null
-    }
-    const bw = {
-      readFlag: () => (0, Vw.f)(Tw.b, {
-        timeoutMs: 2e3,
-        maxAgeMs: 3e4
-      }),
-      pageHidden: () => "hidden" === document.visibilityState,
-      route: kw.g,
-      reportFailure: Jw.e,
-      reportOutcome: qw.s,
-      now: () => performance.now()
-    };
-    async function wP(ww, Pw, Uw) {
-      var Fw;
-      let Dw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : bw;
-      const uw = await ww(!1),
-        jw = Nw(uw, Pw);
-      if (null === jw || !0 === (null === (Fw = Pw.matchmadeAgain) || void 0 === Fw ? void 0 : Fw.call(Pw))) return uw;
-      Dw.reportFailure(uw);
-      const pw = Dw.now();
-      if (!await async function(ww, Pw, Uw, Fw) {
-          const {
-            route: Dw
-          } = Uw;
-          if (Pw.aborted || Uw.pageHidden() || Dw.holdsAlias() || Dw.aliasFailurePending() || !Dw.hasAutoRetry()) return !1;
-          let uw = await Uw.readFlag();
-          if (!1 === uw || Pw.aborted) return !1;
-          if (!await Dw.waitToRetry(Pw) || Uw.pageHidden()) return !1;
-          if (null === uw) {
-            if (uw = await Uw.readFlag(), Pw.aborted) return !1;
-            null === uw && Uw.reportOutcome(Iw[ww].unreadable, Uw.now() - Fw)
+        isTouchScreen: DO,
+        clientEscMenuOptions: MO,
+        scriptedCameraFacing: HO,
+        crosshairShownOverride: xO,
+        crosshairGameView: pO
+      } = (0, uO.n)(["isTouchScreen", "clientEscMenuOptions", "scriptedCameraFacing", "crosshairShownOverride", "crosshairGameView"]), wO = (0, kO.i)("gunshotOrigin"), CO = (0, TO.useRef)(null), ZO = (0, TO.useRef)(!1), [KO, UO] = (0, TO.useState)(XO);
+      (0, SO.f)("cameraZoomSet", UO), (0, TO.useEffect)((() => {
+        UO(XO())
+      }), []);
+      const AO = (0, IO.i)("heldItemAim"),
+        RO = (0, zO.i)(),
+        jO = (0, kO.i)("_spectatorHud"),
+        yO = null !== (OO = null === jO || void 0 === jO ? void 0 : jO.watchingId) && void 0 !== OO ? OO : null,
+        iO = !0 === (null === jO || void 0 === jO ? void 0 : jO.close),
+        YO = null === jO || void 0 === jO ? void 0 : jO.viewedCrosshair,
+        WO = null === jO || void 0 === jO ? void 0 : jO.holdsGun,
+        fO = (0, TO.useMemo)((() => function(OO, DO) {
+          if (null === OO || void 0 === OO || null === OO.watchingId || !OO.close) return null;
+          const MO = void 0 === OO.viewedCrosshair ? null : (0, EO.i)(OO.viewedCrosshair);
+          return {
+            settings: null !== MO && void 0 !== MO ? MO : DO,
+            gun: !0 === OO.holdsGun
           }
-          return !0 === uw && !Uw.pageHidden() && Dw.takeAutoRetry()
-        }(jw, Uw, Dw, pw)) return uw;
-      console.log(`Joining again after a ${jw} failure`);
-      const ow = await ww(!0);
-      return Uw.aborted ? ow.isError() ? uw : ow : ow.isError() && !(0, Jw.c)(ow.asError().debugResult) ? ow : (Dw.reportOutcome(ow.isError() ? Iw[jw].failed : Iw[jw].ok, Dw.now() - pw), ow.isError() && function(ww, Pw) {
-        return null !== Nw(ww, {
-          ...Pw,
-          updateRejoin: !1
-        }) || !0 === ww.asError().debugResult.rematch
-      }(ow, Pw) ? uw : ow)
-    }
-
-    function PP(ww) {
-      null !== ww && kw.g.afterAliasJoinLeft(performance.now() - ww)
-    }
-
-    function UP() {
-      return Fw.e.errorWithCode("Left the game while it loaded", Dw.n.REQUEST_TO_MATCHMAKING, {
-        severity: "low",
-        bP: !0
-      })
-    }
-
-    function FP(ww, Pw, Uw, Fw, Dw) {
-      const uw = DP(ww);
-      !(0, nw.C)(uw) && (0, vw.j)() && Yw.e.getLobbyKnownPlayers(Uw, Pw, uw).then((ww => {
-        !0 !== (null === Fw || void 0 === Fw ? void 0 : Fw.aborted) && (0, vw.k)(ww.knownPlayers, Dw)
-      })).catch((ww => {
-        console.warn("Couldn't read the lobby's friends and network players", ww), !0 !== (null === Fw || void 0 === Fw ? void 0 : Fw.aborted) && (0, vw.k)([], Dw)
-      }))
-    }
-
-    function DP(ww) {
-      return ww instanceof sw.f ? ww.getLobbyName() : ww
-    }
-    setTimeout((() => {
-      window.initialD ? Date.now = window.initialD : console.error("window.initialD not defined")
-    }), 3e3);
-    const uP = 1e4;
-
-    function jP(ww, Pw, Uw, uw) {
-      let jw = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-        pw = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : jw,
-        ow = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
-        Lw = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
-      (0, Mw.j)();
-      const Kw = performance.now();
-      return (0, yw.h)(async function(ww, Pw, Uw, uw) {
-        let jw = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          pw = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-          ow = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
-          Lw = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
-        if (!(0, nw.C)(ww) && !(ww instanceof sw.f) && ww.length > Aw.N) return console.error("Invalid lobby ID:", ww), Fw.e.errorWithCode("This lobby link's name is too long. Ask for a new link.", Dw.n.REQUEST_TO_MATCHMAKING, {
-          severity: "low"
-        });
-        let Kw = (0, vw.e)(jw);
-        const tw = () => {
-          (0, vw.i)(Kw) && (0, vw.e)(pw)
-        };
-        ow && FP(ww, Pw, Uw, uw, Kw);
-        return await Yw.e.matchmakePlayer(Uw, ww, Pw, (0, iw.d)(), Lw, (0, zw.m)()).then((Dw => {
-          if (!1 === Dw.succeeded) return tw(), (0, Rw.g)(Dw.failReason, Dw.retryAfterMs);
-          const {
-            gameServerHost: jw,
-            lobbyName: pw,
-            gameNameWithVariation: Lw
-          } = Dw, ew = DP(ww);
-          if (void 0 !== Dw.knownPlayers || (0, nw.C)(ew)) {
-            var Qw;
-            (0, vw.k)(null !== (Qw = Dw.knownPlayers) && void 0 !== Qw ? Qw : [], Kw)
-          } else {
-            ((0, Aw.wb)(ew) !== (0, Aw.wb)(pw) || !(0, Aw.E)(pw) && (0, lw.c)(Lw) !== (0, lw.c)(Pw)) && !0 !== (null === uw || void 0 === uw ? void 0 : uw.aborted) && (0, vw.i)(Kw) ? (Kw = (0, vw.e)(), FP(pw, Lw, Uw, uw, Kw)) : !ow && !0 !== (null === uw || void 0 === uw ? void 0 : uw.aborted) && (0, vw.i)(Kw) && FP(ww, Pw, Uw, uw, Kw)
-          }
-          const hw = pP(kw.g.hostFor(jw));
-          return hw.isError() ? (tw(), hw.asError().forward()) : Fw.e.value({
-            endpoint: hw.getValue(),
-            gameNameWithVariation: Lw,
-            lobbyName: pw
-          })
-        })).catch((ww => (console.error("Bad response from the matchmaking server:", ww), tw(), (0, Rw.i)(ww))))
-      }(ww, Pw, Uw, uw, pw, jw, ow, Lw).then((ww => ({
-        result: ww,
-        at: performance.now(),
-        askedAt: Kw
-      }))))
-    }
-
-    function pP(ww) {
-      const Pw = Sw.clientSideServerUrls.getServerWebSocketUrlFromServerUrl(ww);
-      return Pw.isError() ? Fw.e.errorWithCode(Pw.asError().message, Dw.n.CONNECT_TO_GAME_SERVER, {
-        severity: "medium"
-      }) : Fw.e.value(Pw.getValue())
-    }
-    window.leaveGame = () => {
-      (0, zw.o)("/")
-    };
-    var oP = Uw(2654),
-      LP = Uw(459),
-      KP = Uw(41767),
-      tP = Uw(2368),
-      eP = Uw(2162),
-      QP = Uw(2597),
-      hP = Uw(1401);
-
-    function EP() {
-      return !1 !== oP.b.get("canCustomiseChar")
-    }
-    let ZP = !1;
-    var gP = Uw(7245),
-      WP = Uw(1577),
-      nP = Uw(978),
-      sP = Uw(41769),
-      aP = Uw(1682),
-      AP = Uw(12452);
-    let lP = !1;
-
-    function dP() {
-      return {
-        joinStarted: jw.d,
-        language: WP.i.get().getCurrentLanguageCode()
-      }
-    }
-
-    function HP() {
-      return new Promise((ww => {
-        (0, gP.v)(ww)
-      }))
-    }
-
-    function qP() {
-      (0, jw.d)() || (0, AP.loadWasmPlayAhead)().catch((ww => {
-        console.warn("[bloxd-wasm-client] the play chunk did not load ahead of a join: the join loads it itself", ww)
-      }))
-    }
-
-    function MP(ww) {
-      lP || (0, sP.c)({
-        step: "skip",
-        reason: ww
-      })
-    }
-
-    function mP() {
-      (0, jw.d)() ? MP("join_first"): (0, AP.importClientLoad)().then((async ww => {
-        if ((0, jw.d)()) return void MP("join_first");
-        lP = !0, (0, aP.m)("prefetch");
-        const Pw = ww.startLoadAheadOfJoin(dP());
-        (0, nP.d)((() => {
-          (0, jw.d)() || ww.probeWebgl2AheadOfJoin()
-        })), await Pw, (0, nP.d)(qP)
-      }), (ww => {
-        console.warn("[bloxd-wasm-client] the loads ahead of a join did not start: the join loads the client itself", ww), MP("chunk_failed")
-      }))
-    }
-    var fP = Uw(6345),
-      BP = Uw(1280),
-      zP = Uw(1462);
-
-    function YP() {
-      zP.userContextManager.getCurrentUserContext().then((ww => {
-        ww.markTrafficCodeWanted()
-      }), (() => {}))
-    }
-    let SP = null;
-
-    function iP(ww, Pw) {
-      (SP ??= (0, Vw.f)(Tw.q).then((ww => !0 === ww), (() => !1)), SP).then((async Uw => {
-        if (!Uw || !Pw()) return;
-        const Fw = await (0, AP.loadWasmPlay)();
-        Pw() && Fw.loadGameAheadOfCode(ww, Pw)
-      })).catch((() => {}))
-    }
-
-    function kP() {
-      return Promise.all([Uw.e(266), Uw.e(303)]).then((() => Uw(55337)))
-    }
-
-    function xP() {
-      return Uw.e(266).then((() => Uw(55341)))
-    }
-    async function GP() {
-      return await async function() {
-        if ((0, gP.f)()) {
-          if ((0, pw.g)()) try {
-            await (0, gP.t)("wasm loads ahead");
-            const ww = await (0, AP.importClientLoad)();
-            lP = !0, await Promise.race([ww.startLoadAheadOfJoin(dP()), HP()]), await (0, gP.t)("wasm previews");
-            const {
-              pagePreviews: Pw
-            } = await Promise.all([Uw.e(211), Uw.e(110), Uw.e(292), Uw.e(125), Uw.e(310), Uw.e(290), Uw.e(190), Uw.e(130), Uw.e(291), Uw.e(115), Uw.e(61), Uw.e(189), Uw.e(313), Uw.e(87)]).then((() => Uw(55349)));
-            Pw().prefetch((0, gP.f)() ? gP.t : void 0)
-          } catch (ww) {
-            console.warn("[bloxd-wasm-client] the previews' loads ahead of need did not start: the open loads them itself", ww)
-          }
-          await HP()
-        }
-      }(), (0, AP.loadWasmPreviews)()
-    }
-    ZP || (ZP = !0, document.addEventListener("keydown", (ww => {
-      ! function(ww, Pw) {
-        var Uw, Fw, Dw;
-        if (!uw.d.get("isKeydownEnabled") || ww.repeat || (0, tP.d)(ww)) return;
-        if ("Escape" !== ww.key && (0, tP.e)(ww.target)) return;
-        const jw = ww.code;
-        "Escape" === ww.key ? (0, eP.j)(ww) : null !== (Uw = QP.A.OpenSettings) && void 0 !== Uw && Uw.includes(jw) ? hP.b ? (0, eP.N)(ww) : (0, eP.R)(ww, LP.p.SETTINGS) : null !== (Fw = QP.A.OpenCharacterCustomization) && void 0 !== Fw && Fw.includes(jw) ? (0, KP.b)() || (0, eP.R)(ww, LP.p.CUSTOMISATION, Pw()) : null !== (Dw = QP.A.ShowDebugOverlay) && void 0 !== Dw && Dw.includes(jw) && uw.d.set({
-          showDebugOverlay: !uw.d.get("showDebugOverlay")
-        })
-      }(ww, EP)
-    }))), (0, pw.g)() ? (0, aP.g)((() => {
-      (0, Lw.c)(mP)
-    })) : MP("save_data");
-    const vP = uw.d.get("router");
-    null === vP ? console.warn("[bloxd-wasm-client] no router as the matchmaking chunk loads: the join's loads start with the join") : function ww(Pw) {
-        if ((0, BP.c)(Pw.state.location.pathname)) return YP(), void(0, AP.loadWasmPlay)().catch((() => {}));
-        const Uw = Pw.subscribe((Fw => {
-          (0, BP.c)(Fw.location.pathname) && (Uw(), YP(), (0, fP.c)().then((() => {
-            ww(Pw)
-          })))
-        }))
-      }(vP),
-      function() {
-        const {
-          canUseShaderPacks: ww
-        } = hw.featureFlags.settings;
-        var Pw, Fw;
-        (0, tw.o)(ww) && !(0, tw.l)(ww) && (Pw = Ew.h.getItem(gw), Fw = Date.now(), "number" !== typeof Pw || Fw < Pw || Fw - Pw >= Ww) && (0, Lw.c)((() => {
-          (async function() {
-            if ("landingPage" !== uw.d.get("gameState")) return;
-            const ww = await (0, Zw.g)();
-            if (void 0 === (null === ww || void 0 === ww ? void 0 : ww.listing)) return;
-            Ew.h.setItem(gw, Date.now());
-            const {
-              followListingUpdates: Pw
-            } = await Promise.all([Uw.e(110), Uw.e(187), Uw.e(186), Uw.e(142)]).then((() => Uw(55343)));
-            await Pw(ww, ww.listing) || Ew.h.removeItem(gw)
-          })().catch((ww => {
-            console.error("Failed to check the shader pack listing for an update", ww)
-          }))
-        }))
-      }(), ew.shaderPackPage.prefetchHint() && (0, pw.g)() && (0, Lw.c)((() => {
-        (0, jw.d)() || (0, Kw.e)() || (0, Qw.shaderPackPresetTestUndecided)() || (0, Qw.shaderPackPresetTestLeftHere)() || (0, ow.c)() || ((0, tw.e)(!0), ew.shaderPackPage.loadAhead().finally((() => {
-          (0, tw.e)(!1)
-        })))
+        }({
+          watchingId: yO,
+          close: iO,
+          viewedCrosshair: YO,
+          holdsGun: WO
+        }, RO)), [yO, iO, YO, WO, RO]),
+        NO = null === fO ? AO.gun : fO.gun,
+        lO = null === fO ? RO : fO.settings,
+        dO = (0, TO.useRef)(lO);
+      dO.current = lO;
+      const qO = (0, TO.useRef)(!0);
+      qO.current = null === fO;
+      const [hO, rO] = (0, TO.useState)(!1);
+      (0, TO.useEffect)((() => (0, QO.f)("crosshairAccuracy", sO)), []), (0, SO.f)("mouseState", (OO => {
+        var DO;
+        let {
+          isDown: MO
+        } = OO;
+        const TO = MO && qO.current;
+        ZO.current = TO, null === (DO = CO.current) || void 0 === DO || DO.call(CO, TO), "shapes" === dO.current.style && rO(TO)
       }));
-    const CP = function(ww) {
-      const Pw = function(ww) {
-        return async function(Pw, Uw, uw, jw, pw, ow, Lw) {
-          let {
-            retrying: Kw,
-            state: tw
-          } = Pw;
-          const ew = Kw ? null : arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null;
-          let Qw, hw = performance.now();
-          ow.addEventListener("abort", (() => {
-            (0, vw.e)()
-          }), {
-            once: !0
-          });
-          const {
-            serverWait: Ew
-          } = tw, Zw = function() {
-            let ww = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-            return jP(Uw, uw, pw, ow, ww, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ww, !(arguments.length > 2 && void 0 !== arguments[2] && arguments[2]), arguments.length > 3 && void 0 !== arguments[3] && arguments[3])
-          };
-          if ((0, nw.C)(jw)) {
-            if (ow.aborted) return UP();
-            const ww = Uw instanceof sw.f || Kw ? null : (0, Cw.k)((0, Cw.f)(Uw, uw));
-            let Pw = await (null !== ww && void 0 !== ww ? ww : Zw(!1, Kw)),
-              Fw = null === ww ? Pw : null;
-            if (null !== ww && performance.now() - Pw.at > uP && !ow.aborted) {
-              const ww = await Zw(!0);
-              Fw = ww, ww.result.isError() && !Pw.result.isError() || (Pw = ww)
-            }
-            const Dw = await (0, Rw.o)(Pw, (ww => Zw(!1, !1, !0, ww)), Ew);
-            if (null === Dw) return UP();
-            Dw !== Pw && (Fw = Dw), null !== Fw && (null === ew || void 0 === ew || ew.markAnswer("own", Fw)), Pw = Dw;
-            const jw = Pw.result;
-            if (hw = Pw.at, ow.aborted || fw.g.matchmakingEnded(jw.isError() ? null : Pw.at), jw.isError()) {
-              const ww = jw.asError();
-              return console.log("Join room did not succeed, reason:", ww.message), ww.forward()
-            }
-            Qw = jw.getValue(), kw.g.afterMatchmade(Qw.endpoint)
-          } else {
-            fw.g.skipPlayWait(), FP(Uw, uw, pw, ow, (0, vw.e)());
-            const ww = pP(jw.replace("https://", "").replace("http://", ""));
-            if (ww.isError()) return ww.asError().forward();
-            Qw = {
-              endpoint: ww.getValue(),
-              gameNameWithVariation: uw,
-              lobbyName: Uw instanceof sw.f ? Uw.getLobbyName() : Uw
-            }
-          }
-          if (ow.aborted) return UP();
-          console.log(`Connecting to ${Qw.gameNameWithVariation} in lobby ${Qw.lobbyName} on game server ${Qw.endpoint}`), dw.l.Kt("matchmakeAndPlayStepCompleted", {
-            step: Dw.n.REQUEST_TO_MATCHMAKING,
-            totalSubSteps: 1
-          }), (0, qw.l)((0, nw.C)(jw) ? ew : null), tw.loadStartMarked || (mw.b.markGameLoadStart((0, xw.h)()), tw.loadStartMarked = !0), (0, zw.t)({
-            websocketUrl: Qw.endpoint,
-            gameNameWithVariation: Qw.gameNameWithVariation,
-            lobbyName: Qw.lobbyName
-          }), dw.l.Kt("loadingScreenState", "loadingPage:loadingGame");
-          const gw = async () => {
-            const ww = await async function(ww, Pw, Uw) {
-              const Fw = await (0, Rw.o)(await ww(!1, !1), (Pw => ww(!0, Pw)), Uw);
-              if (null === Fw) return UP();
-              const Dw = Fw.result;
-              if (!Dw.isError() && !Pw.aborted) {
-                const {
-                  endpoint: ww,
-                  gameNameWithVariation: Pw,
-                  lobbyName: Uw
-                } = Dw.getValue();
-                (0, zw.t)({
-                  websocketUrl: ww,
-                  gameNameWithVariation: Pw,
-                  lobbyName: Uw
-                })
-              }
-              return Dw
-            }(((ww, Pw) => Zw(!1, !0, ww, Pw)), ow, Ew);
-            return ww.isError() || (Qw = ww.getValue(), hw = performance.now()), ww
-          }, Ww = !(0, nw.C)(jw), Aw = Pw => ww({
-            place: Qw,
-            userContext: pw,
-            direct: Ww,
-            matchedAt: hw,
-            rematch: gw
-          }, Pw), lw = () => (0, aw.m)(new URL(Qw.endpoint).hostname), Mw = lw() ? performance.now() : null, Yw = Ww ? {
-            result: await Aw(ow),
-            blockedAt: null,
-            failureChecked: !1
-          } : await async function(ww, Pw, Uw) {
-            const Fw = new Hw.e(Uw),
-              Dw = new AbortController;
-            let uw = null,
-              jw = !1,
-              pw = null;
-            const ow = kw.g.checkStalledJoin(ww, Dw.signal, (() => jw)).then((ww => {
-              pw = ww, "blocked" === ww && (uw = performance.now(), Fw.controller.abort())
-            }));
-            try {
-              const ww = await Pw(Fw.signal);
-              return jw = ww.isError() && void 0 !== ww.asError().debugResult.gameServerUnreachable, Dw.abort(), jw && await ow, {
-                result: ww,
-                blockedAt: uw,
-                failureChecked: "reported" === pw
-              }
-            } finally {
-              Dw.abort(), Fw.unfollow()
-            }
-          }(Qw.endpoint, Aw, ow);
-          let Sw = null !== Mw && void 0 !== Mw ? Mw : Yw.blockedAt,
-            iw = Yw.result;
-          const yw = () => null === Sw ? null : performance.now() - Sw,
-            Ow = iw.isError() && !0 === iw.asError().debugResult.rematch,
-            Tw = Ow && !Kw;
-          let Jw = null;
-          if (!iw.isError() || Ww || ow.aborted || Ow || null !== Yw.blockedAt || Yw.failureChecked || (Jw = await kw.g.afterJoinFailed(Qw.endpoint, iw.asError().debugResult, yw())), iw.isError() && !Ww && ("reroute" === Jw || !ow.aborted && (Tw || null !== Yw.blockedAt))) {
-            if (Ow || (Sw ??= performance.now(), dw.l.Kt("gameServerRouteSwitched")), ow.aborted) return PP(Sw), UP();
-            console.log("Matchmaking again"), tw.matchmadeAgain = !0;
-            const ww = await gw();
-            if (ww.isError()) return ww.asError().forward();
-            if (ow.aborted) return PP(Sw), UP();
-            iw = await Aw(ow), Jw = null, !iw.isError() || ow.aborted || Ow && !lw() || (Jw = await kw.g.afterJoinFailed(Qw.endpoint, iw.asError().debugResult, yw()))
-          }
-          if (iw.isError() && "retry" === Jw && !ow.aborted && kw.g.takeAutoRetry()) {
-            if (!await kw.g.waitToRetry(ow)) return UP();
-            console.log("Joining through Cloudflare again"), tw.matchmadeAgain = !0;
-            const ww = await gw();
-            if (ow.aborted) return UP();
-            if (ww.isError()) return kw.g.afterAutoRetryFailed(null), iw.asError().forward();
-            if (iw = await Aw(ow), iw.isError() && !ow.aborted) {
-              const ww = iw.asError().debugResult;
-              await kw.g.afterJoinFailed(Qw.endpoint, ww, null), kw.g.afterAutoRetryFailed(ww)
-            } else if (!iw.isError()) {
-              var Vw;
-              kw.g.afterAutoRetryJoined(null !== (Vw = yw()) && void 0 !== Vw ? Vw : 0)
-            }
-          }
-          return iw.isError() ? (!0 === iw.asError().debugResult.bP && ow.aborted && PP(Sw), iw.asError().forward()) : (kw.g.afterJoined(Qw.endpoint), dw.l.Kt("joinedGame", {
-            gameNameWithVariation: Qw.gameNameWithVariation,
-            lobbyName: Qw.lobbyName
-          }), (0, Bw.T)(), (0, Gw.f)(), Fw.e.value({
-            gameNameWithVariation: Qw.gameNameWithVariation,
-            lobbyName: Qw.lobbyName
-          }))
-        }
-      }(ww);
-      return function() {
-        for (var ww = arguments.length, Uw = new Array(ww), Fw = 0; Fw < ww; Fw++) Uw[Fw] = arguments[Fw];
-        const [Dw, , uw, , jw, pw] = Uw, ow = {
-          loadStartMarked: !1,
-          matchmadeAgain: !1,
-          serverWait: new Rw.d(jw, (ww => {
-            dw.l.Kt("waitingForServer", ww)
-          }))
-        };
-        return wP((ww => Pw({
-          retrying: ww,
-          state: ow
-        }, ...Uw)), {
-          direct: !(0, nw.C)(uw),
-          quickPlay: (0, nw.C)(Dw),
-          updateRejoin: pw,
-          review: (0, zw.m)(),
-          matchmadeAgain: () => ow.matchmadeAgain
-        }, jw)
+      const cO = (0, LO.g)(DO, MO.touchActionButtons),
+        JO = (0, aO.b)(pO, xO);
+      if (null !== fO) {
+        if (!1 === JO) return null
+      } else {
+        if (!(null !== JO && void 0 !== JO ? JO : (0, aO.g)(AO, KO > 1, cO, wO))) return null;
+        if ("movement" === HO || "cursor" === HO) return null
       }
-    }((async function(ww, Pw) {
-      let {
-        place: Uw,
-        userContext: uw,
-        direct: jw,
-        matchedAt: pw,
-        rematch: ow
-      } = ww;
-      const Lw = jw ? 1 / 0 : pw;
-      let Kw;
-      try {
-        Kw = await (0, AP.loadWasmPlay)()
-      } catch (tw) {
-        return console.error("The wasm client did not load:", tw), (0, zw.t)({
-          websocketUrl: null
-        }), Fw.e.errorWithCode(String(tw), Dw.n.CONNECT_TO_GAME_SERVER, {
-          error: tw,
-          severity: Pw.aborted ? "low" : "medium",
-          bP: Pw.aborted
-        })
-      }
-      return Kw.playWasmGame({
-        userContext: uw,
-        place: Uw,
-        matchedAt: Lw,
-        rematch: ow
-      }, Pw)
+      return (0, PO.jsxs)(PO.Fragment, {
+        children: [NO && (0, PO.jsx)(eO, {
+          custom: lO.forGuns && "shapes" === lO.style ? lO : null,
+          touch: DO,
+          watched: null !== fO
+        }), !NO && (0, PO.jsx)(gO.e, {
+          settings: lO,
+          touch: DO,
+          pressRef: CO,
+          pressed: "shapes" === lO.style ? hO : ZO.current
+        })]
+      })
     }));
 
-    function yP() {
-      return (0, AP.loadWasmPlay)().catch((() => {})), CP(...arguments)
+    function XO() {
+      return HO.gameBridge.lookup("cameraZoom", null)
+    }
+    const pO = [{
+        current: null
+      }, {
+        current: null
+      }, {
+        current: null
+      }, {
+        current: null
+      }],
+      wO = {
+        current: null
+      },
+      CO = {
+        current: null
+      };
+    let ZO = 0,
+      KO = 0,
+      UO = !1;
+
+    function sO(OO) {
+      KO = OO, pO[0].current || wO.current || CO.current ? jO(AO()) : ZO = OO
+    }
+
+    function AO() {
+      return UO ? 0 : KO
+    }
+
+    function RO(OO) {
+      return ((0, aO.f)(OO) - (0, aO.f)(0)) * window.innerHeight / 100
+    }
+
+    function jO(OO) {
+      var DO;
+      if (null === (DO = CO.current) || void 0 === DO || DO.call(CO, RO(OO)), pO[0].current) {
+        const DO = `${(0,aO.f)(OO)}vh`;
+        pO[0].current.style.transform = `translateX(calc(0px - ${DO}))`, pO[1].current.style.transform = `translateX(calc(0px + ${DO}))`, pO[2].current.style.transform = `translateY(calc(0px - ${DO}))`, pO[3].current.style.transform = `translateY(calc(0px + ${DO}))`
+      }
+      wO.current && (wO.current.style.filter = `blur(${Math.round(OO/10)}px)`)
+    }
+
+    function eO(OO) {
+      let {
+        custom: DO,
+        touch: MO,
+        watched: HO
+      } = OO;
+      const IO = (0, SO.g)("aimingOverlay", "none"),
+        uO = "1.2vh",
+        kO = "0.3vh";
+      (0, TO.useEffect)((() => {
+        ZO && !UO && jO(ZO)
+      }), []);
+      const aO = (0, TO.useRef)(null !== DO),
+        QO = (0, TO.useRef)(!1);
+      return (0, TO.useLayoutEffect)((() => {
+        var OO;
+        (UO = HO, DO) ? null === (OO = CO.current) || void 0 === OO || OO.call(CO, RO(AO())): (aO.current || HO || QO.current) && jO(AO());
+        aO.current = null !== DO, QO.current = HO
+      }), [DO, HO]), (0, TO.useLayoutEffect)((() => () => {
+        UO = !1
+      }), []), (0, PO.jsxs)(PO.Fragment, {
+        children: ["sniper" === IO && (0, PO.jsxs)("div", {
+          ref: wO,
+          className: "GunCrosshairOverlayWrapper",
+          children: [(0, PO.jsx)("div", {
+            className: "GunCrosshairOverlay"
+          }), (0, PO.jsx)("div", {
+            className: "GunCrosshairOverlayLine1"
+          }), (0, PO.jsx)("div", {
+            className: "GunCrosshairOverlayLine2"
+          }), (0, PO.jsx)("div", {
+            className: "GunCrosshairOverlayDot"
+          })]
+        }), (0, PO.jsxs)("div", {
+          className: "GunCrosshairWrapper",
+          style: {
+            opacity: "sniper" === IO ? 0 : 1
+          },
+          children: [DO && (0, PO.jsx)(gO.e, {
+            settings: DO,
+            touch: MO,
+            spreadRef: CO
+          }), !DO && (0, PO.jsxs)(PO.Fragment, {
+            children: [(0, PO.jsx)("div", {
+              className: "GunCrosshair",
+              style: {
+                width: uO,
+                height: kO,
+                top: "49.85vh",
+                left: "calc(50vw - 0.6vh)"
+              },
+              ref: pO[0]
+            }), (0, PO.jsx)("div", {
+              className: "GunCrosshair",
+              style: {
+                width: uO,
+                height: kO,
+                top: "49.85vh",
+                left: "calc(50vw - 0.6vh)"
+              },
+              ref: pO[1]
+            }), (0, PO.jsx)("div", {
+              className: "GunCrosshair",
+              style: {
+                width: kO,
+                height: uO,
+                top: "49.4vh",
+                left: "calc(50vw - 0.15vh)"
+              },
+              ref: pO[2]
+            }), (0, PO.jsx)("div", {
+              className: "GunCrosshair",
+              style: {
+                width: kO,
+                height: uO,
+                top: "49.4vh",
+                left: "calc(50vw - 0.15vh)"
+              },
+              ref: pO[3]
+            })]
+          })]
+        })]
+      })
     }
   },
-  9421: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => Kw,
-      g: () => Qw
-    });
-    var Fw = Uw(9426),
-      Dw = Uw(36),
-      uw = Uw(868),
-      jw = Uw(1555),
-      pw = Uw(2506),
-      ow = Uw(9423),
-      Lw = Uw(2441);
-    const Kw = new Set(["seat_lost", "socket_unopened", "socket_timeout_unopened"]),
-      tw = "gameServerRoute";
-    async function ew(ww) {
-      if (!ww.ok) {
-        const Pw = await ww.text().catch((() => ""));
-        return 403 === ww.status && Pw === Fw.d ? "ipv6Refused" : "other"
-      }
-      const Pw = await ww.json().catch((() => null));
-      return "object" === typeof Pw && null !== Pw && Number.isFinite(Pw.version) ? "ours" : "other"
+  42088: (OO, DO, MO) => {
+    function TO(OO, DO, MO, TO) {
+      return !(MO && !OO.aimable) && (!DO || OO.gun && "head" !== TO)
     }
-    const Qw = new class {
-      constructor(ww) {
-        this.deps = ww, this.autoRetriesLeft = 1, this.aliasFailedAt = null
-      }
-      hostFor(ww) {
-        return (0, Fw.n)(ww) && this.holdsAlias() ? (0, Fw.h)(ww) : ww
-      }
-      async afterJoinFailed(ww, Pw) {
-        let Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        if (!this.deps.enabled) return null;
-        const Dw = new URL(ww).hostname;
-        return (0, Fw.m)(Dw) ? await this.afterAliasJoinFailed(Dw, Pw, Uw) : void 0 !== Pw.gameServerUnreachable && this.checksJoinsTo(Dw) && this.settle(await this.check(Dw)) ? "reroute" : null
-      }
-      holdsAlias() {
-        return this.deps.enabled && "cloudflare" === this.heldRoute()
-      }
-      aliasFailurePending() {
-        return null !== this.aliasFailedAt
-      }
-      hasAutoRetry() {
-        return this.autoRetriesLeft > 0
-      }
-      takeAutoRetry() {
-        return !(this.autoRetriesLeft <= 0) && (this.autoRetriesLeft--, !0)
-      }
-      async waitToRetry(ww) {
-        const Pw = 1e3 + 2e3 * this.deps.random();
-        return await this.deps.sleep(Pw, ww).then((() => !0), (() => !1))
-      }
-      afterAutoRetryJoined(ww) {
-        this.deps.enabled && this.deps.Wt("game_server_route", "cf_retry_joined", ww)
-      }
-      afterAutoRetryFailed(ww) {
-        if (!this.deps.enabled) return;
-        if (null === ww) return void this.deps.Wt("game_server_route", "cf_retry_failed:matchmake", 0);
-        const {
-          joinFailure: Pw
-        } = ww;
-        void 0 === Pw ? this.deps.Wt("game_server_route", "cf_retry_failed:other", 0) : "refused" === Pw.at ? this.deps.Wt("game_server_route", "cf_retry_failed:refused", Pw.code) : this.deps.Wt("game_server_route", `cf_retry_failed:${Pw.at}`, Pw.code)
-      }
-      afterMatchmade(ww) {
-        if (!this.deps.enabled || null === this.aliasFailedAt) return;
-        const Pw = (0, Fw.m)(new URL(ww).hostname);
-        this.deps.Wt("game_server_route", Pw ? "manual_retry_cf" : "manual_retry_direct", this.deps.now() - this.aliasFailedAt), this.aliasFailedAt = null
-      }
-      async checkStalledJoin(ww, Pw, Uw) {
-        const Fw = new URL(ww).hostname;
-        if (!this.deps.enabled || !this.checksJoinsTo(Fw) || !await this.deps.seatLegs.whenSlow(Pw)) return null;
-        const Dw = this.deps.seatLegs.answered,
-          uw = await this.check(Fw);
-        return Uw() ? this.settle(uw) ? "blocked" : "reported" : "blocked" !== uw.outcome || Pw.aborted || this.deps.seatLegs.answered !== Dw ? null : (this.settle(uw), "blocked")
-      }
-      afterAliasJoinLeft(ww) {
-        this.deps.enabled && this.deps.Wt("game_server_route", "cf_join_left", ww)
-      }
-      afterJoined(ww) {
-        if (!this.deps.enabled) return;
-        this.aliasFailedAt = null;
-        const Pw = new URL(ww).hostname,
-          Uw = (0, Fw.m)(Pw);
-        if (Uw) this.deps.Wt("game_server_route", "cf_join", 0);
-        else if (!(0, Fw.n)(Pw) || this.deps.random() >= .01) return;
-        const Dw = Uw ? (0, Fw.i)(Pw) : Pw;
-        this.deps.delay(2e4).then((async () => {
-          await this.reportRtt(Dw, "direct", "direct_failed"), await this.reportRtt((0, Fw.h)(Dw), "cf", "cf_failed")
-        }))
-      }
-      async afterAliasJoinFailed(ww, Pw, Uw) {
-        var Fw;
-        let {
-          gameServerUnreachable: Dw,
-          joinFailure: uw
-        } = Pw;
-        return void 0 === uw ? null : "refused" === uw.at ? (this.deps.Wt("game_server_route", "cf_join_refused", uw.code), null) : (this.deps.Wt("game_server_route", `cf_join_failed:${uw.at}`, uw.code), null !== Uw && this.deps.Wt("game_server_route", "cf_failed_since_route", Uw), this.aliasFailedAt = this.deps.now(), void 0 === Dw ? null : "cloudflare" === (null === (Fw = this.stored()) || void 0 === Fw ? void 0 : Fw.route) && "ours" === (await this.probeHost(ww)).answer ? "cloudflare" === this.heldRoute() && Kw.has(uw.at) ? "retry" : null : (this.store({
-          route: "direct",
-          until: this.deps.now() + 36e5
-        }), null))
-      }
-      checksJoinsTo(ww) {
-        return (0, Fw.n)(ww) && "direct" !== this.heldRoute()
-      }
-      settle(ww) {
-        let {
-          outcome: Pw,
-          cfMs: Uw
-        } = ww;
-        return this.deps.Wt("game_server_route", Pw, Uw), "blocked" === Pw && (this.store({
-          route: "cloudflare",
-          until: this.deps.now() + 1728e5
-        }), !0)
-      }
-      async check(ww) {
-        const Pw = this.probeHost((0, Fw.h)(ww));
-        if ("none" !== (await this.probeHost(ww)).answer) return {
-          outcome: "direct_reachable",
-          cfMs: 0
-        };
-        const {
-          answer: Uw,
-          ms: Dw
-        } = await Pw;
-        return "ours" !== Uw && "ipv6Refused" !== Uw ? {
-          outcome: "cf_unreachable",
-          cfMs: 0
-        } : "none" !== (await this.probeHost(ww)).answer ? {
-          outcome: "direct_reachable",
-          cfMs: Dw
-        } : {
-          outcome: "ipv6Refused" === Uw ? "blocked_ipv6" : "blocked",
-          cfMs: Dw
-        }
-      }
-      async reportRtt(ww, Pw, Uw) {
-        const Fw = "ours" === (await this.probeHost(ww)).answer ? await this.probeHost(ww) : null;
-        "ours" === (null === Fw || void 0 === Fw ? void 0 : Fw.answer) ? this.deps.Wt("game_server_rtt", Pw, Fw.ms): this.deps.Wt("game_server_rtt", Uw, 0)
-      }
-      probeHost(ww) {
-        return this.deps.probe(`https://${ww}/version`, 8e3)
-      }
-      stored() {
-        return function(ww) {
-          if ("object" !== typeof ww || null === ww) return null;
-          const {
-            route: Pw,
-            until: Uw
-          } = ww;
-          return "cloudflare" !== Pw && "direct" !== Pw || "number" !== typeof Uw ? null : {
-            route: Pw,
-            until: Uw
-          }
-        }(this.deps.storage.getItem(tw))
-      }
-      heldRoute() {
-        const ww = this.stored();
-        return null !== ww && ww.until > this.deps.now() ? ww.route : null
-      }
-      store(ww) {
-        this.deps.storage.setItem(tw, ww)
-      }
-    }({
-      storage: Dw.h,
-      probe: async function(ww, Pw) {
-        const Uw = performance.now(),
-          Fw = await (0, jw.n)(ww, {
-            cache: "no-store"
-          }, Pw, (async ww => {
-            const Pw = Math.round(performance.now() - Uw);
-            return {
-              answer: await ew(ww),
-              ms: Pw
-            }
-          }));
-        return null !== Fw && void 0 !== Fw ? Fw : {
-          answer: "none",
-          ms: 0
-        }
-      },
-      Wt: Lw.z,
-      enabled: !(0, uw.isDiscordClient)(),
-      now: Date.now,
-      random: Math.random,
-      delay: ww => new Promise((Pw => {
-        setTimeout(Pw, ww)
-      })),
-      sleep: pw.d,
-      seatLegs: ow.k
+
+    function SO(OO) {
+      return Math.max(.1 * OO, 1)
+    }
+
+    function HO(OO, DO) {
+      return !OO && DO
+    }
+    MO.d(DO, {
+      b: () => HO,
+      f: () => SO,
+      g: () => TO
     })
   },
-  41747: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => ew,
-      g: () => Kw,
-      k: () => Qw,
-      n: () => tw
+  42095: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => uO,
+      f: () => IO
     });
-    var Fw = Uw(472),
-      Dw = Uw(1153),
-      uw = Uw(1240),
-      jw = Uw(36);
-    const pw = {
-        idStorageKey: "playSessionId",
-        lastActivityStorageKey: "playSessionLastActivityMs",
-        expiryMs: 3e5
+    let TO = null;
+    const SO = {
+        crosshairAccuracy: [],
+        turnDamageIndicators: [],
+        turnSoundCues: []
       },
-      ow = "playSessionGameNameWithVariation",
-      Lw = "wasMatchmakePlayer";
+      HO = {
+        crosshairAccuracy: OO => {
+          const DO = SO.crosshairAccuracy.at(-1);
+          DO ? DO.hook(OO) : TO = OO
+        },
+        turnDamageIndicators: OO => {
+          var DO;
+          null === (DO = SO.turnDamageIndicators.at(-1)) || void 0 === DO || DO.hook(OO)
+        },
+        turnSoundCues: OO => {
+          var DO;
+          null === (DO = SO.turnSoundCues.at(-1)) || void 0 === DO || DO.hook(OO)
+        }
+      };
 
-    function Kw() {
-      let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : jw.k;
-      (0, uw.e)(ww, pw)
+    function IO(OO, DO) {
+      const MO = {
+          hook: DO
+        },
+        IO = SO[OO];
+      if (IO.push(MO), "crosshairAccuracy" === OO && null !== TO) {
+        const OO = TO;
+        TO = null, HO.crosshairAccuracy(OO)
+      }
+      return () => {
+        const OO = IO.indexOf(MO); - 1 !== OO && IO.splice(OO, 1)
+      }
     }
 
-    function tw() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : jw.k).setItem(Lw, !0)
-    }
-
-    function ew() {
-      let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : jw.k;
-      return (0, uw.c)(ww, pw)
-    }
-
-    function Qw(ww) {
-      let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : jw.k;
-      const Uw = (0, uw.c)(Pw, pw),
-        Kw = function(ww) {
-          const Pw = ww.getItem(ow);
-          return "string" !== typeof Pw ? null : Pw
-        }(Pw),
-        tw = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : jw.k).getItem(Lw)
-        }(Pw);
-      let ew;
-      return ew = null !== Uw && null !== Kw && (0, uw.d)(Pw, pw) && function(ww, Pw, Uw) {
-          const Dw = (0, Fw.Wb)(ww),
-            uw = (0, Fw.Wb)(Pw),
-            jw = (0, Fw.Tb)(ww),
-            pw = (0, Fw.Tb)(Pw);
-          return !(Dw !== uw || !Uw) || Dw === uw && jw === pw
-        }(Kw, ww, tw) ? Uw : (0, Dw.d)(), (0, uw.i)(Pw, pw, ew), Pw.setItem(ow, ww),
-        function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : jw.k).removeItem(Lw)
-        }(Pw), ew
+    function uO() {
+      return HO
     }
   },
-  41738: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => dw,
-      e: () => Hw
-    });
-    var Fw = Uw(810),
-      Dw = Uw(166),
-      uw = Uw(1060),
-      jw = Uw(802),
-      pw = Uw(3994),
-      ow = Uw(472),
-      Lw = Uw(812),
-      Kw = Uw(2464),
-      tw = Uw(1651),
-      ew = Uw(6957),
-      Qw = Uw(127),
-      hw = Uw(868),
-      Ew = Uw(2360),
-      Zw = Uw(833),
-      gw = Uw(41747),
-      Ww = Uw(36),
-      nw = Uw(1235),
-      sw = Uw(2183),
-      aw = Uw(1068),
-      Aw = Uw(41358),
-      lw = Uw(1784);
-
-    function dw() {
-      var ww, Pw;
-      return [...null !== (ww = navigator.languages) && void 0 !== ww ? ww : [null !== (Pw = navigator.language) && void 0 !== Pw ? Pw : "none"], "En-Gb"]
+  12702: (OO, DO, MO) => {
+    function TO(OO, DO) {
+      return 0 === OO.length ? 0 : OO[Math.min(OO.length - 1, Math.floor(DO * OO.length))]
     }
 
-    function Hw(ww, Pw, Uw, Hw, qw) {
-      const Mw = (0, Fw.j)(Pw) ? (0, Fw.s)(Pw) : null,
-        mw = ww.isLoggedIn() && void 0 !== (0, Dw.e)(uw.o, hw.siteUsed) ? (0, aw.f)() : null,
-        {
-          review: fw
-        } = (0, lw.e)(),
-        Bw = {
-          cookies: (0, Ew.getAllCookiesForGameNameWithVariation)(Pw),
-          isMobile: (0, Qw.isMobile)(),
-          isUsingCustomGameTexturePack: null !== Mw && qw(Mw),
-          generalCookies: {
-            joinDiscord: !!Ww.h.getItem("DiscordPressed"),
-            newGo: ew.c,
-            ...(0, sw.d)(ww.getMetricsCookies()),
-            trafficCode: Hw,
-            compliance: Qw.compliance
+    function SO(OO) {
+      return OO.toFixed(1)
+    }
+    MO.d(DO, {
+      d: () => SO,
+      f: () => TO
+    })
+  },
+  38531: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => SO
+    });
+    var TO = MO(3320);
+
+    function SO(OO) {
+      return OO === (0, TO.f)().pW ? (0, TO.f)().wW : OO
+    }
+  },
+  38521: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      soundManager: () => jO,
+      soundVolumes: () => sO
+    });
+    var TO = MO(13260),
+      SO = MO(861),
+      HO = MO(7799),
+      IO = MO(13258),
+      uO = MO(38528),
+      kO = MO(38587),
+      aO = MO(38531),
+      QO = MO(398),
+      LO = MO.n(QO),
+      gO = MO(3320),
+      zO = MO(38582),
+      EO = MO(18),
+      PO = MO(13),
+      xO = MO(38538),
+      XO = MO(38543),
+      pO = MO(38551),
+      wO = MO(38559),
+      CO = MO(38565),
+      ZO = MO(38572),
+      KO = MO(38579);
+    const UO = new Set(["note"]),
+      sO = {
+        gunHeadshot: .96,
+        bulletShellBounce: .18,
+        firstPersonReload: .24,
+        thirdPersonReload: .08,
+        gunShot: .4
+      };
+    const AO = {
+      stop: () => AO,
+      fade: () => AO,
+      rate: () => AO,
+      stopsAtOnce: () => !1,
+      isAlive: () => !1,
+      getDurationMs: () => 0,
+      getVolume: () => 0,
+      getRelativeVolume: () => 0,
+      setRelativeVolume: () => AO,
+      setPannerAttr: () => AO,
+      setPosition: () => AO,
+      setMuffle: () => AO
+    };
+    class RO {
+      constructor(OO, DO) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new kO.f, this._volumeMultiplier.setMultiplierType("globalVolume", DO), this._howl = (0, uO.countDecodesAs)(new HO.Howl({
+          src: [...(0, TO.x)(OO).src],
+          pool: 15
+        }), "sound"), this._howl.once("loaderror", (() => {
+          this._loadFailed = !0
+        }))
+      }
+      play() {
+        let OO = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const DO = this._howl.play(IO.e);
+        OO && this._howl.loop(!0, DO);
+        let MO = 1;
+        (0, IO.h)(this._howl, this._volumeMultiplier.getTotalMultipliedVal(), DO);
+        const TO = {
+          stop: () => {
+            var OO;
+            return null === (OO = this.liveHowl()) || void 0 === OO || OO.stop(DO), TO
           },
-          browserInfo: {
-            ua: window.navigator.userAgent,
-            name: (0, Qw.getBrowserName)(),
-            version: (0, Qw.getBrowserVersion)(),
-            platform: navigator.platform,
-            platformType: (0, Qw.getPlatformType)(),
-            deviceType: (0, Zw.d)()
+          fade: (OO, MO, SO) => {
+            var HO;
+            return null === (HO = this.liveHowl()) || void 0 === HO || HO.fade(OO, MO, SO, DO), TO
           },
-          isLoggedIn: ww.isLoggedIn(),
-          lobbyName: Uw,
-          languages: dw(),
-          version: jw.d,
-          siteUsed: hw.siteUsed,
-          subsiteUsed: hw.subsiteUsed,
-          playSessionId: (0, gw.k)(Pw),
-          visitSessionId: (0, nw.getVisitSessionId)(),
-          clientReason: Kw.m.reason,
-          budgetBasis: (0, Aw.h)(),
-          utcOffsetMinutes: (0, pw.h)(),
-          ...null !== tw.n && {
-            diagClaim: tw.n.claimId
+          rate: OO => {
+            var MO;
+            return null === (MO = this.liveHowl()) || void 0 === MO || MO.rate(OO, DO), TO
           },
-          ...null !== mw && {
-            webGpuLoss: mw
+          stopsAtOnce: () => this._howl.playing(DO) && !this._howl._playLock,
+          isAlive: () => {
+            const OO = this._howl._soundById(DO);
+            return !this._loadFailed && !!OO && !OO._ended
           },
-          ...null !== fw && {
-            review: fw
+          getDurationMs: () => this._howl._soundById(DO) ? 1e3 * this._howl.duration(DO) / this._howl.rate(DO) : 0,
+          getVolume: () => MO * this._volumeMultiplier.getTotalMultipliedVal(),
+          getRelativeVolume: () => MO,
+          setRelativeVolume: OO => {
+            if (OO > 1) throw new Error("Volume should be <= 1");
+            MO = PO.e.get("soundOnFromAd") ? OO : 0;
+            const SO = this.liveHowl();
+            return SO && (0, IO.h)(SO, Math.min(1, MO * this._volumeMultiplier.getTotalMultipliedVal()), DO), TO
+          },
+          setPannerAttr: OO => {
+            let {
+              coneInnerAngle: MO,
+              coneOuterAngle: SO = 360,
+              coneOuterGain: HO,
+              distanceModel: IO,
+              maxDistance: uO,
+              panningModel: kO,
+              refDistance: aO,
+              rolloffFactor: QO
+            } = OO;
+            return this._setPannerAttr({
+              id: DO,
+              coneInnerAngle: MO,
+              coneOuterAngle: SO,
+              coneOuterGain: HO,
+              distanceModel: IO,
+              maxDistance: uO,
+              panningModel: kO,
+              refDistance: aO,
+              rolloffFactor: QO
+            }), TO
+          },
+          setPosition: OO => {
+            var MO;
+            return null === (MO = this.liveHowl()) || void 0 === MO || MO.pos(OO[2], OO[1], OO[0], DO), TO
+          },
+          setMuffle: OO => {
+            const MO = this.liveHowl();
+            return MO && (0, KO.e)(MO, DO, OO), TO
           }
         };
-      return null !== Mw && (0, ow.Ic)(Mw) ? (Bw.lobbyName = (0, Fw.f)(Mw, (0, Fw.q)(Pw), Uw), {
-        roomName: `classic_${Lw.g}`,
-        joinOptions: Bw
-      }) : {
-        roomName: Pw,
-        joinOptions: Bw
+        return TO
+      }
+      liveHowl() {
+        return this._unloaded ? null : this._howl
+      }
+      loaded() {
+        return "loaded" === this._howl.state()
+      }
+      unloadOnceIdle() {
+        (0, IO.k)(this._howl, (() => {
+          this._unloaded = !0
+        }))
+      }
+      setGlobalVolume(OO) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", OO), this._howl.volume(OO)
+      }
+      _setPannerAttr(OO) {
+        let {
+          id: DO,
+          coneInnerAngle: MO = 360,
+          coneOuterAngle: TO = 360,
+          coneOuterGain: SO = 0,
+          distanceModel: HO = "inverse",
+          maxDistance: IO = 1e3,
+          panningModel: uO = "HRTF",
+          refDistance: kO = zO.h,
+          rolloffFactor: aO = 1
+        } = OO;
+        const QO = this.liveHowl();
+        if (null === QO) return;
+        QO.pannerAttr({
+          coneOuterAngle: TO
+        }, DO);
+        const LO = {
+          coneInnerAngle: MO,
+          coneOuterAngle: TO,
+          coneOuterGain: SO,
+          distanceModel: HO,
+          maxDistance: IO,
+          panningModel: uO,
+          refDistance: kO,
+          rolloffFactor: aO
+        };
+        QO.pannerAttr(LO, DO)
+      }
+    }
+    const jO = new class {
+      constructor() {
+        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new xO.d, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, EO.k.subscribe("appManagerUpdated|soundVolume", (OO => {
+          const DO = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
+          for (const MO of DO) MO.setGlobalVolume(OO)
+        }))
+      }
+      play(OO, DO) {
+        var MO;
+        let HO, IO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (MO = (0, gO.f)()) || void 0 === MO ? void 0 : MO.wW,
+          uO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : zO.e,
+          kO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : zO.h,
+          QO = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        var EO;
+        (0, gO.f)() ? HO = !!Array.isArray(IO) || (0, aO.e)(IO) !== (null === (EO = (0, gO.f)()) || void 0 === EO ? void 0 : EO.wW): HO = !1;
+        const PO = (0, TO.o)(OO),
+          XO = this.loadSound(HO ? this.spatialSounds : this.stereoSounds, OO);
+        if (!HO) {
+          const OO = XO.play(QO);
+          return OO.setRelativeVolume(DO), OO
+        }
+        const pO = (0, gO.f)(),
+          wO = Array.isArray(IO) ? IO : pO.pU.gC(IO),
+          CO = pO.pU.gC(pO.wW);
+        if (!wO || LO().sqrDist(wO, CO) > uO * uO) return AO;
+        let KO;
+        if (!QO) {
+          if (!this.spatialVoices.admit({
+              group: UO.has(PO) ? null : (0, xO.j)(OO),
+              loudness: (0, xO.g)(DO, LO().KQ(wO, CO), kO),
+              startMs: performance.now(),
+              getDurationMs: () => {
+                var OO, DO;
+                return null !== (OO = null === (DO = KO) || void 0 === DO ? void 0 : DO.getDurationMs()) && void 0 !== OO ? OO : 0
+              },
+              isAlive: () => {
+                var OO, DO;
+                return null !== (OO = null === (DO = KO) || void 0 === DO ? void 0 : DO.isAlive()) && void 0 !== OO && OO
+              },
+              canStop: () => {
+                var OO, DO;
+                return null !== (OO = null === (DO = KO) || void 0 === DO ? void 0 : DO.stopsAtOnce()) && void 0 !== OO && OO
+              },
+              stop: () => {
+                var OO;
+                null === (OO = KO) || void 0 === OO || OO.stop()
+              }
+            })) return AO
+        }
+        return KO = XO.play(QO), KO.setRelativeVolume(DO), KO.setPannerAttr({
+          refDistance: kO
+        }), KO.setPosition([wO[0], wO[1] + SO.g.mg * SO.g.playerEyeToHeightRatio, wO[2]]), !QO && (0, ZO.j)() && (0, ZO.f)(PO, OO, wO[0] - CO[0], wO[2] - CO[2]), KO
+      }
+      preload(OO) {
+        const DO = (0, TO.u)(OO) ? [OO] : (0, TO.B)(OO);
+        if (0 === DO.length) throw new Error(`Invalid sound name ${OO} (no sound has it or starts with it)`);
+        for (const MO of DO) this.loadSound(this.stereoSounds, MO)
+      }
+      preloadAtIdle(OO) {
+        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : wO.b;
+        const MO = OO.filter((OO => !this.idlePreloads.has(OO)));
+        for (const SO of MO) this.idlePreloads.add(SO);
+        const TO = this.idlePreloadGeneration;
+        (0, pO.e)(MO, {
+          ...DO,
+          WO: () => TO !== this.idlePreloadGeneration,
+          fetchFile: OO => {
+            this.idlePreloads.delete(OO);
+            try {
+              return this.preload(OO), Promise.resolve()
+            } catch (DO) {
+              return Promise.reject(DO)
+            }
+          }
+        })
+      }
+      loadSound(OO, DO) {
+        const MO = OO[DO];
+        if (MO) return MO;
+        const SO = this.makeSound(OO, DO);
+        for (const IO of null !== (HO = (0, TO.v)(DO)) && void 0 !== HO ? HO : []) {
+          var HO;
+          OO[IO] || this.makeSound(OO, IO)
+        }
+        return SO
+      }
+      makeSound(OO, DO) {
+        (0, wO.e)(DO);
+        const MO = new RO(DO, PO.e.get("soundVolume"));
+        return OO[DO] = MO, MO
+      }
+      freeSoundsAfterGame() {
+        (0, CO.b)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+      }
+      freeSounds() {
+        for (const OO of [this.stereoSounds, this.spatialSounds])
+          for (const [DO, MO] of Object.entries(OO)) !XO.c.has((0, TO.o)(DO)) && MO.loaded() && (MO.unloadOnceIdle(), delete OO[DO])
       }
     }
   },
-  41769: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => Dw
-    });
-    var Fw = Uw(1647);
+  42206: (OO, DO, MO) => {
+    function TO(OO, DO) {
+      var MO, TO, SO, HO, IO, uO, kO, aO;
+      return OO.name === DO.name && ((null === (MO = OO.attributes) || void 0 === MO || null === (TO = MO.customAttributes) || void 0 === TO ? void 0 : TO.stackKey) === (null === (SO = DO.attributes) || void 0 === SO || null === (HO = SO.customAttributes) || void 0 === HO ? void 0 : HO.stackKey) && (!0 !== (null === (IO = OO.attributes) || void 0 === IO || null === (uO = IO.customAttributes) || void 0 === uO ? void 0 : uO.unstackable) && !0 !== (null === (kO = DO.attributes) || void 0 === kO || null === (aO = kO.customAttributes) || void 0 === aO ? void 0 : aO.unstackable)))
+    }
+    MO.d(DO, {
+      b: () => TO
+    })
+  },
+  42369: (OO, DO, MO) => {
+    function TO(OO) {
+      return OO.includes("Leaf Bed")
+    }
 
-    function Dw(ww) {
-      const Pw = Math.round(performance.now());
-      if ("finish" === ww.step) {
-        const {
-          tookMs: Uw,
-          ...Dw
-        } = ww;
-        (0, Fw.logClientMeasurement)("wasm_load_ahead", {
-          ms: Pw,
-          took: Math.round(Uw)
-        }, Dw)
-      } else(0, Fw.logClientMeasurement)("wasm_load_ahead", {
-        ms: Pw
-      }, ww)
+    function SO(OO) {
+      return / Bed(?: Head)?(?:\||$)/.test(OO) && !TO(OO)
+    }
+
+    function HO(OO) {
+      return OO.includes(" Strongbed")
+    }
+
+    function IO(OO) {
+      return TO(OO) || SO(OO) || HO(OO)
+    }
+    MO.d(DO, {
+      b: () => IO,
+      d: () => TO,
+      e: () => HO,
+      i: () => SO
+    })
+  },
+  42365: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => uO
+    });
+    var TO = MO(42369),
+      SO = MO(9579);
+    let HO = null;
+
+    function IO() {
+      if (null !== HO) return HO;
+      const OO = [],
+        DO = [],
+        MO = [],
+        IO = [];
+      for (const HO of Object.keys(SO.m))(0, TO.d)(HO) ? OO.push(HO) : (0, TO.i)(HO) && DO.push(HO), (0, TO.e)(HO) && MO.push(HO), (HO.includes(" Bed Head") || HO.includes(" Strongbed Head")) && IO.push(HO);
+      return HO = {
+        leafBeds: OO,
+        woolBeds: DO,
+        strongBeds: MO,
+        beds: [...OO, ...DO, ...MO],
+        bedHeads: IO
+      }, HO
+    }
+    const uO = {
+      get leafBeds() {
+        return IO().leafBeds
+      },
+      get woolBeds() {
+        return IO().woolBeds
+      },
+      get strongBeds() {
+        return IO().strongBeds
+      },
+      get beds() {
+        return IO().beds
+      },
+      get bedHeads() {
+        return IO().bedHeads
+      },
+      blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  9426: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => ow,
-      h: () => Dw,
-      i: () => uw,
-      m: () => jw,
-      n: () => pw
+  9426: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => IO,
+      h: () => SO,
+      i: () => kO,
+      j: () => HO,
+      m: () => aO,
+      q: () => TO,
+      s: () => uO
     });
-    const Fw = "cf-";
-
-    function Dw(ww) {
-      return `${Fw}${ww}`
-    }
-
-    function uw(ww) {
-      return ww.slice(Fw.length)
-    }
-
-    function jw(ww) {
-      return ww.startsWith(Dw("game-server-"))
-    }
-
-    function pw(ww) {
-      return /^game-server-[a-z0-9-]+\.bloxd\.io$/i.test(ww)
-    }
-    const ow = "ipv6_unsupported"
-  },
-  41760: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => Dw
-    });
-    var Fw = Uw(157);
-
-    function Dw(ww) {
-      var Pw, Uw;
-      return null !== (Pw = null === (Uw = (0, Fw.l)(ww)) || void 0 === Uw ? void 0 : Uw.defaultListedVariation) && void 0 !== Pw ? Pw : ww
-    }
+    let TO = function(OO) {
+        return OO[OO.DEFAULT = 0] = "DEFAULT", OO[OO.BOAT = 1] = "BOAT", OO[OO.GLIDER = 2] = "GLIDER", OO[OO.BALLOON = 3] = "BALLOON", OO[OO.SLEEPING = 4] = "SLEEPING", OO[OO.RIDING_MOB = 5] = "RIDING_MOB", OO[OO.CAR = 6] = "CAR", OO[OO.HOVERCRAFT = 7] = "HOVERCRAFT", OO
+      }({}),
+      SO = function(OO) {
+        return OO[OO.WOOD = 0] = "WOOD", OO[OO.OBSIDIAN = 1] = "OBSIDIAN", OO[OO.SPEED = 2] = "SPEED", OO
+      }({}),
+      HO = function(OO) {
+        return OO[OO.WOOD = 0] = "WOOD", OO[OO.IRON = 1] = "IRON", OO[OO.GOLD = 2] = "GOLD", OO[OO.DIAMOND = 3] = "DIAMOND", OO
+      }({}),
+      IO = function(OO) {
+        return OO[OO.YELLOW = 0] = "YELLOW", OO[OO.WHITE = 1] = "WHITE", OO[OO.RED = 2] = "RED", OO[OO.PURPLE = 3] = "PURPLE", OO[OO.PINK = 4] = "PINK", OO[OO.ORANGE = 5] = "ORANGE", OO[OO.MAGENTA = 6] = "MAGENTA", OO[OO.LIME = 7] = "LIME", OO[OO.LIGHT_GRAY = 8] = "LIGHT_GRAY", OO[OO.LIGHT_BLUE = 9] = "LIGHT_BLUE", OO[OO.GREEN = 10] = "GREEN", OO[OO.GRAY = 11] = "GRAY", OO[OO.CYAN = 12] = "CYAN", OO[OO.BROWN = 13] = "BROWN", OO[OO.BLUE = 14] = "BLUE", OO[OO.BLACK = 15] = "BLACK", OO
+      }({}),
+      uO = function(OO) {
+        return OO[OO.ROTATION_1 = 0] = "ROTATION_1", OO[OO.ROTATION_2 = 1] = "ROTATION_2", OO[OO.ROTATION_3 = 2] = "ROTATION_3", OO[OO.ROTATION_4 = 3] = "ROTATION_4", OO
+      }({}),
+      kO = function(OO) {
+        return OO[OO.KART = 0] = "KART", OO[OO.OFF_ROADER = 1] = "OFF_ROADER", OO[OO.CAR = 2] = "CAR", OO[OO.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", OO[OO.ARMORED_CAR = 4] = "ARMORED_CAR", OO[OO.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", OO[OO.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", OO[OO.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", OO
+      }({});
+    TO.DEFAULT, TO.BOAT, SO.SPEED, TO.GLIDER, HO.DIAMOND, TO.BALLOON, IO.BLACK, TO.SLEEPING, uO.ROTATION_4, TO.RIDING_MOB, TO.CAR, kO.MOONSTONE_MINING_DRILL, TO.HOVERCRAFT;
+    let aO = function(OO) {
+      return OO[OO.NORMAL = 0] = "NORMAL", OO[OO.GLIDING = 1] = "GLIDING", OO[OO.FLOATING = 2] = "FLOATING", OO
+    }({})
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

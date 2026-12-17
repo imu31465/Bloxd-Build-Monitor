@@ -1,265 +1,265 @@
 export const id = 48;
-export const ids = [48, 268, 272];
+export const ids = [48, 272, 276];
 export const modules = {
-  38027: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => gw,
-      f: () => Qw
+  38485: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => XO,
+      g: () => zO
     });
-    var Fw = Uw(76),
-      Dw = Uw(1390),
-      uw = Uw.n(Dw),
-      jw = Uw(38034),
-      pw = Uw(4498),
-      ow = Uw(38029),
-      Lw = Uw(1853),
-      Kw = Uw(3264),
-      tw = Uw(1428);
-    const ew = new Map;
+    var TO = MO(63),
+      SO = MO(1348),
+      HO = MO.n(SO),
+      IO = MO(38497),
+      uO = MO(4406),
+      kO = MO(38490),
+      aO = MO(1844),
+      QO = MO(3223),
+      LO = MO(1386);
+    const gO = new Map;
 
-    function Qw(ww) {
-      return (0, ow.g)(ww).then((Pw => {
-        if (null !== Pw) {
-          ew.set(ww, Pw);
-          for (const ww of Object.values(Pw))(0, Kw.j)(ww)
+    function zO(OO) {
+      return (0, kO.f)(OO).then((DO => {
+        if (null !== DO) {
+          gO.set(OO, DO);
+          for (const OO of Object.values(DO))(0, QO.g)(OO)
         }
       }))
     }
-    const hw = 128;
-    let Ew = 0;
+    const EO = 128;
+    let PO = 0;
 
-    function Zw(ww) {
+    function xO(OO) {
       let {
-        src: Pw,
-        silhouette: Uw
-      } = ww;
-      const [Dw] = (0, Fw.useState)((() => Ew++)), [uw, jw] = (0, Fw.useState)(!1);
-      if (uw) return null;
-      const pw = `AchievementArtOutline${Dw}${Uw?"Silhouette":""}`;
-      return (0, tw.jsxs)("svg", {
+        src: DO,
+        silhouette: MO
+      } = OO;
+      const [SO] = (0, TO.useState)((() => PO++)), [HO, IO] = (0, TO.useState)(!1);
+      if (HO) return null;
+      const uO = `AchievementArtOutline${SO}${MO?"Silhouette":""}`;
+      return (0, LO.jsxs)("svg", {
         className: "AchievementIconArt",
         viewBox: "-8 -8 144 144",
-        children: [(0, tw.jsxs)("filter", {
-          id: pw,
+        children: [(0, LO.jsxs)("filter", {
+          id: uO,
           colorInterpolationFilters: "sRGB",
-          children: [(0, tw.jsx)("feComponentTransfer", {
-            in: Uw ? "SourceAlpha" : "SourceGraphic",
+          children: [(0, LO.jsx)("feComponentTransfer", {
+            in: MO ? "SourceAlpha" : "SourceGraphic",
             result: "art",
-            children: (0, tw.jsx)("feFuncA", {
+            children: (0, LO.jsx)("feFuncA", {
               type: "table",
               tableValues: "0 1 1 1"
             })
-          }), (0, tw.jsx)("feMorphology", {
+          }), (0, LO.jsx)("feMorphology", {
             in: "SourceAlpha",
             operator: "dilate",
             radius: 8,
             result: "outline"
-          }), Uw ? (0, tw.jsxs)(tw.Fragment, {
-            children: [(0, tw.jsx)("feComposite", {
+          }), MO ? (0, LO.jsxs)(LO.Fragment, {
+            children: [(0, LO.jsx)("feComposite", {
               in: "outline",
               in2: "art",
               operator: "out",
               result: "ring"
-            }), (0, tw.jsx)("feComponentTransfer", {
+            }), (0, LO.jsx)("feComponentTransfer", {
               in: "art",
-              children: (0, tw.jsx)("feFuncA", {
+              children: (0, LO.jsx)("feFuncA", {
                 type: "linear",
                 slope: .55
               })
-            }), (0, tw.jsx)("feComposite", {
+            }), (0, LO.jsx)("feComposite", {
               in2: "ring",
               operator: "over"
             })]
-          }) : (0, tw.jsx)("feComposite", {
+          }) : (0, LO.jsx)("feComposite", {
             in: "art",
             in2: "outline",
             operator: "over"
           })]
-        }, pw), (0, tw.jsx)("image", {
-          href: Pw,
-          width: hw,
-          height: hw,
-          filter: `url(#${pw})`,
+        }, uO), (0, LO.jsx)("image", {
+          href: DO,
+          width: EO,
+          height: EO,
+          filter: `url(#${uO})`,
           onError: () => {
-            jw(!0)
+            IO(!0)
           }
         })]
       })
     }
-    const gw = (0, Fw.memo)((function(ww) {
+    const XO = (0, TO.memo)((function(OO) {
       let {
-        scope: Pw,
-        id: Uw,
-        locked: Dw,
-        hidden: Kw = !1,
-        lockBadge: Qw = !0,
-        className: hw
-      } = ww;
-      const Ew = function(ww) {
-          var Pw;
-          const [Uw, Dw] = (0, Fw.useState)(null);
-          return (0, Fw.useEffect)((() => {
-            if (null === ww || ew.has(ww) || !(0, ow.c)(ww)) return;
-            let Pw = !0;
-            return (0, ow.g)(ww).then((Uw => {
-              null !== Uw && (ew.set(ww, Uw), Pw && Dw({
-                scope: ww,
-                art: Uw
+        scope: DO,
+        id: MO,
+        locked: SO,
+        hidden: QO = !1,
+        lockBadge: zO = !0,
+        className: EO
+      } = OO;
+      const PO = function(OO) {
+          var DO;
+          const [MO, SO] = (0, TO.useState)(null);
+          return (0, TO.useEffect)((() => {
+            if (null === OO || gO.has(OO) || !(0, kO.b)(OO)) return;
+            let DO = !0;
+            return (0, kO.f)(OO).then((MO => {
+              null !== MO && (gO.set(OO, MO), DO && SO({
+                scope: OO,
+                art: MO
               }))
             })), () => {
-              Pw = !1
+              DO = !1
             }
-          }), [ww]), null === ww ? null : (null === Uw || void 0 === Uw ? void 0 : Uw.scope) === ww ? Uw.art : null !== (Pw = ew.get(ww)) && void 0 !== Pw ? Pw : null
-        }(Kw ? null : Pw),
-        gw = Ew && Object.hasOwn(Ew, Uw) ? Ew[Uw] : null,
-        Ww = Kw ? null : function(ww, Pw) {
-          var Uw, Fw;
-          return null !== (Uw = null === (Fw = jw.f.getDefinition((0, pw.f)(ww, Pw))) || void 0 === Fw ? void 0 : Fw.category) && void 0 !== Uw ? Uw : null
-        }(Pw, Uw);
-      return (0, tw.jsxs)("span", {
-        className: uw()("AchievementIcon", Ww && `AchievementTile-${Ww}`, hw, {
-          AchievementIconLocked: Dw
+          }), [OO]), null === OO ? null : (null === MO || void 0 === MO ? void 0 : MO.scope) === OO ? MO.art : null !== (DO = gO.get(OO)) && void 0 !== DO ? DO : null
+        }(QO ? null : DO),
+        XO = PO && Object.hasOwn(PO, MO) ? PO[MO] : null,
+        pO = QO ? null : function(OO, DO) {
+          var MO, TO;
+          return null !== (MO = null === (TO = IO.d.getDefinition((0, uO.g)(OO, DO))) || void 0 === TO ? void 0 : TO.category) && void 0 !== MO ? MO : null
+        }(DO, MO);
+      return (0, LO.jsxs)("span", {
+        className: HO()("AchievementIcon", pO && `AchievementTile-${pO}`, EO, {
+          AchievementIconLocked: SO
         }),
         "aria-hidden": "true",
-        children: [(0, tw.jsxs)("span", {
+        children: [(0, LO.jsxs)("span", {
           className: "AchievementIconFace",
-          children: [Kw && (0, tw.jsx)("span", {
+          children: [QO && (0, LO.jsx)("span", {
             className: "AchievementIconSecretMark",
             children: "?"
-          }), null !== gw && (0, tw.jsx)(Zw, {
-            src: gw,
-            silhouette: Dw
-          }, gw)]
-        }), Dw && Qw && (0, tw.jsx)("span", {
+          }), null !== XO && (0, LO.jsx)(xO, {
+            src: XO,
+            silhouette: SO
+          }, XO)]
+        }), SO && zO && (0, LO.jsx)("span", {
           className: "AchievementIconLockBadge",
-          children: (0, tw.jsx)(Lw.b, {
+          children: (0, LO.jsx)(aO.b, {
             name: "lock"
           })
         })]
       })
     }))
   },
-  38029: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => uw,
-      g: () => jw
+  38490: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => HO,
+      f: () => IO
     });
-    var Fw = Uw(4506);
-    const Dw = new Map([
-      [Fw.cb, () => Uw.e(354).then((() => Uw(44105))).then((ww => ww.default))]
+    var TO = MO(4412);
+    const SO = new Map([
+      [TO.ab, () => MO.e(356).then((() => MO(44318))).then((OO => OO.default))]
     ]);
 
-    function uw(ww) {
-      return Dw.has(ww)
+    function HO(OO) {
+      return SO.has(OO)
     }
-    async function jw(ww) {
-      const Pw = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Dw).get(ww);
-      return Pw ? Pw().catch((Pw => (console.error(`Failed to load achievement art for ${ww}`, Pw), null))) : null
+    async function IO(OO) {
+      const DO = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : SO).get(OO);
+      return DO ? DO().catch((DO => (console.error(`Failed to load achievement art for ${OO}`, DO), null))) : null
     }
   },
-  38059: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      showInterestPopup: () => Lw
+  38511: (OO, DO, MO) => {
+    MO.d(DO, {
+      showInterestPopup: () => aO
     });
-    Uw(7089);
-    var Fw = Uw(76),
-      Dw = Uw(1813),
-      uw = Uw(4564),
-      jw = Uw(7095),
-      pw = Uw(6695),
-      ow = Uw(1428);
+    MO(7086);
+    var TO = MO(63),
+      SO = MO(1804),
+      HO = MO(4464),
+      IO = MO(7094),
+      uO = MO(6714),
+      kO = MO(1386);
 
-    function Lw() {
-      var ww;
-      const Pw = {
+    function aO() {
+      var OO;
+      const DO = {
         saved: !1
       };
-      return Dw.NotificationProvider.showCustomPopup({
-        body: ww => (0, ow.jsx)(Kw, {
-          onSave: Uw => {
-            Pw.saved = !0, (0, pw.q)(Uw), ww()
+      return SO.NotificationProvider.showCustomPopup({
+        body: OO => (0, kO.jsx)(QO, {
+          onSave: MO => {
+            DO.saved = !0, (0, uO.m)(MO), OO()
           },
-          onSkip: ww
+          onSkip: OO
         }),
         middleScreenPopupClassName: "InterestPopup",
-        disableExitButton: !0 !== (null === (ww = (0, uw.k)()) || void 0 === ww ? void 0 : ww.pickerCloseButton),
+        disableExitButton: !0 !== (null === (OO = (0, HO.n)()) || void 0 === OO ? void 0 : OO.pickerCloseButton),
         ignoreBackgroundPress: !0,
         onClose: () => {
-          Pw.saved || (0, pw.t)("popup")
+          DO.saved || (0, uO.q)("popup")
         }
       })
     }
 
-    function Kw(ww) {
+    function QO(OO) {
       let {
-        onSave: Pw,
-        onSkip: Uw
-      } = ww;
-      return (0, Fw.useEffect)((() => {
-        (0, pw.m)()
-      }), []), (0, ow.jsx)(jw.b, {
-        onSave: Pw,
-        onSkip: Uw,
+        onSave: DO,
+        onSkip: MO
+      } = OO;
+      return (0, TO.useEffect)((() => {
+        (0, uO.l)()
+      }), []), (0, kO.jsx)(IO.b, {
+        onSave: DO,
+        onSkip: MO,
         padDefaultFocus: !0
       })
     }
   },
-  38022: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => Lw
+  38480: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => aO
     });
-    var Fw = Uw(1527),
-      Dw = Uw(1853),
-      uw = Uw(5350),
-      jw = Uw(5565),
-      pw = Uw(5480),
-      ow = Uw(1428);
+    var TO = MO(1489),
+      SO = MO(1844),
+      HO = MO(5293),
+      IO = MO(5512),
+      uO = MO(5438),
+      kO = MO(1386);
 
-    function Lw(ww) {
+    function aO(OO) {
       let {
-        children: Pw
-      } = ww;
+        children: DO
+      } = OO;
       const {
-        t: Uw
-      } = (0, Fw.F)();
-      return (0, ow.jsxs)(jw.c, {
+        t: MO
+      } = (0, TO.E)();
+      return (0, kO.jsxs)(IO.b, {
         className: "SocialMenuBox SocialMenuParty",
-        children: [(0, ow.jsx)(pw.e, {
-          label: (0, ow.jsxs)(ow.Fragment, {
-            children: [(0, ow.jsx)(Dw.b, {
+        children: [(0, kO.jsx)(uO.d, {
+          label: (0, kO.jsxs)(kO.Fragment, {
+            children: [(0, kO.jsx)(SO.b, {
               name: "user-group"
-            }), " ", Uw("socialBar:party")]
+            }), " ", MO("socialBar:party")]
           })
-        }), (0, ow.jsx)(uw.e, {}), Pw]
+        }), (0, kO.jsx)(HO.d, {}), DO]
       })
     }
   },
-  38053: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => Ew,
-      f: () => gw,
-      j: () => Zw,
-      l: () => nw,
-      o: () => Ww,
-      p: () => sw
+  13100: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => PO,
+      h: () => XO,
+      l: () => xO,
+      p: () => wO,
+      t: () => pO,
+      x: () => CO
     });
-    var Fw = Uw(810),
-      Dw = Uw(448),
-      uw = Uw(425),
-      jw = Uw(38056),
-      pw = Uw(472);
-    const ow = {
-      skyblock: [jw.c]
+    var TO = MO(685),
+      SO = MO(372),
+      HO = MO(355),
+      IO = MO(13104),
+      uO = MO(390);
+    const kO = {
+      skyblock: [IO.b]
     };
-    var Lw = Uw(797),
-      Kw = Uw(157),
-      tw = Uw(5130),
-      ew = Uw(36),
-      Qw = Uw(2360),
-      hw = Uw(3111);
-    const Ew = {
+    var aO = MO(675),
+      QO = MO(111),
+      LO = MO(5038),
+      gO = MO(27),
+      zO = MO(2341),
+      EO = MO(3073);
+    const PO = {
       listedVariations: null,
-      backgroundImage: tw.q,
+      backgroundImage: LO.q,
       badges: [],
       category: null,
       title: null,
@@ -275,113 +275,157 @@ export const modules = {
       countdownInformation: null
     };
 
-    function Zw(ww, Pw, Uw) {
-      var Fw, Dw;
-      const uw = Kw.b[ww];
-      return (0, Lw.C)(uw) ? null : {
-        listedVariations: nw(ww),
-        backgroundImage: (0, tw.m)(ww, (0, tw.d)(uw)),
-        badges: (0, Qw.filterBadges)(uw.badges),
-        category: uw.type,
-        title: Uw(uw.title),
-        variationTitle: uw.variationTitle ? Uw(uw.variationTitle) : null,
-        description: Uw(uw.description),
+    function xO(OO, DO, MO) {
+      var TO, SO;
+      const HO = QO.c[OO];
+      return (0, aO.B)(HO) ? null : {
+        listedVariations: wO(OO),
+        backgroundImage: (0, LO.l)(OO, (0, LO.d)(HO)),
+        badges: (0, zO.filterBadges)(HO.badges),
+        category: HO.type,
+        title: MO(HO.title),
+        variationTitle: HO.variationTitle ? MO(HO.variationTitle) : null,
+        description: MO(HO.description),
         ownerSocialPreviewWithoutLocation: null,
-        ccu: null !== Pw ? null !== (Fw = Pw[ww]) && void 0 !== Fw ? Fw : 0 : null,
+        ccu: null !== DO ? null !== (TO = DO[OO]) && void 0 !== TO ? TO : 0 : null,
         favourites: null,
         isFavourite: null,
-        useRejoinLastLobbyButton: uw.useRejoinLastLobbyButton,
-        showWorldsInsteadOfCustomLobbies: uw.showWorldsInsteadOfCustomLobbies,
-        canCreateCustomLobbies: null === (Dw = uw.canCreateCustomLobbies) || void 0 === Dw || Dw,
-        countdownInformation: (0, hw.l)(ww)
+        useRejoinLastLobbyButton: HO.useRejoinLastLobbyButton,
+        showWorldsInsteadOfCustomLobbies: HO.showWorldsInsteadOfCustomLobbies,
+        canCreateCustomLobbies: null === (SO = HO.canCreateCustomLobbies) || void 0 === SO || SO,
+        countdownInformation: (0, EO.k)(OO)
       }
     }
 
-    function gw(ww, Pw) {
-      const Uw = Kw.h[ww.schematicId];
+    function XO(OO, DO) {
+      const MO = QO.g[OO.schematicId];
       return {
         listedVariations: [],
-        backgroundImage: (0, tw.h)(ww, "large"),
+        backgroundImage: (0, LO.f)(OO, "large"),
         badges: [],
-        category: ww.gameCategory,
-        title: void 0 !== (null === Uw || void 0 === Uw ? void 0 : Uw.title) ? Pw(Uw.title) : ww.name,
+        category: OO.gameCategory,
+        title: void 0 !== (null === MO || void 0 === MO ? void 0 : MO.title) ? DO(MO.title) : OO.name,
         variationTitle: null,
-        description: void 0 !== (null === Uw || void 0 === Uw ? void 0 : Uw.description) ? Pw(Uw.description) : ww.description,
-        ownerSocialPreviewWithoutLocation: "owner" in ww ? ww.owner : null,
-        ccu: ww.ccu,
-        favourites: ww.favourites,
+        description: void 0 !== (null === MO || void 0 === MO ? void 0 : MO.description) ? DO(MO.description) : OO.description,
+        ownerSocialPreviewWithoutLocation: "owner" in OO ? OO.owner : null,
+        ccu: OO.ccu,
+        favourites: OO.favourites,
         isFavourite: null,
-        useRejoinLastLobbyButton: "persistWorld" in ww ? ww.persistWorld : null,
+        useRejoinLastLobbyButton: "persistWorld" in OO ? OO.persistWorld : null,
         showWorldsInsteadOfCustomLobbies: !1,
         canCreateCustomLobbies: !0,
         countdownInformation: null
       }
     }
 
-    function Ww(ww, Pw, Uw, uw) {
-      var jw;
-      const pw = ww => {
-          const Uw = (0, Fw.s)(ww),
-            Dw = Pw.find((Pw => "custom" === Pw.type ? Pw.schematicId === Uw : Pw.gameNameWithVariation === ww));
-          return Dw ? [...Dw.recentLobbies] : []
+    function pO(OO, DO, MO, HO) {
+      var IO;
+      const uO = OO => {
+          const MO = (0, TO.w)(OO),
+            SO = DO.find((DO => "custom" === DO.type ? DO.schematicId === MO : DO.gameNameWithVariation === OO));
+          return SO ? [...SO.recentLobbies] : []
         },
-        ow = (0, Qw.getRecentGameNameWithVariationLobbiesKey)(ww),
-        Lw = null !== (jw = ew.h.getItem(ow)) && void 0 !== jw ? jw : [],
-        Kw = [...pw(ww), ...Lw],
-        tw = [];
-      for (const Fw of Kw)(0, Dw.I)(Fw) && !tw.includes(Fw) && tw.push(Fw);
-      let hw = Kw;
-      if (Uw) {
-        const ww = pw("classic_worlds"),
-          Pw = Kw.filter((Pw => !ww.includes(Pw)));
-        hw = [...ww, ...Pw]
+        kO = (0, zO.getRecentGameNameWithVariationLobbiesKey)(OO),
+        aO = null !== (IO = gO.g.getItem(kO)) && void 0 !== IO ? IO : [],
+        QO = [...uO(OO), ...aO],
+        LO = [];
+      for (const TO of QO)(0, SO.H)(TO) && !LO.includes(TO) && LO.push(TO);
+      let EO = QO;
+      if (MO) {
+        const OO = uO("classic_worlds"),
+          DO = QO.filter((DO => !OO.includes(DO)));
+        EO = [...OO, ...DO]
       }
-      const Ew = [],
-        Zw = !1 === uw ? [] : hw;
-      for (const Fw of Zw)(0, Dw.I)(Fw) || Ew.includes(Fw) || Ew.push(Fw);
+      const PO = [],
+        xO = !1 === HO ? [] : EO;
+      for (const TO of xO)(0, SO.H)(TO) || PO.includes(TO) || PO.push(TO);
       return {
-        recentlyPlayedPublicLobbies: tw,
-        recentlyPlayedCustomLobbies: Ew
+        recentlyPlayedPublicLobbies: LO,
+        recentlyPlayedCustomLobbies: PO
       }
     }
 
-    function nw(ww) {
-      var Pw, Uw, Fw;
-      return null !== (Pw = null !== (Uw = (0, uw.j)() ? function(ww) {
-        for (const [Pw, Uw] of Object.entries(ow)) {
-          const Fw = [Pw, ...Uw.map((ww => (0, pw.Vb)(Pw, ww)))];
-          if (Fw.includes(ww)) return Fw
+    function wO(OO) {
+      var DO, MO, TO;
+      return null !== (DO = null !== (MO = (0, HO.l)() ? function(OO) {
+        for (const [DO, MO] of Object.entries(kO)) {
+          const TO = [DO, ...MO.map((OO => (0, uO.Ub)(DO, OO)))];
+          if (TO.includes(OO)) return TO
         }
         return null
-      }(ww) : null) && void 0 !== Uw ? Uw : null === (Fw = Kw.b[ww]) || void 0 === Fw ? void 0 : Fw.listedVariations) && void 0 !== Pw ? Pw : null
+      }(OO) : null) && void 0 !== MO ? MO : null === (TO = QO.c[OO]) || void 0 === TO ? void 0 : TO.listedVariations) && void 0 !== DO ? DO : null
     }
 
-    function sw(ww) {
-      var Pw, Uw;
-      const Fw = nw(ww);
-      if (!Fw || 0 === Fw.length || Fw.includes(ww)) return ww;
-      const Dw = ew.h.getItem((0, hw.p)(ww));
-      return Dw && Fw.includes(Dw) ? Dw : null !== (Pw = null === (Uw = Kw.b[ww]) || void 0 === Uw ? void 0 : Uw.defaultListedVariation) && void 0 !== Pw ? Pw : Fw[0]
+    function CO(OO) {
+      var DO, MO;
+      const TO = wO(OO);
+      if (!TO || 0 === TO.length || TO.includes(OO)) return OO;
+      const SO = gO.g.getItem((0, EO.o)(OO));
+      return SO && TO.includes(SO) ? SO : null !== (DO = null === (MO = QO.c[OO]) || void 0 === MO ? void 0 : MO.defaultListedVariation) && void 0 !== DO ? DO : TO[0]
     }
   },
-  38011: (ww, Pw, Uw) => {
-    Uw.r(Pw), Uw.d(Pw, {
-      default: () => mD,
-      shippedHomeDesignId: () => fD
+  38469: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => aO
     });
-    var Fw = Uw(1390),
-      Dw = Uw.n(Fw),
-      uw = Uw(76),
-      jw = Uw(2030),
-      pw = Uw(18),
-      ow = Uw(1392),
-      Lw = Uw(1401),
-      Kw = Uw(5638),
-      tw = Uw(1434),
-      ew = Uw(1448),
-      Qw = Uw(1182);
-    const hw = 16,
-      Ew = {
+    var TO = MO(63),
+      SO = MO(13),
+      HO = MO(1489),
+      IO = MO(4951),
+      uO = MO(4464),
+      kO = MO(1386);
+
+    function aO(OO) {
+      var DO, MO;
+      let {
+        page: TO
+      } = OO;
+      const {
+        t: IO
+      } = (0, HO.E)(), {
+        gameState: aO
+      } = (0, SO.n)(["gameState"]), LO = null === (DO = (0, uO.n)()) || void 0 === DO || null === (MO = DO.pageTitles) || void 0 === MO ? void 0 : MO[TO];
+      return void 0 === LO || "inGame" === aO ? null : (0, kO.jsx)(QO, {
+        text: IO(LO)
+      })
+    }
+
+    function QO(OO) {
+      let {
+        text: DO
+      } = OO;
+      const MO = (0, TO.useRef)(null);
+      return (0, IO.b)(MO, {
+        minScale: .7,
+        tooLong: "hide"
+      }), (0, kO.jsx)("h1", {
+        ref: MO,
+        className: "HomeDesignPageTitle",
+        children: DO
+      })
+    }
+  },
+  38464: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      default: () => fS,
+      shippedHomeDesignId: () => NS
+    });
+    var TO = MO(383),
+      SO = MO(1348),
+      HO = MO.n(SO),
+      IO = MO(63),
+      uO = MO(2014),
+      kO = MO(13),
+      aO = MO(1357),
+      QO = MO(1372),
+      LO = MO(2341),
+      gO = MO(5585),
+      zO = MO(5985),
+      EO = MO(1398),
+      PO = MO(1109),
+      xO = MO(1407);
+    const XO = 16,
+      pO = {
         "320x50": [320, 50],
         "320x100": [320, 100],
         "300x250": [300, 250],
@@ -389,444 +433,521 @@ export const modules = {
         "160x600": [160, 600]
       };
 
-    function Zw(ww) {
-      return Ew[ww]
+    function wO(OO, DO) {
+      return DO.tab + DO.down + pO[OO][1]
     }
 
-    function gw(ww, Pw) {
-      return hw + (Pw ? 16 : 0) + Ew[ww][1] + 8
+    function CO(OO, DO) {
+      return XO + wO(OO, DO)
     }
 
-    function Ww(ww, Pw, Uw) {
-      return Ew[ww][0] + 32 + (Uw ? 28 : 0) <= Pw
+    function ZO(OO, DO) {
+      return pO[OO][0] + 32 <= DO
     }
 
-    function nw(ww, Pw, Uw) {
-      let Fw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "on";
-      const Dw = (0, ew.k)(Pw, Uw),
-        uw = "off" === Fw ? null : function(ww, Pw, Uw) {
-          var Fw;
-          const Dw = (0, ew.k)(Pw, Uw);
-          return null !== (Fw = ("tablet" === ww ? ["728x90", "320x50"] : ["320x50"]).find((ww => Ww(ww, Pw, !Dw) && Ew[ww][1] <= .2 * Uw && gw(ww, Dw) <= .3 * Uw))) && void 0 !== Fw ? Fw : null
-        }(ww, Pw, Uw);
-      if (!Dw) {
-        const Pw = "tablet" === ww ? "fitBox" : null;
-        if ("railInstead" === Fw && "tablet" === ww && 664 <= Uw) return {
+    function KO(OO, DO, MO, TO) {
+      let SO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "on",
+        HO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : DO;
+      const IO = (0, xO.k)(DO, MO),
+        uO = "off" === SO ? null : function(OO, DO, MO, TO) {
+          var SO;
+          return null !== (SO = ("tablet" === OO ? ["728x90", "320x100", "320x50"] : ["320x50"]).find((OO => pO[OO][0] + TO.across <= DO && pO[OO][1] <= .2 * MO && wO(OO, TO) <= .3 * MO))) && void 0 !== SO ? SO : null
+        }(OO, HO, MO, TO);
+      if (!IO) {
+        const DO = "tablet" === OO ? "fitBox" : null;
+        if ("railInstead" === SO && "tablet" === OO && 664 <= MO) return {
           anchor: null,
           rail: "160x600",
           inFlow: null,
           tile: "native",
-          page: Pw
+          page: DO
         };
-        const Dw = null === uw ? 0 : gw(uw, !1);
+        const HO = null === uO ? 0 : CO(uO, TO);
         return {
-          anchor: uw,
-          rail: "tablet" === ww && 664 + Dw <= Uw ? "160x600" : null,
+          anchor: uO,
+          rail: "tablet" === OO && 664 + HO <= MO ? "160x600" : null,
           inFlow: null,
           tile: "native",
-          page: Pw
+          page: DO
         }
       }
-      let jw = null;
-      return "tablet" === ww && Ww("728x90", Pw, !1) ? jw = "728x90" : Ww("320x100", Pw, !1) && (jw = "320x100"), {
-        anchor: uw,
+      let kO = null;
+      return "tablet" === OO && ZO("728x90", DO) ? kO = "728x90" : ZO("320x100", DO) && (kO = "320x100"), {
+        anchor: uO,
         rail: null,
-        inFlow: jw,
+        inFlow: kO,
         tile: "native",
         page: null
       }
     }
+    var UO = MO(4464),
+      sO = MO(1250),
+      AO = MO(1386);
+    const RO = {
+      adType: "leaderboard",
+      adId: 3,
+      adAlias: "banner_homepage"
+    };
 
-    function sw(ww, Pw, Uw, Fw, Dw) {
-      var uw;
-      return "desktop" === ww ? "none" : null !== (uw = nw(ww, Uw, Fw, Dw)[Pw]) && void 0 !== uw ? uw : "none"
+    function jO(OO, DO) {
+      var MO, TO, SO;
+      const HO = "/" === (0, uO.s)().pathname && null !== (MO = null === (TO = (0, UO.n)()) || void 0 === TO || null === (SO = TO.ads) || void 0 === SO ? void 0 : SO.anchor) && void 0 !== MO ? MO : "on";
+      return (0, PO.r)(((MO, TO) => null === DO ? "none" : function(OO, DO, MO, TO, SO, HO, IO) {
+        var uO;
+        return "desktop" === OO ? "none" : null !== (uO = KO(OO, MO, TO, SO, HO, IO)[DO]) && void 0 !== uO ? uO : "none"
+      }((0, sO.b)(), "anchor", MO, TO, OO, HO, DO)), [OO, HO, DO])
     }
-    var aw = Uw(4564),
-      Aw = Uw(1316),
-      lw = Uw(1428);
 
-    function dw(ww) {
-      var Pw, Uw;
+    function eO(OO) {
+      var DO, MO;
       let {
-        covered: Fw = !1
-      } = ww;
-      const hw = function() {
+        covered: SO = !1
+      } = OO;
+      const uO = function() {
           const {
-            hideAds: ww
-          } = (0, pw.p)(["hideAds"]);
-          return (0, tw.e)() && !ww
+            hideAds: OO
+          } = (0, kO.n)(["hideAds"]), DO = (0, QO.i)((0, aO.n)(), TO.s.SEASON_PASS);
+          return (0, EO.b)() && !OO && !DO
         }(),
-        Ew = function() {
-          var ww, Pw;
+        PO = function() {
+          var OO, DO;
           const {
-            menuCoversPage: Uw,
-            gameState: Fw
-          } = (0, pw.p)(["menuCoversPage", "gameState"]), Dw = (0, ow.f)();
-          return (Lw.b && !0 === (null === (ww = (0, aw.k)()) || void 0 === ww || null === (Pw = ww.ads) || void 0 === Pw ? void 0 : Pw.everyPage) || !Dw && !Uw) && ("landingPage" === Fw || "studio" === Fw)
+            menuCoversPage: MO,
+            gameState: TO
+          } = (0, kO.n)(["menuCoversPage", "gameState"]), SO = (0, aO.k)();
+          return (!0 === (null === (OO = (0, UO.n)()) || void 0 === OO || null === (DO = OO.ads) || void 0 === DO ? void 0 : DO.everyPage) || !SO && !MO) && ("landingPage" === TO || "studio" === TO)
         }(),
-        Ww = function(ww) {
-          var Pw, Uw, Fw;
-          const Dw = (0, Aw.d)(),
-            uw = null !== (Pw = null === (Uw = (0, aw.k)()) || void 0 === Uw || null === (Fw = Uw.ads) || void 0 === Fw ? void 0 : Fw.anchor) && void 0 !== Pw ? Pw : "on",
-            pw = (0, Qw.k)(((Pw, Uw) => sw(Dw, ww, Pw, Uw, uw))),
-            ow = (0, Qw.k)(((Pw, Uw) => sw(Dw, ww, Pw, Uw, "on")));
-          return "/" === (0, jw.t)().pathname ? pw : ow
-        }("anchor"),
-        nw = (0, Qw.k)(ew.k),
-        dw = hw && "none" !== Ww,
-        Hw = !0 === (null === (Pw = (0, aw.k)()) || void 0 === Pw || null === (Uw = Pw.ads) || void 0 === Uw ? void 0 : Uw.flush);
-      let qw = null;
-      if (dw && (qw = Hw ? Zw(Ww)[1] : gw(Ww, nw)), (0, uw.useLayoutEffect)((() => {
-          const ww = document.documentElement.classList;
-          return ww.add("HomeDesignAnchorAd"), () => {
-            ww.remove("HomeDesignAnchorAd")
-          }
-        }), []), (0, uw.useLayoutEffect)((() => {
-          if (null === qw) return;
-          const ww = document.documentElement.style;
-          return ww.setProperty("--home-ad-anchor-clearance", Hw ? `calc(${qw}px + max(var(--notchBottom), env(safe-area-inset-bottom, 0px)))` : `calc(${qw-8}px + max(var(--notchBottom), env(safe-area-inset-bottom, 0px), 8px))`), () => {
-            ww.removeProperty("--home-ad-anchor-clearance")
-          }
-        }), [qw, Hw]), !dw) return null;
-      const [Mw, mw] = Zw(Ww);
-      return (0, lw.jsxs)("aside", {
-        className: Dw()("HomeDesignAd", "HomeDesignAd-anchor", {
-          HomeDesignAdHidden: !Ew,
-          HomeDesignAdFlush: Hw
-        }),
-        "aria-label": "Advertisement",
-        children: [!Hw && (0, lw.jsx)("span", {
-          className: "HomeDesignAdLabel",
-          children: "Ad"
-        }), (0, lw.jsx)(Kw.d, {
-          info: {
-            adType: "leaderboard",
-            adId: 3,
-            adAlias: "banner_homepage"
-          },
-          sizeInfo: {
-            maxDims: {
-              width: Mw,
-              height: mw
+        xO = (0, IO.useRef)(null),
+        wO = (0, IO.useRef)(null),
+        ZO = function(OO, DO) {
+          const [MO, TO] = (0, IO.useState)(null);
+          return (0, IO.useEffect)((() => {
+            const MO = OO.current,
+              SO = DO.current;
+            let HO = 0,
+              IO = 0;
+            const uO = new ResizeObserver((OO => {
+              for (const DO of OO) DO.target === MO ? HO = DO.contentRect.width : IO = DO.contentRect.width;
+              HO > 0 && IO > 0 && TO((OO => (null === OO || void 0 === OO ? void 0 : OO.band) === HO && OO.remPx === IO ? OO : {
+                band: HO,
+                remPx: IO
+              }))
+            }));
+            return uO.observe(MO), uO.observe(SO), () => {
+              uO.disconnect()
             }
-          },
-          showing: Ew,
-          covered: Fw,
-          noFillShowBloxdAdProbability: 0
+          }), [OO, DO]), MO
+        }(xO, wO),
+        [KO] = (0, IO.useState)(LO.getRemInPx),
+        sO = (eO = null !== (DO = null === ZO || void 0 === ZO ? void 0 : ZO.remPx) && void 0 !== DO ? DO : KO, (0, IO.useMemo)((() => (0, zO.e)(eO, .5)), [eO]));
+      var eO;
+      const yO = jO(sO, null !== (MO = null === ZO || void 0 === ZO ? void 0 : ZO.band) && void 0 !== MO ? MO : null),
+        iO = uO && "none" !== yO,
+        YO = iO ? CO(yO, sO) : null,
+        [WO, fO] = "none" === yO ? [0, 0] : function(OO) {
+          return pO[OO]
+        }(yO),
+        NO = Math.ceil(WO + sO.across),
+        lO = Math.ceil(fO + sO.down),
+        dO = (0, IO.useMemo)((() => ({
+          maxDims: {
+            width: NO,
+            height: lO
+          }
+        })), [NO, lO]),
+        qO = (0, IO.useRef)(null),
+        hO = (0, IO.useRef)(null),
+        rO = (0, IO.useRef)(null),
+        cO = (0, IO.useCallback)((OO => {
+          var DO;
+          const MO = hO.current,
+            TO = qO.current,
+            SO = xO.current;
+          if (null === MO || null === TO || null === SO) return;
+          let HO = null;
+          if (null !== OO) {
+            var IO;
+            const DO = TO.getBoundingClientRect(),
+              {
+                ad: MO
+              } = OO,
+              uO = null !== (IO = OO.tab) && void 0 !== IO ? IO : MO,
+              kO = Math.min(MO.left, uO.left) - XO,
+              aO = Math.min(MO.top, uO.top) - XO,
+              QO = Math.min(MO.bottom + XO, SO.getBoundingClientRect().bottom);
+            HO = {
+              left: kO - DO.left,
+              top: aO - DO.top,
+              width: Math.max(MO.right, uO.right) + XO - kO,
+              height: QO - aO
+            }
+          }
+          const uO = null === HO ? "none" : `${HO.left} ${HO.top} ${HO.width} ${HO.height}`;
+          (null === (DO = rO.current) || void 0 === DO ? void 0 : DO.ring) === MO && rO.current.place === uO || (rO.current = {
+            ring: MO,
+            place: uO
+          }, null !== HO ? (MO.style.display = "", MO.style.left = `${HO.left}px`, MO.style.top = `${HO.top}px`, MO.style.width = `${HO.width}px`, MO.style.height = `${HO.height}px`) : MO.style.display = "none")
+        }), []);
+      return (0, IO.useLayoutEffect)((() => {
+        const OO = document.documentElement.classList;
+        return OO.add("HomeDesignAnchorAd"), () => {
+          OO.remove("HomeDesignAnchorAd")
+        }
+      }), []), (0, IO.useLayoutEffect)((() => {
+        if (null === YO) return;
+        const OO = document.documentElement.style;
+        return OO.setProperty("--home-ad-anchor-clearance", `calc(${YO}px + var(--home-ad-foot))`), () => {
+          OO.removeProperty("--home-ad-anchor-clearance")
+        }
+      }), [YO]), (0, AO.jsxs)("aside", {
+        ref: xO,
+        className: HO()("HomeDesignAd", "HomeDesignAd-anchor", {
+          HomeDesignAdHidden: !iO || !PO
+        }),
+        "aria-label": iO ? "Advertisement" : void 0,
+        children: [(0, AO.jsx)("span", {
+          ref: wO,
+          className: "HomeDesignAdRemProbe"
+        }), iO && (0, AO.jsxs)("div", {
+          ref: qO,
+          className: "HomeDesignAdHolder",
+          children: [(0, AO.jsx)("div", {
+            ref: hO,
+            className: "HomeDesignAdRing"
+          }), (0, AO.jsx)(gO.b, {
+            info: RO,
+            sizeInfo: dO,
+            showing: PO,
+            covered: SO,
+            verticalAlign: "end",
+            horizontalAlign: "center",
+            noFillShowBloxdAdProbability: 0,
+            extraContrastBackgroundBox: "bottom",
+            contrastFrameScale: .5,
+            holdFramedSize: !0,
+            onFramedAd: cO
+          })]
         })]
       })
     }
-    var Hw = Uw(97),
-      qw = Uw(5342),
-      Mw = Uw(7171),
-      mw = Uw(6524),
-      fw = Uw(6528),
-      Bw = Uw(5443),
-      zw = (Uw(38013), Uw(2180)),
-      Yw = Uw(38022);
+    var yO = MO(80),
+      iO = MO(5290),
+      YO = MO(7160),
+      WO = MO(6557),
+      fO = MO(6562),
+      NO = MO(38469),
+      lO = MO(1933),
+      dO = MO(5395),
+      qO = (MO(38475), MO(2153)),
+      hO = MO(38480);
 
-    function Sw() {
-      return (0, zw.g)(), (0, lw.jsx)("div", {
+    function rO() {
+      return (0, qO.i)(), (0, AO.jsx)("div", {
         className: "SocialMenu PartyHomeOldPage",
-        children: (0, lw.jsx)("div", {
+        children: (0, AO.jsx)("div", {
           className: "SocialMenuSide",
-          children: (0, lw.jsx)(Yw.d, {})
+          children: (0, AO.jsx)(hO.b, {})
         })
       })
     }
-    let iw = !1;
-    const kw = new Set;
+    let cO = !1;
+    const JO = new Set;
 
-    function xw(ww) {
-      iw = ww;
-      for (const Pw of kw) Pw()
+    function BO(OO) {
+      cO = OO;
+      for (const DO of JO) DO()
     }
 
-    function Gw() {
-      ow.b.close(), xw(!0)
+    function mO() {
+      aO.i.close(), BO(!0)
     }
 
-    function vw() {
-      xw(!1)
+    function FO() {
+      BO(!1)
     }
 
-    function Cw() {
-      const [ww, Pw] = (0, uw.useState)(iw);
-      return (0, uw.useEffect)((() => {
-        const ww = () => {
-          Pw(iw)
+    function tO() {
+      const [OO, DO] = (0, IO.useState)(cO);
+      return (0, IO.useEffect)((() => {
+        const OO = () => {
+          DO(cO)
         };
-        return kw.add(ww), ww(), () => {
-          kw.delete(ww)
+        return JO.add(OO), OO(), () => {
+          JO.delete(OO)
         }
-      }), []), ww
+      }), []), OO
     }
 
-    function yw() {
-      var ww, Pw;
-      const Uw = Cw();
-      (0, uw.useLayoutEffect)((() => {
-        if (Uw) return pw.d.set({
+    function oO() {
+      var OO;
+      const DO = tO();
+      (0, IO.useLayoutEffect)((() => {
+        if (DO) return kO.e.set({
           menuCoversPage: !0
         }), () => {
-          pw.d.set({
+          kO.e.set({
             menuCoversPage: !1
           })
         }
-      }), [Uw]);
-      const Fw = !0 === (null === (ww = (0, aw.k)()) || void 0 === ww ? void 0 : ww.partyPageUnderPopups),
-        Dw = (0, ow.n)(),
-        jw = (0, uw.useRef)(Dw);
-      return (0, uw.useEffect)((() => {
-        const ww = null === jw.current && null !== Dw;
-        jw.current = Dw, Uw && Fw && ww && vw()
-      }), [Uw, Fw, Dw]), Uw ? (0, Hw.createPortal)((0, lw.jsxs)("div", {
+      }), [DO]);
+      const MO = !0 === (null === (OO = (0, UO.n)()) || void 0 === OO ? void 0 : OO.partyPageUnderPopups),
+        TO = (0, aO.t)(),
+        SO = (0, IO.useRef)(TO);
+      return (0, IO.useEffect)((() => {
+        const OO = null === SO.current && null !== TO;
+        SO.current = TO, DO && MO && OO && FO()
+      }), [DO, MO, TO]), DO ? (0, yO.createPortal)((0, AO.jsxs)("div", {
         className: "H16PartyPage",
-        children: [(0, lw.jsxs)("div", {
+        children: [(0, AO.jsxs)("div", {
           className: "H16PartyPageBody",
-          children: [(0, Bw.b)() && (0, lw.jsx)(Sw, {}), !(0, Bw.b)() && (0, lw.jsx)(qw.b, {
-            close: vw,
+          children: [(0, dO.c)() && (0, AO.jsx)(rO, {}), !(0, dO.c)() && (0, AO.jsx)(iO.b, {
+            close: FO,
             error: null,
-            partyTop: (0, lw.jsx)(Mw.e, {
+            partyTop: (0, AO.jsx)(YO.d, {
               onPartyPage: !0
             }),
-            givesWay: !Fw
+            givesWay: !MO
           })]
-        }), (0, lw.jsx)(fw.b, {
+        }), (0, AO.jsx)(NO.c, {
+          page: "party"
+        }), (0, AO.jsx)(fO.e, {
           inPage: !0
-        }), (0, lw.jsx)(mw.f, {
+        }), (0, AO.jsx)(WO.g, {
           overMenu: !0,
-          onClick: vw,
+          onClick: FO,
           balance: !1
         })]
-      }), null !== (Pw = Fw ? document.querySelector(".WholeAppWrapperInner") : null) && void 0 !== Pw ? Pw : document.body) : null
+      }), MO ? (0, lO.e)() : document.body) : null
     }
-    var Rw = Uw(2926);
-    let Ow = !1;
-    const Tw = new Set;
+    var vO = MO(2874);
+    let VO = !1;
+    const bO = new Set;
 
-    function Jw(ww) {
-      Ow = ww;
-      for (const Pw of Tw) Pw()
-    }
-
-    function Vw() {
-      Jw(!1)
+    function GO(OO) {
+      VO = OO;
+      for (const DO of bO) DO()
     }
 
-    function rw() {
-      const [ww, Pw] = (0, uw.useState)(Ow);
-      return (0, uw.useEffect)((() => {
-        const ww = () => {
-          Pw(Ow)
+    function nO() {
+      GO(!1)
+    }
+
+    function OD() {
+      const [OO, DO] = (0, IO.useState)(VO);
+      return (0, IO.useEffect)((() => {
+        const OO = () => {
+          DO(VO)
         };
-        return Tw.add(ww), ww(), () => {
-          Tw.delete(ww)
+        return bO.add(OO), OO(), () => {
+          bO.delete(OO)
         }
-      }), []), ww
+      }), []), OO
     }
 
-    function Iw() {
-      const ww = rw(),
-        Pw = (0, uw.useRef)(null);
-      return (0, uw.useLayoutEffect)((() => {
-        if (ww) return pw.d.set({
+    function DD() {
+      const OO = OD(),
+        DO = (0, IO.useRef)(null);
+      return (0, IO.useLayoutEffect)((() => {
+        if (OO) return kO.e.set({
           menuCoversPage: !0
         }), () => {
-          pw.d.set({
+          kO.e.set({
             menuCoversPage: !1
           })
         }
-      }), [ww]), ww ? (0, Hw.createPortal)((0, lw.jsxs)("div", {
+      }), [OO]), OO ? (0, yO.createPortal)((0, AO.jsxs)("div", {
         className: "H20AlertsPage",
-        children: [(0, lw.jsx)(Rw.e, {
-          containerRef: Pw,
+        children: [(0, AO.jsx)(vO.b, {
+          containerRef: DO,
           anchor: null,
-          close: Vw
-        }), (0, lw.jsx)(mw.f, {
+          close: nO
+        }), (0, AO.jsx)(WO.g, {
           overMenu: !0,
-          onClick: Vw
+          onClick: nO
         })]
-      }), document.body) : null
+      }), (0, lO.e)()) : null
     }
-    var Xw = Uw(4508),
-      Nw = Uw(4506),
-      bw = Uw(978),
-      wP = Uw(38027),
-      PP = Uw(2014),
-      UP = Uw(6008),
-      FP = Uw(4534),
-      DP = Uw(6016);
-    let uP = 0;
-    var jP = Uw(459),
-      pP = Uw(868),
-      oP = Uw(127),
-      LP = Uw(2900),
-      KP = Uw(3228),
-      tP = Uw(1813),
-      eP = Uw(3113),
-      QP = Uw(4459),
-      hP = Uw(3239),
-      EP = Uw(4569),
-      ZP = Uw(6695),
-      gP = Uw(4511),
-      WP = Uw(1527),
-      nP = Uw(5127),
-      sP = Uw(5321),
-      aP = Uw(5299);
-    const AP = 2 * Math.PI * 13;
+    var MD = MO(4418),
+      TD = MO(4412),
+      SD = MO(888),
+      HD = MO(38485),
+      ID = MO(2005),
+      uD = MO(6002),
+      kD = MO(4441),
+      aD = MO(6011);
+    let QD = 0;
+    var LD = MO(761),
+      gD = MO(96),
+      zD = MO(2856),
+      ED = MO(3190),
+      PD = MO(1804),
+      xD = MO(3075),
+      XD = MO(4379),
+      pD = MO(3204),
+      wD = MO(4466),
+      CD = MO(6714),
+      ZD = MO(4420),
+      KD = MO(1489),
+      UD = MO(5036),
+      sD = MO(5257),
+      AD = MO(5237);
+    const RD = 2 * Math.PI * 13;
 
-    function lP(ww) {
+    function jD(OO) {
       let {
-        pass: Pw
-      } = ww;
-      return (0, lw.jsxs)("span", {
+        pass: DO
+      } = OO;
+      return (0, AO.jsxs)("span", {
         className: "H1PassRing",
         role: "img",
-        "aria-label": `Tier ${Pw.tier}`,
-        children: [(0, lw.jsxs)("svg", {
+        "aria-label": `Tier ${DO.tier}`,
+        children: [(0, AO.jsxs)("svg", {
           viewBox: "0 0 32 32",
           "aria-hidden": "true",
-          children: [(0, lw.jsx)("circle", {
+          children: [(0, AO.jsx)("circle", {
             className: "H1PassRingTrack",
             cx: "16",
             cy: "16",
             r: 13
-          }), (0, lw.jsx)("circle", {
+          }), (0, AO.jsx)("circle", {
             className: "H1PassRingFill",
             cx: "16",
             cy: "16",
             r: 13,
-            strokeDasharray: `${AP*Pw.progress} ${AP}`,
+            strokeDasharray: `${RD*DO.progress} ${RD}`,
             transform: "rotate(-90 16 16)"
           })]
-        }), (0, lw.jsx)("span", {
+        }), (0, AO.jsx)("span", {
           className: "H1PassRingTier",
-          children: Pw.tier
+          children: DO.tier
         })]
       })
     }
 
-    function dP(ww, Pw, Uw) {
-      tP.NotificationProvider.showCustomPopup({
-        body: () => (0, lw.jsx)(QP.c, {
-          title: ww,
-          subtitle: Pw,
-          links: Uw
+    function eD(OO, DO, MO) {
+      PD.NotificationProvider.showCustomPopup({
+        body: () => (0, AO.jsx)(XD.b, {
+          title: OO,
+          subtitle: DO,
+          links: MO
         })
       })
     }
-    const HP = "mobileIos" !== pP.siteUsed && "mobileAndroid" !== pP.siteUsed && "crazygames" !== pP.siteUsed && "desktopMicrosoftStore" !== pP.siteUsed && "msnPlay" !== pP.siteUsed;
+    const yD = "mobileIos" !== LD.siteUsed && "mobileAndroid" !== LD.siteUsed && "crazygames" !== LD.siteUsed && "desktopMicrosoftStore" !== LD.siteUsed && "msnPlay" !== LD.siteUsed;
 
-    function qP(ww) {
-      var Pw, Uw;
+    function iD(OO) {
       let {
-        openFriends: Fw,
-        goHome: Dw,
-        scrollToVideos: uw,
-        isHomeRoot: jw,
-        tablet: Lw
-      } = ww;
+        openFriends: DO,
+        goHome: MO,
+        scrollToVideos: SO,
+        isHomeRoot: HO,
+        tablet: IO
+      } = OO;
       const {
-        t: Kw
-      } = (0, WP.F)(), {
-        friends: tw,
-        requests: ew,
-        invites: Qw
-      } = (0, zw.l)(), {
-        partyInformation: hw
-      } = (0, eP.k)(), {
-        unreadCount: Ew
-      } = (0, LP.l)(), Zw = (0, hP.L)(), {
-        storeShown: gw,
-        pointing: Ww
-      } = (0, EP.e)(), {
-        state: nw
-      } = (0, ZP.C)(), sw = function() {
-        var ww, Pw, Uw;
-        const Fw = (0, sP.g)(),
-          Dw = (0, sP.f)();
-        if (null === Fw || "noSeason" === Dw.status) return null;
-        const uw = "loaded" === Dw.status ? Dw.view : null,
-          jw = Date.now(),
-          pw = null === uw ? jw < Fw.endsAtMs : (0, aP.u)(uw, jw);
+        t: uO
+      } = (0, KD.E)(), {
+        friends: QO,
+        requests: LO,
+        invites: gO
+      } = (0, qO.l)(), {
+        partyInformation: zO
+      } = (0, xD.m)(), {
+        unreadCount: EO
+      } = (0, zD.k)(), PO = (0, pD.M)(), {
+        storeShown: xO,
+        pointing: XO
+      } = (0, wD.i)(), {
+        state: pO
+      } = (0, CD.z)(), wO = function() {
+        var OO, DO, MO;
+        const TO = (0, sD.i)(),
+          SO = (0, sD.g)();
+        if (null === TO || "noSeason" === SO.status) return null;
+        const HO = "loaded" === SO.status ? SO.view : null,
+          IO = Date.now(),
+          uO = null === HO ? IO < TO.endsAtMs : (0, AD.p)(HO, IO);
         return {
-          tier: null !== (ww = null === uw || void 0 === uw ? void 0 : uw.tier) && void 0 !== ww ? ww : 0,
-          progress: null === uw || uw.xpForNextTier <= 0 ? 0 : uw.xpIntoTier / uw.xpForNextTier,
-          claimable: null !== (Pw = null === uw || void 0 === uw ? void 0 : uw.claimable.length) && void 0 !== Pw ? Pw : 0,
-          timeLeft: pw ? `${(0,nP.b)(((null!==(Uw=null===uw||void 0===uw?void 0:uw.endsAtMs)&&void 0!==Uw?Uw:Fw.endsAtMs)-jw)/6e4).split(" ")[0]} left` : null,
-          gifting: null !== Fw.gifting
+          tier: null !== (OO = null === HO || void 0 === HO ? void 0 : HO.tier) && void 0 !== OO ? OO : 0,
+          progress: null === HO || HO.xpForNextTier <= 0 ? 0 : HO.xpIntoTier / HO.xpForNextTier,
+          claimable: null !== (DO = null === HO || void 0 === HO ? void 0 : HO.claimable.length) && void 0 !== DO ? DO : 0,
+          timeLeft: uO ? `${(0,UD.c)(((null!==(MO=null===HO||void 0===HO?void 0:HO.endsAtMs)&&void 0!==MO?MO:TO.endsAtMs)-IO)/6e4).split(" ")[0]} left` : null,
+          gifting: null !== TO.gifting
         }
-      }(), aw = (0, gP.g)(), Aw = (0, zw.f)(tw).length, dw = [];
-      let Hw;
-      Qw.length > 0 && dw.push({
-        text: 1 === Qw.length ? Kw("socialBar:inviteCountShortOne") : Kw("socialBar:inviteCountShort", {
-          count: Qw.length
+      }(), CO = (0, ZD.d)(), ZO = (0, qO.f)(QO).length, KO = [];
+      let UO;
+      gO.length > 0 && KO.push({
+        text: 1 === gO.length ? uO("socialBar:inviteCountShortOne") : uO("socialBar:inviteCountShort", {
+          count: gO.length
         })
-      }), ew.length > 0 && dw.push({
-        text: 1 === ew.length ? Kw("socialBar:friendRequestCountShortOne") : Kw("socialBar:friendRequestCountShort", {
-          count: ew.length
+      }), LO.length > 0 && KO.push({
+        text: 1 === LO.length ? uO("socialBar:friendRequestCountShortOne") : uO("socialBar:friendRequestCountShort", {
+          count: LO.length
         })
-      }), Aw > 0 && dw.push({
-        text: Kw("socialBar:onlineFriendCountShort", {
-          count: Aw
+      }), ZO > 0 && KO.push({
+        text: uO("socialBar:onlineFriendCountShort", {
+          count: ZO
         }),
         online: !0
-      }), null !== sw && sw.claimable > 0 ? Hw = `Claim ${sw.claimable}` : null !== sw && Lw && null !== sw.timeLeft && (Hw = sw.timeLeft);
-      return [null === sw ? null : {
+      }), null !== wO && wO.claimable > 0 ? UO = {
+        text: `Claim ${wO.claimable}`
+      } : null !== wO && IO && null !== wO.timeLeft && (UO = {
+        text: wO.timeLeft
+      });
+      return [null === wO ? null : {
         id: "pass",
         label: "Pass",
         icon: "star",
-        glyph: (0, lw.jsx)(lP, {
-          pass: sw
+        glyph: (0, AO.jsx)(jD, {
+          pass: wO
         }),
-        badge: Hw,
+        badge: UO,
         railRank: 4,
         run: () => {
-          (0, KP.c)("homeStrip")
+          (0, ED.c)("homeStrip")
         }
       }, {
         id: "home",
         label: "Home",
         icon: "house",
         railRank: 1,
-        current: jw,
+        current: HO,
         to: "/",
-        run: Dw
-      }, oP.featureFlags.useSocialFeatures ? {
+        run: MO
+      }, gD.featureFlags.useSocialFeatures ? {
         id: "friends",
-        label: null === hw ? "Friends" : `Party (${hw.memberSocialPreviews.length+1})`,
+        label: null === zO ? "Friends" : `Party (${zO.memberSocialPreviews.length+1})`,
         icon: "user-group",
-        badge: null === (Pw = dw.at(0)) || void 0 === Pw ? void 0 : Pw.text,
-        badgeOnline: null === (Uw = dw.at(0)) || void 0 === Uw ? void 0 : Uw.online,
-        secondBadge: dw.at(1),
+        badge: KO.at(0),
+        secondBadge: KO.at(1),
         railRank: 2,
-        run: Fw
+        run: DO
       } : null, {
         id: "create",
-        label: Kw("general:create"),
+        label: uO("general:create"),
         icon: "hammer",
         railRank: 3,
         to: "/studio"
-      }, gw ? {
+      }, xO ? {
         id: "shop",
         label: "Shop",
         icon: "store",
-        badge: null !== Zw || Ww ? "New" : void 0,
+        badge: null !== PO || XO ? {
+          text: "New"
+        } : void 0,
         railRank: 5,
         run: () => {
-          (0, hP.t)({
+          (0, pD.s)({
             mode: "self",
             source: "homeHeader"
           })
         }
       } : null, {
         id: "search",
-        label: Kw("general:search"),
+        label: uO("general:search"),
         icon: "magnifying-glass",
         railRank: 6,
         run: () => {
-          pw.d.set({
+          kO.e.set({
             searchOpen: !0
           })
         }
@@ -834,7 +955,9 @@ export const modules = {
         id: "alerts",
         label: "Alerts",
         icon: "bell",
-        badge: Ew > 0 ? `${Ew} new` : void 0,
+        badge: EO > 0 ? {
+          text: `${EO} new`
+        } : void 0,
         railRank: null
       }, {
         id: "settings",
@@ -842,639 +965,634 @@ export const modules = {
         icon: "gear",
         railRank: null,
         run: () => {
-          ow.b.openPage(jP.p.SETTINGS)
+          aO.i.openPage(TO.s.SETTINGS)
         }
-      }, null !== sw && sw.gifting ? {
+      }, null !== wO && wO.gifting ? {
         id: "gifting",
         label: "Gifting",
         icon: "gift",
         railRank: null,
         run: () => {
-          (0, KP.c)("homeStripGifting", "gifting")
+          (0, ED.c)("homeStripGifting", "gifting")
         }
-      } : null, jw && (0, ZP.k)(nw) ? {
+      } : null, HO && (0, CD.i)(pO) ? {
         id: "picks",
         label: "Change picks",
         icon: "gamepad",
         railRank: null,
-        run: ZP.l
-      } : null, oP.featureFlags.canUseYoutubeHomepage && jw ? {
+        run: CD.j
+      } : null, gD.featureFlags.canUseYoutubeHomepage && HO ? {
         id: "videos",
         label: "Videos",
         icon: "video",
         railRank: null,
-        run: uw
+        run: SO
       } : null, {
         id: "socials",
         label: "Follow us",
         icon: "comment-dots",
         railRank: null,
         run: () => {
-          dP(Kw("homePage:socialsPopupTitle"), Kw("homePage:socialsPopupSubtitle"), jP.vc)
+          eD(uO("homePage:socialsPopupTitle"), uO("homePage:socialsPopupSubtitle"), TO.wc)
         }
-      }, HP ? {
+      }, yD ? {
         id: "apps",
         label: "Get the app",
         icon: "download",
         railRank: null,
         run: () => {
-          dP(Kw("homePage:appsPopupTitle"), Kw("homePage:appsPopupSubtitle"), jP.H)
+          eD(uO("homePage:appsPopupTitle"), uO("homePage:appsPopupSubtitle"), TO.O)
         }
-      } : null, aw ? {
+      } : null, CO ? {
         id: "install",
-        label: Kw("general:install"),
+        label: uO("general:install"),
         icon: "download",
         railRank: null,
         run: () => {
-          (0, gP.c)()
+          (0, ZD.b)()
         }
-      } : null].filter((ww => null !== ww))
+      } : null].filter((OO => null !== OO))
     }
 
-    function MP(ww, Pw) {
-      return `${ww<600&&Pw>=ww?"bar":"rail"} ${Pw>500&&ww>=600?"tablet":"phone"} ${ww>Pw?"sideways":"upright"} ${Pw}`
+    function YD(OO, DO) {
+      return `${OO<600&&DO>=OO?"bar":"rail"} ${DO>500&&OO>=600?"tablet":"phone"} ${OO>DO?"sideways":"upright"} ${DO}`
     }
 
-    function mP() {
-      const [ww, Pw, Uw, Fw] = (0, Qw.k)(MP).split(" ");
+    function WD() {
+      const [OO, DO, MO, TO] = (0, PO.r)(YD).split(" ");
       return {
-        bar: "bar" === ww,
-        tablet: "tablet" === Pw,
-        sideways: "sideways" === Uw,
-        height: Number(Fw)
+        bar: "bar" === OO,
+        tablet: "tablet" === DO,
+        sideways: "sideways" === MO,
+        height: Number(TO)
       }
     }
 
-    function fP() {
-      const [ww, Pw] = (0, uw.useState)({
+    function fD() {
+      const [OO, DO] = (0, IO.useState)({
         left: 0,
         right: 0,
         bottom: 0
       });
-      return [ww, (0, uw.useMemo)((() => {
-        const ww = ww => {
-          let Uw = null;
-          return Fw => {
-            var Dw;
-            null === (Dw = Uw) || void 0 === Dw || Dw.disconnect(), Uw = null, null !== Fw && (Uw = new ResizeObserver((() => {
-              const Uw = "bottom" === ww ? Fw.offsetHeight : Fw.offsetWidth;
-              Pw((Pw => Pw[ww] === Uw ? Pw : {
-                ...Pw,
-                [ww]: Uw
+      return [OO, (0, IO.useMemo)((() => {
+        const OO = OO => {
+          let MO = null;
+          return TO => {
+            var SO;
+            null === (SO = MO) || void 0 === SO || SO.disconnect(), MO = null, null !== TO && (MO = new ResizeObserver((() => {
+              const MO = "bottom" === OO ? TO.offsetHeight : TO.offsetWidth;
+              DO((DO => DO[OO] === MO ? DO : {
+                ...DO,
+                [OO]: MO
               }))
-            })), Uw.observe(Fw, {
+            })), MO.observe(TO, {
               box: "border-box"
             }))
           }
         };
         return {
-          left: ww("left"),
-          right: ww("right"),
-          bottom: ww("bottom")
+          left: OO("left"),
+          right: OO("right"),
+          bottom: OO("bottom")
         }
       }), [])]
     }
 
-    function BP() {
-      var ww, Pw;
-      const Uw = null !== (ww = null === (Pw = screen.orientation) || void 0 === Pw ? void 0 : Pw.angle) && void 0 !== ww ? ww : "number" === typeof window.orientation ? window.orientation : 0;
-      return 90 === Uw ? "left" : 270 === Uw || -90 === Uw ? "right" : null
+    function ND() {
+      var OO, DO;
+      const MO = null !== (OO = null === (DO = screen.orientation) || void 0 === DO ? void 0 : DO.angle) && void 0 !== OO ? OO : "number" === typeof window.orientation ? window.orientation : 0;
+      return 90 === MO ? "left" : 270 === MO || -90 === MO ? "right" : null
     }
 
-    function zP() {
-      const [ww, Pw] = (0, uw.useState)(BP);
-      return (0, uw.useEffect)((() => (0, Qw.n)((() => {
-        Pw(BP())
-      }))), []), ww
+    function lD() {
+      const [OO, DO] = (0, IO.useState)(ND);
+      return (0, IO.useEffect)((() => (0, PO.u)((() => {
+        DO(ND())
+      }))), []), OO
     }
 
-    function YP(ww, Pw) {
-      return ww.left !== ww.right ? ww.right > ww.left ? "right" : "left" : ww.left > 0 && null !== Pw ? Pw : "left"
+    function dD(OO, DO) {
+      return OO.left !== OO.right ? OO.right > OO.left ? "right" : "left" : OO.left > 0 && null !== DO ? DO : "left"
     }
-    var SP = Uw(1853),
-      iP = Uw(1604);
+    var qD = MO(1844),
+      hD = MO(1570);
 
-    function kP(ww) {
+    function rD(OO) {
       let {
-        badge: Pw
-      } = ww;
-      return (0, lw.jsx)("span", {
-        className: Dw()("H1ActionBadge", {
-          H1ActionBadgeOnline: !0 === Pw.online
+        badge: DO
+      } = OO;
+      return (0, AO.jsxs)("span", {
+        className: HO()("H1ActionBadge", {
+          H1ActionBadgeOnline: !0 === DO.online
         }),
-        children: Pw.text
+        children: [void 0 !== DO.icon && (0, AO.jsx)(qD.b, {
+          className: "H1ActionBadgeIcon",
+          name: DO.icon
+        }), DO.text]
       })
     }
 
-    function xP(ww) {
-      var Pw;
+    function cD(OO) {
+      var DO;
       let {
-        action: Uw,
-        look: Fw,
-        expanded: uw,
-        selected: jw = !1
-      } = ww;
-      const pw = [];
-      void 0 !== Uw.badge && pw.push({
-        text: Uw.badge,
-        online: Uw.badgeOnline
-      }), void 0 !== Uw.secondBadge && pw.push(Uw.secondBadge);
-      const ow = pw.length > 1,
-        Lw = Dw()({
+        action: MO,
+        look: TO,
+        expanded: SO,
+        selected: IO = !1
+      } = OO;
+      const uO = [];
+      void 0 !== MO.badge && uO.push(MO.badge), void 0 !== MO.secondBadge && uO.push(MO.secondBadge);
+      const kO = uO.length > 1,
+        aO = HO()({
           nav: "H1NavItem",
           tile: "H1Tile",
           head: "H1HeadLink"
-        } [Fw], `H1Action-${Uw.id}`, {
-          H1NavItemCurrent: jw,
-          H1ActionStacked: ow
+        } [TO], `H1Action-${MO.id}`, {
+          H1NavItemCurrent: IO,
+          H1ActionStacked: kO
         }),
-        Kw = (0, lw.jsxs)(lw.Fragment, {
-          children: [!ow && (0, lw.jsx)("span", {
+        QO = (0, AO.jsxs)(AO.Fragment, {
+          children: [!kO && (0, AO.jsx)("span", {
             className: "H1ActionGlyph",
-            children: null !== (Pw = Uw.glyph) && void 0 !== Pw ? Pw : (0, lw.jsx)(SP.b, {
-              name: Uw.icon
+            children: null !== (DO = MO.glyph) && void 0 !== DO ? DO : (0, AO.jsx)(qD.b, {
+              name: MO.icon
             })
-          }), ow && (0, lw.jsx)("span", {
+          }), kO && (0, AO.jsx)("span", {
             className: "H1ActionBadges",
-            children: pw.map((ww => (0, lw.jsx)(kP, {
-              badge: ww
-            }, ww.text)))
-          }), (0, lw.jsx)("span", {
+            children: uO.map((OO => (0, AO.jsx)(rD, {
+              badge: OO
+            }, OO.text)))
+          }), (0, AO.jsx)("span", {
             className: "H1ActionLabel",
-            children: Uw.label
-          }), 1 === pw.length && (0, lw.jsx)(kP, {
-            badge: pw[0]
+            children: MO.label
+          }), 1 === uO.length && (0, AO.jsx)(rD, {
+            badge: uO[0]
           })]
         });
-      return void 0 !== Uw.to ? (0, lw.jsx)(PP.LinkPreserveSearch, {
-        to: Uw.to,
-        className: Lw,
-        "aria-current": !0 === Uw.current ? "page" : void 0,
+      return void 0 !== MO.to ? (0, AO.jsx)(ID.LinkPreserveSearch, {
+        to: MO.to,
+        className: aO,
+        "aria-current": !0 === MO.current ? "page" : void 0,
         "data-pad-focusable": !0,
         showPress: !0,
-        onClick: ww => {
-          var Pw;
-          !0 === Uw.current && ww.preventDefault(), null === (Pw = Uw.run) || void 0 === Pw || Pw.call(Uw)
+        onClick: OO => {
+          var DO;
+          !0 === MO.current && OO.preventDefault(), null === (DO = MO.run) || void 0 === DO || DO.call(MO)
         },
-        children: Kw
-      }) : (0, lw.jsx)("button", {
+        children: QO
+      }) : (0, AO.jsx)("button", {
         type: "button",
-        className: Lw,
-        "aria-expanded": uw,
+        className: aO,
+        "aria-expanded": SO,
         "data-pad-focusable": !0,
-        ...iP.h,
-        onClick: Uw.run,
-        children: Kw
+        ...hD.e,
+        onClick: MO.run,
+        children: QO
       })
     }
 
-    function GP(ww) {
+    function JD(OO) {
       let {
-        actions: Pw,
-        moreBadge: Uw,
-        open: Fw,
-        onMore: Dw
-      } = ww;
-      return (0, lw.jsxs)("nav", {
+        actions: DO,
+        moreBadge: MO,
+        open: TO,
+        onMore: SO
+      } = OO;
+      return (0, AO.jsxs)("nav", {
         className: "H1Nav",
         "aria-label": "Home",
-        children: [Pw.map((ww => {
-          const Pw = "friends" === ww.id ? "friends" === Fw : void 0;
-          return (0, lw.jsx)(xP, {
-            action: ww,
+        children: [DO.map((OO => {
+          const DO = "friends" === OO.id ? "friends" === TO : void 0;
+          return (0, AO.jsx)(cD, {
+            action: OO,
             look: "nav",
-            expanded: Pw,
-            selected: null === Fw ? !0 === ww.current : !0 === Pw
-          }, ww.id)
-        })), (0, lw.jsx)(xP, {
+            expanded: DO,
+            selected: null === TO ? !0 === OO.current : !0 === DO
+          }, OO.id)
+        })), (0, AO.jsx)(cD, {
           action: {
             id: "more",
             label: "More",
             icon: "ellipsis",
-            badge: Uw,
+            badge: MO,
             railRank: null,
-            run: Dw
+            run: SO
           },
           look: "nav",
-          expanded: "more" === Fw,
-          selected: "more" === Fw
+          expanded: "more" === TO,
+          selected: "more" === TO
         })]
       })
     }
-    var vP = Uw(1612),
-      CP = Uw(4516),
-      yP = Uw(2894),
-      RP = Uw(5330),
-      OP = Uw(4680),
-      cP = Uw(4694),
-      TP = Uw(4232),
-      JP = Uw(2725),
-      VP = Uw(1943);
+    var BD = MO(1579),
+      mD = MO(4423),
+      FD = MO(2849),
+      tD = MO(5275),
+      oD = MO(4586),
+      vD = MO(4599),
+      VD = MO(4129),
+      bD = MO(2685),
+      GD = MO(1940);
 
-    function rP(ww) {
+    function nD(OO) {
       let {
-        action: Pw
-      } = ww;
-      return (0, lw.jsxs)("div", {
+        action: DO
+      } = OO;
+      return (0, AO.jsxs)("div", {
         className: "H1Tile H1TileAlerts",
-        children: [(0, lw.jsx)(yP.b, {
+        children: [(0, AO.jsx)(FD.c, {
           placement: "socialBar"
-        }), (0, lw.jsx)("span", {
+        }), (0, AO.jsx)("span", {
           className: "H1ActionLabel",
-          children: Pw.label
-        }), void 0 !== Pw.badge && (0, lw.jsx)(kP, {
-          badge: {
-            text: Pw.badge
-          }
+          children: DO.label
+        }), void 0 !== DO.badge && (0, AO.jsx)(rD, {
+          badge: DO.badge
         })]
       })
     }
 
-    function IP(ww) {
+    function OM(OO) {
       let {
-        actions: Pw,
-        close: Uw,
-        label: Fw = "More"
-      } = ww;
-      const Dw = (0, uw.useRef)(null);
-      (0, vP.r)("overlay", Dw, Uw);
-      const jw = (0, OP.h)(),
-        pw = (0, JP.usePurchasesAllowed)();
-      return (0, lw.jsxs)("div", {
-        ref: Dw,
+        actions: DO,
+        close: MO,
+        label: TO = "More"
+      } = OO;
+      const SO = (0, IO.useRef)(null);
+      (0, BD.r)("overlay", SO, MO);
+      const HO = (0, oD.l)(),
+        uO = (0, bD.usePurchasesAllowed)();
+      return (0, AO.jsxs)("div", {
+        ref: SO,
         className: "H1Sheet H1MoreSheet",
         role: "dialog",
-        "aria-label": Fw,
-        children: [(0, lw.jsxs)("div", {
+        "aria-label": TO,
+        children: [(0, AO.jsxs)("div", {
           className: "H1SheetHead",
-          children: [(0, lw.jsx)(CP.c, {}), (0, lw.jsxs)(VP.P, {
+          children: [(0, AO.jsx)(mD.d, {}), (0, AO.jsxs)(GD.R, {
             className: "H1SheetClose",
-            onClick: Uw,
-            children: [(0, lw.jsx)(SP.b, {
+            onClick: MO,
+            children: [(0, AO.jsx)(qD.b, {
               name: "xmark"
-            }), (0, lw.jsx)("span", {
+            }), (0, AO.jsx)("span", {
               children: "Close"
             })]
           })]
-        }), (0, lw.jsxs)("div", {
+        }), (0, AO.jsxs)("div", {
           className: "H1SheetBody",
-          children: [(0, lw.jsxs)("div", {
+          children: [(0, AO.jsxs)("div", {
             className: "H1MoreProfile",
-            children: [(0, lw.jsx)(RP.d, {}), pw && null !== jw && (0, lw.jsx)(cP.e, {
-              kind: jw,
-              labelKeys: (0, TP.p)(Date.now()).socialBarKeys,
+            children: [(0, AO.jsx)(tD.b, {}), uO && null !== HO && (0, AO.jsx)(vD.c, {
+              kind: HO,
+              labelKeys: (0, VD.t)(Date.now()).socialBarKeys,
               className: "H1MoreRank",
               source: "socialBar"
             })]
-          }), (0, lw.jsx)("div", {
+          }), (0, AO.jsx)("div", {
             className: "H1Tiles",
-            children: Pw.map((ww => "alerts" === ww.id ? (0, lw.jsx)(rP, {
-              action: ww
-            }, ww.id) : (0, lw.jsx)(xP, {
-              action: ww,
+            children: DO.map((OO => "alerts" === OO.id ? (0, AO.jsx)(nD, {
+              action: OO
+            }, OO.id) : (0, AO.jsx)(cD, {
+              action: OO,
               look: "tile"
-            }, ww.id)))
-          }), (0, lw.jsxs)("footer", {
+            }, OO.id)))
+          }), (0, AO.jsxs)("footer", {
             className: "H1SheetFooter",
-            children: [(0, lw.jsx)(PP.LinkPreserveSearch, {
+            children: [(0, AO.jsx)(ID.LinkPreserveSearch, {
               to: "/terms-of-service",
-              onClick: Uw,
+              onClick: MO,
               children: "Terms of Service"
-            }), (0, lw.jsx)(PP.LinkPreserveSearch, {
+            }), (0, AO.jsx)(ID.LinkPreserveSearch, {
               to: "/privacy-policy",
-              onClick: Uw,
+              onClick: MO,
               children: "Privacy Policy"
             })]
           })]
         })]
       })
     }
-    var XP = Uw(1951),
-      NP = Uw(5459),
-      bP = Uw(5515),
-      wU = Uw(5336),
-      PU = Uw(5353),
-      UU = Uw(5517),
-      FU = Uw(5506),
-      DU = Uw(5478);
+    var DM = MO(1951),
+      MM = MO(5403),
+      TM = MO(5454),
+      SM = MO(5284),
+      HM = MO(5299),
+      IM = MO(5457),
+      uM = MO(5448),
+      kM = MO(5430);
 
-    function uU() {
-      ow.b.openPage(jP.p.SOCIAL)
+    function aM() {
+      aO.i.openPage(TO.s.SOCIAL)
     }
 
-    function jU(ww) {
+    function QM(OO) {
       let {
-        close: Pw,
-        children: Uw
-      } = ww;
-      const Fw = (0, uw.useRef)(null);
-      (0, vP.r)("overlay", Fw, Pw);
+        close: DO,
+        children: MO
+      } = OO;
+      const TO = (0, IO.useRef)(null);
+      (0, BD.r)("overlay", TO, DO);
       const {
-        followsLeader: Dw
-      } = (0, eP.k)(), {
-        loading: jw,
-        friends: pw,
-        requests: ow,
-        sameNetwork: Lw
-      } = (0, zw.l)(), {
-        leftGame: Kw,
-        coPlayers: tw
-      } = (0, UU.l)(!0), ew = (0, bP.d)(pw, Lw);
-      return (0, lw.jsxs)("div", {
-        ref: Fw,
+        followsLeader: SO
+      } = (0, xD.m)(), {
+        loading: HO,
+        friends: uO,
+        requests: kO,
+        sameNetwork: aO
+      } = (0, qO.l)(), {
+        leftGame: QO,
+        coPlayers: LO
+      } = (0, IM.k)(!0), gO = (0, TM.d)(uO, aO);
+      return (0, AO.jsxs)("div", {
+        ref: TO,
         className: "H1Sheet H1FriendsDrawer",
         role: "dialog",
         "aria-label": "Friends",
-        children: [(0, lw.jsxs)("div", {
+        children: [(0, AO.jsxs)("div", {
           className: "H1SheetHead",
-          children: [(0, lw.jsx)(wU.d, {
+          children: [(0, AO.jsx)(SM.e, {
             surface: "sidebar",
             wide: !0
-          }), (0, lw.jsxs)(VP.P, {
+          }), (0, AO.jsxs)(GD.R, {
             className: "H1SheetClose",
-            onClick: Pw,
-            children: [(0, lw.jsx)(SP.b, {
+            onClick: DO,
+            children: [(0, AO.jsx)(qD.b, {
               name: "xmark"
-            }), (0, lw.jsx)("span", {
+            }), (0, AO.jsx)("span", {
               children: "Close"
             })]
           })]
-        }), (0, lw.jsxs)("div", {
+        }), (0, AO.jsxs)("div", {
           className: "H1FriendsMain",
-          children: [Uw, (0, lw.jsxs)("div", {
+          children: [MO, (0, AO.jsxs)("div", {
             className: "H1FriendsTop",
-            children: [(0, lw.jsx)(Mw.e, {}), ow.length > 0 && (0, lw.jsxs)(VP.W, {
+            children: [(0, AO.jsx)(YO.d, {}), kO.length > 0 && (0, AO.jsxs)(GD.X, {
               className: "H1FriendsRequests",
               showPress: !0,
-              onClick: uU,
+              onClick: aM,
               analyticsClick: {
                 id: "social.open_menu",
                 value: "friends_header"
               },
-              children: [(0, lw.jsx)(SP.b, {
+              children: [(0, AO.jsx)(qD.b, {
                 name: "user-plus"
-              }), " ", 1 === ow.length ? "1 friend request" : `${ow.length} friend requests`]
+              }), " ", 1 === kO.length ? "1 friend request" : `${kO.length} friend requests`]
             })]
-          }), (0, lw.jsxs)("div", {
+          }), (0, AO.jsxs)("div", {
             className: "H1FriendsList",
-            children: [null !== Kw && tw.length > 0 && (0, lw.jsx)(UU.e, {
-              leftGame: Kw,
-              coPlayers: tw,
+            children: [null !== QO && LO.length > 0 && (0, AO.jsx)(IM.f, {
+              leftGame: QO,
+              coPlayers: LO,
               inSidebar: !0
-            }), jw && (0, lw.jsx)(XP.d, {}), !jw && Lw.length > 0 && (0, lw.jsxs)("section", {
+            }), HO && (0, AO.jsx)(DM.c, {}), !HO && aO.length > 0 && (0, AO.jsxs)("section", {
               className: "H1FriendsSection",
-              children: [(0, lw.jsxs)("h3", {
+              children: [(0, AO.jsxs)("h3", {
                 className: "H1FriendsSectionTitle",
-                children: [(0, lw.jsx)(SP.b, {
+                children: [(0, AO.jsx)(qD.b, {
                   name: "wifi"
                 }), " On your network"]
-              }), (0, lw.jsx)(FU.c, {
-                players: Lw,
-                friends: pw,
-                followsLeader: Dw
+              }), (0, AO.jsx)(uM.e, {
+                players: aO,
+                friends: uO,
+                followsLeader: SO
               })]
-            }), !jw && ew.length > 0 && (0, lw.jsxs)("section", {
+            }), !HO && gO.length > 0 && (0, AO.jsxs)("section", {
               className: "H1FriendsSection",
-              children: [(0, lw.jsxs)("h3", {
+              children: [(0, AO.jsxs)("h3", {
                 className: "H1FriendsSectionTitle",
-                children: ["All friends (", pw.length, ")"]
-              }), (0, lw.jsx)(DU.e, {
+                children: ["All friends (", uO.length, ")"]
+              }), (0, AO.jsx)(kM.b, {
                 lazyLoadedClassName: "PlayerRows",
-                observerUpdateDeps: [pw, Lw],
+                observerUpdateDeps: [uO, aO],
                 observerRoot: "H1FriendsMain",
-                children: ew.map(((ww, Pw) => (0, lw.jsx)(PU.e, {
-                  playerSocialPreview: ww,
+                children: gO.map(((OO, DO) => (0, AO.jsx)(HM.i, {
+                  playerSocialPreview: OO,
                   isFriend: !0,
                   hideFriendBadge: !0,
-                  onFriendRemoved: ww => {
-                    zw.d.removeFriendFromState(ww)
+                  onFriendRemoved: OO => {
+                    qO.b.removeFriendFromState(OO)
                   },
-                  zIndex: ew.length - Pw,
-                  children: (0, lw.jsx)(PU.b, {
-                    friend: ww,
-                    followsLeader: Dw,
+                  zIndex: gO.length - DO,
+                  children: (0, AO.jsx)(HM.e, {
+                    friend: OO,
+                    followsLeader: SO,
                     analyticsSurface: "social_bar"
                   })
-                }, `${ww.name}_${ww.isError}`)))
+                }, `${OO.name}_${OO.isError}`)))
               })]
             })]
-          }), (0, lw.jsxs)("div", {
+          }), (0, AO.jsxs)("div", {
             className: "H1FriendsFoot",
-            children: [(0, lw.jsxs)(VP.W, {
+            children: [(0, AO.jsxs)(GD.X, {
               className: "H1FriendsFootButton",
               showPress: !0,
-              onClick: uU,
+              onClick: aM,
               analyticsClick: {
                 id: "social.open_menu",
                 value: "no_friends_add"
               },
-              children: [(0, lw.jsx)(SP.b, {
+              children: [(0, AO.jsx)(qD.b, {
                 name: "user-plus"
               }), " Add friend"]
-            }), (0, lw.jsx)(NP.b, {
+            }), (0, AO.jsx)(MM.e, {
               surface: "home_no_friends"
             })]
           })]
         })]
       })
     }
-    var pU = Uw(3064),
-      oU = Uw(4275),
-      LU = Uw(6584);
+    var LM = MO(3020),
+      gM = MO(4175),
+      zM = MO(6616);
 
-    function KU(ww) {
+    function EM(OO) {
       let {
-        invite: Pw
-      } = ww;
+        invite: DO
+      } = OO;
       const {
-        t: Uw
-      } = (0, WP.F)();
-      return (0, lw.jsxs)("li", {
+        t: MO
+      } = (0, KD.E)();
+      return (0, AO.jsxs)("li", {
         className: "H1Invite",
-        children: [(0, lw.jsx)("span", {
+        children: [(0, AO.jsx)("span", {
           className: "H1InviteFace",
-          children: (0, lw.jsx)(oU.e, {
-            invite: Pw
+          children: (0, AO.jsx)(gM.c, {
+            invite: DO
           })
-        }), (0, lw.jsx)("span", {
+        }), (0, AO.jsx)("span", {
           className: "H1InviteText",
-          children: (0, lw.jsx)(oU.i, {
-            invite: Pw
+          children: (0, AO.jsx)(gM.d, {
+            invite: DO
           })
-        }), "playRequest" === Pw.destination.kind && (0, lw.jsx)("span", {
+        }), "playRequest" === DO.destination.kind && (0, AO.jsx)("span", {
           className: "H1InviteAnswers",
-          children: (0, lw.jsx)(LU.g, {
-            invite: Pw,
+          children: (0, AO.jsx)(zM.i, {
+            invite: DO,
             showKeys: !1,
             surface: "toast"
           })
-        }), "playRequest" !== Pw.destination.kind && (0, lw.jsx)(VP.n, {
+        }), "playRequest" !== DO.destination.kind && (0, AO.jsx)(GD.m, {
           className: "H1InviteJoin",
-          analyticsClick: (0, pU.i)(Pw, !0, "social_menu"),
+          analyticsClick: (0, LM.f)(DO, !0, "social_menu"),
           onClick: () => {
-            (0, pU.e)(Pw)
+            (0, LM.d)(DO)
           },
-          children: Uw("general:join")
+          children: MO("general:join")
         })]
       })
     }
 
-    function tU() {
+    function PM() {
       const {
-        invites: ww
-      } = (0, zw.l)();
-      return 0 === ww.length ? null : (0, lw.jsx)("ul", {
+        invites: OO
+      } = (0, qO.l)();
+      return 0 === OO.length ? null : (0, AO.jsx)("ul", {
         className: "H1Invites",
         "aria-label": "Invites",
-        children: ww.map((ww => (0, lw.jsx)(KU, {
-          invite: ww
-        }, ww.id)))
+        children: OO.map((OO => (0, AO.jsx)(EM, {
+          invite: OO
+        }, OO.id)))
       })
     }
 
-    function eU(ww) {
+    function xM(OO) {
       const {
-        t: Pw
-      } = (0, WP.F)(), {
-        friends: Uw,
-        requests: Fw,
-        invites: Dw
-      } = (0, zw.l)(), {
-        leftGame: uw,
-        coPlayers: jw
-      } = (0, UU.l)(!0);
-      if (Dw.length > 0) return {
-        text: ww ? String(Dw.length) : 1 === Dw.length ? Pw("socialBar:inviteCountShortOne") : Pw("socialBar:inviteCountShort", {
-          count: Dw.length
-        }),
-        online: !1
+        t: DO
+      } = (0, KD.E)(), {
+        friends: MO,
+        requests: TO,
+        invites: SO
+      } = (0, qO.l)(), {
+        leftGame: HO,
+        coPlayers: IO
+      } = (0, IM.k)(!0);
+      if (SO.length > 0) return {
+        text: OO ? String(SO.length) : 1 === SO.length ? DO("socialBar:inviteCountShortOne") : DO("socialBar:inviteCountShort", {
+          count: SO.length
+        })
       };
-      if (null !== uw && jw.length > 0) return {
-        text: "Add players",
-        online: !1
+      if (null !== HO && IO.length > 0) return {
+        text: "Add players"
       };
-      if (Fw.length > 0) {
-        const Uw = 1 === Fw.length ? Pw("socialBar:friendRequestCountShortOne") : Pw("socialBar:friendRequestCountShort", {
-          count: Fw.length
+      if (TO.length > 0) {
+        const MO = 1 === TO.length ? DO("socialBar:friendRequestCountShortOne") : DO("socialBar:friendRequestCountShort", {
+          count: TO.length
         });
         return {
-          text: ww ? String(Fw.length) : Uw,
-          online: !1
+          text: OO ? String(TO.length) : MO
         }
       }
-      const pw = (0, zw.f)(Uw).length;
-      return pw > 0 ? {
-        text: Pw("socialBar:onlineFriendCountShort", {
-          count: pw
+      const uO = (0, qO.f)(MO).length;
+      return uO > 0 ? {
+        text: DO("socialBar:onlineFriendCountShort", {
+          count: uO
         }),
         online: !0
-      } : null
+      } : void 0
     }
-    var QU = Uw(148),
-      hU = Uw(1368),
-      EU = Uw(157),
-      ZU = Uw(3111),
-      gU = Uw(7167),
-      WU = Uw(2050),
-      nU = Uw(36),
-      sU = Uw(3107),
-      aU = Uw(7241),
-      AU = Uw(38053),
-      lU = Uw(6976),
-      dU = Uw(2162),
-      HU = Uw(1185);
+    var XM = MO(107),
+      pM = MO(1318),
+      wM = MO(111),
+      CM = MO(3073),
+      ZM = MO(7158),
+      KM = MO(2034),
+      UM = MO(27),
+      sM = MO(3064),
+      AM = MO(7233),
+      RM = MO(13100),
+      jM = MO(6965),
+      eM = MO(2146),
+      yM = MO(1116);
 
-    function qU(ww, Pw) {
-      var Uw;
-      const Fw = EU.b[Pw];
-      return ww(null !== (Uw = Fw.variationTitle) && void 0 !== Uw ? Uw : Fw.title)
+    function iM(OO, DO) {
+      var MO;
+      const TO = wM.c[DO];
+      return OO(null !== (MO = TO.variationTitle) && void 0 !== MO ? MO : TO.title)
     }
 
-    function MU(ww) {
-      var Pw;
+    function YM(OO) {
+      var DO;
       let {
-        flip: Uw,
-        close: Fw
-      } = ww;
+        flip: MO,
+        close: TO
+      } = OO;
       const {
-        t: jw
-      } = (0, WP.F)(), pw = (0, PP.useNavigatePreserveSearch)(), {
-        game: ow,
-        flippedAt: Lw
-      } = Uw, Kw = null !== (Pw = (0, AU.l)(ow)) && void 0 !== Pw ? Pw : [], [tw, ew] = (0, uw.useState)((() => (0, AU.p)(ow))), Qw = (0, sU.r)({
+        t: SO
+      } = (0, KD.E)(), uO = (0, ID.useNavigatePreserveSearch)(), {
+        game: kO,
+        flippedAt: aO
+      } = MO, QO = null !== (DO = (0, RM.p)(kO)) && void 0 !== DO ? DO : [], [LO, gO] = (0, IO.useState)((() => (0, RM.x)(kO))), zO = (0, sM.m)({
         kind: "play",
-        gameNameWithVariation: tw,
+        gameNameWithVariation: LO,
         lobbyName: null
-      }), hw = (0, uw.useRef)(null), [Ew, Zw] = (0, uw.useState)(!1);
-      return (0, uw.useEffect)((() => {
-        const ww = window.setTimeout((() => {
-          Zw(!0)
-        }), 250 - (performance.now() - Lw));
+      }), EO = (0, IO.useRef)(null), [PO, xO] = (0, IO.useState)(!1);
+      return (0, IO.useEffect)((() => {
+        const OO = window.setTimeout((() => {
+          xO(!0)
+        }), 250 - (performance.now() - aO));
         return () => {
-          window.clearTimeout(ww)
+          window.clearTimeout(OO)
         }
-      }), [Lw]), (0, uw.useEffect)((() => {
-        const ww = () => {
-          hw.current.scrollIntoView({
+      }), [aO]), (0, IO.useEffect)((() => {
+        const OO = () => {
+          EO.current.scrollIntoView({
             block: "nearest",
             behavior: "smooth"
           })
         };
-        return ww(), (0, HU.j)("(orientation: portrait)", ww)
-      }), []), (0, vP.r)("overlay", hw, Fw), (0, uw.useEffect)((() => (0, dU.o)(Fw)), [Fw]), (0, lw.jsx)("div", {
-        ref: hw,
-        className: Dw()("H10Face", {
-          H10FaceModes: Kw.length > 1,
-          H10FaceArming: !Ew
+        return OO(), (0, yM.g)("(orientation: portrait)", OO)
+      }), []), (0, BD.r)("overlay", EO, TO), (0, IO.useEffect)((() => (0, eM.r)(TO)), [TO]), (0, AO.jsx)("div", {
+        ref: EO,
+        className: HO()("H10Face", {
+          H10FaceModes: QO.length > 1,
+          H10FaceArming: !PO
         }),
         role: "group",
-        "aria-label": qU(jw, ow),
-        children: (0, lw.jsxs)("div", {
+        "aria-label": iM(SO, kO),
+        children: (0, AO.jsxs)("div", {
           className: "H10FaceBody",
-          children: [(0, lw.jsx)("span", {
+          children: [(0, AO.jsx)("span", {
             className: "H10FaceTitle",
-            children: qU(jw, ow)
-          }), (0, lw.jsx)(VP.n, {
+            children: iM(SO, kO)
+          }), (0, AO.jsx)(GD.m, {
             className: "H10FacePlay",
             padDefaultFocus: !0,
-            disabled: Qw.requested,
-            analyticsClick: (0, lU.g)("tile_flip", tw),
+            disabled: zO.requested,
+            analyticsClick: (0, jM.e)("tile_flip", LO),
             onClick: function() {
-              Ew && !(0, sU.n)(tw, null, "game_page", !1) && ((0, aU.h)(), pw((0, QU.b)(tw)))
+              PO && !(0, sM.j)(LO, null, "game_page", !1) && ((0, AM.d)(), uO((0, XM.b)(LO)))
             },
-            children: (0, lw.jsxs)("span", {
+            children: (0, AO.jsxs)("span", {
               className: "H10FacePlayInner",
-              children: [!Qw.asksLeader && !Qw.requested && (0, lw.jsx)(SP.b, {
+              children: [!zO.asksLeader && !zO.requested && (0, AO.jsx)(qD.b, {
                 name: "play"
-              }), (0, sU.e)(jw, Qw, "general:play")]
+              }), (0, sM.d)(SO, zO, "general:play")]
             })
-          }), (0, lw.jsxs)("div", {
+          }), (0, AO.jsxs)("div", {
             className: "H10FaceRow",
-            children: [Kw.length > 1 && (0, lw.jsxs)("label", {
+            children: [QO.length > 1 && (0, AO.jsxs)("label", {
               className: "H10FaceMode",
-              children: [(0, lw.jsx)("span", {
+              children: [(0, AO.jsx)("span", {
                 className: "VisuallyHidden",
                 children: "Mode"
-              }), (0, lw.jsx)("select", {
-                value: tw,
+              }), (0, AO.jsx)("select", {
+                value: LO,
                 "data-pad-focusable": !0,
-                onChange: ww => {
-                  const Pw = ww.target.value;
-                  ew(Pw), nU.h.setItem((0, ZU.p)(Pw), Pw)
+                onChange: OO => {
+                  const DO = OO.target.value;
+                  gO(DO), UM.g.setItem((0, CM.o)(DO), DO)
                 },
-                children: Kw.map((ww => (0, lw.jsx)("option", {
-                  value: ww,
-                  children: qU(jw, ww)
-                }, ww)))
-              }), (0, lw.jsx)(SP.b, {
+                children: QO.map((OO => (0, AO.jsx)("option", {
+                  value: OO,
+                  children: iM(SO, OO)
+                }, OO)))
+              }), (0, AO.jsx)(qD.b, {
                 name: "caret-down"
               })]
-            }), (0, lw.jsxs)(PP.LinkPreserveSearch, {
-              to: (0, WU.t)(tw),
+            }), (0, AO.jsxs)(ID.LinkPreserveSearch, {
+              to: (0, KM.A)(LO),
               className: "H10FaceInfo",
               "data-pad-focusable": !0,
               showPress: !0,
-              children: [(0, lw.jsx)(SP.b, {
+              children: [(0, AO.jsx)(qD.b, {
                 name: "circle-info"
               }), "Info"]
             })]
@@ -1483,1035 +1601,1045 @@ export const modules = {
       })
     }
 
-    function mU(ww) {
-      var Pw, Uw;
-      const Fw = null === (Pw = /^\/game\/([^/]+)$/.exec(ww.pathname)) || void 0 === Pw ? void 0 : Pw[1];
-      if (void 0 === Fw) return null;
-      const Dw = (0, QU.g)(decodeURIComponent(Fw));
-      return void 0 === EU.b[Dw] || hU.d.includes(Dw) || "classic_worlds" === Dw || "releaseCountdown" === (null === (Uw = (0, ZU.l)(Dw)) || void 0 === Uw ? void 0 : Uw.type) || (0, gU.g)(Dw) ? null : Dw
+    function WM(OO) {
+      var DO, MO;
+      const TO = null === (DO = /^\/game\/([^/]+)$/.exec(OO.pathname)) || void 0 === DO ? void 0 : DO[1];
+      if (void 0 === TO) return null;
+      const SO = (0, XM.f)(decodeURIComponent(TO));
+      return void 0 === wM.c[SO] || pM.c.includes(SO) || "classic_worlds" === SO || "releaseCountdown" === (null === (MO = (0, CM.k)(SO)) || void 0 === MO ? void 0 : MO.type) || (0, ZM.f)(SO) ? null : SO
     }
 
-    function fU(ww, Pw) {
-      return [...ww.querySelectorAll("a.AvailableGameInner")].filter((ww => mU(ww) === Pw)).map((ww => ww.closest(".GameCardContainer")))
+    function fM(OO, DO) {
+      return [...OO.querySelectorAll("a.AvailableGameInner")].filter((OO => WM(OO) === DO)).map((OO => OO.closest(".GameCardContainer")))
     }
 
-    function BU(ww) {
-      var Pw, Uw;
+    function NM(OO) {
+      var DO, MO;
       let {
-        page: Fw,
-        scrollRef: pw,
-        showing: ow,
-        menuCoversPage: Lw,
-        isHomeRoot: Kw,
-        isGamePage: tw,
-        look: ew
-      } = ww;
-      (0, FP.d)(ow);
-      const Qw = mP(),
-        [hw, Ew] = fP(),
-        Zw = zP(),
-        [gw, Ww] = (0, uw.useState)(null),
+        page: TO,
+        scrollRef: SO,
+        showing: kO,
+        menuCoversPage: aO,
+        isHomeRoot: QO,
+        isGamePage: LO,
+        look: gO
+      } = OO;
+      (0, kD.d)(kO);
+      const zO = WD(),
+        [EO, PO] = fD(),
+        xO = lD(),
+        [XO, pO] = (0, IO.useState)(null),
         {
-          pathname: nw
-        } = (0, jw.t)(),
-        sw = (0, uw.useRef)(null),
-        [aw, Aw] = (0, uw.useState)(null),
-        qw = Kw && ow,
-        Mw = function(ww, Pw) {
-          const [Uw, Fw] = (0, uw.useState)(null), Dw = (0, uw.useCallback)((() => {
-            Fw(null)
+          pathname: wO
+        } = (0, uO.s)(),
+        CO = (0, IO.useRef)(null),
+        [ZO, KO] = (0, IO.useState)(null),
+        UO = QO && kO,
+        sO = function(OO, DO) {
+          const [MO, TO] = (0, IO.useState)(null), SO = (0, IO.useCallback)((() => {
+            TO(null)
           }), []);
-          return (0, uw.useLayoutEffect)((() => {
-            Fw((Pw => {
-              if (null === Pw || Pw.tile.isConnected || null === ww) return Pw;
-              if (Pw.page === ww || !Pw.page.contains(Pw.tile)) return null;
-              const Uw = fU(ww, Pw.game).at(Pw.copy);
-              return void 0 === Uw ? null : {
-                ...Pw,
-                tile: Uw,
-                page: ww
+          return (0, IO.useLayoutEffect)((() => {
+            TO((DO => {
+              if (null === DO || DO.tile.isConnected || null === OO) return DO;
+              if (DO.page === OO || !DO.page.contains(DO.tile)) return null;
+              const MO = fM(OO, DO.game).at(DO.copy);
+              return void 0 === MO ? null : {
+                ...DO,
+                tile: MO,
+                page: OO
               }
             }))
-          }), [ww]), (0, uw.useEffect)((() => {
-            if (!Pw || null === ww) return void Fw(null);
-            const Uw = Pw => {
-              if (0 !== Pw.button || Pw.metaKey || Pw.ctrlKey || Pw.shiftKey || Pw.altKey || !(Pw.target instanceof Element)) return;
-              const Uw = Pw.target.closest("a.AvailableGameInner"),
-                Dw = null === Uw || void 0 === Uw ? void 0 : Uw.closest(".GameCardContainer"),
-                uw = Uw ? mU(Uw) : null;
-              Dw && null !== uw && (Pw.preventDefault(), Fw({
-                game: uw,
-                tile: Dw,
-                copy: fU(ww, uw).indexOf(Dw),
-                page: ww,
+          }), [OO]), (0, IO.useEffect)((() => {
+            if (!DO || null === OO) return void TO(null);
+            const MO = DO => {
+              if (0 !== DO.button || DO.metaKey || DO.ctrlKey || DO.shiftKey || DO.altKey || !(DO.target instanceof Element)) return;
+              const MO = DO.target.closest("a.AvailableGameInner"),
+                SO = null === MO || void 0 === MO ? void 0 : MO.closest(".GameCardContainer"),
+                HO = MO ? WM(MO) : null;
+              SO && null !== HO && (DO.preventDefault(), TO({
+                game: HO,
+                tile: SO,
+                copy: fM(OO, HO).indexOf(SO),
+                page: OO,
                 flippedAt: performance.now()
               }))
             };
-            return ww.addEventListener("click", Uw, !0), () => {
-              ww.removeEventListener("click", Uw, !0)
+            return OO.addEventListener("click", MO, !0), () => {
+              OO.removeEventListener("click", MO, !0)
             }
-          }), [ww, Pw]), (0, uw.useEffect)((() => {
-            if (null === Uw) return;
-            const Pw = ww => {
-                ww.target instanceof Node && Uw.tile.contains(ww.target) || Dw()
+          }), [OO, DO]), (0, IO.useEffect)((() => {
+            if (null === MO) return;
+            const DO = OO => {
+                OO.target instanceof Node && MO.tile.contains(OO.target) || SO()
               },
-              Fw = Pw => {
-                Pw.target instanceof Element && Pw.target !== ww && Pw.target.contains(Uw.tile) && Dw()
+              TO = DO => {
+                DO.target instanceof Element && DO.target !== OO && DO.target.contains(MO.tile) && SO()
               };
-            return document.addEventListener("click", Pw, !0), document.addEventListener("scroll", Fw, !0), () => {
-              document.removeEventListener("click", Pw, !0), document.removeEventListener("scroll", Fw, !0)
+            return document.addEventListener("click", DO, !0), document.addEventListener("scroll", TO, !0), () => {
+              document.removeEventListener("click", DO, !0), document.removeEventListener("scroll", TO, !0)
             }
-          }), [Uw, Dw, ww]), null !== Uw && Uw.tile.isConnected ? (0, Hw.createPortal)((0, lw.jsx)(MU, {
-            flip: Uw,
-            close: Dw
-          }, Uw.flippedAt), Uw.tile) : null
-        }(aw, !1 !== (null === ew || void 0 === ew ? void 0 : ew.tileFlips) && qw && !Lw && null === gw),
-        mw = qw && !Qw.bar && !Qw.tablet && !1 !== (null === ew || void 0 === ew ? void 0 : ew.documentScrolls);
-      (0, uw.useLayoutEffect)((() => {
-        const ww = document.documentElement.classList;
-        return ww.toggle("H10DocumentScrolls", mw), () => {
-          ww.remove("H10DocumentScrolls")
+          }), [MO, SO, OO]), null !== MO && MO.tile.isConnected ? (0, yO.createPortal)((0, AO.jsx)(YM, {
+            flip: MO,
+            close: SO
+          }, MO.flippedAt), MO.tile) : null
+        }(ZO, !1 !== (null === gO || void 0 === gO ? void 0 : gO.tileFlips) && UO && !aO && null === XO),
+        RO = UO && !zO.bar && !zO.tablet && !1 !== (null === gO || void 0 === gO ? void 0 : gO.documentScrolls);
+      (0, IO.useLayoutEffect)((() => {
+        const OO = document.documentElement.classList;
+        return OO.toggle("H10DocumentScrolls", RO), () => {
+          OO.remove("H10DocumentScrolls")
         }
-      }), [mw]), (0, uw.useEffect)((() => {
-        Ww(null), window.scrollTo(0, 0)
-      }), [nw]), (0, uw.useEffect)((() => {
-        !Lw && ow || Ww(null)
-      }), [Lw, ow]);
-      const fw = YP(hw, Zw);
-      var Bw;
-      ! function(ww, Pw) {
+      }), [RO]), (0, IO.useEffect)((() => {
+        pO(null), window.scrollTo(0, 0)
+      }), [wO]), (0, IO.useEffect)((() => {
+        !aO && kO || pO(null)
+      }), [aO, kO]);
+      const jO = dD(EO, xO);
+      var iO;
+      ! function(OO, DO) {
         let {
-          railOn: Uw,
-          wideRail: Fw,
-          panelOpen: Dw,
-          shown: jw
-        } = Pw;
-        (0, uw.useEffect)((() => {
-          const ww = document.documentElement.classList;
-          return ww.toggle("H1HomeShown", jw), ww.toggle("H1RailOnLeft", "left" === Uw), ww.toggle("H1RailOnRight", "right" === Uw), ww.toggle("H1RailWide", Fw), ww.toggle("H1PanelOpen", Dw), () => {
-            ww.remove("H1HomeShown", "H1RailOnLeft", "H1RailOnRight", "H1RailWide", "H1PanelOpen")
+          railOn: MO,
+          wideRail: TO,
+          panelOpen: SO,
+          shown: HO
+        } = DO;
+        (0, IO.useEffect)((() => {
+          const OO = document.documentElement.classList;
+          return OO.toggle("H1HomeShown", HO), OO.toggle("H1RailOnLeft", "left" === MO), OO.toggle("H1RailOnRight", "right" === MO), OO.toggle("H1RailWide", TO), OO.toggle("H1PanelOpen", SO), () => {
+            OO.remove("H1HomeShown", "H1RailOnLeft", "H1RailOnRight", "H1RailWide", "H1PanelOpen")
           }
-        }), [Uw, Fw, Dw, jw]), (0, uw.useEffect)((() => {
-          const Pw = ww.current,
-            Uw = document.documentElement,
-            Fw = () => {
-              Uw.style.setProperty("--h1-under-games", `${Math.max(0,window.innerHeight-Pw.getBoundingClientRect().bottom)}px`)
+        }), [MO, TO, SO, HO]), (0, IO.useEffect)((() => {
+          const DO = OO.current,
+            MO = document.documentElement,
+            TO = () => {
+              MO.style.setProperty("--h1-under-games", `${Math.max(0,window.innerHeight-DO.getBoundingClientRect().bottom)}px`)
             },
-            Dw = new ResizeObserver(Fw);
-          return Dw.observe(Pw), window.addEventListener("resize", Fw), () => {
-            Dw.disconnect(), window.removeEventListener("resize", Fw), Uw.style.removeProperty("--h1-under-games")
+            SO = new ResizeObserver(TO);
+          return SO.observe(DO), window.addEventListener("resize", TO), () => {
+            SO.disconnect(), window.removeEventListener("resize", TO), MO.style.removeProperty("--h1-under-games")
           }
-        }), [ww])
-      }(sw, {
-        railOn: Qw.bar ? null : fw,
-        wideRail: Qw.tablet && !Qw.bar,
-        panelOpen: null !== gw,
-        shown: ow && !Lw
-      }), Bw = null !== gw, (0, uw.useLayoutEffect)((() => {
-        if (Bw) return uP++, document.documentElement.classList.add("HomeDesignModalOpen"), () => {
-          uP--, 0 === uP && document.documentElement.classList.remove("HomeDesignModalOpen")
+        }), [OO])
+      }(CO, {
+        railOn: zO.bar ? null : jO,
+        wideRail: zO.tablet && !zO.bar,
+        panelOpen: null !== XO,
+        shown: kO && !aO
+      }), iO = null !== XO, (0, IO.useLayoutEffect)((() => {
+        if (iO) return QD++, document.documentElement.classList.add("HomeDesignModalOpen"), () => {
+          QD--, 0 === QD && document.documentElement.classList.remove("HomeDesignModalOpen")
         }
-      }), [Bw]);
-      const zw = (0, uw.useCallback)((() => {
-          Ww(null)
+      }), [iO]);
+      const YO = (0, IO.useCallback)((() => {
+          pO(null)
         }), []),
-        Yw = ww => {
-          Ww((Pw => Pw === ww ? null : ww))
+        WO = OO => {
+          pO((DO => DO === OO ? null : OO))
         },
-        Sw = eU(!0 === (null === ew || void 0 === ew ? void 0 : ew.friendsBadgeCounts)),
-        iw = qP({
-          isHomeRoot: Kw,
-          tablet: Qw.tablet && !Qw.bar,
+        fO = xM(!0 === (null === gO || void 0 === gO ? void 0 : gO.friendsBadgeCounts)),
+        NO = iD({
+          isHomeRoot: QO,
+          tablet: zO.tablet && !zO.bar,
           openFriends: () => {
-            Yw("friends")
+            WO("friends")
           },
           goHome: () => {
-            if (Kw) {
-              const ww = mw ? window : aw;
-              null === ww || void 0 === ww || ww.scrollTo({
+            if (QO) {
+              const OO = RO ? window : ZO;
+              null === OO || void 0 === OO || OO.scrollTo({
                 top: 0,
                 behavior: "smooth"
               })
             }
           },
           scrollToVideos: () => {
-            var ww;
-            null === aw || void 0 === aw || null === (ww = aw.querySelector(".YoutubeSubsectionHeader")) || void 0 === ww || ww.scrollIntoView({
+            var OO;
+            null === ZO || void 0 === ZO || null === (OO = ZO.querySelector(".YoutubeSubsectionHeader")) || void 0 === OO || OO.scrollIntoView({
               behavior: "smooth",
               block: "start"
             })
           }
         }),
-        kw = () => {
-          Yw("more")
+        lO = () => {
+          WO("more")
         },
-        xw = (null !== (Pw = null === ew || void 0 === ew ? void 0 : ew.mapActions(iw, kw)) && void 0 !== Pw ? Pw : iw).map((ww => {
-          if ("friends" === ww.id) return {
-            ...ww,
-            badge: null === Sw || void 0 === Sw ? void 0 : Sw.text,
-            badgeOnline: null === Sw || void 0 === Sw ? void 0 : Sw.online,
+        dO = (null !== (DO = null === gO || void 0 === gO ? void 0 : gO.mapActions(NO, lO)) && void 0 !== DO ? DO : NO).map((OO => {
+          if ("friends" === OO.id) return {
+            ...OO,
+            badge: fO,
             secondBadge: void 0
           };
           const {
-            run: Pw
-          } = ww;
-          return void 0 === Pw || "more" === ww.id ? ww : {
-            ...ww,
+            run: DO
+          } = OO;
+          return void 0 === DO || "more" === OO.id ? OO : {
+            ...OO,
             run: () => {
-              zw(), Pw()
+              YO(), DO()
             }
           }
         })),
-        Gw = null !== (Uw = null === ew || void 0 === ew ? void 0 : ew.inSheet) && void 0 !== Uw ? Uw : [],
+        qO = null !== (MO = null === gO || void 0 === gO ? void 0 : gO.inSheet) && void 0 !== MO ? MO : [],
         {
-          rail: vw,
-          more: Cw
-        } = void 0 === ew ? function(ww, Pw) {
-          const Uw = ww.filter((ww => null !== ww.railRank)).sort(((ww, Pw) => ww.railRank - Pw.railRank)).slice(0, Math.max(0, Pw - 1));
+          rail: hO,
+          more: rO
+        } = void 0 === gO ? function(OO, DO) {
+          const MO = OO.filter((OO => null !== OO.railRank)).sort(((OO, DO) => OO.railRank - DO.railRank)).slice(0, Math.max(0, DO - 1));
           return {
-            rail: ww.filter((ww => Uw.includes(ww))),
-            more: ww.filter((ww => !Uw.includes(ww)))
+            rail: OO.filter((OO => MO.includes(OO))),
+            more: OO.filter((OO => !MO.includes(OO)))
           }
-        }(xw, function(ww, Pw) {
-          return ww.bar ? 5 : ww.tablet ? Math.min(7, Math.floor((ww.height - Math.max(48, Pw) - 8 + 9) / 75)) : Math.min(7, Math.floor((ww.height - Pw - 4 + 9) / 53))
-        }(Qw, hw.bottom)) : {
-          rail: xw.filter((ww => !Gw.includes(ww.id))),
-          more: Gw.flatMap((ww => xw.filter((Pw => Pw.id === ww))))
+        }(dO, function(OO, DO) {
+          return OO.bar ? 5 : OO.tablet ? Math.min(7, Math.floor((OO.height - Math.max(48, DO) - 8 + 9) / 75)) : Math.min(7, Math.floor((OO.height - DO - 4 + 9) / 53))
+        }(zO, EO.bottom)) : {
+          rail: dO.filter((OO => !qO.includes(OO.id))),
+          more: qO.flatMap((OO => dO.filter((DO => DO.id === OO))))
         },
-        yw = Cw.some((ww => void 0 !== ww.badge)),
-        Rw = (0, uw.useCallback)((ww => {
-          Aw(ww), pw.current = null !== ww && void 0 !== ww ? ww : void 0
-        }), [pw]);
-      return (0, lw.jsxs)(lw.Fragment, {
-        children: [(0, lw.jsx)("div", {
+        cO = rO.some((OO => void 0 !== OO.badge)),
+        JO = (0, IO.useCallback)((OO => {
+          KO(OO), SO.current = null !== OO && void 0 !== OO ? OO : void 0
+        }), [SO]);
+      return (0, AO.jsxs)(AO.Fragment, {
+        children: [(0, AO.jsx)("div", {
           className: "HomePageBackgroundContainer"
-        }), (0, lw.jsx)("div", {
+        }), (0, AO.jsx)("div", {
           className: "H1InsetProbe H1InsetProbeLeft",
-          ref: Ew.left
-        }), (0, lw.jsx)("div", {
+          ref: PO.left
+        }), (0, AO.jsx)("div", {
           className: "H1InsetProbe H1InsetProbeRight",
-          ref: Ew.right
-        }), (0, lw.jsx)("div", {
+          ref: PO.right
+        }), (0, AO.jsx)("div", {
           className: "H1InsetProbe H1InsetProbeBottom",
-          ref: Ew.bottom
-        }), (0, lw.jsxs)("div", {
-          className: Dw()("HomePageInner H1Shell H10Shell", "H1Rail" + ("left" === fw ? "Left" : "Right"), {
-            H1ShellBar: Qw.bar,
-            H1ShellTablet: Qw.tablet,
-            H10DocScroll: mw,
-            HomePageInnerUnderMenu: Lw
+          ref: PO.bottom
+        }), (0, AO.jsxs)("div", {
+          className: HO()("HomePageInner H1Shell H10Shell", "H1Rail" + ("left" === jO ? "Left" : "Right"), {
+            H1ShellBar: zO.bar,
+            H1ShellTablet: zO.tablet,
+            H10DocScroll: RO,
+            HomePageInnerUnderMenu: aO
           }),
-          children: [void 0 === ew && (0, lw.jsx)(GP, {
-            actions: vw,
-            moreBadge: yw ? "New" : void 0,
-            open: gw,
-            onMore: kw
-          }), void 0 !== ew && (0, lw.jsx)(ew.Nav, {
-            actions: vw,
-            open: gw
-          }), (0, lw.jsxs)("div", {
+          children: [void 0 === gO && (0, AO.jsx)(JD, {
+            actions: hO,
+            moreBadge: cO ? {
+              text: "New"
+            } : void 0,
+            open: XO,
+            onMore: lO
+          }), void 0 !== gO && (0, AO.jsx)(gO.Nav, {
+            actions: hO,
+            open: XO
+          }), (0, AO.jsxs)("div", {
             className: "H1Column",
-            children: [(0, lw.jsxs)("div", {
-              ref: sw,
+            children: [(0, AO.jsxs)("div", {
+              ref: CO,
               className: "H10Layer",
-              children: [null !== gw && (0, lw.jsx)("button", {
+              children: [null !== XO && (0, AO.jsx)("button", {
                 type: "button",
                 className: "H1Scrim",
                 "aria-label": "Close",
-                onClick: zw
-              }), "friends" === gw && (0, lw.jsx)(jU, {
-                close: zw,
-                children: (0, lw.jsx)(tU, {})
-              }), "more" === gw && (0, lw.jsx)(IP, {
-                actions: Cw,
-                close: zw,
-                label: null === ew || void 0 === ew ? void 0 : ew.sheetLabel
+                onClick: YO
+              }), "friends" === XO && (0, AO.jsx)(QM, {
+                close: YO,
+                children: (0, AO.jsx)(PM, {})
+              }), "more" === XO && (0, AO.jsx)(OM, {
+                actions: rO,
+                close: YO,
+                label: null === gO || void 0 === gO ? void 0 : gO.sheetLabel
               })]
-            }), (0, lw.jsx)("div", {
-              ref: Rw,
-              className: mw ? "H10Page" : "HomePageInnerRight H1Scroll",
-              children: (0, lw.jsxs)("div", {
+            }), (0, AO.jsx)("div", {
+              ref: JO,
+              className: RO ? "H10Page" : "HomePageInnerRight H1Scroll",
+              children: (0, AO.jsxs)("div", {
                 className: "HomePageInnerRightBody",
-                children: [(0, lw.jsx)("main", {
+                children: [(0, AO.jsx)("main", {
                   "data-pad-initial-area": !0,
-                  children: Fw
-                }), !tw && (0, lw.jsxs)("footer", {
+                  children: TO
+                }), !LO && (0, AO.jsxs)("footer", {
                   className: "HomePageFooter",
-                  ...DP.c,
-                  children: [(0, lw.jsx)(PP.LinkPreserveSearch, {
+                  ...aD.c,
+                  children: [(0, AO.jsx)(ID.LinkPreserveSearch, {
                     to: "/terms-of-service",
                     children: "Terms of Service"
-                  }), (0, lw.jsx)(PP.LinkPreserveSearch, {
+                  }), (0, AO.jsx)(ID.LinkPreserveSearch, {
                     to: "/privacy-policy",
                     children: "Privacy Policy"
-                  }), (0, lw.jsx)(UP.c, {}), void 0 !== (null === ew || void 0 === ew ? void 0 : ew.FooterLinks) && (0, lw.jsx)(ew.FooterLinks, {})]
+                  }), (0, AO.jsx)(uD.d, {}), void 0 !== (null === gO || void 0 === gO ? void 0 : gO.FooterLinks) && (0, AO.jsx)(gO.FooterLinks, {})]
                 })]
               })
-            }, mw ? "document" : "box")]
+            }, RO ? "document" : "box")]
           })]
-        }), Mw, (0, lw.jsx)(dw, {})]
+        }), sO, (0, AO.jsx)(eO, {})]
       })
     }
-    var zU = Uw(810),
-      YU = Uw(1256),
-      SU = Uw(1998),
-      iU = Uw(6436),
-      kU = Uw(6442),
-      xU = Uw(7030),
-      GU = Uw(6535),
-      vU = Uw(4576),
-      CU = Uw(6702);
+    var lM = MO(685),
+      dM = MO(1192),
+      qM = MO(1989),
+      hM = MO(6472),
+      rM = MO(6479),
+      cM = MO(7027),
+      JM = MO(6567),
+      BM = MO(4474),
+      mM = MO(6722);
 
-    function yU() {
-      var ww;
+    function FM() {
+      var OO;
       const {
-        t: Pw
-      } = (0, WP.F)(), {
-        state: Uw,
-        stripAsks: Fw,
-        readyToReport: jw
-      } = (0, ZP.C)(), ow = (0, vU.i)(), {
-        partySheetShown: Lw
-      } = (0, pw.p)(["partySheetShown"]), [Kw, tw] = (0, uw.useState)(null !== (ww = null === Uw || void 0 === Uw ? void 0 : Uw.picks) && void 0 !== ww ? ww : []);
-      return (0, uw.useLayoutEffect)((() => {
-        var ww;
-        Fw && tw(null !== (ww = null === Uw || void 0 === Uw ? void 0 : Uw.picks) && void 0 !== ww ? ww : [])
-      }), [Fw]), (0, uw.useEffect)((() => {
-        Fw && jw && !ow && !Lw && (0, ZP.m)()
-      }), [Fw, jw, ow, Lw]), !Fw || Lw ? null : (0, lw.jsxs)("div", {
+        t: DO
+      } = (0, KD.E)(), {
+        state: MO,
+        stripAsks: TO,
+        readyToReport: SO
+      } = (0, CD.z)(), uO = (0, BM.h)(), {
+        partySheetShown: aO
+      } = (0, kO.n)(["partySheetShown"]), [QO, LO] = (0, IO.useState)(null !== (OO = null === MO || void 0 === MO ? void 0 : MO.picks) && void 0 !== OO ? OO : []);
+      return (0, IO.useLayoutEffect)((() => {
+        var OO;
+        TO && LO(null !== (OO = null === MO || void 0 === MO ? void 0 : MO.picks) && void 0 !== OO ? OO : [])
+      }), [TO]), (0, IO.useEffect)((() => {
+        TO && SO && !uO && !aO && (0, CD.l)()
+      }), [TO, SO, uO, aO]), !TO || aO ? null : (0, AO.jsxs)("div", {
         className: "H1Chips",
         role: "group",
-        "aria-label": Pw("homePage:interestsTitle"),
-        children: [(0, lw.jsxs)("div", {
+        "aria-label": DO("homePage:interestsTitle"),
+        children: [(0, AO.jsxs)("div", {
           className: "H1ChipsScroll",
-          children: [(0, lw.jsx)("span", {
+          children: [(0, AO.jsx)("span", {
             className: "H1ChipsQuestion",
-            children: Pw("homePage:interestsTitle")
-          }), CU.h.map((ww => {
-            const Uw = Kw.includes(ww.id);
-            return (0, lw.jsxs)("button", {
+            children: DO("homePage:interestsTitle")
+          }), mM.i.map((OO => {
+            const MO = QO.includes(OO.id);
+            return (0, AO.jsxs)("button", {
               type: "button",
-              className: Dw()("H1Chip", {
-                H1ChipPicked: Uw
+              className: HO()("H1Chip", {
+                H1ChipPicked: MO
               }),
-              "aria-pressed": Uw,
+              "aria-pressed": MO,
               "data-pad-focusable": !0,
               onClick: () => {
-                tw((Pw => Uw ? Pw.filter((Pw => Pw !== ww.id)) : [...Pw, ww.id]))
+                LO((DO => MO ? DO.filter((DO => DO !== OO.id)) : [...DO, OO.id]))
               },
-              children: [Uw && (0, lw.jsx)(SP.b, {
+              children: [MO && (0, AO.jsx)(qD.b, {
                 name: "check"
-              }), Pw(`homePage:interest_${ww.id}`)]
-            }, ww.id)
+              }), DO(`homePage:interest_${OO.id}`)]
+            }, OO.id)
           }))]
-        }), (0, lw.jsx)(VP.W, {
+        }), (0, AO.jsx)(GD.X, {
           className: "H1ChipAction",
           onClick: () => {
-            (0, ZP.t)("strip")
+            (0, CD.q)("strip")
           },
-          children: Pw("homePage:interestsSkip")
-        }), Kw.length > 0 && (0, lw.jsx)(VP.n, {
+          children: DO("homePage:interestsSkip")
+        }), QO.length > 0 && (0, AO.jsx)(GD.m, {
           className: "H1ChipAction",
           onClick: () => {
-            (0, ZP.q)(Kw)
+            (0, CD.m)(QO)
           },
-          children: Pw("homePage:interestsDone")
+          children: DO("homePage:interestsDone")
         })]
       })
     }
 
-    function RU(ww) {
+    function tM(OO) {
       let {
-        games: Pw
-      } = ww;
-      return (0, lw.jsx)(lw.Fragment, {
-        children: Pw.map(((ww, Pw) => (0, lw.jsxs)("div", {
+        games: DO
+      } = OO;
+      return (0, AO.jsx)(AO.Fragment, {
+        children: DO.map(((OO, DO) => (0, AO.jsxs)("div", {
           className: "H10Continue",
-          children: [(0, lw.jsx)(iU.h, {
+          children: [(0, AO.jsx)(hM.h, {
             source: {
               type: "game",
-              gameNameWithVariation: ww
+              gameNameWithVariation: OO
             },
             imageFetchPriority: "high",
             hideCcu: !0,
             entrySource: "homePageRecentlyPlayed",
-            analyticsClick: (0, lU.d)("continue", Pw, ww)
-          }), (0, lw.jsx)("span", {
+            analyticsClick: (0, jM.c)("continue", DO, OO)
+          }), (0, AO.jsx)("span", {
             className: "H10ContinueChip",
             children: "Continue"
           })]
-        }, ww)))
+        }, OO)))
       })
     }
 
-    function OU(ww) {
+    function oM(OO) {
       let {
-        tilePages: Pw,
-        pickedForYouTiles: Uw,
-        asksInline: Fw = !0
-      } = ww;
+        tilePages: DO,
+        pickedForYouTiles: MO,
+        asksInline: TO = !0
+      } = OO;
       const {
-        t: Dw
-      } = (0, WP.F)(), jw = function() {
-        const ww = [];
-        for (const Fw of (0, xU.f)()) {
-          var Pw, Uw;
-          if ("custom" === Fw.type && SU.e.isTakenDown(Fw.schematicId)) continue;
-          const Dw = "bloxd" === Fw.type ? null !== (Pw = null === (Uw = EU.b[Fw.gameNameWithVariation]) || void 0 === Uw ? void 0 : Uw.recentlyPlayedAs) && void 0 !== Pw ? Pw : Fw.gameNameWithVariation : (0, zU.y)(Fw.schematicId);
-          "classic_worlds" === Dw || "custom" !== Fw.type && void 0 === EU.b[Dw] || ww.includes(Dw) || ww.push(Dw)
+        t: SO
+      } = (0, KD.E)(), HO = function() {
+        const OO = [];
+        for (const TO of (0, cM.f)()) {
+          var DO, MO;
+          if ("custom" === TO.type && qM.d.isTakenDown(TO.schematicId)) continue;
+          const SO = "bloxd" === TO.type ? null !== (DO = null === (MO = wM.c[TO.gameNameWithVariation]) || void 0 === MO ? void 0 : MO.recentlyPlayedAs) && void 0 !== DO ? DO : TO.gameNameWithVariation : (0, lM.A)(TO.schematicId);
+          "classic_worlds" === SO || "custom" !== TO.type && void 0 === wM.c[SO] || OO.includes(SO) || OO.push(SO)
         }
-        return ww.slice(0, 2)
-      }(), pw = (0, GU.e)(), ow = (0, GU.e)(), Lw = ww => !jw.includes(ww.key), Kw = Uw.length > 0;
-      return (0, lw.jsxs)(kU.e.Provider, {
-        value: (0, YU.v)(),
-        children: [Fw && (0, lw.jsx)("div", {
+        return OO.slice(0, 2)
+      }(), uO = (0, JM.e)(), kO = (0, JM.e)(), aO = OO => !HO.includes(OO.key), QO = MO.length > 0;
+      return (0, AO.jsxs)(rM.f.Provider, {
+        value: (0, dM.u)(),
+        children: [TO && (0, AO.jsx)("div", {
           className: "H1RowHead",
-          children: (0, lw.jsx)(yU, {})
-        }), Kw && (0, lw.jsxs)("section", {
+          children: (0, AO.jsx)(FM, {})
+        }), QO && (0, AO.jsxs)("section", {
           className: "TopCustomGameList H10Section",
-          children: [(0, lw.jsx)("h2", {
+          children: [(0, AO.jsx)("h2", {
             className: "H10Heading",
-            children: Dw("homePage:interestsPickedForYou")
-          }), (0, lw.jsxs)("div", {
-            ref: pw,
+            children: SO("homePage:interestsPickedForYou")
+          }), (0, AO.jsxs)("div", {
+            ref: uO,
             className: "H10Grid",
-            children: [(0, lw.jsx)(RU, {
-              games: jw
-            }), Uw.filter(Lw)]
+            children: [(0, AO.jsx)(tM, {
+              games: HO
+            }), MO.filter(aO)]
           })]
-        }), (0, lw.jsxs)("section", {
+        }), (0, AO.jsxs)("section", {
           className: "TopCustomGameList H10Section",
-          children: [(0, lw.jsx)("h2", {
+          children: [(0, AO.jsx)("h2", {
             className: "H10Heading H10TopHeading",
-            ...(0, DP.g)(DP.b),
+            ...(0, aD.e)(aD.b),
             children: "Top Games"
-          }), (0, lw.jsxs)("div", {
-            ref: ow,
+          }), (0, AO.jsxs)("div", {
+            ref: kO,
             className: "H10Grid",
-            children: [!Kw && (0, lw.jsx)(RU, {
-              games: jw
-            }), Pw.map(((ww, Pw) => ww.map(((ww, Uw) => {
-              const Fw = ww.thumbnails.map((ww => 0 === Pw ? ww : (0, uw.cloneElement)(ww, {
+            children: [!QO && (0, AO.jsx)(tM, {
+              games: HO
+            }), DO.map(((OO, DO) => OO.map(((OO, MO) => {
+              const TO = OO.thumbnails.map((OO => 0 === DO ? OO : (0, IO.cloneElement)(OO, {
                 loadWhenNear: "card"
               })));
-              return (0, lw.jsxs)(uw.Fragment, {
-                children: [ww.leading, Kw ? Fw : Fw.filter(Lw)]
-              }, `${Pw}-${Uw}`)
+              return (0, AO.jsxs)(IO.Fragment, {
+                children: [OO.leading, QO ? TO : TO.filter(aO)]
+              }, `${DO}-${MO}`)
             }))))]
           })]
         })]
       })
     }
 
-    function cU() {
+    function vM() {
       return null
     }
-    var TU = Uw(38059);
-    const JU = "h4InterestPopupAsked";
+    var VM = MO(38511);
+    const bM = "h4InterestPopupAsked";
 
-    function VU() {
-      nU.h.setItem(JU, !0), (0, ZP.l)(), (0, TU.showInterestPopup)()
+    function GM() {
+      UM.g.setItem(bM, !0), (0, CD.j)(), (0, VM.showInterestPopup)()
     }
-    var rU = Uw(4290),
-      IU = Uw(1455),
-      XU = Uw(4470),
-      NU = Uw(7036);
+    var nM = MO(4189),
+      OT = MO(1410),
+      DT = MO(4389),
+      MT = MO(7035);
 
-    function bU(ww) {
+    function TT(OO) {
       let {
-        action: Pw
-      } = ww;
-      return (0, lw.jsxs)("div", {
+        action: DO
+      } = OO;
+      return (0, AO.jsxs)("div", {
         className: "H1NavItem H1Action-alerts H12NavAlerts",
-        children: [(0, lw.jsx)(yP.b, {
+        children: [(0, AO.jsx)(FD.c, {
           placement: "socialBar"
-        }), (0, lw.jsx)("span", {
+        }), (0, AO.jsx)("span", {
           className: "H1ActionLabel",
-          children: Pw.label
-        }), void 0 !== Pw.badge && (0, lw.jsx)(kP, {
-          badge: {
-            text: Pw.badge
-          }
+          children: DO.label
+        }), void 0 !== DO.badge && (0, AO.jsx)(rD, {
+          badge: DO.badge
         })]
       })
     }
 
-    function wF(ww) {
-      var Pw;
+    function ST(OO) {
+      var DO;
       let {
-        actions: Uw,
-        open: Fw,
-        revealSelected: jw = !1
-      } = ww;
-      const pw = (0, uw.useRef)(null),
-        ow = (0, uw.useRef)(null),
-        Lw = (0, uw.useRef)(null),
+        actions: MO,
+        open: TO,
+        revealSelected: SO = !1
+      } = OO;
+      const uO = (0, IO.useRef)(null),
+        kO = (0, IO.useRef)(null),
+        aO = (0, IO.useRef)(null),
         {
-          bar: Kw,
-          tablet: tw
-        } = mP(),
-        ew = tw && !Kw,
-        Qw = (0, NU.g)(ow, Kw ? "x" : "y", Uw.map((ww => ww.id)).join());
-      (0, uw.useLayoutEffect)((() => {
-        const ww = pw.current;
-        if (null === ww) return;
-        const Pw = document.documentElement.style,
-          Uw = new ResizeObserver((() => {
-            Pw.setProperty("--h12-nav-width", `${ww.offsetWidth}px`), Pw.setProperty("--h12-nav-height", `${ww.offsetHeight}px`)
+          bar: QO,
+          tablet: LO
+        } = WD(),
+        gO = LO && !QO,
+        zO = MO.find((OO => "home" === OO.id)),
+        EO = MO.filter((OO => OO !== zO)),
+        PO = (0, MT.e)(kO, QO ? "x" : "y", EO.map((OO => OO.id)).join());
+      (0, IO.useLayoutEffect)((() => {
+        const OO = uO.current;
+        if (null === OO) return;
+        const DO = document.documentElement.style,
+          MO = new ResizeObserver((() => {
+            DO.setProperty("--h12-nav-width", `${OO.offsetWidth}px`), DO.setProperty("--h12-nav-height", `${OO.offsetHeight}px`)
           }));
-        return Uw.observe(ww, {
+        return MO.observe(OO, {
           box: "border-box"
         }), () => {
-          Uw.disconnect(), Pw.removeProperty("--h12-nav-width"), Pw.removeProperty("--h12-nav-height")
+          MO.disconnect(), DO.removeProperty("--h12-nav-width"), DO.removeProperty("--h12-nav-height")
         }
       }), []);
-      const hw = (0, uw.useRef)(Kw);
-      (0, uw.useLayoutEffect)((() => {
-        hw.current !== Kw && (hw.current = Kw, ow.current.scrollTo({
+      const xO = (0, IO.useRef)(QO);
+      (0, IO.useLayoutEffect)((() => {
+        xO.current !== QO && (xO.current = QO, kO.current.scrollTo({
           left: 0,
           top: 0,
           behavior: "instant"
         }))
-      }), [Kw]);
-      const Ew = null === Fw ? null === (Pw = Uw.find((ww => !0 === ww.current))) || void 0 === Pw ? void 0 : Pw.id : Fw;
-      return (0, uw.useLayoutEffect)((() => {
-        const ww = ow.current;
-        if (!jw || void 0 === Ew || null === ww) return;
-        const Pw = ww.querySelector(`.H1Action-${Ew}`);
-        if (null === Pw) return void console.warn(`H12Nav: no item for the selected ${Ew}`);
-        const Uw = ww.getBoundingClientRect(),
-          Fw = Pw.getBoundingClientRect();
-        ww.scrollTo({
-          left: Kw ? ww.scrollLeft + Fw.left - Uw.left - (Uw.width - Fw.width) / 2 : 0,
-          top: Kw ? 0 : ww.scrollTop + Fw.top - Uw.top - (Uw.height - Fw.height) / 2,
-          behavior: Lw.current === Kw ? "smooth" : "instant"
-        }), Lw.current = Kw
-      }), [jw, Ew, Kw]), (0, uw.useLayoutEffect)((() => {
-        const ww = ow.current;
-        if (!ew || null === ww) return;
-        const Pw = new ResizeObserver((() => {
-          const Pw = Math.max(1, Math.floor((ww.clientHeight - 6 + 9) / 79));
-          ww.style.setProperty("--h12-nav-rows", String(Pw))
-        }));
-        return Pw.observe(ww), () => {
-          Pw.disconnect(), ww.style.removeProperty("--h12-nav-rows")
+      }), [QO]), (0, IO.useLayoutEffect)((() => {
+        const OO = kO.current;
+        let DO = 0;
+        const MO = () => {
+          const MO = Math.min(Math.round(QO ? OO.scrollLeft : OO.scrollTop), 40);
+          MO !== DO && (DO = MO, OO.style.setProperty("--h12-nav-scrolled", `${MO}px`))
+        };
+        return OO.addEventListener("scroll", MO, {
+          passive: !0
+        }), () => {
+          OO.removeEventListener("scroll", MO), OO.style.removeProperty("--h12-nav-scrolled")
         }
-      }), [ew]), (0, lw.jsx)("nav", {
-        ref: pw,
-        className: Dw()("H1Nav H12Nav", {
-          H12NavMoreBefore: Qw.before,
-          H12NavMoreAfter: Qw.after
+      }), [QO]);
+      const XO = null === TO ? null === (DO = MO.find((OO => !0 === OO.current))) || void 0 === DO ? void 0 : DO.id : TO;
+      (0, IO.useLayoutEffect)((() => {
+        const OO = kO.current;
+        if (!SO || void 0 === XO || XO === (null === zO || void 0 === zO ? void 0 : zO.id) || null === OO) return;
+        const DO = OO.querySelector(`.H1Action-${XO}`);
+        if (null === DO) return void console.warn(`H12Nav: no item for the selected ${XO}`);
+        const MO = OO.getBoundingClientRect(),
+          TO = DO.getBoundingClientRect();
+        OO.scrollTo({
+          left: QO ? OO.scrollLeft + TO.left - MO.left - (MO.width - TO.width) / 2 : 0,
+          top: QO ? 0 : OO.scrollTop + TO.top - MO.top - (MO.height - TO.height) / 2,
+          behavior: aO.current === QO ? "smooth" : "instant"
+        }), aO.current = QO
+      }), [SO, XO, QO, null === zO || void 0 === zO ? void 0 : zO.id]), (0, IO.useLayoutEffect)((() => {
+        const OO = kO.current;
+        if (!gO || null === OO) return;
+        const DO = new ResizeObserver((() => {
+          const DO = Math.max(1, Math.floor((OO.clientHeight - 6 + 9) / 79));
+          OO.style.setProperty("--h12-nav-rows", String(DO))
+        }));
+        return DO.observe(OO), () => {
+          DO.disconnect(), OO.style.removeProperty("--h12-nav-rows")
+        }
+      }), [gO]);
+      const pO = OO => {
+        if ("alerts" === OO.id && void 0 === OO.run) return (0, AO.jsx)(TT, {
+          action: OO
+        }, OO.id);
+        const DO = "friends" === OO.id || "more" === OO.id ? TO === OO.id : void 0;
+        return (0, AO.jsx)(cD, {
+          action: OO,
+          look: "nav",
+          expanded: DO,
+          selected: null === TO ? !0 === OO.current : !0 === DO
+        }, OO.id)
+      };
+      return (0, AO.jsxs)("nav", {
+        ref: uO,
+        className: HO()("H1Nav H12Nav", {
+          H12NavMoreBefore: PO.before,
+          H12NavMoreAfter: PO.after
         }),
         "aria-label": "Home",
-        children: (0, lw.jsxs)("div", {
+        children: [void 0 !== zO && pO(zO), (0, AO.jsx)("div", {
           className: "H12NavBody",
-          children: [(0, lw.jsx)("div", {
-            ref: ow,
+          children: (0, AO.jsx)("div", {
+            ref: kO,
             className: "H12NavScroll",
-            children: Uw.map((ww => {
-              if ("alerts" === ww.id && void 0 === ww.run) return (0, lw.jsx)(bU, {
-                action: ww
-              }, ww.id);
-              const Pw = "friends" === ww.id || "more" === ww.id ? Fw === ww.id : void 0;
-              return (0, lw.jsx)(xP, {
-                action: ww,
-                look: "nav",
-                expanded: Pw,
-                selected: null === Fw ? !0 === ww.current : !0 === Pw
-              }, ww.id)
-            }))
-          }), Qw.before && (0, lw.jsx)("span", {
-            className: "H12NavCue H12NavCueBefore",
-            "aria-hidden": !0,
-            children: (0, lw.jsx)(SP.b, {
-              name: Kw ? "caret-left" : "caret-up"
-            })
-          }), Qw.after && (0, lw.jsx)("span", {
-            className: "H12NavCue H12NavCueAfter",
-            "aria-hidden": !0,
-            children: (0, lw.jsx)(SP.b, {
-              name: Kw ? "caret-right" : "caret-down"
-            })
-          })]
-        })
+            children: EO.map(pO)
+          })
+        })]
       })
     }
-    const PF = {
-      Nav: wF,
+    const HT = {
+      Nav: ST,
       documentScrolls: !1,
       sheetLabel: "Profile"
     };
 
-    function UF(ww) {
+    function IT(OO) {
       let {
-        giftingInBar: Pw = !1,
-        friendsBadgeCounts: Uw = !1,
-        party: Fw = !1,
-        order: Dw = [],
-        inSheet: uw = [],
-        ...jw
-      } = ww;
-      const pw = function() {
+        giftingInBar: DO = !1,
+        friendsBadgeCounts: MO = !1,
+        party: TO = !1,
+        order: SO = [],
+        inSheet: HO = [],
+        ...IO
+      } = OO;
+      const uO = function() {
           const {
-            state: ww
-          } = (0, ZP.C)();
-          return null !== ww && (0, ZP.y)(ww)
-        }() && jw.isHomeRoot,
-        ow = !mP().bar && !Pw,
+            state: OO
+          } = (0, CD.z)();
+          return null !== OO && (0, CD.x)(OO)
+        }() && IO.isHomeRoot,
+        kO = !WD().bar && !DO,
         {
-          userContext: Lw
-        } = (0, IU.b)(),
-        Kw = (0, lw.jsx)(rU.d, {
+          userContext: aO
+        } = (0, OT.d)(),
+        QO = (0, AO.jsx)(nM.e, {
           cosmetics: {
-            ...Lw.getPlayerCosmetics()
+            ...aO.getPlayerCosmetics()
           }
         });
-      return (0, lw.jsx)(BU, {
-        ...jw,
+      return (0, AO.jsx)(NM, {
+        ...IO,
         look: {
-          ...PF,
-          friendsBadgeCounts: Uw,
-          inSheet: uw,
-          mapActions: (ww, Pw) => function(ww, Pw) {
-            const Uw = ww => {
-              const Uw = Pw.indexOf(ww.id);
-              return -1 === Uw ? Pw.length : Uw
+          ...HT,
+          friendsBadgeCounts: MO,
+          inSheet: HO,
+          mapActions: (OO, DO) => function(OO, DO) {
+            const MO = OO => {
+              const MO = DO.indexOf(OO.id);
+              return -1 === MO ? DO.length : MO
             };
-            return ww.map(((ww, Pw) => ({
-              action: ww,
-              index: Pw
-            }))).sort(((ww, Pw) => Uw(ww.action) - Uw(Pw.action) || ww.index - Pw.index)).map((ww => {
+            return OO.map(((OO, DO) => ({
+              action: OO,
+              index: DO
+            }))).sort(((OO, DO) => MO(OO.action) - MO(DO.action) || OO.index - DO.index)).map((OO => {
               let {
-                action: Pw
-              } = ww;
-              return Pw
+                action: DO
+              } = OO;
+              return DO
             }))
-          }(function(ww, Pw, Uw) {
+          }(function(OO, DO, MO) {
             let {
-              canChangePicks: Fw,
-              stripShowsGifting: Dw,
-              profileGlyph: uw,
-              party: jw
-            } = Uw;
-            const pw = ww.flatMap((ww => {
-              switch (ww.id) {
+              canChangePicks: TO,
+              stripShowsGifting: SO,
+              profileGlyph: HO,
+              party: IO
+            } = MO;
+            const uO = OO.flatMap((OO => {
+              switch (OO.id) {
                 case "pass":
                 case "picks":
                   return [];
                 case "gifting":
-                  return Dw ? [] : [ww];
+                  return SO ? [] : [OO];
                 case "home":
                   return [{
-                    ...ww,
-                    glyph: (0, lw.jsx)(XP.d, {
+                    ...OO,
+                    glyph: (0, AO.jsx)(DM.c, {
                       loading: !1,
                       showFace: !0
                     })
                   }];
                 case "shop":
                   return [{
-                    ...ww,
-                    glyph: (0, lw.jsxs)(lw.Fragment, {
-                      children: [(0, lw.jsx)(VP.M, {}), (0, lw.jsx)(SP.b, {
+                    ...OO,
+                    glyph: (0, AO.jsxs)(AO.Fragment, {
+                      children: [(0, AO.jsx)(GD.J, {}), (0, AO.jsx)(qD.b, {
                         name: "store"
                       })]
                     })
                   }];
                 case "create":
                   return [{
-                    ...ww,
+                    ...OO,
                     icon: "star-christmas"
                   }];
                 case "socials":
                   return [{
-                    ...ww,
+                    ...OO,
                     icon: "arrow-up-right-from-square"
                   }];
                 case "videos":
                   return [{
-                    ...ww,
-                    glyph: (0, lw.jsx)(XU.b, {})
+                    ...OO,
+                    glyph: (0, AO.jsx)(DT.d, {})
                   }];
                 case "friends":
-                  return jw ? [ww, {
+                  return IO ? [OO, {
                     id: "party",
                     label: "Party",
                     icon: "party-horn",
                     railRank: null,
-                    run: qw.f
-                  }] : [ww];
+                    run: iO.d
+                  }] : [OO];
                 default:
-                  return [ww]
+                  return [OO]
               }
             }));
-            if (Fw) {
-              const ww = pw.findIndex((ww => "videos" === ww.id || "socials" === ww.id));
-              pw.splice(-1 === ww ? pw.length : ww, 0, {
+            if (TO) {
+              const OO = uO.findIndex((OO => "videos" === OO.id || "socials" === OO.id));
+              uO.splice(-1 === OO ? uO.length : OO, 0, {
                 id: "picks",
                 label: "Change picks",
                 icon: "gamepad",
                 railRank: null,
-                run: VU
+                run: GM
               })
             }
-            return pw.push({
+            return uO.push({
               id: "more",
               label: "Profile",
               icon: "user",
-              glyph: uw,
+              glyph: HO,
               railRank: null,
-              run: Pw
-            }), pw
-          }(ww, Pw, {
-            canChangePicks: pw,
-            stripShowsGifting: ow,
-            profileGlyph: Kw,
-            party: Fw
-          }), Dw)
+              run: DO
+            }), uO
+          }(OO, DO, {
+            canChangePicks: uO,
+            stripShowsGifting: kO,
+            profileGlyph: QO,
+            party: TO
+          }), SO)
         }
       })
     }
-    var FF;
-    const DF = function(ww) {
+    var uT;
+    const kT = function(OO) {
         let {
-          denseTablets: Pw
-        } = ww;
-        return document.documentElement.classList.add("HomeDesign-H1", "HomeDesign-H10"), document.documentElement.classList.toggle("H10DenseTablets", Pw), {
-          toasts: "socialAsBadge",
+          denseTablets: DO
+        } = OO;
+        return document.documentElement.classList.add("HomeDesign-H1", "HomeDesign-H10"), document.documentElement.classList.toggle("H10DenseTablets", DO), {
           slots: {
-            Home: BU,
-            PassStrip: cU,
-            InterestStrip: cU,
-            RecentlyPlayed: cU,
-            LeftGamePrompt: cU,
-            GameRows: OU
+            Home: NM,
+            PassStrip: vM,
+            InterestStrip: vM,
+            RecentlyPlayed: vM,
+            LeftGamePrompt: vM,
+            GameRows: oM
           }
         }
       }({
         denseTablets: !1
       }),
       {
-        PassStrip: uF,
-        ...jF
-      } = null !== (FF = DF.slots) && void 0 !== FF ? FF : {},
-      pF = {
-        ...DF,
+        PassStrip: aT,
+        ...QT
+      } = null !== (uT = kT.slots) && void 0 !== uT ? uT : {},
+      LT = {
+        ...kT,
         slots: {
-          ...jF,
-          Home: UF,
+          ...QT,
+          Home: IT,
           InterestStrip: function() {
             const {
-              stripAsks: ww
-            } = (0, ZP.C)(), Pw = (0, vU.i)(), {
-              partySheetShown: Uw
-            } = (0, pw.p)(["partySheetShown"]), Fw = (0, ow.f)();
-            return (0, uw.useEffect)((() => {
-              !ww || Pw || Uw || Fw || !0 !== nU.h.getItem(JU) && (nU.h.setItem(JU, !0), (0, TU.showInterestPopup)())
-            }), [ww, Pw, Uw, Fw]), null
+              stripAsks: OO
+            } = (0, CD.z)(), DO = (0, BM.h)(), {
+              partySheetShown: MO
+            } = (0, kO.n)(["partySheetShown"]), TO = (0, aO.k)();
+            return (0, IO.useEffect)((() => {
+              !OO || DO || MO || TO || !0 !== UM.g.getItem(bM) && (UM.g.setItem(bM, !0), (0, VM.showInterestPopup)())
+            }), [OO, DO, MO, TO]), null
           },
-          GameRows: function(ww) {
-            return (0, lw.jsx)(OU, {
-              ...ww,
+          GameRows: function(OO) {
+            return (0, AO.jsx)(oM, {
+              ...OO,
               asksInline: !1
             })
           }
         }
       };
-    var oF = Uw(1330);
+    var gT = MO(1267);
 
-    function LF(ww) {
-      var Pw, Uw, Fw;
-      const Dw = oF.e["tablet" === (0, Aw.d)() ? "tablet" : "phone"],
-        uw = ww => {
-          const Pw = Dw.indexOf(String(ww.key));
-          return -1 === Pw ? Dw.length : Pw
+    function zT(OO) {
+      var DO, MO, TO;
+      const SO = gT.c["tablet" === (0, sO.b)() ? "tablet" : "phone"],
+        HO = OO => {
+          const DO = SO.indexOf(String(OO.key));
+          return -1 === DO ? SO.length : DO
         },
-        jw = ww.flat(),
-        pw = jw.flatMap((ww => ww.thumbnails)).map(((ww, Pw) => ({
-          tile: ww,
-          index: Pw,
-          rank: uw(ww)
-        }))).sort(((ww, Pw) => ww.rank - Pw.rank || ww.index - Pw.index)).map((ww => {
+        IO = OO.flat(),
+        uO = IO.flatMap((OO => OO.thumbnails)).map(((OO, DO) => ({
+          tile: OO,
+          index: DO,
+          rank: HO(OO)
+        }))).sort(((OO, DO) => OO.rank - DO.rank || OO.index - DO.index)).map((OO => {
           let {
-            tile: Pw
-          } = ww;
-          return Pw
+            tile: DO
+          } = OO;
+          return DO
         })),
-        ow = (null !== (Pw = ww[0]) && void 0 !== Pw ? Pw : []).reduce(((ww, Pw) => ww + Pw.thumbnails.length), 0);
+        kO = (null !== (DO = OO[0]) && void 0 !== DO ? DO : []).reduce(((OO, DO) => OO + DO.thumbnails.length), 0);
       return [
         [{
-          leading: null !== (Uw = null === (Fw = jw.find((ww => null !== ww.leading))) || void 0 === Fw ? void 0 : Fw.leading) && void 0 !== Uw ? Uw : null,
-          thumbnails: pw.slice(0, ow)
+          leading: null !== (MO = null === (TO = IO.find((OO => null !== OO.leading))) || void 0 === TO ? void 0 : TO.leading) && void 0 !== MO ? MO : null,
+          thumbnails: uO.slice(0, kO)
         }],
         [{
           leading: null,
-          thumbnails: pw.slice(ow)
+          thumbnails: uO.slice(kO)
         }]
       ]
     }
-    const KF = ["home", "friends", "shop", "more", "party", "search", "create", "alerts", "gifting"],
-      tF = ["settings", "videos", "socials", "apps", "install", "picks"];
+    const ET = ["home", "friends", "shop", "more", "party", "search", "create", "alerts", "gifting"],
+      PT = ["settings", "videos", "socials", "apps", "install", "picks"];
     document.documentElement.classList.add("HomeDesign-H12");
-    const eF = {
-      ...pF,
+    const xT = {
+      ...LT,
       slots: {
-        ...pF.slots,
-        Home: function(ww) {
-          return (0, lw.jsx)(UF, {
-            ...ww,
+        ...LT.slots,
+        Home: function(OO) {
+          return (0, AO.jsx)(IT, {
+            ...OO,
             giftingInBar: !0,
             friendsBadgeCounts: !0,
             party: !0,
-            order: KF,
-            inSheet: tF
+            order: ET,
+            inSheet: PT
           })
         },
-        GameRows: function(ww) {
-          return (0, lw.jsx)(OU, {
-            ...ww,
-            tilePages: LF(ww.tilePages),
+        GameRows: function(OO) {
+          return (0, AO.jsx)(oM, {
+            ...OO,
+            tilePages: zT(OO.tilePages),
             asksInline: !1
           })
         }
       }
     };
-    var QF = Uw(448),
-      hF = Uw(4524);
-    const EF = {
+    var XT = MO(372),
+      pT = MO(4432);
+    const wT = {
         revealSelected: !1,
         navOnPages: !0,
         ccuBadge: !1
       },
-      ZF = (0, uw.createContext)(EF);
+      CT = (0, IO.createContext)(wT);
 
-    function gF() {
-      return (0, uw.useContext)(ZF)
+    function ZT() {
+      return (0, IO.useContext)(CT)
     }
 
-    function WF(ww, Pw) {
+    function KT(OO, DO) {
       let {
-        homePaths: Uw = []
-      } = Pw;
-      return "/" === ww || Uw.some((Pw => ww.startsWith(Pw)))
+        homePaths: MO = []
+      } = DO;
+      return "/" === OO || MO.some((DO => OO.startsWith(DO)))
     }
-    const nF = ["home", "friends", "shop", "player", "party", "search", "create", "alerts", "gifting", "settings", "achievements"],
-      sF = (0, uw.createContext)(null);
+    const UT = ["home", "friends", "shop", "player", "party", "search", "create", "alerts", "gifting", "settings", "achievements"],
+      sT = (0, IO.createContext)(null);
 
-    function aF(ww) {
+    function AT(OO) {
       let {
-        ccu: Pw
-      } = ww;
-      return (0, lw.jsxs)(lw.Fragment, {
-        children: [(0, lw.jsx)(XP.d, {
+        ccu: DO
+      } = OO;
+      return (0, AO.jsxs)(AO.Fragment, {
+        children: [(0, AO.jsx)(DM.c, {
           loading: !1,
           showFace: !0
-        }), null !== Pw && (0, lw.jsxs)("span", {
+        }), null !== DO && (0, AO.jsxs)("span", {
           className: "H16Ccu",
-          children: [(0, lw.jsx)("span", {
+          children: [(0, AO.jsx)("span", {
             className: "H16CcuDot"
-          }), Pw]
+          }), DO]
         })]
       })
     }
 
-    function AF(ww) {
-      vw(), ow.b.openPage(ww)
+    function RT(OO) {
+      FO(), aO.i.openPage(OO)
     }
 
-    function lF() {
-      vw(), ow.b.close()
+    function jT() {
+      FO(), aO.i.close()
     }
 
-    function dF(ww) {
+    function eT(OO) {
       let {
-        fixed: Pw
-      } = ww;
-      const Uw = function() {
+        fixed: DO
+      } = OO;
+      const MO = function() {
           const {
-            t: ww
-          } = (0, WP.F)(), {
-            pathname: Pw
-          } = (0, jw.t)(), Uw = (0, ow.f)(), Fw = (0, ow.n)(), Dw = Cw(), pw = (0, uw.useContext)(sF), Lw = mP(), {
-            userContext: Kw
-          } = (0, IU.b)(), tw = eU(!0), ew = gF(), {
-            ccuBadge: Qw,
-            adjustActions: hw
-          } = ew, Ew = (0, hF.k)(), Zw = null === Ew ? "-" : (0, QF.O)((0, hF.e)(Ew)), gw = "/" === Pw, Ww = Uw || Dw, nw = ww => Fw === ww && !Dw, sw = qP({
-            isHomeRoot: gw,
-            tablet: Lw.tablet && !Lw.bar,
+            t: OO
+          } = (0, KD.E)(), {
+            pathname: DO
+          } = (0, uO.s)(), MO = (0, aO.k)(), SO = (0, aO.t)(), HO = tO(), kO = (0, ED.h)(), QO = (0, IO.useContext)(sT), LO = WD(), {
+            userContext: gO
+          } = (0, OT.d)(), zO = xM(!0), EO = ZT(), {
+            ccuBadge: PO,
+            adjustActions: xO
+          } = EO, XO = (0, pT.j)(), pO = null === XO ? "-" : (0, XT.M)((0, pT.e)(XO)), wO = "/" === DO, CO = MO || HO, ZO = OO => SO === OO && !HO, KO = iD({
+            isHomeRoot: wO,
+            tablet: LO.tablet && !LO.bar,
             openFriends: () => {
-              AF(jP.p.SOCIAL)
+              RT(TO.s.SOCIAL)
             },
             goHome: () => {
-              var ww;
-              gw && !Ww && (null === pw || void 0 === pw || null === (ww = pw.current) || void 0 === ww || ww.scrollTo({
+              var OO;
+              wO && !CO && (null === QO || void 0 === QO || null === (OO = QO.current) || void 0 === OO || OO.scrollTo({
                 top: 0,
                 behavior: "smooth"
-              })), lF()
+              })), jT()
             },
             scrollToVideos: () => {}
-          }).flatMap((Uw => {
-            switch (Uw.id) {
+          }).flatMap((MO => {
+            switch (MO.id) {
               case "home":
                 return [{
-                  ...Uw,
+                  ...MO,
                   label: "bloxd.io",
-                  glyph: (0, lw.jsx)(aF, {
-                    ccu: Qw ? null : Zw
+                  glyph: (0, AO.jsx)(AT, {
+                    ccu: PO ? null : pO
                   }),
-                  badge: Qw ? Zw : void 0,
-                  badgeOnline: !0,
-                  current: WF(Pw, ew) && !Ww
+                  badge: PO ? {
+                    text: pO,
+                    online: !0,
+                    icon: "user"
+                  } : void 0,
+                  current: KT(DO, EO) && !CO
                 }];
               case "friends":
                 return [{
-                  ...Uw,
+                  ...MO,
                   label: "Friends",
-                  badge: null === tw || void 0 === tw ? void 0 : tw.text,
-                  badgeOnline: null === tw || void 0 === tw ? void 0 : tw.online,
+                  badge: zO,
                   secondBadge: void 0,
-                  current: nw(jP.p.SOCIAL)
+                  current: ZO(TO.s.SOCIAL)
                 }];
               case "shop":
                 return [{
-                  ...Uw,
-                  label: ww("store:title"),
-                  glyph: (0, lw.jsxs)(lw.Fragment, {
-                    children: [(0, lw.jsx)(VP.M, {}), (0, lw.jsx)(SP.b, {
+                  ...MO,
+                  label: OO("store:title"),
+                  glyph: (0, AO.jsxs)(AO.Fragment, {
+                    children: [(0, AO.jsx)(GD.J, {}), (0, AO.jsx)(qD.b, {
                       name: "store"
                     })]
                   }),
-                  current: nw(jP.p.COSMETIC_SHOP),
+                  current: ZO(TO.s.COSMETIC_SHOP),
                   run: () => {
-                    var ww;
-                    vw(), null === (ww = Uw.run) || void 0 === ww || ww.call(Uw)
+                    var OO;
+                    FO(), null === (OO = MO.run) || void 0 === OO || OO.call(MO)
                   }
                 }];
               case "create":
                 return [{
-                  ...Uw,
+                  ...MO,
                   icon: "star-christmas",
-                  current: Pw.startsWith("/studio") && !Ww,
-                  run: lF
+                  current: DO.startsWith("/studio") && !CO,
+                  run: jT
                 }];
               case "settings":
                 return [{
-                  ...Uw,
-                  current: nw(jP.p.SETTINGS),
+                  ...MO,
+                  current: ZO(TO.s.SETTINGS),
                   run: () => {
-                    AF(jP.p.SETTINGS)
+                    RT(TO.s.SETTINGS)
                   }
                 }];
               case "search":
+                return [{
+                  ...MO,
+                  run: () => {
+                    var OO;
+                    jT(), null === (OO = MO.run) || void 0 === OO || OO.call(MO)
+                  }
+                }];
               case "gifting":
                 return [{
-                  ...Uw,
+                  ...MO,
+                  current: ZO(TO.s.SEASON_PASS) && "gifting" === kO,
                   run: () => {
-                    var ww;
-                    lF(), null === (ww = Uw.run) || void 0 === ww || ww.call(Uw)
+                    var OO;
+                    FO(), null === (OO = MO.run) || void 0 === OO || OO.call(MO)
                   }
                 }];
               case "alerts":
-                return [Uw];
+                return [MO];
               default:
                 return []
             }
           }));
-          sw.push({
+          KO.push({
             id: "player",
             label: "Player",
             icon: "user",
-            glyph: (0, lw.jsx)(rU.d, {
+            glyph: (0, AO.jsx)(nM.e, {
               cosmetics: {
-                ...Kw.getPlayerCosmetics()
+                ...gO.getPlayerCosmetics()
               }
             }),
             railRank: null,
-            current: nw(jP.p.CUSTOMISATION),
+            current: ZO(TO.s.CUSTOMISATION),
             run: () => {
-              AF(jP.p.CUSTOMISATION)
+              RT(TO.s.CUSTOMISATION)
             }
           }, {
             id: "party",
             label: "Party",
             icon: "party-horn",
             railRank: null,
-            current: Dw,
-            run: Gw
+            current: HO,
+            run: mO
           }, {
             id: "achievements",
             label: "Achieve\xadments",
             icon: "trophy",
             railRank: null,
-            current: nw(jP.A),
+            current: ZO(TO.G),
             run: () => {
-              AF(jP.A)
+              RT(TO.G)
             }
           });
-          const aw = nF.flatMap((ww => sw.filter((Pw => Pw.id === ww))));
-          return void 0 === hw ? aw : hw(aw)
+          const UO = UT.flatMap((OO => KO.filter((DO => DO.id === OO))));
+          return void 0 === xO ? UO : xO(UO)
         }(),
         {
-          revealSelected: Fw,
-          navHidden: pw
-        } = gF(),
-        Kw = void 0 !== pw && pw(),
-        tw = (0, ow.f)(),
-        ew = Kw || !Lw.b && tw,
-        Qw = mP(),
-        [hw, Ew] = fP(),
-        Zw = YP(hw, zP());
-      if ((0, uw.useLayoutEffect)((() => {
-          if (ew) return;
-          const ww = document.documentElement.classList;
-          return ww.toggle("H16NavOnBottom", Qw.bar), ww.toggle("H16NavOnLeft", !Qw.bar && "left" === Zw), ww.toggle("H16NavOnRight", !Qw.bar && "right" === Zw), () => {
-            ww.remove("H16NavOnBottom", "H16NavOnLeft", "H16NavOnRight")
+          revealSelected: SO,
+          navHidden: kO
+        } = ZT(),
+        QO = void 0 !== kO && kO(),
+        LO = WD(),
+        [gO, zO] = fD(),
+        EO = dD(gO, lD());
+      if ((0, IO.useLayoutEffect)((() => {
+          if (QO) return;
+          const OO = document.documentElement.classList;
+          return OO.toggle("H16NavOnBottom", LO.bar), OO.toggle("H16NavOnLeft", !LO.bar && "left" === EO), OO.toggle("H16NavOnRight", !LO.bar && "right" === EO), () => {
+            OO.remove("H16NavOnBottom", "H16NavOnLeft", "H16NavOnRight")
           }
-        }), [Qw.bar, Zw, ew]), ew) return null;
-      const gw = (0, lw.jsxs)(lw.Fragment, {
-        children: [(0, lw.jsx)("div", {
+        }), [LO.bar, EO, QO]), QO) return null;
+      const PO = (0, AO.jsxs)(AO.Fragment, {
+        children: [(0, AO.jsx)("div", {
           className: "H1InsetProbe H1InsetProbeLeft",
-          ref: Ew.left
-        }), (0, lw.jsx)("div", {
+          ref: zO.left
+        }), (0, AO.jsx)("div", {
           className: "H1InsetProbe H1InsetProbeRight",
-          ref: Ew.right
-        }), (0, lw.jsx)("div", {
+          ref: zO.right
+        }), (0, AO.jsx)("div", {
           className: "H1InsetProbe H1InsetProbeBottom",
-          ref: Ew.bottom
-        }), (0, lw.jsx)(wF, {
-          actions: Uw,
+          ref: zO.bottom
+        }), (0, AO.jsx)(ST, {
+          actions: MO,
           open: null,
-          revealSelected: Fw
+          revealSelected: SO
         })]
       });
-      return Pw ? (0, Hw.createPortal)((0, lw.jsx)("div", {
-        className: Dw()("H16NavFrame", "left" === Zw ? "H1RailLeft" : "H1RailRight", {
-          H1ShellBar: Qw.bar,
-          H1ShellTablet: Qw.tablet
+      return DO ? (0, yO.createPortal)((0, AO.jsx)("div", {
+        className: HO()("H16NavFrame", "left" === EO ? "H1RailLeft" : "H1RailRight", {
+          H1ShellBar: LO.bar,
+          H1ShellTablet: LO.tablet
         }),
-        children: gw
-      }), document.body) : gw
+        children: PO
+      }), document.body) : PO
     }
 
-    function HF(ww) {
+    function yT(OO) {
       let {
-        options: Pw
-      } = ww;
-      return (0, lw.jsxs)(ZF.Provider, {
-        value: Pw,
-        children: [Pw.navOnPages && (0, lw.jsx)(dF, {
+        options: DO
+      } = OO;
+      return (0, AO.jsxs)(CT.Provider, {
+        value: DO,
+        children: [DO.navOnPages && (0, AO.jsx)(eT, {
           fixed: !0
-        }), (0, lw.jsx)(yw, {})]
+        }), (0, AO.jsx)(oO, {})]
       })
     }
-    const qF = {
-      Nav: function(ww) {
+    const iT = {
+      Nav: function(OO) {
         const {
-          menuCoversPage: Pw
-        } = (0, pw.p)(["menuCoversPage"]), Uw = gF(), {
-          pathname: Fw
-        } = (0, jw.t)();
-        return Pw || !Uw.navOnPages && !WF(Fw, Uw) ? null : (0, lw.jsx)(dF, {
+          menuCoversPage: DO
+        } = (0, kO.n)(["menuCoversPage"]), MO = ZT(), {
+          pathname: TO
+        } = (0, uO.s)();
+        return DO || !MO.navOnPages && !KT(TO, MO) ? null : (0, AO.jsx)(eT, {
           fixed: !1
         })
       },
@@ -2521,174 +2649,174 @@ export const modules = {
       mapActions: () => []
     };
 
-    function MF(ww) {
+    function YT(OO) {
       let {
-        options: Pw = EF,
-        ...Uw
-      } = ww;
+        options: DO = wT,
+        ...MO
+      } = OO;
       const {
-        FooterLinks: Fw
-      } = Pw, Dw = (0, uw.useMemo)((() => ({
-        ...qF,
-        FooterLinks: Fw
-      })), [Fw]);
-      return (0, lw.jsx)(ZF.Provider, {
-        value: Pw,
-        children: (0, lw.jsxs)(sF.Provider, {
-          value: Uw.scrollRef,
-          children: [(0, lw.jsx)(BU, {
-            ...Uw,
-            look: Dw
-          }), Uw.menuCoversPage && Pw.navOnPages && (0, lw.jsx)(dF, {
+        FooterLinks: TO
+      } = DO, SO = (0, IO.useMemo)((() => ({
+        ...iT,
+        FooterLinks: TO
+      })), [TO]);
+      return (0, AO.jsx)(CT.Provider, {
+        value: DO,
+        children: (0, AO.jsxs)(sT.Provider, {
+          value: MO.scrollRef,
+          children: [(0, AO.jsx)(NM, {
+            ...MO,
+            look: SO
+          }), MO.menuCoversPage && DO.navOnPages && (0, AO.jsx)(eT, {
             fixed: !0
-          }), (0, lw.jsx)(yw, {})]
+          }), (0, AO.jsx)(oO, {})]
         })
       })
     }
     document.documentElement.classList.add("HomeDesign-H12", "HomeDesign-H14");
-    const mF = {
-      ...eF,
+    const WT = {
+      ...xT,
       slots: {
-        ...eF.slots,
-        Home: MF
+        ...xT.slots,
+        Home: YT
       },
       closeButtons: !0,
       pageNav: function() {
-        return (0, lw.jsx)(HF, {
-          options: EF
+        return (0, AO.jsx)(yT, {
+          options: wT
         })
       }
     };
     document.documentElement.classList.add("HomeDesign-H16");
-    const fF = {
+    const fT = {
       revealSelected: !0,
       navOnPages: !0,
       ccuBadge: !1
     };
-    const BF = {
-      ...mF,
+    const NT = {
+      ...WT,
       slots: {
-        ...mF.slots,
-        Home: function(ww) {
-          return (0, lw.jsx)(MF, {
-            ...ww,
-            options: fF
+        ...WT.slots,
+        Home: function(OO) {
+          return (0, AO.jsx)(YT, {
+            ...OO,
+            options: fT
           })
         }
       },
       pageNav: function() {
-        return (0, lw.jsx)(HF, {
-          options: fF
+        return (0, AO.jsx)(yT, {
+          options: fT
         })
       }
     };
     document.documentElement.classList.add("HomeDesign-H17");
-    const zF = {
+    const lT = {
       revealSelected: !0,
       navOnPages: !1,
       ccuBadge: !1
     };
-    const YF = {
-      ...BF,
+    const dT = {
+      ...NT,
       slots: {
-        ...BF.slots,
-        Home: function(ww) {
-          return (0, lw.jsx)(MF, {
-            ...ww,
-            options: zF
+        ...NT.slots,
+        Home: function(OO) {
+          return (0, AO.jsx)(YT, {
+            ...OO,
+            options: lT
           })
         }
       },
       pageNav: function() {
-        return (0, lw.jsx)(HF, {
-          options: zF
+        return (0, AO.jsx)(yT, {
+          options: lT
         })
       }
     };
     document.documentElement.classList.add("HomeDesign-H18", "HomeDesign-H17");
-    const SF = {
+    const qT = {
       revealSelected: !0,
       navOnPages: !1,
       ccuBadge: !0
     };
-    const iF = {
-        ...YF,
+    const hT = {
+        ...dT,
         slots: {
-          ...YF.slots,
-          Home: function(ww) {
-            return (0, lw.jsx)(MF, {
-              ...ww,
-              options: SF
+          ...dT.slots,
+          Home: function(OO) {
+            return (0, AO.jsx)(YT, {
+              ...OO,
+              options: qT
             })
           }
         },
         pageNav: function() {
-          return (0, lw.jsx)(HF, {
-            options: SF
+          return (0, AO.jsx)(yT, {
+            options: qT
           })
         },
         closeToHome: function() {
-          vw(), ow.b.close(), "/" !== window.location.pathname && (0, PP.navigatePreserveSearch)("/")
+          FO(), aO.i.close(), "/" !== window.location.pathname && (0, ID.navigatePreserveSearch)("/")
         }
       },
-      kF = ["home", "friends", "shop", "player", "achievements", "party", "search", "gifting", "create", "settings", "alerts"],
-      xF = ["home", "friends", "shop", "player", "gifting", "achievements", "party", "search", "create", "settings", "alerts"];
+      rT = ["home", "friends", "shop", "player", "achievements", "party", "search", "gifting", "create", "settings", "alerts"],
+      cT = ["home", "friends", "shop", "player", "gifting", "achievements", "party", "search", "create", "settings", "alerts"];
 
-    function GF(ww) {
+    function JT(OO) {
       const {
-        tablet: Pw
-      } = mP(), Uw = rw();
-      return (Pw ? xF : kF).flatMap((Pw => ww.filter((ww => ww.id === Pw)).map((ww => "alerts" === ww.id ? {
-        ...ww,
-        current: Uw,
+        tablet: DO
+      } = WD(), MO = OD();
+      return (DO ? cT : rT).flatMap((DO => OO.filter((OO => OO.id === DO)).map((OO => "alerts" === OO.id ? {
+        ...OO,
+        current: MO,
         run: () => {
-          vw(), ow.b.close(), Jw(!0)
+          FO(), aO.i.close(), GO(!0)
         }
       } : {
-        ...ww,
-        current: !0 === ww.current && !Uw,
+        ...OO,
+        current: !0 === OO.current && !MO,
         run: () => {
-          var Pw;
-          Vw(), null === (Pw = ww.run) || void 0 === Pw || Pw.call(ww)
+          var DO;
+          nO(), null === (DO = OO.run) || void 0 === DO || DO.call(OO)
         }
       }))))
     }
 
-    function vF() {
+    function BT() {
       const {
-        menuCoversPage: ww
-      } = (0, pw.p)(["menuCoversPage"]);
-      return (0, uw.useLayoutEffect)((() => {
-        const Pw = document.documentElement.classList;
-        return Pw.toggle("H20MenuOnHome", ww), () => {
-          Pw.remove("H20MenuOnHome")
+        menuCoversPage: OO
+      } = (0, kO.n)(["menuCoversPage"]);
+      return (0, IO.useLayoutEffect)((() => {
+        const DO = document.documentElement.classList;
+        return DO.toggle("H20MenuOnHome", OO), () => {
+          DO.remove("H20MenuOnHome")
         }
-      }), [ww]), null
+      }), [OO]), null
     }
-    var CF = Uw(4455);
+    var mT = MO(4373);
     document.documentElement.classList.add("HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17");
-    const yF = {
+    const FT = {
       revealSelected: !0,
       navOnPages: !1,
       ccuBadge: !0,
-      adjustActions: GF,
+      adjustActions: JT,
       FooterLinks: function() {
         const {
-          t: ww
-        } = (0, WP.F)(), Pw = (0, gP.g)();
-        return (0, lw.jsxs)(lw.Fragment, {
-          children: [CF.i && (0, lw.jsx)("button", {
+          t: OO
+        } = (0, KD.E)(), DO = (0, ZD.d)();
+        return (0, AO.jsxs)(AO.Fragment, {
+          children: [mT.l && (0, AO.jsx)("button", {
             type: "button",
             className: "H20FooterLink",
             onClick: () => {
-              (0, CF.d)(ww, Pw)
+              (0, mT.g)(OO, DO)
             },
             children: "Get the app"
-          }), (0, lw.jsx)("button", {
+          }), (0, AO.jsx)("button", {
             type: "button",
             className: "H20FooterLink",
             onClick: () => {
-              (0, CF.e)(ww)
+              (0, mT.j)(OO)
             },
             children: "Follow us"
           })]
@@ -2697,143 +2825,143 @@ export const modules = {
       homePaths: ["/custom-games"]
     };
 
-    function RF(ww) {
+    function tT(OO) {
       let {
-        options: Pw,
-        ...Uw
-      } = ww;
-      return (0, lw.jsxs)(lw.Fragment, {
-        children: [(0, lw.jsx)(MF, {
-          ...Uw,
-          options: Pw
-        }), (0, lw.jsx)(Iw, {}), (0, lw.jsx)(vF, {})]
+        options: DO,
+        ...MO
+      } = OO;
+      return (0, AO.jsxs)(AO.Fragment, {
+        children: [(0, AO.jsx)(YT, {
+          ...MO,
+          options: DO
+        }), (0, AO.jsx)(DD, {}), (0, AO.jsx)(BT, {})]
       })
     }
 
-    function OF(ww) {
+    function oT(OO) {
       let {
-        options: Pw
-      } = ww;
-      return (0, lw.jsxs)(lw.Fragment, {
-        children: [(0, lw.jsx)(HF, {
-          options: Pw
-        }), (0, lw.jsx)(Iw, {}), (0, lw.jsx)(vF, {})]
+        options: DO
+      } = OO;
+      return (0, AO.jsxs)(AO.Fragment, {
+        children: [(0, AO.jsx)(yT, {
+          options: DO
+        }), (0, AO.jsx)(DD, {}), (0, AO.jsx)(BT, {})]
       })
     }
-    const cF = {
-      ...iF,
+    const vT = {
+      ...hT,
       slots: {
-        ...iF.slots,
-        Home: function(ww) {
-          return (0, lw.jsx)(RF, {
-            ...ww,
-            options: yF
+        ...hT.slots,
+        Home: function(OO) {
+          return (0, AO.jsx)(tT, {
+            ...OO,
+            options: FT
           })
         },
         LeftGamePrompt: void 0
       },
       pageNav: function() {
-        return (0, lw.jsx)(OF, {
-          options: yF
+        return (0, AO.jsx)(oT, {
+          options: FT
         })
       },
       closeToHome: () => {
-        var ww;
-        Vw(), null === (ww = iF.closeToHome) || void 0 === ww || ww.call(iF)
+        var OO;
+        nO(), null === (OO = hT.closeToHome) || void 0 === OO || OO.call(hT)
       },
       menusHoldHomeExtras: !0
     };
 
-    function TF(ww) {
+    function VT(OO) {
       const {
-        t: Pw
-      } = (0, WP.F)(), Uw = {
+        t: DO
+      } = (0, KD.E)(), MO = {
         id: "socials",
         label: "Follow us",
         icon: "arrow-up-right-from-square",
         railRank: null,
         run: () => {
-          vw(), Vw(), ow.b.close(), (0, CF.e)(Pw)
+          FO(), nO(), aO.i.close(), (0, mT.j)(DO)
         }
       };
-      return [...GF(ww), Uw]
+      return [...JT(OO), MO]
     }
     document.documentElement.classList.add("HomeDesign-H20", "HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17");
-    const JF = {
+    const bT = {
       revealSelected: !0,
       navOnPages: !1,
       ccuBadge: !0,
-      adjustActions: TF,
+      adjustActions: VT,
       FooterLinks: function() {
         const {
-          t: ww
-        } = (0, WP.F)(), Pw = (0, gP.g)();
-        return CF.i ? (0, lw.jsx)("button", {
+          t: OO
+        } = (0, KD.E)(), DO = (0, ZD.d)();
+        return mT.l ? (0, AO.jsx)("button", {
           type: "button",
           className: "H20FooterLink",
           onClick: () => {
-            (0, CF.d)(ww, Pw)
+            (0, mT.g)(OO, DO)
           },
           children: "Get the app"
         }) : null
       },
       homePaths: ["/custom-games"]
     };
-    const VF = {
-      ...cF,
+    const GT = {
+      ...vT,
       slots: {
-        ...cF.slots,
-        Home: function(ww) {
-          return (0, lw.jsx)(RF, {
-            ...ww,
-            options: JF
+        ...vT.slots,
+        Home: function(OO) {
+          return (0, AO.jsx)(tT, {
+            ...OO,
+            options: bT
           })
         }
       },
       pageNav: function() {
-        return (0, lw.jsx)(OF, {
-          options: JF
+        return (0, AO.jsx)(oT, {
+          options: bT
         })
       }
     };
     document.documentElement.classList.add("HomeDesign-H21", "HomeDesign-H20", "HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17");
-    const rF = {
-        ...VF
+    const nT = {
+        ...GT
       },
-      IF = "h23BackDepth";
+      OS = "h23BackDepth";
 
-    function XF(ww) {
-      const Pw = "object" === typeof ww && null !== ww ? Reflect.get(ww, IF) : void 0;
-      return "number" === typeof Pw ? Pw : 0
+    function DS(OO) {
+      const DO = "object" === typeof OO && null !== OO ? Reflect.get(OO, OS) : void 0;
+      return "number" === typeof DO ? DO : 0
     }
-    const NF = new class {
+    const MS = new class {
       constructor() {
         this.layers = [], this.dropQueued = !1, this.skipStale = !1, this.handOver = !1, this.backToHome = !1, this.closedThisTask = 0, this.onPopState = () => {
-          const ww = XF(window.history.state),
-            Pw = this.layers.length > ww;
-          let Uw = !1;
-          for (; this.layers.length > ww;) {
-            var Fw;
-            !1 === (null === (Fw = this.layers.pop()) || void 0 === Fw ? void 0 : Fw.close()) && (Uw = !0)
+          const OO = DS(window.history.state),
+            DO = this.layers.length > OO;
+          let MO = !1;
+          for (; this.layers.length > OO;) {
+            var TO;
+            !1 === (null === (TO = this.layers.pop()) || void 0 === TO ? void 0 : TO.close()) && (MO = !0)
           }
-          Uw || (this.backToHome && Pw && ww > 0 && ww === this.layers.length ? setTimeout((() => {
-            const ww = window.history.state,
-              Pw = "object" === typeof ww && null !== ww ? Reflect.get(ww, "idx") : void 0;
-            window.history.go(-(XF(ww) + ("number" === typeof Pw ? Pw : 0)))
-          }), 0) : this.skipStale && ww > this.layers.length && window.history.go(this.layers.length - ww))
+          MO || (this.backToHome && DO && OO > 0 && OO === this.layers.length ? setTimeout((() => {
+            const OO = window.history.state,
+              DO = "object" === typeof OO && null !== OO ? Reflect.get(OO, "idx") : void 0;
+            window.history.go(-(DS(OO) + ("number" === typeof DO ? DO : 0)))
+          }), 0) : this.skipStale && OO > this.layers.length && window.history.go(this.layers.length - OO))
         }, window.addEventListener("popstate", this.onPopState)
       }
-      open(ww) {
-        const Pw = {
-            close: ww
+      open(OO) {
+        const DO = {
+            close: OO
           },
-          Uw = this.handOver && this.closedThisTask > 0 && XF(window.history.state) === this.layers.length + this.closedThisTask;
-        this.layers.push(Pw);
-        const Fw = {
+          MO = this.handOver && this.closedThisTask > 0 && DS(window.history.state) === this.layers.length + this.closedThisTask;
+        this.layers.push(DO);
+        const TO = {
           ...window.history.state,
-          [IF]: this.layers.length
+          [OS]: this.layers.length
         };
-        return Uw ? (this.closedThisTask--, window.history.replaceState(Fw, "")) : window.history.pushState(Fw, ""), Pw
+        return MO ? (this.closedThisTask--, window.history.replaceState(TO, "")) : window.history.pushState(TO, ""), DO
       }
       skipStaleEntries() {
         this.skipStale = !0
@@ -2841,154 +2969,154 @@ export const modules = {
       handOverClosedEntries() {
         this.handOver = !0
       }
-      backClosesToHome(ww) {
-        this.backToHome = ww
+      backClosesToHome(OO) {
+        this.backToHome = OO
       }
-      closed(ww) {
-        const Pw = this.layers.indexOf(ww); - 1 !== Pw && (this.layers.splice(Pw, 1), this.closedThisTask++, this.dropQueued || (this.dropQueued = !0, queueMicrotask((() => {
+      closed(OO) {
+        const DO = this.layers.indexOf(OO); - 1 !== DO && (this.layers.splice(DO, 1), this.closedThisTask++, this.dropQueued || (this.dropQueued = !0, queueMicrotask((() => {
           this.dropQueued = !1, this.closedThisTask = 0;
-          const ww = XF(window.history.state) - this.layers.length;
-          ww > 0 && window.history.go(-ww)
+          const OO = DS(window.history.state) - this.layers.length;
+          OO > 0 && window.history.go(-OO)
         }))))
       }
     };
 
-    function bF(ww) {
-      NF.backClosesToHome(ww)
+    function TS(OO) {
+      MS.backClosesToHome(OO)
     }
 
-    function wD(ww, Pw) {
-      const Uw = (0, uw.useRef)(Pw);
-      Uw.current = Pw;
-      const [Fw, Dw] = (0, uw.useState)(0);
-      (0, uw.useEffect)((() => {
-        if (!ww) return;
-        const Pw = NF.open((() => {
-          const ww = !1 !== Uw.current();
-          return Dw((ww => ww + 1)), ww
+    function SS(OO, DO) {
+      const MO = (0, IO.useRef)(DO);
+      MO.current = DO;
+      const [TO, SO] = (0, IO.useState)(0);
+      (0, IO.useEffect)((() => {
+        if (!OO) return;
+        const DO = MS.open((() => {
+          const OO = !1 !== MO.current();
+          return SO((OO => OO + 1)), OO
         }));
         return () => {
-          NF.closed(Pw)
+          MS.closed(DO)
         }
-      }), [ww, Fw])
+      }), [OO, TO])
     }
 
-    function PD() {
-      ow.b.back()
+    function HS() {
+      aO.i.back()
     }
 
-    function UD() {
-      pw.d.set({
+    function IS() {
+      kO.e.set({
         searchOpen: !1
       })
     }
 
-    function FD() {
+    function uS() {
       const {
-        menuStack: ww,
-        searchOpen: Pw,
-        gameState: Uw
-      } = (0, pw.p)(["menuStack", "searchOpen", "gameState"]), Fw = "inGame" !== Uw;
-      return wD(Fw && ww.length > 0, PD), wD(Cw(), vw), wD(rw(), Vw), wD(Fw && Pw, UD), wD(function() {
-        const [ww, Pw] = (0, uw.useState)(tP.NotificationProvider.hasPopup());
-        return (0, uw.useEffect)((() => {
-          const ww = () => {
-            Pw(tP.NotificationProvider.hasPopup())
+        menuStack: OO,
+        searchOpen: DO,
+        gameState: MO
+      } = (0, kO.n)(["menuStack", "searchOpen", "gameState"]), TO = "inGame" !== MO;
+      return SS(TO && OO.length > 0, HS), SS(tO(), FO), SS(OD(), nO), SS(TO && DO, IS), SS(function() {
+        const [OO, DO] = (0, IO.useState)(PD.NotificationProvider.hasPopup());
+        return (0, IO.useEffect)((() => {
+          const OO = () => {
+            DO(PD.NotificationProvider.hasPopup())
           };
-          return ww(), tP.NotificationProvider.subscribePopupChanges(ww)
-        }), []), ww
-      }(), dU.k), null
+          return OO(), PD.NotificationProvider.subscribePopupChanges(OO)
+        }), []), OO
+      }(), eM.k), null
     }
     document.documentElement.classList.add("HomeDesign-H22", "HomeDesign-H21", "HomeDesign-H20", "HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17");
-    const DD = {
-      ...rF,
+    const kS = {
+      ...nT,
       slots: {
-        ...rF.slots,
-        Home: function(ww) {
-          return (0, lw.jsxs)(lw.Fragment, {
-            children: [(0, lw.jsx)(RF, {
-              ...ww,
-              options: JF
-            }), (0, lw.jsx)(FD, {})]
+        ...nT.slots,
+        Home: function(OO) {
+          return (0, AO.jsxs)(AO.Fragment, {
+            children: [(0, AO.jsx)(tT, {
+              ...OO,
+              options: bT
+            }), (0, AO.jsx)(uS, {})]
           })
         }
       },
       pageNav: function() {
-        return (0, lw.jsxs)(lw.Fragment, {
-          children: [(0, lw.jsx)(OF, {
-            options: JF
-          }), (0, lw.jsx)(FD, {})]
+        return (0, AO.jsxs)(AO.Fragment, {
+          children: [(0, AO.jsx)(oT, {
+            options: bT
+          }), (0, AO.jsx)(uS, {})]
         })
       }
     };
-    document.documentElement.classList.add("HomeDesign-H23", "HomeDesign-H22", "HomeDesign-H21", "HomeDesign-H20", "HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17"), NF.skipStaleEntries();
-    const uD = {
-      ...DD,
+    document.documentElement.classList.add("HomeDesign-H23", "HomeDesign-H22", "HomeDesign-H21", "HomeDesign-H20", "HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17"), MS.skipStaleEntries();
+    const aS = {
+      ...kS,
       noSidebar: !0,
-      changePicks: VU,
+      changePicks: GM,
       searchCloseButton: !0,
       closeToHome: () => {
-        var ww;
-        pw.d.set({
+        var OO;
+        kO.e.set({
           searchOpen: !1
-        }), null === (ww = DD.closeToHome) || void 0 === ww || ww.call(DD)
+        }), null === (OO = kS.closeToHome) || void 0 === OO || OO.call(kS)
       }
     };
-    document.documentElement.classList.add("HomeDesign-H24", "HomeDesign-H23", "HomeDesign-H22", "HomeDesign-H21", "HomeDesign-H20", "HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17"), NF.handOverClosedEntries(), (0, bw.d)((() => {
-      (0, Xw.b)() && Lw.b && Promise.all([Uw.e(156), Uw.e(104), Uw.e(159), Uw.e(292), Uw.e(148), Uw.e(197), Uw.e(290), Uw.e(111), Uw.e(196), Uw.e(302), Uw.e(289), Uw.e(285), Uw.e(213)]).then((() => Uw(38246))).then((ww => ww.preloadAchievementsBody())).then((() => (0, wP.f)(Nw.cb))).catch((ww => {
-        console.error("H25: failed to preload the achievements page", ww)
+    document.documentElement.classList.add("HomeDesign-H24", "HomeDesign-H23", "HomeDesign-H22", "HomeDesign-H21", "HomeDesign-H20", "HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17"), MS.handOverClosedEntries(), (0, SD.d)((() => {
+      (0, MD.e)() && Promise.all([MO.e(105), MO.e(158), MO.e(161), MO.e(296), MO.e(152), MO.e(227), MO.e(113), MO.e(294), MO.e(111), MO.e(205), MO.e(306), MO.e(186), MO.e(292), MO.e(258)]).then((() => MO(38698))).then((OO => OO.preloadAchievementsBody())).then((() => (0, HD.g)(TD.ab))).catch((OO => {
+        console.error("H25: failed to preload the achievements page", OO)
       }))
     }));
-    const jD = {
-      ...uD,
+    const QS = {
+      ...aS,
       badgePickScrollsOnlyUnderSheet: !0
     };
-    document.documentElement.classList.add("HomeDesign-H25", "HomeDesign-H24", "HomeDesign-H23", "HomeDesign-H22", "HomeDesign-H21", "HomeDesign-H20", "HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17"), bF(!0);
-    const pD = {
-      ...jD,
+    document.documentElement.classList.add("HomeDesign-H25", "HomeDesign-H24", "HomeDesign-H23", "HomeDesign-H22", "HomeDesign-H21", "HomeDesign-H20", "HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17"), TS(!0);
+    const LS = {
+      ...QS,
       pickerCloseButton: !0
     };
     document.documentElement.classList.add("HomeDesign-H26");
-    const oD = {
-      ...pD
+    const gS = {
+      ...LS
     };
     document.documentElement.classList.add("HomeDesign-H27");
-    const LD = "/" === window.location.pathname;
+    const zS = "/" === window.location.pathname;
 
-    function KD(ww) {
-      const Pw = window.history.state,
-        Uw = "object" === typeof Pw && null !== Pw ? Reflect.get(Pw, ww) : void 0;
-      return "number" === typeof Uw ? Uw : 0
+    function ES(OO) {
+      const DO = window.history.state,
+        MO = "object" === typeof DO && null !== DO ? Reflect.get(DO, OO) : void 0;
+      return "number" === typeof MO ? MO : 0
     }
 
-    function tD() {
-      return KD("idx")
+    function PS() {
+      return ES("idx")
     }
 
-    function eD() {
-      return KD("h23BackDepth")
+    function xS() {
+      return ES("h23BackDepth")
     }
-    const QD = {
-      ...oD,
+    const XS = {
+      ...gS,
       closeToHome: function() {
-        const ww = "/" === window.location.pathname,
-          Pw = eD();
-        pw.d.set({
+        const OO = "/" === window.location.pathname,
+          DO = xS();
+        kO.e.set({
           searchOpen: !1
-        }), Vw(), vw(), ow.b.close(), ww || setTimeout((() => {
-          if (LD) return void("/" !== window.location.pathname && tD() > 0 && window.history.go(-tD()));
-          const ww = "/" === window.location.pathname ? Pw : eD();
-          if (ww > 0) {
-            const Pw = window.history.state;
+        }), nO(), FO(), aO.i.close(), OO || setTimeout((() => {
+          if (zS) return void("/" !== window.location.pathname && PS() > 0 && window.history.go(-PS()));
+          const OO = "/" === window.location.pathname ? DO : xS();
+          if (OO > 0) {
+            const DO = window.history.state;
             window.addEventListener("popstate", (() => {
-              ! function(ww) {
-                window.history.replaceState(ww, "", `/${window.location.search}`)
-              }(Pw)
+              ! function(OO) {
+                window.history.replaceState(OO, "", `/${window.location.search}`)
+              }(DO)
             }), {
               once: !0,
               capture: !0
-            }), window.history.go(-ww)
-          } else "/" !== window.location.pathname && pw.d.get("router").navigate({
+            }), window.history.go(-OO)
+          } else "/" !== window.location.pathname && kO.e.get("router").navigate({
             pathname: "/",
             search: window.location.search
           }, {
@@ -2998,258 +3126,239 @@ export const modules = {
       }
     };
     document.documentElement.classList.add("HomeDesign-H28");
-    const hD = {
-      ...QD
+    const pS = {
+      ...XS
     };
-    var ED = Uw(2059),
-      ZD = Uw(1409);
+    var wS = MO(2037);
+    const CS = ["home", "settings"],
+      ZS = ["search", "socials"];
 
-    function gD(ww) {
-      let {
-        options: Pw
-      } = ww;
+    function KS() {
       const {
-        t: Uw
-      } = (0, WP.F)(), {
-        pathname: Fw
-      } = (0, jw.t)(), {
-        menuCoversPage: Dw,
-        searchOpen: ow
-      } = (0, pw.p)(["menuCoversPage", "searchOpen"]), Lw = !Dw && !ow && WF(Fw, Pw);
-      return (0, uw.useLayoutEffect)((() => {
-        const ww = document.documentElement.classList;
-        return ww.toggle("H31SearchBoxShown", Lw), ww.toggle("H31SearchOpen", ow), () => {
-          ww.remove("H31SearchBoxShown", "H31SearchOpen")
+        searchOpen: OO
+      } = (0, kO.n)(["searchOpen"]);
+      (0, IO.useLayoutEffect)((() => {
+        const DO = document.documentElement.classList;
+        return DO.toggle("H31SearchOpen", OO), () => {
+          DO.remove("H31SearchOpen")
         }
-      }), [Lw, ow]), Lw ? (0, lw.jsxs)("button", {
+      }), [OO])
+    }
+
+    function US(OO) {
+      let {
+        options: DO
+      } = OO;
+      const {
+        t: MO
+      } = (0, KD.E)(), {
+        pathname: TO
+      } = (0, uO.s)(), {
+        menuCoversPage: SO,
+        searchOpen: HO
+      } = (0, kO.n)(["menuCoversPage", "searchOpen"]), aO = !SO && !HO && KT(TO, DO);
+      return KS(), (0, IO.useLayoutEffect)((() => (document.documentElement.classList.toggle("H31SearchBoxShown", aO), () => {
+        document.documentElement.classList.remove("H31SearchBoxShown")
+      })), [aO]), aO ? (0, AO.jsxs)("button", {
         type: "button",
         className: "H31SearchBox",
         onClick: () => {
-          pw.d.set({
+          kO.e.set({
             searchOpen: !0
           })
         },
-        children: [(0, lw.jsx)(SP.b, {
+        children: [(0, AO.jsx)(qD.b, {
           name: "magnifying-glass"
-        }), (0, lw.jsx)("span", {
+        }), (0, AO.jsx)("span", {
           className: "H31SearchBoxLabel",
-          children: Uw("general:search")
+          children: MO("general:search")
         })]
       }) : null
     }
     document.documentElement.classList.add("HomeDesign-H29", "HomeDesign-H28");
-    const WD = {
-      ...JF,
+    const sS = {
+      ...bT,
       navOnPages: !0,
-      adjustActions: function(ww) {
-        const Pw = TF(ww).filter((ww => "search" !== ww.id)).map((ww => {
+      adjustActions: function(OO) {
+        const DO = VT(OO).map((OO => {
             const {
-              run: Pw
-            } = ww;
-            return "shop" === ww.id || void 0 === Pw ? ww : {
-              ...ww,
+              run: DO
+            } = OO;
+            return "shop" === OO.id || void 0 === DO ? OO : {
+              ...OO,
               run: () => {
-                (0, ZD.i)(ow.b.stack(), jP.p.COSMETIC_SHOP) && (0, ED.h)(window.location.pathname) ? function(ww) {
-                  ow.b.closePage(jP.p.COSMETIC_SHOP);
-                  let Pw = 0;
-                  const Uw = () => {
-                    Pw++, (0, ED.h)(window.location.pathname) && Pw < 60 ? requestAnimationFrame(Uw) : (Pw >= 60 && console.warn("H31: the Store's URL stayed after it closed"), requestAnimationFrame(ww))
+                (0, QO.i)(aO.i.stack(), TO.s.COSMETIC_SHOP) && (0, wS.j)(window.location.pathname) ? function(OO) {
+                  aO.i.closePage(TO.s.COSMETIC_SHOP);
+                  let DO = 0;
+                  const MO = () => {
+                    DO++, (0, wS.j)(window.location.pathname) && DO < 60 ? requestAnimationFrame(MO) : (DO >= 60 && console.warn("H31: the Store's URL stayed after it closed"), requestAnimationFrame(OO))
                   };
-                  requestAnimationFrame(Uw)
-                }(Pw) : Pw()
+                  requestAnimationFrame(MO)
+                }(DO) : DO()
               }
             }
           })),
-          Uw = Pw.find((ww => "settings" === ww.id)),
-          Fw = Pw.filter((ww => ww !== Uw)),
-          Dw = Fw.findIndex((ww => "alerts" === ww.id));
-        return void 0 === Uw || -1 === Dw ? Fw : [...Fw.slice(0, Dw + 1), Uw, ...Fw.slice(Dw + 1)]
+          MO = OO => OO.flatMap((OO => DO.filter((DO => DO.id === OO)))),
+          SO = MO(CS),
+          HO = MO(ZS);
+        return [...SO, ...DO.filter((OO => !SO.includes(OO) && !HO.includes(OO))), ...HO]
       },
       navHidden: function() {
-        const ww = (0, ow.n)(),
-          Pw = (0, Qw.k)(ew.k);
-        return ww === jP.p.CUSTOMISATION || ww === jP.p.SETTINGS && !Pw
+        const OO = (0, aO.t)(),
+          DO = (0, PO.r)(xO.k);
+        return OO === TO.s.CUSTOMISATION || OO === TO.s.SETTINGS && !DO
       }
     };
-    const nD = {
-      ...hD,
+    const AS = {
+      ...pS,
       slots: {
-        ...hD.slots,
-        Home: function(ww) {
-          return (0, lw.jsxs)(lw.Fragment, {
-            children: [(0, lw.jsx)(RF, {
-              ...ww,
-              options: WD
-            }), (0, lw.jsx)(FD, {}), (0, lw.jsx)(gD, {
-              options: WD
+        ...pS.slots,
+        Home: function(OO) {
+          return (0, AO.jsxs)(AO.Fragment, {
+            children: [(0, AO.jsx)(tT, {
+              ...OO,
+              options: sS
+            }), (0, AO.jsx)(uS, {}), (0, AO.jsx)(US, {
+              options: sS
             })]
           })
         }
       },
       ads: {
-        anchor: "on",
-        flush: !0
+        anchor: "on"
       },
       pageNav: function() {
-        return (0, lw.jsxs)(lw.Fragment, {
-          children: [(0, lw.jsx)(OF, {
-            options: WD
-          }), (0, lw.jsx)(FD, {})]
+        return (0, AO.jsxs)(AO.Fragment, {
+          children: [(0, AO.jsx)(oT, {
+            options: sS
+          }), (0, AO.jsx)(uS, {})]
         })
       }
     };
-    var sD = Uw(4667);
-
-    function aD() {
-      pw.d.set({
-        searchOpen: !0
-      })
-    }
-
-    function AD(ww) {
-      let {
-        options: Pw,
-        balance: Uw = !1
-      } = ww;
-      const {
-        t: Fw
-      } = (0, WP.F)(), ow = (0, JP.usePurchasesAllowed)(), {
-        pathname: Lw
-      } = (0, jw.t)(), {
-        menuCoversPage: Kw,
-        searchOpen: tw
-      } = (0, pw.p)(["menuCoversPage", "searchOpen"]), ew = !Kw && !tw && WF(Lw, Pw), Qw = function(ww) {
-        const [Pw, Uw] = (0, uw.useState)(null);
-        return (0, uw.useLayoutEffect)((() => {
-          if (!ww) return void Uw(null);
-          let Pw = 0,
-            Fw = 0;
-          const Dw = () => {
-            const ww = document.querySelector(".HomePage .CenteredDivMiddle > .SeasonPassStripBar");
-            null !== ww || ++Pw >= 60 ? Uw(ww) : Fw = requestAnimationFrame(Dw)
-          };
-          return Dw(), () => {
-            cancelAnimationFrame(Fw)
-          }
-        }), [ww]), Pw
-      }(ew);
-      return (0, uw.useLayoutEffect)((() => {
-        const ww = document.documentElement.classList;
-        return ww.toggle("H31SearchOpen", tw), () => {
-          ww.remove("H31SearchOpen")
-        }
-      }), [tw]), ew ? (0, Hw.createPortal)((0, lw.jsxs)(lw.Fragment, {
-        children: [Uw && ow && null !== Qw && (0, lw.jsx)(sD.c, {
-          source: "menuWallet",
-          className: "MenuBarWallet H37StripBalance"
-        }), (0, lw.jsx)("button", {
-          type: "button",
-          ...iP.h,
-          className: Dw()("H33SearchBox", {
-            H33SearchBoxCorner: null === Qw
-          }),
-          "aria-label": Fw("general:search"),
-          onClick: aD,
-          children: (0, lw.jsx)(SP.b, {
-            name: "magnifying-glass"
-          })
-        })]
-      }), null !== Qw && void 0 !== Qw ? Qw : document.body) : null
-    }
     document.documentElement.classList.add("HomeDesign-H31", "HomeDesign-H29", "HomeDesign-H28");
-    const lD = {
-        ...nD,
+    const RS = {
+        ...AS,
         slots: {
-          ...nD.slots,
-          Home: function(ww) {
-            return (0, lw.jsxs)(lw.Fragment, {
-              children: [(0, lw.jsx)(RF, {
-                ...ww,
-                options: WD
-              }), (0, lw.jsx)(FD, {}), (0, lw.jsx)(AD, {
-                options: WD
-              })]
+          ...AS.slots,
+          Home: function(OO) {
+            return KS(), (0, AO.jsxs)(AO.Fragment, {
+              children: [(0, AO.jsx)(tT, {
+                ...OO,
+                options: sS
+              }), (0, AO.jsx)(uS, {})]
             })
           }
         }
       },
-      dD = {
-        ...WD,
+      jS = {
+        ...sS,
         navHidden: void 0
       };
+    var eS = MO(4565);
 
-    function HD() {
-      const ww = function() {
-        const ww = (0, ow.n)() === jP.p.COSMETIC_SHOP,
-          [Pw, Uw] = (0, uw.useState)(null);
-        return (0, uw.useEffect)((() => {
-          var Pw;
-          if (!ww) return void Uw(null);
-          const Fw = () => {
-            Uw(document.querySelector(".EverythingMenuContainer .CosmeticShopGiftToggle"))
+    function yS() {
+      const OO = function() {
+        const OO = (0, aO.t)() === TO.s.COSMETIC_SHOP,
+          [DO, MO] = (0, IO.useState)(null);
+        return (0, IO.useEffect)((() => {
+          var DO;
+          if (!OO) return void MO(null);
+          const TO = () => {
+            MO(document.querySelector(".EverythingMenuContainer .CosmeticShopGiftToggle"))
           };
-          Fw();
-          const Dw = new MutationObserver(Fw);
-          return Dw.observe(null !== (Pw = document.querySelector(".EverythingMenuContainer")) && void 0 !== Pw ? Pw : document.body, {
+          TO();
+          const SO = new MutationObserver(TO);
+          return SO.observe(null !== (DO = document.querySelector(".EverythingMenuContainer")) && void 0 !== DO ? DO : document.body, {
             childList: !0,
             subtree: !0
           }), () => {
-            Dw.disconnect()
+            SO.disconnect()
           }
-        }), [ww]), Pw
+        }), [OO]), DO
       }();
-      return (0, uw.useLayoutEffect)((() => {
-        if (null === ww) return;
-        const Pw = document.documentElement.classList;
-        return Pw.add("H35GiftRowBalanceShown"), () => {
-          Pw.remove("H35GiftRowBalanceShown")
+      return (0, IO.useLayoutEffect)((() => {
+        if (null === OO) return;
+        const DO = document.documentElement.classList;
+        return DO.add("H35GiftRowBalanceShown"), () => {
+          DO.remove("H35GiftRowBalanceShown")
         }
-      }), [ww]), null === ww ? null : (0, Hw.createPortal)((0, lw.jsx)(sD.c, {
+      }), [OO]), null === OO ? null : (0, yO.createPortal)((0, AO.jsx)(eS.d, {
         source: "menuWallet",
         className: "MenuBarWallet H35GiftRowWallet"
-      }), ww)
+      }), OO)
     }
     document.documentElement.classList.add("HomeDesign-H33", "HomeDesign-H31", "HomeDesign-H29", "HomeDesign-H28");
-    const qD = {
-        ...lD,
-        slots: {
-          ...lD.slots,
-          Home: function(ww) {
-            return (0, lw.jsxs)(lw.Fragment, {
-              children: [(0, lw.jsx)(RF, {
-                ...ww,
-                options: dD
-              }), (0, lw.jsx)(FD, {}), (0, lw.jsx)(AD, {
-                options: dD
-              }), (0, lw.jsx)(HD, {})]
-            })
-          }
-        },
-        pageNav: function() {
-          return (0, lw.jsxs)(lw.Fragment, {
-            children: [(0, lw.jsx)(OF, {
-              options: dD
-            }), (0, lw.jsx)(FD, {}), (0, lw.jsx)(dw, {})]
+    const iS = {
+      ...RS,
+      slots: {
+        ...RS.slots,
+        Home: function(OO) {
+          return KS(), (0, AO.jsxs)(AO.Fragment, {
+            children: [(0, AO.jsx)(tT, {
+              ...OO,
+              options: jS
+            }), (0, AO.jsx)(uS, {}), (0, AO.jsx)(yS, {})]
           })
-        },
-        ads: {
-          anchor: "on",
-          flush: !0,
-          everyPage: !0
-        },
-        blockPassTargetClearOfFinal: !0,
-        tabbedMenusInBar: !0
+        }
       },
-      MD = {
-        full: 2 / 3,
-        square: 1
-      };
-    bF(!1), document.documentElement.classList.add("HomeDesign-H35", "HomeDesign-H33", "HomeDesign-H31", "HomeDesign-H29", "HomeDesign-H28"),
-      function(ww) {
-        const Pw = document.documentElement.style;
-        for (const [Uw, Fw] of Object.entries(ww))
-          for (const [ww, Dw] of Object.entries(Fw)) Pw.setProperty(`--home-tile-target-${Uw}-${ww}`, `${Dw.tileWidth}px`), Pw.setProperty(`--home-tile-height-per-width-${Uw}-${ww}`, String(MD[Dw.shape]));
-        (0, GU.b)()
+      pageNav: function() {
+        return KS(), (0, AO.jsxs)(AO.Fragment, {
+          children: [(0, AO.jsx)(oT, {
+            options: jS
+          }), (0, AO.jsx)(uS, {}), (0, AO.jsx)(eO, {})]
+        })
+      },
+      ads: {
+        anchor: "on",
+        everyPage: !0
+      },
+      blockPassTargetClearOfFinal: !0,
+      tabbedMenusInBar: !0
+    };
+
+    function YS(OO) {
+      let {
+        options: DO
+      } = OO;
+      const MO = (0, bD.usePurchasesAllowed)(),
+        {
+          pathname: TO
+        } = (0, uO.s)(),
+        {
+          menuCoversPage: SO,
+          searchOpen: HO
+        } = (0, kO.n)(["menuCoversPage", "searchOpen"]),
+        aO = function(OO) {
+          const [DO, MO] = (0, IO.useState)(null);
+          return (0, IO.useLayoutEffect)((() => {
+            if (!OO) return void MO(null);
+            let DO = 0,
+              TO = 0;
+            const SO = () => {
+              const OO = document.querySelector(".HomePage .CenteredDivMiddle > .SeasonPassStripBar");
+              null !== OO || ++DO >= 60 ? MO(OO) : TO = requestAnimationFrame(SO)
+            };
+            return SO(), () => {
+              cancelAnimationFrame(TO)
+            }
+          }), [OO]), DO
+        }(MO && !SO && !HO && KT(TO, DO));
+      return null === aO ? null : (0, yO.createPortal)((0, AO.jsx)(eS.d, {
+        source: "menuWallet",
+        className: "H37StripBalance",
+        boxed: !0
+      }), aO)
+    }
+    const WS = {
+      full: 2 / 3,
+      square: 1
+    };
+    TS(!1), document.documentElement.classList.add("HomeDesign-H35", "HomeDesign-H33", "HomeDesign-H31", "HomeDesign-H29", "HomeDesign-H28"),
+      function(OO) {
+        const DO = document.documentElement.style;
+        for (const [MO, TO] of Object.entries(OO))
+          for (const [OO, SO] of Object.entries(TO)) DO.setProperty(`--home-tile-target-${MO}-${OO}`, `${SO.tileWidth}px`), DO.setProperty(`--home-tile-height-per-width-${MO}-${OO}`, String(WS[SO.shape]));
+        (0, JM.b)()
       }({
         phone: {
           portrait: {
@@ -3272,38 +3381,44 @@ export const modules = {
           }
         }
       });
-    const mD = {
-        ...qD,
+    const fS = {
+        ...iS,
         slots: {
-          ...qD.slots,
-          Home: function(ww) {
-            return (0, lw.jsxs)(lw.Fragment, {
-              children: [(0, lw.jsx)(RF, {
-                ...ww,
-                options: dD
-              }), (0, lw.jsx)(FD, {}), (0, lw.jsx)(AD, {
-                options: dD,
-                balance: !0
-              }), (0, lw.jsx)(HD, {})]
+          ...iS.slots,
+          Home: function(OO) {
+            return KS(), (0, AO.jsxs)(AO.Fragment, {
+              children: [(0, AO.jsx)(tT, {
+                ...OO,
+                options: jS
+              }), (0, AO.jsx)(uS, {}), (0, AO.jsx)(YS, {
+                options: jS
+              }), (0, AO.jsx)(yS, {})]
             })
           }
         },
         balanceBesidePageX: !0,
+        fitStripSeasonName: !0,
         closeToHome: void 0,
         partyPageUnderPopups: !0,
-        backOnGameAndCreatePages: !0
+        backOnGameAndCreatePages: !0,
+        pageTitles: {
+          [TO.s.SOCIAL]: "socialBar:friends",
+          [TO.s.CUSTOMISATION]: "general:player",
+          party: "socialBar:party",
+          [TO.s.SETTINGS]: "general:settings"
+        }
       },
-      fD = "H37"
+      NS = "H37"
   },
-  38056: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => Dw,
-      d: () => Fw
+  13104: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => SO,
+      f: () => TO
     });
-    const Fw = "skyblockSkills",
-      Dw = "skills_test_gym"
+    const TO = "skyblockSkills",
+      SO = "skills_test_gym"
   },
-  38013: () => {}
+  38475: () => {}
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

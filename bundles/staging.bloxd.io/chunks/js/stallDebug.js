@@ -1,30 +1,30 @@
 export const id = 79;
 export const ids = [79];
 export const modules = {
-  7578: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      B: () => Qw,
-      E: () => Zw,
-      H: () => jw,
-      I: () => hw,
-      M: () => sw,
-      P: () => aw,
-      R: () => dw,
-      V: () => Ww,
-      Z: () => uw,
-      bb: () => gw,
-      d: () => ow,
-      db: () => nw,
-      h: () => Lw,
-      i: () => Kw,
-      k: () => Fw,
-      o: () => Ew,
-      r: () => pw,
-      t: () => tw,
-      x: () => ew,
-      z: () => Dw
+  7553: (OO, DO, MO) => {
+    MO.d(DO, {
+      A: () => xO,
+      E: () => IO,
+      G: () => EO,
+      I: () => CO,
+      M: () => ZO,
+      P: () => sO,
+      T: () => pO,
+      V: () => HO,
+      X: () => XO,
+      Y: () => wO,
+      d: () => kO,
+      e: () => aO,
+      f: () => QO,
+      h: () => TO,
+      j: () => PO,
+      l: () => uO,
+      p: () => LO,
+      r: () => gO,
+      s: () => SO,
+      w: () => zO
     });
-    const Fw = {
+    const TO = {
         NO_ERROR: 0,
         POINTS: 0,
         ARRAY_BUFFER: 34962,
@@ -104,96 +104,96 @@ export const modules = {
         FLOAT_MAT3: 35675,
         FLOAT_MAT4: 35676
       },
-      Dw = "_vs2fs_location0";
+      SO = "_vs2fs_location0";
 
-    function uw(ww) {
-      return ww.replace(`\nvec3 ${Dw} = vec3(0);\n`, `\nout vec3 ${Dw};\n`)
+    function HO(OO) {
+      return OO.replace(`\nvec3 ${SO} = vec3(0);\n`, `\nout vec3 ${SO};\n`)
     }
-    const jw = 0,
-      pw = 4,
-      ow = 6,
-      Lw = [0, 1, 2, 0, 2, 3],
-      Kw = 2048,
-      tw = 4,
-      ew = 256,
-      Qw = 64,
-      hw = 268435456,
-      Ew = 65536,
-      Zw = /^#version [^\n]*\/\/ program (\S+)$/m;
+    const IO = 0,
+      uO = 4,
+      kO = 6,
+      aO = [0, 1, 2, 0, 2, 3],
+      QO = 2048,
+      LO = 4,
+      gO = 256,
+      zO = 64,
+      EO = 268435456,
+      PO = 65536,
+      xO = /^#version [^\n]*\/\/ program (\S+)$/m;
 
-    function gw(ww) {
-      return null === ww.name ? `#${ww.id}` : `#${ww.id} ${ww.name}`
+    function XO(OO) {
+      return null === OO.name ? `#${OO.id}` : `#${OO.id} ${OO.name}`
     }
-    const Ww = [],
-      nw = new WeakMap,
-      sw = new WeakMap,
-      aw = {
+    const pO = [],
+      wO = new WeakMap,
+      CO = new WeakMap,
+      ZO = {
         context: null,
         inProbe: !1,
         pendingCheck: null,
         shadowBytes: 0,
         uncopied: 0
       };
-    let Aw = 1;
-    const lw = new WeakMap;
+    let KO = 1;
+    const UO = new WeakMap;
 
-    function dw(ww) {
-      if (null === ww) return 0;
-      let Pw = lw.get(ww);
-      return void 0 === Pw && (Pw = Aw++, lw.set(ww, Pw)), Pw
+    function sO(OO) {
+      if (null === OO) return 0;
+      let DO = UO.get(OO);
+      return void 0 === DO && (DO = KO++, UO.set(OO, DO)), DO
     }
   },
-  7584: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      b: () => Dw,
-      c: () => uw,
-      d: () => jw,
-      h: () => pw
+  7559: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => SO,
+      h: () => HO,
+      j: () => IO,
+      n: () => uO
     });
-    var Fw = Uw(7592);
-    const Dw = 20,
-      uw = 24,
-      jw = Reflect.apply;
+    var TO = MO(7561);
+    const SO = 20,
+      HO = 24,
+      IO = Reflect.apply;
 
-    function pw(ww, Pw, Uw) {
-      if (!ww) return;
-      const Dw = ww[Pw];
-      if ("function" === typeof Dw) {
-        const uw = Uw(Dw);
-        ww[Pw] = uw, (0, Fw.i)(uw, Dw)
+    function uO(OO, DO, MO) {
+      if (!OO) return;
+      const SO = OO[DO];
+      if ("function" === typeof SO) {
+        const HO = MO(SO);
+        OO[DO] = HO, (0, TO.k)(HO, SO)
       }
     }
   },
-  56406: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      startStallDebug: () => lP
+  56502: (OO, DO, MO) => {
+    MO.d(DO, {
+      startStallDebug: () => KD
     });
-    var Fw = Uw(7782),
-      Dw = Uw(1691),
-      uw = Uw(6933),
-      jw = Uw(7578),
-      pw = Uw(7584);
-    const ow = 5121,
-      Lw = 5120,
-      Kw = 5125,
-      tw = 5124,
-      ew = 5126,
-      Qw = 32819,
-      hw = 32820,
-      Ew = 33635,
-      Zw = 33640,
-      gw = 35899,
-      Ww = 35902,
-      nw = 34042,
-      sw = 36269,
-      aw = 33319,
-      Aw = 33320,
-      lw = 6410,
-      dw = 6407,
-      Hw = 36248,
-      qw = 6408,
-      Mw = 36249,
-      mw = new Map([
+    var TO = MO(7740),
+      SO = MO(1687),
+      HO = MO(6939),
+      IO = MO(7553),
+      uO = MO(7559);
+    const kO = 5121,
+      aO = 5120,
+      QO = 5125,
+      LO = 5124,
+      gO = 5126,
+      zO = 32819,
+      EO = 32820,
+      PO = 33635,
+      xO = 33640,
+      XO = 35899,
+      pO = 35902,
+      wO = 34042,
+      CO = 36269,
+      ZO = 33319,
+      KO = 33320,
+      UO = 6410,
+      sO = 6407,
+      AO = 36248,
+      RO = 6408,
+      jO = 36249,
+      eO = new Map([
         [33321, 1],
         [33330, 1],
         [33329, 1],
@@ -227,141 +227,141 @@ export const modules = {
         [36168, 1]
       ]);
 
-    function fw(ww, Pw) {
-      switch (Pw) {
-        case Qw:
-        case hw:
-        case Ew:
+    function yO(OO, DO) {
+      switch (DO) {
+        case zO:
+        case EO:
+        case PO:
           return 2;
-        case Zw:
-        case gw:
-        case Ww:
-        case nw:
+        case xO:
+        case XO:
+        case pO:
+        case wO:
           return 4;
-        case sw:
+        case CO:
           return 8
       }
-      return (Pw === ow || Pw === Lw ? 1 : Pw === ew || Pw === Kw || Pw === tw ? 4 : 2) * function(ww) {
-        switch (ww) {
-          case aw:
-          case Aw:
-          case lw:
+      return (DO === kO || DO === aO ? 1 : DO === gO || DO === QO || DO === LO ? 4 : 2) * function(OO) {
+        switch (OO) {
+          case ZO:
+          case KO:
+          case UO:
             return 2;
-          case dw:
-          case Hw:
+          case sO:
+          case AO:
             return 3;
-          case qw:
-          case Mw:
+          case RO:
+          case jO:
             return 4;
           default:
             return 1
         }
-      }(ww)
+      }(OO)
     }
 
-    function Bw(ww) {
-      var Pw;
-      return null !== (Pw = mw.get(ww)) && void 0 !== Pw ? Pw : 4
+    function iO(OO) {
+      var DO;
+      return null !== (DO = eO.get(OO)) && void 0 !== DO ? DO : 4
     }
 
-    function zw(ww, Pw, Uw, Fw) {
-      let Dw = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
-        uw = 0;
-      for (let jw = 0; jw < Math.max(1, Pw); jw++) uw += Math.max(1, Uw >> jw) * Math.max(1, Fw >> jw) * Dw;
-      return uw * Bw(ww)
+    function YO(OO, DO, MO, TO) {
+      let SO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 1,
+        HO = 0;
+      for (let IO = 0; IO < Math.max(1, DO); IO++) HO += Math.max(1, MO >> IO) * Math.max(1, TO >> IO) * SO;
+      return HO * iO(OO)
     }
 
-    function Yw(ww) {
-      let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        Uw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      if (ww instanceof ArrayBuffer) return ww.byteLength;
-      if (!ArrayBuffer.isView(ww)) return 0;
-      const Fw = "BYTES_PER_ELEMENT" in ww ? ww.BYTES_PER_ELEMENT : 1,
-        Dw = ww.byteLength / Fw,
-        uw = Uw > 0 ? Uw : Dw - Pw;
-      return Math.max(0, uw) * Fw
+    function WO(OO) {
+      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      if (OO instanceof ArrayBuffer) return OO.byteLength;
+      if (!ArrayBuffer.isView(OO)) return 0;
+      const TO = "BYTES_PER_ELEMENT" in OO ? OO.BYTES_PER_ELEMENT : 1,
+        SO = OO.byteLength / TO,
+        HO = MO > 0 ? MO : SO - DO;
+      return Math.max(0, HO) * TO
     }
 
-    function Sw(ww) {
-      return "number" === typeof ww ? ww : 0
+    function fO(OO) {
+      return "number" === typeof OO ? OO : 0
     }
 
-    function iw(ww, Pw, Uw, Fw, Dw) {
-      var uw, jw, pw;
-      const ow = function(ww) {
-          var Pw, Uw, Fw, Dw, uw, jw, pw, ow;
-          if ("object" !== typeof ww || null === ww || ArrayBuffer.isView(ww)) return null;
-          const Lw = null !== (Pw = null === (Uw = ww.constructor) || void 0 === Uw ? void 0 : Uw.name) && void 0 !== Pw ? Pw : "image",
-            Kw = ww,
-            tw = null !== (Fw = null !== (Dw = null !== (uw = Kw.naturalWidth) && void 0 !== uw ? uw : Kw.videoWidth) && void 0 !== Dw ? Dw : Kw.displayWidth) && void 0 !== Fw ? Fw : Kw.width,
-            ew = null !== (jw = null !== (pw = null !== (ow = Kw.naturalHeight) && void 0 !== ow ? ow : Kw.videoHeight) && void 0 !== pw ? pw : Kw.displayHeight) && void 0 !== jw ? jw : Kw.height;
-          return "number" !== typeof tw || "number" !== typeof ew ? null : {
-            kind: Lw,
-            width: tw,
-            height: ew
+    function NO(OO, DO, MO, TO, SO) {
+      var HO, IO, uO;
+      const kO = function(OO) {
+          var DO, MO, TO, SO, HO, IO, uO, kO;
+          if ("object" !== typeof OO || null === OO || ArrayBuffer.isView(OO)) return null;
+          const aO = null !== (DO = null === (MO = OO.constructor) || void 0 === MO ? void 0 : MO.name) && void 0 !== DO ? DO : "image",
+            QO = OO,
+            LO = null !== (TO = null !== (SO = null !== (HO = QO.naturalWidth) && void 0 !== HO ? HO : QO.videoWidth) && void 0 !== SO ? SO : QO.displayWidth) && void 0 !== TO ? TO : QO.width,
+            gO = null !== (IO = null !== (uO = null !== (kO = QO.naturalHeight) && void 0 !== kO ? kO : QO.videoHeight) && void 0 !== uO ? uO : QO.displayHeight) && void 0 !== IO ? IO : QO.height;
+          return "number" !== typeof LO || "number" !== typeof gO ? null : {
+            kind: aO,
+            width: LO,
+            height: gO
           }
-        }(ww),
-        Lw = "number" === typeof Fw ? Fw : null !== (uw = null === ow || void 0 === ow ? void 0 : ow.width) && void 0 !== uw ? uw : 0,
-        Kw = "number" === typeof Dw ? Dw : null !== (jw = null === ow || void 0 === ow ? void 0 : ow.height) && void 0 !== jw ? jw : 0;
+        }(OO),
+        aO = "number" === typeof TO ? TO : null !== (HO = null === kO || void 0 === kO ? void 0 : kO.width) && void 0 !== HO ? HO : 0,
+        QO = "number" === typeof SO ? SO : null !== (IO = null === kO || void 0 === kO ? void 0 : kO.height) && void 0 !== IO ? IO : 0;
       return {
-        bytes: Lw * Kw * fw(Sw(Pw), Sw(Uw)),
+        bytes: aO * QO * yO(fO(DO), fO(MO)),
         alloc: 0,
-        w: Lw,
-        h: Kw,
-        kind: null !== (pw = null === ow || void 0 === ow ? void 0 : ow.kind) && void 0 !== pw ? pw : "image"
+        w: aO,
+        h: QO,
+        kind: null !== (uO = null === kO || void 0 === kO ? void 0 : kO.kind) && void 0 !== uO ? uO : "image"
       }
     }
 
-    function kw(ww, Pw, Uw, Fw, Dw, uw) {
-      const jw = Sw(Pw),
-        pw = Sw(Uw),
-        ow = jw * pw * Math.max(1, Sw(Fw)) * fw(Sw(Dw), Sw(uw));
-      return null === ww || void 0 === ww ? {
+    function lO(OO, DO, MO, TO, SO, HO) {
+      const IO = fO(DO),
+        uO = fO(MO),
+        kO = IO * uO * Math.max(1, fO(TO)) * yO(fO(SO), fO(HO));
+      return null === OO || void 0 === OO ? {
         bytes: 0,
-        alloc: ow,
-        w: jw,
-        h: pw,
+        alloc: kO,
+        w: IO,
+        h: uO,
         kind: ""
-      } : "number" === typeof ww ? {
-        bytes: ow,
+      } : "number" === typeof OO ? {
+        bytes: kO,
         alloc: 0,
-        w: jw,
-        h: pw,
+        w: IO,
+        h: uO,
         kind: "unpackBuffer"
-      } : ArrayBuffer.isView(ww) ? {
-        bytes: ow,
+      } : ArrayBuffer.isView(OO) ? {
+        bytes: kO,
         alloc: 0,
-        w: jw,
-        h: pw,
+        w: IO,
+        h: uO,
         kind: ""
-      } : iw(ww, Dw, uw, jw, pw)
+      } : NO(OO, SO, HO, IO, uO)
     }
 
-    function xw(ww, Pw, Uw) {
+    function dO(OO, DO, MO) {
       return {
-        bytes: "number" === typeof ww ? ww : Yw(ww),
+        bytes: "number" === typeof OO ? OO : WO(OO),
         alloc: 0,
-        w: Sw(Pw),
-        h: Sw(Uw),
+        w: fO(DO),
+        h: fO(MO),
         kind: "compressed"
       }
     }
 
-    function Gw(ww, Pw, Uw, Fw) {
+    function qO(OO, DO, MO, TO) {
       return {
-        bytes: Yw(ww, Sw(Uw), Sw(Fw)),
-        alloc: Pw,
+        bytes: WO(OO, fO(MO), fO(TO)),
+        alloc: DO,
         w: null,
         h: null,
         kind: ""
       }
     }
-    class vw {
-      constructor(ww, Pw) {
-        this.cols = ww, this.max = Pw, this.rows = [], this.dropped = 0
+    class hO {
+      constructor(OO, DO) {
+        this.cols = OO, this.max = DO, this.rows = [], this.dropped = 0
       }
-      push(ww) {
-        return this.rows.length >= this.max ? (this.dropped++, !1) : (this.rows.push(ww), !0)
+      push(OO) {
+        return this.rows.length >= this.max ? (this.dropped++, !1) : (this.rows.push(OO), !0)
       }
       toJSON() {
         return {
@@ -372,25 +372,25 @@ export const modules = {
       }
     }
 
-    function Cw(ww, Pw) {
-      return ww.indexOf(Pw)
+    function rO(OO, DO) {
+      return OO.indexOf(DO)
     }
 
-    function yw(ww) {
-      return Math.round(10 * ww) / 10
+    function cO(OO) {
+      return Math.round(10 * OO) / 10
     }
-    const Rw = 5e3,
-      Ow = ["at", "tag", "gt", "w", "h", "bytes", "callMs"],
-      Tw = ["at", "key", "pipe"],
-      Jw = ["row", "key", "issued", "read", "statusMs", "drawnBefore", "firstDrawAt"],
-      Vw = Cw(Jw, "read"),
-      rw = Cw(Jw, "statusMs"),
-      Iw = Cw(Jw, "drawnBefore"),
-      Xw = Cw(Jw, "firstDrawAt");
-    class Nw {
+    const JO = 5e3,
+      BO = ["at", "tag", "PL", "w", "h", "bytes", "callMs"],
+      mO = ["at", "key", "pipe"],
+      FO = ["row", "key", "issued", "read", "statusMs", "drawnBefore", "firstDrawAt"],
+      tO = rO(FO, "read"),
+      oO = rO(FO, "statusMs"),
+      vO = rO(FO, "drawnBefore"),
+      VO = rO(FO, "firstDrawAt");
+    class bO {
       constructor() {
-        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : () => performance.now();
-        this.now = ww, this.frame = {
+        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : () => performance.now();
+        this.now = OO, this.frame = {
           draws: 0,
           binds: 0,
           newPipes: 0,
@@ -410,13 +410,13 @@ export const modules = {
           readbacks: 0,
           clears: 0,
           flushes: 0
-        }, this.ups = new vw(Ow, Rw), this.pipes = new vw(Tw, Rw), this.links = new vw(Jw, Rw), this.labelled = 0, this.linksPending = 0, this.main = null, this.onTargetSwitch = null, this.onBigUpload = null, this.labels = new WeakMap, this.sources = new WeakMap, this.attached = new WeakMap, this.programs = new WeakMap, this.drawn = new WeakSet, this.nextProgram = 1, this.program = null, this.unit = 0, this.textures = new Map, this.buffers = new Map, this.vao = null, this.elements = new WeakMap, this.defaultElements = null, this.drawTarget = null
+        }, this.ups = new hO(BO, JO), this.pipes = new hO(mO, JO), this.links = new hO(FO, JO), this.labelled = 0, this.linksPending = 0, this.main = null, this.onTargetSwitch = null, this.onBigUpload = null, this.labels = new WeakMap, this.sources = new WeakMap, this.attached = new WeakMap, this.programs = new WeakMap, this.drawn = new WeakSet, this.nextProgram = 1, this.program = null, this.unit = 0, this.textures = new Map, this.buffers = new Map, this.vao = null, this.elements = new WeakMap, this.defaultElements = null, this.drawTarget = null
       }
-      counted(ww) {
-        return null === this.main || ww === this.main
+      counted(OO) {
+        return null === this.main || OO === this.main
       }
       takeFrame() {
-        const ww = this.frame;
+        const OO = this.frame;
         return this.frame = {
           draws: 0,
           binds: 0,
@@ -427,7 +427,7 @@ export const modules = {
           readbacks: 0,
           clears: 0,
           flushes: 0
-        }, ww
+        }, OO
       }
       resetPass() {
         this.pass = {
@@ -442,255 +442,255 @@ export const modules = {
           flushes: 0
         }
       }
-      install(ww) {
-        const Pw = (Pw, Uw) => {
-          bw(ww, Pw, ((ww, Pw, Fw) => (this.counted(ww) && Uw(ww, Pw), (0, pw.d)(Fw, ww, Pw))))
+      install(OO) {
+        const DO = (DO, MO) => {
+          GO(OO, DO, ((OO, DO, TO) => (this.counted(OO) && MO(OO, DO), (0, uO.j)(TO, OO, DO))))
         };
-        bw(ww, "fenceSync", ((ww, Pw, Uw) => (this.main = ww, (0, pw.d)(Uw, ww, Pw))));
-        for (const Uw of ["createTexture", "createBuffer"]) bw(ww, Uw, ((ww, Pw, Uw) => {
-          var Fw;
-          const Dw = (0, pw.d)(Uw, ww, Pw),
-            uw = null === (Fw = window.bloxdRenderDebug) || void 0 === Fw ? void 0 : Fw.stallLabel;
-          return null !== Dw && "object" === typeof Dw && uw && (this.labels.set(Dw, uw), this.labelled++), Dw
+        GO(OO, "fenceSync", ((OO, DO, MO) => (this.main = OO, (0, uO.j)(MO, OO, DO))));
+        for (const MO of ["createTexture", "createBuffer"]) GO(OO, MO, ((OO, DO, MO) => {
+          var TO;
+          const SO = (0, uO.j)(MO, OO, DO),
+            HO = null === (TO = window.bloxdRenderDebug) || void 0 === TO ? void 0 : TO.stallLabel;
+          return null !== SO && "object" === typeof SO && HO && (this.labels.set(SO, HO), this.labelled++), SO
         }));
-        Pw("activeTexture", ((ww, Pw) => {
-          let [Uw] = Pw;
-          this.unit = Uw - jw.k.TEXTURE0
-        })), Pw("bindTexture", ((ww, Pw) => {
-          let [Uw, Fw] = Pw;
-          this.frame.binds++, this.textures.set(65536 * this.unit + Uw, Fw)
+        DO("activeTexture", ((OO, DO) => {
+          let [MO] = DO;
+          this.unit = MO - IO.h.TEXTURE0
+        })), DO("bindTexture", ((OO, DO) => {
+          let [MO, TO] = DO;
+          this.frame.binds++, this.textures.set(65536 * this.unit + MO, TO)
         }));
-        for (const Uw of ["bindBuffer", "bindBufferBase", "bindBufferRange"]) Pw(Uw, ((ww, Pw) => {
+        for (const MO of ["bindBuffer", "bindBufferBase", "bindBufferRange"]) DO(MO, ((OO, DO) => {
           this.frame.binds++;
-          const Fw = "bindBuffer" === Uw ? Pw[1] : Pw[2];
-          Pw[0] === jw.k.ELEMENT_ARRAY_BUFFER ? null === this.vao ? this.defaultElements = Fw : this.elements.set(this.vao, Fw) : this.buffers.set(Pw[0], Fw)
+          const TO = "bindBuffer" === MO ? DO[1] : DO[2];
+          DO[0] === IO.h.ELEMENT_ARRAY_BUFFER ? null === this.vao ? this.defaultElements = TO : this.elements.set(this.vao, TO) : this.buffers.set(DO[0], TO)
         }));
-        Pw("bindVertexArray", ((ww, Pw) => {
-          let [Uw] = Pw;
-          this.frame.binds++, this.vao = null !== Uw && void 0 !== Uw ? Uw : null
-        })), Pw("bindSampler", (() => {
+        DO("bindVertexArray", ((OO, DO) => {
+          let [MO] = DO;
+          this.frame.binds++, this.vao = null !== MO && void 0 !== MO ? MO : null
+        })), DO("bindSampler", (() => {
           this.frame.binds++
-        })), Pw("useProgram", ((ww, Pw) => {
-          let [Uw] = Pw;
-          this.frame.binds++, this.program = null !== Uw && void 0 !== Uw ? Uw : null
-        })), Pw("bindFramebuffer", ((ww, Pw) => {
-          let [Uw, Fw] = Pw;
-          if (this.frame.binds++, Uw !== jw.k.FRAMEBUFFER && Uw !== jw.k.DRAW_FRAMEBUFFER) return;
-          const Dw = null !== Fw && void 0 !== Fw ? Fw : null;
-          var uw;
-          Dw !== this.drawTarget && (null === (uw = this.onTargetSwitch) || void 0 === uw || uw.call(this, ww));
-          this.drawTarget = Dw
+        })), DO("useProgram", ((OO, DO) => {
+          let [MO] = DO;
+          this.frame.binds++, this.program = null !== MO && void 0 !== MO ? MO : null
+        })), DO("bindFramebuffer", ((OO, DO) => {
+          let [MO, TO] = DO;
+          if (this.frame.binds++, MO !== IO.h.FRAMEBUFFER && MO !== IO.h.DRAW_FRAMEBUFFER) return;
+          const SO = null !== TO && void 0 !== TO ? TO : null;
+          var HO;
+          SO !== this.drawTarget && (null === (HO = this.onTargetSwitch) || void 0 === HO || HO.call(this, OO));
+          this.drawTarget = SO
         }));
-        for (const Uw of ["drawArrays", "drawElements", "drawArraysInstanced", "drawElementsInstanced", "drawRangeElements"]) Pw(Uw, (() => {
+        for (const MO of ["drawArrays", "drawElements", "drawArraysInstanced", "drawElementsInstanced", "drawRangeElements"]) DO(MO, (() => {
           this.draw()
         }));
-        for (const Uw of ["clear", "clearBufferfv", "clearBufferiv", "clearBufferuiv", "clearBufferfi"]) Pw(Uw, (() => {
+        for (const MO of ["clear", "clearBufferfv", "clearBufferiv", "clearBufferuiv", "clearBufferfi"]) DO(MO, (() => {
           this.frame.clears++, this.pass.clears++
         }));
-        Pw("flush", (() => {
+        DO("flush", (() => {
           this.frame.flushes++
         }));
-        for (const Uw of ["readPixels", "getBufferSubData"]) Pw(Uw, (() => {
+        for (const MO of ["readPixels", "getBufferSubData"]) DO(MO, (() => {
           this.frame.readbacks++
         }));
-        this.installAllocations(Pw), this.installUploads(ww), this.installLinks(ww, Pw), bw(ww, "getExtension", ((ww, Pw, Uw) => {
-          const Fw = (0, pw.d)(Uw, ww, Pw);
-          return "WEBGL_multi_draw" === Pw[0] && null !== Fw && "object" === typeof Fw && this.wrapMultiDraw(ww, Fw), Fw
+        this.installAllocations(DO), this.installUploads(OO), this.installLinks(OO, DO), GO(OO, "getExtension", ((OO, DO, MO) => {
+          const TO = (0, uO.j)(MO, OO, DO);
+          return "WEBGL_multi_draw" === DO[0] && null !== TO && "object" === typeof TO && this.wrapMultiDraw(OO, TO), TO
         }))
       }
       draw() {
-        var ww, Pw;
+        var OO, DO;
         this.frame.draws++, this.pass.draws++;
-        const Uw = this.program;
-        if (null === Uw || this.drawn.has(Uw)) return;
-        this.drawn.add(Uw), this.frame.newPipes++, this.pass.newPipes++;
-        const Fw = yw(this.now()),
-          Dw = this.programs.get(Uw);
-        null !== Dw && void 0 !== Dw && Dw.link && null === Dw.link[Xw] && (Dw.link[Xw] = Fw), this.pipes.push([Fw, null !== (ww = null === Dw || void 0 === Dw ? void 0 : Dw.name) && void 0 !== ww ? ww : "?", null !== (Pw = null === Dw || void 0 === Dw ? void 0 : Dw.id) && void 0 !== Pw ? Pw : 0])
+        const MO = this.program;
+        if (null === MO || this.drawn.has(MO)) return;
+        this.drawn.add(MO), this.frame.newPipes++, this.pass.newPipes++;
+        const TO = cO(this.now()),
+          SO = this.programs.get(MO);
+        null !== SO && void 0 !== SO && SO.link && null === SO.link[VO] && (SO.link[VO] = TO), this.pipes.push([TO, null !== (OO = null === SO || void 0 === SO ? void 0 : SO.name) && void 0 !== OO ? OO : "?", null !== (DO = null === SO || void 0 === SO ? void 0 : SO.id) && void 0 !== DO ? DO : 0])
       }
-      wrapMultiDraw(ww, Pw) {
-        var Uw = this;
-        const Fw = Pw;
-        if (!Fw.bloxdStall) {
-          Fw.bloxdStall = !0;
-          for (const Dw of ["multiDrawArraysWEBGL", "multiDrawElementsWEBGL", "multiDrawArraysInstancedWEBGL", "multiDrawElementsInstancedWEBGL"]) {
-            const uw = Fw[Dw];
-            "function" === typeof uw && (Fw[Dw] = function() {
-              Uw.counted(ww) && Uw.draw();
-              for (var Fw = arguments.length, Dw = new Array(Fw), jw = 0; jw < Fw; jw++) Dw[jw] = arguments[jw];
-              return (0, pw.d)(uw, Pw, Dw)
+      wrapMultiDraw(OO, DO) {
+        var MO = this;
+        const TO = DO;
+        if (!TO.bloxdStall) {
+          TO.bloxdStall = !0;
+          for (const SO of ["multiDrawArraysWEBGL", "multiDrawElementsWEBGL", "multiDrawArraysInstancedWEBGL", "multiDrawElementsInstancedWEBGL"]) {
+            const HO = TO[SO];
+            "function" === typeof HO && (TO[SO] = function() {
+              MO.counted(OO) && MO.draw();
+              for (var TO = arguments.length, SO = new Array(TO), IO = 0; IO < TO; IO++) SO[IO] = arguments[IO];
+              return (0, uO.j)(HO, DO, SO)
             })
           }
         }
       }
-      installAllocations(ww) {
-        ww("texStorage2D", ((ww, Pw) => {
-          const [, Uw, Fw, Dw, uw] = Pw;
-          this.frame.allocBytes += zw(Fw, Uw, Dw, uw)
-        })), ww("texStorage3D", ((ww, Pw) => {
-          const [, Uw, Fw, Dw, uw, jw] = Pw;
-          this.frame.allocBytes += zw(Fw, Uw, Dw, uw, jw)
-        })), ww("renderbufferStorage", ((ww, Pw) => {
-          const [, Uw, Fw, Dw] = Pw;
-          this.frame.allocBytes += Fw * Dw * Bw(Uw)
-        })), ww("renderbufferStorageMultisample", ((ww, Pw) => {
-          const [, Uw, Fw, Dw, uw] = Pw;
-          this.frame.allocBytes += Math.max(1, Uw) * Dw * uw * Bw(Fw)
+      installAllocations(OO) {
+        OO("texStorage2D", ((OO, DO) => {
+          const [, MO, TO, SO, HO] = DO;
+          this.frame.allocBytes += YO(TO, MO, SO, HO)
+        })), OO("texStorage3D", ((OO, DO) => {
+          const [, MO, TO, SO, HO, IO] = DO;
+          this.frame.allocBytes += YO(TO, MO, SO, HO, IO)
+        })), OO("renderbufferStorage", ((OO, DO) => {
+          const [, MO, TO, SO] = DO;
+          this.frame.allocBytes += TO * SO * iO(MO)
+        })), OO("renderbufferStorageMultisample", ((OO, DO) => {
+          const [, MO, TO, SO, HO] = DO;
+          this.frame.allocBytes += Math.max(1, MO) * SO * HO * iO(TO)
         }))
       }
-      installUploads(ww) {
-        const Pw = (Pw, Uw) => {
-          bw(ww, Pw, ((ww, Fw, Dw) => {
-            if (!this.counted(ww)) return (0, pw.d)(Dw, ww, Fw);
-            const uw = this.now(),
-              jw = (0, pw.d)(Dw, ww, Fw);
-            return this.uploaded(Pw, Fw, Uw(Fw), uw, this.now() - uw), jw
+      installUploads(OO) {
+        const DO = (DO, MO) => {
+          GO(OO, DO, ((OO, TO, SO) => {
+            if (!this.counted(OO)) return (0, uO.j)(SO, OO, TO);
+            const HO = this.now(),
+              IO = (0, uO.j)(SO, OO, TO);
+            return this.uploaded(DO, TO, MO(TO), HO, this.now() - HO), IO
           }))
         };
-        Pw("texImage2D", (ww => 6 === ww.length ? iw(ww[5], ww[3], ww[4]) : kw(ww[8], ww[3], ww[4], 1, ww[6], ww[7]))), Pw("texSubImage2D", (ww => 7 === ww.length ? iw(ww[6], ww[4], ww[5]) : kw(ww[8], ww[4], ww[5], 1, ww[6], ww[7]))), Pw("texImage3D", (ww => kw(ww[9], ww[3], ww[4], ww[5], ww[7], ww[8]))), Pw("texSubImage3D", (ww => kw(ww[10], ww[5], ww[6], ww[7], ww[8], ww[9]))), Pw("compressedTexImage2D", (ww => xw(ww[6], ww[3], ww[4]))), Pw("compressedTexSubImage2D", (ww => xw(ww[7], ww[4], ww[5]))), Pw("bufferData", (ww => "number" === typeof ww[1] ? Gw(0, ww[1]) : Gw(ww[1], 0, ww[3], ww[4]))), Pw("bufferSubData", (ww => Gw(ww[2], 0, ww[3], ww[4])))
+        DO("texImage2D", (OO => 6 === OO.length ? NO(OO[5], OO[3], OO[4]) : lO(OO[8], OO[3], OO[4], 1, OO[6], OO[7]))), DO("texSubImage2D", (OO => 7 === OO.length ? NO(OO[6], OO[4], OO[5]) : lO(OO[8], OO[4], OO[5], 1, OO[6], OO[7]))), DO("texImage3D", (OO => lO(OO[9], OO[3], OO[4], OO[5], OO[7], OO[8]))), DO("texSubImage3D", (OO => lO(OO[10], OO[5], OO[6], OO[7], OO[8], OO[9]))), DO("compressedTexImage2D", (OO => dO(OO[6], OO[3], OO[4]))), DO("compressedTexSubImage2D", (OO => dO(OO[7], OO[4], OO[5]))), DO("bufferData", (OO => "number" === typeof OO[1] ? qO(0, OO[1]) : qO(OO[1], 0, OO[3], OO[4]))), DO("bufferSubData", (OO => qO(OO[2], 0, OO[3], OO[4])))
       }
-      uploaded(ww, Pw, Uw, Fw, Dw) {
-        if (this.frame.allocBytes += Uw.alloc, 0 !== Uw.bytes) {
-          if (this.frame.upCalls++, this.frame.upBytes += Uw.bytes, this.pass.upBytes += Uw.bytes, Uw.bytes >= 65536 || Dw >= 10) {
-            const uw = this.tagOf(ww, Pw[0]);
-            this.ups.push([yw(Fw), uw, Uw.kind ? `${ww}:${Uw.kind}` : ww, Uw.w, Uw.h, Uw.bytes, yw(Dw)])
+      uploaded(OO, DO, MO, TO, SO) {
+        if (this.frame.allocBytes += MO.alloc, 0 !== MO.bytes) {
+          if (this.frame.upCalls++, this.frame.upBytes += MO.bytes, this.pass.upBytes += MO.bytes, MO.bytes >= 65536 || SO >= 10) {
+            const HO = this.tagOf(OO, DO[0]);
+            this.ups.push([cO(TO), HO, MO.kind ? `${OO}:${MO.kind}` : OO, MO.w, MO.h, MO.bytes, cO(SO)])
           }
-          var uw;
-          if (Uw.bytes >= 1048576) null === (uw = this.onBigUpload) || void 0 === uw || uw.call(this)
+          var HO;
+          if (MO.bytes >= 1048576) null === (HO = this.onBigUpload) || void 0 === HO || HO.call(this)
         }
       }
-      tagOf(ww, Pw) {
-        let Uw;
-        if (ww.startsWith("buffer")) Uw = Pw !== jw.k.ELEMENT_ARRAY_BUFFER ? this.buffers.get(Pw) : null === this.vao ? this.defaultElements : this.elements.get(this.vao);
+      tagOf(OO, DO) {
+        let MO;
+        if (OO.startsWith("buffer")) MO = DO !== IO.h.ELEMENT_ARRAY_BUFFER ? this.buffers.get(DO) : null === this.vao ? this.defaultElements : this.elements.get(this.vao);
         else {
-          const ww = Pw > jw.k.TEXTURE_CUBE_MAP && Pw <= jw.k.TEXTURE_CUBE_MAP + 7 ? jw.k.TEXTURE_CUBE_MAP : Pw;
-          Uw = this.textures.get(65536 * this.unit + ww)
+          const OO = DO > IO.h.TEXTURE_CUBE_MAP && DO <= IO.h.TEXTURE_CUBE_MAP + 7 ? IO.h.TEXTURE_CUBE_MAP : DO;
+          MO = this.textures.get(65536 * this.unit + OO)
         }
-        return Uw && this.labels.get(Uw) || "?"
+        return MO && this.labels.get(MO) || "?"
       }
-      installLinks(ww, Pw) {
-        Pw("shaderSource", ((ww, Pw) => {
-          let [Uw, Fw] = Pw;
-          "string" === typeof Fw && this.sources.set(Uw, Fw)
-        })), Pw("attachShader", ((ww, Pw) => {
-          var Uw;
-          let [Fw, Dw] = Pw;
-          const uw = null !== (Uw = this.attached.get(Fw)) && void 0 !== Uw ? Uw : [];
-          uw.push(Dw), this.attached.set(Fw, uw)
-        })), Pw("linkProgram", ((ww, Pw) => {
-          var Uw;
-          let [Fw] = Pw;
-          const Dw = null !== (Uw = this.programs.get(Fw)) && void 0 !== Uw ? Uw : {
+      installLinks(OO, DO) {
+        DO("shaderSource", ((OO, DO) => {
+          let [MO, TO] = DO;
+          "string" === typeof TO && this.sources.set(MO, TO)
+        })), DO("attachShader", ((OO, DO) => {
+          var MO;
+          let [TO, SO] = DO;
+          const HO = null !== (MO = this.attached.get(TO)) && void 0 !== MO ? MO : [];
+          HO.push(SO), this.attached.set(TO, HO)
+        })), DO("linkProgram", ((OO, DO) => {
+          var MO;
+          let [TO] = DO;
+          const SO = null !== (MO = this.programs.get(TO)) && void 0 !== MO ? MO : {
             id: this.nextProgram++,
-            name: this.nameOf(Fw),
+            name: this.nameOf(TO),
             link: null
           };
-          this.programs.set(Fw, Dw), Dw.link && null === Dw.link[Vw] && this.linksPending--, Dw.link = [Dw.id, Dw.name, yw(this.now()), null, null, 0, null], this.linksPending++, this.links.push(Dw.link)
-        })), bw(ww, "getProgramParameter", ((ww, Pw, Uw) => {
-          var Fw;
-          const Dw = Pw[1] === jw.k.LINK_STATUS && this.counted(ww) ? this.programs.get(Pw[0]) : void 0;
-          if (null !== (null === Dw || void 0 === Dw || null === (Fw = Dw.link) || void 0 === Fw ? void 0 : Fw[Vw])) return (0, pw.d)(Uw, ww, Pw);
-          const uw = this.now(),
-            ow = (0, pw.d)(Uw, ww, Pw),
-            Lw = this.now(),
-            Kw = Dw.link;
-          return Kw[Vw] = yw(Lw), Kw[rw] = yw(Lw - uw), Kw[Iw] = null === Kw[Xw] ? 0 : 1, this.linksPending--, ow
+          this.programs.set(TO, SO), SO.link && null === SO.link[tO] && this.linksPending--, SO.link = [SO.id, SO.name, cO(this.now()), null, null, 0, null], this.linksPending++, this.links.push(SO.link)
+        })), GO(OO, "getProgramParameter", ((OO, DO, MO) => {
+          var TO;
+          const SO = DO[1] === IO.h.LINK_STATUS && this.counted(OO) ? this.programs.get(DO[0]) : void 0;
+          if (null !== (null === SO || void 0 === SO || null === (TO = SO.link) || void 0 === TO ? void 0 : TO[tO])) return (0, uO.j)(MO, OO, DO);
+          const HO = this.now(),
+            kO = (0, uO.j)(MO, OO, DO),
+            aO = this.now(),
+            QO = SO.link;
+          return QO[tO] = cO(aO), QO[oO] = cO(aO - HO), QO[vO] = null === QO[VO] ? 0 : 1, this.linksPending--, kO
         }))
       }
-      nameOf(ww) {
-        for (const Dw of null !== (Pw = this.attached.get(ww)) && void 0 !== Pw ? Pw : []) {
-          var Pw, Uw, Fw;
-          const ww = null === (Uw = jw.E.exec(null !== (Fw = this.sources.get(Dw)) && void 0 !== Fw ? Fw : "")) || void 0 === Uw ? void 0 : Uw[1];
-          if (ww) return ww
+      nameOf(OO) {
+        for (const SO of null !== (DO = this.attached.get(OO)) && void 0 !== DO ? DO : []) {
+          var DO, MO, TO;
+          const OO = null === (MO = IO.A.exec(null !== (TO = this.sources.get(SO)) && void 0 !== TO ? TO : "")) || void 0 === MO ? void 0 : MO[1];
+          if (OO) return OO
         }
         return "?"
       }
     }
 
-    function bw(ww, Pw, Uw) {
-      (0, pw.h)(ww, Pw, (ww => function() {
-        for (var Pw = arguments.length, Fw = new Array(Pw), Dw = 0; Dw < Pw; Dw++) Fw[Dw] = arguments[Dw];
-        return Uw(this, Fw, ww)
+    function GO(OO, DO, MO) {
+      (0, uO.n)(OO, DO, (OO => function() {
+        for (var DO = arguments.length, TO = new Array(DO), SO = 0; SO < DO; SO++) TO[SO] = arguments[SO];
+        return MO(this, TO, OO)
       }))
     }
-    const wP = 37143;
-    class PP {
-      constructor(ww) {
-        this.fenceSync = ww, this.pending = [], this.polls = 0, this.lateDone = 0, this.skipped = 0
+    const nO = 37143;
+    class OD {
+      constructor(OO) {
+        this.fenceSync = OO, this.pending = [], this.polls = 0, this.lateDone = 0, this.skipped = 0
       }
-      put(ww, Pw, Uw) {
+      put(OO, DO, MO) {
         if (this.pending.length >= 256) return this.skipped++, !1;
-        const Fw = this.fenceSync(ww);
-        return null === Fw ? (this.skipped++, !1) : (this.pending.push({
-          gl: ww,
-          sync: Fw,
-          row: Pw,
-          doneCol: Uw
+        const TO = this.fenceSync(OO);
+        return null === TO ? (this.skipped++, !1) : (this.pending.push({
+          gl: OO,
+          sync: TO,
+          row: DO,
+          doneCol: MO
         }), !0)
       }
-      poll(ww, Pw) {
+      poll(OO, DO) {
         if (0 === this.pending.length) return;
         this.polls++;
-        const Uw = null === Pw || ww - Pw > 8;
-        let Fw = 0;
-        for (const Dw of this.pending) {
-          if (Dw.gl.isContextLost()) {
-            Fw++;
+        const MO = null === DO || OO - DO > 8;
+        let TO = 0;
+        for (const SO of this.pending) {
+          if (SO.gl.isContextLost()) {
+            TO++;
             continue
           }
-          const Pw = Dw.gl.getSyncParameter(Dw.sync, 37140);
-          if (37144 === Pw) break;
-          37145 === Pw ? (Dw.row[Dw.doneCol] = yw(ww), Dw.row[Dw.doneCol + 1] = Uw ? 1 : 0, Uw && this.lateDone++, Dw.gl.deleteSync(Dw.sync), Fw++) : (Dw.row[Dw.doneCol + 1] = -1, Fw++)
+          const DO = SO.gl.getSyncParameter(SO.sync, 37140);
+          if (37144 === DO) break;
+          37145 === DO ? (SO.row[SO.doneCol] = cO(OO), SO.row[SO.doneCol + 1] = MO ? 1 : 0, MO && this.lateDone++, SO.gl.deleteSync(SO.sync), TO++) : (SO.row[SO.doneCol + 1] = -1, TO++)
         }
-        this.pending.splice(0, Fw)
+        this.pending.splice(0, TO)
       }
       dropAll() {
-        for (const ww of this.pending) ww.gl.isContextLost() || ww.gl.deleteSync(ww.sync);
+        for (const OO of this.pending) OO.gl.isContextLost() || OO.gl.deleteSync(OO.sync);
         this.pending.length = 0
       }
     }
 
-    function UP(ww) {
-      return Pw => {
-        Reflect.apply(ww, Pw, [])
+    function DD(OO) {
+      return DO => {
+        Reflect.apply(OO, DO, [])
       }
     }
-    const FP = ["due", "ran", "n"];
-    class DP {
-      constructor(ww, Pw) {
-        this.clock = ww, this.uH = Pw, this.rows = new vw(FP, 2e4), this.timer = null, this.due = 0, this.stopAtMs = 1 / 0, this.lastRan = null, this.run = null, this.yt = () => {
-          const ww = this.clock.now();
-          this.keep(this.due, ww);
-          const Pw = this.lastRan;
-          this.lastRan = ww, this.uH(ww, Pw), ww >= this.stopAtMs ? this.timer = null : this.schedule()
+    const MD = ["due", "ran", "n"];
+    class TD {
+      constructor(OO, DO) {
+        this.clock = OO, this.Gw = DO, this.rows = new hO(MD, 2e4), this.timer = null, this.due = 0, this.stopAtMs = 1 / 0, this.lastRan = null, this.run = null, this.fL = () => {
+          const OO = this.clock.now();
+          this.keep(this.due, OO);
+          const DO = this.lastRan;
+          this.lastRan = OO, this.Gw(OO, DO), OO >= this.stopAtMs ? this.timer = null : this.schedule()
         }
       }
-      start(ww) {
-        this.stopAtMs = ww, null === this.timer && (this.lastRan = null, this.run = null, this.schedule())
+      start(OO) {
+        this.stopAtMs = OO, null === this.timer && (this.lastRan = null, this.run = null, this.schedule())
       }
-      stopAt(ww) {
-        this.stopAtMs = ww
+      stopAt(OO) {
+        this.stopAtMs = OO
       }
       stop() {
         null !== this.timer && (this.clock.clearTimeout(this.timer), this.timer = null)
       }
       schedule() {
-        this.due = this.clock.now() + 4, this.timer = this.clock.setTimeout(this.yt, 4)
+        this.due = this.clock.now() + 4, this.timer = this.clock.setTimeout(this.fL, 4)
       }
-      keep(ww, Pw) {
-        const Uw = Pw - ww <= 2;
-        if (Uw && null !== this.run) return this.run[1] = yw(Pw), void this.run[2]++;
-        const Fw = [yw(ww), yw(Pw), 1];
-        this.run = this.rows.push(Fw) && Uw ? Fw : null
+      keep(OO, DO) {
+        const MO = DO - OO <= 2;
+        if (MO && null !== this.run) return this.run[1] = cO(DO), void this.run[2]++;
+        const TO = [cO(OO), cO(DO), 1];
+        this.run = this.rows.push(TO) && MO ? TO : null
       }
     }
-    var uP = Uw(1713);
-    const jP = 40,
-      pP = ["startTime", "duration", "blockingDuration", "renderStart", "styleAndLayoutStart", "scriptsDropped", "scripts"],
-      oP = ["name", "invoker", "invokerType", "sourceURL", "sourceFunctionName", "sourceCharPosition", "startTime", "executionStart", "duration", "forcedStyleAndLayoutDuration", "pauseDuration"];
-    class LP extends vw {
+    var SD = MO(1709);
+    const HD = 40,
+      ID = ["startTime", "duration", "blockingDuration", "renderStart", "styleAndLayoutStart", "scriptsDropped", "scripts"],
+      uD = ["name", "invoker", "invokerType", "sourceURL", "sourceFunctionName", "sourceCharPosition", "startTime", "executionStart", "duration", "forcedStyleAndLayoutDuration", "pauseDuration"];
+    class kD extends hO {
       constructor() {
-        super(pP, 6e3), this.scriptCols = oP, this.supported = !1
+        super(ID, 6e3), this.scriptCols = uD, this.supported = !1
       }
       toJSON() {
         return {
@@ -701,152 +701,152 @@ export const modules = {
       }
     }
 
-    function KP(ww) {
-      const Pw = String(null !== ww && void 0 !== ww ? ww : ""),
-        Uw = Pw.search(/[?#]/);
-      return (Uw < 0 ? Pw : Pw.slice(0, Uw)).slice(0, 300)
+    function aD(OO) {
+      const DO = String(null !== OO && void 0 !== OO ? OO : ""),
+        MO = DO.search(/[?#]/);
+      return (MO < 0 ? DO : DO.slice(0, MO)).slice(0, 300)
     }
 
-    function tP(ww) {
-      const Pw = String(null !== ww && void 0 !== ww ? ww : "");
-      return (/^[a-z][a-z0-9+.-]*:\/\//i.test(Pw) ? KP(Pw) : Pw).slice(0, 200)
+    function QD(OO) {
+      const DO = String(null !== OO && void 0 !== OO ? OO : "");
+      return (/^[a-z][a-z0-9+.-]*:\/\//i.test(DO) ? aD(DO) : DO).slice(0, 200)
     }
 
-    function eP(ww) {
-      return "number" === typeof ww ? yw(ww) : null
+    function LD(OO) {
+      return "number" === typeof OO ? cO(OO) : null
     }
 
-    function QP() {
-      const ww = new LP;
-      return ww.supported = null !== (0, uP.d)("long-animation-frame", (Pw => {
-        ww.push(function(ww) {
-          const Pw = Array.from(ww.scripts);
-          return [eP(ww.startTime), eP(ww.duration), eP(ww.blockingDuration), eP(ww.renderStart), eP(ww.styleAndLayoutStart), Math.max(0, Pw.length - jP), Pw.slice(0, jP).map((ww => {
-            var Pw, Uw, Fw, Dw;
-            return [String(null !== (Pw = ww.name) && void 0 !== Pw ? Pw : "").slice(0, 80), tP(ww.invoker), String(null !== (Uw = ww.invokerType) && void 0 !== Uw ? Uw : ""), KP(ww.sourceURL), String(null !== (Fw = ww.sourceFunctionName) && void 0 !== Fw ? Fw : "").slice(0, 120), null !== (Dw = ww.sourceCharPosition) && void 0 !== Dw ? Dw : null, eP(ww.startTime), eP(ww.executionStart), eP(ww.duration), eP(ww.forcedStyleAndLayoutDuration), eP(ww.pauseDuration)]
+    function gD() {
+      const OO = new kD;
+      return OO.supported = null !== (0, SD.c)("long-animation-frame", (DO => {
+        OO.push(function(OO) {
+          const DO = Array.from(OO.scripts);
+          return [LD(OO.startTime), LD(OO.duration), LD(OO.blockingDuration), LD(OO.renderStart), LD(OO.styleAndLayoutStart), Math.max(0, DO.length - HD), DO.slice(0, HD).map((OO => {
+            var DO, MO, TO, SO;
+            return [String(null !== (DO = OO.name) && void 0 !== DO ? DO : "").slice(0, 80), QD(OO.invoker), String(null !== (MO = OO.invokerType) && void 0 !== MO ? MO : ""), aD(OO.sourceURL), String(null !== (TO = OO.sourceFunctionName) && void 0 !== TO ? TO : "").slice(0, 120), null !== (SO = OO.sourceCharPosition) && void 0 !== SO ? SO : null, LD(OO.startTime), LD(OO.executionStart), LD(OO.duration), LD(OO.forcedStyleAndLayoutDuration), LD(OO.pauseDuration)]
           }))]
-        }(Pw))
-      })), ww
+        }(DO))
+      })), OO
     }
-    const hP = 12e4,
-      EP = ["f", "raf", "sub", "done", "doneLate", "draws", "binds", "newPipes", "upCalls", "upBytes", "allocBytes", "readbacks", "linksPending", "ahead"],
-      ZP = ["f", "seg", "sub", "done", "doneLate", "draws", "newPipes", "upBytes"],
-      gP = Cw(EP, "sub"),
-      WP = Cw(EP, "done"),
-      nP = Cw(ZP, "f"),
-      sP = Cw(ZP, "done");
-    class aP {
-      constructor(ww, Pw, Uw, Fw, Dw) {
-        this.gl = ww, this.clock = Uw, this.options = Dw, this.record = void 0, this.fences = void 0, this.heartbeat = void 0, this.until = null, this.framesSinceView = null, this.lastFenced = null, this.segsThisFrame = [], this.watchedNow = null, this.uploadOwed = !1, this.yt = (ww, Pw) => {
-          this.fences.poll(ww, Pw), null !== this.until && ww >= this.until && this.endCapture()
-        }, this.targetSwitch = ww => {
-          if (null === this.until || ww !== this.gl.main || this.segsThisFrame.length >= 32) return;
+    const zD = 12e4,
+      ED = ["f", "raf", "sub", "done", "doneLate", "draws", "binds", "newPipes", "upCalls", "upBytes", "allocBytes", "readbacks", "linksPending", "ahead"],
+      PD = ["f", "seg", "sub", "done", "doneLate", "draws", "newPipes", "upBytes"],
+      xD = rO(ED, "sub"),
+      XD = rO(ED, "done"),
+      pD = rO(PD, "f"),
+      wD = rO(PD, "done");
+    class CD {
+      constructor(OO, DO, MO, TO, SO) {
+        this.gl = OO, this.clock = MO, this.options = SO, this.record = void 0, this.fences = void 0, this.heartbeat = void 0, this.until = null, this.framesSinceView = null, this.lastFenced = null, this.segsThisFrame = [], this.watchedNow = null, this.uploadOwed = !1, this.fL = (OO, DO) => {
+          this.fences.poll(OO, DO), null !== this.until && OO >= this.until && this.endCapture()
+        }, this.targetSwitch = OO => {
+          if (null === this.until || OO !== this.gl.main || this.segsThisFrame.length >= 32) return;
           if (!this.options.segFences || !this.uploadOwed && !this.watched()) return;
-          const Pw = this.gl.pass;
-          if (Pw.draws + Pw.clears + Pw.upBytes === 0 || ww.isContextLost()) return;
-          const Uw = [null, this.segsThisFrame.length, yw(this.clock.now()), null, null, Pw.draws, Pw.newPipes, Pw.upBytes];
-          this.fences.put(ww, Uw, sP) && (this.gl.resetPass(), this.uploadOwed = !1, this.segsThisFrame.push(Uw), this.record.segs.push(Uw))
+          const DO = this.gl.pass;
+          if (DO.draws + DO.clears + DO.upBytes === 0 || OO.isContextLost()) return;
+          const MO = [null, this.segsThisFrame.length, cO(this.clock.now()), null, null, DO.draws, DO.newPipes, DO.upBytes];
+          this.fences.put(OO, MO, wD) && (this.gl.resetPass(), this.uploadOwed = !1, this.segsThisFrame.push(MO), this.record.segs.push(MO))
         }, this.bigUpload = () => {
           null !== this.until && null !== this.gl.main && (this.uploadOwed = !0)
-        }, this.fences = new PP(Pw), this.heartbeat = new DP(Uw, this.yt), ww.onTargetSwitch = this.targetSwitch, ww.onBigUpload = this.bigUpload;
-        const uw = this.fences;
+        }, this.fences = new OD(DO), this.heartbeat = new TD(MO, this.fL), OO.onTargetSwitch = this.targetSwitch, OO.onBigUpload = this.bigUpload;
+        const HO = this.fences;
         this.record = {
           version: 1,
-          segFences: Dw.segFences,
+          segFences: SO.segFences,
           get labelled() {
-            return ww.labelled
+            return OO.labelled
           },
           joined: [],
           view: null,
           until: null,
-          frames: new vw(EP, 12e3),
-          segs: new vw(ZP, 4e4),
-          ups: ww.ups,
-          pipes: ww.pipes,
-          links: ww.links,
+          frames: new hO(ED, 12e3),
+          segs: new hO(PD, 4e4),
+          ups: OO.ups,
+          pipes: OO.pipes,
+          links: OO.links,
           ticks: this.heartbeat.rows,
           poll: {
             everyMs: 4,
             get n() {
-              return uw.polls
+              return HO.polls
             },
             get lateN() {
-              return uw.lateDone
+              return HO.lateDone
             },
             get skipped() {
-              return uw.skipped
+              return HO.skipped
             }
           },
-          loaf: Fw
+          loaf: TO
         }
       }
       joined() {
-        const ww = this.clock.now();
-        this.record.joined.push(yw(ww)), this.setUntil(ww + hP), this.heartbeat.start(ww + hP)
+        const OO = this.clock.now();
+        this.record.joined.push(cO(OO)), this.setUntil(OO + zD), this.heartbeat.start(OO + zD)
       }
       view() {
-        const ww = this.clock.now();
-        this.record.view = yw(ww), this.framesSinceView = 0, null !== this.until && (this.setUntil(ww + 25e3), this.heartbeat.stopAt(ww + 25e3))
+        const OO = this.clock.now();
+        this.record.view = cO(OO), this.framesSinceView = 0, null !== this.until && (this.setUntil(OO + 25e3), this.heartbeat.stopAt(OO + 25e3))
       }
-      frame(ww, Pw) {
-        const Uw = this.gl.takeFrame(),
-          Dw = this.gl.main,
-          uw = this.segsThisFrame;
+      frame(OO, DO) {
+        const MO = this.gl.takeFrame(),
+          SO = this.gl.main,
+          HO = this.segsThisFrame;
         this.segsThisFrame = [], this.watchedNow = null, null !== this.framesSinceView && this.framesSinceView++;
-        const jw = ww.headerWord(Fw.J.FrameIndex);
-        for (const Fw of uw) Fw[nP] = jw;
+        const IO = OO.headerWord(TO.K.FrameIndex);
+        for (const TO of HO) TO[pD] = IO;
         if (null === this.until) return void this.gl.resetPass();
-        const pw = ww.headerWord(Fw.J.Pacing) & Fw.hb.AheadMask,
-          ow = [jw, yw(Pw), null, null, null, Uw.draws, Uw.binds, Uw.newPipes, Uw.upCalls];
-        ow.push(Uw.upBytes, Uw.allocBytes, Uw.readbacks, this.gl.linksPending, pw);
-        if ((Uw.draws + Uw.clears + Uw.upCalls + Uw.binds > 0 || this.uploadOwed) && null !== Dw && !Dw.isContextLost()) {
-          const ww = yw(this.clock.now());
-          this.fences.put(Dw, ow, WP) && (ow[gP] = ww, this.lastFenced = ow, Uw.flushes > 0 && this.options.flush(Dw))
+        const uO = OO.headerWord(TO.K.Pacing) & TO._.AheadMask,
+          kO = [IO, cO(DO), null, null, null, MO.draws, MO.binds, MO.newPipes, MO.upCalls];
+        kO.push(MO.upBytes, MO.allocBytes, MO.readbacks, this.gl.linksPending, uO);
+        if ((MO.draws + MO.clears + MO.upCalls + MO.binds > 0 || this.uploadOwed) && null !== SO && !SO.isContextLost()) {
+          const OO = cO(this.clock.now());
+          this.fences.put(SO, kO, XD) && (kO[xD] = OO, this.lastFenced = kO, MO.flushes > 0 && this.options.flush(SO))
         }
-        this.gl.resetPass(), this.uploadOwed = !1, this.record.frames.push(ow)
+        this.gl.resetPass(), this.uploadOwed = !1, this.record.frames.push(kO)
       }
       endCapture() {
         this.until = null, this.heartbeat.stop(), this.fences.dropAll(), this.lastFenced = null, this.uploadOwed = !1
       }
-      setUntil(ww) {
-        this.until = ww, this.record.until = yw(ww)
+      setUntil(OO) {
+        this.until = OO, this.record.until = cO(OO)
       }
       watched() {
         if (null === this.watchedNow) {
-          const ww = null !== this.framesSinceView && this.framesSinceView < 300,
-            Pw = this.lastFenced,
-            Uw = null === Pw || void 0 === Pw ? void 0 : Pw[gP],
-            Fw = null !== Pw && null === Pw[WP] && "number" === typeof Uw && this.clock.now() - Uw >= 100;
-          this.watchedNow = ww || Fw
+          const OO = null !== this.framesSinceView && this.framesSinceView < 300,
+            DO = this.lastFenced,
+            MO = null === DO || void 0 === DO ? void 0 : DO[xD],
+            TO = null !== DO && null === DO[XD] && "number" === typeof MO && this.clock.now() - MO >= 100;
+          this.watchedNow = OO || TO
         }
         return this.watchedNow
       }
     }
-    let AP = null;
+    let ZD = null;
 
-    function lP() {
-      if (null !== AP) return AP;
+    function KD() {
+      if (null !== ZD) return ZD;
       if ("undefined" === typeof WebGL2RenderingContext) return null;
-      (0, uw.i)().stallLabels = "1";
-      const ww = WebGL2RenderingContext.prototype,
-        Pw = (Uw = ww.fenceSync, ww => Reflect.apply(Uw, ww, [wP, 0]));
-      var Uw;
-      const Fw = {
-          flush: UP(ww.flush),
-          segFences: "0" !== (0, Dw.k)("stallSegs")
+      (0, HO.i)().stallLabels = "1";
+      const OO = WebGL2RenderingContext.prototype,
+        DO = (MO = OO.fenceSync, OO => Reflect.apply(MO, OO, [nO, 0]));
+      var MO;
+      const TO = {
+          flush: DD(OO.flush),
+          segFences: "0" !== (0, SO.i)("stallSegs")
         },
-        jw = new Nw;
-      jw.install(ww);
-      const pw = {
+        IO = new bO;
+      IO.install(OO);
+      const uO = {
         now: () => performance.now(),
-        setTimeout: (ww, Pw) => window.setTimeout(ww, Pw),
-        clearTimeout: ww => {
-          window.clearTimeout(ww)
+        setTimeout: (OO, DO) => window.setTimeout(OO, DO),
+        clearTimeout: OO => {
+          window.clearTimeout(OO)
         }
       };
-      return AP = new aP(jw, Pw, pw, QP(), Fw), window.bloxdStall = AP.record, AP
+      return ZD = new CD(IO, DO, uO, gD(), TO), window.bloxdStall = ZD.record, ZD
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

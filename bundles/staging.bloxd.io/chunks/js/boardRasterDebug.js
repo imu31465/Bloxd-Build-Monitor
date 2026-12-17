@@ -1,25 +1,25 @@
 export const id = 9;
 export const ids = [9];
 export const modules = {
-  7661: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => pw,
-      g: () => ow,
-      i: () => ew,
-      l: () => jw,
-      m: () => Qw,
-      o: () => hw
+  7626: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => uO,
+      d: () => kO,
+      h: () => gO,
+      k: () => IO,
+      o: () => zO,
+      p: () => EO
     });
-    var Fw = Uw(1784),
-      Dw = Uw(7665);
-    const uw = "skyblock_hub";
+    var TO = MO(1779),
+      SO = MO(7629);
+    const HO = "skyblock_hub";
 
-    function jw() {
-      var ww;
-      const Pw = (0, Fw.e)();
-      return Pw.gameNameWithVariation !== uw || null === Pw.websocketUrl ? null : `${Pw.websocketUrl} ${null!==(ww=Pw.lobbyName)&&void 0!==ww?ww:""}`
+    function IO() {
+      var OO;
+      const DO = (0, TO.b)();
+      return DO.gameNameWithVariation !== HO || null === DO.websocketUrl ? null : `${DO.websocketUrl} ${null!==(OO=DO.lobbyName)&&void 0!==OO?OO:""}`
     }
-    const pw = new Map([
+    const uO = new Map([
         ["richest", "rich"],
         ["skill_level_v2_foraging", "forag"],
         ["skill_level_v2_combat", "combat"],
@@ -27,32 +27,32 @@ export const modules = {
         ["skill_level_v2_farming", "farm"],
         ["skill_level_v2_fishing", "fish"]
       ]),
-      ow = "other",
-      Lw = new Map;
-    let Kw = null,
-      tw = new Map;
+      kO = "other",
+      aO = new Map;
+    let QO = null,
+      LO = new Map;
 
-    function ew() {
-      Lw.clear(), Kw = null
+    function gO() {
+      aO.clear(), QO = null
     }
 
-    function Qw(ww, Pw, Uw, Fw) {
-      var uw, ew;
-      const Qw = jw();
-      if (null === Qw) return;
-      Qw !== Kw && (Lw.clear(), Kw = Qw);
-      const hw = (0, Dw.l)(ww, {}),
-        Ew = "string" === typeof hw.opts ? hw.opts : null,
-        Zw = "string" === typeof hw.top ? hw.top : null,
-        gw = JSON.stringify(null !== (uw = hw.around) && void 0 !== uw ? uw : null),
-        Ww = function(ww) {
-          var Pw;
-          const Uw = null === (Pw = (0, Dw.l)(ww, null)) || void 0 === Pw ? void 0 : Pw.leaderboard;
-          return "string" === typeof Uw ? Uw : ""
-        }(Ew),
-        nw = null !== (ew = pw.get(Ww)) && void 0 !== ew ? ew : ow;
-      let sw = tw.get(nw);
-      void 0 === sw && (sw = {
+    function zO(OO, DO, MO, TO) {
+      var HO, gO;
+      const zO = IO();
+      if (null === zO) return;
+      zO !== QO && (aO.clear(), QO = zO);
+      const EO = (0, SO.m)(OO, {}),
+        PO = "string" === typeof EO.opts ? EO.opts : null,
+        xO = "string" === typeof EO.top ? EO.top : null,
+        XO = JSON.stringify(null !== (HO = EO.around) && void 0 !== HO ? HO : null),
+        pO = function(OO) {
+          var DO;
+          const MO = null === (DO = (0, SO.m)(OO, null)) || void 0 === DO ? void 0 : DO.leaderboard;
+          return "string" === typeof MO ? MO : ""
+        }(PO),
+        wO = null !== (gO = uO.get(pO)) && void 0 !== gO ? gO : kO;
+      let CO = LO.get(wO);
+      void 0 === CO && (CO = {
         rasters: 0,
         first: 0,
         same: 0,
@@ -61,258 +61,258 @@ export const modules = {
         opts: 0,
         pixels: 0,
         ms: 0
-      }, tw.set(nw, sw)), sw.rasters++, sw.pixels += Pw * Uw, sw.ms += Fw;
-      const aw = Lw.get(Ww);
-      void 0 === aw ? sw.first++ : aw.text === ww ? sw.same++ : aw.top !== Zw ? sw.top++ : aw.around !== gw ? sw.around++ : sw.opts++, Lw.set(Ww, {
-        text: ww,
-        top: Zw,
-        around: gw
+      }, LO.set(wO, CO)), CO.rasters++, CO.pixels += DO * MO, CO.ms += TO;
+      const ZO = aO.get(pO);
+      void 0 === ZO ? CO.first++ : ZO.text === OO ? CO.same++ : ZO.top !== xO ? CO.top++ : ZO.around !== XO ? CO.around++ : CO.opts++, aO.set(pO, {
+        text: OO,
+        top: xO,
+        around: XO
       })
     }
 
-    function hw() {
-      const ww = tw;
-      return tw = new Map, ww
+    function EO() {
+      const OO = LO;
+      return LO = new Map, OO
     }
   },
-  7659: (ww, Pw, Uw) => {
-    Uw.r(Pw), Uw.d(Pw, {
-      startBoardRasterDebug: () => Ew
+  7617: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      startBoardRasterDebug: () => PO
     });
-    var Fw = Uw(7661);
-    const Dw = 6e4,
-      uw = 5,
-      jw = [...Fw.c.values(), Fw.g];
-    var pw = Uw(1691);
-    const ow = 1e3,
-      Lw = [];
-    let Kw = 0,
-      tw = 0,
-      ew = 0,
-      Qw = 0,
-      hw = !1;
+    var TO = MO(7626);
+    const SO = 6e4,
+      HO = 5,
+      IO = [...TO.c.values(), TO.d];
+    var uO = MO(1687);
+    const kO = 1e3,
+      aO = [];
+    let QO = 0,
+      LO = 0,
+      gO = 0,
+      zO = 0,
+      EO = !1;
 
-    function Ew() {
-      (0, pw.n)() && (0, pw.x)((() => {
-        gw(), Ww()
-      })), Qw = Date.now(), document.addEventListener("visibilitychange", (() => {
-        hw ||= document.hidden
-      })), setInterval(Zw, ow)
+    function PO() {
+      (0, uO.m)() && (0, uO.s)((() => {
+        XO(), pO()
+      })), zO = Date.now(), document.addEventListener("visibilitychange", (() => {
+        EO ||= document.hidden
+      })), setInterval(xO, kO)
     }
 
-    function Zw() {
-      const ww = Date.now(),
-        Pw = Math.max(0, ww - Qw);
-      Qw = ww;
-      const Uw = hw || document.hidden;
-      if (hw = document.hidden, null === (0, Fw.l)()) return gw(), void(0, Fw.i)();
-      tw += Pw, Uw && (ew += Pw), tw >= Dw && gw()
+    function xO() {
+      const OO = Date.now(),
+        DO = Math.max(0, OO - zO);
+      zO = OO;
+      const MO = EO || document.hidden;
+      if (EO = document.hidden, null === (0, TO.k)()) return XO(), void(0, TO.h)();
+      LO += DO, MO && (gO += DO), LO >= SO && XO()
     }
 
-    function gw() {
-      const ww = (0, Fw.o)();
-      if (0 === ww.size && (0 === tw || ew >= tw)) return tw = 0, void(ew = 0);
-      const Pw = function(ww) {
+    function XO() {
+      const OO = (0, TO.p)();
+      if (0 === OO.size && (0 === LO || gO >= LO)) return LO = 0, void(gO = 0);
+      const DO = function(OO) {
         let {
-          minute: Pw,
-          hubMs: Uw,
-          hiddenMs: Fw,
-          counts: Dw
-        } = ww;
-        const uw = [`boards v1 min=${Pw} hubS=${Math.round(Uw/1e3)} hidS=${Math.round(Fw/1e3)}`];
-        for (const pw of jw) {
-          const ww = Dw.get(pw);
-          if (void 0 === ww || 0 === ww.rasters) continue;
-          const Pw = (ww.pixels / 1e6).toFixed(1);
-          uw.push(`${pw}=${ww.rasters}/${ww.first}/${ww.same}/${ww.top}/${ww.around}/${ww.opts}/${Pw}/${Math.round(ww.ms)}`)
+          minute: DO,
+          hubMs: MO,
+          hiddenMs: TO,
+          counts: SO
+        } = OO;
+        const HO = [`boards v1 min=${DO} hubS=${Math.round(MO/1e3)} hidS=${Math.round(TO/1e3)}`];
+        for (const uO of IO) {
+          const OO = SO.get(uO);
+          if (void 0 === OO || 0 === OO.rasters) continue;
+          const DO = (OO.pixels / 1e6).toFixed(1);
+          HO.push(`${uO}=${OO.rasters}/${OO.first}/${OO.same}/${OO.top}/${OO.around}/${OO.opts}/${DO}/${Math.round(OO.ms)}`)
         }
-        return 1 === uw.length && uw.push("none"), uw.join(" ")
+        return 1 === HO.length && HO.push("none"), HO.join(" ")
       }({
-        minute: Kw,
-        hubMs: tw,
-        hiddenMs: ew,
-        counts: ww
+        minute: QO,
+        hubMs: LO,
+        hiddenMs: gO,
+        counts: OO
       });
-      Kw++, tw = 0, ew = 0, (0, pw.n)() ? (Lw.push(Pw), Lw.length >= uw && Ww()) : (0, pw.i)("boards", Pw)
+      QO++, LO = 0, gO = 0, (0, uO.m)() ? (aO.push(DO), aO.length >= HO && pO()) : (0, uO.f)("boards", DO)
     }
 
-    function Ww() {
-      for (const ww of Lw.splice(0))(0, pw.i)("boards", ww)
+    function pO() {
+      for (const OO of aO.splice(0))(0, uO.f)("boards", OO)
     }
   },
-  7665: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => Ew,
-      h: () => hw,
-      k: () => ew,
-      l: () => Kw,
-      o: () => tw
+  7629: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => PO,
+      i: () => EO,
+      j: () => gO,
+      m: () => QO,
+      p: () => LO
     });
-    var Fw = Uw(4014),
-      Dw = Uw(472);
-    const uw = 1024,
-      jw = 1536,
-      pw = 2 * Fw.j + 1,
-      ow = new Intl.NumberFormat("en", {
+    var TO = MO(3911),
+      SO = MO(390);
+    const HO = 1024,
+      IO = 1536,
+      uO = 2 * TO.n + 1,
+      kO = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      Lw = 1.5;
+      aO = 1.5;
 
-    function Kw(ww, Pw, Uw) {
-      if ("string" !== typeof ww) return Pw;
+    function QO(OO, DO, MO) {
+      if ("string" !== typeof OO) return DO;
       try {
-        const Uw = JSON.parse(ww);
-        return Uw && "object" === typeof Uw ? Uw : Pw
-      } catch (Fw) {
-        return void 0 !== Uw && console.error(`Couldn't parse ${Uw}`, Fw), Pw
+        const MO = JSON.parse(OO);
+        return MO && "object" === typeof MO ? MO : DO
+      } catch (TO) {
+        return void 0 !== MO && console.error(`Couldn't parse ${MO}`, TO), DO
       }
     }
 
-    function tw(ww) {
-      return Kw(ww, null, "a leaderboard's rows")
+    function LO(OO) {
+      return QO(OO, null, "a leaderboard's rows")
     }
 
-    function ew(ww, Pw) {
-      var Uw, Fw;
-      return null !== Pw && void 0 !== Pw ? Pw : {
-        status: null !== (Uw = ww.status) && void 0 !== Uw ? Uw : "loading",
-        entries: null !== (Fw = ww.entries) && void 0 !== Fw ? Fw : []
+    function gO(OO, DO) {
+      var MO, TO;
+      return null !== DO && void 0 !== DO ? DO : {
+        status: null !== (MO = OO.status) && void 0 !== MO ? MO : "loading",
+        entries: null !== (TO = OO.entries) && void 0 !== TO ? TO : []
       }
     }
 
-    function Qw(ww, Pw) {
-      return "number" === typeof ww && Number.isFinite(ww) && ww > 0 ? ww : Pw
+    function zO(OO, DO) {
+      return "number" === typeof OO && Number.isFinite(OO) && OO > 0 ? OO : DO
     }
 
-    function hw(ww, Pw) {
-      const Uw = Qw(ww.size, 1);
-      let Fw = Qw(ww.width, Qw(2.5 * Uw, 2.5)),
-        Dw = Qw(ww.height, Qw(3.75 * Uw, 3.75));
-      Number.isFinite(uw * Dw / Fw) && Number.isFinite(jw * Fw / Dw) || (Fw = 2.5, Dw = 3.75);
-      const pw = Dw / Fw,
-        ow = Math.max(1, Math.min(uw, Pw / pw));
+    function EO(OO, DO) {
+      const MO = zO(OO.size, 1);
+      let TO = zO(OO.width, zO(2.5 * MO, 2.5)),
+        SO = zO(OO.height, zO(3.75 * MO, 3.75));
+      Number.isFinite(HO * SO / TO) && Number.isFinite(IO * TO / SO) || (TO = 2.5, SO = 3.75);
+      const uO = SO / TO,
+        kO = Math.max(1, Math.min(HO, DO / uO));
       return {
-        width: Fw,
-        height: Dw,
-        layoutWidth: Math.max(uw, jw / pw),
-        layoutHeight: Math.max(jw, uw * pw),
-        pixelWidth: Math.round(ow),
-        pixelHeight: Math.round(Math.max(1, Math.min(Pw, ow * pw)))
+        width: TO,
+        height: SO,
+        layoutWidth: Math.max(HO, IO / uO),
+        layoutHeight: Math.max(IO, HO * uO),
+        pixelWidth: Math.round(kO),
+        pixelHeight: Math.round(Math.max(1, Math.min(DO, kO * uO)))
       }
     }
 
-    function Ew(ww, Pw, Uw, jw, Kw, tw) {
-      ww.setTransform(1, 0, 0, 1, 0, 0), ww.fillStyle = Dw.z.defaultNameTagBackground, ww.fillRect(0, 0, Pw, Uw), ww.scale(Pw / jw.layoutWidth, Uw / jw.layoutHeight), ww.translate((jw.layoutWidth - uw) / 2, 0),
-        function(ww, Pw, Uw, uw) {
-          var jw, Kw, tw, ew;
+    function PO(OO, DO, MO, IO, QO, LO) {
+      OO.setTransform(1, 0, 0, 1, 0, 0), OO.fillStyle = SO.H.defaultNameTagBackground, OO.fillRect(0, 0, DO, MO), OO.scale(DO / IO.layoutWidth, MO / IO.layoutHeight), OO.translate((IO.layoutWidth - HO) / 2, 0),
+        function(OO, DO, MO, HO) {
+          var IO, QO, LO, gO;
           const {
-            top: Qw,
-            around: hw,
-            showPlayerText: Ew,
-            localPlayerDbId: Ww
-          } = Uw, {
-            whiteUiText: nw,
-            grayUiText: sw,
-            yellowUiText: aw
-          } = Dw.z;
-          ww.textBaseline = "middle";
-          const Aw = function(Pw, Uw, Fw, Dw, uw, jw) {
-              let pw = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              ww.font = `bold ${Dw}px 'Jetbrains Mono', monospace`, ww.fillStyle = uw, ww.textAlign = pw;
-              let ow = Pw.replace(/[\r\n\t]/g, " ");
-              if (ww.measureText(ow).width > jw) {
-                for (; ow.length > 0 && ww.measureText(`${ow}\u2026`).width > jw;) ow = ow.slice(0, -1);
-                ow += "\u2026"
+            top: zO,
+            around: EO,
+            showPlayerText: PO,
+            localPlayerDbId: pO
+          } = MO, {
+            whiteUiText: wO,
+            grayUiText: CO,
+            yellowUiText: ZO
+          } = SO.H;
+          OO.textBaseline = "middle";
+          const KO = function(DO, MO, TO, SO, HO, IO) {
+              let uO = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              OO.font = `bold ${SO}px 'Jetbrains Mono', monospace`, OO.fillStyle = HO, OO.textAlign = uO;
+              let kO = DO.replace(/[\r\n\t]/g, " ");
+              if (OO.measureText(kO).width > IO) {
+                for (; kO.length > 0 && OO.measureText(`${kO}\u2026`).width > IO;) kO = kO.slice(0, -1);
+                kO += "\u2026"
               }
-              ww.fillText(ow, Uw, Fw)
+              OO.fillText(kO, MO, TO)
             },
-            lw = Pw => {
-              ww.fillStyle = nw, ww.globalAlpha = .15, ww.fillRect(24, Pw, 976, 2), ww.globalAlpha = 1
+            UO = DO => {
+              OO.fillStyle = wO, OO.globalAlpha = .15, OO.fillRect(24, DO, 976, 2), OO.globalAlpha = 1
             },
-            dw = null === Ww ? null : (0, Dw.tc)(Ww),
-            Hw = ww => null !== dw && ww.playerHash === dw,
-            qw = Zw(Qw.entries, Fw.m),
-            Mw = "ready" === Qw.status && qw.length > 0,
-            mw = null === hw ? [] : Zw(hw.entries, pw),
-            fw = qw.some(Hw),
-            Bw = null === hw ? null : function(ww) {
-              const Pw = ww;
-              if (!Pw || !Number.isFinite(Pw.rank) || !Number.isFinite(Pw.tied) || !Number.isFinite(Pw.total)) return null;
-              return Pw
-            }(hw.standing),
-            zw = mw.find(Hw),
-            Yw = qw.find(Hw),
-            Sw = null === Bw || void 0 === zw ? null : {
-              value: zw.value,
-              rank: Bw.rank
+            sO = null === pO ? null : (0, SO.zc)(pO),
+            AO = OO => null !== sO && OO.playerHash === sO,
+            RO = xO(zO.entries, TO.q),
+            jO = "ready" === zO.status && RO.length > 0,
+            eO = null === EO ? [] : xO(EO.entries, uO),
+            yO = RO.some(AO),
+            iO = null === EO ? null : function(OO) {
+              const DO = OO;
+              if (!DO || !Number.isFinite(DO.rank) || !Number.isFinite(DO.tied) || !Number.isFinite(DO.total)) return null;
+              return DO
+            }(EO.standing),
+            YO = eO.find(AO),
+            WO = RO.find(AO),
+            fO = null === iO || void 0 === YO ? null : {
+              value: YO.value,
+              rank: iO.rank
             },
-            iw = gw(qw, void 0 === Yw || Yw.value === (null === Sw || void 0 === Sw ? void 0 : Sw.value) ? Sw : null),
-            kw = gw(mw, Sw),
-            xw = (ww, Pw) => {
-              const Uw = ww.findIndex(Hw);
-              return Uw >= 0 ? Pw[Uw] : null
+            NO = XO(RO, void 0 === WO || WO.value === (null === fO || void 0 === fO ? void 0 : fO.value) ? fO : null),
+            lO = XO(eO, fO),
+            dO = (OO, DO) => {
+              const MO = OO.findIndex(AO);
+              return MO >= 0 ? DO[MO] : null
             },
-            Gw = null !== (jw = null !== (Kw = null === Bw || void 0 === Bw ? void 0 : Bw.rank) && void 0 !== Kw ? Kw : xw(mw, kw)) && void 0 !== jw ? jw : xw(qw, iw);
-          ww.font = "bold 34px 'Jetbrains Mono', monospace";
-          const vw = [...Mw ? iw : [], ...fw ? [] : kw],
-            Cw = Math.min(280, Math.max(0, ...vw.map((Pw => ww.measureText(ow.format(Pw)).width)))),
-            yw = Cw <= 80,
-            Rw = yw ? 80 : 32 + Cw,
-            Ow = yw ? 148 : Rw + 28,
-            Tw = 660 - Ow;
-          Aw(`TOP ${Fw.m}  /  ALL TIME`, 24, 52, 28, sw, 976), Aw(Ew ? String(null !== (tw = Pw.title) && void 0 !== tw ? tw : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, nw, 976), Aw("RANK", 32, 174, 28, sw, Ow - 40), Aw("PLAYER", Ow, 174, 28, sw, Tw), Aw(Ew ? String(null !== (ew = Pw.scoreLabel) && void 0 !== ew ? ew : "Score").slice(0, 24) : "Score", 992, 174, 28, sw, 304, "right"), lw(202);
-          const Jw = (uw - 232) / (Fw.m + Lw + pw),
-            Vw = 208 + Fw.m * Jw,
-            rw = Vw + Lw * Jw,
-            Iw = (Pw, Uw, Fw, Dw) => {
-              const uw = Hw(Pw);
-              ww.fillStyle = uw ? aw : nw, ww.globalAlpha = uw ? .15 : Dw ? .035 : 0, ww.fillRect(24, Fw - Jw / 2 + 1, 976, Jw - 2), ww.globalAlpha = 1;
-              const jw = uw ? aw : nw;
-              Aw(ow.format(Uw), Rw, Fw, 34, jw, yw ? 80 : Cw, yw ? "center" : "right"), Aw(Ew ? String(Pw.name).slice(0, 64) : "Player", Ow, Fw, 34, jw, Tw);
-              const pw = ow.format(Pw.value);
-              Aw(ww.measureText(pw).width > 304 ? Pw.value.toExponential(6) : pw, 992, Fw, 34, jw, 304, "right")
+            qO = null !== (IO = null !== (QO = null === iO || void 0 === iO ? void 0 : iO.rank) && void 0 !== QO ? QO : dO(eO, lO)) && void 0 !== IO ? IO : dO(RO, NO);
+          OO.font = "bold 34px 'Jetbrains Mono', monospace";
+          const hO = [...jO ? NO : [], ...yO ? [] : lO],
+            rO = Math.min(280, Math.max(0, ...hO.map((DO => OO.measureText(kO.format(DO)).width)))),
+            cO = rO <= 80,
+            JO = cO ? 80 : 32 + rO,
+            BO = cO ? 148 : JO + 28,
+            mO = 660 - BO;
+          KO(`TOP ${TO.q}  /  ALL TIME`, 24, 52, 28, CO, 976), KO(PO ? String(null !== (LO = DO.title) && void 0 !== LO ? LO : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, wO, 976), KO("RANK", 32, 174, 28, CO, BO - 40), KO("PLAYER", BO, 174, 28, CO, mO), KO(PO ? String(null !== (gO = DO.scoreLabel) && void 0 !== gO ? gO : "Score").slice(0, 24) : "Score", 992, 174, 28, CO, 304, "right"), UO(202);
+          const FO = (HO - 232) / (TO.q + aO + uO),
+            tO = 208 + TO.q * FO,
+            oO = tO + aO * FO,
+            vO = (DO, MO, TO, SO) => {
+              const HO = AO(DO);
+              OO.fillStyle = HO ? ZO : wO, OO.globalAlpha = HO ? .15 : SO ? .035 : 0, OO.fillRect(24, TO - FO / 2 + 1, 976, FO - 2), OO.globalAlpha = 1;
+              const IO = HO ? ZO : wO;
+              KO(kO.format(MO), JO, TO, 34, IO, cO ? 80 : rO, cO ? "center" : "right"), KO(PO ? String(DO.name).slice(0, 64) : "Player", BO, TO, 34, IO, mO);
+              const uO = kO.format(DO.value);
+              KO(OO.measureText(uO).width > 304 ? DO.value.toExponential(6) : uO, 992, TO, 34, IO, 304, "right")
             };
-          if (Mw)
-            for (const [Fw, Dw] of qw.entries()) Iw(Dw, iw[Fw], 208 + (Fw + .5) * Jw, Fw % 2 === 0);
+          if (jO)
+            for (const [TO, SO] of RO.entries()) vO(SO, NO[TO], 208 + (TO + .5) * FO, TO % 2 === 0);
           else {
-            const ww = "error" === Qw.status,
-              Pw = ww ? "Couldn't load leaderboard" : "ready" === Qw.status ? "No scores yet" : "Loading leaderboard\u2026",
-              Uw = ww ? "Trying again shortly" : "ready" === Qw.status ? "Be the first on the board!" : "Fetching the top players",
-              Fw = (208 + Vw) / 2;
-            Aw(Pw, 512, Fw - 28, 40, ww ? Dw.z.redUiText : nw, 960, "center"), Aw(Uw, 512, Fw + 27, 30, sw, 960, "center")
+            const OO = "error" === zO.status,
+              DO = OO ? "Couldn't load leaderboard" : "ready" === zO.status ? "No scores yet" : "Loading leaderboard\u2026",
+              MO = OO ? "Trying again shortly" : "ready" === zO.status ? "Be the first on the board!" : "Fetching the top players",
+              TO = (208 + tO) / 2;
+            KO(DO, 512, TO - 28, 40, OO ? SO.H.redUiText : wO, 960, "center"), KO(MO, 512, TO + 27, 30, CO, 960, "center")
           }
-          const Xw = Vw + Lw * Jw / 2;
-          if (null === Gw) lw(Xw);
+          const VO = tO + aO * FO / 2;
+          if (null === qO) UO(VO);
           else {
-            const Pw = null === Bw ? 0 : Bw.tied - 1,
-              Uw = `YOUR RANK #${ow.format(Gw)}${null===Bw?"":` of ${ow.format(Bw.total)}`}`;
-            ww.font = "bold 36px 'Jetbrains Mono', monospace";
-            const Fw = Math.max(20, Math.min(36, Math.floor(34560 / ww.measureText(Uw).width)));
-            Aw(Uw, 512, Xw - (Pw > 0 ? 15 : 0), Fw, aw, 960, "center"), Pw > 0 && Aw(`Tied with ${ow.format(Pw)} other${1===Pw?"":"s"}`, 512, Xw + 24, 24, sw, 960, "center")
+            const DO = null === iO ? 0 : iO.tied - 1,
+              MO = `YOUR RANK #${kO.format(qO)}${null===iO?"":` of ${kO.format(iO.total)}`}`;
+            OO.font = "bold 36px 'Jetbrains Mono', monospace";
+            const TO = Math.max(20, Math.min(36, Math.floor(34560 / OO.measureText(MO).width)));
+            KO(MO, 512, VO - (DO > 0 ? 15 : 0), TO, ZO, 960, "center"), DO > 0 && KO(`Tied with ${kO.format(DO)} other${1===DO?"":"s"}`, 512, VO + 24, 24, CO, 960, "center")
           }
-          if (null === hw) return;
-          const Nw = rw + pw * Jw / 2;
-          if (fw) Aw(`You're in the top ${Fw.m}!`, 512, Nw, 40, aw, 960, "center");
-          else if (0 === mw.length) Aw("You're not on this board yet", 512, Nw, 34, sw, 960, "center");
+          if (null === EO) return;
+          const bO = oO + uO * FO / 2;
+          if (yO) KO(`You're in the top ${TO.q}!`, 512, bO, 40, ZO, 960, "center");
+          else if (0 === eO.length) KO("You're not on this board yet", 512, bO, 34, CO, 960, "center");
           else
-            for (const [Fw, Dw] of mw.entries()) Iw(Dw, kw[Fw], rw + (Fw + .5) * Jw, Fw % 2 === 0)
-        }(ww, Kw, tw, jw.layoutHeight)
+            for (const [TO, SO] of eO.entries()) vO(SO, lO[TO], oO + (TO + .5) * FO, TO % 2 === 0)
+        }(OO, QO, LO, IO.layoutHeight)
     }
 
-    function Zw(ww, Pw) {
-      return Array.isArray(ww) ? ww.slice(0, Pw).filter((ww => ww && Number.isFinite(ww.rank) && Number.isFinite(ww.value))) : []
+    function xO(OO, DO) {
+      return Array.isArray(OO) ? OO.slice(0, DO).filter((OO => OO && Number.isFinite(OO.rank) && Number.isFinite(OO.value))) : []
     }
 
-    function gw(ww, Pw) {
-      const Uw = [];
-      let Fw = !1;
-      return ww.forEach(((Dw, uw) => {
-        if (null !== Pw && Dw.value === Pw.value) return void Uw.push(Pw.rank);
-        const jw = uw > 0 && Dw.value === ww[uw - 1].value;
-        jw || (Fw = 0 === uw && 1 !== Dw.rank), Uw.push(jw && !Fw ? Uw[uw - 1] : Dw.rank)
-      })), Uw
+    function XO(OO, DO) {
+      const MO = [];
+      let TO = !1;
+      return OO.forEach(((SO, HO) => {
+        if (null !== DO && SO.value === DO.value) return void MO.push(DO.rank);
+        const IO = HO > 0 && SO.value === OO[HO - 1].value;
+        IO || (TO = 0 === HO && 1 !== SO.rank), MO.push(IO && !TO ? MO[HO - 1] : SO.rank)
+      })), MO
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

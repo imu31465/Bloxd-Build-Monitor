@@ -1,1219 +1,1146 @@
 export const id = 150;
 export const ids = [150];
 export const modules = {
-  38699: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => ew
-    });
-    var Fw = Uw(1597),
-      Dw = Uw(1390),
-      uw = Uw.n(Dw),
-      jw = Uw(1972),
-      pw = Uw(1966),
-      ow = Uw(2808),
-      Lw = Uw(2581),
-      Kw = Uw(1428);
+  7911: (OO, DO, MO) => {
+    var TO = MO(7919);
 
-    function tw(ww) {
-      return Array.isArray(ww) ? ww.map((ww => "object" === typeof ww && "style" in ww && ww.style ? {
-        ...ww,
-        style: {
-          ...ww.style,
-          colour: void 0,
-          color: void 0
+    function SO() {}
+
+    function HO() {}
+    HO.resetWarningCache = SO, OO.exports = function() {
+      function OO(OO, DO, MO, SO, HO, IO) {
+        if (IO !== TO) {
+          var uO = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw uO.name = "Invariant Violation", uO
         }
-      } : ww)) : ww
-    }
+      }
 
-    function ew(ww) {
-      var Pw, Uw;
-      let {
-        title: Dw,
-        buttonText: ew,
-        onClick: Qw,
-        analyticsClick: hw,
-        touchPressOn: Ew,
-        compact: Zw = !1
-      } = ww;
-      return (0, Kw.jsxs)(Fw.d, {
-        level: 2,
-        className: uw()("ShopHyperOffer", {
-          Compact: Zw
-        }),
-        "data-pad-focusable": !0,
-        ...(0, jw.getAnalyticsClickAttributes)(hw),
-        ...Ew ? (0, pw.f)(Qw, Ew) : {
-          onClick: Qw
-        },
-        children: [(0, Kw.jsx)(ow.e, {
-          className: "ShopHyperOfferLogo"
-        }), (0, Kw.jsx)("div", {
-          className: "ShopHyperOfferTitle",
-          children: (0, Kw.jsx)(Lw.d, {
-            text: null !== (Pw = tw(Dw)) && void 0 !== Pw ? Pw : ""
-          })
-        }), !Zw && void 0 !== ew && (0, Kw.jsx)("div", {
-          className: "ShopHyperOfferButton",
-          children: (0, Kw.jsx)(Lw.d, {
-            text: null !== (Uw = tw(ew)) && void 0 !== Uw ? Uw : ""
-          })
-        })]
-      })
+      function DO() {
+        return OO
+      }
+      OO.isRequired = OO;
+      var MO = {
+        array: OO,
+        bigint: OO,
+        bool: OO,
+        func: OO,
+        number: OO,
+        object: OO,
+        string: OO,
+        symbol: OO,
+        any: OO,
+        arrayOf: DO,
+        element: OO,
+        elementType: OO,
+        instanceOf: DO,
+        node: OO,
+        objectOf: DO,
+        oneOf: DO,
+        oneOfType: DO,
+        shape: DO,
+        exact: DO,
+        checkPropTypes: HO,
+        resetWarningCache: SO
+      };
+      return MO.PropTypes = MO, MO
     }
   },
-  7910: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => pw
-    });
-    var Fw = Uw(76),
-      Dw = Uw(1390),
-      uw = Uw.n(Dw),
-      jw = Uw(1428);
-
-    function pw(ww) {
-      let {
-        columns: Pw,
-        rows: Uw,
-        getRowKey: Dw,
-        renderRow: pw,
-        className: ow
-      } = ww;
-      return (0, jw.jsxs)("table", {
-        className: uw()("Table", ow),
-        children: [(0, jw.jsx)("thead", {
-          children: (0, jw.jsx)("tr", {
-            children: Pw.map((ww => (0, jw.jsx)("th", {
-              children: ww.header
-            }, ww.key)))
-          })
-        }), (0, jw.jsx)("tbody", {
-          children: Uw.map(((ww, Pw) => (0, jw.jsx)(Fw.Fragment, {
-            children: pw(ww, Pw)
-          }, Dw(ww))))
-        })]
-      })
-    }
+  7908: (OO, DO, MO) => {
+    OO.exports = MO(7911)()
   },
-  41801: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      b: () => Kw,
-      d: () => uw,
-      e: () => ew,
-      g: () => pw,
-      j: () => ow,
-      n: () => Qw,
-      o: () => Lw
-    });
-    var Fw = Uw(25),
-      Dw = Uw(1784);
-    const uw = "clientGameKillfeedChanged";
-    let jw = null;
-
-    function pw() {
-      return (0, Dw.g)() ? null : jw
-    }
-
-    function ow() {
-      Fw.l.Kt(uw)
-    }
-
-    function Lw(ww) {
-      return jw = ww, ow(), () => {
-        jw === ww && (jw = null, ow())
-      }
-    }
-    const Kw = "clientGameHeldItemLabelChanged";
-    let tw = null;
-
-    function ew() {
-      return (0, Dw.g)() ? null : tw
-    }
-
-    function Qw(ww) {
-      return tw = ww, Fw.l.Kt(Kw), () => {
-        tw === ww && (tw = null, Fw.l.Kt(Kw))
-      }
-    }
+  7919: OO => {
+    OO.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  66311: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => uw,
-      f: () => jw
+  38403: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => gO,
+      e: () => EO
     });
-    var Fw = Uw(25),
-      Dw = Uw(1874);
-    class uw {
-      constructor(ww, Pw) {
-        this.sliceEvent = ww, this.slices = Pw, this.seq = 0
-      }
-      get(ww) {
-        return this.slices[ww]
-      }
-      set(ww, Pw) {
-        this.slices[ww] = Pw, Fw.l.Kt(this.sliceEvent(ww), Pw, !0)
-      }
-      entry(ww) {
-        return {
-          seq: ++this.seq,
-          at: performance.now(),
-          wire: ww
-        }
-      }
-    }
+    var TO = MO(63),
+      SO = MO(1804),
+      HO = MO(1489),
+      IO = MO(1951),
+      uO = MO(6472),
+      kO = MO(7858),
+      aO = MO(1564),
+      QO = MO(1602),
+      LO = MO(1386);
 
-    function jw(ww, Pw) {
-      return (0, Dw.b)(ww.sliceEvent(Pw), (() => ww.get(Pw)))
-    }
-  },
-  66351: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => pw
-    });
-    var Fw = Uw(1390),
-      Dw = Uw.n(Fw),
-      uw = Uw(41992),
-      jw = Uw(1428);
-
-    function pw(ww) {
+    function gO(OO) {
       let {
-        place: Pw,
-        hidden: Uw = !1,
-        children: Fw
-      } = ww;
-      return "OverHotbar" !== Pw ? (0, jw.jsx)("div", {
-        className: Dw()("ClientGameCentreSlot", Pw, {
-          Hidden: Uw
-        }),
-        children: Fw
-      }) : (0, jw.jsx)(uw.f, {
-        children: (0, jw.jsx)("div", {
-          className: "ClientGameOverHotbar",
-          children: (0, jw.jsx)("div", {
-            className: "ClientGameCentreSlot OverHotbar",
-            children: Fw
-          })
-        })
-      })
-    }
-  },
-  66297: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => jw,
-      h: () => ow
-    });
-    var Fw = Uw(66300),
-      Dw = Uw(46428),
-      uw = Uw(25);
-    const jw = "clientGame:mapVote";
-    class pw {
-      constructor(ww, Pw) {
-        this.Kt = ww, this.api = Pw, this.view = {
-          hidden: !1,
-          pending: null
-        }, this.unsent = !1, this.spacingTimer = null, this.cardsKey = "", this.pendingTimer = null, this.vote = ww => {
-          this.unsent = !0, this.set({
-            hidden: !0,
-            pending: ww
-          }), this.flush()
-        }, this.addMap = (ww, Pw) => {
-          this.api.sendMessageToServer(Fw.f, {
-            lobbyMapKey: ww,
-            shownPrice: Pw
-          })
-        }, this.showAddMap = ww => {
-          this.api.sendMessageToServer(Fw.g, {
-            shown: ww
-          })
-        }, this.setHidden = ww => {
-          this.set({
-            ...this.view,
-            hidden: ww
-          })
-        }
-      }
-      getView() {
-        return this.view
-      }
-      onCards(ww) {
-        const Pw = ww.map((ww => ww[0])).join("\n");
-        if (Pw !== this.cardsKey) return this.cardsKey = Pw, this.unsent = !1, void this.set({
-          hidden: !1,
-          pending: null
-        });
-        const Uw = this.view.pending;
-        if (null === Uw) return;
-        const Fw = ww.find((ww => ww[0] === Uw));
-        (!Fw || Fw[6] && !this.unsent) && (this.unsent = !1, this.set({
-          ...this.view,
-          pending: null
-        }))
-      }
-      dispose() {
-        this.clearPendingTimer(), null !== this.spacingTimer && (clearTimeout(this.spacingTimer), this.spacingTimer = null)
-      }
-      flush() {
-        const ww = this.view.pending;
-        this.unsent && null !== ww && null === this.spacingTimer && (this.unsent = !1, this.api.sendMessageToServer(Fw.h, {
-          lobbyMapKey: ww
-        }), this.spacingTimer = setTimeout((() => {
-          this.spacingTimer = null, this.flush()
-        }), 1e3), this.clearPendingTimer(), this.pendingTimer = setTimeout((() => {
-          this.pendingTimer = null, this.unsent || this.view.pending !== ww || this.set({
-            ...this.view,
-            pending: null
-          })
-        }), Dw.b))
-      }
-      clearPendingTimer() {
-        null !== this.pendingTimer && (clearTimeout(this.pendingTimer), this.pendingTimer = null)
-      }
-      set(ww) {
-        this.view = ww, this.Kt(ww)
-      }
-    }
-
-    function ow(ww) {
-      return new pw((ww => {
-        uw.l.Kt(jw, ww, !0)
-      }), ww)
-    }
-  },
-  66343: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => EP
-    });
-    var Fw = Uw(76),
-      Dw = Uw(1390),
-      uw = Uw.n(Dw),
-      jw = Uw(66300),
-      pw = Uw(41992),
-      ow = Uw(1853),
-      Lw = Uw(38699),
-      Kw = Uw(2718),
-      tw = Uw(2704),
-      ew = Uw(7903),
-      Qw = Uw(1597),
-      hw = Uw(4290),
-      Ew = Uw(2590),
-      Zw = Uw(6968),
-      gw = Uw(5328),
-      Ww = Uw(1938),
-      nw = Uw(1632),
-      sw = Uw(1644),
-      aw = Uw(18),
-      Aw = Uw(1392),
-      lw = Uw(2683),
-      dw = Uw(1527),
-      Hw = Uw(1966),
-      qw = Uw(66297),
-      Mw = Uw(1020),
-      mw = Uw(166);
-    const fw = {
-      [jw.d]: {
-        price: 150,
-        games: ["bedwars", "shooting"],
-        liveFlag: Mw.u
-      }
-    };
-    new RegExp("^[A-Za-z0-9_-]{1,64}$");
-
-    function Bw(ww) {
-      var Pw;
-      let Uw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : fw;
-      return null !== (Pw = (0, mw.e)(Uw, ww)) && void 0 !== Pw ? Pw : null
-    }
-    var zw = Uw(46428),
-      Yw = Uw(2265),
-      Sw = Uw(4742);
-    var iw = Uw(4297),
-      kw = Uw(2629),
-      xw = Uw(1739),
-      Gw = Uw(1587),
-      vw = Uw(4670),
-      Cw = Uw(1428);
-    const yw = 1e4,
-      Rw = 6e4;
-    let Ow = null;
-
-    function Tw() {
-      var ww, Pw;
-      return null !== (ww = null === (Pw = Bw(jw.d)) || void 0 === Pw ? void 0 : Pw.price) && void 0 !== ww ? ww : null
-    }
-
-    function Jw(ww, Pw, Uw, Dw) {
+        loading: DO,
+        schematics: MO,
+        onSchematicPicked: TO,
+        selectedSchematicIdList: SO = [],
+        disableAutoExport: kO
+      } = OO;
       const {
-        t: uw
-      } = (0, dw.F)(), [pw, ow] = (0, Fw.useState)(!1), [Lw, Kw] = (0, Fw.useState)(!1), tw = Dw && "open" === (null === ww || void 0 === ww ? void 0 : ww[0]) ? ww[1] : null, ew = Dw && "pending" === (null === ww || void 0 === ww ? void 0 : ww[0]);
-      (0, Fw.useEffect)((() => {
-        if (!Dw) return;
-        Pw.showAddMap(!0);
-        const ww = setInterval((() => {
-          Pw.showAddMap(!0)
-        }), yw);
-        return () => {
-          clearInterval(ww), Pw.showAddMap(!1)
-        }
-      }), [Dw, Pw]), (0, Fw.useEffect)((() => {
-        if (!Lw) return;
-        const ww = setTimeout((() => {
-          Kw(!1)
-        }), zw.b);
-        return () => {
-          clearTimeout(ww)
-        }
-      }), [Lw, ww]);
-      const Qw = ew || void 0 !== ww && null !== ww && "open" !== ww[0];
-      (0, Fw.useEffect)((() => {
-        Qw && Lw && Kw(!1)
-      }), [Qw, Lw]), (0, Fw.useEffect)((() => {
-        null === tw && ow(!1)
-      }), [tw]);
-      return {
-        maps: tw,
-        adding: ew || Lw,
-        pickerOpen: pw && null !== tw,
-        pressAdd: () => {
-          (0, Yw.g)({
-            id: "map_vote.add_map"
-          }), ow(!0)
-        },
-        pressBack: () => {
-          (0, Yw.g)({
-            id: "map_vote.add_map_back"
-          }), ow(!1)
-        },
-        buy: ww => {
-          const [Fw, Dw, pw] = ww;
-          (0, Yw.g)({
-            id: "map_vote.add_map_pick",
-            value: Fw
-          });
-          const Lw = function() {
-            var ww, Pw;
-            const Uw = null !== (ww = null === (Pw = vw.premiumCurrencyWalletStore.getState().data) || void 0 === Pw ? void 0 : Pw.balance) && void 0 !== ww ? ww : null,
-              Fw = Tw();
-            if (null === Uw || null === Fw) return null;
-            return Uw < Fw ? "short" : "decline"
-          }();
-          (async function(ww, Pw, Uw) {
-            const Fw = Bw(ww);
-            return null === Fw ? null : await (0, Sw.j)(Pw, Uw, Fw.price, `inGameItem:${ww}`) ? Fw.price : null
-          })(jw.d, uw("mapPick:confirmTitle", {
-            map: Dw
-          }), (0, Cw.jsx)(Vw, {
-            name: Dw,
-            src: `/textures/games/${Uw}/${pw}`
-          })).then((ww => {
-            (0, Yw.g)({
-              id: "map_vote.add_map_confirm",
-              value: null !== ww ? "buy" : null !== Lw && void 0 !== Lw ? Lw : "unknown"
-            }), null !== ww && (ow(!1), Kw(!0), Pw.addMap(Fw, ww))
-          }))
-        }
-      }
+        t: aO
+      } = (0, HO.E)();
+      return (0, LO.jsxs)("div", {
+        className: "SchematicList",
+        children: [DO && (0, LO.jsx)(IO.c, {}), !DO && 0 === MO.length && (0, LO.jsx)("div", {
+          className: "NoSchematicsText",
+          children: aO("worldBuilder:noSavedSchematic")
+        }), !DO && MO.map((OO => (0, LO.jsx)(uO.h, {
+          source: {
+            type: "schematic",
+            schematic: OO
+          },
+          gameWidth: "25%",
+          useLongRatio: !0,
+          onClick: () => {
+            TO(OO)
+          },
+          isSelected: SO.includes(OO.schematicId),
+          hideCcu: !0,
+          hideFavourites: !0,
+          showPublishedChip: !0,
+          hideUnpublishedChip: !0,
+          disabled: OO.isAutoExported && kO,
+          disabledReason: "worldBuilder:autoExportDisabled"
+        }, OO.schematicId)))]
+      })
     }
 
-    function Vw(ww) {
+    function zO(OO) {
       let {
-        name: Pw,
-        src: Uw
-      } = ww;
+        ownedSchematics: DO,
+        currentWorldSchematicId: MO,
+        onClose: SO
+      } = OO;
       const {
-        t: Fw
-      } = (0, dw.F)();
-      return (0, Cw.jsxs)("div", {
-        className: "MapAddConfirmCard",
-        children: [(0, Cw.jsx)("img", {
-          alt: "",
-          src: Uw
-        }), (0, Cw.jsx)("div", {
-          className: "MapAddConfirmName",
-          children: Pw
-        }), (0, Cw.jsx)("div", {
-          className: "MapAddConfirmText",
-          children: Fw("mapPick:confirmText")
-        })]
-      })
-    }
-
-    function rw(ww) {
-      let {
-        price: Pw
-      } = ww;
-      return (0, Cw.jsxs)("span", {
-        className: "MapAddPrice",
-        children: [(0, Cw.jsx)(iw.i, {}), Pw]
-      })
-    }
-
-    function Iw(ww) {
-      let {
-        adding: Pw,
-        price: Uw,
-        onOpen: Fw
-      } = ww;
-      const {
-        t: Dw
-      } = (0, dw.F)();
-      return (0, Cw.jsxs)("button", {
-        type: "button",
-        className: "MapAddHeaderButton",
-        disabled: Pw,
-        ...(0, Hw.f)(Fw, "pointerup"),
-        children: [(0, Cw.jsx)(ow.b, {
-          name: "plus"
-        }), Dw(Pw ? "mapPick:adding" : "mapPick:addMapShort"), !Pw && (0, Cw.jsx)(rw, {
-          price: Uw
-        })]
-      })
-    }
-
-    function Xw(ww) {
-      let {
-        maps: Pw,
-        imageDir: Uw,
-        onPick: Fw,
-        onBack: Dw
-      } = ww;
-      const {
-        t: uw
-      } = (0, dw.F)();
-      return (0, Cw.jsxs)("div", {
-        className: "MapAddPicker",
-        children: [(0, Cw.jsxs)("div", {
-          className: "MapVoteHeader MapAddPickerHeader",
-          children: [(0, Cw.jsx)("span", {
-            className: "MapVoteTitle",
-            children: uw("mapPick:pickTitle")
-          }), (0, Cw.jsxs)("button", {
-            type: "button",
-            className: "MapVoteHide",
-            ...(0, Hw.f)(Dw, "pointerup"),
-            children: [(0, Cw.jsx)(ow.b, {
-              name: "arrow-left"
-            }), uw("mapPick:back")]
-          })]
-        }), (0, Cw.jsx)("div", {
-          className: "MapAddPickerMaps",
-          children: Pw.map((ww => {
-            const [Pw, Dw, uw] = ww;
-            return (0, Cw.jsx)(Nw, {
-              name: Dw,
-              src: `/textures/games/${Uw}/${uw}`,
-              onPick: () => {
-                Fw(ww)
-              }
-            }, Pw)
-          }))
-        })]
-      })
-    }
-
-    function Nw(ww) {
-      let {
-        name: Pw,
-        src: Uw,
-        onPick: Dw
-      } = ww;
-      const [uw, jw] = (0, Fw.useState)(!1);
-      return (0, Cw.jsxs)(Qw.d, {
-        as: "button",
-        level: 2,
-        surface: "tint",
-        type: "button",
-        className: "MapAddPickerMap",
-        ...(0, Hw.f)(Dw, "pointerup"),
-        children: [(0, Cw.jsx)("span", {
-          className: "MapAddPickerMapImage",
-          children: !uw && (0, Cw.jsx)("img", {
-            alt: "",
-            src: Uw,
-            onError: () => {
-              jw(!0)
-            }
-          })
-        }), (0, Cw.jsx)("span", {
-          className: "MapAddPickerMapName",
-          children: Pw
-        })]
-      })
-    }
-
-    function bw(ww) {
-      var Pw;
-      let {
-        addedBy: Uw
-      } = ww;
-      const {
-        t: Fw
-      } = (0, dw.F)(), Dw = null === (Pw = (0, lw.i)("players").byId[Uw]) || void 0 === Pw ? void 0 : Pw.name, uw = Dw ? Fw("mapPick:addedBy", {
-        player: (0, Gw.g)(Dw, kw.gameBridge.latest("hiddenPlayerNames"))
-      }) : Fw("mapPick:addedTag");
-      return (0, Cw.jsxs)("span", {
-        className: "MapVoteCardAdded",
-        children: [(0, Cw.jsx)(ow.b, {
-          name: "plus"
-        }), (0, Cw.jsx)("span", {
-          className: "MapVoteCardAddedText",
-          children: uw
-        })]
-      })
-    }
-    var wP = Uw(4447),
-      PP = Uw(2799),
-      UP = Uw(6312),
-      FP = Uw(1448),
-      DP = Uw(25);
-    const uP = 4,
-      jP = 1e3,
-      pP = [".LobbyStatus"],
-      oP = [...pP, ".ChatIconWrapper", ".ChatInputWrapper"],
-      LP = [...oP, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      KP = [".BottomMiddleElements > *", "#clientGameHud-bottom > *", ".MiddleTextBottom .MiddleText", ".ControlsTutorialDiv"],
-      tP = [...KP, ".HotBarContainer.Touch .TouchInventoryKey"];
-    const eP = "mapVoteStrip",
-      QP = 8;
-
-    function hP() {
-      const ww = (0, nw.s)();
-      return 1 === ww.length && ww[0] === eP && ((0, nw.w)(eP), !0)
-    }
-
-    function EP(ww) {
-      var Pw, Uw, Dw, ew, hw;
-      let {
-        maps: nw,
-        myVoteWeight: lw,
-        votes: mw,
-        imageDir: fw,
-        mutationLabel: Bw,
-        className: zw,
-        mapAdd: Sw
-      } = ww;
-      const {
-        t: iw
-      } = (0, dw.F)(), kw = lw > 1, Gw = (0, Kw.e)(), vw = !kw && Gw, [yw, Vw] = (0, Fw.useState)(null), rw = (0, Ww.m)(qw.d, mw.getView()), {
-        isTouchScreen: Nw,
-        loadingOverlayVisible: bw
-      } = (0, aw.p)(["isTouchScreen", "loadingOverlayVisible"]), QP = (0, Aw.i)().length > 0, EP = function(ww, Pw) {
-        const [Uw, Dw] = (0, Fw.useState)(null);
-        return (0, Fw.useLayoutEffect)((() => {
-          if (!ww) return;
-          const Uw = () => {
-            const Uw = ww.getBoundingClientRect(),
-              Fw = ww => [...document.querySelectorAll(ww.join(","))].flatMap((ww => {
-                const Pw = ww.getBoundingClientRect(),
-                  Fw = (Pw.left + Pw.right) / 2,
-                  Dw = (0, PP.c)(ww) && !ww.closest(".HudPreviewStage");
-                return Pw.width > 0 && Pw.height > 0 && Fw > Uw.left && Fw < Uw.right && Dw ? [Pw] : []
-              })),
-              uw = Pw && matchMedia("(orientation: portrait)").matches,
-              jw = Pw && ((0, FP.s)(window.innerWidth, window.innerHeight) || matchMedia(FP.c).matches);
-            let pw = uw ? oP : pP;
-            jw && (pw = LP);
-            let ow = 0;
-            for (const ww of Fw(pw)) ow = Math.max(ow, ww.bottom);
-            let Lw = uw && !jw ? window.innerHeight / 2 : window.innerHeight;
-            for (const ww of Fw(jw ? KP : tP)) Lw = Math.min(Lw, ww.top);
-            const Kw = {
-              top: ow + uP,
-              bottom: Math.max(ow + uP, Lw - uP)
-            };
-            Dw((ww => (null === ww || void 0 === ww ? void 0 : ww.top) === Kw.top && ww.bottom === Kw.bottom ? ww : Kw))
-          };
-          let Fw = 0;
-          const uw = () => {
-            cancelAnimationFrame(Fw), Fw = requestAnimationFrame(Uw)
-          };
-          Uw();
-          const jw = setInterval(Uw, jP);
-          window.addEventListener("resize", uw);
-          const pw = [(0, DP.o)(wP.f, uw), (0, DP.o)(UP.b, uw)];
-          return () => {
-            clearInterval(jw), cancelAnimationFrame(Fw), window.removeEventListener("resize", uw);
-            for (const ww of pw) ww()
-          }
-        }), [ww, Pw]), Uw
-      }(yw, Nw), gP = function() {
-        const ww = !1,
-          [Pw, Uw] = (0, Fw.useState)(!0 === Ow);
-        return (0, Fw.useEffect)((() => {
-          let ww = !0;
-          return (0, xw.f)(Mw.u, {
-            maxAgeMs: Rw
-          }).catch((() => null)).then((Pw => {
-            Ow = null !== Pw && void 0 !== Pw ? Pw : Ow, ww && Uw(!0 === Ow)
-          })), () => {
-            ww = !1
-          }
-        }), [ww]), Pw
-      }(), WP = Jw(Sw, mw, fw, gP), nP = Tw(), sP = gP && null !== nP && (null !== WP.maps || WP.adding);
-      ! function(ww) {
-        const Pw = (0, Fw.useRef)(!1);
-        (0, Fw.useEffect)((() => {
-          ww && !Pw.current && (Pw.current = !0, (0, Yw.g)({
-            id: "map_vote.add_map_shown"
-          }))
-        }), [ww])
-      }(sP && !WP.adding && !rw.hidden && !bw && !QP);
-      const aP = (0, gw.d)(),
-        AP = !Nw && !rw.hidden && !QP && !aP;
-      (0, Zw.d)(!0, AP, eP, !0);
-      const lP = AP && !bw;
-      (0, Fw.useEffect)((() => {
-        if (!lP) return;
-        const ww = ww => {
-          var Pw;
-          ww.isTrusted && "mouse" === ww.pointerType && ww.target === (null === (Pw = (0, sw.eb)().gameRender()) || void 0 === Pw ? void 0 : Pw.canvas) && hP() && mw.setHidden(!0)
-        };
-        return window.addEventListener("pointerdown", ww, {
-          capture: !0
-        }), () => {
-          window.removeEventListener("pointerdown", ww, {
-            capture: !0
-          })
-        }
-      }), [lP, mw]);
-      const dP = vw && !bw;
-      (0, Fw.useEffect)((() => {
-        dP && (0, tw.e)()
-      }), [dP]);
-      const HP = null !== (Pw = null !== (Uw = rw.pending) && void 0 !== Uw ? Uw : null === (Dw = nw.find((ww => ww[6]))) || void 0 === Dw ? void 0 : Dw[0]) && void 0 !== Pw ? Pw : null,
-        qP = null !== (ew = null === (hw = nw.find((ww => ww[0] === HP))) || void 0 === hw ? void 0 : hw[1]) && void 0 !== ew ? ew : null;
-      return bw ? null : rw.hidden ? (0, Cw.jsx)(pw.f, {
-        children: (0, Cw.jsxs)(Qw.d, {
-          as: "button",
-          level: 3,
-          surface: "hud",
-          type: "button",
-          className: "MapVoteChip",
-          "data-over-keys": "",
-          ...(0, Hw.f)((() => {
-            mw.setHidden(!1)
-          }), "pointerup"),
-          children: [(0, Cw.jsx)("span", {
-            className: "MapVoteChipLabel",
-            children: iw("clientGameLobby:mapVote")
-          }), (0, Cw.jsx)("span", {
-            className: "MapVoteChipVote",
-            children: null !== qP && void 0 !== qP ? qP : iw("clientGameLobby:notVoted")
-          }), !Nw && (0, Cw.jsxs)("span", {
-            className: "MapVoteChipShop",
-            children: [iw("clientGameLobby:voteInShop"), (0, Cw.jsx)(Ew.e, {
-              noaAction: "OpenShop",
-              padHidesKey: !0
+        t: IO
+      } = (0, HO.E)(), [uO, zO] = (0, TO.useState)(null);
+      return (0, LO.jsxs)("div", {
+        className: "SchematicListWindow",
+        children: [null === uO && (0, LO.jsxs)(LO.Fragment, {
+          children: [(0, LO.jsx)(QO.b, {
+            role: "heading",
+            "aria-level": 1,
+            children: IO("worldBuilder:schematicList")
+          }), (0, LO.jsxs)("div", {
+            className: "SchematicPopupBody",
+            children: [(0, LO.jsx)("h2", {
+              className: "SchematicPopupSubtitle",
+              children: IO("worldBuilder:clickSchematicForOptions")
+            }), (0, LO.jsx)(aO.b, {
+              level: 2,
+              className: "SchematicPopupSchematicListContainer",
+              children: (0, LO.jsx)(gO, {
+                loading: !1,
+                schematics: DO,
+                onSchematicPicked: OO => {
+                  zO(OO)
+                },
+                disableAutoExport: !1
+              })
             })]
-          }), (0, Cw.jsx)(ow.b, {
-            name: "angle-up"
+          })]
+        }), null !== uO && (0, LO.jsx)(kO.d, {
+          schematic: uO,
+          inSourceWorld: uO.schematicId === MO,
+          onSchematicUpdate: OO => {
+            zO(OO)
+          },
+          onClose: () => {
+            zO(null), SO()
+          }
+        })]
+      })
+    }
+
+    function EO(OO) {
+      let {
+        ownedSchematics: DO,
+        currentWorldSchematicId: MO,
+        onClose: TO
+      } = OO;
+      SO.NotificationProvider.showCustomPopup({
+        body: OO => (0, LO.jsx)(zO, {
+          ownedSchematics: DO,
+          currentWorldSchematicId: MO,
+          onClose: OO
+        }),
+        middleScreenPopupClassName: "SchematicPopup",
+        onClose: TO,
+        unlockPointerKey: "schematicListPopup"
+      })
+    }
+  },
+  7848: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => gO
+    });
+    var TO = MO(1348),
+      SO = MO.n(TO),
+      HO = MO(1844),
+      IO = MO(1951),
+      uO = MO(5102),
+      kO = MO(761),
+      aO = MO(5038),
+      QO = MO(6510),
+      LO = MO(1386);
+
+    function gO(OO) {
+      let {
+        game: DO
+      } = OO;
+      const MO = (0, kO.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        TO = (0, aO.f)(DO, MO),
+        gO = (0, uO.h)(TO),
+        zO = void 0 !== gO.blurhash;
+      return (0, LO.jsxs)("div", {
+        className: "SchematicImageContainer",
+        children: [gO.isLoading && !zO && (0, LO.jsx)(IO.c, {
+          loaderType: "Secondary"
+        }), !gO.failed && (null !== gO.src || zO) && (0, LO.jsx)("div", {
+          className: SO()("SchematicImage", QO.i, {
+            SchematicImageFadeIn: gO.fadeIn && !zO
+          }),
+          style: (0, QO.e)(gO),
+          children: (0, LO.jsx)(QO.d, {
+            image: gO
+          })
+        }), gO.failed && (0, LO.jsx)("div", {
+          className: "SchematicImageError",
+          children: (0, LO.jsx)(HO.b, {
+            name: "face-dizzy"
+          })
+        })]
+      })
+    }
+  },
+  7933: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => xO
+    });
+    var TO = MO(63),
+      SO = MO(1348),
+      HO = MO.n(SO),
+      IO = MO(7900),
+      uO = MO(1951),
+      kO = MO(1489),
+      aO = MO(6067),
+      QO = MO(6211),
+      LO = MO(1844),
+      gO = MO(6073),
+      zO = MO(7937),
+      EO = MO(7944),
+      PO = MO(1386);
+
+    function xO(OO) {
+      let {
+        folderName: DO,
+        onTexturePackUpdated: SO,
+        disabled: xO = !1,
+        maxFileSizeMb: XO,
+        packOwner: pO
+      } = OO;
+      const {
+        t: wO
+      } = (0, kO.E)(), [CO, ZO] = (0, TO.useState)(!1), [KO, UO] = (0, TO.useState)(null), [sO, AO] = (0, TO.useState)(null), RO = (0, TO.useRef)(null);
+      async function jO(OO) {
+        ZO(!0);
+        try {
+          const DO = await (0, aO.t)(OO);
+          if ("customGame" === pO && (0, QO.m)(DO)) return void UO(wO(QO.e));
+          if (void 0 !== XO) {
+            const OO = JSON.stringify(DO).length / 1048576;
+            if (OO > XO) return void UO(wO("customTexturePack:packTooBig", {
+              size: OO.toFixed(1),
+              max: XO
+            }))
+          }
+          UO(null), AO(null), SO(DO), RO.current = DO,
+            function(OO, DO) {
+              const TO = OO.modelOverrides;
+              TO && MO.e(309).then((() => MO(39233))).then((MO => {
+                let {
+                  packDisplayName: SO,
+                  refusedPackModels: HO,
+                  packModelSummary: IO
+                } = MO;
+                const uO = SO(OO.metaData);
+                DO(IO(uO, HO(uO, TO, !1)))
+              })).catch((OO => {
+                console.error("Checking the texture pack's models failed:", OO)
+              }))
+            }(DO, (OO => {
+              RO.current === DO && AO(OO)
+            }))
+        } catch (DO) {
+          if (DO instanceof gO.b) {
+            const OO = "customTexturePack:invalidPack" !== DO.translationKey || (0, EO.d)() ? DO.translationKey : "customTexturePack:invalidPackZip";
+            UO((0, zO.g)(wO, OO, DO.params))
+          } else console.error("Couldn't read the texture pack", DO), UO(wO("customTexturePack:errorTitle"))
+        } finally {
+          ZO(!1)
+        }
+      }
+      const {
+        getRootProps: eO,
+        getInputProps: yO,
+        isDragActive: iO,
+        open: YO
+      } = (0, IO.c)({
+        onDrop: jO,
+        noClick: !0,
+        noKeyboard: !0,
+        useFsAccessApi: !1,
+        disabled: xO
+      });
+      return (0, PO.jsxs)("div", {
+        className: "CustomTexturePackContainer",
+        children: [(0, PO.jsxs)("div", {
+          className: "CustomTextureWarning",
+          children: [wO("settingsMenu:customTextureWarning"), ".", (0, PO.jsx)("br", {}), wO("settingsMenu:viewDocumentation"), ":", " ", (0, PO.jsx)("a", {
+            href: "https://github.com/Bloxdy/texturePacks",
+            target: "_blank",
+            rel: "noreferrer",
+            children: "github.com/Bloxdy/texturePacks"
+          })]
+        }), KO && (0, PO.jsxs)("div", {
+          className: "CustomTextureError",
+          children: [wO("general:error"), ": ", KO]
+        }), sO && (0, PO.jsx)("div", {
+          className: "CustomTextureError",
+          children: sO
+        }), (0, PO.jsxs)("div", {
+          ...eO({
+            className: HO()("CustomTextureFolderUpload", {
+              ActiveDrag: iO,
+              Disabled: xO
+            })
+          }),
+          children: [(0, PO.jsx)("input", {
+            ...yO({
+              webkitdirectory: "true"
+            })
+          }), CO && (0, PO.jsx)("div", {
+            className: "CustomTextureFolderUploadLoading",
+            children: (0, PO.jsx)(uO.c, {})
+          }), !CO && !iO && DO && (0, PO.jsxs)(PO.Fragment, {
+            children: [(0, PO.jsx)("div", {
+              className: "CustomTextureFolderUploadIcon Active",
+              children: (0, PO.jsx)(LO.b, {
+                name: "folder-image"
+              })
+            }), (0, PO.jsx)("div", {
+              className: "CustomTextureFolderUploadInstructions Active",
+              children: DO
+            })]
+          }), !CO && (iO || !DO) && (0, PO.jsxs)(PO.Fragment, {
+            children: [(0, PO.jsx)("div", {
+              className: "CustomTextureFolderUploadIcon",
+              children: (0, PO.jsx)(LO.b, {
+                name: "up-from-bracket"
+              })
+            }), (0, PO.jsx)("div", {
+              className: "CustomTextureFolderUploadInstructions",
+              children: wO((0, EO.d)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+            })]
+          }), !CO && (0, PO.jsx)(EO.b, {
+            disabled: xO,
+            openFolderPicker: YO,
+            onFiles: OO => {
+              jO(OO)
+            }
+          })]
+        })]
+      })
+    }
+  },
+  7944: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => QO,
+      d: () => aO
+    });
+    var TO = MO(63),
+      SO = MO(1940),
+      HO = MO(1489),
+      IO = MO(96),
+      uO = MO(6020),
+      kO = MO(1386);
+
+    function aO() {
+      return !(0, IO.isMobile)()
+    }
+
+    function QO(OO) {
+      let {
+        disabled: DO,
+        openFolderPicker: MO,
+        onFiles: IO
+      } = OO;
+      const {
+        t: QO
+      } = (0, HO.E)(), LO = (0, TO.useRef)(null);
+      return (0, kO.jsxs)("div", {
+        className: "PackPickButtons",
+        "data-pad-mouse-only": !0,
+        children: [(0, kO.jsx)("input", {
+          ref: LO,
+          type: "file",
+          accept: ".zip,application/zip",
+          hidden: !0,
+          onChange: function(OO) {
+            const DO = Array.from(OO.target.files);
+            OO.target.value = "", IO(DO)
+          }
+        }), aO() && (0, kO.jsx)(SO.f, {
+          disabled: DO,
+          onClick: MO,
+          children: QO("general:chooseFolder")
+        }), (0, kO.jsx)(SO.f, {
+          disabled: DO,
+          onClick: () => {
+            (0, uO.e)(LO.current)
+          },
+          children: QO("general:chooseZip")
+        })]
+      })
+    }
+  },
+  7931: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => PO,
+      h: () => xO
+    });
+    var TO = MO(6067),
+      SO = MO(2988),
+      HO = MO(63),
+      IO = MO(1348),
+      uO = MO.n(IO),
+      kO = MO(1564),
+      aO = MO(1951),
+      QO = MO(6065),
+      LO = MO(1804),
+      gO = MO(7933),
+      zO = MO(7950),
+      EO = MO(1386);
+
+    function PO() {
+      var OO;
+      const [, DO] = (0, HO.useReducer)((OO => OO + 1), 0);
+
+      function MO(OO) {
+        QO.b.setFromJson(OO, "player");
+        const MO = QO.b.saveTexturePack(),
+          TO = QO.b.toJson();
+        MO.then((OO => {
+          OO && (0, zO.c)(TO)
+        })), DO()
+      }
+      async function IO(OO) {
+        if (QO.b.getId() !== OO.metaData.id) {
+          if (QO.b.getId() === SO.n.CUSTOM && QO.b.getFromFolderName()) {
+            const OO = LO.NotificationProvider.showPromptPopup({
+              title: "settingsMenu:loseChangesTitle",
+              subtitle: "settingsMenu:loseChangesSubtitle",
+              confirmText: "general:continue",
+              tone: "destructive",
+              confirmTooltip: "",
+              cancelText: "general:cancel",
+              cancelTooltip: ""
+            });
+            if (!0 !== await OO.getResult()) return
+          }
+          MO(OO)
+        }
+      }
+      const uO = TO.d,
+        kO = [uO, ...Object.values(SO.n).filter((OO => OO !== uO))];
+      return (0, EO.jsx)(EO.Fragment, {
+        children: (0, EO.jsxs)("div", {
+          className: "TexturePackCategory SettingsMenuRightInner",
+          children: [(0, EO.jsx)("div", {
+            className: "TexturePackList",
+            children: kO.map((OO => (0, EO.jsx)(xO, {
+              id: OO,
+              isSelected: OO === QO.b.getId(),
+              setSelected: IO
+            }, OO)))
+          }), QO.b.getId() === SO.n.CUSTOM && (0, EO.jsx)(gO.c, {
+            folderName: null !== (OO = QO.b.getFromFolderName()) && void 0 !== OO ? OO : null,
+            onTexturePackUpdated: function(OO) {
+              MO(OO)
+            },
+            packOwner: "player"
           })]
         })
-      }) : (0, Cw.jsx)("div", {
-        className: uw()("MapVoteOverlay", {
-          Touch: Nw
+      })
+    }
+
+    function xO(OO) {
+      let {
+        id: DO,
+        isSelected: MO,
+        setSelected: IO,
+        disabled: QO = !1
+      } = OO;
+      const [LO, gO] = (0, HO.useState)(!0), [zO, PO] = (0, HO.useState)(""), [xO, XO] = (0, HO.useState)(""), [pO, wO] = (0, HO.useState)(""), CO = (0, HO.useRef)({});
+      return (0, HO.useEffect)((() => {
+        (0, TO.q)(DO).then((OO => {
+          var DO;
+          OO && (CO.current = OO, gO(!1), PO(CO.current.metaData.name), XO(CO.current.metaData.author), wO(null !== (DO = CO.current.metaData.previewImage) && void 0 !== DO ? DO : ""))
+        })).catch((OO => {
+          console.warn(`Failed to fetch texture pack ${DO}`, OO)
+        }))
+      }), [DO]), (0, EO.jsxs)(kO.b, {
+        level: 3,
+        "data-pad-focusable": !0,
+        "aria-disabled": QO || void 0,
+        className: uO()("TexturePack", {
+          Selected: MO,
+          Custom: DO === SO.n.CUSTOM,
+          Disabled: QO
         }),
-        style: null === EP ? void 0 : {
-          top: EP.top,
-          height: EP.bottom - EP.top
+        onClick: () => {
+          LO || QO || IO(CO.current)
         },
-        children: (0, Cw.jsxs)(Qw.d, {
-          level: 3,
-          surface: "hud",
-          ref: Vw,
-          className: uw()("MapVoteStrip", zw, {
-            Touch: Nw
+        children: [(0, EO.jsx)("div", {
+          className: "TexturePackBg",
+          style: {
+            backgroundImage: pO ? `url(${pO})` : void 0
+          }
+        }), LO && (0, EO.jsx)("div", {
+          className: "TexturePackName",
+          children: (0, EO.jsx)(aO.c, {})
+        }), !LO && zO && (0, EO.jsx)("div", {
+          className: "TexturePackName",
+          children: zO
+        }), !LO && xO && (0, EO.jsx)("div", {
+          className: "TexturePackAuthor",
+          children: xO
+        })]
+      })
+    }
+  },
+  7937: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => uO,
+      d: () => IO,
+      g: () => HO
+    });
+    var TO = MO(5672);
+    const SO = [OO => OO.strict ? "strict" : "nonStrict", OO => OO.program];
+
+    function HO(OO, DO) {
+      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const TO = {};
+      for (const SO in MO) TO[SO] = `\0${SO}\0`;
+      return OO(DO, TO).replace(/\0(\w+)\0/g, ((OO, DO) => MO[DO]))
+    }
+
+    function IO(OO) {
+      return null === OO.file ? null : OO.line > 0 ? `${OO.file}:${OO.line}` : OO.file
+    }
+
+    function uO(OO) {
+      const DO = new Map(OO.map((OO => [kO(OO).join("."), OO])));
+      if (0 === DO.size) return [];
+      const MO = QO([...DO.values()]);
+      return 0 === MO[0].length ? [] : MO
+    }
+
+    function kO(OO) {
+      return SO.map((DO => DO(OO)))
+    }
+    const aO = SO.map((OO => new Set(TO.g.map(OO)).size));
+
+    function QO(OO) {
+      const DO = SO.map((DO => new Set(OO.map(DO)))),
+        MO = DO.reduce(((OO, DO) => OO * DO.size), 1),
+        TO = DO.every(((OO, DO) => 1 === OO.size || OO.size === aO[DO]));
+      if (MO === OO.length && TO) return [SO.filter(((OO, MO) => 1 === DO[MO].size)).map((DO => DO(OO[0])))];
+      let HO = null;
+      for (let IO = 0; IO < SO.length; IO++) {
+        if (1 === DO[IO].size) continue;
+        const MO = LO(OO, SO[IO]).flatMap(QO);
+        (null === HO || MO.length < HO.length) && (HO = MO)
+      }
+      return HO
+    }
+
+    function LO(OO, DO) {
+      const MO = new Map;
+      for (const SO of OO) {
+        var TO;
+        const OO = DO(SO);
+        MO.set(OO, [...null !== (TO = MO.get(OO)) && void 0 !== TO ? TO : [], SO])
+      }
+      return [...MO.values()]
+    }
+  },
+  55878: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      runClientGameMessage: () => hO
+    });
+    var TO = MO(3374),
+      SO = MO(685),
+      HO = MO(3411),
+      IO = MO(1779),
+      uO = MO(38403),
+      kO = MO(7900),
+      aO = MO(1348),
+      QO = MO.n(aO),
+      LO = MO(63),
+      gO = MO(1804),
+      zO = MO(1940),
+      EO = MO(390),
+      PO = MO(1489),
+      xO = MO(1844),
+      XO = MO(1564),
+      pO = MO(1602),
+      wO = MO(1386);
+
+    function CO(OO) {
+      let {
+        onFilePicked: DO
+      } = OO;
+      const {
+        t: MO
+      } = (0, PO.E)(), [TO, SO] = (0, LO.useState)(null), {
+        getRootProps: HO,
+        getInputProps: IO,
+        isDragActive: uO
+      } = (0, kO.c)({
+        onDrop: OO => {
+          OO.length > 0 && SO(OO[0])
+        },
+        useFsAccessApi: !1
+      }), aO = TO && TO.size > 1024 * EO.bd;
+      return (0, wO.jsxs)("div", {
+        className: "SchematicUploadContainer",
+        children: [(0, wO.jsxs)("div", {
+          ...HO({
+            className: QO()("SchematicUpload", {
+              ActiveDrag: uO
+            })
           }),
-          children: [(0, Cw.jsxs)("div", {
-            className: "MapVoteHeader",
-            children: [(0, Cw.jsx)("span", {
-              className: "MapVoteTitle",
-              children: iw("clientGameLobby:voteTitle")
-            }), (0, Cw.jsx)("span", {
-              className: "MapVoteHint",
-              children: iw("clientGameLobby:voteHint")
-            }), vw && (0, Cw.jsx)(Lw.d, {
-              title: iw("hyperMapVote:popupTitle"),
-              compact: !0,
-              analyticsClick: {
-                id: "map_vote.get_hyper",
-                value: "strip"
+          children: [(0, wO.jsx)("input", {
+            ...IO({
+              accept: ".bloxdschem"
+            })
+          }), !uO && TO ? (0, wO.jsxs)(wO.Fragment, {
+            children: [(0, wO.jsx)("div", {
+              className: QO()("SchematicUploadIcon", "Active", {
+                TooBig: aO
+              }),
+              children: (0, wO.jsx)(xO.b, {
+                name: "file-lines"
+              })
+            }), (0, wO.jsx)("div", {
+              className: "SchematicUploadInstructions Active",
+              children: TO.name
+            })]
+          }) : (0, wO.jsxs)(wO.Fragment, {
+            children: [(0, wO.jsx)("div", {
+              className: "SchematicUploadIcon",
+              children: (0, wO.jsx)(xO.b, {
+                name: "up-from-bracket"
+              })
+            }), (0, wO.jsx)("div", {
+              className: "SchematicUploadInstructions",
+              children: MO("worldBuilder:dragAFileHere")
+            })]
+          })]
+        }), (0, wO.jsx)(zO.m, {
+          disabled: aO || !TO,
+          className: "SchematicUploadButton",
+          onClick: () => {
+            !aO && TO && DO(TO)
+          },
+          children: aO ? MO("worldBuilder:fileTooBig", {
+            maxSizeKb: EO.bd
+          }) : MO("worldBuilder:upload")
+        })]
+      })
+    }
+
+    function ZO(OO) {
+      let {
+        ownedSchematics: DO,
+        onClose: MO,
+        onChosenPreset: TO,
+        onChosenFile: SO
+      } = OO;
+      const {
+        t: HO
+      } = (0, PO.E)();
+      return (0, wO.jsxs)(wO.Fragment, {
+        children: [(0, wO.jsx)(pO.b, {
+          role: "heading",
+          "aria-level": 1,
+          children: HO("worldBuilder:loadSchematic")
+        }), (0, wO.jsxs)("div", {
+          className: "SchematicPopupBody",
+          children: [(0, wO.jsx)("h2", {
+            className: "SchematicPopupSubtitle",
+            children: HO("worldBuilder:chooseOneOfYourSchematics")
+          }), (0, wO.jsx)(XO.b, {
+            level: 2,
+            className: "SchematicPopupSchematicListContainer",
+            children: (0, wO.jsx)(uO.c, {
+              schematics: DO,
+              onSchematicPicked: OO => {
+                TO(OO.schematicId), MO()
               },
-              touchPressOn: "pointerup",
-              onClick: () => {
-                (0, tw.b)("voteStrip")
+              loading: !1,
+              disableAutoExport: !0
+            })
+          }), (0, wO.jsx)("h2", {
+            className: "SchematicPopupSubtitle",
+            children: HO("worldBuilder:uploadNewSchematic")
+          }), (0, wO.jsx)(CO, {
+            onFilePicked: async OO => {
+              try {
+                await SO(OO)
+              } catch (DO) {
+                console.warn("Schematic upload failed", DO)
+              } finally {
+                MO()
               }
-            }), sP && (0, Cw.jsx)(Iw, {
-              adding: WP.adding,
-              price: nP,
-              onOpen: () => {
-                WP.adding || WP.pressAdd()
-              }
-            }), (0, Cw.jsxs)("button", {
-              type: "button",
-              className: "MapVoteHide",
-              ...(0, Hw.f)((() => {
-                mw.setHidden(!0)
-              }), "pointerup"),
-              children: [iw("clientGameLobby:hide"), (0, Cw.jsx)(ow.b, {
-                name: "angle-down"
+            }
+          })]
+        })]
+      })
+    }
+    var KO = MO(7858),
+      UO = MO(2236),
+      sO = MO(6797),
+      AO = MO(372);
+
+    function RO(OO) {
+      var DO;
+      let {
+        ownedSchematics: MO,
+        onClose: TO,
+        onChosenEdit: SO,
+        onChosenNew: HO,
+        onChosenDownload: IO
+      } = OO;
+      const {
+        t: kO
+      } = (0, PO.E)(), [aO, QO] = (0, LO.useState)("choose"), [gO, EO] = (0, LO.useState)(null), [xO, CO] = (0, LO.useState)(null);
+      return (0, wO.jsxs)(wO.Fragment, {
+        children: [(0, wO.jsx)(pO.b, {
+          role: "heading",
+          "aria-level": 1,
+          children: kO("worldBuilder:saveSchematic")
+        }), (0, wO.jsxs)("div", {
+          className: "SchematicPopupBody",
+          children: ["choose" === aO && (0, wO.jsxs)(wO.Fragment, {
+            children: [(0, wO.jsx)("h2", {
+              className: "SchematicPopupSubtitle",
+              children: kO("worldBuilder:overwriteOneOfYourSchematics")
+            }), (0, wO.jsx)(XO.b, {
+              level: 2,
+              className: "SchematicPopupSchematicListContainer",
+              children: (0, wO.jsx)(uO.c, {
+                schematics: MO,
+                onSchematicPicked: OO => {
+                  EO(OO.schematicId), CO("existing"), QO("save")
+                },
+                loading: !1,
+                disableAutoExport: !1
+              })
+            }), (0, wO.jsx)("h2", {
+              className: "SchematicPopupSubtitle",
+              children: kO("general:otherOptions")
+            }), (0, wO.jsxs)("div", {
+              className: "OtherOptions",
+              children: [(0, wO.jsx)(zO.m, {
+                className: "ChooseUploadSchematicButton",
+                onClick: () => {
+                  CO("new"), QO("save")
+                },
+                children: kO("worldBuilder:saveAsNewSchematic")
+              }), (0, wO.jsx)(zO.f, {
+                className: "ChooseUploadSchematicButton",
+                onClick: () => {
+                  CO("file"), QO("save")
+                },
+                children: kO("worldBuilder:downloadSchematic")
               })]
             })]
-          }), kw && (0, Cw.jsx)("div", {
-            className: "MapVoteHyperLine",
-            children: iw("hyperMapVote:yourVoteCounts")
-          }), WP.pickerOpen && null !== WP.maps && (0, Cw.jsx)(Xw, {
-            maps: WP.maps,
-            imageDir: fw,
-            onPick: WP.buy,
-            onBack: WP.pressBack
-          }), (0, Cw.jsx)("div", {
-            className: "MapVoteCards",
-            hidden: WP.pickerOpen,
-            style: {
-              "--map-cards": nw.length
+          }), "choose" !== aO && (0, wO.jsx)(jO, {
+            type: xO,
+            ownedSchematics: MO,
+            onSubmit: (OO, DO, MO) => {
+              "file" === xO ? IO(DO, OO) : "new" === xO ? HO(DO, MO, OO) : SO(gO, DO, MO, OO), TO()
             },
-            children: nw.map(((ww, Pw) => (0, Cw.jsx)(ZP, {
-              map: ww,
-              chance: (0, jw.l)(nw, Pw),
-              mine: HP === ww[0],
-              onVote: ww => {
-                mw.vote(ww), hP()
-              },
-              showHeads: !Nw,
-              imageDir: fw,
-              mutationLabel: Bw(ww[3]),
-              addShown: gP
-            }, ww[0])))
+            onBack: () => {
+              QO("choose")
+            },
+            prepopName: "existing" === xO ? null === (DO = MO.find((OO => OO.schematicId === gO))) || void 0 === DO ? void 0 : DO.name : null
           })]
-        })
+        })]
       })
     }
 
-    function ZP(ww) {
+    function jO(OO) {
       let {
-        map: Pw,
-        chance: Uw,
-        mine: Dw,
-        onVote: jw,
-        showHeads: pw,
-        imageDir: Lw,
-        mutationLabel: Kw,
-        addShown: tw
-      } = ww;
+        type: DO,
+        prepopName: MO,
+        ownedSchematics: TO,
+        onSubmit: SO,
+        onBack: HO
+      } = OO;
       const {
-        t: hw
-      } = (0, dw.F)(), [Ew, Zw, gw, , Ww, , , nw, sw, aw] = Pw, [Aw, lw] = (0, Fw.useState)(!1);
-      return (0, Cw.jsxs)(Qw.d, {
-        as: "button",
-        level: 2,
-        surface: "tint",
-        type: "button",
-        className: uw()("MapVoteCard", {
-          Mine: Dw
-        }),
-        "aria-pressed": Dw,
-        ...(0, Hw.f)((() => {
-          Dw || jw(Ew)
-        }), "pointerup"),
-        children: [(0, Cw.jsxs)("div", {
-          className: "MapVoteCardImage",
-          children: [null !== sw && (0, Cw.jsx)(ew.e, {
-            game: {
-              schematicId: sw
-            }
-          }), null === sw && !Aw && (0, Cw.jsx)("img", {
-            alt: "",
-            src: `/textures/games/${Lw}/${gw}`,
-            onError: () => {
-              lw(!0)
-            }
-          }), Ww && (0, Cw.jsx)("span", {
-            className: "MapVoteCardNew",
-            children: hw("clientGameLobby:new")
-          }), aw && tw && (0, Cw.jsx)(bw, {
-            addedBy: aw
-          }), null !== Kw && (0, Cw.jsx)("span", {
-            className: "MapVoteCardMutation",
-            children: Kw
-          }), !Dw && (0, Cw.jsx)("span", {
-            className: "MapVoteCardVoteLabel",
-            children: hw("clientGameLobby:vote")
-          }), Dw && (0, Cw.jsx)("span", {
-            className: "MapVoteCardCheck",
-            children: (0, Cw.jsx)(ow.b, {
-              name: "check"
-            })
+        t: IO
+      } = (0, PO.E)(), [uO, kO] = (0, LO.useState)(""), [aO, gO] = (0, LO.useState)(""), [EO, xO] = (0, LO.useState)(null), [XO, pO] = (0, LO.useState)(!0), CO = OO => {
+        var SO;
+        OO = null !== (SO = OO) && void 0 !== SO ? SO : uO;
+        const HO = (0, AO.ub)(OO, "new" === DO || "existing" === DO && OO !== MO);
+        return HO ? (xO(IO(HO.translationKey, HO.params)), !1) : "new" === DO && TO.find((DO => DO.name === OO)) ? (xO(IO("worldBuilder:schematicAlreadyExists")), !1) : (xO(null), !0)
+      };
+      return (0, wO.jsxs)("div", {
+        className: "SaveSchematicWindow",
+        children: [(0, wO.jsx)("h2", {
+          className: "SchematicPopupSubtitle",
+          children: IO("general:name")
+        }), (0, wO.jsx)(UO.b, {
+          className: QO()("SaveSchematicName", {
+            Error: EO
+          }),
+          forcedText: MO,
+          onValueChange: OO => {
+            kO(OO), CO(OO)
+          },
+          placeholderText: IO("worldBuilder:schematicNamePlaceholder"),
+          maxLength: AO.mb
+        }), (0, wO.jsx)("h2", {
+          className: QO()("SaveSchematicError", {
+            Hidden: !EO
+          }),
+          children: EO
+        }), (0, wO.jsx)("h2", {
+          className: QO()("SchematicPopupSubtitle", {
+            Hidden: "file" === DO
+          }),
+          children: IO("general:description")
+        }), (0, wO.jsx)(UO.b, {
+          className: QO()("SaveSchematicDescription", {
+            Hidden: "file" === DO
+          }),
+          onValueChange: gO,
+          placeholderText: IO("worldBuilder:schematicDescriptionPlaceholder"),
+          maxLength: AO.lb,
+          useTextarea: !0
+        }), (0, wO.jsxs)("div", {
+          className: QO()("SaveSchematicCheckboxContainer", {
+            WarningBorder: "existing" === DO
+          }),
+          children: [(0, wO.jsx)(sO.c, {
+            checked: XO,
+            onChange: OO => {
+              pO(OO.target.checked)
+            },
+            disabled: !1,
+            className: "SaveSchematicCheckbox"
+          }), (0, wO.jsx)("h1", {
+            className: "SchematicPopupSubtitle",
+            children: IO("existing" === DO ? "worldBuilder:overwriteLobbyCode" : "worldBuilder:includeLobbyCode")
           })]
-        }), (0, Cw.jsxs)("div", {
-          className: "MapVoteCardInfo",
-          children: [(0, Cw.jsx)("span", {
-            className: "MapVoteCardName",
-            children: Zw
-          }), (0, Cw.jsxs)("span", {
-            className: "MapVoteCardVotes",
-            children: [nw.length, (0, Cw.jsx)(ow.b, {
-              name: "user"
-            })]
-          })]
-        }), (0, Cw.jsx)("div", {
-          className: "MapVoteCardBar",
-          children: (0, Cw.jsx)("i", {
-            style: {
-              width: `${Uw}%`
-            }
-          })
-        }), (0, Cw.jsxs)("div", {
-          className: "MapVoteCardFooter",
-          children: [pw && (0, Cw.jsx)(gP, {
-            voters: nw
-          }), (0, Cw.jsx)("span", {
-            className: "MapVoteCardChance",
-            children: hw("clientGameLobby:chance", {
-              percent: Uw
-            })
+        }), "existing" === DO && (0, wO.jsx)("div", {
+          className: "SaveSchematicLobbyCodeWarning",
+          children: IO("worldBuilder:lobbyCodeWarning")
+        }), (0, wO.jsxs)("div", {
+          className: "SaveSchematicButtons",
+          children: [(0, wO.jsx)(zO.m, {
+            className: "SaveSchematicButton",
+            onClick: () => {
+              CO() && SO(XO, uO, aO)
+            },
+            children: IO("file" === DO ? "general:download" : "general:save")
+          }), (0, wO.jsx)(zO.R, {
+            className: "SaveSchematicButton",
+            onClick: HO,
+            children: IO("general:cancel")
           })]
         })]
       })
     }
-
-    function gP(ww) {
-      let {
-        voters: Pw
-      } = ww;
-      const Uw = (0, lw.i)("players");
-      return (0, Cw.jsx)("span", {
-        className: "MapVoteCardHeads",
-        children: Pw.slice(0, QP).map((ww => {
-          var Pw;
-          const Fw = null === (Pw = Uw.byId[ww]) || void 0 === Pw ? void 0 : Pw.cosmetics;
-          return Fw && (0, Cw.jsx)(hw.d, {
-            cosmetics: Fw
-          }, ww)
-        }))
-      })
-    }
-  },
-  66303: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      l: () => Qw,
-      e: () => Ew,
-      i: () => hw
-    });
-    var Fw = Uw(1390),
-      Dw = Uw.n(Fw),
-      uw = Uw(1853),
-      jw = Uw(1597),
-      pw = Uw(1943),
-      ow = Uw(6985),
-      Lw = Uw(7910),
-      Kw = Uw(4349),
-      tw = Uw(66309),
-      ew = Uw(1428);
-
-    function Qw(ww) {
-      let {
-        titleId: Pw,
-        title: Uw,
-        meta: Fw,
-        leading: Lw,
-        className: tw,
-        children: Qw,
-        footer: hw
-      } = ww;
-      return (0, ew.jsx)(ow.e, {
-        close: Kw.s,
-        togglePointerLock: !1,
-        className: "MatchBoardOverlay",
-        children: (0, ew.jsxs)(jw.d, {
-          as: "section",
-          level: 3,
-          surface: "page",
-          className: Dw()("MatchBoard", tw),
-          role: "dialog",
-          "aria-modal": "true",
-          "aria-labelledby": Pw,
-          children: [(0, ew.jsxs)("header", {
-            className: "MatchBoardHeader",
-            children: [Lw, (0, ew.jsxs)("h2", {
-              id: Pw,
-              className: "SmallTextBold",
-              children: [(0, ew.jsx)(uw.b, {
-                name: "list"
-              }), Uw]
-            }), (0, ew.jsx)("div", {
-              className: "MatchBoardMeta SmallTextBold",
-              children: Fw
-            }), (0, ew.jsx)(pw.l, {
-              className: "MatchBoardClose",
-              onClick: Kw.s
-            })]
-          }), (0, ew.jsx)("div", {
-            className: "MatchBoardColumns",
-            children: Qw
-          }), hw && (0, ew.jsx)("footer", {
-            className: "MatchBoardFooter SmallTextBold",
-            children: hw
-          })]
+    var eO = MO(1989),
+      yO = MO(1540),
+      iO = MO(1415);
+    async function YO(OO) {
+      var DO;
+      let MO;
+      try {
+        const DO = await iO.userContextManager.getCurrentUserContext();
+        MO = await eO.d.makeSocialApiRequest("/social/get-custom-game-live-counts", DO, {
+          schematicId: OO
         })
+      } catch (HO) {
+        return console.warn("Couldn't count a custom game's players before saving over it", HO), !0
+      }
+      if (!((null === (DO = MO) || void 0 === DO ? void 0 : DO.players) >= 1)) return !0;
+      const TO = function(OO) {
+          let {
+            lobbies: DO,
+            players: MO
+          } = OO;
+          return DO > 1 ? "worldBuilder:gameUpdateRestartsLobbies" : MO > 1 ? "worldBuilder:gameUpdateRestartsOneLobby" : "worldBuilder:gameUpdateRestartsOneLobbyOnePlayer"
+        }(MO),
+        SO = (0, PO.q)(yO.d.get().getCurrentLanguageCode(), TO);
+      return !0 === await gO.NotificationProvider.showPromptPopup({
+        icon: "rocket-launch",
+        title: TO,
+        textOpts: {
+          title: {
+            lobbies: MO.lobbies.toLocaleString(SO),
+            players: MO.players.toLocaleString(SO)
+          }
+        },
+        confirmText: "general:save",
+        cancelText: "general:cancel",
+        tone: "destructive",
+        unlockPointerKey: "gameUpdatePrompt",
+        middleScreenPopupContainerClassName: "GameUpdatePrompt"
+      }).getResult()
+    }
+    var WO = MO(2601),
+      fO = MO(1501),
+      NO = MO(2341),
+      lO = MO(42227);
+    let dO = null;
+
+    function qO(OO) {
+      WO.gameBridge.send("sendChatMessage", {
+        xu: `//export ${OO}`,
+        channelName: null
       })
     }
 
-    function hw(ww) {
-      let {
-        columns: Pw,
-        teamStyle: Uw,
-        rows: Fw,
-        getRowKey: uw,
-        renderRow: pw,
-        className: ow,
-        card: Kw = !1
-      } = ww;
-      const tw = (0, ew.jsx)(Lw.e, {
-        className: Dw()("MatchBoardTable", {
-          Team: void 0 !== Uw
-        }),
-        columns: Pw,
-        rows: Fw,
-        getRowKey: uw,
-        renderRow: pw
-      });
-      return Kw ? (0, ew.jsx)(jw.d, {
-        level: 2,
-        surface: "content",
-        className: Dw()("MatchBoardColumn", ow),
-        style: Uw,
-        children: tw
-      }) : (0, ew.jsx)("div", {
-        className: Dw()("MatchBoardColumn", ow),
-        style: Uw,
-        children: tw
-      })
-    }
-
-    function Ew(ww) {
-      let {
-        playerId: Pw,
-        name: Uw,
-        mine: Fw,
-        dead: uw,
-        values: jw,
-        lead: pw,
-        note: ow,
-        style: Lw
-      } = ww;
-      return (0, ew.jsxs)("tr", {
-        className: Dw()({
-          Mine: Fw,
-          Dead: uw
-        }),
-        style: Lw,
-        children: [(0, ew.jsx)("td", {
-          children: (0, ew.jsxs)("span", {
-            className: "MatchBoardName",
-            children: [pw, (0, ew.jsx)(tw.c, {
-              playerId: Pw
-            }), (0, ew.jsx)("span", {
-              className: "MatchBoardNameText",
-              children: Uw
-            }), ow && (0, ew.jsx)("small", {
-              className: "MatchBoardNote",
-              children: ow
-            })]
+    function hO(OO, DO) {
+      if ("devDownloadJson" !== OO) ! function(OO, DO) {
+        const MO = fO.clientSideServerUrls.getHttpUrlFromWebSocketUrl((0, IO.b)().websocketUrl);
+        let kO = !1;
+        const aO = async (OO, DO) => {
+          if (kO) return;
+          kO = !0;
+          const {
+            gameNameWithVariation: TO,
+            lobbyName: SO
+          } = (0, IO.b)(), uO = {
+            gameNameWithVariation: TO,
+            lobbyName: SO
+          };
+          return await (0, iO.postJsonWithMetricsCookiesAndJsonResponse)(`${MO}/schematic/${OO}`, HO.o[OO].toBuffer({
+            ...uO,
+            ...DO
+          }), {
+            retries: 1
           })
-        }), jw.map(((ww, Pw) => (0, ew.jsx)("td", {
-          children: ww
-        }, Pw)))]
-      })
-    }
-  },
-  66378: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => Lw
-    });
-    var Fw = Uw(1390),
-      Dw = Uw.n(Fw),
-      uw = Uw(1853),
-      jw = Uw(1428);
-    const pw = 19,
-      ow = 2 * Math.PI * pw;
-
-    function Lw(ww) {
-      let {
-        secondsLeft: Pw,
-        totalSeconds: Uw,
-        done: Fw,
-        className: Lw
-      } = ww;
-      const Kw = Uw > 0 ? Math.min(1, Pw / Uw) : 0;
-      return (0, jw.jsxs)("div", {
-        className: Dw()("MatchCountdownRing", Lw),
-        children: [(0, jw.jsxs)("svg", {
-          viewBox: "0 0 44 44",
-          children: [(0, jw.jsx)("circle", {
-            className: "MatchCountdownRingTrack",
-            cx: "22",
-            cy: "22",
-            r: pw
-          }), (0, jw.jsx)("circle", {
-            className: "MatchCountdownRingFill",
-            cx: "22",
-            cy: "22",
-            r: pw,
-            strokeDasharray: ow,
-            strokeDashoffset: ow * (1 - (Fw ? 0 : Kw))
-          })]
-        }), (0, jw.jsxs)("b", {
-          className: "FullyFancyText",
-          children: [Fw && (0, jw.jsx)(uw.b, {
-            name: "check"
-          }), !Fw && Pw]
-        })]
-      })
-    }
-  },
-  66376: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      b: () => ow
-    });
-    var Fw = Uw(1853),
-      Dw = Uw(1597),
-      uw = Uw(66378),
-      jw = Uw(66309),
-      pw = Uw(1428);
-
-    function ow(ww) {
-      let {
-        killerId: Pw,
-        eyebrow: Uw,
-        title: ow,
-        detail: Lw,
-        state: Kw
-      } = ww;
-      return (0, pw.jsxs)(Dw.d, {
-        level: 3,
-        surface: "panel",
-        className: "MatchDeathKiller",
-        children: [null !== Pw && (0, pw.jsx)("div", {
-          className: "MatchDeathHead",
-          children: (0, pw.jsx)(jw.c, {
-            playerId: Pw
+        };
+        if ("Plugin|WorldBuilder|SaveSchematic" === OO) {
+          let OO = !1;
+          ! function(OO) {
+            let {
+              ownedSchematics: DO,
+              onChosenDownload: MO,
+              onChosenEdit: TO,
+              onChosenNew: SO,
+              onClose: HO
+            } = OO;
+            gO.NotificationProvider.showCustomPopup({
+              body: OO => (0, wO.jsx)(RO, {
+                ownedSchematics: DO,
+                onChosenDownload: MO,
+                onChosenEdit: TO,
+                onChosenNew: SO,
+                onClose: OO
+              }),
+              middleScreenPopupClassName: "SchematicPopup",
+              onClose: HO,
+              unlockPointerKey: "schematicSaverPopup"
+            })
+          }({
+            ownedSchematics: DO,
+            onChosenDownload: (OO, DO) => {
+              aO("download-schematic", {
+                name: OO,
+                includeLobbyCode: DO
+              }).then((DO => {
+                let {
+                  buffer: {
+                    data: MO
+                  }
+                } = DO;
+                const SO = TO.aL.from(MO);
+                (0, NO.downloadBlob)(new Blob([SO], {
+                  type: "application/octet-stream"
+                }), `${OO}.bloxdschem`)
+              }))
+            },
+            onClose: () => {
+              if (OO) return;
+              aO("cancel", {})
+            },
+            onChosenEdit: (DO, MO, TO, SO) => {
+              const HO = {
+                schematicId: DO,
+                name: MO,
+                description: TO,
+                includeLobbyCode: SO
+              };
+              OO = !0, YO(DO).then((OO => {
+                if (OO) aO("save-to-profile", HO);
+                else {
+                  aO("cancel", {})
+                }
+              }))
+            },
+            onChosenNew: (OO, DO, MO) => {
+              aO("save-to-profile", {
+                schematicId: null,
+                name: OO,
+                description: DO,
+                includeLobbyCode: MO
+              })
+            }
           })
-        }), null === Pw && (0, pw.jsx)("div", {
-          className: "MatchDeathHead MatchDeathSkull",
-          children: (0, pw.jsx)(Fw.b, {
-            name: "skull"
+        } else if ("Plugin|WorldBuilder|LoadSchematic" === OO) ! function(OO) {
+          let {
+            ownedSchematics: DO,
+            onChosenFile: MO,
+            onChosenPreset: TO,
+            onClose: SO
+          } = OO;
+          gO.NotificationProvider.showCustomPopup({
+            body: OO => (0, wO.jsx)(ZO, {
+              ownedSchematics: DO,
+              onChosenFile: MO,
+              onChosenPreset: TO,
+              onClose: OO
+            }),
+            middleScreenPopupClassName: "SchematicPopup",
+            onClose: SO,
+            unlockPointerKey: "schematicLoaderPopup"
           })
-        }), (0, pw.jsxs)("div", {
-          className: "MatchDeathWho",
-          children: [Uw && (0, pw.jsx)("div", {
-            className: "MatchDeathEyebrow SmallTextBold",
-            children: Uw
-          }), (0, pw.jsx)("div", {
-            className: "MatchDeathName FullyFancyText",
-            children: ow
-          }), Lw && (0, pw.jsx)("div", {
-            className: "MatchDeathDetail SmallTextBold",
-            children: Lw
-          })]
-        }), (0, pw.jsx)(uw.c, {
-          secondsLeft: Kw.secondsLeft,
-          totalSeconds: Kw.totalSeconds,
-          done: Kw.alive || Kw.secondsLeft <= 0
-        })]
-      })
+        }({
+          ownedSchematics: DO,
+          onChosenFile: async OO => {
+            const DO = TO.aL.from(await OO.arrayBuffer()),
+              {
+                gameNameWithVariation: SO,
+                lobbyName: uO
+              } = (0, IO.b)();
+            await (0, iO.postBinaryWithMetricsCookiesAndCustomResponse)(`${MO}/schematic/upload-schematic`, HO.o["upload-schematic"].toBuffer({
+              gameNameWithVariation: SO,
+              lobbyName: uO,
+              schematic: DO
+            }), {
+              retries: 1
+            }, iO.HttpPayloadType.json)
+          },
+          onChosenPreset: OO => {
+            aO("load-from-profile", {
+              schematicId: OO
+            })
+          },
+          onClose: () => {
+            aO("cancel", {})
+          }
+        });
+        else if ("Plugin|WorldBuilder|ListSchematics" === OO)(0, uO.e)({
+          ownedSchematics: Array.isArray(DO) ? DO : DO.schematics,
+          currentWorldSchematicId: Array.isArray(DO) ? null : DO.currentWorldSchematicId,
+          onClose: () => {
+            aO("cancel", {})
+          }
+        });
+        else if ("Plugin|WorldBuilder|ExportWorld" === OO) {
+          var QO;
+          const OO = null !== (QO = DO.schematic) && void 0 !== QO ? QO : DO;
+          (0, KO.f)({
+            schematic: OO,
+            inSourceWorld: OO.schematicId === DO.currentWorldSchematicId,
+            presetGameCategory: (0, lO.m)(),
+            onClose: () => {
+              aO("cancel", {})
+            }
+          })
+        } else if ("Plugin|WorldBuilder|ConfirmGameUpdate" === OO) {
+          var LO;
+          if (!Array.isArray(DO) || "string" !== typeof DO[0] || "string" !== typeof DO[1]) return;
+          const [OO, MO] = DO;
+          if ((null === (LO = dO) || void 0 === LO ? void 0 : LO.token) === MO) return void(null !== dO.answer && qO(dO.answer));
+          const TO = {
+            token: MO,
+            answer: null
+          };
+          dO = TO, YO(OO).then((OO => {
+            TO.answer = `${OO?SO.r:SO.n}${MO}`, qO(TO.answer)
+          }))
+        } else console.error(`Unknown plugin message type ${OO}`)
+      }(OO, DO);
+      else {
+        const OO = JSON.stringify(DO.data, null, 2);
+        (0, NO.downloadBlob)(new Blob([OO], {
+          type: "application/json"
+        }), DO.filename)
+      }
     }
   },
-  66369: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => uw
-    });
-    var Fw = Uw(76),
-      Dw = Uw(4349);
-
-    function uw(ww) {
-      (0, Fw.useEffect)((() => {
-        if (!ww) return;
-        const Pw = (0, Dw.P)(Dw.K);
-        return () => {
-          Pw(), (0, Dw.o)()
-        }
-      }), [ww])
+  7954: (OO, DO, MO) => {
+    function TO(OO, DO) {
+      return IO(OO, DO)
     }
+
+    function SO(OO, DO) {
+      return IO(HO(OO), HO(DO))
+    }
+
+    function HO(OO) {
+      var DO, MO, TO, SO, HO;
+      return {
+        textureOverrides: null !== (DO = OO.textureOverrides) && void 0 !== DO ? DO : {},
+        modelOverrides: null !== (MO = OO.modelOverrides) && void 0 !== MO ? MO : {},
+        skyBoxes: null !== (TO = OO.skyBoxes) && void 0 !== TO ? TO : {},
+        customCss: null !== (SO = OO.customCss) && void 0 !== SO ? SO : {
+          fontFaces: [],
+          classStyles: {}
+        },
+        animations: null !== (HO = OO.animations) && void 0 !== HO ? HO : {}
+      }
+    }
+
+    function IO(OO, DO) {
+      if (OO === DO) return !0;
+      if ("object" !== typeof OO || "object" !== typeof DO || null === OO || null === DO || Array.isArray(OO) !== Array.isArray(DO)) return !1;
+      const MO = OO,
+        TO = DO,
+        SO = Object.keys(MO);
+      return SO.length === Object.keys(TO).length && SO.every((OO => Object.prototype.hasOwnProperty.call(TO, OO) && IO(MO[OO], TO[OO])))
+    }
+    MO.d(DO, {
+      e: () => SO,
+      h: () => TO
+    })
   },
-  66364: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => uw,
-      f: () => jw
+  7950: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => IO,
+      f: () => uO
     });
-    var Fw = Uw(76);
-    const Dw = 3e3;
+    var TO = MO(2988),
+      SO = MO(7954);
+    let HO = null;
 
-    function uw(ww, Pw) {
-      return ww >= Pw - Dw
+    function IO(OO) {
+      HO = {
+        pack: OO.metaData.id === TO.d ? null : OO
+      }
     }
 
-    function jw(ww, Pw) {
-      var Uw;
-      const Dw = (0, Fw.useRef)(performance.now()),
-        jw = (0, Fw.useRef)(Pw);
-      !Pw && jw.current && (Dw.current = performance.now()), jw.current = Pw;
-      const pw = (0, Fw.useRef)(null);
-      return ww && uw(ww.at, Dw.current) && (pw.current = {
-        diedAt: Dw.current,
-        wire: ww.wire
-      }), (null === (Uw = pw.current) || void 0 === Uw ? void 0 : Uw.diedAt) === Dw.current ? pw.current.wire : null
+    function uO(OO) {
+      return !(null === HO || !(0, SO.h)(HO.pack, OO)) && (HO = null, !0)
     }
-  },
-  66345: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => uw
-    });
-    var Fw = Uw(66341);
-    const Dw = {
-      offsetVar: "--clientGameKillfeedOffset",
-      gapRem: .3,
-      find: () => document.querySelector(".InGameUi .Killfeed")
-    };
-
-    function uw(ww, Pw) {
-      (0, Fw.e)(null === Pw ? null : ww, Pw, Dw)
-    }
-  },
-  66357: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => Dw
-    });
-    var Fw = Uw(76);
-
-    function Dw(ww) {
-      const [Pw, Uw] = (0, Fw.useReducer)((ww => ww + 1), 0);
-      (0, Fw.useEffect)((() => {
-        const Pw = ww - performance.now();
-        if (0 === ww || Pw <= 0) return;
-        const Fw = window.setTimeout(Uw, Math.ceil(Pw));
-        return () => {
-          window.clearTimeout(Fw)
-        }
-      }), [ww, Pw])
-    }
-  },
-  66300: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => pw,
-      f: () => uw,
-      g: () => jw,
-      h: () => Fw,
-      l: () => Dw
-    });
-    const Fw = "lobbyMapVote";
-
-    function Dw(ww, Pw) {
-      const Uw = ww.reduce(((ww, Pw) => ww + Pw[5]), 0);
-      return 0 === Uw ? 0 === ww.length ? 0 : Math.round(100 / ww.length) : Math.round(ww[Pw][5] / Uw * 100)
-    }
-    const uw = "lobbyMapAdd",
-      jw = "lobbyMapAddShown",
-      pw = "addMapToVote"
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

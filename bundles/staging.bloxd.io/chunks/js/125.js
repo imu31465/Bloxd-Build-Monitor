@@ -1,62 +1,62 @@
 export const id = 125;
 export const ids = [125, 126];
 export const modules = {
-  7782: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      $b: () => fw,
-      A: () => dw,
-      B: () => jw,
-      Bb: () => kw,
-      Eb: () => rw,
-      F: () => pw,
-      G: () => Fw,
-      Gb: () => Jw,
-      Hb: () => Rw,
-      Ib: () => xw,
-      J: () => uw,
-      M: () => Aw,
-      Mb: () => Cw,
-      Ob: () => Gw,
-      P: () => PP,
-      Qb: () => gw,
-      S: () => ew,
-      T: () => Qw,
-      Tb: () => Ww,
-      X: () => tw,
-      Xb: () => Bw,
-      _: () => Kw,
-      bb: () => ow,
-      cc: () => vw,
-      d: () => sw,
-      eb: () => lw,
-      fc: () => Vw,
-      g: () => nw,
-      hb: () => Lw,
-      ic: () => yw,
-      j: () => bw,
-      kc: () => Ow,
-      lb: () => Zw,
-      n: () => aw,
-      nb: () => Ew,
-      nc: () => Tw,
-      o: () => Nw,
-      pb: () => zw,
-      pc: () => Mw,
-      qc: () => mw,
-      r: () => hw,
-      rc: () => Iw,
-      t: () => qw,
-      tb: () => Sw,
-      v: () => Xw,
-      vc: () => Dw,
-      w: () => Hw,
-      wb: () => iw,
-      xb: () => Yw,
-      xc: () => wP
+  7740: (OO, DO, MO) => {
+    MO.d(DO, {
+      $: () => xO,
+      $b: () => BO,
+      D: () => uO,
+      Db: () => dO,
+      Eb: () => rO,
+      G: () => TO,
+      Gb: () => qO,
+      K: () => HO,
+      Kb: () => XO,
+      L: () => KO,
+      M: () => OD,
+      Nb: () => pO,
+      O: () => gO,
+      Ob: () => iO,
+      Qb: () => yO,
+      S: () => zO,
+      U: () => LO,
+      Ub: () => hO,
+      W: () => QO,
+      Wb: () => tO,
+      X: () => kO,
+      Z: () => UO,
+      _: () => aO,
+      _b: () => cO,
+      ac: () => mO,
+      b: () => CO,
+      bb: () => PO,
+      bc: () => jO,
+      cc: () => eO,
+      dc: () => vO,
+      ec: () => SO,
+      f: () => wO,
+      fb: () => YO,
+      h: () => GO,
+      hb: () => fO,
+      i: () => ZO,
+      ic: () => nO,
+      j: () => bO,
+      kb: () => NO,
+      lb: () => WO,
+      m: () => EO,
+      n: () => RO,
+      pb: () => lO,
+      r: () => VO,
+      t: () => AO,
+      tb: () => oO,
+      w: () => sO,
+      xb: () => FO,
+      z: () => IO,
+      zb: () => JO
     });
-    const Fw = 32,
-      Dw = 33.333333333333336,
-      uw = {
+    const TO = 32,
+      SO = 33.333333333333336,
+      HO = {
         AbiVersion: 0,
         Status: 1,
         LastError: 2,
@@ -90,30 +90,30 @@ export const modules = {
         PacingLagUs: 30,
         LoadSteps: 31
       },
-      jw = {
+      IO = {
         NotYet: 0,
         Drawn: 1,
         Backstop: 2,
         HeldBackstop: 3
       },
-      pw = {
+      uO = {
         NotDrawn: 0,
         Drawn: 1,
         Paced: 2
       },
-      ow = {
+      kO = {
         Refused: 0,
         Drawn: 1,
         Paced: 2,
         NotDrawn: 3
       },
-      Lw = {
+      aO = {
         AheadMask: 15,
         Defaulted: 128,
         LagsShift: 8,
         CountMask: 4095
       },
-      Kw = {
+      QO = {
         TerrainDrawn: 1,
         ChunkRequested: 2,
         ChunkStored: 4,
@@ -122,12 +122,12 @@ export const modules = {
         WorldgenQueued: 128,
         WorldgenGenerated: 256
       },
-      tw = {
+      LO = {
         PlayerBound: 32,
         JoinPreload: 64
       },
-      ew = 14,
-      Qw = {
+      gO = 14,
+      zO = {
         ChunksReceived: 0,
         ChunksStored: 1,
         JobsSent: 2,
@@ -143,14 +143,14 @@ export const modules = {
         FirstViewGaps: 12,
         FirstViewGapMs: 13
       },
-      hw = {
+      EO = {
         Look: 0,
         Remesh: 1,
         CameraSet: 2
       },
-      Ew = 8,
-      Zw = 1,
-      gw = {
+      PO = 8,
+      xO = 1,
+      XO = {
         Edit: 0,
         Sent: 1,
         Done: 2,
@@ -161,22 +161,22 @@ export const modules = {
         Stale: 7,
         Audit: 8
       },
-      Ww = {
+      pO = {
         Empty: 1,
         OldGeneration: 2,
         Waiting: 4,
         KeptLast: 8
       },
-      nw = 6,
-      sw = 1,
-      aw = {
+      wO = 6,
+      CO = 1,
+      ZO = {
         SetCamDir: 0,
         Forced: 1,
         ScriptedTake: 2,
         ScriptedPose: 3,
         ScriptedRelease: 4
       },
-      Aw = {
+      KO = {
         KeyDown: 1,
         KeyUp: 2,
         MouseMove: 3,
@@ -204,12 +204,12 @@ export const modules = {
         PadLook: 25,
         EnvPrefs: 32
       },
-      lw = {
+      UO = {
         Frame: 1,
         Open: 2,
         Close: 3
       },
-      dw = {
+      sO = {
         RawMessage: 1,
         CoreErrors: 2,
         LocalHurt: 16,
@@ -263,7 +263,7 @@ export const modules = {
         RenderReload: 3,
         TerrainTexturesWanted: 4
       },
-      Hw = {
+      AO = {
         EntityInfo: 1,
         EntityTable: 2,
         CoreErrors: 4,
@@ -273,10 +273,10 @@ export const modules = {
         PlayerHud: 64,
         GameCalls: 128
       },
-      qw = 4,
-      Mw = 4,
-      mw = 65535,
-      fw = {
+      RO = 4,
+      jO = 4,
+      eO = 65535,
+      yO = {
         Open: 1,
         TooLarge: 2,
         NothingStaged: 3,
@@ -289,7 +289,7 @@ export const modules = {
         ModuleTrap: 10,
         Port: 11
       },
-      Bw = {
+      iO = {
         Busy: 0,
         Range: 1,
         OtherBody: 2,
@@ -297,12 +297,12 @@ export const modules = {
         Corrupt: 4,
         Ended: 5
       },
-      zw = 88,
-      Yw = 0,
-      Sw = 24,
-      iw = 48,
-      kw = 80,
-      xw = {
+      YO = 88,
+      WO = 0,
+      fO = 24,
+      NO = 48,
+      lO = 80,
+      dO = {
         FilePartDone: 526,
         FileDone: 527,
         Control: 528,
@@ -313,18 +313,18 @@ export const modules = {
         Killfeed: 533,
         Session: 534
       },
-      Gw = {
+      qO = {
         ToggleRecording: 0,
         SaveClip: 1,
         ViewerOpened: 2,
         ViewerClosed: 3
       },
-      vw = {
+      hO = {
         Clip: 0,
         Recording: 1,
         Edited: 2
       },
-      Cw = {
+      rO = {
         RecordingStarted: 0,
         RecordingStopped: 1,
         RecordingDiscarded: 2,
@@ -342,34 +342,34 @@ export const modules = {
         SaveFailed: 14,
         RecordingTurnedOff: 15
       },
-      yw = {
+      cO = {
         Cleared: 0,
         Text: 1,
         Int: 2,
         Double: 3
       },
-      Rw = 65535,
-      Ow = {
+      JO = 65535,
+      BO = {
         FlyingText: 1,
         PlayerKilled: 2,
         Killfeed: 3
       },
-      Tw = {
+      mO = {
         None: 0,
         Paused: 1,
         Playing: 2,
         Cropping: 3,
         Loading: 4
       },
-      Jw = 2,
-      Vw = {
+      FO = 2,
+      tO = {
         UiText: 0,
         Environment: 6,
         Hud: 12,
         Count: 19
       },
-      rw = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
-      Iw = {
+      oO = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
+      vO = {
         SkyTable: 600,
         SkyImagesReady: 601,
         SkyTableHeaderBytes: 8,
@@ -383,7 +383,7 @@ export const modules = {
         CubeFaces: 6,
         Failed: 0
       },
-      Xw = {
+      VO = {
         Bytes: 88,
         Inclination: 0,
         Turbidity: 1,
@@ -410,7 +410,7 @@ export const modules = {
         PresentAt: 80,
         FlagsAt: 84
       },
-      Nw = {
+      bO = {
         None: 0,
         InputOverCapacity: 1,
         InputTruncated: 2,
@@ -568,8 +568,8 @@ export const modules = {
         ReplayDrops: 87,
         ReplayRecorderDrops: 304
       },
-      bw = 8,
-      wP = {
+      GO = 8,
+      nO = {
         GameCodeMessage: 4,
         NewOtherEntitySettings: 23,
         NewClientOptions: 37,
@@ -595,131 +595,131 @@ export const modules = {
         WorldVariation: 5,
         EditItemCraftingRecipes: 78
       },
-      PP = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
+      OD = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
   },
-  7773: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      $b: () => Bw,
-      $c: () => Fw.ic,
-      $d: () => nP,
-      Ac: () => Fw.xb,
-      Bd: () => tP,
-      Be: () => hw,
-      C: () => gP,
-      Db: () => uP,
-      Dc: () => Fw.Bb,
-      E: () => bw,
-      Eb: () => Fw.T,
-      Ec: () => Fw.Hb,
-      Ed: () => Cw,
-      Gc: () => WP,
-      Gd: () => Rw,
-      H: () => Fw.o,
-      Hb: () => QP,
-      Hc: () => hP,
-      Id: () => vw,
-      J: () => Lw,
-      Kc: () => pP,
-      Lb: () => Fw.bb,
-      Ld: () => Jw,
-      N: () => Fw.r,
-      Nc: () => Fw.Ib,
-      Oc: () => Fw.Mb,
-      P: () => PP,
-      Pb: () => Dw.h,
-      Qc: () => Fw.Ob,
-      Qd: () => Ow,
-      R: () => Fw.t,
-      Sc: () => wP,
-      Sd: () => rw,
-      T: () => Xw,
-      Tb: () => Hw,
-      U: () => Fw.A,
-      W: () => Fw.B,
-      Wc: () => Fw.Xb,
-      Wd: () => Vw,
-      Xb: () => Gw,
-      Xc: () => Fw.$b,
-      Y: () => Fw.F,
-      Yc: () => Fw.cc,
-      _: () => tw,
-      _d: () => KP,
-      ad: () => Fw.kc,
-      bc: () => mw,
-      cb: () => nw,
-      cc: () => Fw.eb,
-      d: () => DP,
-      db: () => Fw.G,
-      dc: () => zw,
-      de: () => aw,
-      ec: () => Aw,
-      ed: () => Fw.nc,
-      f: () => Zw,
-      gc: () => LP,
-      ge: () => Iw,
-      hb: () => Fw.J,
-      ic: () => sw,
-      id: () => ew,
-      ie: () => kw,
-      j: () => Ew,
-      jb: () => yw,
-      k: () => eP,
-      kc: () => EP,
-      lc: () => Dw.m,
-      le: () => iw,
-      m: () => qw,
-      mb: () => oP,
-      md: () => Mw,
-      nc: () => Ww,
-      nd: () => Fw.pc,
-      oc: () => jP,
-      p: () => dw,
-      pb: () => Kw,
-      pe: () => Sw,
-      q: () => Fw.j,
-      qb: () => Fw.M,
-      qd: () => Fw.qc,
-      rd: () => Fw.vc,
-      sc: () => Fw.pb,
-      te: () => ow,
-      u: () => ZP,
-      ub: () => Tw,
-      v: () => fw,
-      vb: () => UP,
-      vc: () => Fw.tb,
-      vd: () => uw,
-      w: () => jw,
-      wb: () => Nw,
-      wc: () => Fw.wb,
-      we: () => xw,
-      xe: () => sP,
-      yb: () => Fw.S,
-      yd: () => gw,
-      z: () => Yw,
-      zb: () => FP
+  7734: (OO, DO, MO) => {
+    MO.d(DO, {
+      $: () => TO.D,
+      $b: () => TO.Z,
+      Ab: () => TO.O,
+      Ad: () => XO,
+      D: () => xD,
+      Dc: () => TO.zb,
+      E: () => GO,
+      Eb: () => MD,
+      Ed: () => QD,
+      Fd: () => rO,
+      Gb: () => SD,
+      Hc: () => XD,
+      I: () => TO.j,
+      Ib: () => TO.S,
+      Jd: () => JO,
+      K: () => aO,
+      Kb: () => gD,
+      Lc: () => zD,
+      Mc: () => ID,
+      Md: () => hO,
+      N: () => TO.m,
+      Nb: () => TO.X,
+      Ob: () => SO.f,
+      Pc: () => TO.Db,
+      Qd: () => FO,
+      R: () => OD,
+      S: () => TO.n,
+      Sb: () => AO,
+      Tc: () => TO.Eb,
+      Vc: () => TO.Gb,
+      Vd: () => BO,
+      W: () => VO,
+      Wb: () => qO,
+      Wc: () => nO,
+      Wd: () => oO,
+      Xb: () => iO,
+      Y: () => TO.w,
+      Z: () => TO.z,
+      Zb: () => eO,
+      Zc: () => TO.Ob,
+      Zd: () => tO,
+      _c: () => TO.Qb,
+      ab: () => LO,
+      ad: () => TO.Ub,
+      ae: () => aD,
+      bc: () => YO,
+      be: () => pD,
+      cb: () => wO,
+      ce: () => ZO,
+      d: () => TD,
+      db: () => TO.G,
+      dc: () => KO,
+      ec: () => kD,
+      ed: () => TO._b,
+      f: () => xO,
+      fc: () => CO,
+      fe: () => vO,
+      gb: () => TO.K,
+      ge: () => lO,
+      h: () => PO,
+      hc: () => ED,
+      ic: () => SO.k,
+      id: () => TO.$b,
+      jd: () => TO.ac,
+      kb: () => cO,
+      ke: () => NO,
+      l: () => LD,
+      m: () => RO,
+      mb: () => uD,
+      mc: () => pO,
+      nc: () => HD,
+      nd: () => gO,
+      ne: () => fO,
+      o: () => sO,
+      pb: () => QO,
+      pc: () => TO.fb,
+      pe: () => kO,
+      qd: () => jO,
+      r: () => TO.h,
+      rb: () => TO.L,
+      re: () => dO,
+      sd: () => TO.bc,
+      tc: () => TO.hb,
+      ub: () => mO,
+      uc: () => TO.kb,
+      ue: () => wD,
+      v: () => PD,
+      vb: () => DD,
+      vc: () => TO.lb,
+      vd: () => TO.cc,
+      w: () => yO,
+      y: () => IO,
+      yb: () => bO,
+      yd: () => TO.ec,
+      ye: () => EO,
+      z: () => WO,
+      zc: () => TO.pb,
+      zd: () => HO
     });
-    var Fw = Uw(7782),
-      Dw = Uw(4302);
-    const uw = Math.round(1e3 / Fw.vc),
-      jw = 4,
-      pw = 2;
+    var TO = MO(7740),
+      SO = MO(4205);
+    const HO = Math.round(1e3 / TO.ec),
+      IO = 4,
+      uO = 2;
 
-    function ow() {
-      return crypto.getRandomValues(new Uint32Array(pw))
+    function kO() {
+      return crypto.getRandomValues(new Uint32Array(uO))
     }
-    const Lw = {
+    const aO = {
         Ok: 0,
         Errors: 1,
         Fatal: 2
       },
-      Kw = 16,
-      tw = {
+      QO = 16,
+      LO = {
         Draws: 1,
         NetAll: 2,
         StopForSends: 4
       },
-      ew = 3,
-      Qw = {
+      gO = 3,
+      zO = {
         ShowFog: 1,
         Lighting: 2,
         ChunkFade: 4,
@@ -727,17 +727,17 @@ export const modules = {
         CellLightUnlit: 16
       };
 
-    function hw(ww) {
-      return (ww.nametagsHidden ? lw.NametagsHidden : 0) | (ww.crouchToggle ? lw.CrouchToggle : 0) | (ww.bhopDisabled ? lw.BhopDisabled : 0) | (ww.disableBobbing ? lw.DisableBobbing : 0) | (ww.ezTowering ? lw.EzTowering | lw.EzTowerJump : 0) | (ww.ezBridging ? lw.EzBridging : 0) | (ww.showChunkBorders ? lw.ShowChunkBorders : 0) | (ww.touchWalk ? lw.TouchWalk : 0) | (ww.edgeGuard ? lw.EdgeGuard : 0) | (ww.plainOthers ? lw.PlainOthers : 0)
+    function EO(OO) {
+      return (OO.nametagsHidden ? UO.NametagsHidden : 0) | (OO.crouchToggle ? UO.CrouchToggle : 0) | (OO.bhopDisabled ? UO.BhopDisabled : 0) | (OO.disableBobbing ? UO.DisableBobbing : 0) | (OO.ezTowering ? UO.EzTowering | UO.EzTowerJump : 0) | (OO.ezBridging ? UO.EzBridging : 0) | (OO.showChunkBorders ? UO.ShowChunkBorders : 0) | (OO.touchWalk ? UO.TouchWalk : 0) | (OO.edgeGuard ? UO.EdgeGuard : 0) | (OO.plainOthers ? UO.PlainOthers : 0)
     }
-    const Ew = {
+    const PO = {
         Flags: 0,
         PhysicsVersion: 1,
         InbuiltOverwritten: 2,
         AltComplete: 3,
         ProbeUsedProp: 4
       },
-      Zw = {
+      xO = {
         Ready: 1,
         SendFnReplaced: 2,
         Butto: 4,
@@ -745,7 +745,7 @@ export const modules = {
         CheckFuncHit: 128,
         OriginStackHit: 256
       },
-      gw = {
+      XO = {
         None: 0,
         Untrusted: 2,
         FewProperties: 3,
@@ -754,7 +754,7 @@ export const modules = {
         En: 6,
         Fr: 7
       },
-      Ww = {
+      pO = {
         StackCheck: 0,
         ConfirmMesh: 1,
         IndexPassReplaced: 2,
@@ -763,25 +763,25 @@ export const modules = {
         Held: 6,
         PlayerKilledSubs: 7
       },
-      nw = 5,
-      sw = 4294967295;
+      wO = 5,
+      CO = 4294967295;
 
-    function aw(ww) {
-      const Pw = {
+    function ZO(OO) {
+      const DO = {
         off: 0,
-        lit: Qw.CellLight,
-        all: Qw.CellLight | Qw.CellLightUnlit
-      } [ww.cellLight];
-      return (ww.showFog ? Qw.ShowFog : 0) | (ww.lighting ? Qw.Lighting : 0) | (ww.chunkFade ? Qw.ChunkFade : 0) | Pw
+        lit: zO.CellLight,
+        all: zO.CellLight | zO.CellLightUnlit
+      } [OO.cellLight];
+      return (OO.showFog ? zO.ShowFog : 0) | (OO.lighting ? zO.Lighting : 0) | (OO.chunkFade ? zO.ChunkFade : 0) | DO
     }
-    const Aw = {
+    const KO = {
         ResetFirst: 1,
         AdStart: 2,
         PreventMovement: 4,
         AdEnd: 8,
         PayloadMaxBytes: 1 << 20
       },
-      lw = {
+      UO = {
         NametagsHidden: 1,
         CrouchToggle: 2,
         BhopDisabled: 4,
@@ -796,50 +796,50 @@ export const modules = {
         PlainOthers: 2048,
         All: 4095
       },
-      dw = {
+      sO = {
         Release: 1,
         KeepTouches: 2
       },
-      Hw = {
+      AO = {
         Point: 1,
         Stamped: 2
       },
-      qw = {
+      RO = {
         Add: 1,
         Clear: 2
       },
-      Mw = 1,
-      mw = 8,
-      fw = 16777215,
-      Bw = 4,
-      zw = {
+      jO = 1,
+      eO = 8,
+      yO = 16777215,
+      iO = 4,
+      YO = {
         Resume: 1
       },
-      Yw = {
+      WO = {
         Held: 1
       };
 
-    function Sw(ww, Pw) {
-      return (ww | Pw << 8) >>> 0
+    function fO(OO, DO) {
+      return (OO | DO << 8) >>> 0
     }
 
-    function iw(ww) {
-      return 255 & ww
+    function NO(OO) {
+      return 255 & OO
     }
 
-    function kw(ww) {
-      return ww >>> 8
+    function lO(OO) {
+      return OO >>> 8
     }
 
-    function xw(ww) {
-      return ww + 3 & -4
+    function dO(OO) {
+      return OO + 3 & -4
     }
-    const Gw = 16777216,
-      vw = 20;
-    const Cw = 8,
-      yw = 8,
-      Rw = 16777216,
-      Ow = {
+    const qO = 16777216,
+      hO = 20;
+    const rO = 8,
+      cO = 8,
+      JO = 16777216,
+      BO = {
         JobResult: 1,
         WorkerStarted: 2,
         WorkerLost: 3,
@@ -847,19 +847,19 @@ export const modules = {
         WorldgenStarted: 5,
         WorldgenLost: 6
       },
-      Tw = {
+      mO = {
         Ok: 0,
         Refused: 1,
         Trapped: 2,
         NotHeld: 3,
         HeapRefused: 4
       },
-      Jw = 16,
-      Vw = {
+      FO = 16,
+      tO = {
         Lost: 0,
         Gone: 1
       },
-      rw = {
+      oO = {
         Init: 1,
         Mesh: 2,
         WorldgenSeed: 3,
@@ -867,18 +867,18 @@ export const modules = {
         Retire: 5
       };
 
-    function Iw(ww) {
-      return ww === rw.WorldgenSeed || ww === rw.Generate
+    function vO(OO) {
+      return OO === oO.WorldgenSeed || OO === oO.Generate
     }
-    const Xw = 4,
-      Nw = 99,
-      bw = {
+    const VO = 4,
+      bO = 99,
+      GO = {
         PAIRS_MAX: 16,
         FIXED_WORDS: 2,
         PAIR_WORDS: 2,
         WORDS_MAX: 34
       },
-      wP = {
+      nO = {
         BYTES: 12,
         WEBGPU: 1,
         GL: 2,
@@ -887,7 +887,7 @@ export const modules = {
         PIPELINE_FAILED: 1,
         RESTORE_LOST: 2
       },
-      PP = {
+      OD = {
         FRAMES: 65535,
         RESTORE_UNHELD: 65536,
         LINKS_RUNNING: 1 << 17,
@@ -897,7 +897,7 @@ export const modules = {
         OLDEST_LINK_MAX: 1023,
         OLDEST_LINK_UNIT_MS: 100
       },
-      UP = {
+      DD = {
         BYTES: 20,
         CHUNKS: 0,
         BYTES_HELD: 1,
@@ -905,45 +905,45 @@ export const modules = {
         REPLACED: 3,
         DROPPED: 4
       },
-      FP = 12,
-      DP = 16,
-      uP = 4,
-      jP = 12,
-      pP = {
+      MD = 12,
+      TD = 16,
+      SD = 4,
+      HD = 12,
+      ID = {
         SessionBased: 1,
         ReplayOffer: 2
       },
-      oP = 4,
-      LP = 8,
-      KP = 8,
-      tP = {
+      uD = 4,
+      kD = 8,
+      aD = 8,
+      QD = {
         HEAD_BYTES: 28,
         UPDATE: 1,
         REMOVE: 2
       },
-      eP = {
+      LD = {
         Crit: 1,
         HitSelf: 2
       },
-      QP = {
+      gD = {
         KbParticles: 1,
         Crit: 2,
         Watched: 4
       },
-      hP = {
+      zD = {
         BYTES: 16,
         STRING_TYPE_BYTES: 24,
         STRING_TYPE: 65535,
         ERROR: 65534
       },
-      EP = {
+      ED = {
         None: 0,
         Bytes: 1,
         Msgpack: 2,
         MsgpackBin: 3
       },
-      ZP = 12,
-      gP = {
+      PD = 12,
+      xD = {
         Activated: 1,
         Error: 2,
         Left: 3,
@@ -952,56 +952,56 @@ export const modules = {
         Resumed: 6,
         ResumeRefused: 7
       },
-      WP = 67108864;
+      XD = 67108864;
 
-    function nP(ww) {
-      for (const [Pw, Uw] of Object.entries(Fw.o))
-        if (Uw === ww) return Pw;
-      return `Unknown${ww}`
+    function pD(OO) {
+      for (const [DO, MO] of Object.entries(TO.j))
+        if (MO === OO) return DO;
+      return `Unknown${OO}`
     }
 
-    function sP(ww) {
+    function wD(OO) {
       return {
-        status: ww[Fw.J.Status],
-        lastError: ww[Fw.J.LastError],
-        lastErrorDetail: ww[Fw.J.LastErrorDetail],
-        errorCount: ww[Fw.J.ErrorCount],
-        frameIndex: ww[Fw.J.FrameIndex],
-        tickIndex: ww[Fw.J.TickIndex],
-        renderPending: ww[Fw.J.RenderPending],
-        firstView: ww[Fw.J.FirstView],
-        chunksCancelled: ww[Fw.J.ChunksCancelled]
+        status: OO[TO.K.Status],
+        lastError: OO[TO.K.LastError],
+        lastErrorDetail: OO[TO.K.LastErrorDetail],
+        errorCount: OO[TO.K.ErrorCount],
+        frameIndex: OO[TO.K.FrameIndex],
+        tickIndex: OO[TO.K.TickIndex],
+        renderPending: OO[TO.K.RenderPending],
+        firstView: OO[TO.K.FirstView],
+        chunksCancelled: OO[TO.K.ChunksCancelled]
       }
     }
   },
-  7767: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => jw,
-      g: () => uw,
-      k: () => Dw
+  7729: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => IO,
+      e: () => HO,
+      h: () => SO
     });
-    var Fw = Uw(7773);
+    var TO = MO(7734);
 
-    function Dw(ww) {
-      return "none" !== ww
+    function SO(OO) {
+      return "none" !== OO
     }
 
-    function uw(ww, Pw) {
-      if (!ww) return "none";
-      switch (Pw) {
-        case Fw.Y.Drawn:
+    function HO(OO, DO) {
+      if (!OO) return "none";
+      switch (DO) {
+        case TO.$.Drawn:
           return "drawn";
-        case Fw.Y.Paced:
+        case TO.$.Paced:
           return "paced";
         default:
           return "skipped"
       }
     }
 
-    function jw(ww) {
-      return "drawn" === ww
+    function IO(OO) {
+      return "drawn" === OO
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

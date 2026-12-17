@@ -1,11 +1,11 @@
 export const id = 25;
 export const ids = [25];
 export const modules = {
-  66761: (ww, Pw, Uw) => {
-    Uw.r(Pw), Uw.d(Pw, {
-      default: () => UP
+  66941: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      default: () => DD
     });
-    const Fw = {
+    const TO = {
       trader: {
         name: "Lucky Trader",
         shopTab: "Lucky Blocks"
@@ -15,279 +15,279 @@ export const modules = {
         shopTab: "Team Upgrades"
       }
     };
-    var Dw = Uw(76),
-      uw = Uw(66281),
-      jw = Uw(472);
-    const pw = ["Basic", "Rare", "Super"];
+    var SO = MO(63),
+      HO = MO(66479),
+      IO = MO(390);
+    const uO = ["Basic", "Rare", "Super"];
 
-    function ow(ww, Pw) {
-      return `${"Basic"===Pw?"":`${Pw} `}${"Simple"===ww?"":`${ww} `}Lucky Block`
+    function kO(OO, DO) {
+      return `${"Basic"===DO?"":`${DO} `}${"Simple"===OO?"":`${OO} `}Lucky Block`
     }
-    const Lw = new Map(["Simple", "Building", "Weapon", "Armour", "Tools", "Food", "Potion"].flatMap((ww => pw.map((Pw => [ow(ww, Pw), {
-      category: ww,
-      rarity: Pw
+    const aO = new Map(["Simple", "Building", "Weapon", "Armour", "Tools", "Food", "Potion"].flatMap((OO => uO.map((DO => [kO(OO, DO), {
+      category: OO,
+      rarity: DO
     }])))));
-    Lw.keys();
+    aO.keys();
 
-    function Kw(ww) {
-      return Lw.get(ww)
+    function QO(OO) {
+      return aO.get(OO)
     }
-    const tw = "Obsidian",
-      ew = ["Cobweb"],
-      Qw = [...["Red", "Blue", "Green", "Yellow"].map((ww => `${(0,jw.Q)(ww)} Wool`)), "Maple Wood Planks", "Cracked Stone Bricks", "Baked Clay", tw, ...ew];
+    const LO = "Obsidian",
+      gO = ["Cobweb"],
+      zO = [...["Red", "Blue", "Green", "Yellow"].map((OO => `${(0,IO._)(OO)} Wool`)), "Maple Wood Planks", "Cracked Stone Bricks", "Baked Clay", LO, ...gO];
 
-    function hw(ww) {
-      return Qw.includes(ww)
+    function EO(OO) {
+      return zO.includes(OO)
     }
-    var Ew = Uw(797);
+    var PO = MO(675);
 
-    function Zw(ww, Pw) {
-      const Uw = Kw(ww);
-      if (Uw) {
-        const ww = Kw(Pw);
-        if (!ww) return;
-        const Fw = pw.length - 1 - pw.indexOf(ww.rarity);
-        return (ww.category === Uw.category ? 0 : 1) * pw.length + Fw
+    function xO(OO, DO) {
+      const MO = QO(OO);
+      if (MO) {
+        const OO = QO(DO);
+        if (!OO) return;
+        const TO = uO.length - 1 - uO.indexOf(OO.rarity);
+        return (OO.category === MO.category ? 0 : 1) * uO.length + TO
       }
-      if (!hw(ww)) return;
-      if (Pw === ww) return 0;
-      const Fw = ww => hw(ww) && !ew.includes(ww) && ww !== tw;
-      return Fw(ww) && Fw(Pw) ? 1 : void 0
+      if (!EO(OO)) return;
+      if (DO === OO) return 0;
+      const TO = OO => EO(OO) && !gO.includes(OO) && OO !== LO;
+      return TO(OO) && TO(DO) ? 1 : void 0
     }
-    const gw = [...Array.from({
-      length: Ew.n - Ew.m
-    }, ((ww, Pw) => Ew.m + Pw)), ...Array.from({
-      length: Ew.m
-    }, ((ww, Pw) => Pw))];
-    class Ww {
-      constructor(ww) {
-        this.inventory = ww, this.pending = new Map
+    const XO = [...Array.from({
+      length: PO.k - PO.i
+    }, ((OO, DO) => PO.i + DO)), ...Array.from({
+      length: PO.i
+    }, ((OO, DO) => DO))];
+    class pO {
+      constructor(OO) {
+        this.inventory = OO, this.pending = new Map
       }
-      onPlace(ww) {
-        var Pw;
-        const Uw = this.inventory.selectedSlot(),
-          Fw = this.inventory.itemAt(Uw);
-        (null === Fw || void 0 === Fw ? void 0 : Fw.name) === ww && (null !== (Pw = Fw.amount) && void 0 !== Pw ? Pw : 1) <= 1 && nw(ww) && this.pending.set(Uw, ww)
+      onPlace(OO) {
+        var DO;
+        const MO = this.inventory.selectedSlot(),
+          TO = this.inventory.itemAt(MO);
+        (null === TO || void 0 === TO ? void 0 : TO.name) === OO && (null !== (DO = TO.amount) && void 0 !== DO ? DO : 1) <= 1 && wO(OO) && this.pending.set(MO, OO)
       }
-      onDrop(ww, Pw) {
-        Pw < Ew.m && null === this.inventory.itemAt(Pw) && nw(ww) && this.refill(Pw, ww)
+      onDrop(OO, DO) {
+        DO < PO.i && null === this.inventory.itemAt(DO) && wO(OO) && this.refill(DO, OO)
       }
-      yt() {
-        const ww = [...this.pending];
+      fL() {
+        const OO = [...this.pending];
         this.pending.clear();
-        for (const [Pw, Uw] of ww) null === this.inventory.itemAt(Pw) && this.refill(Pw, Uw)
+        for (const [DO, MO] of OO) null === this.inventory.itemAt(DO) && this.refill(DO, MO)
       }
-      refill(ww, Pw) {
-        const Uw = function(ww, Pw, Uw, Fw) {
-          let Dw, uw = 1 / 0;
-          for (const jw of gw) {
-            if (jw === Pw) continue;
-            const pw = Fw(jw);
-            if (!pw || jw < Ew.m && Pw !== Uw) continue;
-            const ow = Zw(ww, pw.name);
-            void 0 !== ow && ow < uw && (Dw = jw, uw = ow)
+      refill(OO, DO) {
+        const MO = function(OO, DO, MO, TO) {
+          let SO, HO = 1 / 0;
+          for (const IO of XO) {
+            if (IO === DO) continue;
+            const uO = TO(IO);
+            if (!uO || IO < PO.i && DO !== MO) continue;
+            const kO = xO(OO, uO.name);
+            void 0 !== kO && kO < HO && (SO = IO, HO = kO)
           }
-          return Dw
-        }(Pw, ww, this.inventory.selectedSlot(), this.inventory.itemAt);
-        void 0 !== Uw && this.inventory.swap(ww, Uw)
+          return SO
+        }(DO, OO, this.inventory.selectedSlot(), this.inventory.itemAt);
+        void 0 !== MO && this.inventory.swap(OO, MO)
       }
     }
 
-    function nw(ww) {
-      return !!Kw(ww) || hw(ww)
+    function wO(OO) {
+      return !!QO(OO) || EO(OO)
     }
-    var sw = Uw(66290),
-      aw = Uw(97),
-      Aw = Uw(1390),
-      lw = Uw.n(Aw);
-    const dw = "Lucky Clover",
-      Hw = {
+    var CO = MO(66482),
+      ZO = MO(80),
+      KO = MO(1348),
+      UO = MO.n(KO);
+    const sO = "Lucky Clover",
+      AO = {
         Basic: [35, 45],
         Rare: [100, 130],
         Super: [250, 330]
       };
 
-    function qw(ww) {
-      return Hw[ww][0]
+    function RO(OO) {
+      return AO[OO][0]
     }
 
-    function Mw(ww) {
-      return pw.filter((Pw => ww >= qw(Pw)))
+    function jO(OO) {
+      return uO.filter((DO => OO >= RO(DO)))
     }
-    var mw = Uw(459),
-      fw = Uw(4325),
-      Bw = Uw(1392),
-      zw = Uw(1409),
-      Yw = Uw(5328),
-      Sw = Uw(2780),
-      iw = Uw(41992),
-      kw = Uw(1853);
-    var xw = Uw(4822),
-      Gw = Uw(1428);
-    const vw = {
-      Basic: jw.z.whiteUiText,
-      Rare: jw.z.goldUiText,
-      Super: jw.z.cyanUiText
+    var eO = MO(383),
+      yO = MO(4238),
+      iO = MO(1357),
+      YO = MO(1372),
+      WO = MO(5266),
+      fO = MO(2743),
+      NO = MO(42057),
+      lO = MO(1844);
+    var dO = MO(4733),
+      qO = MO(1386);
+    const hO = {
+      Basic: IO.H.whiteUiText,
+      Rare: IO.H.goldUiText,
+      Super: IO.H.cyanUiText
     };
-    let Cw = 1;
+    let rO = 1;
 
-    function yw() {
-      const ww = (0, fw.n)("currencyAmounts"),
-        Pw = null === ww || void 0 === ww ? void 0 : ww.Clovers;
-      return !Pw || Pw.hidden ? null : (0, Gw.jsx)(iw.f, {
-        children: (0, Gw.jsx)(Rw, {
-          amount: Pw.amount
+    function cO() {
+      const OO = (0, yO.i)("currencyAmounts"),
+        DO = null === OO || void 0 === OO ? void 0 : OO.Clovers;
+      return !DO || DO.hidden ? null : (0, qO.jsx)(NO.h, {
+        children: (0, qO.jsx)(JO, {
+          amount: DO.amount
         })
       })
     }
 
-    function Rw(ww) {
-      var Pw, Uw, Fw;
+    function JO(OO) {
+      var DO, MO, TO;
       let {
-        amount: uw
-      } = ww;
-      const ow = (0, Bw.i)(),
-        Lw = (0, Yw.d)(),
-        [Kw, tw] = (0, Dw.useState)(uw),
-        [ew, Qw] = (0, Dw.useState)(null),
-        [hw, Ew] = (0, Dw.useState)(0),
-        [Zw, gw] = (0, Dw.useState)([]),
-        Ww = (0, Dw.useRef)(uw),
-        nw = (0, Dw.useRef)(!1),
-        sw = (0, Dw.useRef)(null),
-        Aw = (0, zw.i)(ow, mw.p.SHOP);
-      (0, Dw.useEffect)((() => {
-        const ww = Ww.current;
-        if (Ww.current = uw, uw <= ww || Aw) return void tw(uw);
-        const Pw = Lw || Zw.length > 0 || (0, xw.d)() ? 0 : (Uw = uw - ww, Fw = !nw.current, Uw <= 0 || !Fw && Uw < 40 ? 0 : Math.min(4, Math.ceil(Uw / 30)));
-        var Uw, Fw;
-        if (nw.current = !0, Mw(uw).length > Mw(ww).length && Ew(Cw++), Pw > 0) {
-          const ww = [];
-          for (let Uw = 0; Uw < Pw; Uw++) ww.push({
-            id: Cw++,
+        amount: HO
+      } = OO;
+      const kO = (0, iO.n)(),
+        aO = (0, WO.c)(),
+        [QO, LO] = (0, SO.useState)(HO),
+        [gO, zO] = (0, SO.useState)(null),
+        [EO, PO] = (0, SO.useState)(0),
+        [xO, XO] = (0, SO.useState)([]),
+        pO = (0, SO.useRef)(HO),
+        wO = (0, SO.useRef)(!1),
+        CO = (0, SO.useRef)(null),
+        KO = (0, YO.i)(kO, eO.s.SHOP);
+      (0, SO.useEffect)((() => {
+        const OO = pO.current;
+        if (pO.current = HO, HO <= OO || KO) return void LO(HO);
+        const DO = aO || xO.length > 0 || (0, dO.c)() ? 0 : (MO = HO - OO, TO = !wO.current, MO <= 0 || !TO && MO < 40 ? 0 : Math.min(4, Math.ceil(MO / 30)));
+        var MO, TO;
+        if (wO.current = !0, jO(HO).length > jO(OO).length && PO(rO++), DO > 0) {
+          const OO = [];
+          for (let MO = 0; MO < DO; MO++) OO.push({
+            id: rO++,
             x: window.innerWidth / 2 + 60 * (Math.random() - .5),
             y: .58 * window.innerHeight + 30 * (Math.random() - .5),
-            delayMs: 70 * Uw
+            delayMs: 70 * MO
           });
-          gw((Pw => [...Pw, ...ww]))
+          XO((DO => [...DO, ...OO]))
         }
-        const Dw = Pw > 0 ? 600 : 0;
-        Qw({
-          id: Cw++,
-          delayMs: Dw
+        const SO = DO > 0 ? 600 : 0;
+        zO({
+          id: rO++,
+          delayMs: SO
         });
-        const pw = performance.now() + Dw;
-        let ow = 0;
-        const Kw = Pw => {
-          const Uw = jw.c.clamp((Pw - pw) / 600, 0, 1);
-          tw(Math.round(ww + (uw - ww) * Uw)), Uw < 1 && (ow = requestAnimationFrame(Kw))
+        const uO = performance.now() + SO;
+        let kO = 0;
+        const QO = DO => {
+          const MO = IO.e.clamp((DO - uO) / 600, 0, 1);
+          LO(Math.round(OO + (HO - OO) * MO)), MO < 1 && (kO = requestAnimationFrame(QO))
         };
-        return ow = requestAnimationFrame(Kw), () => {
-          cancelAnimationFrame(ow)
+        return kO = requestAnimationFrame(QO), () => {
+          cancelAnimationFrame(kO)
         }
-      }), [uw, Aw]);
-      const Hw = function(ww) {
-          var Pw;
-          const Uw = null !== (Pw = pw.find((Pw => ww < qw(Pw)))) && void 0 !== Pw ? Pw : "Super";
+      }), [HO, KO]);
+      const AO = function(OO) {
+          var DO;
+          const MO = null !== (DO = uO.find((DO => OO < RO(DO)))) && void 0 !== DO ? DO : "Super";
           return {
-            rarity: Uw,
-            progress: jw.c.clamp(ww / qw(Uw), 0, 1)
+            rarity: MO,
+            progress: IO.e.clamp(OO / RO(MO), 0, 1)
           }
-        }(Kw),
-        fw = Mw(Kw).at(-1);
-      return (0, Gw.jsxs)(Gw.Fragment, {
-        children: [(0, Gw.jsx)("div", {
+        }(QO),
+        yO = jO(QO).at(-1);
+      return (0, qO.jsxs)(qO.Fragment, {
+        children: [(0, qO.jsx)("div", {
           className: "LuckyCloverWalletAnchor",
-          children: (0, Gw.jsxs)("div", {
-            className: lw()("LuckyCloverWallet", {
-              Capped: fw && "Basic" !== fw
+          children: (0, qO.jsxs)("div", {
+            className: UO()("LuckyCloverWallet", {
+              Capped: yO && "Basic" !== yO
             }),
-            style: fw && {
-              "--luckyTierColour": vw[fw]
+            style: yO && {
+              "--luckyTierColour": hO[yO]
             },
-            children: [(0, Gw.jsx)("div", {
+            children: [(0, qO.jsx)("div", {
               className: "LuckyCloverWalletFill",
               style: {
-                transform: `scaleX(${Hw.progress})`
+                transform: `scaleX(${AO.progress})`
               }
-            }), hw > 0 && (0, Gw.jsx)("div", {
+            }), EO > 0 && (0, qO.jsx)("div", {
               className: "LuckyCloverWalletReached",
               style: {
-                animationDelay: `${null!==(Pw=null===ew||void 0===ew?void 0:ew.delayMs)&&void 0!==Pw?Pw:0}ms`
+                animationDelay: `${null!==(DO=null===gO||void 0===gO?void 0:gO.delayMs)&&void 0!==DO?DO:0}ms`
               }
-            }, hw), (0, Gw.jsx)("div", {
-              ref: sw,
-              className: lw()("LuckyCloverWalletIcon", ew && "Bounce"),
+            }, EO), (0, qO.jsx)("div", {
+              ref: CO,
+              className: UO()("LuckyCloverWalletIcon", gO && "Bounce"),
               style: {
-                animationDelay: `${null!==(Fw=null===ew||void 0===ew?void 0:ew.delayMs)&&void 0!==Fw?Fw:0}ms`
+                animationDelay: `${null!==(TO=null===gO||void 0===gO?void 0:gO.delayMs)&&void 0!==TO?TO:0}ms`
               },
-              children: (0, Gw.jsx)(Sw.e, {
-                itemName: dw,
+              children: (0, qO.jsx)(fO.e, {
+                itemName: sO,
                 amount: 0
               })
-            }, null !== (Uw = null === ew || void 0 === ew ? void 0 : ew.id) && void 0 !== Uw ? Uw : 0), (0, Gw.jsx)("span", {
+            }, null !== (MO = null === gO || void 0 === gO ? void 0 : gO.id) && void 0 !== MO ? MO : 0), (0, qO.jsx)("span", {
               className: "LuckyCloverWalletAmount SmallTextBold",
-              children: Kw
-            }), fw && (0, Gw.jsx)(kw.b, {
+              children: QO
+            }), yO && (0, qO.jsx)(lO.b, {
               className: "LuckyCloverWalletShop",
               name: "cart-shopping"
             })]
           })
-        }), (0, aw.createPortal)(Zw.map((ww => (0, Gw.jsx)(Ow, {
-          flyer: ww,
-          target: sw,
+        }), (0, ZO.createPortal)(xO.map((OO => (0, qO.jsx)(BO, {
+          flyer: OO,
+          target: CO,
           onDone: () => {
-            gw((Pw => Pw.filter((Pw => Pw.id !== ww.id))))
+            XO((DO => DO.filter((DO => DO.id !== OO.id))))
           }
-        }, ww.id))), document.body)]
+        }, OO.id))), document.body)]
       })
     }
 
-    function Ow(ww) {
+    function BO(OO) {
       let {
-        flyer: Pw,
-        target: Uw,
-        onDone: Fw
-      } = ww;
-      const uw = (0, Dw.useRef)(null);
-      return (0, Dw.useEffect)((() => {
-        var ww;
-        const Dw = null === (ww = Uw.current) || void 0 === ww ? void 0 : ww.getBoundingClientRect();
-        if (!uw.current || !Dw) return void Fw();
+        flyer: DO,
+        target: MO,
+        onDone: TO
+      } = OO;
+      const HO = (0, SO.useRef)(null);
+      return (0, SO.useEffect)((() => {
+        var OO;
+        const SO = null === (OO = MO.current) || void 0 === OO ? void 0 : OO.getBoundingClientRect();
+        if (!HO.current || !SO) return void TO();
         const {
-          x: jw,
-          y: pw
-        } = Pw, ow = jw + 140 * (Math.random() - .5), Lw = pw - 30 - 40 * Math.random(), Kw = uw.current.offsetWidth || Dw.width, tw = Dw.left + (Dw.width - Kw) / 2, ew = Dw.top + (Dw.height - Kw) / 2, Qw = uw.current.animate([{
-          transform: `translate(${jw}px, ${pw}px) scale(0.3)`,
+          x: IO,
+          y: uO
+        } = DO, kO = IO + 140 * (Math.random() - .5), aO = uO - 30 - 40 * Math.random(), QO = HO.current.offsetWidth || SO.width, LO = SO.left + (SO.width - QO) / 2, gO = SO.top + (SO.height - QO) / 2, zO = HO.current.animate([{
+          transform: `translate(${IO}px, ${uO}px) scale(0.3)`,
           opacity: 0
         }, {
-          transform: `translate(${ow}px, ${Lw}px) scale(1.3)`,
+          transform: `translate(${kO}px, ${aO}px) scale(1.3)`,
           opacity: 1,
           offset: .3
         }, {
-          transform: `translate(${tw}px, ${ew}px) scale(${Dw.width/Kw})`,
+          transform: `translate(${LO}px, ${gO}px) scale(${SO.width/QO})`,
           opacity: .9
         }], {
           duration: 750,
           easing: "ease-in",
-          delay: Pw.delayMs,
+          delay: DO.delayMs,
           fill: "backwards"
         });
-        return Qw.onfinish = Fw, () => {
-          Qw.cancel()
+        return zO.onfinish = TO, () => {
+          zO.cancel()
         }
-      }), []), (0, Gw.jsx)("div", {
-        ref: uw,
+      }), []), (0, qO.jsx)("div", {
+        ref: HO,
         className: "LuckyCloverFlying",
-        children: (0, Gw.jsx)(Sw.e, {
-          itemName: dw,
+        children: (0, qO.jsx)(fO.e, {
+          itemName: sO,
           amount: 0
         })
       })
     }
-    var Tw = Uw(25);
-    const Jw = "luckyGearUpgradeView",
-      Vw = {
+    var mO = MO(18);
+    const FO = "luckyGearUpgradeView",
+      tO = {
         Wood: "#c8964f",
         Stone: "#b4b4b4",
         Iron: "#f2f2f2",
@@ -295,13 +295,13 @@ export const modules = {
         Diamond: "#5cf2ea"
       };
 
-    function rw(ww) {
-      var Pw;
-      return null !== (Pw = Vw[ww.split(" ")[0]]) && void 0 !== Pw ? Pw : "#e07bff"
+    function oO(OO) {
+      var DO;
+      return null !== (DO = tO[OO.split(" ")[0]]) && void 0 !== DO ? DO : "#e07bff"
     }
-    class Iw {
-      constructor(ww, Pw) {
-        this.selectedSlot = ww, this.itemAt = Pw, this.rings = [], this.unseen = new Map, this.view = {
+    class vO {
+      constructor(OO, DO) {
+        this.selectedSlot = OO, this.itemAt = DO, this.rings = [], this.unseen = new Map, this.view = {
           rings: [],
           unseenSlots: []
         }, this.nextId = 0
@@ -309,167 +309,167 @@ export const modules = {
       getView() {
         return this.view
       }
-      Gt(ww) {
-        let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        for (const [Uw, Fw, Dw] of ww) this.rings.push({
+      iL(OO) {
+        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        for (const [MO, TO, SO] of OO) this.rings.push({
           id: this.nextId++,
-          slot: Uw,
-          colour: rw(Dw),
-          until: Pw + 1200
-        }), Uw !== this.selectedSlot() && this.unseen.set(Uw, {
-          from: Fw,
-          to: Dw
+          slot: MO,
+          colour: oO(SO),
+          until: DO + 1200
+        }), MO !== this.selectedSlot() && this.unseen.set(MO, {
+          from: TO,
+          to: SO
         });
-        this.Kt()
+        this.kL()
       }
-      yt() {
-        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : performance.now();
+      fL() {
+        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : performance.now();
         if (!this.rings.length && !this.unseen.size) return;
-        const Pw = this.rings.filter((Pw => Pw.until > ww));
-        let Uw = Pw.length !== this.rings.length;
-        this.rings = Pw;
-        for (const [Fw, {
-            from: Dw,
-            to: uw
+        const DO = this.rings.filter((DO => DO.until > OO));
+        let MO = DO.length !== this.rings.length;
+        this.rings = DO;
+        for (const [TO, {
+            from: SO,
+            to: HO
           }] of this.unseen) {
-          const ww = this.itemAt(Fw);
-          (Fw === this.selectedSlot() || ww !== uw && ww !== Dw) && (this.unseen.delete(Fw), Uw = !0)
+          const OO = this.itemAt(TO);
+          (TO === this.selectedSlot() || OO !== HO && OO !== SO) && (this.unseen.delete(TO), MO = !0)
         }
-        Uw && this.Kt()
+        MO && this.kL()
       }
-      Kt() {
+      kL() {
         this.view = {
           rings: [...this.rings],
           unseenSlots: [...this.unseen.keys()]
-        }, Tw.l.Kt(Jw, this.view)
+        }, mO.k.kL(FO, this.view)
       }
     }
-    var Xw = Uw(1938),
-      Nw = Uw(66668);
+    var VO = MO(1926),
+      bO = MO(66844);
 
-    function bw(ww) {
+    function GO(OO) {
       let {
-        ring: Pw
-      } = ww;
-      const [Uw, Fw] = (0, Dw.useState)(null);
-      return (0, Dw.useLayoutEffect)((() => {
-        var ww, Uw;
-        Fw(null !== (ww = null === (Uw = (0, Nw.c)(Pw.slot)) || void 0 === Uw ? void 0 : Uw.getBoundingClientRect()) && void 0 !== ww ? ww : null)
-      }), [Pw]), Uw ? (0, Gw.jsx)("div", {
+        ring: DO
+      } = OO;
+      const [MO, TO] = (0, SO.useState)(null);
+      return (0, SO.useLayoutEffect)((() => {
+        var OO, MO;
+        TO(null !== (OO = null === (MO = (0, bO.c)(DO.slot)) || void 0 === MO ? void 0 : MO.getBoundingClientRect()) && void 0 !== OO ? OO : null)
+      }), [DO]), MO ? (0, qO.jsx)("div", {
         className: "LuckyGearRing",
         style: {
-          left: Uw.left,
-          top: Uw.top,
-          width: Uw.width,
-          height: Uw.height,
-          "--ringColour": Pw.colour,
+          left: MO.left,
+          top: MO.top,
+          width: MO.width,
+          height: MO.height,
+          "--ringColour": DO.colour,
           "--ringMs": "1200ms"
         }
       }) : null
     }
 
-    function wP(ww) {
+    function nO(OO) {
       let {
-        slot: Pw
-      } = ww;
-      const [Uw, Fw] = (0, Dw.useState)(null);
-      return (0, Dw.useLayoutEffect)((() => {
-        const ww = new MutationObserver((() => {
-          Dw()
+        slot: DO
+      } = OO;
+      const [MO, TO] = (0, SO.useState)(null);
+      return (0, SO.useLayoutEffect)((() => {
+        const OO = new MutationObserver((() => {
+          SO()
         }));
-        let Uw = null;
-        const Dw = () => {
-          var Dw, uw;
-          const jw = null !== (Dw = null !== (uw = document.querySelector(".BottomMiddleElements")) && void 0 !== uw ? uw : document.querySelector(".InGameUi")) && void 0 !== Dw ? Dw : document.body;
-          jw !== Uw && (ww.disconnect(), ww.observe(jw, {
+        let MO = null;
+        const SO = () => {
+          var SO, HO;
+          const IO = null !== (SO = null !== (HO = document.querySelector(".BottomMiddleElements")) && void 0 !== HO ? HO : document.querySelector(".InGameUi")) && void 0 !== SO ? SO : document.body;
+          IO !== MO && (OO.disconnect(), OO.observe(IO, {
             childList: !0,
             subtree: !0
-          }), Uw = jw), Fw((0, Nw.c)(Pw))
+          }), MO = IO), TO((0, bO.c)(DO))
         };
-        return Dw(), () => {
-          ww.disconnect()
+        return SO(), () => {
+          OO.disconnect()
         }
-      }), [Pw]), Uw ? (0, aw.createPortal)((0, Gw.jsx)("div", {
+      }), [DO]), MO ? (0, ZO.createPortal)((0, qO.jsx)("div", {
         className: "LuckyGearUnseen"
-      }), Uw) : null
+      }), MO) : null
     }
 
-    function PP(ww) {
+    function OD(OO) {
       let {
-        controller: Pw
-      } = ww;
-      const Uw = (0, Xw.m)(Jw, Pw.getView());
-      return (0, Gw.jsxs)(Gw.Fragment, {
-        children: [Uw.rings.map((ww => (0, Gw.jsx)(bw, {
-          ring: ww
-        }, ww.id))), Uw.unseenSlots.map((ww => (0, Gw.jsx)(wP, {
-          slot: ww
-        }, ww)))]
+        controller: DO
+      } = OO;
+      const MO = (0, VO.g)(FO, DO.getView());
+      return (0, qO.jsxs)(qO.Fragment, {
+        children: [MO.rings.map((OO => (0, qO.jsx)(GO, {
+          ring: OO
+        }, OO.id))), MO.unseenSlots.map((OO => (0, qO.jsx)(nO, {
+          slot: OO
+        }, OO)))]
       })
     }
-    const UP = function(ww, Pw, Uw, jw) {
-      let pw, {
-        localPlayerId: ow
-      } = jw;
-      const Lw = new sw.b({
+    const DD = function(OO, DO, MO, IO) {
+      let uO, {
+        localPlayerId: kO
+      } = IO;
+      const aO = new CO.b({
           wallet: !1,
           mapImageDir: "luckyBedwars",
           boardTitleKey: "mode_lucky",
           noTierLossKey: "gearKeptItemsLost",
           matchEvents: !0
         }),
-        Kw = new Ww({
-          itemAt: ww => pw.getItemSlot(ow, ww),
-          selectedSlot: () => pw.getSelectedInventorySlotI(ow),
-          swap: (ww, Pw) => {
-            pw.swapInventorySlots(ww, Pw)
+        QO = new pO({
+          itemAt: OO => uO.getItemSlot(kO, OO),
+          selectedSlot: () => uO.getSelectedInventorySlotI(kO),
+          swap: (OO, DO) => {
+            uO.swapInventorySlots(OO, DO)
           }
         }),
-        tw = new Iw((() => pw.getSelectedInventorySlotI(ow)), (ww => {
-          var Pw;
-          return null === (Pw = pw.getItemSlot(ow, ww)) || void 0 === Pw ? void 0 : Pw.name
+        LO = new vO((() => uO.getSelectedInventorySlotI(kO)), (OO => {
+          var DO;
+          return null === (DO = uO.getItemSlot(kO, OO)) || void 0 === DO ? void 0 : DO.name
         }));
       return {
         plugins: {
-          placeAgainstBeds: (0, uw.b)()
+          placeAgainstBeds: (0, HO.c)()
         },
-        onCreate: ww => {
-          pw = ww, Lw.open(pw, (0, Dw.createElement)(Dw.Fragment, null, (0, Dw.createElement)(yw), (0, Dw.createElement)(PP, {
-            controller: tw
+        onCreate: OO => {
+          uO = OO, aO.open(uO, (0, SO.createElement)(SO.Fragment, null, (0, SO.createElement)(cO), (0, SO.createElement)(OD, {
+            controller: LO
           })))
         },
         onClose: () => {
-          Lw.close()
+          aO.close()
         },
-        yt: () => {
-          Kw.yt(), tw.yt()
+        fL: () => {
+          QO.fL(), LO.fL()
         },
-        onReceivedMessageFromServer: (ww, Pw) => {
-          "luckyGearUpgrade" !== ww ? Lw.Gt(ww, Pw) : tw.Gt(Pw)
+        onReceivedMessageFromServer: (OO, DO) => {
+          "luckyGearUpgrade" !== OO ? aO.iL(OO, DO) : LO.iL(DO)
         },
-        onPlayerChangeBlock: (ww, Pw, Uw, Fw, Dw, uw) => {
-          "Air" !== uw && Kw.onPlace(uw)
+        onPlayerChangeBlock: (OO, DO, MO, TO, SO, HO) => {
+          "Air" !== HO && QO.onPlace(HO)
         },
-        onPlayerDropItem: (ww, Pw, Uw, Fw) => {
-          Kw.onDrop(Pw, Fw)
+        onPlayerDropItem: (OO, DO, MO, TO) => {
+          QO.onDrop(DO, TO)
         },
-        onPlayerAltAction: (ww, Pw, Uw, Dw, uw, jw) => {
-          if (!jw || "Mesh" !== pw.getEntityType(jw)) return;
-          const ow = pw.getEntityName(jw),
-            Lw = Object.values(Fw).find((ww => ww.name === ow));
-          Lw && pw.openShop(ww, !1, Lw.shopTab)
+        onPlayerAltAction: (OO, DO, MO, SO, HO, IO) => {
+          if (!IO || "Mesh" !== uO.getEntityType(IO)) return;
+          const kO = uO.getEntityName(IO),
+            aO = Object.values(TO).find((OO => OO.name === kO));
+          aO && uO.openShop(OO, !1, aO.shopTab)
         }
       }
     }
   },
-  66668: (ww, Pw, Uw) => {
-    function Fw(ww) {
-      return document.querySelector(`.HotBar [data-inven-idx="${ww}"]`)
+  66844: (OO, DO, MO) => {
+    function TO(OO) {
+      return document.querySelector(`.HotBar [data-inven-idx="${OO}"]`)
     }
-    Uw.d(Pw, {
-      c: () => Fw
+    MO.d(DO, {
+      c: () => TO
     })
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

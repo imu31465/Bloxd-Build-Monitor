@@ -1,435 +1,364 @@
 export const id = 215;
 export const ids = [215];
 export const modules = {
-  41992: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => Zw,
-      f: () => Ww,
-      g: () => Qw,
-      k: () => sw,
-      m: () => ew,
-      q: () => nw,
-      u: () => gw
+  10218: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      AdMobSdkAdaptor: () => fO
     });
-    var Fw = Uw(38667),
-      Dw = Uw(4349),
-      uw = Uw(4355),
-      jw = Uw(12061),
-      pw = Uw(1938),
-      ow = Uw(6620),
-      Lw = Uw(76),
-      Kw = Uw(97),
-      tw = Uw(1428);
+    var TO = MO(1774),
+      SO = MO(13),
+      HO = MO(7201),
+      IO = MO(2256),
+      uO = MO(2301),
+      kO = MO(854),
+      aO = MO(10226),
+      QO = MO(1966),
+      LO = MO(1981),
+      gO = MO(1972);
 
-    function ew() {
-      var ww;
-      return (0, pw.m)(Dw.h, (0, Dw.I)()), (0, tw.jsx)(tw.Fragment, {
-        children: null === (ww = (0, Dw.I)()) || void 0 === ww ? void 0 : ww.content
-      })
-    }
-
-    function Qw(ww) {
-      var Pw;
-      let {
-        show: Uw
-      } = ww;
-      (0, pw.m)(Dw.h, (0, Dw.I)());
-      const ow = null === (Pw = (0, Dw.I)()) || void 0 === Pw ? void 0 : Pw.menu;
-      return (0, Lw.useEffect)((() => {
-        var ww;
-        Uw || (null === ow || void 0 === ow || null === (ww = ow.onClose) || void 0 === ww || ww.call(ow), (0, uw.n)())
-      }), [Uw, ow]), (0, Lw.useEffect)((() => Uw ? (0, jw.h)(uw.v, uw.f) : void 0), [Uw]), (0, tw.jsx)(Fw.d, {
-        showing: Uw,
-        globallyUniqueKey: "clientGameMenu",
-        children: null === ow || void 0 === ow ? void 0 : ow.content
-      })
-    }
-    const hw = new Map;
-
-    function Ew(ww) {
-      let Pw = hw.get(ww);
-      return Pw || (Pw = new ow.c, hw.set(ww, Pw)), Pw
-    }
-
-    function Zw(ww) {
-      let {
-        placement: Pw = "bottom"
-      } = ww;
-      const Uw = (0, Lw.useRef)(null);
-      return (0, Lw.useLayoutEffect)((() => Ew(Pw).claim(Uw.current)), [Pw]), (0, tw.jsx)("div", {
-        ref: Uw,
-        id: `clientGameHud-${Pw}`,
-        style: {
-          display: "contents"
-        }
-      })
-    }
-
-    function gw(ww) {
-      return (0, ow.e)(Ew(ww))
-    }
-
-    function Ww(ww) {
-      let {
-        children: Pw,
-        placement: Uw = "bottom"
-      } = ww;
-      const Fw = gw(Uw);
-      return Fw ? (0, Kw.createPortal)(Pw, Fw) : null
-    }
-    const nw = new ow.c;
-
-    function sw() {
-      const ww = (0, ow.e)(nw);
-      return (0, tw.jsx)("div", {
-        className: "ClientGameTopCentre",
-        style: null === ww ? void 0 : {
-          "--top-hud-floor": `${ww}px`
-        },
-        children: (0, tw.jsx)(Zw, {
-          placement: "topCentre"
+    function zO(OO, DO, MO) {
+      try {
+        (0, LO.reportClientAnalyticsEvent)({
+          type: "milestone",
+          milestone: OO,
+          durationMs: (0, gO.c)(DO, kO.ob),
+          ...void 0 !== MO && {
+            elementValue: MO
+          },
+          ...(0, QO.e)()
         })
-      })
+      } catch (TO) {
+        console.error("App ad milestones failed:", TO)
+      }
     }
-  },
-  38667: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => uw
-    });
-    var Fw = Uw(6987),
-      Dw = Uw(6968);
+    const EO = new Set(["busy", "unsupported", "notInApp"]);
+    const PO = [];
+    let xO = !1;
 
-    function uw(ww) {
-      let {
-        children: Pw,
-        showing: Uw,
-        globallyUniqueKey: uw,
-        alwaysMountChildren: jw = !1,
-        doGameplayStartStopOnShow: pw = !0,
-        keepsMovement: ow = !1
-      } = ww;
-      return (0, Dw.d)(!0, Uw, uw, ow), (0, Fw.e)(pw, Uw), Uw || jw ? Pw : null
+    function XO(OO) {
+      const DO = PO.find((DO => DO.requestName === OO));
+      void 0 === DO || DO.opened || (DO.opened = !0, zO("app_ad_opened", performance.now() - DO.requestedAtMs))
     }
-  },
-  42038: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      A: () => Hw,
-      b: () => Ww,
-      d: () => gw,
-      h: () => Ew,
-      i: () => Zw,
-      j: () => ow,
-      l: () => Lw,
-      o: () => Kw,
-      p: () => tw,
-      s: () => nw,
-      t: () => sw,
-      x: () => aw,
-      y: () => ew
-    });
-    var Fw = Uw(76),
-      Dw = Uw(5033),
-      uw = Uw(4447),
-      jw = Uw(25),
-      pw = Uw(6600);
-    const ow = 8,
-      Lw = "InGameHeaderContainer",
-      Kw = "TopRightElements",
-      tw = "TopRightAlerts";
 
-    function ew(ww) {
-      const [Pw] = (0, Dw.d)(), [Uw, uw] = (0, Fw.useState)(!1);
-      return (0, Fw.useLayoutEffect)((() => {
-        if (!ww) return;
-        const Pw = document.querySelector(`.${Lw}`),
-          Uw = document.querySelector(`.${Kw}`),
-          Fw = () => {
-            const Fw = ww.getBoundingClientRect(),
-              Dw = Pw ? Pw.getBoundingClientRect().right : 0,
-              jw = Uw ? Uw.getBoundingClientRect().left : window.innerWidth,
-              pw = Fw.left < Dw + ow,
-              Lw = Fw.right > jw - ow;
-            uw(pw || Lw)
+    function pO(OO, DO, MO, TO, SO) {
+      const HO = performance.now();
+      queueMicrotask((() => {
+        ! function(OO, DO, MO, TO, SO, HO) {
+          zO("app_ad_requested", MO, OO), xO || (xO = !0, (0, IO.observeAppRequestProgress)(XO));
+          const kO = {
+            requestName: DO,
+            requestedAtMs: MO,
+            opened: !1
           };
-        Fw();
-        const Dw = new ResizeObserver(Fw);
-        return Dw.observe(ww), Pw && Dw.observe(Pw), Uw && Dw.observe(Uw), () => {
-          Dw.disconnect()
-        }
-      }), [ww, Pw]), Uw
-    }
-    const Qw = `.InGameUi .${Lw}`,
-      hw = [Qw, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      Ew = `.InGameUi .${Kw}`,
-      Zw = `${Ew} .${pw.e}`,
-      gw = "cornerPushed",
-      Ww = 1e3;
-
-    function nw(ww, Pw, Uw) {
-      for (const Fw of Uw) Pw.includes(Fw) || ww.observe(Fw);
-      for (const Fw of Pw) Uw.includes(Fw) || ww.unobserve(Fw);
-      return Uw
-    }
-
-    function sw(ww, Pw) {
-      return Aw(ww).some((ww => lw(ww, Pw)))
-    }
-
-    function aw(ww, Pw) {
-      return Aw(ww).some((ww => {
-        var Uw;
-        return ww.getBoundingClientRect().bottom > Pw.top && 0 !== (null === (Uw = ww.closest(`.${pw.k}-exit`)) || void 0 === Uw ? void 0 : Uw.getBoundingClientRect().height) && lw(ww, Pw)
+          PO.push(kO);
+          let aO = !1;
+          const QO = () => {
+            !aO && document.hidden && (aO = !0, zO("app_ad_hidden_proxy", performance.now() - MO))
+          };
+          document.addEventListener("visibilitychange", QO);
+          let LO = "error";
+          TO.then((OO => {
+            LO = HO(OO), wO(kO, QO)
+          }), (OO => {
+            LO = function(OO) {
+              return OO instanceof uO.e ? "timeout" === OO.code ? "timeout" : EO.has(OO.code) ? "refused" : "error" : "error"
+            }(OO), wO(kO, QO)
+          })), SO.finally((() => {
+            zO("app_ad_closed", performance.now() - MO, LO)
+          }))
+        }(OO, DO, HO, MO, TO, SO)
       }))
     }
 
-    function Aw(ww) {
-      return Array.from(ww.querySelectorAll(`:scope > .${pw.k} .NotificationToast`))
+    function wO(OO, DO) {
+      document.removeEventListener("visibilitychange", DO), PO.splice(PO.indexOf(OO), 1)
+    }(0, aO.e)((function(OO) {
+      return PO.some((DO => DO.opened || OO - DO.requestedAtMs < 15e3))
+    }));
+    var CO = MO(761),
+      ZO = MO(6457),
+      KO = MO(390),
+      UO = MO(2324);
+    const sO = Math.random() < .25,
+      AO = new Set(["banner not loaded when kept", "kept banner expired", "kept banner reloaded"]),
+      RO = /^\[googleMobileAds\/(?:error-code-)?([a-z-]+)\]/,
+      jO = new Set(kO.d);
+    class eO {
+      constructor(OO) {
+        this.slotByPlacement = new Map, this.lastEventAtMs = new Map;
+        for (const [DO, MO] of Object.entries(OO)) void 0 !== MO && this.slotByPlacement.set(MO, DO)
+      }
+      requested(OO, DO) {
+        DO ? this.xL(OO, "load", "superseded", null) : this.lastEventAtMs.set(OO, performance.now())
+      }
+      closed(OO, DO) {
+        DO && this.xL(OO, "load", "closed", null)
+      }
+      answered(OO, DO, MO, TO) {
+        let {
+          answersLoad: SO,
+          up: HO,
+          LL: IO
+        } = DO;
+        if (!HO && !SO) return;
+        let uO = "refresh";
+        HO ? SO ? uO = "load" : IO && (uO = "hidden") : uO = "late";
+        const kO = function(OO, DO) {
+          var MO, TO;
+          if (OO) return "filled";
+          if (null === DO) return "other";
+          if (AO.has(DO)) return "kept_dropped";
+          const SO = null === (MO = RO.exec(DO)) || void 0 === MO || null === (TO = MO[1]) || void 0 === TO ? void 0 : TO.replaceAll("-", "_");
+          return void 0 !== SO && jO.has(SO) ? SO : "other"
+        }(MO, TO);
+        this.xL(OO, uO, kO, TO), this.lastEventAtMs.set(OO, performance.now())
+      }
+      xL(OO, DO, TO, SO) {
+        const HO = this.slotByPlacement.get(OO);
+        var IO, uO;
+        if (sO && void 0 !== HO) try {
+          var aO;
+          const zO = performance.now();
+          (0, LO.reportClientAnalyticsEvent)({
+            type: "milestone",
+            milestone: "app_banner_answer",
+            durationMs: (0, gO.c)(zO - (null !== (aO = this.lastEventAtMs.get(OO)) && void 0 !== aO ? aO : zO), kO.ob),
+            elementValue: `${HO}:${DO}:${TO}`,
+            ...(0, QO.e)()
+          }), null !== SO && "kept_dropped" !== TO && (IO = `${HO}_${TO}`, uO = SO, Promise.resolve().then((() => MO(2386))).then((OO => {
+            let {
+              reportClientError: DO
+            } = OO;
+            DO("app_banner", uO, IO, !1, 3)
+          }), (OO => {
+            console.warn("App banner answers: couldn't load the error reporter", OO)
+          })))
+        } catch (zO) {
+          console.warn("App banner answers failed:", zO)
+        }
+      }
     }
-
-    function lw(ww, Pw) {
-      const Uw = ww.getBoundingClientRect(),
-        Fw = new DOMMatrixReadOnly(getComputedStyle(ww).transform).m41;
-      return Uw.width > 0 && Pw.left < Uw.right - Fw + ow && Pw.right > Uw.left - Fw - ow
-    }
-    const dw = {
-      top: null,
-      bottom: null,
-      belowToasts: null
-    };
-
-    function Hw(ww) {
-      let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ww,
-        Uw = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        Dw = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const [pw, Lw] = (0, Fw.useState)(dw), Kw = (0, Fw.useRef)(null);
-      return (0, Fw.useLayoutEffect)((() => {
-        if (!ww) return;
-        const Fw = new ResizeObserver((() => {
-          Aw()
-        }));
-        Fw.observe(ww), Pw && Pw !== ww && Fw.observe(Pw);
-        let pw = [],
-          ew = null;
-
-        function gw(ww, Pw, Uw) {
-          Lw((Fw => Fw.top === ww && Fw.bottom === Pw && Fw.belowToasts === Uw ? Fw : {
-            top: ww,
-            bottom: Pw,
-            belowToasts: Uw
-          }))
-        }
-
-        function aw(ww) {
-          var Uw, Fw;
-          const Dw = null !== (Uw = null === Pw || void 0 === Pw || null === (Fw = Pw.offsetParent) || void 0 === Fw ? void 0 : Fw.getBoundingClientRect().top) && void 0 !== Uw ? Uw : 0;
-          return Math.ceil(ww + ow / 2) - Math.round(Dw)
-        }
-
-        function Aw() {
-          var Pw;
-          const uw = ww.getBoundingClientRect(),
-            jw = Math.ceil(uw.bottom),
-            Lw = function() {
-              var ww, Pw;
-              const Uw = hw.map((ww => document.querySelector(ww))).filter((ww => null !== ww));
-              ew = Dw ? document.querySelector(Zw) : null;
-              const uw = null === (ww = ew) || void 0 === ww ? void 0 : ww.closest(Ew),
-                jw = null === (Pw = ew) || void 0 === Pw ? void 0 : Pw.closest(`.${tw}`);
-              return pw = nw(Fw, pw, ew && uw && jw ? [...Uw, ew, uw, jw] : Uw), Uw
-            }(),
-            Kw = function(ww) {
-              if (!ew) return null;
-              const Pw = ew.getBoundingClientRect();
-              return Pw.height <= 0 ? null : sw(ew, ww) ? aw(Pw.bottom) : null
-            }(uw),
-            Ww = Lw.filter((ww => {
-              const Pw = ww.getBoundingClientRect();
-              return Pw.width > 0 && Pw.height > 0 && uw.left < Pw.right + ow && uw.right > Pw.left - ow
-            }));
-          if (0 === Ww.length && !Uw) return void gw(null, jw, Kw);
-          const Aw = Lw.find((ww => ww.matches(Qw)));
-          gw(aw(Math.max(null !== (Pw = null === Aw || void 0 === Aw ? void 0 : Aw.getBoundingClientRect().bottom) && void 0 !== Pw ? Pw : 0, ...Ww.map((ww => ww.getBoundingClientRect().bottom)))), jw, Kw)
-        }
-        Kw.current = Aw;
-        const lw = setInterval(Aw, Ww);
-        Aw(), window.addEventListener("resize", Aw);
-        const dw = (0, jw.o)(uw.f, Aw);
-        return () => {
-          Kw.current = null, Fw.disconnect(), clearInterval(lw), window.removeEventListener("resize", Aw), dw()
-        }
-      }), [ww, Pw, Uw, Dw]), (0, Fw.useLayoutEffect)((() => {
-        var ww;
-        null === (ww = Kw.current) || void 0 === ww || ww.call(Kw)
-      }), [pw.top, pw.belowToasts]), pw
-    }
-  },
-  12061: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => uw,
-      h: () => Dw
-    });
-    let Fw = null;
-    const Dw = function(ww) {
-        const Pw = {
-          cycle: ww,
-          canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
-        };
-        return Fw = Pw, () => {
-          Fw === Pw && (Fw = null)
-        }
+    var yO = MO(5607);
+    const iO = [{
+        width: 300,
+        height: 250
+      }, {
+        width: 728,
+        height: 90
+      }, {
+        width: 320,
+        height: 100
+      }, {
+        width: 468,
+        height: 60
+      }, {
+        width: 320,
+        height: 50
+      }],
+      YO = new Map([
+        ["leaderboard_3", .01]
+      ]);
+    const WO = {
+      mobileAndroid: {
+        banners: {
+          leaderboard_1: "ca-app-pub-5991928098122027/7081016880",
+          leaderboard_4: "ca-app-pub-5991928098122027/6301601920",
+          leaderboard_5: "ca-app-pub-5991928098122027/7592152779",
+          skyscraper_1: "ca-app-pub-5991928098122027/1026744422",
+          skyscraper_2: "ca-app-pub-5991928098122027/3483866894",
+          square_1: "ca-app-pub-5991928098122027/6381115670"
+        },
+        rewarded: "ca-app-pub-5991928098122027/5726886857",
+        interstitial: "ca-app-pub-5991928098122027/1979213537"
       },
-      uw = () => {
-        var ww;
-        return null !== (ww = Fw) && void 0 !== ww && ww.canCycle() ? Fw.cycle : null
+      mobileIos: {
+        banners: {
+          leaderboard_1: "ca-app-pub-5991928098122027/4652945503",
+          leaderboard_4: "ca-app-pub-5991928098122027/2921518285",
+          leaderboard_5: "ca-app-pub-5991928098122027/7518781992",
+          skyscraper_1: "ca-app-pub-5991928098122027/8344778507",
+          skyscraper_2: "ca-app-pub-5991928098122027/3781201590",
+          square_1: "ca-app-pub-5991928098122027/2468119924"
+        },
+        rewarded: "ca-app-pub-5991928098122027/5014392212",
+        interstitial: "ca-app-pub-5991928098122027/4405533493"
       }
-  },
-  66223: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      d: () => ow,
-      e: () => jw,
-      i: () => pw,
-      j: () => Lw,
-      n: () => tw,
-      q: () => ew,
-      r: () => Kw
-    });
-    const Fw = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1],
-      Dw = [0, 1, 2, 0, 2, 3],
-      uw = [4, 5];
-
-    function jw(ww, Pw, Uw, Fw, Dw) {
-      for (let jw = 0; jw < 6; jw++) uw.includes(jw) === Dw && Qw(ww, Pw, Uw, Fw, jw)
-    }
-
-    function pw(ww, Pw, Uw, Fw) {
-      for (let Dw = 0; Dw < 6; Dw++) Qw(ww, Pw, Uw, Fw, Dw)
-    }
-
-    function ow(ww, Pw, Uw, Fw, Dw) {
-      for (let uw = 0; uw < 3; uw++) {
-        const [jw, ow] = [(uw + 1) % 3, (uw + 2) % 3];
-        for (const Lw of [-1, 1])
-          for (const Kw of [-1, 1]) {
-            const tw = [Uw[0], Uw[1], Uw[2]];
-            tw[jw] += Lw * Fw[jw] / 2, tw[ow] += Kw * Fw[ow] / 2;
-            const ew = [Dw, Dw, Dw];
-            ew[uw] = Fw[uw] + Dw, pw(ww, Pw, tw, ew)
-          }
+    };
+    class fO extends TO.d {
+      constructor(OO) {
+        super(), this.name = "admob", this.bannerAutoRefresh = "alwaysOn", this.adUnitIds = void 0, this.bannerPlacementByBloxdId = new Map, this.renderedDivByBloxdId = new Map, this.filledPlacements = new Set, this.keptBloxdIds = new Set, this.bannerFirstResponseSeen = new Set, this.loadsAwaitingAnswer = new Set, this.answers = void 0, this.fullScreenAdsInFlight = 0, this.skipAdPopupDelayMs = 1e4, this.unsettledInterstitials = [], this.adUnitIds = WO[OO], this.answers = new eO(this.adUnitIds.banners), (0, IO.observeAppRequestProgress)((OO => {
+          const DO = this.unsettledInterstitials[0];
+          var MO;
+          "ads.showInterstitial" !== OO || void 0 === DO || DO.opened || (DO.opened = !0, null === (MO = DO.onCovers) || void 0 === MO || MO.call(DO))
+        })), IO.appBridge.on("ads.bannerStatus", (OO => {
+          let {
+            placementId: DO,
+            shown: MO,
+            error: TO
+          } = OO;
+          const SO = this.loadsAwaitingAnswer.delete(DO),
+            HO = this.isPlacementUp(DO);
+          if (this.answers.answered(DO, {
+              answersLoad: SO,
+              up: HO,
+              LL: this.isPlacementKept(DO)
+            }, MO, TO), !this.isPlacementUp(DO)) return SO && (0, UO.l)(MO), void console.debug(`AD ${DO}: AdMob banner report for a banner no longer up, ignored: shown=${MO} ${TO}`);
+          const IO = !this.bannerFirstResponseSeen.has(DO);
+          this.bannerFirstResponseSeen.add(DO), MO ? this.filledPlacements.add(DO) : (this.filledPlacements.delete(DO), this.dropKeptAdsOf(DO, TO)), IO ? ((0, UO.l)(MO), MO ? console.log(`AD ${DO}: AdMob banner loaded`) : console.warn(`AD ${DO}: AdMob banner failed to load: ${TO}`)) : MO || console.warn(`AD ${DO}: AdMob banner not shown after its first load: ${TO}`)
+        }))
       }
-    }
-
-    function Lw(ww, Pw, Uw, uw, jw) {
-      for (let pw = 0; pw < 6; pw++)
-        for (const ow of [0, 1]) {
-          const [Lw, Kw, tw] = [ow + 2, ow + 1, (ow + 3) % 4], ew = ww.length / 3;
-          for (const [Pw, Dw] of [
-              [ow, Kw],
-              [Lw, Kw],
-              [Lw, tw],
-              [ow, tw]
-            ])
-            for (let ow = 0; ow < 3; ow++) {
-              const Lw = Fw[3 * (4 * pw + Pw) + ow],
-                Kw = Fw[3 * (4 * pw + Dw) + ow];
-              ww.push((Lw + (Kw - Lw) * jw) * uw / 2 + Uw[ow])
-            }
-          for (const ww of Dw) Pw.push(ew + ww)
+      static async setup() {
+        const OO = "mobileIos" === CO.siteUsed ? "mobileIos" : "mobileAndroid";
+        return console.log(`AD: AdMobSDK initialised for ${OO}`), new fO(OO)
+      }
+      muteGameDuring(OO) {
+        return this.fullScreenAdsInFlight++, SO.e.set({
+          soundOnFromAd: !1
+        }), OO.finally((() => {
+          this.fullScreenAdsInFlight--, 0 === this.fullScreenAdsInFlight && (SO.e.set({
+            soundOnFromAd: !0
+          }), HO.d.recoverAudio())
+        }))
+      }
+      playRewarded(OO, DO) {
+        const MO = this.adUnitIds.rewarded,
+          TO = IO.appBridge.request("ads.showRewarded", {
+            placementId: MO
+          });
+        pO("rewarded", "ads.showRewarded", TO, this.muteGameDuring(TO).then((MO => {
+          let {
+            rewarded: TO
+          } = MO;
+          TO ? OO() : DO()
+        }), (OO => {
+          console.warn(`AD ${MO}: AdMob rewarded failed:`, OO), DO()
+        })), (OO => {
+          let {
+            rewarded: DO
+          } = OO;
+          return DO ? "rewarded" : "not_rewarded"
+        }))
+      }
+      playVideoAd(OO, DO, MO) {
+        const TO = this.adUnitIds.interstitial,
+          SO = {
+            onCovers: MO,
+            opened: !1
+          };
+        this.unsettledInterstitials.push(SO);
+        const HO = IO.appBridge.request("ads.showInterstitial", {
+            placementId: TO
+          }),
+          uO = () => {
+            this.unsettledInterstitials.splice(this.unsettledInterstitials.indexOf(SO), 1)
+          };
+        HO.then(uO, uO);
+        pO(DO, "ads.showInterstitial", HO, this.muteGameDuring(HO).then((() => {
+          OO()
+        }), (DO => {
+          console.warn(`AD ${TO}: AdMob interstitial failed:`, DO), OO()
+        })), (OO => {
+          let {
+            shown: DO
+          } = OO;
+          return DO ? "shown" : "not_shown"
+        }))
+      }
+      renderBanner(OO) {
+        const DO = (0, ZO.c)(OO),
+          MO = this.adUnitIds.banners[DO];
+        if (void 0 === MO) return;
+        const TO = document.getElementById(OO.divId);
+        if (!TO) return console.warn(`AD ${DO}: AdMob renderBanner called but div ${OO.divId} is not in DOM`), void this.clearKeptBanner(OO);
+        const SO = TO.getBoundingClientRect(),
+          HO = window.innerWidth,
+          uO = window.innerHeight;
+        if (0 === HO || 0 === uO) return console.warn(`AD ${DO}: AdMob renderBanner skipped \u2014 viewport has zero dimension`), void this.clearKeptBanner(OO);
+        const kO = function(OO, DO, MO) {
+          var TO;
+          const SO = 1 + (null !== (TO = YO.get(OO)) && void 0 !== TO ? TO : 0);
+          return iO.filter((OO => (0, yO.e)(OO, DO * SO, MO * SO)))
+        }(DO, SO.width, SO.height);
+        if (0 === kO.length) {
+          console.log(`AD ${DO}: AdMob renderBanner skipped \u2014 no AdMob size fits its ${SO.width}x${SO.height} slot`);
+          const OO = this.bannerPlacementByBloxdId.get(DO);
+          return void(void 0 !== OO && this.dropBanner(DO, OO))
         }
-    }
-
-    function Kw(ww, Pw, Uw) {
-      const Fw = [Pw[0] - ww[0], Pw[1] - ww[1], Pw[2] - ww[2]],
-        Dw = [(ww[0] + Pw[0]) / 2, (ww[1] + Pw[1]) / 2, (ww[2] + Pw[2]) / 2],
-        uw = [];
-      for (let jw = 0; jw < 3; jw++) {
-        const pw = (jw + 1) % 3,
-          ow = (jw + 2) % 3;
-        for (const Lw of [ww[pw], Pw[pw]])
-          for (const Kw of [ww[ow], Pw[ow]]) {
-            const ww = [0, 0, 0],
-              Pw = [Uw, Uw, Uw];
-            ww[jw] = Dw[jw], Pw[jw] = Fw[jw] + Uw, ww[pw] = Lw, ww[ow] = Kw, uw.push([ww, Pw])
-          }
+        const aO = {
+            x1: KO.e.clamp(SO.left / HO * 100, 0, 100),
+            y1: KO.e.clamp(SO.top / uO * 100, 0, 100),
+            x2: KO.e.clamp(SO.right / HO * 100, 0, 100),
+            y2: KO.e.clamp(SO.bottom / uO * 100, 0, 100)
+          },
+          QO = this.bannerPlacementByBloxdId.get(DO) === MO,
+          LO = this.keptBloxdIds.has(DO) && QO;
+        this.keptBloxdIds.delete(DO), this.bannerPlacementByBloxdId.set(DO, MO), this.renderedDivByBloxdId.set(DO, OO.divId), console.log(`AD ${DO}: AdMob renderBanner placementId=${MO}${LO?" (kept ad)":""} box=`, aO, "sizes=", kO), LO || (this.filledPlacements.delete(MO), this.answers.requested(MO, QO && this.loadsAwaitingAnswer.has(MO)), this.loadsAwaitingAnswer.add(MO), (0, UO.j)("site_sdk")), IO.appBridge.emit("ads.showBanner", {
+          placementId: MO,
+          ...aO,
+          sizes: kO
+        })
       }
-      return uw
-    }
-
-    function tw(ww, Pw, Uw) {
-      const Fw = Pw[0][0],
-        Dw = [],
-        uw = [];
-      for (const [jw, ow] of Pw) pw(Dw, uw, [jw[0] - Fw[0], jw[1] - Fw[1], jw[2] - Fw[2]], ow);
-      return ww.createGameMesh({
-        positions: Dw,
-        indices: uw
-      }, Uw, Fw)
-    }
-
-    function ew(ww, Pw, Uw, Fw) {
-      const Dw = [],
-        uw = [];
-      for (const [jw, ow, Lw, Kw, tw, ew] of Pw) pw(Dw, uw, [Kw + .5, tw + .5, ew + .5], [jw, ow, Lw]);
-      return ww.createGameMesh({
-        positions: Dw,
-        indices: uw
-      }, Uw, Fw)
-    }
-
-    function Qw(ww, Pw, Uw, uw, jw) {
-      let [pw, ow, Lw] = Uw, [Kw, tw, ew] = uw;
-      const Qw = ww.length / 3;
-      for (let Dw = 4 * jw; Dw < 4 * jw + 4; Dw++) ww.push(Fw[3 * Dw] * Kw / 2 + pw, Fw[3 * Dw + 1] * tw / 2 + ow, Fw[3 * Dw + 2] * ew / 2 + Lw);
-      for (const Fw of Dw) Pw.push(Qw + Fw)
-    }
-  },
-  66415: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      b: () => pw
-    });
-    var Fw = Uw(66406);
-    const Dw = 5,
-      uw = [0, 0, 0],
-      jw = {
-        x: 0,
-        y: 0,
-        distSq: 0
-      };
-
-    function pw(ww, Pw, Uw, pw, ow, Lw) {
-      let [Kw, tw, ew] = pw;
-      const Qw = (Kw + .5 - Uw[0]) ** 2 + (tw - Uw[1]) ** 2 + (ew + .5 - Uw[2]) ** 2;
-      let hw = null;
-      Qw <= Lw ** 2 && (uw[0] = Kw + .5, uw[1] = tw + ow, uw[2] = ew + .5, hw = Pw.projectWorldPosToViewport(uw));
-      const Ew = null !== hw && hw.x > -Dw && hw.x < 100 + Dw && hw.y > -Dw && hw.y < 100 + Dw;
-      return (0, Fw.f)(ww, !Ew), Ew ? (jw.x = hw.x, jw.y = hw.y, jw.distSq = Qw, jw) : null
+      clearBanner(OO) {
+        const DO = (0, ZO.c)(OO),
+          MO = this.bannerPlacementByBloxdId.get(DO);
+        if (void 0 === MO) return;
+        const TO = this.renderedDivByBloxdId.get(DO);
+        TO === OO.divId ? (console.log(`AD ${DO}: AdMob clearBanner placementId=${MO}`), this.dropBanner(DO, MO)) : console.log(`AD ${DO}: AdMob clearBanner for ${OO.divId} ignored: the slot's banner is ${TO}'s`)
+      }
+      dropBanner(OO, DO) {
+        this.answers.closed(DO, this.loadsAwaitingAnswer.has(DO)), this.bannerPlacementByBloxdId.delete(OO), this.renderedDivByBloxdId.delete(OO), this.keptBloxdIds.delete(OO), this.bannerFirstResponseSeen.delete(DO), this.filledPlacements.delete(DO), IO.appBridge.emit("ads.hideBanner", {
+          placementId: DO
+        })
+      }
+      isBannerKept(OO) {
+        return this.keptBloxdIds.has((0, ZO.c)(OO))
+      }
+      hideKeepingBanner(OO) {
+        const DO = (0, ZO.c)(OO),
+          MO = this.bannerPlacementByBloxdId.get(DO);
+        return !(void 0 === MO || !this.filledPlacements.has(MO) || !IO.appBridge.supports("ads", 2)) && (this.keptBloxdIds.add(DO), console.log(`AD ${DO}: AdMob hides its banner, keeping the ad, placementId=${MO}`), IO.appBridge.emit("ads.hideBanner", {
+          placementId: MO,
+          keep: !0
+        }), !0)
+      }
+      clearKeptBanner(OO) {
+        const DO = (0, ZO.c)(OO),
+          MO = this.bannerPlacementByBloxdId.get(DO);
+        this.keptBloxdIds.has(DO) && void 0 !== MO && (console.log(`AD ${DO}: AdMob drops its kept ad, placementId=${MO}`), this.dropBanner(DO, MO))
+      }
+      isPlacementKept(OO) {
+        for (const DO of this.keptBloxdIds)
+          if (this.bannerPlacementByBloxdId.get(DO) === OO) return !0;
+        return !1
+      }
+      isPlacementUp(OO) {
+        for (const DO of this.bannerPlacementByBloxdId.values())
+          if (DO === OO) return !0;
+        return !1
+      }
+      dropKeptAdsOf(OO, DO) {
+        for (const MO of this.keptBloxdIds) this.bannerPlacementByBloxdId.get(MO) === OO && (console.log(`AD ${MO}: AdMob drops its kept ad (${DO}), placementId=${OO}`), this.dropBanner(MO, OO))
+      }
+      canShowBloxdAd(OO) {
+        return !1
+      }
     }
   },
-  66406: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => jw,
-      f: () => uw
+  10226: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => HO,
+      e: () => SO
     });
-    const Fw = new WeakMap;
+    let TO = null;
 
-    function Dw(ww) {
-      let Pw = Fw.get(ww);
-      return Pw || (Pw = {
-        hidden: ww.hidden,
-        x: NaN,
-        y: NaN
-      }, Fw.set(ww, Pw)), Pw
+    function SO(OO) {
+      TO = OO
     }
 
-    function uw(ww, Pw) {
-      const Uw = Dw(ww);
-      Uw.hidden !== Pw && (Uw.hidden = Pw, ww.hidden = Pw)
-    }
-
-    function jw(ww, Pw, Uw) {
-      const Fw = Dw(ww);
-      Fw.x === Pw && Fw.y === Uw || (Fw.x = Pw, Fw.y = Uw, ww.style.translate = `${Pw}vw ${Uw}vh`)
+    function HO(OO) {
+      return null !== TO && TO(OO)
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

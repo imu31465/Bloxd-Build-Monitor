@@ -1,232 +1,232 @@
 export const id = 55;
-export const ids = [55, 353];
+export const ids = [55, 355];
 export const modules = {
-  44092: (ww, Pw, Uw) => {
-    Uw.r(Pw), Uw.d(Pw, {
-      JS_HEAP_CUT_REPORT_AFTER_MS: () => Ew,
-      defaultPackChunkKib: () => aw,
-      sendJsHeapCutReport: () => Aw,
-      startJsHeapCutReport: () => nw
+  44212: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      JS_HEAP_CUT_REPORT_AFTER_MS: () => PO,
+      defaultPackChunkKib: () => ZO,
+      sendJsHeapCutReport: () => KO,
+      startJsHeapCutReport: () => wO
     });
-    var Fw = Uw(943),
-      Dw = Uw(1980),
-      uw = Uw(1993),
-      jw = Uw(1987),
-      pw = Uw(1713),
-      ow = Uw(1784),
-      Lw = Uw(3022),
-      Kw = Uw(5926),
-      tw = Uw(25),
-      ew = Uw(41112),
-      Qw = Uw(43983),
-      hw = Uw(44086);
-    const Ew = 9e4;
-    let Zw, gw = !1;
-    const Ww = new Map;
+    var TO = MO(854),
+      SO = MO(1966),
+      HO = MO(1981),
+      IO = MO(1972),
+      uO = MO(1709),
+      kO = MO(1779),
+      aO = MO(2978),
+      QO = MO(5879),
+      LO = MO(18),
+      gO = MO(41160),
+      zO = MO(44090),
+      EO = MO(44206);
+    const PO = 9e4;
+    let xO, XO = !1;
+    const pO = new Map;
 
-    function nw() {
-      let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-      gw || (gw = !0, (0, Kw.e)() && ((0, pw.d)("resource", (ww => {
-        sw(ww.name, ww.decodedBodySize)
-      })), tw.l.subscribe("gameJoined", (() => {
-        clearTimeout(Zw)
-      })), tw.l.subscribe("gamePlayable", (() => {
-        clearTimeout(Zw), Zw = setTimeout(Aw, Ew)
-      })), null !== ww && (Zw = setTimeout(Aw, Math.max(0, Ew - (performance.now() - ww))))))
+    function wO() {
+      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+      XO || (XO = !0, (0, QO.e)() && ((0, uO.c)("resource", (OO => {
+        CO(OO.name, OO.decodedBodySize)
+      })), LO.k.subscribe("gameJoined", (() => {
+        clearTimeout(xO)
+      })), LO.k.subscribe("gamePlayable", (() => {
+        clearTimeout(xO), xO = setTimeout(KO, PO)
+      })), null !== OO && (xO = setTimeout(KO, Math.max(0, PO - (performance.now() - OO))))))
     }
 
-    function sw(ww, Pw) {
-      const Uw = ww.split("?")[0];
-      var Fw;
-      Uw.endsWith(".js") && void 0 !== Pw && Number.isFinite(Pw) && Ww.set(Uw, Math.max(null !== (Fw = Ww.get(Uw)) && void 0 !== Fw ? Fw : 0, Pw))
+    function CO(OO, DO) {
+      const MO = OO.split("?")[0];
+      var TO;
+      MO.endsWith(".js") && void 0 !== DO && Number.isFinite(DO) && pO.set(MO, Math.max(null !== (TO = pO.get(MO)) && void 0 !== TO ? TO : 0, DO))
     }
 
-    function aw() {
-      var ww;
-      if (null === (0, Lw.r)()) return 0;
-      for (const Fw of performance.getEntriesByType("resource")) sw(Fw.name, Fw.decodedBodySize);
-      const Pw = (null !== (ww = (0, Lw.e)()) && void 0 !== ww ? ww : []).filter((ww => ww.endsWith(".js")));
-      let Uw = 0;
-      for (const [Fw, Dw] of Ww) {
-        (Pw.length > 0 ? Pw.some((ww => Fw.endsWith(ww))) : Fw.includes("defaultTexturePack")) && (Uw += Dw)
+    function ZO() {
+      var OO;
+      if (null === (0, aO.q)()) return 0;
+      for (const TO of performance.getEntriesByType("resource")) CO(TO.name, TO.decodedBodySize);
+      const DO = (null !== (OO = (0, aO.d)()) && void 0 !== OO ? OO : []).filter((OO => OO.endsWith(".js")));
+      let MO = 0;
+      for (const [TO, SO] of pO) {
+        (DO.length > 0 ? DO.some((OO => TO.endsWith(OO))) : TO.includes("defaultTexturePack")) && (MO += SO)
       }
-      return 0 === Uw ? null : Math.round(Uw / 1024)
+      return 0 === MO ? null : Math.round(MO / 1024)
     }
 
-    function Aw() {
-      const ww = (0, Qw.i)();
-      if (null === ww || null === (0, ow.e)().websocketUrl) return;
-      const Pw = (0, Dw.e)(),
-        Uw = (ww, Uw) => {
-          (0, uw.reportClientAnalyticsEvent)({
+    function KO() {
+      const OO = (0, zO.g)();
+      if (null === OO || null === (0, kO.b)().websocketUrl) return;
+      const DO = (0, SO.e)(),
+        MO = (OO, MO) => {
+          (0, HO.reportClientAnalyticsEvent)({
             type: "milestone",
-            milestone: ww,
-            durationMs: (0, jw.e)(Uw, Fw.db),
-            ...Pw
+            milestone: OO,
+            durationMs: (0, IO.c)(MO, TO.ob),
+            ...DO
           })
         },
-        pw = aw();
-      null !== pw && Uw("default_pack_chunk_kib", pw), Uw("icon_pack_kib", (0, hw.iconPackKib)()), Uw("footprint_estimate_mib", Math.round(ww / ew.f))
+        uO = ZO();
+      null !== uO && MO("default_pack_chunk_kib", uO), MO("icon_pack_kib", (0, EO.iconPackKib)()), MO("footprint_estimate_mib", Math.round(OO / gO.d))
     }
   },
-  38527: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => pw,
-      e: () => uw,
-      g: () => jw
+  38882: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => uO,
+      f: () => HO,
+      h: () => IO
     });
-    var Fw = Uw(38255);
-    let Dw = null;
+    var TO = MO(38706);
+    let SO = null;
 
-    function uw(ww) {
-      Dw = null === ww ? null : {
-        ...ww
+    function HO(OO) {
+      SO = null === OO ? null : {
+        ...OO
       }
     }
 
-    function jw(ww) {
-      return null === Dw ? ww : {
-        horizontal: Math.min(ww.horizontal, Dw.horizontal),
-        vertical: Math.min(ww.vertical, Dw.vertical)
+    function IO(OO) {
+      return null === SO ? OO : {
+        horizontal: Math.min(OO.horizontal, SO.horizontal),
+        vertical: Math.min(OO.vertical, SO.vertical)
       }
     }
 
-    function pw(ww) {
-      const [Pw, Uw] = (0, Fw.c)(ww);
-      return null === Dw ? [Pw, Uw] : [Math.max(ww[0], Math.min(Pw, Dw.horizontal)), Math.max(ww[1], Math.min(Uw, Dw.vertical))]
+    function uO(OO) {
+      const [DO, MO] = (0, TO.e)(OO);
+      return null === SO ? [DO, MO] : [Math.max(OO[0], Math.min(DO, SO.horizontal)), Math.max(OO[1], Math.min(MO, SO.vertical))]
     }
   },
-  41112: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => Fw,
-      f: () => Dw,
-      g: () => uw
+  41160: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => TO,
+      d: () => SO,
+      f: () => HO
     });
-    const Fw = 1024,
-      Dw = 1024 * Fw;
+    const TO = 1024,
+      SO = 1024 * TO;
 
-    function uw(ww) {
-      return (ww / Dw).toFixed(1)
+    function HO(OO) {
+      return (OO / SO).toFixed(1)
     }
   },
-  43885: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => ew,
-      d: () => pw,
-      e: () => Kw,
-      h: () => jw,
-      j: () => ow,
-      n: () => tw
+  43999: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => gO,
+      f: () => uO,
+      g: () => QO,
+      h: () => IO,
+      i: () => kO,
+      k: () => LO
     });
-    var Fw = Uw(5790);
-    let Dw = null,
-      uw = null;
+    var TO = MO(5733);
+    let SO = null,
+      HO = null;
 
-    function jw(ww, Pw) {
-      return Dw = ww, uw = null, ow(Pw), () => {
-        Dw === ww && (Dw = null, uw = null)
+    function IO(OO, DO) {
+      return SO = OO, HO = null, kO(DO), () => {
+        SO === OO && (SO = null, HO = null)
       }
     }
 
-    function pw() {
-      return null === uw ? null : {
-        ...uw
+    function uO() {
+      return null === HO ? null : {
+        ...HO
       }
     }
 
-    function ow(ww) {
-      var Pw;
-      null !== (Pw = Dw) && void 0 !== Pw && Pw(ww) && (uw = {
-        ...ww
+    function kO(OO) {
+      var DO;
+      null !== (DO = SO) && void 0 !== DO && DO(OO) && (HO = {
+        ...OO
       })
     }
-    const Lw = 1;
+    const aO = 1;
 
-    function Kw() {
-      return function(ww, Pw) {
-        return null === ww ? Pw : null === Pw ? ww : Math.min(ww, Pw)
-      }("undefined" === typeof location ? null : function(ww) {
-        const Pw = new URLSearchParams(ww).get("renderDistanceMax");
-        if (null === Pw || !/^\d{1,2}$/.test(Pw)) return null;
-        const Uw = Number(Pw);
-        return Uw >= 1 && Uw <= 64 ? Uw : null
-      }(location.search), (0, Fw.i)() ? Lw : null)
+    function QO() {
+      return function(OO, DO) {
+        return null === OO ? DO : null === DO ? OO : Math.min(OO, DO)
+      }("undefined" === typeof location ? null : function(OO) {
+        const DO = new URLSearchParams(OO).get("renderDistanceMax");
+        if (null === DO || !/^\d{1,2}$/.test(DO)) return null;
+        const MO = Number(DO);
+        return MO >= 1 && MO <= 64 ? MO : null
+      }(location.search), (0, TO.m)() ? aO : null)
     }
 
-    function tw(ww, Pw) {
-      return null === Pw ? ww : {
-        horizontal: Math.min(ww.horizontal, Pw),
-        vertical: ww.vertical
+    function LO(OO, DO) {
+      return null === DO ? OO : {
+        horizontal: Math.min(OO.horizontal, DO),
+        vertical: OO.vertical
       }
     }
 
-    function ew(ww, Pw) {
-      return null === Pw ? ww : tw(null !== ww && void 0 !== ww ? ww : {
+    function gO(OO, DO) {
+      return null === DO ? OO : LO(null !== OO && void 0 !== OO ? OO : {
         horizontal: 1 / 0,
         vertical: 1 / 0
-      }, Pw)
+      }, DO)
     }
   },
-  41525: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => pw,
-      f: () => uw,
-      h: () => jw
+  41585: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => uO,
+      h: () => HO,
+      i: () => IO
     });
-    var Fw = Uw(41112);
-    const Dw = {
+    var TO = MO(41160);
+    const SO = {
       horizontal: 2,
       vertical: 2
     };
 
-    function uw(ww) {
-      return ww()
+    function HO(OO) {
+      return OO()
     }
 
-    function jw(ww, Pw) {
-      return null === Pw ? ww : {
-        horizontal: Math.min(ww.horizontal, Pw.horizontal),
-        vertical: Math.min(ww.vertical, Pw.vertical)
+    function IO(OO, DO) {
+      return null === DO ? OO : {
+        horizontal: Math.min(OO.horizontal, DO.horizontal),
+        vertical: Math.min(OO.vertical, DO.vertical)
       }
     }
-    class pw {
-      constructor(ww, Pw, Uw, Fw) {
-        let uw = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {};
-        this.on = ww, this.signals = Pw, this.clock = Uw, this.onCeiling = Fw, this.log = uw, this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, this.ceiling = void 0, this.target = null, this.lastStepAt = 0, this.lastLogAt = 0, this.stopCheck = null, this.queue = [], this.running = 0, this.generation = 0, this.rings = 0, this.draining = !1, this.held = !1, this.shedsAtJoin = 0, this.shedLogged = !1, this.pressureSince = null, this.stopPump = null, this.pace = ww => this.pacing() || this.held ? new Promise(((Pw, Uw) => {
+    class uO {
+      constructor(OO, DO, MO, TO) {
+        let HO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {};
+        this.on = OO, this.signals = DO, this.clock = MO, this.onCeiling = TO, this.log = HO, this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, this.ceiling = void 0, this.target = null, this.lastStepAt = 0, this.lastLogAt = 0, this.stopCheck = null, this.queue = [], this.running = 0, this.generation = 0, this.rings = 0, this.draining = !1, this.held = !1, this.shedsAtJoin = 0, this.shedLogged = !1, this.pressureSince = null, this.stopPump = null, this.pace = OO => this.pacing() || this.held ? new Promise(((DO, MO) => {
           this.queue.push((() => {
-            let Fw;
+            let TO;
             try {
-              Fw = ww()
-            } catch (Dw) {
-              Fw = Promise.reject(Dw)
+              TO = OO()
+            } catch (SO) {
+              TO = Promise.reject(SO)
             }
-            return Fw.then(Pw, Uw)
+            return TO.then(DO, MO)
           })), this.pump()
-        })) : ww(), this.ceiling = ww ? {
-          ...Dw
+        })) : OO(), this.ceiling = OO ? {
+          ...SO
         } : null
       }
       join() {
         if (!this.on) return;
         this.end(), this.joinedAt = this.clock.now(), this.viewed = !1, this.loadsReleased = !1, this.lastStepAt = this.joinedAt, this.rings = 0, this.lastLogAt = this.joinedAt, this.shedsAtJoin = this.signals.sheds(), this.shedLogged = !1, this.signals.resetBaseline();
-        const ww = this.reachableTarget();
-        this.setCeiling(null !== ww && ow(Dw, ww) ? null : {
-          ...Dw
+        const OO = this.reachableTarget();
+        this.setCeiling(null !== OO && kO(SO, OO) ? null : {
+          ...SO
         }), this.scheduleCheck(), this.log("holding the render distance and pacing loads")
       }
       view() {
         null !== this.joinedAt && (this.viewed = !0)
       }
       leave() {
-        let ww = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        null !== this.joinedAt && (ww ? (this.endPacing(), this.held = !0, this.log(`${this.queue.length} waiting loads held: the core may be recycled`)) : this.end())
+        let OO = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        null !== this.joinedAt && (OO ? (this.endPacing(), this.held = !0, this.log(`${this.queue.length} waiting loads held: the core may be recycled`)) : this.end())
       }
       releaseHeld() {
         this.held && this.drainBacklog()
       }
-      setTarget(ww) {
+      setTarget(OO) {
         this.target = {
-          ...ww
+          ...OO
         }
       }
       distanceCeiling() {
@@ -245,78 +245,78 @@ export const modules = {
       }
       sessionPace() {
         const {
-          generation: ww
+          generation: OO
         } = this;
-        return Pw => ww !== this.generation ? new Promise((() => {})) : this.pace(Pw)
+        return DO => OO !== this.generation ? new Promise((() => {})) : this.pace(DO)
       }
       check() {
         if (null === this.joinedAt) return;
-        const ww = this.clock.now(),
-          Pw = ww - this.joinedAt,
-          Uw = Pw >= 36e4,
-          Fw = Uw ? !this.gcHigh() : this.calm();
-        Pw >= 3e4 && this.signals.markBaseline(), ww - this.lastLogAt >= 3e4 && (this.lastLogAt = ww, this.logState(Pw)), !this.loadsReleased && Pw >= 18e4 && Fw && (this.loadsReleased = !0, this.log(`loads paced no more, ${Math.round(Pw/1e3)} s after the join`), this.drainBacklog());
+        const OO = this.clock.now(),
+          DO = OO - this.joinedAt,
+          MO = DO >= 36e4,
+          TO = MO ? !this.gcHigh() : this.calm();
+        DO >= 3e4 && this.signals.markBaseline(), OO - this.lastLogAt >= 3e4 && (this.lastLogAt = OO, this.logState(DO)), !this.loadsReleased && DO >= 18e4 && TO && (this.loadsReleased = !0, this.log(`loads paced no more, ${Math.round(DO/1e3)} s after the join`), this.drainBacklog());
         const {
-          ceiling: Dw
-        } = this, uw = this.reachableTarget(), jw = this.signals.sheds() > this.shedsAtJoin;
-        if (jw && null !== Dw && !this.shedLogged && (this.shedLogged = !0, this.log(`rings held: the memory policy shed load, ${Math.round(Pw/1e3)} s after the join`)), null !== Dw && null !== uw && !jw && Fw && Pw >= 9e4 && ww - this.lastStepAt >= 3e4) {
-          var pw;
-          const Fw = function(ww, Pw) {
-            return ww.horizontal < Pw.horizontal ? {
-              horizontal: ww.horizontal + 1,
-              vertical: ww.vertical
-            } : ww.vertical < Pw.vertical ? {
-              horizontal: ww.horizontal,
-              vertical: ww.vertical + 1
+          ceiling: SO
+        } = this, HO = this.reachableTarget(), IO = this.signals.sheds() > this.shedsAtJoin;
+        if (IO && null !== SO && !this.shedLogged && (this.shedLogged = !0, this.log(`rings held: the memory policy shed load, ${Math.round(DO/1e3)} s after the join`)), null !== SO && null !== HO && !IO && TO && DO >= 9e4 && OO - this.lastStepAt >= 3e4) {
+          var uO;
+          const TO = function(OO, DO) {
+            return OO.horizontal < DO.horizontal ? {
+              horizontal: OO.horizontal + 1,
+              vertical: OO.vertical
+            } : OO.vertical < DO.vertical ? {
+              horizontal: OO.horizontal,
+              vertical: OO.vertical + 1
             } : null
-          }(Dw, uw);
-          null === Fw ? (this.lastStepAt = ww, this.setCeiling(null), this.log(`ceiling lifted, the setting within it, ${Math.round(Pw/1e3)} s after the join`)) : (Uw || (null !== (pw = this.signals.headroomBytes()) && void 0 !== pw ? pw : 1) > 0) && (this.lastStepAt = ww, this.rings++, this.setCeiling(ow(Fw, uw) ? null : Fw), this.log(`ring ${this.rings} up: render distance [${Fw.horizontal}, ${Fw.vertical}] of [${uw.horizontal}, ${uw.vertical}], ${Math.round(Pw/1e3)} s after the join${Uw?" (backstop)":""}`))
+          }(SO, HO);
+          null === TO ? (this.lastStepAt = OO, this.setCeiling(null), this.log(`ceiling lifted, the setting within it, ${Math.round(DO/1e3)} s after the join`)) : (MO || (null !== (uO = this.signals.headroomBytes()) && void 0 !== uO ? uO : 1) > 0) && (this.lastStepAt = OO, this.rings++, this.setCeiling(kO(TO, HO) ? null : TO), this.log(`ring ${this.rings} up: render distance [${TO.horizontal}, ${TO.vertical}] of [${HO.horizontal}, ${HO.vertical}], ${Math.round(DO/1e3)} s after the join${MO?" (backstop)":""}`))
         }
-        var Lw;
-        if (this.loadsReleased && (null === this.ceiling || jw)) return this.log(`done ${Math.round(Pw/1e3)} s after the join: rings ${this.rings}`), null === (Lw = this.stopCheck) || void 0 === Lw || Lw.call(this), void(this.stopCheck = null);
+        var aO;
+        if (this.loadsReleased && (null === this.ceiling || IO)) return this.log(`done ${Math.round(DO/1e3)} s after the join: rings ${this.rings}`), null === (aO = this.stopCheck) || void 0 === aO || aO.call(this), void(this.stopCheck = null);
         this.scheduleCheck()
       }
       scheduleCheck() {
-        var ww;
-        null === (ww = this.stopCheck) || void 0 === ww || ww.call(this), this.stopCheck = this.clock.after(1e3, (() => {
+        var OO;
+        null === (OO = this.stopCheck) || void 0 === OO || OO.call(this), this.stopCheck = this.clock.after(1e3, (() => {
           this.stopCheck = null, this.check()
         }))
       }
-      logState(ww) {
-        const Pw = this.signals.gc(),
-          Uw = this.signals.headroomBytes(),
-          Dw = null === this.ceiling ? "none" : `[${this.ceiling.horizontal}, ${this.ceiling.vertical}]`;
-        this.log(`${Math.round(ww/1e3)} s: rings ${this.rings}, ceiling ${Dw}, loads ${this.loadsReleased?"free":`paced (${this.waiting} waiting)`}, full GCs 30 s ${null===Pw?"-":Pw.full30s}${!0===(null===Pw||void 0===Pw?void 0:Pw.high)?" high":""}, headroom ` + (null === Uw ? "-" : `${Math.round(Uw/Fw.f)} MiB`))
+      logState(OO) {
+        const DO = this.signals.gc(),
+          MO = this.signals.headroomBytes(),
+          SO = null === this.ceiling ? "none" : `[${this.ceiling.horizontal}, ${this.ceiling.vertical}]`;
+        this.log(`${Math.round(OO/1e3)} s: rings ${this.rings}, ceiling ${SO}, loads ${this.loadsReleased?"free":`paced (${this.waiting} waiting)`}, full GCs 30 s ${null===DO?"-":DO.full30s}${!0===(null===DO||void 0===DO?void 0:DO.high)?" high":""}, headroom ` + (null === MO ? "-" : `${Math.round(MO/TO.d)} MiB`))
       }
       snapshot() {
-        var ww, Pw;
+        var OO, DO;
         return null === this.joinedAt ? {} : {
           rampS: Math.round((this.clock.now() - this.joinedAt) / 1e3),
           rampRings: this.rings,
-          rampCeiling: null !== (ww = null === (Pw = this.ceiling) || void 0 === Pw ? void 0 : Pw.horizontal) && void 0 !== ww ? ww : -1,
+          rampCeiling: null !== (OO = null === (DO = this.ceiling) || void 0 === DO ? void 0 : DO.horizontal) && void 0 !== OO ? OO : -1,
           rampPaced: this.pacing()
         }
       }
       calm() {
-        const ww = this.signals.gc();
-        return null === ww || ww.full30s <= 1 && !ww.high
+        const OO = this.signals.gc();
+        return null === OO || OO.full30s <= 1 && !OO.high
       }
       gcHigh() {
-        var ww;
-        return !0 === (null === (ww = this.signals.gc()) || void 0 === ww ? void 0 : ww.high)
+        var OO;
+        return !0 === (null === (OO = this.signals.gc()) || void 0 === OO ? void 0 : OO.high)
       }
-      setCeiling(ww) {
-        this.ceiling = ww, this.onCeiling(null === ww ? null : {
-          ...ww
+      setCeiling(OO) {
+        this.ceiling = OO, this.onCeiling(null === OO ? null : {
+          ...OO
         })
       }
       end() {
         this.endPacing(), this.drainBacklog()
       }
       endPacing() {
-        var ww, Pw, Uw;
-        this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, null === (ww = this.stopCheck) || void 0 === ww || ww.call(this), this.stopCheck = null, null !== this.ceiling && (Pw = this.ceiling, Uw = Dw, Pw.horizontal === Uw.horizontal && Pw.vertical === Uw.vertical) || this.setCeiling({
-          ...Dw
+        var OO, DO, MO;
+        this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, null === (OO = this.stopCheck) || void 0 === OO || OO.call(this), this.stopCheck = null, null !== this.ceiling && (DO = this.ceiling, MO = SO, DO.horizontal === MO.horizontal && DO.vertical === MO.vertical) || this.setCeiling({
+          ...SO
         })
       }
       drainBacklog() {
@@ -327,190 +327,190 @@ export const modules = {
       }
       pump() {
         if (this.cancelPump(), this.held) return;
-        const ww = this.pacing() || this.draining;
-        for (; this.queue.length > 0 && (!ww || 0 === this.running);) {
+        const OO = this.pacing() || this.draining;
+        for (; this.queue.length > 0 && (!OO || 0 === this.running);) {
           if (this.pacing() && !this.calm()) {
-            const ww = this.clock.now();
-            if (this.pressureSince ??= ww, ww - this.pressureSince < 3e3) return void(this.stopPump = this.clock.after(250, (() => {
+            const OO = this.clock.now();
+            if (this.pressureSince ??= OO, OO - this.pressureSince < 3e3) return void(this.stopPump = this.clock.after(250, (() => {
               this.stopPump = null, this.pump()
             })))
           }
           this.pressureSince = null;
-          const ww = this.queue.shift();
-          if (void 0 === ww) return;
-          this.start(ww)
+          const OO = this.queue.shift();
+          if (void 0 === OO) return;
+          this.start(OO)
         }
         0 === this.queue.length && (this.draining = !1)
       }
       cancelPump() {
-        var ww;
-        null === (ww = this.stopPump) || void 0 === ww || ww.call(this), this.stopPump = null
+        var OO;
+        null === (OO = this.stopPump) || void 0 === OO || OO.call(this), this.stopPump = null
       }
-      start(ww) {
+      start(OO) {
         this.running++;
         const {
-          generation: Pw
+          generation: DO
         } = this;
-        let Uw = !1,
-          Fw = null;
-        const Dw = () => {
-          var ww;
-          Uw || (Uw = !0, null === (ww = Fw) || void 0 === ww || ww(), Pw === this.generation && (this.running--, this.pump()))
+        let MO = !1,
+          TO = null;
+        const SO = () => {
+          var OO;
+          MO || (MO = !0, null === (OO = TO) || void 0 === OO || OO(), DO === this.generation && (this.running--, this.pump()))
         };
-        Fw = this.clock.after(1e4, Dw), ww().finally(Dw)
+        TO = this.clock.after(1e4, SO), OO().finally(SO)
       }
     }
 
-    function ow(ww, Pw) {
-      return Pw.horizontal <= ww.horizontal && Pw.vertical <= ww.vertical
+    function kO(OO, DO) {
+      return DO.horizontal <= OO.horizontal && DO.vertical <= OO.vertical
     }
   },
-  43983: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      e: () => hw,
-      i: () => ew,
-      j: () => tw,
-      k: () => Qw
+  44090: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => EO,
+      g: () => gO,
+      h: () => LO,
+      k: () => zO
     });
-    var Fw = Uw(5962),
-      Dw = Uw(38527),
-      uw = Uw(5945),
-      jw = Uw(43885),
-      pw = Uw(41525);
-    let ow = null,
-      Lw = null,
-      Kw = null;
+    var TO = MO(5923),
+      SO = MO(38882),
+      HO = MO(5898),
+      IO = MO(43999),
+      uO = MO(41585);
+    let kO = null,
+      aO = null,
+      QO = null;
 
-    function tw(ww) {
-      ow = ww, Lw = null
+    function LO(OO) {
+      kO = OO, aO = null
     }
 
-    function ew() {
-      var ww, Pw;
-      return null !== (ww = null === (Pw = ow) || void 0 === Pw ? void 0 : Pw.footprint()) && void 0 !== ww ? ww : null
+    function gO() {
+      var OO, DO;
+      return null !== (OO = null === (DO = kO) || void 0 === DO ? void 0 : DO.footprint()) && void 0 !== OO ? OO : null
     }
 
-    function Qw() {
-      var ww;
-      ow = null, Lw = null, null === (ww = Kw) || void 0 === ww || ww.sessionStopped()
+    function zO() {
+      var OO;
+      kO = null, aO = null, null === (OO = QO) || void 0 === OO || OO.sessionStopped()
     }
 
-    function hw() {
-      return Kw ??= new pw.c((0, uw.h)(), {
+    function EO() {
+      return QO ??= new uO.d((0, HO.n)(), {
         gc: () => {
-          const ww = (0, Fw.b)();
-          return null === ww ? null : {
-            full30s: ww.fullGcs30s(),
-            high: null !== ww.highEpisode()
+          const OO = (0, TO.e)();
+          return null === OO ? null : {
+            full30s: OO.fullGcs30s(),
+            high: null !== OO.highEpisode()
           }
         },
         resetBaseline: () => {
-          Lw = null
+          aO = null
         },
         markBaseline: () => {
-          Lw ??= ew()
+          aO ??= gO()
         },
         headroomBytes: () => {
-          const ww = ew();
-          return null === ww || null === Lw ? null : Lw + (0, uw.g)() - ww
+          const OO = gO();
+          return null === OO || null === aO ? null : aO + (0, HO.k)() - OO
         },
         sheds: () => {
-          var ww, Pw;
-          return null !== (ww = null === (Pw = ow) || void 0 === Pw ? void 0 : Pw.sheds()) && void 0 !== ww ? ww : 0
+          var OO, DO;
+          return null !== (OO = null === (DO = kO) || void 0 === DO ? void 0 : DO.sheds()) && void 0 !== OO ? OO : 0
         },
-        reachable: Dw.g
+        reachable: SO.h
       }, {
         now: () => performance.now(),
-        after: (ww, Pw) => {
-          const Uw = setTimeout(Pw, ww);
+        after: (OO, DO) => {
+          const MO = setTimeout(DO, OO);
           return () => {
-            clearTimeout(Uw)
+            clearTimeout(MO)
           }
         }
       }, (() => {
-        const ww = (0, jw.d)();
-        null !== ww && (0, jw.j)(ww)
-      }), (ww => {
-        console.info(`[bloxd-wasm-client] first-play ramp: ${ww}`)
-      })), Kw
+        const OO = (0, IO.f)();
+        null !== OO && (0, IO.i)(OO)
+      }), (OO => {
+        console.info(`[bloxd-wasm-client] first-play ramp: ${OO}`)
+      })), QO
     }
   },
-  44086: (ww, Pw, Uw) => {
-    Uw.r(Pw), Uw.d(Pw, {
-      iconPackKib: () => ew,
-      loadIconPack: () => ow,
-      packedBlockTexture: () => Kw,
-      packedItemSprite: () => tw
+  44206: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      iconPackKib: () => gO,
+      loadIconPack: () => kO,
+      packedBlockTexture: () => QO,
+      packedItemSprite: () => LO
     });
-    let Fw = null,
-      Dw = null,
-      uw = null;
-    const jw = new Map,
-      pw = new Set;
+    let TO = null,
+      SO = null,
+      HO = null;
+    const IO = new Map,
+      uO = new Set;
 
-    function ow() {
-      const ww = "static/media/iconpack.d2e34e1b24e7103e.bin";
-      return uw ??= (async () => {
-        const Pw = await fetch(`${Uw.p}${ww}`, {
+    function kO() {
+      const OO = "static/media/iconpack.d2e34e1b24e7103e.bin";
+      return HO ??= (async () => {
+        const DO = await fetch(`${MO.p}${OO}`, {
           priority: "low"
         });
-        if (!Pw.ok) throw new Error(`HTTP ${Pw.status}`);
-        const uw = await Pw.blob(),
-          jw = new DataView(await uw.slice(0, 4).arrayBuffer()).getUint32(0, !0),
-          pw = JSON.parse(await uw.slice(4, 4 + jw).text());
-        let ow = 4 + jw;
-        const Lw = ww => {
-            const Pw = new Map;
-            for (const [Uw, Fw] of ww) Pw.set(Uw, {
-              start: ow,
-              end: ow + Fw
-            }), ow += Fw;
-            return Pw
+        if (!DO.ok) throw new Error(`HTTP ${DO.status}`);
+        const HO = await DO.blob(),
+          IO = new DataView(await HO.slice(0, 4).arrayBuffer()).getUint32(0, !0),
+          uO = JSON.parse(await HO.slice(4, 4 + IO).text());
+        let kO = 4 + IO;
+        const aO = OO => {
+            const DO = new Map;
+            for (const [MO, TO] of OO) DO.set(MO, {
+              start: kO,
+              end: kO + TO
+            }), kO += TO;
+            return DO
           },
-          Kw = Lw(pw.blocks),
-          tw = Lw(pw.items);
-        if (ow !== uw.size) throw new Error(`its header lists ${ow} bytes of its ${uw.size}`);
-        return Fw = uw, Dw = {
-          blocks: Kw,
-          items: tw
+          QO = aO(uO.blocks),
+          LO = aO(uO.items);
+        if (kO !== HO.size) throw new Error(`its header lists ${kO} bytes of its ${HO.size}`);
+        return TO = HO, SO = {
+          blocks: QO,
+          items: LO
         }, !0
-      })().catch((ww => (uw = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", ww), !1))), uw
+      })().catch((OO => (HO = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", OO), !1))), HO
     }
 
-    function Lw(ww, Pw, Uw) {
-      if (null === Uw) return null;
-      const uw = `${ww}/${Pw}`;
-      if (null === Fw || null === Dw) return pw.add(uw), Uw;
-      const ow = jw.get(uw);
-      if (void 0 !== ow) return ow;
-      const Lw = Dw[ww].get(Pw);
-      if (void 0 === Lw || pw.has(uw)) return Uw;
-      const Kw = URL.createObjectURL(Fw.slice(Lw.start, Lw.end, "image/png"));
-      return jw.set(uw, Kw), Kw
+    function aO(OO, DO, MO) {
+      if (null === MO) return null;
+      const HO = `${OO}/${DO}`;
+      if (null === TO || null === SO) return uO.add(HO), MO;
+      const kO = IO.get(HO);
+      if (void 0 !== kO) return kO;
+      const aO = SO[OO].get(DO);
+      if (void 0 === aO || uO.has(HO)) return MO;
+      const QO = URL.createObjectURL(TO.slice(aO.start, aO.end, "image/png"));
+      return IO.set(HO, QO), QO
     }
 
-    function Kw(ww, Pw) {
-      return Lw("blocks", ww, Pw)
+    function QO(OO, DO) {
+      return aO("blocks", OO, DO)
     }
 
-    function tw(ww, Pw) {
-      return Lw("items", ww, Pw)
+    function LO(OO, DO) {
+      return aO("items", OO, DO)
     }
 
-    function ew() {
-      return null === Fw ? 0 : Math.round(Fw.size / 1024)
+    function gO() {
+      return null === TO ? 0 : Math.round(TO.size / 1024)
     }
   },
-  38255: (ww, Pw, Uw) => {
-    Uw.d(Pw, {
-      c: () => Dw
+  38706: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => SO
     });
-    var Fw = Uw(958);
+    var TO = MO(861);
 
-    function Dw(ww) {
-      return [Math.max(Fw.h.maxChunkHorizAddDistance, ww[0]), Math.max(Fw.h.maxChunkVertAddDistance, ww[1])]
+    function SO(OO) {
+      return [Math.max(TO.g.maxChunkHorizAddDistance, OO[0]), Math.max(TO.g.maxChunkVertAddDistance, OO[1])]
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);

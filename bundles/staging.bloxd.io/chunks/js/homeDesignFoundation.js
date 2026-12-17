@@ -1,28 +1,26 @@
 export const id = 49;
 export const ids = [49];
 export const modules = {
-  38004: (ww, Pw, Uw) => {
-    Uw.r(Pw), Uw.d(Pw, {
-      applyHomeDesignFoundation: () => pw
+  38459: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      applyHomeDesignFoundation: () => IO
     });
-    var Fw = Uw(1401);
-    const Dw = 400;
-    let uw = 0;
+    const TO = 400;
+    let SO = 0;
 
-    function jw(ww) {
-      let Pw = ww.state.location.pathname;
-      ww.subscribe((ww => {
-        ww.location.pathname !== Pw && (Pw = ww.location.pathname, uw = performance.now() + Dw)
-      })), document.addEventListener("click", (ww => {
-        performance.now() < uw && (ww.preventDefault(), ww.stopPropagation())
+    function HO(OO) {
+      let DO = OO.state.location.pathname;
+      OO.subscribe((OO => {
+        OO.location.pathname !== DO && (DO = OO.location.pathname, SO = performance.now() + TO)
+      })), document.addEventListener("click", (OO => {
+        performance.now() < SO && (OO.preventDefault(), OO.stopPropagation())
       }), !0)
     }
 
-    function pw(ww, Pw, Uw) {
-      const Dw = document.documentElement.classList;
-      Dw.add("HomeDesign", `HomeDesign-${ww}`, "phone" === Pw ? "HomeDevicePhone" : "HomeDeviceTablet"), Dw.toggle("HomeDesignNewMenus", Fw.b), jw(Uw)
+    function IO(OO, DO, MO) {
+      document.documentElement.classList.add("HomeDesign", `HomeDesign-${OO}`, "phone" === DO ? "HomeDevicePhone" : "HomeDeviceTablet"), HO(MO)
     }
   }
 };
 Object.freeze(modules);
-for (const ww in modules) Object.freeze(modules[ww]);
+for (const OO in modules) Object.freeze(modules[OO]);
