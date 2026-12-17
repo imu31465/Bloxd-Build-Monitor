@@ -1,111 +1,171 @@
 export const id = 327;
 export const ids = [327];
 export const modules = {
-  44345: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      reportLowDroppedToClassic: () => eI,
-      reportShaderPackCouldntRun: () => xI,
-      reportShaderPackFailedInGame: () => kI,
-      reportShaderPackSession: () => PI
+  55463: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      PostMatchWinners: () => zO
     });
-    var pI = iI(765),
-      rI = iI(946),
-      mI = iI(2054),
-      EI = iI(2462),
-      gI = iI(2066),
-      wI = iI(42197),
-      MI = iI(1259),
-      uI = iI(5802);
-
-    function xI(II) {
-      (0, EI.reportClientError)("matchmake_failed", II, pI.n[pI.n.SHADER_PACK])
-    }
-
-    function kI() {
-      xI("shaderPack:failedToCompile"), uI.shaderPackPage.loadActivePreset().then((async II => {
-        if (null !== II && void 0 !== II && II.presetCopy) {
-          const {
-            turnOffFailedPreset: JI
-          } = await iI.e(186).then((() => iI(9891)));
-          await JI(II.presetCopy)
-        }
-      })).catch((II => {
-        console.error("Failed to turn off the shader pack preset", II)
-      }))
-    }
-
-    function eI() {
-      xI("shaderPack:lowDroppedToClassic")
-    }
-    async function PI(II, JI) {
-      var iI;
-      const pI = null === (iI = await uI.shaderPackPage.preload()) || void 0 === iI ? void 0 : iI.listing,
-        EI = (0, wI.b)();
-      pI && null !== EI && await gI.e.reportShaderPackSession(II, {
-        packId: pI.packId,
-        sourceHash: pI.sourceHash,
-        game: (0, mI.e)(JI, rI.H, "other"),
-        playSessionId: EI,
-        visitSessionId: (0, MI.getVisitSessionId)()
+    var TO = MO(63),
+      SO = MO(1348),
+      HO = MO.n(SO),
+      IO = MO(39046),
+      uO = MO(41745),
+      kO = MO(41771),
+      aO = MO(2654),
+      QO = MO(42068),
+      LO = MO(42071),
+      gO = MO(1386);
+    const zO = (0, TO.memo)((function(OO) {
+      var DO, MO;
+      let {
+        view: SO
+      } = OO;
+      const zO = (0, aO.i)("players"),
+        EO = (0, TO.useRef)(null),
+        PO = SO.winners.slice(0, (0, QO.k)(SO)),
+        xO = SO.winners.length - PO.length,
+        XO = (0, TO.useMemo)((() => PO.map((OO => ({
+          cosmetics: (0, QO.c)(OO, zO.byId),
+          size: 1.15,
+          lK: null,
+          animation: uO.g
+        })))), [SO.xL]),
+        pO = (0, TO.useMemo)((() => ({
+          figures: XO,
+          shown: XO.map((() => !0))
+        })), [XO]);
+      return (0, kO.b)(EO, IO.h, pO), (0, gO.jsxs)("div", {
+        className: "PostMatchWinners",
+        style: {
+          "--figures": PO.length,
+          "--teamColour": null !== (DO = null === (MO = PO[0]) || void 0 === MO ? void 0 : MO.colour) && void 0 !== DO ? DO : void 0
+        },
+        children: [(0, gO.jsx)("div", {
+          className: "PostMatchWinnersStage",
+          children: (0, gO.jsx)("div", {
+            className: "PostMatchWinnersFigures MobPreview",
+            ref: EO
+          })
+        }), (0, gO.jsx)("div", {
+          className: "PostMatchWinnersNames",
+          children: PO.map((OO => (0, gO.jsxs)("div", {
+            className: HO()("PostMatchWinnersName", {
+              IsLocal: OO.isLocal
+            }),
+            children: [(0, gO.jsx)("span", {
+              className: "PostMatchWinnersNameText SmallTextBold",
+              children: OO.name
+            }), (0, gO.jsx)(LO.c, {
+              row: OO
+            })]
+          }, OO.index)))
+        }), xO > 0 && (0, gO.jsxs)("div", {
+          className: "PostMatchWinnersMore SmallTextBold",
+          children: ["+", xO]
+        })]
       })
+    }))
+  },
+  41771: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => HO
+    });
+    var TO = MO(63),
+      SO = MO(5591);
+
+    function HO(OO, DO, MO) {
+      const HO = (0, TO.useRef)(null),
+        {
+          width: IO,
+          height: uO
+        } = (0, SO.b)(OO);
+      (0, TO.useEffect)((() => {
+        const MO = DO(OO.current);
+        return HO.current = MO, () => {
+          MO.close(), HO.current = null
+        }
+      }), [OO, DO]), (0, TO.useEffect)((() => {
+        IO <= 0 || uO <= 0 || HO.current.resize(IO, uO)
+      }), [IO, uO]), (0, TO.useEffect)((() => {
+        HO.current.show(MO)
+      }), [MO])
     }
   },
-  42197: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => kI,
-      d: () => uI,
-      e: () => eI,
-      g: () => xI
+  41745: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => gO,
+      e: () => LO,
+      g: () => kO
     });
-    var pI = iI(468),
-      rI = iI(1167),
-      mI = iI(1265),
-      EI = iI(32);
-    const gI = {
-        idStorageKey: "playSessionId",
-        lastActivityStorageKey: "playSessionLastActivityMs",
-        expiryMs: 3e5
-      },
-      wI = "playSessionGameNameWithVariation",
-      MI = "wasMatchmakePlayer";
+    var TO = MO(41754),
+      SO = MO(41749);
 
-    function uI() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : EI.k;
-      (0, mI.j)(II, gI)
+    function HO(OO, DO) {
+      let [MO, TO, SO] = OO;
+      return [0, .5, 1].map((OO => ({
+        timeFraction: OO,
+        rotation: {
+          zT: "catmull-rom-spline",
+          point: [MO, TO, SO + (.5 === OO ? DO : 0)]
+        }
+      })))
     }
 
-    function xI() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : EI.k).setItem(MI, !0)
+    function IO(OO, DO, MO) {
+      return {
+        uT: 3200,
+        loop: !0,
+        aT: {
+          Root: {
+            timeline: [0, .5, 1].map((OO => ({
+              timeFraction: OO,
+              position: {
+                zT: "catmull-rom-spline",
+                point: [0, .5 === OO ? .18 : 0, 0]
+              }
+            })))
+          },
+          HeadMesh: {
+            timeline: [0, .25, .75, 1].map((OO => ({
+              timeFraction: OO,
+              rotation: {
+                zT: "catmull-rom-spline",
+                point: [0, .25 === OO ? .12 : .75 === OO ? -.12 : 0, 0]
+              }
+            })))
+          },
+          ArmLeftMesh: {
+            timeline: HO(OO, MO)
+          },
+          ArmRightMesh: {
+            timeline: HO(DO, -MO)
+          }
+        }
+      }
+    }
+    const uO = IO([0, 0, 0], [0, 0, 0], .07),
+      kO = (0, SO.b)((0, TO.g)(uO), "mobIdle"),
+      aO = IO([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      QO = IO([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      LO = (0, SO.b)((0, TO.g)(aO), "gunReady"),
+      gO = (0, SO.b)((0, TO.g)(QO), "gunAimed")
+  },
+  41749: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => SO,
+      e: () => HO
+    });
+    const TO = new WeakMap;
+
+    function SO(OO, DO) {
+      return TO.set(OO, DO), OO
     }
 
-    function kI() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : EI.k;
-      return (0, mI.d)(II, gI)
-    }
-
-    function eI(II) {
-      let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : EI.k;
-      const iI = (0, mI.d)(JI, gI),
-        uI = function(II) {
-          const JI = II.getItem(wI);
-          return "string" !== typeof JI ? null : JI
-        }(JI),
-        xI = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : EI.k).getItem(MI)
-        }(JI);
-      let kI;
-      return kI = null !== iI && null !== uI && (0, mI.g)(JI, gI) && function(II, JI, iI) {
-          const rI = (0, pI.Xb)(II),
-            mI = (0, pI.Xb)(JI),
-            EI = (0, pI.Rb)(II),
-            gI = (0, pI.Rb)(JI);
-          return !(rI !== mI || !iI) || rI === mI && EI === gI
-        }(uI, II, xI) ? iI : (0, rI.e)(), (0, mI.m)(JI, gI, kI), JI.setItem(wI, II),
-        function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : EI.k).removeItem(MI)
-        }(JI), kI
+    function HO(OO) {
+      var DO;
+      return null !== (DO = TO.get(OO)) && void 0 !== DO ? DO : null
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

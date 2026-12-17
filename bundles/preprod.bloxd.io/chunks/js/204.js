@@ -1,221 +1,182 @@
 export const id = 204;
 export const ids = [204];
 export const modules = {
-  10019: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      BloxdMsnAccountSdk: () => xI,
-      MsnSdkAdaptor: () => DI
+  10096: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      forgetOwnShaderPack: () => ZO,
+      forgetShaderPackActiveHint: () => fO,
+      isOtherApiVersion: () => yO,
+      isShaderPackActive: () => jO,
+      loadOwnShaderPack: () => CO,
+      pageShaderPackValidationVersion: () => iO,
+      reconcileStoredShaderPackHint: () => WO,
+      removeShaderPack: () => AO,
+      removeShaderPackIf: () => RO,
+      replaceShaderPack: () => KO,
+      restoreOwnShaderPack: () => wO,
+      saveShaderPack: () => XO,
+      shaderPackNeedsCheck: () => YO,
+      storedPackOutcome: () => eO,
+      storedShaderPackFiles: () => EO,
+      switchShaderPack: () => pO,
+      toStoredShaderPack: () => zO
     });
-    var pI = iI(1827),
-      rI = iI(1553),
-      mI = iI(6548),
-      EI = iI(784),
-      gI = iI(2400);
-    const wI = "https://assets.msn.com/staticsb/statics/latest/msstart-games-sdk/msstart-v1.0.0-rc.23.min.js";
-    let MI = null;
+    var TO = MO(5677),
+      SO = MO(5672),
+      HO = MO(27),
+      IO = MO(5641),
+      uO = MO(1039),
+      kO = MO(5691),
+      aO = MO(5689),
+      QO = MO(5714);
+    const LO = "shaderPackOwn";
+    let gO = null;
 
-    function uI() {
-      return MI ??= async function() {
-        await (0, rI.d)(wI, {}, !1);
-        for (let II = 0; II < 50 && !window.$msstart; II++) await (0, EI.L)(100)
-      }(), MI
-    }
-    class xI {
-      constructor() {}
-      static async setup() {
-        if (null !== (0, gI.e)()) return new xI;
-        try {
-          await Promise.race([uI(), (0, EI.L)(1e4).then((() => {
-            throw new Error("Not loaded after 10000ms")
-          }))])
-        } catch (II) {
-          return console.error("MSN Play SDK failed to load, so MSN Play accounts are unavailable:", II), null
-        }
-        return window.$msstart ? new xI : (console.error("MSN Play SDK script loaded but window.$msstart is missing, so MSN Play accounts are unavailable"), null)
-      }
-      async getSignedInUser() {
-        const II = (0, gI.e)();
-        if (null !== II) return II;
-        try {
-          return await Promise.race([window.$msstart.getSignedInUserAsync(), (0, EI.L)(1e4).then((() => {
-            throw new Error("No answer after 10000ms")
-          }))])
-        } catch (JI) {
-          return "USER_NOT_CONSENTED" !== (null === JI || void 0 === JI ? void 0 : JI.code) && console.error("Failed to get the signed-in MSN Play player:", JI), null
-        }
-      }
-      async signIn() {
-        var II;
-        return null !== (II = (0, gI.e)()) && void 0 !== II ? II : await window.$msstart.signInAsync()
-      }
-      async iap() {
-        var II;
-        await uI();
-        const JI = null === (II = window.$msstart) || void 0 === II ? void 0 : II.iap;
-        if (void 0 === JI) throw new Error("MSN Play's SDK has no in-app purchases");
-        return JI
-      }
-    }
-    const kI = 20,
-      eI = {
-        top: [{
-          width: 970,
-          height: 250
-        }, {
-          width: 728,
-          height: 90
-        }, {
-          width: 320,
-          height: 50
-        }],
-        right: [{
-          width: 300,
-          height: 600
-        }, {
-          width: 160,
-          height: 600
-        }, {
-          width: 300,
-          height: 250
-        }, {
-          width: 320,
-          height: 50
-        }],
-        left: [{
-          width: 300,
-          height: 600
-        }, {
-          width: 160,
-          height: 600
-        }, {
-          width: 300,
-          height: 250
-        }, {
-          width: 320,
-          height: 50
-        }]
-      },
-      PI = {
-        leaderboard: {
-          1: ["right", "left"],
-          5: ["top", "left"]
-        },
-        square: {
-          1: []
-        },
-        skyscraper: {
-          2: []
-        }
-      };
-    class DI extends pI.e {
-      constructor() {
-        super(), this.name = "msn", this.currentlyShowingBannerPlacement = null, this.isCurrentlyClearingAllBanners = !1
-      }
-      static async setup() {
-        return await uI(), new DI
-      }
-      playVideoAd(II, JI) {
-        this.playVideoOrRewarded("video", II, II)
-      }
-      playRewarded(II, JI) {
-        this.playVideoOrRewarded("rewarded", II, JI)
-      }
-      canShowBloxdAd(II) {
-        for (const JI in PI)
-          if (II.adId in PI[JI]) return !1;
-        return !0
-      }
-      async renderBanner(II) {
-        if (null !== this.currentlyShowingBannerPlacement) return void console.log(`AD ${(0,mI.e)(II)}: msn placement is already showing so not requesting`);
-        const JI = PI[II.adType][II.adId];
-        if ((0, EI.G)(JI)) return void console.warn(`AD ${(0,mI.e)(II)}: no msn placement is configured for this bloxd placement so not showing any ad`);
-        const iI = [];
-        for (const pI of JI)
-          for (const II of eI[pI])
-            if (II.width <= window.innerWidth - 40 && II.height <= window.innerHeight - 40) {
-              const JI = {
-                placement: pI,
-                width: II.width,
-                height: II.height
-              };
-              if (!iI.some((II => XI(JI, II)))) {
-                iI.push(JI);
-                break
-              }
-            } if (iI.length > 0) {
-          console.log(`AD ${(0,mI.e)(II)}: Attempting to show msn units: `, iI);
-          const JI = iI.map((II => `${II.placement}:${II.width}x${II.height}`));
-          this.currentlyShowingBannerPlacement = {
-            placementId: (0, mI.e)(II),
-            renderPromise: window.$msstart.showDisplayAdsAsync(JI).then((() => {
-              console.log(`AD ${(0,mI.e)(II)}: Successfully request msn banner ad`)
-            })).catch((JI => {
-              console.log(`AD ${(0,mI.e)(II)}: Error while requesting msn banner ad`, JI)
-            }))
-          }
-        } else console.warn(`AD ${(0,mI.e)(II)}: couldn't find an msn unit that fit screen size`)
-      }
-      async clearBanner(II) {
-        null !== this.currentlyShowingBannerPlacement && (0, mI.e)(II) === this.currentlyShowingBannerPlacement.placementId && (console.log(`AD ${(0,mI.e)(II)}: Attempting to clear msn banner ads for banner`, II), await this.clearAllBannerAds())
-      }
-      async clearAllBannerAds() {
-        try {
-          if (this.isCurrentlyClearingAllBanners) return;
-          this.isCurrentlyClearingAllBanners = !0, null !== this.currentlyShowingBannerPlacement && await this.currentlyShowingBannerPlacement.renderPromise, await window.$msstart.hideDisplayAdsAsync(), console.log("AD: Successfully cleared all msn banner ads")
-        } catch (II) {
-          console.log("AD: Error while clearing all msn banner ads", II)
-        } finally {
-          this.currentlyShowingBannerPlacement = null, this.isCurrentlyClearingAllBanners = !1
-        }
-      }
-      playVideoOrRewarded(II, JI, iI) {
-        const pI = JI => {
-          console.error(`AD: Error while playing MSN ${II} ad: `, JI), document.getElementById("GenericVideoWrapper").style.display = "none", window.adCompleteSoResume(), iI()
-        };
-        if (window.$msstart) {
-          console.log(`AD: Attempting to play MSN ${II} ad`), document.getElementById("GenericVideoWrapper").style.display = "flex";
-          const iI = async () => {
-            try {
-              const iI = await window.$msstart.loadAdsAsync("rewarded" === II),
-                pI = await window.$msstart.showAdsAsync(iI.instanceId);
-              this.clearAllBannerAds(), await pI.showAdsCompletedAsync, console.log(`AD: Successfully finished MSN ${II} ad`), document.getElementById("GenericVideoWrapper").style.display = "none", window.adCompleteSoResume(), JI()
-            } catch (iI) {
-              pI(iI)
-            }
-          };
-          window.adStartSoPause(null, {
-            preventMovement: !0
-          }), iI()
-        } else pI(`AD: Can't play MSN ${II} ad because sdk is not loaded`)
-      }
-    }
-
-    function LI(II) {
-      let JI, iI;
-      switch (II.placement) {
-        case "top":
-          JI = (window.innerWidth - II.width) / 2, iI = kI;
-          break;
-        case "right":
-          JI = window.innerWidth - II.width - kI, iI = window.innerHeight / 2 - II.height / 2 - 10;
-          break;
-        case "left":
-          JI = kI, iI = window.innerHeight / 2 - II.height / 2 - 10
-      }
+    function zO(OO, DO, MO) {
       return {
-        x1: JI,
-        y1: iI,
-        x2: JI + II.width,
-        y2: iI + II.height
+        manifest: OO.manifest,
+        files: (0, TO.v)(OO.files),
+        validation: DO,
+        ...MO && {
+          listing: MO
+        }
       }
     }
 
-    function XI(II, JI) {
-      const iI = LI(II),
-        pI = LI(JI);
-      return !(iI.x2 <= pI.x1 || pI.x2 <= iI.x1 || iI.y2 <= pI.y1 || pI.y2 <= iI.y1)
+    function EO(OO) {
+      return Object.keys(OO.files).map((DO => ({
+        path: DO,
+        source: OO.files[DO]
+      })))
+    }
+    let PO = Promise.resolve();
+
+    function xO(OO) {
+      const DO = PO.then(OO);
+      return PO = DO.catch((() => {})), DO
+    }
+
+    function XO(OO, DO) {
+      return xO((async () => {
+        const MO = await UO(OO, DO);
+        return MO && void 0 === OO.preset && await HO.f.removeItem(LO), MO
+      }))
+    }
+
+    function pO(OO, DO) {
+      return xO((async () => {
+        const MO = await (0, aO.f)(!0);
+        return !(null !== MO && void 0 === MO.preset && !await HO.f.setItem(LO, MO)) && (null === OO ? (await sO(), !0) : UO(OO, DO))
+      }))
+    }
+
+    function wO(OO) {
+      return xO((async () => {
+        var DO;
+        const MO = null !== (DO = await HO.f.getItem(LO)) && void 0 !== DO ? DO : null;
+        return null !== MO && await UO(MO, OO) ? (await HO.f.removeItem(LO), MO) : null
+      }))
+    }
+    async function CO() {
+      var OO;
+      return null !== (OO = await HO.f.getItem(LO)) && void 0 !== OO ? OO : null
+    }
+
+    function ZO() {
+      return xO((async () => {
+        await HO.f.removeItem(LO)
+      }))
+    }
+
+    function KO(OO, DO, MO) {
+      return xO((async () => JSON.stringify(await (0, aO.f)()) === JSON.stringify(OO) && (null === DO ? (await sO(), !0) : UO(DO, MO))))
+    }
+    async function UO(OO, DO) {
+      const MO = await HO.f.setItem(aO.c, OO);
+      return MO && NO(OO, DO), MO
+    }
+    async function sO() {
+      await HO.f.removeItem(aO.c), (0, uO.i)(null)
+    }
+
+    function AO() {
+      return xO(sO)
+    }
+
+    function RO(OO) {
+      return xO((async () => {
+        const DO = await (0, aO.f)(!0);
+        return !(null === DO || !OO(DO)) && (await sO(), !0)
+      }))
+    }
+
+    function jO(OO, DO) {
+      return "active" === eO(OO, DO).kind
+    }
+
+    function eO(OO, DO) {
+      var MO;
+      if (null === OO) return {
+        kind: "none",
+        reason: "nothingStored"
+      };
+      if ((0, IO.g)(OO)) return {
+        kind: "active"
+      };
+      if (yO(OO)) return {
+        kind: "none",
+        reason: "otherApiVersion"
+      };
+      if (!1 === (null === (MO = OO.validation) || void 0 === MO ? void 0 : MO.ok) && (OO.validation.failedInGame || !OO.validation.fromRecheck)) return {
+        kind: "none",
+        reason: "failedWhenLoaded"
+      };
+      if (null === DO) return {
+        kind: "none",
+        reason: "noCompiler"
+      };
+      const TO = YO(OO, DO);
+      return !TO && OO.validation.ok ? {
+        kind: "active"
+      } : void 0 !== OO.preset ? {
+        kind: "none",
+        reason: "presetOff"
+      } : {
+        kind: "blocked",
+        messageKey: TO ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+      }
+    }
+
+    function yO(OO) {
+      return !(0, SO.k)(OO.manifest.apiVersion)
+    }
+
+    function iO(OO) {
+      return gO ??= OO.eW((0, QO.shaderPackTextures)()), gO
+    }
+
+    function YO(OO, DO) {
+      var MO;
+      return (null === (MO = OO.validation) || void 0 === MO ? void 0 : MO.headerVersion) !== iO(DO)
+    }
+
+    function WO(OO) {
+      return xO((async () => {
+        const DO = await (0, aO.f)(!0);
+        (null !== OO || null !== DO && null !== (0, IO.j)(DO)) && NO(DO, OO)
+      }))
+    }
+
+    function fO() {
+      return xO((async () => {
+        (0, uO.i)(null)
+      }))
+    }
+
+    function NO(OO, DO) {
+      null !== OO && jO(OO, DO) && !(0, kO.shaderPackPresetTestStopsForcing)(OO) ? (0, uO.i)(null !== (0, IO.j)(OO) ? "builtIn" : "active") : (0, uO.i)(null)
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

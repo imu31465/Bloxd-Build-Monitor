@@ -1,462 +1,270 @@
 export const id = 304;
-export const ids = [304];
+export const ids = [302, 304];
 export const modules = {
-  39503: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => rI,
-      e: () => mI
+  44226: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      GameAchievementsPanel: () => iO,
+      default: () => yO
     });
-    var pI = iI(6305);
+    MO(41639);
+    var TO = MO(63),
+      SO = MO(1348),
+      HO = MO.n(SO),
+      IO = MO(1309),
+      uO = MO(38497),
+      kO = MO(44242),
+      aO = MO(1489),
+      QO = MO(44231),
+      LO = MO(1564),
+      gO = MO(1940),
+      zO = MO(1844),
+      EO = MO(44258),
+      PO = MO(44284),
+      xO = (MO(44287), MO(4412)),
+      XO = MO(38485),
+      pO = MO(44296),
+      wO = MO(44299),
+      CO = MO(44309),
+      ZO = MO(41655),
+      KO = MO(1386);
 
-    function rI() {
-      if ("undefined" === typeof BroadcastChannel) return null;
-      const II = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2)}`;
-      try {
-        const JI = new BroadcastChannel(pI.l);
-        JI.postMessage({
-          stored: II
-        }), JI.close()
-      } catch {
-        return null
-      }
-      return II
-    }
-
-    function mI(II) {
-      const JI = "object" === typeof II && null !== II ? II.stored : null;
-      return "string" === typeof JI ? JI : null
-    }
-  },
-  39496: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => EI,
-      g: () => rI,
-      j: () => mI
-    });
-    var pI = iI(6305);
-    async function rI(II, JI, iI) {
-      let rI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !1;
-      const mI = EI(await II.getItem(pI.f, JI));
-      if (null === mI || rI()) return null;
-      const gI = await II.getItem(pI.j, JI);
-      return rI() ? null : (await async function(II) {
-        await Promise.all([II.removeItem(pI.f), II.removeItem(pI.j)])
-      }(II).catch(iI), {
-        pack: mI,
-        source: "string" === typeof gI ? gI : null
-      })
-    }
-
-    function mI(II) {
-      return (0, pI.r)() ? Promise.resolve(null) : rI(II, !1, (II => {
-        console.error("Error removing temporary texture pack: ", II)
-      }), pI.r)
-    }
-
-    function EI(II) {
-      if ("object" !== typeof II || null === II) return null;
-      const JI = II.metaData;
-      return "object" !== typeof JI || null === JI || "string" !== typeof JI.id ? null : II
-    }
-  },
-  57187: (II, JI, iI) => {
-    function pI(II) {
-      return null === II.gameSource ? "player" : "customGame"
-    }
-    iI.d(JI, {
-      d: () => mI,
-      h: () => DI,
-      k: () => PI,
-      o: () => pI
-    });
-    const rI = /^data:[\w.+/-]*;base64,[A-Za-z0-9+/]*={0,2}$/;
-
-    function mI(II) {
-      return "" === II || "string" === typeof II && rI.test(II)
-    }
-
-    function EI(II) {
-      return "object" === typeof II && null !== II && ("earth" === II.type || Object.entries(II).every((II => {
-        let [JI, iI] = II;
-        return "type" === JI || mI(iI)
-      })))
-    }
-    const gI = /(?:src|image|image-set|cross-fade)\(/i,
-      wI = /url\(\s*(?:"(?<doubleQuoted>[^"]*)"|'(?<singleQuoted>[^']*)'|(?<unquoted>[^"'()\s]*))\s*\)/gi,
-      MI = /url\(/gi,
-      uI = ["https://bloxd.invalid/", "http://bloxd.invalid/"],
-      xI = new Set([...uI.map((II => new URL(II).origin)), "https://fonts.gstatic.com"]),
-      kI = new Set(["https://i.imgur.com/MEcjBFQ.png"]);
-
-    function eI(II) {
-      var JI, iI;
-      if (II.includes("\\") || gI.test(II)) return !0;
-      const pI = [...II.matchAll(wI)];
-      return pI.length !== (null !== (JI = null === (iI = II.match(MI)) || void 0 === iI ? void 0 : iI.length) && void 0 !== JI ? JI : 0) || !pI.every((II => {
-        var JI, iI, pI;
-        let {
-          groups: rI
-        } = II;
-        return function(II) {
-          try {
-            return uI.every((JI => {
-              const iI = new URL(II, JI);
-              return "data:" === iI.protocol || xI.has(iI.origin) || kI.has(iI.href)
-            }))
-          } catch {
-            return !1
-          }
-        }(null !== (JI = null !== (iI = null !== (pI = null === rI || void 0 === rI ? void 0 : rI.doubleQuoted) && void 0 !== pI ? pI : null === rI || void 0 === rI ? void 0 : rI.singleQuoted) && void 0 !== iI ? iI : null === rI || void 0 === rI ? void 0 : rI.unquoted) && void 0 !== JI ? JI : "")
-      }))
-    }
-
-    function PI(II) {
-      var JI, iI, pI, rI, gI, wI, MI;
-      const uI = [...Object.values(null !== (JI = II.textureOverrides) && void 0 !== JI ? JI : {}), ...Object.values(null !== (iI = II.modelOverrides) && void 0 !== iI ? iI : {})],
-        xI = [...Object.values(null !== (pI = null === (rI = II.customCss) || void 0 === rI ? void 0 : rI.fontFaces) && void 0 !== pI ? pI : {}), ...Object.values(null !== (gI = null === (wI = II.customCss) || void 0 === wI ? void 0 : wI.classStyles) && void 0 !== gI ? gI : {})].flatMap((II => Object.values(null !== II && void 0 !== II ? II : {})));
-      return !uI.every(mI) || !Object.values(null !== (MI = II.skyBoxes) && void 0 !== MI ? MI : {}).every(EI) || xI.some((II => "string" === typeof II && eI(II)))
-    }
-
-    function DI(II, JI) {
-      if (null === II || "player" === JI || !PI(II)) return II;
-      const iI = {
-        ...II
-      };
-      return II.textureOverrides && (iI.textureOverrides = XI(II.textureOverrides, mI, "texture")), II.modelOverrides && (iI.modelOverrides = XI(II.modelOverrides, mI, "model")), II.skyBoxes && (iI.skyBoxes = XI(II.skyBoxes, EI, "sky")), II.customCss && (iI.customCss = function(II) {
-        const JI = II => XI(II, (II => "string" === typeof II && !eI(II)), "CSS"),
-          {
-            fontFaces: iI,
-            classStyles: pI
-          } = LI(II) ? II : {},
-          rI = {};
-        for (const [mI, EI] of Object.entries(LI(pI) ? pI : {})) rI[mI] = JI(EI);
-        return {
-          fontFaces: (Array.isArray(iI) ? iI : []).map(JI),
-          classStyles: rI
-        }
-      }(II.customCss)), iI
-    }
-
-    function LI(II) {
-      return "object" === typeof II && null !== II && !Array.isArray(II)
-    }
-
-    function XI(II, JI, iI) {
-      const pI = Object.entries(LI(II) ? II : {}),
-        rI = pI.filter((II => {
-          let [, iI] = II;
-          return !JI(iI)
-        }));
-      if (rI.length > 0) {
-        const II = rI.map((II => {
-          let [JI] = II;
-          return JI
-        }));
-        console.warn(`Ignoring a custom game texture pack's ${iI} files that name another site: ${II.join(", ")}`)
-      }
-      return Object.fromEntries(pI.filter((II => {
-        let [, iI] = II;
-        return JI(iI)
-      })))
-    }
-  },
-  57193: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => PI,
-      c: () => qI,
-      g: () => HI
-    });
-    var pI = iI(792),
-      rI = iI(3070),
-      mI = iI(6287),
-      EI = iI(6305),
-      gI = iI(39503),
-      wI = iI(39496),
-      MI = iI(57187),
-      uI = iI(44494),
-      xI = iI(44482),
-      kI = iI(8096);
-    const eI = {
-      pack: null,
-      gameSource: null
-    };
-    class PI {
-      constructor(II) {
-        this.host = II, this.ready = void 0, this.state = eI, this.playerPack = null, this.onGamePack = !1, this.confirmGamePack = null, this.skippedKey = null, this.ownAnnouncements = new Set, this.listeners = new Map, this.ownListeners = new Set, this.changes = 0, this.picks = 0, this.playerPicked = !1, this.ownChanges = 0, this.De = !1, (0, EI.o)(), this.ready = this.readStored()
-      }
-      readyWithin(II) {
-        return Promise.race([this.ready, new Promise((JI => {
-          setTimeout(JI, II)
-        }))])
-      }
-      current() {
-        return this.state
-      }
-      playerState() {
-        return {
-          pack: this.playerPack,
-          gameSource: null
-        }
-      }
-      onPlayerPackChange(II) {
-        return this.ownListeners.add(II), () => {
-          this.ownListeners.delete(II)
-        }
-      }
-      isUsingCustomGameTexturePack(II) {
-        return (0, xI.g)(this.state, II)
-      }
-      setGamePackConfirm(II) {
-        this.confirmGamePack = II
-      }
-      subscribe(II) {
-        return this.listeners.set(II, null), this.ready.then((() => {
-          this.deliver(II)
-        })), () => {
-          this.listeners.delete(II)
-        }
-      }
-      async setPlayerPack(II) {
-        const JI = LI(II) ? null : II;
-        this.picks++, this.playerPicked = !0, this.ownChanges++, this.setOwn(JI), this.change({
-          pack: JI,
-          gameSource: null
-        }, !1);
-        const iI = await this.storePlayerPack(JI);
-        return iI && this.announce(), iI
-      }
-      async packForGame(II, JI, iI) {
-        let rI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : () => !0;
-        await this.readyWithin(Math.max(0, (null !== iI && void 0 !== iI ? iI : performance.now() + uI.e) - performance.now()));
-        const mI = ++this.picks,
-          EI = () => this.De || this.picks !== mI || !rI(),
-          gI = () => {
-            this.De || this.picks !== mI || rI() || this.usePlayerPack()
-          },
-          wI = (0, pI.k)(II) ? (0, pI.y)(II) : null;
-        if (null === wI) return void this.usePlayerPack();
-        let xI = null,
-          eI = null;
-        const PI = function(II) {
-          let JI;
-          const iI = new Promise(((iI, pI) => {
-            JI = setTimeout((() => {
-              pI(new Error(`no answer in ${II} ms`))
-            }), II)
-          }));
-          return iI.catch((() => {})), {
-            passed: iI,
-            clear: () => {
-              clearTimeout(JI)
-            }
-          }
-        }(2e4);
-        try {
-          const II = await Promise.race([JI.packKey(wI), PI.passed]);
-          if (null !== II && this.onGamePack && this.state.gameSource === II) return void gI();
-          if (null !== II && II === this.skippedKey) return void(this.De || this.picks !== mI || this.usePlayerPack());
-          xI = null === II ? null : await Promise.race([DI(wI, II, JI), PI.passed])
-        } catch (HI) {
-          const II = !this.De && this.picks === mI && this.holdsOtherGamePack(wI);
-          this.host.warn(`the texture pack of ${wI} didn't load: ${II?"the player's own shows":"the pack in play stays"}`, HI), II && this.usePlayerPack(), gI(), eI = {
-            error: HI
-          }
-        } finally {
-          PI.clear()
-        }
-        if (null !== eI) return void(EI() || this.isUsingCustomGameTexturePack(wI) || !await this.retryAfterFailure(wI, eI.error) || EI() || await this.packForGame(II, JI, void 0, rI));
-        if (EI()) return void gI();
-        null !== xI && (0, MI.k)(xI.pack) && (this.host.warn(`the texture pack of ${wI} names files on other sites: the player's own shows`, null), xI = null);
-        const LI = null !== xI && null !== this.playerPack && (0, kI.c)(xI.pack, this.playerPack),
-          XI = null === xI || LI || await this.confirmed(xI.pack, wI) ? null : xI.key;
-        EI() ? gI() : (null !== XI && (this.skippedKey = XI, xI = null), null === xI ? this.usePlayerPack() : (this.onGamePack = !0, this.change({
-          pack: xI.pack,
-          gameSource: xI.key
-        }, !0)))
-      }
-      endGamePack() {
-        this.picks++, this.usePlayerPack()
-      }
-      holdsOtherGamePack(II) {
-        return this.onGamePack && "" !== this.state.gameSource && !this.isUsingCustomGameTexturePack(II)
-      }
-      async confirmed(II, JI) {
-        const iI = this.confirmGamePack;
-        if (null === iI) return !0;
-        try {
-          return await iI(II, JI)
-        } catch (pI) {
-          return this.host.warn(`the texture pack prompt of ${JI} failed: the pack is skipped`, pI), !1
-        }
-      }
-      async retryAfterFailure(II, JI) {
-        var iI;
-        const pI = null === (iI = this.confirmGamePack) || void 0 === iI ? void 0 : iI.failed;
-        if (void 0 === pI) return !1;
-        try {
-          return await pI(II, JI)
-        } catch (JI) {
-          return this.host.warn(`the texture pack failure prompt of ${II} failed: the pack is skipped`, JI), !1
-        }
-      }
-      async readPlayerPack() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-        if (null !== II && this.ownAnnouncements.delete(II)) return;
-        await this.ready;
-        const JI = this.ownChanges;
-        let iI;
-        try {
-          iI = await this.host.store.getItem(EI.d, !0)
-        } catch (rI) {
-          return void this.host.warn("the stored texture pack didn't read again: the pack in play stays", rI)
-        }
-        if (this.De || this.ownChanges !== JI) return;
-        const pI = XI(iI);
-        (0, kI.f)(pI, this.playerPack) || (this.ownChanges++, this.setOwn(pI), this.onGamePack || this.change({
-          pack: pI,
-          gameSource: null
-        }, !1))
-      }
-      joinedWithout() {
-        this.picks++
-      }
-      dispose() {
-        this.De = !0, this.listeners.clear()
-      }
-      async readStored() {
-        const {
-          store: II,
-          warn: JI
-        } = this.host;
-        await Promise.all([!1 === this.host.oneShot ? void 0 : (0, wI.g)(II, !0, (II => {
-          JI("the custom game's texture pack wasn't removed from storage", II)
-        })).then((II => {
-          this.takeOneShot(II)
-        }), (II => {
-          JI("the custom game's texture pack didn't read: the player's own shows", II)
-        })), II.getItem(EI.d, !0).then((II => {
-          this.takeStoredOwn(II)
-        }), (II => {
-          JI("the stored texture pack didn't read: the default pack shows", II), this.takeStoredOwn(null)
-        }))]), this.update()
-      }
-      takeOneShot(II) {
-        var JI;
-        null === II || this.De || this.changes > 0 || this.picks > 0 || ((0, MI.k)(II.pack) ? this.host.warn("the custom game's texture pack names files on other sites: the player's own shows", null) : (this.onGamePack = !0, this.state = {
-          pack: II.pack,
-          gameSource: null !== (JI = II.source) && void 0 !== JI ? JI : ""
-        }))
-      }
-      takeStoredOwn(II) {
-        if (this.playerPicked || this.De) return;
-        if (this.ownChanges++, this.setOwn(XI(II)), this.onGamePack) return;
-        const JI = {
-          pack: this.playerPack,
-          gameSource: null
-        };
-        0 === this.changes ? this.state = JI : this.change(JI, !1)
-      }
-      async update() {
-        const II = this.playerPack,
-          JI = null === II || void 0 === II ? void 0 : II.metaData.id;
-        if (!II || !JI || !this.host.fetchLatest || JI === rI.b || JI === rI.o.CUSTOM) return;
-        const iI = rI.p[JI];
-        if (void 0 === iI || II.metaData.version >= iI) return;
-        let pI;
-        try {
-          pI = XI(await this.host.fetchLatest(JI))
-        } catch (mI) {
-          return void this.host.warn(`texture pack ${JI} didn't update to version ${iI}`, mI)
-        }
-        null === pI || this.De || this.playerPack !== II || (this.ownChanges++, this.setOwn(pI), this.onGamePack || this.change({
-          pack: pI,
-          gameSource: null
-        }, !1), await this.storePlayerPack(pI) && this.announce())
-      }
-      announce() {
-        const II = (0, gI.b)();
-        null !== II && this.ownAnnouncements.add(II)
-      }
-      setOwn(II) {
-        this.playerPack = II;
-        for (const iI of [...this.ownListeners]) try {
-          iI()
-        } catch (JI) {
-          this.host.warn("a texture pack listener threw", JI)
-        }
-      }
-      usePlayerPack() {
-        this.onGamePack && this.change({
-          pack: this.playerPack,
-          gameSource: null
-        }, !1)
-      }
-      async storePlayerPack(II) {
-        try {
-          return null === II ? (await this.host.store.removeItem(EI.d), !0) : await this.host.store.setItem(EI.d, II)
-        } catch (JI) {
-          return this.host.warn("the texture pack wasn't stored: it shows until the page reloads", JI), !1
-        }
-      }
-      change(II, JI) {
-        if (!this.De) {
-          this.changes++, this.onGamePack = JI, this.state = II;
-          for (const II of [...this.listeners.keys()]) this.deliver(II)
-        }
-      }
-      deliver(II) {
-        if (!this.De && this.listeners.has(II) && this.listeners.get(II) !== this.state) {
-          this.listeners.set(II, this.state);
-          try {
-            II(this.state)
-          } catch (JI) {
-            this.host.warn("a texture pack listener threw", JI)
-          }
-        }
-      }
-    }
-    async function DI(II, JI, iI) {
-      const pI = (0, wI.e)(await iI.fetchPack(JI));
-      if (null !== pI) return {
-        pack: pI,
-        key: JI
-      };
-      const rI = await iI.packKey(II);
-      if (null === rI) return null;
-      const mI = (0, wI.e)(await iI.fetchPack(rI));
-      if (null === mI) throw new Error(`no texture pack at ${rI}`);
-      return {
-        pack: mI,
-        key: rI
-      }
-    }
-
-    function LI(II) {
-      return null === II || II.metaData.id === rI.b
-    }
-
-    function XI(II) {
-      const JI = (0, wI.e)(II);
-      return LI(JI) ? null : JI
-    }
-    async function HI(II) {
-      let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mI.d;
-      if (null === II.pack) return null;
+    function UO(OO) {
+      let {
+        view: DO,
+        className: MO
+      } = OO;
       const {
-        packAssets: pI
-      } = await iI.e(64).then((() => iI(67622)));
-      return pI(II, JI)
-    }
-
-    function qI(II) {
-      const JI = (0, EI.s)();
-      return null === JI ? () => {} : (JI.onmessage = JI => {
-        II.readPlayerPack((0, gI.e)(JI.data))
-      }, () => {
-        JI.close()
+        t: TO
+      } = (0, aO.E)(), SO = (0, ZO.v)(TO, DO);
+      return null !== SO && (0, KO.jsx)("span", {
+        className: HO()("AchievementProgressNote", MO),
+        title: TO("achievements:progressLimitDetail"),
+        children: SO
       })
     }
+    var sO = MO(44304);
+
+    function AO(OO) {
+      let {
+        view: DO,
+        context: MO
+      } = OO;
+      const {
+        t: TO,
+        selectedLanguage: SO
+      } = (0, aO.E)(), IO = null === DO.unlockedAt, uO = (0, ZO.m)(TO, DO), kO = IO || DO.toClaim ? (0, ZO.W)(TO, SO.code, DO.xp) : null, QO = MO.rarities.get(DO.key), gO = (0, wO.k)(TO, SO.code, DO, Date.now()), EO = null === MO.claims && DO.scope !== xO.ab ? TO("achievements:claimIn", {
+        game: (0, ZO.z)(TO, DO.scope)
+      }) : TO("achievements:toClaimTag");
+      return (0, KO.jsxs)(LO.b, {
+        level: 2,
+        surface: IO ? "panel" : "card",
+        className: HO()("AchievementRow", (0, pO.d)(DO.difficulty), {
+          Locked: IO
+        }),
+        children: [(0, KO.jsx)(XO.c, {
+          className: "AchievementRowIcon",
+          scope: DO.scope,
+          id: DO.id,
+          locked: IO,
+          hidden: DO.hidden
+        }), (0, KO.jsxs)("div", {
+          className: "AchievementRowBody",
+          children: [(0, KO.jsxs)("div", {
+            className: "AchievementRowHeading",
+            children: [(0, KO.jsxs)("span", {
+              className: "AchievementRowTitle",
+              children: [(0, ZO.I)(TO, DO), DO.tier && (0, KO.jsx)("span", {
+                className: "AchievementRowTier",
+                title: (0, ZO.C)(TO, DO.tier),
+                children: `${(0,sO.A)(DO.tier.index)}/${(0,sO.A)(DO.tier.count)}`
+              })]
+            }), null !== kO && (0, KO.jsx)("span", {
+              className: "AchievementRowXp",
+              children: kO
+            }), (0, KO.jsx)(pO.c, {
+              difficulty: DO.difficulty
+            })]
+          }), uO && (0, KO.jsx)("span", {
+            className: "AchievementRowDescription",
+            children: uO
+          }), (0, KO.jsx)(UO, {
+            view: DO
+          }), (0, KO.jsxs)("div", {
+            className: "AchievementRowMeta",
+            children: [DO.progress && (0, KO.jsx)(PO.b, {
+              value: DO.progress.value,
+              target: DO.progress.target
+            }), !IO && (0, KO.jsx)("span", {
+              children: TO("achievements:unlockedOn", {
+                date: (0, ZO.e)(SO.code, DO.unlockedAt)
+              })
+            }), DO.toClaim && (0, KO.jsx)("span", {
+              className: "AchievementRowToClaim",
+              children: EO
+            }), null !== gO && (0, KO.jsx)("span", {
+              children: gO
+            }), QO && (0, KO.jsx)(CO.b, {
+              rarity: QO
+            }), null !== DO.companion && (0, KO.jsxs)("span", {
+              className: "AchievementRowCompanion",
+              children: [(0, KO.jsx)(zO.b, {
+                name: "user-group"
+              }), TO("achievements:earnedWith", {
+                name: DO.companion
+              })]
+            })]
+          })]
+        })]
+      })
+    }
+
+    function RO(OO) {
+      let {
+        secrets: DO
+      } = OO;
+      const {
+        t: MO,
+        selectedLanguage: TO
+      } = (0, aO.E)();
+      return (0, KO.jsxs)(LO.b, {
+        level: 2,
+        surface: "panel",
+        className: "AchievementRow Locked AchievementSecretsRow",
+        children: [(0, KO.jsx)(XO.c, {
+          className: "AchievementRowIcon",
+          scope: DO[0].scope,
+          id: DO[0].id,
+          locked: !0,
+          hidden: !0
+        }), (0, KO.jsxs)("div", {
+          className: "AchievementRowBody",
+          children: [(0, KO.jsx)("span", {
+            className: "AchievementRowTitle",
+            children: 1 === DO.length ? MO("achievements:secretCountOne") : MO("achievements:secretCountMany", {
+              count: DO.length.toLocaleString(TO.code)
+            })
+          }), (0, sO.p)(DO).map((OO => {
+            let [DO, SO] = OO;
+            return (0, KO.jsx)("span", {
+              className: "AchievementRowDescription",
+              children: 1 === SO ? MO("achievements:secretHint", {
+                hint: DO
+              }) : MO("achievements:secretHintShared", {
+                hint: DO,
+                count: SO.toLocaleString(TO.code)
+              })
+            }, DO)
+          }))]
+        })]
+      })
+    }
+    var jO = MO(41666);
+    const eO = 6;
+
+    function yO(OO) {
+      var DO;
+      let {
+        gameNameWithVariation: MO,
+        inEventPanel: TO
+      } = OO;
+      const SO = function(OO) {
+          var DO;
+          return null !== (DO = uO.d.getAchievementSetsForGame((0, IO.i)(OO, !0))[0]) && void 0 !== DO ? DO : null
+        }(MO),
+        HO = (0, jO.j)(SO && {
+          achScope: SO.scope
+        }),
+        aO = "loaded" === HO.status ? HO.response : null;
+      return SO && null !== (null === aO || void 0 === aO ? void 0 : aO.achView) && (0, kO.h)(null !== (DO = null === aO || void 0 === aO ? void 0 : aO.achReleasedScopes) && void 0 !== DO ? DO : kO.c.releasedSets, SO.scope) ? (0, KO.jsx)(iO, {
+        set: SO,
+        response: aO,
+        inEventPanel: TO
+      }) : null
+    }
+
+    function iO(OO) {
+      let {
+        set: DO,
+        response: MO,
+        inEventPanel: SO
+      } = OO;
+      const {
+        t: IO,
+        selectedLanguage: uO
+      } = (0, aO.E)(), [xO, XO] = (0, TO.useState)(!1), pO = (0, TO.useMemo)((() => function(OO) {
+        var DO, MO, TO, SO, HO, IO, uO, aO;
+        return (0, QO.b)({
+          hasRecord: null !== OO,
+          releasedScopes: null !== (DO = null === OO || void 0 === OO ? void 0 : OO.achReleasedScopes) && void 0 !== DO ? DO : kO.c.releasedSets,
+          scopes: [],
+          rewardScopes: [],
+          unlocks: null !== (MO = null === OO || void 0 === OO || null === (TO = OO.achOwnSet) || void 0 === TO ? void 0 : TO.achUnlocks) && void 0 !== MO ? MO : {},
+          claims: null !== (SO = null === OO || void 0 === OO || null === (HO = OO.achOwnSet) || void 0 === HO ? void 0 : HO.achClaims) && void 0 !== SO ? SO : {},
+          counters: null !== (IO = null === OO || void 0 === OO || null === (uO = OO.achOwnSet) || void 0 === uO ? void 0 : uO.achCounters) && void 0 !== IO ? IO : {},
+          showcase: null !== (aO = null === OO || void 0 === OO ? void 0 : OO.achView.achShowcase) && void 0 !== aO ? aO : [],
+          creatorGames: [],
+          creatorSet: null,
+          companions: {}
+        })
+      }(MO)), [MO]), wO = (0, sO.r)(pO, DO), CO = wO.filter((OO => !OO.hidden)), ZO = wO.filter((OO => OO.hidden)), UO = (0, sO.w)(pO, DO), jO = {
+        claims: null,
+        saveShowcase: null,
+        rarities: (0, EO.d)(),
+        friends: null
+      }, yO = CO.length > eO || ZO.length > 0;
+      return 0 === wO.length ? null : (0, KO.jsx)("section", {
+        className: HO()("GameAchievementsPanel", {
+          InEventPanel: SO
+        }),
+        children: (0, KO.jsxs)(LO.b, {
+          level: 3,
+          size: "medium",
+          surface: "panel",
+          className: "GameAchievementsPanelCard",
+          children: [(0, KO.jsxs)("div", {
+            className: "GameAchievementsPanelHeader",
+            children: [(0, KO.jsxs)("h2", {
+              className: "GameAchievementsPanelTitle",
+              children: [(0, KO.jsx)(zO.b, {
+                name: "trophy"
+              }), IO("achievements:tab")]
+            }), null !== MO && UO.total > 0 && (0, KO.jsx)(PO.b, {
+              value: UO.unlocked,
+              target: UO.total,
+              compact: !0
+            }), null === MO && UO.total > 0 && (0, KO.jsx)("span", {
+              className: "GameAchievementsPanelCount",
+              children: IO("achievements:gameToEarn", {
+                count: UO.total.toLocaleString(uO.code)
+              })
+            })]
+          }), (0, KO.jsxs)("div", {
+            className: "GameAchievementsPanelList",
+            children: [(xO ? CO : CO.slice(0, eO)).map((OO => (0, KO.jsx)(AO, {
+              view: OO,
+              context: jO
+            }, OO.key))), xO && ZO.length > 0 && (0, KO.jsx)(RO, {
+              secrets: ZO
+            })]
+          }), yO && (0, KO.jsx)(gO.X, {
+            className: "GameAchievementsPanelMore SmallTextLight",
+            onClick: () => {
+              XO(!xO)
+            },
+            children: xO ? IO("achievements:showLess") : IO("achievements:showAll", {
+              count: wO.length.toLocaleString(uO.code)
+            })
+          })]
+        })
+      })
+    }
+  },
+  39102: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => TO
+    });
+    const TO = 10
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

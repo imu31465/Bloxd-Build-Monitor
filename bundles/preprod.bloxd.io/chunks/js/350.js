@@ -1,1127 +1,1424 @@
 export const id = 350;
 export const ids = [350];
 export const modules = {
-  44207: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => wI,
-      f: () => gI,
-      g: () => EI
+  43782: (OO, DO, MO) => {
+    MO.d(DO, {
+      $b: () => tO,
+      $e: () => hM,
+      $f: () => dM,
+      A: () => gO,
+      Ac: () => TD,
+      Ad: () => NO,
+      Bb: () => uD,
+      Be: () => ZM,
+      Bg: () => FM,
+      Cc: () => LD,
+      Cf: () => TT,
+      D: () => SD,
+      Db: () => SO,
+      Df: () => OT,
+      Ed: () => ED,
+      F: () => jO,
+      Fd: () => kO,
+      Fe: () => BM,
+      Fg: () => gM,
+      G: () => yO,
+      Gb: () => XO,
+      Gc: () => RO,
+      Ge: () => zM,
+      Gf: () => MT,
+      Hb: () => pD,
+      Hd: () => QO,
+      I: () => eO,
+      Ic: () => aD,
+      Ie: () => vM,
+      Jd: () => xD,
+      Jg: () => EM,
+      Kb: () => VO,
+      Kf: () => ST,
+      L: () => JD,
+      Lc: () => kD,
+      Mc: () => MD,
+      Me: () => tM,
+      Nb: () => OM,
+      Nc: () => AO,
+      Nd: () => FD,
+      Nf: () => VM,
+      Oe: () => WM,
+      P: () => zO,
+      Pb: () => iO,
+      Qb: () => GO,
+      Qe: () => NM,
+      Rc: () => CO,
+      Rd: () => rO,
+      Rf: () => KM,
+      S: () => BO,
+      T: () => kT,
+      Tb: () => bO,
+      Tc: () => TO,
+      Uc: () => sO,
+      Ud: () => gD,
+      Ue: () => fM,
+      V: () => nD,
+      Ve: () => GM,
+      Vf: () => xM,
+      W: () => vO,
+      Wd: () => vD,
+      X: () => bD,
+      Xb: () => DD,
+      Xc: () => ID,
+      Y: () => GD,
+      Yb: () => PD,
+      Ye: () => YM,
+      Yf: () => bM,
+      _: () => oO,
+      _c: () => xO,
+      _d: () => rD,
+      ac: () => YO,
+      af: () => iM,
+      be: () => OD,
+      bg: () => qM,
+      cb: () => VD,
+      cd: () => PO,
+      cf: () => JM,
+      cg: () => wM,
+      d: () => HO,
+      df: () => cM,
+      ec: () => HD,
+      ef: () => rM,
+      eg: () => mM,
+      fd: () => EO,
+      fe: () => nO,
+      g: () => IO,
+      gb: () => qO,
+      ge: () => JO,
+      gf: () => uT,
+      hc: () => pO,
+      hf: () => sM,
+      ib: () => TM,
+      id: () => HM,
+      ie: () => ZO,
+      ig: () => PM,
+      j: () => UO,
+      k: () => dO,
+      kb: () => SM,
+      kc: () => wO,
+      l: () => aM,
+      le: () => LO,
+      lf: () => eM,
+      lg: () => lM,
+      m: () => uM,
+      mc: () => QD,
+      md: () => IM,
+      nb: () => hO,
+      nc: () => aO,
+      nf: () => AM,
+      p: () => uO,
+      pe: () => kM,
+      pg: () => UM,
+      q: () => cD,
+      qc: () => mD,
+      qd: () => KO,
+      qf: () => yM,
+      rb: () => MM,
+      re: () => HT,
+      s: () => BD,
+      sg: () => CM,
+      t: () => mO,
+      tc: () => cO,
+      tf: () => jM,
+      ud: () => fO,
+      vb: () => DM,
+      vc: () => FO,
+      vd: () => WO,
+      ve: () => nM,
+      vf: () => RM,
+      wg: () => oM,
+      x: () => tD,
+      yc: () => oD,
+      yf: () => IT,
+      zb: () => zD,
+      zd: () => lO,
+      ze: () => XM,
+      zf: () => DT,
+      zg: () => pM
     });
-    var pI = iI(44212),
-      rI = iI(7856),
-      mI = iI(44220);
-
-    function EI(II) {
-      return II.payloadKind === rI.qc.Msgpack ? (0, pI.c)(II.payload) : void 0
-    }
-
-    function gI(II, JI) {
-      if (JI.payloadKind === rI.qc.Bytes || JI.payloadKind === rI.qc.MsgpackBin) return (0, mI.b)(II, JI.payload)
-    }
-
-    function wI(II) {
-      return null !== II && "object" === typeof II
-    }
-  },
-  44227: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => xI,
-      c: () => kI,
-      d: () => eI,
-      g: () => uI,
-      j: () => LI
-    });
-    var pI = iI(7856),
-      rI = iI(41896);
-    const mI = new Map,
-      EI = new Set,
-      gI = new Set;
-    let wI = 0,
-      MI = 0;
-
-    function uI(II, JI) {
-      let iI = mI.get(II);
-      return iI || (iI = new Set, mI.set(II, iI)), iI.add(JI), () => {
-        iI.delete(JI)
-      }
-    }
-
-    function xI() {
-      return 0 !== wI
-    }
-
-    function kI(II) {
-      return EI.add(II), () => {
-        EI.delete(II)
-      }
-    }
-
-    function eI(II) {
-      return gI.add(II), () => {
-        gI.delete(II)
-      }
-    }
-    const PI = "A raw message listener threw";
-
-    function DI(II) {
-      let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : EI;
-      for (const pI of JI) try {
-        pI()
-      } catch (iI) {
-        II ? (0, rI.r)(iI, PI) : console.error(PI, iI)
-      }
-    }
-    const LI = {
-      fire: function(II) {
-        if ("connection" === II.type) {
-          const JI = II.phase === pI.E.Activated && II.conn !== wI && II.conn > MI,
-            iI = (II.phase === pI.E.Left || II.phase === pI.E.Closed) && II.conn === wI;
-          return void(JI || iI ? (wI = JI ? II.conn : 0, DI(!0)) : II.phase === pI.E.Resumed && 0 !== wI && II.conn > MI && (wI = II.conn, DI(!0, gI)))
-        }
-        const JI = mI.get(II.ME);
-        if (JI && II.conn === wI && 0 !== wI)
-          for (const pI of JI) try {
-            pI(II)
-          } catch (iI) {
-            (0, rI.r)(iI, PI)
-          }
+    const TO = -2147483648,
+      SO = 12,
+      HO = 12,
+      IO = 4095,
+      uO = {
+        Lifeform: 1,
+        Throwable: 2,
+        Mesh: 3,
+        Audio: 4,
+        Item: 5
       },
-      close: function(II) {
-        MI = Math.max(MI, II, wI), 0 !== wI && (wI = 0, DI(!1))
-      }
-    }
-  },
-  44212: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => rI,
-      f: () => uI
-    });
-    const pI = new TextDecoder;
+      kO = {
+        Alive: 1,
+        Crouching: 2,
+        OnGround: 4,
+        InFluid: 8,
+        Spectating: 16,
+        AttemptingBreak: 32,
+        Aiming: 64,
+        FirstPerson: 128,
+        Replay: 256,
+        Breaking: 512,
+        CursorAim: 1024,
+        FreeCam: 2048,
+        ZoomFirstPerson: 4096,
+        JumpHeld: 8192,
+        Flying: 16384,
+        CanFly: 32768,
+        PadSneakToggled: 65536,
+        DropAhead: 131072,
+        FreeCamMoves: 262144
+      },
+      aO = {
+        None: 0,
+        Entity: 1,
+        Open: 2,
+        Close: 3,
+        Milk: 4,
+        Shear: 5,
+        Tame: 6,
+        TameWith: 7,
+        Feed: 8,
+        Ride: 9
+      },
+      QO = {
+        Off: 0,
+        Key: 1,
+        Touch: 2
+      },
+      LO = {
+        Alive: 16
+      },
+      gO = 32,
+      zO = {
+        Stored: 1,
+        Unloaded: 2,
+        ResetAll: 4
+      },
+      EO = {
+        opacity: 0,
+        zIndex: 1,
+        overlayColour: 2,
+        canAttack: 3,
+        canSee: 4,
+        interactable: 5,
+        interactionPrompt: 6,
+        showDamageAmounts: 7,
+        lockHeadToBody: 8,
+        killfeedColour: 9,
+        meshScaling: 10,
+        colorInLobbyLeaderboard: 11,
+        lobbyLeaderboardValues: 12,
+        lobbyLeaderboardTags: 13,
+        nameTagInfo: 14,
+        hasPriorityNametag: 15,
+        alwaysInInterest: 16,
+        multilineTextBox: 17,
+        ranks: 18,
+        nameColour: 19,
+        hideNameSeed: 20,
+        _leaderboardAround: 21,
+        _invincible: 22,
+        _isAlive: 23,
+        _invisibleEffect: 24,
+        _glowingEffect: 25,
+        _armourReductionSum: 26,
+        _protectionEnchantSum: 27,
+        _receivingDamageMultiplier: 28
+      },
+      PO = 4294967295,
+      xO = 0,
+      XO = 4294967295,
+      pO = 4,
+      wO = 123,
+      CO = -2147483648,
+      ZO = {
+        Off: 0,
+        All: 1,
+        Filter: 2
+      },
+      KO = 51,
+      UO = 5,
+      sO = 4294967295,
+      AO = 4294967295,
+      RO = 128,
+      jO = ["Workbench", "Furnace", "Artisan Bench", "Potion Table", "Salvaging Table", "Enchanting Table"],
+      eO = 16,
+      yO = 255,
+      iO = {
+        Off: 0,
+        On: 1,
+        Keep: 2
+      },
+      YO = {
+        AltVeto: 1,
+        AltAction: 2,
+        Click: 3,
+        ChangeBlock: 4,
+        DropItem: 5,
+        Tick: 6,
+        Message: 7,
+        Create: 8,
+        Director: 11
+      },
+      WO = {
+        Hotbar: 256,
+        Drop: 257
+      },
+      fO = {
+        Down: 1,
+        Next: 2,
+        Stack: 4,
+        Repeat: 8
+      },
+      NO = {
+        Rate: 0,
+        Gyro: 1
+      },
+      lO = {
+        Active: 1,
+        JumpHeld: 2,
+        JumpPressed: 4,
+        Running: 8,
+        SprintHeld: 16,
+        SneakHeld: 32,
+        SneakHoldMode: 64,
+        Peek: 128,
+        EndToggle: 256
+      },
+      dO = {
+        Prevent: 0,
+        Allow: 1,
+        PreventPlacement: 2
+      },
+      qO = {
+        None: 0,
+        Pose: 1,
+        FaceMovement: 2,
+        FaceCamera: 3,
+        FaceCursor: 4
+      },
+      hO = {
+        LookPointed: 1,
+        Held: 2
+      },
+      rO = 3,
+      cO = {
+        Synced: 0,
+        ChestOpened: 1,
+        ChestClosed: 2,
+        ChestRefreshed: 3,
+        EnchantingTable: 4,
+        HotbarRequest: 5,
+        Scrolled: 6,
+        NumberKey: 7,
+        DropRequested: 8
+      },
+      JO = {
+        ToggleMenu: 0,
+        EditBoard: 1,
+        EditCodeBlock: 2,
+        ViewCodeBlock: 3,
+        EditCustomLobbyBlock: 4,
+        OpenIronChest: 5,
+        EditNameTag: 6,
+        EditBook: 7,
+        CantChangeBlock: 8,
+        MiddleBarStart: 9,
+        MiddleBarStop: 10,
+        AimingOverlay: 11,
+        BottomMessage: 12,
+        Hitmarker: 13,
+        ShotsLeft: 14,
+        Crosshair: 15,
+        ChargeStage: 16,
+        EmoteWheelClose: 17,
+        BlockMined: 18
+      },
+      BO = {
+        Alt: 1,
+        Up: 2,
+        HasPos: 4,
+        AttackOnly: 8
+      },
+      mO = {
+        Solid: 1,
+        Fluid: 2,
+        PlaceOver: 4
+      },
+      FO = {
+        Stackable: 1
+      },
+      tO = {
+        granule: 1,
+        wood: 2,
+        rock: 3,
+        cuttable: 4
+      },
+      oO = {
+        Detail: 1,
+        RoomForOne: 2
+      },
+      vO = {
+        HaveIngredients: 1,
+        Listed: 2
+      },
+      VO = {
+        HasOpts: 1
+      },
+      bO = {
+        Flat: 0,
+        Chevrons: 1,
+        FurnaceFire: 2,
+        FlatOpaque: 3,
+        FlatOnTop: 4
+      },
+      GO = {
+        Up: 1,
+        Down: 2
+      },
+      nO = {
+        TwoD: 1,
+        Loop: 2
+      },
+      OD = {
+        StopAfter: 1
+      },
+      DD = {
+        Anchor: 1,
+        Visible: 2,
+        UvOffset: 4,
+        Visibility: 8,
+        Scale: 16
+      },
+      MD = {
+        Pose: 1,
+        Visible: 2,
+        Clip: 4,
+        Perch: 8
+      },
+      TD = 255,
+      SD = 65535,
+      HD = 255,
+      ID = 65535,
+      uD = ["standing", "sitting", "zombie", "gliding", "driving", "sleeping", "riding"],
+      kD = ["", "Sheared", "Saddled", "Antlers", "skyblockHeldBoss"],
+      aD = ["Box", "BloxdBlock", "Person", "Leaderboard", "ParticleEmitter"],
+      QD = {
+        Bytes: 16,
+        Hidden: 2147483648,
+        Max: 262144
+      },
+      LD = 4294967295,
+      gD = 4294967295,
+      zD = 255,
+      ED = {
+        PresetNone: 65535,
+        HasBox: 1,
+        Anchored: 1,
+        Local: 2,
+        MaxOpts: 4096,
+        MaxBurst: 2e3,
+        MaxPoints: 512,
+        PointBytes: 16,
+        MaxKey: 1073741823,
+        MaxLiveKeys: 256
+      },
+      PD = {
+        critical: 123
+      },
+      xD = 4294967295,
+      XD = {
+        BYTES: 4,
+        fL: (OO, DO) => OO.getUint32(DO + 0, !0)
+      },
+      pD = {
+        BYTES: 12,
+        serverId: (OO, DO) => OO.getInt32(DO + 0, !0),
+        index: (OO, DO) => OO.getUint32(DO + 4, !0),
+        kind: (OO, DO) => OO.getUint16(DO + 8, !0)
+      },
+      wD = {
+        BYTES: 20,
+        pos: (OO, DO, MO) => OO.getInt32(DO + 0 + 4 * MO, !0),
+        actual: (OO, DO) => OO.getUint32(DO + 12, !0),
+        dataLen: (OO, DO) => OO.getUint32(DO + 16, !0)
+      },
+      CD = {
+        BYTES: 20,
+        what: (OO, DO) => OO.getUint8(DO + 0),
+        value: (OO, DO) => OO.getInt16(DO + 2, !0),
+        pos: (OO, DO, MO) => OO.getInt32(DO + 4 + 4 * MO, !0),
+        block: (OO, DO) => OO.getUint32(DO + 16, !0)
+      },
+      ZD = {
+        BYTES: 4,
+        item: (OO, DO) => OO.getUint16(DO + 0, !0),
+        slot: (OO, DO) => OO.getUint8(DO + 2)
+      },
+      KD = {
+        BYTES: 16,
+        target: (OO, DO) => OO.getInt32(DO + 0, !0),
+        damage: (OO, DO) => OO.getFloat32(DO + 4, !0),
+        distance: (OO, DO) => OO.getFloat32(DO + 8, !0),
+        crit: (OO, DO) => OO.getUint8(DO + 12)
+      },
+      UD = {
+        BYTES: 4,
+        slot: (OO, DO) => OO.getUint16(DO + 0, !0)
+      },
+      sD = {
+        BYTES: 20,
+        what: (OO, DO) => OO.getUint8(DO + 0),
+        value: (OO, DO) => OO.getInt16(DO + 2, !0),
+        pos: (OO, DO, MO) => OO.getInt32(DO + 4 + 4 * MO, !0),
+        block: (OO, DO) => OO.getUint32(DO + 16, !0)
+      },
+      AD = {
+        BYTES: 12,
+        serverId: (OO, DO) => OO.getInt32(DO + 0, !0),
+        index: (OO, DO) => OO.getUint32(DO + 4, !0),
+        what: (OO, DO) => OO.getUint16(DO + 8, !0)
+      },
+      RD = {
+        BYTES: 24,
+        cx: (OO, DO) => OO.getInt32(DO + 0, !0),
+        cy: (OO, DO) => OO.getInt32(DO + 4, !0),
+        cz: (OO, DO) => OO.getInt32(DO + 8, !0),
+        slot: (OO, DO) => OO.getUint32(DO + 12, !0),
+        generation: (OO, DO) => OO.getUint32(DO + 16, !0),
+        flags: (OO, DO) => OO.getUint32(DO + 20, !0)
+      },
+      jD = {
+        BYTES: 44,
+        pos: (OO, DO, MO) => OO.getFloat64(DO + 0 + 8 * MO, !0),
+        sound: (OO, DO) => OO.getUint16(DO + 24, !0),
+        flags: (OO, DO) => OO.getUint16(DO + 26, !0),
+        handle: (OO, DO) => OO.getUint32(DO + 28, !0),
+        volume: (OO, DO) => OO.getFloat32(DO + 32, !0),
+        rate: (OO, DO) => OO.getFloat32(DO + 36, !0),
+        refDist: (OO, DO) => OO.getFloat32(DO + 40, !0)
+      },
+      eD = {
+        BYTES: 28,
+        pos: (OO, DO, MO) => OO.getFloat64(DO + 0 + 8 * MO, !0),
+        handle: (OO, DO) => OO.getUint32(DO + 24, !0)
+      },
+      yD = {
+        BYTES: 16,
+        handle: (OO, DO) => OO.getUint32(DO + 0, !0),
+        volume: (OO, DO) => OO.getFloat32(DO + 4, !0),
+        rate: (OO, DO) => OO.getFloat32(DO + 8, !0),
+        refDist: (OO, DO) => OO.getFloat32(DO + 12, !0)
+      },
+      iD = {
+        BYTES: 12,
+        handle: (OO, DO) => OO.getUint32(DO + 0, !0),
+        to: (OO, DO) => OO.getFloat32(DO + 4, !0),
+        ms: (OO, DO) => OO.getUint16(DO + 8, !0),
+        flags: (OO, DO) => OO.getUint16(DO + 10, !0)
+      },
+      YD = {
+        BYTES: 4,
+        handle: (OO, DO) => OO.getUint32(DO + 0, !0)
+      },
+      WD = {
+        BYTES: 8,
+        reason: (OO, DO) => OO.getUint8(DO + 0),
+        code: (OO, DO) => OO.getUint8(DO + 1),
+        version: (OO, DO) => OO.getUint32(DO + 4, !0)
+      },
+      fD = {
+        BYTES: 4,
+        key: (OO, DO) => OO.getUint8(DO + 0),
+        tag: (OO, DO) => OO.getUint8(DO + 1)
+      },
+      ND = {
+        BYTES: 16,
+        save: (OO, DO) => OO.getUint32(DO + 0, !0),
+        index: (OO, DO) => OO.getUint32(DO + 4, !0),
+        ptr: (OO, DO) => OO.getUint32(DO + 8, !0),
+        len: (OO, DO) => OO.getUint32(DO + 12, !0)
+      },
+      lD = {
+        BYTES: 16,
+        save: (OO, DO) => OO.getUint32(DO + 0, !0),
+        kind: (OO, DO) => OO.getUint8(DO + 4),
+        parts: (OO, DO) => OO.getUint32(DO + 8, !0),
+        bytes: (OO, DO) => OO.getUint32(DO + 12, !0)
+      },
+      dD = {
+        BYTES: 4,
+        totalTicks: (OO, DO) => OO.getUint32(DO + 0, !0)
+      },
+      qD = {
+        BYTES: 24,
+        what: (OO, DO) => OO.getUint8(DO + 0),
+        int: (OO, DO) => OO.getInt32(DO + 4, !0),
+        x: (OO, DO) => OO.getFloat64(DO + 8, !0),
+        y: (OO, DO) => OO.getFloat64(DO + 16, !0)
+      },
+      hD = {
+        BYTES: 8,
+        what: (OO, DO) => OO.getUint8(DO + 0),
+        kind: (OO, DO) => OO.getUint8(DO + 1),
+        save: (OO, DO) => OO.getUint32(DO + 4, !0)
+      },
+      rD = {
+        BYTES: 4,
+        xu: (OO, DO) => OO.getUint16(DO + 0, !0)
+      },
+      cD = {
+        BYTES: 360,
+        eye: (OO, DO, MO) => OO.getFloat64(DO + 0 + 8 * MO, !0),
+        localPos: (OO, DO, MO) => OO.getFloat64(DO + 24 + 8 * MO, !0),
+        jDO: (OO, DO, MO) => OO.getFloat64(DO + 48 + 8 * MO, !0),
+        viewProj: (OO, DO, MO) => OO.getFloat32(DO + 72 + 4 * MO, !0),
+        origin: (OO, DO, MO) => OO.getInt32(DO + 136 + 4 * MO, !0),
+        heading: (OO, DO) => OO.getFloat32(DO + 148, !0),
+        pitch: (OO, DO) => OO.getFloat32(DO + 152, !0),
+        tanHalfFovX: (OO, DO) => OO.getFloat32(DO + 156, !0),
+        tanHalfFovY: (OO, DO) => OO.getFloat32(DO + 160, !0),
+        viewportCss: (OO, DO, MO) => OO.getFloat32(DO + 164 + 4 * MO, !0),
+        localVel: (OO, DO, MO) => OO.getFloat32(DO + 172 + 4 * MO, !0),
+        actionDir: (OO, DO, MO) => OO.getFloat32(DO + 184 + 4 * MO, !0),
+        localId: (OO, DO) => OO.getInt32(DO + 196, !0),
+        playerFlags: (OO, DO) => OO.getUint32(DO + 200, !0),
+        targetBlock: (OO, DO, MO) => OO.getInt32(DO + 204 + 4 * MO, !0),
+        targetAdjacent: (OO, DO, MO) => OO.getInt32(DO + 216 + 4 * MO, !0),
+        targetBlockId: (OO, DO) => OO.getUint32(DO + 228, !0),
+        targetNormal: (OO, DO, MO) => OO.getInt8(DO + 232 + 1 * MO),
+        targetFlags: (OO, DO) => OO.getUint8(DO + 235),
+        pickedEntity: (OO, DO) => OO.getInt32(DO + 236, !0),
+        breakingPos: (OO, DO, MO) => OO.getInt32(DO + 240 + 4 * MO, !0),
+        breakingProgress: (OO, DO) => OO.getFloat32(DO + 252, !0),
+        lK: (OO, DO) => OO.getUint16(DO + 256, !0),
+        selectedSlot: (OO, DO) => OO.getUint8(DO + 258),
+        heldFlags: (OO, DO) => OO.getUint8(DO + 259),
+        heldAttrVersion: (OO, DO) => OO.getUint32(DO + 260, !0),
+        inventoryVersion: (OO, DO) => OO.getUint32(DO + 264, !0),
+        effectsVersion: (OO, DO) => OO.getUint32(DO + 268, !0),
+        entitiesVersion: (OO, DO) => OO.getUint32(DO + 272, !0),
+        entRenderPtr: (OO, DO) => OO.getUint32(DO + 276, !0),
+        entCapacity: (OO, DO) => OO.getUint32(DO + 280, !0),
+        frameMs: (OO, DO) => OO.getFloat32(DO + 284, !0),
+        fps: (OO, DO) => OO.getFloat32(DO + 288, !0),
+        entVisPtr: (OO, DO) => OO.getUint32(DO + 292, !0),
+        momentumFrac: (OO, DO) => OO.getFloat32(DO + 296, !0),
+        chunkSlotsPtr: (OO, DO) => OO.getUint32(DO + 300, !0),
+        chunkSlotsLen: (OO, DO) => OO.getUint32(DO + 304, !0),
+        walkThroughPtr: (OO, DO) => OO.getUint32(DO + 308, !0),
+        walkThroughLen: (OO, DO) => OO.getUint32(DO + 312, !0),
+        audioViewPtr: (OO, DO) => OO.getUint32(DO + 316, !0),
+        inventoryViewPtr: (OO, DO) => OO.getUint32(DO + 320, !0),
+        eventOverflowGen: (OO, DO) => OO.getUint32(DO + 324, !0),
+        eventOverflowMask: (OO, DO) => OO.getUint32(DO + 328, !0),
+        promptEntity: (OO, DO) => OO.getInt32(DO + 332, !0),
+        replayViewPtr: (OO, DO) => OO.getUint32(DO + 336, !0),
+        slotIcon: (OO, DO) => OO.getUint32(DO + 340, !0),
+        localDeaths: (OO, DO) => OO.getUint32(DO + 344, !0),
+        cameraFar: (OO, DO) => OO.getFloat32(DO + 348, !0),
+        gliderBoostFuel: (OO, DO) => OO.getUint32(DO + 352, !0),
+        interactLabel: (OO, DO) => OO.getUint16(DO + 356, !0),
+        interactIcon: (OO, DO) => OO.getUint16(DO + 358, !0)
+      },
+      JD = {
+        BYTES: 16,
+        voxelsPtr: (OO, DO) => OO.getUint32(DO + 0, !0),
+        version: (OO, DO) => OO.getUint32(DO + 4, !0),
+        generation: (OO, DO) => OO.getUint32(DO + 8, !0),
+        held: (OO, DO) => OO.getUint32(DO + 12, !0)
+      },
+      BD = {
+        BYTES: 64,
+        listener: (OO, DO, MO) => OO.getFloat64(DO + 0 + 8 * MO, !0),
+        forward: (OO, DO, MO) => OO.getFloat32(DO + 24 + 4 * MO, !0),
+        up: (OO, DO, MO) => OO.getFloat32(DO + 36 + 4 * MO, !0),
+        dropped: (OO, DO) => OO.getUint32(DO + 48, !0),
+        unfollowed: (OO, DO) => OO.getUint32(DO + 52, !0),
+        underwater: (OO, DO) => OO.getUint32(DO + 56, !0),
+        waterNear: (OO, DO) => OO.getUint32(DO + 60, !0)
+      },
+      mD = {
+        BYTES: 8,
+        item: (OO, DO) => OO.getUint16(DO + 0, !0),
+        amount: (OO, DO) => OO.getUint16(DO + 2, !0),
+        attrVersion: (OO, DO) => OO.getUint32(DO + 4, !0)
+      },
+      FD = {
+        BYTES: 76,
+        version: (OO, DO) => OO.getUint32(DO + 0, !0),
+        state: (OO, DO) => OO.getUint8(DO + 4),
+        cameraMode: (OO, DO) => OO.getUint8(DO + 5),
+        fL: (OO, DO) => OO.getUint32(DO + 8, !0),
+        totalTicks: (OO, DO) => OO.getUint32(DO + 12, !0),
+        speed: (OO, DO) => OO.getFloat32(DO + 16, !0),
+        markIn: (OO, DO) => OO.getUint32(DO + 20, !0),
+        markOut: (OO, DO) => OO.getUint32(DO + 24, !0),
+        editVersion: (OO, DO) => OO.getUint32(DO + 28, !0),
+        drops: (OO, DO, MO) => OO.getUint32(DO + 32 + 4 * MO, !0)
+      },
+      tD = {
+        BYTES: 6,
+        flags: (OO, DO) => OO.getUint8(DO + 0),
+        harvestType: (OO, DO) => OO.getUint8(DO + 1),
+        harvestLevel: (OO, DO) => OO.getUint8(DO + 2),
+        attachedTop: (OO, DO) => OO.getUint16(DO + 4, !0)
+      },
+      oD = {
+        BYTES: 3,
+        flags: (OO, DO) => OO.getUint8(DO + 0),
+        harvests: (OO, DO) => OO.getUint8(DO + 1),
+        level: (OO, DO) => OO.getUint8(DO + 2)
+      },
+      vD = {
+        BYTES: 12,
+        item: (OO, DO) => OO.getUint32(DO + 0, !0),
+        amount: (OO, DO) => OO.getFloat64(DO + 4, !0)
+      },
+      VD = {
+        BYTES: 16,
+        recipes: (OO, DO) => OO.getUint32(DO + 0, !0),
+        ingredients: (OO, DO) => OO.getUint32(DO + 4, !0),
+        craftAllTimes: (OO, DO) => OO.getUint32(DO + 8, !0),
+        flags: (OO, DO) => OO.getUint32(DO + 12, !0)
+      },
+      bD = {
+        BYTES: 10,
+        item: (OO, DO) => OO.getUint16(DO + 0, !0),
+        recipe: (OO, DO) => OO.getUint16(DO + 2, !0),
+        produces: (OO, DO) => OO.getUint16(DO + 4, !0),
+        requires: (OO, DO) => OO.getUint16(DO + 6, !0),
+        flags: (OO, DO) => OO.getUint8(DO + 8)
+      },
+      GD = {
+        BYTES: 4,
+        amount: (OO, DO) => OO.getUint16(DO + 0, !0),
+        items: (OO, DO) => OO.getUint16(DO + 2, !0)
+      },
+      nD = {
+        BYTES: 8,
+        amount: (OO, DO) => OO.getUint32(DO + 0, !0),
+        item: (OO, DO) => OO.getUint16(DO + 4, !0),
+        from: (OO, DO) => OO.getUint16(DO + 6, !0)
+      },
+      OM = {
+        BYTES: 16,
+        serverId: (OO, DO) => OO.getInt32(DO + 0, !0),
+        len: (OO, DO) => OO.getUint32(DO + 4, !0),
+        kind: (OO, DO) => OO.getUint16(DO + 8, !0),
+        variation: (OO, DO) => OO.getUint16(DO + 10, !0),
+        pose: (OO, DO) => OO.getUint8(DO + 12),
+        meta: (OO, DO) => OO.getUint8(DO + 13),
+        mesh: (OO, DO) => OO.getUint8(DO + 14),
+        flags: (OO, DO) => OO.getUint8(DO + 15)
+      },
+      DM = {
+        BYTES: 104,
+        terrainOpaque: (OO, DO) => OO.getUint32(DO + 0, !0),
+        terrainTransparent: (OO, DO) => OO.getUint32(DO + 4, !0),
+        terrainPack: (OO, DO) => OO.getUint32(DO + 8, !0),
+        earthSky: (OO, DO) => OO.getUint32(DO + 12, !0),
+        skyMeshes: (OO, DO) => OO.getUint32(DO + 16, !0),
+        regular: (OO, DO) => OO.getUint32(DO + 20, !0),
+        thin: (OO, DO) => OO.getUint32(DO + 24, !0),
+        line: (OO, DO) => OO.getUint32(DO + 28, !0),
+        text: (OO, DO) => OO.getUint32(DO + 32, !0),
+        particles: (OO, DO) => OO.getUint32(DO + 36, !0),
+        terrainParts: (OO, DO) => OO.getUint32(DO + 40, !0),
+        terrainCompiling: (OO, DO) => OO.getUint32(DO + 44, !0),
+        ringCopiesMax: (OO, DO) => OO.getUint32(DO + 48, !0),
+        ringBusyWrites: (OO, DO) => OO.getUint32(DO + 52, !0),
+        glCalls: (OO, DO) => OO.getUint32(DO + 56, !0),
+        glDraws: (OO, DO) => OO.getUint32(DO + 60, !0),
+        glBufferBinds: (OO, DO) => OO.getUint32(DO + 64, !0),
+        glRangeBinds: (OO, DO) => OO.getUint32(DO + 68, !0),
+        glAttributes: (OO, DO) => OO.getUint32(DO + 72, !0),
+        glUniforms: (OO, DO) => OO.getUint32(DO + 76, !0),
+        glBufferWrites: (OO, DO) => OO.getUint32(DO + 80, !0),
+        glBufferBytes: (OO, DO) => OO.getUint32(DO + 84, !0),
+        glTextureUploads: (OO, DO) => OO.getUint32(DO + 88, !0),
+        glTextureBytes: (OO, DO) => OO.getUint32(DO + 92, !0),
+        glPrograms: (OO, DO) => OO.getUint32(DO + 96, !0),
+        glTextureBinds: (OO, DO) => OO.getUint32(DO + 100, !0)
+      },
+      MM = {
+        BYTES: 16,
+        fov: (OO, DO) => OO.getFloat32(DO + 0, !0),
+        baseFov: (OO, DO) => OO.getFloat32(DO + 4, !0),
+        aspect: (OO, DO) => OO.getFloat32(DO + 8, !0),
+        bodyHeading: (OO, DO) => OO.getFloat32(DO + 12, !0)
+      },
+      TM = {
+        BYTES: 32,
+        eye: (OO, DO, MO) => OO.getFloat64(DO + 0 + 8 * MO, !0),
+        heading: (OO, DO) => OO.getFloat32(DO + 24, !0),
+        pitch: (OO, DO) => OO.getFloat32(DO + 28, !0)
+      },
+      SM = {
+        BYTES: 48,
+        feet: (OO, DO, MO) => OO.getFloat64(DO + 0 + 8 * MO, !0),
+        eyeHeight: (OO, DO) => OO.getFloat32(DO + 24, !0),
+        heading: (OO, DO) => OO.getFloat32(DO + 28, !0),
+        headingIsDrawn: (OO, DO) => OO.getUint32(DO + 32, !0),
+        pitch: (OO, DO) => OO.getFloat32(DO + 36, !0),
+        lookHeading: (OO, DO) => OO.getFloat32(DO + 40, !0),
+        armourWorn: (OO, DO) => OO.getUint32(DO + 44, !0)
+      },
+      HM = 32,
+      IM = 63,
+      uM = {
+        TickEnd: 32,
+        EntitySpawned: 33,
+        EntityDespawned: 34,
+        ChangeBlockFail: 39,
+        ChangeBlockFailEnd: 46,
+        InventoryEvent: 48,
+        HeldItemChanged: 49,
+        ShotDamage: 50,
+        EnchantOffer: 51,
+        UiEvent: 52,
+        EntityInfoChanged: 53,
+        ChunkSlot: 55,
+        PlaySound: 40,
+        SoundPos: 41,
+        SoundSet: 42,
+        SoundFade: 43,
+        SoundStop: 44,
+        SoundReset: 45,
+        ReplayFailed: 56,
+        ReplayOption: 57,
+        ReplayFilePart: 58,
+        ReplayFileReady: 59,
+        ReplayOpened: 60,
+        ReplayUiEvent: 61,
+        RecorderEvent: 62
+      };
 
-    function rI(II) {
-      const JI = new mI(II),
-        iI = JI.value();
-      if (JI.at !== II.length) throw new Error(`msgpack: ${II.length-JI.at} bytes after the value`);
-      return iI
-    }
-    class mI {
-      constructor(II) {
-        this.bytes = II, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(II.buffer, II.byteOffset, II.byteLength)
-      }
-      value() {
-        const II = this.u8();
-        if (II <= 127) return II;
-        if (II >= 224) return II - 256;
-        if (II >= 128 && II <= 143) return this.map(15 & II);
-        if (II >= 144 && II <= 159) return this.array(15 & II);
-        if (II >= 160 && II <= 191) return this.str(31 & II);
-        switch (II) {
-          case 192:
-            return null;
-          case 194:
-            return !1;
-          case 195:
-            return !0;
-          case 196:
-            return this.bin(this.u8());
-          case 197:
-            return this.bin(this.u16());
-          case 198:
-            return this.bin(this.u32());
-          case 199:
-            return this.ext(this.u8());
-          case 200:
-            return this.ext(this.u16());
-          case 201:
-            return this.ext(this.u32());
-          case 202:
-            return this.view.getFloat32(this.take(4), !1);
-          case 203:
-            return this.view.getFloat64(this.take(8), !1);
-          case 204:
-            return this.u8();
-          case 205:
-            return this.u16();
-          case 206:
-            return this.u32();
-          case 207:
-            return this.int64(!1);
-          case 208:
-            return this.view.getInt8(this.take(1));
-          case 209:
-            return this.view.getInt16(this.take(2), !1);
-          case 210:
-            return this.view.getInt32(this.take(4), !1);
-          case 211:
-            return this.int64(!0);
-          case 212:
-            return this.ext(1);
-          case 213:
-            return this.ext(2);
-          case 214:
-            return this.ext(4);
-          case 215:
-            return this.ext(8);
-          case 216:
-            return this.ext(16);
-          case 217:
-            return this.str(this.u8());
-          case 218:
-            return this.str(this.u16());
-          case 219:
-            return this.str(this.u32());
-          case 220:
-            return this.array(this.u16());
-          case 221:
-            return this.array(this.u32());
-          case 222:
-            return this.map(this.u16());
-          case 223:
-            return this.map(this.u32());
-          default:
-            throw new Error(`msgpack: unknown byte 0x${II.toString(16)} at ${this.at-1}`)
-        }
-      }
-      take(II) {
-        const JI = this.at;
-        if (JI + II > this.bytes.length) throw new Error(`msgpack: ${II} bytes past the end at ${JI}`);
-        return this.at = JI + II, JI
-      }
-      u8() {
-        return this.view.getUint8(this.take(1))
-      }
-      u16() {
-        return this.view.getUint16(this.take(2), !1)
-      }
-      u32() {
-        return this.view.getUint32(this.take(4), !1)
-      }
-      int64(II) {
-        const JI = this.take(8);
-        return II ? this.view.getBigInt64(JI, !1) : this.view.getBigUint64(JI, !1)
-      }
-      str(II) {
-        const JI = this.take(II),
-          iI = this.bytes;
-        if (II < 16) {
-          let rI = "";
-          for (let mI = JI; mI < JI + II; mI++) {
-            const EI = iI[mI];
-            if (EI >= 128) return pI.decode(iI.subarray(JI, JI + II));
-            rI += String.fromCharCode(EI)
-          }
-          return rI
-        }
-        return pI.decode(iI.subarray(JI, JI + II))
-      }
-      bin(II) {
-        const JI = this.take(II);
-        return this.bytes.subarray(JI, JI + II)
-      }
-      enter() {
-        if (++this.depth > 512) throw new Error("msgpack: nested too deep")
-      }
-      array(II) {
-        this.enter();
-        const JI = [];
-        for (let iI = 0; iI < II; iI++) JI.push(this.value());
-        return this.depth--, JI
-      }
-      map(II) {
-        this.enter();
-        const JI = {};
-        for (let iI = 0; iI < II; iI++) {
-          const II = this.value(),
-            iI = this.value();
-          JI["__proto__" === II ? "__proto_" : String(II)] = iI
-        }
-        return this.depth--, JI
-      }
-      ext(II) {
-        const JI = this.view.getInt8(this.take(1)),
-          iI = this.take(II);
-        if (0 !== JI) {
-          if (-1 === JI) {
-            if (1 === II) return new Date(NaN);
-            if (4 === II) return new Date(1e3 * this.view.getUint32(iI, !1));
-            if (8 === II) {
-              const II = this.view.getUint32(iI, !1),
-                JI = II >>> 2,
-                pI = 4294967296 * (3 & II) + this.view.getUint32(iI + 4, !1);
-              return new Date(1e3 * pI + JI / 1e6)
-            }
-            if (12 === II) {
-              const II = this.view.getUint32(iI, !1),
-                JI = 4294967296 * this.view.getInt32(iI + 4, !1) + this.view.getUint32(iI + 8, !1);
-              return new Date(1e3 * JI + II / 1e6)
-            }
-          }
-          throw new Error(`msgpack: ext type ${JI} of ${II} bytes`)
-        }
-      }
-    }
-    const EI = new TextEncoder,
-      gI = -(2n ** 63n),
-      wI = 2n ** 63n - 1n,
-      MI = 2n ** 64n - 1n;
-
-    function uI(II) {
-      const JI = new xI;
-      return JI.value(II, 0), JI.bytes()
-    }
-    class xI {
-      constructor() {
-        this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
-      }
-      bytes() {
-        return this.buf.subarray(0, this.at)
-      }
-      value(II, JI) {
-        if (JI > 512) throw new Error("msgpack: nested too deep");
-        switch (typeof II) {
-          case "undefined":
-            return this.u8(212), this.u8(0), void this.u8(0);
-          case "boolean":
-            return void this.u8(II ? 195 : 194);
-          case "number":
-            return void this.number(II);
-          case "bigint":
-            return void this.bigint(II);
-          case "string":
-            return void this.string(II);
-          case "object":
-            if (null === II) this.u8(192);
-            else if (II instanceof Uint8Array) this.head(II.length, 196, -1, 197, 198), this.room(II.length), this.buf.set(II, this.at), this.at += II.length;
-            else if (Array.isArray(II)) {
-              this.head(II.length, 220, 144, 220, 221);
-              for (const iI of II) this.value(iI, JI + 1)
-            } else {
-              var iI, pI;
-              if (Object.getPrototypeOf(II) !== Object.prototype && null !== Object.getPrototypeOf(II)) throw new Error(`msgpack: can't encode a ${null!==(iI=null===(pI=II.constructor)||void 0===pI?void 0:pI.name)&&void 0!==iI?iI:"object"}`);
-              {
-                const iI = Object.keys(II);
-                this.head(iI.length, 222, 128, 222, 223);
-                for (const pI of iI) this.string(pI), this.value(II[pI], JI + 1)
-              }
-            }
-            return;
-          default:
-            throw new Error("msgpack: can't encode a " + typeof II)
-        }
-      }
-      number(II) {
-        Number.isInteger(II) && II >= -2147483648 && II <= 4294967295 ? II >= 0 ? II < 128 ? this.u8(II) : II < 256 ? (this.u8(204), this.u8(II)) : II < 65536 ? (this.u8(205), this.u16(II)) : (this.u8(206), this.u32(II)) : II >= -32 ? this.u8(II + 256) : II >= -128 ? (this.u8(208), this.u8(II + 256)) : II >= -32768 ? (this.u8(209), this.u16(II + 65536)) : (this.u8(210), this.u32(II >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, II, !1), this.at += 8)
-      }
-      bigint(II) {
-        const JI = II >= gI && II <= wI;
-        if (!JI && (II < 0n || II > MI)) throw new Error("msgpack: a BigInt past 64 bits");
-        this.u8(JI ? 211 : 207), this.room(8), JI ? this.view.setBigInt64(this.at, II, !1) : this.view.setBigUint64(this.at, II, !1), this.at += 8
-      }
-      string(II) {
-        const JI = EI.encode(II);
-        this.head(JI.length, 217, 160, 218, 219), this.room(JI.length), this.buf.set(JI, this.at), this.at += JI.length
-      }
-      head(II, JI, iI, pI, rI) {
-        iI >= 0 && II < (160 === iI ? 32 : 16) ? this.u8(iI | II) : JI !== pI && II < 256 ? (this.u8(JI), this.u8(II)) : II < 65536 ? (this.u8(pI), this.u16(II)) : (this.u8(rI), this.u32(II))
-      }
-      room(II) {
-        if (this.at + II <= this.buf.length) return;
-        let JI = 2 * this.buf.length;
-        for (; JI < this.at + II;) JI *= 2;
-        const iI = new Uint8Array(JI);
-        iI.set(this.buf.subarray(0, this.at)), this.buf = iI, this.view = new DataView(iI.buffer)
-      }
-      u8(II) {
-        this.room(1), this.buf[this.at++] = II
-      }
-      u16(II) {
-        this.room(2), this.view.setUint16(this.at, II, !1), this.at += 2
-      }
-      u32(II) {
-        this.room(4), this.view.setUint32(this.at, II, !1), this.at += 4
-      }
-    }
-  },
-  44220: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => EI
-    });
-    var pI = iI(44199);
-    const rI = new TextDecoder("utf-8", {
-      ignoreBOM: !0
-    });
-    class mI {
-      constructor(II) {
-        this.buf = II, this.at = 0, this.view = null
-      }
-      bool() {
-        return 0 !== this.u8()
-      }
-      long() {
-        let II = this.u8(),
-          JI = 127 & II,
-          iI = 128;
-        for (; 128 & II;) {
-          if (iI > 2 ** 63) throw new RangeError("avro: varint too long");
-          II = this.u8(), JI += (127 & II) * iI, iI *= 128
-        }
-        return JI % 2 === 1 ? -(JI + 1) / 2 : JI / 2
-      }
-      float() {
-        const II = this.take(4);
-        return this.floats().getFloat32(II, !0)
-      }
-      double() {
-        const II = this.take(8);
-        return this.floats().getFloat64(II, !0)
-      }
-      str() {
-        const II = this.size(),
-          JI = this.take(II),
-          iI = JI + II;
-        if (II <= 32) {
-          let II = "";
-          for (let pI = JI; pI < iI; pI++) {
-            const mI = this.buf[pI];
-            if (mI >= 128) return rI.decode(this.buf.subarray(JI, iI));
-            II += String.fromCharCode(mI)
-          }
-          return II
-        }
-        return rI.decode(this.buf.subarray(JI, iI))
-      }
-      bytes() {
-        return this.fixed(this.size())
-      }
-      fixed(II) {
-        const JI = this.take(II);
-        return this.buf.slice(JI, JI + II)
-      }
-      index(II) {
-        const JI = this.long();
-        if (!(JI >= 0 && JI < II)) throw new RangeError(`avro: index ${JI} of ${II}`);
-        return JI
-      }
-      Xx(II) {
-        const JI = [];
-        for (let iI = this.long(); 0 !== iI; iI = this.long()) {
-          iI = this.block(iI);
-          for (let pI = 0; pI < iI; pI++) JI.push(II(this))
-        }
-        return JI
-      }
-      map(II) {
-        const JI = {};
-        for (let iI = this.long(); 0 !== iI; iI = this.long()) {
-          iI = this.block(iI);
-          for (let pI = 0; pI < iI; pI++) {
-            JI[this.str()] = II(this)
-          }
-        }
-        return JI
-      }
-      end() {
-        if (this.at !== this.buf.length) throw new RangeError(`avro: ${this.buf.length-this.at} bytes after the value`)
-      }
-      block(II) {
-        let JI = II;
-        if (JI < 0 && (JI = -JI, this.long()), JI > this.buf.length - this.at) throw new RangeError(`avro: block of ${JI} items in ${this.buf.length-this.at} bytes`);
-        return JI
-      }
-      floats() {
-        return this.view ??= new DataView(this.buf.buffer, this.buf.byteOffset, this.buf.byteLength), this.view
-      }
-      size() {
-        const II = this.long();
-        if (II < 0) throw new RangeError(`avro: length ${II}`);
-        return II
-      }
-      u8() {
-        const II = this.buf[this.at];
-        if (void 0 === II) throw new RangeError("avro: truncated");
-        return this.at++, II
-      }
-      take(II) {
-        const JI = this.at;
-        if (II > this.buf.length - JI) throw new RangeError("avro: truncated");
-        return this.at = JI + II, JI
-      }
-    }
-
-    function EI(II, JI) {
-      const iI = new mI(JI),
-        rI = (0, pI.sb)(II, iI);
-      return iI.end(), rI
-    }
-  },
-  44199: (II, JI, iI) => {
-    iI.d(JI, {
-      A: () => MI,
-      E: () => EI,
-      I: () => FI,
-      M: () => rI,
-      N: () => gI,
-      O: () => eI,
-      Q: () => nI,
-      R: () => cI,
-      V: () => KI,
-      Z: () => uI,
-      ab: () => xI,
-      c: () => ZI,
-      cb: () => CI,
-      e: () => LI,
-      gb: () => PI,
-      h: () => XI,
-      j: () => HI,
-      jb: () => qI,
-      lb: () => DI,
-      n: () => yI,
-      ob: () => wI,
-      p: () => pI,
-      sb: () => NI,
-      t: () => mI,
-      x: () => hI,
-      y: () => kI
-    });
-    const pI = 2,
-      rI = 12,
-      mI = 27,
-      EI = 40,
-      gI = 52,
-      wI = 59,
-      MI = 63,
-      uI = 83,
-      xI = 84,
-      kI = 89,
-      eI = 91,
-      PI = 93,
-      DI = 94,
-      LI = 95,
-      XI = 97,
-      HI = 101,
-      qI = 102,
-      hI = 73,
-      ZI = 16,
-      KI = 86,
-      yI = 60,
-      cI = 17,
-      nI = 56,
-      CI = 100,
-      FI = 81;
-
-    function NI(II, JI) {
-      switch (II) {
-        case pI:
-          return function(II) {
-            return {
-              II: UI(II),
-              pI: II.float(),
-              rI: II.long()
-            }
-          }(JI);
-        case rI:
-          return function(II) {
-            return {
-              wr: GI(II),
-              Mr: GI(II)
-            }
-          }(JI);
-        case mI:
-          return function(II) {
-            return {
-              rE: II.bool(),
-              mE: GI(II)
-            }
-          }(JI);
-        case EI:
-          return JI.str();
-        case gI:
-          return function(II) {
-            return {
-              id: II.long(),
-              ai: EJ(II)
-            }
-          }(JI);
-        case wI:
-          return function(II) {
-            return {
-              Vi: GI(II),
-              bi: wJ(II)
-            }
-          }(JI);
-        case MI:
-          return JI.str();
-        case uI:
-        case xI:
-          return JI.long();
-        case kI:
-          return function(II) {
-            return {
-              hp: II.long(),
-              Zp: II.bool(),
-              Kp: II.float()
-            }
-          }(JI);
-        case eI:
-          return JI.long();
-        case PI:
-          return function(II) {
-            return {
-              Er: II.bool(),
-              gr: xJ(II)
-            }
-          }(JI);
-        case DI:
-          return function(II) {
-            return {
-              id: II.str(),
-              position: uJ(II),
-              sJ: kJ(II),
-              style: SI(II),
-              SJ: II.bool()
-            }
-          }(JI);
-        case LI:
-          return function(II) {
-            return {
-              id: GI(II)
-            }
-          }(JI);
-        case XI:
-          return function(II) {
-            return {
-              yp: II.long(),
-              cp: II.str(),
-              np: rJ(II),
-              Cp: rJ(II),
-              Fp: GI(II),
-              Np: GI(II),
-              Ap: GI(II),
-              Vp: GI(II),
-              bp: GI(II),
-              Wp: rJ(II),
-              Gp: rJ(II),
-              jp: GI(II),
-              fp: GI(II),
-              sp: GI(II)
-            }
-          }(JI);
-        case HI:
-          return JI.str();
-        case qI:
-          return JI.long();
-        case hI:
-          return function(II) {
-            return {
-              Tp: II.long(),
-              dp: II.str(),
-              ap: II.float()
-            }
-          }(JI);
-        case ZI:
-          return function(II) {
-            return {
-              kI: II.bool(),
-              eI: GI(II),
-              DI: II.str(),
-              LI: PJ(II),
-              XI: PJ(II),
-              HI: II.bool(),
-              qI: II.long(),
-              hI: DJ(II)
-            }
-          }(JI);
-        case KI:
-          return function(II) {
-            return {
-              HJ: GI(II)
-            }
-          }(JI);
-        case yI:
-          return function(II) {
-            return {
-              Gi: II.str(),
-              ji: II.str(),
-              oi: LJ(II),
-              Nm: II.str(),
-              Am: zI(II),
-              Vm: II.float()
-            }
-          }(JI);
-        case cI:
-          return function(II) {
-            return {
-              Gi: II.str(),
-              ji: II.str(),
-              oi: LJ(II)
-            }
-          }(JI);
-        case nI:
-          return function(II) {
-            return II.Xx(XJ)
-          }(JI);
-        case CI:
-          return function(II) {
-            return {
-              xJ: qJ(II),
-              LJ: aI(II)
-            }
-          }(JI);
-        case FI:
-          return function(II) {
-            return {
-              br: II.bool(),
-              Wr: GI(II),
-              Gr: ZJ(II),
-              sr: fJ(II),
-              Fm: II.bool()
-            }
-          }(JI);
+    function kM(OO, DO, MO, TO, SO) {
+      var HO, IO, uO, kO, aO, QO, LO, gO, zO, EO, PO, xO, XO, pO, wO, CO, ZO, KO, UO, sO, AO, RO, jO, eO, yO;
+      switch (OO) {
+        case 32:
+          return 4 === TO && (null === (HO = SO.tickEnd) || void 0 === HO || HO.call(SO, XD.fL(DO, MO)), !0);
+        case 33:
+          return 12 === TO && (null === (IO = SO.entitySpawned) || void 0 === IO || IO.call(SO, pD.serverId(DO, MO), pD.index(DO, MO), pD.kind(DO, MO)), !0);
+        case 34:
+          return 12 === TO && (null === (uO = SO.entityDespawned) || void 0 === uO || uO.call(SO, pD.serverId(DO, MO), pD.index(DO, MO), pD.kind(DO, MO)), !0);
+        case 39:
+          return !(TO < 20) && (null === (kO = SO.changeBlockFail) || void 0 === kO || kO.call(SO, wD.pos(DO, MO, 0), wD.pos(DO, MO, 1), wD.pos(DO, MO, 2), wD.actual(DO, MO), wD.dataLen(DO, MO), MO + 20, TO - 20), !0);
+        case 46:
+          return 0 === TO && (null === (aO = SO.changeBlockFailEnd) || void 0 === aO || aO.call(SO), !0);
+        case 48:
+          return 20 === TO && (null === (QO = SO.inventoryEvent) || void 0 === QO || QO.call(SO, CD.what(DO, MO), CD.value(DO, MO), CD.pos(DO, MO, 0), CD.pos(DO, MO, 1), CD.pos(DO, MO, 2), CD.block(DO, MO)), !0);
+        case 49:
+          return 4 === TO && (null === (LO = SO.heldItemChanged) || void 0 === LO || LO.call(SO, ZD.item(DO, MO), ZD.slot(DO, MO)), !0);
+        case 50:
+          return 16 === TO && (null === (gO = SO.shotDamage) || void 0 === gO || gO.call(SO, KD.target(DO, MO), KD.damage(DO, MO), KD.distance(DO, MO), KD.crit(DO, MO)), !0);
+        case 51:
+          return !(TO < 4) && (null === (zO = SO.enchantOffer) || void 0 === zO || zO.call(SO, UD.slot(DO, MO), MO + 4, TO - 4), !0);
+        case 52:
+          return !(TO < 20) && (null === (EO = SO.uiEvent) || void 0 === EO || EO.call(SO, sD.what(DO, MO), sD.value(DO, MO), sD.pos(DO, MO, 0), sD.pos(DO, MO, 1), sD.pos(DO, MO, 2), sD.block(DO, MO), MO + 20, TO - 20), !0);
+        case 53:
+          return 12 === TO && (null === (PO = SO.entityInfoChanged) || void 0 === PO || PO.call(SO, AD.serverId(DO, MO), AD.index(DO, MO), AD.what(DO, MO)), !0);
+        case 55:
+          return 24 === TO && (null === (xO = SO.chunkSlot) || void 0 === xO || xO.call(SO, RD.cx(DO, MO), RD.cy(DO, MO), RD.cz(DO, MO), RD.slot(DO, MO), RD.generation(DO, MO), RD.flags(DO, MO)), !0);
+        case 40:
+          return 44 === TO && (null === (XO = SO.playSound) || void 0 === XO || XO.call(SO, jD.pos(DO, MO, 0), jD.pos(DO, MO, 1), jD.pos(DO, MO, 2), jD.sound(DO, MO), jD.flags(DO, MO), jD.handle(DO, MO), jD.volume(DO, MO), jD.rate(DO, MO), jD.refDist(DO, MO)), !0);
+        case 41:
+          return 28 === TO && (null === (pO = SO.soundPos) || void 0 === pO || pO.call(SO, eD.pos(DO, MO, 0), eD.pos(DO, MO, 1), eD.pos(DO, MO, 2), eD.handle(DO, MO)), !0);
+        case 42:
+          return 16 === TO && (null === (wO = SO.soundSet) || void 0 === wO || wO.call(SO, yD.handle(DO, MO), yD.volume(DO, MO), yD.rate(DO, MO), yD.refDist(DO, MO)), !0);
+        case 43:
+          return 12 === TO && (null === (CO = SO.soundFade) || void 0 === CO || CO.call(SO, iD.handle(DO, MO), iD.to(DO, MO), iD.ms(DO, MO), iD.flags(DO, MO)), !0);
+        case 44:
+          return 4 === TO && (null === (ZO = SO.soundStop) || void 0 === ZO || ZO.call(SO, YD.handle(DO, MO)), !0);
+        case 45:
+          return 0 === TO && (null === (KO = SO.soundReset) || void 0 === KO || KO.call(SO), !0);
+        case 56:
+          return 8 === TO && (null === (UO = SO.replayFailed) || void 0 === UO || UO.call(SO, WD.reason(DO, MO), WD.code(DO, MO), WD.version(DO, MO)), !0);
+        case 57:
+          return !(TO < 4) && (null === (sO = SO.replayOption) || void 0 === sO || sO.call(SO, fD.key(DO, MO), fD.tag(DO, MO), MO + 4, TO - 4), !0);
+        case 58:
+          return 16 === TO && (null === (AO = SO.replayFilePart) || void 0 === AO || AO.call(SO, ND.save(DO, MO), ND.index(DO, MO), ND.ptr(DO, MO), ND.len(DO, MO)), !0);
+        case 59:
+          return 16 === TO && (null === (RO = SO.replayFileReady) || void 0 === RO || RO.call(SO, lD.save(DO, MO), lD.kind(DO, MO), lD.parts(DO, MO), lD.bytes(DO, MO)), !0);
+        case 60:
+          return !(TO < 4) && (null === (jO = SO.replayOpened) || void 0 === jO || jO.call(SO, dD.totalTicks(DO, MO), MO + 4, TO - 4), !0);
+        case 61:
+          return !(TO < 24) && (null === (eO = SO.replayUiEvent) || void 0 === eO || eO.call(SO, qD.what(DO, MO), qD.int(DO, MO), qD.x(DO, MO), qD.y(DO, MO), MO + 24, TO - 24), !0);
+        case 62:
+          return 8 === TO && (null === (yO = SO.recorderEvent) || void 0 === yO || yO.call(SO, hD.what(DO, MO), hD.kind(DO, MO), hD.save(DO, MO)), !0);
         default:
-          throw new Error(`no reader for to-client message ${II}`)
+          return !1
       }
     }
+    const aM = {
+      SetChunkAddDistance: 2,
+      WatchEntityInfo: 66,
+      EventResync: 67,
+      WatchPromptPick: 68,
+      SetLocalDbId: 69,
+      SetAltVeto: 128,
+      EnchantOfferRequest: 130,
+      ClearPickupDelay: 131,
+      SyncOpMarker: 132,
+      SetHooks: 133,
+      SetPublicLobby: 144,
+      ClickCodeBlock: 145,
+      Send: 256,
+      Leave: 257,
+      SetPaused: 258,
+      ParticleBurst: 320,
+      ParticleStart: 321,
+      ParticleUpdate: 322,
+      ParticleStop: 323,
+      ParticleEmitPoints: 324,
+      ParticleStopAll: 325,
+      InstancePool: 384,
+      InstanceCommit: 385,
+      GameMeshCreate: 386,
+      GameMeshSet: 387,
+      GameMeshDispose: 388,
+      SetNametagOffset: 389,
+      SetFacingTolerance: 390,
+      SetGroundArrowStyle: 391,
+      InstancePoolDispose: 392,
+      MobModel: 393,
+      MobModelSet: 394,
+      MobModelDispose: 398,
+      CosmeticModel: 399,
+      SetLavaLights: 400,
+      ThirdPersonFor: 448,
+      FreecamMove: 450,
+      ScriptedRelease: 451,
+      SetZoom: 452,
+      SwapZoom: 453,
+      FreecamCmd: 454,
+      SecondCentres: 455,
+      SetCameraFar: 456,
+      HighlightCell: 457,
+      CameraTurn: 458,
+      RecorderOption: 530,
+      RecorderFlyingText: 531,
+      RecorderPlayerKilled: 532,
+      RecorderKillfeed: 533,
+      Respawn: 576,
+      BindCustomButtonKeys: 577,
+      PressCustomButton: 578,
+      PadMove: 579
+    };
+    let QM = new Uint8Array(0);
 
-    function AI(II) {
-      return {
-        entityName: II.str()
+    function LM(OO) {
+      return QM.buffer !== OO.buffer && (QM = new Uint8Array(OO.buffer)), QM
+    }
+
+    function gM(OO, DO, MO) {
+      const TO = OO.AL(66, DO, 4);
+      if (TO < 0) return !1;
+      return OO.view.setUint8(TO + 0, MO), !0
+    }
+
+    function zM(OO, DO, MO) {
+      const TO = OO.AL(67, DO, 4);
+      if (TO < 0) return !1;
+      return OO.view.setUint32(TO + 0, MO, !0), !0
+    }
+
+    function EM(OO, DO, MO) {
+      const TO = OO.AL(68, DO, 4);
+      if (TO < 0) return !1;
+      return OO.view.setUint8(TO + 0, MO), !0
+    }
+
+    function PM(OO, DO, MO, TO) {
+      const SO = OO.AL(69, DO, 4 + TO.length);
+      if (SO < 0) return !1;
+      const HO = OO.view;
+      return HO.setUint8(SO + 0, MO), LM(HO).set(TO, HO.byteOffset + SO + 4), !0
+    }
+
+    function xM(OO, DO, MO, TO, SO) {
+      const HO = OO.AL(128, DO, 4 + SO.length);
+      if (HO < 0) return !1;
+      const IO = OO.view;
+      return IO.setUint8(HO + 0, MO), IO.setUint16(HO + 2, TO, !0), LM(IO).set(SO, IO.byteOffset + HO + 4), !0
+    }
+
+    function XM(OO, DO, MO) {
+      const TO = OO.AL(131, DO, 4);
+      if (TO < 0) return !1;
+      return OO.view.setInt32(TO + 0, MO, !0), !0
+    }
+
+    function pM(OO, DO, MO) {
+      const TO = OO.AL(132, DO, 4);
+      if (TO < 0) return !1;
+      return OO.view.setUint32(TO + 0, MO, !0), !0
+    }
+
+    function wM(OO, DO, MO) {
+      const TO = OO.AL(133, DO, 4);
+      if (TO < 0) return !1;
+      return OO.view.setUint32(TO + 0, MO, !0), !0
+    }
+
+    function CM(OO, DO, MO) {
+      const TO = OO.AL(144, DO, 4);
+      if (TO < 0) return !1;
+      return OO.view.setUint8(TO + 0, MO), !0
+    }
+
+    function ZM(OO, DO, MO, TO, SO) {
+      const HO = OO.AL(145, DO, 12);
+      if (HO < 0) return !1;
+      const IO = OO.view;
+      return IO.setInt32(HO + 0, MO, !0), IO.setInt32(HO + 4, TO, !0), IO.setInt32(HO + 8, SO, !0), !0
+    }
+
+    function KM(OO, DO, MO, TO) {
+      const SO = OO.AL(256, DO, 4 + TO.length);
+      if (SO < 0) return !1;
+      const HO = OO.view;
+      return HO.setUint16(SO + 0, MO, !0), LM(HO).set(TO, HO.byteOffset + SO + 4), !0
+    }
+
+    function UM(OO, DO, MO) {
+      const TO = OO.AL(258, DO, 4);
+      if (TO < 0) return !1;
+      return OO.view.setUint8(TO + 0, MO), !0
+    }
+
+    function sM(OO, DO, MO, TO, SO, HO, IO, uO, kO) {
+      const aO = OO.AL(320, DO, 48 + kO.length);
+      if (aO < 0) return !1;
+      const QO = OO.view;
+      QO.setUint32(aO + 0, MO, !0), QO.setUint16(aO + 4, TO, !0), QO.setUint16(aO + 6, SO, !0), QO.setUint32(aO + 8, HO, !0);
+      for (let LO = 0; LO < 3; LO++) QO.setFloat64(aO + 12 + 8 * LO, IO[LO], !0);
+      for (let LO = 0; LO < 3; LO++) QO.setFloat32(aO + 36 + 4 * LO, uO[LO], !0);
+      return LM(QO).set(kO, QO.byteOffset + aO + 48), !0
+    }
+
+    function AM(OO, DO, MO, TO, SO, HO, IO, uO, kO) {
+      const aO = OO.AL(321, DO, 48 + kO.length);
+      if (aO < 0) return !1;
+      const QO = OO.view;
+      QO.setUint32(aO + 0, MO, !0), QO.setInt32(aO + 4, TO, !0), QO.setUint16(aO + 8, SO, !0), QO.setUint16(aO + 10, HO, !0);
+      for (let LO = 0; LO < 3; LO++) QO.setFloat64(aO + 12 + 8 * LO, IO[LO], !0);
+      for (let LO = 0; LO < 3; LO++) QO.setFloat32(aO + 36 + 4 * LO, uO[LO], !0);
+      return LM(QO).set(kO, QO.byteOffset + aO + 48), !0
+    }
+
+    function RM(OO, DO, MO, TO, SO, HO, IO) {
+      const uO = OO.AL(322, DO, 44 + IO.length);
+      if (uO < 0) return !1;
+      const kO = OO.view;
+      kO.setUint32(uO + 0, MO, !0), kO.setUint32(uO + 4, TO, !0);
+      for (let aO = 0; aO < 3; aO++) kO.setFloat64(uO + 8 + 8 * aO, SO[aO], !0);
+      for (let aO = 0; aO < 3; aO++) kO.setFloat32(uO + 32 + 4 * aO, HO[aO], !0);
+      return LM(kO).set(IO, kO.byteOffset + uO + 44), !0
+    }
+
+    function jM(OO, DO, MO) {
+      const TO = OO.AL(323, DO, 4);
+      if (TO < 0) return !1;
+      return OO.view.setUint32(TO + 0, MO, !0), !0
+    }
+
+    function eM(OO, DO, MO, TO, SO, HO) {
+      const IO = OO.AL(324, DO, 32 + HO.length);
+      if (IO < 0) return !1;
+      const uO = OO.view;
+      uO.setUint32(IO + 0, MO, !0), uO.setUint32(IO + 4, TO, !0);
+      for (let kO = 0; kO < 3; kO++) uO.setFloat64(IO + 8 + 8 * kO, SO[kO], !0);
+      return LM(uO).set(HO, uO.byteOffset + IO + 32), !0
+    }
+
+    function yM(OO, DO) {
+      return !(OO.AL(325, DO, 0) < 0)
+    }
+
+    function iM(OO, DO, MO, TO, SO, HO) {
+      const IO = OO.AL(384, DO, 16);
+      if (IO < 0) return !1;
+      const uO = OO.view;
+      return uO.setUint32(IO + 0, MO, !0), uO.setUint32(IO + 4, TO, !0), uO.setFloat32(IO + 8, SO, !0), uO.setFloat32(IO + 12, HO, !0), !0
+    }
+
+    function YM(OO, DO, MO, TO, SO, HO, IO) {
+      const uO = OO.AL(385, DO, 36 + IO.length);
+      if (uO < 0) return !1;
+      const kO = OO.view;
+      kO.setUint32(uO + 0, MO, !0), kO.setUint32(uO + 4, TO, !0);
+      for (let aO = 0; aO < 3; aO++) kO.setFloat64(uO + 8 + 8 * aO, SO[aO], !0);
+      return kO.setUint32(uO + 32, HO, !0), LM(kO).set(IO, kO.byteOffset + uO + 36), !0
+    }
+
+    function WM(OO, DO, MO, TO, SO, HO, IO, uO, kO) {
+      const aO = OO.AL(386, DO, 56 + kO.length);
+      if (aO < 0) return !1;
+      const QO = OO.view;
+      QO.setUint32(aO + 0, MO, !0), QO.setUint8(aO + 4, TO);
+      for (let LO = 0; LO < 4; LO++) QO.setFloat32(aO + 8 + 4 * LO, SO[LO], !0);
+      for (let LO = 0; LO < 3; LO++) QO.setFloat64(aO + 24 + 8 * LO, HO[LO], !0);
+      return QO.setUint32(aO + 48, IO, !0), QO.setUint32(aO + 52, uO, !0), LM(QO).set(kO, QO.byteOffset + aO + 56), !0
+    }
+
+    function fM(OO, DO, MO, TO, SO, HO, IO, uO, kO) {
+      const aO = OO.AL(387, DO, 56);
+      if (aO < 0) return !1;
+      const QO = OO.view;
+      QO.setUint32(aO + 0, MO, !0), QO.setUint16(aO + 4, TO, !0), QO.setUint8(aO + 6, SO);
+      for (let LO = 0; LO < 3; LO++) QO.setFloat64(aO + 8 + 8 * LO, HO[LO], !0);
+      for (let LO = 0; LO < 2; LO++) QO.setFloat32(aO + 32 + 4 * LO, IO[LO], !0);
+      QO.setFloat32(aO + 40, uO, !0);
+      for (let LO = 0; LO < 3; LO++) QO.setFloat32(aO + 44 + 4 * LO, kO[LO], !0);
+      return !0
+    }
+
+    function NM(OO, DO, MO) {
+      const TO = OO.AL(388, DO, 4);
+      if (TO < 0) return !1;
+      return OO.view.setUint32(TO + 0, MO, !0), !0
+    }
+
+    function lM(OO, DO, MO, TO) {
+      const SO = OO.AL(389, DO, 8);
+      if (SO < 0) return !1;
+      const HO = OO.view;
+      return HO.setInt32(SO + 0, MO, !0), HO.setFloat32(SO + 4, TO, !0), !0
+    }
+
+    function dM(OO, DO, MO, TO) {
+      const SO = OO.AL(390, DO, 8);
+      if (SO < 0) return !1;
+      const HO = OO.view;
+      return HO.setInt32(SO + 0, MO, !0), HO.setFloat32(SO + 4, TO, !0), !0
+    }
+
+    function qM(OO, DO, MO, TO, SO, HO) {
+      const IO = OO.AL(391, DO, 12);
+      if (IO < 0) return !1;
+      const uO = OO.view;
+      return uO.setFloat32(IO + 0, MO, !0), uO.setFloat32(IO + 4, TO, !0), uO.setUint8(IO + 8, SO), uO.setUint8(IO + 9, HO), !0
+    }
+
+    function hM(OO, DO, MO) {
+      const TO = OO.AL(392, DO, 4);
+      if (TO < 0) return !1;
+      return OO.view.setUint32(TO + 0, MO, !0), !0
+    }
+
+    function rM(OO, DO, MO, TO, SO) {
+      const HO = OO.AL(393, DO, 12);
+      if (HO < 0) return !1;
+      const IO = OO.view;
+      return IO.setUint32(HO + 0, MO, !0), IO.setUint16(HO + 4, TO, !0), IO.setFloat32(HO + 8, SO, !0), !0
+    }
+
+    function cM(OO, DO, MO, TO, SO, HO, IO, uO, kO, aO, QO, LO) {
+      const gO = OO.AL(394, DO, 56 + LO.length);
+      if (gO < 0) return !1;
+      const zO = OO.view;
+      zO.setUint32(gO + 0, MO, !0), zO.setUint16(gO + 4, TO, !0), zO.setUint8(gO + 6, SO), zO.setUint8(gO + 7, HO);
+      for (let EO = 0; EO < 3; EO++) zO.setFloat64(gO + 8 + 8 * EO, IO[EO], !0);
+      zO.setFloat32(gO + 32, uO, !0), zO.setInt32(gO + 36, kO, !0);
+      for (let EO = 0; EO < 3; EO++) zO.setFloat32(gO + 40 + 4 * EO, aO[EO], !0);
+      return zO.setFloat32(gO + 52, QO, !0), LM(zO).set(LO, zO.byteOffset + gO + 56), !0
+    }
+
+    function JM(OO, DO, MO) {
+      const TO = OO.AL(398, DO, 4);
+      if (TO < 0) return !1;
+      return OO.view.setUint32(TO + 0, MO, !0), !0
+    }
+
+    function BM(OO, DO, MO, TO, SO) {
+      const HO = OO.AL(399, DO, 12);
+      if (HO < 0) return !1;
+      const IO = OO.view;
+      return IO.setUint32(HO + 0, MO, !0), IO.setUint32(HO + 4, TO, !0), IO.setFloat32(HO + 8, SO, !0), !0
+    }
+
+    function mM(OO, DO, MO) {
+      const TO = OO.AL(400, DO, 128);
+      if (TO < 0) return !1;
+      const SO = OO.view;
+      for (let HO = 0; HO < 32; HO++) SO.setFloat32(TO + 0 + 4 * HO, MO[HO], !0);
+      return !0
+    }
+
+    function FM(OO, DO, MO) {
+      const TO = OO.AL(448, DO, 4);
+      if (TO < 0) return !1;
+      return OO.view.setFloat32(TO + 0, MO, !0), !0
+    }
+
+    function tM(OO, DO, MO, TO) {
+      const SO = OO.AL(450, DO, 12);
+      if (SO < 0) return !1;
+      const HO = OO.view;
+      for (let IO = 0; IO < 2; IO++) HO.setFloat32(SO + 0 + 4 * IO, MO[IO], !0);
+      return HO.setUint8(SO + 8, TO), !0
+    }
+
+    function oM(OO, DO, MO, TO) {
+      const SO = OO.AL(452, DO, 8);
+      if (SO < 0) return !1;
+      const HO = OO.view;
+      return HO.setFloat32(SO + 0, MO, !0), HO.setUint8(SO + 4, TO), !0
+    }
+
+    function vM(OO, DO, MO, TO, SO) {
+      const HO = OO.AL(454, DO, 4);
+      if (HO < 0) return !1;
+      const IO = OO.view;
+      return IO.setUint8(HO + 0, MO), IO.setUint8(HO + 1, TO), IO.setUint8(HO + 2, SO), !0
+    }
+
+    function VM(OO, DO, MO, TO) {
+      const SO = OO.AL(455, DO, 40);
+      if (SO < 0) return !1;
+      const HO = OO.view;
+      for (let IO = 0; IO < 9; IO++) HO.setInt32(SO + 0 + 4 * IO, MO[IO], !0);
+      return HO.setUint32(SO + 36, TO, !0), !0
+    }
+
+    function bM(OO, DO, MO, TO) {
+      const SO = OO.AL(456, DO, 8);
+      if (SO < 0) return !1;
+      const HO = OO.view;
+      return HO.setFloat32(SO + 0, MO, !0), HO.setUint8(SO + 4, TO), !0
+    }
+
+    function GM(OO, DO, MO, TO, SO) {
+      const HO = OO.AL(457, DO, 16);
+      if (HO < 0) return !1;
+      const IO = OO.view;
+      for (let uO = 0; uO < 3; uO++) IO.setInt32(HO + 0 + 4 * uO, MO[uO], !0);
+      for (let uO = 0; uO < 3; uO++) IO.setInt8(HO + 12 + 1 * uO, TO[uO]);
+      return IO.setUint8(HO + 15, SO), !0
+    }
+
+    function nM(OO, DO, MO, TO) {
+      const SO = OO.AL(458, DO, 16);
+      if (SO < 0) return !1;
+      const HO = OO.view;
+      for (let IO = 0; IO < 3; IO++) HO.setFloat32(SO + 0 + 4 * IO, MO[IO], !0);
+      return HO.setFloat32(SO + 12, TO, !0), !0
+    }
+
+    function OT(OO, DO, MO, TO) {
+      const SO = OO.AL(530, DO, 4 + TO.length);
+      if (SO < 0) return !1;
+      const HO = OO.view;
+      return HO.setUint8(SO + 0, MO), LM(HO).set(TO, HO.byteOffset + SO + 4), !0
+    }
+
+    function DT(OO, DO, MO, TO, SO, HO) {
+      const IO = OO.AL(531, DO, 12 + HO.length);
+      if (IO < 0) return !1;
+      const uO = OO.view;
+      return uO.setFloat32(IO + 0, MO, !0), uO.setFloat32(IO + 4, TO, !0), uO.setUint32(IO + 8, SO, !0), LM(uO).set(HO, uO.byteOffset + IO + 12), !0
+    }
+
+    function MT(OO, DO, MO, TO, SO, HO) {
+      const IO = OO.AL(532, DO, 12 + HO.length);
+      if (IO < 0) return !1;
+      const uO = OO.view;
+      return uO.setInt32(IO + 0, MO, !0), uO.setInt32(IO + 4, TO, !0), uO.setUint32(IO + 8, SO, !0), LM(uO).set(HO, uO.byteOffset + IO + 12), !0
+    }
+
+    function TT(OO, DO, MO, TO, SO) {
+      const HO = OO.AL(533, DO, 8 + SO.length);
+      if (HO < 0) return !1;
+      const IO = OO.view;
+      return IO.setInt32(HO + 0, MO, !0), IO.setInt32(HO + 4, TO, !0), LM(IO).set(SO, IO.byteOffset + HO + 8), !0
+    }
+
+    function ST(OO, DO) {
+      return !(OO.AL(576, DO, 0) < 0)
+    }
+
+    function HT(OO, DO, MO, TO, SO, HO) {
+      const IO = OO.AL(577, DO, 36 + HO.length);
+      if (IO < 0) return !1;
+      const uO = OO.view;
+      uO.setUint8(IO + 0, MO);
+      for (let kO = 0; kO < 16; kO++) uO.setUint8(IO + 4 + 1 * kO, TO[kO]);
+      for (let kO = 0; kO < 16; kO++) uO.setUint8(IO + 20 + 1 * kO, SO[kO]);
+      return LM(uO).set(HO, uO.byteOffset + IO + 36), !0
+    }
+
+    function IT(OO, DO, MO, TO) {
+      const SO = OO.AL(578, DO, 4 + TO.length);
+      if (SO < 0) return !1;
+      const HO = OO.view;
+      return HO.setUint8(SO + 0, MO), LM(HO).set(TO, HO.byteOffset + SO + 4), !0
+    }
+
+    function uT(OO, DO, MO, TO, SO, HO, IO, uO) {
+      const kO = OO.AL(579, DO, 36);
+      if (kO < 0) return !1;
+      const aO = OO.view;
+      return aO.setFloat64(kO + 0, MO, !0), aO.setFloat64(kO + 8, TO, !0), aO.setFloat64(kO + 16, SO, !0), aO.setFloat64(kO + 24, HO, !0), aO.setUint16(kO + 32, IO, !0), aO.setUint8(kO + 34, uO), !0
+    }
+    class kT {
+      constructor(OO, DO) {
+        this.core = OO, this.afterCall = DO
       }
-    }
-
-    function VI(II) {
-      const JI = II.index(4);
-      return 0 === JI ? II.str() : 1 === JI ? II.long() : 2 === JI ? II.bool() : AI(II)
-    }
-
-    function bI(II) {
-      return 0 === II.index(2) ? null : function(II) {
-        return II.map(VI)
-      }(II)
-    }
-
-    function WI(II) {
-      return {
-        translationKey: II.str(),
-        params: bI(II)
+      canModify(OO, DO, MO) {
+        const TO = this.core.I6(OO, DO, MO);
+        return this.afterCall(), TO
       }
-    }
-
-    function GI(II) {
-      return 0 === II.index(2) ? null : II.str()
-    }
-
-    function jI(II) {
-      return 0 === II.index(2) ? null : function(II) {
-        return {
-          color: GI(II),
-          colour: GI(II),
-          fontSize: GI(II)
-        }
-      }(II)
-    }
-
-    function oI(II) {
-      return {
-        icon: II.str(),
-        style: jI(II)
+      terrainBlocked(OO, DO, MO, TO, SO) {
+        const HO = this.core.tOO(OO, DO, MO, TO, SO);
+        return this.afterCall(), HO
       }
-    }
-
-    function fI(II) {
-      const JI = II.index(3);
-      return 0 === JI ? {
-        string: II.str()
-      } : 1 === JI ? {
-        styledEntityName: AI(II)
-      } : {
-        styledTranslatedText: WI(II)
+      Tg(OO, DO, MO, TO) {
+        const SO = this.core.HP(OO, DO, MO, TO);
+        return this.afterCall(), SO
       }
-    }
-
-    function sI(II) {
-      const JI = II.index(3);
-      return 0 === JI ? null : 1 === JI ? II.str() : II.long()
-    }
-
-    function tI(II) {
-      return 0 === II.index(2) ? null : II.float()
-    }
-
-    function SI(II) {
-      return 0 === II.index(2) ? null : function(II) {
-        return {
-          color: GI(II),
-          colour: GI(II),
-          fontWeight: sI(II),
-          fontStyle: GI(II),
-          fontSize: GI(II),
-          opacity: tI(II)
-        }
-      }(II)
-    }
-
-    function TI(II) {
-      return {
-        str: fI(II),
-        style: SI(II),
-        clickableUrl: GI(II)
+      blockData(OO, DO, MO) {
+        const TO = this.core.W8(OO, DO, MO);
+        return this.afterCall(), TO
       }
-    }
-
-    function dI(II) {
-      return II.str()
-    }
-
-    function aI(II) {
-      return II.Xx(dI)
-    }
-
-    function OI(II) {
-      return 0 === II.index(2) ? null : aI(II)
-    }
-
-    function YI(II) {
-      return {
-        type: II.str(),
-        progress: II.float(),
-        width: GI(II),
-        height: GI(II),
-        colours: OI(II),
-        backgroundColour: GI(II)
+      cameraSweep(OO, DO, MO, TO, SO, HO, IO) {
+        const uO = this.core.H6(OO, DO, MO, TO, SO, HO, IO);
+        return this.afterCall(), uO
       }
-    }
-
-    function RI(II) {
-      return {
-        type: II.str(),
-        action: II.str(),
-        style: SI(II)
+      hasServerTarget(OO) {
+        const DO = this.core.r_(OO);
+        return this.afterCall(), DO
       }
-    }
-
-    function QI(II) {
-      const JI = II.index(7);
-      return 0 === JI ? {
-        string: II.str()
-      } : 1 === JI ? {
-        entityName: AI(II)
-      } : 2 === JI ? {
-        translatedText: WI(II)
-      } : 3 === JI ? {
-        styledIcon: oI(II)
-      } : 4 === JI ? {
-        JI: TI(II)
-      } : 5 === JI ? {
-        styledProgressBar: YI(II)
-      } : {
-        styledKeyBinding: RI(II)
+      entityInteractable(OO) {
+        const DO = this.core.e_(OO);
+        return this.afterCall(), DO
       }
-    }
-
-    function UI(II) {
-      return II.Xx(QI)
-    }
-    const lI = ["progressBar", "timedClick", "gravityBar", "precisionBar", "rhythmClick"];
-
-    function vI(II) {
-      return lI[II.index(5)]
-    }
-
-    function zI(II) {
-      return 0 === II.index(2) ? null : II.double()
-    }
-
-    function BI(II) {
-      return 0 === II.index(2) ? null : function(II) {
-        return {
-          Qi: zI(II),
-          Ui: II.double(),
-          li: II.double(),
-          zi: II.bool(),
-          description: UI(II),
-          Bi: II.str(),
-          scale: zI(II),
-          rotation: zI(II)
-        }
-      }(II)
-    }
-
-    function IJ(II) {
-      return 0 === II.index(2) ? null : II.bool()
-    }
-
-    function JJ(II) {
-      return 0 === II.index(2) ? null : function(II) {
-        return {
-          Jp: II.double(),
-          icon: II.str(),
-          label: UI(II),
-          pp: II.bool(),
-          scale: zI(II),
-          rotation: zI(II),
-          rp: IJ(II)
-        }
-      }(II)
-    }
-
-    function iJ(II) {
-      return 0 === II.index(2) ? null : function(II) {
-        return {
-          Qi: zI(II),
-          Ep: II.double(),
-          gp: II.double(),
-          wp: II.double(),
-          gravity: II.double(),
-          Mp: II.double(),
-          xp: II.double(),
-          kp: II.double(),
-          zi: II.bool(),
-          description: UI(II),
-          icon: GI(II)
-        }
-      }(II)
-    }
-
-    function pJ(II) {
-      return 0 === II.index(2) ? null : function(II) {
-        return {
-          speed: II.double(),
-          Pp: II.double(),
-          label: UI(II),
-          icon: GI(II),
-          scale: zI(II),
-          rotation: zI(II)
-        }
-      }(II)
-    }
-
-    function rJ(II) {
-      return 0 === II.index(2) ? null : II.long()
-    }
-
-    function mJ(II) {
-      return 0 === II.index(2) ? null : function(II) {
-        return {
-          Lp: II.long(),
-          Xp: II.double(),
-          Hp: II.double(),
-          qp: rJ(II),
-          label: UI(II),
-          icon: GI(II)
-        }
-      }(II)
-    }
-
-    function EJ(II) {
-      return {
-        type: vI(II),
-        progressBar: BI(II),
-        timedClick: JJ(II),
-        gravityBar: iJ(II),
-        precisionBar: pJ(II),
-        rhythmClick: mJ(II)
+      entityCrouching(OO) {
+        const DO = this.core.A_(OO);
+        return this.afterCall(), DO
       }
-    }
-    const gJ = ["playerGone", "rateLimited"];
-
-    function wJ(II) {
-      return 0 === II.index(2) ? null : function(II) {
-        return gJ[II.index(2)]
-      }(II)
-    }
-
-    function MJ(II) {
-      return II.float()
-    }
-
-    function uJ(II) {
-      return II.Xx(MJ)
-    }
-
-    function xJ(II) {
-      return 0 === II.index(2) ? null : uJ(II)
-    }
-
-    function kJ(II) {
-      return 0 === II.index(2) ? null : UI(II)
-    }
-
-    function eJ(II) {
-      return II.long()
-    }
-
-    function PJ(II) {
-      return 0 === II.index(2) ? null : function(II) {
-        return II.Xx(eJ)
-      }(II)
-    }
-
-    function DJ(II) {
-      return 0 === II.index(2) ? null : function(II) {
-        return {
-          KI: II.str(),
-          yI: II.long()
-        }
-      }(II)
-    }
-
-    function LJ(II) {
-      const JI = II.index(3);
-      return 0 === JI ? null : 1 === JI ? II.str() : WI(II)
-    }
-
-    function XJ(II) {
-      return {
-        mI: II.str(),
-        EI: II.str(),
-        gI: II.str()
+      entityDrawn(OO) {
+        const DO = this.core.R_(OO);
+        return this.afterCall(), DO
       }
-    }
-
-    function HJ(II) {
-      return {
-        kJ: II.str(),
-        eJ: GI(II),
-        PJ: GI(II),
-        DJ: aI(II)
+      predictServerPosition(OO, DO, MO, TO) {
+        const SO = this.core.kOO(OO, DO, MO, TO);
+        return this.afterCall(), SO
       }
-    }
-
-    function qJ(II) {
-      return II.Xx(HJ)
-    }
-
-    function hJ(II) {
-      return {
-        jr: II.str(),
-        x: II.long(),
-        y: II.long(),
-        z: II.long()
+      setOtherEntitySetting(OO, DO, MO) {
+        const TO = this.core.YOO(OO, DO, MO);
+        return this.afterCall(), TO
       }
-    }
-
-    function ZJ(II) {
-      return II.Xx(hJ)
-    }
-
-    function KJ(II) {
-      return 0 === II.index(2) ? null : function(II) {
-        return {
-          gm: II.float(),
-          wm: II.long(),
-          Mm: II.long()
-        }
-      }(II)
-    }
-
-    function yJ(II) {
-      return {
-        blockName: II.str(),
-        zr: II.bool(),
-        Br: II.bool(),
-        Im: II.bool(),
-        Jm: II.float(),
-        im: II.float(),
-        pm: II.long(),
-        rm: KJ(II)
+      entityInfoBatch(OO) {
+        const DO = this.core.j_(OO);
+        return this.afterCall(), DO
       }
-    }
-
-    function cJ(II) {
-      return 0 === II.index(2) ? null : function(II) {
-        return II.Xx(yJ)
-      }(II)
-    }
-
-    function nJ(II) {
-      return {
-        Ur: II.str(),
-        lr: cJ(II)
+      entityName(OO) {
+        const DO = this.core.y_(OO);
+        return this.afterCall(), DO
       }
-    }
-
-    function CJ(II) {
-      return {
-        blockName: II.str(),
-        frequency: II.float()
+      hasEffect(OO, DO) {
+        const MO = this.core.h_(OO, DO);
+        return this.afterCall(), MO
       }
-    }
-
-    function FJ(II) {
-      return II.Xx(CJ)
-    }
-
-    function NJ(II) {
-      return {
-        km: II.str(),
-        Pm: II.str(),
-        frequency: II.float(),
-        Dm: FJ(II)
+      scratchPtr() {
+        const OO = this.core.UOO();
+        return this.afterCall(), OO
       }
-    }
-
-    function AJ(II) {
-      return II.Xx(NJ)
-    }
-
-    function VJ(II) {
-      return {
-        blockName: II.str(),
-        radius: II.long(),
-        qm: II.long(),
-        Tr: II.long(),
-        dr: II.long(),
-        hm: II.float()
+      invSwap(OO, DO) {
+        const MO = this.core.b_(OO, DO);
+        return this.afterCall(), MO
       }
-    }
-
-    function bJ(II) {
-      return II.Xx(VJ)
-    }
-
-    function WJ(II) {
-      return {
-        Tr: II.long(),
-        dr: II.long(),
-        ar: II.long(),
-        Yr: II.bool(),
-        Rr: nJ(II),
-        um: AJ(II),
-        Xm: bJ(II)
+      invMove(OO, DO, MO) {
+        const TO = this.core.m_(OO, DO, MO);
+        return this.afterCall(), TO
       }
-    }
-
-    function GJ(II) {
-      return II.Xx(WJ)
-    }
-
-    function jJ(II) {
-      return 0 === II.index(2) ? null : function(II) {
-        return {
-          name: II.str(),
-          nm: GI(II)
-        }
-      }(II)
-    }
-
-    function oJ(II) {
-      return 0 === II.index(2) ? null : function(II) {
-        return {
-          terrain: jJ(II),
-          Cm: bJ(II)
-        }
-      }(II)
-    }
-
-    function fJ(II) {
-      return 0 === II.index(2) ? null : function(II) {
-        return {
-          layers: GJ(II),
-          Zm: oJ(II)
-        }
-      }(II)
+      invQuickMove(OO, DO, MO, TO) {
+        const SO = this.core.o_(OO, DO, MO, TO);
+        return this.afterCall(), SO
+      }
+      invRemove(OO, DO, MO) {
+        const TO = this.core.v_(OO, DO, MO);
+        return this.afterCall(), TO
+      }
+      invEnchant(OO, DO, MO, TO, SO) {
+        const HO = this.core.B_(OO, DO, MO, TO, SO);
+        return this.afterCall(), HO
+      }
+      craft(OO, DO, MO) {
+        const TO = this.core.craft(OO, DO, MO);
+        return this.afterCall(), TO
+      }
+      salvage(OO, DO, MO) {
+        const TO = this.core.salvage(OO, DO, MO);
+        return this.afterCall(), TO
+      }
+      selectSlot(OO) {
+        const DO = this.core.sOO(OO);
+        return this.afterCall(), DO
+      }
+      closeChest() {
+        const OO = this.core.u6();
+        return this.afterCall(), OO
+      }
+      itemAttributesBatch(OO) {
+        const DO = this.core.n_(OO);
+        return this.afterCall(), DO
+      }
+      itemNames() {
+        const OO = this.core.Wy();
+        return this.afterCall(), OO
+      }
+      blockProps() {
+        const OO = this.core.H0();
+        return this.afterCall(), OO
+      }
+      itemProps() {
+        const OO = this.core.O4();
+        return this.afterCall(), OO
+      }
+      salvageRecipe(OO) {
+        const DO = this.core.KOO(OO);
+        return this.afterCall(), DO
+      }
+      craftingView(OO, DO, MO) {
+        const TO = this.core.S_(OO, DO, MO);
+        return this.afterCall(), TO
+      }
+      directorView() {
+        const OO = this.core.P_();
+        return this.afterCall(), OO
+      }
+      directorDefaultPose() {
+        const OO = this.core.k_();
+        return this.afterCall(), OO
+      }
+      directorEntity(OO) {
+        const DO = this.core.L_(OO);
+        return this.afterCall(), DO
+      }
+      directorPose(OO, DO, MO, TO, SO, HO) {
+        const IO = this.core.E_(OO, DO, MO, TO, SO, HO);
+        return this.afterCall(), IO
+      }
+      passTimings(OO) {
+        const DO = this.core.MOO(OO);
+        return this.afterCall(), DO
+      }
+      drawCensus() {
+        const OO = this.core.p_();
+        return this.afterCall(), OO
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

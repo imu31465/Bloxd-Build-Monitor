@@ -1,37 +1,44 @@
 export const id = 268;
-export const ids = [268];
+export const ids = [268, 269];
 export const modules = {
-  38342: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => MI
+  38439: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      logProfilePictureLayerFailure: () => HO
     });
-    var pI = iI(1566),
-      rI = iI(1908),
-      mI = iI(5464),
-      EI = iI(5701),
-      gI = iI(5605),
-      wI = iI(1453);
+    var TO = MO(1627),
+      SO = MO(38442);
 
-    function MI(II) {
-      let {
-        children: JI
-      } = II;
-      const {
-        t: iI
-      } = (0, pI.D)();
-      return (0, wI.jsxs)(EI.c, {
-        className: "SocialMenuBox SocialMenuParty",
-        children: [(0, wI.jsx)(gI.e, {
-          label: (0, wI.jsxs)(wI.Fragment, {
-            children: [(0, wI.jsx)(rI.d, {
-              name: "user-group"
-            }), " ", iI("socialBar:party")]
-          })
-        }), (0, wI.jsx)(mI.b, {}), JI]
+    function HO(OO, DO, MO, HO) {
+      (0, TO.logClientLineFromEveryPage)("profile picture layer failed to load", {
+        site: "profilePicture",
+        layer: OO,
+        src: DO,
+        outcome: MO,
+        failures: String(HO),
+        ...(0, SO.deviceLogFields)()
       })
     }
   },
-  38334: () => {}
+  38442: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      deviceLogFields: () => IO
+    });
+    var TO = MO(3096),
+      SO = MO(901);
+
+    function HO(OO) {
+      return "number" === typeof OO && Number.isFinite(OO) && OO > 0 ? String(OO) : "unknown"
+    }
+
+    function IO() {
+      var OO;
+      return {
+        gpu: null !== (OO = (0, SO.u)()) && void 0 !== OO ? OO : "unknown",
+        deviceMemory: HO((0, TO.t)()),
+        cores: HO(navigator.hardwareConcurrency)
+      }
+    }
+  }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

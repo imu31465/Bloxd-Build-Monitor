@@ -1,53 +1,78 @@
 export const id = 272;
 export const ids = [272];
 export const modules = {
-  38386: (II, JI, iI) => {
-    iI.d(JI, {
-      showInterestPopup: () => MI
+  38480: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => aO
     });
-    iI(7179);
-    var pI = iI(66),
-      rI = iI(1857),
-      mI = iI(4646),
-      EI = iI(7185),
-      gI = iI(6787),
-      wI = iI(1453);
+    var TO = MO(1489),
+      SO = MO(1844),
+      HO = MO(5293),
+      IO = MO(5512),
+      uO = MO(5438),
+      kO = MO(1386);
 
-    function MI() {
-      var II;
-      const JI = {
-        saved: !1
-      };
-      return rI.NotificationProvider.showCustomPopup({
-        body: II => (0, wI.jsx)(uI, {
-          onSave: iI => {
-            JI.saved = !0, (0, gI.r)(iI), II()
-          },
-          onSkip: II
-        }),
-        middleScreenPopupClassName: "InterestPopup",
-        disableExitButton: !0 !== (null === (II = (0, mI.r)()) || void 0 === II ? void 0 : II.pickerCloseButton),
-        ignoreBackgroundPress: !0,
-        onClose: () => {
-          JI.saved || (0, gI.t)("popup")
-        }
-      })
-    }
-
-    function uI(II) {
+    function aO(OO) {
       let {
-        onSave: JI,
-        onSkip: iI
-      } = II;
-      return (0, pI.useEffect)((() => {
-        (0, gI.n)()
-      }), []), (0, wI.jsx)(EI.c, {
-        onSave: JI,
-        onSkip: iI,
-        padDefaultFocus: !0
+        children: DO
+      } = OO;
+      const {
+        t: MO
+      } = (0, TO.E)();
+      return (0, kO.jsxs)(IO.b, {
+        className: "SocialMenuBox SocialMenuParty",
+        children: [(0, kO.jsx)(uO.d, {
+          label: (0, kO.jsxs)(kO.Fragment, {
+            children: [(0, kO.jsx)(SO.b, {
+              name: "user-group"
+            }), " ", MO("socialBar:party")]
+          })
+        }), (0, kO.jsx)(HO.d, {}), DO]
       })
     }
-  }
+  },
+  38469: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => aO
+    });
+    var TO = MO(63),
+      SO = MO(13),
+      HO = MO(1489),
+      IO = MO(4951),
+      uO = MO(4464),
+      kO = MO(1386);
+
+    function aO(OO) {
+      var DO, MO;
+      let {
+        page: TO
+      } = OO;
+      const {
+        t: IO
+      } = (0, HO.E)(), {
+        gameState: aO
+      } = (0, SO.n)(["gameState"]), LO = null === (DO = (0, uO.n)()) || void 0 === DO || null === (MO = DO.pageTitles) || void 0 === MO ? void 0 : MO[TO];
+      return void 0 === LO || "inGame" === aO ? null : (0, kO.jsx)(QO, {
+        text: IO(LO)
+      })
+    }
+
+    function QO(OO) {
+      let {
+        text: DO
+      } = OO;
+      const MO = (0, TO.useRef)(null);
+      return (0, IO.b)(MO, {
+        minScale: .7,
+        tooLong: "hide"
+      }), (0, kO.jsx)("h1", {
+        ref: MO,
+        className: "HomeDesignPageTitle",
+        children: DO
+      })
+    }
+  },
+  38475: () => {}
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

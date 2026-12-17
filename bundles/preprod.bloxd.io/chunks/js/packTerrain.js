@@ -1,240 +1,240 @@
 export const id = 65;
 export const ids = [65];
 export const modules = {
-  57180: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      MAX_LAYER_WIDTH: () => uI,
-      PackTextures: () => qI,
-      deviceMaxLayerWidth: () => xI,
-      layerWidthFor: () => PI,
-      packFileUrl: () => DI,
-      packFilesOf: () => HI,
-      packTerrainSources: () => LI,
-      webgl1GridColumns: () => kI,
-      webgl1LayerWidth: () => eI
+  56535: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      MAX_LAYER_WIDTH: () => QO,
+      PackTextures: () => wO,
+      deviceMaxLayerWidth: () => LO,
+      layerWidthFor: () => EO,
+      packFileUrl: () => PO,
+      packFilesOf: () => pO,
+      packTerrainSources: () => xO,
+      webgl1GridColumns: () => gO,
+      webgl1LayerWidth: () => zO
     });
-    var pI = iI(6903),
-      rI = iI(3174),
-      mI = iI(41801),
-      EI = iI(42014),
-      gI = iI(57187),
-      wI = iI(42008),
-      MI = iI(57193);
-    const uI = {
+    var TO = MO(6846),
+      SO = MO(3096),
+      HO = MO(41389),
+      IO = MO(41606),
+      uO = MO(56543),
+      kO = MO(41601),
+      aO = MO(56549);
+    const QO = {
       webgpu: 128,
       webgl: 128,
       webgl1: 64
     };
 
-    function xI(II) {
-      return (0, rI.b)() || (0, pI.m)() ? Math.min(uI[II], 64) : uI[II]
+    function LO(OO) {
+      return (0, SO.e)() || (0, TO.l)() ? Math.min(QO[OO], 64) : QO[OO]
     }
 
-    function kI(II) {
-      const JI = Math.ceil(Math.log2(Math.max(1, II)));
-      return 2 ** Math.ceil(JI / 2)
+    function gO(OO) {
+      const DO = Math.ceil(Math.log2(Math.max(1, OO)));
+      return 2 ** Math.ceil(DO / 2)
     }
 
-    function eI(II, JI, iI) {
-      const pI = null !== iI && iI > 0 ? iI : mI.c.limits.MAX_TEXTURE_SIZE;
-      return PI(Math.max(1, Math.floor(pI / kI(JI))), II)
+    function zO(OO, DO, MO) {
+      const TO = null !== MO && MO > 0 ? MO : HO.c.limits.MAX_TEXTURE_SIZE;
+      return EO(Math.max(1, Math.floor(TO / gO(DO))), OO)
     }
 
-    function PI(II, JI) {
-      let iI = 1;
-      for (; 2 * iI <= Math.min(II, JI);) iI *= 2;
-      return iI
+    function EO(OO, DO) {
+      let MO = 1;
+      for (; 2 * MO <= Math.min(OO, DO);) MO *= 2;
+      return MO
     }
 
-    function DI(II, JI) {
-      return "string" !== typeof II || "" === II ? null : "player" === JI || (0, gI.d)(II) ? II : null
+    function PO(OO, DO) {
+      return "string" !== typeof OO || "" === OO ? null : "player" === DO || (0, uO.d)(OO) ? OO : null
     }
-    async function LI(II, JI, pI) {
-      const rI = await iI.e(10).then((() => iI(39517))),
+    async function xO(OO, DO, TO) {
+      const SO = await MO.e(10).then((() => MO(39242))),
         {
-          sheetLayout: mI,
-          sheetWidth: gI
-        } = II;
-      if (gI > JI) throw new Error(`the pack's atlas is ${gI} px wide, not within ${JI} px`);
-      if (!(mI.length === rI.imagesPerAtlas.length && mI.every(((II, JI) => II === rI.imagesPerAtlas[JI])))) {
-        const II = `the pack's atlas is sheets of ${mI.join(", ")} layers, the built atlas's ${rI.imagesPerAtlas.join(", ")}: run npm run buildAtlas`;
-        if (mI.length < rI.imagesPerAtlas.length) throw new Error(II);
-        console.warn(II)
+          sheetLayout: HO,
+          sheetWidth: uO
+        } = OO;
+      if (uO > DO) throw new Error(`the pack's atlas is ${uO} px wide, not within ${DO} px`);
+      if (!(HO.length === SO.imagesPerAtlas.length && HO.every(((OO, DO) => OO === SO.imagesPerAtlas[DO])))) {
+        const OO = `the pack's atlas is sheets of ${HO.join(", ")} layers, the built atlas's ${SO.imagesPerAtlas.join(", ")}: run npm run buildAtlas`;
+        if (HO.length < SO.imagesPerAtlas.length) throw new Error(OO);
+        console.warn(OO)
       }
       return {
         atlasSheets: [],
-        heldUntil: II.heldUntil,
-        texture: JI => {
-          var iI, mI, gI;
-          return null !== (iI = null !== (mI = null !== (gI = DI(II.terrain.texture(JI), pI)) && void 0 !== gI ? gI : rI.animatedBlockTextures[JI]) && void 0 !== mI ? mI : rI.rotatedBlockTextures[JI]) && void 0 !== iI ? iI : function(II, JI, iI) {
-            var pI, rI;
-            const mI = null !== (pI = EI.b[II]) && void 0 !== pI ? pI : null;
-            return null === mI ? null : null !== (rI = DI(JI.texture(II), iI)) && void 0 !== rI ? rI : mI
-          }(JI, II, pI)
+        heldUntil: OO.heldUntil,
+        texture: DO => {
+          var MO, HO, uO;
+          return null !== (MO = null !== (HO = null !== (uO = PO(OO.terrain.texture(DO), TO)) && void 0 !== uO ? uO : SO.animatedBlockTextures[DO]) && void 0 !== HO ? HO : SO.rotatedBlockTextures[DO]) && void 0 !== MO ? MO : function(OO, DO, MO) {
+            var TO, SO;
+            const HO = null !== (TO = IO.e[OO]) && void 0 !== TO ? TO : null;
+            return null === HO ? null : null !== (SO = PO(DO.texture(OO), MO)) && void 0 !== SO ? SO : HO
+          }(DO, OO, TO)
         },
-        decoded: JI => {
-          const iI = (0, wI.e)(JI);
-          return null === iI ? null : (async JI => {
-            const iI = II.sheetPixels.at(JI);
-            if (iI) {
-              II.sheetPixels[JI] = null;
-              const pI = gI > 0 ? iI.byteLength / (4 * gI) : 0;
+        decoded: DO => {
+          const MO = (0, kO.g)(DO);
+          return null === MO ? null : (async DO => {
+            const MO = OO.sheetPixels.at(DO);
+            if (MO) {
+              OO.sheetPixels[DO] = null;
+              const TO = uO > 0 ? MO.byteLength / (4 * uO) : 0;
               return {
-                width: gI,
-                height: pI,
-                pixels: new Uint8Array(iI.buffer, iI.byteOffset, iI.byteLength)
+                width: uO,
+                height: TO,
+                pixels: new Uint8Array(MO.buffer, MO.byteOffset, MO.byteLength)
               }
             }
-            const rI = II.terrain.atlasSheets.at(JI);
-            if (void 0 === rI) throw new Error(`the pack has no atlas sheet ${JI}`);
-            const mI = DI(rI, pI);
-            if (null === mI) throw new Error(`the pack's atlas sheet ${JI} isn't a pack file`);
-            return (0, wI.k)(mI)
-          })(iI)
+            const SO = OO.terrain.atlasSheets.at(DO);
+            if (void 0 === SO) throw new Error(`the pack has no atlas sheet ${DO}`);
+            const HO = PO(SO, TO);
+            if (null === HO) throw new Error(`the pack's atlas sheet ${DO} isn't a pack file`);
+            return (0, kO.m)(HO)
+          })(MO)
         }
       }
     }
-    const XI = new WeakMap;
+    const XO = new WeakMap;
 
-    function HI(II, JI) {
-      if (null === II) return null;
-      let iI = XI.get(II);
-      void 0 === iI && (iI = {}, XI.set(II, iI));
-      const pI = iI[JI];
-      if (void 0 !== pI) return pI;
+    function pO(OO, DO) {
+      if (null === OO) return null;
+      let MO = XO.get(OO);
+      void 0 === MO && (MO = {}, XO.set(OO, MO));
+      const TO = MO[DO];
+      if (void 0 !== TO) return TO;
       const {
-        armourAtlasUrl: rI,
-        texture: mI,
-        model: EI
-      } = II, gI = {
-        armourAtlasUrl: () => DI(rI, JI),
-        textureUrl: II => DI(mI(II), JI),
-        modelUrl: II => DI(EI(II), JI)
+        armourAtlasUrl: SO,
+        texture: HO,
+        model: IO
+      } = OO, uO = {
+        armourAtlasUrl: () => PO(SO, DO),
+        textureUrl: OO => PO(HO(OO), DO),
+        modelUrl: OO => PO(IO(OO), DO)
       };
-      return iI[JI] = gI, gI
+      return MO[DO] = uO, uO
     }
-    class qI {
-      constructor(II) {
-        this.host = II, this.assets = null, this.owner = "player", this.latest = 0, this.swapping = 0, this.ended = !1, this.maxWidth = null
+    class wO {
+      constructor(OO) {
+        this.host = OO, this.assets = null, this.owner = "player", this.latest = 0, this.swapping = 0, this.ended = !1, this.maxWidth = null
       }
       maxLayerWidth() {
-        return this.maxWidth ??= (async (II, JI, pI) => {
+        return this.maxWidth ??= (async (OO, DO, TO) => {
           const {
-            backend: rI
-          } = this.host, mI = xI(rI);
-          if ("webgl1" !== rI) return mI;
-          const [EI, gI] = await Promise.all([iI.e(10).then((() => iI(39517))), null !== (II = null === (JI = (pI = this.host).maxTextureSize) || void 0 === JI ? void 0 : JI.call(pI)) && void 0 !== II ? II : null]);
-          return eI(mI, EI.imagesPerAtlas.length * Math.max(0, ...EI.imagesPerAtlas), gI)
-        })().catch((II => {
-          throw this.maxWidth = null, II
+            backend: SO
+          } = this.host, HO = LO(SO);
+          if ("webgl1" !== SO) return HO;
+          const [IO, uO] = await Promise.all([MO.e(10).then((() => MO(39242))), null !== (OO = null === (DO = (TO = this.host).maxTextureSize) || void 0 === DO ? void 0 : DO.call(TO)) && void 0 !== OO ? OO : null]);
+          return zO(HO, IO.imagesPerAtlas.length * Math.max(0, ...IO.imagesPerAtlas), uO)
+        })().catch((OO => {
+          throw this.maxWidth = null, OO
         })), this.maxWidth
       }
       files() {
-        return HI(this.assets, this.owner)
+        return pO(this.assets, this.owner)
       }
       start() {
-        let II = null;
-        const JI = this.host.feed.subscribe((JI => {
-          const iI = ++this.latest,
-            pI = null !== JI.gameSource ? "game" : null !== II && null !== II.gameSource ? "join" : "page";
-          II = JI, this.host.settling(), this.assetsFor(JI).then((II => this.apply(iI, II, JI, pI).catch((II => {
-            this.host.warn("the texture pack landed, but reloading what it overrides failed", II)
-          }))), (II => {
-            this.host.warn("the texture pack's atlas couldn't be generated: the textures in stay", II), this.settled(iI, JI, null, {
-              error: II,
-              source: pI
+        let OO = null;
+        const DO = this.host.feed.subscribe((DO => {
+          const MO = ++this.latest,
+            TO = null !== DO.gameSource ? "game" : null !== OO && null !== OO.gameSource ? "join" : "page";
+          OO = DO, this.host.settling(), this.assetsFor(DO).then((OO => this.apply(MO, OO, DO, TO).catch((OO => {
+            this.host.warn("the texture pack landed, but reloading what it overrides failed", OO)
+          }))), (OO => {
+            this.host.warn("the texture pack's atlas couldn't be generated: the textures in stay", OO), this.settled(MO, DO, null, {
+              error: OO,
+              source: TO
             })
           }))
         }));
         return () => {
-          JI(), this.latest++, this.ended = !0
+          DO(), this.latest++, this.ended = !0
         }
       }
-      async apply(II, JI, iI, pI) {
+      async apply(OO, DO, MO, TO) {
         const {
-          host: rI
+          host: SO
         } = this;
-        if (II !== this.latest || rI.stopped()) return;
-        const mI = (0, gI.o)(iI);
-        if (this.texturesIn(JI, mI) && 0 === this.swapping) return void this.settled(II, iI, HI(JI, mI));
-        let EI;
+        if (OO !== this.latest || SO.stopped()) return;
+        const HO = (0, uO.i)(MO);
+        if (this.texturesIn(DO, HO) && 0 === this.swapping) return void this.settled(OO, MO, pO(DO, HO));
+        let IO;
         this.swapping++;
-        let MI = null;
+        let aO = null;
         try {
-          EI = await rI.terrain.swap((II => {
-            var JI;
-            rI.warn(`texture pack texture ${null!==(JI=II.name)&&void 0!==JI?JI:"(all)"} failed`, II.error), null !== II.name && null === (0, wI.e)(II.name) || (MI = II.error)
-          }), (async () => rI.sourcesOf ? rI.sourcesOf(JI) : null === JI ? (0, wI.h)() : LI(JI, await this.maxLayerWidth(), mI)), {
-            wholeAtlas: null !== JI,
-            wanted: () => II === this.latest
+          IO = await SO.terrain.swap((OO => {
+            var DO;
+            SO.warn(`texture pack texture ${null!==(DO=OO.name)&&void 0!==DO?DO:"(all)"} failed`, OO.error), null !== OO.name && null === (0, kO.g)(OO.name) || (aO = OO.error)
+          }), (async () => SO.sourcesOf ? SO.sourcesOf(DO) : null === DO ? (0, kO.i)() : xO(DO, await this.maxLayerWidth(), HO)), {
+            wholeAtlas: null !== DO,
+            wanted: () => OO === this.latest
           })
-        } catch (uI) {
-          return rI.warn("the texture pack's swap failed: the textures in stay", uI), void this.settled(II, iI, null, {
-            error: uI,
-            source: pI
+        } catch (QO) {
+          return SO.warn("the texture pack's swap failed: the textures in stay", QO), void this.settled(OO, MO, null, {
+            error: QO,
+            source: TO
           })
         } finally {
           this.swapping--
         }
-        if (!0 !== EI || this.ended) this.settled(II, iI, null, {
-          error: MI,
-          source: pI
+        if (!0 !== IO || this.ended) this.settled(OO, MO, null, {
+          error: aO,
+          source: TO
         });
         else {
-          rI.landed(), this.assets = JI, this.owner = mI;
+          SO.landed(), this.assets = DO, this.owner = HO;
           try {
-            rI.packSwapped()
+            SO.packSwapped()
           } finally {
-            this.settled(II, iI, this.files())
+            this.settled(OO, MO, this.files())
           }
         }
       }
-      async assetsFor(II) {
-        var JI;
-        return (null !== (JI = this.host.assetsOf) && void 0 !== JI ? JI : MI.g)(II, await this.maxLayerWidth())
+      async assetsFor(OO) {
+        var DO;
+        return (null !== (DO = this.host.assetsOf) && void 0 !== DO ? DO : aO.j)(OO, await this.maxLayerWidth())
       }
-      texturesIn(II, JI) {
-        return II === this.assets && (null === II || JI === this.owner)
+      texturesIn(OO, DO) {
+        return OO === this.assets && (null === OO || DO === this.owner)
       }
-      settled(II, JI, iI) {
-        let pI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        II !== this.latest || this.ended || this.host.stopped() || this.host.settled(JI, iI, pI)
+      settled(OO, DO, MO) {
+        let TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+        OO !== this.latest || this.ended || this.host.stopped() || this.host.settled(DO, MO, TO)
       }
     }
   },
-  57202: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      followPagePackFiles: () => mI
+  56553: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      followPagePackFiles: () => HO
     });
-    var pI = iI(57180),
-      rI = iI(57193);
+    var TO = MO(56535),
+      SO = MO(56549);
 
-    function mI(II, JI, iI, mI, EI) {
-      let gI, wI = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : II => (0, rI.g)(II, (0, pI.deviceMaxLayerWidth)(iI)),
-        MI = 0,
-        uI = null;
-      const xI = () => {
-          if (null === uI || null !== uI.gameSource && !JI.showsPage()) return;
-          const iI = null === uI.gameSource ? uI : II.playerState();
-          if (iI.pack === gI) return;
-          gI = iI.pack;
-          const rI = ++MI;
-          wI(iI).then((II => {
-            rI === MI && mI((0, pI.packFilesOf)(II, "player"))
-          }), (II => {
-            rI === MI && (gI = void 0), EI("the texture pack's files couldn't be had for the previews: the files in stay", II)
+    function HO(OO, DO, MO, HO, IO) {
+      let uO, kO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : OO => (0, SO.j)(OO, (0, TO.deviceMaxLayerWidth)(MO)),
+        aO = 0,
+        QO = null;
+      const LO = () => {
+          if (null === QO || null !== QO.gameSource && !DO.showsPage()) return;
+          const MO = null === QO.gameSource ? QO : OO.playerState();
+          if (MO.pack === uO) return;
+          uO = MO.pack;
+          const SO = ++aO;
+          kO(MO).then((OO => {
+            SO === aO && HO((0, TO.packFilesOf)(OO, "player"))
+          }), (OO => {
+            SO === aO && (uO = void 0), IO("the texture pack's files couldn't be had for the previews: the files in stay", OO)
           }))
         },
-        kI = II.subscribe((II => {
-          uI = II, xI()
+        gO = OO.subscribe((OO => {
+          QO = OO, LO()
         })),
-        eI = II.onPlayerPackChange(xI),
-        PI = JI.onPageShown(xI);
+        zO = OO.onPlayerPackChange(LO),
+        EO = DO.onPageShown(LO);
       return () => {
-        kI(), eI(), PI(), MI++
+        gO(), zO(), EO(), aO++
       }
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

@@ -1,70 +1,19 @@
 export const id = 412;
 export const ids = [412];
 export const modules = {
-  67522: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      WorldCodeAiNotEnoughGems: () => kI
+  67227: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      lod3DPixelShader: () => IO
     });
-    var pI = iI(1427),
-      rI = iI.n(pI),
-      mI = iI(1566),
-      EI = iI(4752),
-      gI = iI(2008),
-      wI = iI(1866),
-      MI = iI(4334),
-      uI = (iI(67515), iI(1453));
-    const xI = "\0";
-
-    function kI(II) {
-      let {
-        gems: JI,
-        onCancel: iI,
-        onGetGems: pI
-      } = II;
-      const {
-        t: kI
-      } = (0, mI.D)(), eI = (0, EI.usePremiumCurrencyBalance)(), PI = kI("superBotXdTopUp:notEnoughCost", {
-        cost: `${xI}cost${xI}`,
-        balance: `${xI}balance${xI}`
-      });
-      return (0, uI.jsx)(wI.f, {
-        className: "WorldCodeAiNotEnoughGems",
-        title: "homePage:premiumCurrencyNotEnough",
-        subtitle: (0, uI.jsx)(uI.Fragment, {
-          children: PI.split(xI).map(((II, iI) => iI % 2 === 0 ? II : (0, uI.jsx)(MI.b, {
-            className: "WorldCodeAiGemAmount",
-            amount: "cost" === II ? JI : eI
-          }, II)))
-        }),
-        footer: (0, uI.jsxs)("div", {
-          className: rI()("WorldCodeAiNotEnoughGemsButtons", null === pI && "WorldCodeAiNotEnoughGemsButtons-single"),
-          children: [null === pI && (0, uI.jsx)(gI.g, {
-            padBack: !0,
-            padDefaultFocus: !0,
-            onClick: iI,
-            children: kI("general:ok")
-          }), null !== pI && (0, uI.jsxs)(uI.Fragment, {
-            children: [(0, uI.jsx)(gI.Q, {
-              padBack: !0,
-              onClick: iI,
-              children: kI("general:cancel")
-            }), (0, uI.jsx)(gI.p, {
-              padDefaultFocus: !0,
-              analyticsClick: {
-                id: "ai_helper.super_bot_get_super_gems"
-              },
-              onClick: pI,
-              children: (0, uI.jsxs)("span", {
-                className: "WorldCodeAiNotEnoughGemsGet",
-                children: [(0, uI.jsx)(MI.f, {}), " ", kI("homePage:getPremiumCurrency")]
-              })
-            })]
-          })]
-        })
-      })
+    var TO = MO(43051);
+    const SO = "lod3DPixelShader",
+      HO = "precision highp float;precision highp sampler3D;const float GammaEncodePowerApprox=1.0/2.2;varying vec2 vUV;uniform sampler3D textureSampler;uniform float lod;uniform float slice;uniform int gamma;void main(void)\n{ivec3 textureCoordinates=ivec3(vUV*vec2(textureSize(textureSampler,0).xy),int(slice));gl_FragColor=texelFetch(textureSampler,textureCoordinates,int(lod));if (gamma==0) {gl_FragColor.rgb=pow(gl_FragColor.rgb,vec3(GammaEncodePowerApprox));}}\n";
+    TO.e.ShadersStore[SO] || (TO.e.ShadersStore[SO] = HO);
+    const IO = {
+      name: SO,
+      shader: HO
     }
-  },
-  67515: () => {}
+  }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

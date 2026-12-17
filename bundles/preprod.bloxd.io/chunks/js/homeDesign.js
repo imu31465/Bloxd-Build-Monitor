@@ -1,265 +1,265 @@
 export const id = 48;
-export const ids = [48, 268, 272];
+export const ids = [48, 272, 276];
 export const modules = {
-  38350: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => XI,
-      d: () => eI
+  38485: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => XO,
+      g: () => zO
     });
-    var pI = iI(66),
-      rI = iI(1427),
-      mI = iI.n(rI),
-      EI = iI(38357),
-      gI = iI(4566),
-      wI = iI(38354),
-      MI = iI(1908),
-      uI = iI(3302),
-      xI = iI(1453);
-    const kI = new Map;
+    var TO = MO(63),
+      SO = MO(1348),
+      HO = MO.n(SO),
+      IO = MO(38497),
+      uO = MO(4406),
+      kO = MO(38490),
+      aO = MO(1844),
+      QO = MO(3223),
+      LO = MO(1386);
+    const gO = new Map;
 
-    function eI(II) {
-      return (0, wI.d)(II).then((JI => {
-        if (null !== JI) {
-          kI.set(II, JI);
-          for (const II of Object.values(JI))(0, uI.l)(II)
+    function zO(OO) {
+      return (0, kO.f)(OO).then((DO => {
+        if (null !== DO) {
+          gO.set(OO, DO);
+          for (const OO of Object.values(DO))(0, QO.g)(OO)
         }
       }))
     }
-    const PI = 128;
-    let DI = 0;
+    const EO = 128;
+    let PO = 0;
 
-    function LI(II) {
+    function xO(OO) {
       let {
-        src: JI,
-        silhouette: iI
-      } = II;
-      const [rI] = (0, pI.useState)((() => DI++)), [mI, EI] = (0, pI.useState)(!1);
-      if (mI) return null;
-      const gI = `AchievementArtOutline${rI}${iI?"Silhouette":""}`;
-      return (0, xI.jsxs)("svg", {
+        src: DO,
+        silhouette: MO
+      } = OO;
+      const [SO] = (0, TO.useState)((() => PO++)), [HO, IO] = (0, TO.useState)(!1);
+      if (HO) return null;
+      const uO = `AchievementArtOutline${SO}${MO?"Silhouette":""}`;
+      return (0, LO.jsxs)("svg", {
         className: "AchievementIconArt",
         viewBox: "-8 -8 144 144",
-        children: [(0, xI.jsxs)("filter", {
-          id: gI,
+        children: [(0, LO.jsxs)("filter", {
+          id: uO,
           colorInterpolationFilters: "sRGB",
-          children: [(0, xI.jsx)("feComponentTransfer", {
-            in: iI ? "SourceAlpha" : "SourceGraphic",
+          children: [(0, LO.jsx)("feComponentTransfer", {
+            in: MO ? "SourceAlpha" : "SourceGraphic",
             result: "art",
-            children: (0, xI.jsx)("feFuncA", {
+            children: (0, LO.jsx)("feFuncA", {
               type: "table",
               tableValues: "0 1 1 1"
             })
-          }), (0, xI.jsx)("feMorphology", {
+          }), (0, LO.jsx)("feMorphology", {
             in: "SourceAlpha",
             operator: "dilate",
             radius: 8,
             result: "outline"
-          }), iI ? (0, xI.jsxs)(xI.Fragment, {
-            children: [(0, xI.jsx)("feComposite", {
+          }), MO ? (0, LO.jsxs)(LO.Fragment, {
+            children: [(0, LO.jsx)("feComposite", {
               in: "outline",
               in2: "art",
               operator: "out",
               result: "ring"
-            }), (0, xI.jsx)("feComponentTransfer", {
+            }), (0, LO.jsx)("feComponentTransfer", {
               in: "art",
-              children: (0, xI.jsx)("feFuncA", {
+              children: (0, LO.jsx)("feFuncA", {
                 type: "linear",
                 slope: .55
               })
-            }), (0, xI.jsx)("feComposite", {
+            }), (0, LO.jsx)("feComposite", {
               in2: "ring",
               operator: "over"
             })]
-          }) : (0, xI.jsx)("feComposite", {
+          }) : (0, LO.jsx)("feComposite", {
             in: "art",
             in2: "outline",
             operator: "over"
           })]
-        }, gI), (0, xI.jsx)("image", {
-          href: JI,
-          width: PI,
-          height: PI,
-          filter: `url(#${gI})`,
+        }, uO), (0, LO.jsx)("image", {
+          href: DO,
+          width: EO,
+          height: EO,
+          filter: `url(#${uO})`,
           onError: () => {
-            EI(!0)
+            IO(!0)
           }
         })]
       })
     }
-    const XI = (0, pI.memo)((function(II) {
+    const XO = (0, TO.memo)((function(OO) {
       let {
-        scope: JI,
-        id: iI,
-        locked: rI,
-        hidden: uI = !1,
-        lockBadge: eI = !0,
-        className: PI
-      } = II;
-      const DI = function(II) {
-          var JI;
-          const [iI, rI] = (0, pI.useState)(null);
-          return (0, pI.useEffect)((() => {
-            if (null === II || kI.has(II) || !(0, wI.b)(II)) return;
-            let JI = !0;
-            return (0, wI.d)(II).then((iI => {
-              null !== iI && (kI.set(II, iI), JI && rI({
-                scope: II,
-                art: iI
+        scope: DO,
+        id: MO,
+        locked: SO,
+        hidden: QO = !1,
+        lockBadge: zO = !0,
+        className: EO
+      } = OO;
+      const PO = function(OO) {
+          var DO;
+          const [MO, SO] = (0, TO.useState)(null);
+          return (0, TO.useEffect)((() => {
+            if (null === OO || gO.has(OO) || !(0, kO.b)(OO)) return;
+            let DO = !0;
+            return (0, kO.f)(OO).then((MO => {
+              null !== MO && (gO.set(OO, MO), DO && SO({
+                scope: OO,
+                art: MO
               }))
             })), () => {
-              JI = !1
+              DO = !1
             }
-          }), [II]), null === II ? null : (null === iI || void 0 === iI ? void 0 : iI.scope) === II ? iI.art : null !== (JI = kI.get(II)) && void 0 !== JI ? JI : null
-        }(uI ? null : JI),
-        XI = DI && Object.hasOwn(DI, iI) ? DI[iI] : null,
-        HI = uI ? null : function(II, JI) {
-          var iI, pI;
-          return null !== (iI = null === (pI = EI.d.getDefinition((0, gI.e)(II, JI))) || void 0 === pI ? void 0 : pI.category) && void 0 !== iI ? iI : null
-        }(JI, iI);
-      return (0, xI.jsxs)("span", {
-        className: mI()("AchievementIcon", HI && `AchievementTile-${HI}`, PI, {
-          AchievementIconLocked: rI
+          }), [OO]), null === OO ? null : (null === MO || void 0 === MO ? void 0 : MO.scope) === OO ? MO.art : null !== (DO = gO.get(OO)) && void 0 !== DO ? DO : null
+        }(QO ? null : DO),
+        XO = PO && Object.hasOwn(PO, MO) ? PO[MO] : null,
+        pO = QO ? null : function(OO, DO) {
+          var MO, TO;
+          return null !== (MO = null === (TO = IO.d.getDefinition((0, uO.g)(OO, DO))) || void 0 === TO ? void 0 : TO.category) && void 0 !== MO ? MO : null
+        }(DO, MO);
+      return (0, LO.jsxs)("span", {
+        className: HO()("AchievementIcon", pO && `AchievementTile-${pO}`, EO, {
+          AchievementIconLocked: SO
         }),
         "aria-hidden": "true",
-        children: [(0, xI.jsxs)("span", {
+        children: [(0, LO.jsxs)("span", {
           className: "AchievementIconFace",
-          children: [uI && (0, xI.jsx)("span", {
+          children: [QO && (0, LO.jsx)("span", {
             className: "AchievementIconSecretMark",
             children: "?"
-          }), null !== XI && (0, xI.jsx)(LI, {
-            src: XI,
-            silhouette: rI
-          }, XI)]
-        }), rI && eI && (0, xI.jsx)("span", {
+          }), null !== XO && (0, LO.jsx)(xO, {
+            src: XO,
+            silhouette: SO
+          }, XO)]
+        }), SO && zO && (0, LO.jsx)("span", {
           className: "AchievementIconLockBadge",
-          children: (0, xI.jsx)(MI.d, {
+          children: (0, LO.jsx)(aO.b, {
             name: "lock"
           })
         })]
       })
     }))
   },
-  38354: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => mI,
-      d: () => EI
+  38490: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => HO,
+      f: () => IO
     });
-    var pI = iI(4572);
-    const rI = new Map([
-      [pI.mb, () => iI.e(354).then((() => iI(44617))).then((II => II.default))]
+    var TO = MO(4412);
+    const SO = new Map([
+      [TO.ab, () => MO.e(356).then((() => MO(44318))).then((OO => OO.default))]
     ]);
 
-    function mI(II) {
-      return rI.has(II)
+    function HO(OO) {
+      return SO.has(OO)
     }
-    async function EI(II) {
-      const JI = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rI).get(II);
-      return JI ? JI().catch((JI => (console.error(`Failed to load achievement art for ${II}`, JI), null))) : null
+    async function IO(OO) {
+      const DO = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : SO).get(OO);
+      return DO ? DO().catch((DO => (console.error(`Failed to load achievement art for ${OO}`, DO), null))) : null
     }
   },
-  38386: (II, JI, iI) => {
-    iI.d(JI, {
-      showInterestPopup: () => MI
+  38511: (OO, DO, MO) => {
+    MO.d(DO, {
+      showInterestPopup: () => aO
     });
-    iI(7179);
-    var pI = iI(66),
-      rI = iI(1857),
-      mI = iI(4646),
-      EI = iI(7185),
-      gI = iI(6787),
-      wI = iI(1453);
+    MO(7086);
+    var TO = MO(63),
+      SO = MO(1804),
+      HO = MO(4464),
+      IO = MO(7094),
+      uO = MO(6714),
+      kO = MO(1386);
 
-    function MI() {
-      var II;
-      const JI = {
+    function aO() {
+      var OO;
+      const DO = {
         saved: !1
       };
-      return rI.NotificationProvider.showCustomPopup({
-        body: II => (0, wI.jsx)(uI, {
-          onSave: iI => {
-            JI.saved = !0, (0, gI.r)(iI), II()
+      return SO.NotificationProvider.showCustomPopup({
+        body: OO => (0, kO.jsx)(QO, {
+          onSave: MO => {
+            DO.saved = !0, (0, uO.m)(MO), OO()
           },
-          onSkip: II
+          onSkip: OO
         }),
         middleScreenPopupClassName: "InterestPopup",
-        disableExitButton: !0 !== (null === (II = (0, mI.r)()) || void 0 === II ? void 0 : II.pickerCloseButton),
+        disableExitButton: !0 !== (null === (OO = (0, HO.n)()) || void 0 === OO ? void 0 : OO.pickerCloseButton),
         ignoreBackgroundPress: !0,
         onClose: () => {
-          JI.saved || (0, gI.t)("popup")
+          DO.saved || (0, uO.q)("popup")
         }
       })
     }
 
-    function uI(II) {
+    function QO(OO) {
       let {
-        onSave: JI,
-        onSkip: iI
-      } = II;
-      return (0, pI.useEffect)((() => {
-        (0, gI.n)()
-      }), []), (0, wI.jsx)(EI.c, {
-        onSave: JI,
-        onSkip: iI,
+        onSave: DO,
+        onSkip: MO
+      } = OO;
+      return (0, TO.useEffect)((() => {
+        (0, uO.l)()
+      }), []), (0, kO.jsx)(IO.b, {
+        onSave: DO,
+        onSkip: MO,
         padDefaultFocus: !0
       })
     }
   },
-  38342: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => MI
+  38480: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => aO
     });
-    var pI = iI(1566),
-      rI = iI(1908),
-      mI = iI(5464),
-      EI = iI(5701),
-      gI = iI(5605),
-      wI = iI(1453);
+    var TO = MO(1489),
+      SO = MO(1844),
+      HO = MO(5293),
+      IO = MO(5512),
+      uO = MO(5438),
+      kO = MO(1386);
 
-    function MI(II) {
+    function aO(OO) {
       let {
-        children: JI
-      } = II;
+        children: DO
+      } = OO;
       const {
-        t: iI
-      } = (0, pI.D)();
-      return (0, wI.jsxs)(EI.c, {
+        t: MO
+      } = (0, TO.E)();
+      return (0, kO.jsxs)(IO.b, {
         className: "SocialMenuBox SocialMenuParty",
-        children: [(0, wI.jsx)(gI.e, {
-          label: (0, wI.jsxs)(wI.Fragment, {
-            children: [(0, wI.jsx)(rI.d, {
+        children: [(0, kO.jsx)(uO.d, {
+          label: (0, kO.jsxs)(kO.Fragment, {
+            children: [(0, kO.jsx)(SO.b, {
               name: "user-group"
-            }), " ", iI("socialBar:party")]
+            }), " ", MO("socialBar:party")]
           })
-        }), (0, wI.jsx)(mI.b, {}), JI]
+        }), (0, kO.jsx)(HO.d, {}), DO]
       })
     }
   },
-  38380: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => DI,
-      g: () => XI,
-      i: () => LI,
-      l: () => qI,
-      m: () => HI,
-      o: () => hI
+  13100: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => PO,
+      h: () => XO,
+      l: () => xO,
+      p: () => wO,
+      t: () => pO,
+      x: () => CO
     });
-    var pI = iI(792),
-      rI = iI(441),
-      mI = iI(415),
-      EI = iI(38382),
-      gI = iI(468);
-    const wI = {
-      skyblock: [EI.d]
+    var TO = MO(685),
+      SO = MO(372),
+      HO = MO(355),
+      IO = MO(13104),
+      uO = MO(390);
+    const kO = {
+      skyblock: [IO.b]
     };
-    var MI = iI(784),
-      uI = iI(134),
-      xI = iI(5222),
-      kI = iI(32),
-      eI = iI(2421),
-      PI = iI(3153);
-    const DI = {
+    var aO = MO(675),
+      QO = MO(111),
+      LO = MO(5038),
+      gO = MO(27),
+      zO = MO(2341),
+      EO = MO(3073);
+    const PO = {
       listedVariations: null,
-      backgroundImage: xI.o,
+      backgroundImage: LO.q,
       badges: [],
       category: null,
       title: null,
@@ -275,113 +275,157 @@ export const modules = {
       countdownInformation: null
     };
 
-    function LI(II, JI, iI) {
-      var pI, rI;
-      const mI = uI.d[II];
-      return (0, MI.G)(mI) ? null : {
-        listedVariations: qI(II),
-        backgroundImage: (0, xI.k)(II, (0, xI.d)(mI)),
-        badges: (0, eI.filterBadges)(mI.badges),
-        category: mI.type,
-        title: iI(mI.title),
-        variationTitle: mI.variationTitle ? iI(mI.variationTitle) : null,
-        description: iI(mI.description),
+    function xO(OO, DO, MO) {
+      var TO, SO;
+      const HO = QO.c[OO];
+      return (0, aO.B)(HO) ? null : {
+        listedVariations: wO(OO),
+        backgroundImage: (0, LO.l)(OO, (0, LO.d)(HO)),
+        badges: (0, zO.filterBadges)(HO.badges),
+        category: HO.type,
+        title: MO(HO.title),
+        variationTitle: HO.variationTitle ? MO(HO.variationTitle) : null,
+        description: MO(HO.description),
         ownerSocialPreviewWithoutLocation: null,
-        ccu: null !== JI ? null !== (pI = JI[II]) && void 0 !== pI ? pI : 0 : null,
+        ccu: null !== DO ? null !== (TO = DO[OO]) && void 0 !== TO ? TO : 0 : null,
         favourites: null,
         isFavourite: null,
-        useRejoinLastLobbyButton: mI.useRejoinLastLobbyButton,
-        showWorldsInsteadOfCustomLobbies: mI.showWorldsInsteadOfCustomLobbies,
-        canCreateCustomLobbies: null === (rI = mI.canCreateCustomLobbies) || void 0 === rI || rI,
-        countdownInformation: (0, PI.k)(II)
+        useRejoinLastLobbyButton: HO.useRejoinLastLobbyButton,
+        showWorldsInsteadOfCustomLobbies: HO.showWorldsInsteadOfCustomLobbies,
+        canCreateCustomLobbies: null === (SO = HO.canCreateCustomLobbies) || void 0 === SO || SO,
+        countdownInformation: (0, EO.k)(OO)
       }
     }
 
-    function XI(II, JI) {
-      const iI = uI.h[II.schematicId];
+    function XO(OO, DO) {
+      const MO = QO.g[OO.schematicId];
       return {
         listedVariations: [],
-        backgroundImage: (0, xI.e)(II, "large"),
+        backgroundImage: (0, LO.f)(OO, "large"),
         badges: [],
-        category: II.gameCategory,
-        title: void 0 !== (null === iI || void 0 === iI ? void 0 : iI.title) ? JI(iI.title) : II.name,
+        category: OO.gameCategory,
+        title: void 0 !== (null === MO || void 0 === MO ? void 0 : MO.title) ? DO(MO.title) : OO.name,
         variationTitle: null,
-        description: void 0 !== (null === iI || void 0 === iI ? void 0 : iI.description) ? JI(iI.description) : II.description,
-        ownerSocialPreviewWithoutLocation: "owner" in II ? II.owner : null,
-        ccu: II.ccu,
-        favourites: II.favourites,
+        description: void 0 !== (null === MO || void 0 === MO ? void 0 : MO.description) ? DO(MO.description) : OO.description,
+        ownerSocialPreviewWithoutLocation: "owner" in OO ? OO.owner : null,
+        ccu: OO.ccu,
+        favourites: OO.favourites,
         isFavourite: null,
-        useRejoinLastLobbyButton: "persistWorld" in II ? II.persistWorld : null,
+        useRejoinLastLobbyButton: "persistWorld" in OO ? OO.persistWorld : null,
         showWorldsInsteadOfCustomLobbies: !1,
         canCreateCustomLobbies: !0,
         countdownInformation: null
       }
     }
 
-    function HI(II, JI, iI, mI) {
-      var EI;
-      const gI = II => {
-          const iI = (0, pI.y)(II),
-            rI = JI.find((JI => "custom" === JI.type ? JI.schematicId === iI : JI.gameNameWithVariation === II));
-          return rI ? [...rI.recentLobbies] : []
+    function pO(OO, DO, MO, HO) {
+      var IO;
+      const uO = OO => {
+          const MO = (0, TO.w)(OO),
+            SO = DO.find((DO => "custom" === DO.type ? DO.schematicId === MO : DO.gameNameWithVariation === OO));
+          return SO ? [...SO.recentLobbies] : []
         },
-        wI = (0, eI.getRecentGameNameWithVariationLobbiesKey)(II),
-        MI = null !== (EI = kI.g.getItem(wI)) && void 0 !== EI ? EI : [],
-        uI = [...gI(II), ...MI],
-        xI = [];
-      for (const pI of uI)(0, rI.w)(pI) && !xI.includes(pI) && xI.push(pI);
-      let PI = uI;
-      if (iI) {
-        const II = gI("classic_worlds"),
-          JI = uI.filter((JI => !II.includes(JI)));
-        PI = [...II, ...JI]
+        kO = (0, zO.getRecentGameNameWithVariationLobbiesKey)(OO),
+        aO = null !== (IO = gO.g.getItem(kO)) && void 0 !== IO ? IO : [],
+        QO = [...uO(OO), ...aO],
+        LO = [];
+      for (const TO of QO)(0, SO.H)(TO) && !LO.includes(TO) && LO.push(TO);
+      let EO = QO;
+      if (MO) {
+        const OO = uO("classic_worlds"),
+          DO = QO.filter((DO => !OO.includes(DO)));
+        EO = [...OO, ...DO]
       }
-      const DI = [],
-        LI = !1 === mI ? [] : PI;
-      for (const pI of LI)(0, rI.w)(pI) || DI.includes(pI) || DI.push(pI);
+      const PO = [],
+        xO = !1 === HO ? [] : EO;
+      for (const TO of xO)(0, SO.H)(TO) || PO.includes(TO) || PO.push(TO);
       return {
-        recentlyPlayedPublicLobbies: xI,
-        recentlyPlayedCustomLobbies: DI
+        recentlyPlayedPublicLobbies: LO,
+        recentlyPlayedCustomLobbies: PO
       }
     }
 
-    function qI(II) {
-      var JI, iI, pI;
-      return null !== (JI = null !== (iI = (0, mI.k)() ? function(II) {
-        for (const [JI, iI] of Object.entries(wI)) {
-          const pI = [JI, ...iI.map((II => (0, gI.Tb)(JI, II)))];
-          if (pI.includes(II)) return pI
+    function wO(OO) {
+      var DO, MO, TO;
+      return null !== (DO = null !== (MO = (0, HO.l)() ? function(OO) {
+        for (const [DO, MO] of Object.entries(kO)) {
+          const TO = [DO, ...MO.map((OO => (0, uO.Ub)(DO, OO)))];
+          if (TO.includes(OO)) return TO
         }
         return null
-      }(II) : null) && void 0 !== iI ? iI : null === (pI = uI.d[II]) || void 0 === pI ? void 0 : pI.listedVariations) && void 0 !== JI ? JI : null
+      }(OO) : null) && void 0 !== MO ? MO : null === (TO = QO.c[OO]) || void 0 === TO ? void 0 : TO.listedVariations) && void 0 !== DO ? DO : null
     }
 
-    function hI(II) {
-      var JI, iI;
-      const pI = qI(II);
-      if (!pI || 0 === pI.length || pI.includes(II)) return II;
-      const rI = kI.g.getItem((0, PI.n)(II));
-      return rI && pI.includes(rI) ? rI : null !== (JI = null === (iI = uI.d[II]) || void 0 === iI ? void 0 : iI.defaultListedVariation) && void 0 !== JI ? JI : pI[0]
+    function CO(OO) {
+      var DO, MO;
+      const TO = wO(OO);
+      if (!TO || 0 === TO.length || TO.includes(OO)) return OO;
+      const SO = gO.g.getItem((0, EO.o)(OO));
+      return SO && TO.includes(SO) ? SO : null !== (DO = null === (MO = QO.c[OO]) || void 0 === MO ? void 0 : MO.defaultListedVariation) && void 0 !== DO ? DO : TO[0]
     }
   },
-  38331: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      default: () => Vr,
-      shippedHomeDesignId: () => br
+  38469: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => aO
     });
-    var pI = iI(1427),
-      rI = iI.n(pI),
-      mI = iI(66),
-      EI = iI(2089),
-      gI = iI(12),
-      wI = iI(1429),
-      MI = iI(1432),
-      uI = iI(5775),
-      xI = iI(1462),
-      kI = iI(1477),
-      eI = iI(1182);
-    const PI = 16,
-      DI = {
+    var TO = MO(63),
+      SO = MO(13),
+      HO = MO(1489),
+      IO = MO(4951),
+      uO = MO(4464),
+      kO = MO(1386);
+
+    function aO(OO) {
+      var DO, MO;
+      let {
+        page: TO
+      } = OO;
+      const {
+        t: IO
+      } = (0, HO.E)(), {
+        gameState: aO
+      } = (0, SO.n)(["gameState"]), LO = null === (DO = (0, uO.n)()) || void 0 === DO || null === (MO = DO.pageTitles) || void 0 === MO ? void 0 : MO[TO];
+      return void 0 === LO || "inGame" === aO ? null : (0, kO.jsx)(QO, {
+        text: IO(LO)
+      })
+    }
+
+    function QO(OO) {
+      let {
+        text: DO
+      } = OO;
+      const MO = (0, TO.useRef)(null);
+      return (0, IO.b)(MO, {
+        minScale: .7,
+        tooLong: "hide"
+      }), (0, kO.jsx)("h1", {
+        ref: MO,
+        className: "HomeDesignPageTitle",
+        children: DO
+      })
+    }
+  },
+  38464: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      default: () => fS,
+      shippedHomeDesignId: () => NS
+    });
+    var TO = MO(383),
+      SO = MO(1348),
+      HO = MO.n(SO),
+      IO = MO(63),
+      uO = MO(2014),
+      kO = MO(13),
+      aO = MO(1357),
+      QO = MO(1372),
+      LO = MO(2341),
+      gO = MO(5585),
+      zO = MO(5985),
+      EO = MO(1398),
+      PO = MO(1109),
+      xO = MO(1407);
+    const XO = 16,
+      pO = {
         "320x50": [320, 50],
         "320x100": [320, 100],
         "300x250": [300, 250],
@@ -389,444 +433,521 @@ export const modules = {
         "160x600": [160, 600]
       };
 
-    function LI(II) {
-      return DI[II]
+    function wO(OO, DO) {
+      return DO.tab + DO.down + pO[OO][1]
     }
 
-    function XI(II, JI) {
-      return PI + (JI ? 16 : 0) + DI[II][1] + 8
+    function CO(OO, DO) {
+      return XO + wO(OO, DO)
     }
 
-    function HI(II, JI, iI) {
-      return DI[II][0] + 32 + (iI ? 28 : 0) <= JI
+    function ZO(OO, DO) {
+      return pO[OO][0] + 32 <= DO
     }
 
-    function qI(II, JI, iI) {
-      let pI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "on";
-      const rI = (0, kI.j)(JI, iI),
-        mI = "off" === pI ? null : function(II, JI, iI) {
-          var pI;
-          const rI = (0, kI.j)(JI, iI);
-          return null !== (pI = ("tablet" === II ? ["728x90", "320x50"] : ["320x50"]).find((II => HI(II, JI, !rI) && DI[II][1] <= .2 * iI && XI(II, rI) <= .3 * iI))) && void 0 !== pI ? pI : null
-        }(II, JI, iI);
-      if (!rI) {
-        const JI = "tablet" === II ? "fitBox" : null;
-        if ("railInstead" === pI && "tablet" === II && 664 <= iI) return {
+    function KO(OO, DO, MO, TO) {
+      let SO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "on",
+        HO = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : DO;
+      const IO = (0, xO.k)(DO, MO),
+        uO = "off" === SO ? null : function(OO, DO, MO, TO) {
+          var SO;
+          return null !== (SO = ("tablet" === OO ? ["728x90", "320x100", "320x50"] : ["320x50"]).find((OO => pO[OO][0] + TO.across <= DO && pO[OO][1] <= .2 * MO && wO(OO, TO) <= .3 * MO))) && void 0 !== SO ? SO : null
+        }(OO, HO, MO, TO);
+      if (!IO) {
+        const DO = "tablet" === OO ? "fitBox" : null;
+        if ("railInstead" === SO && "tablet" === OO && 664 <= MO) return {
           anchor: null,
           rail: "160x600",
           inFlow: null,
           tile: "native",
-          page: JI
+          page: DO
         };
-        const rI = null === mI ? 0 : XI(mI, !1);
+        const HO = null === uO ? 0 : CO(uO, TO);
         return {
-          anchor: mI,
-          rail: "tablet" === II && 664 + rI <= iI ? "160x600" : null,
+          anchor: uO,
+          rail: "tablet" === OO && 664 + HO <= MO ? "160x600" : null,
           inFlow: null,
           tile: "native",
-          page: JI
+          page: DO
         }
       }
-      let EI = null;
-      return "tablet" === II && HI("728x90", JI, !1) ? EI = "728x90" : HI("320x100", JI, !1) && (EI = "320x100"), {
-        anchor: mI,
+      let kO = null;
+      return "tablet" === OO && ZO("728x90", DO) ? kO = "728x90" : ZO("320x100", DO) && (kO = "320x100"), {
+        anchor: uO,
         rail: null,
-        inFlow: EI,
+        inFlow: kO,
         tile: "native",
         page: null
       }
     }
+    var UO = MO(4464),
+      sO = MO(1250),
+      AO = MO(1386);
+    const RO = {
+      adType: "leaderboard",
+      adId: 3,
+      adAlias: "banner_homepage"
+    };
 
-    function hI(II, JI, iI, pI, rI) {
-      var mI;
-      return "desktop" === II ? "none" : null !== (mI = qI(II, iI, pI, rI)[JI]) && void 0 !== mI ? mI : "none"
+    function jO(OO, DO) {
+      var MO, TO, SO;
+      const HO = "/" === (0, uO.s)().pathname && null !== (MO = null === (TO = (0, UO.n)()) || void 0 === TO || null === (SO = TO.ads) || void 0 === SO ? void 0 : SO.anchor) && void 0 !== MO ? MO : "on";
+      return (0, PO.r)(((MO, TO) => null === DO ? "none" : function(OO, DO, MO, TO, SO, HO, IO) {
+        var uO;
+        return "desktop" === OO ? "none" : null !== (uO = KO(OO, MO, TO, SO, HO, IO)[DO]) && void 0 !== uO ? uO : "none"
+      }((0, sO.b)(), "anchor", MO, TO, OO, HO, DO)), [OO, HO, DO])
     }
-    var ZI = iI(4646),
-      KI = iI(1339),
-      yI = iI(1453);
 
-    function cI(II) {
-      var JI, iI;
+    function eO(OO) {
+      var DO, MO;
       let {
-        covered: pI = !1
-      } = II;
-      const PI = function() {
+        covered: SO = !1
+      } = OO;
+      const uO = function() {
           const {
-            hideAds: II
-          } = (0, gI.o)(["hideAds"]);
-          return (0, xI.b)() && !II
+            hideAds: OO
+          } = (0, kO.n)(["hideAds"]), DO = (0, QO.i)((0, aO.n)(), TO.s.SEASON_PASS);
+          return (0, EO.b)() && !OO && !DO
         }(),
-        DI = function() {
-          var II, JI;
+        PO = function() {
+          var OO, DO;
           const {
-            menuCoversPage: iI,
-            gameState: pI
-          } = (0, gI.o)(["menuCoversPage", "gameState"]), rI = (0, wI.e)();
-          return (MI.b && !0 === (null === (II = (0, ZI.r)()) || void 0 === II || null === (JI = II.ads) || void 0 === JI ? void 0 : JI.everyPage) || !rI && !iI) && ("landingPage" === pI || "studio" === pI)
+            menuCoversPage: MO,
+            gameState: TO
+          } = (0, kO.n)(["menuCoversPage", "gameState"]), SO = (0, aO.k)();
+          return (!0 === (null === (OO = (0, UO.n)()) || void 0 === OO || null === (DO = OO.ads) || void 0 === DO ? void 0 : DO.everyPage) || !SO && !MO) && ("landingPage" === TO || "studio" === TO)
         }(),
-        HI = function(II) {
-          var JI, iI, pI;
-          const rI = (0, KI.c)(),
-            mI = null !== (JI = null === (iI = (0, ZI.r)()) || void 0 === iI || null === (pI = iI.ads) || void 0 === pI ? void 0 : pI.anchor) && void 0 !== JI ? JI : "on",
-            gI = (0, eI.n)(((JI, iI) => hI(rI, II, JI, iI, mI))),
-            wI = (0, eI.n)(((JI, iI) => hI(rI, II, JI, iI, "on")));
-          return "/" === (0, EI.r)().pathname ? gI : wI
-        }("anchor"),
-        qI = (0, eI.n)(kI.j),
-        cI = PI && "none" !== HI,
-        nI = !0 === (null === (JI = (0, ZI.r)()) || void 0 === JI || null === (iI = JI.ads) || void 0 === iI ? void 0 : iI.flush);
-      let CI = null;
-      if (cI && (CI = nI ? LI(HI)[1] : XI(HI, qI)), (0, mI.useLayoutEffect)((() => {
-          const II = document.documentElement.classList;
-          return II.add("HomeDesignAnchorAd"), () => {
-            II.remove("HomeDesignAnchorAd")
-          }
-        }), []), (0, mI.useLayoutEffect)((() => {
-          if (null === CI) return;
-          const II = document.documentElement.style;
-          return II.setProperty("--home-ad-anchor-clearance", nI ? `calc(${CI}px + max(var(--notchBottom), env(safe-area-inset-bottom, 0px)))` : `calc(${CI-8}px + max(var(--notchBottom), env(safe-area-inset-bottom, 0px), 8px))`), () => {
-            II.removeProperty("--home-ad-anchor-clearance")
-          }
-        }), [CI, nI]), !cI) return null;
-      const [FI, NI] = LI(HI);
-      return (0, yI.jsxs)("aside", {
-        className: rI()("HomeDesignAd", "HomeDesignAd-anchor", {
-          HomeDesignAdHidden: !DI,
-          HomeDesignAdFlush: nI
-        }),
-        "aria-label": "Advertisement",
-        children: [!nI && (0, yI.jsx)("span", {
-          className: "HomeDesignAdLabel",
-          children: "Ad"
-        }), (0, yI.jsx)(uI.b, {
-          info: {
-            adType: "leaderboard",
-            adId: 3,
-            adAlias: "banner_homepage"
-          },
-          sizeInfo: {
-            maxDims: {
-              width: FI,
-              height: NI
+        xO = (0, IO.useRef)(null),
+        wO = (0, IO.useRef)(null),
+        ZO = function(OO, DO) {
+          const [MO, TO] = (0, IO.useState)(null);
+          return (0, IO.useEffect)((() => {
+            const MO = OO.current,
+              SO = DO.current;
+            let HO = 0,
+              IO = 0;
+            const uO = new ResizeObserver((OO => {
+              for (const DO of OO) DO.target === MO ? HO = DO.contentRect.width : IO = DO.contentRect.width;
+              HO > 0 && IO > 0 && TO((OO => (null === OO || void 0 === OO ? void 0 : OO.band) === HO && OO.remPx === IO ? OO : {
+                band: HO,
+                remPx: IO
+              }))
+            }));
+            return uO.observe(MO), uO.observe(SO), () => {
+              uO.disconnect()
             }
-          },
-          showing: DI,
-          covered: pI,
-          noFillShowBloxdAdProbability: 0
+          }), [OO, DO]), MO
+        }(xO, wO),
+        [KO] = (0, IO.useState)(LO.getRemInPx),
+        sO = (eO = null !== (DO = null === ZO || void 0 === ZO ? void 0 : ZO.remPx) && void 0 !== DO ? DO : KO, (0, IO.useMemo)((() => (0, zO.e)(eO, .5)), [eO]));
+      var eO;
+      const yO = jO(sO, null !== (MO = null === ZO || void 0 === ZO ? void 0 : ZO.band) && void 0 !== MO ? MO : null),
+        iO = uO && "none" !== yO,
+        YO = iO ? CO(yO, sO) : null,
+        [WO, fO] = "none" === yO ? [0, 0] : function(OO) {
+          return pO[OO]
+        }(yO),
+        NO = Math.ceil(WO + sO.across),
+        lO = Math.ceil(fO + sO.down),
+        dO = (0, IO.useMemo)((() => ({
+          maxDims: {
+            width: NO,
+            height: lO
+          }
+        })), [NO, lO]),
+        qO = (0, IO.useRef)(null),
+        hO = (0, IO.useRef)(null),
+        rO = (0, IO.useRef)(null),
+        cO = (0, IO.useCallback)((OO => {
+          var DO;
+          const MO = hO.current,
+            TO = qO.current,
+            SO = xO.current;
+          if (null === MO || null === TO || null === SO) return;
+          let HO = null;
+          if (null !== OO) {
+            var IO;
+            const DO = TO.getBoundingClientRect(),
+              {
+                ad: MO
+              } = OO,
+              uO = null !== (IO = OO.tab) && void 0 !== IO ? IO : MO,
+              kO = Math.min(MO.left, uO.left) - XO,
+              aO = Math.min(MO.top, uO.top) - XO,
+              QO = Math.min(MO.bottom + XO, SO.getBoundingClientRect().bottom);
+            HO = {
+              left: kO - DO.left,
+              top: aO - DO.top,
+              width: Math.max(MO.right, uO.right) + XO - kO,
+              height: QO - aO
+            }
+          }
+          const uO = null === HO ? "none" : `${HO.left} ${HO.top} ${HO.width} ${HO.height}`;
+          (null === (DO = rO.current) || void 0 === DO ? void 0 : DO.ring) === MO && rO.current.place === uO || (rO.current = {
+            ring: MO,
+            place: uO
+          }, null !== HO ? (MO.style.display = "", MO.style.left = `${HO.left}px`, MO.style.top = `${HO.top}px`, MO.style.width = `${HO.width}px`, MO.style.height = `${HO.height}px`) : MO.style.display = "none")
+        }), []);
+      return (0, IO.useLayoutEffect)((() => {
+        const OO = document.documentElement.classList;
+        return OO.add("HomeDesignAnchorAd"), () => {
+          OO.remove("HomeDesignAnchorAd")
+        }
+      }), []), (0, IO.useLayoutEffect)((() => {
+        if (null === YO) return;
+        const OO = document.documentElement.style;
+        return OO.setProperty("--home-ad-anchor-clearance", `calc(${YO}px + var(--home-ad-foot))`), () => {
+          OO.removeProperty("--home-ad-anchor-clearance")
+        }
+      }), [YO]), (0, AO.jsxs)("aside", {
+        ref: xO,
+        className: HO()("HomeDesignAd", "HomeDesignAd-anchor", {
+          HomeDesignAdHidden: !iO || !PO
+        }),
+        "aria-label": iO ? "Advertisement" : void 0,
+        children: [(0, AO.jsx)("span", {
+          ref: wO,
+          className: "HomeDesignAdRemProbe"
+        }), iO && (0, AO.jsxs)("div", {
+          ref: qO,
+          className: "HomeDesignAdHolder",
+          children: [(0, AO.jsx)("div", {
+            ref: hO,
+            className: "HomeDesignAdRing"
+          }), (0, AO.jsx)(gO.b, {
+            info: RO,
+            sizeInfo: dO,
+            showing: PO,
+            covered: SO,
+            verticalAlign: "end",
+            horizontalAlign: "center",
+            noFillShowBloxdAdProbability: 0,
+            extraContrastBackgroundBox: "bottom",
+            contrastFrameScale: .5,
+            holdFramedSize: !0,
+            onFramedAd: cO
+          })]
         })]
       })
     }
-    var nI = iI(88),
-      CI = iI(5457),
-      FI = iI(7238),
-      NI = iI(6638),
-      AI = iI(6647),
-      VI = iI(5573),
-      bI = (iI(38334), iI(2243)),
-      WI = iI(38342);
+    var yO = MO(80),
+      iO = MO(5290),
+      YO = MO(7160),
+      WO = MO(6557),
+      fO = MO(6562),
+      NO = MO(38469),
+      lO = MO(1933),
+      dO = MO(5395),
+      qO = (MO(38475), MO(2153)),
+      hO = MO(38480);
 
-    function GI() {
-      return (0, bI.g)(), (0, yI.jsx)("div", {
+    function rO() {
+      return (0, qO.i)(), (0, AO.jsx)("div", {
         className: "SocialMenu PartyHomeOldPage",
-        children: (0, yI.jsx)("div", {
+        children: (0, AO.jsx)("div", {
           className: "SocialMenuSide",
-          children: (0, yI.jsx)(WI.b, {})
+          children: (0, AO.jsx)(hO.b, {})
         })
       })
     }
-    let jI = !1;
-    const oI = new Set;
+    let cO = !1;
+    const JO = new Set;
 
-    function fI(II) {
-      jI = II;
-      for (const JI of oI) JI()
+    function BO(OO) {
+      cO = OO;
+      for (const DO of JO) DO()
     }
 
-    function sI() {
-      wI.b.close(), fI(!0)
+    function mO() {
+      aO.i.close(), BO(!0)
     }
 
-    function tI() {
-      fI(!1)
+    function FO() {
+      BO(!1)
     }
 
-    function SI() {
-      const [II, JI] = (0, mI.useState)(jI);
-      return (0, mI.useEffect)((() => {
-        const II = () => {
-          JI(jI)
+    function tO() {
+      const [OO, DO] = (0, IO.useState)(cO);
+      return (0, IO.useEffect)((() => {
+        const OO = () => {
+          DO(cO)
         };
-        return oI.add(II), II(), () => {
-          oI.delete(II)
+        return JO.add(OO), OO(), () => {
+          JO.delete(OO)
         }
-      }), []), II
+      }), []), OO
     }
 
-    function TI() {
-      var II, JI;
-      const iI = SI();
-      (0, mI.useLayoutEffect)((() => {
-        if (iI) return gI.d.set({
+    function oO() {
+      var OO;
+      const DO = tO();
+      (0, IO.useLayoutEffect)((() => {
+        if (DO) return kO.e.set({
           menuCoversPage: !0
         }), () => {
-          gI.d.set({
+          kO.e.set({
             menuCoversPage: !1
           })
         }
-      }), [iI]);
-      const pI = !0 === (null === (II = (0, ZI.r)()) || void 0 === II ? void 0 : II.partyPageUnderPopups),
-        rI = (0, wI.i)(),
-        EI = (0, mI.useRef)(rI);
-      return (0, mI.useEffect)((() => {
-        const II = null === EI.current && null !== rI;
-        EI.current = rI, iI && pI && II && tI()
-      }), [iI, pI, rI]), iI ? (0, nI.createPortal)((0, yI.jsxs)("div", {
+      }), [DO]);
+      const MO = !0 === (null === (OO = (0, UO.n)()) || void 0 === OO ? void 0 : OO.partyPageUnderPopups),
+        TO = (0, aO.t)(),
+        SO = (0, IO.useRef)(TO);
+      return (0, IO.useEffect)((() => {
+        const OO = null === SO.current && null !== TO;
+        SO.current = TO, DO && MO && OO && FO()
+      }), [DO, MO, TO]), DO ? (0, yO.createPortal)((0, AO.jsxs)("div", {
         className: "H16PartyPage",
-        children: [(0, yI.jsxs)("div", {
+        children: [(0, AO.jsxs)("div", {
           className: "H16PartyPageBody",
-          children: [(0, VI.c)() && (0, yI.jsx)(GI, {}), !(0, VI.c)() && (0, yI.jsx)(CI.c, {
-            close: tI,
+          children: [(0, dO.c)() && (0, AO.jsx)(rO, {}), !(0, dO.c)() && (0, AO.jsx)(iO.b, {
+            close: FO,
             error: null,
-            partyTop: (0, yI.jsx)(FI.d, {
+            partyTop: (0, AO.jsx)(YO.d, {
               onPartyPage: !0
             }),
-            givesWay: !pI
+            givesWay: !MO
           })]
-        }), (0, yI.jsx)(AI.c, {
+        }), (0, AO.jsx)(NO.c, {
+          page: "party"
+        }), (0, AO.jsx)(fO.e, {
           inPage: !0
-        }), (0, yI.jsx)(NI.g, {
+        }), (0, AO.jsx)(WO.g, {
           overMenu: !0,
-          onClick: tI,
+          onClick: FO,
           balance: !1
         })]
-      }), null !== (JI = pI ? document.querySelector(".WholeAppWrapperInner") : null) && void 0 !== JI ? JI : document.body) : null
+      }), MO ? (0, lO.e)() : document.body) : null
     }
-    var dI = iI(2953);
-    let aI = !1;
-    const OI = new Set;
+    var vO = MO(2874);
+    let VO = !1;
+    const bO = new Set;
 
-    function YI(II) {
-      aI = II;
-      for (const JI of OI) JI()
-    }
-
-    function RI() {
-      YI(!1)
+    function GO(OO) {
+      VO = OO;
+      for (const DO of bO) DO()
     }
 
-    function QI() {
-      const [II, JI] = (0, mI.useState)(aI);
-      return (0, mI.useEffect)((() => {
-        const II = () => {
-          JI(aI)
+    function nO() {
+      GO(!1)
+    }
+
+    function OD() {
+      const [OO, DO] = (0, IO.useState)(VO);
+      return (0, IO.useEffect)((() => {
+        const OO = () => {
+          DO(VO)
         };
-        return OI.add(II), II(), () => {
-          OI.delete(II)
+        return bO.add(OO), OO(), () => {
+          bO.delete(OO)
         }
-      }), []), II
+      }), []), OO
     }
 
-    function UI() {
-      const II = QI(),
-        JI = (0, mI.useRef)(null);
-      return (0, mI.useLayoutEffect)((() => {
-        if (II) return gI.d.set({
+    function DD() {
+      const OO = OD(),
+        DO = (0, IO.useRef)(null);
+      return (0, IO.useLayoutEffect)((() => {
+        if (OO) return kO.e.set({
           menuCoversPage: !0
         }), () => {
-          gI.d.set({
+          kO.e.set({
             menuCoversPage: !1
           })
         }
-      }), [II]), II ? (0, nI.createPortal)((0, yI.jsxs)("div", {
+      }), [OO]), OO ? (0, yO.createPortal)((0, AO.jsxs)("div", {
         className: "H20AlertsPage",
-        children: [(0, yI.jsx)(dI.e, {
-          containerRef: JI,
+        children: [(0, AO.jsx)(vO.b, {
+          containerRef: DO,
           anchor: null,
-          close: RI
-        }), (0, yI.jsx)(NI.g, {
+          close: nO
+        }), (0, AO.jsx)(WO.g, {
           overMenu: !0,
-          onClick: RI
+          onClick: nO
         })]
-      }), document.body) : null
+      }), (0, lO.e)()) : null
     }
-    var lI = iI(4581),
-      vI = iI(4572),
-      zI = iI(976),
-      BI = iI(38350),
-      IJ = iI(2083),
-      JJ = iI(6128),
-      iJ = iI(4609),
-      pJ = iI(6136);
-    let rJ = 0;
-    var mJ = iI(453),
-      EJ = iI(870),
-      gJ = iI(114),
-      wJ = iI(2929),
-      MJ = iI(3269),
-      uJ = iI(1857),
-      xJ = iI(3158),
-      kJ = iI(4531),
-      eJ = iI(3274),
-      PJ = iI(4651),
-      DJ = iI(6787),
-      LJ = iI(4590),
-      XJ = iI(1566),
-      HJ = iI(5220),
-      qJ = iI(5426),
-      hJ = iI(5405);
-    const ZJ = 2 * Math.PI * 13;
+    var MD = MO(4418),
+      TD = MO(4412),
+      SD = MO(888),
+      HD = MO(38485),
+      ID = MO(2005),
+      uD = MO(6002),
+      kD = MO(4441),
+      aD = MO(6011);
+    let QD = 0;
+    var LD = MO(761),
+      gD = MO(96),
+      zD = MO(2856),
+      ED = MO(3190),
+      PD = MO(1804),
+      xD = MO(3075),
+      XD = MO(4379),
+      pD = MO(3204),
+      wD = MO(4466),
+      CD = MO(6714),
+      ZD = MO(4420),
+      KD = MO(1489),
+      UD = MO(5036),
+      sD = MO(5257),
+      AD = MO(5237);
+    const RD = 2 * Math.PI * 13;
 
-    function KJ(II) {
+    function jD(OO) {
       let {
-        pass: JI
-      } = II;
-      return (0, yI.jsxs)("span", {
+        pass: DO
+      } = OO;
+      return (0, AO.jsxs)("span", {
         className: "H1PassRing",
         role: "img",
-        "aria-label": `Tier ${JI.tier}`,
-        children: [(0, yI.jsxs)("svg", {
+        "aria-label": `Tier ${DO.tier}`,
+        children: [(0, AO.jsxs)("svg", {
           viewBox: "0 0 32 32",
           "aria-hidden": "true",
-          children: [(0, yI.jsx)("circle", {
+          children: [(0, AO.jsx)("circle", {
             className: "H1PassRingTrack",
             cx: "16",
             cy: "16",
             r: 13
-          }), (0, yI.jsx)("circle", {
+          }), (0, AO.jsx)("circle", {
             className: "H1PassRingFill",
             cx: "16",
             cy: "16",
             r: 13,
-            strokeDasharray: `${ZJ*JI.progress} ${ZJ}`,
+            strokeDasharray: `${RD*DO.progress} ${RD}`,
             transform: "rotate(-90 16 16)"
           })]
-        }), (0, yI.jsx)("span", {
+        }), (0, AO.jsx)("span", {
           className: "H1PassRingTier",
-          children: JI.tier
+          children: DO.tier
         })]
       })
     }
 
-    function yJ(II, JI, iI) {
-      uJ.NotificationProvider.showCustomPopup({
-        body: () => (0, yI.jsx)(kJ.b, {
-          title: II,
-          subtitle: JI,
-          links: iI
+    function eD(OO, DO, MO) {
+      PD.NotificationProvider.showCustomPopup({
+        body: () => (0, AO.jsx)(XD.b, {
+          title: OO,
+          subtitle: DO,
+          links: MO
         })
       })
     }
-    const cJ = "mobileIos" !== EJ.siteUsed && "mobileAndroid" !== EJ.siteUsed && "crazygames" !== EJ.siteUsed && "desktopMicrosoftStore" !== EJ.siteUsed && "msnPlay" !== EJ.siteUsed;
+    const yD = "mobileIos" !== LD.siteUsed && "mobileAndroid" !== LD.siteUsed && "crazygames" !== LD.siteUsed && "desktopMicrosoftStore" !== LD.siteUsed && "msnPlay" !== LD.siteUsed;
 
-    function nJ(II) {
-      var JI, iI;
+    function iD(OO) {
       let {
-        openFriends: pI,
-        goHome: rI,
-        scrollToVideos: mI,
-        isHomeRoot: EI,
-        tablet: MI
-      } = II;
+        openFriends: DO,
+        goHome: MO,
+        scrollToVideos: SO,
+        isHomeRoot: HO,
+        tablet: IO
+      } = OO;
       const {
-        t: uI
-      } = (0, XJ.D)(), {
-        friends: xI,
-        requests: kI,
-        invites: eI
-      } = (0, bI.l)(), {
-        partyInformation: PI
-      } = (0, xJ.n)(), {
-        unreadCount: DI
-      } = (0, wJ.k)(), LI = (0, eJ.C)(), {
-        storeShown: XI,
-        pointing: HI
-      } = (0, PJ.f)(), {
-        state: qI
-      } = (0, DJ.C)(), hI = function() {
-        var II, JI, iI;
-        const pI = (0, qJ.e)(),
-          rI = (0, qJ.d)();
-        if (null === pI || "noSeason" === rI.status) return null;
-        const mI = "loaded" === rI.status ? rI.view : null,
-          EI = Date.now(),
-          gI = null === mI ? EI < pI.endsAtMs : (0, hJ.s)(mI, EI);
+        t: uO
+      } = (0, KD.E)(), {
+        friends: QO,
+        requests: LO,
+        invites: gO
+      } = (0, qO.l)(), {
+        partyInformation: zO
+      } = (0, xD.m)(), {
+        unreadCount: EO
+      } = (0, zD.k)(), PO = (0, pD.M)(), {
+        storeShown: xO,
+        pointing: XO
+      } = (0, wD.i)(), {
+        state: pO
+      } = (0, CD.z)(), wO = function() {
+        var OO, DO, MO;
+        const TO = (0, sD.i)(),
+          SO = (0, sD.g)();
+        if (null === TO || "noSeason" === SO.status) return null;
+        const HO = "loaded" === SO.status ? SO.view : null,
+          IO = Date.now(),
+          uO = null === HO ? IO < TO.endsAtMs : (0, AD.p)(HO, IO);
         return {
-          tier: null !== (II = null === mI || void 0 === mI ? void 0 : mI.tier) && void 0 !== II ? II : 0,
-          progress: null === mI || mI.xpForNextTier <= 0 ? 0 : mI.xpIntoTier / mI.xpForNextTier,
-          claimable: null !== (JI = null === mI || void 0 === mI ? void 0 : mI.claimable.length) && void 0 !== JI ? JI : 0,
-          timeLeft: gI ? `${(0,HJ.d)(((null!==(iI=null===mI||void 0===mI?void 0:mI.endsAtMs)&&void 0!==iI?iI:pI.endsAtMs)-EI)/6e4).split(" ")[0]} left` : null,
-          gifting: null !== pI.gifting
+          tier: null !== (OO = null === HO || void 0 === HO ? void 0 : HO.tier) && void 0 !== OO ? OO : 0,
+          progress: null === HO || HO.xpForNextTier <= 0 ? 0 : HO.xpIntoTier / HO.xpForNextTier,
+          claimable: null !== (DO = null === HO || void 0 === HO ? void 0 : HO.claimable.length) && void 0 !== DO ? DO : 0,
+          timeLeft: uO ? `${(0,UD.c)(((null!==(MO=null===HO||void 0===HO?void 0:HO.endsAtMs)&&void 0!==MO?MO:TO.endsAtMs)-IO)/6e4).split(" ")[0]} left` : null,
+          gifting: null !== TO.gifting
         }
-      }(), ZI = (0, LJ.f)(), KI = (0, bI.f)(xI).length, cI = [];
-      let nI;
-      eI.length > 0 && cI.push({
-        text: 1 === eI.length ? uI("socialBar:inviteCountShortOne") : uI("socialBar:inviteCountShort", {
-          count: eI.length
+      }(), CO = (0, ZD.d)(), ZO = (0, qO.f)(QO).length, KO = [];
+      let UO;
+      gO.length > 0 && KO.push({
+        text: 1 === gO.length ? uO("socialBar:inviteCountShortOne") : uO("socialBar:inviteCountShort", {
+          count: gO.length
         })
-      }), kI.length > 0 && cI.push({
-        text: 1 === kI.length ? uI("socialBar:friendRequestCountShortOne") : uI("socialBar:friendRequestCountShort", {
-          count: kI.length
+      }), LO.length > 0 && KO.push({
+        text: 1 === LO.length ? uO("socialBar:friendRequestCountShortOne") : uO("socialBar:friendRequestCountShort", {
+          count: LO.length
         })
-      }), KI > 0 && cI.push({
-        text: uI("socialBar:onlineFriendCountShort", {
-          count: KI
+      }), ZO > 0 && KO.push({
+        text: uO("socialBar:onlineFriendCountShort", {
+          count: ZO
         }),
         online: !0
-      }), null !== hI && hI.claimable > 0 ? nI = `Claim ${hI.claimable}` : null !== hI && MI && null !== hI.timeLeft && (nI = hI.timeLeft);
-      return [null === hI ? null : {
+      }), null !== wO && wO.claimable > 0 ? UO = {
+        text: `Claim ${wO.claimable}`
+      } : null !== wO && IO && null !== wO.timeLeft && (UO = {
+        text: wO.timeLeft
+      });
+      return [null === wO ? null : {
         id: "pass",
         label: "Pass",
         icon: "star",
-        glyph: (0, yI.jsx)(KJ, {
-          pass: hI
+        glyph: (0, AO.jsx)(jD, {
+          pass: wO
         }),
-        badge: nI,
+        badge: UO,
         railRank: 4,
         run: () => {
-          (0, MJ.b)("homeStrip")
+          (0, ED.c)("homeStrip")
         }
       }, {
         id: "home",
         label: "Home",
         icon: "house",
         railRank: 1,
-        current: EI,
+        current: HO,
         to: "/",
-        run: rI
-      }, gJ.featureFlags.useSocialFeatures ? {
+        run: MO
+      }, gD.featureFlags.useSocialFeatures ? {
         id: "friends",
-        label: null === PI ? "Friends" : `Party (${PI.memberSocialPreviews.length+1})`,
+        label: null === zO ? "Friends" : `Party (${zO.memberSocialPreviews.length+1})`,
         icon: "user-group",
-        badge: null === (JI = cI.at(0)) || void 0 === JI ? void 0 : JI.text,
-        badgeOnline: null === (iI = cI.at(0)) || void 0 === iI ? void 0 : iI.online,
-        secondBadge: cI.at(1),
+        badge: KO.at(0),
+        secondBadge: KO.at(1),
         railRank: 2,
-        run: pI
+        run: DO
       } : null, {
         id: "create",
-        label: uI("general:create"),
+        label: uO("general:create"),
         icon: "hammer",
         railRank: 3,
         to: "/studio"
-      }, XI ? {
+      }, xO ? {
         id: "shop",
         label: "Shop",
         icon: "store",
-        badge: null !== LI || HI ? "New" : void 0,
+        badge: null !== PO || XO ? {
+          text: "New"
+        } : void 0,
         railRank: 5,
         run: () => {
-          (0, eJ.j)({
+          (0, pD.s)({
             mode: "self",
             source: "homeHeader"
           })
         }
       } : null, {
         id: "search",
-        label: uI("general:search"),
+        label: uO("general:search"),
         icon: "magnifying-glass",
         railRank: 6,
         run: () => {
-          gI.d.set({
+          kO.e.set({
             searchOpen: !0
           })
         }
@@ -834,7 +955,9 @@ export const modules = {
         id: "alerts",
         label: "Alerts",
         icon: "bell",
-        badge: DI > 0 ? `${DI} new` : void 0,
+        badge: EO > 0 ? {
+          text: `${EO} new`
+        } : void 0,
         railRank: null
       }, {
         id: "settings",
@@ -842,639 +965,634 @@ export const modules = {
         icon: "gear",
         railRank: null,
         run: () => {
-          wI.b.openPage(mJ.r.SETTINGS)
+          aO.i.openPage(TO.s.SETTINGS)
         }
-      }, null !== hI && hI.gifting ? {
+      }, null !== wO && wO.gifting ? {
         id: "gifting",
         label: "Gifting",
         icon: "gift",
         railRank: null,
         run: () => {
-          (0, MJ.b)("homeStripGifting", "gifting")
+          (0, ED.c)("homeStripGifting", "gifting")
         }
-      } : null, EI && (0, DJ.j)(qI) ? {
+      } : null, HO && (0, CD.i)(pO) ? {
         id: "picks",
         label: "Change picks",
         icon: "gamepad",
         railRank: null,
-        run: DJ.k
-      } : null, gJ.featureFlags.canUseYoutubeHomepage && EI ? {
+        run: CD.j
+      } : null, gD.featureFlags.canUseYoutubeHomepage && HO ? {
         id: "videos",
         label: "Videos",
         icon: "video",
         railRank: null,
-        run: mI
+        run: SO
       } : null, {
         id: "socials",
         label: "Follow us",
         icon: "comment-dots",
         railRank: null,
         run: () => {
-          yJ(uI("homePage:socialsPopupTitle"), uI("homePage:socialsPopupSubtitle"), mJ.Ic)
+          eD(uO("homePage:socialsPopupTitle"), uO("homePage:socialsPopupSubtitle"), TO.wc)
         }
-      }, cJ ? {
+      }, yD ? {
         id: "apps",
         label: "Get the app",
         icon: "download",
         railRank: null,
         run: () => {
-          yJ(uI("homePage:appsPopupTitle"), uI("homePage:appsPopupSubtitle"), mJ.E)
+          eD(uO("homePage:appsPopupTitle"), uO("homePage:appsPopupSubtitle"), TO.O)
         }
-      } : null, ZI ? {
+      } : null, CO ? {
         id: "install",
-        label: uI("general:install"),
+        label: uO("general:install"),
         icon: "download",
         railRank: null,
         run: () => {
-          (0, LJ.d)()
+          (0, ZD.b)()
         }
-      } : null].filter((II => null !== II))
+      } : null].filter((OO => null !== OO))
     }
 
-    function CJ(II, JI) {
-      return `${II<600&&JI>=II?"bar":"rail"} ${JI>500&&II>=600?"tablet":"phone"} ${II>JI?"sideways":"upright"} ${JI}`
+    function YD(OO, DO) {
+      return `${OO<600&&DO>=OO?"bar":"rail"} ${DO>500&&OO>=600?"tablet":"phone"} ${OO>DO?"sideways":"upright"} ${DO}`
     }
 
-    function FJ() {
-      const [II, JI, iI, pI] = (0, eI.n)(CJ).split(" ");
+    function WD() {
+      const [OO, DO, MO, TO] = (0, PO.r)(YD).split(" ");
       return {
-        bar: "bar" === II,
-        tablet: "tablet" === JI,
-        sideways: "sideways" === iI,
-        height: Number(pI)
+        bar: "bar" === OO,
+        tablet: "tablet" === DO,
+        sideways: "sideways" === MO,
+        height: Number(TO)
       }
     }
 
-    function NJ() {
-      const [II, JI] = (0, mI.useState)({
+    function fD() {
+      const [OO, DO] = (0, IO.useState)({
         left: 0,
         right: 0,
         bottom: 0
       });
-      return [II, (0, mI.useMemo)((() => {
-        const II = II => {
-          let iI = null;
-          return pI => {
-            var rI;
-            null === (rI = iI) || void 0 === rI || rI.disconnect(), iI = null, null !== pI && (iI = new ResizeObserver((() => {
-              const iI = "bottom" === II ? pI.offsetHeight : pI.offsetWidth;
-              JI((JI => JI[II] === iI ? JI : {
-                ...JI,
-                [II]: iI
+      return [OO, (0, IO.useMemo)((() => {
+        const OO = OO => {
+          let MO = null;
+          return TO => {
+            var SO;
+            null === (SO = MO) || void 0 === SO || SO.disconnect(), MO = null, null !== TO && (MO = new ResizeObserver((() => {
+              const MO = "bottom" === OO ? TO.offsetHeight : TO.offsetWidth;
+              DO((DO => DO[OO] === MO ? DO : {
+                ...DO,
+                [OO]: MO
               }))
-            })), iI.observe(pI, {
+            })), MO.observe(TO, {
               box: "border-box"
             }))
           }
         };
         return {
-          left: II("left"),
-          right: II("right"),
-          bottom: II("bottom")
+          left: OO("left"),
+          right: OO("right"),
+          bottom: OO("bottom")
         }
       }), [])]
     }
 
-    function AJ() {
-      var II, JI;
-      const iI = null !== (II = null === (JI = screen.orientation) || void 0 === JI ? void 0 : JI.angle) && void 0 !== II ? II : "number" === typeof window.orientation ? window.orientation : 0;
-      return 90 === iI ? "left" : 270 === iI || -90 === iI ? "right" : null
+    function ND() {
+      var OO, DO;
+      const MO = null !== (OO = null === (DO = screen.orientation) || void 0 === DO ? void 0 : DO.angle) && void 0 !== OO ? OO : "number" === typeof window.orientation ? window.orientation : 0;
+      return 90 === MO ? "left" : 270 === MO || -90 === MO ? "right" : null
     }
 
-    function VJ() {
-      const [II, JI] = (0, mI.useState)(AJ);
-      return (0, mI.useEffect)((() => (0, eI.r)((() => {
-        JI(AJ())
-      }))), []), II
+    function lD() {
+      const [OO, DO] = (0, IO.useState)(ND);
+      return (0, IO.useEffect)((() => (0, PO.u)((() => {
+        DO(ND())
+      }))), []), OO
     }
 
-    function bJ(II, JI) {
-      return II.left !== II.right ? II.right > II.left ? "right" : "left" : II.left > 0 && null !== JI ? JI : "left"
+    function dD(OO, DO) {
+      return OO.left !== OO.right ? OO.right > OO.left ? "right" : "left" : OO.left > 0 && null !== DO ? DO : "left"
     }
-    var WJ = iI(1908),
-      GJ = iI(1645);
+    var qD = MO(1844),
+      hD = MO(1570);
 
-    function jJ(II) {
+    function rD(OO) {
       let {
-        badge: JI
-      } = II;
-      return (0, yI.jsx)("span", {
-        className: rI()("H1ActionBadge", {
-          H1ActionBadgeOnline: !0 === JI.online
+        badge: DO
+      } = OO;
+      return (0, AO.jsxs)("span", {
+        className: HO()("H1ActionBadge", {
+          H1ActionBadgeOnline: !0 === DO.online
         }),
-        children: JI.text
+        children: [void 0 !== DO.icon && (0, AO.jsx)(qD.b, {
+          className: "H1ActionBadgeIcon",
+          name: DO.icon
+        }), DO.text]
       })
     }
 
-    function oJ(II) {
-      var JI;
+    function cD(OO) {
+      var DO;
       let {
-        action: iI,
-        look: pI,
-        expanded: mI,
-        selected: EI = !1
-      } = II;
-      const gI = [];
-      void 0 !== iI.badge && gI.push({
-        text: iI.badge,
-        online: iI.badgeOnline
-      }), void 0 !== iI.secondBadge && gI.push(iI.secondBadge);
-      const wI = gI.length > 1,
-        MI = rI()({
+        action: MO,
+        look: TO,
+        expanded: SO,
+        selected: IO = !1
+      } = OO;
+      const uO = [];
+      void 0 !== MO.badge && uO.push(MO.badge), void 0 !== MO.secondBadge && uO.push(MO.secondBadge);
+      const kO = uO.length > 1,
+        aO = HO()({
           nav: "H1NavItem",
           tile: "H1Tile",
           head: "H1HeadLink"
-        } [pI], `H1Action-${iI.id}`, {
-          H1NavItemCurrent: EI,
-          H1ActionStacked: wI
+        } [TO], `H1Action-${MO.id}`, {
+          H1NavItemCurrent: IO,
+          H1ActionStacked: kO
         }),
-        uI = (0, yI.jsxs)(yI.Fragment, {
-          children: [!wI && (0, yI.jsx)("span", {
+        QO = (0, AO.jsxs)(AO.Fragment, {
+          children: [!kO && (0, AO.jsx)("span", {
             className: "H1ActionGlyph",
-            children: null !== (JI = iI.glyph) && void 0 !== JI ? JI : (0, yI.jsx)(WJ.d, {
-              name: iI.icon
+            children: null !== (DO = MO.glyph) && void 0 !== DO ? DO : (0, AO.jsx)(qD.b, {
+              name: MO.icon
             })
-          }), wI && (0, yI.jsx)("span", {
+          }), kO && (0, AO.jsx)("span", {
             className: "H1ActionBadges",
-            children: gI.map((II => (0, yI.jsx)(jJ, {
-              badge: II
-            }, II.text)))
-          }), (0, yI.jsx)("span", {
+            children: uO.map((OO => (0, AO.jsx)(rD, {
+              badge: OO
+            }, OO.text)))
+          }), (0, AO.jsx)("span", {
             className: "H1ActionLabel",
-            children: iI.label
-          }), 1 === gI.length && (0, yI.jsx)(jJ, {
-            badge: gI[0]
+            children: MO.label
+          }), 1 === uO.length && (0, AO.jsx)(rD, {
+            badge: uO[0]
           })]
         });
-      return void 0 !== iI.to ? (0, yI.jsx)(IJ.LinkPreserveSearch, {
-        to: iI.to,
-        className: MI,
-        "aria-current": !0 === iI.current ? "page" : void 0,
+      return void 0 !== MO.to ? (0, AO.jsx)(ID.LinkPreserveSearch, {
+        to: MO.to,
+        className: aO,
+        "aria-current": !0 === MO.current ? "page" : void 0,
         "data-pad-focusable": !0,
         showPress: !0,
-        onClick: II => {
-          var JI;
-          !0 === iI.current && II.preventDefault(), null === (JI = iI.run) || void 0 === JI || JI.call(iI)
+        onClick: OO => {
+          var DO;
+          !0 === MO.current && OO.preventDefault(), null === (DO = MO.run) || void 0 === DO || DO.call(MO)
         },
-        children: uI
-      }) : (0, yI.jsx)("button", {
+        children: QO
+      }) : (0, AO.jsx)("button", {
         type: "button",
-        className: MI,
-        "aria-expanded": mI,
+        className: aO,
+        "aria-expanded": SO,
         "data-pad-focusable": !0,
-        ...GJ.i,
-        onClick: iI.run,
-        children: uI
+        ...hD.e,
+        onClick: MO.run,
+        children: QO
       })
     }
 
-    function fJ(II) {
+    function JD(OO) {
       let {
-        actions: JI,
-        moreBadge: iI,
-        open: pI,
-        onMore: rI
-      } = II;
-      return (0, yI.jsxs)("nav", {
+        actions: DO,
+        moreBadge: MO,
+        open: TO,
+        onMore: SO
+      } = OO;
+      return (0, AO.jsxs)("nav", {
         className: "H1Nav",
         "aria-label": "Home",
-        children: [JI.map((II => {
-          const JI = "friends" === II.id ? "friends" === pI : void 0;
-          return (0, yI.jsx)(oJ, {
-            action: II,
+        children: [DO.map((OO => {
+          const DO = "friends" === OO.id ? "friends" === TO : void 0;
+          return (0, AO.jsx)(cD, {
+            action: OO,
             look: "nav",
-            expanded: JI,
-            selected: null === pI ? !0 === II.current : !0 === JI
-          }, II.id)
-        })), (0, yI.jsx)(oJ, {
+            expanded: DO,
+            selected: null === TO ? !0 === OO.current : !0 === DO
+          }, OO.id)
+        })), (0, AO.jsx)(cD, {
           action: {
             id: "more",
             label: "More",
             icon: "ellipsis",
-            badge: iI,
+            badge: MO,
             railRank: null,
-            run: rI
+            run: SO
           },
           look: "nav",
-          expanded: "more" === pI,
-          selected: "more" === pI
+          expanded: "more" === TO,
+          selected: "more" === TO
         })]
       })
     }
-    var sJ = iI(1653),
-      tJ = iI(4599),
-      SJ = iI(2926),
-      TJ = iI(5445),
-      dJ = iI(4774),
-      aJ = iI(4789),
-      OJ = iI(4260),
-      YJ = iI(2771),
-      RJ = iI(2008);
+    var BD = MO(1579),
+      mD = MO(4423),
+      FD = MO(2849),
+      tD = MO(5275),
+      oD = MO(4586),
+      vD = MO(4599),
+      VD = MO(4129),
+      bD = MO(2685),
+      GD = MO(1940);
 
-    function QJ(II) {
+    function nD(OO) {
       let {
-        action: JI
-      } = II;
-      return (0, yI.jsxs)("div", {
+        action: DO
+      } = OO;
+      return (0, AO.jsxs)("div", {
         className: "H1Tile H1TileAlerts",
-        children: [(0, yI.jsx)(SJ.b, {
+        children: [(0, AO.jsx)(FD.c, {
           placement: "socialBar"
-        }), (0, yI.jsx)("span", {
+        }), (0, AO.jsx)("span", {
           className: "H1ActionLabel",
-          children: JI.label
-        }), void 0 !== JI.badge && (0, yI.jsx)(jJ, {
-          badge: {
-            text: JI.badge
-          }
+          children: DO.label
+        }), void 0 !== DO.badge && (0, AO.jsx)(rD, {
+          badge: DO.badge
         })]
       })
     }
 
-    function UJ(II) {
+    function OM(OO) {
       let {
-        actions: JI,
-        close: iI,
-        label: pI = "More"
-      } = II;
-      const rI = (0, mI.useRef)(null);
-      (0, sJ.m)("overlay", rI, iI);
-      const EI = (0, dJ.j)(),
-        gI = (0, YJ.usePurchasesAllowed)();
-      return (0, yI.jsxs)("div", {
-        ref: rI,
+        actions: DO,
+        close: MO,
+        label: TO = "More"
+      } = OO;
+      const SO = (0, IO.useRef)(null);
+      (0, BD.r)("overlay", SO, MO);
+      const HO = (0, oD.l)(),
+        uO = (0, bD.usePurchasesAllowed)();
+      return (0, AO.jsxs)("div", {
+        ref: SO,
         className: "H1Sheet H1MoreSheet",
         role: "dialog",
-        "aria-label": pI,
-        children: [(0, yI.jsxs)("div", {
+        "aria-label": TO,
+        children: [(0, AO.jsxs)("div", {
           className: "H1SheetHead",
-          children: [(0, yI.jsx)(tJ.d, {}), (0, yI.jsxs)(RJ.Q, {
+          children: [(0, AO.jsx)(mD.d, {}), (0, AO.jsxs)(GD.R, {
             className: "H1SheetClose",
-            onClick: iI,
-            children: [(0, yI.jsx)(WJ.d, {
+            onClick: MO,
+            children: [(0, AO.jsx)(qD.b, {
               name: "xmark"
-            }), (0, yI.jsx)("span", {
+            }), (0, AO.jsx)("span", {
               children: "Close"
             })]
           })]
-        }), (0, yI.jsxs)("div", {
+        }), (0, AO.jsxs)("div", {
           className: "H1SheetBody",
-          children: [(0, yI.jsxs)("div", {
+          children: [(0, AO.jsxs)("div", {
             className: "H1MoreProfile",
-            children: [(0, yI.jsx)(TJ.c, {}), gI && null !== EI && (0, yI.jsx)(aJ.e, {
-              kind: EI,
-              labelKeys: (0, OJ.q)(Date.now()).socialBarKeys,
+            children: [(0, AO.jsx)(tD.b, {}), uO && null !== HO && (0, AO.jsx)(vD.c, {
+              kind: HO,
+              labelKeys: (0, VD.t)(Date.now()).socialBarKeys,
               className: "H1MoreRank",
               source: "socialBar"
             })]
-          }), (0, yI.jsx)("div", {
+          }), (0, AO.jsx)("div", {
             className: "H1Tiles",
-            children: JI.map((II => "alerts" === II.id ? (0, yI.jsx)(QJ, {
-              action: II
-            }, II.id) : (0, yI.jsx)(oJ, {
-              action: II,
+            children: DO.map((OO => "alerts" === OO.id ? (0, AO.jsx)(nD, {
+              action: OO
+            }, OO.id) : (0, AO.jsx)(cD, {
+              action: OO,
               look: "tile"
-            }, II.id)))
-          }), (0, yI.jsxs)("footer", {
+            }, OO.id)))
+          }), (0, AO.jsxs)("footer", {
             className: "H1SheetFooter",
-            children: [(0, yI.jsx)(IJ.LinkPreserveSearch, {
+            children: [(0, AO.jsx)(ID.LinkPreserveSearch, {
               to: "/terms-of-service",
-              onClick: iI,
+              onClick: MO,
               children: "Terms of Service"
-            }), (0, yI.jsx)(IJ.LinkPreserveSearch, {
+            }), (0, AO.jsx)(ID.LinkPreserveSearch, {
               to: "/privacy-policy",
-              onClick: iI,
+              onClick: MO,
               children: "Privacy Policy"
             })]
           })]
         })]
       })
     }
-    var lJ = iI(2021),
-      vJ = iI(5586),
-      zJ = iI(5630),
-      BJ = iI(5451),
-      Ii = iI(5473),
-      Ji = iI(5639),
-      ii = iI(5623),
-      ri = iI(5600);
+    var DM = MO(1951),
+      MM = MO(5403),
+      TM = MO(5454),
+      SM = MO(5284),
+      HM = MO(5299),
+      IM = MO(5457),
+      uM = MO(5448),
+      kM = MO(5430);
 
-    function mi() {
-      wI.b.openPage(mJ.r.SOCIAL)
+    function aM() {
+      aO.i.openPage(TO.s.SOCIAL)
     }
 
-    function Ei(II) {
+    function QM(OO) {
       let {
-        close: JI,
-        children: iI
-      } = II;
-      const pI = (0, mI.useRef)(null);
-      (0, sJ.m)("overlay", pI, JI);
+        close: DO,
+        children: MO
+      } = OO;
+      const TO = (0, IO.useRef)(null);
+      (0, BD.r)("overlay", TO, DO);
       const {
-        followsLeader: rI
-      } = (0, xJ.n)(), {
-        loading: EI,
-        friends: gI,
-        requests: wI,
-        sameNetwork: MI
-      } = (0, bI.l)(), {
-        leftGame: uI,
-        coPlayers: xI
-      } = (0, Ji.j)(!0), kI = (0, zJ.d)(gI, MI);
-      return (0, yI.jsxs)("div", {
-        ref: pI,
+        followsLeader: SO
+      } = (0, xD.m)(), {
+        loading: HO,
+        friends: uO,
+        requests: kO,
+        sameNetwork: aO
+      } = (0, qO.l)(), {
+        leftGame: QO,
+        coPlayers: LO
+      } = (0, IM.k)(!0), gO = (0, TM.d)(uO, aO);
+      return (0, AO.jsxs)("div", {
+        ref: TO,
         className: "H1Sheet H1FriendsDrawer",
         role: "dialog",
         "aria-label": "Friends",
-        children: [(0, yI.jsxs)("div", {
+        children: [(0, AO.jsxs)("div", {
           className: "H1SheetHead",
-          children: [(0, yI.jsx)(BJ.d, {
+          children: [(0, AO.jsx)(SM.e, {
             surface: "sidebar",
             wide: !0
-          }), (0, yI.jsxs)(RJ.Q, {
+          }), (0, AO.jsxs)(GD.R, {
             className: "H1SheetClose",
-            onClick: JI,
-            children: [(0, yI.jsx)(WJ.d, {
+            onClick: DO,
+            children: [(0, AO.jsx)(qD.b, {
               name: "xmark"
-            }), (0, yI.jsx)("span", {
+            }), (0, AO.jsx)("span", {
               children: "Close"
             })]
           })]
-        }), (0, yI.jsxs)("div", {
+        }), (0, AO.jsxs)("div", {
           className: "H1FriendsMain",
-          children: [iI, (0, yI.jsxs)("div", {
+          children: [MO, (0, AO.jsxs)("div", {
             className: "H1FriendsTop",
-            children: [(0, yI.jsx)(FI.d, {}), wI.length > 0 && (0, yI.jsxs)(RJ.V, {
+            children: [(0, AO.jsx)(YO.d, {}), kO.length > 0 && (0, AO.jsxs)(GD.X, {
               className: "H1FriendsRequests",
               showPress: !0,
-              onClick: mi,
+              onClick: aM,
               analyticsClick: {
                 id: "social.open_menu",
                 value: "friends_header"
               },
-              children: [(0, yI.jsx)(WJ.d, {
+              children: [(0, AO.jsx)(qD.b, {
                 name: "user-plus"
-              }), " ", 1 === wI.length ? "1 friend request" : `${wI.length} friend requests`]
+              }), " ", 1 === kO.length ? "1 friend request" : `${kO.length} friend requests`]
             })]
-          }), (0, yI.jsxs)("div", {
+          }), (0, AO.jsxs)("div", {
             className: "H1FriendsList",
-            children: [null !== uI && xI.length > 0 && (0, yI.jsx)(Ji.e, {
-              leftGame: uI,
-              coPlayers: xI,
+            children: [null !== QO && LO.length > 0 && (0, AO.jsx)(IM.f, {
+              leftGame: QO,
+              coPlayers: LO,
               inSidebar: !0
-            }), EI && (0, yI.jsx)(lJ.d, {}), !EI && MI.length > 0 && (0, yI.jsxs)("section", {
+            }), HO && (0, AO.jsx)(DM.c, {}), !HO && aO.length > 0 && (0, AO.jsxs)("section", {
               className: "H1FriendsSection",
-              children: [(0, yI.jsxs)("h3", {
+              children: [(0, AO.jsxs)("h3", {
                 className: "H1FriendsSectionTitle",
-                children: [(0, yI.jsx)(WJ.d, {
+                children: [(0, AO.jsx)(qD.b, {
                   name: "wifi"
                 }), " On your network"]
-              }), (0, yI.jsx)(ii.d, {
-                players: MI,
-                friends: gI,
-                followsLeader: rI
+              }), (0, AO.jsx)(uM.e, {
+                players: aO,
+                friends: uO,
+                followsLeader: SO
               })]
-            }), !EI && kI.length > 0 && (0, yI.jsxs)("section", {
+            }), !HO && gO.length > 0 && (0, AO.jsxs)("section", {
               className: "H1FriendsSection",
-              children: [(0, yI.jsxs)("h3", {
+              children: [(0, AO.jsxs)("h3", {
                 className: "H1FriendsSectionTitle",
-                children: ["All friends (", gI.length, ")"]
-              }), (0, yI.jsx)(ri.b, {
+                children: ["All friends (", uO.length, ")"]
+              }), (0, AO.jsx)(kM.b, {
                 lazyLoadedClassName: "PlayerRows",
-                observerUpdateDeps: [gI, MI],
+                observerUpdateDeps: [uO, aO],
                 observerRoot: "H1FriendsMain",
-                children: kI.map(((II, JI) => (0, yI.jsx)(Ii.f, {
-                  playerSocialPreview: II,
+                children: gO.map(((OO, DO) => (0, AO.jsx)(HM.i, {
+                  playerSocialPreview: OO,
                   isFriend: !0,
                   hideFriendBadge: !0,
-                  onFriendRemoved: II => {
-                    bI.d.removeFriendFromState(II)
+                  onFriendRemoved: OO => {
+                    qO.b.removeFriendFromState(OO)
                   },
-                  zIndex: kI.length - JI,
-                  children: (0, yI.jsx)(Ii.b, {
-                    friend: II,
-                    followsLeader: rI,
+                  zIndex: gO.length - DO,
+                  children: (0, AO.jsx)(HM.e, {
+                    friend: OO,
+                    followsLeader: SO,
                     analyticsSurface: "social_bar"
                   })
-                }, `${II.name}_${II.isError}`)))
+                }, `${OO.name}_${OO.isError}`)))
               })]
             })]
-          }), (0, yI.jsxs)("div", {
+          }), (0, AO.jsxs)("div", {
             className: "H1FriendsFoot",
-            children: [(0, yI.jsxs)(RJ.V, {
+            children: [(0, AO.jsxs)(GD.X, {
               className: "H1FriendsFootButton",
               showPress: !0,
-              onClick: mi,
+              onClick: aM,
               analyticsClick: {
                 id: "social.open_menu",
                 value: "no_friends_add"
               },
-              children: [(0, yI.jsx)(WJ.d, {
+              children: [(0, AO.jsx)(qD.b, {
                 name: "user-plus"
               }), " Add friend"]
-            }), (0, yI.jsx)(vJ.b, {
+            }), (0, AO.jsx)(MM.e, {
               surface: "home_no_friends"
             })]
           })]
         })]
       })
     }
-    var gi = iI(3098),
-      wi = iI(4314),
-      Mi = iI(6698);
+    var LM = MO(3020),
+      gM = MO(4175),
+      zM = MO(6616);
 
-    function ui(II) {
+    function EM(OO) {
       let {
-        invite: JI
-      } = II;
+        invite: DO
+      } = OO;
       const {
-        t: iI
-      } = (0, XJ.D)();
-      return (0, yI.jsxs)("li", {
+        t: MO
+      } = (0, KD.E)();
+      return (0, AO.jsxs)("li", {
         className: "H1Invite",
-        children: [(0, yI.jsx)("span", {
+        children: [(0, AO.jsx)("span", {
           className: "H1InviteFace",
-          children: (0, yI.jsx)(wi.e, {
-            invite: JI
+          children: (0, AO.jsx)(gM.c, {
+            invite: DO
           })
-        }), (0, yI.jsx)("span", {
+        }), (0, AO.jsx)("span", {
           className: "H1InviteText",
-          children: (0, yI.jsx)(wi.h, {
-            invite: JI
+          children: (0, AO.jsx)(gM.d, {
+            invite: DO
           })
-        }), "playRequest" === JI.destination.kind && (0, yI.jsx)("span", {
+        }), "playRequest" === DO.destination.kind && (0, AO.jsx)("span", {
           className: "H1InviteAnswers",
-          children: (0, yI.jsx)(Mi.f, {
-            invite: JI,
+          children: (0, AO.jsx)(zM.i, {
+            invite: DO,
             showKeys: !1,
             surface: "toast"
           })
-        }), "playRequest" !== JI.destination.kind && (0, yI.jsx)(RJ.p, {
+        }), "playRequest" !== DO.destination.kind && (0, AO.jsx)(GD.m, {
           className: "H1InviteJoin",
-          analyticsClick: (0, gi.g)(JI, !0, "social_menu"),
+          analyticsClick: (0, LM.f)(DO, !0, "social_menu"),
           onClick: () => {
-            (0, gi.d)(JI)
+            (0, LM.d)(DO)
           },
-          children: iI("general:join")
+          children: MO("general:join")
         })]
       })
     }
 
-    function xi() {
+    function PM() {
       const {
-        invites: II
-      } = (0, bI.l)();
-      return 0 === II.length ? null : (0, yI.jsx)("ul", {
+        invites: OO
+      } = (0, qO.l)();
+      return 0 === OO.length ? null : (0, AO.jsx)("ul", {
         className: "H1Invites",
         "aria-label": "Invites",
-        children: II.map((II => (0, yI.jsx)(ui, {
-          invite: II
-        }, II.id)))
+        children: OO.map((OO => (0, AO.jsx)(EM, {
+          invite: OO
+        }, OO.id)))
       })
     }
 
-    function ki(II) {
+    function xM(OO) {
       const {
-        t: JI
-      } = (0, XJ.D)(), {
-        friends: iI,
-        requests: pI,
-        invites: rI
-      } = (0, bI.l)(), {
-        leftGame: mI,
-        coPlayers: EI
-      } = (0, Ji.j)(!0);
-      if (rI.length > 0) return {
-        text: II ? String(rI.length) : 1 === rI.length ? JI("socialBar:inviteCountShortOne") : JI("socialBar:inviteCountShort", {
-          count: rI.length
-        }),
-        online: !1
+        t: DO
+      } = (0, KD.E)(), {
+        friends: MO,
+        requests: TO,
+        invites: SO
+      } = (0, qO.l)(), {
+        leftGame: HO,
+        coPlayers: IO
+      } = (0, IM.k)(!0);
+      if (SO.length > 0) return {
+        text: OO ? String(SO.length) : 1 === SO.length ? DO("socialBar:inviteCountShortOne") : DO("socialBar:inviteCountShort", {
+          count: SO.length
+        })
       };
-      if (null !== mI && EI.length > 0) return {
-        text: "Add players",
-        online: !1
+      if (null !== HO && IO.length > 0) return {
+        text: "Add players"
       };
-      if (pI.length > 0) {
-        const iI = 1 === pI.length ? JI("socialBar:friendRequestCountShortOne") : JI("socialBar:friendRequestCountShort", {
-          count: pI.length
+      if (TO.length > 0) {
+        const MO = 1 === TO.length ? DO("socialBar:friendRequestCountShortOne") : DO("socialBar:friendRequestCountShort", {
+          count: TO.length
         });
         return {
-          text: II ? String(pI.length) : iI,
-          online: !1
+          text: OO ? String(TO.length) : MO
         }
       }
-      const gI = (0, bI.f)(iI).length;
-      return gI > 0 ? {
-        text: JI("socialBar:onlineFriendCountShort", {
-          count: gI
+      const uO = (0, qO.f)(MO).length;
+      return uO > 0 ? {
+        text: DO("socialBar:onlineFriendCountShort", {
+          count: uO
         }),
         online: !0
-      } : null
+      } : void 0
     }
-    var ei = iI(128),
-      Pi = iI(1400),
-      Di = iI(134),
-      Li = iI(3153),
-      Xi = iI(7235),
-      Hi = iI(2114),
-      qi = iI(32),
-      Zi = iI(3144),
-      Ki = iI(7319),
-      yi = iI(38380),
-      ci = iI(7071),
-      ni = iI(2228),
-      Ci = iI(1189);
+    var XM = MO(107),
+      pM = MO(1318),
+      wM = MO(111),
+      CM = MO(3073),
+      ZM = MO(7158),
+      KM = MO(2034),
+      UM = MO(27),
+      sM = MO(3064),
+      AM = MO(7233),
+      RM = MO(13100),
+      jM = MO(6965),
+      eM = MO(2146),
+      yM = MO(1116);
 
-    function Fi(II, JI) {
-      var iI;
-      const pI = Di.d[JI];
-      return II(null !== (iI = pI.variationTitle) && void 0 !== iI ? iI : pI.title)
+    function iM(OO, DO) {
+      var MO;
+      const TO = wM.c[DO];
+      return OO(null !== (MO = TO.variationTitle) && void 0 !== MO ? MO : TO.title)
     }
 
-    function Ni(II) {
-      var JI;
+    function YM(OO) {
+      var DO;
       let {
-        flip: iI,
-        close: pI
-      } = II;
+        flip: MO,
+        close: TO
+      } = OO;
       const {
-        t: EI
-      } = (0, XJ.D)(), gI = (0, IJ.useNavigatePreserveSearch)(), {
-        game: wI,
-        flippedAt: MI
-      } = iI, uI = null !== (JI = (0, yi.l)(wI)) && void 0 !== JI ? JI : [], [xI, kI] = (0, mI.useState)((() => (0, yi.o)(wI))), eI = (0, Zi.j)({
+        t: SO
+      } = (0, KD.E)(), uO = (0, ID.useNavigatePreserveSearch)(), {
+        game: kO,
+        flippedAt: aO
+      } = MO, QO = null !== (DO = (0, RM.p)(kO)) && void 0 !== DO ? DO : [], [LO, gO] = (0, IO.useState)((() => (0, RM.x)(kO))), zO = (0, sM.m)({
         kind: "play",
-        gameNameWithVariation: xI,
+        gameNameWithVariation: LO,
         lobbyName: null
-      }), PI = (0, mI.useRef)(null), [DI, LI] = (0, mI.useState)(!1);
-      return (0, mI.useEffect)((() => {
-        const II = window.setTimeout((() => {
-          LI(!0)
-        }), 250 - (performance.now() - MI));
+      }), EO = (0, IO.useRef)(null), [PO, xO] = (0, IO.useState)(!1);
+      return (0, IO.useEffect)((() => {
+        const OO = window.setTimeout((() => {
+          xO(!0)
+        }), 250 - (performance.now() - aO));
         return () => {
-          window.clearTimeout(II)
+          window.clearTimeout(OO)
         }
-      }), [MI]), (0, mI.useEffect)((() => {
-        const II = () => {
-          PI.current.scrollIntoView({
+      }), [aO]), (0, IO.useEffect)((() => {
+        const OO = () => {
+          EO.current.scrollIntoView({
             block: "nearest",
             behavior: "smooth"
           })
         };
-        return II(), (0, Ci.i)("(orientation: portrait)", II)
-      }), []), (0, sJ.m)("overlay", PI, pI), (0, mI.useEffect)((() => (0, ni.r)(pI)), [pI]), (0, yI.jsx)("div", {
-        ref: PI,
-        className: rI()("H10Face", {
-          H10FaceModes: uI.length > 1,
-          H10FaceArming: !DI
+        return OO(), (0, yM.g)("(orientation: portrait)", OO)
+      }), []), (0, BD.r)("overlay", EO, TO), (0, IO.useEffect)((() => (0, eM.r)(TO)), [TO]), (0, AO.jsx)("div", {
+        ref: EO,
+        className: HO()("H10Face", {
+          H10FaceModes: QO.length > 1,
+          H10FaceArming: !PO
         }),
         role: "group",
-        "aria-label": Fi(EI, wI),
-        children: (0, yI.jsxs)("div", {
+        "aria-label": iM(SO, kO),
+        children: (0, AO.jsxs)("div", {
           className: "H10FaceBody",
-          children: [(0, yI.jsx)("span", {
+          children: [(0, AO.jsx)("span", {
             className: "H10FaceTitle",
-            children: Fi(EI, wI)
-          }), (0, yI.jsx)(RJ.p, {
+            children: iM(SO, kO)
+          }), (0, AO.jsx)(GD.m, {
             className: "H10FacePlay",
             padDefaultFocus: !0,
-            disabled: eI.requested,
-            analyticsClick: (0, ci.e)("tile_flip", xI),
+            disabled: zO.requested,
+            analyticsClick: (0, jM.e)("tile_flip", LO),
             onClick: function() {
-              DI && !(0, Zi.g)(xI, null, "game_page", !1) && ((0, Ki.e)(), gI((0, ei.d)(xI)))
+              PO && !(0, sM.j)(LO, null, "game_page", !1) && ((0, AM.d)(), uO((0, XM.b)(LO)))
             },
-            children: (0, yI.jsxs)("span", {
+            children: (0, AO.jsxs)("span", {
               className: "H10FacePlayInner",
-              children: [!eI.asksLeader && !eI.requested && (0, yI.jsx)(WJ.d, {
+              children: [!zO.asksLeader && !zO.requested && (0, AO.jsx)(qD.b, {
                 name: "play"
-              }), (0, Zi.b)(EI, eI, "general:play")]
+              }), (0, sM.d)(SO, zO, "general:play")]
             })
-          }), (0, yI.jsxs)("div", {
+          }), (0, AO.jsxs)("div", {
             className: "H10FaceRow",
-            children: [uI.length > 1 && (0, yI.jsxs)("label", {
+            children: [QO.length > 1 && (0, AO.jsxs)("label", {
               className: "H10FaceMode",
-              children: [(0, yI.jsx)("span", {
+              children: [(0, AO.jsx)("span", {
                 className: "VisuallyHidden",
                 children: "Mode"
-              }), (0, yI.jsx)("select", {
-                value: xI,
+              }), (0, AO.jsx)("select", {
+                value: LO,
                 "data-pad-focusable": !0,
-                onChange: II => {
-                  const JI = II.target.value;
-                  kI(JI), qi.g.setItem((0, Li.n)(JI), JI)
+                onChange: OO => {
+                  const DO = OO.target.value;
+                  gO(DO), UM.g.setItem((0, CM.o)(DO), DO)
                 },
-                children: uI.map((II => (0, yI.jsx)("option", {
-                  value: II,
-                  children: Fi(EI, II)
-                }, II)))
-              }), (0, yI.jsx)(WJ.d, {
+                children: QO.map((OO => (0, AO.jsx)("option", {
+                  value: OO,
+                  children: iM(SO, OO)
+                }, OO)))
+              }), (0, AO.jsx)(qD.b, {
                 name: "caret-down"
               })]
-            }), (0, yI.jsxs)(IJ.LinkPreserveSearch, {
-              to: (0, Hi.t)(xI),
+            }), (0, AO.jsxs)(ID.LinkPreserveSearch, {
+              to: (0, KM.A)(LO),
               className: "H10FaceInfo",
               "data-pad-focusable": !0,
               showPress: !0,
-              children: [(0, yI.jsx)(WJ.d, {
+              children: [(0, AO.jsx)(qD.b, {
                 name: "circle-info"
               }), "Info"]
             })]
@@ -1483,1035 +1601,1045 @@ export const modules = {
       })
     }
 
-    function Ai(II) {
-      var JI, iI;
-      const pI = null === (JI = /^\/game\/([^/]+)$/.exec(II.pathname)) || void 0 === JI ? void 0 : JI[1];
-      if (void 0 === pI) return null;
-      const rI = (0, ei.g)(decodeURIComponent(pI));
-      return void 0 === Di.d[rI] || Pi.b.includes(rI) || "classic_worlds" === rI || "releaseCountdown" === (null === (iI = (0, Li.k)(rI)) || void 0 === iI ? void 0 : iI.type) || (0, Xi.f)(rI) ? null : rI
+    function WM(OO) {
+      var DO, MO;
+      const TO = null === (DO = /^\/game\/([^/]+)$/.exec(OO.pathname)) || void 0 === DO ? void 0 : DO[1];
+      if (void 0 === TO) return null;
+      const SO = (0, XM.f)(decodeURIComponent(TO));
+      return void 0 === wM.c[SO] || pM.c.includes(SO) || "classic_worlds" === SO || "releaseCountdown" === (null === (MO = (0, CM.k)(SO)) || void 0 === MO ? void 0 : MO.type) || (0, ZM.f)(SO) ? null : SO
     }
 
-    function Vi(II, JI) {
-      return [...II.querySelectorAll("a.AvailableGameInner")].filter((II => Ai(II) === JI)).map((II => II.closest(".GameCardContainer")))
+    function fM(OO, DO) {
+      return [...OO.querySelectorAll("a.AvailableGameInner")].filter((OO => WM(OO) === DO)).map((OO => OO.closest(".GameCardContainer")))
     }
 
-    function bi(II) {
-      var JI, iI;
+    function NM(OO) {
+      var DO, MO;
       let {
-        page: pI,
-        scrollRef: gI,
-        showing: wI,
-        menuCoversPage: MI,
-        isHomeRoot: uI,
-        isGamePage: xI,
-        look: kI
-      } = II;
-      (0, iJ.e)(wI);
-      const eI = FJ(),
-        [PI, DI] = NJ(),
-        LI = VJ(),
-        [XI, HI] = (0, mI.useState)(null),
+        page: TO,
+        scrollRef: SO,
+        showing: kO,
+        menuCoversPage: aO,
+        isHomeRoot: QO,
+        isGamePage: LO,
+        look: gO
+      } = OO;
+      (0, kD.d)(kO);
+      const zO = WD(),
+        [EO, PO] = fD(),
+        xO = lD(),
+        [XO, pO] = (0, IO.useState)(null),
         {
-          pathname: qI
-        } = (0, EI.r)(),
-        hI = (0, mI.useRef)(null),
-        [ZI, KI] = (0, mI.useState)(null),
-        CI = uI && wI,
-        FI = function(II, JI) {
-          const [iI, pI] = (0, mI.useState)(null), rI = (0, mI.useCallback)((() => {
-            pI(null)
+          pathname: wO
+        } = (0, uO.s)(),
+        CO = (0, IO.useRef)(null),
+        [ZO, KO] = (0, IO.useState)(null),
+        UO = QO && kO,
+        sO = function(OO, DO) {
+          const [MO, TO] = (0, IO.useState)(null), SO = (0, IO.useCallback)((() => {
+            TO(null)
           }), []);
-          return (0, mI.useLayoutEffect)((() => {
-            pI((JI => {
-              if (null === JI || JI.tile.isConnected || null === II) return JI;
-              if (JI.page === II || !JI.page.contains(JI.tile)) return null;
-              const iI = Vi(II, JI.game).at(JI.copy);
-              return void 0 === iI ? null : {
-                ...JI,
-                tile: iI,
-                page: II
+          return (0, IO.useLayoutEffect)((() => {
+            TO((DO => {
+              if (null === DO || DO.tile.isConnected || null === OO) return DO;
+              if (DO.page === OO || !DO.page.contains(DO.tile)) return null;
+              const MO = fM(OO, DO.game).at(DO.copy);
+              return void 0 === MO ? null : {
+                ...DO,
+                tile: MO,
+                page: OO
               }
             }))
-          }), [II]), (0, mI.useEffect)((() => {
-            if (!JI || null === II) return void pI(null);
-            const iI = JI => {
-              if (0 !== JI.button || JI.metaKey || JI.ctrlKey || JI.shiftKey || JI.altKey || !(JI.target instanceof Element)) return;
-              const iI = JI.target.closest("a.AvailableGameInner"),
-                rI = null === iI || void 0 === iI ? void 0 : iI.closest(".GameCardContainer"),
-                mI = iI ? Ai(iI) : null;
-              rI && null !== mI && (JI.preventDefault(), pI({
-                game: mI,
-                tile: rI,
-                copy: Vi(II, mI).indexOf(rI),
-                page: II,
+          }), [OO]), (0, IO.useEffect)((() => {
+            if (!DO || null === OO) return void TO(null);
+            const MO = DO => {
+              if (0 !== DO.button || DO.metaKey || DO.ctrlKey || DO.shiftKey || DO.altKey || !(DO.target instanceof Element)) return;
+              const MO = DO.target.closest("a.AvailableGameInner"),
+                SO = null === MO || void 0 === MO ? void 0 : MO.closest(".GameCardContainer"),
+                HO = MO ? WM(MO) : null;
+              SO && null !== HO && (DO.preventDefault(), TO({
+                game: HO,
+                tile: SO,
+                copy: fM(OO, HO).indexOf(SO),
+                page: OO,
                 flippedAt: performance.now()
               }))
             };
-            return II.addEventListener("click", iI, !0), () => {
-              II.removeEventListener("click", iI, !0)
+            return OO.addEventListener("click", MO, !0), () => {
+              OO.removeEventListener("click", MO, !0)
             }
-          }), [II, JI]), (0, mI.useEffect)((() => {
-            if (null === iI) return;
-            const JI = II => {
-                II.target instanceof Node && iI.tile.contains(II.target) || rI()
+          }), [OO, DO]), (0, IO.useEffect)((() => {
+            if (null === MO) return;
+            const DO = OO => {
+                OO.target instanceof Node && MO.tile.contains(OO.target) || SO()
               },
-              pI = JI => {
-                JI.target instanceof Element && JI.target !== II && JI.target.contains(iI.tile) && rI()
+              TO = DO => {
+                DO.target instanceof Element && DO.target !== OO && DO.target.contains(MO.tile) && SO()
               };
-            return document.addEventListener("click", JI, !0), document.addEventListener("scroll", pI, !0), () => {
-              document.removeEventListener("click", JI, !0), document.removeEventListener("scroll", pI, !0)
+            return document.addEventListener("click", DO, !0), document.addEventListener("scroll", TO, !0), () => {
+              document.removeEventListener("click", DO, !0), document.removeEventListener("scroll", TO, !0)
             }
-          }), [iI, rI, II]), null !== iI && iI.tile.isConnected ? (0, nI.createPortal)((0, yI.jsx)(Ni, {
-            flip: iI,
-            close: rI
-          }, iI.flippedAt), iI.tile) : null
-        }(ZI, !1 !== (null === kI || void 0 === kI ? void 0 : kI.tileFlips) && CI && !MI && null === XI),
-        NI = CI && !eI.bar && !eI.tablet && !1 !== (null === kI || void 0 === kI ? void 0 : kI.documentScrolls);
-      (0, mI.useLayoutEffect)((() => {
-        const II = document.documentElement.classList;
-        return II.toggle("H10DocumentScrolls", NI), () => {
-          II.remove("H10DocumentScrolls")
+          }), [MO, SO, OO]), null !== MO && MO.tile.isConnected ? (0, yO.createPortal)((0, AO.jsx)(YM, {
+            flip: MO,
+            close: SO
+          }, MO.flippedAt), MO.tile) : null
+        }(ZO, !1 !== (null === gO || void 0 === gO ? void 0 : gO.tileFlips) && UO && !aO && null === XO),
+        RO = UO && !zO.bar && !zO.tablet && !1 !== (null === gO || void 0 === gO ? void 0 : gO.documentScrolls);
+      (0, IO.useLayoutEffect)((() => {
+        const OO = document.documentElement.classList;
+        return OO.toggle("H10DocumentScrolls", RO), () => {
+          OO.remove("H10DocumentScrolls")
         }
-      }), [NI]), (0, mI.useEffect)((() => {
-        HI(null), window.scrollTo(0, 0)
-      }), [qI]), (0, mI.useEffect)((() => {
-        !MI && wI || HI(null)
-      }), [MI, wI]);
-      const AI = bJ(PI, LI);
-      var VI;
-      ! function(II, JI) {
+      }), [RO]), (0, IO.useEffect)((() => {
+        pO(null), window.scrollTo(0, 0)
+      }), [wO]), (0, IO.useEffect)((() => {
+        !aO && kO || pO(null)
+      }), [aO, kO]);
+      const jO = dD(EO, xO);
+      var iO;
+      ! function(OO, DO) {
         let {
-          railOn: iI,
-          wideRail: pI,
-          panelOpen: rI,
-          shown: EI
-        } = JI;
-        (0, mI.useEffect)((() => {
-          const II = document.documentElement.classList;
-          return II.toggle("H1HomeShown", EI), II.toggle("H1RailOnLeft", "left" === iI), II.toggle("H1RailOnRight", "right" === iI), II.toggle("H1RailWide", pI), II.toggle("H1PanelOpen", rI), () => {
-            II.remove("H1HomeShown", "H1RailOnLeft", "H1RailOnRight", "H1RailWide", "H1PanelOpen")
+          railOn: MO,
+          wideRail: TO,
+          panelOpen: SO,
+          shown: HO
+        } = DO;
+        (0, IO.useEffect)((() => {
+          const OO = document.documentElement.classList;
+          return OO.toggle("H1HomeShown", HO), OO.toggle("H1RailOnLeft", "left" === MO), OO.toggle("H1RailOnRight", "right" === MO), OO.toggle("H1RailWide", TO), OO.toggle("H1PanelOpen", SO), () => {
+            OO.remove("H1HomeShown", "H1RailOnLeft", "H1RailOnRight", "H1RailWide", "H1PanelOpen")
           }
-        }), [iI, pI, rI, EI]), (0, mI.useEffect)((() => {
-          const JI = II.current,
-            iI = document.documentElement,
-            pI = () => {
-              iI.style.setProperty("--h1-under-games", `${Math.max(0,window.innerHeight-JI.getBoundingClientRect().bottom)}px`)
+        }), [MO, TO, SO, HO]), (0, IO.useEffect)((() => {
+          const DO = OO.current,
+            MO = document.documentElement,
+            TO = () => {
+              MO.style.setProperty("--h1-under-games", `${Math.max(0,window.innerHeight-DO.getBoundingClientRect().bottom)}px`)
             },
-            rI = new ResizeObserver(pI);
-          return rI.observe(JI), window.addEventListener("resize", pI), () => {
-            rI.disconnect(), window.removeEventListener("resize", pI), iI.style.removeProperty("--h1-under-games")
+            SO = new ResizeObserver(TO);
+          return SO.observe(DO), window.addEventListener("resize", TO), () => {
+            SO.disconnect(), window.removeEventListener("resize", TO), MO.style.removeProperty("--h1-under-games")
           }
-        }), [II])
-      }(hI, {
-        railOn: eI.bar ? null : AI,
-        wideRail: eI.tablet && !eI.bar,
-        panelOpen: null !== XI,
-        shown: wI && !MI
-      }), VI = null !== XI, (0, mI.useLayoutEffect)((() => {
-        if (VI) return rJ++, document.documentElement.classList.add("HomeDesignModalOpen"), () => {
-          rJ--, 0 === rJ && document.documentElement.classList.remove("HomeDesignModalOpen")
+        }), [OO])
+      }(CO, {
+        railOn: zO.bar ? null : jO,
+        wideRail: zO.tablet && !zO.bar,
+        panelOpen: null !== XO,
+        shown: kO && !aO
+      }), iO = null !== XO, (0, IO.useLayoutEffect)((() => {
+        if (iO) return QD++, document.documentElement.classList.add("HomeDesignModalOpen"), () => {
+          QD--, 0 === QD && document.documentElement.classList.remove("HomeDesignModalOpen")
         }
-      }), [VI]);
-      const bI = (0, mI.useCallback)((() => {
-          HI(null)
+      }), [iO]);
+      const YO = (0, IO.useCallback)((() => {
+          pO(null)
         }), []),
-        WI = II => {
-          HI((JI => JI === II ? null : II))
+        WO = OO => {
+          pO((DO => DO === OO ? null : OO))
         },
-        GI = ki(!0 === (null === kI || void 0 === kI ? void 0 : kI.friendsBadgeCounts)),
-        jI = nJ({
-          isHomeRoot: uI,
-          tablet: eI.tablet && !eI.bar,
+        fO = xM(!0 === (null === gO || void 0 === gO ? void 0 : gO.friendsBadgeCounts)),
+        NO = iD({
+          isHomeRoot: QO,
+          tablet: zO.tablet && !zO.bar,
           openFriends: () => {
-            WI("friends")
+            WO("friends")
           },
           goHome: () => {
-            if (uI) {
-              const II = NI ? window : ZI;
-              null === II || void 0 === II || II.scrollTo({
+            if (QO) {
+              const OO = RO ? window : ZO;
+              null === OO || void 0 === OO || OO.scrollTo({
                 top: 0,
                 behavior: "smooth"
               })
             }
           },
           scrollToVideos: () => {
-            var II;
-            null === ZI || void 0 === ZI || null === (II = ZI.querySelector(".YoutubeSubsectionHeader")) || void 0 === II || II.scrollIntoView({
+            var OO;
+            null === ZO || void 0 === ZO || null === (OO = ZO.querySelector(".YoutubeSubsectionHeader")) || void 0 === OO || OO.scrollIntoView({
               behavior: "smooth",
               block: "start"
             })
           }
         }),
-        oI = () => {
-          WI("more")
+        lO = () => {
+          WO("more")
         },
-        fI = (null !== (JI = null === kI || void 0 === kI ? void 0 : kI.mapActions(jI, oI)) && void 0 !== JI ? JI : jI).map((II => {
-          if ("friends" === II.id) return {
-            ...II,
-            badge: null === GI || void 0 === GI ? void 0 : GI.text,
-            badgeOnline: null === GI || void 0 === GI ? void 0 : GI.online,
+        dO = (null !== (DO = null === gO || void 0 === gO ? void 0 : gO.mapActions(NO, lO)) && void 0 !== DO ? DO : NO).map((OO => {
+          if ("friends" === OO.id) return {
+            ...OO,
+            badge: fO,
             secondBadge: void 0
           };
           const {
-            run: JI
-          } = II;
-          return void 0 === JI || "more" === II.id ? II : {
-            ...II,
+            run: DO
+          } = OO;
+          return void 0 === DO || "more" === OO.id ? OO : {
+            ...OO,
             run: () => {
-              bI(), JI()
+              YO(), DO()
             }
           }
         })),
-        sI = null !== (iI = null === kI || void 0 === kI ? void 0 : kI.inSheet) && void 0 !== iI ? iI : [],
+        qO = null !== (MO = null === gO || void 0 === gO ? void 0 : gO.inSheet) && void 0 !== MO ? MO : [],
         {
-          rail: tI,
-          more: SI
-        } = void 0 === kI ? function(II, JI) {
-          const iI = II.filter((II => null !== II.railRank)).sort(((II, JI) => II.railRank - JI.railRank)).slice(0, Math.max(0, JI - 1));
+          rail: hO,
+          more: rO
+        } = void 0 === gO ? function(OO, DO) {
+          const MO = OO.filter((OO => null !== OO.railRank)).sort(((OO, DO) => OO.railRank - DO.railRank)).slice(0, Math.max(0, DO - 1));
           return {
-            rail: II.filter((II => iI.includes(II))),
-            more: II.filter((II => !iI.includes(II)))
+            rail: OO.filter((OO => MO.includes(OO))),
+            more: OO.filter((OO => !MO.includes(OO)))
           }
-        }(fI, function(II, JI) {
-          return II.bar ? 5 : II.tablet ? Math.min(7, Math.floor((II.height - Math.max(48, JI) - 8 + 9) / 75)) : Math.min(7, Math.floor((II.height - JI - 4 + 9) / 53))
-        }(eI, PI.bottom)) : {
-          rail: fI.filter((II => !sI.includes(II.id))),
-          more: sI.flatMap((II => fI.filter((JI => JI.id === II))))
+        }(dO, function(OO, DO) {
+          return OO.bar ? 5 : OO.tablet ? Math.min(7, Math.floor((OO.height - Math.max(48, DO) - 8 + 9) / 75)) : Math.min(7, Math.floor((OO.height - DO - 4 + 9) / 53))
+        }(zO, EO.bottom)) : {
+          rail: dO.filter((OO => !qO.includes(OO.id))),
+          more: qO.flatMap((OO => dO.filter((DO => DO.id === OO))))
         },
-        TI = SI.some((II => void 0 !== II.badge)),
-        dI = (0, mI.useCallback)((II => {
-          KI(II), gI.current = null !== II && void 0 !== II ? II : void 0
-        }), [gI]);
-      return (0, yI.jsxs)(yI.Fragment, {
-        children: [(0, yI.jsx)("div", {
+        cO = rO.some((OO => void 0 !== OO.badge)),
+        JO = (0, IO.useCallback)((OO => {
+          KO(OO), SO.current = null !== OO && void 0 !== OO ? OO : void 0
+        }), [SO]);
+      return (0, AO.jsxs)(AO.Fragment, {
+        children: [(0, AO.jsx)("div", {
           className: "HomePageBackgroundContainer"
-        }), (0, yI.jsx)("div", {
+        }), (0, AO.jsx)("div", {
           className: "H1InsetProbe H1InsetProbeLeft",
-          ref: DI.left
-        }), (0, yI.jsx)("div", {
+          ref: PO.left
+        }), (0, AO.jsx)("div", {
           className: "H1InsetProbe H1InsetProbeRight",
-          ref: DI.right
-        }), (0, yI.jsx)("div", {
+          ref: PO.right
+        }), (0, AO.jsx)("div", {
           className: "H1InsetProbe H1InsetProbeBottom",
-          ref: DI.bottom
-        }), (0, yI.jsxs)("div", {
-          className: rI()("HomePageInner H1Shell H10Shell", "H1Rail" + ("left" === AI ? "Left" : "Right"), {
-            H1ShellBar: eI.bar,
-            H1ShellTablet: eI.tablet,
-            H10DocScroll: NI,
-            HomePageInnerUnderMenu: MI
+          ref: PO.bottom
+        }), (0, AO.jsxs)("div", {
+          className: HO()("HomePageInner H1Shell H10Shell", "H1Rail" + ("left" === jO ? "Left" : "Right"), {
+            H1ShellBar: zO.bar,
+            H1ShellTablet: zO.tablet,
+            H10DocScroll: RO,
+            HomePageInnerUnderMenu: aO
           }),
-          children: [void 0 === kI && (0, yI.jsx)(fJ, {
-            actions: tI,
-            moreBadge: TI ? "New" : void 0,
-            open: XI,
-            onMore: oI
-          }), void 0 !== kI && (0, yI.jsx)(kI.Nav, {
-            actions: tI,
-            open: XI
-          }), (0, yI.jsxs)("div", {
+          children: [void 0 === gO && (0, AO.jsx)(JD, {
+            actions: hO,
+            moreBadge: cO ? {
+              text: "New"
+            } : void 0,
+            open: XO,
+            onMore: lO
+          }), void 0 !== gO && (0, AO.jsx)(gO.Nav, {
+            actions: hO,
+            open: XO
+          }), (0, AO.jsxs)("div", {
             className: "H1Column",
-            children: [(0, yI.jsxs)("div", {
-              ref: hI,
+            children: [(0, AO.jsxs)("div", {
+              ref: CO,
               className: "H10Layer",
-              children: [null !== XI && (0, yI.jsx)("button", {
+              children: [null !== XO && (0, AO.jsx)("button", {
                 type: "button",
                 className: "H1Scrim",
                 "aria-label": "Close",
-                onClick: bI
-              }), "friends" === XI && (0, yI.jsx)(Ei, {
-                close: bI,
-                children: (0, yI.jsx)(xi, {})
-              }), "more" === XI && (0, yI.jsx)(UJ, {
-                actions: SI,
-                close: bI,
-                label: null === kI || void 0 === kI ? void 0 : kI.sheetLabel
+                onClick: YO
+              }), "friends" === XO && (0, AO.jsx)(QM, {
+                close: YO,
+                children: (0, AO.jsx)(PM, {})
+              }), "more" === XO && (0, AO.jsx)(OM, {
+                actions: rO,
+                close: YO,
+                label: null === gO || void 0 === gO ? void 0 : gO.sheetLabel
               })]
-            }), (0, yI.jsx)("div", {
-              ref: dI,
-              className: NI ? "H10Page" : "HomePageInnerRight H1Scroll",
-              children: (0, yI.jsxs)("div", {
+            }), (0, AO.jsx)("div", {
+              ref: JO,
+              className: RO ? "H10Page" : "HomePageInnerRight H1Scroll",
+              children: (0, AO.jsxs)("div", {
                 className: "HomePageInnerRightBody",
-                children: [(0, yI.jsx)("main", {
+                children: [(0, AO.jsx)("main", {
                   "data-pad-initial-area": !0,
-                  children: pI
-                }), !xI && (0, yI.jsxs)("footer", {
+                  children: TO
+                }), !LO && (0, AO.jsxs)("footer", {
                   className: "HomePageFooter",
-                  ...pJ.d,
-                  children: [(0, yI.jsx)(IJ.LinkPreserveSearch, {
+                  ...aD.c,
+                  children: [(0, AO.jsx)(ID.LinkPreserveSearch, {
                     to: "/terms-of-service",
                     children: "Terms of Service"
-                  }), (0, yI.jsx)(IJ.LinkPreserveSearch, {
+                  }), (0, AO.jsx)(ID.LinkPreserveSearch, {
                     to: "/privacy-policy",
                     children: "Privacy Policy"
-                  }), (0, yI.jsx)(JJ.b, {}), void 0 !== (null === kI || void 0 === kI ? void 0 : kI.FooterLinks) && (0, yI.jsx)(kI.FooterLinks, {})]
+                  }), (0, AO.jsx)(uD.d, {}), void 0 !== (null === gO || void 0 === gO ? void 0 : gO.FooterLinks) && (0, AO.jsx)(gO.FooterLinks, {})]
                 })]
               })
-            }, NI ? "document" : "box")]
+            }, RO ? "document" : "box")]
           })]
-        }), FI, (0, yI.jsx)(cI, {})]
+        }), sO, (0, AO.jsx)(eO, {})]
       })
     }
-    var Wi = iI(792),
-      Gi = iI(1278),
-      ji = iI(2066),
-      oi = iI(6557),
-      fi = iI(6560),
-      si = iI(7128),
-      ti = iI(6650),
-      Si = iI(4659),
-      Ti = iI(6794);
+    var lM = MO(685),
+      dM = MO(1192),
+      qM = MO(1989),
+      hM = MO(6472),
+      rM = MO(6479),
+      cM = MO(7027),
+      JM = MO(6567),
+      BM = MO(4474),
+      mM = MO(6722);
 
-    function di() {
-      var II;
+    function FM() {
+      var OO;
       const {
-        t: JI
-      } = (0, XJ.D)(), {
-        state: iI,
-        stripAsks: pI,
-        readyToReport: EI
-      } = (0, DJ.C)(), wI = (0, Si.i)(), {
-        partySheetShown: MI
-      } = (0, gI.o)(["partySheetShown"]), [uI, xI] = (0, mI.useState)(null !== (II = null === iI || void 0 === iI ? void 0 : iI.picks) && void 0 !== II ? II : []);
-      return (0, mI.useLayoutEffect)((() => {
-        var II;
-        pI && xI(null !== (II = null === iI || void 0 === iI ? void 0 : iI.picks) && void 0 !== II ? II : [])
-      }), [pI]), (0, mI.useEffect)((() => {
-        pI && EI && !wI && !MI && (0, DJ.n)()
-      }), [pI, EI, wI, MI]), !pI || MI ? null : (0, yI.jsxs)("div", {
+        t: DO
+      } = (0, KD.E)(), {
+        state: MO,
+        stripAsks: TO,
+        readyToReport: SO
+      } = (0, CD.z)(), uO = (0, BM.h)(), {
+        partySheetShown: aO
+      } = (0, kO.n)(["partySheetShown"]), [QO, LO] = (0, IO.useState)(null !== (OO = null === MO || void 0 === MO ? void 0 : MO.picks) && void 0 !== OO ? OO : []);
+      return (0, IO.useLayoutEffect)((() => {
+        var OO;
+        TO && LO(null !== (OO = null === MO || void 0 === MO ? void 0 : MO.picks) && void 0 !== OO ? OO : [])
+      }), [TO]), (0, IO.useEffect)((() => {
+        TO && SO && !uO && !aO && (0, CD.l)()
+      }), [TO, SO, uO, aO]), !TO || aO ? null : (0, AO.jsxs)("div", {
         className: "H1Chips",
         role: "group",
-        "aria-label": JI("homePage:interestsTitle"),
-        children: [(0, yI.jsxs)("div", {
+        "aria-label": DO("homePage:interestsTitle"),
+        children: [(0, AO.jsxs)("div", {
           className: "H1ChipsScroll",
-          children: [(0, yI.jsx)("span", {
+          children: [(0, AO.jsx)("span", {
             className: "H1ChipsQuestion",
-            children: JI("homePage:interestsTitle")
-          }), Ti.h.map((II => {
-            const iI = uI.includes(II.id);
-            return (0, yI.jsxs)("button", {
+            children: DO("homePage:interestsTitle")
+          }), mM.i.map((OO => {
+            const MO = QO.includes(OO.id);
+            return (0, AO.jsxs)("button", {
               type: "button",
-              className: rI()("H1Chip", {
-                H1ChipPicked: iI
+              className: HO()("H1Chip", {
+                H1ChipPicked: MO
               }),
-              "aria-pressed": iI,
+              "aria-pressed": MO,
               "data-pad-focusable": !0,
               onClick: () => {
-                xI((JI => iI ? JI.filter((JI => JI !== II.id)) : [...JI, II.id]))
+                LO((DO => MO ? DO.filter((DO => DO !== OO.id)) : [...DO, OO.id]))
               },
-              children: [iI && (0, yI.jsx)(WJ.d, {
+              children: [MO && (0, AO.jsx)(qD.b, {
                 name: "check"
-              }), JI(`homePage:interest_${II.id}`)]
-            }, II.id)
+              }), DO(`homePage:interest_${OO.id}`)]
+            }, OO.id)
           }))]
-        }), (0, yI.jsx)(RJ.V, {
+        }), (0, AO.jsx)(GD.X, {
           className: "H1ChipAction",
           onClick: () => {
-            (0, DJ.t)("strip")
+            (0, CD.q)("strip")
           },
-          children: JI("homePage:interestsSkip")
-        }), uI.length > 0 && (0, yI.jsx)(RJ.p, {
+          children: DO("homePage:interestsSkip")
+        }), QO.length > 0 && (0, AO.jsx)(GD.m, {
           className: "H1ChipAction",
           onClick: () => {
-            (0, DJ.r)(uI)
+            (0, CD.m)(QO)
           },
-          children: JI("homePage:interestsDone")
+          children: DO("homePage:interestsDone")
         })]
       })
     }
 
-    function ai(II) {
+    function tM(OO) {
       let {
-        games: JI
-      } = II;
-      return (0, yI.jsx)(yI.Fragment, {
-        children: JI.map(((II, JI) => (0, yI.jsxs)("div", {
+        games: DO
+      } = OO;
+      return (0, AO.jsx)(AO.Fragment, {
+        children: DO.map(((OO, DO) => (0, AO.jsxs)("div", {
           className: "H10Continue",
-          children: [(0, yI.jsx)(oi.f, {
+          children: [(0, AO.jsx)(hM.h, {
             source: {
               type: "game",
-              gameNameWithVariation: II
+              gameNameWithVariation: OO
             },
             imageFetchPriority: "high",
             hideCcu: !0,
             entrySource: "homePageRecentlyPlayed",
-            analyticsClick: (0, ci.c)("continue", JI, II)
-          }), (0, yI.jsx)("span", {
+            analyticsClick: (0, jM.c)("continue", DO, OO)
+          }), (0, AO.jsx)("span", {
             className: "H10ContinueChip",
             children: "Continue"
           })]
-        }, II)))
+        }, OO)))
       })
     }
 
-    function Oi(II) {
+    function oM(OO) {
       let {
-        tilePages: JI,
-        pickedForYouTiles: iI,
-        asksInline: pI = !0
-      } = II;
+        tilePages: DO,
+        pickedForYouTiles: MO,
+        asksInline: TO = !0
+      } = OO;
       const {
-        t: rI
-      } = (0, XJ.D)(), EI = function() {
-        const II = [];
-        for (const pI of (0, si.d)()) {
-          var JI, iI;
-          if ("custom" === pI.type && ji.e.isTakenDown(pI.schematicId)) continue;
-          const rI = "bloxd" === pI.type ? null !== (JI = null === (iI = Di.d[pI.gameNameWithVariation]) || void 0 === iI ? void 0 : iI.recentlyPlayedAs) && void 0 !== JI ? JI : pI.gameNameWithVariation : (0, Wi.C)(pI.schematicId);
-          "classic_worlds" === rI || "custom" !== pI.type && void 0 === Di.d[rI] || II.includes(rI) || II.push(rI)
+        t: SO
+      } = (0, KD.E)(), HO = function() {
+        const OO = [];
+        for (const TO of (0, cM.f)()) {
+          var DO, MO;
+          if ("custom" === TO.type && qM.d.isTakenDown(TO.schematicId)) continue;
+          const SO = "bloxd" === TO.type ? null !== (DO = null === (MO = wM.c[TO.gameNameWithVariation]) || void 0 === MO ? void 0 : MO.recentlyPlayedAs) && void 0 !== DO ? DO : TO.gameNameWithVariation : (0, lM.A)(TO.schematicId);
+          "classic_worlds" === SO || "custom" !== TO.type && void 0 === wM.c[SO] || OO.includes(SO) || OO.push(SO)
         }
-        return II.slice(0, 2)
-      }(), gI = (0, ti.c)(), wI = (0, ti.c)(), MI = II => !EI.includes(II.key), uI = iI.length > 0;
-      return (0, yI.jsxs)(fi.d.Provider, {
-        value: (0, Gi.r)(),
-        children: [pI && (0, yI.jsx)("div", {
+        return OO.slice(0, 2)
+      }(), uO = (0, JM.e)(), kO = (0, JM.e)(), aO = OO => !HO.includes(OO.key), QO = MO.length > 0;
+      return (0, AO.jsxs)(rM.f.Provider, {
+        value: (0, dM.u)(),
+        children: [TO && (0, AO.jsx)("div", {
           className: "H1RowHead",
-          children: (0, yI.jsx)(di, {})
-        }), uI && (0, yI.jsxs)("section", {
+          children: (0, AO.jsx)(FM, {})
+        }), QO && (0, AO.jsxs)("section", {
           className: "TopCustomGameList H10Section",
-          children: [(0, yI.jsx)("h2", {
+          children: [(0, AO.jsx)("h2", {
             className: "H10Heading",
-            children: rI("homePage:interestsPickedForYou")
-          }), (0, yI.jsxs)("div", {
-            ref: gI,
+            children: SO("homePage:interestsPickedForYou")
+          }), (0, AO.jsxs)("div", {
+            ref: uO,
             className: "H10Grid",
-            children: [(0, yI.jsx)(ai, {
-              games: EI
-            }), iI.filter(MI)]
+            children: [(0, AO.jsx)(tM, {
+              games: HO
+            }), MO.filter(aO)]
           })]
-        }), (0, yI.jsxs)("section", {
+        }), (0, AO.jsxs)("section", {
           className: "TopCustomGameList H10Section",
-          children: [(0, yI.jsx)("h2", {
+          children: [(0, AO.jsx)("h2", {
             className: "H10Heading H10TopHeading",
-            ...(0, pJ.g)(pJ.b),
+            ...(0, aD.e)(aD.b),
             children: "Top Games"
-          }), (0, yI.jsxs)("div", {
-            ref: wI,
+          }), (0, AO.jsxs)("div", {
+            ref: kO,
             className: "H10Grid",
-            children: [!uI && (0, yI.jsx)(ai, {
-              games: EI
-            }), JI.map(((II, JI) => II.map(((II, iI) => {
-              const pI = II.thumbnails.map((II => 0 === JI ? II : (0, mI.cloneElement)(II, {
+            children: [!QO && (0, AO.jsx)(tM, {
+              games: HO
+            }), DO.map(((OO, DO) => OO.map(((OO, MO) => {
+              const TO = OO.thumbnails.map((OO => 0 === DO ? OO : (0, IO.cloneElement)(OO, {
                 loadWhenNear: "card"
               })));
-              return (0, yI.jsxs)(mI.Fragment, {
-                children: [II.leading, uI ? pI : pI.filter(MI)]
-              }, `${JI}-${iI}`)
+              return (0, AO.jsxs)(IO.Fragment, {
+                children: [OO.leading, QO ? TO : TO.filter(aO)]
+              }, `${DO}-${MO}`)
             }))))]
           })]
         })]
       })
     }
 
-    function Yi() {
+    function vM() {
       return null
     }
-    var Ri = iI(38386);
-    const Qi = "h4InterestPopupAsked";
+    var VM = MO(38511);
+    const bM = "h4InterestPopupAsked";
 
-    function Ui() {
-      qi.g.setItem(Qi, !0), (0, DJ.k)(), (0, Ri.showInterestPopup)()
+    function GM() {
+      UM.g.setItem(bM, !0), (0, CD.j)(), (0, VM.showInterestPopup)()
     }
-    var li = iI(4325),
-      vi = iI(1481),
-      zi = iI(4541),
-      Bi = iI(7136);
+    var nM = MO(4189),
+      OT = MO(1410),
+      DT = MO(4389),
+      MT = MO(7035);
 
-    function Ip(II) {
+    function TT(OO) {
       let {
-        action: JI
-      } = II;
-      return (0, yI.jsxs)("div", {
+        action: DO
+      } = OO;
+      return (0, AO.jsxs)("div", {
         className: "H1NavItem H1Action-alerts H12NavAlerts",
-        children: [(0, yI.jsx)(SJ.b, {
+        children: [(0, AO.jsx)(FD.c, {
           placement: "socialBar"
-        }), (0, yI.jsx)("span", {
+        }), (0, AO.jsx)("span", {
           className: "H1ActionLabel",
-          children: JI.label
-        }), void 0 !== JI.badge && (0, yI.jsx)(jJ, {
-          badge: {
-            text: JI.badge
-          }
+          children: DO.label
+        }), void 0 !== DO.badge && (0, AO.jsx)(rD, {
+          badge: DO.badge
         })]
       })
     }
 
-    function Jp(II) {
-      var JI;
+    function ST(OO) {
+      var DO;
       let {
-        actions: iI,
-        open: pI,
-        revealSelected: EI = !1
-      } = II;
-      const gI = (0, mI.useRef)(null),
-        wI = (0, mI.useRef)(null),
-        MI = (0, mI.useRef)(null),
+        actions: MO,
+        open: TO,
+        revealSelected: SO = !1
+      } = OO;
+      const uO = (0, IO.useRef)(null),
+        kO = (0, IO.useRef)(null),
+        aO = (0, IO.useRef)(null),
         {
-          bar: uI,
-          tablet: xI
-        } = FJ(),
-        kI = xI && !uI,
-        eI = (0, Bi.e)(wI, uI ? "x" : "y", iI.map((II => II.id)).join());
-      (0, mI.useLayoutEffect)((() => {
-        const II = gI.current;
-        if (null === II) return;
-        const JI = document.documentElement.style,
-          iI = new ResizeObserver((() => {
-            JI.setProperty("--h12-nav-width", `${II.offsetWidth}px`), JI.setProperty("--h12-nav-height", `${II.offsetHeight}px`)
+          bar: QO,
+          tablet: LO
+        } = WD(),
+        gO = LO && !QO,
+        zO = MO.find((OO => "home" === OO.id)),
+        EO = MO.filter((OO => OO !== zO)),
+        PO = (0, MT.e)(kO, QO ? "x" : "y", EO.map((OO => OO.id)).join());
+      (0, IO.useLayoutEffect)((() => {
+        const OO = uO.current;
+        if (null === OO) return;
+        const DO = document.documentElement.style,
+          MO = new ResizeObserver((() => {
+            DO.setProperty("--h12-nav-width", `${OO.offsetWidth}px`), DO.setProperty("--h12-nav-height", `${OO.offsetHeight}px`)
           }));
-        return iI.observe(II, {
+        return MO.observe(OO, {
           box: "border-box"
         }), () => {
-          iI.disconnect(), JI.removeProperty("--h12-nav-width"), JI.removeProperty("--h12-nav-height")
+          MO.disconnect(), DO.removeProperty("--h12-nav-width"), DO.removeProperty("--h12-nav-height")
         }
       }), []);
-      const PI = (0, mI.useRef)(uI);
-      (0, mI.useLayoutEffect)((() => {
-        PI.current !== uI && (PI.current = uI, wI.current.scrollTo({
+      const xO = (0, IO.useRef)(QO);
+      (0, IO.useLayoutEffect)((() => {
+        xO.current !== QO && (xO.current = QO, kO.current.scrollTo({
           left: 0,
           top: 0,
           behavior: "instant"
         }))
-      }), [uI]);
-      const DI = null === pI ? null === (JI = iI.find((II => !0 === II.current))) || void 0 === JI ? void 0 : JI.id : pI;
-      return (0, mI.useLayoutEffect)((() => {
-        const II = wI.current;
-        if (!EI || void 0 === DI || null === II) return;
-        const JI = II.querySelector(`.H1Action-${DI}`);
-        if (null === JI) return void console.warn(`H12Nav: no item for the selected ${DI}`);
-        const iI = II.getBoundingClientRect(),
-          pI = JI.getBoundingClientRect();
-        II.scrollTo({
-          left: uI ? II.scrollLeft + pI.left - iI.left - (iI.width - pI.width) / 2 : 0,
-          top: uI ? 0 : II.scrollTop + pI.top - iI.top - (iI.height - pI.height) / 2,
-          behavior: MI.current === uI ? "smooth" : "instant"
-        }), MI.current = uI
-      }), [EI, DI, uI]), (0, mI.useLayoutEffect)((() => {
-        const II = wI.current;
-        if (!kI || null === II) return;
-        const JI = new ResizeObserver((() => {
-          const JI = Math.max(1, Math.floor((II.clientHeight - 6 + 9) / 79));
-          II.style.setProperty("--h12-nav-rows", String(JI))
-        }));
-        return JI.observe(II), () => {
-          JI.disconnect(), II.style.removeProperty("--h12-nav-rows")
+      }), [QO]), (0, IO.useLayoutEffect)((() => {
+        const OO = kO.current;
+        let DO = 0;
+        const MO = () => {
+          const MO = Math.min(Math.round(QO ? OO.scrollLeft : OO.scrollTop), 40);
+          MO !== DO && (DO = MO, OO.style.setProperty("--h12-nav-scrolled", `${MO}px`))
+        };
+        return OO.addEventListener("scroll", MO, {
+          passive: !0
+        }), () => {
+          OO.removeEventListener("scroll", MO), OO.style.removeProperty("--h12-nav-scrolled")
         }
-      }), [kI]), (0, yI.jsx)("nav", {
-        ref: gI,
-        className: rI()("H1Nav H12Nav", {
-          H12NavMoreBefore: eI.before,
-          H12NavMoreAfter: eI.after
+      }), [QO]);
+      const XO = null === TO ? null === (DO = MO.find((OO => !0 === OO.current))) || void 0 === DO ? void 0 : DO.id : TO;
+      (0, IO.useLayoutEffect)((() => {
+        const OO = kO.current;
+        if (!SO || void 0 === XO || XO === (null === zO || void 0 === zO ? void 0 : zO.id) || null === OO) return;
+        const DO = OO.querySelector(`.H1Action-${XO}`);
+        if (null === DO) return void console.warn(`H12Nav: no item for the selected ${XO}`);
+        const MO = OO.getBoundingClientRect(),
+          TO = DO.getBoundingClientRect();
+        OO.scrollTo({
+          left: QO ? OO.scrollLeft + TO.left - MO.left - (MO.width - TO.width) / 2 : 0,
+          top: QO ? 0 : OO.scrollTop + TO.top - MO.top - (MO.height - TO.height) / 2,
+          behavior: aO.current === QO ? "smooth" : "instant"
+        }), aO.current = QO
+      }), [SO, XO, QO, null === zO || void 0 === zO ? void 0 : zO.id]), (0, IO.useLayoutEffect)((() => {
+        const OO = kO.current;
+        if (!gO || null === OO) return;
+        const DO = new ResizeObserver((() => {
+          const DO = Math.max(1, Math.floor((OO.clientHeight - 6 + 9) / 79));
+          OO.style.setProperty("--h12-nav-rows", String(DO))
+        }));
+        return DO.observe(OO), () => {
+          DO.disconnect(), OO.style.removeProperty("--h12-nav-rows")
+        }
+      }), [gO]);
+      const pO = OO => {
+        if ("alerts" === OO.id && void 0 === OO.run) return (0, AO.jsx)(TT, {
+          action: OO
+        }, OO.id);
+        const DO = "friends" === OO.id || "more" === OO.id ? TO === OO.id : void 0;
+        return (0, AO.jsx)(cD, {
+          action: OO,
+          look: "nav",
+          expanded: DO,
+          selected: null === TO ? !0 === OO.current : !0 === DO
+        }, OO.id)
+      };
+      return (0, AO.jsxs)("nav", {
+        ref: uO,
+        className: HO()("H1Nav H12Nav", {
+          H12NavMoreBefore: PO.before,
+          H12NavMoreAfter: PO.after
         }),
         "aria-label": "Home",
-        children: (0, yI.jsxs)("div", {
+        children: [void 0 !== zO && pO(zO), (0, AO.jsx)("div", {
           className: "H12NavBody",
-          children: [(0, yI.jsx)("div", {
-            ref: wI,
+          children: (0, AO.jsx)("div", {
+            ref: kO,
             className: "H12NavScroll",
-            children: iI.map((II => {
-              if ("alerts" === II.id && void 0 === II.run) return (0, yI.jsx)(Ip, {
-                action: II
-              }, II.id);
-              const JI = "friends" === II.id || "more" === II.id ? pI === II.id : void 0;
-              return (0, yI.jsx)(oJ, {
-                action: II,
-                look: "nav",
-                expanded: JI,
-                selected: null === pI ? !0 === II.current : !0 === JI
-              }, II.id)
-            }))
-          }), eI.before && (0, yI.jsx)("span", {
-            className: "H12NavCue H12NavCueBefore",
-            "aria-hidden": !0,
-            children: (0, yI.jsx)(WJ.d, {
-              name: uI ? "caret-left" : "caret-up"
-            })
-          }), eI.after && (0, yI.jsx)("span", {
-            className: "H12NavCue H12NavCueAfter",
-            "aria-hidden": !0,
-            children: (0, yI.jsx)(WJ.d, {
-              name: uI ? "caret-right" : "caret-down"
-            })
-          })]
-        })
+            children: EO.map(pO)
+          })
+        })]
       })
     }
-    const ip = {
-      Nav: Jp,
+    const HT = {
+      Nav: ST,
       documentScrolls: !1,
       sheetLabel: "Profile"
     };
 
-    function pp(II) {
+    function IT(OO) {
       let {
-        giftingInBar: JI = !1,
-        friendsBadgeCounts: iI = !1,
-        party: pI = !1,
-        order: rI = [],
-        inSheet: mI = [],
-        ...EI
-      } = II;
-      const gI = function() {
+        giftingInBar: DO = !1,
+        friendsBadgeCounts: MO = !1,
+        party: TO = !1,
+        order: SO = [],
+        inSheet: HO = [],
+        ...IO
+      } = OO;
+      const uO = function() {
           const {
-            state: II
-          } = (0, DJ.C)();
-          return null !== II && (0, DJ.z)(II)
-        }() && EI.isHomeRoot,
-        wI = !FJ().bar && !JI,
+            state: OO
+          } = (0, CD.z)();
+          return null !== OO && (0, CD.x)(OO)
+        }() && IO.isHomeRoot,
+        kO = !WD().bar && !DO,
         {
-          userContext: MI
-        } = (0, vi.b)(),
-        uI = (0, yI.jsx)(li.b, {
+          userContext: aO
+        } = (0, OT.d)(),
+        QO = (0, AO.jsx)(nM.e, {
           cosmetics: {
-            ...MI.getPlayerCosmetics()
+            ...aO.getPlayerCosmetics()
           }
         });
-      return (0, yI.jsx)(bi, {
-        ...EI,
+      return (0, AO.jsx)(NM, {
+        ...IO,
         look: {
-          ...ip,
-          friendsBadgeCounts: iI,
-          inSheet: mI,
-          mapActions: (II, JI) => function(II, JI) {
-            const iI = II => {
-              const iI = JI.indexOf(II.id);
-              return -1 === iI ? JI.length : iI
+          ...HT,
+          friendsBadgeCounts: MO,
+          inSheet: HO,
+          mapActions: (OO, DO) => function(OO, DO) {
+            const MO = OO => {
+              const MO = DO.indexOf(OO.id);
+              return -1 === MO ? DO.length : MO
             };
-            return II.map(((II, JI) => ({
-              action: II,
-              index: JI
-            }))).sort(((II, JI) => iI(II.action) - iI(JI.action) || II.index - JI.index)).map((II => {
+            return OO.map(((OO, DO) => ({
+              action: OO,
+              index: DO
+            }))).sort(((OO, DO) => MO(OO.action) - MO(DO.action) || OO.index - DO.index)).map((OO => {
               let {
-                action: JI
-              } = II;
-              return JI
+                action: DO
+              } = OO;
+              return DO
             }))
-          }(function(II, JI, iI) {
+          }(function(OO, DO, MO) {
             let {
-              canChangePicks: pI,
-              stripShowsGifting: rI,
-              profileGlyph: mI,
-              party: EI
-            } = iI;
-            const gI = II.flatMap((II => {
-              switch (II.id) {
+              canChangePicks: TO,
+              stripShowsGifting: SO,
+              profileGlyph: HO,
+              party: IO
+            } = MO;
+            const uO = OO.flatMap((OO => {
+              switch (OO.id) {
                 case "pass":
                 case "picks":
                   return [];
                 case "gifting":
-                  return rI ? [] : [II];
+                  return SO ? [] : [OO];
                 case "home":
                   return [{
-                    ...II,
-                    glyph: (0, yI.jsx)(lJ.d, {
+                    ...OO,
+                    glyph: (0, AO.jsx)(DM.c, {
                       loading: !1,
                       showFace: !0
                     })
                   }];
                 case "shop":
                   return [{
-                    ...II,
-                    glyph: (0, yI.jsxs)(yI.Fragment, {
-                      children: [(0, yI.jsx)(RJ.N, {}), (0, yI.jsx)(WJ.d, {
+                    ...OO,
+                    glyph: (0, AO.jsxs)(AO.Fragment, {
+                      children: [(0, AO.jsx)(GD.J, {}), (0, AO.jsx)(qD.b, {
                         name: "store"
                       })]
                     })
                   }];
                 case "create":
                   return [{
-                    ...II,
+                    ...OO,
                     icon: "star-christmas"
                   }];
                 case "socials":
                   return [{
-                    ...II,
+                    ...OO,
                     icon: "arrow-up-right-from-square"
                   }];
                 case "videos":
                   return [{
-                    ...II,
-                    glyph: (0, yI.jsx)(zi.d, {})
+                    ...OO,
+                    glyph: (0, AO.jsx)(DT.d, {})
                   }];
                 case "friends":
-                  return EI ? [II, {
+                  return IO ? [OO, {
                     id: "party",
                     label: "Party",
                     icon: "party-horn",
                     railRank: null,
-                    run: CI.g
-                  }] : [II];
+                    run: iO.d
+                  }] : [OO];
                 default:
-                  return [II]
+                  return [OO]
               }
             }));
-            if (pI) {
-              const II = gI.findIndex((II => "videos" === II.id || "socials" === II.id));
-              gI.splice(-1 === II ? gI.length : II, 0, {
+            if (TO) {
+              const OO = uO.findIndex((OO => "videos" === OO.id || "socials" === OO.id));
+              uO.splice(-1 === OO ? uO.length : OO, 0, {
                 id: "picks",
                 label: "Change picks",
                 icon: "gamepad",
                 railRank: null,
-                run: Ui
+                run: GM
               })
             }
-            return gI.push({
+            return uO.push({
               id: "more",
               label: "Profile",
               icon: "user",
-              glyph: mI,
+              glyph: HO,
               railRank: null,
-              run: JI
-            }), gI
-          }(II, JI, {
-            canChangePicks: gI,
-            stripShowsGifting: wI,
-            profileGlyph: uI,
-            party: pI
-          }), rI)
+              run: DO
+            }), uO
+          }(OO, DO, {
+            canChangePicks: uO,
+            stripShowsGifting: kO,
+            profileGlyph: QO,
+            party: TO
+          }), SO)
         }
       })
     }
-    var rp;
-    const mp = function(II) {
+    var uT;
+    const kT = function(OO) {
         let {
-          denseTablets: JI
-        } = II;
-        return document.documentElement.classList.add("HomeDesign-H1", "HomeDesign-H10"), document.documentElement.classList.toggle("H10DenseTablets", JI), {
-          toasts: "socialAsBadge",
+          denseTablets: DO
+        } = OO;
+        return document.documentElement.classList.add("HomeDesign-H1", "HomeDesign-H10"), document.documentElement.classList.toggle("H10DenseTablets", DO), {
           slots: {
-            Home: bi,
-            PassStrip: Yi,
-            InterestStrip: Yi,
-            RecentlyPlayed: Yi,
-            LeftGamePrompt: Yi,
-            GameRows: Oi
+            Home: NM,
+            PassStrip: vM,
+            InterestStrip: vM,
+            RecentlyPlayed: vM,
+            LeftGamePrompt: vM,
+            GameRows: oM
           }
         }
       }({
         denseTablets: !1
       }),
       {
-        PassStrip: Ep,
-        ...gp
-      } = null !== (rp = mp.slots) && void 0 !== rp ? rp : {},
-      wp = {
-        ...mp,
+        PassStrip: aT,
+        ...QT
+      } = null !== (uT = kT.slots) && void 0 !== uT ? uT : {},
+      LT = {
+        ...kT,
         slots: {
-          ...gp,
-          Home: pp,
+          ...QT,
+          Home: IT,
           InterestStrip: function() {
             const {
-              stripAsks: II
-            } = (0, DJ.C)(), JI = (0, Si.i)(), {
-              partySheetShown: iI
-            } = (0, gI.o)(["partySheetShown"]), pI = (0, wI.e)();
-            return (0, mI.useEffect)((() => {
-              !II || JI || iI || pI || !0 !== qi.g.getItem(Qi) && (qi.g.setItem(Qi, !0), (0, Ri.showInterestPopup)())
-            }), [II, JI, iI, pI]), null
+              stripAsks: OO
+            } = (0, CD.z)(), DO = (0, BM.h)(), {
+              partySheetShown: MO
+            } = (0, kO.n)(["partySheetShown"]), TO = (0, aO.k)();
+            return (0, IO.useEffect)((() => {
+              !OO || DO || MO || TO || !0 !== UM.g.getItem(bM) && (UM.g.setItem(bM, !0), (0, VM.showInterestPopup)())
+            }), [OO, DO, MO, TO]), null
           },
-          GameRows: function(II) {
-            return (0, yI.jsx)(Oi, {
-              ...II,
+          GameRows: function(OO) {
+            return (0, AO.jsx)(oM, {
+              ...OO,
               asksInline: !1
             })
           }
         }
       };
-    var Mp = iI(1348);
+    var gT = MO(1267);
 
-    function xp(II) {
-      var JI, iI, pI;
-      const rI = Mp.e["tablet" === (0, KI.c)() ? "tablet" : "phone"],
-        mI = II => {
-          const JI = rI.indexOf(String(II.key));
-          return -1 === JI ? rI.length : JI
+    function zT(OO) {
+      var DO, MO, TO;
+      const SO = gT.c["tablet" === (0, sO.b)() ? "tablet" : "phone"],
+        HO = OO => {
+          const DO = SO.indexOf(String(OO.key));
+          return -1 === DO ? SO.length : DO
         },
-        EI = II.flat(),
-        gI = EI.flatMap((II => II.thumbnails)).map(((II, JI) => ({
-          tile: II,
-          index: JI,
-          rank: mI(II)
-        }))).sort(((II, JI) => II.rank - JI.rank || II.index - JI.index)).map((II => {
+        IO = OO.flat(),
+        uO = IO.flatMap((OO => OO.thumbnails)).map(((OO, DO) => ({
+          tile: OO,
+          index: DO,
+          rank: HO(OO)
+        }))).sort(((OO, DO) => OO.rank - DO.rank || OO.index - DO.index)).map((OO => {
           let {
-            tile: JI
-          } = II;
-          return JI
+            tile: DO
+          } = OO;
+          return DO
         })),
-        wI = (null !== (JI = II[0]) && void 0 !== JI ? JI : []).reduce(((II, JI) => II + JI.thumbnails.length), 0);
+        kO = (null !== (DO = OO[0]) && void 0 !== DO ? DO : []).reduce(((OO, DO) => OO + DO.thumbnails.length), 0);
       return [
         [{
-          leading: null !== (iI = null === (pI = EI.find((II => null !== II.leading))) || void 0 === pI ? void 0 : pI.leading) && void 0 !== iI ? iI : null,
-          thumbnails: gI.slice(0, wI)
+          leading: null !== (MO = null === (TO = IO.find((OO => null !== OO.leading))) || void 0 === TO ? void 0 : TO.leading) && void 0 !== MO ? MO : null,
+          thumbnails: uO.slice(0, kO)
         }],
         [{
           leading: null,
-          thumbnails: gI.slice(wI)
+          thumbnails: uO.slice(kO)
         }]
       ]
     }
-    const kp = ["home", "friends", "shop", "more", "party", "search", "create", "alerts", "gifting"],
-      ep = ["settings", "videos", "socials", "apps", "install", "picks"];
+    const ET = ["home", "friends", "shop", "more", "party", "search", "create", "alerts", "gifting"],
+      PT = ["settings", "videos", "socials", "apps", "install", "picks"];
     document.documentElement.classList.add("HomeDesign-H12");
-    const Pp = {
-      ...wp,
+    const xT = {
+      ...LT,
       slots: {
-        ...wp.slots,
-        Home: function(II) {
-          return (0, yI.jsx)(pp, {
-            ...II,
+        ...LT.slots,
+        Home: function(OO) {
+          return (0, AO.jsx)(IT, {
+            ...OO,
             giftingInBar: !0,
             friendsBadgeCounts: !0,
             party: !0,
-            order: kp,
-            inSheet: ep
+            order: ET,
+            inSheet: PT
           })
         },
-        GameRows: function(II) {
-          return (0, yI.jsx)(Oi, {
-            ...II,
-            tilePages: xp(II.tilePages),
+        GameRows: function(OO) {
+          return (0, AO.jsx)(oM, {
+            ...OO,
+            tilePages: zT(OO.tilePages),
             asksInline: !1
           })
         }
       }
     };
-    var Dp = iI(441),
-      Lp = iI(4601);
-    const Xp = {
+    var XT = MO(372),
+      pT = MO(4432);
+    const wT = {
         revealSelected: !1,
         navOnPages: !0,
         ccuBadge: !1
       },
-      Hp = (0, mI.createContext)(Xp);
+      CT = (0, IO.createContext)(wT);
 
-    function qp() {
-      return (0, mI.useContext)(Hp)
+    function ZT() {
+      return (0, IO.useContext)(CT)
     }
 
-    function hp(II, JI) {
+    function KT(OO, DO) {
       let {
-        homePaths: iI = []
-      } = JI;
-      return "/" === II || iI.some((JI => II.startsWith(JI)))
+        homePaths: MO = []
+      } = DO;
+      return "/" === OO || MO.some((DO => OO.startsWith(DO)))
     }
-    const Zp = ["home", "friends", "shop", "player", "party", "search", "create", "alerts", "gifting", "settings", "achievements"],
-      Kp = (0, mI.createContext)(null);
+    const UT = ["home", "friends", "shop", "player", "party", "search", "create", "alerts", "gifting", "settings", "achievements"],
+      sT = (0, IO.createContext)(null);
 
-    function yp(II) {
+    function AT(OO) {
       let {
-        ccu: JI
-      } = II;
-      return (0, yI.jsxs)(yI.Fragment, {
-        children: [(0, yI.jsx)(lJ.d, {
+        ccu: DO
+      } = OO;
+      return (0, AO.jsxs)(AO.Fragment, {
+        children: [(0, AO.jsx)(DM.c, {
           loading: !1,
           showFace: !0
-        }), null !== JI && (0, yI.jsxs)("span", {
+        }), null !== DO && (0, AO.jsxs)("span", {
           className: "H16Ccu",
-          children: [(0, yI.jsx)("span", {
+          children: [(0, AO.jsx)("span", {
             className: "H16CcuDot"
-          }), JI]
+          }), DO]
         })]
       })
     }
 
-    function cp(II) {
-      tI(), wI.b.openPage(II)
+    function RT(OO) {
+      FO(), aO.i.openPage(OO)
     }
 
-    function np() {
-      tI(), wI.b.close()
+    function jT() {
+      FO(), aO.i.close()
     }
 
-    function Cp(II) {
+    function eT(OO) {
       let {
-        fixed: JI
-      } = II;
-      const iI = function() {
+        fixed: DO
+      } = OO;
+      const MO = function() {
           const {
-            t: II
-          } = (0, XJ.D)(), {
-            pathname: JI
-          } = (0, EI.r)(), iI = (0, wI.e)(), pI = (0, wI.i)(), rI = SI(), gI = (0, mI.useContext)(Kp), MI = FJ(), {
-            userContext: uI
-          } = (0, vi.b)(), xI = ki(!0), kI = qp(), {
-            ccuBadge: eI,
-            adjustActions: PI
-          } = kI, DI = (0, Lp.m)(), LI = null === DI ? "-" : (0, Dp.A)((0, Lp.f)(DI)), XI = "/" === JI, HI = iI || rI, qI = II => pI === II && !rI, hI = nJ({
-            isHomeRoot: XI,
-            tablet: MI.tablet && !MI.bar,
+            t: OO
+          } = (0, KD.E)(), {
+            pathname: DO
+          } = (0, uO.s)(), MO = (0, aO.k)(), SO = (0, aO.t)(), HO = tO(), kO = (0, ED.h)(), QO = (0, IO.useContext)(sT), LO = WD(), {
+            userContext: gO
+          } = (0, OT.d)(), zO = xM(!0), EO = ZT(), {
+            ccuBadge: PO,
+            adjustActions: xO
+          } = EO, XO = (0, pT.j)(), pO = null === XO ? "-" : (0, XT.M)((0, pT.e)(XO)), wO = "/" === DO, CO = MO || HO, ZO = OO => SO === OO && !HO, KO = iD({
+            isHomeRoot: wO,
+            tablet: LO.tablet && !LO.bar,
             openFriends: () => {
-              cp(mJ.r.SOCIAL)
+              RT(TO.s.SOCIAL)
             },
             goHome: () => {
-              var II;
-              XI && !HI && (null === gI || void 0 === gI || null === (II = gI.current) || void 0 === II || II.scrollTo({
+              var OO;
+              wO && !CO && (null === QO || void 0 === QO || null === (OO = QO.current) || void 0 === OO || OO.scrollTo({
                 top: 0,
                 behavior: "smooth"
-              })), np()
+              })), jT()
             },
             scrollToVideos: () => {}
-          }).flatMap((iI => {
-            switch (iI.id) {
+          }).flatMap((MO => {
+            switch (MO.id) {
               case "home":
                 return [{
-                  ...iI,
+                  ...MO,
                   label: "bloxd.io",
-                  glyph: (0, yI.jsx)(yp, {
-                    ccu: eI ? null : LI
+                  glyph: (0, AO.jsx)(AT, {
+                    ccu: PO ? null : pO
                   }),
-                  badge: eI ? LI : void 0,
-                  badgeOnline: !0,
-                  current: hp(JI, kI) && !HI
+                  badge: PO ? {
+                    text: pO,
+                    online: !0,
+                    icon: "user"
+                  } : void 0,
+                  current: KT(DO, EO) && !CO
                 }];
               case "friends":
                 return [{
-                  ...iI,
+                  ...MO,
                   label: "Friends",
-                  badge: null === xI || void 0 === xI ? void 0 : xI.text,
-                  badgeOnline: null === xI || void 0 === xI ? void 0 : xI.online,
+                  badge: zO,
                   secondBadge: void 0,
-                  current: qI(mJ.r.SOCIAL)
+                  current: ZO(TO.s.SOCIAL)
                 }];
               case "shop":
                 return [{
-                  ...iI,
-                  label: II("store:title"),
-                  glyph: (0, yI.jsxs)(yI.Fragment, {
-                    children: [(0, yI.jsx)(RJ.N, {}), (0, yI.jsx)(WJ.d, {
+                  ...MO,
+                  label: OO("store:title"),
+                  glyph: (0, AO.jsxs)(AO.Fragment, {
+                    children: [(0, AO.jsx)(GD.J, {}), (0, AO.jsx)(qD.b, {
                       name: "store"
                     })]
                   }),
-                  current: qI(mJ.r.COSMETIC_SHOP),
+                  current: ZO(TO.s.COSMETIC_SHOP),
                   run: () => {
-                    var II;
-                    tI(), null === (II = iI.run) || void 0 === II || II.call(iI)
+                    var OO;
+                    FO(), null === (OO = MO.run) || void 0 === OO || OO.call(MO)
                   }
                 }];
               case "create":
                 return [{
-                  ...iI,
+                  ...MO,
                   icon: "star-christmas",
-                  current: JI.startsWith("/studio") && !HI,
-                  run: np
+                  current: DO.startsWith("/studio") && !CO,
+                  run: jT
                 }];
               case "settings":
                 return [{
-                  ...iI,
-                  current: qI(mJ.r.SETTINGS),
+                  ...MO,
+                  current: ZO(TO.s.SETTINGS),
                   run: () => {
-                    cp(mJ.r.SETTINGS)
+                    RT(TO.s.SETTINGS)
                   }
                 }];
               case "search":
+                return [{
+                  ...MO,
+                  run: () => {
+                    var OO;
+                    jT(), null === (OO = MO.run) || void 0 === OO || OO.call(MO)
+                  }
+                }];
               case "gifting":
                 return [{
-                  ...iI,
+                  ...MO,
+                  current: ZO(TO.s.SEASON_PASS) && "gifting" === kO,
                   run: () => {
-                    var II;
-                    np(), null === (II = iI.run) || void 0 === II || II.call(iI)
+                    var OO;
+                    FO(), null === (OO = MO.run) || void 0 === OO || OO.call(MO)
                   }
                 }];
               case "alerts":
-                return [iI];
+                return [MO];
               default:
                 return []
             }
           }));
-          hI.push({
+          KO.push({
             id: "player",
             label: "Player",
             icon: "user",
-            glyph: (0, yI.jsx)(li.b, {
+            glyph: (0, AO.jsx)(nM.e, {
               cosmetics: {
-                ...uI.getPlayerCosmetics()
+                ...gO.getPlayerCosmetics()
               }
             }),
             railRank: null,
-            current: qI(mJ.r.CUSTOMISATION),
+            current: ZO(TO.s.CUSTOMISATION),
             run: () => {
-              cp(mJ.r.CUSTOMISATION)
+              RT(TO.s.CUSTOMISATION)
             }
           }, {
             id: "party",
             label: "Party",
             icon: "party-horn",
             railRank: null,
-            current: rI,
-            run: sI
+            current: HO,
+            run: mO
           }, {
             id: "achievements",
             label: "Achieve\xadments",
             icon: "trophy",
             railRank: null,
-            current: qI(mJ.A),
+            current: ZO(TO.G),
             run: () => {
-              cp(mJ.A)
+              RT(TO.G)
             }
           });
-          const ZI = Zp.flatMap((II => hI.filter((JI => JI.id === II))));
-          return void 0 === PI ? ZI : PI(ZI)
+          const UO = UT.flatMap((OO => KO.filter((DO => DO.id === OO))));
+          return void 0 === xO ? UO : xO(UO)
         }(),
         {
-          revealSelected: pI,
-          navHidden: gI
-        } = qp(),
-        uI = void 0 !== gI && gI(),
-        xI = (0, wI.e)(),
-        kI = uI || !MI.b && xI,
-        eI = FJ(),
-        [PI, DI] = NJ(),
-        LI = bJ(PI, VJ());
-      if ((0, mI.useLayoutEffect)((() => {
-          if (kI) return;
-          const II = document.documentElement.classList;
-          return II.toggle("H16NavOnBottom", eI.bar), II.toggle("H16NavOnLeft", !eI.bar && "left" === LI), II.toggle("H16NavOnRight", !eI.bar && "right" === LI), () => {
-            II.remove("H16NavOnBottom", "H16NavOnLeft", "H16NavOnRight")
+          revealSelected: SO,
+          navHidden: kO
+        } = ZT(),
+        QO = void 0 !== kO && kO(),
+        LO = WD(),
+        [gO, zO] = fD(),
+        EO = dD(gO, lD());
+      if ((0, IO.useLayoutEffect)((() => {
+          if (QO) return;
+          const OO = document.documentElement.classList;
+          return OO.toggle("H16NavOnBottom", LO.bar), OO.toggle("H16NavOnLeft", !LO.bar && "left" === EO), OO.toggle("H16NavOnRight", !LO.bar && "right" === EO), () => {
+            OO.remove("H16NavOnBottom", "H16NavOnLeft", "H16NavOnRight")
           }
-        }), [eI.bar, LI, kI]), kI) return null;
-      const XI = (0, yI.jsxs)(yI.Fragment, {
-        children: [(0, yI.jsx)("div", {
+        }), [LO.bar, EO, QO]), QO) return null;
+      const PO = (0, AO.jsxs)(AO.Fragment, {
+        children: [(0, AO.jsx)("div", {
           className: "H1InsetProbe H1InsetProbeLeft",
-          ref: DI.left
-        }), (0, yI.jsx)("div", {
+          ref: zO.left
+        }), (0, AO.jsx)("div", {
           className: "H1InsetProbe H1InsetProbeRight",
-          ref: DI.right
-        }), (0, yI.jsx)("div", {
+          ref: zO.right
+        }), (0, AO.jsx)("div", {
           className: "H1InsetProbe H1InsetProbeBottom",
-          ref: DI.bottom
-        }), (0, yI.jsx)(Jp, {
-          actions: iI,
+          ref: zO.bottom
+        }), (0, AO.jsx)(ST, {
+          actions: MO,
           open: null,
-          revealSelected: pI
+          revealSelected: SO
         })]
       });
-      return JI ? (0, nI.createPortal)((0, yI.jsx)("div", {
-        className: rI()("H16NavFrame", "left" === LI ? "H1RailLeft" : "H1RailRight", {
-          H1ShellBar: eI.bar,
-          H1ShellTablet: eI.tablet
+      return DO ? (0, yO.createPortal)((0, AO.jsx)("div", {
+        className: HO()("H16NavFrame", "left" === EO ? "H1RailLeft" : "H1RailRight", {
+          H1ShellBar: LO.bar,
+          H1ShellTablet: LO.tablet
         }),
-        children: XI
-      }), document.body) : XI
+        children: PO
+      }), document.body) : PO
     }
 
-    function Fp(II) {
+    function yT(OO) {
       let {
-        options: JI
-      } = II;
-      return (0, yI.jsxs)(Hp.Provider, {
-        value: JI,
-        children: [JI.navOnPages && (0, yI.jsx)(Cp, {
+        options: DO
+      } = OO;
+      return (0, AO.jsxs)(CT.Provider, {
+        value: DO,
+        children: [DO.navOnPages && (0, AO.jsx)(eT, {
           fixed: !0
-        }), (0, yI.jsx)(TI, {})]
+        }), (0, AO.jsx)(oO, {})]
       })
     }
-    const Np = {
-      Nav: function(II) {
+    const iT = {
+      Nav: function(OO) {
         const {
-          menuCoversPage: JI
-        } = (0, gI.o)(["menuCoversPage"]), iI = qp(), {
-          pathname: pI
-        } = (0, EI.r)();
-        return JI || !iI.navOnPages && !hp(pI, iI) ? null : (0, yI.jsx)(Cp, {
+          menuCoversPage: DO
+        } = (0, kO.n)(["menuCoversPage"]), MO = ZT(), {
+          pathname: TO
+        } = (0, uO.s)();
+        return DO || !MO.navOnPages && !KT(TO, MO) ? null : (0, AO.jsx)(eT, {
           fixed: !1
         })
       },
@@ -2521,174 +2649,174 @@ export const modules = {
       mapActions: () => []
     };
 
-    function Ap(II) {
+    function YT(OO) {
       let {
-        options: JI = Xp,
-        ...iI
-      } = II;
+        options: DO = wT,
+        ...MO
+      } = OO;
       const {
-        FooterLinks: pI
-      } = JI, rI = (0, mI.useMemo)((() => ({
-        ...Np,
-        FooterLinks: pI
-      })), [pI]);
-      return (0, yI.jsx)(Hp.Provider, {
-        value: JI,
-        children: (0, yI.jsxs)(Kp.Provider, {
-          value: iI.scrollRef,
-          children: [(0, yI.jsx)(bi, {
-            ...iI,
-            look: rI
-          }), iI.menuCoversPage && JI.navOnPages && (0, yI.jsx)(Cp, {
+        FooterLinks: TO
+      } = DO, SO = (0, IO.useMemo)((() => ({
+        ...iT,
+        FooterLinks: TO
+      })), [TO]);
+      return (0, AO.jsx)(CT.Provider, {
+        value: DO,
+        children: (0, AO.jsxs)(sT.Provider, {
+          value: MO.scrollRef,
+          children: [(0, AO.jsx)(NM, {
+            ...MO,
+            look: SO
+          }), MO.menuCoversPage && DO.navOnPages && (0, AO.jsx)(eT, {
             fixed: !0
-          }), (0, yI.jsx)(TI, {})]
+          }), (0, AO.jsx)(oO, {})]
         })
       })
     }
     document.documentElement.classList.add("HomeDesign-H12", "HomeDesign-H14");
-    const Vp = {
-      ...Pp,
+    const WT = {
+      ...xT,
       slots: {
-        ...Pp.slots,
-        Home: Ap
+        ...xT.slots,
+        Home: YT
       },
       closeButtons: !0,
       pageNav: function() {
-        return (0, yI.jsx)(Fp, {
-          options: Xp
+        return (0, AO.jsx)(yT, {
+          options: wT
         })
       }
     };
     document.documentElement.classList.add("HomeDesign-H16");
-    const bp = {
+    const fT = {
       revealSelected: !0,
       navOnPages: !0,
       ccuBadge: !1
     };
-    const Wp = {
-      ...Vp,
+    const NT = {
+      ...WT,
       slots: {
-        ...Vp.slots,
-        Home: function(II) {
-          return (0, yI.jsx)(Ap, {
-            ...II,
-            options: bp
+        ...WT.slots,
+        Home: function(OO) {
+          return (0, AO.jsx)(YT, {
+            ...OO,
+            options: fT
           })
         }
       },
       pageNav: function() {
-        return (0, yI.jsx)(Fp, {
-          options: bp
+        return (0, AO.jsx)(yT, {
+          options: fT
         })
       }
     };
     document.documentElement.classList.add("HomeDesign-H17");
-    const Gp = {
+    const lT = {
       revealSelected: !0,
       navOnPages: !1,
       ccuBadge: !1
     };
-    const jp = {
-      ...Wp,
+    const dT = {
+      ...NT,
       slots: {
-        ...Wp.slots,
-        Home: function(II) {
-          return (0, yI.jsx)(Ap, {
-            ...II,
-            options: Gp
+        ...NT.slots,
+        Home: function(OO) {
+          return (0, AO.jsx)(YT, {
+            ...OO,
+            options: lT
           })
         }
       },
       pageNav: function() {
-        return (0, yI.jsx)(Fp, {
-          options: Gp
+        return (0, AO.jsx)(yT, {
+          options: lT
         })
       }
     };
     document.documentElement.classList.add("HomeDesign-H18", "HomeDesign-H17");
-    const op = {
+    const qT = {
       revealSelected: !0,
       navOnPages: !1,
       ccuBadge: !0
     };
-    const fp = {
-        ...jp,
+    const hT = {
+        ...dT,
         slots: {
-          ...jp.slots,
-          Home: function(II) {
-            return (0, yI.jsx)(Ap, {
-              ...II,
-              options: op
+          ...dT.slots,
+          Home: function(OO) {
+            return (0, AO.jsx)(YT, {
+              ...OO,
+              options: qT
             })
           }
         },
         pageNav: function() {
-          return (0, yI.jsx)(Fp, {
-            options: op
+          return (0, AO.jsx)(yT, {
+            options: qT
           })
         },
         closeToHome: function() {
-          tI(), wI.b.close(), "/" !== window.location.pathname && (0, IJ.navigatePreserveSearch)("/")
+          FO(), aO.i.close(), "/" !== window.location.pathname && (0, ID.navigatePreserveSearch)("/")
         }
       },
-      sp = ["home", "friends", "shop", "player", "achievements", "party", "search", "gifting", "create", "settings", "alerts"],
-      tp = ["home", "friends", "shop", "player", "gifting", "achievements", "party", "search", "create", "settings", "alerts"];
+      rT = ["home", "friends", "shop", "player", "achievements", "party", "search", "gifting", "create", "settings", "alerts"],
+      cT = ["home", "friends", "shop", "player", "gifting", "achievements", "party", "search", "create", "settings", "alerts"];
 
-    function Sp(II) {
+    function JT(OO) {
       const {
-        tablet: JI
-      } = FJ(), iI = QI();
-      return (JI ? tp : sp).flatMap((JI => II.filter((II => II.id === JI)).map((II => "alerts" === II.id ? {
-        ...II,
-        current: iI,
+        tablet: DO
+      } = WD(), MO = OD();
+      return (DO ? cT : rT).flatMap((DO => OO.filter((OO => OO.id === DO)).map((OO => "alerts" === OO.id ? {
+        ...OO,
+        current: MO,
         run: () => {
-          tI(), wI.b.close(), YI(!0)
+          FO(), aO.i.close(), GO(!0)
         }
       } : {
-        ...II,
-        current: !0 === II.current && !iI,
+        ...OO,
+        current: !0 === OO.current && !MO,
         run: () => {
-          var JI;
-          RI(), null === (JI = II.run) || void 0 === JI || JI.call(II)
+          var DO;
+          nO(), null === (DO = OO.run) || void 0 === DO || DO.call(OO)
         }
       }))))
     }
 
-    function Tp() {
+    function BT() {
       const {
-        menuCoversPage: II
-      } = (0, gI.o)(["menuCoversPage"]);
-      return (0, mI.useLayoutEffect)((() => {
-        const JI = document.documentElement.classList;
-        return JI.toggle("H20MenuOnHome", II), () => {
-          JI.remove("H20MenuOnHome")
+        menuCoversPage: OO
+      } = (0, kO.n)(["menuCoversPage"]);
+      return (0, IO.useLayoutEffect)((() => {
+        const DO = document.documentElement.classList;
+        return DO.toggle("H20MenuOnHome", OO), () => {
+          DO.remove("H20MenuOnHome")
         }
-      }), [II]), null
+      }), [OO]), null
     }
-    var dp = iI(4528);
+    var mT = MO(4373);
     document.documentElement.classList.add("HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17");
-    const ap = {
+    const FT = {
       revealSelected: !0,
       navOnPages: !1,
       ccuBadge: !0,
-      adjustActions: Sp,
+      adjustActions: JT,
       FooterLinks: function() {
         const {
-          t: II
-        } = (0, XJ.D)(), JI = (0, LJ.f)();
-        return (0, yI.jsxs)(yI.Fragment, {
-          children: [dp.j && (0, yI.jsx)("button", {
+          t: OO
+        } = (0, KD.E)(), DO = (0, ZD.d)();
+        return (0, AO.jsxs)(AO.Fragment, {
+          children: [mT.l && (0, AO.jsx)("button", {
             type: "button",
             className: "H20FooterLink",
             onClick: () => {
-              (0, dp.d)(II, JI)
+              (0, mT.g)(OO, DO)
             },
             children: "Get the app"
-          }), (0, yI.jsx)("button", {
+          }), (0, AO.jsx)("button", {
             type: "button",
             className: "H20FooterLink",
             onClick: () => {
-              (0, dp.g)(II)
+              (0, mT.j)(OO)
             },
             children: "Follow us"
           })]
@@ -2697,143 +2825,143 @@ export const modules = {
       homePaths: ["/custom-games"]
     };
 
-    function Op(II) {
+    function tT(OO) {
       let {
-        options: JI,
-        ...iI
-      } = II;
-      return (0, yI.jsxs)(yI.Fragment, {
-        children: [(0, yI.jsx)(Ap, {
-          ...iI,
-          options: JI
-        }), (0, yI.jsx)(UI, {}), (0, yI.jsx)(Tp, {})]
+        options: DO,
+        ...MO
+      } = OO;
+      return (0, AO.jsxs)(AO.Fragment, {
+        children: [(0, AO.jsx)(YT, {
+          ...MO,
+          options: DO
+        }), (0, AO.jsx)(DD, {}), (0, AO.jsx)(BT, {})]
       })
     }
 
-    function Yp(II) {
+    function oT(OO) {
       let {
-        options: JI
-      } = II;
-      return (0, yI.jsxs)(yI.Fragment, {
-        children: [(0, yI.jsx)(Fp, {
-          options: JI
-        }), (0, yI.jsx)(UI, {}), (0, yI.jsx)(Tp, {})]
+        options: DO
+      } = OO;
+      return (0, AO.jsxs)(AO.Fragment, {
+        children: [(0, AO.jsx)(yT, {
+          options: DO
+        }), (0, AO.jsx)(DD, {}), (0, AO.jsx)(BT, {})]
       })
     }
-    const Rp = {
-      ...fp,
+    const vT = {
+      ...hT,
       slots: {
-        ...fp.slots,
-        Home: function(II) {
-          return (0, yI.jsx)(Op, {
-            ...II,
-            options: ap
+        ...hT.slots,
+        Home: function(OO) {
+          return (0, AO.jsx)(tT, {
+            ...OO,
+            options: FT
           })
         },
         LeftGamePrompt: void 0
       },
       pageNav: function() {
-        return (0, yI.jsx)(Yp, {
-          options: ap
+        return (0, AO.jsx)(oT, {
+          options: FT
         })
       },
       closeToHome: () => {
-        var II;
-        RI(), null === (II = fp.closeToHome) || void 0 === II || II.call(fp)
+        var OO;
+        nO(), null === (OO = hT.closeToHome) || void 0 === OO || OO.call(hT)
       },
       menusHoldHomeExtras: !0
     };
 
-    function Qp(II) {
+    function VT(OO) {
       const {
-        t: JI
-      } = (0, XJ.D)(), iI = {
+        t: DO
+      } = (0, KD.E)(), MO = {
         id: "socials",
         label: "Follow us",
         icon: "arrow-up-right-from-square",
         railRank: null,
         run: () => {
-          tI(), RI(), wI.b.close(), (0, dp.g)(JI)
+          FO(), nO(), aO.i.close(), (0, mT.j)(DO)
         }
       };
-      return [...Sp(II), iI]
+      return [...JT(OO), MO]
     }
     document.documentElement.classList.add("HomeDesign-H20", "HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17");
-    const Up = {
+    const bT = {
       revealSelected: !0,
       navOnPages: !1,
       ccuBadge: !0,
-      adjustActions: Qp,
+      adjustActions: VT,
       FooterLinks: function() {
         const {
-          t: II
-        } = (0, XJ.D)(), JI = (0, LJ.f)();
-        return dp.j ? (0, yI.jsx)("button", {
+          t: OO
+        } = (0, KD.E)(), DO = (0, ZD.d)();
+        return mT.l ? (0, AO.jsx)("button", {
           type: "button",
           className: "H20FooterLink",
           onClick: () => {
-            (0, dp.d)(II, JI)
+            (0, mT.g)(OO, DO)
           },
           children: "Get the app"
         }) : null
       },
       homePaths: ["/custom-games"]
     };
-    const lp = {
-      ...Rp,
+    const GT = {
+      ...vT,
       slots: {
-        ...Rp.slots,
-        Home: function(II) {
-          return (0, yI.jsx)(Op, {
-            ...II,
-            options: Up
+        ...vT.slots,
+        Home: function(OO) {
+          return (0, AO.jsx)(tT, {
+            ...OO,
+            options: bT
           })
         }
       },
       pageNav: function() {
-        return (0, yI.jsx)(Yp, {
-          options: Up
+        return (0, AO.jsx)(oT, {
+          options: bT
         })
       }
     };
     document.documentElement.classList.add("HomeDesign-H21", "HomeDesign-H20", "HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17");
-    const vp = {
-        ...lp
+    const nT = {
+        ...GT
       },
-      zp = "h23BackDepth";
+      OS = "h23BackDepth";
 
-    function Bp(II) {
-      const JI = "object" === typeof II && null !== II ? Reflect.get(II, zp) : void 0;
-      return "number" === typeof JI ? JI : 0
+    function DS(OO) {
+      const DO = "object" === typeof OO && null !== OO ? Reflect.get(OO, OS) : void 0;
+      return "number" === typeof DO ? DO : 0
     }
-    const Ir = new class {
+    const MS = new class {
       constructor() {
         this.layers = [], this.dropQueued = !1, this.skipStale = !1, this.handOver = !1, this.backToHome = !1, this.closedThisTask = 0, this.onPopState = () => {
-          const II = Bp(window.history.state),
-            JI = this.layers.length > II;
-          let iI = !1;
-          for (; this.layers.length > II;) {
-            var pI;
-            !1 === (null === (pI = this.layers.pop()) || void 0 === pI ? void 0 : pI.close()) && (iI = !0)
+          const OO = DS(window.history.state),
+            DO = this.layers.length > OO;
+          let MO = !1;
+          for (; this.layers.length > OO;) {
+            var TO;
+            !1 === (null === (TO = this.layers.pop()) || void 0 === TO ? void 0 : TO.close()) && (MO = !0)
           }
-          iI || (this.backToHome && JI && II > 0 && II === this.layers.length ? setTimeout((() => {
-            const II = window.history.state,
-              JI = "object" === typeof II && null !== II ? Reflect.get(II, "idx") : void 0;
-            window.history.go(-(Bp(II) + ("number" === typeof JI ? JI : 0)))
-          }), 0) : this.skipStale && II > this.layers.length && window.history.go(this.layers.length - II))
+          MO || (this.backToHome && DO && OO > 0 && OO === this.layers.length ? setTimeout((() => {
+            const OO = window.history.state,
+              DO = "object" === typeof OO && null !== OO ? Reflect.get(OO, "idx") : void 0;
+            window.history.go(-(DS(OO) + ("number" === typeof DO ? DO : 0)))
+          }), 0) : this.skipStale && OO > this.layers.length && window.history.go(this.layers.length - OO))
         }, window.addEventListener("popstate", this.onPopState)
       }
-      open(II) {
-        const JI = {
-            close: II
+      open(OO) {
+        const DO = {
+            close: OO
           },
-          iI = this.handOver && this.closedThisTask > 0 && Bp(window.history.state) === this.layers.length + this.closedThisTask;
-        this.layers.push(JI);
-        const pI = {
+          MO = this.handOver && this.closedThisTask > 0 && DS(window.history.state) === this.layers.length + this.closedThisTask;
+        this.layers.push(DO);
+        const TO = {
           ...window.history.state,
-          [zp]: this.layers.length
+          [OS]: this.layers.length
         };
-        return iI ? (this.closedThisTask--, window.history.replaceState(pI, "")) : window.history.pushState(pI, ""), JI
+        return MO ? (this.closedThisTask--, window.history.replaceState(TO, "")) : window.history.pushState(TO, ""), DO
       }
       skipStaleEntries() {
         this.skipStale = !0
@@ -2841,154 +2969,154 @@ export const modules = {
       handOverClosedEntries() {
         this.handOver = !0
       }
-      backClosesToHome(II) {
-        this.backToHome = II
+      backClosesToHome(OO) {
+        this.backToHome = OO
       }
-      closed(II) {
-        const JI = this.layers.indexOf(II); - 1 !== JI && (this.layers.splice(JI, 1), this.closedThisTask++, this.dropQueued || (this.dropQueued = !0, queueMicrotask((() => {
+      closed(OO) {
+        const DO = this.layers.indexOf(OO); - 1 !== DO && (this.layers.splice(DO, 1), this.closedThisTask++, this.dropQueued || (this.dropQueued = !0, queueMicrotask((() => {
           this.dropQueued = !1, this.closedThisTask = 0;
-          const II = Bp(window.history.state) - this.layers.length;
-          II > 0 && window.history.go(-II)
+          const OO = DS(window.history.state) - this.layers.length;
+          OO > 0 && window.history.go(-OO)
         }))))
       }
     };
 
-    function Jr(II) {
-      Ir.backClosesToHome(II)
+    function TS(OO) {
+      MS.backClosesToHome(OO)
     }
 
-    function ir(II, JI) {
-      const iI = (0, mI.useRef)(JI);
-      iI.current = JI;
-      const [pI, rI] = (0, mI.useState)(0);
-      (0, mI.useEffect)((() => {
-        if (!II) return;
-        const JI = Ir.open((() => {
-          const II = !1 !== iI.current();
-          return rI((II => II + 1)), II
+    function SS(OO, DO) {
+      const MO = (0, IO.useRef)(DO);
+      MO.current = DO;
+      const [TO, SO] = (0, IO.useState)(0);
+      (0, IO.useEffect)((() => {
+        if (!OO) return;
+        const DO = MS.open((() => {
+          const OO = !1 !== MO.current();
+          return SO((OO => OO + 1)), OO
         }));
         return () => {
-          Ir.closed(JI)
+          MS.closed(DO)
         }
-      }), [II, pI])
+      }), [OO, TO])
     }
 
-    function pr() {
-      wI.b.back()
+    function HS() {
+      aO.i.back()
     }
 
-    function rr() {
-      gI.d.set({
+    function IS() {
+      kO.e.set({
         searchOpen: !1
       })
     }
 
-    function mr() {
+    function uS() {
       const {
-        menuStack: II,
-        searchOpen: JI,
-        gameState: iI
-      } = (0, gI.o)(["menuStack", "searchOpen", "gameState"]), pI = "inGame" !== iI;
-      return ir(pI && II.length > 0, pr), ir(SI(), tI), ir(QI(), RI), ir(pI && JI, rr), ir(function() {
-        const [II, JI] = (0, mI.useState)(uJ.NotificationProvider.hasPopup());
-        return (0, mI.useEffect)((() => {
-          const II = () => {
-            JI(uJ.NotificationProvider.hasPopup())
+        menuStack: OO,
+        searchOpen: DO,
+        gameState: MO
+      } = (0, kO.n)(["menuStack", "searchOpen", "gameState"]), TO = "inGame" !== MO;
+      return SS(TO && OO.length > 0, HS), SS(tO(), FO), SS(OD(), nO), SS(TO && DO, IS), SS(function() {
+        const [OO, DO] = (0, IO.useState)(PD.NotificationProvider.hasPopup());
+        return (0, IO.useEffect)((() => {
+          const OO = () => {
+            DO(PD.NotificationProvider.hasPopup())
           };
-          return II(), uJ.NotificationProvider.subscribePopupChanges(II)
-        }), []), II
-      }(), ni.m), null
+          return OO(), PD.NotificationProvider.subscribePopupChanges(OO)
+        }), []), OO
+      }(), eM.k), null
     }
     document.documentElement.classList.add("HomeDesign-H22", "HomeDesign-H21", "HomeDesign-H20", "HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17");
-    const Er = {
-      ...vp,
+    const kS = {
+      ...nT,
       slots: {
-        ...vp.slots,
-        Home: function(II) {
-          return (0, yI.jsxs)(yI.Fragment, {
-            children: [(0, yI.jsx)(Op, {
-              ...II,
-              options: Up
-            }), (0, yI.jsx)(mr, {})]
+        ...nT.slots,
+        Home: function(OO) {
+          return (0, AO.jsxs)(AO.Fragment, {
+            children: [(0, AO.jsx)(tT, {
+              ...OO,
+              options: bT
+            }), (0, AO.jsx)(uS, {})]
           })
         }
       },
       pageNav: function() {
-        return (0, yI.jsxs)(yI.Fragment, {
-          children: [(0, yI.jsx)(Yp, {
-            options: Up
-          }), (0, yI.jsx)(mr, {})]
+        return (0, AO.jsxs)(AO.Fragment, {
+          children: [(0, AO.jsx)(oT, {
+            options: bT
+          }), (0, AO.jsx)(uS, {})]
         })
       }
     };
-    document.documentElement.classList.add("HomeDesign-H23", "HomeDesign-H22", "HomeDesign-H21", "HomeDesign-H20", "HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17"), Ir.skipStaleEntries();
-    const gr = {
-      ...Er,
+    document.documentElement.classList.add("HomeDesign-H23", "HomeDesign-H22", "HomeDesign-H21", "HomeDesign-H20", "HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17"), MS.skipStaleEntries();
+    const aS = {
+      ...kS,
       noSidebar: !0,
-      changePicks: Ui,
+      changePicks: GM,
       searchCloseButton: !0,
       closeToHome: () => {
-        var II;
-        gI.d.set({
+        var OO;
+        kO.e.set({
           searchOpen: !1
-        }), null === (II = Er.closeToHome) || void 0 === II || II.call(Er)
+        }), null === (OO = kS.closeToHome) || void 0 === OO || OO.call(kS)
       }
     };
-    document.documentElement.classList.add("HomeDesign-H24", "HomeDesign-H23", "HomeDesign-H22", "HomeDesign-H21", "HomeDesign-H20", "HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17"), Ir.handOverClosedEntries(), (0, zI.b)((() => {
-      (0, lI.c)() && MI.b && Promise.all([iI.e(156), iI.e(104), iI.e(159), iI.e(292), iI.e(148), iI.e(197), iI.e(290), iI.e(111), iI.e(196), iI.e(302), iI.e(289), iI.e(285), iI.e(213)]).then((() => iI(38584))).then((II => II.preloadAchievementsBody())).then((() => (0, BI.d)(vI.mb))).catch((II => {
-        console.error("H25: failed to preload the achievements page", II)
+    document.documentElement.classList.add("HomeDesign-H24", "HomeDesign-H23", "HomeDesign-H22", "HomeDesign-H21", "HomeDesign-H20", "HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17"), MS.handOverClosedEntries(), (0, SD.d)((() => {
+      (0, MD.e)() && Promise.all([MO.e(105), MO.e(158), MO.e(161), MO.e(296), MO.e(152), MO.e(227), MO.e(113), MO.e(294), MO.e(111), MO.e(205), MO.e(306), MO.e(186), MO.e(292), MO.e(258)]).then((() => MO(38698))).then((OO => OO.preloadAchievementsBody())).then((() => (0, HD.g)(TD.ab))).catch((OO => {
+        console.error("H25: failed to preload the achievements page", OO)
       }))
     }));
-    const wr = {
-      ...gr,
+    const QS = {
+      ...aS,
       badgePickScrollsOnlyUnderSheet: !0
     };
-    document.documentElement.classList.add("HomeDesign-H25", "HomeDesign-H24", "HomeDesign-H23", "HomeDesign-H22", "HomeDesign-H21", "HomeDesign-H20", "HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17"), Jr(!0);
-    const Mr = {
-      ...wr,
+    document.documentElement.classList.add("HomeDesign-H25", "HomeDesign-H24", "HomeDesign-H23", "HomeDesign-H22", "HomeDesign-H21", "HomeDesign-H20", "HomeDesign-H19", "HomeDesign-H18", "HomeDesign-H17"), TS(!0);
+    const LS = {
+      ...QS,
       pickerCloseButton: !0
     };
     document.documentElement.classList.add("HomeDesign-H26");
-    const ur = {
-      ...Mr
+    const gS = {
+      ...LS
     };
     document.documentElement.classList.add("HomeDesign-H27");
-    const xr = "/" === window.location.pathname;
+    const zS = "/" === window.location.pathname;
 
-    function kr(II) {
-      const JI = window.history.state,
-        iI = "object" === typeof JI && null !== JI ? Reflect.get(JI, II) : void 0;
-      return "number" === typeof iI ? iI : 0
+    function ES(OO) {
+      const DO = window.history.state,
+        MO = "object" === typeof DO && null !== DO ? Reflect.get(DO, OO) : void 0;
+      return "number" === typeof MO ? MO : 0
     }
 
-    function er() {
-      return kr("idx")
+    function PS() {
+      return ES("idx")
     }
 
-    function Pr() {
-      return kr("h23BackDepth")
+    function xS() {
+      return ES("h23BackDepth")
     }
-    const Dr = {
-      ...ur,
+    const XS = {
+      ...gS,
       closeToHome: function() {
-        const II = "/" === window.location.pathname,
-          JI = Pr();
-        gI.d.set({
+        const OO = "/" === window.location.pathname,
+          DO = xS();
+        kO.e.set({
           searchOpen: !1
-        }), RI(), tI(), wI.b.close(), II || setTimeout((() => {
-          if (xr) return void("/" !== window.location.pathname && er() > 0 && window.history.go(-er()));
-          const II = "/" === window.location.pathname ? JI : Pr();
-          if (II > 0) {
-            const JI = window.history.state;
+        }), nO(), FO(), aO.i.close(), OO || setTimeout((() => {
+          if (zS) return void("/" !== window.location.pathname && PS() > 0 && window.history.go(-PS()));
+          const OO = "/" === window.location.pathname ? DO : xS();
+          if (OO > 0) {
+            const DO = window.history.state;
             window.addEventListener("popstate", (() => {
-              ! function(II) {
-                window.history.replaceState(II, "", `/${window.location.search}`)
-              }(JI)
+              ! function(OO) {
+                window.history.replaceState(OO, "", `/${window.location.search}`)
+              }(DO)
             }), {
               once: !0,
               capture: !0
-            }), window.history.go(-II)
-          } else "/" !== window.location.pathname && gI.d.get("router").navigate({
+            }), window.history.go(-OO)
+          } else "/" !== window.location.pathname && kO.e.get("router").navigate({
             pathname: "/",
             search: window.location.search
           }, {
@@ -2998,258 +3126,239 @@ export const modules = {
       }
     };
     document.documentElement.classList.add("HomeDesign-H28");
-    const Lr = {
-      ...Dr
+    const pS = {
+      ...XS
     };
-    var Xr = iI(2121),
-      Hr = iI(1441);
+    var wS = MO(2037);
+    const CS = ["home", "settings"],
+      ZS = ["search", "socials"];
 
-    function qr(II) {
-      let {
-        options: JI
-      } = II;
+    function KS() {
       const {
-        t: iI
-      } = (0, XJ.D)(), {
-        pathname: pI
-      } = (0, EI.r)(), {
-        menuCoversPage: rI,
-        searchOpen: wI
-      } = (0, gI.o)(["menuCoversPage", "searchOpen"]), MI = !rI && !wI && hp(pI, JI);
-      return (0, mI.useLayoutEffect)((() => {
-        const II = document.documentElement.classList;
-        return II.toggle("H31SearchBoxShown", MI), II.toggle("H31SearchOpen", wI), () => {
-          II.remove("H31SearchBoxShown", "H31SearchOpen")
+        searchOpen: OO
+      } = (0, kO.n)(["searchOpen"]);
+      (0, IO.useLayoutEffect)((() => {
+        const DO = document.documentElement.classList;
+        return DO.toggle("H31SearchOpen", OO), () => {
+          DO.remove("H31SearchOpen")
         }
-      }), [MI, wI]), MI ? (0, yI.jsxs)("button", {
+      }), [OO])
+    }
+
+    function US(OO) {
+      let {
+        options: DO
+      } = OO;
+      const {
+        t: MO
+      } = (0, KD.E)(), {
+        pathname: TO
+      } = (0, uO.s)(), {
+        menuCoversPage: SO,
+        searchOpen: HO
+      } = (0, kO.n)(["menuCoversPage", "searchOpen"]), aO = !SO && !HO && KT(TO, DO);
+      return KS(), (0, IO.useLayoutEffect)((() => (document.documentElement.classList.toggle("H31SearchBoxShown", aO), () => {
+        document.documentElement.classList.remove("H31SearchBoxShown")
+      })), [aO]), aO ? (0, AO.jsxs)("button", {
         type: "button",
         className: "H31SearchBox",
         onClick: () => {
-          gI.d.set({
+          kO.e.set({
             searchOpen: !0
           })
         },
-        children: [(0, yI.jsx)(WJ.d, {
+        children: [(0, AO.jsx)(qD.b, {
           name: "magnifying-glass"
-        }), (0, yI.jsx)("span", {
+        }), (0, AO.jsx)("span", {
           className: "H31SearchBoxLabel",
-          children: iI("general:search")
+          children: MO("general:search")
         })]
       }) : null
     }
     document.documentElement.classList.add("HomeDesign-H29", "HomeDesign-H28");
-    const hr = {
-      ...Up,
+    const sS = {
+      ...bT,
       navOnPages: !0,
-      adjustActions: function(II) {
-        const JI = Qp(II).filter((II => "search" !== II.id)).map((II => {
+      adjustActions: function(OO) {
+        const DO = VT(OO).map((OO => {
             const {
-              run: JI
-            } = II;
-            return "shop" === II.id || void 0 === JI ? II : {
-              ...II,
+              run: DO
+            } = OO;
+            return "shop" === OO.id || void 0 === DO ? OO : {
+              ...OO,
               run: () => {
-                (0, Hr.h)(wI.b.stack(), mJ.r.COSMETIC_SHOP) && (0, Xr.g)(window.location.pathname) ? function(II) {
-                  wI.b.closePage(mJ.r.COSMETIC_SHOP);
-                  let JI = 0;
-                  const iI = () => {
-                    JI++, (0, Xr.g)(window.location.pathname) && JI < 60 ? requestAnimationFrame(iI) : (JI >= 60 && console.warn("H31: the Store's URL stayed after it closed"), requestAnimationFrame(II))
+                (0, QO.i)(aO.i.stack(), TO.s.COSMETIC_SHOP) && (0, wS.j)(window.location.pathname) ? function(OO) {
+                  aO.i.closePage(TO.s.COSMETIC_SHOP);
+                  let DO = 0;
+                  const MO = () => {
+                    DO++, (0, wS.j)(window.location.pathname) && DO < 60 ? requestAnimationFrame(MO) : (DO >= 60 && console.warn("H31: the Store's URL stayed after it closed"), requestAnimationFrame(OO))
                   };
-                  requestAnimationFrame(iI)
-                }(JI) : JI()
+                  requestAnimationFrame(MO)
+                }(DO) : DO()
               }
             }
           })),
-          iI = JI.find((II => "settings" === II.id)),
-          pI = JI.filter((II => II !== iI)),
-          rI = pI.findIndex((II => "alerts" === II.id));
-        return void 0 === iI || -1 === rI ? pI : [...pI.slice(0, rI + 1), iI, ...pI.slice(rI + 1)]
+          MO = OO => OO.flatMap((OO => DO.filter((DO => DO.id === OO)))),
+          SO = MO(CS),
+          HO = MO(ZS);
+        return [...SO, ...DO.filter((OO => !SO.includes(OO) && !HO.includes(OO))), ...HO]
       },
       navHidden: function() {
-        const II = (0, wI.i)(),
-          JI = (0, eI.n)(kI.j);
-        return II === mJ.r.CUSTOMISATION || II === mJ.r.SETTINGS && !JI
+        const OO = (0, aO.t)(),
+          DO = (0, PO.r)(xO.k);
+        return OO === TO.s.CUSTOMISATION || OO === TO.s.SETTINGS && !DO
       }
     };
-    const Zr = {
-      ...Lr,
+    const AS = {
+      ...pS,
       slots: {
-        ...Lr.slots,
-        Home: function(II) {
-          return (0, yI.jsxs)(yI.Fragment, {
-            children: [(0, yI.jsx)(Op, {
-              ...II,
-              options: hr
-            }), (0, yI.jsx)(mr, {}), (0, yI.jsx)(qr, {
-              options: hr
+        ...pS.slots,
+        Home: function(OO) {
+          return (0, AO.jsxs)(AO.Fragment, {
+            children: [(0, AO.jsx)(tT, {
+              ...OO,
+              options: sS
+            }), (0, AO.jsx)(uS, {}), (0, AO.jsx)(US, {
+              options: sS
             })]
           })
         }
       },
       ads: {
-        anchor: "on",
-        flush: !0
+        anchor: "on"
       },
       pageNav: function() {
-        return (0, yI.jsxs)(yI.Fragment, {
-          children: [(0, yI.jsx)(Yp, {
-            options: hr
-          }), (0, yI.jsx)(mr, {})]
+        return (0, AO.jsxs)(AO.Fragment, {
+          children: [(0, AO.jsx)(oT, {
+            options: sS
+          }), (0, AO.jsx)(uS, {})]
         })
       }
     };
-    var Kr = iI(4746);
-
-    function yr() {
-      gI.d.set({
-        searchOpen: !0
-      })
-    }
-
-    function cr(II) {
-      let {
-        options: JI,
-        balance: iI = !1
-      } = II;
-      const {
-        t: pI
-      } = (0, XJ.D)(), wI = (0, YJ.usePurchasesAllowed)(), {
-        pathname: MI
-      } = (0, EI.r)(), {
-        menuCoversPage: uI,
-        searchOpen: xI
-      } = (0, gI.o)(["menuCoversPage", "searchOpen"]), kI = !uI && !xI && hp(MI, JI), eI = function(II) {
-        const [JI, iI] = (0, mI.useState)(null);
-        return (0, mI.useLayoutEffect)((() => {
-          if (!II) return void iI(null);
-          let JI = 0,
-            pI = 0;
-          const rI = () => {
-            const II = document.querySelector(".HomePage .CenteredDivMiddle > .SeasonPassStripBar");
-            null !== II || ++JI >= 60 ? iI(II) : pI = requestAnimationFrame(rI)
-          };
-          return rI(), () => {
-            cancelAnimationFrame(pI)
-          }
-        }), [II]), JI
-      }(kI);
-      return (0, mI.useLayoutEffect)((() => {
-        const II = document.documentElement.classList;
-        return II.toggle("H31SearchOpen", xI), () => {
-          II.remove("H31SearchOpen")
-        }
-      }), [xI]), kI ? (0, nI.createPortal)((0, yI.jsxs)(yI.Fragment, {
-        children: [iI && wI && null !== eI && (0, yI.jsx)(Kr.c, {
-          source: "menuWallet",
-          className: "MenuBarWallet H37StripBalance"
-        }), (0, yI.jsx)("button", {
-          type: "button",
-          ...GJ.i,
-          className: rI()("H33SearchBox", {
-            H33SearchBoxCorner: null === eI
-          }),
-          "aria-label": pI("general:search"),
-          onClick: yr,
-          children: (0, yI.jsx)(WJ.d, {
-            name: "magnifying-glass"
-          })
-        })]
-      }), null !== eI && void 0 !== eI ? eI : document.body) : null
-    }
     document.documentElement.classList.add("HomeDesign-H31", "HomeDesign-H29", "HomeDesign-H28");
-    const nr = {
-        ...Zr,
+    const RS = {
+        ...AS,
         slots: {
-          ...Zr.slots,
-          Home: function(II) {
-            return (0, yI.jsxs)(yI.Fragment, {
-              children: [(0, yI.jsx)(Op, {
-                ...II,
-                options: hr
-              }), (0, yI.jsx)(mr, {}), (0, yI.jsx)(cr, {
-                options: hr
-              })]
+          ...AS.slots,
+          Home: function(OO) {
+            return KS(), (0, AO.jsxs)(AO.Fragment, {
+              children: [(0, AO.jsx)(tT, {
+                ...OO,
+                options: sS
+              }), (0, AO.jsx)(uS, {})]
             })
           }
         }
       },
-      Cr = {
-        ...hr,
+      jS = {
+        ...sS,
         navHidden: void 0
       };
+    var eS = MO(4565);
 
-    function Fr() {
-      const II = function() {
-        const II = (0, wI.i)() === mJ.r.COSMETIC_SHOP,
-          [JI, iI] = (0, mI.useState)(null);
-        return (0, mI.useEffect)((() => {
-          var JI;
-          if (!II) return void iI(null);
-          const pI = () => {
-            iI(document.querySelector(".EverythingMenuContainer .CosmeticShopGiftToggle"))
+    function yS() {
+      const OO = function() {
+        const OO = (0, aO.t)() === TO.s.COSMETIC_SHOP,
+          [DO, MO] = (0, IO.useState)(null);
+        return (0, IO.useEffect)((() => {
+          var DO;
+          if (!OO) return void MO(null);
+          const TO = () => {
+            MO(document.querySelector(".EverythingMenuContainer .CosmeticShopGiftToggle"))
           };
-          pI();
-          const rI = new MutationObserver(pI);
-          return rI.observe(null !== (JI = document.querySelector(".EverythingMenuContainer")) && void 0 !== JI ? JI : document.body, {
+          TO();
+          const SO = new MutationObserver(TO);
+          return SO.observe(null !== (DO = document.querySelector(".EverythingMenuContainer")) && void 0 !== DO ? DO : document.body, {
             childList: !0,
             subtree: !0
           }), () => {
-            rI.disconnect()
+            SO.disconnect()
           }
-        }), [II]), JI
+        }), [OO]), DO
       }();
-      return (0, mI.useLayoutEffect)((() => {
-        if (null === II) return;
-        const JI = document.documentElement.classList;
-        return JI.add("H35GiftRowBalanceShown"), () => {
-          JI.remove("H35GiftRowBalanceShown")
+      return (0, IO.useLayoutEffect)((() => {
+        if (null === OO) return;
+        const DO = document.documentElement.classList;
+        return DO.add("H35GiftRowBalanceShown"), () => {
+          DO.remove("H35GiftRowBalanceShown")
         }
-      }), [II]), null === II ? null : (0, nI.createPortal)((0, yI.jsx)(Kr.c, {
+      }), [OO]), null === OO ? null : (0, yO.createPortal)((0, AO.jsx)(eS.d, {
         source: "menuWallet",
         className: "MenuBarWallet H35GiftRowWallet"
-      }), II)
+      }), OO)
     }
     document.documentElement.classList.add("HomeDesign-H33", "HomeDesign-H31", "HomeDesign-H29", "HomeDesign-H28");
-    const Nr = {
-        ...nr,
-        slots: {
-          ...nr.slots,
-          Home: function(II) {
-            return (0, yI.jsxs)(yI.Fragment, {
-              children: [(0, yI.jsx)(Op, {
-                ...II,
-                options: Cr
-              }), (0, yI.jsx)(mr, {}), (0, yI.jsx)(cr, {
-                options: Cr
-              }), (0, yI.jsx)(Fr, {})]
-            })
-          }
-        },
-        pageNav: function() {
-          return (0, yI.jsxs)(yI.Fragment, {
-            children: [(0, yI.jsx)(Yp, {
-              options: Cr
-            }), (0, yI.jsx)(mr, {}), (0, yI.jsx)(cI, {})]
+    const iS = {
+      ...RS,
+      slots: {
+        ...RS.slots,
+        Home: function(OO) {
+          return KS(), (0, AO.jsxs)(AO.Fragment, {
+            children: [(0, AO.jsx)(tT, {
+              ...OO,
+              options: jS
+            }), (0, AO.jsx)(uS, {}), (0, AO.jsx)(yS, {})]
           })
-        },
-        ads: {
-          anchor: "on",
-          flush: !0,
-          everyPage: !0
-        },
-        blockPassTargetClearOfFinal: !0,
-        tabbedMenusInBar: !0
+        }
       },
-      Ar = {
-        full: 2 / 3,
-        square: 1
-      };
-    Jr(!1), document.documentElement.classList.add("HomeDesign-H35", "HomeDesign-H33", "HomeDesign-H31", "HomeDesign-H29", "HomeDesign-H28"),
-      function(II) {
-        const JI = document.documentElement.style;
-        for (const [iI, pI] of Object.entries(II))
-          for (const [II, rI] of Object.entries(pI)) JI.setProperty(`--home-tile-target-${iI}-${II}`, `${rI.tileWidth}px`), JI.setProperty(`--home-tile-height-per-width-${iI}-${II}`, String(Ar[rI.shape]));
-        (0, ti.b)()
+      pageNav: function() {
+        return KS(), (0, AO.jsxs)(AO.Fragment, {
+          children: [(0, AO.jsx)(oT, {
+            options: jS
+          }), (0, AO.jsx)(uS, {}), (0, AO.jsx)(eO, {})]
+        })
+      },
+      ads: {
+        anchor: "on",
+        everyPage: !0
+      },
+      blockPassTargetClearOfFinal: !0,
+      tabbedMenusInBar: !0
+    };
+
+    function YS(OO) {
+      let {
+        options: DO
+      } = OO;
+      const MO = (0, bD.usePurchasesAllowed)(),
+        {
+          pathname: TO
+        } = (0, uO.s)(),
+        {
+          menuCoversPage: SO,
+          searchOpen: HO
+        } = (0, kO.n)(["menuCoversPage", "searchOpen"]),
+        aO = function(OO) {
+          const [DO, MO] = (0, IO.useState)(null);
+          return (0, IO.useLayoutEffect)((() => {
+            if (!OO) return void MO(null);
+            let DO = 0,
+              TO = 0;
+            const SO = () => {
+              const OO = document.querySelector(".HomePage .CenteredDivMiddle > .SeasonPassStripBar");
+              null !== OO || ++DO >= 60 ? MO(OO) : TO = requestAnimationFrame(SO)
+            };
+            return SO(), () => {
+              cancelAnimationFrame(TO)
+            }
+          }), [OO]), DO
+        }(MO && !SO && !HO && KT(TO, DO));
+      return null === aO ? null : (0, yO.createPortal)((0, AO.jsx)(eS.d, {
+        source: "menuWallet",
+        className: "H37StripBalance",
+        boxed: !0
+      }), aO)
+    }
+    const WS = {
+      full: 2 / 3,
+      square: 1
+    };
+    TS(!1), document.documentElement.classList.add("HomeDesign-H35", "HomeDesign-H33", "HomeDesign-H31", "HomeDesign-H29", "HomeDesign-H28"),
+      function(OO) {
+        const DO = document.documentElement.style;
+        for (const [MO, TO] of Object.entries(OO))
+          for (const [OO, SO] of Object.entries(TO)) DO.setProperty(`--home-tile-target-${MO}-${OO}`, `${SO.tileWidth}px`), DO.setProperty(`--home-tile-height-per-width-${MO}-${OO}`, String(WS[SO.shape]));
+        (0, JM.b)()
       }({
         phone: {
           portrait: {
@@ -3272,38 +3381,44 @@ export const modules = {
           }
         }
       });
-    const Vr = {
-        ...Nr,
+    const fS = {
+        ...iS,
         slots: {
-          ...Nr.slots,
-          Home: function(II) {
-            return (0, yI.jsxs)(yI.Fragment, {
-              children: [(0, yI.jsx)(Op, {
-                ...II,
-                options: Cr
-              }), (0, yI.jsx)(mr, {}), (0, yI.jsx)(cr, {
-                options: Cr,
-                balance: !0
-              }), (0, yI.jsx)(Fr, {})]
+          ...iS.slots,
+          Home: function(OO) {
+            return KS(), (0, AO.jsxs)(AO.Fragment, {
+              children: [(0, AO.jsx)(tT, {
+                ...OO,
+                options: jS
+              }), (0, AO.jsx)(uS, {}), (0, AO.jsx)(YS, {
+                options: jS
+              }), (0, AO.jsx)(yS, {})]
             })
           }
         },
         balanceBesidePageX: !0,
+        fitStripSeasonName: !0,
         closeToHome: void 0,
         partyPageUnderPopups: !0,
-        backOnGameAndCreatePages: !0
+        backOnGameAndCreatePages: !0,
+        pageTitles: {
+          [TO.s.SOCIAL]: "socialBar:friends",
+          [TO.s.CUSTOMISATION]: "general:player",
+          party: "socialBar:party",
+          [TO.s.SETTINGS]: "general:settings"
+        }
       },
-      br = "H37"
+      NS = "H37"
   },
-  38382: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => rI,
-      g: () => pI
+  13104: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => SO,
+      f: () => TO
     });
-    const pI = "skyblockSkills",
-      rI = "skills_test_gym"
+    const TO = "skyblockSkills",
+      SO = "skills_test_gym"
   },
-  38334: () => {}
+  38475: () => {}
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

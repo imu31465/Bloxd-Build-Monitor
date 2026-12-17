@@ -1,5075 +1,1352 @@
 export const id = 220;
 export const ids = [220];
 export const modules = {
-  45392: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => MI,
-      h: () => wI,
-      k: () => gI
+  12639: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => XO,
+      h: () => PO,
+      i: () => xO,
+      j: () => EO,
+      k: () => zO,
+      m: () => gO
     });
-    var pI = iI(139);
-    const rI = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}');
-    let mI = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
-      EI = rI;
-    new Map, new Map, new Map;
+    MO(63);
+    var TO = MO(1348),
+      SO = MO.n(TO),
+      HO = MO(706),
+      IO = MO(3271),
+      uO = MO(1489),
+      kO = MO(4925),
+      aO = MO(12642),
+      QO = MO(1386);
 
-    function gI(II) {
-      var JI;
-      return null !== (JI = (0, pI.b)(mI, II)) && void 0 !== JI ? JI : null
+    function LO(OO) {
+      return (0, aO.x)(OO, HO.j, aO.i, aO.l, aO.o)
     }
 
-    function wI(II) {
-      var JI;
-      return null !== (JI = (0, pI.b)(EI, II)) && void 0 !== JI ? JI : null
-    }
-
-    function MI(II, JI) {
-      const iI = II[JI];
-      return void 0 === iI || null === ("pet" === JI ? gI(iI) : wI(iI)) ? null : iI
-    }
-  },
-  38920: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => mI,
-      g: () => rI
-    });
-    var pI = iI(12);
-
-    function rI(II, JI) {
-      return II && !JI
-    }
-
-    function mI() {
-      return rI(pI.d.get("isTouchScreen"), pI.d.get("clientEscMenuOptions").touchActionButtons)
-    }
-  },
-  12516: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => rI,
-      i: () => EI,
-      j: () => gI,
-      m: () => wI
-    });
-    var pI = iI(19);
-    const rI = "touchSprintChanged";
-    let mI = !0;
-
-    function EI() {
-      return mI
-    }
-
-    function gI(II) {
-      II !== mI && (mI = II, pI.p.Mx(rI, II))
-    }
-
-    function wI(II, JI) {
-      return null !== II && null !== JI && II > JI
-    }
-  },
-  45809: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => kI,
-      e: () => gI
-    });
-    var pI = iI(13011),
-      rI = iI(12989),
-      mI = iI(468),
-      EI = iI(6254);
-    const gI = {
-      "Maple Door": {
-        positions: [{
-          block: "Maple Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Maple Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Maple Door|meta|rot1|open": {
-        positions: [{
-          block: "Maple Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Maple Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Maple Door|meta|rot2|closed": {
-        positions: [{
-          block: "Maple Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Maple Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Maple Door|meta|rot2|open": {
-        positions: [{
-          block: "Maple Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Maple Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Maple Door|meta|rot3|closed": {
-        positions: [{
-          block: "Maple Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Maple Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Maple Door|meta|rot3|open": {
-        positions: [{
-          block: "Maple Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Maple Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Maple Door|meta|rot4|closed": {
-        positions: [{
-          block: "Maple Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Maple Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Maple Door|meta|rot4|open": {
-        positions: [{
-          block: "Maple Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Maple Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pine Door": {
-        positions: [{
-          block: "Pine Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pine Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pine Door|meta|rot1|open": {
-        positions: [{
-          block: "Pine Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pine Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pine Door|meta|rot2|closed": {
-        positions: [{
-          block: "Pine Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pine Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pine Door|meta|rot2|open": {
-        positions: [{
-          block: "Pine Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pine Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pine Door|meta|rot3|closed": {
-        positions: [{
-          block: "Pine Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pine Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pine Door|meta|rot3|open": {
-        positions: [{
-          block: "Pine Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pine Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pine Door|meta|rot4|closed": {
-        positions: [{
-          block: "Pine Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pine Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pine Door|meta|rot4|open": {
-        positions: [{
-          block: "Pine Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pine Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Plum Door": {
-        positions: [{
-          block: "Plum Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Plum Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Plum Door|meta|rot1|open": {
-        positions: [{
-          block: "Plum Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Plum Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Plum Door|meta|rot2|closed": {
-        positions: [{
-          block: "Plum Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Plum Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Plum Door|meta|rot2|open": {
-        positions: [{
-          block: "Plum Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Plum Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Plum Door|meta|rot3|closed": {
-        positions: [{
-          block: "Plum Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Plum Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Plum Door|meta|rot3|open": {
-        positions: [{
-          block: "Plum Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Plum Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Plum Door|meta|rot4|closed": {
-        positions: [{
-          block: "Plum Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Plum Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Plum Door|meta|rot4|open": {
-        positions: [{
-          block: "Plum Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Plum Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cedar Door": {
-        positions: [{
-          block: "Cedar Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cedar Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cedar Door|meta|rot1|open": {
-        positions: [{
-          block: "Cedar Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cedar Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cedar Door|meta|rot2|closed": {
-        positions: [{
-          block: "Cedar Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cedar Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cedar Door|meta|rot2|open": {
-        positions: [{
-          block: "Cedar Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cedar Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cedar Door|meta|rot3|closed": {
-        positions: [{
-          block: "Cedar Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cedar Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cedar Door|meta|rot3|open": {
-        positions: [{
-          block: "Cedar Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cedar Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cedar Door|meta|rot4|closed": {
-        positions: [{
-          block: "Cedar Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cedar Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cedar Door|meta|rot4|open": {
-        positions: [{
-          block: "Cedar Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cedar Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Aspen Door": {
-        positions: [{
-          block: "Aspen Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Aspen Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Aspen Door|meta|rot1|open": {
-        positions: [{
-          block: "Aspen Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Aspen Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Aspen Door|meta|rot2|closed": {
-        positions: [{
-          block: "Aspen Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Aspen Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Aspen Door|meta|rot2|open": {
-        positions: [{
-          block: "Aspen Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Aspen Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Aspen Door|meta|rot3|closed": {
-        positions: [{
-          block: "Aspen Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Aspen Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Aspen Door|meta|rot3|open": {
-        positions: [{
-          block: "Aspen Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Aspen Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Aspen Door|meta|rot4|closed": {
-        positions: [{
-          block: "Aspen Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Aspen Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Aspen Door|meta|rot4|open": {
-        positions: [{
-          block: "Aspen Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Aspen Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Jungle Door": {
-        positions: [{
-          block: "Jungle Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Jungle Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Jungle Door|meta|rot1|open": {
-        positions: [{
-          block: "Jungle Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Jungle Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Jungle Door|meta|rot2|closed": {
-        positions: [{
-          block: "Jungle Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Jungle Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Jungle Door|meta|rot2|open": {
-        positions: [{
-          block: "Jungle Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Jungle Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Jungle Door|meta|rot3|closed": {
-        positions: [{
-          block: "Jungle Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Jungle Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Jungle Door|meta|rot3|open": {
-        positions: [{
-          block: "Jungle Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Jungle Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Jungle Door|meta|rot4|closed": {
-        positions: [{
-          block: "Jungle Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Jungle Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Jungle Door|meta|rot4|open": {
-        positions: [{
-          block: "Jungle Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Jungle Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Palm Door": {
-        positions: [{
-          block: "Palm Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Palm Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Palm Door|meta|rot1|open": {
-        positions: [{
-          block: "Palm Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Palm Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Palm Door|meta|rot2|closed": {
-        positions: [{
-          block: "Palm Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Palm Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Palm Door|meta|rot2|open": {
-        positions: [{
-          block: "Palm Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Palm Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Palm Door|meta|rot3|closed": {
-        positions: [{
-          block: "Palm Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Palm Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Palm Door|meta|rot3|open": {
-        positions: [{
-          block: "Palm Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Palm Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Palm Door|meta|rot4|closed": {
-        positions: [{
-          block: "Palm Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Palm Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Palm Door|meta|rot4|open": {
-        positions: [{
-          block: "Palm Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Palm Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pear Door": {
-        positions: [{
-          block: "Pear Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pear Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pear Door|meta|rot1|open": {
-        positions: [{
-          block: "Pear Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pear Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pear Door|meta|rot2|closed": {
-        positions: [{
-          block: "Pear Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pear Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pear Door|meta|rot2|open": {
-        positions: [{
-          block: "Pear Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pear Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pear Door|meta|rot3|closed": {
-        positions: [{
-          block: "Pear Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pear Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pear Door|meta|rot3|open": {
-        positions: [{
-          block: "Pear Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pear Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pear Door|meta|rot4|closed": {
-        positions: [{
-          block: "Pear Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pear Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Pear Door|meta|rot4|open": {
-        positions: [{
-          block: "Pear Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pear Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cherry Door": {
-        positions: [{
-          block: "Cherry Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cherry Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cherry Door|meta|rot1|open": {
-        positions: [{
-          block: "Cherry Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cherry Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cherry Door|meta|rot2|closed": {
-        positions: [{
-          block: "Cherry Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cherry Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cherry Door|meta|rot2|open": {
-        positions: [{
-          block: "Cherry Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cherry Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cherry Door|meta|rot3|closed": {
-        positions: [{
-          block: "Cherry Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cherry Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cherry Door|meta|rot3|open": {
-        positions: [{
-          block: "Cherry Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cherry Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cherry Door|meta|rot4|closed": {
-        positions: [{
-          block: "Cherry Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cherry Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Cherry Door|meta|rot4|open": {
-        positions: [{
-          block: "Cherry Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cherry Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Spectral Door": {
-        positions: [{
-          block: "Spectral Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Spectral Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Spectral Door|meta|rot1|open": {
-        positions: [{
-          block: "Spectral Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Spectral Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Spectral Door|meta|rot2|closed": {
-        positions: [{
-          block: "Spectral Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Spectral Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Spectral Door|meta|rot2|open": {
-        positions: [{
-          block: "Spectral Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Spectral Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Spectral Door|meta|rot3|closed": {
-        positions: [{
-          block: "Spectral Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Spectral Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Spectral Door|meta|rot3|open": {
-        positions: [{
-          block: "Spectral Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Spectral Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Spectral Door|meta|rot4|closed": {
-        positions: [{
-          block: "Spectral Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Spectral Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Spectral Door|meta|rot4|open": {
-        positions: [{
-          block: "Spectral Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Spectral Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Mango Door": {
-        positions: [{
-          block: "Mango Door",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Mango Door Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Mango Door|meta|rot1|open": {
-        positions: [{
-          block: "Mango Door|meta|rot1|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Mango Door Top|meta|rot1|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Mango Door|meta|rot2|closed": {
-        positions: [{
-          block: "Mango Door|meta|rot2|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Mango Door Top|meta|rot2|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Mango Door|meta|rot2|open": {
-        positions: [{
-          block: "Mango Door|meta|rot2|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Mango Door Top|meta|rot2|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Mango Door|meta|rot3|closed": {
-        positions: [{
-          block: "Mango Door|meta|rot3|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Mango Door Top|meta|rot3|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Mango Door|meta|rot3|open": {
-        positions: [{
-          block: "Mango Door|meta|rot3|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Mango Door Top|meta|rot3|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Mango Door|meta|rot4|closed": {
-        positions: [{
-          block: "Mango Door|meta|rot4|closed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Mango Door Top|meta|rot4|closed",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Mango Door|meta|rot4|open": {
-        positions: [{
-          block: "Mango Door|meta|rot4|open",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Mango Door Top|meta|rot4|open",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "White Bed": {
-        positions: [{
-          block: "White Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_White Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "White Bed|meta|rot2": {
-        positions: [{
-          block: "White Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_White Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "White Bed|meta|rot3": {
-        positions: [{
-          block: "White Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_White Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "White Bed|meta|rot4": {
-        positions: [{
-          block: "White Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_White Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Orange Bed": {
-        positions: [{
-          block: "Orange Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Orange Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Orange Bed|meta|rot2": {
-        positions: [{
-          block: "Orange Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Orange Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Orange Bed|meta|rot3": {
-        positions: [{
-          block: "Orange Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Orange Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Orange Bed|meta|rot4": {
-        positions: [{
-          block: "Orange Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Orange Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Magenta Bed": {
-        positions: [{
-          block: "Magenta Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Magenta Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Magenta Bed|meta|rot2": {
-        positions: [{
-          block: "Magenta Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Magenta Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Magenta Bed|meta|rot3": {
-        positions: [{
-          block: "Magenta Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Magenta Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Magenta Bed|meta|rot4": {
-        positions: [{
-          block: "Magenta Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Magenta Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Light Blue Bed": {
-        positions: [{
-          block: "Light Blue Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Blue Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Light Blue Bed|meta|rot2": {
-        positions: [{
-          block: "Light Blue Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Blue Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Light Blue Bed|meta|rot3": {
-        positions: [{
-          block: "Light Blue Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Blue Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Light Blue Bed|meta|rot4": {
-        positions: [{
-          block: "Light Blue Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Blue Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Yellow Bed": {
-        positions: [{
-          block: "Yellow Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Yellow Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Yellow Bed|meta|rot2": {
-        positions: [{
-          block: "Yellow Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Yellow Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Yellow Bed|meta|rot3": {
-        positions: [{
-          block: "Yellow Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Yellow Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Yellow Bed|meta|rot4": {
-        positions: [{
-          block: "Yellow Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Yellow Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Lime Bed": {
-        positions: [{
-          block: "Lime Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Lime Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Lime Bed|meta|rot2": {
-        positions: [{
-          block: "Lime Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Lime Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Lime Bed|meta|rot3": {
-        positions: [{
-          block: "Lime Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Lime Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Lime Bed|meta|rot4": {
-        positions: [{
-          block: "Lime Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Lime Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Pink Bed": {
-        positions: [{
-          block: "Pink Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pink Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Pink Bed|meta|rot2": {
-        positions: [{
-          block: "Pink Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pink Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Pink Bed|meta|rot3": {
-        positions: [{
-          block: "Pink Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pink Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Pink Bed|meta|rot4": {
-        positions: [{
-          block: "Pink Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pink Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Gray Bed": {
-        positions: [{
-          block: "Gray Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Gray Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Gray Bed|meta|rot2": {
-        positions: [{
-          block: "Gray Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Gray Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Gray Bed|meta|rot3": {
-        positions: [{
-          block: "Gray Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Gray Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Gray Bed|meta|rot4": {
-        positions: [{
-          block: "Gray Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Gray Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Light Gray Bed": {
-        positions: [{
-          block: "Light Gray Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Gray Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Light Gray Bed|meta|rot2": {
-        positions: [{
-          block: "Light Gray Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Gray Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Light Gray Bed|meta|rot3": {
-        positions: [{
-          block: "Light Gray Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Gray Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Light Gray Bed|meta|rot4": {
-        positions: [{
-          block: "Light Gray Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Gray Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Cyan Bed": {
-        positions: [{
-          block: "Cyan Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cyan Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Cyan Bed|meta|rot2": {
-        positions: [{
-          block: "Cyan Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cyan Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Cyan Bed|meta|rot3": {
-        positions: [{
-          block: "Cyan Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cyan Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Cyan Bed|meta|rot4": {
-        positions: [{
-          block: "Cyan Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cyan Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Purple Bed": {
-        positions: [{
-          block: "Purple Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Purple Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Purple Bed|meta|rot2": {
-        positions: [{
-          block: "Purple Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Purple Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Purple Bed|meta|rot3": {
-        positions: [{
-          block: "Purple Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Purple Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Purple Bed|meta|rot4": {
-        positions: [{
-          block: "Purple Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Purple Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Blue Bed": {
-        positions: [{
-          block: "Blue Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Blue Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Blue Bed|meta|rot2": {
-        positions: [{
-          block: "Blue Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Blue Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Blue Bed|meta|rot3": {
-        positions: [{
-          block: "Blue Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Blue Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Blue Bed|meta|rot4": {
-        positions: [{
-          block: "Blue Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Blue Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Brown Bed": {
-        positions: [{
-          block: "Brown Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Brown Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Brown Bed|meta|rot2": {
-        positions: [{
-          block: "Brown Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Brown Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Brown Bed|meta|rot3": {
-        positions: [{
-          block: "Brown Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Brown Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Brown Bed|meta|rot4": {
-        positions: [{
-          block: "Brown Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Brown Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Green Bed": {
-        positions: [{
-          block: "Green Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Green Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Green Bed|meta|rot2": {
-        positions: [{
-          block: "Green Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Green Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Green Bed|meta|rot3": {
-        positions: [{
-          block: "Green Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Green Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Green Bed|meta|rot4": {
-        positions: [{
-          block: "Green Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Green Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Red Bed": {
-        positions: [{
-          block: "Red Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Red Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Red Bed|meta|rot2": {
-        positions: [{
-          block: "Red Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Red Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Red Bed|meta|rot3": {
-        positions: [{
-          block: "Red Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Red Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Red Bed|meta|rot4": {
-        positions: [{
-          block: "Red Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Red Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Black Bed": {
-        positions: [{
-          block: "Black Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Black Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Black Bed|meta|rot2": {
-        positions: [{
-          block: "Black Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Black Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Black Bed|meta|rot3": {
-        positions: [{
-          block: "Black Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Black Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Black Bed|meta|rot4": {
-        positions: [{
-          block: "Black Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Black Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Tall Grass": {
-        positions: [{
-          block: "Tall Grass",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "Tall Grass|Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Jungle Tall Grass": {
-        positions: [{
-          block: "Jungle Tall Grass",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "Jungle Tall Grass|Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "White Strongbed": {
-        positions: [{
-          block: "White Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_White Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "White Strongbed|meta|rot2": {
-        positions: [{
-          block: "White Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_White Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "White Strongbed|meta|rot3": {
-        positions: [{
-          block: "White Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_White Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "White Strongbed|meta|rot4": {
-        positions: [{
-          block: "White Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_White Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Orange Strongbed": {
-        positions: [{
-          block: "Orange Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Orange Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Orange Strongbed|meta|rot2": {
-        positions: [{
-          block: "Orange Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Orange Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Orange Strongbed|meta|rot3": {
-        positions: [{
-          block: "Orange Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Orange Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Orange Strongbed|meta|rot4": {
-        positions: [{
-          block: "Orange Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Orange Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Magenta Strongbed": {
-        positions: [{
-          block: "Magenta Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Magenta Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Magenta Strongbed|meta|rot2": {
-        positions: [{
-          block: "Magenta Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Magenta Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Magenta Strongbed|meta|rot3": {
-        positions: [{
-          block: "Magenta Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Magenta Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Magenta Strongbed|meta|rot4": {
-        positions: [{
-          block: "Magenta Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Magenta Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Light Blue Strongbed": {
-        positions: [{
-          block: "Light Blue Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Blue Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Light Blue Strongbed|meta|rot2": {
-        positions: [{
-          block: "Light Blue Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Blue Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Light Blue Strongbed|meta|rot3": {
-        positions: [{
-          block: "Light Blue Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Blue Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Light Blue Strongbed|meta|rot4": {
-        positions: [{
-          block: "Light Blue Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Blue Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Yellow Strongbed": {
-        positions: [{
-          block: "Yellow Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Yellow Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Yellow Strongbed|meta|rot2": {
-        positions: [{
-          block: "Yellow Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Yellow Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Yellow Strongbed|meta|rot3": {
-        positions: [{
-          block: "Yellow Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Yellow Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Yellow Strongbed|meta|rot4": {
-        positions: [{
-          block: "Yellow Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Yellow Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Lime Strongbed": {
-        positions: [{
-          block: "Lime Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Lime Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Lime Strongbed|meta|rot2": {
-        positions: [{
-          block: "Lime Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Lime Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Lime Strongbed|meta|rot3": {
-        positions: [{
-          block: "Lime Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Lime Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Lime Strongbed|meta|rot4": {
-        positions: [{
-          block: "Lime Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Lime Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Pink Strongbed": {
-        positions: [{
-          block: "Pink Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pink Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Pink Strongbed|meta|rot2": {
-        positions: [{
-          block: "Pink Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pink Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Pink Strongbed|meta|rot3": {
-        positions: [{
-          block: "Pink Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pink Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Pink Strongbed|meta|rot4": {
-        positions: [{
-          block: "Pink Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Pink Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Gray Strongbed": {
-        positions: [{
-          block: "Gray Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Gray Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Gray Strongbed|meta|rot2": {
-        positions: [{
-          block: "Gray Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Gray Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Gray Strongbed|meta|rot3": {
-        positions: [{
-          block: "Gray Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Gray Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Gray Strongbed|meta|rot4": {
-        positions: [{
-          block: "Gray Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Gray Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Light Gray Strongbed": {
-        positions: [{
-          block: "Light Gray Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Gray Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Light Gray Strongbed|meta|rot2": {
-        positions: [{
-          block: "Light Gray Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Gray Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Light Gray Strongbed|meta|rot3": {
-        positions: [{
-          block: "Light Gray Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Gray Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Light Gray Strongbed|meta|rot4": {
-        positions: [{
-          block: "Light Gray Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Light Gray Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Cyan Strongbed": {
-        positions: [{
-          block: "Cyan Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cyan Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Cyan Strongbed|meta|rot2": {
-        positions: [{
-          block: "Cyan Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cyan Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Cyan Strongbed|meta|rot3": {
-        positions: [{
-          block: "Cyan Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cyan Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Cyan Strongbed|meta|rot4": {
-        positions: [{
-          block: "Cyan Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Cyan Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Purple Strongbed": {
-        positions: [{
-          block: "Purple Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Purple Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Purple Strongbed|meta|rot2": {
-        positions: [{
-          block: "Purple Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Purple Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Purple Strongbed|meta|rot3": {
-        positions: [{
-          block: "Purple Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Purple Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Purple Strongbed|meta|rot4": {
-        positions: [{
-          block: "Purple Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Purple Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Blue Strongbed": {
-        positions: [{
-          block: "Blue Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Blue Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Blue Strongbed|meta|rot2": {
-        positions: [{
-          block: "Blue Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Blue Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Blue Strongbed|meta|rot3": {
-        positions: [{
-          block: "Blue Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Blue Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Blue Strongbed|meta|rot4": {
-        positions: [{
-          block: "Blue Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Blue Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Brown Strongbed": {
-        positions: [{
-          block: "Brown Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Brown Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Brown Strongbed|meta|rot2": {
-        positions: [{
-          block: "Brown Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Brown Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Brown Strongbed|meta|rot3": {
-        positions: [{
-          block: "Brown Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Brown Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Brown Strongbed|meta|rot4": {
-        positions: [{
-          block: "Brown Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Brown Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Green Strongbed": {
-        positions: [{
-          block: "Green Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Green Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Green Strongbed|meta|rot2": {
-        positions: [{
-          block: "Green Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Green Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Green Strongbed|meta|rot3": {
-        positions: [{
-          block: "Green Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Green Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Green Strongbed|meta|rot4": {
-        positions: [{
-          block: "Green Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Green Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Red Strongbed": {
-        positions: [{
-          block: "Red Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Red Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Red Strongbed|meta|rot2": {
-        positions: [{
-          block: "Red Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Red Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Red Strongbed|meta|rot3": {
-        positions: [{
-          block: "Red Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Red Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Red Strongbed|meta|rot4": {
-        positions: [{
-          block: "Red Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Red Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Black Strongbed": {
-        positions: [{
-          block: "Black Strongbed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Black Strongbed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Black Strongbed|meta|rot2": {
-        positions: [{
-          block: "Black Strongbed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Black Strongbed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Black Strongbed|meta|rot3": {
-        positions: [{
-          block: "Black Strongbed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Black Strongbed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Black Strongbed|meta|rot4": {
-        positions: [{
-          block: "Black Strongbed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Black Strongbed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Leaf Bed": {
-        positions: [{
-          block: "Leaf Bed",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Leaf Bed Head",
-          x: 0,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Leaf Bed|meta|rot2": {
-        positions: [{
-          block: "Leaf Bed|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Leaf Bed Head|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Leaf Bed|meta|rot3": {
-        positions: [{
-          block: "Leaf Bed|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Leaf Bed Head|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Leaf Bed|meta|rot4": {
-        positions: [{
-          block: "Leaf Bed|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Leaf Bed Head|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Vending Machine": {
-        positions: [{
-          block: "Vending Machine",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Vending Machine Top",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Vending Machine|meta|rot2": {
-        positions: [{
-          block: "Vending Machine|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Vending Machine Top|meta|rot2",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Vending Machine|meta|rot3": {
-        positions: [{
-          block: "Vending Machine|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Vending Machine Top|meta|rot3",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      "Vending Machine|meta|rot4": {
-        positions: [{
-          block: "Vending Machine|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Vending Machine Top|meta|rot4",
-          x: 0,
-          y: 1,
-          z: 0
-        }]
-      },
-      ...wI("White"),
-      ...wI("Orange"),
-      ...wI("Magenta"),
-      ...wI("Light Blue"),
-      ...wI("Yellow"),
-      ...wI("Lime"),
-      ...wI("Pink"),
-      ...wI("Gray"),
-      ...wI("Light Gray"),
-      ...wI("Cyan"),
-      ...wI("Purple"),
-      ...wI("Blue"),
-      ...wI("Brown"),
-      ...wI("Green"),
-      ...wI("Red"),
-      ...wI("Black"),
-      ...wI("Draugr"),
-      ...wI("Skull"),
-      ...wI("Rainbow"),
-      ...MI("Sheep"),
-      ...MI("Cow"),
-      ...MI("Pig"),
-      ...MI("Horse"),
-      ...MI("Camel"),
-      ...MI("Wolf"),
-      ...MI("Deer"),
-      ...MI("Wildcat"),
-      ...uI("Radar"),
-      ...uI("Inactive Radar"),
-      ...uI("Active Radar"),
-      ...xI("Magenta"),
-      ...xI("Light Gray"),
-      ...xI("Red"),
-      ...xI("White"),
-      ...xI("Orange"),
-      ...xI("Light Blue"),
-      ...xI("Yellow"),
-      ...xI("Lime"),
-      ...xI("Pink"),
-      ...xI("Gray"),
-      ...xI("Cyan"),
-      ...xI("Purple"),
-      ...xI("Blue"),
-      ...xI("Brown"),
-      ...xI("Green"),
-      ...xI("Black"),
-      "Auto Miner": {
-        positions: [{
-          block: "Auto Miner",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Auto Miner Body",
-          x: 0,
-          y: 1,
-          z: -1
-        }, {
-          block: "_Auto Miner Drill Front",
-          x: 0,
-          y: 1,
-          z: -2
-        }, {
-          block: "_Auto Miner Drill Back",
-          x: 0,
-          y: 1,
-          z: 0
-        }, {
-          block: "_Auto Miner Foot Front",
-          x: 0,
-          y: 0,
-          z: -2
-        }]
-      },
-      "Auto Miner|meta|rot2": {
-        positions: [{
-          block: "Auto Miner|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Auto Miner Body|meta|rot2",
-          x: -1,
-          y: 1,
-          z: 0
-        }, {
-          block: "_Auto Miner Drill Front|meta|rot2",
-          x: -2,
-          y: 1,
-          z: 0
-        }, {
-          block: "_Auto Miner Drill Back|meta|rot2",
-          x: 0,
-          y: 1,
-          z: 0
-        }, {
-          block: "_Auto Miner Foot Front|meta|rot2",
-          x: -2,
-          y: 0,
-          z: 0
-        }]
-      },
-      "Auto Miner|meta|rot3": {
-        positions: [{
-          block: "Auto Miner|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Auto Miner Body|meta|rot3",
-          x: 0,
-          y: 1,
-          z: 1
-        }, {
-          block: "_Auto Miner Drill Front|meta|rot3",
-          x: 0,
-          y: 1,
-          z: 2
-        }, {
-          block: "_Auto Miner Drill Back|meta|rot3",
-          x: 0,
-          y: 1,
-          z: 0
-        }, {
-          block: "_Auto Miner Foot Front|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 2
-        }]
-      },
-      "Auto Miner|meta|rot4": {
-        positions: [{
-          block: "Auto Miner|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Auto Miner Body|meta|rot4",
-          x: 1,
-          y: 1,
-          z: 0
-        }, {
-          block: "_Auto Miner Drill Front|meta|rot4",
-          x: 2,
-          y: 1,
-          z: 0
-        }, {
-          block: "_Auto Miner Drill Back|meta|rot4",
-          x: 0,
-          y: 1,
-          z: 0
-        }, {
-          block: "_Auto Miner Foot Front|meta|rot4",
-          x: 2,
-          y: 0,
-          z: 0
-        }]
-      },
-      ... function() {
-        const II = "Lunite Auto Miner";
-        return {
-          [II]: {
-            positions: [{
-              block: II,
-              x: 0,
-              y: 0,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Body",
-              x: 0,
-              y: 1,
-              z: -1
-            }, {
-              block: "_Lunite Auto Miner Drill Front",
-              x: 0,
-              y: 1,
-              z: -2
-            }, {
-              block: "_Lunite Auto Miner Drill Back",
-              x: 0,
-              y: 1,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Foot Front",
-              x: 0,
-              y: 0,
-              z: -2
-            }]
-          },
-          [`${II}|meta|rot2`]: {
-            positions: [{
-              block: `${II}|meta|rot2`,
-              x: 0,
-              y: 0,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Body|meta|rot2",
-              x: -1,
-              y: 1,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Drill Front|meta|rot2",
-              x: -2,
-              y: 1,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Drill Back|meta|rot2",
-              x: 0,
-              y: 1,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Foot Front|meta|rot2",
-              x: -2,
-              y: 0,
-              z: 0
-            }]
-          },
-          [`${II}|meta|rot3`]: {
-            positions: [{
-              block: `${II}|meta|rot3`,
-              x: 0,
-              y: 0,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Body|meta|rot3",
-              x: 0,
-              y: 1,
-              z: 1
-            }, {
-              block: "_Lunite Auto Miner Drill Front|meta|rot3",
-              x: 0,
-              y: 1,
-              z: 2
-            }, {
-              block: "_Lunite Auto Miner Drill Back|meta|rot3",
-              x: 0,
-              y: 1,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Foot Front|meta|rot3",
-              x: 0,
-              y: 0,
-              z: 2
-            }]
-          },
-          [`${II}|meta|rot4`]: {
-            positions: [{
-              block: `${II}|meta|rot4`,
-              x: 0,
-              y: 0,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Body|meta|rot4",
-              x: 1,
-              y: 1,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Drill Front|meta|rot4",
-              x: 2,
-              y: 1,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Drill Back|meta|rot4",
-              x: 0,
-              y: 1,
-              z: 0
-            }, {
-              block: "_Lunite Auto Miner Foot Front|meta|rot4",
-              x: 2,
-              y: 0,
-              z: 0
-            }]
-          }
-        }
-      }(),
-      ... function() {
-        const II = {
-            1: II => ({
-              x: 0,
-              z: II
-            }),
-            2: II => ({
-              x: II,
-              z: 0
-            }),
-            3: II => ({
-              x: 0,
-              z: -II
-            }),
-            4: II => ({
-              x: -II,
-              z: 0
-            })
-          },
-          JI = {};
-        for (let iI = 1; iI <= 4; iI++) {
-          const rI = 1 === iI ? "" : `|meta|rot${iI}`;
-          JI[`${pI.d[0].block}${rI}`] = {
-            positions: pI.d.map((JI => {
-              let {
-                block: pI,
-                y: mI,
-                z: EI
-              } = JI;
-              return {
-                block: `${pI}${rI}`,
-                y: mI,
-                ...II[iI](EI)
-              }
-            }))
-          }
-        }
-        return JI
-      }(),
-      ... function() {
-        const II = {};
-        for (let JI = 1; JI <= pI.o; JI++) {
-          const iI = (0, pI.pc)(JI),
-            rI = pI.r[JI - 1],
-            mI = [{
-              block: iI,
-              x: 0,
-              y: 0,
-              z: 0
-            }];
-          for (const II of pI.j)
-            for (let JI = 1; JI <= rI; JI++) {
-              if ("southwest" === II && 1 === JI) continue;
-              const {
-                x: iI,
-                z: rI
-              } = pI.k[II];
-              mI.push({
-                block: (0, pI.oc)(II, JI),
-                x: iI,
-                y: JI - 1,
-                z: rI
-              })
-            }
-          II[iI] = {
-            positions: mI
-          }
-        }
-        return II
-      }(),
-      "Solar Panel": {
-        positions: [{
-          block: "Solar Panel",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Solar Panel SE",
-          x: 1,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Solar Panel NW",
-          x: 0,
-          y: 0,
-          z: -1
-        }, {
-          block: "_Solar Panel NE",
-          x: 1,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Solar Panel|meta|rot2": {
-        positions: [{
-          block: "Solar Panel|meta|rot2",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Solar Panel SE|meta|rot2",
-          x: 0,
-          y: 0,
-          z: -1
-        }, {
-          block: "_Solar Panel NW|meta|rot2",
-          x: -1,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Solar Panel NE|meta|rot2",
-          x: -1,
-          y: 0,
-          z: -1
-        }]
-      },
-      "Solar Panel|meta|rot3": {
-        positions: [{
-          block: "Solar Panel|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Solar Panel SE|meta|rot3",
-          x: -1,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Solar Panel NW|meta|rot3",
-          x: 0,
-          y: 0,
-          z: 1
-        }, {
-          block: "_Solar Panel NE|meta|rot3",
-          x: -1,
-          y: 0,
-          z: 1
-        }]
-      },
-      "Solar Panel|meta|rot4": {
-        positions: [{
-          block: "Solar Panel|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Solar Panel SE|meta|rot4",
-          x: 0,
-          y: 0,
-          z: 1
-        }, {
-          block: "_Solar Panel NW|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Solar Panel NE|meta|rot4",
-          x: 1,
-          y: 0,
-          z: 1
-        }]
-      },
-      ... function() {
-        const II = {};
-        for (const JI in rI.e) {
-          const {
-            model: iI,
-            meta: pI
-          } = rI.e[JI];
-          if ("door" === iI && !JI.includes("|") && !JI.startsWith("_") && JI === pI.rootName)
-            for (let rI = 1; rI <= 4; rI++)
-              for (const iI of [!1, !0]) {
-                const pI = (0, EI.p)(JI, rI, iI);
-                II[pI] = {
-                  positions: [{
-                    block: pI,
-                    x: 0,
-                    y: 0,
-                    z: 0
-                  }, {
-                    block: (0, EI.p)(`_${JI} Top`, rI, iI),
-                    x: 0,
-                    y: 1,
-                    z: 0
-                  }]
-                }
-              }
-        }
-        return II
-      }(),
-      "Homestead Core": {
-        positions: [{
-          block: "Homestead Core",
-          x: 0,
-          y: 0,
-          z: 0
-        }, {
-          block: "_Homestead Core Mid",
-          x: 0,
-          y: 1,
-          z: 0
-        }, {
-          block: "_Homestead Core Top",
-          x: 0,
-          y: 2,
-          z: 0
-        }]
+    function gO(OO) {
+      const DO = [];
+      for (let TO = 0; TO < HO.j; TO++) {
+        var MO;
+        DO.push(null !== (MO = OO[TO]) && void 0 !== MO ? MO : null)
       }
-    };
-
-    function wI(II) {
-      return {
-        [`${II} Banner`]: {
-          positions: [{
-            block: `${II} Banner`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${II} Banner Flag|meta|rot1|bot`,
-            x: 0,
-            y: 1,
-            z: 0
-          }]
-        },
-        [`${II} Banner|meta|rot2|bot`]: {
-          positions: [{
-            block: `${II} Banner|meta|rot2|bot`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${II} Banner Flag|meta|rot2|bot`,
-            x: 0,
-            y: 1,
-            z: 0
-          }]
-        },
-        [`${II} Banner|meta|rot3|bot`]: {
-          positions: [{
-            block: `${II} Banner|meta|rot3|bot`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${II} Banner Flag|meta|rot3|bot`,
-            x: 0,
-            y: 1,
-            z: 0
-          }]
-        },
-        [`${II} Banner|meta|rot4|bot`]: {
-          positions: [{
-            block: `${II} Banner|meta|rot4|bot`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${II} Banner Flag|meta|rot4|bot`,
-            x: 0,
-            y: 1,
-            z: 0
-          }]
-        },
-        [`${II} Banner|meta|rot1|side`]: {
-          positions: [{
-            block: `${II} Banner|meta|rot1|side`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${II} Banner Flag|meta|rot1|side`,
-            x: 0,
-            y: -1,
-            z: 0
-          }]
-        },
-        [`${II} Banner|meta|rot2|side`]: {
-          positions: [{
-            block: `${II} Banner|meta|rot2|side`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${II} Banner Flag|meta|rot2|side`,
-            x: 0,
-            y: -1,
-            z: 0
-          }]
-        },
-        [`${II} Banner|meta|rot3|side`]: {
-          positions: [{
-            block: `${II} Banner|meta|rot3|side`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${II} Banner Flag|meta|rot3|side`,
-            x: 0,
-            y: -1,
-            z: 0
-          }]
-        },
-        [`${II} Banner|meta|rot4|side`]: {
-          positions: [{
-            block: `${II} Banner|meta|rot4|side`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${II} Banner Flag|meta|rot4|side`,
-            x: 0,
-            y: -1,
-            z: 0
-          }]
-        },
-        [`${II} Banner|meta|rot1|top`]: {
-          positions: [{
-            block: `${II} Banner|meta|rot1|top`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${II} Banner Flag`,
-            x: 0,
-            y: -1,
-            z: 0
-          }]
-        },
-        [`${II} Banner|meta|rot2|top`]: {
-          positions: [{
-            block: `${II} Banner|meta|rot2|top`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${II} Banner Flag|meta|rot2|top`,
-            x: 0,
-            y: -1,
-            z: 0
-          }]
-        },
-        [`${II} Banner|meta|rot3|top`]: {
-          positions: [{
-            block: `${II} Banner|meta|rot3|top`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${II} Banner Flag|meta|rot3|top`,
-            x: 0,
-            y: -1,
-            z: 0
-          }]
-        },
-        [`${II} Banner|meta|rot4|top`]: {
-          positions: [{
-            block: `${II} Banner|meta|rot4|top`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${II} Banner Flag|meta|rot4|top`,
-            x: 0,
-            y: -1,
-            z: 0
-          }]
-        }
-      }
+      return DO
     }
 
-    function MI(II) {
-      const JI = (0, mI.gc)(II);
-      return {
-        [JI]: {
-          positions: [{
-            block: JI,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${JI} Top Left`,
-            x: 0,
-            y: 1,
-            z: 0
-          }, {
-            block: `_${JI} Top Right`,
-            x: -1,
-            y: 1,
-            z: 0
-          }, {
-            block: `_${JI} Bottom Right`,
-            x: -1,
-            y: 0,
-            z: 0
-          }]
-        },
-        [`${JI}|meta|rot2`]: {
-          positions: [{
-            block: `${JI}|meta|rot2`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${JI} Top Left|meta|rot2`,
-            x: 0,
-            y: 1,
-            z: 0
-          }, {
-            block: `_${JI} Top Right|meta|rot2`,
-            x: 0,
-            y: 1,
-            z: 1
-          }, {
-            block: `_${JI} Bottom Right|meta|rot2`,
-            x: 0,
-            y: 0,
-            z: 1
-          }]
-        },
-        [`${JI}|meta|rot3`]: {
-          positions: [{
-            block: `${JI}|meta|rot3`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${JI} Top Left|meta|rot3`,
-            x: 0,
-            y: 1,
-            z: 0
-          }, {
-            block: `_${JI} Top Right|meta|rot3`,
-            x: 1,
-            y: 1,
-            z: 0
-          }, {
-            block: `_${JI} Bottom Right|meta|rot3`,
-            x: 1,
-            y: 0,
-            z: 0
-          }]
-        },
-        [`${JI}|meta|rot4`]: {
-          positions: [{
-            block: `${JI}|meta|rot4`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_${JI} Top Left|meta|rot4`,
-            x: 0,
-            y: 1,
-            z: 0
-          }, {
-            block: `_${JI} Top Right|meta|rot4`,
-            x: 0,
-            y: 1,
-            z: -1
-          }, {
-            block: `_${JI} Bottom Right|meta|rot4`,
-            x: 0,
-            y: 0,
-            z: -1
-          }]
-        }
-      }
+    function zO(OO) {
+      return OO.findIndex((OO => null !== OO))
     }
 
-    function uI(II) {
-      const JI = `_${II} Back`,
-        iI = `_${II} Dish`;
-      return {
-        [II]: {
-          positions: [{
-            block: II,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: JI,
-            x: 0,
-            y: 0,
-            z: -1
-          }, {
-            block: iI,
-            x: 0,
-            y: 1,
-            z: -1
-          }]
-        },
-        [`${II}|meta|rot2`]: {
-          positions: [{
-            block: `${II}|meta|rot2`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `${JI}|meta|rot2`,
-            x: -1,
-            y: 0,
-            z: 0
-          }, {
-            block: `${iI}|meta|rot2`,
-            x: -1,
-            y: 1,
-            z: 0
-          }]
-        },
-        [`${II}|meta|rot3`]: {
-          positions: [{
-            block: `${II}|meta|rot3`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `${JI}|meta|rot3`,
-            x: 0,
-            y: 0,
-            z: 1
-          }, {
-            block: `${iI}|meta|rot3`,
-            x: 0,
-            y: 1,
-            z: 1
-          }]
-        },
-        [`${II}|meta|rot4`]: {
-          positions: [{
-            block: `${II}|meta|rot4`,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `${JI}|meta|rot4`,
-            x: 1,
-            y: 0,
-            z: 0
-          }, {
-            block: `${iI}|meta|rot4`,
-            x: 1,
-            y: 1,
-            z: 0
-          }]
-        }
-      }
-    }
-
-    function xI(II) {
-      const JI = `Small ${II} Pod`;
-      return {
-        [JI]: {
-          positions: [{
-            block: JI,
-            x: 0,
-            y: 0,
-            z: 0
-          }, {
-            block: `_Small ${II} Pod Mid`,
-            x: 0,
-            y: 1,
-            z: 0
-          }, {
-            block: `_Small ${II} Pod Top`,
-            x: 0,
-            y: 2,
-            z: 0
-          }]
-        }
-      }
-    }
-    for (const eI in gI) {
-      for (const II of gI[eI].positions)
-        if (II.id = rI.e[II.block].id, eI === II.block && (0 !== II.x || 0 !== II.y || 0 !== II.z)) throw new Error(`Multiblock "${eI}" has main block "${II.block}" at non-origin position (${II.x}, ${II.y}, ${II.z}) - if you need to do something like this, you'll need to rethink your approach: Banners are a good template to follow.`);
-      gI[rI.e[eI].id] = gI[eI]
-    }
-    const kI = {};
-    for (const eI in gI)
-      for (const {
-          block: II,
-          x: JI,
-          y: iI,
-          z: pI
-        }
-        of gI[eI].positions) {
-        const mI = {
-          mainMultiblock: eI,
-          compX: JI,
-          compY: iI,
-          compZ: pI
-        };
-        kI[II] = mI, kI[rI.e[II].id] = mI
-      }
-  },
-  45947: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => wI,
-      i: () => gI
-    });
-    var pI = iI(12989),
-      rI = iI(13040),
-      mI = iI(13043);
-    const EI = rI.r.map((II => {
+    function EO(OO) {
       let {
-        dx: JI,
-        dz: iI
-      } = II;
-      return [JI, 0, iI]
-    }));
-
-    function gI(II) {
-      const JI = pI.e[II];
-      return !!JI && II !== pI.b && !JI.model && !JI.Pk && !1 !== JI.solid && !JI.gL
-    }
-    class wI {
-      constructor(II) {
-        this.model = II, this.reshapeOffsets = [...EI, [0, -1, 0]]
-      }
-      handles(II) {
-        const JI = pI.e[II];
-        return (null === JI || void 0 === JI ? void 0 : JI.model) === this.model && void 0 !== JI.attachedTop
-      }
-      affects(II) {
-        return this.handles(II) || gI(II) || (0, mI.q)(pI.e[II])
-      }
-      shape(II, JI, iI, EI, wI) {
-        let MI = this.handles(II(JI, iI + 1, EI)) ? rI.h : 0;
-        return rI.r.forEach(((wI, uI) => {
-          let {
-            dx: xI,
-            dz: kI
-          } = wI;
-          const eI = II(JI + xI, iI, EI + kI);
-          (this.handles(eI) || gI(eI) || function(II, JI) {
-            const iI = pI.e[II];
-            return (0, mI.q)(iI) && (0, mI.o)(iI.meta.rot) === (0 !== rI.r[JI].dx)
-          }(eI, uI)) && (MI |= 1 << uI)
-        })), (0, pI.g)((0, rI.l)(pI.e[wI].meta.rootName, MI))
-      }
-    }
-  },
-  45930: (II, JI, iI) => {
-    function pI(II, JI) {
-      var iI;
-      JI || (JI = {});
-      const pI = null !== (iI = JI.customAttributes) && void 0 !== iI ? iI : {};
-      var rI, mI, EI;
-      "Gun" === (null === II || void 0 === II ? void 0 : II.type) && (pI.shotsLeft = null !== (rI = null !== (mI = pI.shotsLeft) && void 0 !== mI ? mI : null === (EI = pI.gunStats) || void 0 === EI ? void 0 : EI.clipSize) && void 0 !== rI ? rI : II.clipSize);
-      if (pI.enchantmentTier && (pI.enchantmentTier = pI.enchantmentTier.toString()), pI.enchantments)
-        for (const xI in pI.enchantments) {
-          const II = pI.enchantments[xI];
-          if ("number" !== typeof II) {
-            const JI = parseInt(II);
-            isNaN(JI) || JI < 0 ? pI.enchantments[xI] = void 0 : pI.enchantments[xI] = JI > 1e9 ? 1e9 : JI
-          }
-        }
-      if (pI.enchantmentData)
-        for (const xI in pI.enchantmentData) {
-          const II = pI.enchantmentData[xI];
-          if (!II) continue;
-          if ("object" !== typeof II) {
-            pI.enchantmentData[xI] = void 0;
-            continue
-          }
-          const JI = II.icon,
-            iI = II.description;
-          var gI, wI, MI, uI;
-          if ("string" !== typeof JI) pI.enchantmentData[xI].icon = null !== (gI = null === JI || void 0 === JI || null === (wI = JI.toString) || void 0 === wI ? void 0 : wI.call(JI)) && void 0 !== gI ? gI : void 0;
-          if ("string" !== typeof iI) pI.enchantmentData[xI].description = null !== (MI = null === iI || void 0 === iI || null === (uI = iI.toString) || void 0 === uI ? void 0 : uI.call(iI)) && void 0 !== MI ? MI : void 0
-        }
-      return JI.customAttributes = pI, JI
-    }
-    iI.d(JI, {
-      b: () => pI
-    })
-  },
-  45945: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => KI,
-      f: () => wI,
-      j: () => yI
-    });
-    var pI = iI(12989),
-      rI = iI(13020),
-      mI = iI(45947);
-    const EI = (0, pI.g)("Noticeboard"),
-      gI = (0, pI.g)("Standing Noticeboard|meta|rot4|lrud");
-
-    function wI(II) {
-      return EI <= II && II <= gI
-    }
-    const MI = new Uint8Array(gI - EI + 1);
-    for (let cI = EI; cI <= gI; cI++) MI[cI - EI] = (0, rI.s)(pI.e[cI].meta.metaStr);
-    const uI = 64,
-      xI = uI * uI,
-      [kI, eI, PI, DI] = [0, 1, 2, 3];
-
-    function LI(II) {
-      var JI, iI;
-      return "string" === typeof(null === II || void 0 === II || null === (JI = II.persisted) || void 0 === JI || null === (iI = JI.shared) || void 0 === iI ? void 0 : iI.text)
+        closed: DO,
+        closedDrawing: MO,
+        closedHighlight: TO,
+        pad: HO = !1
+      } = OO;
+      return SO()("EmoteWheelOverlay EmoteWheelOverlayInPlace", {
+        EmoteWheelOverlayPad: HO,
+        EmoteWheelOverlayClosed: DO,
+        EmoteWheelOverlayClosedDrawing: DO && MO,
+        EmoteWheelOverlayClosedHighlight: DO && TO
+      })
     }
 
-    function XI(II, JI) {
-      let [iI, , pI] = JI;
-      const [mI, , EI] = rI.w[II][eI];
-      return iI * mI + pI * EI
+    function PO(OO) {
+      return OO.flatMap((OO => {
+        const DO = null !== OO ? (0, kO.e)("emote", OO) : null;
+        return null !== DO ? [DO] : []
+      }))
     }
 
-    function HI(II, JI, iI) {
-      return iI[1] - JI[1] || XI(II, JI) - XI(II, iI)
+    function xO(OO, DO, MO) {
+      const TO = null !== DO ? OO[DO] : null;
+      return null !== TO ? (0, IO.i)(TO).displayName : MO("emotes:pickEmote")
     }
 
-    function qI(II, JI, iI, mI, gI) {
-      var wI;
-      let uI = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : II(JI[0], JI[1], JI[2]);
-      if (!(MI[uI - EI] & 1 << iI)) return null;
-      const [xI, kI, eI] = rI.w[gI][iI], PI = [JI[0] + xI, JI[1] + kI, JI[2] + eI], DI = II(PI[0], PI[1], PI[2]), LI = null === (wI = pI.e[DI]) || void 0 === wI ? void 0 : wI.meta;
-      return (null === LI || void 0 === LI ? void 0 : LI.rootId) === mI && LI.rot === gI && MI[DI - EI] & 1 << (1 ^ iI) ? PI : null
-    }
-
-    function hI(II, JI, iI, mI) {
-      const EI = II(JI, iI, mI);
-      if (!wI(EI)) return null;
+    function XO(OO) {
+      let {
+        slots: DO,
+        highlightedSlotIdx: MO,
+        centreLabel: TO,
+        onSelect: gO
+      } = OO;
       const {
-        rootId: gI,
-        rot: MI
-      } = pI.e[EI].meta, xI = (JI, iI) => {
-        let pI = JI,
-          rI = 1;
-        for (let mI = qI(II, pI, iI, gI, MI); mI && rI < uI; mI = qI(II, pI, iI, gI, MI)) pI = mI, rI++;
-        return {
-          end: pI,
-          cells: rI
-        }
-      }, LI = xI(xI([JI, iI, mI], kI).end, PI).end, XI = xI(LI, eI).cells, [HI, , hI] = rI.w[MI][eI];
-      let ZI = 1;
-      II: for (; ZI < uI; ZI++)
-        for (let JI = 0; JI < XI; JI++)
-          if (!qI(II, [LI[0] + HI * JI, LI[1] - ZI + 1, LI[2] + hI * JI], DI, gI, MI)) break II;
-      return {
-        anchor: LI,
-        rootId: gI,
-        rot: MI,
-        width: XI,
-        height: ZI
-      }
+        t: zO
+      } = (0, uO.E)();
+      return (0, QO.jsxs)("div", {
+        className: "EmoteWheel",
+        style: {
+          width: 2 * aO.t + "rem",
+          height: 2 * aO.t + "rem"
+        },
+        children: [(0, QO.jsxs)("svg", {
+          className: "EmoteWheelSvg",
+          viewBox: `0 0 ${aO.p} ${aO.p}`,
+          children: [DO.map(((OO, DO) => (0, QO.jsx)("path", {
+            d: LO(DO),
+            className: SO()("EmoteWheelWedge", {
+              EmoteWheelWedgeHighlighted: DO === MO,
+              EmoteWheelWedgeDisabled: null === OO
+            }),
+            onClick: DO => {
+              DO.stopPropagation(), null !== OO && (null === gO || void 0 === gO || gO(OO))
+            },
+            "aria-label": null !== OO ? (0, IO.i)(OO).displayName : zO("emotes:emptySlot")
+          }, DO))), (0, QO.jsx)("circle", {
+            className: "EmoteWheelOuterRing",
+            cx: aO.i,
+            cy: aO.i,
+            r: aO.o
+          }), (0, QO.jsx)("circle", {
+            className: "EmoteWheelInnerRing",
+            cx: aO.i,
+            cy: aO.i,
+            r: aO.l
+          }), null !== MO && (0, QO.jsx)("path", {
+            className: "EmoteWheelWedgeOutline",
+            d: LO(MO)
+          })]
+        }), DO.map(((OO, DO) => {
+          const TO = (0, aO.C)(DO, HO.j),
+            IO = aO.e * Math.cos(TO),
+            uO = aO.e * Math.sin(TO);
+          return (0, QO.jsx)("div", {
+            className: SO()("EmoteWheelSlotIcon", {
+              EmoteWheelSlotIconHighlighted: DO === MO,
+              EmoteWheelSlotIconDisabled: null === OO
+            }),
+            style: {
+              left: `calc(50% + ${IO}rem)`,
+              top: `calc(50% + ${uO}rem)`,
+              backgroundImage: null !== OO ? `url(${(0,kO.e)("emote",OO)})` : void 0
+            },
+            "aria-hidden": !0
+          }, DO)
+        })), (0, QO.jsx)("div", {
+          className: "EmoteWheelHint SmallTextBold",
+          children: TO
+        })]
+      })
+    }
+  },
+  12632: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => yO,
+      g: () => RO,
+      j: () => jO
+    });
+    var TO = MO(63),
+      SO = MO(6963),
+      HO = MO(1410),
+      IO = MO(1926),
+      uO = MO(18),
+      kO = MO(6353),
+      aO = MO(3271),
+      QO = MO(706),
+      LO = MO(2601),
+      gO = MO(2654),
+      zO = MO(1489),
+      EO = MO(13),
+      PO = MO(2146),
+      xO = MO(12639),
+      XO = MO(12649),
+      pO = MO(12642),
+      wO = MO(12658),
+      CO = MO(12536),
+      ZO = MO(12667),
+      KO = MO(4486),
+      UO = MO(12669),
+      sO = (MO(12711), MO(1386));
+    let AO = null;
+
+    function RO() {
+      return null !== AO
     }
 
-    function ZI(II, JI) {
-      for (const iI of function(II) {
-          let {
-            anchor: JI,
-            rot: iI,
-            width: pI,
-            height: mI
-          } = II;
-          const [EI, , gI] = rI.w[iI][eI], wI = [];
-          for (let rI = 0; rI < mI; rI++)
-            for (let II = 0; II < pI; II++) wI.push([JI[0] + EI * II, JI[1] - rI, JI[2] + gI * II]);
-          return wI
-        }(II))
-        if (LI(JI(iI[0], iI[1], iI[2]))) return iI;
-      return null
+    function jO() {
+      return "pad" === AO
     }
 
-    function KI(II, JI, iI, rI, mI) {
-      const EI = II(iI, rI, mI);
-      if (!wI(EI)) return null;
+    function eO() {
+      return "inGame" === EO.e.get("gameState") && !(0, PO.v)()
+    }
+    const yO = (0, TO.memo)((function() {
       const {
-        rootId: gI,
-        rot: MI
-      } = pI.e[EI].meta, uI = [
-        [iI, rI, mI]
-      ], kI = new Set([uI[0].join()]);
-      let eI = uI[0],
-        PI = null;
-      for (let pI = 0; pI < uI.length; pI++) {
-        const iI = uI[pI];
-        if (HI(MI, iI, eI) < 0 && (eI = iI), LI(JI(iI[0], iI[1], iI[2]))) {
-          const JI = hI(II, iI[0], iI[1], iI[2]);
-          (!PI || HI(MI, JI.anchor, PI.anchor) < 0) && (PI = JI)
-        }
-        for (let JI = 0; JI < 4 && uI.length < xI; JI++) {
-          const pI = qI(II, iI, JI, gI, MI);
-          pI && !kI.has(pI.join()) && (kI.add(pI.join()), uI.push(pI))
-        }
-      }
-      return PI ??= hI(II, eI[0], eI[1], eI[2]), {
-        cells: uI,
-        topLeft: eI,
-        rect: PI,
-        textCell: ZI(PI, JI)
-      }
-    }
-
-    function yI(II, JI, iI, EI, gI) {
-      if (null !== iI && wI(iI)) {
-        const {
-          rootName: II,
-          rot: JI
-        } = pI.e[iI].meta;
-        if (rI.w[JI].some((II => {
-            let [JI, iI, pI] = II;
-            return JI === EI[0] && iI === EI[1] && pI === EI[2]
-          }))) return {
-          root: II,
-          rot: JI
-        }
-      }
-      const [MI, uI] = rI.n[gI], xI = II(JI[0] - MI, JI[1], JI[2] - uI);
-      return {
-        root: (0, mI.i)(xI) ? rI.C : rI.z,
-        rot: gI
-      }
-    }
-  },
-  45941: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => pI
-    });
-    const pI = {
-      wx: 1,
-      fluidDrag: -1,
-      fluidDragHorizontal: -1,
-      fluidDragVertical: -1,
-      gravityMultiplier: 2,
-      width: .5,
-      height: 1.8,
-      canRun: !0,
-      jumpMultiplier: 1,
-      upwardImpulseOnUse: 0,
-      canAutoStep: !0,
-      canAutoStepByBlock: {},
-      riderOffset: [0, 0, 0],
-      pose: "standing",
-      effect: null,
-      standingFriction: 5,
-      maxPushDistance: 0,
-      movementForceMultiplier: 1,
-      disableBaseMovement: !1,
-      speedMultiplier: 1,
-      landSpeedMultiplier: 1,
-      fluidSpeedMultiplier: 1,
-      airSpeedMultiplier: 1,
-      speedMultiplierByBlock: {},
-      disableFootstepSounds: !1,
-      horizontalBounciness: 0,
-      verticalBounciness: 0,
-      minHorizontalSpeedToBounce: 0,
-      minVerticalSpeedToBounce: 0,
-      horizontalImpactCameraShake: null,
-      verticalImpactCameraShake: null,
-      steering: null,
-      fixedHeading: null,
-      fluidSkip: null,
-      airborneMode: null,
-      airborneMovement: null,
-      airborneFallSpeedLimit: null
-    }
-  },
-  45939: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => dI,
-      c: () => tI,
-      g: () => jI,
-      k: () => UI,
-      o: () => sI
-    });
-    var pI = iI(9606),
-      rI = iI(12989),
-      mI = iI(45941),
-      EI = iI(468);
-    const gI = {
-        wx: .25,
-        fluidDrag: 2,
-        fluidDragHorizontal: 0,
-        fluidDragVertical: 2,
-        gravityMultiplier: 2,
-        width: .5,
-        height: 1.2,
-        canRun: !1,
-        jumpMultiplier: 0,
-        canAutoStep: !1,
-        canAutoStepByBlock: Object.fromEntries(EI.Cc.map((II => [II, !0]))),
-        pose: "sitting",
-        effect: {
-          name: "Boating",
-          icon: "Boating"
-        },
-        speedMultiplier: .25,
-        fluidSpeedMultiplier: 40,
-        airSpeedMultiplier: 32,
-        speedMultiplierByBlock: Object.fromEntries(EI.Cc.map((II => [II, 40]))),
-        movementForceMultiplier: .03,
-        maxPushDistance: 7.3,
-        standingFriction: .4,
-        disableFootstepSounds: !0
-      },
-      wI = {
-        [pI.e.WOOD]: {},
-        [pI.e.OBSIDIAN]: {
-          effect: {
-            name: "Boating",
-            icon: "Obsidian Boating"
+        t: OO
+      } = (0, zO.E)(), {
+        userContext: DO
+      } = (0, HO.d)(), [MO, EO] = (0, TO.useState)(null), [jO, yO] = (0, TO.useState)(null), iO = (0, TO.useRef)(null), YO = (0, TO.useCallback)((OO => {
+        iO.current = OO, yO(OO)
+      }), []), WO = (0, TO.useRef)(0), fO = (0, TO.useRef)(null), NO = (0, TO.useRef)({
+        x: 0,
+        y: 0
+      }), lO = (0, TO.useRef)(null), [dO, qO] = (0, TO.useState)(0), hO = (0, TO.useMemo)((() => {
+        const OO = (0, KO.v)(DO);
+        return (0, xO.m)(OO)
+      }), [DO, dO, DO.getOwnedCosmeticPacks(), DO.dailyDrop]), {
+        keptInPlace: rO,
+        closedDrawing: cO,
+        closedHighlightSlotIdx: JO,
+        faceKey: BO,
+        noteOpen: mO,
+        noteClose: FO
+      } = (0, UO.d)(hO, RO);
+      (0, gO.b)("cosmeticsUpdated", (OO => {
+        OO.some((OO => OO.local && "emote" === OO.lD)) && qO((OO => OO + 1))
+      }));
+      const tO = (0, TO.useRef)(!1),
+        oO = (0, TO.useCallback)((function(OO) {
+          let DO = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          "pad" === OO && (0, wO.c)(), tO.current = DO, mO(OO), NO.current = {
+            x: 0,
+            y: 0
+          }, YO(null), EO(OO)
+        }), [YO, mO]),
+        vO = (0, TO.useCallback)((() => {
+          FO(), EO(null), YO(null), NO.current = {
+            x: 0,
+            y: 0
           }
-        },
-        [pI.e.SPEED]: {
-          fluidSpeedMultiplier: 60,
-          airSpeedMultiplier: 56,
-          movementForceMultiplier: .07,
-          steering: {
-            turnRate: 1.6,
-            corneringSpeedDamping: .2,
-            gripStrength: 4.5,
-            gripInFluid: !0
-          },
-          horizontalBounciness: .2,
-          fluidDragVertical: 1,
-          fluidSkip: {
-            minSpeed: 11,
-            launchSpeedFraction: .4,
-            launchApproachRate: 25
-          }
-        }
-      },
-      MI = {
-        turnRate: 3,
-        corneringSpeedDamping: .25,
-        gripStrength: 10,
-        gripInFluid: !1
-      },
-      uI = {
-        wx: 2.5,
-        fluidDrag: 1,
-        fluidDragHorizontal: 1,
-        fluidDragVertical: 0,
-        gravityMultiplier: 3,
-        width: .25,
-        height: 1.1,
-        canRun: !1,
-        jumpMultiplier: 2.25,
-        canAutoStep: !0,
-        riderOffset: [0, .25, -.5],
-        pose: "driving",
-        effect: {
-          name: "Driving",
-          icon: "Red Kart"
-        },
-        speedMultiplier: 12,
-        fluidSpeedMultiplier: .4 / 12,
-        movementForceMultiplier: .5,
-        maxPushDistance: 10,
-        standingFriction: 2,
-        disableFootstepSounds: !0,
-        horizontalBounciness: .6,
-        steering: MI
-      },
-      xI = {
-        ...MI,
-        gripStrength: 5,
-        turnRate: 2.2
-      },
-      kI = {
-        wx: 3,
-        gravityMultiplier: 4,
-        jumpMultiplier: 3,
-        speedMultiplier: 10,
-        fluidSpeedMultiplier: .04,
-        riderOffset: [0, .25, -.2],
-        effect: {
-          name: "Driving",
-          icon: "Off Roader"
-        },
-        horizontalBounciness: .3,
-        verticalBounciness: .4,
-        steering: xI,
-        minVerticalSpeedToBounce: 2,
-        verticalImpactCameraShake: {
-          minSpeed: 4,
-          intensityPerSpeed: .025,
-          maxIntensity: .5,
-          durationMs: 250
-        }
+        }), [YO, FO]),
+        VO = (0, TO.useCallback)((OO => {
+          if (Date.now() < WO.current) return;
+          const DO = (0, aO.i)(OO),
+            MO = !!DO.holdUntilMove,
+            TO = MO ? 600 : Math.ceil(1e3 * DO.animation.animation_length / aO.d) + 200;
+          WO.current = Date.now() + TO, fO.current = OO, LO.gameBridge.send("playEmote", OO), LO.gameBridge.send("applyTemporaryThirdPerson", MO ? {} : {
+            durationMs: TO
+          })
+        }), []);
+      (0, IO.f)("requestToggleEmoteWheel", (() => {
+        null === MO ? eO() && oO("click") : vO()
+      })), (0, IO.f)("requestEmoteWheelHoldOpen", (() => {
+        null === MO && eO() && oO((0, XO.b)() ? "hold" : "click")
+      })), (0, IO.f)("requestEmoteWheelPadOpen", (OO => {
+        null !== MO || !eO() || (0, CO.c)() || (0, ZO.r)() || oO("pad", OO)
+      })), (0, IO.f)("requestEmoteRepeatLast", (() => {
+        if (null !== MO || !eO() || (0, CO.c)() || (0, ZO.r)()) return;
+        const OO = fO.current;
+        null !== OO && hO.includes(OO) ? VO(OO) : oO("pad", !0)
+      }));
+      const bO = () => {
+        const OO = iO.current,
+          DO = null !== OO ? hO[OO] : null;
+        null !== DO && "pad" === MO && Date.now() < WO.current || (vO(), null !== DO && VO(DO))
       };
-
-    function eI(II, JI) {
-      return {
-        ...kI,
-        speedMultiplier: JI,
-        fluidSpeedMultiplier: .02,
-        effect: {
-          name: "Driving",
-          icon: II
-        },
-        horizontalBounciness: 0,
-        steering: {
-          ...xI,
-          turnRate: 1.65
-        }
-      }
-    }
-    const PI = {
-      [pI.f.KART]: {},
-      [pI.f.OFF_ROADER]: kI,
-      [pI.f.CAR]: {
-        wx: 2.75,
-        gravityMultiplier: 3.5,
-        jumpMultiplier: 2.625,
-        speedMultiplier: 11,
-        fluidSpeedMultiplier: .0367,
-        riderOffset: [0, 0, -.25],
-        effect: {
-          name: "Driving",
-          icon: "Light Blue Car"
-        },
-        horizontalBounciness: .45,
-        steering: {
-          ...MI,
-          gripStrength: 7.5,
-          turnRate: 2.6
-        },
-        minVerticalSpeedToBounce: 2,
-        verticalImpactCameraShake: {
-          minSpeed: 4,
-          intensityPerSpeed: .0125,
-          maxIntensity: .25,
-          durationMs: 250
-        },
-        speedMultiplierByBlock: Object.fromEntries(["Dirt", "Messy Dirt", "Rocky Dirt", "Grass Block", "Pine Grass Block", "Jungle Grass Block", "Overgrown Grass Block", "Overgrown Pine Grass Block", "Overgrown Jungle Grass Block", "Dry Grass Block", "Overgrown Dry Grass Block", "Sand", "Red Sand", "Gravel", "Clay", "Snow", "Packed Snow"].map((II => [II, .6])))
-      },
-      [pI.f.GOLD_MINING_DRILL]: eI("Gold Mining Drill", 5),
-      [pI.f.IRON_MINING_DRILL]: eI("Iron Mining Drill", 4),
-      [pI.f.DIAMOND_MINING_DRILL]: eI("Diamond Mining Drill", 6),
-      [pI.f.MOONSTONE_MINING_DRILL]: eI("Moonstone Mining Drill", 7),
-      [pI.f.ARMORED_CAR]: {
-        wx: 4.5,
-        gravityMultiplier: 4,
-        jumpMultiplier: 2.5,
-        speedMultiplier: 9,
-        fluidSpeedMultiplier: .4 / 9,
-        riderOffset: [0, .25, -.2],
-        effect: {
-          name: "Driving",
-          icon: "Armored Car"
-        },
-        standingFriction: 1.6,
-        horizontalBounciness: .15,
-        verticalBounciness: .15,
-        steering: {
-          ...MI,
-          gripStrength: 6,
-          turnRate: 1.6,
-          corneringSpeedDamping: .35
-        },
-        minVerticalSpeedToBounce: 2,
-        verticalImpactCameraShake: {
-          minSpeed: 4,
-          intensityPerSpeed: .03,
-          maxIntensity: .5,
-          durationMs: 300
-        }
-      }
-    };
-
-    function DI(II) {
-      return {
-        model: "cameraDirection",
-        maxSpeed: II,
-        minSpeed: .5,
-        pitchAcceleration: .0125,
-        friction: 0,
-        impulseDecayTicks: 100,
-        biasMagnitude: 1.5,
-        excessVelocityBleedPerTick: .5
-      }
-    }
-    const LI = {
-        gravityMultiplier: 0,
-        width: .5,
-        height: 1.4,
-        canRun: !0,
-        canAutoStep: !0,
-        pose: "gliding",
-        effect: {
-          name: "Gliding",
-          icon: "Gliding"
-        },
-        airborneMode: {
-          activeMovementType: pI.k.GLIDING,
-          durationMs: null,
-          exitsVehicleOnEnd: !1
-        },
-        airborneMovement: DI(13)
-      },
-      XI = {
-        [pI.i.WOOD]: {},
-        [pI.i.IRON]: {
-          airborneMovement: DI(17)
-        },
-        [pI.i.GOLD]: {
-          airborneMovement: DI(21)
-        },
-        [pI.i.DIAMOND]: {
-          airborneMovement: DI(25)
-        }
-      },
-      HI = {
-        gravityMultiplier: 0,
-        upwardImpulseOnUse: 20,
-        ...hI("Red"),
-        airborneMode: {
-          activeMovementType: pI.k.FLOATING,
-          durationMs: 16e3,
-          exitsVehicleOnEnd: !0
-        },
-        airborneMovement: {
-          model: "heading"
-        },
-        airborneFallSpeedLimit: {
-          maxFallSpeed: 3,
-          slowDownSeconds: .15,
-          compensateGravity: !0
-        }
-      },
-      qI = {
-        [pI.b.YELLOW]: hI("Yellow"),
-        [pI.b.WHITE]: hI("White"),
-        [pI.b.RED]: hI("Red"),
-        [pI.b.PURPLE]: hI("Purple"),
-        [pI.b.PINK]: hI("Pink"),
-        [pI.b.ORANGE]: hI("Orange"),
-        [pI.b.MAGENTA]: hI("Magenta"),
-        [pI.b.LIME]: hI("Lime"),
-        [pI.b.LIGHT_GRAY]: hI("Light Gray"),
-        [pI.b.LIGHT_BLUE]: hI("Light Blue"),
-        [pI.b.GREEN]: hI("Green"),
-        [pI.b.GRAY]: hI("Gray"),
-        [pI.b.CYAN]: hI("Cyan"),
-        [pI.b.BROWN]: hI("Brown"),
-        [pI.b.BLUE]: hI("Blue"),
-        [pI.b.BLACK]: hI("Black")
-      };
-
-    function hI(II) {
-      return {
-        effect: {
-          name: "Floating",
-          icon: `${II} Balloon`,
-          duration: 16e3
-        }
-      }
-    }
-    const ZI = {
-      [pI.s.ROTATION_1]: {
-        fixedHeading: 0
-      },
-      [pI.s.ROTATION_2]: {
-        fixedHeading: Math.PI / 2
-      },
-      [pI.s.ROTATION_3]: {
-        fixedHeading: Math.PI
-      },
-      [pI.s.ROTATION_4]: {
-        fixedHeading: -Math.PI / 2
-      }
-    };
-    var KI = function(II) {
-      return II[II.Unset = 0] = "Unset", II[II.Off = 1] = "Off", II[II.On = 2] = "On", II
-    }(KI || {});
-    class yI {
-      constructor(II, JI) {
-        this.baseSettings = void 0, this.tierSettings = void 0, this.minSettings = void 0, this.maxSettings = void 0, this.baseBlockLookups = void 0, this.tierBlockLookups = void 0, this.baseSettings = {
-          ...mI.d,
-          ...II
+      (0, IO.f)("emoteWheelPadAim", (OO => {
+        if ("pad" !== MO) return;
+        const DO = (0, pO.G)(OO, QO.j, iO.current);
+        YO(null !== DO && null !== hO[DO] ? DO : null)
+      })), (0, IO.f)("requestEmoteWheelPadCommit", (OO => {
+        "pad" !== MO || OO && tO.current || bO()
+      })), (0, IO.f)("appManagerUpdated|activeInputDevice", (OO => {
+        null !== MO && "pad" === MO !== ("gamepad" === OO) && vO()
+      })), (0, TO.useLayoutEffect)((() => (AO = MO, (0, kO.t)("emoteWheel", "pad" === MO), uO.k.kL(kO.n), () => {
+        AO = null, (0, kO.t)("emoteWheel", !1), uO.k.kL(kO.n)
+      })), [MO]), (0, IO.f)("requestEmoteWheelHoldRelease", (() => {
+        "hold" === MO && bO()
+      })), (0, IO.f)("requestEmoteWheelClose", (() => {
+        null !== MO && vO()
+      })), (0, IO.f)("appManagerUpdated|gameState", (OO => {
+        "inGame" !== OO && vO()
+      })), (0, IO.f)("appManagerUpdated|menuStack", (() => {
+        (0, PO.v)() && vO()
+      })), (0, IO.f)("pointerLockUpdate", (OO => {
+        OO || "hold" !== MO || vO()
+      })), (0, TO.useEffect)((() => {
+        if (null === MO) return;
+        const OO = OO => {
+          "Escape" === OO.key && (OO.stopImmediatePropagation(), OO.preventDefault(), vO())
         };
-        const iI = {};
-        for (const mI in JI) {
-          const II = Number(mI);
-          iI[II] = {
-            ...this.baseSettings,
-            ...JI[II]
-          }
+        return document.addEventListener("keydown", OO, !0), () => {
+          document.removeEventListener("keydown", OO, !0)
         }
-        this.tierSettings = {
-          ...iI
-        };
-        const pI = {},
-          rI = {};
-        for (const mI in this.baseSettings) {
-          const II = this.baseSettings[mI];
-          if ("number" !== typeof II) continue;
-          let JI = II,
-            iI = II;
-          for (const pI in this.tierSettings) {
-            const II = this.tierSettings[pI][mI];
-            "number" === typeof II && (II > iI && (iI = II), II < JI && (JI = II))
-          }
-          pI[mI] = JI, rI[mI] = iI
+      }), [MO, vO]), (0, SO.e)(!0, "click" === MO, "EmoteWheelOverlay"), (0, TO.useEffect)((() => {
+        if ("hold" === MO) return LO.gameBridge.send("holdEmoteWheel", !0), () => {
+          LO.gameBridge.send("holdEmoteWheel", !1)
         }
-        this.minSettings = {
-          ...pI
-        }, this.maxSettings = {
-          ...rI
-        };
-        const EI = this.buildTierLookups((II => II.speedMultiplierByBlock), cI),
-          gI = this.buildTierLookups((II => II.canAutoStepByBlock), nI);
-        this.baseBlockLookups = {
-          speedMultiplier: EI.base,
-          canAutoStep: gI.base
-        };
-        const wI = {};
-        for (const mI in this.tierSettings) {
-          const II = Number(mI);
-          wI[II] = {
-            speedMultiplier: EI.tiers[II],
-            canAutoStep: gI.tiers[II]
-          }
+      }), [MO]), (0, TO.useEffect)((() => {
+        if ("hold" !== MO) return;
+        const OO = parseFloat(window.getComputedStyle(document.documentElement).fontSize),
+          DO = pO.t * OO,
+          TO = pO.s * OO,
+          SO = OO => {
+            let MO = NO.current.x + OO.movementX,
+              SO = NO.current.y + OO.movementY;
+            const HO = Math.hypot(MO, SO);
+            if (HO > DO) {
+              const OO = DO / HO;
+              MO *= OO, SO *= OO
+            }
+            NO.current = {
+              x: MO,
+              y: SO
+            }, YO(function(OO, DO, MO, TO) {
+              if (Math.hypot(OO, DO) < MO) return null;
+              const SO = (0, pO.z)(OO, DO, QO.j);
+              return null === TO[SO] ? null : SO
+            }(MO, SO, TO, hO))
+          };
+        return document.addEventListener("mousemove", SO), () => {
+          document.removeEventListener("mousemove", SO)
         }
-        this.tierBlockLookups = wI
-      }
-      getAllSettingsForTier(II) {
-        return null === II ? this.baseSettings : this.tierSettings[II]
-      }
-      getBlockLookupsForTier(II) {
-        return null === II ? this.baseBlockLookups : this.tierBlockLookups[II]
-      }
-      getMinSetting(II) {
-        return this.minSettings[II]
-      }
-      getMaxSetting(II) {
-        return this.maxSettings[II]
-      }
-      buildTierLookups(II, JI) {
-        const iI = II(this.baseSettings),
-          pI = JI(iI),
-          rI = {};
-        for (const mI in this.tierSettings) {
-          const EI = Number(mI),
-            gI = II(this.tierSettings[EI]);
-          rI[EI] = gI === iI ? pI : JI(gI)
-        }
-        return {
-          base: pI,
-          tiers: rI
-        }
-      }
-    }
-
-    function cI(II) {
-      return (0, EI.Hc)(II) ? null : (0, EI.bb)(rI.i, (JI => {
-        var iI;
-        return null !== (iI = II[(0, rI.c)(JI)]) && void 0 !== iI ? iI : 1
-      }), Float64Array)
-    }
-
-    function nI(II) {
-      return (0, EI.Hc)(II) ? null : (0, EI.bb)(rI.i, (JI => {
-        const iI = II[(0, rI.c)(JI)];
-        return void 0 === iI ? KI.Unset : iI ? KI.On : KI.Off
-      }), Uint8Array)
-    }
-    const CI = {
-      [pI.o.DEFAULT]: new yI(mI.d, {}),
-      [pI.o.BOAT]: new yI(gI, wI),
-      [pI.o.GLIDER]: new yI(LI, XI),
-      [pI.o.BALLOON]: new yI(HI, qI),
-      [pI.o.SLEEPING]: new yI({
-        canRun: !1,
-        jumpMultiplier: 0,
-        speedMultiplier: 0,
-        pose: "sleeping",
-        effect: {
-          name: "Sleeping",
-          icon: "Red Bed"
-        },
-        movementForceMultiplier: 0,
-        disableBaseMovement: !0
-      }, ZI),
-      [pI.o.RIDING_MOB]: new yI({
-        wx: 1,
-        fluidDrag: 4,
-        gravityMultiplier: 6,
-        canRun: !0,
-        jumpMultiplier: 1,
-        canAutoStep: !0,
-        height: 1.5,
-        pose: "riding",
-        effect: {
-          name: "Riding",
-          icon: "Riding"
-        },
-        speedMultiplier: 2.25,
-        movementForceMultiplier: .9
-      }, {}),
-      [pI.o.CAR]: new yI(uI, PI),
-      [pI.o.HOVERCRAFT]: new yI({
-        wx: .5,
-        fluidDrag: 2,
-        fluidDragHorizontal: 0,
-        fluidDragVertical: 2,
-        gravityMultiplier: 3,
-        width: .5,
-        height: 1.2,
-        canRun: !1,
-        jumpMultiplier: .7,
-        canAutoStep: !0,
-        riderOffset: [0, .25, -.25],
-        pose: "driving",
-        effect: {
-          name: "Hovering",
-          icon: "Hovercraft"
-        },
-        speedMultiplier: 9,
-        movementForceMultiplier: .11,
-        maxPushDistance: 6,
-        standingFriction: .4,
-        disableFootstepSounds: !0
-      }, {})
-    };
-    const FI = (0, rI.g)("Water"),
-      NI = (0, rI.g)("Lava"),
-      AI = (0, rI.g)("Air"),
-      VI = (0, rI.g)("River Water"),
-      bI = {
-        physicsState: {
-          type: pI.o.CAR,
-          tier: pI.f.KART
-        },
-        validBlockIds: "solidBlocks",
-        meshSize: 4,
-        placeSound: null
-      },
-      WI = {
-        validBlockIds: "solidBlocks",
-        meshSize: 4,
-        placeSound: null,
-        seats: [{
-          role: "driver",
-          localOffset: [0, .75, -.35]
-        }]
-      };
-
-    function GI(II, JI, iI) {
-      return {
-        meshItemName: `INTERNAL_MESH_${II}`,
-        physicsState: {
-          type: pI.o.CAR,
-          tier: JI
-        },
-        validBlockIds: "solidBlocks",
-        meshSize: 4,
-        placeSound: null,
-        seats: [{
-          role: "driver",
-          localOffset: [0, .25, -.2]
-        }],
-        settings: {
-          effect: {
-            name: "Driving",
-            icon: II
-          },
-          ...iI
-        }
-      }
-    }
-    const jI = {
-      Boat: {
-        meshItemName: "INTERNAL_MESH_Boat",
-        physicsState: {
-          type: pI.o.BOAT,
-          tier: pI.e.WOOD
-        },
-        validBlockIds: [FI, NI],
-        meshSize: 1.2,
-        placeSound: "splash1"
-      },
-      "Obsidian Boat": {
-        meshItemName: "INTERNAL_MESH_Obsidian Boat",
-        physicsState: {
-          type: pI.o.BOAT,
-          tier: pI.e.OBSIDIAN
-        },
-        validBlockIds: [FI, NI],
-        meshSize: 1.2,
-        placeSound: "splash1"
-      },
-      Speedboat: {
-        meshItemName: "INTERNAL_MESH_Speedboat",
-        physicsState: {
-          type: pI.o.BOAT,
-          tier: pI.e.SPEED
-        },
-        validBlockIds: [FI],
-        meshSize: 1.2,
-        placeSound: "splash1"
-      },
-      Hovercraft: {
-        meshItemName: "INTERNAL_MESH_Hovercraft",
-        physicsState: {
-          type: pI.o.HOVERCRAFT,
-          tier: null
-        },
-        validBlockIds: "solidBlocksOrFluid",
-        meshSize: 4,
-        placeSound: null
-      },
-      "Yellow Kart": {
-        ...bI,
-        meshItemName: "INTERNAL_MESH_Yellow Kart"
-      },
-      "White Kart": {
-        ...bI,
-        meshItemName: "INTERNAL_MESH_White Kart"
-      },
-      "Red Kart": {
-        ...bI,
-        meshItemName: "INTERNAL_MESH_Red Kart"
-      },
-      "Purple Kart": {
-        ...bI,
-        meshItemName: "INTERNAL_MESH_Purple Kart"
-      },
-      "Pink Kart": {
-        ...bI,
-        meshItemName: "INTERNAL_MESH_Pink Kart"
-      },
-      "Orange Kart": {
-        ...bI,
-        meshItemName: "INTERNAL_MESH_Orange Kart"
-      },
-      "Magenta Kart": {
-        ...bI,
-        meshItemName: "INTERNAL_MESH_Magenta Kart"
-      },
-      "Lime Kart": {
-        ...bI,
-        meshItemName: "INTERNAL_MESH_Lime Kart"
-      },
-      "Light Gray Kart": {
-        ...bI,
-        meshItemName: "INTERNAL_MESH_Light Gray Kart"
-      },
-      "Light Blue Kart": {
-        ...bI,
-        meshItemName: "INTERNAL_MESH_Light Blue Kart"
-      },
-      "Green Kart": {
-        ...bI,
-        meshItemName: "INTERNAL_MESH_Green Kart"
-      },
-      "Gray Kart": {
-        ...bI,
-        meshItemName: "INTERNAL_MESH_Gray Kart"
-      },
-      "Cyan Kart": {
-        ...bI,
-        meshItemName: "INTERNAL_MESH_Cyan Kart"
-      },
-      "Brown Kart": {
-        ...bI,
-        meshItemName: "INTERNAL_MESH_Brown Kart"
-      },
-      "Blue Kart": {
-        ...bI,
-        meshItemName: "INTERNAL_MESH_Blue Kart"
-      },
-      "Black Kart": {
-        ...bI,
-        meshItemName: "INTERNAL_MESH_Black Kart"
-      },
-      "Off Roader": {
-        meshItemName: "INTERNAL_MESH_Off Roader",
-        physicsState: {
-          type: pI.o.CAR,
-          tier: pI.f.OFF_ROADER
-        },
-        validBlockIds: "solidBlocks",
-        meshSize: 4,
-        placeSound: null,
-        seats: [{
-          role: "driver",
-          localOffset: [0, .25, -.2]
-        }, {
-          role: "passenger",
-          localOffset: [0, .25, -1.2]
-        }]
-      },
-      "Gold Mining Drill": {
-        ...WI,
-        meshItemName: "INTERNAL_MESH_Gold Mining Drill",
-        physicsState: {
-          type: pI.o.CAR,
-          tier: pI.f.GOLD_MINING_DRILL
-        }
-      },
-      "Iron Mining Drill": {
-        ...WI,
-        meshItemName: "INTERNAL_MESH_Iron Mining Drill",
-        physicsState: {
-          type: pI.o.CAR,
-          tier: pI.f.IRON_MINING_DRILL
-        }
-      },
-      "Diamond Mining Drill": {
-        ...WI,
-        meshItemName: "INTERNAL_MESH_Diamond Mining Drill",
-        physicsState: {
-          type: pI.o.CAR,
-          tier: pI.f.DIAMOND_MINING_DRILL
-        }
-      },
-      "Moonstone Mining Drill": {
-        ...WI,
-        meshItemName: "INTERNAL_MESH_Moonstone Mining Drill",
-        physicsState: {
-          type: pI.o.CAR,
-          tier: pI.f.MOONSTONE_MINING_DRILL
-        }
-      },
-      "Armored Car": {
-        meshItemName: "INTERNAL_MESH_Armored Car",
-        physicsState: {
-          type: pI.o.CAR,
-          tier: pI.f.ARMORED_CAR
-        },
-        validBlockIds: "solidBlocks",
-        meshSize: 4,
-        placeSound: null,
-        seats: [{
-          role: "driver",
-          localOffset: [0, .25, -.2]
-        }, {
-          role: "passenger",
-          localOffset: [0, .25, -1.2]
-        }]
-      },
-      "Light Blue Car": {
-        meshItemName: "INTERNAL_MESH_Car",
-        physicsState: {
-          type: pI.o.CAR,
-          tier: pI.f.CAR
-        },
-        validBlockIds: "solidBlocks",
-        meshSize: 4,
-        placeSound: null
-      },
-      "City Mini": GI("City Mini", pI.f.CAR),
-      "Muscle Car": GI("Muscle Car", pI.f.CAR),
-      "Police Car": GI("Police Car", pI.f.CAR),
-      "F1 Racer": GI("F1 Racer", pI.f.KART),
-      Truck: GI("Truck", pI.f.ARMORED_CAR),
-      "Monster Truck": GI("Monster Truck", pI.f.OFF_ROADER),
-      "Amphibious Buggy": {
-        ...GI("Amphibious Buggy", pI.f.OFF_ROADER, {
-          wx: .5,
-          fluidDragVertical: 2,
-          fluidDragHorizontal: .5,
-          fluidSpeedMultiplier: .6,
-          steering: {
-            ...(oI = pI.o.CAR, fI = pI.f.OFF_ROADER, CI[oI].getAllSettingsForTier(fI)).steering,
-            gripInFluid: !0
-          }
+      }), [MO, hO, YO]);
+      const GO = null === MO,
+        nO = !GO || rO;
+      if ((0, TO.useLayoutEffect)((() => {
+          var OO;
+          null === (OO = lO.current) || void 0 === OO || OO.toggleAttribute("inert", GO)
+        }), [GO, nO]), !nO) return null;
+      const OD = GO ? JO : "hold" === MO || "pad" === MO ? jO : null,
+        DD = (0, xO.i)(hO, GO ? JO : jO, OO);
+      return (0, sO.jsx)("div", {
+        ref: lO,
+        className: (0, xO.j)({
+          closed: GO,
+          closedDrawing: cO,
+          closedHighlight: null !== JO,
+          pad: "pad" === MO
         }),
-        validBlockIds: "solidBlocksOrFluid",
-        parkedBodySize: {
-          width: .5,
-          height: 1.2
-        }
-      },
-      Motorcycle: GI("Motorcycle", pI.f.KART)
-    };
-    var oI, fI;
-    const sI = Object.values(jI).map((II => II.meshItemName));
+        "aria-hidden": !!GO || void 0,
+        onMouseDown: GO ? void 0 : OO => {
+          OO.target === OO.currentTarget && vO()
+        },
+        children: (0, sO.jsx)(xO.e, {
+          slots: hO,
+          highlightedSlotIdx: OD,
+          centreLabel: DD,
+          onSelect: GO ? void 0 : OO => {
+            vO(), VO(OO)
+          }
+        }, BO)
+      })
+    }))
+  },
+  12580: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => IO,
+      i: () => HO
+    });
+    var TO = MO(2576);
+    const SO = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
+      HO = OO => "string" === typeof OO.icon && "" !== OO.icon && "string" === typeof OO.keycode && SO.test(OO.keycode),
+      IO = OO => "Space" === OO ? "_" : TO.d[OO]
+  },
+  12649: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => SO
+    });
+    var TO = MO(13);
 
-    function tI(II, JI) {
-      const iI = II.validBlockIds;
-      if (Array.isArray(iI)) return iI.includes(JI) || JI === VI && iI.includes(FI);
-      if (JI === AI) return !1;
-      if ("solidBlocks" === iI) return !0 !== rI.e[JI].Pk;
-      if ("solidBlocksOrFluid" === iI) return !0;
-      throw new Error(`Unsupported validBlockIds for ${JI}: ${JSON.stringify(iI)}`)
-    }
-    const SI = {
-        meshAttachment: {
-          size: .12,
-          offset: [0, 1.8, -.24],
-          rotation: [0, 0, 0]
-        }
-      },
-      TI = {
-        "Yellow Balloon": {
-          ...SI,
-          physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.YELLOW
-          }
-        },
-        "White Balloon": {
-          ...SI,
-          physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.WHITE
-          }
-        },
-        "Red Balloon": {
-          ...SI,
-          physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.RED
-          }
-        },
-        "Purple Balloon": {
-          ...SI,
-          physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.PURPLE
-          }
-        },
-        "Pink Balloon": {
-          ...SI,
-          physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.PINK
-          }
-        },
-        "Orange Balloon": {
-          ...SI,
-          physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.ORANGE
-          }
-        },
-        "Magenta Balloon": {
-          ...SI,
-          physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.MAGENTA
-          }
-        },
-        "Lime Balloon": {
-          ...SI,
-          physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.LIME
-          }
-        },
-        "Light Gray Balloon": {
-          ...SI,
-          physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.LIGHT_GRAY
-          }
-        },
-        "Light Blue Balloon": {
-          ...SI,
-          physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.LIGHT_BLUE
-          }
-        },
-        "Green Balloon": {
-          ...SI,
-          physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.GREEN
-          }
-        },
-        "Gray Balloon": {
-          ...SI,
-          physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.GRAY
-          }
-        },
-        "Cyan Balloon": {
-          ...SI,
-          physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.CYAN
-          }
-        },
-        "Brown Balloon": {
-          ...SI,
-          physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.BROWN
-          }
-        },
-        "Blue Balloon": {
-          ...SI,
-          physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.BLUE
-          }
-        },
-        "Black Balloon": {
-          ...SI,
-          physicsState: {
-            type: pI.o.BALLOON,
-            tier: pI.b.BLACK
-          }
-        }
-      };
-
-    function dI(II) {
-      var JI;
-      return null === II || void 0 === II ? null : null !== (JI = TI[II]) && void 0 !== JI ? JI : null
-    }
-    const aI = {
-        meshAttachment: {
-          size: 3,
-          offset: [0, .72, .3],
-          rotation: [-Math.PI / 2, Math.PI, Math.PI]
-        }
-      },
-      OI = {
-        "Wood Hang Glider": {
-          ...aI,
-          physicsState: {
-            type: pI.o.GLIDER,
-            tier: pI.i.WOOD
-          }
-        },
-        "Iron Hang Glider": {
-          ...aI,
-          physicsState: {
-            type: pI.o.GLIDER,
-            tier: pI.i.IRON
-          }
-        },
-        "Gold Hang Glider": {
-          ...aI,
-          physicsState: {
-            type: pI.o.GLIDER,
-            tier: pI.i.GOLD
-          }
-        },
-        "Diamond Hang Glider": {
-          ...aI,
-          physicsState: {
-            type: pI.o.GLIDER,
-            tier: pI.i.DIAMOND
-          }
-        }
-      };
-    const YI = new Set(Object.values(TI).map((II => II.physicsState.type))),
-      RI = new Set(Object.values(OI).map((II => II.physicsState.type)));
-
-    function QI(II) {
-      return II === pI.o.DEFAULT || function(II) {
-        return YI.has(II) || RI.has(II)
-      }(II)
-    }
-
-    function UI(II) {
-      return !QI(II) && II !== pI.o.SLEEPING
+    function SO() {
+      return !TO.e.get("isTouchScreen") && null !== document.pointerLockElement
     }
   },
-  45955: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => mI,
-      i: () => EI,
-      m: () => rI,
-      n: () => gI
+  12684: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => LO,
+      d: () => PO,
+      e: () => EO,
+      f: () => wO,
+      i: () => xO,
+      j: () => pO,
+      k: () => XO
     });
-    var pI = iI(476);
-    const rI = ["Snowball", "Snowball Launcher", "Pebble", "Reinforced Pebble", "Ball", "Reinforced Ball", "Mango", "Moonstone Orb", ...iI(780).v.map((II => `${II} Spawn Orb`)), "Fireball", "RPG", "Obby RPG", "Super RPG", "Grenade Launcher", "Iceball", "Bouncy Bomb", "Coconut", "Splash Speed Potion", "Splash Speed Potion II", "Splash Defense Potion", "Splash Defense Potion II", "Splash Strength Potion", "Splash Strength Potion II", "Splash Invisibility Potion", "Splash Jump Potion", "Splash Jump Potion II", "Splash Knockback Potion", "Splash Knockback Potion II", "Splash Poison Potion", "Splash Poison Potion II", "Splash Slowness Potion", "Splash Slowness Potion II", "Splash Weakness Potion", "Splash Weakness Potion II", "Splash Milk Potion", "Splash Instant Damage Potion", "Splash Instant Damage Potion II", "Splash Regeneration Potion", "Splash Regeneration Potion II", "Splash Instant Healing Potion", "Splash Instant Healing Potion II", "Splash Haste Potion", "Splash Haste Potion II", "Splash Shield Potion", "Splash Shield Potion II", "Splash Double Jump Potion", "Splash Heat Resistance Potion", "Splash X-Ray Vision Potion", "Splash Mining Yield Potion", "Splash Mining Yield Potion II", "Splash Brain Rot Potion", "Yellow Paintball Gun", "White Paintball Gun", "Red Paintball Gun", "Purple Paintball Gun", "Pink Paintball Gun", "Orange Paintball Gun", "Magenta Paintball Gun", "Lime Paintball Gun", "Light Gray Paintball Gun", "Light Blue Paintball Gun", "Green Paintball Gun", "Gray Paintball Gun", "Cyan Paintball Gun", "Brown Paintball Gun", "Blue Paintball Gun", "Black Paintball Gun", "Yellow Heavy Paintball Gun", "White Heavy Paintball Gun", "Red Heavy Paintball Gun", "Purple Heavy Paintball Gun", "Pink Heavy Paintball Gun", "Orange Heavy Paintball Gun", "Magenta Heavy Paintball Gun", "Lime Heavy Paintball Gun", "Light Gray Heavy Paintball Gun", "Light Blue Heavy Paintball Gun", "Green Heavy Paintball Gun", "Gray Heavy Paintball Gun", "Cyan Heavy Paintball Gun", "Brown Heavy Paintball Gun", "Blue Heavy Paintball Gun", "Black Heavy Paintball Gun", "Toxin Ball", "Splash Aura XP Potion", "Splash Aura XP Potion II", "Firecracker", "Rainbow Firecracker", "White Firecracker", "Orange Firecracker", "Magenta Firecracker", "Light Blue Firecracker", "Yellow Firecracker", "Lime Firecracker", "Pink Firecracker", "Gray Firecracker", "Light Gray Firecracker", "Cyan Firecracker", "Purple Firecracker", "Blue Firecracker", "Brown Firecracker", "Green Firecracker", "Red Firecracker", "Black Firecracker", "Firecracker Pebble", "Rainbow Firecracker Pebble", "White Firecracker Pebble", "Orange Firecracker Pebble", "Magenta Firecracker Pebble", "Light Blue Firecracker Pebble", "Yellow Firecracker Pebble", "Lime Firecracker Pebble", "Pink Firecracker Pebble", "Gray Firecracker Pebble", "Light Gray Firecracker Pebble", "Cyan Firecracker Pebble", "Purple Firecracker Pebble", "Blue Firecracker Pebble", "Brown Firecracker Pebble", "Green Firecracker Pebble", "Red Firecracker Pebble", "Black Firecracker Pebble", "Blinding Pebble", "Poop", "Wood Boomerang", "Stone Boomerang", "Iron Boomerang", "Gold Boomerang", "Diamond Boomerang", "Moonstone Boomerang", ...pI.l, "67 Base Projectile", "67 Boosted Projectile", "Capitano Grenade", "Scatter Pellet", "Lucky Bomb", "Unlucky Bomb", "Swap Orb"],
-      mI = ["Obby RPG"];
+    var TO = MO(63),
+      SO = MO(4241),
+      HO = MO(18),
+      IO = MO(13),
+      uO = MO(12691),
+      kO = MO(12677),
+      aO = MO(888),
+      QO = MO(4882);
+    const LO = 2e3,
+      gO = 2,
+      zO = 8;
 
-    function EI(II) {
-      const JI = II.indexOf("|");
-      return -1 === JI ? {
-        item: II,
-        clientPredictedThrower: null
-      } : {
-        item: II.slice(0, JI),
-        clientPredictedThrower: II.slice(JI + 1)
+    function EO(OO, DO) {
+      let {
+        lowPriority: MO = !1
+      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const TO = OO.map((OO => {
+        const DO = new Image;
+        return MO && (DO.fetchPriority = "low"), DO.src = OO, DO.decode().catch((() => {}))
+      }));
+      return new Promise((OO => {
+        const MO = setTimeout((() => {
+          OO("timed out")
+        }), DO);
+        Promise.all(TO).then((() => {
+          clearTimeout(MO), OO("decoded")
+        }))
+      }))
+    }
+
+    function PO(OO) {
+      let DO = 0,
+        MO = 0;
+      const TO = () => {
+        DO++, DO > gO ? OO() : MO = requestAnimationFrame(TO)
+      };
+      return MO = requestAnimationFrame(TO), () => {
+        cancelAnimationFrame(MO)
       }
     }
-    const gI = [...rI, "Arrow", "Arrow of Speed", "Arrow of Slowness", "Arrow of Poison", "Arrow of Weakness", "Arrow of Knockback", "Arrow of Strength", "Arrow of Defense", "Arrow of Invisibility", "Arrow of Jumping", "Arrow of Milk", "Arrow of Instant Damage", "Arrow of Regeneration", "Arrow of Instant Healing", "Arrow of Haste", "Arrow of Shield", "Arrow of Double Jump", "Arrow of Heat Resistance", "Arrow of X-Ray Vision", "Arrow of Mining Yield", "Arrow of Brain Rot", "Arrow of Aura XP", "Bullet"]
-  }
+
+    function xO(OO) {
+      let DO = () => {};
+      const MO = () => {
+        DO = (0, aO.d)((DO => {
+          DO.timeRemaining() < zO ? MO() : OO()
+        }))
+      };
+      return MO(), () => {
+        DO()
+      }
+    }
+
+    function XO(OO, DO) {
+      let MO = () => {},
+        TO = null;
+      const SO = () => {
+        MO = OO((() => {
+          const OO = (0, QO.h)();
+          null !== OO ? (TO = OO, DO(OO)) : MO = (0, QO.q)(SO)
+        }))
+      };
+      return SO(), () => {
+        var OO;
+        MO(), null === (OO = TO) || void 0 === OO || OO()
+      }
+    }
+
+    function pO(OO, DO) {
+      return XO((DO => function(OO, DO) {
+        let MO, TO = !1,
+          SO = () => {};
+        const HO = () => {
+          if (TO) return;
+          const IO = OO.pollMsUntilIdle();
+          IO > 0 ? MO = setTimeout(HO, IO) : SO = (0, aO.d)((MO => {
+            TO || (MO.timeRemaining() < zO || OO.pollMsUntilIdle() > 0 ? HO() : DO())
+          }))
+        };
+        return HO(), () => {
+          TO = !0, clearTimeout(MO), SO()
+        }
+      }(OO, DO)), DO)
+    }
+
+    function wO(OO, DO) {
+      let {
+        drawsOnShow: MO = !1,
+        keepsWatching: aO = !1
+      } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const QO = MO || aO,
+        LO = (0, SO.l)(),
+        [gO, zO] = (0, TO.useState)((() => LO.shown || !QO && IO.e.get("isAppSkipped"))),
+        [EO, xO] = (0, TO.useState)(!1);
+      return (0, TO.useEffect)((() => {
+        if (gO) return;
+        let MO, TO = !1,
+          SO = () => {},
+          EO = performance.now(),
+          XO = () => {},
+          wO = !QO,
+          CO = null,
+          ZO = null,
+          KO = !1,
+          UO = null,
+          sO = () => {};
+        const AO = () => {
+            var OO;
+            sO(), null === (OO = UO) || void 0 === OO || OO.stop(), UO = null
+          },
+          RO = DO => {
+            TO || (TO = !0, AO(), zO(!0), (0, uO.E)(OO, DO, performance.now() - EO))
+          },
+          jO = QO ? () => {} : LO.whenShown((() => {
+            RO("cut short as the in-game UI showed")
+          })),
+          eO = HO.k.subscribe("appManagerUpdated|isAppSkipped", (DO => {
+            if (DO && wO && aO && null !== ZO) MO = ZO, wO = !1, KO = !0, SO(), SO = () => {}, AO(), sO = () => {}, xO(!0), CO = MO, (0, uO.E)(OO, "paused by a full-screen prompt", performance.now() - EO);
+            else if (DO && wO) RO("cut short by a full-screen prompt");
+            else if (!DO && null !== CO) {
+              const OO = CO;
+              CO = null, OO()
+            }
+            var MO
+          }));
+        return wO && IO.e.get("isAppSkipped") && RO("cut short by a full-screen prompt"), TO || DO({
+          over: () => TO,
+          paused: () => KO,
+          afterFrames: OO => {
+            KO || (SO = PO((() => {
+              TO || KO || OO()
+            })))
+          },
+          whenShown: OO => {
+            const DO = () => {
+              TO || (wO = !0, KO ? (KO = !1, OO(), xO(!1)) : (EO = performance.now(), OO()))
+            };
+            aO && (ZO = DO), XO = LO.whenShown((() => {
+              IO.e.get("isAppSkipped") ? CO = DO : DO()
+            }))
+          },
+          whenIdle: OO => {
+            KO || (sO = pO(UO ??= (0, kO.c)(), (DO => {
+              TO || KO ? DO() : OO(DO)
+            })))
+          },
+          after: (OO, DO) => {
+            MO = setTimeout((() => {
+              TO || DO()
+            }), OO)
+          },
+          finish: RO
+        }), () => {
+          TO = !0, clearTimeout(MO), SO(), AO(), jO(), XO(), HO.k.unsubscribe(eO)
+        }
+      }), []), !gO && !EO
+    }
+  },
+  12642: (OO, DO, MO) => {
+    MO.d(DO, {
+      C: () => QO,
+      F: () => gO,
+      G: () => zO,
+      e: () => HO,
+      i: () => uO,
+      l: () => aO,
+      o: () => kO,
+      p: () => IO,
+      s: () => SO,
+      t: () => TO,
+      x: () => EO,
+      z: () => LO
+    });
+    const TO = 14,
+      SO = 6,
+      HO = (TO + SO) / 2,
+      IO = 200,
+      uO = IO / 2,
+      kO = IO / 2 - 1,
+      aO = SO / TO * (IO / 2),
+      QO = (OO, DO) => -Math.PI / 2 + 2 * OO * Math.PI / DO,
+      LO = (OO, DO, MO) => {
+        const TO = 2 * Math.PI / MO;
+        return (Math.round((Math.atan2(DO, OO) + Math.PI / 2) / TO) % MO + MO) % MO
+      },
+      gO = .5,
+      zO = (OO, DO, MO) => Math.hypot(OO.x, OO.y) < gO ? MO : LO(OO.x, OO.y, DO),
+      EO = (OO, DO, MO, TO, SO) => {
+        const HO = Math.PI / DO,
+          IO = QO(OO, DO),
+          uO = IO - HO,
+          kO = IO + HO,
+          aO = (OO, DO) => `${MO+OO*Math.cos(DO)} ${MO+OO*Math.sin(DO)}`;
+        return [`M ${aO(TO,uO)}`, `L ${aO(SO,uO)}`, `A ${SO} ${SO} 0 0 1 ${aO(SO,kO)}`, `L ${aO(TO,kO)}`, `A ${TO} ${TO} 0 0 0 ${aO(TO,uO)}`, "Z"].join(" ")
+      }
+  },
+  12669: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => LO,
+      c: () => zO,
+      d: () => EO
+    });
+    var TO = MO(63),
+      SO = MO(13),
+      HO = MO(12677),
+      IO = MO(12684),
+      uO = MO(4882),
+      kO = MO(12639),
+      aO = MO(12691),
+      QO = MO(1687);
+    const LO = 150,
+      gO = 1e3;
+
+    function zO() {
+      const OO = (0, QO.i)("wheelClosedDraw");
+      return "zero" === OO || "off" === OO ? OO : "nearZero"
+    }
+
+    function EO(OO, DO) {
+      const [MO, QO] = (0, TO.useState)(!1), [EO, PO] = (0, TO.useState)(!1), [xO, XO] = (0, TO.useState)(null), [pO, wO] = (0, TO.useState)(0), CO = (0, TO.useRef)(null), ZO = (0, TO.useRef)(OO);
+      ZO.current = OO;
+      const KO = (0, TO.useRef)(DO);
+      KO.current = DO;
+      const UO = (0, TO.useRef)(!1),
+        sO = (0, TO.useCallback)((() => {
+          UO.current && (UO.current = !1, (0, aO.k)(ZO.current))
+        }), []);
+      (0, TO.useEffect)((() => sO), [sO]);
+      const AO = (0, TO.useCallback)((OO => {
+        const DO = CO.current;
+        UO.current = !0, (0, aO.r)(OO, ZO.current, null !== DO), null !== DO && (DO(), wO((OO => OO + 1))), QO(!0)
+      }), []);
+      return (0, TO.useEffect)((() => {
+        const OO = zO();
+        if ("off" === OO) return void(0, aO.g)();
+        const DO = "nearZero" === OO,
+          MO = DO ? "closed draw" : "closed raster at opacity 0",
+          TO = (0, HO.c)(),
+          EO = performance.now();
+        let xO, pO = !1,
+          wO = () => {},
+          UO = () => {};
+        const sO = () => {
+            wO(), UO(), clearTimeout(xO)
+          },
+          AO = OO => {
+            pO = !0, TO.stop(), (0, aO.l)(OO, performance.now() - EO, DO ? .004 : 0)
+          },
+          RO = OO => {
+            wO = (0, IO.j)(TO, (DO => {
+              if (KO.current() || SO.e.get("isAppSkipped")) return DO(), void(xO = setTimeout((() => {
+                RO(OO)
+              }), gO));
+              OO(DO)
+            }))
+          },
+          jO = () => {
+            RO((OO => {
+              if ((0, uO.n)("emote wheel highlight")) return OO(), void AO("its highlight drawn in the join's waits");
+              const TO = (0, kO.k)(ZO.current);
+              if (TO < 0) return OO(), void AO("with no emote to highlight");
+              const SO = () => {
+                CO.current = null, XO(null), PO(!1)
+              };
+              CO.current = () => {
+                sO(), SO(), jO()
+              }, PO(DO), XO(TO);
+              const HO = (0, uO.o)("emote wheel highlight");
+              UO = (0, IO.d)((() => {
+                xO = setTimeout((() => {
+                  SO(), (0, aO.p)(MO, ZO.current), DO && HO(), OO(), AO("with its highlight")
+                }), LO)
+              }))
+            }))
+          };
+        return RO((OO => {
+          QO(!0), PO(DO);
+          const TO = (0, uO.o)("emote wheel closed");
+          UO = (0, IO.d)((() => {
+            PO(!1), (0, aO.p)(MO, ZO.current), DO && TO(), OO(), (0, uO.n)("emote wheel highlight") ? AO("its highlight drawn in the join's waits") : (0, IO.e)((0, kO.h)(ZO.current), IO.b).then((() => {
+              pO || jO()
+            }))
+          }))
+        })), () => {
+          pO = !0, sO(), TO.stop(), CO.current = null
+        }
+      }), []), {
+        keptInPlace: MO,
+        closedDrawing: EO,
+        closedHighlightSlotIdx: xO,
+        faceKey: pO,
+        noteOpen: AO,
+        noteClose: sO
+      }
+    }
+  },
+  12726: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => IO
+    });
+    var TO = MO(63),
+      SO = MO(12608),
+      HO = MO(4238);
+
+    function IO() {
+      const OO = (0, HO.i)("shopInfo"),
+        [, DO] = (0, TO.useState)((() => (0, SO.e)(OO)));
+      return (0, HO.g)("shopInfo", (OO => {
+        DO((0, SO.e)(OO))
+      })), !(0, SO.e)(OO)
+    }
+  },
+  12573: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => HO,
+      h: () => IO,
+      k: () => uO,
+      o: () => SO
+    });
+    var TO = MO(12580);
+    const SO = OO => {
+        const DO = [];
+        OO.holdingGun && DO.push({
+          kind: "reload"
+        }), OO.touchscreenActionButton && DO.push({
+          kind: "touchButton",
+          label: OO.touchscreenActionButton
+        });
+        for (const HO of null !== (MO = null === (SO = OO.customButtons) || void 0 === SO ? void 0 : SO.filter(TO.i)) && void 0 !== MO ? MO : []) {
+          var MO, SO;
+          DO.push({
+            kind: "customButton",
+            id: HO.id,
+            icon: HO.icon,
+            description: HO.description
+          })
+        }
+        return DO
+      },
+      HO = OO => OO.length >= 2,
+      IO = OO => "specialAction" !== OO.kind,
+      uO = (OO, DO) => {
+        if (null === OO || null === DO) return OO === DO;
+        if (OO.kind !== DO.kind) return !1;
+        switch (OO.kind) {
+          case "reload":
+            return !0;
+          case "specialAction":
+            return OO.action === DO.action;
+          case "customButton":
+            return OO.id === DO.id && OO.icon === DO.icon;
+          case "touchButton":
+            return OO.label === DO.label
+        }
+      }
+  },
+  12567: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => QO,
+      d: () => zO,
+      g: () => LO,
+      j: () => EO
+    });
+    var TO = MO(63),
+      SO = MO(18),
+      HO = MO(1926),
+      IO = MO(12573),
+      uO = MO(12585);
+    let kO = null;
+    const aO = () => kO,
+      QO = OO => {
+        (0, IO.k)(kO, OO) || (kO = OO, SO.k.kL(uO.d, kO))
+      },
+      LO = () => {
+        const [OO, DO] = (0, TO.useState)(aO);
+        return (0, HO.f)(uO.d, DO), OO
+      };
+    let gO = !1;
+    const zO = OO => {
+        OO !== gO && (gO = OO, SO.k.kL(uO.h, OO))
+      },
+      EO = () => {
+        const [OO, DO] = (0, TO.useState)(gO);
+        return (0, HO.f)(uO.h, DO), OO
+      }
+  },
+  12585: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => HO,
+      d: () => TO,
+      h: () => SO,
+      i: () => uO,
+      k: () => kO,
+      n: () => aO,
+      p: () => IO
+    });
+    const TO = "controllerActionHintChanged",
+      SO = "controllerActionWheelHintChanged",
+      HO = "controllerOpenChat",
+      IO = "controllerSneakToggledChanged",
+      uO = "controllerAttackLatchedChanged",
+      kO = "controllerDropStackHoldChanged",
+      aO = "controllerPickBlockHintChanged"
+  },
+  12499: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => IO,
+      i: () => HO,
+      m: () => kO,
+      n: () => uO
+    });
+    var TO = MO(1926),
+      SO = MO(1873);
+    const HO = "controllerInventoryCursorChanged",
+      IO = {
+        showing: !1,
+        kind: null,
+        holding: !1,
+        slotHasItem: !1,
+        pressHints: null,
+        hasCategories: !1,
+        hasList: !1,
+        openButtonCloses: !1,
+        steppingSlots: !1,
+        quickMoveToHotbar: !1,
+        dropStackHold: null,
+        hotbarPicking: !1
+      },
+      uO = () => {
+        var OO, DO;
+        return (0, TO.g)(HO, null !== (OO = null === (DO = (0, SO.d)()) || void 0 === DO ? void 0 : DO.getInventoryCursorState()) && void 0 !== OO ? OO : IO)
+      },
+      kO = () => {
+        var OO, DO;
+        return null !== (OO = null === (DO = (0, SO.d)()) || void 0 === DO ? void 0 : DO.isPadSteppingSlots()) && void 0 !== OO && OO
+      }
+  },
+  12493: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => gO,
+      g: () => uO,
+      k: () => kO,
+      n: () => IO,
+      o: () => HO,
+      s: () => QO,
+      t: () => LO
+    });
+    let TO = null;
+    const SO = new Set,
+      HO = OO => (TO = OO, () => {
+        if (TO === OO) {
+          TO = null;
+          for (const OO of SO) OO()
+        }
+      }),
+      IO = OO => (SO.add(OO), () => {
+        SO.delete(OO)
+      }),
+      uO = () => TO,
+      kO = () => null !== TO;
+    let aO = null;
+    const QO = OO => {
+        aO = OO
+      },
+      LO = () => {
+        const OO = aO;
+        return aO = null, OO
+      },
+      gO = (OO, DO) => {
+        var MO, TO;
+        return null !== (MO = null !== (TO = OO.find((OO => OO.element === DO))) && void 0 !== TO ? TO : OO.find((OO => OO.element.contains(DO)))) && void 0 !== MO ? MO : null
+      }
+  },
+  12505: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => HO,
+      d: () => IO
+    });
+    var TO = MO(63);
+    const SO = new WeakMap,
+      HO = OO => {
+        var DO, MO;
+        return null !== (DO = null === (MO = SO.get(OO)) || void 0 === MO ? void 0 : MO.current) && void 0 !== DO ? DO : null
+      },
+      IO = (OO, DO) => {
+        const MO = (0, TO.useRef)(DO);
+        MO.current = DO;
+        const HO = (0, TO.useRef)(null);
+        (0, TO.useEffect)((() => {
+          const DO = OO.current,
+            TO = HO.current;
+          DO !== TO && (TO && SO.get(TO) === MO && SO.delete(TO), HO.current = DO, DO && SO.set(DO, MO))
+        })), (0, TO.useEffect)((() => () => {
+          const OO = HO.current;
+          OO && SO.get(OO) === MO && SO.delete(OO), HO.current = null
+        }), [])
+      }
+  },
+  12715: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => IO,
+      d: () => kO,
+      e: () => uO
+    });
+    MO(18);
+    var TO = MO(2593),
+      SO = MO(1873),
+      HO = MO(1856);
+    const IO = OO => {
+        var DO, MO;
+        return (0, HO.m)() && null !== (DO = null === (MO = (0, SO.d)()) || void 0 === MO ? void 0 : MO.getGlyphForNoaAction(OO)) && void 0 !== DO ? DO : null
+      },
+      uO = "controllerGlyph:",
+      kO = OO => OO.startsWith(uO);
+    HO.d, TO.h, TO.d
+  },
+  11970: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => IO,
+      d: () => kO,
+      h: () => HO
+    });
+    const TO = (OO, DO) => {
+        var MO, TO;
+        return null !== (MO = OO && (null === (TO = Object.getOwnPropertyDescriptor(OO, DO)) || void 0 === TO ? void 0 : TO.get)) && void 0 !== MO ? MO : null
+      },
+      SO = OO => {
+        const DO = OO.vendorName;
+        return "string" === typeof DO ? DO : void 0
+      },
+      HO = OO => {
+        const DO = OO;
+        return {
+          index: DO.index,
+          id: DO.id,
+          connected: DO.connected,
+          mapping: DO.mapping,
+          buttons: Array.from(DO.buttons, (OO => ({
+            pressed: OO.pressed,
+            value: OO.value
+          }))),
+          axes: Array.from(DO.axes),
+          vendorName: SO(OO)
+        }
+      },
+      IO = ((OO, DO) => {
+        const MO = TO(OO, "index"),
+          HO = TO(OO, "id"),
+          IO = TO(OO, "connected"),
+          uO = TO(OO, "mapping"),
+          kO = TO(OO, "buttons"),
+          aO = TO(OO, "axes"),
+          QO = TO(DO, "pressed"),
+          LO = TO(DO, "value");
+        return MO && HO && IO && uO && kO && aO && QO && LO ? OO => {
+          const DO = kO.call(OO),
+            TO = aO.call(OO),
+            gO = {
+              index: Number(MO.call(OO)),
+              id: String(HO.call(OO)),
+              connected: !0 === IO.call(OO),
+              mapping: String(uO.call(OO)),
+              buttons: [],
+              axes: [],
+              vendorName: SO(OO)
+            };
+          for (let MO = 0; MO < DO.length; MO++) gO.buttons.push({
+            pressed: !0 === QO.call(DO[MO]),
+            value: Number(LO.call(DO[MO]))
+          });
+          for (let MO = 0; MO < TO.length; MO++) gO.axes.push(Number(TO[MO]));
+          return gO
+        } : null
+      })("undefined" === typeof Gamepad ? null : Gamepad.prototype, "undefined" === typeof GamepadButton ? null : GamepadButton.prototype),
+      uO = "undefined" === typeof Navigator ? null : Navigator.prototype.getGamepads,
+      kO = () => uO ? uO.call(navigator) : []
+  },
+  11962: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => IO,
+      f: () => TO,
+      j: () => HO,
+      m: () => SO
+    });
+    const TO = {
+        min: .1,
+        max: .3
+      },
+      SO = 1e3,
+      HO = 100;
+    class IO {
+      constructor() {
+        this.deadzone = 0, this.anchor = null, this.steadyMs = 0, this.lastMs = null, this.returning = !0, this.anchorLearned = !1
+      }
+      observe(OO, DO) {
+        const MO = null === this.lastMs ? 0 : Math.min(Math.max(0, DO - this.lastMs), HO);
+        this.lastMs = DO;
+        const IO = Math.hypot(OO.x, OO.y);
+        if (IO >= TO.max) return this.anchor = null, void(this.returning = !0);
+        IO >= TO.min || (this.returning = !1);
+        const uO = this.anchor;
+        if (!uO || Math.hypot(OO.x - uO.x, OO.y - uO.y) > .03) return this.anchorLearned && (this.returning = !1), this.anchor = {
+          x: OO.x,
+          y: OO.y
+        }, this.steadyMs = 0, void(this.anchorLearned = !1);
+        if (this.steadyMs += MO, this.steadyMs < SO) return;
+        const kO = Math.max(IO, Math.hypot(uO.x, uO.y));
+        kO < TO.min ? this.deadzone = 0 : this.returning && (this.deadzone = kO + .05, this.anchorLearned = !0)
+      }
+      getDeadzone() {
+        return this.deadzone
+      }
+      apply(OO) {
+        return Math.hypot(OO.x, OO.y) < this.deadzone ? {
+          x: 0,
+          y: 0
+        } : OO
+      }
+    }
+  },
+  11974: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => SO
+    });
+    const TO = OO => ({
+        pressed: OO,
+        value: OO ? 1 : 0
+      }),
+      SO = OO => {
+        const DO = DO => {
+            var MO;
+            return null !== (MO = OO.buttons[DO]) && void 0 !== MO ? MO : TO(!1)
+          },
+          MO = DO => {
+            var MO;
+            return null !== (MO = OO.axes[DO]) && void 0 !== MO ? MO : 0
+          },
+          SO = OO.axes.length > 9,
+          HO = SO ? (OO => {
+            const DO = 0 !== OO;
+            return {
+              up: DO && (OO >= -1 && OO < -.7 || OO >= .95 && OO <= 1),
+              right: DO && OO >= -.75 && OO < -.1,
+              down: DO && OO >= -.2 && OO < .45,
+              left: DO && OO >= .4 && OO <= 1
+            }
+          })(MO(9)) : {
+            up: MO(5) < -.5,
+            down: MO(5) > .5,
+            left: MO(4) < -.5,
+            right: MO(4) > .5
+          };
+        return {
+          ...OO,
+          mapping: "standard",
+          buttons: [DO(1), DO(2), DO(0), DO(3), DO(4), DO(5), DO(6), DO(7), DO(8), DO(9), DO(10), DO(11), TO(HO.up), TO(HO.down), TO(HO.left), TO(HO.right), DO(12)],
+          axes: [MO(0), MO(1), MO(2), MO(SO ? 5 : 3)]
+        }
+      }
+  },
+  12540: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => HO,
+      f: () => SO
+    });
+    let TO = null;
+    const SO = function(OO) {
+        const DO = {
+          cycle: OO,
+          canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
+        };
+        return TO = DO, () => {
+          TO === DO && (TO = null)
+        }
+      },
+      HO = () => {
+        var OO;
+        return null !== (OO = TO) && void 0 !== OO && OO.canCycle() ? TO.cycle : null
+      }
+  },
+  12667: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => SO,
+      g: () => IO,
+      i: () => HO,
+      m: () => TO,
+      n: () => uO,
+      r: () => aO,
+      t: () => QO
+    });
+    const TO = "controllerActionWheelOpen",
+      SO = "controllerActionWheelAim",
+      HO = "controllerActionWheelCommit",
+      IO = "controllerActionWheelClose",
+      uO = "controllerActionWheelPick";
+    let kO = !1;
+    const aO = () => kO,
+      QO = OO => {
+        kO = OO
+      }
+  },
+  12658: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => HO,
+      c: () => SO
+    });
+    let TO = 0;
+    const SO = () => {
+        TO++
+      },
+      HO = () => TO
+  },
+  12536: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => kO,
+      g: () => SO,
+      k: () => IO,
+      m: () => HO,
+      o: () => TO,
+      p: () => aO
+    });
+    const TO = "controllerQuickChatWheelOpen",
+      SO = "controllerQuickChatWheelAim",
+      HO = "controllerQuickChatWheelCommit",
+      IO = "controllerQuickChatWheelClose";
+    let uO = !1;
+    const kO = () => uO,
+      aO = OO => {
+        uO = OO
+      }
+  },
+  12691: (OO, DO, MO) => {
+    MO.d(DO, {
+      A: () => wO,
+      E: () => EO,
+      F: () => yO,
+      J: () => zO,
+      b: () => xO,
+      c: () => PO,
+      g: () => CO,
+      k: () => NO,
+      l: () => XO,
+      p: () => YO,
+      r: () => fO,
+      v: () => sO,
+      y: () => pO
+    });
+    var TO = MO(18),
+      SO = MO(12694),
+      HO = MO(12702),
+      IO = MO(1687);
+    const uO = 40;
+    let kO = !1,
+      aO = null,
+      QO = null,
+      LO = 0;
+
+    function gO() {
+      let OO = 0;
+      return DO => {
+        OO >= uO || (OO++, (0, IO.f)("frame", `${DO} at ${(0,HO.d)(performance.now())} ms${OO===uO?" (last of these lines)":""}`))
+      }
+    }
+
+    function zO() {
+      if (LO = 0, kO) return;
+      kO = !0, document.hidden && (aO = performance.now()), document.addEventListener("visibilitychange", (() => {
+        document.hidden ? (aO = performance.now(), QO = null) : QO = performance.now()
+      }));
+      const OO = gO();
+      TO.k.subscribe("cameraZoomSet", (DO => {
+        0 === LO && DO > 0 ? OO(`zoom left first person (to ${DO.toFixed(1)})`) : LO > 0 && 0 === DO && OO("zoom back to first person"), LO = DO
+      }));
+      const DO = gO(),
+        MO = {
+          requestEmoteWheelHoldOpen: "held key",
+          requestToggleEmoteWheel: "toggle",
+          requestEmoteWheelPadOpen: "pad",
+          requestEmoteRepeatLast: "pad tap, or the last emote"
+        };
+      for (const [SO, HO] of Object.entries(MO)) TO.k.subscribe(SO, (() => {
+        DO(`emote wheel asked for (${HO})`)
+      }))
+    }
+
+    function EO(OO, DO, MO) {
+      (0, IO.k)("frame") && (0, IO.f)("frame", `${OO} prewarm ${DO} after ${Math.round(MO)} ms, at ${(0,HO.d)(performance.now())} ms`)
+    }
+
+    function PO(OO, DO) {
+      (0, IO.k)("frame") && (0, IO.f)("frame", `chat effect prewarm scope ${OO}, worn in the room: [${DO.join(", ")}], at ${(0,HO.d)(performance.now())} ms`)
+    }
+
+    function xO(OO, DO, MO) {
+      if ((0, IO.k)("frame")) {
+        const TO = "menu" === MO ? "for the menu's tiles" : "for a player present";
+        (0, IO.f)("frame", `chat effect prewarm drew ${OO} ${TO} after ${Math.round(DO)} ms, at ${(0,HO.d)(performance.now())} ms`)
+      }
+    }
+
+    function XO(OO, DO, MO) {
+      (0, IO.k)("frame") && (0, IO.f)("frame", `emote wheel drawn closed (opacity ${MO}) ${OO} after ${Math.round(DO)} ms, at ${(0,HO.d)(performance.now())} ms`)
+    }
+
+    function pO(OO, DO, MO) {
+      (0, IO.k)("frame") && (0, IO.f)("frame", `join wait prewarm ${OO} ${DO} after ${Math.round(MO)} ms, at ${(0,HO.d)(performance.now())} ms`)
+    }
+
+    function wO(OO) {
+      (0, IO.k)("frame") && (0, IO.f)("frame", `join wait prewarm off (${OO}), at ${(0,HO.d)(performance.now())} ms`)
+    }
+
+    function CO() {
+      (0, IO.k)("frame") && (0, IO.f)("frame", `emote wheel closed draw off (wheelClosedDraw=off), at ${(0,HO.d)(performance.now())} ms`)
+    }
+    const ZO = 1e3,
+      KO = 5e3,
+      UO = {
+        watching: !1,
+        longestMs: 0,
+        frames: 0
+      };
+
+    function sO(OO) {
+      var DO;
+      UO.watching && (UO.frames++, UO.longestMs = Math.max(UO.longestMs, OO), null !== (DO = jO) && void 0 !== DO && DO.tailOver && WO())
+    }
+    let AO = "unknown",
+      RO = null,
+      jO = null,
+      eO = 0;
+
+    function yO(OO) {
+      AO = OO
+    }
+
+    function iO(OO) {
+      return OO.join(",")
+    }
+
+    function YO(OO, DO) {
+      RO = {
+        atMs: performance.now(),
+        by: OO,
+        slots: iO(DO)
+      }
+    }
+
+    function WO() {
+      var OO;
+      const DO = jO;
+      if (null === DO) return;
+      jO = null, null !== DO.timer && clearTimeout(DO.timer);
+      const {
+        longestMs: MO,
+        frames: TO
+      } = UO;
+      UO.watching = !1;
+      const SO = performance.now(),
+        kO = null !== (OO = DO.closedMs) && void 0 !== OO ? OO : SO,
+        aO = `to ${Math.round(SO-kO)} ms after its close ${Math.round(kO-DO.openedMs)} ms in`,
+        QO = 0 === TO ? "no drawn frames counted" : `longest frame ${(0,HO.d)(MO)} ms of ${TO}`;
+      eO++, (0, IO.f)("frame", `${DO.text}; ${QO} ${aO}${eO===uO?" (last of these lines)":""}`)
+    }
+
+    function fO(OO, DO, MO) {
+      if (null !== jO && null === jO.closedMs) return;
+      if (WO(), !(0, IO.k)("frame") || eO >= uO) return;
+      const TO = performance.now(),
+        kO = (0, SO.c)(),
+        LO = [`emote wheel opened (${OO}) at ${(0,HO.d)(TO)} ms`];
+      null === RO ? LO.push("never drawn before", null === kO ? "no render loss" : "a render loss before") : LO.push(`last drawn ${Math.round(TO-RO.atMs)} ms before (${RO.by})`, RO.slots === iO(DO) ? "slots same" : "slots changed", null !== kO && kO >= RO.atMs ? "a render loss since" : "no render loss since"), LO.push(MO ? "face drawn afresh" : "face same", function(OO) {
+        return null === aO ? "page not hidden since the frame topic started" : null === QO ? `page hidden ${Math.round(OO-aO)} ms before, not shown since` : `page last hidden ${Math.round(OO-aO)} ms before (for ${Math.round(QO-aO)} ms)`
+      }(TO), `backend ${AO}`), jO = {
+        openedMs: TO,
+        closedMs: null,
+        tailOver: !1,
+        text: LO.join(", "),
+        timer: null
+      }, UO.longestMs = 0, UO.frames = 0, UO.watching = !0
+    }
+
+    function NO(OO) {
+      YO("open", OO);
+      const DO = jO;
+      null !== DO && null === DO.closedMs && (DO.closedMs = performance.now(), DO.timer = setTimeout((() => {
+        DO.tailOver = !0, DO.timer = setTimeout(WO, KO)
+      }), ZO))
+    }
+  },
+  12677: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => EO
+    });
+    var TO = MO(1609),
+      SO = MO(2345),
+      HO = MO(11970),
+      IO = MO(1879),
+      uO = MO(11962),
+      kO = MO(1894),
+      aO = MO(11974);
+    const QO = 2e3,
+      LO = 300,
+      gO = .25,
+      zO = ["keydown", "keyup", "pointermove", "pointerdown", "pointerup", "pointercancel", "touchstart", "touchmove", "wheel"];
+
+    function EO() {
+      let OO = performance.now();
+      const DO = function(OO) {
+          const DO = new Map,
+            MO = (MO, TO, SO) => {
+              var HO;
+              if ("standard" === MO.mapping) return MO.axes.slice(0, 4);
+              if (!(0, IO.b)(MO, OO)) return [];
+              const kO = `${TO}:${MO.id}`,
+                aO = null !== (HO = DO.get(kO)) && void 0 !== HO ? HO : {
+                  sinceMs: [null, null, null, null],
+                  counts: [!1, !1, !1, !1]
+                };
+              return DO.set(kO, aO), MO.axes.slice(0, 4).map(((OO, DO) => {
+                if (!aO.counts[DO]) {
+                  var MO;
+                  const TO = Math.abs(OO) <= gO ? null !== (MO = aO.sinceMs[DO]) && void 0 !== MO ? MO : SO : null;
+                  aO.sinceMs[DO] = TO, aO.counts[DO] = null !== TO && SO - TO >= uO.m
+                }
+                return aO.counts[DO] ? OO : 0
+              }))
+            };
+          return () => function(OO) {
+            let DO = [];
+            try {
+              DO = "function" === typeof navigator.getGamepads ? navigator.getGamepads() : []
+            } catch {
+              return !1
+            }
+            const MO = performance.now();
+            for (const [TO, SO] of Array.from(DO).entries()) {
+              if (!SO) continue;
+              const DO = (0, HO.h)(SO),
+                IO = (0, kO.g)(DO) ? (0, aO.d)(DO) : DO,
+                uO = OO(IO, TO, MO);
+              if (IO.buttons.some((OO => OO.pressed)) || uO.some((OO => Math.abs(OO) > gO))) return !0
+            }
+            return !1
+          }(MO)
+        }((0, IO.f)()),
+        MO = new Set,
+        EO = new Set,
+        PO = DO => {
+          OO = performance.now(), DO instanceof KeyboardEvent ? "keyup" === DO.type ? ("Meta" === DO.key && MO.clear(), MO.delete(DO.code)) : DO.metaKey || MO.add(DO.code) : "pointerdown" === DO.type ? EO.add(DO.pointerId) : "pointerup" !== DO.type && "pointercancel" !== DO.type || EO.delete(DO.pointerId)
+        },
+        xO = () => {
+          MO.clear(), EO.clear()
+        };
+      for (const TO of zO) window.addEventListener(TO, PO, {
+        capture: !0,
+        passive: !0
+      });
+      return window.addEventListener("blur", xO), {
+        pollMsUntilIdle: () => {
+          const HO = performance.now();
+          return (MO.size > 0 || EO.size > 0 || "visible" !== document.visibilityState || (0, SO.d)(document.activeElement) || DO()) && (OO = HO), Math.max(0, OO + ((0, TO.k)() ? LO : QO) - HO)
+        },
+        stop: () => {
+          for (const OO of zO) window.removeEventListener(OO, PO, {
+            capture: !0
+          });
+          window.removeEventListener("blur", xO)
+        }
+      }
+    }
+  },
+  12608: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => IO
+    });
+    var TO = MO(12615),
+      SO = MO(675),
+      HO = MO(761);
+
+    function IO(OO) {
+      var DO, MO;
+      if ((0, SO.B)(OO)) return !0;
+      const IO = null !== (DO = null === (MO = HO.siteUsedData[HO.siteUsed]) || void 0 === MO ? void 0 : MO.adConfig.showRewardedAds) && void 0 !== DO && DO;
+      for (const SO in OO) {
+        const DO = OO[SO];
+        if (null !== DO && void 0 !== DO && DO.items)
+          for (const OO in DO.items)
+            if ((0, TO.m)(DO.items[OO], IO)) return !1
+      }
+      return !0
+    }
+  },
+  12711: () => {}
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

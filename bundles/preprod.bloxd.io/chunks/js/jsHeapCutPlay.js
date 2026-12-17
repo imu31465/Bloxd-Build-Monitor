@@ -1,232 +1,232 @@
 export const id = 55;
-export const ids = [55, 353];
+export const ids = [55, 355];
 export const modules = {
-  44601: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      JS_HEAP_CUT_REPORT_AFTER_MS: () => DI,
-      defaultPackChunkKib: () => ZI,
-      sendJsHeapCutReport: () => KI,
-      startJsHeapCutReport: () => qI
+  44212: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      JS_HEAP_CUT_REPORT_AFTER_MS: () => PO,
+      defaultPackChunkKib: () => ZO,
+      sendJsHeapCutReport: () => KO,
+      startJsHeapCutReport: () => wO
     });
-    var pI = iI(946),
-      rI = iI(2051),
-      mI = iI(2063),
-      EI = iI(2054),
-      gI = iI(1765),
-      wI = iI(1829),
-      MI = iI(3053),
-      uI = iI(6030),
-      xI = iI(19),
-      kI = iI(41565),
-      eI = iI(44487),
-      PI = iI(44597);
-    const DI = 9e4;
-    let LI, XI = !1;
-    const HI = new Map;
+    var TO = MO(854),
+      SO = MO(1966),
+      HO = MO(1981),
+      IO = MO(1972),
+      uO = MO(1709),
+      kO = MO(1779),
+      aO = MO(2978),
+      QO = MO(5879),
+      LO = MO(18),
+      gO = MO(41160),
+      zO = MO(44090),
+      EO = MO(44206);
+    const PO = 9e4;
+    let xO, XO = !1;
+    const pO = new Map;
 
-    function qI() {
-      let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-      XI || (XI = !0, (0, uI.h)() && ((0, gI.d)("resource", (II => {
-        hI(II.name, II.decodedBodySize)
-      })), xI.p.subscribe("gameJoined", (() => {
-        clearTimeout(LI)
-      })), xI.p.subscribe("gamePlayable", (() => {
-        clearTimeout(LI), LI = setTimeout(KI, DI)
-      })), null !== II && (LI = setTimeout(KI, Math.max(0, DI - (performance.now() - II))))))
+    function wO() {
+      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+      XO || (XO = !0, (0, QO.e)() && ((0, uO.c)("resource", (OO => {
+        CO(OO.name, OO.decodedBodySize)
+      })), LO.k.subscribe("gameJoined", (() => {
+        clearTimeout(xO)
+      })), LO.k.subscribe("gamePlayable", (() => {
+        clearTimeout(xO), xO = setTimeout(KO, PO)
+      })), null !== OO && (xO = setTimeout(KO, Math.max(0, PO - (performance.now() - OO))))))
     }
 
-    function hI(II, JI) {
-      const iI = II.split("?")[0];
-      var pI;
-      iI.endsWith(".js") && void 0 !== JI && Number.isFinite(JI) && HI.set(iI, Math.max(null !== (pI = HI.get(iI)) && void 0 !== pI ? pI : 0, JI))
+    function CO(OO, DO) {
+      const MO = OO.split("?")[0];
+      var TO;
+      MO.endsWith(".js") && void 0 !== DO && Number.isFinite(DO) && pO.set(MO, Math.max(null !== (TO = pO.get(MO)) && void 0 !== TO ? TO : 0, DO))
     }
 
-    function ZI() {
-      var II;
-      if (null === (0, MI.p)()) return 0;
-      for (const pI of performance.getEntriesByType("resource")) hI(pI.name, pI.decodedBodySize);
-      const JI = (null !== (II = (0, MI.c)()) && void 0 !== II ? II : []).filter((II => II.endsWith(".js")));
-      let iI = 0;
-      for (const [pI, rI] of HI) {
-        (JI.length > 0 ? JI.some((II => pI.endsWith(II))) : pI.includes("defaultTexturePack")) && (iI += rI)
+    function ZO() {
+      var OO;
+      if (null === (0, aO.q)()) return 0;
+      for (const TO of performance.getEntriesByType("resource")) CO(TO.name, TO.decodedBodySize);
+      const DO = (null !== (OO = (0, aO.d)()) && void 0 !== OO ? OO : []).filter((OO => OO.endsWith(".js")));
+      let MO = 0;
+      for (const [TO, SO] of pO) {
+        (DO.length > 0 ? DO.some((OO => TO.endsWith(OO))) : TO.includes("defaultTexturePack")) && (MO += SO)
       }
-      return 0 === iI ? null : Math.round(iI / 1024)
+      return 0 === MO ? null : Math.round(MO / 1024)
     }
 
-    function KI() {
-      const II = (0, eI.c)();
-      if (null === II || null === (0, wI.c)().websocketUrl) return;
-      const JI = (0, rI.d)(),
-        iI = (II, iI) => {
-          (0, mI.reportClientAnalyticsEvent)({
+    function KO() {
+      const OO = (0, zO.g)();
+      if (null === OO || null === (0, kO.b)().websocketUrl) return;
+      const DO = (0, SO.e)(),
+        MO = (OO, MO) => {
+          (0, HO.reportClientAnalyticsEvent)({
             type: "milestone",
-            milestone: II,
-            durationMs: (0, EI.c)(iI, pI.kb),
-            ...JI
+            milestone: OO,
+            durationMs: (0, IO.c)(MO, TO.ob),
+            ...DO
           })
         },
-        gI = ZI();
-      null !== gI && iI("default_pack_chunk_kib", gI), iI("icon_pack_kib", (0, PI.iconPackKib)()), iI("footprint_estimate_mib", Math.round(II / kI.f))
+        uO = ZO();
+      null !== uO && MO("default_pack_chunk_kib", uO), MO("icon_pack_kib", (0, EO.iconPackKib)()), MO("footprint_estimate_mib", Math.round(OO / gO.d))
     }
   },
-  38902: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => gI,
-      i: () => mI,
-      l: () => EI
+  38882: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => uO,
+      f: () => HO,
+      h: () => IO
     });
-    var pI = iI(38592);
-    let rI = null;
+    var TO = MO(38706);
+    let SO = null;
 
-    function mI(II) {
-      rI = null === II ? null : {
-        ...II
+    function HO(OO) {
+      SO = null === OO ? null : {
+        ...OO
       }
     }
 
-    function EI(II) {
-      return null === rI ? II : {
-        horizontal: Math.min(II.horizontal, rI.horizontal),
-        vertical: Math.min(II.vertical, rI.vertical)
+    function IO(OO) {
+      return null === SO ? OO : {
+        horizontal: Math.min(OO.horizontal, SO.horizontal),
+        vertical: Math.min(OO.vertical, SO.vertical)
       }
     }
 
-    function gI(II) {
-      const [JI, iI] = (0, pI.e)(II);
-      return null === rI ? [JI, iI] : [Math.max(II[0], Math.min(JI, rI.horizontal)), Math.max(II[1], Math.min(iI, rI.vertical))]
+    function uO(OO) {
+      const [DO, MO] = (0, TO.e)(OO);
+      return null === SO ? [DO, MO] : [Math.max(OO[0], Math.min(DO, SO.horizontal)), Math.max(OO[1], Math.min(MO, SO.vertical))]
     }
   },
-  41565: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => pI,
-      f: () => rI,
-      j: () => mI
+  41160: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => TO,
+      d: () => SO,
+      f: () => HO
     });
-    const pI = 1024,
-      rI = 1024 * pI;
+    const TO = 1024,
+      SO = 1024 * TO;
 
-    function mI(II) {
-      return (II / rI).toFixed(1)
+    function HO(OO) {
+      return (OO / SO).toFixed(1)
     }
   },
-  44398: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => kI,
-      e: () => gI,
-      h: () => uI,
-      l: () => EI,
-      m: () => wI,
-      p: () => xI
+  43999: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => gO,
+      f: () => uO,
+      g: () => QO,
+      h: () => IO,
+      i: () => kO,
+      k: () => LO
     });
-    var pI = iI(5879);
-    let rI = null,
-      mI = null;
+    var TO = MO(5733);
+    let SO = null,
+      HO = null;
 
-    function EI(II, JI) {
-      return rI = II, mI = null, wI(JI), () => {
-        rI === II && (rI = null, mI = null)
+    function IO(OO, DO) {
+      return SO = OO, HO = null, kO(DO), () => {
+        SO === OO && (SO = null, HO = null)
       }
     }
 
-    function gI() {
-      return null === mI ? null : {
-        ...mI
+    function uO() {
+      return null === HO ? null : {
+        ...HO
       }
     }
 
-    function wI(II) {
-      var JI;
-      null !== (JI = rI) && void 0 !== JI && JI(II) && (mI = {
-        ...II
+    function kO(OO) {
+      var DO;
+      null !== (DO = SO) && void 0 !== DO && DO(OO) && (HO = {
+        ...OO
       })
     }
-    const MI = 1;
+    const aO = 1;
 
-    function uI() {
-      return function(II, JI) {
-        return null === II ? JI : null === JI ? II : Math.min(II, JI)
-      }("undefined" === typeof location ? null : function(II) {
-        const JI = new URLSearchParams(II).get("renderDistanceMax");
-        if (null === JI || !/^\d{1,2}$/.test(JI)) return null;
-        const iI = Number(JI);
-        return iI >= 1 && iI <= 64 ? iI : null
-      }(location.search), (0, pI.m)() ? MI : null)
+    function QO() {
+      return function(OO, DO) {
+        return null === OO ? DO : null === DO ? OO : Math.min(OO, DO)
+      }("undefined" === typeof location ? null : function(OO) {
+        const DO = new URLSearchParams(OO).get("renderDistanceMax");
+        if (null === DO || !/^\d{1,2}$/.test(DO)) return null;
+        const MO = Number(DO);
+        return MO >= 1 && MO <= 64 ? MO : null
+      }(location.search), (0, TO.m)() ? aO : null)
     }
 
-    function xI(II, JI) {
-      return null === JI ? II : {
-        horizontal: Math.min(II.horizontal, JI),
-        vertical: II.vertical
+    function LO(OO, DO) {
+      return null === DO ? OO : {
+        horizontal: Math.min(OO.horizontal, DO),
+        vertical: OO.vertical
       }
     }
 
-    function kI(II, JI) {
-      return null === JI ? II : xI(null !== II && void 0 !== II ? II : {
+    function gO(OO, DO) {
+      return null === DO ? OO : LO(null !== OO && void 0 !== OO ? OO : {
         horizontal: 1 / 0,
         vertical: 1 / 0
-      }, JI)
+      }, DO)
     }
   },
-  41991: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => gI,
-      g: () => mI,
-      h: () => EI
+  41585: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => uO,
+      h: () => HO,
+      i: () => IO
     });
-    var pI = iI(41565);
-    const rI = {
+    var TO = MO(41160);
+    const SO = {
       horizontal: 2,
       vertical: 2
     };
 
-    function mI(II) {
-      return II()
+    function HO(OO) {
+      return OO()
     }
 
-    function EI(II, JI) {
-      return null === JI ? II : {
-        horizontal: Math.min(II.horizontal, JI.horizontal),
-        vertical: Math.min(II.vertical, JI.vertical)
+    function IO(OO, DO) {
+      return null === DO ? OO : {
+        horizontal: Math.min(OO.horizontal, DO.horizontal),
+        vertical: Math.min(OO.vertical, DO.vertical)
       }
     }
-    class gI {
-      constructor(II, JI, iI, pI) {
-        let mI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {};
-        this.on = II, this.signals = JI, this.clock = iI, this.onCeiling = pI, this.log = mI, this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, this.ceiling = void 0, this.target = null, this.lastStepAt = 0, this.lastLogAt = 0, this.stopCheck = null, this.queue = [], this.running = 0, this.generation = 0, this.rings = 0, this.draining = !1, this.held = !1, this.shedsAtJoin = 0, this.shedLogged = !1, this.pressureSince = null, this.stopPump = null, this.pace = II => this.pacing() || this.held ? new Promise(((JI, iI) => {
+    class uO {
+      constructor(OO, DO, MO, TO) {
+        let HO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => {};
+        this.on = OO, this.signals = DO, this.clock = MO, this.onCeiling = TO, this.log = HO, this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, this.ceiling = void 0, this.target = null, this.lastStepAt = 0, this.lastLogAt = 0, this.stopCheck = null, this.queue = [], this.running = 0, this.generation = 0, this.rings = 0, this.draining = !1, this.held = !1, this.shedsAtJoin = 0, this.shedLogged = !1, this.pressureSince = null, this.stopPump = null, this.pace = OO => this.pacing() || this.held ? new Promise(((DO, MO) => {
           this.queue.push((() => {
-            let pI;
+            let TO;
             try {
-              pI = II()
-            } catch (rI) {
-              pI = Promise.reject(rI)
+              TO = OO()
+            } catch (SO) {
+              TO = Promise.reject(SO)
             }
-            return pI.then(JI, iI)
+            return TO.then(DO, MO)
           })), this.pump()
-        })) : II(), this.ceiling = II ? {
-          ...rI
+        })) : OO(), this.ceiling = OO ? {
+          ...SO
         } : null
       }
       join() {
         if (!this.on) return;
         this.end(), this.joinedAt = this.clock.now(), this.viewed = !1, this.loadsReleased = !1, this.lastStepAt = this.joinedAt, this.rings = 0, this.lastLogAt = this.joinedAt, this.shedsAtJoin = this.signals.sheds(), this.shedLogged = !1, this.signals.resetBaseline();
-        const II = this.reachableTarget();
-        this.setCeiling(null !== II && wI(rI, II) ? null : {
-          ...rI
+        const OO = this.reachableTarget();
+        this.setCeiling(null !== OO && kO(SO, OO) ? null : {
+          ...SO
         }), this.scheduleCheck(), this.log("holding the render distance and pacing loads")
       }
       view() {
         null !== this.joinedAt && (this.viewed = !0)
       }
       leave() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        null !== this.joinedAt && (II ? (this.endPacing(), this.held = !0, this.log(`${this.queue.length} waiting loads held: the core may be recycled`)) : this.end())
+        let OO = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        null !== this.joinedAt && (OO ? (this.endPacing(), this.held = !0, this.log(`${this.queue.length} waiting loads held: the core may be recycled`)) : this.end())
       }
       releaseHeld() {
         this.held && this.drainBacklog()
       }
-      setTarget(II) {
+      setTarget(OO) {
         this.target = {
-          ...II
+          ...OO
         }
       }
       distanceCeiling() {
@@ -245,78 +245,78 @@ export const modules = {
       }
       sessionPace() {
         const {
-          generation: II
+          generation: OO
         } = this;
-        return JI => II !== this.generation ? new Promise((() => {})) : this.pace(JI)
+        return DO => OO !== this.generation ? new Promise((() => {})) : this.pace(DO)
       }
       check() {
         if (null === this.joinedAt) return;
-        const II = this.clock.now(),
-          JI = II - this.joinedAt,
-          iI = JI >= 36e4,
-          pI = iI ? !this.gcHigh() : this.calm();
-        JI >= 3e4 && this.signals.markBaseline(), II - this.lastLogAt >= 3e4 && (this.lastLogAt = II, this.logState(JI)), !this.loadsReleased && JI >= 18e4 && pI && (this.loadsReleased = !0, this.log(`loads paced no more, ${Math.round(JI/1e3)} s after the join`), this.drainBacklog());
+        const OO = this.clock.now(),
+          DO = OO - this.joinedAt,
+          MO = DO >= 36e4,
+          TO = MO ? !this.gcHigh() : this.calm();
+        DO >= 3e4 && this.signals.markBaseline(), OO - this.lastLogAt >= 3e4 && (this.lastLogAt = OO, this.logState(DO)), !this.loadsReleased && DO >= 18e4 && TO && (this.loadsReleased = !0, this.log(`loads paced no more, ${Math.round(DO/1e3)} s after the join`), this.drainBacklog());
         const {
-          ceiling: rI
-        } = this, mI = this.reachableTarget(), EI = this.signals.sheds() > this.shedsAtJoin;
-        if (EI && null !== rI && !this.shedLogged && (this.shedLogged = !0, this.log(`rings held: the memory policy shed load, ${Math.round(JI/1e3)} s after the join`)), null !== rI && null !== mI && !EI && pI && JI >= 9e4 && II - this.lastStepAt >= 3e4) {
-          var gI;
-          const pI = function(II, JI) {
-            return II.horizontal < JI.horizontal ? {
-              horizontal: II.horizontal + 1,
-              vertical: II.vertical
-            } : II.vertical < JI.vertical ? {
-              horizontal: II.horizontal,
-              vertical: II.vertical + 1
+          ceiling: SO
+        } = this, HO = this.reachableTarget(), IO = this.signals.sheds() > this.shedsAtJoin;
+        if (IO && null !== SO && !this.shedLogged && (this.shedLogged = !0, this.log(`rings held: the memory policy shed load, ${Math.round(DO/1e3)} s after the join`)), null !== SO && null !== HO && !IO && TO && DO >= 9e4 && OO - this.lastStepAt >= 3e4) {
+          var uO;
+          const TO = function(OO, DO) {
+            return OO.horizontal < DO.horizontal ? {
+              horizontal: OO.horizontal + 1,
+              vertical: OO.vertical
+            } : OO.vertical < DO.vertical ? {
+              horizontal: OO.horizontal,
+              vertical: OO.vertical + 1
             } : null
-          }(rI, mI);
-          null === pI ? (this.lastStepAt = II, this.setCeiling(null), this.log(`ceiling lifted, the setting within it, ${Math.round(JI/1e3)} s after the join`)) : (iI || (null !== (gI = this.signals.headroomBytes()) && void 0 !== gI ? gI : 1) > 0) && (this.lastStepAt = II, this.rings++, this.setCeiling(wI(pI, mI) ? null : pI), this.log(`ring ${this.rings} up: render distance [${pI.horizontal}, ${pI.vertical}] of [${mI.horizontal}, ${mI.vertical}], ${Math.round(JI/1e3)} s after the join${iI?" (backstop)":""}`))
+          }(SO, HO);
+          null === TO ? (this.lastStepAt = OO, this.setCeiling(null), this.log(`ceiling lifted, the setting within it, ${Math.round(DO/1e3)} s after the join`)) : (MO || (null !== (uO = this.signals.headroomBytes()) && void 0 !== uO ? uO : 1) > 0) && (this.lastStepAt = OO, this.rings++, this.setCeiling(kO(TO, HO) ? null : TO), this.log(`ring ${this.rings} up: render distance [${TO.horizontal}, ${TO.vertical}] of [${HO.horizontal}, ${HO.vertical}], ${Math.round(DO/1e3)} s after the join${MO?" (backstop)":""}`))
         }
-        var MI;
-        if (this.loadsReleased && (null === this.ceiling || EI)) return this.log(`done ${Math.round(JI/1e3)} s after the join: rings ${this.rings}`), null === (MI = this.stopCheck) || void 0 === MI || MI.call(this), void(this.stopCheck = null);
+        var aO;
+        if (this.loadsReleased && (null === this.ceiling || IO)) return this.log(`done ${Math.round(DO/1e3)} s after the join: rings ${this.rings}`), null === (aO = this.stopCheck) || void 0 === aO || aO.call(this), void(this.stopCheck = null);
         this.scheduleCheck()
       }
       scheduleCheck() {
-        var II;
-        null === (II = this.stopCheck) || void 0 === II || II.call(this), this.stopCheck = this.clock.after(1e3, (() => {
+        var OO;
+        null === (OO = this.stopCheck) || void 0 === OO || OO.call(this), this.stopCheck = this.clock.after(1e3, (() => {
           this.stopCheck = null, this.check()
         }))
       }
-      logState(II) {
-        const JI = this.signals.gc(),
-          iI = this.signals.headroomBytes(),
-          rI = null === this.ceiling ? "none" : `[${this.ceiling.horizontal}, ${this.ceiling.vertical}]`;
-        this.log(`${Math.round(II/1e3)} s: rings ${this.rings}, ceiling ${rI}, loads ${this.loadsReleased?"free":`paced (${this.waiting} waiting)`}, full GCs 30 s ${null===JI?"-":JI.full30s}${!0===(null===JI||void 0===JI?void 0:JI.high)?" high":""}, headroom ` + (null === iI ? "-" : `${Math.round(iI/pI.f)} MiB`))
+      logState(OO) {
+        const DO = this.signals.gc(),
+          MO = this.signals.headroomBytes(),
+          SO = null === this.ceiling ? "none" : `[${this.ceiling.horizontal}, ${this.ceiling.vertical}]`;
+        this.log(`${Math.round(OO/1e3)} s: rings ${this.rings}, ceiling ${SO}, loads ${this.loadsReleased?"free":`paced (${this.waiting} waiting)`}, full GCs 30 s ${null===DO?"-":DO.full30s}${!0===(null===DO||void 0===DO?void 0:DO.high)?" high":""}, headroom ` + (null === MO ? "-" : `${Math.round(MO/TO.d)} MiB`))
       }
       snapshot() {
-        var II, JI;
+        var OO, DO;
         return null === this.joinedAt ? {} : {
           rampS: Math.round((this.clock.now() - this.joinedAt) / 1e3),
           rampRings: this.rings,
-          rampCeiling: null !== (II = null === (JI = this.ceiling) || void 0 === JI ? void 0 : JI.horizontal) && void 0 !== II ? II : -1,
+          rampCeiling: null !== (OO = null === (DO = this.ceiling) || void 0 === DO ? void 0 : DO.horizontal) && void 0 !== OO ? OO : -1,
           rampPaced: this.pacing()
         }
       }
       calm() {
-        const II = this.signals.gc();
-        return null === II || II.full30s <= 1 && !II.high
+        const OO = this.signals.gc();
+        return null === OO || OO.full30s <= 1 && !OO.high
       }
       gcHigh() {
-        var II;
-        return !0 === (null === (II = this.signals.gc()) || void 0 === II ? void 0 : II.high)
+        var OO;
+        return !0 === (null === (OO = this.signals.gc()) || void 0 === OO ? void 0 : OO.high)
       }
-      setCeiling(II) {
-        this.ceiling = II, this.onCeiling(null === II ? null : {
-          ...II
+      setCeiling(OO) {
+        this.ceiling = OO, this.onCeiling(null === OO ? null : {
+          ...OO
         })
       }
       end() {
         this.endPacing(), this.drainBacklog()
       }
       endPacing() {
-        var II, JI, iI;
-        this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, null === (II = this.stopCheck) || void 0 === II || II.call(this), this.stopCheck = null, null !== this.ceiling && (JI = this.ceiling, iI = rI, JI.horizontal === iI.horizontal && JI.vertical === iI.vertical) || this.setCeiling({
-          ...rI
+        var OO, DO, MO;
+        this.joinedAt = null, this.viewed = !1, this.loadsReleased = !0, null === (OO = this.stopCheck) || void 0 === OO || OO.call(this), this.stopCheck = null, null !== this.ceiling && (DO = this.ceiling, MO = SO, DO.horizontal === MO.horizontal && DO.vertical === MO.vertical) || this.setCeiling({
+          ...SO
         })
       }
       drainBacklog() {
@@ -327,190 +327,190 @@ export const modules = {
       }
       pump() {
         if (this.cancelPump(), this.held) return;
-        const II = this.pacing() || this.draining;
-        for (; this.queue.length > 0 && (!II || 0 === this.running);) {
+        const OO = this.pacing() || this.draining;
+        for (; this.queue.length > 0 && (!OO || 0 === this.running);) {
           if (this.pacing() && !this.calm()) {
-            const II = this.clock.now();
-            if (this.pressureSince ??= II, II - this.pressureSince < 3e3) return void(this.stopPump = this.clock.after(250, (() => {
+            const OO = this.clock.now();
+            if (this.pressureSince ??= OO, OO - this.pressureSince < 3e3) return void(this.stopPump = this.clock.after(250, (() => {
               this.stopPump = null, this.pump()
             })))
           }
           this.pressureSince = null;
-          const II = this.queue.shift();
-          if (void 0 === II) return;
-          this.start(II)
+          const OO = this.queue.shift();
+          if (void 0 === OO) return;
+          this.start(OO)
         }
         0 === this.queue.length && (this.draining = !1)
       }
       cancelPump() {
-        var II;
-        null === (II = this.stopPump) || void 0 === II || II.call(this), this.stopPump = null
+        var OO;
+        null === (OO = this.stopPump) || void 0 === OO || OO.call(this), this.stopPump = null
       }
-      start(II) {
+      start(OO) {
         this.running++;
         const {
-          generation: JI
+          generation: DO
         } = this;
-        let iI = !1,
-          pI = null;
-        const rI = () => {
-          var II;
-          iI || (iI = !0, null === (II = pI) || void 0 === II || II(), JI === this.generation && (this.running--, this.pump()))
+        let MO = !1,
+          TO = null;
+        const SO = () => {
+          var OO;
+          MO || (MO = !0, null === (OO = TO) || void 0 === OO || OO(), DO === this.generation && (this.running--, this.pump()))
         };
-        pI = this.clock.after(1e4, rI), II().finally(rI)
+        TO = this.clock.after(1e4, SO), OO().finally(SO)
       }
     }
 
-    function wI(II, JI) {
-      return JI.horizontal <= II.horizontal && JI.vertical <= II.vertical
+    function kO(OO, DO) {
+      return DO.horizontal <= OO.horizontal && DO.vertical <= OO.vertical
     }
   },
-  44487: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => PI,
-      c: () => kI,
-      d: () => xI,
-      h: () => eI
+  44090: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => EO,
+      g: () => gO,
+      h: () => LO,
+      k: () => zO
     });
-    var pI = iI(6083),
-      rI = iI(38902),
-      mI = iI(6054),
-      EI = iI(44398),
-      gI = iI(41991);
-    let wI = null,
-      MI = null,
-      uI = null;
+    var TO = MO(5923),
+      SO = MO(38882),
+      HO = MO(5898),
+      IO = MO(43999),
+      uO = MO(41585);
+    let kO = null,
+      aO = null,
+      QO = null;
 
-    function xI(II) {
-      wI = II, MI = null
+    function LO(OO) {
+      kO = OO, aO = null
     }
 
-    function kI() {
-      var II, JI;
-      return null !== (II = null === (JI = wI) || void 0 === JI ? void 0 : JI.footprint()) && void 0 !== II ? II : null
+    function gO() {
+      var OO, DO;
+      return null !== (OO = null === (DO = kO) || void 0 === DO ? void 0 : DO.footprint()) && void 0 !== OO ? OO : null
     }
 
-    function eI() {
-      var II;
-      wI = null, MI = null, null === (II = uI) || void 0 === II || II.sessionStopped()
+    function zO() {
+      var OO;
+      kO = null, aO = null, null === (OO = QO) || void 0 === OO || OO.sessionStopped()
     }
 
-    function PI() {
-      return uI ??= new gI.e((0, mI.j)(), {
+    function EO() {
+      return QO ??= new uO.d((0, HO.n)(), {
         gc: () => {
-          const II = (0, pI.b)();
-          return null === II ? null : {
-            full30s: II.fullGcs30s(),
-            high: null !== II.highEpisode()
+          const OO = (0, TO.e)();
+          return null === OO ? null : {
+            full30s: OO.fullGcs30s(),
+            high: null !== OO.highEpisode()
           }
         },
         resetBaseline: () => {
-          MI = null
+          aO = null
         },
         markBaseline: () => {
-          MI ??= kI()
+          aO ??= gO()
         },
         headroomBytes: () => {
-          const II = kI();
-          return null === II || null === MI ? null : MI + (0, mI.g)() - II
+          const OO = gO();
+          return null === OO || null === aO ? null : aO + (0, HO.k)() - OO
         },
         sheds: () => {
-          var II, JI;
-          return null !== (II = null === (JI = wI) || void 0 === JI ? void 0 : JI.sheds()) && void 0 !== II ? II : 0
+          var OO, DO;
+          return null !== (OO = null === (DO = kO) || void 0 === DO ? void 0 : DO.sheds()) && void 0 !== OO ? OO : 0
         },
-        reachable: rI.l
+        reachable: SO.h
       }, {
         now: () => performance.now(),
-        after: (II, JI) => {
-          const iI = setTimeout(JI, II);
+        after: (OO, DO) => {
+          const MO = setTimeout(DO, OO);
           return () => {
-            clearTimeout(iI)
+            clearTimeout(MO)
           }
         }
       }, (() => {
-        const II = (0, EI.e)();
-        null !== II && (0, EI.m)(II)
-      }), (II => {
-        console.info(`[bloxd-wasm-client] first-play ramp: ${II}`)
-      })), uI
+        const OO = (0, IO.f)();
+        null !== OO && (0, IO.i)(OO)
+      }), (OO => {
+        console.info(`[bloxd-wasm-client] first-play ramp: ${OO}`)
+      })), QO
     }
   },
-  44597: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      iconPackKib: () => kI,
-      loadIconPack: () => wI,
-      packedBlockTexture: () => uI,
-      packedItemSprite: () => xI
+  44206: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      iconPackKib: () => gO,
+      loadIconPack: () => kO,
+      packedBlockTexture: () => QO,
+      packedItemSprite: () => LO
     });
-    let pI = null,
-      rI = null,
-      mI = null;
-    const EI = new Map,
-      gI = new Set;
+    let TO = null,
+      SO = null,
+      HO = null;
+    const IO = new Map,
+      uO = new Set;
 
-    function wI() {
-      const II = "static/media/iconpack.d2e34e1b24e7103e.bin";
-      return mI ??= (async () => {
-        const JI = await fetch(`${iI.p}${II}`, {
+    function kO() {
+      const OO = "static/media/iconpack.d2e34e1b24e7103e.bin";
+      return HO ??= (async () => {
+        const DO = await fetch(`${MO.p}${OO}`, {
           priority: "low"
         });
-        if (!JI.ok) throw new Error(`HTTP ${JI.status}`);
-        const mI = await JI.blob(),
-          EI = new DataView(await mI.slice(0, 4).arrayBuffer()).getUint32(0, !0),
-          gI = JSON.parse(await mI.slice(4, 4 + EI).text());
-        let wI = 4 + EI;
-        const MI = II => {
-            const JI = new Map;
-            for (const [iI, pI] of II) JI.set(iI, {
-              start: wI,
-              end: wI + pI
-            }), wI += pI;
-            return JI
+        if (!DO.ok) throw new Error(`HTTP ${DO.status}`);
+        const HO = await DO.blob(),
+          IO = new DataView(await HO.slice(0, 4).arrayBuffer()).getUint32(0, !0),
+          uO = JSON.parse(await HO.slice(4, 4 + IO).text());
+        let kO = 4 + IO;
+        const aO = OO => {
+            const DO = new Map;
+            for (const [MO, TO] of OO) DO.set(MO, {
+              start: kO,
+              end: kO + TO
+            }), kO += TO;
+            return DO
           },
-          uI = MI(gI.blocks),
-          xI = MI(gI.items);
-        if (wI !== mI.size) throw new Error(`its header lists ${wI} bytes of its ${mI.size}`);
-        return pI = mI, rI = {
-          blocks: uI,
-          items: xI
+          QO = aO(uO.blocks),
+          LO = aO(uO.items);
+        if (kO !== HO.size) throw new Error(`its header lists ${kO} bytes of its ${HO.size}`);
+        return TO = HO, SO = {
+          blocks: QO,
+          items: LO
         }, !0
-      })().catch((II => (mI = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", II), !1))), mI
+      })().catch((OO => (HO = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", OO), !1))), HO
     }
 
-    function MI(II, JI, iI) {
-      if (null === iI) return null;
-      const mI = `${II}/${JI}`;
-      if (null === pI || null === rI) return gI.add(mI), iI;
-      const wI = EI.get(mI);
-      if (void 0 !== wI) return wI;
-      const MI = rI[II].get(JI);
-      if (void 0 === MI || gI.has(mI)) return iI;
-      const uI = URL.createObjectURL(pI.slice(MI.start, MI.end, "image/png"));
-      return EI.set(mI, uI), uI
+    function aO(OO, DO, MO) {
+      if (null === MO) return null;
+      const HO = `${OO}/${DO}`;
+      if (null === TO || null === SO) return uO.add(HO), MO;
+      const kO = IO.get(HO);
+      if (void 0 !== kO) return kO;
+      const aO = SO[OO].get(DO);
+      if (void 0 === aO || uO.has(HO)) return MO;
+      const QO = URL.createObjectURL(TO.slice(aO.start, aO.end, "image/png"));
+      return IO.set(HO, QO), QO
     }
 
-    function uI(II, JI) {
-      return MI("blocks", II, JI)
+    function QO(OO, DO) {
+      return aO("blocks", OO, DO)
     }
 
-    function xI(II, JI) {
-      return MI("items", II, JI)
+    function LO(OO, DO) {
+      return aO("items", OO, DO)
     }
 
-    function kI() {
-      return null === pI ? 0 : Math.round(pI.size / 1024)
+    function gO() {
+      return null === TO ? 0 : Math.round(TO.size / 1024)
     }
   },
-  38592: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => rI
+  38706: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => SO
     });
-    var pI = iI(955);
+    var TO = MO(861);
 
-    function rI(II) {
-      return [Math.max(pI.g.maxChunkHorizAddDistance, II[0]), Math.max(pI.g.maxChunkVertAddDistance, II[1])]
+    function SO(OO) {
+      return [Math.max(TO.g.maxChunkHorizAddDistance, OO[0]), Math.max(TO.g.maxChunkVertAddDistance, OO[1])]
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

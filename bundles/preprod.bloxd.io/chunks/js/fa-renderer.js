@@ -1,128 +1,128 @@
-/*! For license information please see kqlyxh.fa-renderer.f24142a4.chunk.js.LICENSE.txt */
+/*! For license information please see kq0h7.fa-renderer.eb0c0544.chunk.js.LICENSE.txt */
 export const id = 43;
 export const ids = [43];
 export const modules = {
-  10069: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      FontAwesomeIcon: () => cI
+  10253: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      FontAwesomeIcon: () => sO
     });
-    var pI = iI(10061),
-      rI = iI(8036),
-      mI = iI.n(rI),
-      EI = iI(66);
+    var TO = MO(10249),
+      SO = MO(7908),
+      HO = MO.n(SO),
+      IO = MO(63);
 
-    function gI(II, JI) {
-      (null == JI || JI > II.length) && (JI = II.length);
-      for (var iI = 0, pI = Array(JI); iI < JI; iI++) pI[iI] = II[iI];
-      return pI
+    function uO(OO, DO) {
+      (null == DO || DO > OO.length) && (DO = OO.length);
+      for (var MO = 0, TO = Array(DO); MO < DO; MO++) TO[MO] = OO[MO];
+      return TO
     }
 
-    function wI(II, JI, iI) {
-      return (JI = function(II) {
-        var JI = function(II, JI) {
-          if ("object" != typeof II || !II) return II;
-          var iI = II[Symbol.toPrimitive];
-          if (void 0 !== iI) {
-            var pI = iI.call(II, JI || "default");
-            if ("object" != typeof pI) return pI;
+    function kO(OO, DO, MO) {
+      return (DO = function(OO) {
+        var DO = function(OO, DO) {
+          if ("object" != typeof OO || !OO) return OO;
+          var MO = OO[Symbol.toPrimitive];
+          if (void 0 !== MO) {
+            var TO = MO.call(OO, DO || "default");
+            if ("object" != typeof TO) return TO;
             throw new TypeError("@@toPrimitive must return a primitive value.")
           }
-          return ("string" === JI ? String : Number)(II)
-        }(II, "string");
-        return "symbol" == typeof JI ? JI : JI + ""
-      }(JI)) in II ? Object.defineProperty(II, JI, {
-        value: iI,
+          return ("string" === DO ? String : Number)(OO)
+        }(OO, "string");
+        return "symbol" == typeof DO ? DO : DO + ""
+      }(DO)) in OO ? Object.defineProperty(OO, DO, {
+        value: MO,
         enumerable: !0,
         configurable: !0,
         writable: !0
-      }) : II[JI] = iI, II
+      }) : OO[DO] = MO, OO
     }
 
-    function MI(II, JI) {
-      var iI = Object.keys(II);
+    function aO(OO, DO) {
+      var MO = Object.keys(OO);
       if (Object.getOwnPropertySymbols) {
-        var pI = Object.getOwnPropertySymbols(II);
-        JI && (pI = pI.filter((function(JI) {
-          return Object.getOwnPropertyDescriptor(II, JI).enumerable
-        }))), iI.push.apply(iI, pI)
+        var TO = Object.getOwnPropertySymbols(OO);
+        DO && (TO = TO.filter((function(DO) {
+          return Object.getOwnPropertyDescriptor(OO, DO).enumerable
+        }))), MO.push.apply(MO, TO)
       }
-      return iI
+      return MO
     }
 
-    function uI(II) {
-      for (var JI = 1; JI < arguments.length; JI++) {
-        var iI = null != arguments[JI] ? arguments[JI] : {};
-        JI % 2 ? MI(Object(iI), !0).forEach((function(JI) {
-          wI(II, JI, iI[JI])
-        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(II, Object.getOwnPropertyDescriptors(iI)) : MI(Object(iI)).forEach((function(JI) {
-          Object.defineProperty(II, JI, Object.getOwnPropertyDescriptor(iI, JI))
+    function QO(OO) {
+      for (var DO = 1; DO < arguments.length; DO++) {
+        var MO = null != arguments[DO] ? arguments[DO] : {};
+        DO % 2 ? aO(Object(MO), !0).forEach((function(DO) {
+          kO(OO, DO, MO[DO])
+        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(OO, Object.getOwnPropertyDescriptors(MO)) : aO(Object(MO)).forEach((function(DO) {
+          Object.defineProperty(OO, DO, Object.getOwnPropertyDescriptor(MO, DO))
         }))
       }
-      return II
+      return OO
     }
 
-    function xI(II, JI) {
-      return function(II) {
-        if (Array.isArray(II)) return II
-      }(II) || function(II, JI) {
-        var iI = null == II ? null : "undefined" != typeof Symbol && II[Symbol.iterator] || II["@@iterator"];
-        if (null != iI) {
-          var pI, rI, mI, EI, gI = [],
-            wI = !0,
-            MI = !1;
+    function LO(OO, DO) {
+      return function(OO) {
+        if (Array.isArray(OO)) return OO
+      }(OO) || function(OO, DO) {
+        var MO = null == OO ? null : "undefined" != typeof Symbol && OO[Symbol.iterator] || OO["@@iterator"];
+        if (null != MO) {
+          var TO, SO, HO, IO, uO = [],
+            kO = !0,
+            aO = !1;
           try {
-            if (mI = (iI = iI.call(II)).next, 0 === JI) {
-              if (Object(iI) !== iI) return;
-              wI = !1
+            if (HO = (MO = MO.call(OO)).next, 0 === DO) {
+              if (Object(MO) !== MO) return;
+              kO = !1
             } else
-              for (; !(wI = (pI = mI.call(iI)).done) && (gI.push(pI.value), gI.length !== JI); wI = !0);
-          } catch (II) {
-            MI = !0, rI = II
+              for (; !(kO = (TO = HO.call(MO)).done) && (uO.push(TO.value), uO.length !== DO); kO = !0);
+          } catch (OO) {
+            aO = !0, SO = OO
           } finally {
             try {
-              if (!wI && null != iI.return && (EI = iI.return(), Object(EI) !== EI)) return
+              if (!kO && null != MO.return && (IO = MO.return(), Object(IO) !== IO)) return
             } finally {
-              if (MI) throw rI
+              if (aO) throw SO
             }
           }
-          return gI
+          return uO
         }
-      }(II, JI) || PI(II, JI) || function() {
+      }(OO, DO) || EO(OO, DO) || function() {
         throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
       }()
     }
 
-    function kI(II) {
-      return function(II) {
-        if (Array.isArray(II)) return gI(II)
-      }(II) || function(II) {
-        if ("undefined" != typeof Symbol && null != II[Symbol.iterator] || null != II["@@iterator"]) return Array.from(II)
-      }(II) || PI(II) || function() {
+    function gO(OO) {
+      return function(OO) {
+        if (Array.isArray(OO)) return uO(OO)
+      }(OO) || function(OO) {
+        if ("undefined" != typeof Symbol && null != OO[Symbol.iterator] || null != OO["@@iterator"]) return Array.from(OO)
+      }(OO) || EO(OO) || function() {
         throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
       }()
     }
 
-    function eI(II) {
-      return eI = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(II) {
-        return typeof II
-      } : function(II) {
-        return II && "function" == typeof Symbol && II.constructor === Symbol && II !== Symbol.prototype ? "symbol" : typeof II
-      }, eI(II)
+    function zO(OO) {
+      return zO = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(OO) {
+        return typeof OO
+      } : function(OO) {
+        return OO && "function" == typeof Symbol && OO.constructor === Symbol && OO !== Symbol.prototype ? "symbol" : typeof OO
+      }, zO(OO)
     }
 
-    function PI(II, JI) {
-      if (II) {
-        if ("string" == typeof II) return gI(II, JI);
-        var iI = {}.toString.call(II).slice(8, -1);
-        return "Object" === iI && II.constructor && (iI = II.constructor.name), "Map" === iI || "Set" === iI ? Array.from(II) : "Arguments" === iI || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(iI) ? gI(II, JI) : void 0
+    function EO(OO, DO) {
+      if (OO) {
+        if ("string" == typeof OO) return uO(OO, DO);
+        var MO = {}.toString.call(OO).slice(8, -1);
+        return "Object" === MO && OO.constructor && (MO = OO.constructor.name), "Map" === MO || "Set" === MO ? Array.from(OO) : "Arguments" === MO || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(MO) ? uO(OO, DO) : void 0
       }
     }
-    var DI;
+    var PO;
     try {
-      var LI = iI(10078);
-      DI = LI.version
-    } catch (CI) {
-      DI = "undefined" !== typeof process && {
+      var xO = MO(10259);
+      PO = xO.version
+    } catch (RO) {
+      PO = "undefined" !== typeof process && {
         NODE_ENV: "production",
         PUBLIC_URL: "",
         WDS_SOCKET_HOST: void 0,
@@ -133,95 +133,95 @@ export const modules = {
       }.FA_VERSION || "7.0.0"
     }
 
-    function XI(II) {
-      var JI = II.beat,
-        iI = II.fade,
-        pI = II.beatFade,
-        rI = II.bounce,
-        mI = II.shake,
-        EI = II.flash,
-        gI = II.spin,
-        MI = II.spinPulse,
-        uI = II.spinReverse,
-        kI = II.pulse,
-        eI = II.fixedWidth,
-        PI = II.inverse,
-        LI = II.border,
-        XI = II.listItem,
-        HI = II.flip,
-        qI = II.size,
-        hI = II.rotation,
-        ZI = II.pull,
-        KI = II.swapOpacity,
-        yI = II.rotateBy,
-        cI = II.widthAuto,
-        nI = function(II, JI) {
-          for (var iI = xI(II.split("-"), 2), pI = iI[0], rI = iI[1], mI = xI(JI.split("-"), 2), EI = mI[0], gI = mI[1], wI = pI.split("."), MI = EI.split("."), uI = 0; uI < Math.max(wI.length, MI.length); uI++) {
-            var kI = wI[uI] || "0",
-              eI = MI[uI] || "0",
-              PI = parseInt(kI, 10),
-              DI = parseInt(eI, 10);
-            if (PI !== DI) return PI > DI
+    function XO(OO) {
+      var DO = OO.beat,
+        MO = OO.fade,
+        TO = OO.beatFade,
+        SO = OO.bounce,
+        HO = OO.shake,
+        IO = OO.flash,
+        uO = OO.spin,
+        aO = OO.spinPulse,
+        QO = OO.spinReverse,
+        gO = OO.pulse,
+        zO = OO.fixedWidth,
+        EO = OO.inverse,
+        xO = OO.border,
+        XO = OO.listItem,
+        pO = OO.flip,
+        wO = OO.size,
+        CO = OO.rotation,
+        ZO = OO.pull,
+        KO = OO.swapOpacity,
+        UO = OO.rotateBy,
+        sO = OO.widthAuto,
+        AO = function(OO, DO) {
+          for (var MO = LO(OO.split("-"), 2), TO = MO[0], SO = MO[1], HO = LO(DO.split("-"), 2), IO = HO[0], uO = HO[1], kO = TO.split("."), aO = IO.split("."), QO = 0; QO < Math.max(kO.length, aO.length); QO++) {
+            var gO = kO[QO] || "0",
+              zO = aO[QO] || "0",
+              EO = parseInt(gO, 10),
+              PO = parseInt(zO, 10);
+            if (EO !== PO) return EO > PO
           }
-          for (var LI = 0; LI < Math.max(wI.length, MI.length); LI++) {
-            var XI = wI[LI] || "0",
-              HI = MI[LI] || "0";
-            if (XI !== HI && XI.length !== HI.length) return XI.length < HI.length
+          for (var xO = 0; xO < Math.max(kO.length, aO.length); xO++) {
+            var XO = kO[xO] || "0",
+              pO = aO[xO] || "0";
+            if (XO !== pO && XO.length !== pO.length) return XO.length < pO.length
           }
-          return !(rI && !gI)
-        }(DI, "7.0.0"),
-        CI = wI(wI(wI(wI(wI(wI({
-          "fa-beat": JI,
-          "fa-fade": iI,
-          "fa-beat-fade": pI,
-          "fa-bounce": rI,
-          "fa-shake": mI,
-          "fa-flash": EI,
-          "fa-spin": gI,
-          "fa-spin-reverse": uI,
-          "fa-spin-pulse": MI,
-          "fa-pulse": kI,
-          "fa-fw": eI,
-          "fa-inverse": PI,
-          "fa-border": LI,
-          "fa-li": XI,
-          "fa-flip": !0 === HI,
-          "fa-flip-horizontal": "horizontal" === HI || "both" === HI,
-          "fa-flip-vertical": "vertical" === HI || "both" === HI
-        }, "fa-".concat(qI), "undefined" !== typeof qI && null !== qI), "fa-rotate-".concat(hI), "undefined" !== typeof hI && null !== hI && 0 !== hI), "fa-pull-".concat(ZI), "undefined" !== typeof ZI && null !== ZI), "fa-swap-opacity", KI), "fa-rotate-by", nI && yI), "fa-width-auto", nI && cI);
-      return Object.keys(CI).map((function(II) {
-        return CI[II] ? II : null
-      })).filter((function(II) {
-        return II
+          return !(SO && !uO)
+        }(PO, "7.0.0"),
+        RO = kO(kO(kO(kO(kO(kO({
+          "fa-beat": DO,
+          "fa-fade": MO,
+          "fa-beat-fade": TO,
+          "fa-bounce": SO,
+          "fa-shake": HO,
+          "fa-flash": IO,
+          "fa-spin": uO,
+          "fa-spin-reverse": QO,
+          "fa-spin-pulse": aO,
+          "fa-pulse": gO,
+          "fa-fw": zO,
+          "fa-inverse": EO,
+          "fa-border": xO,
+          "fa-li": XO,
+          "fa-flip": !0 === pO,
+          "fa-flip-horizontal": "horizontal" === pO || "both" === pO,
+          "fa-flip-vertical": "vertical" === pO || "both" === pO
+        }, "fa-".concat(wO), "undefined" !== typeof wO && null !== wO), "fa-rotate-".concat(CO), "undefined" !== typeof CO && null !== CO && 0 !== CO), "fa-pull-".concat(ZO), "undefined" !== typeof ZO && null !== ZO), "fa-swap-opacity", KO), "fa-rotate-by", AO && UO), "fa-width-auto", AO && sO);
+      return Object.keys(RO).map((function(OO) {
+        return RO[OO] ? OO : null
+      })).filter((function(OO) {
+        return OO
       }))
     }
 
-    function HI(II) {
-      return JI = II, (JI -= 0) === JI ? II : (II = II.replace(/[\-_\s]+(.)?/g, (function(II, JI) {
-        return JI ? JI.toUpperCase() : ""
-      }))).substr(0, 1).toLowerCase() + II.substr(1);
-      var JI
+    function pO(OO) {
+      return DO = OO, (DO -= 0) === DO ? OO : (OO = OO.replace(/[\-_\s]+(.)?/g, (function(OO, DO) {
+        return DO ? DO.toUpperCase() : ""
+      }))).substr(0, 1).toLowerCase() + OO.substr(1);
+      var DO
     }
-    var qI = ["style"];
-    var hI = !1;
+    var wO = ["style"];
+    var CO = !1;
     try {
-      hI = !0
-    } catch (CI) {}
+      CO = !0
+    } catch (RO) {}
 
-    function ZI(II) {
-      return II && "object" === eI(II) && II.prefix && II.iconName && II.icon ? II : pI.parse.icon ? pI.parse.icon(II) : null === II ? null : II && "object" === eI(II) && II.prefix && II.iconName ? II : Array.isArray(II) && 2 === II.length ? {
-        prefix: II[0],
-        iconName: II[1]
-      } : "string" === typeof II ? {
+    function ZO(OO) {
+      return OO && "object" === zO(OO) && OO.prefix && OO.iconName && OO.icon ? OO : TO.parse.icon ? TO.parse.icon(OO) : null === OO ? null : OO && "object" === zO(OO) && OO.prefix && OO.iconName ? OO : Array.isArray(OO) && 2 === OO.length ? {
+        prefix: OO[0],
+        iconName: OO[1]
+      } : "string" === typeof OO ? {
         prefix: "fas",
-        iconName: II
+        iconName: OO
       } : void 0
     }
 
-    function KI(II, JI) {
-      return Array.isArray(JI) && JI.length > 0 || !Array.isArray(JI) && JI ? wI({}, II, JI) : {}
+    function KO(OO, DO) {
+      return Array.isArray(DO) && DO.length > 0 || !Array.isArray(DO) && DO ? kO({}, OO, DO) : {}
     }
-    var yI = {
+    var UO = {
         border: !1,
         className: "",
         mask: null,
@@ -251,369 +251,369 @@ export const modules = {
         swapOpacity: !1,
         widthAuto: !1
       },
-      cI = EI.forwardRef((function(II, JI) {
-        var iI = uI(uI({}, yI), II),
-          rI = iI.icon,
-          mI = iI.mask,
-          EI = iI.symbol,
-          gI = iI.className,
-          wI = iI.title,
-          MI = iI.titleId,
-          xI = iI.maskId,
-          eI = ZI(rI),
-          PI = KI("classes", [].concat(kI(XI(iI)), kI((gI || "").split(" ")))),
-          DI = KI("transform", "string" === typeof iI.transform ? pI.parse.transform(iI.transform) : iI.transform),
-          LI = KI("mask", ZI(mI)),
-          HI = (0, pI.icon)(eI, uI(uI(uI(uI({}, PI), DI), LI), {}, {
-            symbol: EI,
-            title: wI,
-            titleId: MI,
-            maskId: xI
+      sO = IO.forwardRef((function(OO, DO) {
+        var MO = QO(QO({}, UO), OO),
+          SO = MO.icon,
+          HO = MO.mask,
+          IO = MO.symbol,
+          uO = MO.className,
+          kO = MO.title,
+          aO = MO.titleId,
+          LO = MO.maskId,
+          zO = ZO(SO),
+          EO = KO("classes", [].concat(gO(XO(MO)), gO((uO || "").split(" ")))),
+          PO = KO("transform", "string" === typeof MO.transform ? TO.parse.transform(MO.transform) : MO.transform),
+          xO = KO("mask", ZO(HO)),
+          pO = (0, TO.icon)(zO, QO(QO(QO(QO({}, EO), PO), xO), {}, {
+            symbol: IO,
+            title: kO,
+            titleId: aO,
+            maskId: LO
           }));
-        if (!HI) return function() {
-          var II;
-          !hI && console && "function" === typeof console.error && (II = console).error.apply(II, arguments)
-        }("Could not find icon", eI), null;
-        var qI = HI.abstract,
-          cI = {
-            ref: JI
+        if (!pO) return function() {
+          var OO;
+          !CO && console && "function" === typeof console.error && (OO = console).error.apply(OO, arguments)
+        }("Could not find icon", zO), null;
+        var wO = pO.abstract,
+          sO = {
+            ref: DO
           };
-        return Object.keys(iI).forEach((function(II) {
-          yI.hasOwnProperty(II) || (cI[II] = iI[II])
-        })), nI(qI[0], cI)
+        return Object.keys(MO).forEach((function(OO) {
+          UO.hasOwnProperty(OO) || (sO[OO] = MO[OO])
+        })), AO(wO[0], sO)
       }));
-    cI.displayName = "FontAwesomeIcon", cI.propTypes = {
-      beat: mI().bool,
-      border: mI().bool,
-      beatFade: mI().bool,
-      bounce: mI().bool,
-      className: mI().string,
-      fade: mI().bool,
-      flash: mI().bool,
-      mask: mI().oneOfType([mI().object, mI().array, mI().string]),
-      maskId: mI().string,
-      fixedWidth: mI().bool,
-      inverse: mI().bool,
-      flip: mI().oneOf([!0, !1, "horizontal", "vertical", "both"]),
-      icon: mI().oneOfType([mI().object, mI().array, mI().string]),
-      listItem: mI().bool,
-      pull: mI().oneOf(["right", "left"]),
-      pulse: mI().bool,
-      rotation: mI().oneOf([0, 90, 180, 270]),
-      rotateBy: mI().bool,
-      shake: mI().bool,
-      size: mI().oneOf(["2xs", "xs", "sm", "lg", "xl", "2xl", "1x", "2x", "3x", "4x", "5x", "6x", "7x", "8x", "9x", "10x"]),
-      spin: mI().bool,
-      spinPulse: mI().bool,
-      spinReverse: mI().bool,
-      symbol: mI().oneOfType([mI().bool, mI().string]),
-      title: mI().string,
-      titleId: mI().string,
-      transform: mI().oneOfType([mI().string, mI().object]),
-      swapOpacity: mI().bool,
-      widthAuto: mI().bool
+    sO.displayName = "FontAwesomeIcon", sO.propTypes = {
+      beat: HO().bool,
+      border: HO().bool,
+      beatFade: HO().bool,
+      bounce: HO().bool,
+      className: HO().string,
+      fade: HO().bool,
+      flash: HO().bool,
+      mask: HO().oneOfType([HO().object, HO().array, HO().string]),
+      maskId: HO().string,
+      fixedWidth: HO().bool,
+      inverse: HO().bool,
+      flip: HO().oneOf([!0, !1, "horizontal", "vertical", "both"]),
+      icon: HO().oneOfType([HO().object, HO().array, HO().string]),
+      listItem: HO().bool,
+      pull: HO().oneOf(["right", "left"]),
+      pulse: HO().bool,
+      rotation: HO().oneOf([0, 90, 180, 270]),
+      rotateBy: HO().bool,
+      shake: HO().bool,
+      size: HO().oneOf(["2xs", "xs", "sm", "lg", "xl", "2xl", "1x", "2x", "3x", "4x", "5x", "6x", "7x", "8x", "9x", "10x"]),
+      spin: HO().bool,
+      spinPulse: HO().bool,
+      spinReverse: HO().bool,
+      symbol: HO().oneOfType([HO().bool, HO().string]),
+      title: HO().string,
+      titleId: HO().string,
+      transform: HO().oneOfType([HO().string, HO().object]),
+      swapOpacity: HO().bool,
+      widthAuto: HO().bool
     };
-    var nI = function II(JI, iI) {
-      var pI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      if ("string" === typeof iI) return iI;
-      var rI = (iI.children || []).map((function(iI) {
-          return II(JI, iI)
+    var AO = function OO(DO, MO) {
+      var TO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      if ("string" === typeof MO) return MO;
+      var SO = (MO.children || []).map((function(MO) {
+          return OO(DO, MO)
         })),
-        mI = Object.keys(iI.attributes || {}).reduce((function(II, JI) {
-          var pI = iI.attributes[JI];
-          switch (JI) {
+        HO = Object.keys(MO.attributes || {}).reduce((function(OO, DO) {
+          var TO = MO.attributes[DO];
+          switch (DO) {
             case "class":
-              II.attrs.className = pI, delete iI.attributes.class;
+              OO.attrs.className = TO, delete MO.attributes.class;
               break;
             case "style":
-              II.attrs.style = pI.split(";").map((function(II) {
-                return II.trim()
-              })).filter((function(II) {
-                return II
-              })).reduce((function(II, JI) {
-                var iI, pI = JI.indexOf(":"),
-                  rI = HI(JI.slice(0, pI)),
-                  mI = JI.slice(pI + 1).trim();
-                return rI.startsWith("webkit") ? II[(iI = rI, iI.charAt(0).toUpperCase() + iI.slice(1))] = mI : II[rI] = mI, II
+              OO.attrs.style = TO.split(";").map((function(OO) {
+                return OO.trim()
+              })).filter((function(OO) {
+                return OO
+              })).reduce((function(OO, DO) {
+                var MO, TO = DO.indexOf(":"),
+                  SO = pO(DO.slice(0, TO)),
+                  HO = DO.slice(TO + 1).trim();
+                return SO.startsWith("webkit") ? OO[(MO = SO, MO.charAt(0).toUpperCase() + MO.slice(1))] = HO : OO[SO] = HO, OO
               }), {});
               break;
             default:
-              0 === JI.indexOf("aria-") || 0 === JI.indexOf("data-") ? II.attrs[JI.toLowerCase()] = pI : II.attrs[HI(JI)] = pI
+              0 === DO.indexOf("aria-") || 0 === DO.indexOf("data-") ? OO.attrs[DO.toLowerCase()] = TO : OO.attrs[pO(DO)] = TO
           }
-          return II
+          return OO
         }), {
           attrs: {}
         }),
-        EI = pI.style,
-        gI = void 0 === EI ? {} : EI,
-        wI = function(II, JI) {
-          if (null == II) return {};
-          var iI, pI, rI = function(II, JI) {
-            if (null == II) return {};
-            var iI = {};
-            for (var pI in II)
-              if ({}.hasOwnProperty.call(II, pI)) {
-                if (-1 !== JI.indexOf(pI)) continue;
-                iI[pI] = II[pI]
-              } return iI
-          }(II, JI);
+        IO = TO.style,
+        uO = void 0 === IO ? {} : IO,
+        kO = function(OO, DO) {
+          if (null == OO) return {};
+          var MO, TO, SO = function(OO, DO) {
+            if (null == OO) return {};
+            var MO = {};
+            for (var TO in OO)
+              if ({}.hasOwnProperty.call(OO, TO)) {
+                if (-1 !== DO.indexOf(TO)) continue;
+                MO[TO] = OO[TO]
+              } return MO
+          }(OO, DO);
           if (Object.getOwnPropertySymbols) {
-            var mI = Object.getOwnPropertySymbols(II);
-            for (pI = 0; pI < mI.length; pI++) iI = mI[pI], -1 === JI.indexOf(iI) && {}.propertyIsEnumerable.call(II, iI) && (rI[iI] = II[iI])
+            var HO = Object.getOwnPropertySymbols(OO);
+            for (TO = 0; TO < HO.length; TO++) MO = HO[TO], -1 === DO.indexOf(MO) && {}.propertyIsEnumerable.call(OO, MO) && (SO[MO] = OO[MO])
           }
-          return rI
-        }(pI, qI);
-      return mI.attrs.style = uI(uI({}, mI.attrs.style), gI), JI.apply(void 0, [iI.tag, uI(uI({}, mI.attrs), wI)].concat(kI(rI)))
-    }.bind(null, EI.createElement)
+          return SO
+        }(TO, wO);
+      return HO.attrs.style = QO(QO({}, HO.attrs.style), uO), DO.apply(void 0, [MO.tag, QO(QO({}, HO.attrs), kO)].concat(gO(SO)))
+    }.bind(null, IO.createElement)
   },
-  8038: (II, JI, iI) => {
-    var pI = iI(8047);
+  7911: (OO, DO, MO) => {
+    var TO = MO(7919);
 
-    function rI() {}
+    function SO() {}
 
-    function mI() {}
-    mI.resetWarningCache = rI, II.exports = function() {
-      function II(II, JI, iI, rI, mI, EI) {
-        if (EI !== pI) {
-          var gI = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw gI.name = "Invariant Violation", gI
+    function HO() {}
+    HO.resetWarningCache = SO, OO.exports = function() {
+      function OO(OO, DO, MO, SO, HO, IO) {
+        if (IO !== TO) {
+          var uO = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw uO.name = "Invariant Violation", uO
         }
       }
 
-      function JI() {
-        return II
+      function DO() {
+        return OO
       }
-      II.isRequired = II;
-      var iI = {
-        array: II,
-        bigint: II,
-        bool: II,
-        func: II,
-        number: II,
-        object: II,
-        string: II,
-        symbol: II,
-        any: II,
-        arrayOf: JI,
-        element: II,
-        elementType: II,
-        instanceOf: JI,
-        node: II,
-        objectOf: JI,
-        oneOf: JI,
-        oneOfType: JI,
-        shape: JI,
-        exact: JI,
-        checkPropTypes: mI,
-        resetWarningCache: rI
+      OO.isRequired = OO;
+      var MO = {
+        array: OO,
+        bigint: OO,
+        bool: OO,
+        func: OO,
+        number: OO,
+        object: OO,
+        string: OO,
+        symbol: OO,
+        any: OO,
+        arrayOf: DO,
+        element: OO,
+        elementType: OO,
+        instanceOf: DO,
+        node: OO,
+        objectOf: DO,
+        oneOf: DO,
+        oneOfType: DO,
+        shape: DO,
+        exact: DO,
+        checkPropTypes: HO,
+        resetWarningCache: SO
       };
-      return iI.PropTypes = iI, iI
+      return MO.PropTypes = MO, MO
     }
   },
-  8036: (II, JI, iI) => {
-    II.exports = iI(8038)()
+  7908: (OO, DO, MO) => {
+    OO.exports = MO(7911)()
   },
-  8047: II => {
-    II.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  7919: OO => {
+    OO.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  10061: (II, JI, iI) => {
-    function pI(II, JI) {
-      (null == JI || JI > II.length) && (JI = II.length);
-      for (var iI = 0, pI = Array(JI); iI < JI; iI++) pI[iI] = II[iI];
-      return pI
+  10249: (OO, DO, MO) => {
+    function TO(OO, DO) {
+      (null == DO || DO > OO.length) && (DO = OO.length);
+      for (var MO = 0, TO = Array(DO); MO < DO; MO++) TO[MO] = OO[MO];
+      return TO
     }
 
-    function rI(II, JI) {
-      for (var iI = 0; iI < JI.length; iI++) {
-        var pI = JI[iI];
-        pI.enumerable = pI.enumerable || !1, pI.configurable = !0, "value" in pI && (pI.writable = !0), Object.defineProperty(II, xI(pI.key), pI)
+    function SO(OO, DO) {
+      for (var MO = 0; MO < DO.length; MO++) {
+        var TO = DO[MO];
+        TO.enumerable = TO.enumerable || !1, TO.configurable = !0, "value" in TO && (TO.writable = !0), Object.defineProperty(OO, LO(TO.key), TO)
       }
     }
 
-    function mI(II, JI) {
-      var iI = "undefined" != typeof Symbol && II[Symbol.iterator] || II["@@iterator"];
-      if (!iI) {
-        if (Array.isArray(II) || (iI = eI(II)) || JI && II && "number" == typeof II.length) {
-          iI && (II = iI);
-          var pI = 0,
-            rI = function() {};
+    function HO(OO, DO) {
+      var MO = "undefined" != typeof Symbol && OO[Symbol.iterator] || OO["@@iterator"];
+      if (!MO) {
+        if (Array.isArray(OO) || (MO = zO(OO)) || DO && OO && "number" == typeof OO.length) {
+          MO && (OO = MO);
+          var TO = 0,
+            SO = function() {};
           return {
-            s: rI,
+            s: SO,
             n: function() {
-              return pI >= II.length ? {
+              return TO >= OO.length ? {
                 done: !0
               } : {
                 done: !1,
-                value: II[pI++]
+                value: OO[TO++]
               }
             },
-            e: function(II) {
-              throw II
+            e: function(OO) {
+              throw OO
             },
-            f: rI
+            f: SO
           }
         }
         throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
       }
-      var mI, EI = !0,
-        gI = !1;
+      var HO, IO = !0,
+        uO = !1;
       return {
         s: function() {
-          iI = iI.call(II)
+          MO = MO.call(OO)
         },
         n: function() {
-          var II = iI.next();
-          return EI = II.done, II
+          var OO = MO.next();
+          return IO = OO.done, OO
         },
-        e: function(II) {
-          gI = !0, mI = II
+        e: function(OO) {
+          uO = !0, HO = OO
         },
         f: function() {
           try {
-            EI || null == iI.return || iI.return()
+            IO || null == MO.return || MO.return()
           } finally {
-            if (gI) throw mI
+            if (uO) throw HO
           }
         }
       }
     }
 
-    function EI(II, JI, iI) {
-      return (JI = xI(JI)) in II ? Object.defineProperty(II, JI, {
-        value: iI,
+    function IO(OO, DO, MO) {
+      return (DO = LO(DO)) in OO ? Object.defineProperty(OO, DO, {
+        value: MO,
         enumerable: !0,
         configurable: !0,
         writable: !0
-      }) : II[JI] = iI, II
+      }) : OO[DO] = MO, OO
     }
 
-    function gI(II, JI) {
-      var iI = Object.keys(II);
+    function uO(OO, DO) {
+      var MO = Object.keys(OO);
       if (Object.getOwnPropertySymbols) {
-        var pI = Object.getOwnPropertySymbols(II);
-        JI && (pI = pI.filter((function(JI) {
-          return Object.getOwnPropertyDescriptor(II, JI).enumerable
-        }))), iI.push.apply(iI, pI)
+        var TO = Object.getOwnPropertySymbols(OO);
+        DO && (TO = TO.filter((function(DO) {
+          return Object.getOwnPropertyDescriptor(OO, DO).enumerable
+        }))), MO.push.apply(MO, TO)
       }
-      return iI
+      return MO
     }
 
-    function wI(II) {
-      for (var JI = 1; JI < arguments.length; JI++) {
-        var iI = null != arguments[JI] ? arguments[JI] : {};
-        JI % 2 ? gI(Object(iI), !0).forEach((function(JI) {
-          EI(II, JI, iI[JI])
-        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(II, Object.getOwnPropertyDescriptors(iI)) : gI(Object(iI)).forEach((function(JI) {
-          Object.defineProperty(II, JI, Object.getOwnPropertyDescriptor(iI, JI))
+    function kO(OO) {
+      for (var DO = 1; DO < arguments.length; DO++) {
+        var MO = null != arguments[DO] ? arguments[DO] : {};
+        DO % 2 ? uO(Object(MO), !0).forEach((function(DO) {
+          IO(OO, DO, MO[DO])
+        })) : Object.getOwnPropertyDescriptors ? Object.defineProperties(OO, Object.getOwnPropertyDescriptors(MO)) : uO(Object(MO)).forEach((function(DO) {
+          Object.defineProperty(OO, DO, Object.getOwnPropertyDescriptor(MO, DO))
         }))
       }
-      return II
+      return OO
     }
 
-    function MI(II, JI) {
-      return function(II) {
-        if (Array.isArray(II)) return II
-      }(II) || function(II, JI) {
-        var iI = null == II ? null : "undefined" != typeof Symbol && II[Symbol.iterator] || II["@@iterator"];
-        if (null != iI) {
-          var pI, rI, mI, EI, gI = [],
-            wI = !0,
-            MI = !1;
+    function aO(OO, DO) {
+      return function(OO) {
+        if (Array.isArray(OO)) return OO
+      }(OO) || function(OO, DO) {
+        var MO = null == OO ? null : "undefined" != typeof Symbol && OO[Symbol.iterator] || OO["@@iterator"];
+        if (null != MO) {
+          var TO, SO, HO, IO, uO = [],
+            kO = !0,
+            aO = !1;
           try {
-            if (mI = (iI = iI.call(II)).next, 0 === JI) {
-              if (Object(iI) !== iI) return;
-              wI = !1
+            if (HO = (MO = MO.call(OO)).next, 0 === DO) {
+              if (Object(MO) !== MO) return;
+              kO = !1
             } else
-              for (; !(wI = (pI = mI.call(iI)).done) && (gI.push(pI.value), gI.length !== JI); wI = !0);
-          } catch (II) {
-            MI = !0, rI = II
+              for (; !(kO = (TO = HO.call(MO)).done) && (uO.push(TO.value), uO.length !== DO); kO = !0);
+          } catch (OO) {
+            aO = !0, SO = OO
           } finally {
             try {
-              if (!wI && null != iI.return && (EI = iI.return(), Object(EI) !== EI)) return
+              if (!kO && null != MO.return && (IO = MO.return(), Object(IO) !== IO)) return
             } finally {
-              if (MI) throw rI
+              if (aO) throw SO
             }
           }
-          return gI
+          return uO
         }
-      }(II, JI) || eI(II, JI) || function() {
+      }(OO, DO) || zO(OO, DO) || function() {
         throw new TypeError("Invalid attempt to destructure non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
       }()
     }
 
-    function uI(II) {
-      return function(II) {
-        if (Array.isArray(II)) return pI(II)
-      }(II) || function(II) {
-        if ("undefined" != typeof Symbol && null != II[Symbol.iterator] || null != II["@@iterator"]) return Array.from(II)
-      }(II) || eI(II) || function() {
+    function QO(OO) {
+      return function(OO) {
+        if (Array.isArray(OO)) return TO(OO)
+      }(OO) || function(OO) {
+        if ("undefined" != typeof Symbol && null != OO[Symbol.iterator] || null != OO["@@iterator"]) return Array.from(OO)
+      }(OO) || zO(OO) || function() {
         throw new TypeError("Invalid attempt to spread non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
       }()
     }
 
-    function xI(II) {
-      var JI = function(II, JI) {
-        if ("object" != typeof II || !II) return II;
-        var iI = II[Symbol.toPrimitive];
-        if (void 0 !== iI) {
-          var pI = iI.call(II, JI || "default");
-          if ("object" != typeof pI) return pI;
+    function LO(OO) {
+      var DO = function(OO, DO) {
+        if ("object" != typeof OO || !OO) return OO;
+        var MO = OO[Symbol.toPrimitive];
+        if (void 0 !== MO) {
+          var TO = MO.call(OO, DO || "default");
+          if ("object" != typeof TO) return TO;
           throw new TypeError("@@toPrimitive must return a primitive value.")
         }
-        return ("string" === JI ? String : Number)(II)
-      }(II, "string");
-      return "symbol" == typeof JI ? JI : JI + ""
+        return ("string" === DO ? String : Number)(OO)
+      }(OO, "string");
+      return "symbol" == typeof DO ? DO : DO + ""
     }
 
-    function kI(II) {
-      return kI = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(II) {
-        return typeof II
-      } : function(II) {
-        return II && "function" == typeof Symbol && II.constructor === Symbol && II !== Symbol.prototype ? "symbol" : typeof II
-      }, kI(II)
+    function gO(OO) {
+      return gO = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(OO) {
+        return typeof OO
+      } : function(OO) {
+        return OO && "function" == typeof Symbol && OO.constructor === Symbol && OO !== Symbol.prototype ? "symbol" : typeof OO
+      }, gO(OO)
     }
 
-    function eI(II, JI) {
-      if (II) {
-        if ("string" == typeof II) return pI(II, JI);
-        var iI = {}.toString.call(II).slice(8, -1);
-        return "Object" === iI && II.constructor && (iI = II.constructor.name), "Map" === iI || "Set" === iI ? Array.from(II) : "Arguments" === iI || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(iI) ? pI(II, JI) : void 0
+    function zO(OO, DO) {
+      if (OO) {
+        if ("string" == typeof OO) return TO(OO, DO);
+        var MO = {}.toString.call(OO).slice(8, -1);
+        return "Object" === MO && OO.constructor && (MO = OO.constructor.name), "Map" === MO || "Set" === MO ? Array.from(OO) : "Arguments" === MO || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(MO) ? TO(OO, DO) : void 0
       }
     }
-    iI.r(JI), iI.d(JI, {
-      api: () => zi,
-      config: () => mr,
-      counter: () => Pr,
-      dom: () => gr,
-      findIconDefinition: () => Mr,
-      icon: () => xr,
-      layer: () => kr,
-      library: () => Er,
-      noAuto: () => rr,
-      parse: () => wr,
-      text: () => er,
-      toHtml: () => ur
+    MO.r(DO), MO.d(DO, {
+      api: () => VM,
+      config: () => MS,
+      counter: () => LS,
+      dom: () => SS,
+      findIconDefinition: () => IS,
+      icon: () => kS,
+      layer: () => aS,
+      library: () => TS,
+      noAuto: () => DS,
+      parse: () => HS,
+      text: () => QS,
+      toHtml: () => uS
     });
-    var PI = function() {},
-      DI = {},
-      LI = {},
-      XI = null,
-      HI = {
-        mark: PI,
-        measure: PI
+    var EO = function() {},
+      PO = {},
+      xO = {},
+      XO = null,
+      pO = {
+        mark: EO,
+        measure: EO
       };
     try {
-      "undefined" !== typeof window && (DI = window), "undefined" !== typeof document && (LI = document), "undefined" !== typeof MutationObserver && (XI = MutationObserver), "undefined" !== typeof performance && (HI = performance)
-    } catch (aI) {}
-    var qI, hI, ZI = (DI.navigator || {}).userAgent,
-      KI = void 0 === ZI ? "" : ZI,
-      yI = DI,
-      cI = LI,
-      nI = XI,
-      CI = HI,
-      FI = (yI.document, !!cI.documentElement && !!cI.head && "function" === typeof cI.addEventListener && "function" === typeof cI.createElement),
-      NI = ~KI.indexOf("MSIE") || ~KI.indexOf("Trident/"),
-      AI = {
+      "undefined" !== typeof window && (PO = window), "undefined" !== typeof document && (xO = document), "undefined" !== typeof MutationObserver && (XO = MutationObserver), "undefined" !== typeof performance && (pO = performance)
+    } catch (BO) {}
+    var wO, CO, ZO = (PO.navigator || {}).userAgent,
+      KO = void 0 === ZO ? "" : ZO,
+      UO = PO,
+      sO = xO,
+      AO = XO,
+      RO = pO,
+      jO = (UO.document, !!sO.documentElement && !!sO.head && "function" === typeof sO.addEventListener && "function" === typeof sO.createElement),
+      eO = ~KO.indexOf("MSIE") || ~KO.indexOf("Trident/"),
+      yO = {
         classic: {
           fa: "solid",
           fas: "solid",
@@ -722,28 +722,28 @@ export const modules = {
           faufsb: "semibold"
         }
       },
-      VI = ["fa-classic", "fa-duotone", "fa-sharp", "fa-sharp-duotone", "fa-thumbprint", "fa-whiteboard", "fa-notdog", "fa-notdog-duo", "fa-chisel", "fa-etch", "fa-graphite", "fa-jelly", "fa-jelly-fill", "fa-jelly-duo", "fa-slab", "fa-slab-press", "fa-utility", "fa-utility-duo", "fa-utility-fill"],
-      bI = "classic",
-      WI = "duotone",
-      GI = "sharp",
-      jI = "sharp-duotone",
-      oI = "chisel",
-      fI = "etch",
-      sI = "graphite",
-      tI = "jelly",
-      SI = "jelly-duo",
-      TI = "jelly-fill",
-      dI = "notdog",
-      aI = "notdog-duo",
-      OI = "slab",
-      YI = "slab-press",
-      RI = "thumbprint",
-      QI = "utility",
-      UI = "utility-duo",
-      lI = "utility-fill",
-      vI = "whiteboard",
-      zI = [bI, WI, GI, jI, oI, fI, sI, tI, SI, TI, dI, aI, OI, YI, RI, QI, UI, lI, vI],
-      BI = (EI(EI(EI(EI(EI(EI(EI(EI(EI(EI(qI = {}, bI, "Classic"), WI, "Duotone"), GI, "Sharp"), jI, "Sharp Duotone"), oI, "Chisel"), fI, "Etch"), sI, "Graphite"), tI, "Jelly"), SI, "Jelly Duo"), TI, "Jelly Fill"), EI(EI(EI(EI(EI(EI(EI(EI(EI(qI, dI, "Notdog"), aI, "Notdog Duo"), OI, "Slab"), YI, "Slab Press"), RI, "Thumbprint"), QI, "Utility"), UI, "Utility Duo"), lI, "Utility Fill"), vI, "Whiteboard"), new Map([
+      iO = ["fa-classic", "fa-duotone", "fa-sharp", "fa-sharp-duotone", "fa-thumbprint", "fa-whiteboard", "fa-notdog", "fa-notdog-duo", "fa-chisel", "fa-etch", "fa-graphite", "fa-jelly", "fa-jelly-fill", "fa-jelly-duo", "fa-slab", "fa-slab-press", "fa-utility", "fa-utility-duo", "fa-utility-fill"],
+      YO = "classic",
+      WO = "duotone",
+      fO = "sharp",
+      NO = "sharp-duotone",
+      lO = "chisel",
+      dO = "etch",
+      qO = "graphite",
+      hO = "jelly",
+      rO = "jelly-duo",
+      cO = "jelly-fill",
+      JO = "notdog",
+      BO = "notdog-duo",
+      mO = "slab",
+      FO = "slab-press",
+      tO = "thumbprint",
+      oO = "utility",
+      vO = "utility-duo",
+      VO = "utility-fill",
+      bO = "whiteboard",
+      GO = [YO, WO, fO, NO, lO, dO, qO, hO, rO, cO, JO, BO, mO, FO, tO, oO, vO, VO, bO],
+      nO = (IO(IO(IO(IO(IO(IO(IO(IO(IO(IO(wO = {}, YO, "Classic"), WO, "Duotone"), fO, "Sharp"), NO, "Sharp Duotone"), lO, "Chisel"), dO, "Etch"), qO, "Graphite"), hO, "Jelly"), rO, "Jelly Duo"), cO, "Jelly Fill"), IO(IO(IO(IO(IO(IO(IO(IO(IO(wO, JO, "Notdog"), BO, "Notdog Duo"), mO, "Slab"), FO, "Slab Press"), tO, "Thumbprint"), oO, "Utility"), vO, "Utility Duo"), VO, "Utility Fill"), bO, "Whiteboard"), new Map([
         ["classic", {
           defaultShortPrefixId: "fas",
           defaultStyleId: "solid",
@@ -878,26 +878,26 @@ export const modules = {
           defaultFontWeight: 600
         }]
       ])),
-      IJ = ["fak", "fa-kit", "fakd", "fa-kit-duotone"],
-      JJ = {
+      OD = ["fak", "fa-kit", "fakd", "fa-kit-duotone"],
+      DD = {
         fak: "kit",
         "fa-kit": "kit"
       },
-      iJ = {
+      MD = {
         fakd: "kit-duotone",
         "fa-kit-duotone": "kit-duotone"
       },
-      pJ = (EI(EI({}, "kit", "Kit"), "kit-duotone", "Kit Duotone"), {
+      TD = (IO(IO({}, "kit", "Kit"), "kit-duotone", "Kit Duotone"), {
         kit: "fak"
       }),
-      rJ = {
+      SD = {
         "kit-duotone": "fakd"
       },
-      mJ = "duotone-group",
-      EJ = "swap-opacity",
-      gJ = "primary",
-      wJ = "secondary",
-      MJ = (EI(EI(EI(EI(EI(EI(EI(EI(EI(EI(hI = {}, "classic", "Classic"), "duotone", "Duotone"), "sharp", "Sharp"), "sharp-duotone", "Sharp Duotone"), "chisel", "Chisel"), "etch", "Etch"), "graphite", "Graphite"), "jelly", "Jelly"), "jelly-duo", "Jelly Duo"), "jelly-fill", "Jelly Fill"), EI(EI(EI(EI(EI(EI(EI(EI(EI(hI, "notdog", "Notdog"), "notdog-duo", "Notdog Duo"), "slab", "Slab"), "slab-press", "Slab Press"), "thumbprint", "Thumbprint"), "utility", "Utility"), "utility-duo", "Utility Duo"), "utility-fill", "Utility Fill"), "whiteboard", "Whiteboard"), EI(EI({}, "kit", "Kit"), "kit-duotone", "Kit Duotone"), {
+      HD = "duotone-group",
+      ID = "swap-opacity",
+      uD = "primary",
+      kD = "secondary",
+      aD = (IO(IO(IO(IO(IO(IO(IO(IO(IO(IO(CO = {}, "classic", "Classic"), "duotone", "Duotone"), "sharp", "Sharp"), "sharp-duotone", "Sharp Duotone"), "chisel", "Chisel"), "etch", "Etch"), "graphite", "Graphite"), "jelly", "Jelly"), "jelly-duo", "Jelly Duo"), "jelly-fill", "Jelly Fill"), IO(IO(IO(IO(IO(IO(IO(IO(IO(CO, "notdog", "Notdog"), "notdog-duo", "Notdog Duo"), "slab", "Slab"), "slab-press", "Slab Press"), "thumbprint", "Thumbprint"), "utility", "Utility"), "utility-duo", "Utility Duo"), "utility-fill", "Utility Fill"), "whiteboard", "Whiteboard"), IO(IO({}, "kit", "Kit"), "kit-duotone", "Kit Duotone"), {
         classic: {
           fab: "fa-brands",
           fad: "fa-duotone",
@@ -969,10 +969,10 @@ export const modules = {
           faufsb: "fa-semibold"
         }
       }),
-      uJ = ["fa", "fas", "far", "fal", "fat", "fad", "fadr", "fadl", "fadt", "fab", "fass", "fasr", "fasl", "fast", "fasds", "fasdr", "fasdl", "fasdt", "faslr", "faslpr", "fawsb", "fatl", "fans", "fands", "faes", "fagt", "fajr", "fajfr", "fajdr", "facr", "fausb", "faudsb", "faufsb"].concat(["fa-classic", "fa-duotone", "fa-sharp", "fa-sharp-duotone", "fa-thumbprint", "fa-whiteboard", "fa-notdog", "fa-notdog-duo", "fa-chisel", "fa-etch", "fa-graphite", "fa-jelly", "fa-jelly-fill", "fa-jelly-duo", "fa-slab", "fa-slab-press", "fa-utility", "fa-utility-duo", "fa-utility-fill"], ["fa-solid", "fa-regular", "fa-light", "fa-thin", "fa-duotone", "fa-brands", "fa-semibold"]),
-      xJ = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
-      kJ = xJ.concat([11, 12, 13, 14, 15, 16, 17, 18, 19, 20]),
-      eJ = [].concat(uI(Object.keys({
+      QD = ["fa", "fas", "far", "fal", "fat", "fad", "fadr", "fadl", "fadt", "fab", "fass", "fasr", "fasl", "fast", "fasds", "fasdr", "fasdl", "fasdt", "faslr", "faslpr", "fawsb", "fatl", "fans", "fands", "faes", "fagt", "fajr", "fajfr", "fajdr", "facr", "fausb", "faudsb", "faufsb"].concat(["fa-classic", "fa-duotone", "fa-sharp", "fa-sharp-duotone", "fa-thumbprint", "fa-whiteboard", "fa-notdog", "fa-notdog-duo", "fa-chisel", "fa-etch", "fa-graphite", "fa-jelly", "fa-jelly-fill", "fa-jelly-duo", "fa-slab", "fa-slab-press", "fa-utility", "fa-utility-duo", "fa-utility-fill"], ["fa-solid", "fa-regular", "fa-light", "fa-thin", "fa-duotone", "fa-brands", "fa-semibold"]),
+      LD = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      gD = LD.concat([11, 12, 13, 14, 15, 16, 17, 18, 19, 20]),
+      zD = [].concat(QO(Object.keys({
         classic: ["fas", "far", "fal", "fat", "fad"],
         duotone: ["fadr", "fadl", "fadt"],
         sharp: ["fass", "fasr", "fasl", "fast"],
@@ -992,41 +992,41 @@ export const modules = {
         utility: ["fausb"],
         "utility-duo": ["faudsb"],
         "utility-fill": ["faufsb"]
-      })), ["solid", "regular", "light", "thin", "duotone", "brands", "semibold"], ["aw", "fw", "pull-left", "pull-right"], ["2xs", "xs", "sm", "lg", "xl", "2xl", "beat", "border", "fade", "beat-fade", "bounce", "flip-both", "flip-horizontal", "flip-vertical", "flip", "inverse", "layers", "layers-bottom-left", "layers-bottom-right", "layers-counter", "layers-text", "layers-top-left", "layers-top-right", "li", "pull-end", "pull-start", "pulse", "rotate-180", "rotate-270", "rotate-90", "rotate-by", "shake", "spin-pulse", "spin-reverse", "spin", "stack-1x", "stack-2x", "stack", "ul", "width-auto", "width-fixed", mJ, EJ, gJ, wJ]).concat(xJ.map((function(II) {
-        return "".concat(II, "x")
-      }))).concat(kJ.map((function(II) {
-        return "w-".concat(II)
+      })), ["solid", "regular", "light", "thin", "duotone", "brands", "semibold"], ["aw", "fw", "pull-left", "pull-right"], ["2xs", "xs", "sm", "lg", "xl", "2xl", "beat", "border", "fade", "beat-fade", "bounce", "flip-both", "flip-horizontal", "flip-vertical", "flip", "inverse", "layers", "layers-bottom-left", "layers-bottom-right", "layers-counter", "layers-text", "layers-top-left", "layers-top-right", "li", "pull-end", "pull-start", "pulse", "rotate-180", "rotate-270", "rotate-90", "rotate-by", "shake", "spin-pulse", "spin-reverse", "spin", "stack-1x", "stack-2x", "stack", "ul", "width-auto", "width-fixed", HD, ID, uD, kD]).concat(LD.map((function(OO) {
+        return "".concat(OO, "x")
+      }))).concat(gD.map((function(OO) {
+        return "w-".concat(OO)
       }))),
-      PJ = "___FONT_AWESOME___",
-      DJ = "svg-inline--fa",
-      LJ = "data-fa-i2svg",
-      XJ = "data-fa-pseudo-element",
-      HJ = "data-prefix",
-      qJ = "data-icon",
-      hJ = "fontawesome-i2svg",
-      ZJ = ["HTML", "HEAD", "STYLE", "SCRIPT"],
-      KJ = ["::before", "::after", ":before", ":after"],
-      yJ = function() {
+      ED = "___FONT_AWESOME___",
+      PD = "svg-inline--fa",
+      xD = "data-fa-i2svg",
+      XD = "data-fa-pseudo-element",
+      pD = "data-prefix",
+      wD = "data-icon",
+      CD = "fontawesome-i2svg",
+      ZD = ["HTML", "HEAD", "STYLE", "SCRIPT"],
+      KD = ["::before", "::after", ":before", ":after"],
+      UD = function() {
         try {
           return !0
-        } catch (II) {
+        } catch (OO) {
           return !1
         }
       }();
 
-    function cJ(II) {
-      return new Proxy(II, {
-        get: function(II, JI) {
-          return JI in II ? II[JI] : II[bI]
+    function sD(OO) {
+      return new Proxy(OO, {
+        get: function(OO, DO) {
+          return DO in OO ? OO[DO] : OO[YO]
         }
       })
     }
-    var nJ = wI({}, AI);
-    nJ[bI] = wI(wI(wI(wI({}, {
+    var AD = kO({}, yO);
+    AD[YO] = kO(kO(kO(kO({}, {
       "fa-duotone": "duotone"
-    }), AI[bI]), JJ), iJ);
-    var CJ = cJ(nJ),
-      FJ = wI({}, {
+    }), yO[YO]), DD), MD);
+    var RD = sD(AD),
+      jD = kO({}, {
         chisel: {
           regular: "facr"
         },
@@ -1098,16 +1098,16 @@ export const modules = {
           semibold: "fawsb"
         }
       });
-    FJ[bI] = wI(wI(wI(wI({}, {
+    jD[YO] = kO(kO(kO(kO({}, {
       duotone: "fad"
-    }), FJ[bI]), pJ), rJ);
-    var NJ = cJ(FJ),
-      AJ = wI({}, MJ);
-    AJ[bI] = wI(wI({}, AJ[bI]), {
+    }), jD[YO]), TD), SD);
+    var eD = sD(jD),
+      yD = kO({}, aD);
+    yD[YO] = kO(kO({}, yD[YO]), {
       fak: "fa-kit"
     });
-    var VJ = cJ(AJ),
-      bJ = wI({}, {
+    var iD = sD(yD),
+      YD = kO({}, {
         classic: {
           "fa-brands": "fab",
           "fa-duotone": "fad",
@@ -1179,14 +1179,14 @@ export const modules = {
           "fa-semibold": "faufsb"
         }
       });
-    bJ[bI] = wI(wI({}, bJ[bI]), {
+    YD[YO] = kO(kO({}, YD[YO]), {
       "fa-kit": "fak"
     });
-    cJ(bJ);
-    var WJ = /fa(k|kd|s|r|l|t|d|dr|dl|dt|b|slr|slpr|wsb|tl|ns|nds|es|gt|jr|jfr|jdr|usb|ufsb|udsb|cr|ss|sr|sl|st|sds|sdr|sdl|sdt)?[\-\ ]/,
-      GJ = "fa-layers-text",
-      jJ = /Font ?Awesome ?([567 ]*)(Solid|Regular|Light|Thin|Duotone|Brands|Free|Pro|Sharp Duotone|Sharp|Kit|Notdog Duo|Notdog|Chisel|Etch|Graphite|Thumbprint|Jelly Fill|Jelly Duo|Jelly|Utility|Utility Fill|Utility Duo|Slab Press|Slab|Whiteboard)?.*/i,
-      oJ = (cJ(wI({}, {
+    sD(YD);
+    var WD = /fa(k|kd|s|r|l|t|d|dr|dl|dt|b|slr|slpr|wsb|tl|ns|nds|es|gt|jr|jfr|jdr|usb|ufsb|udsb|cr|ss|sr|sl|st|sds|sdr|sdl|sdt)?[\-\ ]/,
+      fD = "fa-layers-text",
+      ND = /Font ?Awesome ?([567 ]*)(Solid|Regular|Light|Thin|Duotone|Brands|Free|Pro|Sharp Duotone|Sharp|Kit|Notdog Duo|Notdog|Chisel|Etch|Graphite|Thumbprint|Jelly Fill|Jelly Duo|Jelly|Utility|Utility Fill|Utility Duo|Slab Press|Slab|Whiteboard)?.*/i,
+      lD = (sD(kO({}, {
         classic: {
           900: "fas",
           400: "far",
@@ -1258,15 +1258,15 @@ export const modules = {
           600: "faufsb"
         }
       })), ["class", "data-prefix", "data-icon", "data-fa-transform", "data-fa-mask"]),
-      fJ = {
+      dD = {
         GROUP: "duotone-group",
         SWAP_OPACITY: "swap-opacity",
         PRIMARY: "primary",
         SECONDARY: "secondary"
       },
-      sJ = [].concat(uI(["kit"]), uI(eJ)),
-      tJ = yI.FontAwesomeConfig || {};
-    if (cI && "function" === typeof cI.querySelector) {
+      qD = [].concat(QO(["kit"]), QO(zD)),
+      hD = UO.FontAwesomeConfig || {};
+    if (sO && "function" === typeof sO.querySelector) {
       [
         ["data-family-prefix", "familyPrefix"],
         ["data-css-prefix", "cssPrefix"],
@@ -1283,24 +1283,24 @@ export const modules = {
         ["data-keep-original-source", "keepOriginalSource"],
         ["data-measure-performance", "measurePerformance"],
         ["data-show-missing-icons", "showMissingIcons"]
-      ].forEach((function(II) {
-        var JI = MI(II, 2),
-          iI = JI[0],
-          pI = JI[1],
-          rI = function(II) {
-            return "" === II || "false" !== II && ("true" === II || II)
-          }(function(II) {
-            var JI = cI.querySelector("script[" + II + "]");
-            if (JI) return JI.getAttribute(II)
-          }(iI));
-        void 0 !== rI && null !== rI && (tJ[pI] = rI)
+      ].forEach((function(OO) {
+        var DO = aO(OO, 2),
+          MO = DO[0],
+          TO = DO[1],
+          SO = function(OO) {
+            return "" === OO || "false" !== OO && ("true" === OO || OO)
+          }(function(OO) {
+            var DO = sO.querySelector("script[" + OO + "]");
+            if (DO) return DO.getAttribute(OO)
+          }(MO));
+        void 0 !== SO && null !== SO && (hD[TO] = SO)
       }))
     }
-    var SJ = {
+    var rD = {
       styleDefault: "solid",
-      familyDefault: bI,
+      familyDefault: YO,
       cssPrefix: "fa",
-      replacementClass: DJ,
+      replacementClass: PD,
       autoReplaceSvg: !0,
       autoAddCss: !0,
       searchPseudoElements: !1,
@@ -1312,36 +1312,36 @@ export const modules = {
       measurePerformance: !1,
       showMissingIcons: !0
     };
-    tJ.familyPrefix && (tJ.cssPrefix = tJ.familyPrefix);
-    var TJ = wI(wI({}, SJ), tJ);
-    TJ.autoReplaceSvg || (TJ.observeMutations = !1);
-    var dJ = {};
-    Object.keys(SJ).forEach((function(II) {
-      Object.defineProperty(dJ, II, {
+    hD.familyPrefix && (hD.cssPrefix = hD.familyPrefix);
+    var cD = kO(kO({}, rD), hD);
+    cD.autoReplaceSvg || (cD.observeMutations = !1);
+    var JD = {};
+    Object.keys(rD).forEach((function(OO) {
+      Object.defineProperty(JD, OO, {
         enumerable: !0,
-        set: function(JI) {
-          TJ[II] = JI, aJ.forEach((function(II) {
-            return II(dJ)
+        set: function(DO) {
+          cD[OO] = DO, BD.forEach((function(OO) {
+            return OO(JD)
           }))
         },
         get: function() {
-          return TJ[II]
+          return cD[OO]
         }
       })
-    })), Object.defineProperty(dJ, "familyPrefix", {
+    })), Object.defineProperty(JD, "familyPrefix", {
       enumerable: !0,
-      set: function(II) {
-        TJ.cssPrefix = II, aJ.forEach((function(II) {
-          return II(dJ)
+      set: function(OO) {
+        cD.cssPrefix = OO, BD.forEach((function(OO) {
+          return OO(JD)
         }))
       },
       get: function() {
-        return TJ.cssPrefix
+        return cD.cssPrefix
       }
-    }), yI.FontAwesomeConfig = dJ;
-    var aJ = [];
-    var OJ = 16,
-      YJ = {
+    }), UO.FontAwesomeConfig = JD;
+    var BD = [];
+    var mD = 16,
+      FD = {
         size: 16,
         x: 0,
         y: 0,
@@ -1350,369 +1350,369 @@ export const modules = {
         flipY: !1
       };
 
-    function RJ() {
-      for (var II = 12, JI = ""; II-- > 0;) JI += "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ" [62 * Math.random() | 0];
-      return JI
+    function tD() {
+      for (var OO = 12, DO = ""; OO-- > 0;) DO += "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ" [62 * Math.random() | 0];
+      return DO
     }
 
-    function QJ(II) {
-      for (var JI = [], iI = (II || []).length >>> 0; iI--;) JI[iI] = II[iI];
-      return JI
+    function oD(OO) {
+      for (var DO = [], MO = (OO || []).length >>> 0; MO--;) DO[MO] = OO[MO];
+      return DO
     }
 
-    function UJ(II) {
-      return II.classList ? QJ(II.classList) : (II.getAttribute("class") || "").split(" ").filter((function(II) {
-        return II
+    function vD(OO) {
+      return OO.classList ? oD(OO.classList) : (OO.getAttribute("class") || "").split(" ").filter((function(OO) {
+        return OO
       }))
     }
 
-    function lJ(II) {
-      return "".concat(II).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#39;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    function VD(OO) {
+      return "".concat(OO).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/'/g, "&#39;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
     }
 
-    function vJ(II) {
-      return Object.keys(II || {}).reduce((function(JI, iI) {
-        return JI + "".concat(iI, ": ").concat(II[iI].trim(), ";")
+    function bD(OO) {
+      return Object.keys(OO || {}).reduce((function(DO, MO) {
+        return DO + "".concat(MO, ": ").concat(OO[MO].trim(), ";")
       }), "")
     }
 
-    function zJ(II) {
-      return II.size !== YJ.size || II.x !== YJ.x || II.y !== YJ.y || II.rotate !== YJ.rotate || II.flipX || II.flipY
+    function GD(OO) {
+      return OO.size !== FD.size || OO.x !== FD.x || OO.y !== FD.y || OO.rotate !== FD.rotate || OO.flipX || OO.flipY
     }
 
-    function BJ() {
-      var II = "fa",
-        JI = DJ,
-        iI = dJ.cssPrefix,
-        pI = dJ.replacementClass,
-        rI = ":root, :host {\n  --fa-font-solid: normal 900 1em/1 'Font Awesome 7 Free';\n  --fa-font-regular: normal 400 1em/1 'Font Awesome 7 Free';\n  --fa-font-light: normal 300 1em/1 'Font Awesome 7 Pro';\n  --fa-font-thin: normal 100 1em/1 'Font Awesome 7 Pro';\n  --fa-font-duotone: normal 900 1em/1 'Font Awesome 7 Duotone';\n  --fa-font-duotone-regular: normal 400 1em/1 'Font Awesome 7 Duotone';\n  --fa-font-duotone-light: normal 300 1em/1 'Font Awesome 7 Duotone';\n  --fa-font-duotone-thin: normal 100 1em/1 'Font Awesome 7 Duotone';\n  --fa-font-brands: normal 400 1em/1 'Font Awesome 7 Brands';\n  --fa-font-sharp-solid: normal 900 1em/1 'Font Awesome 7 Sharp';\n  --fa-font-sharp-regular: normal 400 1em/1 'Font Awesome 7 Sharp';\n  --fa-font-sharp-light: normal 300 1em/1 'Font Awesome 7 Sharp';\n  --fa-font-sharp-thin: normal 100 1em/1 'Font Awesome 7 Sharp';\n  --fa-font-sharp-duotone-solid: normal 900 1em/1 'Font Awesome 7 Sharp Duotone';\n  --fa-font-sharp-duotone-regular: normal 400 1em/1 'Font Awesome 7 Sharp Duotone';\n  --fa-font-sharp-duotone-light: normal 300 1em/1 'Font Awesome 7 Sharp Duotone';\n  --fa-font-sharp-duotone-thin: normal 100 1em/1 'Font Awesome 7 Sharp Duotone';\n  --fa-font-slab-regular: normal 400 1em/1 'Font Awesome 7 Slab';\n  --fa-font-slab-press-regular: normal 400 1em/1 'Font Awesome 7 Slab Press';\n  --fa-font-whiteboard-semibold: normal 600 1em/1 'Font Awesome 7 Whiteboard';\n  --fa-font-thumbprint-light: normal 300 1em/1 'Font Awesome 7 Thumbprint';\n  --fa-font-notdog-solid: normal 900 1em/1 'Font Awesome 7 Notdog';\n  --fa-font-notdog-duo-solid: normal 900 1em/1 'Font Awesome 7 Notdog Duo';\n  --fa-font-etch-solid: normal 900 1em/1 'Font Awesome 7 Etch';\n  --fa-font-graphite-thin: normal 100 1em/1 'Font Awesome 7 Graphite';\n  --fa-font-jelly-regular: normal 400 1em/1 'Font Awesome 7 Jelly';\n  --fa-font-jelly-fill-regular: normal 400 1em/1 'Font Awesome 7 Jelly Fill';\n  --fa-font-jelly-duo-regular: normal 400 1em/1 'Font Awesome 7 Jelly Duo';\n  --fa-font-chisel-regular: normal 400 1em/1 'Font Awesome 7 Chisel';\n  --fa-font-utility-semibold: normal 600 1em/1 'Font Awesome 7 Utility';\n  --fa-font-utility-duo-semibold: normal 600 1em/1 'Font Awesome 7 Utility Duo';\n  --fa-font-utility-fill-semibold: normal 600 1em/1 'Font Awesome 7 Utility Fill';\n}\n\n.svg-inline--fa {\n  box-sizing: content-box;\n  display: var(--fa-display, inline-block);\n  height: 1em;\n  overflow: visible;\n  vertical-align: -0.125em;\n  width: var(--fa-width, 1.25em);\n}\n.svg-inline--fa.fa-2xs {\n  vertical-align: 0.1em;\n}\n.svg-inline--fa.fa-xs {\n  vertical-align: 0em;\n}\n.svg-inline--fa.fa-sm {\n  vertical-align: -0.0714285714em;\n}\n.svg-inline--fa.fa-lg {\n  vertical-align: -0.2em;\n}\n.svg-inline--fa.fa-xl {\n  vertical-align: -0.25em;\n}\n.svg-inline--fa.fa-2xl {\n  vertical-align: -0.3125em;\n}\n.svg-inline--fa.fa-pull-left,\n.svg-inline--fa .fa-pull-start {\n  float: inline-start;\n  margin-inline-end: var(--fa-pull-margin, 0.3em);\n}\n.svg-inline--fa.fa-pull-right,\n.svg-inline--fa .fa-pull-end {\n  float: inline-end;\n  margin-inline-start: var(--fa-pull-margin, 0.3em);\n}\n.svg-inline--fa.fa-li {\n  width: var(--fa-li-width, 2em);\n  inset-inline-start: calc(-1 * var(--fa-li-width, 2em));\n  inset-block-start: 0.25em; /* syncing vertical alignment with Web Font rendering */\n}\n\n.fa-layers-counter, .fa-layers-text {\n  display: inline-block;\n  position: absolute;\n  text-align: center;\n}\n\n.fa-layers {\n  display: inline-block;\n  height: 1em;\n  position: relative;\n  text-align: center;\n  vertical-align: -0.125em;\n  width: var(--fa-width, 1.25em);\n}\n.fa-layers .svg-inline--fa {\n  inset: 0;\n  margin: auto;\n  position: absolute;\n  transform-origin: center center;\n}\n\n.fa-layers-text {\n  left: 50%;\n  top: 50%;\n  transform: translate(-50%, -50%);\n  transform-origin: center center;\n}\n\n.fa-layers-counter {\n  background-color: var(--fa-counter-background-color, #ff253a);\n  border-radius: var(--fa-counter-border-radius, 1em);\n  box-sizing: border-box;\n  color: var(--fa-inverse, #fff);\n  line-height: var(--fa-counter-line-height, 1);\n  max-width: var(--fa-counter-max-width, 5em);\n  min-width: var(--fa-counter-min-width, 1.5em);\n  overflow: hidden;\n  padding: var(--fa-counter-padding, 0.25em 0.5em);\n  right: var(--fa-right, 0);\n  text-overflow: ellipsis;\n  top: var(--fa-top, 0);\n  transform: scale(var(--fa-counter-scale, 0.25));\n  transform-origin: top right;\n}\n\n.fa-layers-bottom-right {\n  bottom: var(--fa-bottom, 0);\n  right: var(--fa-right, 0);\n  top: auto;\n  transform: scale(var(--fa-layers-scale, 0.25));\n  transform-origin: bottom right;\n}\n\n.fa-layers-bottom-left {\n  bottom: var(--fa-bottom, 0);\n  left: var(--fa-left, 0);\n  right: auto;\n  top: auto;\n  transform: scale(var(--fa-layers-scale, 0.25));\n  transform-origin: bottom left;\n}\n\n.fa-layers-top-right {\n  top: var(--fa-top, 0);\n  right: var(--fa-right, 0);\n  transform: scale(var(--fa-layers-scale, 0.25));\n  transform-origin: top right;\n}\n\n.fa-layers-top-left {\n  left: var(--fa-left, 0);\n  right: auto;\n  top: var(--fa-top, 0);\n  transform: scale(var(--fa-layers-scale, 0.25));\n  transform-origin: top left;\n}\n\n.fa-1x {\n  font-size: 1em;\n}\n\n.fa-2x {\n  font-size: 2em;\n}\n\n.fa-3x {\n  font-size: 3em;\n}\n\n.fa-4x {\n  font-size: 4em;\n}\n\n.fa-5x {\n  font-size: 5em;\n}\n\n.fa-6x {\n  font-size: 6em;\n}\n\n.fa-7x {\n  font-size: 7em;\n}\n\n.fa-8x {\n  font-size: 8em;\n}\n\n.fa-9x {\n  font-size: 9em;\n}\n\n.fa-10x {\n  font-size: 10em;\n}\n\n.fa-2xs {\n  font-size: calc(10 / 16 * 1em); /* converts a 10px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 10 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 10 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-xs {\n  font-size: calc(12 / 16 * 1em); /* converts a 12px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 12 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 12 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-sm {\n  font-size: calc(14 / 16 * 1em); /* converts a 14px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 14 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 14 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-lg {\n  font-size: calc(20 / 16 * 1em); /* converts a 20px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 20 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 20 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-xl {\n  font-size: calc(24 / 16 * 1em); /* converts a 24px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 24 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 24 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-2xl {\n  font-size: calc(32 / 16 * 1em); /* converts a 32px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 32 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 32 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-width-auto {\n  --fa-width: auto;\n}\n\n.fa-fw,\n.fa-width-fixed {\n  --fa-width: 1.25em;\n}\n\n.fa-ul {\n  list-style-type: none;\n  margin-inline-start: var(--fa-li-margin, 2.5em);\n  padding-inline-start: 0;\n}\n.fa-ul > li {\n  position: relative;\n}\n\n.fa-li {\n  inset-inline-start: calc(-1 * var(--fa-li-width, 2em));\n  position: absolute;\n  text-align: center;\n  width: var(--fa-li-width, 2em);\n  line-height: inherit;\n}\n\n/* Heads Up: Bordered Icons will not be supported in the future!\n  - This feature will be deprecated in the next major release of Font Awesome (v8)!\n  - You may continue to use it in this version *v7), but it will not be supported in Font Awesome v8.\n*/\n/* Notes:\n* --@{v.$css-prefix}-border-width = 1/16 by default (to render as ~1px based on a 16px default font-size)\n* --@{v.$css-prefix}-border-padding =\n  ** 3/16 for vertical padding (to give ~2px of vertical whitespace around an icon considering it's vertical alignment)\n  ** 4/16 for horizontal padding (to give ~4px of horizontal whitespace around an icon)\n*/\n.fa-border {\n  border-color: var(--fa-border-color, #eee);\n  border-radius: var(--fa-border-radius, 0.1em);\n  border-style: var(--fa-border-style, solid);\n  border-width: var(--fa-border-width, 0.0625em);\n  box-sizing: var(--fa-border-box-sizing, content-box);\n  padding: var(--fa-border-padding, 0.1875em 0.25em);\n}\n\n.fa-pull-left,\n.fa-pull-start {\n  float: inline-start;\n  margin-inline-end: var(--fa-pull-margin, 0.3em);\n}\n\n.fa-pull-right,\n.fa-pull-end {\n  float: inline-end;\n  margin-inline-start: var(--fa-pull-margin, 0.3em);\n}\n\n.fa-beat {\n  animation-name: fa-beat;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, ease-in-out);\n}\n\n.fa-bounce {\n  animation-name: fa-bounce;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.28, 0.84, 0.42, 1));\n}\n\n.fa-fade {\n  animation-name: fa-fade;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.4, 0, 0.6, 1));\n}\n\n.fa-beat-fade {\n  animation-name: fa-beat-fade;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.4, 0, 0.6, 1));\n}\n\n.fa-flip {\n  animation-name: fa-flip;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, ease-in-out);\n}\n\n.fa-shake {\n  animation-name: fa-shake;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, linear);\n}\n\n.fa-spin {\n  animation-name: fa-spin;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 2s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, linear);\n}\n\n.fa-spin-reverse {\n  --fa-animation-direction: reverse;\n}\n\n.fa-pulse,\n.fa-spin-pulse {\n  animation-name: fa-spin;\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, steps(8));\n}\n\n@media (prefers-reduced-motion: reduce) {\n  .fa-beat,\n  .fa-bounce,\n  .fa-fade,\n  .fa-beat-fade,\n  .fa-flip,\n  .fa-pulse,\n  .fa-shake,\n  .fa-spin,\n  .fa-spin-pulse {\n    animation: none !important;\n    transition: none !important;\n  }\n}\n@keyframes fa-beat {\n  0%, 90% {\n    transform: scale(1);\n  }\n  45% {\n    transform: scale(var(--fa-beat-scale, 1.25));\n  }\n}\n@keyframes fa-bounce {\n  0% {\n    transform: scale(1, 1) translateY(0);\n  }\n  10% {\n    transform: scale(var(--fa-bounce-start-scale-x, 1.1), var(--fa-bounce-start-scale-y, 0.9)) translateY(0);\n  }\n  30% {\n    transform: scale(var(--fa-bounce-jump-scale-x, 0.9), var(--fa-bounce-jump-scale-y, 1.1)) translateY(var(--fa-bounce-height, -0.5em));\n  }\n  50% {\n    transform: scale(var(--fa-bounce-land-scale-x, 1.05), var(--fa-bounce-land-scale-y, 0.95)) translateY(0);\n  }\n  57% {\n    transform: scale(1, 1) translateY(var(--fa-bounce-rebound, -0.125em));\n  }\n  64% {\n    transform: scale(1, 1) translateY(0);\n  }\n  100% {\n    transform: scale(1, 1) translateY(0);\n  }\n}\n@keyframes fa-fade {\n  50% {\n    opacity: var(--fa-fade-opacity, 0.4);\n  }\n}\n@keyframes fa-beat-fade {\n  0%, 100% {\n    opacity: var(--fa-beat-fade-opacity, 0.4);\n    transform: scale(1);\n  }\n  50% {\n    opacity: 1;\n    transform: scale(var(--fa-beat-fade-scale, 1.125));\n  }\n}\n@keyframes fa-flip {\n  50% {\n    transform: rotate3d(var(--fa-flip-x, 0), var(--fa-flip-y, 1), var(--fa-flip-z, 0), var(--fa-flip-angle, -180deg));\n  }\n}\n@keyframes fa-shake {\n  0% {\n    transform: rotate(-15deg);\n  }\n  4% {\n    transform: rotate(15deg);\n  }\n  8%, 24% {\n    transform: rotate(-18deg);\n  }\n  12%, 28% {\n    transform: rotate(18deg);\n  }\n  16% {\n    transform: rotate(-22deg);\n  }\n  20% {\n    transform: rotate(22deg);\n  }\n  32% {\n    transform: rotate(-12deg);\n  }\n  36% {\n    transform: rotate(12deg);\n  }\n  40%, 100% {\n    transform: rotate(0deg);\n  }\n}\n@keyframes fa-spin {\n  0% {\n    transform: rotate(0deg);\n  }\n  100% {\n    transform: rotate(360deg);\n  }\n}\n.fa-rotate-90 {\n  transform: rotate(90deg);\n}\n\n.fa-rotate-180 {\n  transform: rotate(180deg);\n}\n\n.fa-rotate-270 {\n  transform: rotate(270deg);\n}\n\n.fa-flip-horizontal {\n  transform: scale(-1, 1);\n}\n\n.fa-flip-vertical {\n  transform: scale(1, -1);\n}\n\n.fa-flip-both,\n.fa-flip-horizontal.fa-flip-vertical {\n  transform: scale(-1, -1);\n}\n\n.fa-rotate-by {\n  transform: rotate(var(--fa-rotate-angle, 0));\n}\n\n.svg-inline--fa .fa-primary {\n  fill: var(--fa-primary-color, currentColor);\n  opacity: var(--fa-primary-opacity, 1);\n}\n\n.svg-inline--fa .fa-secondary {\n  fill: var(--fa-secondary-color, currentColor);\n  opacity: var(--fa-secondary-opacity, 0.4);\n}\n\n.svg-inline--fa.fa-swap-opacity .fa-primary {\n  opacity: var(--fa-secondary-opacity, 0.4);\n}\n\n.svg-inline--fa.fa-swap-opacity .fa-secondary {\n  opacity: var(--fa-primary-opacity, 1);\n}\n\n.svg-inline--fa mask .fa-primary,\n.svg-inline--fa mask .fa-secondary {\n  fill: black;\n}\n\n.svg-inline--fa.fa-inverse {\n  fill: var(--fa-inverse, #fff);\n}\n\n.fa-stack {\n  display: inline-block;\n  height: 2em;\n  line-height: 2em;\n  position: relative;\n  vertical-align: middle;\n  width: 2.5em;\n}\n\n.fa-inverse {\n  color: var(--fa-inverse, #fff);\n}\n\n.svg-inline--fa.fa-stack-1x {\n  --fa-width: 1.25em;\n  height: 1em;\n  width: var(--fa-width);\n}\n.svg-inline--fa.fa-stack-2x {\n  --fa-width: 2.5em;\n  height: 2em;\n  width: var(--fa-width);\n}\n\n.fa-stack-1x,\n.fa-stack-2x {\n  inset: 0;\n  margin: auto;\n  position: absolute;\n  z-index: var(--fa-stack-z-index, auto);\n}";
-      if (iI !== II || pI !== JI) {
-        var mI = new RegExp("\\.".concat(II, "\\-"), "g"),
-          EI = new RegExp("\\--".concat(II, "\\-"), "g"),
-          gI = new RegExp("\\.".concat(JI), "g");
-        rI = rI.replace(mI, ".".concat(iI, "-")).replace(EI, "--".concat(iI, "-")).replace(gI, ".".concat(pI))
+    function nD() {
+      var OO = "fa",
+        DO = PD,
+        MO = JD.cssPrefix,
+        TO = JD.replacementClass,
+        SO = ":root, :host {\n  --fa-font-solid: normal 900 1em/1 'Font Awesome 7 Free';\n  --fa-font-regular: normal 400 1em/1 'Font Awesome 7 Free';\n  --fa-font-light: normal 300 1em/1 'Font Awesome 7 Pro';\n  --fa-font-thin: normal 100 1em/1 'Font Awesome 7 Pro';\n  --fa-font-duotone: normal 900 1em/1 'Font Awesome 7 Duotone';\n  --fa-font-duotone-regular: normal 400 1em/1 'Font Awesome 7 Duotone';\n  --fa-font-duotone-light: normal 300 1em/1 'Font Awesome 7 Duotone';\n  --fa-font-duotone-thin: normal 100 1em/1 'Font Awesome 7 Duotone';\n  --fa-font-brands: normal 400 1em/1 'Font Awesome 7 Brands';\n  --fa-font-sharp-solid: normal 900 1em/1 'Font Awesome 7 Sharp';\n  --fa-font-sharp-regular: normal 400 1em/1 'Font Awesome 7 Sharp';\n  --fa-font-sharp-light: normal 300 1em/1 'Font Awesome 7 Sharp';\n  --fa-font-sharp-thin: normal 100 1em/1 'Font Awesome 7 Sharp';\n  --fa-font-sharp-duotone-solid: normal 900 1em/1 'Font Awesome 7 Sharp Duotone';\n  --fa-font-sharp-duotone-regular: normal 400 1em/1 'Font Awesome 7 Sharp Duotone';\n  --fa-font-sharp-duotone-light: normal 300 1em/1 'Font Awesome 7 Sharp Duotone';\n  --fa-font-sharp-duotone-thin: normal 100 1em/1 'Font Awesome 7 Sharp Duotone';\n  --fa-font-slab-regular: normal 400 1em/1 'Font Awesome 7 Slab';\n  --fa-font-slab-press-regular: normal 400 1em/1 'Font Awesome 7 Slab Press';\n  --fa-font-whiteboard-semibold: normal 600 1em/1 'Font Awesome 7 Whiteboard';\n  --fa-font-thumbprint-light: normal 300 1em/1 'Font Awesome 7 Thumbprint';\n  --fa-font-notdog-solid: normal 900 1em/1 'Font Awesome 7 Notdog';\n  --fa-font-notdog-duo-solid: normal 900 1em/1 'Font Awesome 7 Notdog Duo';\n  --fa-font-etch-solid: normal 900 1em/1 'Font Awesome 7 Etch';\n  --fa-font-graphite-thin: normal 100 1em/1 'Font Awesome 7 Graphite';\n  --fa-font-jelly-regular: normal 400 1em/1 'Font Awesome 7 Jelly';\n  --fa-font-jelly-fill-regular: normal 400 1em/1 'Font Awesome 7 Jelly Fill';\n  --fa-font-jelly-duo-regular: normal 400 1em/1 'Font Awesome 7 Jelly Duo';\n  --fa-font-chisel-regular: normal 400 1em/1 'Font Awesome 7 Chisel';\n  --fa-font-utility-semibold: normal 600 1em/1 'Font Awesome 7 Utility';\n  --fa-font-utility-duo-semibold: normal 600 1em/1 'Font Awesome 7 Utility Duo';\n  --fa-font-utility-fill-semibold: normal 600 1em/1 'Font Awesome 7 Utility Fill';\n}\n\n.svg-inline--fa {\n  box-sizing: content-box;\n  display: var(--fa-display, inline-block);\n  height: 1em;\n  overflow: visible;\n  vertical-align: -0.125em;\n  width: var(--fa-width, 1.25em);\n}\n.svg-inline--fa.fa-2xs {\n  vertical-align: 0.1em;\n}\n.svg-inline--fa.fa-xs {\n  vertical-align: 0em;\n}\n.svg-inline--fa.fa-sm {\n  vertical-align: -0.0714285714em;\n}\n.svg-inline--fa.fa-lg {\n  vertical-align: -0.2em;\n}\n.svg-inline--fa.fa-xl {\n  vertical-align: -0.25em;\n}\n.svg-inline--fa.fa-2xl {\n  vertical-align: -0.3125em;\n}\n.svg-inline--fa.fa-pull-left,\n.svg-inline--fa .fa-pull-start {\n  float: inline-start;\n  margin-inline-end: var(--fa-pull-margin, 0.3em);\n}\n.svg-inline--fa.fa-pull-right,\n.svg-inline--fa .fa-pull-end {\n  float: inline-end;\n  margin-inline-start: var(--fa-pull-margin, 0.3em);\n}\n.svg-inline--fa.fa-li {\n  width: var(--fa-li-width, 2em);\n  inset-inline-start: calc(-1 * var(--fa-li-width, 2em));\n  inset-block-start: 0.25em; /* syncing vertical alignment with Web Font rendering */\n}\n\n.fa-layers-counter, .fa-layers-text {\n  display: inline-block;\n  position: absolute;\n  text-align: center;\n}\n\n.fa-layers {\n  display: inline-block;\n  height: 1em;\n  position: relative;\n  text-align: center;\n  vertical-align: -0.125em;\n  width: var(--fa-width, 1.25em);\n}\n.fa-layers .svg-inline--fa {\n  inset: 0;\n  margin: auto;\n  position: absolute;\n  transform-origin: center center;\n}\n\n.fa-layers-text {\n  left: 50%;\n  top: 50%;\n  transform: translate(-50%, -50%);\n  transform-origin: center center;\n}\n\n.fa-layers-counter {\n  background-color: var(--fa-counter-background-color, #ff253a);\n  border-radius: var(--fa-counter-border-radius, 1em);\n  box-sizing: border-box;\n  color: var(--fa-inverse, #fff);\n  line-height: var(--fa-counter-line-height, 1);\n  max-width: var(--fa-counter-max-width, 5em);\n  min-width: var(--fa-counter-min-width, 1.5em);\n  overflow: hidden;\n  padding: var(--fa-counter-padding, 0.25em 0.5em);\n  right: var(--fa-right, 0);\n  text-overflow: ellipsis;\n  top: var(--fa-top, 0);\n  transform: scale(var(--fa-counter-scale, 0.25));\n  transform-origin: top right;\n}\n\n.fa-layers-bottom-right {\n  bottom: var(--fa-bottom, 0);\n  right: var(--fa-right, 0);\n  top: auto;\n  transform: scale(var(--fa-layers-scale, 0.25));\n  transform-origin: bottom right;\n}\n\n.fa-layers-bottom-left {\n  bottom: var(--fa-bottom, 0);\n  left: var(--fa-left, 0);\n  right: auto;\n  top: auto;\n  transform: scale(var(--fa-layers-scale, 0.25));\n  transform-origin: bottom left;\n}\n\n.fa-layers-top-right {\n  top: var(--fa-top, 0);\n  right: var(--fa-right, 0);\n  transform: scale(var(--fa-layers-scale, 0.25));\n  transform-origin: top right;\n}\n\n.fa-layers-top-left {\n  left: var(--fa-left, 0);\n  right: auto;\n  top: var(--fa-top, 0);\n  transform: scale(var(--fa-layers-scale, 0.25));\n  transform-origin: top left;\n}\n\n.fa-1x {\n  font-size: 1em;\n}\n\n.fa-2x {\n  font-size: 2em;\n}\n\n.fa-3x {\n  font-size: 3em;\n}\n\n.fa-4x {\n  font-size: 4em;\n}\n\n.fa-5x {\n  font-size: 5em;\n}\n\n.fa-6x {\n  font-size: 6em;\n}\n\n.fa-7x {\n  font-size: 7em;\n}\n\n.fa-8x {\n  font-size: 8em;\n}\n\n.fa-9x {\n  font-size: 9em;\n}\n\n.fa-10x {\n  font-size: 10em;\n}\n\n.fa-2xs {\n  font-size: calc(10 / 16 * 1em); /* converts a 10px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 10 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 10 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-xs {\n  font-size: calc(12 / 16 * 1em); /* converts a 12px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 12 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 12 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-sm {\n  font-size: calc(14 / 16 * 1em); /* converts a 14px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 14 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 14 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-lg {\n  font-size: calc(20 / 16 * 1em); /* converts a 20px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 20 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 20 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-xl {\n  font-size: calc(24 / 16 * 1em); /* converts a 24px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 24 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 24 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-2xl {\n  font-size: calc(32 / 16 * 1em); /* converts a 32px size into an em-based value that's relative to the scale's 16px base */\n  line-height: calc(1 / 32 * 1em); /* sets the line-height of the icon back to that of it's parent */\n  vertical-align: calc((6 / 32 - 0.375) * 1em); /* vertically centers the icon taking into account the surrounding text's descender */\n}\n\n.fa-width-auto {\n  --fa-width: auto;\n}\n\n.fa-fw,\n.fa-width-fixed {\n  --fa-width: 1.25em;\n}\n\n.fa-ul {\n  list-style-type: none;\n  margin-inline-start: var(--fa-li-margin, 2.5em);\n  padding-inline-start: 0;\n}\n.fa-ul > li {\n  position: relative;\n}\n\n.fa-li {\n  inset-inline-start: calc(-1 * var(--fa-li-width, 2em));\n  position: absolute;\n  text-align: center;\n  width: var(--fa-li-width, 2em);\n  line-height: inherit;\n}\n\n/* Heads Up: Bordered Icons will not be supported in the future!\n  - This feature will be deprecated in the next major release of Font Awesome (v8)!\n  - You may continue to use it in this version *v7), but it will not be supported in Font Awesome v8.\n*/\n/* Notes:\n* --@{v.$css-prefix}-border-width = 1/16 by default (to render as ~1px based on a 16px default font-size)\n* --@{v.$css-prefix}-border-padding =\n  ** 3/16 for vertical padding (to give ~2px of vertical whitespace around an icon considering it's vertical alignment)\n  ** 4/16 for horizontal padding (to give ~4px of horizontal whitespace around an icon)\n*/\n.fa-border {\n  border-color: var(--fa-border-color, #eee);\n  border-radius: var(--fa-border-radius, 0.1em);\n  border-style: var(--fa-border-style, solid);\n  border-width: var(--fa-border-width, 0.0625em);\n  box-sizing: var(--fa-border-box-sizing, content-box);\n  padding: var(--fa-border-padding, 0.1875em 0.25em);\n}\n\n.fa-pull-left,\n.fa-pull-start {\n  float: inline-start;\n  margin-inline-end: var(--fa-pull-margin, 0.3em);\n}\n\n.fa-pull-right,\n.fa-pull-end {\n  float: inline-end;\n  margin-inline-start: var(--fa-pull-margin, 0.3em);\n}\n\n.fa-beat {\n  animation-name: fa-beat;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, ease-in-out);\n}\n\n.fa-bounce {\n  animation-name: fa-bounce;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.28, 0.84, 0.42, 1));\n}\n\n.fa-fade {\n  animation-name: fa-fade;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.4, 0, 0.6, 1));\n}\n\n.fa-beat-fade {\n  animation-name: fa-beat-fade;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, cubic-bezier(0.4, 0, 0.6, 1));\n}\n\n.fa-flip {\n  animation-name: fa-flip;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, ease-in-out);\n}\n\n.fa-shake {\n  animation-name: fa-shake;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, linear);\n}\n\n.fa-spin {\n  animation-name: fa-spin;\n  animation-delay: var(--fa-animation-delay, 0s);\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 2s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, linear);\n}\n\n.fa-spin-reverse {\n  --fa-animation-direction: reverse;\n}\n\n.fa-pulse,\n.fa-spin-pulse {\n  animation-name: fa-spin;\n  animation-direction: var(--fa-animation-direction, normal);\n  animation-duration: var(--fa-animation-duration, 1s);\n  animation-iteration-count: var(--fa-animation-iteration-count, infinite);\n  animation-timing-function: var(--fa-animation-timing, steps(8));\n}\n\n@media (prefers-reduced-motion: reduce) {\n  .fa-beat,\n  .fa-bounce,\n  .fa-fade,\n  .fa-beat-fade,\n  .fa-flip,\n  .fa-pulse,\n  .fa-shake,\n  .fa-spin,\n  .fa-spin-pulse {\n    animation: none !important;\n    transition: none !important;\n  }\n}\n@keyframes fa-beat {\n  0%, 90% {\n    transform: scale(1);\n  }\n  45% {\n    transform: scale(var(--fa-beat-scale, 1.25));\n  }\n}\n@keyframes fa-bounce {\n  0% {\n    transform: scale(1, 1) translateY(0);\n  }\n  10% {\n    transform: scale(var(--fa-bounce-start-scale-x, 1.1), var(--fa-bounce-start-scale-y, 0.9)) translateY(0);\n  }\n  30% {\n    transform: scale(var(--fa-bounce-jump-scale-x, 0.9), var(--fa-bounce-jump-scale-y, 1.1)) translateY(var(--fa-bounce-height, -0.5em));\n  }\n  50% {\n    transform: scale(var(--fa-bounce-land-scale-x, 1.05), var(--fa-bounce-land-scale-y, 0.95)) translateY(0);\n  }\n  57% {\n    transform: scale(1, 1) translateY(var(--fa-bounce-rebound, -0.125em));\n  }\n  64% {\n    transform: scale(1, 1) translateY(0);\n  }\n  100% {\n    transform: scale(1, 1) translateY(0);\n  }\n}\n@keyframes fa-fade {\n  50% {\n    opacity: var(--fa-fade-opacity, 0.4);\n  }\n}\n@keyframes fa-beat-fade {\n  0%, 100% {\n    opacity: var(--fa-beat-fade-opacity, 0.4);\n    transform: scale(1);\n  }\n  50% {\n    opacity: 1;\n    transform: scale(var(--fa-beat-fade-scale, 1.125));\n  }\n}\n@keyframes fa-flip {\n  50% {\n    transform: rotate3d(var(--fa-flip-x, 0), var(--fa-flip-y, 1), var(--fa-flip-z, 0), var(--fa-flip-angle, -180deg));\n  }\n}\n@keyframes fa-shake {\n  0% {\n    transform: rotate(-15deg);\n  }\n  4% {\n    transform: rotate(15deg);\n  }\n  8%, 24% {\n    transform: rotate(-18deg);\n  }\n  12%, 28% {\n    transform: rotate(18deg);\n  }\n  16% {\n    transform: rotate(-22deg);\n  }\n  20% {\n    transform: rotate(22deg);\n  }\n  32% {\n    transform: rotate(-12deg);\n  }\n  36% {\n    transform: rotate(12deg);\n  }\n  40%, 100% {\n    transform: rotate(0deg);\n  }\n}\n@keyframes fa-spin {\n  0% {\n    transform: rotate(0deg);\n  }\n  100% {\n    transform: rotate(360deg);\n  }\n}\n.fa-rotate-90 {\n  transform: rotate(90deg);\n}\n\n.fa-rotate-180 {\n  transform: rotate(180deg);\n}\n\n.fa-rotate-270 {\n  transform: rotate(270deg);\n}\n\n.fa-flip-horizontal {\n  transform: scale(-1, 1);\n}\n\n.fa-flip-vertical {\n  transform: scale(1, -1);\n}\n\n.fa-flip-both,\n.fa-flip-horizontal.fa-flip-vertical {\n  transform: scale(-1, -1);\n}\n\n.fa-rotate-by {\n  transform: rotate(var(--fa-rotate-angle, 0));\n}\n\n.svg-inline--fa .fa-primary {\n  fill: var(--fa-primary-color, currentColor);\n  opacity: var(--fa-primary-opacity, 1);\n}\n\n.svg-inline--fa .fa-secondary {\n  fill: var(--fa-secondary-color, currentColor);\n  opacity: var(--fa-secondary-opacity, 0.4);\n}\n\n.svg-inline--fa.fa-swap-opacity .fa-primary {\n  opacity: var(--fa-secondary-opacity, 0.4);\n}\n\n.svg-inline--fa.fa-swap-opacity .fa-secondary {\n  opacity: var(--fa-primary-opacity, 1);\n}\n\n.svg-inline--fa mask .fa-primary,\n.svg-inline--fa mask .fa-secondary {\n  fill: black;\n}\n\n.svg-inline--fa.fa-inverse {\n  fill: var(--fa-inverse, #fff);\n}\n\n.fa-stack {\n  display: inline-block;\n  height: 2em;\n  line-height: 2em;\n  position: relative;\n  vertical-align: middle;\n  width: 2.5em;\n}\n\n.fa-inverse {\n  color: var(--fa-inverse, #fff);\n}\n\n.svg-inline--fa.fa-stack-1x {\n  --fa-width: 1.25em;\n  height: 1em;\n  width: var(--fa-width);\n}\n.svg-inline--fa.fa-stack-2x {\n  --fa-width: 2.5em;\n  height: 2em;\n  width: var(--fa-width);\n}\n\n.fa-stack-1x,\n.fa-stack-2x {\n  inset: 0;\n  margin: auto;\n  position: absolute;\n  z-index: var(--fa-stack-z-index, auto);\n}";
+      if (MO !== OO || TO !== DO) {
+        var HO = new RegExp("\\.".concat(OO, "\\-"), "g"),
+          IO = new RegExp("\\--".concat(OO, "\\-"), "g"),
+          uO = new RegExp("\\.".concat(DO), "g");
+        SO = SO.replace(HO, ".".concat(MO, "-")).replace(IO, "--".concat(MO, "-")).replace(uO, ".".concat(TO))
       }
-      return rI
+      return SO
     }
-    var Ii = !1;
+    var OM = !1;
 
-    function Ji() {
-      dJ.autoAddCss && !Ii && (! function(II) {
-        if (II && FI) {
-          var JI = cI.createElement("style");
-          JI.setAttribute("type", "text/css"), JI.innerHTML = II;
-          for (var iI = cI.head.childNodes, pI = null, rI = iI.length - 1; rI > -1; rI--) {
-            var mI = iI[rI],
-              EI = (mI.tagName || "").toUpperCase();
-            ["STYLE", "LINK"].indexOf(EI) > -1 && (pI = mI)
+    function DM() {
+      JD.autoAddCss && !OM && (! function(OO) {
+        if (OO && jO) {
+          var DO = sO.createElement("style");
+          DO.setAttribute("type", "text/css"), DO.innerHTML = OO;
+          for (var MO = sO.head.childNodes, TO = null, SO = MO.length - 1; SO > -1; SO--) {
+            var HO = MO[SO],
+              IO = (HO.tagName || "").toUpperCase();
+            ["STYLE", "LINK"].indexOf(IO) > -1 && (TO = HO)
           }
-          cI.head.insertBefore(JI, pI)
+          sO.head.insertBefore(DO, TO)
         }
-      }(BJ()), Ii = !0)
+      }(nD()), OM = !0)
     }
-    var ii = {
+    var MM = {
         mixout: function() {
           return {
             dom: {
-              css: BJ,
-              insertCss: Ji
+              css: nD,
+              insertCss: DM
             }
           }
         },
         hooks: function() {
           return {
             beforeDOMElementCreation: function() {
-              Ji()
+              DM()
             },
             beforeI2svg: function() {
-              Ji()
+              DM()
             }
           }
         }
       },
-      ri = yI || {};
-    ri[PJ] || (ri[PJ] = {}), ri[PJ].styles || (ri[PJ].styles = {}), ri[PJ].hooks || (ri[PJ].hooks = {}), ri[PJ].shims || (ri[PJ].shims = []);
-    var mi = ri[PJ],
-      Ei = [],
-      gi = function() {
-        cI.removeEventListener("DOMContentLoaded", gi), wi = 1, Ei.map((function(II) {
-          return II()
+      TM = UO || {};
+    TM[ED] || (TM[ED] = {}), TM[ED].styles || (TM[ED].styles = {}), TM[ED].hooks || (TM[ED].hooks = {}), TM[ED].shims || (TM[ED].shims = []);
+    var SM = TM[ED],
+      HM = [],
+      IM = function() {
+        sO.removeEventListener("DOMContentLoaded", IM), uM = 1, HM.map((function(OO) {
+          return OO()
         }))
       },
-      wi = !1;
+      uM = !1;
 
-    function Mi(II) {
-      var JI = II.tag,
-        iI = II.attributes,
-        pI = void 0 === iI ? {} : iI,
-        rI = II.children,
-        mI = void 0 === rI ? [] : rI;
-      return "string" === typeof II ? lJ(II) : "<".concat(JI, " ").concat(function(II) {
-        return Object.keys(II || {}).reduce((function(JI, iI) {
-          return JI + "".concat(iI, '="').concat(lJ(II[iI]), '" ')
+    function kM(OO) {
+      var DO = OO.tag,
+        MO = OO.attributes,
+        TO = void 0 === MO ? {} : MO,
+        SO = OO.children,
+        HO = void 0 === SO ? [] : SO;
+      return "string" === typeof OO ? VD(OO) : "<".concat(DO, " ").concat(function(OO) {
+        return Object.keys(OO || {}).reduce((function(DO, MO) {
+          return DO + "".concat(MO, '="').concat(VD(OO[MO]), '" ')
         }), "").trim()
-      }(pI), ">").concat(mI.map(Mi).join(""), "</").concat(JI, ">")
+      }(TO), ">").concat(HO.map(kM).join(""), "</").concat(DO, ">")
     }
 
-    function ui(II, JI, iI) {
-      if (II && II[JI] && II[JI][iI]) return {
-        prefix: JI,
-        iconName: iI,
-        icon: II[JI][iI]
+    function aM(OO, DO, MO) {
+      if (OO && OO[DO] && OO[DO][MO]) return {
+        prefix: DO,
+        iconName: MO,
+        icon: OO[DO][MO]
       }
     }
-    FI && ((wi = (cI.documentElement.doScroll ? /^loaded|^c/ : /^loaded|^i|^c/).test(cI.readyState)) || cI.addEventListener("DOMContentLoaded", gi));
-    var xi = function(II, JI, iI, pI) {
-      var rI, mI, EI, gI = Object.keys(II),
-        wI = gI.length,
-        MI = void 0 !== pI ? function(II, JI) {
-          return function(iI, pI, rI, mI) {
-            return II.call(JI, iI, pI, rI, mI)
+    jO && ((uM = (sO.documentElement.doScroll ? /^loaded|^c/ : /^loaded|^i|^c/).test(sO.readyState)) || sO.addEventListener("DOMContentLoaded", IM));
+    var QM = function(OO, DO, MO, TO) {
+      var SO, HO, IO, uO = Object.keys(OO),
+        kO = uO.length,
+        aO = void 0 !== TO ? function(OO, DO) {
+          return function(MO, TO, SO, HO) {
+            return OO.call(DO, MO, TO, SO, HO)
           }
-        }(JI, pI) : JI;
-      for (void 0 === iI ? (rI = 1, EI = II[gI[0]]) : (rI = 0, EI = iI); rI < wI; rI++) EI = MI(EI, II[mI = gI[rI]], mI, II);
-      return EI
+        }(DO, TO) : DO;
+      for (void 0 === MO ? (SO = 1, IO = OO[uO[0]]) : (SO = 0, IO = MO); SO < kO; SO++) IO = aO(IO, OO[HO = uO[SO]], HO, OO);
+      return IO
     };
 
-    function ki(II) {
-      return 1 !== uI(II).length ? null : II.codePointAt(0).toString(16)
+    function LM(OO) {
+      return 1 !== QO(OO).length ? null : OO.codePointAt(0).toString(16)
     }
 
-    function ei(II) {
-      return Object.keys(II).reduce((function(JI, iI) {
-        var pI = II[iI];
-        return !!pI.icon ? JI[pI.iconName] = pI.icon : JI[iI] = pI, JI
+    function gM(OO) {
+      return Object.keys(OO).reduce((function(DO, MO) {
+        var TO = OO[MO];
+        return !!TO.icon ? DO[TO.iconName] = TO.icon : DO[MO] = TO, DO
       }), {})
     }
 
-    function Pi(II, JI) {
-      var iI = (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {}).skipHooks,
-        pI = void 0 !== iI && iI,
-        rI = ei(JI);
-      "function" !== typeof mi.hooks.addPack || pI ? mi.styles[II] = wI(wI({}, mi.styles[II] || {}), rI) : mi.hooks.addPack(II, ei(JI)), "fas" === II && Pi("fa", JI)
+    function zM(OO, DO) {
+      var MO = (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {}).skipHooks,
+        TO = void 0 !== MO && MO,
+        SO = gM(DO);
+      "function" !== typeof SM.hooks.addPack || TO ? SM.styles[OO] = kO(kO({}, SM.styles[OO] || {}), SO) : SM.hooks.addPack(OO, gM(DO)), "fas" === OO && zM("fa", DO)
     }
-    var Di = mi.styles,
-      Li = mi.shims,
-      Xi = Object.keys(VJ),
-      Hi = Xi.reduce((function(II, JI) {
-        return II[JI] = Object.keys(VJ[JI]), II
+    var EM = SM.styles,
+      PM = SM.shims,
+      xM = Object.keys(iD),
+      XM = xM.reduce((function(OO, DO) {
+        return OO[DO] = Object.keys(iD[DO]), OO
       }), {}),
-      qi = null,
-      Zi = {},
-      Ki = {},
-      yi = {},
-      ci = {},
-      ni = {};
+      pM = null,
+      wM = {},
+      CM = {},
+      ZM = {},
+      KM = {},
+      UM = {};
 
-    function Ci(II, JI) {
-      var iI, pI = JI.split("-"),
-        rI = pI[0],
-        mI = pI.slice(1).join("-");
-      return rI !== II || "" === mI || (iI = mI, ~sJ.indexOf(iI)) ? null : mI
+    function sM(OO, DO) {
+      var MO, TO = DO.split("-"),
+        SO = TO[0],
+        HO = TO.slice(1).join("-");
+      return SO !== OO || "" === HO || (MO = HO, ~qD.indexOf(MO)) ? null : HO
     }
-    var Fi, Ni = function() {
-      var II = function(II) {
-        return xi(Di, (function(JI, iI, pI) {
-          return JI[pI] = xi(iI, II, {}), JI
+    var AM, RM = function() {
+      var OO = function(OO) {
+        return QM(EM, (function(DO, MO, TO) {
+          return DO[TO] = QM(MO, OO, {}), DO
         }), {})
       };
-      Zi = II((function(II, JI, iI) {
-        (JI[3] && (II[JI[3]] = iI), JI[2]) && JI[2].filter((function(II) {
-          return "number" === typeof II
-        })).forEach((function(JI) {
-          II[JI.toString(16)] = iI
+      wM = OO((function(OO, DO, MO) {
+        (DO[3] && (OO[DO[3]] = MO), DO[2]) && DO[2].filter((function(OO) {
+          return "number" === typeof OO
+        })).forEach((function(DO) {
+          OO[DO.toString(16)] = MO
         }));
-        return II
-      })), Ki = II((function(II, JI, iI) {
-        (II[iI] = iI, JI[2]) && JI[2].filter((function(II) {
-          return "string" === typeof II
-        })).forEach((function(JI) {
-          II[JI] = iI
+        return OO
+      })), CM = OO((function(OO, DO, MO) {
+        (OO[MO] = MO, DO[2]) && DO[2].filter((function(OO) {
+          return "string" === typeof OO
+        })).forEach((function(DO) {
+          OO[DO] = MO
         }));
-        return II
-      })), ni = II((function(II, JI, iI) {
-        var pI = JI[2];
-        return II[iI] = iI, pI.forEach((function(JI) {
-          II[JI] = iI
-        })), II
+        return OO
+      })), UM = OO((function(OO, DO, MO) {
+        var TO = DO[2];
+        return OO[MO] = MO, TO.forEach((function(DO) {
+          OO[DO] = MO
+        })), OO
       }));
-      var JI = "far" in Di || dJ.autoFetchSvg,
-        iI = xi(Li, (function(II, iI) {
-          var pI = iI[0],
-            rI = iI[1],
-            mI = iI[2];
-          return "far" !== rI || JI || (rI = "fas"), "string" === typeof pI && (II.names[pI] = {
-            prefix: rI,
-            iconName: mI
-          }), "number" === typeof pI && (II.unicodes[pI.toString(16)] = {
-            prefix: rI,
-            iconName: mI
-          }), II
+      var DO = "far" in EM || JD.autoFetchSvg,
+        MO = QM(PM, (function(OO, MO) {
+          var TO = MO[0],
+            SO = MO[1],
+            HO = MO[2];
+          return "far" !== SO || DO || (SO = "fas"), "string" === typeof TO && (OO.names[TO] = {
+            prefix: SO,
+            iconName: HO
+          }), "number" === typeof TO && (OO.unicodes[TO.toString(16)] = {
+            prefix: SO,
+            iconName: HO
+          }), OO
         }), {
           names: {},
           unicodes: {}
         });
-      yi = iI.names, ci = iI.unicodes, qi = Gi(dJ.styleDefault, {
-        family: dJ.familyDefault
+      ZM = MO.names, KM = MO.unicodes, pM = YM(JD.styleDefault, {
+        family: JD.familyDefault
       })
     };
 
-    function Ai(II, JI) {
-      return (Zi[II] || {})[JI]
+    function jM(OO, DO) {
+      return (wM[OO] || {})[DO]
     }
 
-    function Vi(II, JI) {
-      return (ni[II] || {})[JI]
+    function eM(OO, DO) {
+      return (UM[OO] || {})[DO]
     }
 
-    function bi(II) {
-      return yi[II] || {
+    function yM(OO) {
+      return ZM[OO] || {
         prefix: null,
         iconName: null
       }
     }
 
-    function Wi() {
-      return qi
+    function iM() {
+      return pM
     }
-    Fi = function(II) {
-      qi = Gi(II.styleDefault, {
-        family: dJ.familyDefault
+    AM = function(OO) {
+      pM = YM(OO.styleDefault, {
+        family: JD.familyDefault
       })
-    }, aJ.push(Fi), Ni();
+    }, BD.push(AM), RM();
 
-    function Gi(II) {
-      var JI = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}).family,
-        iI = void 0 === JI ? bI : JI,
-        pI = CJ[iI][II];
-      if (iI === WI && !II) return "fad";
-      var rI = NJ[iI][II] || NJ[iI][pI],
-        mI = II in mi.styles ? II : null;
-      return rI || mI || null
+    function YM(OO) {
+      var DO = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}).family,
+        MO = void 0 === DO ? YO : DO,
+        TO = RD[MO][OO];
+      if (MO === WO && !OO) return "fad";
+      var SO = eD[MO][OO] || eD[MO][TO],
+        HO = OO in SM.styles ? OO : null;
+      return SO || HO || null
     }
 
-    function ji(II) {
-      return II.sort().filter((function(II, JI, iI) {
-        return iI.indexOf(II) === JI
+    function WM(OO) {
+      return OO.sort().filter((function(OO, DO, MO) {
+        return MO.indexOf(OO) === DO
       }))
     }
-    var oi = uJ.concat(IJ);
+    var fM = QD.concat(OD);
 
-    function fi(II) {
-      var JI = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}).skipLookups,
-        iI = void 0 !== JI && JI,
-        pI = null,
-        rI = ji(II.filter((function(II) {
-          return oi.includes(II)
+    function NM(OO) {
+      var DO = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}).skipLookups,
+        MO = void 0 !== DO && DO,
+        TO = null,
+        SO = WM(OO.filter((function(OO) {
+          return fM.includes(OO)
         }))),
-        mI = ji(II.filter((function(II) {
-          return !oi.includes(II)
+        HO = WM(OO.filter((function(OO) {
+          return !fM.includes(OO)
         }))),
-        EI = MI(rI.filter((function(II) {
-          return pI = II, !VI.includes(II)
+        IO = aO(SO.filter((function(OO) {
+          return TO = OO, !iO.includes(OO)
         })), 1)[0],
-        gI = void 0 === EI ? null : EI,
-        uI = function(II) {
-          var JI = bI,
-            iI = Xi.reduce((function(II, JI) {
-              return II[JI] = "".concat(dJ.cssPrefix, "-").concat(JI), II
+        uO = void 0 === IO ? null : IO,
+        QO = function(OO) {
+          var DO = YO,
+            MO = xM.reduce((function(OO, DO) {
+              return OO[DO] = "".concat(JD.cssPrefix, "-").concat(DO), OO
             }), {});
-          return zI.forEach((function(pI) {
-            (II.includes(iI[pI]) || II.some((function(II) {
-              return Hi[pI].includes(II)
-            }))) && (JI = pI)
-          })), JI
-        }(rI),
-        xI = wI(wI({}, function(II) {
-          var JI = [],
-            iI = null;
-          return II.forEach((function(II) {
-            var pI = Ci(dJ.cssPrefix, II);
-            pI ? iI = pI : II && JI.push(II)
+          return GO.forEach((function(TO) {
+            (OO.includes(MO[TO]) || OO.some((function(OO) {
+              return XM[TO].includes(OO)
+            }))) && (DO = TO)
+          })), DO
+        }(SO),
+        LO = kO(kO({}, function(OO) {
+          var DO = [],
+            MO = null;
+          return OO.forEach((function(OO) {
+            var TO = sM(JD.cssPrefix, OO);
+            TO ? MO = TO : OO && DO.push(OO)
           })), {
-            iconName: iI,
-            rest: JI
+            iconName: MO,
+            rest: DO
           }
-        }(mI)), {}, {
-          prefix: Gi(gI, {
-            family: uI
+        }(HO)), {}, {
+          prefix: YM(uO, {
+            family: QO
           })
         });
-      return wI(wI(wI({}, xI), function(II) {
-        var JI = II.values,
-          iI = II.family,
-          pI = II.canonical,
-          rI = II.givenPrefix,
-          mI = void 0 === rI ? "" : rI,
-          EI = II.styles,
-          gI = void 0 === EI ? {} : EI,
-          wI = II.config,
-          MI = void 0 === wI ? {} : wI,
-          uI = iI === WI,
-          xI = JI.includes("fa-duotone") || JI.includes("fad"),
-          kI = "duotone" === MI.familyDefault,
-          eI = "fad" === pI.prefix || "fa-duotone" === pI.prefix;
-        !uI && (xI || kI || eI) && (pI.prefix = "fad");
-        (JI.includes("fa-brands") || JI.includes("fab")) && (pI.prefix = "fab");
-        if (!pI.prefix && si.includes(iI)) {
-          if (Object.keys(gI).find((function(II) {
-              return ti.includes(II)
-            })) || MI.autoFetchSvg) {
-            var PI = BI.get(iI).defaultShortPrefixId;
-            pI.prefix = PI, pI.iconName = Vi(pI.prefix, pI.iconName) || pI.iconName
+      return kO(kO(kO({}, LO), function(OO) {
+        var DO = OO.values,
+          MO = OO.family,
+          TO = OO.canonical,
+          SO = OO.givenPrefix,
+          HO = void 0 === SO ? "" : SO,
+          IO = OO.styles,
+          uO = void 0 === IO ? {} : IO,
+          kO = OO.config,
+          aO = void 0 === kO ? {} : kO,
+          QO = MO === WO,
+          LO = DO.includes("fa-duotone") || DO.includes("fad"),
+          gO = "duotone" === aO.familyDefault,
+          zO = "fad" === TO.prefix || "fa-duotone" === TO.prefix;
+        !QO && (LO || gO || zO) && (TO.prefix = "fad");
+        (DO.includes("fa-brands") || DO.includes("fab")) && (TO.prefix = "fab");
+        if (!TO.prefix && lM.includes(MO)) {
+          if (Object.keys(uO).find((function(OO) {
+              return dM.includes(OO)
+            })) || aO.autoFetchSvg) {
+            var EO = nO.get(MO).defaultShortPrefixId;
+            TO.prefix = EO, TO.iconName = eM(TO.prefix, TO.iconName) || TO.iconName
           }
         }
-        "fa" !== pI.prefix && "fa" !== mI || (pI.prefix = Wi() || "fas");
-        return pI
+        "fa" !== TO.prefix && "fa" !== HO || (TO.prefix = iM() || "fas");
+        return TO
       }({
-        values: II,
-        family: uI,
-        styles: Di,
-        config: dJ,
-        canonical: xI,
-        givenPrefix: pI
-      })), function(II, JI, iI) {
-        var pI = iI.prefix,
-          rI = iI.iconName;
-        if (II || !pI || !rI) return {
-          prefix: pI,
-          iconName: rI
+        values: OO,
+        family: QO,
+        styles: EM,
+        config: JD,
+        canonical: LO,
+        givenPrefix: TO
+      })), function(OO, DO, MO) {
+        var TO = MO.prefix,
+          SO = MO.iconName;
+        if (OO || !TO || !SO) return {
+          prefix: TO,
+          iconName: SO
         };
-        var mI = "fa" === JI ? bi(rI) : {},
-          EI = Vi(pI, rI);
-        rI = mI.iconName || EI || rI, "far" !== (pI = mI.prefix || pI) || Di.far || !Di.fas || dJ.autoFetchSvg || (pI = "fas");
+        var HO = "fa" === DO ? yM(SO) : {},
+          IO = eM(TO, SO);
+        SO = HO.iconName || IO || SO, "far" !== (TO = HO.prefix || TO) || EM.far || !EM.fas || JD.autoFetchSvg || (TO = "fas");
         return {
-          prefix: pI,
-          iconName: rI
+          prefix: TO,
+          iconName: SO
         }
-      }(iI, pI, xI))
+      }(MO, TO, LO))
     }
-    var si = zI.filter((function(II) {
-        return II !== bI || II !== WI
+    var lM = GO.filter((function(OO) {
+        return OO !== YO || OO !== WO
       })),
-      ti = Object.keys(MJ).filter((function(II) {
-        return II !== bI
-      })).map((function(II) {
-        return Object.keys(MJ[II])
+      dM = Object.keys(aD).filter((function(OO) {
+        return OO !== YO
+      })).map((function(OO) {
+        return Object.keys(aD[OO])
       })).flat();
-    var Si = function() {
-        return function(II, JI, iI) {
-          return JI && rI(II.prototype, JI), iI && rI(II, iI), Object.defineProperty(II, "prototype", {
+    var qM = function() {
+        return function(OO, DO, MO) {
+          return DO && SO(OO.prototype, DO), MO && SO(OO, MO), Object.defineProperty(OO, "prototype", {
             writable: !1
-          }), II
-        }((function II() {
-          ! function(II, JI) {
-            if (!(II instanceof JI)) throw new TypeError("Cannot call a class as a function")
-          }(this, II), this.definitions = {}
+          }), OO
+        }((function OO() {
+          ! function(OO, DO) {
+            if (!(OO instanceof DO)) throw new TypeError("Cannot call a class as a function")
+          }(this, OO), this.definitions = {}
         }), [{
           key: "add",
           value: function() {
-            for (var II = this, JI = arguments.length, iI = new Array(JI), pI = 0; pI < JI; pI++) iI[pI] = arguments[pI];
-            var rI = iI.reduce(this._pullDefinitions, {});
-            Object.keys(rI).forEach((function(JI) {
-              II.definitions[JI] = wI(wI({}, II.definitions[JI] || {}), rI[JI]), Pi(JI, rI[JI]);
-              var iI = VJ[bI][JI];
-              iI && Pi(iI, rI[JI]), Ni()
+            for (var OO = this, DO = arguments.length, MO = new Array(DO), TO = 0; TO < DO; TO++) MO[TO] = arguments[TO];
+            var SO = MO.reduce(this._pullDefinitions, {});
+            Object.keys(SO).forEach((function(DO) {
+              OO.definitions[DO] = kO(kO({}, OO.definitions[DO] || {}), SO[DO]), zM(DO, SO[DO]);
+              var MO = iD[YO][DO];
+              MO && zM(MO, SO[DO]), RM()
             }))
           }
         }, {
@@ -1722,201 +1722,201 @@ export const modules = {
           }
         }, {
           key: "_pullDefinitions",
-          value: function(II, JI) {
-            var iI = JI.prefix && JI.iconName && JI.icon ? {
-              0: JI
-            } : JI;
-            return Object.keys(iI).map((function(JI) {
-              var pI = iI[JI],
-                rI = pI.prefix,
-                mI = pI.iconName,
-                EI = pI.icon,
-                gI = EI[2];
-              II[rI] || (II[rI] = {}), gI.length > 0 && gI.forEach((function(JI) {
-                "string" === typeof JI && (II[rI][JI] = EI)
-              })), II[rI][mI] = EI
-            })), II
+          value: function(OO, DO) {
+            var MO = DO.prefix && DO.iconName && DO.icon ? {
+              0: DO
+            } : DO;
+            return Object.keys(MO).map((function(DO) {
+              var TO = MO[DO],
+                SO = TO.prefix,
+                HO = TO.iconName,
+                IO = TO.icon,
+                uO = IO[2];
+              OO[SO] || (OO[SO] = {}), uO.length > 0 && uO.forEach((function(DO) {
+                "string" === typeof DO && (OO[SO][DO] = IO)
+              })), OO[SO][HO] = IO
+            })), OO
           }
         }])
       }(),
-      Ti = [],
-      di = {},
-      ai = {},
-      Oi = Object.keys(ai);
+      hM = [],
+      rM = {},
+      cM = {},
+      JM = Object.keys(cM);
 
-    function Yi(II, JI) {
-      for (var iI = arguments.length, pI = new Array(iI > 2 ? iI - 2 : 0), rI = 2; rI < iI; rI++) pI[rI - 2] = arguments[rI];
-      return (di[II] || []).forEach((function(II) {
-        JI = II.apply(null, [JI].concat(pI))
-      })), JI
+    function BM(OO, DO) {
+      for (var MO = arguments.length, TO = new Array(MO > 2 ? MO - 2 : 0), SO = 2; SO < MO; SO++) TO[SO - 2] = arguments[SO];
+      return (rM[OO] || []).forEach((function(OO) {
+        DO = OO.apply(null, [DO].concat(TO))
+      })), DO
     }
 
-    function Ri(II) {
-      for (var JI = arguments.length, iI = new Array(JI > 1 ? JI - 1 : 0), pI = 1; pI < JI; pI++) iI[pI - 1] = arguments[pI];
-      (di[II] || []).forEach((function(II) {
-        II.apply(null, iI)
+    function mM(OO) {
+      for (var DO = arguments.length, MO = new Array(DO > 1 ? DO - 1 : 0), TO = 1; TO < DO; TO++) MO[TO - 1] = arguments[TO];
+      (rM[OO] || []).forEach((function(OO) {
+        OO.apply(null, MO)
       }))
     }
 
-    function Qi() {
-      var II = arguments[0],
-        JI = Array.prototype.slice.call(arguments, 1);
-      return ai[II] ? ai[II].apply(null, JI) : void 0
+    function FM() {
+      var OO = arguments[0],
+        DO = Array.prototype.slice.call(arguments, 1);
+      return cM[OO] ? cM[OO].apply(null, DO) : void 0
     }
 
-    function Ui(II) {
-      "fa" === II.prefix && (II.prefix = "fas");
-      var JI = II.iconName,
-        iI = II.prefix || Wi();
-      if (JI) return JI = Vi(iI, JI) || JI, ui(li.definitions, iI, JI) || ui(mi.styles, iI, JI)
+    function tM(OO) {
+      "fa" === OO.prefix && (OO.prefix = "fas");
+      var DO = OO.iconName,
+        MO = OO.prefix || iM();
+      if (DO) return DO = eM(MO, DO) || DO, aM(oM.definitions, MO, DO) || aM(SM.styles, MO, DO)
     }
-    var li = new Si,
-      vi = {
+    var oM = new qM,
+      vM = {
         i2svg: function() {
-          var II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-          return FI ? (Ri("beforeI2svg", II), Qi("pseudoElements2svg", II), Qi("i2svg", II)) : Promise.reject(new Error("Operation requires a DOM of some kind."))
+          var OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+          return jO ? (mM("beforeI2svg", OO), FM("pseudoElements2svg", OO), FM("i2svg", OO)) : Promise.reject(new Error("Operation requires a DOM of some kind."))
         },
         watch: function() {
-          var II, JI = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-            iI = JI.autoReplaceSvgRoot;
-          !1 === dJ.autoReplaceSvg && (dJ.autoReplaceSvg = !0), dJ.observeMutations = !0, II = function() {
-            Bi({
-              autoReplaceSvgRoot: iI
-            }), Ri("watch", JI)
-          }, FI && (wi ? setTimeout(II, 0) : Ei.push(II))
+          var OO, DO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+            MO = DO.autoReplaceSvgRoot;
+          !1 === JD.autoReplaceSvg && (JD.autoReplaceSvg = !0), JD.observeMutations = !0, OO = function() {
+            bM({
+              autoReplaceSvgRoot: MO
+            }), mM("watch", DO)
+          }, jO && (uM ? setTimeout(OO, 0) : HM.push(OO))
         }
       },
-      zi = {
+      VM = {
         noAuto: function() {
-          dJ.autoReplaceSvg = !1, dJ.observeMutations = !1, Ri("noAuto")
+          JD.autoReplaceSvg = !1, JD.observeMutations = !1, mM("noAuto")
         },
-        config: dJ,
-        dom: vi,
+        config: JD,
+        dom: vM,
         parse: {
-          icon: function(II) {
-            if (null === II) return null;
-            if ("object" === kI(II) && II.prefix && II.iconName) return {
-              prefix: II.prefix,
-              iconName: Vi(II.prefix, II.iconName) || II.iconName
+          icon: function(OO) {
+            if (null === OO) return null;
+            if ("object" === gO(OO) && OO.prefix && OO.iconName) return {
+              prefix: OO.prefix,
+              iconName: eM(OO.prefix, OO.iconName) || OO.iconName
             };
-            if (Array.isArray(II) && 2 === II.length) {
-              var JI = 0 === II[1].indexOf("fa-") ? II[1].slice(3) : II[1],
-                iI = Gi(II[0]);
+            if (Array.isArray(OO) && 2 === OO.length) {
+              var DO = 0 === OO[1].indexOf("fa-") ? OO[1].slice(3) : OO[1],
+                MO = YM(OO[0]);
               return {
-                prefix: iI,
-                iconName: Vi(iI, JI) || JI
+                prefix: MO,
+                iconName: eM(MO, DO) || DO
               }
             }
-            if ("string" === typeof II && (II.indexOf("".concat(dJ.cssPrefix, "-")) > -1 || II.match(WJ))) {
-              var pI = fi(II.split(" "), {
+            if ("string" === typeof OO && (OO.indexOf("".concat(JD.cssPrefix, "-")) > -1 || OO.match(WD))) {
+              var TO = NM(OO.split(" "), {
                 skipLookups: !0
               });
               return {
-                prefix: pI.prefix || Wi(),
-                iconName: Vi(pI.prefix, pI.iconName) || pI.iconName
+                prefix: TO.prefix || iM(),
+                iconName: eM(TO.prefix, TO.iconName) || TO.iconName
               }
             }
-            if ("string" === typeof II) {
-              var rI = Wi();
+            if ("string" === typeof OO) {
+              var SO = iM();
               return {
-                prefix: rI,
-                iconName: Vi(rI, II) || II
+                prefix: SO,
+                iconName: eM(SO, OO) || OO
               }
             }
           }
         },
-        library: li,
-        findIconDefinition: Ui,
-        toHtml: Mi
+        library: oM,
+        findIconDefinition: tM,
+        toHtml: kM
       },
-      Bi = function() {
-        var II = (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).autoReplaceSvgRoot,
-          JI = void 0 === II ? cI : II;
-        (Object.keys(mi.styles).length > 0 || dJ.autoFetchSvg) && FI && dJ.autoReplaceSvg && zi.dom.i2svg({
-          node: JI
+      bM = function() {
+        var OO = (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).autoReplaceSvgRoot,
+          DO = void 0 === OO ? sO : OO;
+        (Object.keys(SM.styles).length > 0 || JD.autoFetchSvg) && jO && JD.autoReplaceSvg && VM.dom.i2svg({
+          node: DO
         })
       };
 
-    function Ip(II, JI) {
-      return Object.defineProperty(II, "abstract", {
-        get: JI
-      }), Object.defineProperty(II, "html", {
+    function GM(OO, DO) {
+      return Object.defineProperty(OO, "abstract", {
+        get: DO
+      }), Object.defineProperty(OO, "html", {
         get: function() {
-          return II.abstract.map((function(II) {
-            return Mi(II)
+          return OO.abstract.map((function(OO) {
+            return kM(OO)
           }))
         }
-      }), Object.defineProperty(II, "node", {
+      }), Object.defineProperty(OO, "node", {
         get: function() {
-          if (FI) {
-            var JI = cI.createElement("div");
-            return JI.innerHTML = II.html, JI.children
+          if (jO) {
+            var DO = sO.createElement("div");
+            return DO.innerHTML = OO.html, DO.children
           }
         }
-      }), II
+      }), OO
     }
 
-    function Jp(II) {
-      var JI = II.icons,
-        iI = JI.main,
-        pI = JI.mask,
-        rI = II.prefix,
-        mI = II.iconName,
-        EI = II.transform,
-        gI = II.symbol,
-        MI = II.maskId,
-        uI = II.extra,
-        xI = II.watchable,
-        kI = void 0 !== xI && xI,
-        eI = pI.found ? pI : iI,
-        PI = eI.width,
-        DI = eI.height,
-        LI = [dJ.replacementClass, mI ? "".concat(dJ.cssPrefix, "-").concat(mI) : ""].filter((function(II) {
-          return -1 === uI.classes.indexOf(II)
-        })).filter((function(II) {
-          return "" !== II || !!II
-        })).concat(uI.classes).join(" "),
-        XI = {
+    function nM(OO) {
+      var DO = OO.icons,
+        MO = DO.main,
+        TO = DO.mask,
+        SO = OO.prefix,
+        HO = OO.iconName,
+        IO = OO.transform,
+        uO = OO.symbol,
+        aO = OO.maskId,
+        QO = OO.extra,
+        LO = OO.watchable,
+        gO = void 0 !== LO && LO,
+        zO = TO.found ? TO : MO,
+        EO = zO.width,
+        PO = zO.height,
+        xO = [JD.replacementClass, HO ? "".concat(JD.cssPrefix, "-").concat(HO) : ""].filter((function(OO) {
+          return -1 === QO.classes.indexOf(OO)
+        })).filter((function(OO) {
+          return "" !== OO || !!OO
+        })).concat(QO.classes).join(" "),
+        XO = {
           children: [],
-          attributes: wI(wI({}, uI.attributes), {}, {
-            "data-prefix": rI,
-            "data-icon": mI,
-            class: LI,
-            role: uI.attributes.role || "img",
-            viewBox: "0 0 ".concat(PI, " ").concat(DI)
+          attributes: kO(kO({}, QO.attributes), {}, {
+            "data-prefix": SO,
+            "data-icon": HO,
+            class: xO,
+            role: QO.attributes.role || "img",
+            viewBox: "0 0 ".concat(EO, " ").concat(PO)
           })
         };
-      (function(II) {
-        return ["aria-label", "aria-labelledby", "title", "role"].some((function(JI) {
-          return JI in II
+      (function(OO) {
+        return ["aria-label", "aria-labelledby", "title", "role"].some((function(DO) {
+          return DO in OO
         }))
-      })(uI.attributes) || uI.attributes["aria-hidden"] || (XI.attributes["aria-hidden"] = "true"), kI && (XI.attributes[LJ] = "");
-      var HI = wI(wI({}, XI), {}, {
-          prefix: rI,
-          iconName: mI,
-          main: iI,
-          mask: pI,
-          maskId: MI,
-          transform: EI,
-          symbol: gI,
-          styles: wI({}, uI.styles)
+      })(QO.attributes) || QO.attributes["aria-hidden"] || (XO.attributes["aria-hidden"] = "true"), gO && (XO.attributes[xD] = "");
+      var pO = kO(kO({}, XO), {}, {
+          prefix: SO,
+          iconName: HO,
+          main: MO,
+          mask: TO,
+          maskId: aO,
+          transform: IO,
+          symbol: uO,
+          styles: kO({}, QO.styles)
         }),
-        qI = pI.found && iI.found ? Qi("generateAbstractMask", HI) || {
+        wO = TO.found && MO.found ? FM("generateAbstractMask", pO) || {
           children: [],
           attributes: {}
-        } : Qi("generateAbstractIcon", HI) || {
+        } : FM("generateAbstractIcon", pO) || {
           children: [],
           attributes: {}
         },
-        hI = qI.children,
-        ZI = qI.attributes;
-      return HI.children = hI, HI.attributes = ZI, gI ? function(II) {
-        var JI = II.prefix,
-          iI = II.iconName,
-          pI = II.children,
-          rI = II.attributes,
-          mI = II.symbol,
-          EI = !0 === mI ? "".concat(JI, "-").concat(dJ.cssPrefix, "-").concat(iI) : mI;
+        CO = wO.children,
+        ZO = wO.attributes;
+      return pO.children = CO, pO.attributes = ZO, uO ? function(OO) {
+        var DO = OO.prefix,
+          MO = OO.iconName,
+          TO = OO.children,
+          SO = OO.attributes,
+          HO = OO.symbol,
+          IO = !0 === HO ? "".concat(DO, "-").concat(JD.cssPrefix, "-").concat(MO) : HO;
         return [{
           tag: "svg",
           attributes: {
@@ -1924,267 +1924,267 @@ export const modules = {
           },
           children: [{
             tag: "symbol",
-            attributes: wI(wI({}, rI), {}, {
-              id: EI
+            attributes: kO(kO({}, SO), {}, {
+              id: IO
             }),
-            children: pI
+            children: TO
           }]
         }]
-      }(HI) : function(II) {
-        var JI = II.children,
-          iI = II.main,
-          pI = II.mask,
-          rI = II.attributes,
-          mI = II.styles,
-          EI = II.transform;
-        if (zJ(EI) && iI.found && !pI.found) {
-          var gI = {
-            x: iI.width / iI.height / 2,
+      }(pO) : function(OO) {
+        var DO = OO.children,
+          MO = OO.main,
+          TO = OO.mask,
+          SO = OO.attributes,
+          HO = OO.styles,
+          IO = OO.transform;
+        if (GD(IO) && MO.found && !TO.found) {
+          var uO = {
+            x: MO.width / MO.height / 2,
             y: .5
           };
-          rI.style = vJ(wI(wI({}, mI), {}, {
-            "transform-origin": "".concat(gI.x + EI.x / 16, "em ").concat(gI.y + EI.y / 16, "em")
+          SO.style = bD(kO(kO({}, HO), {}, {
+            "transform-origin": "".concat(uO.x + IO.x / 16, "em ").concat(uO.y + IO.y / 16, "em")
           }))
         }
         return [{
           tag: "svg",
-          attributes: rI,
-          children: JI
+          attributes: SO,
+          children: DO
         }]
-      }(HI)
+      }(pO)
     }
 
-    function ip(II) {
-      var JI = II.content,
-        iI = II.width,
-        pI = II.height,
-        rI = II.transform,
-        mI = II.extra,
-        EI = II.watchable,
-        gI = void 0 !== EI && EI,
-        MI = wI(wI({}, mI.attributes), {}, {
-          class: mI.classes.join(" ")
+    function OT(OO) {
+      var DO = OO.content,
+        MO = OO.width,
+        TO = OO.height,
+        SO = OO.transform,
+        HO = OO.extra,
+        IO = OO.watchable,
+        uO = void 0 !== IO && IO,
+        aO = kO(kO({}, HO.attributes), {}, {
+          class: HO.classes.join(" ")
         });
-      gI && (MI[LJ] = "");
-      var uI = wI({}, mI.styles);
-      zJ(rI) && (uI.transform = function(II) {
-        var JI = II.transform,
-          iI = II.width,
-          pI = void 0 === iI ? 16 : iI,
-          rI = II.height,
-          mI = void 0 === rI ? 16 : rI,
-          EI = II.startCentered,
-          gI = void 0 !== EI && EI,
-          wI = "";
-        return wI += gI && NI ? "translate(".concat(JI.x / OJ - pI / 2, "em, ").concat(JI.y / OJ - mI / 2, "em) ") : gI ? "translate(calc(-50% + ".concat(JI.x / OJ, "em), calc(-50% + ").concat(JI.y / OJ, "em)) ") : "translate(".concat(JI.x / OJ, "em, ").concat(JI.y / OJ, "em) "), wI += "scale(".concat(JI.size / OJ * (JI.flipX ? -1 : 1), ", ").concat(JI.size / OJ * (JI.flipY ? -1 : 1), ") "), wI + "rotate(".concat(JI.rotate, "deg) ")
+      uO && (aO[xD] = "");
+      var QO = kO({}, HO.styles);
+      GD(SO) && (QO.transform = function(OO) {
+        var DO = OO.transform,
+          MO = OO.width,
+          TO = void 0 === MO ? 16 : MO,
+          SO = OO.height,
+          HO = void 0 === SO ? 16 : SO,
+          IO = OO.startCentered,
+          uO = void 0 !== IO && IO,
+          kO = "";
+        return kO += uO && eO ? "translate(".concat(DO.x / mD - TO / 2, "em, ").concat(DO.y / mD - HO / 2, "em) ") : uO ? "translate(calc(-50% + ".concat(DO.x / mD, "em), calc(-50% + ").concat(DO.y / mD, "em)) ") : "translate(".concat(DO.x / mD, "em, ").concat(DO.y / mD, "em) "), kO += "scale(".concat(DO.size / mD * (DO.flipX ? -1 : 1), ", ").concat(DO.size / mD * (DO.flipY ? -1 : 1), ") "), kO + "rotate(".concat(DO.rotate, "deg) ")
       }({
-        transform: rI,
+        transform: SO,
         startCentered: !0,
-        width: iI,
-        height: pI
-      }), uI["-webkit-transform"] = uI.transform);
-      var xI = vJ(uI);
-      xI.length > 0 && (MI.style = xI);
-      var kI = [];
-      return kI.push({
+        width: MO,
+        height: TO
+      }), QO["-webkit-transform"] = QO.transform);
+      var LO = bD(QO);
+      LO.length > 0 && (aO.style = LO);
+      var gO = [];
+      return gO.push({
         tag: "span",
-        attributes: MI,
-        children: [JI]
-      }), kI
+        attributes: aO,
+        children: [DO]
+      }), gO
     }
-    var pp = mi.styles;
+    var DT = SM.styles;
 
-    function rp(II) {
-      var JI = II[0],
-        iI = II[1],
-        pI = MI(II.slice(4), 1)[0];
+    function MT(OO) {
+      var DO = OO[0],
+        MO = OO[1],
+        TO = aO(OO.slice(4), 1)[0];
       return {
         found: !0,
-        width: JI,
-        height: iI,
-        icon: Array.isArray(pI) ? {
+        width: DO,
+        height: MO,
+        icon: Array.isArray(TO) ? {
           tag: "g",
           attributes: {
-            class: "".concat(dJ.cssPrefix, "-").concat(fJ.GROUP)
+            class: "".concat(JD.cssPrefix, "-").concat(dD.GROUP)
           },
           children: [{
             tag: "path",
             attributes: {
-              class: "".concat(dJ.cssPrefix, "-").concat(fJ.SECONDARY),
+              class: "".concat(JD.cssPrefix, "-").concat(dD.SECONDARY),
               fill: "currentColor",
-              d: pI[0]
+              d: TO[0]
             }
           }, {
             tag: "path",
             attributes: {
-              class: "".concat(dJ.cssPrefix, "-").concat(fJ.PRIMARY),
+              class: "".concat(JD.cssPrefix, "-").concat(dD.PRIMARY),
               fill: "currentColor",
-              d: pI[1]
+              d: TO[1]
             }
           }]
         } : {
           tag: "path",
           attributes: {
             fill: "currentColor",
-            d: pI
+            d: TO
           }
         }
       }
     }
-    var mp = {
+    var TT = {
       found: !1,
       width: 512,
       height: 512
     };
 
-    function Ep(II, JI) {
-      var iI = JI;
-      return "fa" === JI && null !== dJ.styleDefault && (JI = Wi()), new Promise((function(pI, rI) {
-        if ("fa" === iI) {
-          var mI = bi(II) || {};
-          II = mI.iconName || II, JI = mI.prefix || JI
+    function ST(OO, DO) {
+      var MO = DO;
+      return "fa" === DO && null !== JD.styleDefault && (DO = iM()), new Promise((function(TO, SO) {
+        if ("fa" === MO) {
+          var HO = yM(OO) || {};
+          OO = HO.iconName || OO, DO = HO.prefix || DO
         }
-        if (II && JI && pp[JI] && pp[JI][II]) return pI(rp(pp[JI][II]));
-        ! function(II, JI) {
-          yJ || dJ.showMissingIcons || !II || console.error('Icon with name "'.concat(II, '" and prefix "').concat(JI, '" is missing.'))
-        }(II, JI), pI(wI(wI({}, mp), {}, {
-          icon: dJ.showMissingIcons && II && Qi("missingIconAbstract") || {}
+        if (OO && DO && DT[DO] && DT[DO][OO]) return TO(MT(DT[DO][OO]));
+        ! function(OO, DO) {
+          UD || JD.showMissingIcons || !OO || console.error('Icon with name "'.concat(OO, '" and prefix "').concat(DO, '" is missing.'))
+        }(OO, DO), TO(kO(kO({}, TT), {}, {
+          icon: JD.showMissingIcons && OO && FM("missingIconAbstract") || {}
         }))
       }))
     }
-    var gp = function() {},
-      wp = dJ.measurePerformance && CI && CI.mark && CI.measure ? CI : {
-        mark: gp,
-        measure: gp
+    var HT = function() {},
+      IT = JD.measurePerformance && RO && RO.mark && RO.measure ? RO : {
+        mark: HT,
+        measure: HT
       },
-      Mp = 'FA "7.2.0"',
-      xp = function(II) {
-        wp.mark("".concat(Mp, " ").concat(II, " ends")), wp.measure("".concat(Mp, " ").concat(II), "".concat(Mp, " ").concat(II, " begins"), "".concat(Mp, " ").concat(II, " ends"))
+      uT = 'FA "7.2.0"',
+      kT = function(OO) {
+        IT.mark("".concat(uT, " ").concat(OO, " ends")), IT.measure("".concat(uT, " ").concat(OO), "".concat(uT, " ").concat(OO, " begins"), "".concat(uT, " ").concat(OO, " ends"))
       },
-      kp = function(II) {
-        return wp.mark("".concat(Mp, " ").concat(II, " begins")),
+      aT = function(OO) {
+        return IT.mark("".concat(uT, " ").concat(OO, " begins")),
           function() {
-            return xp(II)
+            return kT(OO)
           }
       },
-      ep = function() {};
+      QT = function() {};
 
-    function Pp(II) {
-      return "string" === typeof(II.getAttribute ? II.getAttribute(LJ) : null)
+    function LT(OO) {
+      return "string" === typeof(OO.getAttribute ? OO.getAttribute(xD) : null)
     }
 
-    function Dp(II) {
-      return cI.createElementNS("http://www.w3.org/2000/svg", II)
+    function gT(OO) {
+      return sO.createElementNS("http://www.w3.org/2000/svg", OO)
     }
 
-    function Lp(II) {
-      return cI.createElement(II)
+    function zT(OO) {
+      return sO.createElement(OO)
     }
 
-    function Xp(II) {
-      var JI = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}).ceFn,
-        iI = void 0 === JI ? "svg" === II.tag ? Dp : Lp : JI;
-      if ("string" === typeof II) return cI.createTextNode(II);
-      var pI = iI(II.tag);
-      return Object.keys(II.attributes || []).forEach((function(JI) {
-        pI.setAttribute(JI, II.attributes[JI])
-      })), (II.children || []).forEach((function(II) {
-        pI.appendChild(Xp(II, {
-          ceFn: iI
+    function ET(OO) {
+      var DO = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}).ceFn,
+        MO = void 0 === DO ? "svg" === OO.tag ? gT : zT : DO;
+      if ("string" === typeof OO) return sO.createTextNode(OO);
+      var TO = MO(OO.tag);
+      return Object.keys(OO.attributes || []).forEach((function(DO) {
+        TO.setAttribute(DO, OO.attributes[DO])
+      })), (OO.children || []).forEach((function(OO) {
+        TO.appendChild(ET(OO, {
+          ceFn: MO
         }))
-      })), pI
+      })), TO
     }
-    var Hp = {
-      replace: function(II) {
-        var JI = II[0];
-        if (JI.parentNode)
-          if (II[1].forEach((function(II) {
-              JI.parentNode.insertBefore(Xp(II), JI)
-            })), null === JI.getAttribute(LJ) && dJ.keepOriginalSource) {
-            var iI = cI.createComment(function(II) {
-              var JI = " ".concat(II.outerHTML, " ");
-              return "".concat(JI, "Font Awesome fontawesome.com ")
-            }(JI));
-            JI.parentNode.replaceChild(iI, JI)
-          } else JI.remove()
+    var PT = {
+      replace: function(OO) {
+        var DO = OO[0];
+        if (DO.parentNode)
+          if (OO[1].forEach((function(OO) {
+              DO.parentNode.insertBefore(ET(OO), DO)
+            })), null === DO.getAttribute(xD) && JD.keepOriginalSource) {
+            var MO = sO.createComment(function(OO) {
+              var DO = " ".concat(OO.outerHTML, " ");
+              return "".concat(DO, "Font Awesome fontawesome.com ")
+            }(DO));
+            DO.parentNode.replaceChild(MO, DO)
+          } else DO.remove()
       },
-      nest: function(II) {
-        var JI = II[0],
-          iI = II[1];
-        if (~UJ(JI).indexOf(dJ.replacementClass)) return Hp.replace(II);
-        var pI = new RegExp("".concat(dJ.cssPrefix, "-.*"));
-        if (delete iI[0].attributes.id, iI[0].attributes.class) {
-          var rI = iI[0].attributes.class.split(" ").reduce((function(II, JI) {
-            return JI === dJ.replacementClass || JI.match(pI) ? II.toSvg.push(JI) : II.toNode.push(JI), II
+      nest: function(OO) {
+        var DO = OO[0],
+          MO = OO[1];
+        if (~vD(DO).indexOf(JD.replacementClass)) return PT.replace(OO);
+        var TO = new RegExp("".concat(JD.cssPrefix, "-.*"));
+        if (delete MO[0].attributes.id, MO[0].attributes.class) {
+          var SO = MO[0].attributes.class.split(" ").reduce((function(OO, DO) {
+            return DO === JD.replacementClass || DO.match(TO) ? OO.toSvg.push(DO) : OO.toNode.push(DO), OO
           }), {
             toNode: [],
             toSvg: []
           });
-          iI[0].attributes.class = rI.toSvg.join(" "), 0 === rI.toNode.length ? JI.removeAttribute("class") : JI.setAttribute("class", rI.toNode.join(" "))
+          MO[0].attributes.class = SO.toSvg.join(" "), 0 === SO.toNode.length ? DO.removeAttribute("class") : DO.setAttribute("class", SO.toNode.join(" "))
         }
-        var mI = iI.map((function(II) {
-          return Mi(II)
+        var HO = MO.map((function(OO) {
+          return kM(OO)
         })).join("\n");
-        JI.setAttribute(LJ, ""), JI.innerHTML = mI
+        DO.setAttribute(xD, ""), DO.innerHTML = HO
       }
     };
 
-    function qp(II) {
-      II()
+    function xT(OO) {
+      OO()
     }
 
-    function hp(II, JI) {
-      var iI = "function" === typeof JI ? JI : ep;
-      if (0 === II.length) iI();
+    function XT(OO, DO) {
+      var MO = "function" === typeof DO ? DO : QT;
+      if (0 === OO.length) MO();
       else {
-        var pI = qp;
-        "async" === dJ.mutateApproach && (pI = yI.requestAnimationFrame || qp), pI((function() {
-          var JI = !0 === dJ.autoReplaceSvg ? Hp.replace : Hp[dJ.autoReplaceSvg] || Hp.replace,
-            pI = kp("mutate");
-          II.map(JI), pI(), iI()
+        var TO = xT;
+        "async" === JD.mutateApproach && (TO = UO.requestAnimationFrame || xT), TO((function() {
+          var DO = !0 === JD.autoReplaceSvg ? PT.replace : PT[JD.autoReplaceSvg] || PT.replace,
+            TO = aT("mutate");
+          OO.map(DO), TO(), MO()
         }))
       }
     }
-    var Zp = !1;
+    var pT = !1;
 
-    function Kp() {
-      Zp = !0
+    function wT() {
+      pT = !0
     }
 
-    function yp() {
-      Zp = !1
+    function CT() {
+      pT = !1
     }
-    var cp = null;
+    var ZT = null;
 
-    function np(II) {
-      if (nI && dJ.observeMutations) {
-        var JI = II.treeCallback,
-          iI = void 0 === JI ? ep : JI,
-          pI = II.nodeCallback,
-          rI = void 0 === pI ? ep : pI,
-          mI = II.pseudoElementsCallback,
-          EI = void 0 === mI ? ep : mI,
-          gI = II.observeMutationsRoot,
-          wI = void 0 === gI ? cI : gI;
-        cp = new nI((function(II) {
-          if (!Zp) {
-            var JI = Wi();
-            QJ(II).forEach((function(II) {
-              if ("childList" === II.type && II.addedNodes.length > 0 && !Pp(II.addedNodes[0]) && (dJ.searchPseudoElements && EI(II.target), iI(II.target)), "attributes" === II.type && II.target.parentNode && dJ.searchPseudoElements && EI([II.target], !0), "attributes" === II.type && Pp(II.target) && ~oJ.indexOf(II.attributeName))
-                if ("class" === II.attributeName && function(II) {
-                    var JI = II.getAttribute ? II.getAttribute(HJ) : null,
-                      iI = II.getAttribute ? II.getAttribute(qJ) : null;
-                    return JI && iI
-                  }(II.target)) {
-                  var pI = fi(UJ(II.target)),
-                    mI = pI.prefix,
-                    gI = pI.iconName;
-                  II.target.setAttribute(HJ, mI || JI), gI && II.target.setAttribute(qJ, gI)
-                } else(wI = II.target) && wI.classList && wI.classList.contains && wI.classList.contains(dJ.replacementClass) && rI(II.target);
-              var wI
+    function KT(OO) {
+      if (AO && JD.observeMutations) {
+        var DO = OO.treeCallback,
+          MO = void 0 === DO ? QT : DO,
+          TO = OO.nodeCallback,
+          SO = void 0 === TO ? QT : TO,
+          HO = OO.pseudoElementsCallback,
+          IO = void 0 === HO ? QT : HO,
+          uO = OO.observeMutationsRoot,
+          kO = void 0 === uO ? sO : uO;
+        ZT = new AO((function(OO) {
+          if (!pT) {
+            var DO = iM();
+            oD(OO).forEach((function(OO) {
+              if ("childList" === OO.type && OO.addedNodes.length > 0 && !LT(OO.addedNodes[0]) && (JD.searchPseudoElements && IO(OO.target), MO(OO.target)), "attributes" === OO.type && OO.target.parentNode && JD.searchPseudoElements && IO([OO.target], !0), "attributes" === OO.type && LT(OO.target) && ~lD.indexOf(OO.attributeName))
+                if ("class" === OO.attributeName && function(OO) {
+                    var DO = OO.getAttribute ? OO.getAttribute(pD) : null,
+                      MO = OO.getAttribute ? OO.getAttribute(wD) : null;
+                    return DO && MO
+                  }(OO.target)) {
+                  var TO = NM(vD(OO.target)),
+                    HO = TO.prefix,
+                    uO = TO.iconName;
+                  OO.target.setAttribute(pD, HO || DO), uO && OO.target.setAttribute(wD, uO)
+                } else(kO = OO.target) && kO.classList && kO.classList.contains && kO.classList.contains(JD.replacementClass) && SO(OO.target);
+              var kO
             }))
           }
-        })), FI && cp.observe(wI, {
+        })), jO && ZT.observe(kO, {
           childList: !0,
           attributes: !0,
           characterData: !0,
@@ -2193,42 +2193,42 @@ export const modules = {
       }
     }
 
-    function Cp(II) {
-      var JI, iI, pI = II.getAttribute("data-prefix"),
-        rI = II.getAttribute("data-icon"),
-        mI = void 0 !== II.innerText ? II.innerText.trim() : "",
-        EI = fi(UJ(II));
-      return EI.prefix || (EI.prefix = Wi()), pI && rI && (EI.prefix = pI, EI.iconName = rI), EI.iconName && EI.prefix || (EI.prefix && mI.length > 0 && (EI.iconName = (JI = EI.prefix, iI = II.innerText, (Ki[JI] || {})[iI] || Ai(EI.prefix, ki(II.innerText)))), !EI.iconName && dJ.autoFetchSvg && II.firstChild && II.firstChild.nodeType === Node.TEXT_NODE && (EI.iconName = II.firstChild.data)), EI
+    function UT(OO) {
+      var DO, MO, TO = OO.getAttribute("data-prefix"),
+        SO = OO.getAttribute("data-icon"),
+        HO = void 0 !== OO.innerText ? OO.innerText.trim() : "",
+        IO = NM(vD(OO));
+      return IO.prefix || (IO.prefix = iM()), TO && SO && (IO.prefix = TO, IO.iconName = SO), IO.iconName && IO.prefix || (IO.prefix && HO.length > 0 && (IO.iconName = (DO = IO.prefix, MO = OO.innerText, (CM[DO] || {})[MO] || jM(IO.prefix, LM(OO.innerText)))), !IO.iconName && JD.autoFetchSvg && OO.firstChild && OO.firstChild.nodeType === Node.TEXT_NODE && (IO.iconName = OO.firstChild.data)), IO
     }
 
-    function Fp(II) {
-      var JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
+    function sT(OO) {
+      var DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
           styleParser: !0
         },
-        iI = Cp(II),
-        pI = iI.iconName,
-        rI = iI.prefix,
-        mI = iI.rest,
-        EI = function(II) {
-          return QJ(II.attributes).reduce((function(II, JI) {
-            return "class" !== II.name && "style" !== II.name && (II[JI.name] = JI.value), II
+        MO = UT(OO),
+        TO = MO.iconName,
+        SO = MO.prefix,
+        HO = MO.rest,
+        IO = function(OO) {
+          return oD(OO.attributes).reduce((function(OO, DO) {
+            return "class" !== OO.name && "style" !== OO.name && (OO[DO.name] = DO.value), OO
           }), {})
-        }(II),
-        gI = Yi("parseNodeAttributes", {}, II),
-        MI = JI.styleParser ? function(II) {
-          var JI = II.getAttribute("style"),
-            iI = [];
-          return JI && (iI = JI.split(";").reduce((function(II, JI) {
-            var iI = JI.split(":"),
-              pI = iI[0],
-              rI = iI.slice(1);
-            return pI && rI.length > 0 && (II[pI] = rI.join(":").trim()), II
-          }), {})), iI
-        }(II) : [];
-      return wI({
-        iconName: pI,
-        prefix: rI,
-        transform: YJ,
+        }(OO),
+        uO = BM("parseNodeAttributes", {}, OO),
+        aO = DO.styleParser ? function(OO) {
+          var DO = OO.getAttribute("style"),
+            MO = [];
+          return DO && (MO = DO.split(";").reduce((function(OO, DO) {
+            var MO = DO.split(":"),
+              TO = MO[0],
+              SO = MO.slice(1);
+            return TO && SO.length > 0 && (OO[TO] = SO.join(":").trim()), OO
+          }), {})), MO
+        }(OO) : [];
+      return kO({
+        iconName: TO,
+        prefix: SO,
+        transform: FD,
         mask: {
           iconName: null,
           prefix: null,
@@ -2237,271 +2237,271 @@ export const modules = {
         maskId: null,
         symbol: !1,
         extra: {
-          classes: mI,
-          styles: MI,
-          attributes: EI
+          classes: HO,
+          styles: aO,
+          attributes: IO
         }
-      }, gI)
+      }, uO)
     }
-    var Np = mi.styles;
+    var AT = SM.styles;
 
-    function Ap(II) {
-      var JI = "nest" === dJ.autoReplaceSvg ? Fp(II, {
+    function RT(OO) {
+      var DO = "nest" === JD.autoReplaceSvg ? sT(OO, {
         styleParser: !1
-      }) : Fp(II);
-      return ~JI.extra.classes.indexOf(GJ) ? Qi("generateLayersText", II, JI) : Qi("generateSvgReplacementMutation", II, JI)
+      }) : sT(OO);
+      return ~DO.extra.classes.indexOf(fD) ? FM("generateLayersText", OO, DO) : FM("generateSvgReplacementMutation", OO, DO)
     }
 
-    function Vp(II) {
-      var JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      if (!FI) return Promise.resolve();
-      var iI = cI.documentElement.classList,
-        pI = function(II) {
-          return iI.add("".concat(hJ, "-").concat(II))
+    function jT(OO) {
+      var DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      if (!jO) return Promise.resolve();
+      var MO = sO.documentElement.classList,
+        TO = function(OO) {
+          return MO.add("".concat(CD, "-").concat(OO))
         },
-        rI = function(II) {
-          return iI.remove("".concat(hJ, "-").concat(II))
+        SO = function(OO) {
+          return MO.remove("".concat(CD, "-").concat(OO))
         },
-        mI = dJ.autoFetchSvg ? [].concat(uI(IJ), uI(uJ)) : VI.concat(Object.keys(Np));
-      mI.includes("fa") || mI.push("fa");
-      var EI = [".".concat(GJ, ":not([").concat(LJ, "])")].concat(mI.map((function(II) {
-        return ".".concat(II, ":not([").concat(LJ, "])")
+        HO = JD.autoFetchSvg ? [].concat(QO(OD), QO(QD)) : iO.concat(Object.keys(AT));
+      HO.includes("fa") || HO.push("fa");
+      var IO = [".".concat(fD, ":not([").concat(xD, "])")].concat(HO.map((function(OO) {
+        return ".".concat(OO, ":not([").concat(xD, "])")
       }))).join(", ");
-      if (0 === EI.length) return Promise.resolve();
-      var gI = [];
+      if (0 === IO.length) return Promise.resolve();
+      var uO = [];
       try {
-        gI = QJ(II.querySelectorAll(EI))
-      } catch (xI) {}
-      if (!(gI.length > 0)) return Promise.resolve();
-      pI("pending"), rI("complete");
-      var wI = kp("onTree"),
-        MI = gI.reduce((function(II, JI) {
+        uO = oD(OO.querySelectorAll(IO))
+      } catch (LO) {}
+      if (!(uO.length > 0)) return Promise.resolve();
+      TO("pending"), SO("complete");
+      var kO = aT("onTree"),
+        aO = uO.reduce((function(OO, DO) {
           try {
-            var iI = Ap(JI);
-            iI && II.push(iI)
-          } catch (xI) {
-            yJ || "MissingIcon" === xI.name && console.error(xI)
+            var MO = RT(DO);
+            MO && OO.push(MO)
+          } catch (LO) {
+            UD || "MissingIcon" === LO.name && console.error(LO)
           }
-          return II
+          return OO
         }), []);
-      return new Promise((function(II, iI) {
-        Promise.all(MI).then((function(iI) {
-          hp(iI, (function() {
-            pI("active"), pI("complete"), rI("pending"), "function" === typeof JI && JI(), wI(), II()
+      return new Promise((function(OO, MO) {
+        Promise.all(aO).then((function(MO) {
+          XT(MO, (function() {
+            TO("active"), TO("complete"), SO("pending"), "function" === typeof DO && DO(), kO(), OO()
           }))
-        })).catch((function(II) {
-          wI(), iI(II)
+        })).catch((function(OO) {
+          kO(), MO(OO)
         }))
       }))
     }
 
-    function bp(II) {
-      var JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      Ap(II).then((function(II) {
-        II && hp([II], JI)
+    function eT(OO) {
+      var DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      RT(OO).then((function(OO) {
+        OO && XT([OO], DO)
       }))
     }
-    var Wp = function(II) {
-        var JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          iI = JI.transform,
-          pI = void 0 === iI ? YJ : iI,
-          rI = JI.symbol,
-          mI = void 0 !== rI && rI,
-          EI = JI.mask,
-          gI = void 0 === EI ? null : EI,
-          MI = JI.maskId,
-          uI = void 0 === MI ? null : MI,
-          xI = JI.classes,
-          kI = void 0 === xI ? [] : xI,
-          eI = JI.attributes,
-          PI = void 0 === eI ? {} : eI,
-          DI = JI.styles,
-          LI = void 0 === DI ? {} : DI;
-        if (II) {
-          var XI = II.prefix,
-            HI = II.iconName,
-            qI = II.icon;
-          return Ip(wI({
+    var yT = function(OO) {
+        var DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          MO = DO.transform,
+          TO = void 0 === MO ? FD : MO,
+          SO = DO.symbol,
+          HO = void 0 !== SO && SO,
+          IO = DO.mask,
+          uO = void 0 === IO ? null : IO,
+          aO = DO.maskId,
+          QO = void 0 === aO ? null : aO,
+          LO = DO.classes,
+          gO = void 0 === LO ? [] : LO,
+          zO = DO.attributes,
+          EO = void 0 === zO ? {} : zO,
+          PO = DO.styles,
+          xO = void 0 === PO ? {} : PO;
+        if (OO) {
+          var XO = OO.prefix,
+            pO = OO.iconName,
+            wO = OO.icon;
+          return GM(kO({
             type: "icon"
-          }, II), (function() {
-            return Ri("beforeDOMElementCreation", {
-              iconDefinition: II,
-              params: JI
-            }), Jp({
+          }, OO), (function() {
+            return mM("beforeDOMElementCreation", {
+              iconDefinition: OO,
+              params: DO
+            }), nM({
               icons: {
-                main: rp(qI),
-                mask: gI ? rp(gI.icon) : {
+                main: MT(wO),
+                mask: uO ? MT(uO.icon) : {
                   found: !1,
                   width: null,
                   height: null,
                   icon: {}
                 }
               },
-              prefix: XI,
-              iconName: HI,
-              transform: wI(wI({}, YJ), pI),
-              symbol: mI,
-              maskId: uI,
+              prefix: XO,
+              iconName: pO,
+              transform: kO(kO({}, FD), TO),
+              symbol: HO,
+              maskId: QO,
               extra: {
-                attributes: PI,
-                styles: LI,
-                classes: kI
+                attributes: EO,
+                styles: xO,
+                classes: gO
               }
             })
           }))
         }
       },
-      Gp = {
+      iT = {
         mixout: function() {
           return {
-            icon: (II = Wp, function(JI) {
-              var iI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-                pI = (JI || {}).icon ? JI : Ui(JI || {}),
-                rI = iI.mask;
-              return rI && (rI = (rI || {}).icon ? rI : Ui(rI || {})), II(pI, wI(wI({}, iI), {}, {
-                mask: rI
+            icon: (OO = yT, function(DO) {
+              var MO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+                TO = (DO || {}).icon ? DO : tM(DO || {}),
+                SO = MO.mask;
+              return SO && (SO = (SO || {}).icon ? SO : tM(SO || {})), OO(TO, kO(kO({}, MO), {}, {
+                mask: SO
               }))
             })
           };
-          var II
+          var OO
         },
         hooks: function() {
           return {
-            mutationObserverCallbacks: function(II) {
-              return II.treeCallback = Vp, II.nodeCallback = bp, II
+            mutationObserverCallbacks: function(OO) {
+              return OO.treeCallback = jT, OO.nodeCallback = eT, OO
             }
           }
         },
-        provides: function(II) {
-          II.i2svg = function(II) {
-            var JI = II.node,
-              iI = void 0 === JI ? cI : JI,
-              pI = II.callback;
-            return Vp(iI, void 0 === pI ? function() {} : pI)
-          }, II.generateSvgReplacementMutation = function(II, JI) {
-            var iI = JI.iconName,
-              pI = JI.prefix,
-              rI = JI.transform,
-              mI = JI.symbol,
-              EI = JI.mask,
-              gI = JI.maskId,
-              wI = JI.extra;
-            return new Promise((function(JI, uI) {
-              Promise.all([Ep(iI, pI), EI.iconName ? Ep(EI.iconName, EI.prefix) : Promise.resolve({
+        provides: function(OO) {
+          OO.i2svg = function(OO) {
+            var DO = OO.node,
+              MO = void 0 === DO ? sO : DO,
+              TO = OO.callback;
+            return jT(MO, void 0 === TO ? function() {} : TO)
+          }, OO.generateSvgReplacementMutation = function(OO, DO) {
+            var MO = DO.iconName,
+              TO = DO.prefix,
+              SO = DO.transform,
+              HO = DO.symbol,
+              IO = DO.mask,
+              uO = DO.maskId,
+              kO = DO.extra;
+            return new Promise((function(DO, QO) {
+              Promise.all([ST(MO, TO), IO.iconName ? ST(IO.iconName, IO.prefix) : Promise.resolve({
                 found: !1,
                 width: 512,
                 height: 512,
                 icon: {}
-              })]).then((function(EI) {
-                var uI = MI(EI, 2),
-                  xI = uI[0],
-                  kI = uI[1];
-                JI([II, Jp({
+              })]).then((function(IO) {
+                var QO = aO(IO, 2),
+                  LO = QO[0],
+                  gO = QO[1];
+                DO([OO, nM({
                   icons: {
-                    main: xI,
-                    mask: kI
+                    main: LO,
+                    mask: gO
                   },
-                  prefix: pI,
-                  iconName: iI,
-                  transform: rI,
-                  symbol: mI,
-                  maskId: gI,
-                  extra: wI,
+                  prefix: TO,
+                  iconName: MO,
+                  transform: SO,
+                  symbol: HO,
+                  maskId: uO,
+                  extra: kO,
                   watchable: !0
                 })])
-              })).catch(uI)
+              })).catch(QO)
             }))
-          }, II.generateAbstractIcon = function(II) {
-            var JI, iI = II.children,
-              pI = II.attributes,
-              rI = II.main,
-              mI = II.transform,
-              EI = vJ(II.styles);
-            return EI.length > 0 && (pI.style = EI), zJ(mI) && (JI = Qi("generateAbstractTransformGrouping", {
-              main: rI,
-              transform: mI,
-              containerWidth: rI.width,
-              iconWidth: rI.width
-            })), iI.push(JI || rI.icon), {
-              children: iI,
-              attributes: pI
+          }, OO.generateAbstractIcon = function(OO) {
+            var DO, MO = OO.children,
+              TO = OO.attributes,
+              SO = OO.main,
+              HO = OO.transform,
+              IO = bD(OO.styles);
+            return IO.length > 0 && (TO.style = IO), GD(HO) && (DO = FM("generateAbstractTransformGrouping", {
+              main: SO,
+              transform: HO,
+              containerWidth: SO.width,
+              iconWidth: SO.width
+            })), MO.push(DO || SO.icon), {
+              children: MO,
+              attributes: TO
             }
           }
         }
       },
-      jp = {
+      YT = {
         mixout: function() {
           return {
-            layer: function(II) {
-              var JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-                iI = JI.classes,
-                pI = void 0 === iI ? [] : iI;
-              return Ip({
+            layer: function(OO) {
+              var DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+                MO = DO.classes,
+                TO = void 0 === MO ? [] : MO;
+              return GM({
                 type: "layer"
               }, (function() {
-                Ri("beforeDOMElementCreation", {
-                  assembler: II,
-                  params: JI
+                mM("beforeDOMElementCreation", {
+                  assembler: OO,
+                  params: DO
                 });
-                var iI = [];
-                return II((function(II) {
-                  Array.isArray(II) ? II.map((function(II) {
-                    iI = iI.concat(II.abstract)
-                  })) : iI = iI.concat(II.abstract)
+                var MO = [];
+                return OO((function(OO) {
+                  Array.isArray(OO) ? OO.map((function(OO) {
+                    MO = MO.concat(OO.abstract)
+                  })) : MO = MO.concat(OO.abstract)
                 })), [{
                   tag: "span",
                   attributes: {
-                    class: ["".concat(dJ.cssPrefix, "-layers")].concat(uI(pI)).join(" ")
+                    class: ["".concat(JD.cssPrefix, "-layers")].concat(QO(TO)).join(" ")
                   },
-                  children: iI
+                  children: MO
                 }]
               }))
             }
           }
         }
       },
-      op = {
+      WT = {
         mixout: function() {
           return {
-            counter: function(II) {
-              var JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-                iI = JI.title,
-                pI = void 0 === iI ? null : iI,
-                rI = JI.classes,
-                mI = void 0 === rI ? [] : rI,
-                EI = JI.attributes,
-                gI = void 0 === EI ? {} : EI,
-                MI = JI.styles,
-                xI = void 0 === MI ? {} : MI;
-              return Ip({
+            counter: function(OO) {
+              var DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+                MO = DO.title,
+                TO = void 0 === MO ? null : MO,
+                SO = DO.classes,
+                HO = void 0 === SO ? [] : SO,
+                IO = DO.attributes,
+                uO = void 0 === IO ? {} : IO,
+                aO = DO.styles,
+                LO = void 0 === aO ? {} : aO;
+              return GM({
                 type: "counter",
-                content: II
+                content: OO
               }, (function() {
-                return Ri("beforeDOMElementCreation", {
-                    content: II,
-                    params: JI
+                return mM("beforeDOMElementCreation", {
+                    content: OO,
+                    params: DO
                   }),
-                  function(II) {
-                    var JI = II.content,
-                      iI = II.extra,
-                      pI = wI(wI({}, iI.attributes), {}, {
-                        class: iI.classes.join(" ")
+                  function(OO) {
+                    var DO = OO.content,
+                      MO = OO.extra,
+                      TO = kO(kO({}, MO.attributes), {}, {
+                        class: MO.classes.join(" ")
                       }),
-                      rI = vJ(iI.styles);
-                    rI.length > 0 && (pI.style = rI);
-                    var mI = [];
-                    return mI.push({
+                      SO = bD(MO.styles);
+                    SO.length > 0 && (TO.style = SO);
+                    var HO = [];
+                    return HO.push({
                       tag: "span",
-                      attributes: pI,
-                      children: [JI]
-                    }), mI
+                      attributes: TO,
+                      children: [DO]
+                    }), HO
                   }({
-                    content: II.toString(),
-                    title: pI,
+                    content: OO.toString(),
+                    title: TO,
                     extra: {
-                      attributes: gI,
-                      styles: xI,
-                      classes: ["".concat(dJ.cssPrefix, "-layers-counter")].concat(uI(mI))
+                      attributes: uO,
+                      styles: LO,
+                      classes: ["".concat(JD.cssPrefix, "-layers-counter")].concat(QO(HO))
                     }
                   })
               }))
@@ -2509,64 +2509,64 @@ export const modules = {
           }
         }
       },
-      fp = {
+      fT = {
         mixout: function() {
           return {
-            text: function(II) {
-              var JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-                iI = JI.transform,
-                pI = void 0 === iI ? YJ : iI,
-                rI = JI.classes,
-                mI = void 0 === rI ? [] : rI,
-                EI = JI.attributes,
-                gI = void 0 === EI ? {} : EI,
-                MI = JI.styles,
-                xI = void 0 === MI ? {} : MI;
-              return Ip({
+            text: function(OO) {
+              var DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+                MO = DO.transform,
+                TO = void 0 === MO ? FD : MO,
+                SO = DO.classes,
+                HO = void 0 === SO ? [] : SO,
+                IO = DO.attributes,
+                uO = void 0 === IO ? {} : IO,
+                aO = DO.styles,
+                LO = void 0 === aO ? {} : aO;
+              return GM({
                 type: "text",
-                content: II
+                content: OO
               }, (function() {
-                return Ri("beforeDOMElementCreation", {
-                  content: II,
-                  params: JI
-                }), ip({
-                  content: II,
-                  transform: wI(wI({}, YJ), pI),
+                return mM("beforeDOMElementCreation", {
+                  content: OO,
+                  params: DO
+                }), OT({
+                  content: OO,
+                  transform: kO(kO({}, FD), TO),
                   extra: {
-                    attributes: gI,
-                    styles: xI,
-                    classes: ["".concat(dJ.cssPrefix, "-layers-text")].concat(uI(mI))
+                    attributes: uO,
+                    styles: LO,
+                    classes: ["".concat(JD.cssPrefix, "-layers-text")].concat(QO(HO))
                   }
                 })
               }))
             }
           }
         },
-        provides: function(II) {
-          II.generateLayersText = function(II, JI) {
-            var iI = JI.transform,
-              pI = JI.extra,
-              rI = null,
-              mI = null;
-            if (NI) {
-              var EI = parseInt(getComputedStyle(II).fontSize, 10),
-                gI = II.getBoundingClientRect();
-              rI = gI.width / EI, mI = gI.height / EI
+        provides: function(OO) {
+          OO.generateLayersText = function(OO, DO) {
+            var MO = DO.transform,
+              TO = DO.extra,
+              SO = null,
+              HO = null;
+            if (eO) {
+              var IO = parseInt(getComputedStyle(OO).fontSize, 10),
+                uO = OO.getBoundingClientRect();
+              SO = uO.width / IO, HO = uO.height / IO
             }
-            return Promise.resolve([II, ip({
-              content: II.innerHTML,
-              width: rI,
-              height: mI,
-              transform: iI,
-              extra: pI,
+            return Promise.resolve([OO, OT({
+              content: OO.innerHTML,
+              width: SO,
+              height: HO,
+              transform: MO,
+              extra: TO,
               watchable: !0
             })])
           }
         }
       },
-      sp = new RegExp('"', "ug"),
-      tp = [1105920, 1112319],
-      Sp = wI(wI(wI(wI({}, {
+      NT = new RegExp('"', "ug"),
+      lT = [1105920, 1112319],
+      dT = kO(kO(kO(kO({}, {
         FontAwesome: {
           normal: "fas",
           400: "fas"
@@ -2696,70 +2696,70 @@ export const modules = {
           normal: "fakd"
         }
       }),
-      Tp = Object.keys(Sp).reduce((function(II, JI) {
-        return II[JI.toLowerCase()] = Sp[JI], II
+      qT = Object.keys(dT).reduce((function(OO, DO) {
+        return OO[DO.toLowerCase()] = dT[DO], OO
       }), {}),
-      dp = Object.keys(Tp).reduce((function(II, JI) {
-        var iI = Tp[JI];
-        return II[JI] = iI[900] || uI(Object.entries(iI))[0][1], II
+      hT = Object.keys(qT).reduce((function(OO, DO) {
+        var MO = qT[DO];
+        return OO[DO] = MO[900] || QO(Object.entries(MO))[0][1], OO
       }), {});
 
-    function ap(II, JI) {
-      var iI = "".concat("data-fa-pseudo-element-pending").concat(JI.replace(":", "-"));
-      return new Promise((function(pI, rI) {
-        if (null !== II.getAttribute(iI)) return pI();
-        var mI = QJ(II.children).filter((function(II) {
-            return II.getAttribute(XJ) === JI
+    function rT(OO, DO) {
+      var MO = "".concat("data-fa-pseudo-element-pending").concat(DO.replace(":", "-"));
+      return new Promise((function(TO, SO) {
+        if (null !== OO.getAttribute(MO)) return TO();
+        var HO = oD(OO.children).filter((function(OO) {
+            return OO.getAttribute(XD) === DO
           }))[0],
-          EI = yI.getComputedStyle(II, JI),
-          gI = EI.getPropertyValue("font-family"),
-          MI = gI.match(jJ),
-          xI = EI.getPropertyValue("font-weight"),
-          kI = EI.getPropertyValue("content");
-        if (mI && !MI) return II.removeChild(mI), pI();
-        if (MI && "none" !== kI && "" !== kI) {
-          var eI = EI.getPropertyValue("content"),
-            PI = function(II, JI) {
-              var iI = II.replace(/^['"]|['"]$/g, "").toLowerCase(),
-                pI = parseInt(JI),
-                rI = isNaN(pI) ? "normal" : pI;
-              return (Tp[iI] || {})[rI] || dp[iI]
-            }(gI, xI),
-            DI = function(II) {
-              return ki(uI(II.replace(sp, ""))[0] || "")
-            }(eI),
-            LI = MI[0].startsWith("FontAwesome"),
-            XI = function(II) {
-              var JI = II.getPropertyValue("font-feature-settings").includes("ss01"),
-                iI = II.getPropertyValue("content").replace(sp, ""),
-                pI = iI.codePointAt(0),
-                rI = pI >= tp[0] && pI <= tp[1],
-                mI = 2 === iI.length && iI[0] === iI[1];
-              return rI || mI || JI
-            }(EI),
-            HI = Ai(PI, DI),
-            qI = HI;
-          if (LI) {
-            var hI = function(II) {
-              var JI = ci[II],
-                iI = Ai("fas", II);
-              return JI || (iI ? {
+          IO = UO.getComputedStyle(OO, DO),
+          uO = IO.getPropertyValue("font-family"),
+          aO = uO.match(ND),
+          LO = IO.getPropertyValue("font-weight"),
+          gO = IO.getPropertyValue("content");
+        if (HO && !aO) return OO.removeChild(HO), TO();
+        if (aO && "none" !== gO && "" !== gO) {
+          var zO = IO.getPropertyValue("content"),
+            EO = function(OO, DO) {
+              var MO = OO.replace(/^['"]|['"]$/g, "").toLowerCase(),
+                TO = parseInt(DO),
+                SO = isNaN(TO) ? "normal" : TO;
+              return (qT[MO] || {})[SO] || hT[MO]
+            }(uO, LO),
+            PO = function(OO) {
+              return LM(QO(OO.replace(NT, ""))[0] || "")
+            }(zO),
+            xO = aO[0].startsWith("FontAwesome"),
+            XO = function(OO) {
+              var DO = OO.getPropertyValue("font-feature-settings").includes("ss01"),
+                MO = OO.getPropertyValue("content").replace(NT, ""),
+                TO = MO.codePointAt(0),
+                SO = TO >= lT[0] && TO <= lT[1],
+                HO = 2 === MO.length && MO[0] === MO[1];
+              return SO || HO || DO
+            }(IO),
+            pO = jM(EO, PO),
+            wO = pO;
+          if (xO) {
+            var CO = function(OO) {
+              var DO = KM[OO],
+                MO = jM("fas", OO);
+              return DO || (MO ? {
                 prefix: "fas",
-                iconName: iI
+                iconName: MO
               } : null) || {
                 prefix: null,
                 iconName: null
               }
-            }(DI);
-            hI.iconName && hI.prefix && (HI = hI.iconName, PI = hI.prefix)
+            }(PO);
+            CO.iconName && CO.prefix && (pO = CO.iconName, EO = CO.prefix)
           }
-          if (!HI || XI || mI && mI.getAttribute(HJ) === PI && mI.getAttribute(qJ) === qI) pI();
+          if (!pO || XO || HO && HO.getAttribute(pD) === EO && HO.getAttribute(wD) === wO) TO();
           else {
-            II.setAttribute(iI, qI), mI && II.removeChild(mI);
-            var ZI = {
+            OO.setAttribute(MO, wO), HO && OO.removeChild(HO);
+            var ZO = {
                 iconName: null,
                 prefix: null,
-                transform: YJ,
+                transform: FD,
                 symbol: !1,
                 mask: {
                   iconName: null,
@@ -2773,181 +2773,181 @@ export const modules = {
                   attributes: {}
                 }
               },
-              KI = ZI.extra;
-            KI.attributes[XJ] = JI, Ep(HI, PI).then((function(rI) {
-              var mI = Jp(wI(wI({}, ZI), {}, {
+              KO = ZO.extra;
+            KO.attributes[XD] = DO, ST(pO, EO).then((function(SO) {
+              var HO = nM(kO(kO({}, ZO), {}, {
                   icons: {
-                    main: rI,
+                    main: SO,
                     mask: {
                       prefix: null,
                       iconName: null,
                       rest: []
                     }
                   },
-                  prefix: PI,
-                  iconName: qI,
-                  extra: KI,
+                  prefix: EO,
+                  iconName: wO,
+                  extra: KO,
                   watchable: !0
                 })),
-                EI = cI.createElementNS("http://www.w3.org/2000/svg", "svg");
-              "::before" === JI ? II.insertBefore(EI, II.firstChild) : II.appendChild(EI), EI.outerHTML = mI.map((function(II) {
-                return Mi(II)
-              })).join("\n"), II.removeAttribute(iI), pI()
-            })).catch(rI)
+                IO = sO.createElementNS("http://www.w3.org/2000/svg", "svg");
+              "::before" === DO ? OO.insertBefore(IO, OO.firstChild) : OO.appendChild(IO), IO.outerHTML = HO.map((function(OO) {
+                return kM(OO)
+              })).join("\n"), OO.removeAttribute(MO), TO()
+            })).catch(SO)
           }
-        } else pI()
+        } else TO()
       }))
     }
 
-    function Op(II) {
-      return Promise.all([ap(II, "::before"), ap(II, "::after")])
+    function cT(OO) {
+      return Promise.all([rT(OO, "::before"), rT(OO, "::after")])
     }
 
-    function Yp(II) {
-      return II.parentNode !== document.head && !~ZJ.indexOf(II.tagName.toUpperCase()) && !II.getAttribute(XJ) && (!II.parentNode || "svg" !== II.parentNode.tagName)
+    function JT(OO) {
+      return OO.parentNode !== document.head && !~ZD.indexOf(OO.tagName.toUpperCase()) && !OO.getAttribute(XD) && (!OO.parentNode || "svg" !== OO.parentNode.tagName)
     }
-    var Rp = function(II) {
-        return !!II && KJ.some((function(JI) {
-          return II.includes(JI)
+    var BT = function(OO) {
+        return !!OO && KD.some((function(DO) {
+          return OO.includes(DO)
         }))
       },
-      Qp = function(II) {
-        if (!II) return [];
-        var JI = new Set,
-          iI = II.split(/,(?![^()]*\))/).map((function(II) {
-            return II.trim()
+      mT = function(OO) {
+        if (!OO) return [];
+        var DO = new Set,
+          MO = OO.split(/,(?![^()]*\))/).map((function(OO) {
+            return OO.trim()
           }));
-        iI = iI.flatMap((function(II) {
-          return II.includes("(") ? II : II.split(",").map((function(II) {
-            return II.trim()
+        MO = MO.flatMap((function(OO) {
+          return OO.includes("(") ? OO : OO.split(",").map((function(OO) {
+            return OO.trim()
           }))
         }));
-        var pI, rI = mI(iI);
+        var TO, SO = HO(MO);
         try {
-          for (rI.s(); !(pI = rI.n()).done;) {
-            var EI = pI.value;
-            if (Rp(EI)) {
-              var gI = KJ.reduce((function(II, JI) {
-                return II.replace(JI, "")
-              }), EI);
-              "" !== gI && "*" !== gI && JI.add(gI)
+          for (SO.s(); !(TO = SO.n()).done;) {
+            var IO = TO.value;
+            if (BT(IO)) {
+              var uO = KD.reduce((function(OO, DO) {
+                return OO.replace(DO, "")
+              }), IO);
+              "" !== uO && "*" !== uO && DO.add(uO)
             }
           }
-        } catch (wI) {
-          rI.e(wI)
+        } catch (kO) {
+          SO.e(kO)
         } finally {
-          rI.f()
+          SO.f()
         }
-        return JI
+        return DO
       };
 
-    function Up(II) {
-      if (FI) {
-        var JI;
-        if (arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) JI = II;
-        else if (dJ.searchPseudoElementsFullScan) JI = II.querySelectorAll("*");
+    function FT(OO) {
+      if (jO) {
+        var DO;
+        if (arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) DO = OO;
+        else if (JD.searchPseudoElementsFullScan) DO = OO.querySelectorAll("*");
         else {
-          var iI, pI = new Set,
-            rI = mI(document.styleSheets);
+          var MO, TO = new Set,
+            SO = HO(document.styleSheets);
           try {
-            for (rI.s(); !(iI = rI.n()).done;) {
-              var EI = iI.value;
+            for (SO.s(); !(MO = SO.n()).done;) {
+              var IO = MO.value;
               try {
-                var gI, wI = mI(EI.cssRules);
+                var uO, kO = HO(IO.cssRules);
                 try {
-                  for (wI.s(); !(gI = wI.n()).done;) {
-                    var MI, uI = gI.value,
-                      xI = mI(Qp(uI.selectorText));
+                  for (kO.s(); !(uO = kO.n()).done;) {
+                    var aO, QO = uO.value,
+                      LO = HO(mT(QO.selectorText));
                     try {
-                      for (xI.s(); !(MI = xI.n()).done;) {
-                        var kI = MI.value;
-                        pI.add(kI)
+                      for (LO.s(); !(aO = LO.n()).done;) {
+                        var gO = aO.value;
+                        TO.add(gO)
                       }
-                    } catch (PI) {
-                      xI.e(PI)
+                    } catch (EO) {
+                      LO.e(EO)
                     } finally {
-                      xI.f()
+                      LO.f()
                     }
                   }
-                } catch (PI) {
-                  wI.e(PI)
+                } catch (EO) {
+                  kO.e(EO)
                 } finally {
-                  wI.f()
+                  kO.f()
                 }
-              } catch (DI) {
-                dJ.searchPseudoElementsWarnings && console.warn("Font Awesome: cannot parse stylesheet: ".concat(EI.href, " (").concat(DI.message, ')\nIf it declares any Font Awesome CSS pseudo-elements, they will not be rendered as SVG icons. Add crossorigin="anonymous" to the <link>, enable searchPseudoElementsFullScan for slower but more thorough DOM parsing, or suppress this warning by setting searchPseudoElementsWarnings to false.'))
+              } catch (PO) {
+                JD.searchPseudoElementsWarnings && console.warn("Font Awesome: cannot parse stylesheet: ".concat(IO.href, " (").concat(PO.message, ')\nIf it declares any Font Awesome CSS pseudo-elements, they will not be rendered as SVG icons. Add crossorigin="anonymous" to the <link>, enable searchPseudoElementsFullScan for slower but more thorough DOM parsing, or suppress this warning by setting searchPseudoElementsWarnings to false.'))
               }
             }
-          } catch (PI) {
-            rI.e(PI)
+          } catch (EO) {
+            SO.e(EO)
           } finally {
-            rI.f()
+            SO.f()
           }
-          if (!pI.size) return;
-          var eI = Array.from(pI).join(", ");
+          if (!TO.size) return;
+          var zO = Array.from(TO).join(", ");
           try {
-            JI = II.querySelectorAll(eI)
-          } catch (LI) {}
+            DO = OO.querySelectorAll(zO)
+          } catch (xO) {}
         }
-        return new Promise((function(II, iI) {
-          var pI = QJ(JI).filter(Yp).map(Op),
-            rI = kp("searchPseudoElements");
-          Kp(), Promise.all(pI).then((function() {
-            rI(), yp(), II()
+        return new Promise((function(OO, MO) {
+          var TO = oD(DO).filter(JT).map(cT),
+            SO = aT("searchPseudoElements");
+          wT(), Promise.all(TO).then((function() {
+            SO(), CT(), OO()
           })).catch((function() {
-            rI(), yp(), iI()
+            SO(), CT(), MO()
           }))
         }))
       }
     }
-    var lp = {
+    var tT = {
         hooks: function() {
           return {
-            mutationObserverCallbacks: function(II) {
-              return II.pseudoElementsCallback = Up, II
+            mutationObserverCallbacks: function(OO) {
+              return OO.pseudoElementsCallback = FT, OO
             }
           }
         },
-        provides: function(II) {
-          II.pseudoElements2svg = function(II) {
-            var JI = II.node,
-              iI = void 0 === JI ? cI : JI;
-            dJ.searchPseudoElements && Up(iI)
+        provides: function(OO) {
+          OO.pseudoElements2svg = function(OO) {
+            var DO = OO.node,
+              MO = void 0 === DO ? sO : DO;
+            JD.searchPseudoElements && FT(MO)
           }
         }
       },
-      vp = !1,
-      zp = function(II) {
-        return II.toLowerCase().split(" ").reduce((function(II, JI) {
-          var iI = JI.toLowerCase().split("-"),
-            pI = iI[0],
-            rI = iI.slice(1).join("-");
-          if (pI && "h" === rI) return II.flipX = !0, II;
-          if (pI && "v" === rI) return II.flipY = !0, II;
-          if (rI = parseFloat(rI), isNaN(rI)) return II;
-          switch (pI) {
+      oT = !1,
+      vT = function(OO) {
+        return OO.toLowerCase().split(" ").reduce((function(OO, DO) {
+          var MO = DO.toLowerCase().split("-"),
+            TO = MO[0],
+            SO = MO.slice(1).join("-");
+          if (TO && "h" === SO) return OO.flipX = !0, OO;
+          if (TO && "v" === SO) return OO.flipY = !0, OO;
+          if (SO = parseFloat(SO), isNaN(SO)) return OO;
+          switch (TO) {
             case "grow":
-              II.size = II.size + rI;
+              OO.size = OO.size + SO;
               break;
             case "shrink":
-              II.size = II.size - rI;
+              OO.size = OO.size - SO;
               break;
             case "left":
-              II.x = II.x - rI;
+              OO.x = OO.x - SO;
               break;
             case "right":
-              II.x = II.x + rI;
+              OO.x = OO.x + SO;
               break;
             case "up":
-              II.y = II.y - rI;
+              OO.y = OO.y - SO;
               break;
             case "down":
-              II.y = II.y + rI;
+              OO.y = OO.y + SO;
               break;
             case "rotate":
-              II.rotate = II.rotate + rI
+              OO.rotate = OO.rotate + SO
           }
-          return II
+          return OO
         }), {
           size: 16,
           x: 0,
@@ -2957,244 +2957,244 @@ export const modules = {
           rotate: 0
         })
       },
-      Bp = {
+      VT = {
         mixout: function() {
           return {
             parse: {
-              transform: function(II) {
-                return zp(II)
+              transform: function(OO) {
+                return vT(OO)
               }
             }
           }
         },
         hooks: function() {
           return {
-            parseNodeAttributes: function(II, JI) {
-              var iI = JI.getAttribute("data-fa-transform");
-              return iI && (II.transform = zp(iI)), II
+            parseNodeAttributes: function(OO, DO) {
+              var MO = DO.getAttribute("data-fa-transform");
+              return MO && (OO.transform = vT(MO)), OO
             }
           }
         },
-        provides: function(II) {
-          II.generateAbstractTransformGrouping = function(II) {
-            var JI = II.main,
-              iI = II.transform,
-              pI = II.containerWidth,
-              rI = II.iconWidth,
-              mI = {
-                transform: "translate(".concat(pI / 2, " 256)")
+        provides: function(OO) {
+          OO.generateAbstractTransformGrouping = function(OO) {
+            var DO = OO.main,
+              MO = OO.transform,
+              TO = OO.containerWidth,
+              SO = OO.iconWidth,
+              HO = {
+                transform: "translate(".concat(TO / 2, " 256)")
               },
-              EI = "translate(".concat(32 * iI.x, ", ").concat(32 * iI.y, ") "),
-              gI = "scale(".concat(iI.size / 16 * (iI.flipX ? -1 : 1), ", ").concat(iI.size / 16 * (iI.flipY ? -1 : 1), ") "),
-              MI = "rotate(".concat(iI.rotate, " 0 0)"),
-              uI = {
-                outer: mI,
+              IO = "translate(".concat(32 * MO.x, ", ").concat(32 * MO.y, ") "),
+              uO = "scale(".concat(MO.size / 16 * (MO.flipX ? -1 : 1), ", ").concat(MO.size / 16 * (MO.flipY ? -1 : 1), ") "),
+              aO = "rotate(".concat(MO.rotate, " 0 0)"),
+              QO = {
+                outer: HO,
                 inner: {
-                  transform: "".concat(EI, " ").concat(gI, " ").concat(MI)
+                  transform: "".concat(IO, " ").concat(uO, " ").concat(aO)
                 },
                 path: {
-                  transform: "translate(".concat(rI / 2 * -1, " -256)")
+                  transform: "translate(".concat(SO / 2 * -1, " -256)")
                 }
               };
             return {
               tag: "g",
-              attributes: wI({}, uI.outer),
+              attributes: kO({}, QO.outer),
               children: [{
                 tag: "g",
-                attributes: wI({}, uI.inner),
+                attributes: kO({}, QO.inner),
                 children: [{
-                  tag: JI.icon.tag,
-                  children: JI.icon.children,
-                  attributes: wI(wI({}, JI.icon.attributes), uI.path)
+                  tag: DO.icon.tag,
+                  children: DO.icon.children,
+                  attributes: kO(kO({}, DO.icon.attributes), QO.path)
                 }]
               }]
             }
           }
         }
       },
-      Ir = {
+      bT = {
         x: 0,
         y: 0,
         width: "100%",
         height: "100%"
       };
 
-    function Jr(II) {
-      var JI = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-      return II.attributes && (II.attributes.fill || JI) && (II.attributes.fill = "black"), II
+    function GT(OO) {
+      var DO = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+      return OO.attributes && (OO.attributes.fill || DO) && (OO.attributes.fill = "black"), OO
     }
-    var ir = {
+    var nT = {
         hooks: function() {
           return {
-            parseNodeAttributes: function(II, JI) {
-              var iI = JI.getAttribute("data-fa-mask"),
-                pI = iI ? fi(iI.split(" ").map((function(II) {
-                  return II.trim()
+            parseNodeAttributes: function(OO, DO) {
+              var MO = DO.getAttribute("data-fa-mask"),
+                TO = MO ? NM(MO.split(" ").map((function(OO) {
+                  return OO.trim()
                 }))) : {
                   prefix: null,
                   iconName: null,
                   rest: []
                 };
-              return pI.prefix || (pI.prefix = Wi()), II.mask = pI, II.maskId = JI.getAttribute("data-fa-mask-id"), II
+              return TO.prefix || (TO.prefix = iM()), OO.mask = TO, OO.maskId = DO.getAttribute("data-fa-mask-id"), OO
             }
           }
         },
-        provides: function(II) {
-          II.generateAbstractMask = function(II) {
-            var JI, iI = II.children,
-              pI = II.attributes,
-              rI = II.main,
-              mI = II.mask,
-              EI = II.maskId,
-              gI = II.transform,
-              MI = rI.width,
-              uI = rI.icon,
-              xI = mI.width,
-              kI = mI.icon,
-              eI = function(II) {
-                var JI = II.transform,
-                  iI = II.containerWidth,
-                  pI = II.iconWidth,
-                  rI = {
-                    transform: "translate(".concat(iI / 2, " 256)")
+        provides: function(OO) {
+          OO.generateAbstractMask = function(OO) {
+            var DO, MO = OO.children,
+              TO = OO.attributes,
+              SO = OO.main,
+              HO = OO.mask,
+              IO = OO.maskId,
+              uO = OO.transform,
+              aO = SO.width,
+              QO = SO.icon,
+              LO = HO.width,
+              gO = HO.icon,
+              zO = function(OO) {
+                var DO = OO.transform,
+                  MO = OO.containerWidth,
+                  TO = OO.iconWidth,
+                  SO = {
+                    transform: "translate(".concat(MO / 2, " 256)")
                   },
-                  mI = "translate(".concat(32 * JI.x, ", ").concat(32 * JI.y, ") "),
-                  EI = "scale(".concat(JI.size / 16 * (JI.flipX ? -1 : 1), ", ").concat(JI.size / 16 * (JI.flipY ? -1 : 1), ") "),
-                  gI = "rotate(".concat(JI.rotate, " 0 0)");
+                  HO = "translate(".concat(32 * DO.x, ", ").concat(32 * DO.y, ") "),
+                  IO = "scale(".concat(DO.size / 16 * (DO.flipX ? -1 : 1), ", ").concat(DO.size / 16 * (DO.flipY ? -1 : 1), ") "),
+                  uO = "rotate(".concat(DO.rotate, " 0 0)");
                 return {
-                  outer: rI,
+                  outer: SO,
                   inner: {
-                    transform: "".concat(mI, " ").concat(EI, " ").concat(gI)
+                    transform: "".concat(HO, " ").concat(IO, " ").concat(uO)
                   },
                   path: {
-                    transform: "translate(".concat(pI / 2 * -1, " -256)")
+                    transform: "translate(".concat(TO / 2 * -1, " -256)")
                   }
                 }
               }({
-                transform: gI,
-                containerWidth: xI,
-                iconWidth: MI
+                transform: uO,
+                containerWidth: LO,
+                iconWidth: aO
               }),
-              PI = {
+              EO = {
                 tag: "rect",
-                attributes: wI(wI({}, Ir), {}, {
+                attributes: kO(kO({}, bT), {}, {
                   fill: "white"
                 })
               },
-              DI = uI.children ? {
-                children: uI.children.map(Jr)
+              PO = QO.children ? {
+                children: QO.children.map(GT)
               } : {},
-              LI = {
+              xO = {
                 tag: "g",
-                attributes: wI({}, eI.inner),
-                children: [Jr(wI({
-                  tag: uI.tag,
-                  attributes: wI(wI({}, uI.attributes), eI.path)
-                }, DI))]
+                attributes: kO({}, zO.inner),
+                children: [GT(kO({
+                  tag: QO.tag,
+                  attributes: kO(kO({}, QO.attributes), zO.path)
+                }, PO))]
               },
-              XI = {
+              XO = {
                 tag: "g",
-                attributes: wI({}, eI.outer),
-                children: [LI]
+                attributes: kO({}, zO.outer),
+                children: [xO]
               },
-              HI = "mask-".concat(EI || RJ()),
-              qI = "clip-".concat(EI || RJ()),
-              hI = {
+              pO = "mask-".concat(IO || tD()),
+              wO = "clip-".concat(IO || tD()),
+              CO = {
                 tag: "mask",
-                attributes: wI(wI({}, Ir), {}, {
-                  id: HI,
+                attributes: kO(kO({}, bT), {}, {
+                  id: pO,
                   maskUnits: "userSpaceOnUse",
                   maskContentUnits: "userSpaceOnUse"
                 }),
-                children: [PI, XI]
+                children: [EO, XO]
               },
-              ZI = {
+              ZO = {
                 tag: "defs",
                 children: [{
                   tag: "clipPath",
                   attributes: {
-                    id: qI
+                    id: wO
                   },
-                  children: (JI = kI, "g" === JI.tag ? JI.children : [JI])
-                }, hI]
+                  children: (DO = gO, "g" === DO.tag ? DO.children : [DO])
+                }, CO]
               };
-            return iI.push(ZI, {
+            return MO.push(ZO, {
               tag: "rect",
-              attributes: wI({
+              attributes: kO({
                 fill: "currentColor",
-                "clip-path": "url(#".concat(qI, ")"),
-                mask: "url(#".concat(HI, ")")
-              }, Ir)
+                "clip-path": "url(#".concat(wO, ")"),
+                mask: "url(#".concat(pO, ")")
+              }, bT)
             }), {
-              children: iI,
-              attributes: pI
+              children: MO,
+              attributes: TO
             }
           }
         }
       },
-      pr = {
-        provides: function(II) {
-          var JI = !1;
-          yI.matchMedia && (JI = yI.matchMedia("(prefers-reduced-motion: reduce)").matches), II.missingIconAbstract = function() {
-            var II = [],
-              iI = {
+      OS = {
+        provides: function(OO) {
+          var DO = !1;
+          UO.matchMedia && (DO = UO.matchMedia("(prefers-reduced-motion: reduce)").matches), OO.missingIconAbstract = function() {
+            var OO = [],
+              MO = {
                 fill: "currentColor"
               },
-              pI = {
+              TO = {
                 attributeType: "XML",
                 repeatCount: "indefinite",
                 dur: "2s"
               };
-            II.push({
+            OO.push({
               tag: "path",
-              attributes: wI(wI({}, iI), {}, {
+              attributes: kO(kO({}, MO), {}, {
                 d: "M156.5,447.7l-12.6,29.5c-18.7-9.5-35.9-21.2-51.5-34.9l22.7-22.7C127.6,430.5,141.5,440,156.5,447.7z M40.6,272H8.5 c1.4,21.2,5.4,41.7,11.7,61.1L50,321.2C45.1,305.5,41.8,289,40.6,272z M40.6,240c1.4-18.8,5.2-37,11.1-54.1l-29.5-12.6 C14.7,194.3,10,216.7,8.5,240H40.6z M64.3,156.5c7.8-14.9,17.2-28.8,28.1-41.5L69.7,92.3c-13.7,15.6-25.5,32.8-34.9,51.5 L64.3,156.5z M397,419.6c-13.9,12-29.4,22.3-46.1,30.4l11.9,29.8c20.7-9.9,39.8-22.6,56.9-37.6L397,419.6z M115,92.4 c13.9-12,29.4-22.3,46.1-30.4l-11.9-29.8c-20.7,9.9-39.8,22.6-56.8,37.6L115,92.4z M447.7,355.5c-7.8,14.9-17.2,28.8-28.1,41.5 l22.7,22.7c13.7-15.6,25.5-32.9,34.9-51.5L447.7,355.5z M471.4,272c-1.4,18.8-5.2,37-11.1,54.1l29.5,12.6 c7.5-21.1,12.2-43.5,13.6-66.8H471.4z M321.2,462c-15.7,5-32.2,8.2-49.2,9.4v32.1c21.2-1.4,41.7-5.4,61.1-11.7L321.2,462z M240,471.4c-18.8-1.4-37-5.2-54.1-11.1l-12.6,29.5c21.1,7.5,43.5,12.2,66.8,13.6V471.4z M462,190.8c5,15.7,8.2,32.2,9.4,49.2h32.1 c-1.4-21.2-5.4-41.7-11.7-61.1L462,190.8z M92.4,397c-12-13.9-22.3-29.4-30.4-46.1l-29.8,11.9c9.9,20.7,22.6,39.8,37.6,56.9 L92.4,397z M272,40.6c18.8,1.4,36.9,5.2,54.1,11.1l12.6-29.5C317.7,14.7,295.3,10,272,8.5V40.6z M190.8,50 c15.7-5,32.2-8.2,49.2-9.4V8.5c-21.2,1.4-41.7,5.4-61.1,11.7L190.8,50z M442.3,92.3L419.6,115c12,13.9,22.3,29.4,30.5,46.1 l29.8-11.9C470,128.5,457.3,109.4,442.3,92.3z M397,92.4l22.7-22.7c-15.6-13.7-32.8-25.5-51.5-34.9l-12.6,29.5 C370.4,72.1,384.4,81.5,397,92.4z"
               })
             });
-            var rI = wI(wI({}, pI), {}, {
+            var SO = kO(kO({}, TO), {}, {
                 attributeName: "opacity"
               }),
-              mI = {
+              HO = {
                 tag: "circle",
-                attributes: wI(wI({}, iI), {}, {
+                attributes: kO(kO({}, MO), {}, {
                   cx: "256",
                   cy: "364",
                   r: "28"
                 }),
                 children: []
               };
-            return JI || mI.children.push({
+            return DO || HO.children.push({
               tag: "animate",
-              attributes: wI(wI({}, pI), {}, {
+              attributes: kO(kO({}, TO), {}, {
                 attributeName: "r",
                 values: "28;14;28;28;14;28;"
               })
             }, {
               tag: "animate",
-              attributes: wI(wI({}, rI), {}, {
+              attributes: kO(kO({}, SO), {}, {
                 values: "1;0;1;1;0;1;"
               })
-            }), II.push(mI), II.push({
+            }), OO.push(HO), OO.push({
               tag: "path",
-              attributes: wI(wI({}, iI), {}, {
+              attributes: kO(kO({}, MO), {}, {
                 opacity: "1",
                 d: "M263.7,312h-16c-6.6,0-12-5.4-12-12c0-71,77.4-63.9,77.4-107.8c0-20-17.8-40.2-57.4-40.2c-29.1,0-44.3,9.6-59.2,28.7 c-3.9,5-11.1,6-16.2,2.4l-13.1-9.2c-5.6-3.9-6.9-11.8-2.6-17.2c21.2-27.2,46.4-44.7,91.2-44.7c52.3,0,97.4,29.8,97.4,80.2 c0,67.6-77.4,63.5-77.4,107.8C275.7,306.6,270.3,312,263.7,312z"
               }),
-              children: JI ? [] : [{
+              children: DO ? [] : [{
                 tag: "animate",
-                attributes: wI(wI({}, rI), {}, {
+                attributes: kO(kO({}, SO), {}, {
                   values: "1;0;0;0;0;1;"
                 })
               }]
-            }), JI || II.push({
+            }), DO || OO.push({
               tag: "path",
-              attributes: wI(wI({}, iI), {}, {
+              attributes: kO(kO({}, MO), {}, {
                 opacity: "0",
                 d: "M232.5,134.5l7,168c0.3,6.4,5.6,11.5,12,11.5h9c6.4,0,11.7-5.1,12-11.5l7-168c0.3-6.8-5.2-12.5-12-12.5h-23 C237.7,122,232.2,127.7,232.5,134.5z"
               }),
               children: [{
                 tag: "animate",
-                attributes: wI(wI({}, rI), {}, {
+                attributes: kO(kO({}, SO), {}, {
                   values: "0;0;1;1;0;0;"
                 })
               }]
@@ -3203,35 +3203,35 @@ export const modules = {
               attributes: {
                 class: "missing"
               },
-              children: II
+              children: OO
             }
           }
         }
       };
-    ! function(II, JI) {
-      var iI = JI.mixoutsTo;
-      Ti = II, di = {}, Object.keys(ai).forEach((function(II) {
-        -1 === Oi.indexOf(II) && delete ai[II]
-      })), Ti.forEach((function(II) {
-        var JI = II.mixout ? II.mixout() : {};
-        if (Object.keys(JI).forEach((function(II) {
-            "function" === typeof JI[II] && (iI[II] = JI[II]), "object" === kI(JI[II]) && Object.keys(JI[II]).forEach((function(pI) {
-              iI[II] || (iI[II] = {}), iI[II][pI] = JI[II][pI]
+    ! function(OO, DO) {
+      var MO = DO.mixoutsTo;
+      hM = OO, rM = {}, Object.keys(cM).forEach((function(OO) {
+        -1 === JM.indexOf(OO) && delete cM[OO]
+      })), hM.forEach((function(OO) {
+        var DO = OO.mixout ? OO.mixout() : {};
+        if (Object.keys(DO).forEach((function(OO) {
+            "function" === typeof DO[OO] && (MO[OO] = DO[OO]), "object" === gO(DO[OO]) && Object.keys(DO[OO]).forEach((function(TO) {
+              MO[OO] || (MO[OO] = {}), MO[OO][TO] = DO[OO][TO]
             }))
-          })), II.hooks) {
-          var pI = II.hooks();
-          Object.keys(pI).forEach((function(II) {
-            di[II] || (di[II] = []), di[II].push(pI[II])
+          })), OO.hooks) {
+          var TO = OO.hooks();
+          Object.keys(TO).forEach((function(OO) {
+            rM[OO] || (rM[OO] = []), rM[OO].push(TO[OO])
           }))
         }
-        II.provides && II.provides(ai)
+        OO.provides && OO.provides(cM)
       }))
-    }([ii, Gp, jp, op, fp, lp, {
+    }([MM, iT, YT, WT, fT, tT, {
       mixout: function() {
         return {
           dom: {
             unwatch: function() {
-              Kp(), vp = !0
+              wT(), oT = !0
             }
           }
         }
@@ -3239,47 +3239,47 @@ export const modules = {
       hooks: function() {
         return {
           bootstrap: function() {
-            np(Yi("mutationObserverCallbacks", {}))
+            KT(BM("mutationObserverCallbacks", {}))
           },
           noAuto: function() {
-            cp && cp.disconnect()
+            ZT && ZT.disconnect()
           },
-          watch: function(II) {
-            var JI = II.observeMutationsRoot;
-            vp ? yp() : np(Yi("mutationObserverCallbacks", {
-              observeMutationsRoot: JI
+          watch: function(OO) {
+            var DO = OO.observeMutationsRoot;
+            oT ? CT() : KT(BM("mutationObserverCallbacks", {
+              observeMutationsRoot: DO
             }))
           }
         }
       }
-    }, Bp, ir, pr, {
+    }, VT, nT, OS, {
       hooks: function() {
         return {
-          parseNodeAttributes: function(II, JI) {
-            var iI = JI.getAttribute("data-fa-symbol"),
-              pI = null !== iI && ("" === iI || iI);
-            return II.symbol = pI, II
+          parseNodeAttributes: function(OO, DO) {
+            var MO = DO.getAttribute("data-fa-symbol"),
+              TO = null !== MO && ("" === MO || MO);
+            return OO.symbol = TO, OO
           }
         }
       }
     }], {
-      mixoutsTo: zi
+      mixoutsTo: VM
     });
-    var rr = zi.noAuto,
-      mr = zi.config,
-      Er = zi.library,
-      gr = zi.dom,
-      wr = zi.parse,
-      Mr = zi.findIconDefinition,
-      ur = zi.toHtml,
-      xr = zi.icon,
-      kr = zi.layer,
-      er = zi.text,
-      Pr = zi.counter
+    var DS = VM.noAuto,
+      MS = VM.config,
+      TS = VM.library,
+      SS = VM.dom,
+      HS = VM.parse,
+      IS = VM.findIconDefinition,
+      uS = VM.toHtml,
+      kS = VM.icon,
+      aS = VM.layer,
+      QS = VM.text,
+      LS = VM.counter
   },
-  10078: II => {
-    II.exports = JSON.parse('{"description":"The iconic font, CSS, and SVG framework","keywords":["font","awesome","fontawesome","icon","svg","bootstrap"],"homepage":"https://fontawesome.com","bugs":{"url":"https://github.com/FortAwesome/Font-Awesome/issues"},"author":"The Font Awesome Team (https://github.com/orgs/FortAwesome/people)","repository":{"type":"git","url":"https://github.com/FortAwesome/Font-Awesome"},"engines":{"node":">=6"},"dependencies":{"@fortawesome/fontawesome-common-types":"7.2.0"},"version":"7.2.0","name":"@fortawesome/fontawesome-svg-core","main":"index.js","module":"index.mjs","jsnext:main":"index.mjs","style":"styles.css","license":"MIT","types":"./index.d.ts","exports":{".":{"types":"./index.d.ts","module":"./index.mjs","import":"./index.mjs","require":"./index.js","style":"./styles.css","default":"./index.js"},"./index":{"types":"./index.d.ts","module":"./index.mjs","import":"./index.mjs","require":"./index.js","default":"./index.js"},"./index.js":{"types":"./index.d.ts","module":"./index.mjs","import":"./index.mjs","require":"./index.js","default":"./index.js"},"./plugins":{"types":"./index.d.ts","module":"./plugins.mjs","import":"./plugins.mjs","default":"./plugins.mjs"},"./import.macro":"./import.macro.js","./import.macro.js":"./import.macro.js","./styles":"./styles.css","./styles.css":"./styles.css","./package.json":"./package.json"},"sideEffects":["./index.js","./index.mjs","./styles.css"]}')
+  10259: OO => {
+    OO.exports = JSON.parse('{"description":"The iconic font, CSS, and SVG framework","keywords":["font","awesome","fontawesome","icon","svg","bootstrap"],"homepage":"https://fontawesome.com","bugs":{"url":"https://github.com/FortAwesome/Font-Awesome/issues"},"author":"The Font Awesome Team (https://github.com/orgs/FortAwesome/people)","repository":{"type":"git","url":"https://github.com/FortAwesome/Font-Awesome"},"engines":{"node":">=6"},"dependencies":{"@fortawesome/fontawesome-common-types":"7.2.0"},"version":"7.2.0","name":"@fortawesome/fontawesome-svg-core","main":"index.js","module":"index.mjs","jsnext:main":"index.mjs","style":"styles.css","license":"MIT","types":"./index.d.ts","exports":{".":{"types":"./index.d.ts","module":"./index.mjs","import":"./index.mjs","require":"./index.js","style":"./styles.css","default":"./index.js"},"./index":{"types":"./index.d.ts","module":"./index.mjs","import":"./index.mjs","require":"./index.js","default":"./index.js"},"./index.js":{"types":"./index.d.ts","module":"./index.mjs","import":"./index.mjs","require":"./index.js","default":"./index.js"},"./plugins":{"types":"./index.d.ts","module":"./plugins.mjs","import":"./plugins.mjs","default":"./plugins.mjs"},"./import.macro":"./import.macro.js","./import.macro.js":"./import.macro.js","./styles":"./styles.css","./styles.css":"./styles.css","./package.json":"./package.json"},"sideEffects":["./index.js","./index.mjs","./styles.css"]}')
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

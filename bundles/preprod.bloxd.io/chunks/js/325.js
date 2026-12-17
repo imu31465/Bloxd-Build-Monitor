@@ -1,394 +1,387 @@
 export const id = 325;
 export const ids = [325];
 export const modules = {
-  42155: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => gI,
-      h: () => EI,
-      j: () => rI
+  41688: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => QO,
+      e: () => uO,
+      f: () => aO,
+      g: () => kO,
+      i: () => wO
     });
-    const pI = 1024,
-      rI = 16,
-      mI = 36e4;
-    class EI {
-      constructor(II) {
-        this.boneCount = II, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * II), this.position = new Float64Array(3 * II), this.scale = new Float64Array(3 * II).fill(1), this.touched = new Uint8Array(II)
+    var TO = MO(679),
+      SO = MO(2349),
+      HO = MO(7740);
+    class IO {
+      constructor(OO, DO) {
+        this.width = OO, this.capacity = DO, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(OO * DO)
       }
-      clampToLimits() {
-        for (let II = 0; II < this.boneCount; II++)
-          if (0 !== this.touched[II])
-            for (let JI = 3 * II; JI < 3 * II + 3; JI++) {
-              const II = this.rotation[JI],
-                iI = this.position[JI],
-                EI = this.scale[JI];
-              II >= -36e4 && II <= mI || (this.rotation[JI] = wI(II, mI)), iI >= -1024 && iI <= pI || (this.position[JI] = wI(iI, pI)), EI >= -rI && EI <= rI || (this.scale[JI] = wI(EI, rI, 1))
+      push(OO) {
+        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const MO = this.data,
+          TO = this.next * this.width;
+        for (let SO = 0; SO < this.width; SO++) MO[TO + SO] = OO[DO + SO];
+        this.next = (this.next + 1) % this.capacity, this.size = Math.min(this.size + 1, this.capacity)
+      }
+      rows() {
+        let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
+        const MO = [],
+          TO = (this.next - this.size + this.capacity) % this.capacity;
+        for (let SO = 0; SO < this.size; SO++) {
+          const HO = (TO + SO) % this.capacity * this.width;
+          this.data[HO + OO] >= DO && MO.push(Array.from(this.data.subarray(HO, HO + this.width)))
+        }
+        return MO
+      }
+      lines() {
+        return this.rows().map((OO => OO.join(",")))
+      }
+    }
+    const uO = 16,
+      kO = {
+        idle: 0,
+        LL: 1,
+        KDO: 2,
+        UDO: 3,
+        Jg: 4
+      },
+      aO = {
+        none: 0,
+        skipped: 1,
+        paced: 2,
+        drawn: 3
+      },
+      QO = {
+        lockGained: 1,
+        lockLost: 2,
+        lockError: 3,
+        visible: 4,
+        hidden: 5,
+        focus: 6,
+        blur: 7,
+        jsClient: 8,
+        wasmClient: 9,
+        droppedCopies: 10,
+        stepsLost: 11,
+        cameraSetsLost: 12
+      },
+      LO = 12e3,
+      gO = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
+      zO = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
+      EO = ["nowMs", "dtMs", "heading", "pitch", "kind"],
+      PO = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
+      xO = ["nowMs", "change", "count"];
+
+    function XO(OO) {
+      return "js" === OO ? QO.jsClient : QO.wasmClient
+    }
+    class pO {
+      constructor() {
+        this.steps = new IO(uO, LO), this.events = new IO(zO.length, LO), this.frames = new IO(EO.length, LO), this.cameraSets = new IO(HO.f, 256), this.changes = new IO(xO.length, 256)
+      }
+    }
+    const wO = new class {
+      constructor() {
+        this.rings = null, this.sample = new Float64Array(zO.length), this.startedClient = null, this.startedAtMs = 0
+      }
+      get client() {
+        return this.startedClient
+      }
+      start(OO, DO) {
+        this.startedClient = OO, this.startedAtMs = performance.now(), null !== this.rings ? this.change(XO(OO)) : DO && this.allocate()
+      }
+      lockGained() {
+        this.allocate(), this.change(QO.lockGained)
+      }
+      allocate() {
+        null === this.rings && (this.rings = new pO, null !== this.startedClient && this.changeAt(this.startedAtMs, XO(this.startedClient), 1))
+      }
+      step(OO, DO) {
+        var MO;
+        OO[DO + 6] !== kO.Jg && (null === (MO = this.rings) || void 0 === MO || MO.steps.push(OO, DO))
+      }
+      cameraSet(OO, DO) {
+        var MO;
+        null === (MO = this.rings) || void 0 === MO || MO.cameraSets.push(OO, DO)
+      }
+      mouseMove(OO, DO) {
+        const MO = this.rings;
+        if (null === MO) return;
+        const TO = this.sample;
+        TO[0] = OO.timeStamp, TO[1] = performance.now(), TO[2] = OO.movementX, TO[3] = OO.movementY, TO[4] = DO ? 1 : 0, MO.events.push(TO)
+      }
+      frame(OO, DO, MO, TO) {
+        const SO = this.rings;
+        if (null === SO || TO === aO.none) return;
+        const HO = this.sample;
+        HO[0] = performance.now(), HO[1] = OO, HO[2] = DO, HO[3] = MO, HO[4] = TO, SO.frames.push(HO)
+      }
+      change(OO) {
+        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.changeAt(performance.now(), OO, DO)
+      }
+      changeAt(OO, DO, MO) {
+        const TO = this.rings;
+        if (null === TO) return;
+        const SO = this.sample;
+        SO[0] = OO, SO[1] = DO, SO[2] = MO, TO.changes.push(SO)
+      }
+      dumpText() {
+        var OO, DO;
+        const MO = this.rings;
+        return [`look records (${this.startedClient}): ${gO.join(",")}`, ...null !== (OO = null === MO || void 0 === MO ? void 0 : MO.steps.lines()) && void 0 !== OO ? OO : [], `mousemove events: ${zO.join(",")}`, ...null !== (DO = null === MO || void 0 === MO ? void 0 : MO.events.lines()) && void 0 !== DO ? DO : []].join("\n")
+      }
+      toJson(OO, DO) {
+        var MO;
+        const SO = OO - 6e4,
+          HO = this.rings,
+          IO = function(OO, DO) {
+            var MO;
+            let TO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+            const HO = null !== (MO = null === OO || void 0 === OO ? void 0 : OO.rows(TO, SO)) && void 0 !== MO ? MO : [];
+            return {
+              columns: DO,
+              fromMs: 0 === HO.length ? null : HO[0][TO],
+              rows: HO
             }
-      }
-      reset() {
-        for (let II = 0; II < this.boneCount; II++)
-          if (0 !== this.touched[II]) {
-            this.touched[II] = 0;
-            for (let JI = 3 * II; JI < 3 * II + 3; JI++) this.rotation[JI] = 0, this.position[JI] = 0, this.scale[JI] = 1
-          }
-      }
-    }
-    class gI {
-      constructor(II) {
-        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * II), this.position = new Float64Array(3 * II), this.scaleDelta = new Float64Array(3 * II), this.boneWeight = new Float64Array(II), this.touched = new Uint8Array(II), this.overrides = new Uint8Array(II), this.touchedBones = new Int32Array(II)
-      }
-      touch(II, JI, iI) {
-        0 === this.touched[II] && (this.touched[II] = 1, this.touchedBones[this.touchedCount++] = II), this.boneWeight[II] += JI, iI && (this.overrides[II] = 1)
-      }
-      applyTo(II, JI, iI) {
-        let pI = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        for (let rI = 0; rI < this.touchedCount; rI++) {
-          const mI = this.touchedBones[rI],
-            EI = this.boneWeight[mI];
-          if (iI || 1 === this.overrides[mI]) {
-            const iI = JI * Math.min(1, EI);
-            for (let JI = 3 * mI; JI < 3 * mI + 3; JI++) II.rotation[JI] += (this.rotation[JI] / EI - II.rotation[JI]) * iI, II.position[JI] += (this.position[JI] / EI - II.position[JI]) * iI, II.scale[JI] += (1 + this.scaleDelta[JI] / EI - II.scale[JI]) * iI
-          } else {
-            const iI = pI && EI > 1 ? JI / EI : JI;
-            for (let JI = 3 * mI; JI < 3 * mI + 3; JI++) II.rotation[JI] += this.rotation[JI] * iI, II.position[JI] += this.position[JI] * iI, II.scale[JI] *= 1 + this.scaleDelta[JI] * iI
-          }
-          II.touched[mI] = 1
+          };
+        return {
+          version: TO.b,
+          client: null !== (MO = this.startedClient) && void 0 !== MO ? MO : "not started",
+          savedAt: (new Date).toISOString(),
+          savedAtMs: OO,
+          keptMs: 6e4,
+          page: window.location.href,
+          userAgent: navigator.userAgent,
+          devicePixelRatio: window.devicePixelRatio,
+          screen: {
+            width: window.screen.width,
+            height: window.screen.height
+          },
+          qg: null !== document.pointerLockElement,
+          visibility: document.visibilityState,
+          ...DO,
+          outcomes: kO,
+          frameKinds: aO,
+          changes: QO,
+          lookSteps: IO(null === HO || void 0 === HO ? void 0 : HO.steps, gO),
+          mouseMoves: IO(null === HO || void 0 === HO ? void 0 : HO.events, zO, 1),
+          frames: IO(null === HO || void 0 === HO ? void 0 : HO.frames, EO),
+          cameraSets: IO(null === HO || void 0 === HO ? void 0 : HO.cameraSets, PO),
+          pageChanges: IO(null === HO || void 0 === HO ? void 0 : HO.changes, xO)
         }
       }
-      clear() {
-        for (let II = 0; II < this.touchedCount; II++) {
-          const JI = this.touchedBones[II];
-          this.touched[JI] = 0, this.overrides[JI] = 0, this.boneWeight[JI] = 0;
-          for (let II = 3 * JI; II < 3 * JI + 3; II++) this.rotation[II] = 0, this.position[II] = 0, this.scaleDelta[II] = 0
-        }
-        this.touchedCount = 0
+      save(OO) {
+        const DO = JSON.stringify(this.toJson(performance.now(), OO));
+        (0, SO.d)(new Blob([DO], {
+          type: "application/json"
+        }), `bloxd-mouse-look-${(new Date).toISOString().replace(/[:.]/g,"-")}.json`)
       }
-    }
-
-    function wI(II, JI) {
-      let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      return Number.isNaN(II) ? iI : Math.min(JI, Math.max(-JI, II))
     }
   },
-  42152: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => wI,
-      h: () => gI
+  41681: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      LOOK_DEBUG_HEADER: () => QO,
+      endLookDebugTake: () => XO,
+      noteLookDroppedCopy: () => pO,
+      saveLookCapture: () => wO,
+      startLookDebug: () => xO
     });
-    var pI = iI(42159),
-      rI = iI(468),
-      mI = iI(2632),
-      EI = iI(42155);
+    var TO = MO(7740),
+      SO = MO(1687),
+      HO = MO(2555);
+    const IO = new Map(Object.entries(TO.i).map((OO => {
+      let [DO, MO] = OO;
+      return [MO, DO]
+    })));
 
-    function gI(II) {
-      if ("Hi" in II) return nI.createAnimationScript(II);
-      return new uI(II).createAnimationScript()
+    function uO(OO) {
+      return (0, HO.B)(OO).toFixed(1)
     }
 
-    function wI(II, JI, iI, rI) {
-      const mI = II.Hi <= 0 ? 1 : JI + iI * Math.max(0, rI) / II.Hi;
-      return II.qi === pI.j.LoopOnLastFrame ? mI % 1 : II.qi === pI.j.NoLoop && mI >= 1 ? null : Math.min(1, mI)
+    function kO(OO, DO) {
+      return `camera set by ${IO.get(OO[DO+1])}: heading ${`${uO(OO[DO+2])} -> ${uO(OO[DO+4])}`} deg, pitch ${`${uO(OO[DO+3])} -> ${uO(OO[DO+5])}`} deg, at ${OO[DO].toFixed(1)} ms`
     }
-    class MI {
-      createAnimationScript(II) {
-        const {
-          Hi: JI,
-          loop: iI,
-          Zi: pI
-        } = II;
-        return {
-          Hi: Math.round(JI),
-          qi: this.createLoopMode(null !== iI && void 0 !== iI && iI),
-          Zi: this.createNodeSkeletonAnimationScript(null !== pI && void 0 !== pI ? pI : null)
-        }
+    var aO = MO(41688);
+    const QO = 2;
+
+    function LO(OO) {
+      return Number.isFinite(OO) ? String(Math.round(10 * OO) / 10) : String(OO)
+    }
+
+    function gO(OO) {
+      return Number.isFinite(OO) ? OO.toFixed(1) : String(OO)
+    }
+    class zO {
+      constructor() {
+        this.frames = 0, this.looked = 0, this.idle = 0, this.KDO = 0, this.pastLimit = 0, this.lockSkips = 0, this.Jg = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.rawFrames = 0, this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.menuFrames = 0, this.frozenFrames = 0, this.locklessFrames = 0, this.unpointedDrops = 0, this.menuDrops = 0, this.frozenDrops = 0, this.pointers = new Map, this.pointerMoves = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
       }
-      createLoopMode(II) {
-        switch (II) {
-          case !1:
-            return pI.j.NoLoop;
-          case !0:
-            return pI.j.LoopOnLastFrame;
-          case "hold-on-last-frame":
-            return pI.j.HoldOnLastFrame
-        }
-        throw new Error(`Invalid loop mode schema: ${II}`)
+      moved() {
+        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.KDO > 0 || this.dropped > 0 || this.cameraSets > 0
       }
-      createNodeSkeletonAnimationScript(II) {
-        if (null === II) return null;
-        const JI = {};
-        for (const iI in II) {
-          const pI = II[iI];
-          JI[iI] = this.createNodeAnimationScript(pI)
-        }
-        return JI
+      unlooked() {
+        return this.locklessFrames > 0 && this.pointerMoves >= 2 && 0 === this.rawFrames
       }
-      createNodeAnimationScript(II) {
-        const {
-          timeline: JI
-        } = II, iI = JI.filter((II => Number.isFinite(II.timeFraction)));
-        return iI.sort(((II, JI) => II.timeFraction - JI.timeFraction)), {
-          rotation: this.createTimelineFromKeyframes(iI, "rotation", eI),
-          position: this.createTimelineFromKeyframes(iI, "position", DI),
-          scale: this.createTimelineFromKeyframes(iI, "scale", DI, XI)
-        }
+      inputWorthLogging() {
+        return this.locklessFrames > 0 || this.unpointedDrops > 0 || this.menuDrops > 0 || this.frozenDrops > 0
       }
-      createTimelineFromKeyframes(II, JI, iI) {
-        let pI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : II => II;
-        const rI = [];
-        for (const MI of II) {
-          const II = MI[JI];
-          if (II) {
-            const JI = this.createAnimationFrameWithoutPrecomputes(MI.timeFraction, II, pI);
-            xI(JI) && rI.push(JI)
+      hasEvent() {
+        return this.KDO > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
+      }
+    }
+    class EO {
+      constructor() {
+        var OO = this;
+        this.topicOn = (0, SO.k)("look"), this.remote = (0, SO.m)(), this.tally = new zO, this.takes = null, this.started = !1, this.unlookedAtMs = -1 / 0, this.record = function(DO) {
+          let MO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+          if (aO.i.step(DO, MO), !OO.topicOn) return;
+          const TO = DO[MO],
+            SO = DO[MO + 1],
+            HO = DO[MO + 2],
+            IO = DO[MO + 3],
+            uO = DO[MO + 4],
+            kO = DO[MO + 5],
+            QO = DO[MO + 6],
+            zO = DO[MO + 7],
+            EO = DO[MO + 8],
+            PO = DO[MO + 9],
+            xO = OO.tally;
+          switch (xO.frames++, xO.menuFrames += DO[MO + 10], xO.frozenFrames += DO[MO + 11], xO.locklessFrames += DO[MO + 12], xO.unpointedDrops += DO[MO + 13], xO.menuDrops += DO[MO + 14], xO.frozenDrops += DO[MO + 15], QO) {
+            case aO.g.idle:
+              return void xO.idle++;
+            case aO.g.Jg:
+              return void xO.Jg++;
+            case aO.g.UDO:
+              return xO.lockSkips++, void(0 === HO && 0 === IO || OO.outlier(`lock skip dropped raw (${LO(HO)}, ${LO(IO)}) at ${gO(TO)} ms`))
           }
-        }
-        const mI = [];
-        for (let MI = 0; MI < rI.length; MI++) {
-          var EI, gI, wI;
-          const II = rI[MI],
-            JI = null !== (EI = rI[MI - 1]) && void 0 !== EI ? EI : II,
-            pI = null !== (gI = rI[MI + 1]) && void 0 !== gI ? gI : II,
-            uI = null !== (wI = rI[MI + 2]) && void 0 !== wI ? wI : pI;
-          mI.push({
-            ...II,
-            ...iI(JI.post, JI.timeFraction, II.post, II.timeFraction, pI.pre, pI.timeFraction, uI.pre, uI.timeFraction)
-          })
-        }
-        return mI
-      }
-      createAnimationFrameWithoutPrecomputes(II, JI, iI) {
-        let pI, rI, mI = null;
-        var EI;
-        if ("object" === typeof JI && "point" in JI) mI = null !== (EI = JI.ci) && void 0 !== EI ? EI : null, pI = JI.point, rI = JI.point;
-        else if ("object" === typeof JI && "pre" in JI) {
-          var gI;
-          mI = null !== (gI = JI.ci) && void 0 !== gI ? gI : null, pI = JI.pre, rI = JI.post
-        } else pI = JI, rI = JI;
-        return {
-          timeFraction: II,
-          ci: this.createLerpMode(mI),
-          pre: iI(pI),
-          post: iI(rI)
-        }
-      }
-      createLerpMode(II) {
-        return null === II ? pI.i.Linear : MI.LERP_MODE_SCHEMA_MAPPING[II]
-      }
-    }
-    MI.LERP_MODE_SCHEMA_MAPPING = {
-      linear: pI.i.Linear,
-      "catmull-rom-spline": pI.i.CatmullRomSpline
-    };
-    class uI {
-      constructor(II) {
-        this.animationSchema = II
-      }
-      createAnimationScript() {
-        const {
-          animation_length: II,
-          loop: JI,
-          bones: iI
-        } = this.animationSchema;
-        return {
-          Hi: Math.round(1e3 * II),
-          qi: this.createLoopMode(null !== JI && void 0 !== JI && JI),
-          Zi: this.createNodeSkeletonAnimationScript(null !== iI && void 0 !== iI ? iI : null)
-        }
-      }
-      createLoopMode(II) {
-        switch (II) {
-          case !1:
-            return pI.j.NoLoop;
-          case !0:
-            return pI.j.LoopOnLastFrame;
-          case "hold_on_last_frame":
-            return pI.j.HoldOnLastFrame
-        }
-        throw new Error(`Invalid Blockbench loop mode schema: ${II}`)
-      }
-      createNodeSkeletonAnimationScript(II) {
-        if (null === II) return null;
-        const JI = {};
-        for (const iI in II) {
-          const pI = II[iI];
-          JI[iI] = this.createNodeAnimationScript(pI)
-        }
-        return JI
-      }
-      createNodeAnimationScript(II) {
-        const {
-          rotation: JI,
-          position: iI,
-          scale: pI
-        } = II;
-        return {
-          rotation: this.createAnimationTimeline(null !== JI && void 0 !== JI ? JI : null, qI, eI, !0),
-          position: this.createAnimationTimeline(null !== iI && void 0 !== iI ? iI : null, ZI, DI, !1),
-          scale: this.createAnimationTimeline(null !== pI && void 0 !== pI ? pI : null, LI, DI, !1)
-        }
-      }
-      createAnimationTimeline(II, JI, iI, pI) {
-        if (null === II) return [];
-        (Array.isArray(II) || "number" === typeof II) && (II = {
-          "0.0": II
-        });
-        const rI = Object.entries(II).map((II => {
-          let [iI, pI] = II;
-          const rI = Number(iI) / this.animationSchema.animation_length;
-          return this.createAnimationFrameWithoutPrecomputes(rI, pI, JI)
-        })).filter(xI);
-        rI.sort(((II, JI) => II.timeFraction - JI.timeFraction)), pI && function(II) {
-          for (let JI = 1; JI < II.length; JI++) {
-            const iI = II[JI - 1].post,
-              pI = II[JI],
-              rI = KI(pI.pre),
-              mI = KI(pI.post),
-              EI = cI(iI, pI.pre);
-            cI(iI, rI) < EI && (II[JI] = {
-              ...pI,
-              pre: rI,
-              post: mI
-            })
+          xO.looked++, Number.isFinite(SO) && (xO.dtMin = Math.min(xO.dtMin, SO), xO.dtMax = Math.max(xO.dtMax, SO), xO.dtSum += SO, SO > 0 && (xO.peakRate = Math.max(xO.peakRate, Math.hypot(uO, kO) / SO))), xO.raw[0] += HO, xO.raw[1] += IO, 0 === HO && 0 === IO || xO.rawFrames++, xO.turned[0] += uO, xO.turned[1] += kO;
+          const XO = Math.abs(HO) > PO || Math.abs(IO) > PO,
+            pO = `raw (${LO(HO)}, ${LO(IO)}) over ${gO(SO)} ms, limit ${LO(PO)}, filter v (${zO.toFixed(3)}, ${EO.toFixed(3)}) px/ms, at ${gO(TO)} ms`;
+          QO === aO.g.KDO ? (xO.KDO++, OO.outlier(`spike put right: ${pO} -> turned (${LO(uO)}, ${LO(kO)})`)) : XO ? (xO.pastLimit++, OO.outlier(`kept past limit: ${pO}`)) : SO > 50 && (xO.longFrames++, OO.remote || OO.outlier(`long frame: ${pO}, turned in full`))
+        }, this.pointerType = "none", this.pointerMoved = !1, this.onPointer = OO => {
+          this.pointerType = OO.pointerType, this.pointerMoved = "pointermove" === OO.type
+        }, this.onMouseMove = OO => {
+          var DO;
+          const MO = null !== document.pointerLockElement;
+          if (aO.i.mouseMove(OO, MO), !this.topicOn) return;
+          const TO = this.tally,
+            {
+              movementX: SO,
+              movementY: HO
+            } = OO;
+          TO.events++, TO.pointers.set(this.pointerType, (null !== (DO = TO.pointers.get(this.pointerType)) && void 0 !== DO ? DO : 0) + 1);
+          const IO = Math.max(Math.abs(SO), Math.abs(HO));
+          TO.eventMax = Math.max(TO.eventMax, IO), IO > 0 && ("touch" !== this.pointerType || this.pointerMoved) && TO.pointerMoves++, IO >= 200 && (TO.bigEvents++, this.eventOutlier(`big mousemove (${SO}, ${HO}) at ${gO(OO.timeStamp)} ms, lock ${MO?"held":"free"}`))
+        }, this.onLockChange = () => {
+          const OO = document.pointerLockElement;
+          OO ? aO.i.lockGained() : aO.i.change(aO.c.lockLost), this.topicOn && (0, SO.f)("look", `pointer lock ${OO?`gained (${OO.tagName.toLowerCase()})`:"lost"} at ${gO(performance.now())} ms`)
+        }, this.onLockError = () => {
+          aO.i.change(aO.c.lockError), this.topicOn && (0, SO.f)("look", `pointer lock request failed at ${gO(performance.now())} ms`)
+        }, this.onVisibility = () => {
+          aO.i.change("hidden" === document.visibilityState ? aO.c.hidden : aO.c.visible), this.topicOn && (0, SO.f)("look", `page ${document.visibilityState} at ${gO(performance.now())} ms`)
+        }, this.onFocus = () => {
+          aO.i.change(aO.c.focus)
+        }, this.onBlur = () => {
+          aO.i.change(aO.c.blur)
+        }, this.flush = () => {
+          if (this.takeRecords(), !this.topicOn) return;
+          const OO = this.tally;
+          if (this.tally = new zO, !OO.moved()) return;
+          if (this.remote && !OO.hasEvent()) {
+            const DO = performance.now();
+            if (!OO.unlooked() || DO - this.unlookedAtMs < 1e4) return;
+            this.unlookedAtMs = DO
           }
-        }(rI);
-        const mI = [];
-        for (let MI = 0; MI < rI.length; MI++) {
-          var EI, gI, wI;
-          const II = rI[MI],
-            JI = null !== (EI = rI[MI - 1]) && void 0 !== EI ? EI : II,
-            pI = null !== (gI = rI[MI + 1]) && void 0 !== gI ? gI : II,
-            uI = null !== (wI = rI[MI + 2]) && void 0 !== wI ? wI : pI;
-          mI.push({
-            ...II,
-            ...iI(JI.post, JI.timeFraction, II.post, II.timeFraction, pI.pre, pI.timeFraction, uI.pre, uI.timeFraction)
-          })
-        }
-        return mI
-      }
-      createAnimationFrameWithoutPrecomputes(II, JI, iI) {
-        let pI, rI, mI = null;
-        if ("object" === typeof JI && "post" in JI) {
-          var EI;
-          mI = null !== (EI = JI.lerp_mode) && void 0 !== EI ? EI : null, rI = iI(JI.post), pI = void 0 !== JI.pre ? iI(JI.pre) : rI
-        } else {
-          const II = iI(JI);
-          rI = II, pI = II
-        }
-        return {
-          timeFraction: II,
-          ci: this.createLerpMode(mI),
-          pre: pI,
-          post: rI
+          const DO = OO.looked > 0 ? OO.dtSum / OO.looked : NaN,
+            MO = [`${OO.frames} frames (${OO.looked} looked, ${OO.idle} idle${"wasm"===aO.i.client?`, ${OO.Jg} carried`:""})`, `dt avg ${gO(DO)} min ${gO(OO.dtMin)} max ${gO(OO.dtMax)}, ${OO.longFrames} long`, `${OO.events} mousemoves (max ${LO(OO.eventMax)} px, ${OO.bigEvents} big)`, `raw (${LO(OO.raw[0])}, ${LO(OO.raw[1])}) turned (${LO(OO.turned[0])}, ${LO(OO.turned[1])})`, `peak ${OO.peakRate.toFixed(2)} px/ms`, `put right ${OO.KDO}, past limit ${OO.pastLimit}, lock skips ${OO.lockSkips}`, "lock " + (document.pointerLockElement ? "held" : "free")];
+          OO.dropped > 0 && MO.push(`${OO.dropped} doubled spike copies dropped`), OO.cameraSets > 0 && MO.push(`${OO.cameraSets} camera sets`), OO.cameraSetsLost > 0 && MO.push(`${OO.cameraSetsLost} camera set records lost`), OO.lost > 0 && MO.push(`${OO.lost} records lost`), OO.suppressed > 0 && MO.push(`${OO.suppressed} outlier lines not shown`), (0, SO.f)("look", `1s: ${MO.join("; ")}`);
+          const TO = [];
+          OO.events > 0 && TO.push(`moves by pointer: ${Array.from(OO.pointers,(OO=>{let[DO,MO]=OO;return`${DO} ${MO}`})).join(", ")}`), "wasm" === aO.i.client && TO.push(`menu ${OO.menuFrames}, frozen ${OO.frozenFrames}, lockless ${OO.locklessFrames} frames`, `moves dropped: unpointed ${OO.unpointedDrops}, menu ${OO.menuDrops}, frozen ${OO.frozenDrops}`), TO.length > 0 && (!this.remote || OO.inputWorthLogging()) && (0, SO.f)("look", `1s input: ${TO.join("; ")}`)
         }
       }
-      createLerpMode(II) {
-        return null === II ? pI.i.Linear : uI.LERP_MODE_SCHEMA_MAPPING[II]
+      start(OO, DO) {
+        if (aO.i.start(OO, null !== document.pointerLockElement), this.takes = DO, this.topicOn) {
+          const {
+            screen: DO
+          } = window;
+          (0, SO.f)("look", `start: ${OO} client, dpr ${window.devicePixelRatio}, screen ${DO.width}x${DO.height}, pointer lock ${document.pointerLockElement?"held":"free"}`)
+        }
+        if (!this.started) {
+          if (this.started = !0, window.addEventListener("mousemove", this.onMouseMove, {
+              capture: !0,
+              passive: !0
+            }), window.addEventListener("focus", this.onFocus), window.addEventListener("blur", this.onBlur), document.addEventListener("pointerlockchange", this.onLockChange), document.addEventListener("pointerlockerror", this.onLockError), document.addEventListener("visibilitychange", this.onVisibility), setInterval(this.flush, 1e3), this.topicOn)
+            for (const OO of ["pointermove", "pointerdown", "pointerup"]) window.addEventListener(OO, this.onPointer, {
+              capture: !0,
+              passive: !0
+            });
+          this.topicOn && !this.remote && (0, SO.e)("look", (() => aO.i.dumpText()))
+        }
+      }
+      outlier(OO) {
+        const DO = this.tally;
+        DO.outliers >= 20 ? DO.suppressed++ : (DO.outliers++, (0, SO.f)("look", OO))
+      }
+      eventOutlier(OO) {
+        const DO = this.tally;
+        DO.eventLines >= 10 ? DO.suppressed++ : (DO.eventLines++, (0, SO.f)("look", OO))
+      }
+      takeRecords() {
+        if (null === this.takes) return;
+        const OO = this.takes.look();
+        if (OO.length >= QO) {
+          this.counted(aO.c.stepsLost, OO[0]), this.counted(aO.c.droppedCopies, OO[1]);
+          for (let DO = QO; DO + aO.e <= OO.length; DO += aO.e) this.record(OO, DO)
+        }
+        const DO = this.takes.cameraSets();
+        if (DO.length >= TO.b) {
+          this.counted(aO.c.cameraSetsLost, DO[0]);
+          for (let OO = TO.b; OO + TO.f <= DO.length; OO += TO.f) aO.i.cameraSet(DO, OO), this.topicOn && (this.tally.cameraSets++, this.outlier(kO(DO, OO)))
+        }
+      }
+      droppedCopy() {
+        this.counted(aO.c.droppedCopies, 1)
+      }
+      counted(OO, DO) {
+        if (0 === DO) return;
+        if (aO.i.change(OO, DO), !this.topicOn) return;
+        const MO = this.tally;
+        OO === aO.c.droppedCopies ? MO.dropped += DO : OO === aO.c.stepsLost ? MO.lost += DO : MO.cameraSetsLost += DO
+      }
+      endTake() {
+        this.takeRecords(), this.takes = null
       }
     }
+    let PO = null;
 
-    function xI(II) {
-      return Number.isFinite(II.timeFraction) && kI(II.pre) && kI(II.post)
+    function xO(OO) {
+      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      return PO ??= new EO, PO.start(OO, DO), PO.record
     }
 
-    function kI(II) {
-      return Number.isFinite(II[0]) && Number.isFinite(II[1]) && Number.isFinite(II[2])
+    function XO() {
+      var OO;
+      null === (OO = PO) || void 0 === OO || OO.endTake()
     }
 
-    function eI(II, JI, iI, pI, rI, mI, EI, gI) {
-      const wI = mI - JI,
-        MI = mI - pI,
-        uI = gI - pI,
-        xI = [null, null, null];
-      for (let kI = 0; kI < xI.length; kI++) xI[kI] = PI(II[kI], iI[kI], rI[kI], EI[kI], wI, uI);
-      return {
-        ni: MI,
-        Ci: xI
-      }
+    function pO() {
+      var OO;
+      null === (OO = PO) || void 0 === OO || OO.droppedCopy()
     }
-
-    function PI(II, JI, iI, pI, mI, EI) {
-      return {
-        Ni: rI.d.computeShortestRotation(II, iI) / mI,
-        Ai: rI.d.computeShortestRotation(JI, pI) / EI,
-        delta: rI.d.computeShortestRotation(JI, iI)
-      }
+    async function wO(OO) {
+      var DO;
+      null === (DO = PO) || void 0 === DO || DO.takeRecords();
+      const {
+        clientHintsRead: TO,
+        debugDeviceLines: SO
+      } = await MO.e(39).then((() => MO(10168)));
+      await TO, aO.i.save({
+        ...OO,
+        device: SO()
+      })
     }
-
-    function DI(II, JI, iI, pI, rI, mI, EI, gI) {
-      const wI = mI - JI,
-        MI = mI - pI,
-        uI = gI - pI,
-        xI = [null, null, null];
-      for (let kI = 0; kI < xI.length; kI++) xI[kI] = {
-        Ni: (rI[kI] - II[kI]) / wI,
-        Ai: (EI[kI] - iI[kI]) / uI,
-        delta: rI[kI] - iI[kI]
-      };
-      return {
-        ni: MI,
-        Ci: xI
-      }
-    }
-
-    function LI(II) {
-      return XI("number" === typeof II ? [II, II, II] : II)
-    }
-
-    function XI(II) {
-      return [HI(II[0]), HI(II[1]), HI(II[2])]
-    }
-
-    function HI(II) {
-      return Number.isFinite(II) ? Math.min(EI.j, Math.max(-EI.j, II)) : II
-    }
-
-    function qI(II) {
-      const [JI, iI, pI] = II, EI = -(0, mI.l)(JI), gI = -(0, mI.l)(iI), wI = (0, mI.l)(pI), MI = rI.d.quaternionFromEulerZYX(EI, gI, wI);
-      return rI.d.eulerYXZFromQuaternion(MI)
-    }
-    uI.LERP_MODE_SCHEMA_MAPPING = {
-      linear: pI.i.Linear,
-      catmullrom: pI.i.CatmullRomSpline
-    };
-    const hI = 1 / 16;
-
-    function ZI(II) {
-      return [-II[0] * hI, II[1] * hI, II[2] * hI]
-    }
-
-    function KI(II) {
-      const [JI, iI, pI] = II;
-      return [JI >= 0 ? Math.PI - JI : -Math.PI - JI, yI(iI + Math.PI), yI(pI + Math.PI)]
-    }
-
-    function yI(II) {
-      return rI.d.mod(II + Math.PI, 2 * Math.PI) - Math.PI
-    }
-
-    function cI(II, JI) {
-      return Math.abs(rI.d.computeShortestRotation(II[0], JI[0])) + Math.abs(rI.d.computeShortestRotation(II[1], JI[1])) + Math.abs(rI.d.computeShortestRotation(II[2], JI[2]))
-    }
-    const nI = new MI
-  },
-  42159: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => EI,
-      h: () => mI,
-      i: () => pI,
-      j: () => rI
-    });
-    let pI = function(II) {
-        return II[II.Linear = 0] = "Linear", II[II.CatmullRomSpline = 1] = "CatmullRomSpline", II
-      }({}),
-      rI = function(II) {
-        return II[II.NoLoop = 0] = "NoLoop", II[II.LoopOnLastFrame = 1] = "LoopOnLastFrame", II[II.HoldOnLastFrame = 2] = "HoldOnLastFrame", II
-      }({}),
-      mI = function(II) {
-        return II[II.Movement = 0] = "Movement", II[II.Action = 1] = "Action", II[II.Emote = 2] = "Emote", II[II.Custom = 3] = "Custom", II
-      }({}),
-      EI = function(II) {
-        return II[II.Start = 0] = "Start", II[II.Stop = 1] = "Stop", II
-      }({})
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

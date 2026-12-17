@@ -1,206 +1,72 @@
 export const id = 355;
 export const ids = [355];
 export const modules = {
-  44962: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      AchievementsMenuBody: () => CI,
-      AchievementsTabLabel: () => hI,
-      AchievementsTabShown: () => cI,
-      default: () => KI
+  44206: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      iconPackKib: () => gO,
+      loadIconPack: () => kO,
+      packedBlockTexture: () => QO,
+      packedItemSprite: () => LO
     });
-    iI(42060);
-    var pI = iI(66),
-      rI = iI(453),
-      mI = iI(1429),
-      EI = iI(1566),
-      gI = iI(2048),
-      wI = iI(44965),
-      MI = iI(45008),
-      uI = iI(45012),
-      xI = iI(45036),
-      kI = iI(45104),
-      eI = iI(45051),
-      PI = iI(45111),
-      DI = iI(42082),
-      LI = iI(45132),
-      XI = iI(38624),
-      HI = iI(1453);
-    const qI = 9;
+    let TO = null,
+      SO = null,
+      HO = null;
+    const IO = new Map,
+      uO = new Set;
 
-    function hI(II) {
-      var JI, iI;
-      let {
-        labelled: pI
-      } = II;
-      const {
-        t: rI,
-        selectedLanguage: mI
-      } = (0, EI.D)(), {
-        claimable: gI
-      } = (0, MI.f)(), wI = (0, MI.j)(), uI = (0, DI.g)(wI ? null : PI.e), xI = (0, PI.i)("loaded" === uI.status ? uI.response : null, null), kI = wI ? gI.length : null !== (JI = null === (iI = xI.snapshot) || void 0 === iI ? void 0 : iI.claimable.length) && void 0 !== JI ? JI : 0, eI = mI.code;
-      return (0, HI.jsxs)(HI.Fragment, {
-        children: [(0, HI.jsx)("span", {
-          className: pI ? "PauseMenuIconName" : "VisuallyHidden",
-          children: rI("achievements:tab")
-        }), kI > 0 && (0, HI.jsx)("span", {
-          className: "AchievementsTabCount",
-          role: "img",
-          "aria-label": rI("achievements:toClaim", {
-            count: kI.toLocaleString(eI)
-          }),
-          children: kI > qI ? `${qI.toLocaleString(eI)}+` : kI.toLocaleString(eI)
-        })]
-      })
-    }
-    const ZI = {
-      claim: async II => {
-        if (!wI.achievementClientState.claim(II)) throw new Error("The claim request wasn't sent");
-        (0, DI.f)()
-      },
-      claimAll: async () => {
-        if (!wI.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
-        (0, DI.f)()
-      }
-    };
-
-    function KI() {
-      const II = (0, MI.f)(),
-        JI = !0 === II.hidden;
-      (0, pI.useEffect)((() => {
-        JI && mI.b.openPage(rI.r.SETTINGS)
-      }), [JI]);
-      const iI = (0, MI.j)(),
-        EI = (0, eI.i)(),
-        [wI] = (0, pI.useState)(LI.g);
-      (0, pI.useEffect)((() => {
-        (0, gI.reportAnalyticsClick)({
-          id: "achievements.open_menu"
-        }), (0, LI.d)()
-      }), []);
-      const uI = (0, DI.g)(iI ? null : PI.e),
-        xI = (0, PI.i)("loaded" === uI.status ? uI.response : null, PI.d);
-      return iI || null !== xI.snapshot ? (0, HI.jsx)(CI, {
-        snapshot: iI ? II : xI.snapshot,
-        canChange: iI,
-        saveShowcase: iI ? nI : xI.saveShowcase,
-        claims: iI ? ZI : xI.claims,
-        friends: EI,
-        openOnKey: wI
-      }) : (0, HI.jsx)(yI, {
-        failed: "loading" !== uI.status
-      })
+    function kO() {
+      const OO = "static/media/iconpack.d2e34e1b24e7103e.bin";
+      return HO ??= (async () => {
+        const DO = await fetch(`${MO.p}${OO}`, {
+          priority: "low"
+        });
+        if (!DO.ok) throw new Error(`HTTP ${DO.status}`);
+        const HO = await DO.blob(),
+          IO = new DataView(await HO.slice(0, 4).arrayBuffer()).getUint32(0, !0),
+          uO = JSON.parse(await HO.slice(4, 4 + IO).text());
+        let kO = 4 + IO;
+        const aO = OO => {
+            const DO = new Map;
+            for (const [MO, TO] of OO) DO.set(MO, {
+              start: kO,
+              end: kO + TO
+            }), kO += TO;
+            return DO
+          },
+          QO = aO(uO.blocks),
+          LO = aO(uO.items);
+        if (kO !== HO.size) throw new Error(`its header lists ${kO} bytes of its ${HO.size}`);
+        return TO = HO, SO = {
+          blocks: QO,
+          items: LO
+        }, !0
+      })().catch((OO => (HO = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", OO), !1))), HO
     }
 
-    function yI(II) {
-      let {
-        failed: JI
-      } = II;
-      const {
-        t: iI
-      } = (0, EI.D)();
-      return (0, HI.jsx)(XI.e, {
-        className: "AchievementsMenu",
-        children: (0, HI.jsx)("div", {
-          className: "AchievementsMenuInner",
-          children: (0, HI.jsx)("div", {
-            className: "AchievementsMenuHeader",
-            children: JI && (0, HI.jsx)("span", {
-              className: "AchievementsMenuNotice",
-              children: iI("achievements:loadFailed")
-            })
-          })
-        })
-      })
+    function aO(OO, DO, MO) {
+      if (null === MO) return null;
+      const HO = `${OO}/${DO}`;
+      if (null === TO || null === SO) return uO.add(HO), MO;
+      const kO = IO.get(HO);
+      if (void 0 !== kO) return kO;
+      const aO = SO[OO].get(DO);
+      if (void 0 === aO || uO.has(HO)) return MO;
+      const QO = URL.createObjectURL(TO.slice(aO.start, aO.end, "image/png"));
+      return IO.set(HO, QO), QO
     }
 
-    function cI(II) {
-      let {
-        children: JI
-      } = II;
-      const {
-        hidden: iI
-      } = (0, MI.f)();
-      return !0 === iI ? null : (0, HI.jsx)(HI.Fragment, {
-        children: JI
-      })
-    }
-    async function nI(II) {
-      if (!wI.achievementClientState.setShowcase(II)) throw new Error("The showcase request wasn't sent")
+    function QO(OO, DO) {
+      return aO("blocks", OO, DO)
     }
 
-    function CI(II) {
-      let {
-        snapshot: JI,
-        canChange: iI,
-        saveShowcase: pI = (iI ? nI : null),
-        claims: rI = (iI ? ZI : null),
-        friends: mI,
-        openOnKey: gI = null,
-        tabsInMenuBar: wI = !0
-      } = II;
-      const {
-        t: eI
-      } = (0, EI.D)(), PI = {
-        claims: rI,
-        saveShowcase: pI,
-        rarities: (0, MI.b)(),
-        friends: mI
-      };
-      return (0, HI.jsx)(XI.e, {
-        className: "AchievementsMenu",
-        children: (0, HI.jsxs)("div", {
-          className: "AchievementsMenuInner",
-          children: [(0, HI.jsxs)("div", {
-            className: "AchievementsMenuHeader",
-            children: [(0, HI.jsx)(kI.d, {
-              level: JI.level,
-              wide: !0
-            }), rI && (0, HI.jsx)(xI.c, {
-              snapshot: JI,
-              claims: rI,
-              className: "AchievementsMenuClaimAll",
-              failedClassName: "AchievementsMenuNotice"
-            }), !JI.hasRecord && (0, HI.jsx)("span", {
-              className: "AchievementsMenuNotice",
-              children: eI("achievements:noRecordYet")
-            }), !iI && 0 === JI.claimable.length && JI.unclaimed.length > 0 && (0, HI.jsx)("span", {
-              className: "AchievementsMenuNotice",
-              children: eI("achievements:readOnly")
-            })]
-          }), (0, HI.jsx)(uI.c, {
-            snapshot: JI,
-            context: PI,
-            openOnKey: gI,
-            tabsInMenuBar: wI
-          })]
-        })
-      })
-    }
-  },
-  45132: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => gI,
-      g: () => EI,
-      i: () => mI
-    });
-    const pI = 5e3;
-    let rI = null;
-
-    function mI(II) {
-      rI = {
-        key: II,
-        atMs: performance.now()
-      }
+    function LO(OO, DO) {
+      return aO("items", OO, DO)
     }
 
-    function EI() {
-      return rI && performance.now() - rI.atMs < pI ? rI.key : null
-    }
-
-    function gI() {
-      rI = null
+    function gO() {
+      return null === TO ? 0 : Math.round(TO.size / 1024)
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

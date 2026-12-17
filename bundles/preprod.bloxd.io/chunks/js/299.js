@@ -1,500 +1,362 @@
 export const id = 299;
-export const ids = [298, 299];
+export const ids = [299];
 export const modules = {
-  42069: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => LI,
-      g: () => eI,
-      j: () => DI
+  41771: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => HO
     });
-    var pI = iI(1427),
-      rI = iI.n(pI),
-      mI = iI(4566),
-      EI = iI(38357),
-      gI = iI(42073),
-      wI = iI(1566),
-      MI = iI(38350),
-      uI = iI(42071),
-      xI = iI(1453);
+    var TO = MO(63),
+      SO = MO(5591);
 
-    function kI(II) {
-      let {
-        achievementKey: JI,
-        unlockedAt: iI
-      } = II;
-      const {
-        t: pI,
-        selectedLanguage: rI
-      } = (0, wI.D)(), gI = (0, mI.j)(JI), kI = EI.d.getDefinition(JI);
-      if (!gI || !kI) return null;
-      const eI = null === iI ? kI.title : `${kI.title}\n${pI("achievements:unlockedOn",{date:(0,uI.b)(rI.code,iI)})}`;
-      return (0, xI.jsx)("span", {
-        className: "UnlockedAchievementIcon",
-        title: eI,
-        children: (0, xI.jsx)(MI.b, {
-          scope: gI.scope,
-          id: gI.name,
-          locked: !1
-        })
-      })
-    }
-
-    function eI(II) {
-      var JI;
-      let {
-        unlock: iI,
-        onPick: pI
-      } = II;
-      const {
-        t: rI
-      } = (0, wI.D)(), mI = null === iI.achKey ? null : EI.d.getDefinition(iI.achKey);
-      if (null !== iI.achKey && !mI) return null;
-      const gI = null !== iI.achKey ? (0, xI.jsx)(kI, {
-        achievementKey: iI.achKey,
-        unlockedAt: iI.achUnlockedAt
-      }) : (0, xI.jsx)("span", {
-        className: "UnlockedAchievementIcon",
-        title: rI("achievements:secretTitle"),
-        children: (0, xI.jsx)(PI, {
-          scope: iI.achScope
-        })
-      });
-      return pI ? (0, xI.jsx)("button", {
-        type: "button",
-        className: "RecentAchievementButton",
-        "aria-label": null !== (JI = null === mI || void 0 === mI ? void 0 : mI.title) && void 0 !== JI ? JI : rI("achievements:secretTitle"),
-        onClick: pI,
-        children: gI
-      }) : gI
-    }
-
-    function PI(II) {
-      let {
-        scope: JI
-      } = II;
-      return (0, xI.jsx)(MI.b, {
-        scope: JI,
-        id: "",
-        locked: !1,
-        hidden: !0
-      })
-    }
-
-    function DI(II) {
-      return EI.d.getKnownKeys(II)
-    }
-
-    function LI(II) {
-      let {
-        showcase: JI,
-        compact: iI = !1,
-        showsEmptySlots: pI = !1,
-        onPick: mI
-      } = II;
-      const wI = DI(JI);
-      return (0, xI.jsx)("div", {
-        className: rI()("AchievementShowcaseBanner", {
-          Compact: iI
-        }),
-        children: Array.from({
-          length: pI ? gI.e : wI.length
-        }, ((II, JI) => {
-          const pI = JI < wI.length ? wI[JI] : null,
-            gI = null === pI ? null : EI.d.getDefinition(pI),
-            MI = (0, xI.jsxs)(xI.Fragment, {
-              children: [null !== pI && (0, xI.jsx)(kI, {
-                achievementKey: pI,
-                unlockedAt: null
-              }), !iI && gI && (0, xI.jsx)("span", {
-                className: "AchievementShowcaseSlotTitle",
-                children: gI.title
-              })]
-            });
-          return mI && null !== pI && gI ? (0, xI.jsx)("button", {
-            type: "button",
-            className: "AchievementShowcaseSlot Pickable",
-            "aria-label": gI.title,
-            onClick: () => {
-              mI(pI)
-            },
-            children: MI
-          }, pI) : (0, xI.jsx)("div", {
-            className: rI()("AchievementShowcaseSlot", {
-              Empty: null === gI
-            }),
-            children: MI
-          }, null !== pI && void 0 !== pI ? pI : `empty${JI}`)
-        }))
-      })
+    function HO(OO, DO, MO) {
+      const HO = (0, TO.useRef)(null),
+        {
+          width: IO,
+          height: uO
+        } = (0, SO.b)(OO);
+      (0, TO.useEffect)((() => {
+        const MO = DO(OO.current);
+        return HO.current = MO, () => {
+          MO.close(), HO.current = null
+        }
+      }), [OO, DO]), (0, TO.useEffect)((() => {
+        IO <= 0 || uO <= 0 || HO.current.resize(IO, uO)
+      }), [IO, uO]), (0, TO.useEffect)((() => {
+        HO.current.show(MO)
+      }), [MO])
     }
   },
-  42057: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      ProfileCardAchievements: () => kI,
-      default: () => xI
+  41745: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => gO,
+      e: () => LO,
+      g: () => kO
     });
-    iI(42060);
-    var pI = iI(41661),
-      rI = iI(1566),
-      mI = iI(1908),
-      EI = iI(42069),
-      gI = iI(42071),
-      wI = iI(42082),
-      MI = iI(42089),
-      uI = iI(1453);
+    var TO = MO(41754),
+      SO = MO(41749);
 
-    function xI(II) {
-      let {
-        player: JI
-      } = II;
-      const iI = (0, wI.g)((0, wI.e)(JI));
-      return "loaded" === iI.status && null !== iI.response.achView && (0, MI.o)(iI.response.achView, !1) ? (0, uI.jsx)(kI, {
-        view: iI.response.achView
-      }) : null
+    function HO(OO, DO) {
+      let [MO, TO, SO] = OO;
+      return [0, .5, 1].map((OO => ({
+        timeFraction: OO,
+        rotation: {
+          zT: "catmull-rom-spline",
+          point: [MO, TO, SO + (.5 === OO ? DO : 0)]
+        }
+      })))
     }
 
-    function kI(II) {
-      var JI;
-      let {
-        view: iI
-      } = II;
-      const {
-        t: wI,
-        selectedLanguage: MI
-      } = (0, rI.D)();
-      if (!pI.b && 0 === iI.achShowcase.length) return null;
-      const xI = (0, pI.g)(null !== (JI = iI.achXp) && void 0 !== JI ? JI : 0);
-      return (0, uI.jsxs)("div", {
-        className: "ProfileCardAchievements",
-        children: [pI.b && (0, uI.jsxs)("span", {
-          className: "ProfileCardAchievementsLevel SmallTextBold",
-          title: (0, gI.R)(wI, MI.code, xI),
-          style: {
-            color: (0, pI.d)(xI.level)
+    function IO(OO, DO, MO) {
+      return {
+        uT: 3200,
+        loop: !0,
+        aT: {
+          Root: {
+            timeline: [0, .5, 1].map((OO => ({
+              timeFraction: OO,
+              position: {
+                zT: "catmull-rom-spline",
+                point: [0, .5 === OO ? .18 : 0, 0]
+              }
+            })))
           },
-          children: [(0, uI.jsx)(mI.d, {
-            name: "trophy"
-          }), wI("achievements:accountLevel", {
-            level: xI.level.toLocaleString(MI.code)
-          })]
-        }), (0, uI.jsx)(EI.e, {
-          showcase: iI.achShowcase,
-          compact: !0
-        })]
-      })
-    }
-  },
-  42082: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => ZI,
-      f: () => DI,
-      g: () => KI
-    });
-    var pI = iI(66),
-      rI = iI(2285),
-      mI = iI.n(rI),
-      EI = iI(765),
-      gI = iI(784),
-      wI = iI(2462),
-      MI = iI(2066),
-      uI = iI(2308),
-      xI = iI(2300),
-      kI = iI(1481);
-    const eI = new(mI())({
-        ttl: 6e4,
-        max: 100
-      }),
-      PI = new Set;
-
-    function DI() {
-      eI.clear();
-      for (const II of PI) II()
-    }
-
-    function LI(II) {
-      var JI, iI, pI;
-      return `${null!==(JI=II.playerUrlId)&&void 0!==JI?JI:""}|${null!==(iI=II.playerLowerCaseName)&&void 0!==iI?iI:""}|${null!==(pI=II.achScope)&&void 0!==pI?pI:""}|${!0===II.achAll}`
-    }
-    const XI = new Set([420, 435]),
-      HI = new WeakSet;
-    const qI = 1500;
-
-    function hI(II, JI) {
-      const iI = LI(JI),
-        pI = eI.get(iI);
-      if ((null === pI || void 0 === pI ? void 0 : pI.userContext) === II) return pI.response;
-      const rI = async function(II, JI) {
-        try {
-          return await II()
-        } catch (pI) {
-          var iI;
-          if (!(pI instanceof EI.b) || 429 !== pI.httpCode) throw pI;
-          if (await (0, gI.L)((0, uI.h)(Math.max(qI, null !== (iI = pI.retryAfterMs) && void 0 !== iI ? iI : 0))), !JI()) throw HI.add(pI), pI;
-          return II()
-        }
-      }((() => MI.e.makeSocialApiRequest("/social/get-player-achievements", II, JI)), (() => {
-        var II;
-        return (null === (II = eI.get(iI)) || void 0 === II ? void 0 : II.response) === rI
-      })).then((II => function(II) {
-        var JI, iI;
-        return null === II.achView ? II : {
-          ...II,
-          achReleasedScopes: null !== (JI = II.achReleasedScopes) && void 0 !== JI ? JI : [],
-          achOwnAll: null !== (iI = II.achOwnAll) && void 0 !== iI ? iI : null
-        }
-      }(II)));
-      return eI.set(iI, {
-        userContext: II,
-        response: rI
-      }), rI.catch((II => {
-        var JI;
-        ! function(II) {
-          II instanceof EI.b && XI.has(II.httpCode) || II instanceof Error && HI.has(II) || (0, wI.reportClientError)("uncaught", II, `achievements_${(0,xI.j)(II)}`)
-        }(II), (null === (JI = eI.get(iI)) || void 0 === JI ? void 0 : JI.response) === rI && eI.delete(iI)
-      })), rI
-    }
-
-    function ZI(II) {
-      return II.urlId ? {
-        playerUrlId: II.urlId
-      } : {
-        playerLowerCaseName: II.name.toLowerCase()
-      }
-    }
-
-    function KI(II) {
-      const {
-        userContext: JI,
-        isUserContextUpdating: iI
-      } = (0, kI.b)(), rI = null === II || void 0 === II ? void 0 : II.playerUrlId, mI = null === II || void 0 === II ? void 0 : II.playerLowerCaseName, EI = null === II || void 0 === II ? void 0 : II.achScope, gI = null === II || void 0 === II ? void 0 : II.achAll, wI = II && LI(II), [MI, uI] = (0, pI.useState)({
-        key: null,
-        userContext: null,
-        state: {
-          status: "loading"
-        }
-      }), [xI, eI] = (0, pI.useState)(0);
-      return (0, pI.useEffect)((() => {
-        const II = () => {
-          eI((II => II + 1))
-        };
-        return PI.add(II), () => {
-          PI.delete(II)
-        }
-      }), []), (0, pI.useEffect)((() => {
-        if (null === wI || iI) return;
-        let II = !0;
-        return uI((II => II.key === wI && II.userContext === JI && "loaded" === II.state.status ? II : {
-          key: wI,
-          userContext: JI,
-          state: {
-            status: "loading"
+          HeadMesh: {
+            timeline: [0, .25, .75, 1].map((OO => ({
+              timeFraction: OO,
+              rotation: {
+                zT: "catmull-rom-spline",
+                point: [0, .25 === OO ? .12 : .75 === OO ? -.12 : 0, 0]
+              }
+            })))
+          },
+          ArmLeftMesh: {
+            timeline: HO(OO, MO)
+          },
+          ArmRightMesh: {
+            timeline: HO(DO, -MO)
           }
-        })), hI(JI, {
-          playerUrlId: rI,
-          playerLowerCaseName: mI,
-          achScope: EI,
-          achAll: gI
-        }).then((iI => {
-          II && uI({
-            key: wI,
-            userContext: JI,
-            state: {
-              status: "loaded",
-              response: iI
-            }
-          })
-        })).catch((iI => {
-          console.error("Failed to load player achievements", iI), II && uI({
-            key: wI,
-            userContext: JI,
-            state: {
-              status: "failed"
-            }
-          })
-        })), () => {
-          II = !1
         }
-      }), [wI, iI, JI, xI]), MI.key === wI ? MI.state : {
-        status: "loading"
       }
+    }
+    const uO = IO([0, 0, 0], [0, 0, 0], .07),
+      kO = (0, SO.b)((0, TO.g)(uO), "mobIdle"),
+      aO = IO([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      QO = IO([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      LO = (0, SO.b)((0, TO.g)(aO), "gunReady"),
+      gO = (0, SO.b)((0, TO.g)(QO), "gunAimed")
+  },
+  41749: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => SO,
+      e: () => HO
+    });
+    const TO = new WeakMap;
+
+    function SO(OO, DO) {
+      return TO.set(OO, DO), OO
+    }
+
+    function HO(OO) {
+      var DO;
+      return null !== (DO = TO.get(OO)) && void 0 !== DO ? DO : null
     }
   },
-  42089: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => kI,
-      f: () => wI,
-      i: () => xI,
-      k: () => MI,
-      l: () => EI,
-      o: () => gI
+  39049: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => IO,
+      e: () => QO
     });
-    var pI = iI(38357),
-      rI = iI(4572),
-      mI = iI(4566);
+    var TO = MO(2048),
+      SO = MO(4811),
+      HO = MO(4823);
 
-    function EI(II) {
-      return II.achRecent.length > 0 || II.achSets.some((II => II.achUnlocked > 0))
-    }
-
-    function gI(II, JI) {
-      var iI;
-      return JI || (null !== (iI = II.achXp) && void 0 !== iI ? iI : 0) > 0 || EI(II)
-    }
-
-    function wI(II, JI) {
-      let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : pI.d;
-      const EI = [],
-        gI = [];
-      let wI = 0;
-      for (const pI of II) {
-        const II = iI.getDefinition(pI);
-        II && iI.givesClaimAt(pI, JI) && (iI.isClaimableIn(pI, []) ? (EI.push(pI), wI += (0, rI.ib)(II)) : gI.push((0, mI.j)(pI).scope))
-      }
-      if (0 === EI.length && 0 === gI.length) return null;
-      const MI = new Set(gI);
+    function IO(OO) {
+      var DO;
       return {
-        keys: EI,
-        xp: wI,
-        inGames: gI.length,
-        inGameScope: 1 === MI.size ? [...MI][0] : null
+        ...SO.e.store,
+        yaw: SO.e.store.yaw + (null !== (DO = TO.e[OO].previewYaw) && void 0 !== DO ? DO : 0)
       }
     }
 
-    function MI(II) {
-      return II.achSets.filter((II => II.achScope !== rI.mb && II.achUnlocked > 0)).sort(((II, JI) => JI.achUnlocked - II.achUnlocked || JI.achUnlocked / JI.achTotal - II.achUnlocked / II.achTotal))
+    function uO(OO, DO) {
+      OO instanceof Promise ? OO.then(DO).catch((OO => {
+        console.error("Couldn't open the preview", OO)
+      })) : DO(OO)
     }
-    const uI = 4;
-
-    function xI(II) {
-      return II > uI + 1 ? uI : II
-    }
-
-    function kI(II) {
-      return II.achRecent.filter((JI => null === JI.achKey || !II.achShowcase.includes(JI.achKey)))
-    }
-  },
-  41661: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => rI,
-      c: () => DI,
-      d: () => PI,
-      g: () => xI
-    });
-    var pI = iI(39331);
-    const rI = !1,
-      mI = 12e3,
-      EI = 101,
-      gI = pI.d,
-      wI = (() => {
-        const II = (mI / 1e3) ** (1 / (EI - 2)),
-          JI = 1e3 / gI,
-          iI = [0, 0];
-        for (let pI = 2; pI <= EI; pI++) iI.push(iI[pI - 1] + Math.round(JI * II ** (pI - 2)) * gI);
-        return iI
-      })();
-
-    function MI(II) {
-      return II < EI ? wI[II + 1] - wI[II] : mI
-    }
-
-    function uI(II) {
-      return II <= EI ? wI[Math.max(II, 1)] : wI[EI] + (II - EI) * mI
-    }
-
-    function xI(II) {
-      let JI;
-      if (II >= wI[EI]) JI = EI + Math.floor((II - wI[EI]) / mI);
-      else
-        for (JI = 1; wI[JI + 1] <= II;) JI++;
-      return {
-        level: JI,
-        xpIntoLevel: II - uI(JI),
-        xpForNextLevel: MI(JI)
+    class kO {
+      constructor(OO) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, uO(OO, (OO => {
+          this.closed ? OO.close() : (this.opened = OO, null !== this.size && OO.resize(this.size.width, this.size.height), null !== this.view && OO.show(this.view))
+        }))
+      }
+      show(OO) {
+        var DO;
+        this.view = OO, null === (DO = this.opened) || void 0 === DO || DO.show(OO)
+      }
+      resize(OO, DO) {
+        var MO;
+        this.size = {
+          width: OO,
+          height: DO
+        }, null === (MO = this.opened) || void 0 === MO || MO.resize(OO, DO)
+      }
+      close() {
+        var OO;
+        this.closed = !0, null === (OO = this.opened) || void 0 === OO || OO.close(), this.opened = null
       }
     }
-    const kI = [
-        ["plain", 1],
-        ["bronze", 10],
-        ["silver", 20],
-        ["gold", 30],
-        ["diamond", 40],
-        ["emerald", 60],
-        ["amethyst", 80],
-        ["ruby", 100]
-      ],
-      eI = {
-        plain: "#959eab",
-        bronze: "#e3965a",
-        silver: "#aac6ea",
-        gold: "#f5d142",
-        diamond: "#66e6f5",
-        emerald: "#5fe08a",
-        amethyst: "#c79bff",
-        ruby: "#ff6b81"
-      };
-
-    function PI(II) {
-      return eI[function(II) {
-        var JI;
-        return (null !== (JI = kI.findLast((JI => {
-          let [, iI] = JI;
-          return II >= iI
-        }))) && void 0 !== JI ? JI : kI[0])[0]
-      }(II)]
+    class aO {
+      constructor(OO) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.closed = !1, this.ready = Promise.resolve(OO).then((OO => OO.ready)), uO(OO, (OO => {
+          if (this.closed) OO.close();
+          else {
+            this.opened = OO, null !== this.size && OO.resize(...this.size);
+            for (const [DO, MO] of this.cosmetics) OO.setCosmetic(DO, MO);
+            null !== this.armour && OO.setArmour(this.armour), this.still && OO.setStill(!0), this.parked && OO.setParked(!0)
+          }
+        }))
+      }
+      get dev() {
+        return this.opened.dev
+      }
+      isReady() {
+        var OO, DO;
+        return null !== (OO = null === (DO = this.opened) || void 0 === DO ? void 0 : DO.isReady()) && void 0 !== OO && OO
+      }
+      setCosmetic(OO, DO) {
+        var MO;
+        this.cosmetics.set(OO, DO), null === (MO = this.opened) || void 0 === MO || MO.setCosmetic(OO, DO)
+      }
+      setNametag(OO) {
+        var DO;
+        null === (DO = this.opened) || void 0 === DO || DO.setNametag(OO)
+      }
+      playEmote(OO) {
+        var DO;
+        null === (DO = this.opened) || void 0 === DO || DO.playEmote(OO)
+      }
+      setArmour(OO) {
+        var DO;
+        this.armour = OO, null === (DO = this.opened) || void 0 === DO || DO.setArmour(OO)
+      }
+      setParked(OO) {
+        var DO;
+        this.parked = OO, null === (DO = this.opened) || void 0 === DO || DO.setParked(OO)
+      }
+      setStill(OO) {
+        var DO;
+        this.still = OO, null === (DO = this.opened) || void 0 === DO || DO.setStill(OO)
+      }
+      setOrbit(OO) {
+        var DO;
+        null === (DO = this.opened) || void 0 === DO || DO.setOrbit(OO)
+      }
+      resetCamera() {
+        var OO;
+        null === (OO = this.opened) || void 0 === OO || OO.resetCamera()
+      }
+      setZoom(OO) {
+        var DO;
+        null === (DO = this.opened) || void 0 === DO || DO.setZoom(OO)
+      }
+      async untilDrawn(OO) {
+        var DO;
+        await this.ready, await (null === (DO = this.opened) || void 0 === DO ? void 0 : DO.untilDrawn(OO))
+      }
+      drawWaitState() {
+        var OO, DO, MO;
+        return null === this.opened ? {
+          opened: "false"
+        } : null !== (OO = null === (DO = (MO = this.opened).drawWaitState) || void 0 === DO ? void 0 : DO.call(MO)) && void 0 !== OO ? OO : {}
+      }
+      cantDraw() {
+        var OO, DO, MO;
+        return null !== (OO = null === (DO = this.opened) || void 0 === DO || null === (MO = DO.cantDraw) || void 0 === MO ? void 0 : MO.call(DO)) && void 0 !== OO && OO
+      }
+      resize() {
+        for (var OO, DO = arguments.length, MO = new Array(DO), TO = 0; TO < DO; TO++) MO[TO] = arguments[TO];
+        this.size = MO, null === (OO = this.opened) || void 0 === OO || OO.resize(...MO)
+      }
+      close() {
+        var OO;
+        this.closed = !0, null === (OO = this.opened) || void 0 === OO || OO.close(), this.opened = null
+      }
     }
-    const DI = "trophy"
+    const QO = new class {
+      constructor() {
+        this.host = null, this.makeDefault = null
+      }
+      setHost(OO) {
+        this.host = OO
+      }
+      setDefaultHost(OO) {
+        this.makeDefault = OO
+      }
+      current() {
+        if (null === this.host) {
+          if (null === this.makeDefault) throw new Error("no preview host");
+          this.host = this.makeDefault()
+        }
+        return this.host
+      }
+      openMob(OO) {
+        return new kO(this.current().openMob(OO))
+      }
+      openPet(OO) {
+        return new kO(this.current().openPet(OO))
+      }
+      openMobLineup(OO) {
+        return new kO(this.current().openMobLineup(OO))
+      }
+      client() {
+        return this.current().client
+      }
+      sharesCharacter() {
+        return !0 === this.current().sharesCharacter
+      }
+      openCharacter(OO, DO) {
+        return new aO(this.current().openCharacter(OO, DO))
+      }
+    };
+    (0, HO.e)((() => QO.client()))
   },
-  42073: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => wI,
-      e: () => gI,
-      f: () => kI,
-      h: () => MI,
-      k: () => eI
+  39046: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => TO.b,
+      h: () => IO,
+      i: () => TO.e
     });
-    var pI = iI(139),
-      rI = iI(4566),
-      mI = iI(4572),
-      EI = iI(4557);
-    const gI = 3,
-      wI = 64,
-      MI = 20,
-      uI = 64,
-      xI = 1;
-    new Set(["unlocks", "claims", "counters", "modesPlayed", "showcase", "showcaseChosenAt", "creatorGames", "seeds", "companions", "announcedOutOfGame", "schema"]), new Set(["equippedTitle", "levelRewardsClaimed", "playXpRate", "pinned"]);
-
-    function kI() {
-      return {
-        unlocks: (0, pI.j)(),
-        claims: (0, pI.j)(),
-        counters: (0, pI.j)(),
-        modesPlayed: [],
-        showcase: [],
-        showcaseChosenAt: 0,
-        creatorGames: [],
-        seeds: (0, pI.j)(),
-        companions: (0, pI.j)(),
-        announcedOutOfGame: [],
-        schema: xI,
-        unknownFields: (0, pI.j)()
+    var TO = MO(39049);
+    class SO {
+      constructor(OO) {
+        this.load = OO, this.loaded = null, this.loading = null
+      }
+      run(OO) {
+        return null !== this.loaded ? OO(this.loaded) : (this.loading ??= this.load().then((OO => (this.loaded = OO, OO)), (OO => {
+          throw this.loading = null, OO
+        })), this.loading.then(OO))
+      }
+    }
+    class HO {
+      constructor() {
+        this.client = "js", this.sharesCharacter = !0, this.mobScene = new SO((() => Promise.all([MO.e(104), MO.e(139), MO.e(105), MO.e(107), MO.e(106), MO.e(108), MO.e(103), MO.e(364), MO.e(341), MO.e(340), MO.e(110), MO.e(262), MO.e(137), MO.e(328), MO.e(227), MO.e(178), MO.e(169), MO.e(363), MO.e(361), MO.e(109), MO.e(362), MO.e(127), MO.e(177)]).then((() => MO(44725))))), this.characterScene = new SO((() => Promise.all([MO.e(104), MO.e(139), MO.e(105), MO.e(107), MO.e(106), MO.e(108), MO.e(103), MO.e(219), MO.e(364), MO.e(341), MO.e(340), MO.e(110), MO.e(262), MO.e(296), MO.e(137), MO.e(328), MO.e(227), MO.e(132), MO.e(178), MO.e(169), MO.e(363), MO.e(361), MO.e(109), MO.e(362), MO.e(127), MO.e(226)]).then((() => MO(45725)))))
+      }
+      openMob(OO) {
+        return this.mobScene.run((DO => DO.openMobPreview(OO)))
+      }
+      openPet(OO) {
+        return this.mobScene.run((DO => DO.openPetPreview(OO)))
+      }
+      openMobLineup(OO) {
+        return this.mobScene.run((DO => DO.openMobLineupPreview(OO)))
+      }
+      openCharacter(OO, DO) {
+        return this.characterScene.run((MO => MO.openCharacterPreview(OO, DO)))
       }
     }
 
-    function eI(II) {
-      const JI = new Set(II.filter((II => {
-          var JI;
-          return "string" === typeof II && (null === (JI = (0, rI.j)(II)) || void 0 === JI ? void 0 : JI.scope) === mI.mb
-        }))),
-        iI = EI.d.filter((II => JI.has(II)));
-      return [...new Set([...iI, ...JI])].slice(0, uI)
+    function IO(OO) {
+      return TO.e.openMobLineup(OO)
     }
+    TO.e.setDefaultHost((() => new HO))
   },
-  39331: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => pI
+  68964: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      FrontlineMvpLineup: () => QO
     });
-    const pI = 10
+    var TO = MO(63),
+      SO = MO(1348),
+      HO = MO.n(SO),
+      IO = MO(39046),
+      uO = MO(41745),
+      kO = MO(41771),
+      aO = MO(1386);
+    const QO = (0, TO.memo)((function(OO) {
+      let {
+        players: DO,
+        className: MO
+      } = OO;
+      const SO = (0, TO.useRef)(null),
+        QO = (0, TO.useMemo)((() => DO.map((OO => {
+          let {
+            cosmetics: DO,
+            size: MO,
+            heldGun: TO
+          } = OO;
+          return {
+            cosmetics: DO,
+            size: MO,
+            lK: TO.name,
+            animation: TO.aimed ? uO.c : uO.e
+          }
+        }))), [DO]),
+        LO = function(OO) {
+          const [DO, MO] = (0, TO.useState)([]);
+          return (0, TO.useEffect)((() => {
+            MO(OO.map((() => !1)));
+            const DO = OO.map(((OO, DO) => {
+              let {
+                showAfterMs: TO
+              } = OO;
+              return window.setTimeout((() => {
+                MO((OO => OO.map(((OO, MO) => OO || MO === DO))))
+              }), TO)
+            }));
+            return () => {
+              for (const OO of DO) window.clearTimeout(OO)
+            }
+          }), [OO]), DO
+        }(DO),
+        gO = (0, TO.useMemo)((() => ({
+          figures: QO,
+          shown: LO
+        })), [QO, LO]);
+      return (0, kO.b)(SO, IO.h, gO), (0, aO.jsx)("div", {
+        className: HO()("MobPreview", MO),
+        ref: SO
+      })
+    }))
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

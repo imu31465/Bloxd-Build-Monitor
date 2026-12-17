@@ -1,380 +1,775 @@
-.LegalPage .GiftCardPageBody {
-  color: #fff;
+.LobbyManage {
+  box-sizing: border-box;
   display: flex;
-  flex-direction: column;
-  font-size: 1.3rem;
-  gap: 2rem;
-  line-height: 1.5;
-  margin: 0 auto;
-  max-width: 64rem;
-  padding-bottom: 2rem
-}
-
-.LegalPage .GiftCardPageBody h2 {
-  margin: 0
-}
-
-.LegalPage .GiftCardPageBody ol,
-.LegalPage .GiftCardPageBody ul {
-  color: #f6f6f6;
-  margin: .8rem 0 0;
-  padding-left: 1.6rem
-}
-
-.LegalPage .GiftCardPageBody ol li+li,
-.LegalPage .GiftCardPageBody ul li+li {
-  margin-top: .4rem
-}
-
-.LegalPage .GiftCardPageBody .GiftCardPageLead {
-  margin: .8rem 0 0
-}
-
-.LegalPage .GiftCardPageBody .GiftCardPageHeader {
-  text-align: center
-}
-
-.LegalPage .GiftCardPageBody .GiftCardPageHeader h1 {
-  font-size: 3.2rem;
-  line-height: 1.2;
-  margin: 0
-}
-
-.LegalPage .GiftCardPageBody .GiftCardPageHeader p {
-  color: #f6f6f6;
-  font-size: 1.5rem;
-  margin: .6rem 0 0
-}
-
-.LegalPage .GiftCardPageBody .GiftCardPicker .GiftCardComingSoon,
-.LegalPage .GiftCardPageBody .GiftCardPicker .GiftCardConsentNeeded {
-  color: #ffd572;
-  margin: 0
-}
-
-.LegalPage .GiftCardPageBody .GiftCardPicker .PremiumCurrencyBundleGrid {
-  gap: .6rem;
-  grid-template-columns: repeat(var(--gift-card-columns, 4), minmax(0, 1fr))
-}
-
-@container bundleGrid (max-width: 560px) {
-  .LegalPage .GiftCardPageBody .GiftCardPicker .PremiumCurrencyBundleGrid {
-    grid-template-columns: repeat(var(--gift-card-phone-columns, 2), minmax(0, 1fr))
-  }
-}
-
-@media(pointer:coarse) {
-  .LegalPage .GiftCardPageBody .GiftCardPicker .PremiumCurrencyBundleBuy {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-.LegalPage .GiftCardPageBody .GiftCardPicker .GiftCardTile {
-  padding: .8rem .8rem .6rem
-}
-
-.LegalPage .GiftCardPageBody .GiftCardPicker .GiftCardTile .PremiumCurrencyBundlePile {
-  aspect-ratio: 1.6;
-  background: none;
-  height: auto
-}
-
-.LegalPage .GiftCardPageBody .GiftCardPicker .GiftCardTile .PremiumCurrencyBundlePile img {
-  filter: drop-shadow(0 .2rem .4rem rgba(23, 29, 51, .6));
-  height: 100%;
-  width: 100%
-}
-
-.LegalPage .GiftCardPageBody .GiftCardPicker .GiftCardTile .PremiumCurrencyBundlePile .PremiumCurrencyBundleBonus {
-  bottom: auto;
-  right: -.3rem;
-  top: -.3rem;
-  transform: rotate(6deg)
-}
-
-.LegalPage .GiftCardPageBody .GiftCardPicker .GiftCardConsent {
-  width: 100%
-}
-
-.LegalPage .GiftCardPageBody .GiftCardPicker .GiftCardConsent .Label {
   flex: 1 1;
-  justify-content: flex-start;
-  text-align: left
+  flex-direction: column;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 2rem 2rem calc(2rem + var(--menuFootClear, 0px))
 }
 
-.LegalPage .GiftCardPageBody .GiftCardPicker .GiftCardConsent.GiftCardConsentReminded {
-  animation: GiftCardConsentRemind .4s ease-in-out 2
-}
-
-@media(prefers-reduced-motion:reduce) {
-  .LegalPage .GiftCardPageBody .GiftCardPicker .GiftCardConsent.GiftCardConsentReminded {
-    animation: GiftCardConsentRemindStill 2s linear
+@media(max-height:500px), (max-width:700px), (orientation:portrait) {
+  .LobbyManage {
+    padding: 1rem 1rem calc(1rem + var(--menuFootClear, 0px))
   }
 }
 
-.LegalPage .GiftCardPageBody .GiftCardCodes {
-  align-items: flex-start;
+.LobbyManage {
+  align-self: center;
+  width: min(100%, 48rem)
+}
+
+@media(max-height:500px) {
+  .LobbyManage {
+    width: min(100%, 70rem)
+  }
+}
+
+.LobbyManage .LobbyManagePage {
+  align-items: stretch;
   display: flex;
   flex-direction: column;
   gap: 1rem
 }
 
-.LegalPage .GiftCardPageBody .GiftCardCodes .GiftCardCodesLead {
-  color: #f6f6f6;
-  margin: 0
+.LobbyManage .LobbyManagePlayers>.LobbyManageBox {
+  container: lobbyManagePlayers/inline-size;
+  position: relative;
+  z-index: 2
 }
 
-.LegalPage .GiftCardPageBody .GiftCardCodes .CheckoutNotice {
-  text-align: left
+.LobbyManage .LobbyManagePlayers>.LobbyManageBox:nth-last-child(2) {
+  z-index: 3
 }
 
-.LegalPage .GiftCardPageBody .GiftCardCodes .GiftCardCodeList {
-  color: #fff;
+.LobbyManage .LobbyManagePlayers>.LobbyManageBox:nth-last-child(3) {
+  z-index: 4
+}
+
+.LobbyManage .LobbyManagePlayers>.LobbyManageBox .LobbyManageMore .SocialSectionTitle {
+  position: static
+}
+
+.LobbyManage .LobbyManageLoading {
+  display: flex;
+  font-size: 2rem;
+  justify-content: center;
+  padding: 1rem
+}
+
+.LobbyManage .LobbyManageStatusRefused {
+  color: #f39898
+}
+
+.LobbyManage .LobbyManageBox {
+  align-items: stretch;
   display: flex;
   flex-direction: column;
-  gap: 1rem;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  width: 100%
+  gap: .6rem;
+  padding: 1rem
 }
 
-.LegalPage .GiftCardPageBody .GiftCardCodes .GiftCardCode,
-.LegalPage .GiftCardPageBody .GiftCardCodes .GiftCardCodesReference {
+.LobbyManage .LobbyManageBox .LobbyManageBoxHeading {
+  align-items: center;
   display: flex;
-  flex-direction: column;
-  gap: .3rem;
-  width: 100%
+  gap: .5rem
 }
 
-.LegalPage .GiftCardPageBody .GiftCardCodes .GiftCardCodeStatus,
-.LegalPage .GiftCardPageBody .GiftCardCodes .GiftCardCodeWait {
-  color: #d2d2d2
+.LobbyManage .LobbyManageBox .LobbyManageBoxHeading .SocialSectionTitle {
+  flex: 1 1 auto;
+  min-width: 0
 }
 
-.LegalPage .GiftCardPageBody .GiftCardPrint {
-  align-items: flex-start;
+.LobbyManage .LobbyManageBox .LobbyManageBoxHeading .LobbyManageTitleAction {
+  align-items: center;
+  box-sizing: border-box;
   display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  width: 100%
-}
-
-.LegalPage .GiftCardPageBody .GiftCardPrint .GiftCardPrintFields {
-  grid-gap: max(.6rem, 8px);
-  display: grid;
-  gap: max(.6rem, 8px);
-  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
-  width: 100%
+  font-size: 1.1rem;
+  gap: .35em;
+  min-height: 2.2em;
+  padding: 0 .6em
 }
 
 @media(pointer:coarse) {
-
-  .LegalPage .GiftCardPageBody .GiftCardPrint .GiftCardPrintFields .BloxdDropdownControl,
-  .LegalPage .GiftCardPageBody .GiftCardPrint .GiftCardPrintFields .TextInput {
+  .LobbyManage .LobbyManageBox .LobbyManageBoxHeading .LobbyManageTitleAction {
     box-sizing: border-box;
     min-height: 44px;
     min-width: 44px
   }
-
-  .LegalPage .GiftCardPageBody .GiftCardPrint .GiftCardPrintFields .BloxdDropdownControl {
-    align-items: center;
-    display: flex
-  }
 }
 
-.LegalPage .GiftCardPageBody .GiftCardPageColumns {
-  grid-gap: 2rem;
-  display: grid;
-  gap: 2rem;
-  grid-template-columns: repeat(auto-fit, minmax(min(30rem, 100%), 1fr))
-}
-
-.LegalPage .GiftCardPageBody .GiftCardPageMissingCode {
-  color: #f6f6f6;
-  margin: .8rem 0 0
-}
-
-.LegalPage .GiftCardPageBody .GiftCardPageScam {
-  padding: 1rem 1.4rem
-}
-
-.LegalPage .GiftCardPageBody .GiftCardPageScam h2 {
-  color: #ffd572;
-  font-size: 1.5rem
-}
-
-.LegalPage .GiftCardPageBody .GiftCardPageScam p {
-  color: #f6f6f6;
-  margin: .4rem 0 0
-}
-
-.LegalPage .GiftCardPageBody .GiftCardPageRedeemLink {
-  color: #82b3f5
-}
-
-@media(hover:hover) {
-  .LegalPage .GiftCardPageBody .GiftCardPageRedeemLink:hover {
-    color: #f6f6f6
-  }
-}
-
-.LegalPage .GiftCardPageBody .GiftCardPageRedeemLink.pad-focused {
-  color: #f6f6f6
-}
-
-@media(hover:none) {
-  .LegalPage .GiftCardPageBody .GiftCardPageRedeemLink:active {
-    color: #f6f6f6
-  }
-}
-
-.LegalPage .GiftCardPageBody .GiftCardPageTerms {
-  font-size: 1.1rem
-}
-
-.LegalPage .GiftCardPageBody .GiftCardPageTerms h2 {
-  font-size: 1.3rem
-}
-
-.LegalPage .GiftCardPageBody .GiftCardPageTerms ul {
-  color: #d2d2d2
-}
-
-.LegalPage .GiftCardPageBody .GiftCardPageTerms .GiftCardPageLegalLinks {
+.LobbyManage .LobbyManageBox .LobbyManageConfirm {
+  align-items: center;
   display: flex;
   flex-wrap: wrap;
-  gap: 1.5rem;
-  margin-top: 1rem
+  font-size: 1.1rem;
+  gap: .5rem;
+  justify-content: space-between
 }
 
-.LegalPage .GiftCardPageBody .GiftCardPageTerms .GiftCardPageLegalLinks a {
-  color: #82b3f5
+.LobbyManage .LobbyManageBox .LobbyManageConfirm .LobbyManageConfirmText {
+  flex: 1 1 12rem
 }
 
-@media(hover:hover) {
-  .LegalPage .GiftCardPageBody .GiftCardPageTerms .GiftCardPageLegalLinks a:hover {
-    color: #f6f6f6
+.LobbyManage .LobbyManageBox .LobbyManageBoxStatus,
+.LobbyManage .LobbyManageBox .LobbyManageModeText {
+  font-size: 1.2rem
+}
+
+.LobbyManage .LobbyManageBox .LobbyManageMore .SocialSectionTitle {
+  justify-content: center
+}
+
+.LobbyManage .LobbyManageBox .LobbyManageFilter {
+  font-size: 1.2rem;
+  text-align: start
+}
+
+@media(pointer:coarse) {
+  .LobbyManage .LobbyManageBox .LobbyManageFilter {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
   }
 }
 
-.LegalPage .GiftCardPageBody .GiftCardPageTerms .GiftCardPageLegalLinks a.pad-focused {
-  color: #f6f6f6
-}
-
-@media(hover:none) {
-  .LegalPage .GiftCardPageBody .GiftCardPageTerms .GiftCardPageLegalLinks a:active {
-    color: #f6f6f6
+@container lobbyManagePlayers (max-width: 60rem) {
+  .LobbyManage .LobbyManageBox .PlayerRows:has(.LobbyManagePlayerRow) {
+    gap: 1.2rem
   }
 }
 
-.GiftCardPrintCard {
+@supports not (container-type:inline-size) {
+  @media(max-width:700px), (min-height:501px) {
+    .LobbyManage .LobbyManageBox .PlayerRows:has(.LobbyManagePlayerRow) {
+      gap: 1.2rem
+    }
+  }
+}
+
+@media(pointer:coarse) {
+  .LobbyManage .LobbyManageBox .PlayerRows .PlayerRow {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.LobbyManage .LobbyManageButtons {
   align-items: center;
-  background: linear-gradient(160deg, #394980, #1d2540);
-  border: .2rem solid #ffb914;
-  box-sizing: border-box;
-  color: #fff;
   display: flex;
-  flex-direction: column;
-  font-size: 1.3rem;
   gap: .4rem;
-  overflow-wrap: anywhere;
-  padding: 1.6rem;
-  print-color-adjust: exact;
-  text-align: center;
-  width: min(100%, 37.6rem)
+  justify-content: flex-end
 }
 
-.GiftCardPrintCard .GiftCardPrintCardBrand,
-.GiftCardPrintCard .GiftCardPrintCardRedeem {
-  color: #f6f6f6;
+@media(pointer:coarse) {
+  .LobbyManage .LobbyManageButtons {
+    gap: 8px
+  }
+}
+
+.LobbyManage .LobbyManageButtons .LobbyManageIconButton {
   font-size: 1.1rem
 }
 
-.GiftCardPrintCard .GiftCardPrintCardGems {
-  color: #ffd572;
-  font-size: 2.2rem;
-  font-weight: 800
+@media(pointer:coarse) {
+  .LobbyManage .LobbyManageButtons .LobbyManageIconButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
 }
 
-.GiftCardPrintCard .GiftCardPrintCardMessage {
-  margin: .4rem 0;
-  white-space: pre-wrap
+.LobbyManage .LobbyManageButtons .LobbyManageIconButton .ButtonBody {
+  align-items: center;
+  box-sizing: border-box;
+  display: flex;
+  gap: .35em;
+  justify-content: center;
+  min-width: 1.8em;
+  padding: .4em .6em
 }
 
-.GiftCardPrintCard .GiftCardPrintCardCode {
-  font-family: monospace;
-  font-size: 1.8rem;
-  letter-spacing: .1rem;
-  margin-top: .6rem
+.LobbyManage .LobbyManageButtons .LobbyManageOutlineButton {
+  align-items: center;
+  box-sizing: border-box;
+  display: flex;
+  font-size: 1.1rem;
+  gap: .35em;
+  justify-content: center;
+  min-height: 2.2em;
+  padding: 0 .6em
 }
 
-.GiftCardPrintRoot {
-  display: none
+@media(pointer:coarse) {
+  .LobbyManage .LobbyManageButtons .LobbyManageOutlineButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
 }
 
-@media print {
+.LobbyManage .LobbyManagePlayerRow .PlayerRow .ProfilePreviewName {
+  overflow-wrap: anywhere
+}
 
-  html.GiftCardPrinting,
-  html.GiftCardPrinting>body {
-    background: #fff
+.LobbyManage .LobbyManagePlayerRow .PlayerRow .ProfilePreviewStatus {
+  color: #d2d2d2;
+  white-space: normal
+}
+
+.LobbyManage .LobbyManagePlayerRow .PlayerRow .PlayerRowActions {
+  gap: .4rem
+}
+
+@media(pointer:coarse) {
+  .LobbyManage .LobbyManagePlayerRow .PlayerRow .PlayerRowActions {
+    gap: 8px
+  }
+}
+
+.LobbyManage .LobbyManagePlayerRow .PlayerRow .PlayerRowActions .LobbyManageChoices {
+  align-items: center;
+  display: flex;
+  font-size: 1.1rem;
+  gap: .4rem
+}
+
+@media(pointer:coarse) {
+  .LobbyManage .LobbyManagePlayerRow .PlayerRow .PlayerRowActions .LobbyManageChoices {
+    gap: 8px
+  }
+}
+
+.LobbyManage .LobbyManagePlayerRow .PlayerRow .PlayerRowActions .LobbyManageChoices .Dropdown-root {
+  min-width: 0
+}
+
+.LobbyManage .LobbyManagePlayerRow .PlayerRow .PlayerRowActions .LobbyManageChoices .BloxdDropdownControl {
+  align-items: center;
+  display: flex;
+  padding: .45rem 2.2em .45rem .7rem
+}
+
+@media(pointer:coarse) {
+  .LobbyManage .LobbyManagePlayerRow .PlayerRow .PlayerRowActions .LobbyManageChoices .BloxdDropdownControl {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.LobbyManage .LobbyManagePlayerRow .PlayerRow .PlayerRowActions .LobbyManageChoices .Dropdown-placeholder {
+  overflow-x: hidden;
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  width: 8.5rem
+}
+
+.LobbyManage .LobbyManagePlayerRow .PlayerRow .PlayerRowActions .LobbyManageChoices .LobbyManageChoiceFixed {
+  box-sizing: content-box;
+  color: #d2d2d2;
+  padding: 0 calc(2.2em + 1px) 0 calc(.7rem + 1px);
+  width: 8.5rem
+}
+
+.LobbyManage .LobbyManagePlayerRow .PlayerRow .PlayerRowActions .LobbyManageButtons {
+  min-width: 11.5rem
+}
+
+@container lobbyManagePlayers (max-width: 60rem) {
+  .LobbyManage .LobbyManagePlayerRow .PlayerRow {
+    flex-wrap: wrap;
+    row-gap: .4rem
   }
 
-  html.GiftCardPrinting>body>:not(.GiftCardPrintRoot) {
+  .LobbyManage .LobbyManagePlayerRow .PlayerRow .ProfilePreview {
+    flex: 1 1;
+    min-width: 40%
+  }
+
+  .LobbyManage .LobbyManagePlayerRow .PlayerRow .PlayerRowActions {
+    display: contents
+  }
+
+  .LobbyManage .LobbyManagePlayerRow .PlayerRow .PlayerRowActions .LobbyManageButtons {
+    margin-left: auto;
+    min-width: 0
+  }
+
+  .LobbyManage .LobbyManagePlayerRow .PlayerRow .PlayerRowActions .LobbyManageChoices {
+    flex-basis: calc(100% - 3.2rem);
+    flex-grow: 1;
+    flex-shrink: 0;
+    margin-left: 3.2rem;
+    order: 3
+  }
+
+  .LobbyManage .LobbyManagePlayerRow .PlayerRow .PlayerRowActions .LobbyManageChoices:empty {
     display: none
   }
 
-  html.GiftCardPrinting>body>.GiftCardPrintRoot {
+  .LobbyManage .LobbyManagePlayerRow .PlayerRow .PlayerRowActions .LobbyManageChoices .Dropdown-root {
+    flex-basis: calc(50% - 0.2rem);
+    flex-grow: 0;
+    flex-shrink: 1
+  }
+
+  .LobbyManage .LobbyManagePlayerRow .PlayerRow .PlayerRowActions .LobbyManageChoices .Dropdown-placeholder {
+    width: auto
+  }
+}
+
+@supports not (container-type:inline-size) {
+  @media(max-width:700px), (min-height:501px) {
+    .LobbyManage .LobbyManagePlayerRow .PlayerRow {
+      flex-wrap: wrap;
+      row-gap: .4rem
+    }
+
+    .LobbyManage .LobbyManagePlayerRow .PlayerRow .ProfilePreview {
+      flex: 1 1;
+      min-width: 40%
+    }
+
+    .LobbyManage .LobbyManagePlayerRow .PlayerRow .PlayerRowActions {
+      display: contents
+    }
+
+    .LobbyManage .LobbyManagePlayerRow .PlayerRow .PlayerRowActions .LobbyManageButtons {
+      margin-left: auto;
+      min-width: 0
+    }
+
+    .LobbyManage .LobbyManagePlayerRow .PlayerRow .PlayerRowActions .LobbyManageChoices {
+      flex-basis: calc(100% - 3.2rem);
+      flex-grow: 1;
+      flex-shrink: 0;
+      margin-left: 3.2rem;
+      order: 3
+    }
+
+    .LobbyManage .LobbyManagePlayerRow .PlayerRow .PlayerRowActions .LobbyManageChoices:empty {
+      display: none
+    }
+
+    .LobbyManage .LobbyManagePlayerRow .PlayerRow .PlayerRowActions .LobbyManageChoices .Dropdown-root {
+      flex-basis: calc(50% - 0.2rem);
+      flex-grow: 0;
+      flex-shrink: 1
+    }
+
+    .LobbyManage .LobbyManagePlayerRow .PlayerRow .PlayerRowActions .LobbyManageChoices .Dropdown-placeholder {
+      width: auto
+    }
+  }
+}
+
+@media(max-width:340px) {
+  .LobbyManage .LobbyManagePlayerRow .PlayerRow .LobbyManageButtonLabel {
+    display: none
+  }
+}
+
+.LobbyManage .LobbyManageListing {
+  font-size: 1.25rem;
+  gap: .8rem
+}
+
+.LobbyManage .LobbyManageListing .LobbyManageRuleRow {
+  align-items: center;
+  display: flex;
+  gap: .75rem
+}
+
+.LobbyManage .LobbyManageListing .LobbyManageRuleRow .SliderText {
+  flex: 0 0 8rem
+}
+
+.LobbyManage .LobbyManageListing .LobbyManageFieldError {
+  font-size: 1rem;
+  margin-left: 8.75rem
+}
+
+.LobbyManage .LobbyManageRuleInput {
+  align-items: center;
+  display: flex;
+  font-size: 1.1rem;
+  gap: .4rem
+}
+
+.LobbyManage .LobbyManageRuleInput .TextInput {
+  padding-block-start: .45rem;
+  padding-inline: .6rem;
+  text-align: start;
+  width: 9rem
+}
+
+.LobbyManage .LobbyManageRuleInput.LobbyManageRuleInputWide {
+  flex: 1 1 15rem
+}
+
+.LobbyManage .LobbyManageRuleInput.LobbyManageRuleInputWide .TextInput {
+  width: 100%
+}
+
+@media(pointer:coarse) {
+  .LobbyManage .LobbyManageRuleInput .NewButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.LobbyManage .LobbyManageColour {
+  background: none;
+  border: 1px solid #101010;
+  height: 2.4rem;
+  padding: 0;
+  width: 4rem
+}
+
+@media(pointer:coarse) {
+  .LobbyManage .LobbyManageColour {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.LobbyManage .LobbyManageRules {
+  font-size: 1.25rem;
+  gap: .5rem
+}
+
+.LobbyManage .LobbyManageRules .SocialSectionTitle {
+  margin-top: .8rem
+}
+
+.LobbyManage .LobbyManageRules .SettingBox {
+  --boxEdgeWidth: 1px;
+  --boxRimWidth: 0.15rem;
+  --boxStripDepth: calc(0.25rem - 1px);
+  --boxLift: 0.15rem;
+  --boxSink: min(0.15rem, var(--boxStripDepth));
+  --boxEdgeColour: #101010;
+  --boxRimColour: hsla(0, 0%, 96%, .12);
+  --boxStripColour: #1d2540;
+  --boxOffset: 0px;
+  --boxArt: none;
+  --boxArtOrigin: padding-box;
+  --boxArtPosition: 0 0;
+  --boxArtSize: auto;
+  --boxArtRepeat: repeat;
+  background-color: #2e3a66;
+  background-image: linear-gradient(var(--boxStripColour), var(--boxStripColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), linear-gradient(var(--boxEdgeColour), var(--boxEdgeColour)), var(--boxArt);
+  background-origin: padding-box, padding-box, padding-box, padding-box, padding-box, var(--boxArtOrigin);
+  background-position: left 0 bottom calc(var(--boxOffset) - var(--boxStripDepth)), left calc(var(--boxEdgeWidth)*-1) top calc(var(--boxEdgeWidth)*-1), left calc(var(--boxEdgeWidth)*-1) top calc(var(--boxEdgeWidth)*-1), right calc(var(--boxEdgeWidth)*-1) top calc(var(--boxEdgeWidth)*-1), left calc(var(--boxEdgeWidth)*-1) bottom calc((var(--boxStripDepth) + var(--boxEdgeWidth))*-1), var(--boxArtPosition);
+  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat, var(--boxArtRepeat);
+  background-size: 100% calc(var(--boxStripDepth) - var(--boxOffset)), calc(100% + var(--boxEdgeWidth)*2) var(--boxEdgeWidth), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), var(--boxEdgeWidth) calc(100% + var(--boxEdgeWidth)*2 + var(--boxStripDepth)), calc(100% + var(--boxEdgeWidth)*2) calc(var(--boxStripDepth) + var(--boxEdgeWidth)), var(--boxArtSize);
+  border: var(--boxEdgeWidth) solid transparent;
+  border-bottom-width: calc(var(--boxStripDepth) + var(--boxEdgeWidth));
+  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour);
+  opacity: 1;
+  padding: 1rem
+}
+
+.LobbyManage .LobbyManageRules .SettingBox.SettingBoxFeatured,
+.LobbyManage .LobbyManageRules .SettingBox.SettingBoxWarning {
+  --boxEdgeColour: #ffb914
+}
+
+.LobbyManage .LobbyManageRules .SettingBox.SettingBoxDisabled {
+  opacity: .5;
+  pointer-events: none
+}
+
+.LobbyManage .LobbyManageRules .SettingBoxGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0
+}
+
+.LobbyManage .LobbyManageRules .SettingBoxGroup>.SettingBox {
+  box-shadow: inset .15rem 0 0 0 hsla(0, 0%, 96%, .12), inset -.15rem 0 0 0 hsla(0, 0%, 96%, .12)
+}
+
+.LobbyManage .LobbyManageRules .SettingBoxGroup>.SettingBox:first-of-type {
+  box-shadow: inset .15rem 0 0 0 hsla(0, 0%, 96%, .12), inset -.15rem 0 0 0 hsla(0, 0%, 96%, .12), inset 0 .15rem 0 0 hsla(0, 0%, 96%, .12)
+}
+
+.LobbyManage .LobbyManageRules .SettingBoxGroup>.SettingBox:last-of-type {
+  box-shadow: inset .15rem 0 0 0 hsla(0, 0%, 96%, .12), inset -.15rem 0 0 0 hsla(0, 0%, 96%, .12), inset 0 -.15rem 0 0 hsla(0, 0%, 96%, .12)
+}
+
+.LobbyManage .LobbyManageRules .SettingBoxGroup>.SettingBox:only-of-type {
+  box-shadow: inset 0 0 0 var(--boxRimWidth) var(--boxRimColour), 0 max(0px, -1*var(--boxOffset)) 0 calc(var(--boxEdgeWidth)*-1) var(--boxStripColour), 0 max(0px, -1*var(--boxOffset)) 0 0 var(--boxEdgeColour)
+}
+
+.LobbyManage .LobbyManageRules .SettingBoxGroup>.SettingBox:not(:last-of-type) {
+  border-bottom: none
+}
+
+.LobbyManage .LobbyManageRules .SettingBoxGroup>.SettingBox:not(:first-of-type) {
+  border-top: none
+}
+
+.LobbyManage .LobbyManageRules .SettingBoxGroup>.SettingBox+.SettingBox:not(.SettingBoxWarning):not(.SettingsBoxWarning) {
+  border-top: 1px solid hsla(0, 0%, 96%, .1)
+}
+
+.LobbyManage .LobbyManageRules .LobbyManageRuleRow {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+  justify-content: space-between
+}
+
+.LobbyManage .LobbyManageRules .LobbyManageRuleRow .Dropdown-root {
+  font-size: 1.1rem
+}
+
+@media(pointer:coarse) {
+  .LobbyManage .LobbyManageRules .LobbyManageRuleRow .BloxdDropdownControl {
+    align-items: center;
+    box-sizing: border-box;
     display: flex;
-    justify-content: center;
-    padding-top: 2cm
-  }
-
-  html.GiftCardPrinting>body>.GiftCardPrintRoot .GiftCardPrintCard {
-    background: #fff;
-    color: #171d33
-  }
-
-  html.GiftCardPrinting>body>.GiftCardPrintRoot .GiftCardPrintCard .GiftCardPrintCardBrand,
-  html.GiftCardPrinting>body>.GiftCardPrintRoot .GiftCardPrintCard .GiftCardPrintCardRedeem {
-    color: #394980
-  }
-
-  html.GiftCardPrinting>body>.GiftCardPrintRoot .GiftCardPrintCard .GiftCardPrintCardGems {
-    color: #b3820e
+    min-height: 44px;
+    min-width: 44px;
+    padding-right: 2.2em
   }
 }
 
-@keyframes GiftCardConsentRemind {
+.LobbyManage .LobbyManageRules .LobbyManageRuleRow .LobbyManageRuleChoice {
+  display: contents
+}
 
-  0%,
-  to {
-    transform: scale(1)
-  }
+.LobbyManage .LobbyManageRules .LobbyManageRuleRow .Dropdown-placeholder {
+  max-width: 20rem;
+  min-width: clamp(5rem, var(--lobby-choice-chars, 0)*1ch, 20rem);
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  width: auto
+}
 
-  50% {
-    outline: .15rem solid #ffb914;
-    transform: scale(1.03)
+.LobbyManage .LobbyManageRules .LobbyManageRuleStatus {
+  flex-basis: 100%;
+  font-size: 1rem
+}
+
+.LobbyManage .LobbyManageRules .LobbyManageNames {
+  align-items: flex-end;
+  display: flex;
+  flex-direction: column;
+  gap: .4rem
+}
+
+.LobbyManage .LobbyManageRules .LobbyManageNames .LobbyManageName {
+  align-items: center;
+  display: flex;
+  gap: .5rem
+}
+
+.LobbyManage .LobbyManageRules .LobbyManageNames .LobbyManageIconButton {
+  font-size: 1.1rem
+}
+
+@media(pointer:coarse) {
+  .LobbyManage .LobbyManageRules .LobbyManageNames .LobbyManageIconButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
   }
 }
 
-@keyframes GiftCardConsentRemindStill {
+.WhitelistTickRow {
+  cursor: pointer
+}
 
-  0%,
-  99% {
-    outline: .15rem solid #ffb914
+.WhitelistTickRow .WhitelistTickRowActions {
+  display: contents
+}
+
+.WhitelistTickRow .WhitelistTickRowTick {
+  align-items: center;
+  align-self: stretch;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  padding: 0 .5rem
+}
+
+@media(pointer:coarse) {
+  .WhitelistTickRow .WhitelistTickRowTick {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
   }
 }
 
-.LegalPage .GiftCardRedeemPage .GiftCardRedeemPanel {
-  align-self: center;
+.WorldSocialTiles {
+  grid-gap: .5rem;
+  display: grid;
+  gap: .5rem;
+  grid-template-columns: repeat(4, minmax(0, 1fr))
+}
+
+@media(max-width:600px)and (orientation:portrait) {
+  .WorldSocialTiles {
+    grid-template-columns: repeat(2, minmax(0, 1fr))
+  }
+}
+
+.WorldSocialTiles .WorldSocialTile {
+  align-items: center;
+  background: none;
+  background-color: rgba(57, 73, 128, .4);
+  border: 3px solid transparent;
+  box-sizing: content-box;
   box-sizing: border-box;
-  max-width: calc(100vw - 2rem);
-  max-width: 100%;
-  padding: 1.5rem;
-  width: 30rem
+  color: inherit;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  font: inherit;
+  gap: .3rem;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  min-height: 2.75rem;
+  padding: .6rem .4rem;
+  text-align: inherit;
+  text-align: center;
+  text-shadow: inherit;
+  text-transform: inherit;
+  transition: border-color .2s
+}
+
+@media(pointer:coarse) {
+  .WorldSocialTiles .WorldSocialTile {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+@media(hover:hover) {
+  .WorldSocialTiles .WorldSocialTile:hover {
+    background-color: rgba(57, 73, 128, .6)
+  }
+}
+
+.WorldSocialTiles .WorldSocialTile.pad-focused {
+  background-color: rgba(57, 73, 128, .6)
+}
+
+@media(hover:none) {
+  .WorldSocialTiles .WorldSocialTile:active {
+    background-color: rgba(57, 73, 128, .6)
+  }
+}
+
+.WorldSocialTiles .WorldSocialTile:focus-visible {
+  outline: 2px solid #ffb914;
+  outline-offset: 2px
+}
+
+.WorldSocialTiles .WorldSocialTile.WorldSocialTileSelected {
+  background-color: #394980;
+  border-color: #ffb914
+}
+
+.WorldSocialTiles .WorldSocialTile.WorldSocialTileSelected .WorldSocialTileIcon {
+  color: #ffb914
+}
+
+@media(max-height:500px)and (orientation:landscape), (max-width:600px)and (orientation:portrait) {
+  .WorldSocialTiles .WorldSocialTile {
+    flex-direction: row;
+    padding: .4rem .5rem;
+    text-align: left
+  }
+}
+
+.WorldSocialTiles .WorldSocialTile .WorldSocialTileIcon {
+  color: #d2d2d2;
+  font-size: 1.25rem
+}
+
+.WorldSocialTiles .WorldSocialTile .WorldSocialTileText {
+  display: flex;
+  flex-direction: column;
+  gap: .1rem;
+  min-width: 0;
+  overflow-wrap: break-word;
+  width: 100%
+}
+
+.WorldSocialTiles .WorldSocialTile .WorldSocialTileText .WorldSocialTileTitle {
+  font-weight: 700
+}
+
+.WorldSocialTiles .WorldSocialTile .WorldSocialTileText .WorldSocialTileDescription {
+  color: #d2d2d2;
+  font-size: .8rem;
+  font-weight: 700
+}
+
+.WorldSocialLinkRow {
+  align-items: center;
+  display: flex;
+  gap: .5rem;
+  min-height: 2.75rem
+}
+
+.WorldSocialLinkRow.WorldSocialLinkRowMessage {
+  background-color: rgba(57, 73, 128, .4);
+  color: #d2d2d2;
+  padding: .5rem .75rem
+}
+
+.WorldSocialLinkRow .WorldSocialCodeLabel {
+  color: #d2d2d2;
+  white-space: nowrap
+}
+
+.WorldSocialLinkRow .WorldSocialLink {
+  box-sizing: border-box;
+  color: #f6f6f6;
+  flex: 1 1;
+  font: inherit;
+  font-size: .95rem;
+  height: 2.75rem;
+  min-width: 0;
+  outline: none;
+  padding: 0 .6rem;
+  text-overflow: ellipsis
+}
+
+.WorldSocialLinkRow .WorldSocialLink:focus {
+  --boxEdgeColour: #ffb914
+}
+
+@media(pointer:coarse) {
+  .WorldSocialLinkRow .WorldSocialLink {
+    height: 44px
+  }
+}
+
+.WorldSocialLinkRow .WorldSocialCopy {
+  flex-shrink: 0;
+  white-space: nowrap
+}
+
+@media(pointer:coarse) {
+  .WorldSocialLinkRow .WorldSocialCopy {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
 }
 
 @keyframes rainbowShimmer {
@@ -476,108 +871,152 @@
   }
 }
 
-.GiftCardRedeemStep {
-  --columnGap: 1.25rem;
-  text-wrap: balance;
+.PlayerNameField {
+  align-items: center;
+  display: flex;
+  font-size: 1.2rem;
+  position: relative
+}
+
+.PlayerNameField .AddFriendBodyOverlay {
+  align-items: center;
+  background-color: rgba(0, 0, 0, .75);
+  display: flex;
+  height: 100%;
+  justify-content: center;
+  left: 0;
+  opacity: 1;
+  position: absolute;
+  text-align: center;
+  top: 0;
+  transition: opacity .2s;
+  width: 100%;
+  z-index: 3
+}
+
+.PlayerNameField .AddFriendBodyOverlay.AddFriendBodyOverlayEnter {
+  opacity: 0;
+  pointer-events: none
+}
+
+.PlayerNameField .AddFriendBodyOverlay.AddFriendBodyOverlayLoading {
+  font-size: 2rem
+}
+
+.PlayerNameField .AddFriendBodyOverlay.AddFriendBodyOverlaySuccess {
+  color: #1dd06d;
+  font-size: 2rem
+}
+
+.PlayerNameField .AddFriendBodyOverlay.AddFriendBodyOverlayBecameFriends,
+.PlayerNameField .AddFriendBodyOverlay.AddFriendBodyOverlayError {
+  background-color: rgba(0, 0, 0, .92);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.15;
+  padding: 0 .5rem
+}
+
+.PlayerNameField .AddFriendBodyOverlay.AddFriendBodyOverlayBecameFriends {
+  color: #1dd06d
+}
+
+.PlayerNameField .AddFriendBodyOverlay.AddFriendBodyOverlayError {
+  color: #f39898
+}
+
+.PlayerNameField .PlayerSearch {
   align-items: stretch;
   display: flex;
+  flex-grow: 1;
+  min-width: 0
+}
+
+.PlayerNameField .PlayerSearch .PlayerSearchInput {
+  border-bottom-right-radius: 0;
+  border-top-right-radius: 0;
+  flex: 1 1 auto;
+  font-size: 1.2rem;
+  min-width: 0
+}
+
+@media(pointer:coarse) {
+  .PlayerNameField .PlayerSearch .PlayerSearchInput {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.PlayerNameField .PlayerSearch .PlayerSearchInput:has(+.NewButton) {
+  background-image: linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12)), linear-gradient(hsla(0, 0%, 96%, .12), hsla(0, 0%, 96%, .12));
+  background-position: left .15rem top 0, left .15rem bottom calc(.25em + .2rem), left 0 top .15rem, right 0 top .15rem;
+  background-repeat: no-repeat;
+  background-size: calc(100% - .15rem) .15rem, calc(100% - .15rem) .15rem, .15rem calc(100% - .25em - .5rem), 0 calc(100% - .25em - .5rem);
+  border-width: .2rem .2rem 0;
+  box-shadow: inset 0 -.2rem 0 0 var(--inputSlabEdge, #101010), inset 0 calc(-.25em + -.2rem) 0 0 #1d2540;
+  padding-bottom: calc(.25em + .2rem)
+}
+
+.PlayerNameField .PlayerSearch .PlayerSearchInput:has(+.NewButton):focus {
+  --inputSlabEdge: #ffb914;
+  box-shadow: inset -.2rem 0 0 0 #ffb914, inset 0 -.2rem 0 0 #ffb914, inset 0 calc(-.25em + -.2rem) 0 0 #1d2540
+}
+
+.PlayerNameField .PlayerSearch .PlayerSearchInput:has(+.NewButton) {
+  border-right-width: 0
+}
+
+.PlayerNameField .PlayerSearch .PlayerSearchInputButton {
+  align-items: center;
+  border-bottom-left-radius: 0;
+  border-top-left-radius: 0;
+  display: flex;
+  flex: 0 1 auto;
+  height: 2.4rem;
+  justify-content: center;
+  min-width: 0
+}
+
+@media(pointer:coarse) {
+  .PlayerNameField .PlayerSearch .PlayerSearchInputButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.PlayerNameField .PlayerSearch .PlayerSearchInputButton .ButtonBody {
+  align-items: center;
+  display: flex;
+  gap: .4rem;
+  overflow-x: hidden;
+  padding: 0 .8rem;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.ScrollSections {
+  display: flex;
   flex-direction: column;
-  gap: var(--columnGap);
-  position: relative;
-  text-align: center
+  gap: 2rem;
+  isolation: isolate
 }
 
-.GiftCardRedeemStep .GiftCardRedeemText {
-  font-size: 1.25rem;
-  overflow-wrap: anywhere
+.ScrollSections.Staging {
+  padding-bottom: 100vh
 }
 
-.GiftCardRedeemStep .GiftCardRedeemInput {
-  font-size: 1.5rem;
-  padding: .5rem
+.ScrollSections .ScrollSection {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem
 }
 
-@media(pointer:coarse) {
-  .GiftCardRedeemStep .GiftCardRedeemInput {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
+.ScrollSections .ScrollSection .ScrollSectionHeading {
+  scroll-margin-top: 0
 }
 
-.GiftCardRedeemStep .GiftCardRedeemInput {
-  letter-spacing: .08em;
-  text-align: center;
-  text-transform: uppercase
-}
-
-.GiftCardRedeemStep .GiftCardRedeemCode {
-  color: #f6f6f6;
-  font-size: 1.4rem;
-  letter-spacing: .08em
-}
-
-.GiftCardRedeemStep .GiftCardRedeemError {
-  color: #f39898;
+.ScrollSections .ScrollSection .ScrollSectionHeading .SocialSectionTitle {
   font-size: 1.2rem
-}
-
-.GiftCardRedeemStep .GiftCardRedeemWait {
-  color: #ffd572;
-  font-size: 1.2rem
-}
-
-.GiftCardRedeemStep .GiftCardRedeemPrimary {
-  align-self: center;
-  font-size: 1.4rem;
-  min-width: 9rem
-}
-
-@media(pointer:coarse) {
-
-  .GiftCardRedeemStep .GiftCardRedeemPrimary,
-  .GiftCardRedeemStep .TextLinkButton {
-    box-sizing: border-box;
-    min-height: 44px;
-    min-width: 44px
-  }
-}
-
-.GiftCardRedeemStep .GiftCardRedeemLinks {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .4rem 1.5rem;
-  justify-content: center
-}
-
-.GiftCardRedeemStep .LogoLoader {
-  align-self: center
-}
-
-.GiftCardRedeemStep.GiftCardRedeemDone .GiftCardRedeemAdded {
-  align-items: center;
-  display: flex;
-  font-size: 2.8rem;
-  gap: .3rem;
-  justify-content: center
-}
-
-.GiftCardRedeemStep.GiftCardRedeemDone .GiftCardRedeemBalance {
-  align-items: center;
-  color: #f6f6f6;
-  display: flex;
-  font-size: 1.3rem;
-  gap: .5rem;
-  justify-content: center
-}
-
-.GiftCardRedeemPopup {
-  max-width: calc(100vw - 2rem);
-  width: 30rem
-}
-
-@media(pointer:coarse) {
-  .GiftCardRedeemPopup .GiftCardRedeemStep>.PopupHeader+* {
-    margin-top: 12px
-  }
 }

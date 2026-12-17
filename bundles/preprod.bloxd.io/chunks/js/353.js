@@ -1,72 +1,128 @@
 export const id = 353;
 export const ids = [353];
 export const modules = {
-  44597: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      iconPackKib: () => kI,
-      loadIconPack: () => wI,
-      packedBlockTexture: () => uI,
-      packedItemSprite: () => xI
+  44006: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => SO,
+      h: () => HO
     });
-    let pI = null,
-      rI = null,
-      mI = null;
-    const EI = new Map,
-      gI = new Set;
+    let TO = Number.NEGATIVE_INFINITY;
 
-    function wI() {
-      const II = "static/media/iconpack.d2e34e1b24e7103e.bin";
-      return mI ??= (async () => {
-        const JI = await fetch(`${iI.p}${II}`, {
-          priority: "low"
-        });
-        if (!JI.ok) throw new Error(`HTTP ${JI.status}`);
-        const mI = await JI.blob(),
-          EI = new DataView(await mI.slice(0, 4).arrayBuffer()).getUint32(0, !0),
-          gI = JSON.parse(await mI.slice(4, 4 + EI).text());
-        let wI = 4 + EI;
-        const MI = II => {
-            const JI = new Map;
-            for (const [iI, pI] of II) JI.set(iI, {
-              start: wI,
-              end: wI + pI
-            }), wI += pI;
-            return JI
-          },
-          uI = MI(gI.blocks),
-          xI = MI(gI.items);
-        if (wI !== mI.size) throw new Error(`its header lists ${wI} bytes of its ${mI.size}`);
-        return pI = mI, rI = {
-          blocks: uI,
-          items: xI
-        }, !0
-      })().catch((II => (mI = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", II), !1))), mI
+    function SO() {
+      TO = performance.now()
     }
 
-    function MI(II, JI, iI) {
-      if (null === iI) return null;
-      const mI = `${II}/${JI}`;
-      if (null === pI || null === rI) return gI.add(mI), iI;
-      const wI = EI.get(mI);
-      if (void 0 !== wI) return wI;
-      const MI = rI[II].get(JI);
-      if (void 0 === MI || gI.has(mI)) return iI;
-      const uI = URL.createObjectURL(pI.slice(MI.start, MI.end, "image/png"));
-      return EI.set(mI, uI), uI
+    function HO(OO, DO) {
+      return DO - TO <= OO
+    }
+  },
+  43978: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => TO
+    });
+    const TO = {
+      stop: () => TO,
+      fade: () => TO,
+      rate: () => TO,
+      getVolume: () => 0,
+      getRelativeVolume: () => 0,
+      setRelativeVolume: () => TO,
+      setPannerAttr: () => TO,
+      setPosition: () => TO,
+      setMuffle: () => TO
+    }
+  },
+  44009: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => QO,
+      f: () => aO,
+      g: () => kO
+    });
+    var TO = MO(7740),
+      SO = MO(4205),
+      HO = MO(7615);
+    let IO = !1,
+      uO = !1;
+
+    function kO(OO) {
+      IO = !0;
+      try {
+        OO()
+      } finally {
+        IO = !1
+      }
     }
 
-    function uI(II, JI) {
-      return MI("blocks", II, JI)
+    function aO(OO, DO) {
+      if (IO) return !1;
+      switch (OO) {
+        case TO.L.MouseDown:
+        case TO.L.MouseUp:
+        case TO.L.TouchStart:
+        case TO.L.TouchEnd:
+        case TO.L.TouchCancel:
+        case TO.L.TouchButton:
+          return !0;
+        case TO.L.KeyDown:
+        case TO.L.KeyUp:
+          return 0 === (DO & SO.f.Repeat) && !(0, HO.h)(document.activeElement);
+        default:
+          return !1
+      }
     }
 
-    function xI(II, JI) {
-      return MI("items", II, JI)
+    function QO(OO) {
+      uO || (uO = !0, queueMicrotask((() => {
+        uO = !1, OO()
+      })))
+    }
+  },
+  44103: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => TO
+    });
+    const TO = 2e3
+  },
+  44111: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => IO,
+      e: () => HO,
+      i: () => SO
+    });
+    let TO = null;
+
+    function SO(OO) {
+      TO = OO
     }
 
-    function kI() {
-      return null === pI ? 0 : Math.round(pI.size / 1024)
+    function HO(OO) {
+      TO === OO && (TO = null)
+    }
+
+    function IO() {
+      var OO;
+      null === (OO = TO) || void 0 === OO || OO()
+    }
+  },
+  43985: (OO, DO, MO) => {
+    function TO(OO, DO) {
+      if (!Object.prototype.hasOwnProperty.call(OO, DO)) throw new TypeError("attempted to use private field on non-instance");
+      return OO
+    }
+    MO.d(DO, {
+      b: () => TO
+    })
+  },
+  43989: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => SO
+    });
+    var TO = 0;
+
+    function SO(OO) {
+      return "__private_" + TO++ + "_" + OO
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

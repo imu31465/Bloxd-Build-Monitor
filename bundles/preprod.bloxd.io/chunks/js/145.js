@@ -1,489 +1,310 @@
 export const id = 145;
 export const ids = [145];
 export const modules = {
-  7969: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => kI
+  7836: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => EO,
+      f: () => gO,
+      h: () => aO,
+      i: () => zO,
+      l: () => QO,
+      p: () => LO
     });
-    var pI = iI(1427),
-      rI = iI.n(pI),
-      mI = iI(1908),
-      EI = iI(2021),
-      gI = iI(5288),
-      wI = iI(870),
-      MI = iI(5222),
-      uI = iI(6590),
-      xI = iI(1453);
-
-    function kI(II) {
-      let {
-        game: JI
-      } = II;
-      const iI = (0, wI.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        pI = (0, MI.e)(JI, iI),
-        kI = (0, gI.c)(pI),
-        eI = void 0 !== kI.blurhash;
-      return (0, xI.jsxs)("div", {
-        className: "SchematicImageContainer",
-        children: [kI.isLoading && !eI && (0, xI.jsx)(EI.d, {
-          loaderType: "Secondary"
-        }), !kI.failed && (null !== kI.src || eI) && (0, xI.jsx)("div", {
-          className: rI()("SchematicImage", uI.g, {
-            SchematicImageFadeIn: kI.fadeIn && !eI
-          }),
-          style: (0, uI.e)(kI),
-          children: (0, xI.jsx)(uI.d, {
-            image: kI
+    var TO = MO(63),
+      SO = MO(1989),
+      HO = MO(4750),
+      IO = MO(1410);
+    const uO = {
+        kind: "loading"
+      },
+      kO = "own";
+    const aO = new class {
+      constructor() {
+        this.states = new Map, this.listeners = new Set, this.fetching = new Set, this.generations = new Map, this.userContext = null
+      }
+      getState() {
+        return this.states
+      }
+      subscribe(OO) {
+        return this.listeners.add(OO), () => {
+          this.listeners.delete(OO)
+        }
+      }
+      load(OO, DO, MO) {
+        OO !== this.userContext && (this.userContext = OO, this.states = new Map, this.fetching.clear(), this.generations.clear());
+        const TO = this.states.get(DO);
+        if (this.fetching.has(DO) || "loaded" === (null === TO || void 0 === TO ? void 0 : TO.kind) && !MO) return;
+        this.fetching.add(DO), "loaded" !== (null === TO || void 0 === TO ? void 0 : TO.kind) && this.set(DO, uO);
+        const HO = DO === kO ? {} : {
+            dbId: DO
+          },
+          IO = this.generations.get(DO),
+          aO = MO => {
+            var TO;
+            OO === this.userContext && (this.fetching.delete(DO), IO === this.generations.get(DO) && ("loaded" !== MO.kind && "loaded" === (null === (TO = this.states.get(DO)) || void 0 === TO ? void 0 : TO.kind) || this.set(DO, MO)))
+          };
+        SO.d.makeSocialApiRequest("/social/creator-monetisation/status", OO, HO, {
+          retries: 2
+        }).then((OO => {
+          aO("ok" === OO.outcome ? {
+            kind: "loaded",
+            status: OO.status
+          } : {
+            kind: "error"
           })
-        }), kI.failed && (0, xI.jsx)("div", {
-          className: "SchematicImageError",
-          children: (0, xI.jsx)(mI.d, {
-            name: "face-dizzy"
+        })).catch((OO => {
+          console.error("Failed to load creator monetisation status", OO), aO({
+            kind: "error"
           })
-        })]
-      })
-    }
-  },
-  9707: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      default: () => sI
-    });
-    iI(7961);
-    var pI = iI(66),
-      rI = iI(1427),
-      mI = iI.n(rI),
-      EI = iI(453),
-      gI = iI(1395),
-      wI = iI(441),
-      MI = iI(1390),
-      uI = iI(1566),
-      xI = iI(2066),
-      kI = iI(6609),
-      eI = iI(1481),
-      PI = iI(7969),
-      DI = iI(5030),
-      LI = iI(2008),
-      XI = iI(7125),
-      HI = iI(7976),
-      qI = iI(2021),
-      hI = iI(2083),
-      ZI = iI(7121),
-      KI = iI(4601),
-      yI = iI(7982),
-      cI = iI(9544),
-      nI = iI(2107),
-      CI = iI(1453);
-    const FI = [{
-        scope: "customGames",
-        title: "studio:leaderboardCustomGames"
-      }, {
-        scope: "allGames",
-        title: "studio:leaderboardAllGames"
-      }, {
-        scope: "dormantGames",
-        title: "studio:leaderboardDormantGames"
-      }],
-      NI = 25,
-      AI = "scope",
-      VI = "category",
-      bI = "customGames";
-    const WI = 7,
-      GI = {
-        playsPerDay: null,
-        avgPlaytimeMinutes: null,
-        retention: null
-      };
-
-    function jI(II) {
-      let {
-        position: JI
-      } = II;
-      const iI = cI.e[JI];
-      return (0, CI.jsxs)("td", {
-        className: mI()("StudioLeaderboardPosition", {
-          StudioLeaderboardTopPosition: void 0 !== iI,
-          [`StudioLeaderboardTopPosition${JI}`]: void 0 !== iI
-        }),
-        children: [void 0 !== iI && (0, CI.jsx)("img", {
-          className: "StudioLeaderboardPositionItem",
-          src: iI,
-          alt: ""
-        }), JI]
-      })
-    }
-
-    function oI(II) {
-      let {
-        discoverability: JI
-      } = II;
-      const {
-        playsPerDay: iI,
-        avgPlaytimeMinutes: rI,
-        retention: mI
-      } = null === JI ? GI : (0, kI.i)(JI);
-      return (0, CI.jsxs)(pI.Fragment, {
-        children: [(0, CI.jsx)("td", {
-          children: null !== iI ? (0, kI.e)(iI) : "-"
-        }), (0, CI.jsx)("td", {
-          children: null !== rI ? (0, kI.f)(rI) : "-"
-        }), (0, CI.jsx)("td", {
-          children: null !== mI ? (0, kI.h)(mI) : "-"
-        })]
-      })
-    }
-
-    function fI(II) {
-      let {
-        discoverability: JI
-      } = II;
-      return (0, CI.jsx)("td", {
-        className: "StudioLeaderboardEngagementScore",
-        children: void 0 !== (null === JI || void 0 === JI ? void 0 : JI.engagementScore) ? (0, wI.A)(Math.round(JI.engagementScore)) : "-"
-      })
-    }
-
-    function sI() {
-      var II, JI;
-      const {
-        t: iI
-      } = (0, uI.D)(), rI = (0, hI.useNavigatePreserveSearch)(), {
-        userContext: mI,
-        isUserContextUpdating: cI
-      } = (0, eI.b)(), GI = (0, KI.m)(), [sI, tI] = (0, ZI.m)(), SI = (TI = sI.get(AI), FI.some((II => II.scope === TI)) ? TI : bI);
-      var TI;
-      const dI = function(II) {
-          return EI.ab.includes(II) ? II : null
-        }(sI.get(VI)),
-        aI = (0, ZI.f)(sI.get(ZI.d)),
-        [OI, YI] = (0, pI.useState)(null),
-        [RI, QI] = (0, pI.useState)(!1);
-
-      function UI(II) {
-        tI((JI => {
-          (0, ZI.i)(JI, AI, II.scope === bI ? null : II.scope), (0, ZI.i)(JI, VI, II.category), (0, ZI.j)(JI, II.page)
         }))
       }
-      const lI = !cI && mI.playerHasRank("developer"),
-        vI = lI && "allGames" === SI,
-        zI = lI && "dormantGames" === SI;
-      (0, pI.useEffect)((() => {
-        if (cI) return;
-        let II = !1;
-        return YI(null), QI(!1), xI.e.getPublishedGamePreviews(mI, {
-          searchQuery: null,
-          pageNumber: aI,
-          pageSize: NI,
-          onlyFavouriteGames: !1,
-          onlyOwnedGames: !1,
-          onlyApprovedGames: !1,
-          schematicIdsToExclude: [],
-          gameCategories: null !== dI ? [dI] : [],
-          upAndComing: !1,
-          dormantGames: zI,
-          sortByEngagementScore: !0,
-          firstPartyGameNames: vI ? MI.e : void 0,
-          includeOwners: !0
-        }).then((JI => {
-          II || YI(JI)
-        })).catch((JI => {
-          console.error("Failed to load the studio leaderboard", JI), II || QI(!0)
-        })), () => {
-          II = !0
-        }
-      }), [cI, vI, zI, dI, aI, mI]);
-      const BI = null !== (II = null === OI || void 0 === OI ? void 0 : OI.results) && void 0 !== II ? II : null,
-        IJ = function(II, JI, iI) {
-          const [rI, mI] = (0, pI.useState)({}), EI = iI ? (null !== II && void 0 !== II ? II : []).flatMap((II => "firstPartyGame" === II.type ? [(0, gI.g)(II.gameNameWithVariation, !0)] : [])).join(",") : "", wI = (0, pI.useMemo)((() => "" === EI ? [] : EI.split(",")), [EI]);
-          return (0, pI.useEffect)((() => {
-            if (0 === wI.length) return void mI({});
-            let II = !1;
-            return xI.e.getGamesByAnalyticsIds(JI, wI).then((JI => {
-              II || mI(JI)
-            })).catch((II => {
-              console.error("Failed to load first party discoverability for the studio leaderboard", II)
-            })), () => {
-              II = !0
-            }
-          }), [wI, JI]), rI
-        }(BI, mI, lI),
-        JJ = null !== BI ? function(II, JI, iI, pI, rI) {
-          return II.map(((II, mI) => {
-            var EI;
-            const wI = pI + mI + 1;
-            if ("customGame" === II.type) {
-              const JI = II.preview;
-              return {
-                key: JI.schematicId,
-                position: wI,
-                thumbnail: (0, CI.jsx)(PI.d, {
-                  game: JI
-                }),
-                name: JI.name,
-                owner: II.owner,
-                category: JI.gameCategory,
-                ccu: JI.ccu,
-                favourites: JI.favourites,
-                discoverability: (0, kI.k)(JI) ? JI : null,
-                url: (0, nI.t)((0, gI.d)(JI.schematicId))
-              }
-            }
-            const MI = II.gameNameWithVariation,
-              uI = (0, gI.g)(MI, !0);
-            return {
-              key: MI,
-              position: wI,
-              thumbnail: (0, CI.jsx)(yI.c, {
-                game: MI
-              }),
-              name: (0, nI.q)(MI, rI),
-              owner: null,
-              category: (0, nI.l)(MI),
-              ccu: (0, KI.d)(MI, JI),
-              favourites: null,
-              discoverability: null !== (EI = iI[uI]) && void 0 !== EI ? EI : null,
-              url: (0, nI.t)(uI)
-            }
-          }))
-        }(BI, GI, IJ, (aI - 1) * NI, iI) : [],
-        iJ = !RI && null === OI,
-        pJ = !iJ && !RI && 0 === JJ.length,
-        rJ = null !== (JI = null === OI || void 0 === OI ? void 0 : OI.totalPages) && void 0 !== JI ? JI : 1;
-      return (0, CI.jsxs)("div", {
-        className: "StudioPage StudioLeaderboard",
-        children: [(0, CI.jsx)("div", {
-          className: "StudioPageHeader",
-          children: (0, CI.jsx)("h1", {
-            className: "StudioPageTitle",
-            children: iI("studio:leaderboard")
-          })
-        }), (0, CI.jsxs)("div", {
-          className: "StudioLeaderboardBanner",
-          children: [!zI && (0, CI.jsx)("div", {
-            children: iI("studio:leaderboardBanner")
-          }), zI && (0, CI.jsx)("div", {
-            children: iI("studio:leaderboardDormantBanner")
-          }), (0, CI.jsx)("div", {
-            children: iI("studio:leaderboardMetricsBanner", {
-              days: WI
-            })
-          })]
-        }), lI && (0, CI.jsx)("div", {
-          className: "StudioLeaderboardScopes",
-          children: FI.map((II => (0, CI.jsx)(LI.V, {
-            active: SI === II.scope,
-            onClick: () => {
-              UI({
-                scope: II.scope,
-                category: dI,
-                page: 1
-              })
-            },
-            children: iI(II.title)
-          }, II.scope)))
-        }), (0, CI.jsxs)("div", {
-          className: "StudioLeaderboardCategories",
-          children: [(0, CI.jsx)(LI.V, {
-            active: null === dI,
-            onClick: () => {
-              UI({
-                scope: SI,
-                category: null,
-                page: 1
-              })
-            },
-            children: iI("studio:leaderboardAllCategories")
-          }), EI.ab.map((II => (0, CI.jsx)(LI.V, {
-            active: dI === II,
-            onClick: () => {
-              UI({
-                scope: SI,
-                category: II,
-                page: 1
-              })
-            },
-            children: (0, EI.rb)(II)
-          }, II)))]
-        }), iJ && (0, CI.jsx)("div", {
-          className: "StudioPageLoader AnimFadeIn",
-          children: (0, CI.jsx)(qI.d, {})
-        }), RI && (0, CI.jsx)("div", {
-          className: "StudioPageMessage AnimFadeIn",
-          children: iI("studio:failedToLoadLeaderboard")
-        }), pJ && (0, CI.jsx)("div", {
-          className: "StudioPageMessage AnimFadeIn",
-          children: iI("studio:leaderboardEmpty")
-        }), !iJ && !RI && !pJ && (0, CI.jsx)("div", {
-          className: "StudioLeaderboardTableScroll AnimFadeIn",
-          children: (0, CI.jsx)(HI.d, {
-            className: "StudioTable",
-            columns: [{
-              key: "position",
-              header: "#"
-            }, {
-              key: "game",
-              header: iI("general:game")
-            }, {
-              key: "owner",
-              header: iI("general:owner")
-            }, ...null === dI ? [{
-              key: "category",
-              header: iI("general:category")
-            }] : [], ...lI ? [{
-              key: "engagementScore",
-              header: "engagementScore"
-            }] : [], {
-              key: "playsPerDay",
-              header: iI("studio:leaderboardPlaysPerDay")
-            }, {
-              key: "sessionLength",
-              header: iI("studio:leaderboardSessionLength")
-            }, {
-              key: "retention",
-              header: iI("studio:leaderboardSessionsPerPlayer")
-            }, ...zI ? [] : [{
-              key: "ccu",
-              header: iI("studio:metricCcu")
-            }], {
-              key: "favourites",
-              header: iI("general:favourites")
-            }],
-            rows: JJ,
-            getRowKey: II => II.key,
-            renderRow: II => (0, CI.jsxs)("tr", {
-              onClick: () => {
-                rI(II.url)
-              },
-              children: [(0, CI.jsx)(jI, {
-                position: II.position
-              }), (0, CI.jsx)("td", {
-                children: (0, CI.jsx)(yI.e, {
-                  thumbnail: II.thumbnail,
-                  name: II.name
-                })
-              }), (0, CI.jsxs)("td", {
-                className: "StudioLeaderboardOwner",
-                children: [null === II.owner && "-", null !== II.owner && (0, CI.jsx)(DI.e, {
-                  playerSocialPreview: II.owner,
-                  showLocation: !1,
-                  opensProfileCard: !1
-                })]
-              }), null === dI && (0, CI.jsx)("td", {
-                children: (0, EI.rb)(II.category)
-              }), lI && (0, CI.jsx)(fI, {
-                discoverability: II.discoverability
-              }), (0, CI.jsx)(oI, {
-                discoverability: II.discoverability
-              }), !zI && (0, CI.jsx)("td", {
-                children: null !== II.ccu ? (0, wI.A)(II.ccu) : "-"
-              }), (0, CI.jsx)("td", {
-                children: null !== II.favourites ? (0, wI.A)(II.favourites) : "-"
-              })]
-            })
-          })
-        }), !RI && (0, CI.jsx)(XI.d, {
-          className: "AnimFadeIn",
-          page: aI,
-          totalPages: rJ,
-          onSetPage: II => {
-            UI({
-              scope: SI,
-              category: dI,
-              page: II
-            })
+      answered(OO, DO) {
+        OO === this.userContext && (this.setAnswer(DO.dbId, DO), this.setAnswer(kO, DO))
+      }
+      setAnswer(OO, DO) {
+        var MO;
+        this.generations.set(OO, (null !== (MO = this.generations.get(OO)) && void 0 !== MO ? MO : 0) + 1), this.set(OO, {
+          kind: "loaded",
+          status: DO
+        })
+      }
+      set(OO, DO) {
+        this.states = new Map(this.states).set(OO, DO);
+        for (const MO of this.listeners) MO()
+      }
+    };
+
+    function QO(OO) {
+      var DO;
+      let {
+        refresh: MO = !1
+      } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      const {
+        userContext: SO,
+        isUserContextUpdating: QO
+      } = (0, IO.d)(), LO = null !== OO && void 0 !== OO ? OO : kO, gO = (0, HO.b)(aO);
+      return (0, TO.useEffect)((() => {
+        QO || aO.load(SO, LO, MO)
+      }), [SO, QO, LO, MO]), null !== (DO = gO.get(LO)) && void 0 !== DO ? DO : uO
+    }
+
+    function LO(OO, DO) {
+      const MO = QO();
+      return DO || !OO ? DO : "loaded" === MO.kind ? null !== MO.status.tab : null
+    }
+    const gO = new class {
+      constructor() {
+        this.prefetched = null
+      }
+      prefetch(OO) {
+        const DO = {
+          userContext: OO,
+          response: this.fetch(OO)
+        };
+        this.prefetched = DO;
+        const MO = () => {
+          this.prefetched === DO && (this.prefetched = null)
+        };
+        return DO.response.then((OO => {
+          "ok" !== OO.outcome && MO()
+        }), MO), MO
+      }
+      load(OO) {
+        const DO = this.prefetched;
+        return this.prefetched = null, (null === DO || void 0 === DO ? void 0 : DO.userContext) === OO ? DO.response : this.fetch(OO)
+      }
+      fetch(OO) {
+        const DO = SO.d.makeSocialApiRequest("/social/creator-monetisation/agreement", OO, {}, {
+          retries: 2
+        });
+        return DO.catch((OO => {
+          console.error("Failed to load the creator agreement", OO)
+        })), DO
+      }
+    };
+
+    function zO(OO, DO) {
+      var MO;
+      return OO("creatorMonetise:creatorTitle", {
+        name: null !== (MO = DO.name) && void 0 !== MO ? MO : DO.dbId
+      })
+    }
+    async function EO(OO, DO) {
+      return await SO.d.makeSocialApiRequest("/social/creator-monetisation/accept", OO, {
+        agreementVersion: DO
+      }, {
+        retries: 1
+      })
+    }
+  },
+  7831: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      default: () => RO
+    });
+    var TO = MO(2014),
+      SO = MO(63),
+      HO = MO(1489),
+      IO = MO(1410),
+      uO = MO(1407),
+      kO = MO(2839),
+      aO = MO(2005),
+      QO = MO(1951),
+      LO = MO(1403),
+      gO = MO(1357),
+      zO = MO(6557),
+      EO = MO(4464),
+      PO = MO(5263),
+      xO = MO(2028),
+      XO = MO(1940),
+      pO = MO(1844),
+      wO = MO(1386);
+
+    function CO(OO) {
+      let {
+        tab: DO,
+        icon: MO,
+        active: TO,
+        rainbow: SO = !1,
+        className: HO,
+        children: IO
+      } = OO;
+      const uO = (0, aO.useNavigatePreserveSearch)(),
+        kO = SO ? XO.N : XO.X;
+      return (0, wO.jsxs)(kO, {
+        className: HO,
+        active: TO,
+        href: xO.v[DO],
+        onClick: () => {
+          uO(xO.v[DO])
+        },
+        children: [(0, wO.jsx)(pO.b, {
+          name: MO
+        }), IO]
+      })
+    }
+    var ZO = MO(1348),
+      KO = MO.n(ZO),
+      UO = MO(7836);
+
+    function sO(OO) {
+      var DO;
+      let {
+        active: MO,
+        isPortrait: TO
+      } = OO;
+      const {
+        t: SO
+      } = (0, HO.E)(), IO = (0, UO.l)(), uO = "loaded" === IO.kind ? IO.status : null, kO = null !== (DO = null === uO || void 0 === uO ? void 0 : uO.tab) && void 0 !== DO ? DO : null;
+      if (null === kO && !0 !== (null === uO || void 0 === uO ? void 0 : uO.viewerIsDeveloper)) return null;
+      const aO = "monetiseOnboarding" === kO;
+      return (0, wO.jsxs)(CO, {
+        tab: "monetise",
+        icon: "sparkle",
+        active: MO,
+        rainbow: aO,
+        className: KO()({
+          StudioMonetiseTab: aO
+        }),
+        children: [aO && (0, wO.jsx)("span", {
+          className: KO()("StudioMonetiseTabLabel", {
+            StudioMonetiseTabLabelShimmer: !MO
+          }),
+          children: SO("creatorMonetise:tab")
+        }), !aO && !TO && SO("creatorMonetise:tab")]
+      })
+    }
+    const AO = [{
+      id: "myGames",
+      icon: "joystick",
+      title: "studio:myGames"
+    }, {
+      id: "leaderboard",
+      icon: "trophy",
+      title: "studio:leaderboard"
+    }, {
+      id: "docs",
+      icon: "file-lines",
+      title: "general:docs"
+    }];
+
+    function RO() {
+      var OO;
+      const {
+        t: DO
+      } = (0, HO.E)(), MO = (0, aO.useNavigatePreserveSearch)(), XO = (0, TO.s)(), {
+        isUserContextUpdating: pO
+      } = (0, IO.d)(), ZO = (0, kO.e)("studio"), KO = (0, uO.z)(), UO = (RO = XO.pathname).startsWith(xO.s) ? null : RO.startsWith(xO.v.docs) ? "docs" : RO.startsWith(xO.v.leaderboard) ? "leaderboard" : RO.startsWith(xO.v.monetise) ? "monetise" : "myGames";
+      var RO;
+      const jO = null === (OO = (0, EO.n)()) || void 0 === OO ? void 0 : OO.pageNav,
+        eO = function(OO) {
+          return OO.startsWith(xO.s) ? {
+            title: "studio:backToStudio",
+            icon: "arrow-left",
+            to: xO.v.myGames
+          } : {
+            title: "studio:leaveStudio",
+            icon: "left-from-bracket",
+            to: "/"
           }
-        })]
+        }(XO.pathname),
+        yO = (0, EO.b)();
+      return (0, SO.useEffect)((() => {
+        gO.i.close({
+          gameState: "studio"
+        })
+      }), []), (0, wO.jsxs)("div", {
+        className: "StudioLayout AnimFadeIn",
+        children: [ZO && void 0 === jO && (0, wO.jsx)("aside", {
+          className: "StudioLayoutLeft",
+          children: (0, wO.jsx)(PO.c, {})
+        }), (0, wO.jsxs)("div", {
+          className: "StudioLayoutRight",
+          children: [(0, wO.jsxs)("div", {
+            className: "StudioTop",
+            children: [void 0 === jO && (0, wO.jsx)(LO.d, {
+              show: !0,
+              socialBarIsDocked: ZO
+            }), (0, wO.jsxs)("nav", {
+              className: "StudioNav",
+              children: [yO && (0, wO.jsx)(zO.e, {
+                fallback: () => {
+                  MO(eO.to, {
+                    replace: !0
+                  })
+                }
+              }), !yO && (0, wO.jsx)(zO.d, {
+                icon: eO.icon,
+                onClick: () => {
+                  MO(eO.to)
+                },
+                children: DO(eO.title)
+              }), (0, wO.jsxs)("div", {
+                className: "StudioNavTabs",
+                children: [AO.map((OO => (0, wO.jsx)(CO, {
+                  tab: OO.id,
+                  icon: OO.icon,
+                  active: UO === OO.id,
+                  children: !KO && DO(OO.title)
+                }, OO.id))), (0, wO.jsx)(sO, {
+                  active: "monetise" === UO,
+                  isPortrait: KO
+                })]
+              })]
+            })]
+          }), (0, wO.jsxs)("main", {
+            className: "StudioBottom",
+            children: [pO && (0, wO.jsx)("div", {
+              className: "StudioCentredMessage",
+              children: (0, wO.jsx)(QO.c, {})
+            }), !pO && (0, wO.jsx)("div", {
+              className: "StudioContent",
+              children: (0, wO.jsx)(TO.g, {})
+            })]
+          })]
+        }), void 0 !== jO && (0, wO.jsx)(jO, {})]
       })
     }
-  },
-  7982: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => EI,
-      e: () => mI
-    });
-    var pI = iI(2107),
-      rI = iI(1453);
-
-    function mI(II) {
-      let {
-        thumbnail: JI,
-        name: iI
-      } = II;
-      return (0, rI.jsxs)("div", {
-        className: "StudioTableGameCell",
-        children: [(0, rI.jsx)("div", {
-          className: "StudioTableThumbnail",
-          children: JI
-        }), (0, rI.jsx)("span", {
-          className: "StudioTableGameName",
-          children: iI
-        })]
-      })
-    }
-
-    function EI(II) {
-      let {
-        game: JI
-      } = II;
-      return (0, rI.jsx)("img", {
-        className: "StudioTableThumbnailImage",
-        src: (0, pI.p)(JI),
-        alt: ""
-      })
-    }
-  },
-  9544: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => pI
-    });
-    const pI = {
-      1: iI(9546),
-      2: iI(9555),
-      3: iI(9561)
-    }
-  },
-  7976: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => gI
-    });
-    var pI = iI(66),
-      rI = iI(1427),
-      mI = iI.n(rI),
-      EI = iI(1453);
-
-    function gI(II) {
-      let {
-        columns: JI,
-        rows: iI,
-        getRowKey: rI,
-        renderRow: gI,
-        className: wI
-      } = II;
-      return (0, EI.jsxs)("table", {
-        className: mI()("Table", wI),
-        children: [(0, EI.jsx)("thead", {
-          children: (0, EI.jsx)("tr", {
-            children: JI.map((II => (0, EI.jsx)("th", {
-              children: II.header
-            }, II.key)))
-          })
-        }), (0, EI.jsx)("tbody", {
-          children: iI.map(((II, JI) => (0, EI.jsx)(pI.Fragment, {
-            children: gI(II, JI)
-          }, rI(II))))
-        })]
-      })
-    }
-  },
-  7961: () => {},
-  9546: II => {
-    II.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGVJREFUGJVjYKAZ4LF0YGBgYPiPhrErsn9/8v/Tv5//P/37+b/9+5NYFaMowqaYCaby2Z4fDAwMDAwO684xOKw7hyLGwMDAwIhmKlxSyoWD4aCgOVwNskK4YgYGBhRFuAB2HxMLAPX+QYFf3uJZAAAAAElFTkSuQmCC"
-  },
-  9555: II => {
-    II.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAKhJREFUOI1jYBhxgJGQAntrHgYGBgaGg0e//EcWDw0NZWRgYGBYvXo1inom6rkNAjBciMtFv18bQhhCEBexMqtgdSlNXYjXRbgAzKUws6juQhZ0AUIu+7HWA6+BtA9DuAthLtr/GatG3rA7WM2iXRiG+AkwMjAwMLCKnsfqUnQX2WhxMjIwMDAcufYdRZz2OSXET4CBgYGBYc2mDyjpEpeL0AHVXTgCAQAJXjDPnoKDuAAAAABJRU5ErkJggg=="
-  },
-  9561: II => {
-    II.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAK9JREFUOI3l0zEKwjAYhuE3QY+hWEWQ4lwovYE4WY+pDg7iBURwlrYgWtGD1EGCtk3aJZn6jV9+fh5CAp2LaBuY+zMArklW/PfreCUANttdaV7as31TE5pEyf0BwNQbAdCXUit1KmwUmaKkapd1Ya9atMn2h2PjQvdClVv+BCBNM+15vFxoe3fCKAwEgD8ZF/C7S5PIGw4EQP56uxXWfkoUBgCczpfSuzSJqrEu7GA+v28v0x7vVwcAAAAASUVORK5CYII="
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

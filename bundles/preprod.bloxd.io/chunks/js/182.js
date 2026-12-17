@@ -1,249 +1,556 @@
 export const id = 182;
 export const ids = [182];
 export const modules = {
-  9797: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      default: () => mI
+  9846: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => uO,
+      f: () => kO
     });
-    var pI = iI(1566),
-      rI = iI(1453);
+    var TO = MO(4925),
+      SO = MO(3986),
+      HO = MO(5086),
+      IO = MO(1386);
 
-    function mI() {
+    function uO(OO) {
+      let {
+        item: DO
+      } = OO;
+      if ("giftVoucher" === DO.kind) {
+        const OO = (0, TO.d)(DO.pack);
+        return null === OO ? null : (0, IO.jsx)("img", {
+          className: "MetaInventoryItemArtPicture",
+          src: OO,
+          alt: "",
+          draggable: !1
+        })
+      }
+      const MO = function(OO) {
+        switch (OO.kind) {
+          case "xpBoost":
+            return {
+              kind: "xpBoost", multiplier: OO.multiplier
+            };
+          case "gameGold":
+            return {
+              kind: "gameCurrency", currency: OO.currency, amount: OO.amount
+            };
+          default:
+            return null
+        }
+      }(DO);
+      return null === MO ? null : (0, IO.jsx)(HO.c, {
+        reward: MO
+      })
+    }
+
+    function kO(OO, DO) {
+      switch (OO.kind) {
+        case "giftVoucher":
+          return {
+            title: (0, SO.g)(OO.pack), detail: DO("metaInventory:voucherDetail")
+          };
+        case "xpBoost":
+          return {
+            title: DO("metaInventory:xpBoostTitle", {
+              multiplier: OO.multiplier
+            }), detail: DO("metaInventory:xpBoostDetail", {
+              minutes: OO.minutes
+            })
+          };
+        case "gameGold":
+          return {
+            title: DO(`metaInventory:goldTitle_${OO.currency}`, {
+              amount: OO.amount
+            }), detail: DO(`metaInventory:goldArrives_${OO.currency}`)
+          }
+      }
+    }
+  },
+  9813: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      default: () => NO
+    });
+    MO(9822);
+    var TO = MO(63),
+      SO = MO(702),
+      HO = MO(9827),
+      IO = MO(1489),
+      uO = MO(2160),
+      kO = MO(1844),
+      aO = MO(1951),
+      QO = MO(2005),
+      LO = MO(1940),
+      gO = MO(6557),
+      zO = MO(9835),
+      EO = MO(1410),
+      PO = MO(6648),
+      xO = MO(1552),
+      XO = MO(2153),
+      pO = MO(1804),
+      wO = MO(3986),
+      CO = MO(5299),
+      ZO = MO(2236),
+      KO = MO(9846),
+      UO = MO(5254),
+      sO = MO(1386);
+
+    function AO(OO) {
+      let {
+        item: DO,
+        close: MO
+      } = OO;
       const {
-        t: II
-      } = (0, pI.D)();
-      return (0, rI.jsxs)("div", {
-        className: "LegalText",
-        children: [(0, rI.jsx)("div", {
-          className: "BloxdInformationHeader FullyFancyText",
-          children: II("homePage:termsOfService")
-        }), (0, rI.jsx)("p", {
-          children: (0, rI.jsx)("em", {
-            children: "Last updated: December 14, 2026"
-          })
-        }), (0, rI.jsx)("p", {
-          children: 'These Terms of Service ("Terms") govern your access to and use of the Bloxd.io website, apps and services (the "Services"). These Terms form a legally binding agreement between you and Bloxd LTD ("we," "us" or "our"). By using our Services, you agree to these Terms in full. If you do not agree, you may not access or use our Services.'
-        }), (0, rI.jsx)("h3", {
-          children: "1. General Information"
-        }), (0, rI.jsx)("p", {
-          children: "We may update these Terms at any time. When we do, we\u2019ll post the revised version on our website with the new effective date. Your continued use of Bloxd.io after the changes take effect means you accept the updated Terms. If you do not agree to the changes, you must stop using the Services."
-        }), (0, rI.jsx)("h3", {
-          children: "2. Definitions"
-        }), (0, rI.jsx)("p", {
-          children: (0, rI.jsxs)("ul", {
-            children: [(0, rI.jsx)("li", {
-              children: '"Account" means the account you create to access the Services.'
-            }), (0, rI.jsx)("li", {
-              children: '"Company" refers to Bloxd LTD and its affiliates, subsidiaries, and associated entities.'
-            }), (0, rI.jsx)("li", {
-              children: '"Services" includes the Bloxd.io website, our iOS and Android apps, games, content, and related services provided by us.'
-            }), (0, rI.jsx)("li", {
-              children: '"User", "you", or "your" refers to anyone using the Services.'
-            }), (0, rI.jsx)("li", {
-              children: '"Content" means all text, graphics, logos, images, software, and other material found in the Services.'
-            }), (0, rI.jsx)("li", {
-              children: '"Virtual Goods" refers to virtual items obtained or purchased within the Services, such as game items and in-game currency.'
-            })]
-          })
-        }), (0, rI.jsx)("h3", {
-          children: "3. Age Requirements"
-        }), (0, rI.jsx)("p", {
-          children: "To use Bloxd.io, you must be at least 13 years old. If you are under 13, you need permission from a parent or guardian. By using our Services, you confirm that you meet this age or permission requirement."
-        }), (0, rI.jsx)("h3", {
-          children: "4. Account Creation and Security"
-        }), (0, rI.jsx)("p", {
-          children: (0, rI.jsxs)("ul", {
-            children: [(0, rI.jsx)("li", {
-              children: "Account Information: You agree to provide accurate and complete information when creating your account. You are responsible for keeping your account information secure and confidential."
-            }), (0, rI.jsx)("li", {
-              children: "Account Security: Notify us immediately if you suspect unauthorized access to your account. We are not liable for any loss or damage arising from your failure to secure your account."
-            })]
-          })
-        }), (0, rI.jsx)("h3", {
-          children: "5. User Conduct and Community Guidelines"
-        }), (0, rI.jsx)("p", {
-          children: "We are committed to creating a fun, safe, and inclusive environment for everyone. By using Bloxd.io, you agree to follow our Community Conduct Guidelines and adhere to the following rules:"
-        }), (0, rI.jsx)("h4", {
-          children: "Expected Behavior"
-        }), (0, rI.jsx)("p", {
-          children: (0, rI.jsxs)("ul", {
-            children: [(0, rI.jsx)("li", {
-              children: "Show Respect: Treat others with kindness and consideration in all interactions."
-            }), (0, rI.jsx)("li", {
-              children: "Promote Positivity: Engage in activities that contribute to a positive community experience."
-            }), (0, rI.jsx)("li", {
-              children: "Play Fairly: Participate honestly and with integrity, respecting the rules and spirit of the game."
-            })]
-          })
-        }), (0, rI.jsx)("h4", {
-          children: "Prohibited Behavior"
-        }), (0, rI.jsxs)("p", {
-          children: ["To maintain a safe and welcoming environment, the following actions are strictly prohibited:", (0, rI.jsxs)("ul", {
-            children: [(0, rI.jsx)("li", {
-              children: "Harassment and Threats: Any form of bullying, stalking, or harassment, including making threats or inciting violence."
-            }), (0, rI.jsx)("li", {
-              children: "Discrimination and Hate Speech: Discriminating against or mocking others based on age, race, ethnicity, gender, sexual orientation, religion, disability, or any other protected characteristic."
-            }), (0, rI.jsx)("li", {
-              children: "Inappropriate Content and Behavior: Sharing or promoting content that is sexually explicit, violent, or otherwise inappropriate."
-            }), (0, rI.jsx)("li", {
-              children: "Impersonation: Impersonating other players, staff, or developers with the intent to deceive or harm."
-            }), (0, rI.jsx)("li", {
-              children: "Account Security and Privacy: Sharing, selling, or trading accounts, or using someone else's account without permission."
-            }), (0, rI.jsx)("li", {
-              children: "Real-Money Trading: You may not sell, buy, rent or trade your account, or any Virtual Goods, characters, SuperGems, Gold, event currency or other in-game items or progress, for real money or anything else of value outside the Services, including on third-party websites, marketplaces or other secondary markets. Offering or accepting real money, or anything else of value outside the game, from another player in return for a gift also breaks this rule. In-game items have no cash value and cannot be exchanged for money by us or anyone else, except for refunds under section 7 or where the law requires. We may remove items obtained this way and suspend or ban the accounts involved."
-            }), (0, rI.jsx)("li", {
-              children: "Spam and Advertising: Spamming chat, boards, or other communication channels with repetitive or irrelevant messages."
-            }), (0, rI.jsx)("li", {
-              children: "Inappropriate World Creation: Creating worlds or lobbies with inappropriate or offensive themes or content."
+        t: SO
+      } = (0, IO.E)(), {
+        userContext: HO
+      } = (0, EO.d)(), {
+        friends: aO
+      } = (0, XO.l)(), QO = (0, TO.useMemo)((() => (0, XO.f)(aO).slice(0, 5)), [aO]), [gO, zO] = (0, TO.useState)(""), [PO, pO] = (0, TO.useState)(null), [AO, RO] = (0, TO.useState)(null), jO = (0, TO.useRef)(null), eO = async OO => {
+        const TO = OO.trim();
+        if ("" === TO || null !== PO) return;
+        pO(TO), RO(null);
+        const IO = await (0, UO.f)(HO, DO.id, TO);
+        if (pO(null), "gifted" === IO) return uO.g.showMessage({
+          translationKey: "metaInventory:gifted",
+          params: {
+            name: TO
+          }
+        }), void MO();
+        RO(SO(`metaInventory:giftError_${IO}`))
+      };
+      return (0, sO.jsxs)("div", {
+        className: "PromptGenericPopup MetaInventoryGiftPopup",
+        children: [(0, sO.jsxs)("div", {
+          className: "MetaInventoryGiftPopupHead",
+          children: [(0, sO.jsx)("div", {
+            className: "MetaInventoryItemArt",
+            children: (0, sO.jsx)(KO.b, {
+              item: DO
+            })
+          }), (0, sO.jsxs)("div", {
+            children: [(0, sO.jsx)("div", {
+              className: "PromptGenericPopupTitle SmallTextBold",
+              children: SO("metaInventory:giftTitle", {
+                name: (0, wO.g)(DO.pack)
+              })
+            }), (0, sO.jsx)("div", {
+              className: "MetaInventoryItemDetail",
+              children: SO("metaInventory:giftFree")
             })]
           })]
-        }), (0, rI.jsx)("h4", {
-          children: "Cheating and Unfair Play"
-        }), (0, rI.jsxs)("p", {
-          children: ["You may not make, use, share, or promote any cheats, hacks, bots, scripts, or other tools that change how the game works or give players an unfair advantage.", (0, rI.jsxs)("ul", {
-            children: [(0, rI.jsx)("li", {
-              children: "This includes trying to bypass any form of security - including, but not limited to, protections related to client integrity or gameplay action security."
-            }), (0, rI.jsx)("li", {
-              children: "It also includes trying to reverse engineer our game's code in any way, or trying to gain unauthorised access to our systems."
-            }), (0, rI.jsx)("li", {
-              children: "If you do any of these things, we may suspend or ban your account, and we reserve the right to take civil and/or criminal legal action for your actions harming our game, our players, and our business."
-            }), (0, rI.jsx)("li", {
-              children: "If you break these rules - like hacking, cheating, or trying to mess with our game or servers - you agree to pay us \xa325,000 for each violation. This is because it's hard to measure exactly how much damage those actions cause, and this amount is a fair estimate of the harm they can do. This doesn't stop us from taking other legal steps if needed, like our right to seek injunctive relief or any other remedy available at law or in equity."
-            }), (0, rI.jsx)("li", {
-              children: "These rules apply to everyone, whether or not you have a game account, and even if you used a bot or other automated tool to do it."
-            })]
+        }), QO.map((OO => OO.isError ? null : (0, sO.jsx)(CO.i, {
+          playerSocialPreview: OO,
+          isFriend: !0,
+          hideFriendBadge: !0,
+          opensProfileCard: !1,
+          children: (0, sO.jsx)(LO.f, {
+            disabled: null !== PO,
+            loading: PO === OO.name,
+            onClick: () => {
+              eO(OO.name)
+            },
+            children: SO("metaInventory:gift")
+          })
+        }, OO.name))), (0, sO.jsxs)("div", {
+          className: "MetaInventoryGiftPopupName",
+          children: [(0, sO.jsx)(ZO.b, {
+            className: "MetaInventoryGiftPopupInput",
+            domRef: jO,
+            placeholderText: SO("metaInventory:giftSearch"),
+            maxLength: xO.f,
+            ariaLabel: SO("metaInventory:giftSearch"),
+            stopPropagation: !0,
+            onValueChange: OO => {
+              zO(OO)
+            },
+            onEnter: () => {
+              eO(gO)
+            }
+          }), (0, sO.jsx)(LO.f, {
+            disabled: null !== PO || "" === gO.trim(),
+            loading: null !== PO && PO === gO.trim(),
+            onClick: () => {
+              eO(gO)
+            },
+            children: SO("metaInventory:gift")
           })]
-        }), (0, rI.jsx)("h3", {
-          children: "6. Software License and IP Restrictions"
-        }), (0, rI.jsxs)("ul", {
-          children: [(0, rI.jsx)("li", {
-            children: "License Grant: We grant you a limited, non-exclusive, non-transferable right to download and run the Bloxd game client solely to access and play our Services."
-          }), (0, rI.jsx)("li", {
-            children: "What You Can't Do: You may not copy, modify, distribute, or create derivative works of the game client, or attempt to reverse-engineer, decompile, disassemble, hack, bypass security, inject cheats, bots, scripts, or any unauthorized tools. Any such action automatically terminates your license and may lead to legal remedies. For the avoidance of doubt, any use of hacks and cheats including but not limited to killaura, fly exploits, and speed exploits automatically terminates your license and may lead to legal remedies."
-          }), (0, rI.jsx)("li", {
-            children: "Our Ownership: All intellectual property rights in the game client and Services stay with Bloxd LTD. You get no ownership or other rights here beyond this limited license."
-          })]
-        }), (0, rI.jsx)("h3", {
-          children: "7. Virtual Goods and In-Game Purchases"
-        }), (0, rI.jsx)("p", {
-          children: (0, rI.jsxs)("ul", {
-            children: [(0, rI.jsxs)("li", {
-              children: ["Purchases and refunds: Virtual Goods can be purchased within the Services. All purchases are final unless required by law. Refund requests for purchases made on Bloxd.io must be submitted through", " ", (0, rI.jsx)("a", {
-                href: "https://help.xsolla.com/refunds/refund-my-digital-purchase",
-                target: "_blank",
-                rel: "noreferrer",
-                children: "Xsolla Support"
-              }), "; for purchases made in our iOS or Android app, contact the App Store or Google Play."]
-            }), (0, rI.jsxs)("li", {
-              children: ["Payment disputes: If you believe a payment was unauthorised or something went wrong with a purchase, contact", " ", (0, rI.jsx)("a", {
-                href: "https://help.xsolla.com/refunds/refund-my-digital-purchase",
-                target: "_blank",
-                rel: "noreferrer",
-                children: "Xsolla Support"
-              }), " ", "first (for App Store or Google Play purchases, contact that store). Accounts involved in chargeback action through a bank will be permanently banned. This does not affect your statutory rights."]
-            }), (0, rI.jsxs)("li", {
-              children: ["Subscriptions: Subscriptions, such as Hyper Rank, renew automatically each month until you cancel; once cancelled, one stays active until the end of the month you have paid for. Cancel one bought in our iOS or Android app in your App Store or Google Play subscription settings, and one bought on Bloxd.io in your account settings there. On iOS, Apple's", " ", (0, rI.jsx)("a", {
-                href: "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
-                target: "_blank",
-                rel: "noreferrer",
-                children: "standard End User License Agreement"
-              }), " ", "also applies."]
-            }), (0, rI.jsx)("li", {
-              children: "License: When you purchase Virtual Goods, you receive a limited, non-transferable license to use them within the Services."
-            }), (0, rI.jsx)("li", {
-              children: "No monetary value: Virtual Goods, including items received from paid random draws, have no monetary value and may not be sold or transferred outside the Services (see section 5, Real-Money Trading)."
-            }), (0, rI.jsx)("li", {
-              children: "Termination: We may terminate your access to Virtual Goods if you violate these Terms or our Community Conduct Guidelines."
-            })]
-          })
-        }), (0, rI.jsx)("h3", {
-          children: "8. Modifications and Updates"
-        }), (0, rI.jsx)("p", {
-          children: (0, rI.jsxs)("ul", {
-            children: [(0, rI.jsx)("li", {
-              children: "Service Changes: We may update or modify the Services at any time without prior notice. We are not liable for any changes, suspensions, or discontinuations of the Services."
-            }), (0, rI.jsx)("li", {
-              children: "Terms Updates: These Terms may be updated periodically. We will notify you of significant changes, and your continued use of the Services constitutes your acceptance of the new Terms."
-            })]
-          })
-        }), (0, rI.jsx)("h3", {
-          children: "9. Termination"
-        }), (0, rI.jsx)("p", {
-          children: (0, rI.jsxs)("ul", {
-            children: [(0, rI.jsx)("li", {
-              children: "Termination by You: You can terminate your account at any time by contacting us."
-            }), (0, rI.jsx)("li", {
-              children: "Termination by Us: We reserve the right to terminate or suspend your account if you violate these Terms, the Community Conduct Guidelines, or engage in harmful behavior."
-            })]
-          })
-        }), (0, rI.jsx)("h3", {
-          children: "10. Reporting and Consequences"
-        }), (0, rI.jsx)("p", {
-          children: (0, rI.jsxs)("ul", {
-            children: [(0, rI.jsx)("li", {
-              children: "Reporting Violations: If you encounter behavior that violates these Terms or the Community Conduct Guidelines, report it using the in-game tools. Your reports help us maintain a high-quality, enjoyable experience for everyone."
-            }), (0, rI.jsx)("li", {
-              children: "Consequences for Violations: Breaking these guidelines can result in penalties ranging from temporary suspensions to permanent bans. Players who demonstrate positive behavior over time may see a reduction in penalties."
-            })]
-          })
-        }), (0, rI.jsx)("h3", {
-          children: "11. Disclaimer of Warranties"
-        }), (0, rI.jsx)("p", {
-          children: (0, rI.jsxs)("ul", {
-            children: [(0, rI.jsx)("li", {
-              children: 'As-Is Basis: The Services are provided "as is" and "as available", without any warranties, either express or implied.'
-            }), (0, rI.jsx)("li", {
-              children: "No Warranty: We do not guarantee that the Services will be uninterrupted or error-free."
-            })]
-          })
-        }), (0, rI.jsx)("h3", {
-          children: "12. Limitation of Liability"
-        }), (0, rI.jsx)("p", {
-          children: (0, rI.jsxs)("ul", {
-            children: [(0, rI.jsx)("li", {
-              children: "No Liability: To the maximum extent permitted by law, we are not liable for any indirect, incidental, special, or consequential damages arising from your use of the Services."
-            }), (0, rI.jsx)("li", {
-              children: "Total Liability: Our total liability to you for any claims related to the Services is limited to the amount you paid us in the past 12 months."
-            })]
-          })
-        }), (0, rI.jsx)("h3", {
-          children: "13. Governing Law and Dispute Resolution"
-        }), (0, rI.jsx)("p", {
-          children: (0, rI.jsxs)("ul", {
-            children: [(0, rI.jsx)("li", {
-              children: "Governing Law: These Terms are governed by the laws of England and Wales."
-            }), (0, rI.jsx)("li", {
-              children: "Small-Claims Court Option: If you or we seek only money damages up to the small-claims track limit set by the Civil Procedure Rules (currently \xa310,000), you may choose to bring that claim in the County Court small-claims track in England and Wales. This does not cover any other kinds of relief (like injunctions), nor can you split one dispute into several small claims to get around this limit."
-            }), (0, rI.jsx)("li", {
-              children: "Dispute Resolution: Any other disputes arising from these Terms will be resolved through binding arbitration in London, United Kingdom. You waive any right to participate in a class action or jury trial."
-            }), (0, rI.jsx)("li", {
-              children: "Equitable Relief for Bloxd: Even though we agree to arbitrate all other non-small claim disputes, only Bloxd LTD (not you) may go to an English or Welsh court for urgent orders - like injunctions or specific-performance - to protect our IP, confidential data, account security, gameplay experience, or the integrity of our service. Asking a court for such relief won't count as breaking our arbitration agreement."
-            }), (0, rI.jsx)("li", {
-              children: "Identity Verification: If the arbitrator issues any award against you (including for hacks, cheats, or other breaches), you agree that upon request you will promptly provide your full legal name, current address, relevant IP logs, and a copy of a government-issued photo ID to confirm your identity and enable enforcement of the award (including collection of any monetary damages)."
-            })]
-          })
-        }), (0, rI.jsx)("h3", {
-          children: "14. Severability"
-        }), (0, rI.jsx)("p", {
-          children: "If any part of these Terms is found to be unenforceable, the remaining provisions will continue to be in full force and effect."
-        }), (0, rI.jsx)("h3", {
-          children: "15. Contact Information"
-        }), (0, rI.jsxs)("p", {
-          children: ["If you have any questions about these Terms, please contact us at:", (0, rI.jsxs)("ul", {
-            children: [(0, rI.jsx)("li", {
-              children: "Email: privacy@bloxd.io"
-            }), (0, rI.jsx)("li", {
-              children: "Address: Bloxd LTD, 86-90 Paul Street, London, England, United Kingdom, EC2A 4NE"
-            })]
-          })]
-        }), (0, rI.jsx)("h3", {
-          children: "16. Entire Agreement"
-        }), (0, rI.jsx)("p", {
-          children: "These Terms, together with our Privacy Policy and Community Conduct Guidelines, constitute the entire agreement between you and Bloxd LTD regarding your use of the Services. They supersede any prior agreements or communications."
+        }), null !== AO && (0, sO.jsxs)("div", {
+          className: "MetaInventoryGiftPopupError SmallTextBold",
+          children: [(0, sO.jsx)(kO.b, {
+            name: "triangle-exclamation"
+          }), " ", AO]
         })]
       })
     }
+    var RO = MO(5036);
+
+    function jO(OO, DO, MO) {
+      if (null === OO.expiresAt) return DO("metaInventory:noExpiry");
+      if (OO.expiresAt <= MO) return DO("metaInventory:expired");
+      const TO = (0, RO.c)(Math.ceil((OO.expiresAt - MO) / 6e4));
+      return "blockPass" === OO.source ? DO("metaInventory:expiresWithSeason", {
+        time: TO
+      }) : DO("metaInventory:expiresIn", {
+        time: TO
+      })
+    }
+    var eO = MO(9855);
+
+    function yO(OO) {
+      let {
+        item: DO,
+        busy: MO,
+        onAct: TO
+      } = OO;
+      const {
+        t: SO
+      } = (0, IO.E)(), HO = () => {
+        TO(DO)
+      };
+      switch (DO.kind) {
+        case "xpBoost":
+          return (0, sO.jsx)(LO.m, {
+            className: "MetaInventoryItemAction",
+            disabled: MO,
+            onClick: HO,
+            children: SO("metaInventory:use")
+          });
+        case "giftVoucher":
+        case "gameGold":
+          return (0, sO.jsx)(LO.f, {
+            className: "MetaInventoryItemAction",
+            disabled: MO,
+            onClick: HO,
+            children: SO("giftVoucher" === DO.kind ? "metaInventory:gift" : "metaInventory:claim")
+          })
+      }
+    }
+    const iO = new Set;
+
+    function YO(OO) {
+      let {
+        stack: DO,
+        busy: MO,
+        newIds: SO,
+        onAct: HO
+      } = OO;
+      const {
+        t: uO
+      } = (0, IO.E)(), [kO, aO] = (0, TO.useState)(!1), [QO] = DO.items, gO = DO.items.some((OO => SO.has(OO.id))), {
+        title: zO,
+        detail: EO
+      } = (0, KO.f)(QO, uO), PO = () => {
+        aO((OO => !OO))
+      };
+      return (0, sO.jsxs)("div", {
+        className: "MetaInventoryItem",
+        onClick: PO,
+        children: [gO && (0, sO.jsx)("span", {
+          className: "MetaInventoryItemNew",
+          children: uO("metaInventory:new")
+        }), (0, sO.jsxs)("div", {
+          className: "MetaInventoryItemArt",
+          children: [(0, sO.jsx)(KO.b, {
+            item: QO
+          }), DO.items.length > 1 && (0, sO.jsxs)("span", {
+            className: "MetaInventoryItemCount SmallTextBold",
+            children: ["\xd7", DO.items.length]
+          })]
+        }), (0, sO.jsxs)("div", {
+          ...(0, LO.kb)(),
+          "data-pad-focusable": !0,
+          "aria-expanded": kO,
+          className: "MetaInventoryItemText",
+          onClick: OO => {
+            OO.stopPropagation(), PO()
+          },
+          children: [(0, sO.jsx)("div", {
+            className: "MetaInventoryItemTitle",
+            children: zO
+          }), (0, sO.jsx)("div", {
+            className: "MetaInventoryItemDetail",
+            children: EO
+          }), kO && (0, sO.jsx)("div", {
+            className: "MetaInventoryItemDetail",
+            children: jO(QO, uO, Date.now())
+          })]
+        }), (0, sO.jsx)("div", {
+          className: "MetaInventoryItemActionSlot",
+          onClick: OO => {
+            OO.stopPropagation()
+          },
+          children: (0, sO.jsx)(yO, {
+            item: QO,
+            busy: MO,
+            onAct: HO
+          })
+        })]
+      })
+    }
+
+    function WO(OO) {
+      let {
+        boost: DO
+      } = OO;
+      const {
+        t: MO
+      } = (0, IO.E)();
+      return (0, sO.jsx)("span", {
+        className: "MetaInventorySectionNote",
+        children: MO("metaInventory:running", {
+          multiplier: DO.multiplier,
+          minutes: Math.max(1, Math.ceil(DO.endsInMs / 6e4))
+        })
+      })
+    }
+
+    function fO(OO) {
+      let {
+        title: DO,
+        stacks: MO,
+        busy: TO,
+        newIds: SO,
+        onAct: HO,
+        note: IO
+      } = OO;
+      return 0 === MO.length ? null : (0, sO.jsxs)("section", {
+        className: "MetaInventorySection",
+        children: [(0, sO.jsxs)("h2", {
+          className: "MetaInventorySectionTitle SmallTextBold",
+          children: [DO, IO]
+        }), (0, sO.jsx)("div", {
+          className: "MetaInventoryGrid",
+          children: MO.map((OO => (0, sO.jsx)(YO, {
+            stack: OO,
+            busy: TO,
+            newIds: SO,
+            onAct: HO
+          }, OO.key)))
+        })]
+      })
+    }
+
+    function NO() {
+      const {
+        t: OO
+      } = (0, IO.E)(), DO = (0, QO.useNavigatePreserveSearch)(), {
+        userContext: MO,
+        isUserContextUpdating: xO
+      } = (0, EO.d)(), XO = (0, UO.A)(MO), wO = (0, UO.p)(), [CO, ZO] = (0, TO.useState)(!1), KO = (0, zO.d)(), RO = (0, UO.v)();
+      (0, TO.useEffect)((() => {
+        RO && DO((0, SO.l)({
+          name: MO.getPlayerName()
+        }), {
+          replace: !0
+        })
+      }), [RO, DO, MO]);
+      const [jO, yO] = (0, TO.useState)(null);
+      (0, TO.useEffect)((() => {
+        yO(null)
+      }), [MO]), (0, TO.useEffect)((() => {
+        if (null === XO || null !== jO) return;
+        const OO = XO.items.filter((OO => OO.isNew));
+        yO(OO.length < XO.items.length ? new Set(OO.map((OO => OO.id))) : iO), (0, UO.n)(MO, !0)
+      }), [XO, jO, MO]);
+      const YO = async OO => {
+        if ("giftVoucher" !== OO.kind) {
+          if (ZO(!0), "xpBoost" === OO.kind) {
+            const DO = await (0, UO.u)(MO, OO.id);
+            uO.g.showMessage("used" === DO ? {
+              translationKey: "metaInventory:boostOn",
+              params: {
+                minutes: String(OO.minutes)
+              }
+            } : {
+              translationKey: `metaInventory:useError_${DO}`
+            })
+          } else {
+            const DO = await (0, UO.b)(MO, OO.id);
+            uO.g.showMessage("claimed" === DO ? {
+              translationKey: `metaInventory:goldClaimed_${OO.currency}`,
+              params: {
+                amount: String(OO.amount)
+              }
+            } : {
+              translationKey: `metaInventory:claimError_${DO}`
+            })
+          }
+          ZO(!1)
+        } else ! function(OO) {
+          pO.NotificationProvider.showCustomPopup({
+            body: DO => (0, sO.jsx)(AO, {
+              item: OO,
+              close: DO
+            })
+          })
+        }(OO)
+      }, NO = OO => {
+        YO(OO)
+      }, lO = null === XO ? [] : (0, eO.e)(XO.items), dO = function() {
+        for (var OO = arguments.length, DO = new Array(OO), MO = 0; MO < OO; MO++) DO[MO] = arguments[MO];
+        return lO.filter((OO => DO.includes(OO.items[0].kind)))
+      }, qO = null === XO && (!wO || xO), hO = null !== jO && void 0 !== jO ? jO : iO;
+      return (0, sO.jsxs)("div", {
+        className: "MetaInventoryPage",
+        children: [(0, sO.jsx)("div", {
+          className: "MetaInventoryPageBackground",
+          children: (0, sO.jsx)("div", {
+            className: "MetaInventoryPageBackgroundTexture",
+            style: {
+              backgroundImage: `url(${HO})`
+            }
+          })
+        }), (0, sO.jsx)("div", {
+          className: "MetaInventoryPageHeader",
+          children: (0, sO.jsx)(gO.d, {
+            onClick: KO,
+            children: OO("general:back")
+          })
+        }), (0, sO.jsxs)("div", {
+          className: "MetaInventoryPageBody",
+          children: [(0, sO.jsxs)("h1", {
+            className: "MetaInventoryPageTitle FullyFancyText",
+            children: [(0, sO.jsx)(PO.c, {}), OO("metaInventory:title")]
+          }), qO && (0, sO.jsx)("div", {
+            className: "MetaInventoryPageMessage",
+            children: (0, sO.jsx)(aO.c, {})
+          }), null === XO && !qO && (0, sO.jsxs)("div", {
+            className: "MetaInventoryPageMessage",
+            children: [(0, sO.jsx)(kO.b, {
+              name: "face-dizzy"
+            }), (0, sO.jsx)("div", {
+              className: "MetaInventoryPageMessageText",
+              children: OO("metaInventory:loadFailed")
+            }), (0, sO.jsx)(LO.f, {
+              onClick: () => {
+                (0, UO.s)(MO)
+              },
+              children: OO("general:tryAgain")
+            })]
+          }), null !== XO && 0 === lO.length && (0, sO.jsxs)("div", {
+            className: "MetaInventoryPageMessage",
+            children: [(0, sO.jsx)(PO.c, {
+              className: "MetaInventoryPageEmptyIcon"
+            }), (0, sO.jsx)("div", {
+              className: "MetaInventoryPageMessageText",
+              children: OO("metaInventory:empty")
+            }), (0, sO.jsx)("div", {
+              className: "MetaInventoryPageMessageNote",
+              children: OO("metaInventory:emptyDetail")
+            })]
+          }), null !== XO && (0, sO.jsxs)("div", {
+            className: "MetaInventorySections",
+            children: [(0, sO.jsx)(fO, {
+              title: OO("metaInventory:boosts"),
+              stacks: dO("xpBoost"),
+              busy: CO,
+              newIds: hO,
+              onAct: NO,
+              note: null !== XO.runningBoost && (0, sO.jsx)(WO, {
+                boost: XO.runningBoost
+              })
+            }), (0, sO.jsx)(fO, {
+              title: OO("metaInventory:toGift"),
+              stacks: dO("giftVoucher"),
+              busy: CO,
+              newIds: hO,
+              onAct: NO
+            }), (0, sO.jsx)(fO, {
+              title: OO("metaInventory:gold"),
+              stacks: dO("gameGold"),
+              busy: CO,
+              newIds: hO,
+              onAct: NO
+            })]
+          })]
+        })]
+      })
+    }
+  },
+  9855: (OO, DO, MO) => {
+    function TO(OO) {
+      switch (OO.kind) {
+        case "giftVoucher":
+          return `voucher:${OO.pack}`;
+        case "xpBoost":
+          return `boost:${OO.multiplier}:${OO.minutes}`;
+        case "gameGold":
+          return `gold:${OO.currency}:${OO.amount}`
+      }
+    }
+
+    function SO(OO) {
+      const DO = new Map;
+      for (const SO of OO) {
+        var MO;
+        const OO = TO(SO);
+        DO.set(OO, [...null !== (MO = DO.get(OO)) && void 0 !== MO ? MO : [], SO])
+      }
+      return [...DO.entries()].map((OO => {
+        let [DO, MO] = OO;
+        return {
+          key: DO,
+          items: [...MO].sort(((OO, DO) => {
+            var MO, TO;
+            return (null !== (MO = OO.expiresAt) && void 0 !== MO ? MO : 1 / 0) - (null !== (TO = DO.expiresAt) && void 0 !== TO ? TO : 1 / 0) || OO.createdAt - DO.createdAt
+          }))
+        }
+      }))
+    }
+    MO.d(DO, {
+      e: () => SO
+    })
+  },
+  9839: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => uO
+    });
+    var TO = MO(63),
+      SO = MO(2014),
+      HO = MO(2601),
+      IO = MO(1357);
+
+    function uO() {
+      const OO = (0, SO.s)();
+      (0, TO.useEffect)((() => {
+        HO.gameBridge.send("leaveGame", {
+          reloadPath: null
+        }), IO.i.close({
+          gameState: "landingPage"
+        })
+      }), [OO.key])
+    }
+  },
+  9835: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => kO
+    });
+    var TO = MO(702),
+      SO = MO(2005),
+      HO = MO(7008),
+      IO = MO(9839),
+      uO = MO(1410);
+
+    function kO() {
+      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+      const DO = (0, SO.useNavigatePreserveSearch)(),
+        {
+          userContext: MO
+        } = (0, uO.d)();
+      (0, IO.e)();
+      const kO = () => {
+        const HO = (0, SO.getPreviousLocation)();
+        null !== OO ? DO(HO === OO ? -1 : OO) : null === HO || HO.startsWith("/play") ? DO((0, TO.l)({
+          name: MO.getPlayerName()
+        })) : DO(-1)
+      };
+      return (0, HO.e)(kO), kO
+    }
+  },
+  9822: () => {},
+  9827: OO => {
+    OO.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGOws7P7D8Kmpqb/NTU1wTQymwGbAhANwwzIOmAYxQRkCXNzczBGtgrFBGQFKFZgsxtuAi67YY5HMQGbAgCIxWSBYHJzHAAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

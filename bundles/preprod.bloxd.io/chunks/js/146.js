@@ -1,1240 +1,845 @@
 export const id = 146;
 export const ids = [146];
 export const modules = {
-  8038: (II, JI, iI) => {
-    var pI = iI(8047);
-
-    function rI() {}
-
-    function mI() {}
-    mI.resetWarningCache = rI, II.exports = function() {
-      function II(II, JI, iI, rI, mI, EI) {
-        if (EI !== pI) {
-          var gI = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw gI.name = "Invariant Violation", gI
-        }
-      }
-
-      function JI() {
-        return II
-      }
-      II.isRequired = II;
-      var iI = {
-        array: II,
-        bigint: II,
-        bool: II,
-        func: II,
-        number: II,
-        object: II,
-        string: II,
-        symbol: II,
-        any: II,
-        arrayOf: JI,
-        element: II,
-        elementType: II,
-        instanceOf: JI,
-        node: II,
-        objectOf: JI,
-        oneOf: JI,
-        oneOfType: JI,
-        shape: JI,
-        exact: JI,
-        checkPropTypes: mI,
-        resetWarningCache: rI
-      };
-      return iI.PropTypes = iI, iI
-    }
-  },
-  8036: (II, JI, iI) => {
-    II.exports = iI(8038)()
-  },
-  8047: II => {
-    II.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
-  },
-  38276: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      CreateCustomLobby: () => bI
+  9520: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      default: () => vO
     });
-    var pI = iI(1639),
-      rI = (iI(38283), iI(7172)),
-      mI = iI(66),
-      EI = iI(2346),
-      gI = iI(1427),
-      wI = iI.n(gI),
-      MI = iI(5349),
-      uI = iI(1488),
-      xI = iI(1574),
-      kI = iI(3132),
-      eI = iI(2008),
-      PI = iI(38291),
-      DI = iI(1566),
-      LI = iI(128),
-      XI = iI(2083),
-      HI = iI(12),
-      qI = iI(2014),
-      hI = iI(784),
-      ZI = iI(7995),
-      KI = iI(134),
-      yI = iI(813),
-      cI = iI(441),
-      nI = iI(8e3),
-      CI = iI(1908),
-      FI = iI(38295),
-      NI = iI(38303),
-      AI = iI(1674),
-      VI = iI(1453);
+    MO(7846);
+    var TO = MO(63),
+      SO = MO(2014),
+      HO = MO(1489),
+      IO = MO(1951),
+      uO = MO(1410),
+      kO = MO(9523),
+      aO = MO(7836),
+      QO = MO(9533),
+      LO = (MO(9531), MO(9543)),
+      gO = MO(1844),
+      zO = MO(2005),
+      EO = MO(1564),
+      PO = MO(2028),
+      xO = MO(9545),
+      XO = MO(9539),
+      pO = MO(9770),
+      wO = MO(1386);
+    const CO = LO.g - 5;
 
-    function bI(II) {
-      var JI, iI, gI, bI;
+    function ZO(OO) {
       let {
-        gameNameWithVariation: WI,
-        close: GI,
-        initialDefaultGamemode: jI
-      } = II;
+        canEdit: DO
+      } = OO;
       const {
-        t: oI
-      } = (0, DI.D)(), fI = (0, XI.useNavigatePreserveSearch)(), [sI, tI] = (0, mI.useState)("Enter"), [SI, TI] = (0, mI.useState)(""), dI = mI.useRef(null), aI = null === (JI = KI.d[WI]) || void 0 === JI ? void 0 : JI.showWorldsInsteadOfCustomLobbies, OI = aI ? 1 : null === (iI = KI.d[WI]) || void 0 === iI ? void 0 : iI.customLobbyCustomSchematicLimit, [YI, RI] = (0, mI.useState)(!aI);
-      jI || (jI = "classic_creative" === WI || "classic_creativeFlat" === WI ? "creative" : "classic" === WI ? "peaceful" : "survival");
-      const QI = {
-        baseOptions: {
-          gameNameWithVariation: aI ? "classic" : WI,
-          name: "",
-          visibility: "unlisted"
+        t: MO
+      } = (0, HO.E)();
+      return (0, wO.jsxs)(EO.b, {
+        level: 2,
+        surface: "panel",
+        className: "StudioMonetiseSection StudioMonetiseNoGames",
+        children: [(0, wO.jsx)(gO.b, {
+          name: "gamepad"
+        }), (0, wO.jsx)("p", {
+          children: MO(DO ? "creatorMonetise:noGames" : "creatorMonetise:noGamesDev")
+        }), DO && (0, wO.jsxs)(zO.LinkPreserveSearch, {
+          className: "StudioMonetiseLink StudioMonetiseNoGamesLink",
+          to: PO.v.myGames,
+          children: [MO("creatorMonetise:noGamesLink"), (0, wO.jsx)(gO.b, {
+            name: "arrow-right"
+          })]
+        })]
+      })
+    }
+
+    function KO(OO) {
+      let {
+        game: DO
+      } = OO;
+      const {
+        t: MO
+      } = (0, HO.E)(), TO = DO.products.filter((OO => "membership" === OO.kind)).length, SO = DO.products.filter(LO.c).length;
+      return (0, wO.jsx)("li", {
+        children: (0, wO.jsxs)(zO.LinkPreserveSearch, {
+          className: "StudioMonetiseGame",
+          to: (0, pO.d)(DO.schematicId),
+          children: [(0, wO.jsxs)("span", {
+            className: "StudioMonetiseGameText",
+            children: [(0, wO.jsx)("span", {
+              className: "StudioMonetiseGameTitle",
+              children: DO.published ? DO.name : MO("creatorMonetise:gameDraft", {
+                name: DO.name
+              })
+            }), (0, wO.jsxs)("span", {
+              className: "StudioMonetiseGameCounts",
+              children: [MO("creatorMonetise:gameCounts", {
+                products: DO.products.length - TO,
+                memberships: TO
+              }), SO > 0 && (0, wO.jsx)("span", {
+                className: "StudioMonetiseGameInReview",
+                children: MO("creatorMonetise:gameInReview", {
+                  count: SO
+                })
+              })]
+            })]
+          }), (0, wO.jsx)(gO.b, {
+            name: "arrow-right"
+          })]
+        })
+      })
+    }
+
+    function UO(OO) {
+      let {
+        owner: DO,
+        justAccepted: MO,
+        state: TO
+      } = OO;
+      const {
+        t: SO
+      } = (0, HO.E)(), uO = null === DO, kO = "loaded" === TO.status ? TO.data : null, QO = null === kO ? 0 : (0, XO.e)(kO);
+      return (0, wO.jsxs)(wO.Fragment, {
+        children: [(0, wO.jsx)("div", {
+          className: "StudioPageHeader",
+          children: (0, wO.jsx)("h1", {
+            className: "StudioPageTitle",
+            children: null === DO ? SO("creatorMonetise:tab") : (0, aO.i)(SO, DO)
+          })
+        }), MO && (0, wO.jsxs)("div", {
+          className: "StudioMonetiseNotice StudioMonetiseNoticeSuccess",
+          children: [(0, wO.jsx)(gO.b, {
+            name: "circle-check"
+          }), SO("creatorMonetise:accepted")]
+        }), "monetiseRevoked" === (null === DO || void 0 === DO ? void 0 : DO.tab) && (0, wO.jsxs)("div", {
+          className: "StudioMonetiseNotice",
+          children: [(0, wO.jsx)(gO.b, {
+            name: "ban"
+          }), SO("creatorMonetise:offForCreator")]
+        }), "loading" === TO.status && (0, wO.jsx)("div", {
+          className: "StudioPageLoader",
+          children: (0, wO.jsx)(IO.c, {})
+        }), "error" === TO.status && (0, wO.jsx)("div", {
+          className: "StudioPageMessage",
+          children: SO("creatorMonetise:productsFailed")
+        }), null !== kO && 0 === kO.length && (0, wO.jsx)(ZO, {
+          canEdit: uO
+        }), null !== kO && kO.length > 0 && (0, wO.jsxs)(EO.b, {
+          level: 2,
+          surface: "panel",
+          as: "section",
+          className: "StudioMonetiseSection",
+          children: [(0, wO.jsxs)("h2", {
+            className: "StudioMonetiseSectionTitle",
+            children: [(0, wO.jsx)(gO.b, {
+              name: "gamepad"
+            }), SO(uO ? "creatorMonetise:gamesTitle" : "creatorMonetise:gamesTitleDev")]
+          }), uO && QO >= CO && (0, wO.jsxs)("div", {
+            className: "StudioMonetiseNotice",
+            children: [(0, wO.jsx)(gO.b, {
+              name: "hourglass"
+            }), SO("creatorMonetise:reviewCap", {
+              ...xO.e,
+              count: QO
+            })]
+          }), (0, wO.jsx)("ul", {
+            className: "StudioMonetiseGames",
+            children: kO.map((OO => (0, wO.jsx)(KO, {
+              game: OO
+            }, OO.schematicId)))
+          })]
+        })]
+      })
+    }
+    var sO = MO(1348),
+      AO = MO.n(sO);
+    const RO = !1;
+    var jO = MO(1357),
+      eO = MO(2895),
+      yO = MO(4203),
+      iO = MO(3208),
+      YO = MO(1940),
+      WO = MO(1809),
+      fO = MO(7884);
+
+    function NO(OO) {
+      let {
+        close: DO,
+        onAccepted: MO
+      } = OO;
+      const {
+        t: SO
+      } = (0, HO.E)(), {
+        userContext: kO
+      } = (0, uO.d)(), [QO, LO] = (0, TO.useState)(null), [gO, zO] = (0, TO.useState)(0), [EO, PO] = (0, TO.useState)(null), [xO, XO] = (0, TO.useState)(!1), [pO, CO] = (0, TO.useState)(null), ZO = "ok" === (null === QO || void 0 === QO ? void 0 : QO.outcome) ? QO.agreement.version : null, KO = null !== ZO && ZO === EO, UO = (0, TO.useCallback)((() => {
+        PO(ZO)
+      }), [ZO]), sO = () => {
+        zO((OO => OO + 1))
+      }, AO = "refused" === (null === pO || void 0 === pO ? void 0 : pO.kind) ? "ok" === (null === QO || void 0 === QO ? void 0 : QO.outcome) && (QO.agreement.version === pO.version ? "creatorMonetise:acceptFailed" : "creatorMonetise:agreementReplaced") : pO && "creatorMonetise:acceptFailed";
+      (0, TO.useEffect)((() => {
+        let OO = !0;
+        return LO(null), aO.f.load(kO).then((DO => {
+          OO && LO(DO)
+        })).catch((() => {
+          OO && LO({
+            outcome: "failed"
+          })
+        })), () => {
+          OO = !1
+        }
+      }), [kO, gO]);
+      return (0, wO.jsxs)(WO.g, {
+        close: DO,
+        className: "CreatorAgreementPopup",
+        title: "creatorMonetise:agreementTitle",
+        padStartsOn: "content",
+        confirm: {
+          text: KO ? "creatorMonetise:agreementAccept" : "creatorMonetise:agreementScrollToAccept",
+          disabled: !KO || xO,
+          loading: xO,
+          onClick: () => {
+            "ok" === (null === QO || void 0 === QO ? void 0 : QO.outcome) && (XO(!0), CO(null), (0, aO.d)(kO, QO.agreement.version).then((OO => {
+              "accepted" === OO.outcome ? (MO(), DO()) : "refused" === OO.outcome ? (CO({
+                kind: "refused",
+                version: QO.agreement.version
+              }), XO(!1), sO()) : (CO({
+                kind: "failed"
+              }), XO(!1)), "failed" !== OO.outcome && aO.h.answered(kO, OO.status)
+            })).catch((OO => {
+              console.error("Failed to accept the creator agreement", OO), CO({
+                kind: "failed"
+              }), XO(!1)
+            })))
+          }
         },
-        listedOptions: {
-          description: "",
-          color: "",
-          emojis: ""
+        cancel: {
+          text: "general:cancel",
+          onClick: DO
         },
-        mapOptions: {
-          mapType: "classic_creativeFlat" === WI ? "flat" : "default",
-          schematicIdList: []
-        },
-        worldOptions: null
-      };
-      aI && (QI.worldOptions = {
-        defaultGamemode: jI,
-        disableProtectors: !1,
-        spawnProtection: !0,
-        disableTpRequests: !1,
-        disableTribeCreation: !1,
-        disableLobbySpawn: !1,
-        voidDeathHeight: -1e4,
-        worldBorder: null,
-        disableFallDamage: !0,
-        disableMobs: !1,
-        disableReplays: !1,
-        worldGenSeed: "",
-        enableSmpMarketplace: !1,
-        enableSurvivalGuns: !1,
-        enableSpawnReset: !1,
-        enableDayNight: !0
-      });
-      const [UI, lI] = (0, mI.useState)(QI), [vI, zI] = (0, mI.useState)(null);
-
-      function BI(II, JI) {
-        lI({
-          ...UI,
-          baseOptions: {
-            ...UI.baseOptions,
-            [II]: JI
-          }
-        })
-      }
-
-      function IJ(II, JI) {
-        lI({
-          ...UI,
-          listedOptions: {
-            ...UI.listedOptions,
-            [II]: JI
-          }
-        })
-      }
-
-      function JJ(II, JI) {
-        lI({
-          ...UI,
-          worldOptions: {
-            ...UI.worldOptions,
-            [II]: JI
-          }
-        })
-      }
-
-      function iJ(II) {
-        lI({
-          ...UI,
-          mapOptions: {
-            ...UI.mapOptions,
-            ...II
-          }
-        })
-      }(0, mI.useEffect)((() => {
-        kI.d.getNewStarterName().then((II => {
-          lI((JI => "" !== JI.baseOptions.name ? JI : {
-            ...JI,
-            baseOptions: {
-              ...JI.baseOptions,
-              name: II
-            }
+        footer: AO && (0, wO.jsx)("div", {
+          className: "CreatorAgreementError",
+          children: SO(AO)
+        }),
+        children: ["ok" === (null === QO || void 0 === QO ? void 0 : QO.outcome) && (0, wO.jsx)(fO.d, {
+          className: "CreatorAgreementText",
+          padDefaultFocus: !0,
+          onScrolledToEnd: UO,
+          children: QO.agreement.sections.map((OO => {
+            let {
+              title: DO,
+              paragraphs: MO
+            } = OO;
+            return (0, wO.jsxs)("section", {
+              children: [(0, wO.jsx)("h3", {
+                children: DO
+              }), MO.map(((OO, DO) => (0, wO.jsx)("p", {
+                children: OO
+              }, DO)))]
+            }, DO)
           }))
-        })).catch((II => {
-          console.error("Error getting new starter name:", II)
-        }))
-      }), []), (0, mI.useEffect)((() => {
-        "customSchematic" === UI.mapOptions.mapType && null === vI && (0, uI.postJsonWithMetricsCookiesAndJsonResponse)(`${xI.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
-          retries: 0,
-          minTimeout: 3e3
-        }).then((II => {
-          zI(II)
-        }))
-      }), [UI.mapOptions.mapType, vI]);
-      const pJ = {
-          tpRequests: {
-            isEnabled: () => !UI.worldOptions.disableTpRequests,
-            Iy: II => {
-              JJ("disableTpRequests", !II)
-            }
-          },
-          spawnProtection: {
-            isEnabled: () => UI.worldOptions.spawnProtection,
-            Iy: II => {
-              JJ("spawnProtection", II)
-            }
-          },
-          spawnReset: {
-            isEnabled: () => UI.worldOptions.enableSpawnReset,
-            Iy: II => {
-              JJ("enableSpawnReset", II)
-            }
-          },
-          smpMarketplace: {
-            isEnabled: () => UI.worldOptions.enableSmpMarketplace,
-            Iy: II => {
-              JJ("enableSmpMarketplace", II)
-            }
-          },
-          survivalGuns: {
-            isEnabled: () => UI.worldOptions.enableSurvivalGuns,
-            Iy: II => {
-              JJ("enableSurvivalGuns", II)
-            }
-          },
-          fallDamage: {
-            isEnabled: () => !UI.worldOptions.disableFallDamage,
-            Iy: II => {
-              JJ("disableFallDamage", !II)
-            }
-          },
-          dayNight: {
-            isEnabled: () => UI.worldOptions.enableDayNight,
-            Iy: II => {
-              JJ("enableDayNight", II)
-            }
-          }
-        },
-        rJ = "Enter" !== sI,
-        mJ = (0, VI.jsx)(ZI.g, {
-          className: "NameInput",
-          label: "general:name",
-          disabled: "Enter" !== sI,
-          children: (0, VI.jsx)(EI.e, {
-            domRef: dI,
-            onValueChange: (II, JI) => {
-              const iI = (0, cI.$)(II);
-              BI("name", iI), dI.current.value = iI
-            },
-            maxLength: cI.y,
-            defaultValue: UI.baseOptions.name
-          })
-        });
-      return (0, VI.jsxs)("div", {
-        className: wI()("CreateCustomLobby", {
-          CreateCustomLobbySuccess: "Success" === sI,
-          AdvancedMode: YI
-        }),
-        children: [(0, VI.jsx)(AI.b, {
-          children: oI(aI ? "homePage:createWorld" : "homePage:createCustomLobby")
-        }), "Success" === sI && (0, VI.jsxs)("div", {
-          className: "CreateCustomLobbySuccessOverlay",
-          children: [(0, VI.jsxs)("div", {
-            className: "CreateCustomLobbySuccessTitle FullyFancyText AnimFadeInScaleUp",
-            children: [(0, VI.jsx)(CI.d, {
-              name: "check"
-            }), (0, VI.jsx)(qI.c, {})]
-          }), (0, VI.jsx)("div", {
-            className: "CreateCustomLobbySuccessButtons AnimFadeInScaleUp",
-            children: (0, VI.jsx)(eI.p, {
+        }), "ok" !== (null === QO || void 0 === QO ? void 0 : QO.outcome) && (0, wO.jsxs)("div", {
+          className: "CreatorAgreementText CreatorAgreementTextPending",
+          children: [null === QO && (0, wO.jsx)(IO.c, {}), "refused" === (null === QO || void 0 === QO ? void 0 : QO.outcome) && SO("creatorMonetise:acceptRefused"), "failed" === (null === QO || void 0 === QO ? void 0 : QO.outcome) && (0, wO.jsxs)(wO.Fragment, {
+            children: [SO("creatorMonetise:agreementFailed"), (0, wO.jsx)(YO.f, {
               padDefaultFocus: !0,
-              onClick: () => {
-                (0, HI.k)("worldCreation"), fI((0, LI.d)(WI, UI.baseOptions.name))
-              },
-              children: oI("homePage:joinLobbyName", {
-                lobbyName: UI.baseOptions.name
-              })
-            })
-          })]
-        }), (0, VI.jsx)(NI.e, {
-          locked: rJ,
-          children: (0, VI.jsxs)("div", {
-            className: "CreateCustomLobbyFields",
-            children: [!YI && mJ, YI && (0, VI.jsxs)("div", {
-              className: "BloxdForm",
-              children: [(0, VI.jsx)("div", {
-                className: "SectionTitle",
-                children: oI("customLobby:generalOptions")
-              }), (0, VI.jsxs)(pI.d, {
-                level: 2,
-                className: "SectionBody",
-                children: [mJ, (0, VI.jsx)(ZI.g, {
-                  label: "customLobby:visibility",
-                  circleInfoText: oI("customLobby:visibilityDescription"),
-                  disabled: "Enter" !== sI,
-                  children: (0, VI.jsx)(MI.e, {
-                    options: rI.r.map((II => ({
-                      value: II,
-                      label: rI.c[II]
-                    }))),
-                    value: UI.baseOptions.visibility,
-                    onChange: II => {
-                      BI("visibility", II.value)
-                    }
-                  })
-                })]
-              })]
-            }), aI && (0, VI.jsx)(FI.d, {
-              value: UI.worldOptions.defaultGamemode,
-              onChange: II => {
-                JJ("defaultGamemode", II)
-              },
-              showAll: YI,
-              disabled: rJ
-            }), (aI || !(0, hI.G)(OI) && OI > 0) && (0, VI.jsx)(FI.h, {
-              mapTypes: aI ? rI.H : rI.o,
-              value: UI.mapOptions.mapType,
-              onChange: II => {
-                const JI = {
-                  mapType: II
-                };
-                "customSchematic" !== II && (JI.schematicIdList = []), iJ(JI)
-              },
-              showAll: YI,
-              disabled: rJ,
-              children: "customSchematic" === UI.mapOptions.mapType && (0, VI.jsxs)(VI.Fragment, {
-                children: [(0, VI.jsxs)("div", {
-                  className: "SchematicListTitle AnimFadeIn",
-                  children: [aI && oI("customLobby:selectWorldSchematic"), !aI && oI("customLobby:selectCustomLobbySchematics", {
-                    schematicLimit: OI
-                  })]
-                }), (0, VI.jsx)("div", {
-                  className: wI()("SchematicListContainer AnimFadeIn", {
-                    SchematicListContainerDisabled: "Enter" !== sI
-                  }),
-                  children: (0, VI.jsx)(PI.c, {
-                    loading: null === vI,
-                    schematics: null !== vI && void 0 !== vI ? vI : [],
-                    onSchematicPicked: function(II) {
-                      const JI = UI.mapOptions.schematicIdList;
-                      if (JI.includes(II.schematicId)) iJ({
-                        schematicIdList: JI.filter((JI => JI !== II.schematicId))
-                      });
-                      else {
-                        if (OI && UI.mapOptions.schematicIdList.length >= OI) return;
-                        iJ({
-                          schematicIdList: [...UI.mapOptions.schematicIdList, II.schematicId]
-                        })
-                      }
-                    },
-                    selectedSchematicIdList: UI.mapOptions.schematicIdList,
-                    disableAutoExport: !0
-                  })
-                })]
-              })
-            }), YI && (0, VI.jsxs)("div", {
-              className: "BloxdForm",
-              children: [(0, VI.jsx)("div", {
-                className: "SectionTitle",
-                children: oI("customLobby:listedOptions")
-              }), (0, VI.jsxs)(pI.d, {
-                level: 2,
-                className: "SectionBody",
-                children: [(0, VI.jsx)(ZI.g, {
-                  label: "general:description",
-                  className: "CustomLobbyDescription",
-                  disabled: "Enter" !== sI,
-                  children: (0, VI.jsx)(EI.e, {
-                    onValueChange: (II, JI) => {
-                      IJ("description", II)
-                    },
-                    maxLength: 100,
-                    defaultValue: UI.listedOptions.description
-                  })
-                }), (0, VI.jsx)(ZI.g, {
-                  label: "general:color",
-                  circleInfoText: "customLobby:lobbyColorDescription",
-                  disabled: "Enter" !== sI,
-                  children: (0, VI.jsx)(pI.d, {
-                    level: 2,
-                    surface: "panel",
-                    className: "OtherInput",
-                    children: (0, VI.jsx)("input", {
-                      type: "color",
-                      value: UI.listedOptions.color,
-                      onChange: II => {
-                        IJ("color", II.target.value)
-                      }
-                    })
-                  })
-                }), (0, VI.jsx)(ZI.g, {
-                  label: "general:emojis",
-                  circleInfoText: "customLobby:lobbyEmojisDescription",
-                  disabled: "Enter" !== sI,
-                  children: (0, VI.jsx)(EI.e, {
-                    onValueChange: (II, JI) => {
-                      IJ("emojis", II)
-                    },
-                    maxLength: 6,
-                    defaultValue: UI.listedOptions.emojis
-                  })
-                })]
-              })]
-            }), YI && aI && (0, VI.jsxs)("div", {
-              className: "BloxdForm",
-              children: [(0, VI.jsx)("div", {
-                className: "SectionTitle",
-                children: oI("customLobby:advancedOptions")
-              }), (0, VI.jsxs)(pI.d, {
-                level: 2,
-                className: "SectionBody",
-                children: [(0, VI.jsx)(ZI.g, {
-                  label: "classic:worldGenSeed",
-                  disabled: "Enter" !== sI,
-                  children: (0, VI.jsx)(EI.e, {
-                    onValueChange: (II, JI) => {
-                      JJ("worldGenSeed", II)
-                    },
-                    maxLength: cI.y
-                  })
-                }), (0, VI.jsx)(ZI.g, {
-                  label: "classic:disableProtectors",
-                  disabled: "Enter" !== sI,
-                  children: (0, VI.jsx)(ZI.c, {
-                    checked: UI.worldOptions.disableProtectors,
-                    setChecked: II => {
-                      JJ("disableProtectors", II)
-                    }
-                  })
-                }), (0, VI.jsx)(ZI.g, {
-                  label: "classic:disableTribeCreation",
-                  disabled: "Enter" !== sI,
-                  children: (0, VI.jsx)(ZI.c, {
-                    checked: UI.worldOptions.disableTribeCreation,
-                    setChecked: II => {
-                      JJ("disableTribeCreation", II)
-                    }
-                  })
-                }), (0, VI.jsx)(ZI.g, {
-                  label: "classic:voidDeathHeight",
-                  circleInfoText: "classic:voidDeathHeightDescription",
-                  disabled: "Enter" !== sI,
-                  children: (0, VI.jsx)("input", {
-                    type: "number",
-                    max: yI.J,
-                    value: null !== (gI = UI.worldOptions.voidDeathHeight) && void 0 !== gI ? gI : "",
-                    onChange: II => {
-                      const JI = parseInt(II.target.value);
-                      JJ("voidDeathHeight", isNaN(JI) ? null : JI)
-                    }
-                  })
-                }), (0, VI.jsx)(ZI.g, {
-                  label: "classic:disableLobbySpawn",
-                  disabled: "Enter" !== sI,
-                  children: (0, VI.jsx)(ZI.c, {
-                    checked: UI.worldOptions.disableLobbySpawn,
-                    setChecked: II => {
-                      JJ("disableLobbySpawn", II)
-                    }
-                  })
-                }), (0, VI.jsx)(ZI.g, {
-                  label: "classic:worldBorder",
-                  circleInfoText: "classic:worldBorderDescription",
-                  disabled: "Enter" !== sI,
-                  children: (0, VI.jsx)("input", {
-                    type: "number",
-                    min: yI.T,
-                    max: yI.M,
-                    value: null !== (bI = UI.worldOptions.worldBorder) && void 0 !== bI ? bI : "",
-                    onChange: II => {
-                      const JI = parseInt(II.target.value);
-                      JJ("worldBorder", isNaN(JI) ? null : JI)
-                    }
-                  })
-                }), (0, VI.jsx)(ZI.g, {
-                  label: "classic:disableMobs",
-                  disabled: "Enter" !== sI,
-                  children: (0, VI.jsx)(ZI.c, {
-                    checked: UI.worldOptions.disableMobs,
-                    setChecked: II => {
-                      JJ("disableMobs", II)
-                    }
-                  })
-                }), (0, VI.jsx)(ZI.g, {
-                  label: "classic:disableReplays",
-                  circleInfoText: "classic:disableReplaysDescription",
-                  disabled: "Enter" !== sI,
-                  children: (0, VI.jsx)(ZI.c, {
-                    checked: !0 === UI.worldOptions.disableReplays,
-                    setChecked: II => {
-                      JJ("disableReplays", II)
-                    }
-                  })
-                })]
-              })]
-            }), aI && (0, VI.jsx)(nI.b, {
-              callbacks: pJ,
-              disabled: "Enter" !== sI,
-              advancedMode: YI
+              onClick: sO,
+              children: SO("general:tryAgain")
             })]
-          })
-        }), (0, VI.jsxs)("div", {
-          className: "CreateCustomLobbyFooter",
-          children: [(0, VI.jsx)(eI.p, {
-            className: "CreateCustomLobbyButton",
-            padDefaultFocus: !0,
-            loading: "Enter" !== sI,
-            onClick: () => {
-              !async function() {
-                if ("Enter" === sI) {
-                  tI("Loading"), TI("");
-                  try {
-                    await kI.d.createCustomLobby(UI), tI("Success")
-                  } catch (II) {
-                    TI(II.message), console.error(II.message), tI("Enter")
-                  }
-                }
-              }()
-            },
-            children: oI("general:create")
-          }), aI && (0, VI.jsx)("div", {
-            className: "CreateCustomLobbyAdvancedToggle",
-            "data-pad-ignore": rJ || void 0,
-            children: (0, VI.jsx)(ZI.g, {
-              label: "customLobby:showAdvancedOptions",
-              disabled: rJ,
-              onLabelClick: () => {
-                RI(!YI)
-              },
-              children: (0, VI.jsx)(ZI.c, {
-                checked: YI,
-                setChecked: RI
-              })
-            })
-          }), SI && (0, VI.jsx)("div", {
-            className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: SI
           })]
         })]
       })
     }
-  },
-  38303: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => wI
-    });
-    var pI = iI(1427),
-      rI = iI.n(pI),
-      mI = iI(66),
-      EI = iI(7136),
-      gI = iI(1453);
-
-    function wI(II) {
-      let {
-        locked: JI,
-        children: iI
-      } = II;
-      const pI = (0, mI.useRef)(null),
-        wI = (0, EI.e)(pI, "y");
-      return (0, gI.jsx)("div", {
-        ref: pI,
-        className: rI()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: wI.before,
-          CreateCustomLobbyBodyMoreBelow: wI.after
+    const lO = [{
+        id: "Products",
+        icon: (0, wO.jsx)("img", {
+          src: iO.b[0],
+          alt: "",
+          draggable: !1
         }),
-        "data-pad-ignore": JI || void 0,
-        children: iI
-      })
-    }
-  },
-  38291: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => kI,
-      e: () => PI
-    });
-    var pI = iI(66),
-      rI = iI(1857),
-      mI = iI(1566),
-      EI = iI(2021),
-      gI = iI(6557),
-      wI = iI(7989),
-      MI = iI(1639),
-      uI = iI(1674),
-      xI = iI(1453);
+        titleKey: "creatorMonetise:productsTitle",
+        bodyKey: "creatorMonetise:productsBody"
+      }, {
+        id: "Memberships",
+        icon: (0, wO.jsx)(yO.f, {}),
+        titleKey: "creatorMonetise:membershipsTitle",
+        bodyKey: "creatorMonetise:membershipsBody"
+      }],
+      dO = ["accountLogin", "creatorRank"];
 
-    function kI(II) {
-      let {
-        loading: JI,
-        schematics: iI,
-        onSchematicPicked: pI,
-        selectedSchematicIdList: rI = [],
-        disableAutoExport: wI
-      } = II;
+    function qO() {
       const {
-        t: MI
-      } = (0, mI.D)();
-      return (0, xI.jsxs)("div", {
-        className: "SchematicList",
-        children: [JI && (0, xI.jsx)(EI.d, {}), !JI && 0 === iI.length && (0, xI.jsx)("div", {
-          className: "NoSchematicsText",
-          children: MI("worldBuilder:noSavedSchematic")
-        }), !JI && iI.map((II => (0, xI.jsx)(gI.f, {
-          source: {
-            type: "schematic",
-            schematic: II
-          },
-          gameWidth: "25%",
-          useLongRatio: !0,
-          onClick: () => {
-            pI(II)
-          },
-          isSelected: rI.includes(II.schematicId),
-          hideCcu: !0,
-          hideFavourites: !0,
-          showPublishedChip: !0,
-          hideUnpublishedChip: !0,
-          disabled: II.isAutoExported && wI,
-          disabledReason: "worldBuilder:autoExportDisabled"
-        }, II.schematicId)))]
-      })
-    }
-
-    function eI(II) {
-      let {
-        ownedSchematics: JI,
-        currentWorldSchematicId: iI,
-        onClose: rI
-      } = II;
-      const {
-        t: EI
-      } = (0, mI.D)(), [gI, eI] = (0, pI.useState)(null);
-      return (0, xI.jsxs)("div", {
-        className: "SchematicListWindow",
-        children: [null === gI && (0, xI.jsxs)(xI.Fragment, {
-          children: [(0, xI.jsx)(uI.b, {
-            role: "heading",
-            "aria-level": 1,
-            children: EI("worldBuilder:schematicList")
-          }), (0, xI.jsxs)("div", {
-            className: "SchematicPopupBody",
-            children: [(0, xI.jsx)("h2", {
-              className: "SchematicPopupSubtitle",
-              children: EI("worldBuilder:clickSchematicForOptions")
-            }), (0, xI.jsx)(MI.d, {
-              level: 2,
-              className: "SchematicPopupSchematicListContainer",
-              children: (0, xI.jsx)(kI, {
-                loading: !1,
-                schematics: JI,
-                onSchematicPicked: II => {
-                  eI(II)
-                },
-                disableAutoExport: !1
-              })
-            })]
-          })]
-        }), null !== gI && (0, xI.jsx)(wI.j, {
-          schematic: gI,
-          inSourceWorld: gI.schematicId === iI,
-          onSchematicUpdate: II => {
-            eI(II)
-          },
-          onClose: () => {
-            eI(null), rI()
-          }
-        })]
-      })
-    }
-
-    function PI(II) {
-      let {
-        ownedSchematics: JI,
-        currentWorldSchematicId: iI,
-        onClose: pI
-      } = II;
-      rI.NotificationProvider.showCustomPopup({
-        body: II => (0, xI.jsx)(eI, {
-          ownedSchematics: JI,
-          currentWorldSchematicId: iI,
-          onClose: II
-        }),
-        middleScreenPopupClassName: "SchematicPopup",
-        onClose: pI,
-        unlockPointerKey: "schematicListPopup"
-      })
-    }
-  },
-  7969: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => kI
-    });
-    var pI = iI(1427),
-      rI = iI.n(pI),
-      mI = iI(1908),
-      EI = iI(2021),
-      gI = iI(5288),
-      wI = iI(870),
-      MI = iI(5222),
-      uI = iI(6590),
-      xI = iI(1453);
-
-    function kI(II) {
-      let {
-        game: JI
-      } = II;
-      const iI = (0, wI.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        pI = (0, MI.e)(JI, iI),
-        kI = (0, gI.c)(pI),
-        eI = void 0 !== kI.blurhash;
-      return (0, xI.jsxs)("div", {
-        className: "SchematicImageContainer",
-        children: [kI.isLoading && !eI && (0, xI.jsx)(EI.d, {
-          loaderType: "Secondary"
-        }), !kI.failed && (null !== kI.src || eI) && (0, xI.jsx)("div", {
-          className: rI()("SchematicImage", uI.g, {
-            SchematicImageFadeIn: kI.fadeIn && !eI
-          }),
-          style: (0, uI.e)(kI),
-          children: (0, xI.jsx)(uI.d, {
-            image: kI
-          })
-        }), kI.failed && (0, xI.jsx)("div", {
-          className: "SchematicImageError",
-          children: (0, xI.jsx)(mI.d, {
-            name: "face-dizzy"
-          })
-        })]
-      })
-    }
-  },
-  8070: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => LI
-    });
-    var pI = iI(66),
-      rI = iI(1427),
-      mI = iI.n(rI),
-      EI = iI(8028),
-      gI = iI(2021),
-      wI = iI(1566),
-      MI = iI(6179),
-      uI = iI(6345),
-      xI = iI(1908),
-      kI = iI(6187),
-      eI = iI(8077),
-      PI = iI(8083),
-      DI = iI(1453);
-
-    function LI(II) {
-      let {
-        folderName: JI,
-        onTexturePackUpdated: rI,
-        disabled: LI = !1,
-        maxFileSizeMb: XI,
-        packOwner: HI
-      } = II;
-      const {
-        t: qI
-      } = (0, wI.D)(), [hI, ZI] = (0, pI.useState)(!1), [KI, yI] = (0, pI.useState)(null), [cI, nI] = (0, pI.useState)(null), CI = (0, pI.useRef)(null);
-      async function FI(II) {
-        ZI(!0);
-        try {
-          const JI = await (0, MI.n)(II);
-          if ("customGame" === HI && (0, uI.n)(JI)) return void yI(qI(uI.e));
-          if (void 0 !== XI) {
-            const II = JSON.stringify(JI).length / 1048576;
-            if (II > XI) return void yI(qI("customTexturePack:packTooBig", {
-              size: II.toFixed(1),
-              max: XI
-            }))
-          }
-          yI(null), nI(null), rI(JI), CI.current = JI,
-            function(II, JI) {
-              const pI = II.modelOverrides;
-              pI && iI.e(305).then((() => iI(39511))).then((iI => {
-                let {
-                  packDisplayName: rI,
-                  refusedPackModels: mI,
-                  packModelSummary: EI
-                } = iI;
-                const gI = rI(II.metaData);
-                JI(EI(gI, mI(gI, pI, !1)))
-              })).catch((II => {
-                console.error("Checking the texture pack's models failed:", II)
-              }))
-            }(JI, (II => {
-              CI.current === JI && nI(II)
-            }))
-        } catch (JI) {
-          if (JI instanceof kI.e) {
-            const II = "customTexturePack:invalidPack" !== JI.translationKey || (0, PI.e)() ? JI.translationKey : "customTexturePack:invalidPackZip";
-            yI((0, eI.j)(qI, II, JI.params))
-          } else console.error("Couldn't read the texture pack", JI), yI(qI("customTexturePack:errorTitle"))
-        } finally {
-          ZI(!1)
-        }
-      }
-      const {
-        getRootProps: NI,
-        getInputProps: AI,
-        isDragActive: VI,
-        open: bI
-      } = (0, EI.d)({
-        onDrop: FI,
-        noClick: !0,
-        noKeyboard: !0,
-        useFsAccessApi: !1,
-        disabled: LI
-      });
-      return (0, DI.jsxs)("div", {
-        className: "CustomTexturePackContainer",
-        children: [(0, DI.jsxs)("div", {
-          className: "CustomTextureWarning",
-          children: [qI("settingsMenu:customTextureWarning"), ".", (0, DI.jsx)("br", {}), qI("settingsMenu:viewDocumentation"), ":", " ", (0, DI.jsx)("a", {
-            href: "https://github.com/Bloxdy/texturePacks",
-            target: "_blank",
-            rel: "noreferrer",
-            children: "github.com/Bloxdy/texturePacks"
-          })]
-        }), KI && (0, DI.jsxs)("div", {
-          className: "CustomTextureError",
-          children: [qI("general:error"), ": ", KI]
-        }), cI && (0, DI.jsx)("div", {
-          className: "CustomTextureError",
-          children: cI
-        }), (0, DI.jsxs)("div", {
-          ...NI({
-            className: mI()("CustomTextureFolderUpload", {
-              ActiveDrag: VI,
-              Disabled: LI
-            })
-          }),
-          children: [(0, DI.jsx)("input", {
-            ...AI({
-              webkitdirectory: "true"
-            })
-          }), hI && (0, DI.jsx)("div", {
-            className: "CustomTextureFolderUploadLoading",
-            children: (0, DI.jsx)(gI.d, {})
-          }), !hI && !VI && JI && (0, DI.jsxs)(DI.Fragment, {
-            children: [(0, DI.jsx)("div", {
-              className: "CustomTextureFolderUploadIcon Active",
-              children: (0, DI.jsx)(xI.d, {
-                name: "folder-image"
-              })
-            }), (0, DI.jsx)("div", {
-              className: "CustomTextureFolderUploadInstructions Active",
-              children: JI
-            })]
-          }), !hI && (VI || !JI) && (0, DI.jsxs)(DI.Fragment, {
-            children: [(0, DI.jsx)("div", {
-              className: "CustomTextureFolderUploadIcon",
-              children: (0, DI.jsx)(xI.d, {
-                name: "up-from-bracket"
-              })
-            }), (0, DI.jsx)("div", {
-              className: "CustomTextureFolderUploadInstructions",
-              children: qI((0, PI.e)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
-            })]
-          }), !hI && (0, DI.jsx)(PI.c, {
-            disabled: LI,
-            openFolderPicker: bI,
-            onFiles: II => {
-              FI(II)
-            }
-          })]
-        })]
-      })
-    }
-  },
-  8083: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => uI,
-      e: () => MI
-    });
-    var pI = iI(66),
-      rI = iI(2008),
-      mI = iI(1566),
-      EI = iI(114),
-      gI = iI(6138),
-      wI = iI(1453);
-
-    function MI() {
-      return !(0, EI.isMobile)()
-    }
-
-    function uI(II) {
-      let {
-        disabled: JI,
-        openFolderPicker: iI,
-        onFiles: EI
-      } = II;
-      const {
-        t: uI
-      } = (0, mI.D)(), xI = (0, pI.useRef)(null);
-      return (0, wI.jsxs)("div", {
-        className: "PackPickButtons",
-        "data-pad-mouse-only": !0,
-        children: [(0, wI.jsx)("input", {
-          ref: xI,
-          type: "file",
-          accept: ".zip,application/zip",
-          hidden: !0,
-          onChange: function(II) {
-            const JI = Array.from(II.target.files);
-            II.target.value = "", EI(JI)
-          }
-        }), MI() && (0, wI.jsx)(rI.g, {
-          disabled: JI,
-          onClick: iI,
-          children: uI("general:chooseFolder")
-        }), (0, wI.jsx)(rI.g, {
-          disabled: JI,
-          onClick: () => {
-            (0, gI.f)(xI.current)
-          },
-          children: uI("general:chooseZip")
-        })]
-      })
-    }
-  },
-  8065: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => DI,
-      h: () => LI
-    });
-    var pI = iI(6179),
-      rI = iI(3070),
-      mI = iI(66),
-      EI = iI(1427),
-      gI = iI.n(EI),
-      wI = iI(1639),
-      MI = iI(2021),
-      uI = iI(6171),
-      xI = iI(1857),
-      kI = iI(8070),
-      eI = iI(8092),
-      PI = iI(1453);
-
-    function DI() {
-      var II;
-      const [, JI] = (0, mI.useReducer)((II => II + 1), 0);
-
-      function iI(II) {
-        uI.c.setFromJson(II, "player");
-        const iI = uI.c.saveTexturePack(),
-          pI = uI.c.toJson();
-        iI.then((II => {
-          II && (0, eI.c)(pI)
-        })), JI()
-      }
-      async function EI(II) {
-        if (uI.c.getId() !== II.metaData.id) {
-          if (uI.c.getId() === rI.o.CUSTOM && uI.c.getFromFolderName()) {
-            const II = xI.NotificationProvider.showPromptPopup({
-              title: "settingsMenu:loseChangesTitle",
-              subtitle: "settingsMenu:loseChangesSubtitle",
-              confirmText: "general:continue",
-              destructive: !0,
-              confirmTooltip: "",
-              cancelText: "general:cancel",
-              cancelTooltip: ""
-            });
-            if (!0 !== await II.getResult()) return
-          }
-          iI(II)
-        }
-      }
-      const gI = pI.b,
-        wI = [gI, ...Object.values(rI.o).filter((II => II !== gI))];
-      return (0, PI.jsx)(PI.Fragment, {
-        children: (0, PI.jsxs)("div", {
-          className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, PI.jsx)("div", {
-            className: "TexturePackList",
-            children: wI.map((II => (0, PI.jsx)(LI, {
-              id: II,
-              isSelected: II === uI.c.getId(),
-              setSelected: EI
-            }, II)))
-          }), uI.c.getId() === rI.o.CUSTOM && (0, PI.jsx)(kI.c, {
-            folderName: null !== (II = uI.c.getFromFolderName()) && void 0 !== II ? II : null,
-            onTexturePackUpdated: function(II) {
-              iI(II)
-            },
-            packOwner: "player"
-          })]
-        })
-      })
-    }
-
-    function LI(II) {
-      let {
-        id: JI,
-        isSelected: iI,
-        setSelected: EI,
-        disabled: uI = !1
-      } = II;
-      const [xI, kI] = (0, mI.useState)(!0), [eI, DI] = (0, mI.useState)(""), [LI, XI] = (0, mI.useState)(""), [HI, qI] = (0, mI.useState)(""), hI = (0, mI.useRef)({});
-      return (0, mI.useEffect)((() => {
-        (0, pI.l)(JI).then((II => {
-          var JI;
-          II && (hI.current = II, kI(!1), DI(hI.current.metaData.name), XI(hI.current.metaData.author), qI(null !== (JI = hI.current.metaData.previewImage) && void 0 !== JI ? JI : ""))
-        })).catch((II => {
-          console.warn(`Failed to fetch texture pack ${JI}`, II)
-        }))
-      }), [JI]), (0, PI.jsxs)(wI.d, {
-        level: 3,
-        "data-pad-focusable": !0,
-        "aria-disabled": uI || void 0,
-        className: gI()("TexturePack", {
-          Selected: iI,
-          Custom: JI === rI.o.CUSTOM,
-          Disabled: uI
-        }),
+        t: OO
+      } = (0, HO.E)(), {
+        userContext: DO
+      } = (0, uO.d)(), MO = DO.isLoggedIn();
+      return (0, wO.jsx)(YO.X, {
+        className: "StudioMonetiseFix",
         onClick: () => {
-          xI || uI || EI(hI.current)
+          MO ? jO.i.openAccountSettings() : (0, eO.f)({
+            titleKey: "creatorMonetise:logInTitle"
+          })
         },
-        children: [(0, PI.jsx)("div", {
-          className: "TexturePackBg",
-          style: {
-            backgroundImage: HI ? `url(${HI})` : void 0
+        children: OO(MO ? "creatorMonetise:accountLoginLink" : "creatorMonetise:accountLoginLogIn")
+      })
+    }
+
+    function hO(OO) {
+      let {
+        status: DO,
+        isOwn: MO
+      } = OO;
+      const {
+        t: TO
+      } = (0, HO.E)();
+      return (0, wO.jsx)("ul", {
+        className: "StudioMonetiseRequirementList",
+        children: dO.map((OO => {
+          const SO = DO.requirements[OO];
+          return (0, wO.jsxs)(EO.b, {
+            level: 2,
+            surface: "card",
+            as: "li",
+            className: AO()("StudioMonetiseRequirement", {
+              StudioMonetiseRequirementMet: SO
+            }),
+            children: [(0, wO.jsx)("span", {
+              className: "StudioMonetiseRequirementIcon",
+              children: (0, wO.jsx)(gO.b, {
+                name: SO ? "check" : "xmark"
+              })
+            }), (0, wO.jsxs)("div", {
+              className: "StudioMonetiseRequirementText",
+              children: [(0, wO.jsx)("div", {
+                className: "StudioMonetiseRequirementTitle",
+                children: TO(`creatorMonetise:${OO}`)
+              }), !SO && (0, wO.jsx)("div", {
+                className: "StudioMonetiseRequirementHow",
+                children: TO(`creatorMonetise:${OO}How`)
+              })]
+            }), !SO && MO && "accountLogin" === OO && (0, wO.jsx)(qO, {})]
+          }, OO)
+        }))
+      })
+    }
+
+    function rO(OO) {
+      let {
+        status: DO,
+        isOwn: MO,
+        onAccepted: SO
+      } = OO;
+      const {
+        t: IO
+      } = (0, HO.E)(), [kO, QO] = (0, TO.useState)(!1), [LO, zO] = (0, TO.useState)(!1), [PO, xO] = (0, TO.useState)(!1), XO = null !== DO.agreement, pO = function(OO) {
+        return 0 === OO ? null : 1 === OO ? "creatorMonetise:acceptNeedsOne" : "creatorMonetise:acceptNeedsBoth"
+      }(XO ? 0 : dO.filter((OO => !DO.requirements[OO])).length), {
+        userContext: CO
+      } = (0, uO.d)(), ZO = MO && null === pO;
+      (0, TO.useEffect)((() => {
+        if (ZO && RO) return aO.f.prefetch(CO)
+      }), [ZO, CO]);
+      return (0, wO.jsxs)(wO.Fragment, {
+        children: [(0, wO.jsxs)(EO.b, {
+          level: 2,
+          surface: "panel",
+          as: "section",
+          className: "StudioMonetiseOnboarding",
+          children: [(0, wO.jsx)(YO.J, {}), (0, wO.jsxs)("header", {
+            className: "StudioMonetiseHero",
+            children: [(0, wO.jsx)("span", {
+              className: "StudioMonetiseHeroIcon",
+              children: (0, wO.jsx)(gO.b, {
+                name: "sparkle"
+              })
+            }), (0, wO.jsx)("h1", {
+              className: "StudioMonetiseHeroTitle",
+              children: MO ? IO("creatorMonetise:onboardingTitle") : (0, aO.i)(IO, DO)
+            })]
+          }), (0, wO.jsx)("ul", {
+            className: "StudioMonetisePerks",
+            children: lO.map((OO => {
+              let {
+                id: DO,
+                icon: MO,
+                titleKey: TO,
+                bodyKey: SO
+              } = OO;
+              return (0, wO.jsxs)(EO.b, {
+                level: 2,
+                surface: "card",
+                as: "li",
+                className: "StudioMonetisePerk",
+                children: [(0, wO.jsx)("span", {
+                  className: "StudioMonetisePerkIcon",
+                  children: MO
+                }), (0, wO.jsx)("h2", {
+                  className: "StudioMonetisePerkTitle",
+                  children: IO(TO)
+                }), (0, wO.jsx)("p", {
+                  className: "StudioMonetisePerkBody",
+                  children: IO(SO)
+                })]
+              }, DO)
+            }))
+          }), !XO && (0, wO.jsx)(hO, {
+            status: DO,
+            isOwn: MO
+          }), MO && (0, wO.jsxs)("div", {
+            className: "StudioMonetiseAcceptRow",
+            children: [(0, wO.jsxs)(YO.m, {
+              className: "StudioMonetiseAccept",
+              disabled: !ZO,
+              loading: LO,
+              onClick: () => {
+                RO ? QO(!0) : (zO(!0), xO(!1), (0, aO.d)(CO, void 0).then((OO => {
+                  "accepted" === OO.outcome && SO(), xO("accepted" !== OO.outcome), zO(!1), "failed" !== OO.outcome && aO.h.answered(CO, OO.status)
+                })).catch((OO => {
+                  console.error("Failed to enable creator monetisation", OO), xO(!0), zO(!1)
+                })))
+              },
+              children: [(0, wO.jsx)(gO.b, {
+                name: ZO ? RO ? "file-lines" : "sparkle" : "lock"
+              }), IO(null !== pO && void 0 !== pO ? pO : RO ? "creatorMonetise:accept" : "creatorMonetise:enableButton")]
+            }), PO && (0, wO.jsx)("div", {
+              className: "StudioMonetiseAcceptError",
+              children: IO("creatorMonetise:enableFailed")
+            })]
+          })]
+        }), kO && (0, wO.jsx)(NO, {
+          close: () => {
+            QO(!1)
+          },
+          onAccepted: SO
+        })]
+      })
+    }
+    var cO = MO(1804),
+      JO = MO(7753),
+      BO = MO(9398),
+      mO = MO(9777);
+
+    function FO(OO, DO) {
+      const MO = new Set(OO);
+      for (const TO of DO) MO.add(TO.product.schematicId);
+      return [...MO]
+    }
+
+    function tO(OO) {
+      let {
+        game: {
+          schematicId: DO,
+          items: MO
+        },
+        assets: TO,
+        onProduct: SO
+      } = OO;
+      const {
+        t: IO
+      } = (0, HO.E)(), [{
+        product: uO,
+        gameName: kO,
+        ownerName: aO
+      }] = MO;
+      return (0, wO.jsxs)("li", {
+        className: "StudioMonetiseQueueGame",
+        children: [(0, wO.jsxs)(zO.LinkPreserveSearch, {
+          className: "StudioMonetiseLink StudioMonetiseArrowLink",
+          to: (0, pO.d)(DO),
+          children: [IO("creatorMonetise:queueOpen", {
+            game: null !== kO && void 0 !== kO ? kO : DO,
+            creator: null !== aO && void 0 !== aO ? aO : uO.ownerDbId
+          }), (0, wO.jsx)(gO.b, {
+            name: "arrow-right"
+          })]
+        }), (0, wO.jsx)("ul", {
+          className: "CreatorProductRows",
+          children: MO.map((OO => (0, wO.jsx)(mO.e, {
+            product: OO.product,
+            assets: TO,
+            isDeveloper: !0,
+            onProduct: SO,
+            inReviewQueue: !0
+          }, OO.product.sku)))
+        })]
+      })
+    }
+
+    function oO(OO) {
+      let {
+        load: {
+          state: DO,
+          loadingMore: MO,
+          loadMore: SO,
+          onProduct: uO
+        }
+      } = OO;
+      const {
+        t: kO
+      } = (0, HO.E)(), aO = (0, JO.b)(), QO = "loaded" === DO.status ? DO.data : null, LO = (0, TO.useMemo)((() => null === QO ? [] : function(OO) {
+        let {
+          items: DO,
+          games: MO
+        } = OO;
+        return MO.flatMap((OO => {
+          const MO = DO.filter((DO => DO.product.schematicId === OO));
+          return 0 === MO.length ? [] : [{
+            schematicId: OO,
+            items: MO
+          }]
+        }))
+      }(QO)), [QO]);
+      return (0, wO.jsxs)(EO.b, {
+        level: 2,
+        surface: "panel",
+        as: "section",
+        className: "StudioMonetiseSection StudioMonetiseReviewQueue",
+        children: [(0, wO.jsxs)("h2", {
+          className: "StudioMonetiseSectionTitle",
+          children: [(0, wO.jsx)(gO.b, {
+            name: "shield-halved"
+          }), kO("creatorMonetise:queueTitle")]
+        }), (0, wO.jsx)("div", {
+          className: "StudioMonetiseDevNote SmallTextLight",
+          children: kO("creatorMonetise:devOnly")
+        }), "loading" === DO.status && (0, wO.jsx)("div", {
+          className: "StudioPageLoader",
+          children: (0, wO.jsx)(IO.c, {})
+        }), "error" === DO.status && (0, wO.jsx)("div", {
+          className: "StudioMonetiseSectionNone",
+          children: kO("creatorMonetise:queueFailed")
+        }), null !== QO && 0 === LO.length && (0, wO.jsx)("div", {
+          className: "StudioMonetiseSectionNone",
+          children: kO("creatorMonetise:queueEmpty")
+        }), LO.length > 0 && (0, wO.jsx)("ul", {
+          className: "StudioMonetiseQueueGames",
+          children: LO.map((OO => (0, wO.jsx)(tO, {
+            game: OO,
+            assets: aO,
+            onProduct: uO
+          }, OO.schematicId)))
+        }), null !== QO && null !== QO.cursor && (0, wO.jsx)(YO.f, {
+          loading: MO,
+          onClick: () => {
+            null !== QO.cursor && SO(QO.cursor)
+          },
+          children: kO("creatorMonetise:queueMore")
+        })]
+      })
+    }
+
+    function vO() {
+      const {
+        t: OO
+      } = (0, HO.E)(), {
+        dbId: DO
+      } = (0, SO.z)(), {
+        userContext: MO
+      } = (0, uO.d)(), gO = (0, aO.l)(DO, {
+        refresh: !0
+      }), [zO, EO] = (0, TO.useState)(!1), PO = void 0 === DO, xO = "loaded" === gO.kind && ("monetiseManage" === gO.status.tab || "monetiseRevoked" === gO.status.tab && !PO), XO = (0, QO.q)(DO, xO), pO = PO && MO.playerHasRank("developer"), CO = function(OO, DO) {
+        const {
+          userContext: MO,
+          isUserContextUpdating: SO
+        } = (0, uO.d)(), [HO, IO] = (0, BO.h)((async () => {
+          const OO = await (0, QO.c)(MO, null);
+          return {
+            ...OO,
+            games: FO([], OO.items)
           }
-        }), xI && (0, PI.jsx)("div", {
-          className: "TexturePackName",
-          children: (0, PI.jsx)(MI.d, {})
-        }), !xI && eI && (0, PI.jsx)("div", {
-          className: "TexturePackName",
-          children: eI
-        }), !xI && LI && (0, PI.jsx)("div", {
-          className: "TexturePackAuthor",
-          children: LI
-        })]
-      })
-    }
-  },
-  8077: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => gI,
-      g: () => EI,
-      j: () => mI
-    });
-    var pI = iI(5837);
-    const rI = [II => II.strict ? "strict" : "nonStrict", II => II.program];
-
-    function mI(II, JI) {
-      let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const pI = {};
-      for (const rI in iI) pI[rI] = `\0${rI}\0`;
-      return II(JI, pI).replace(/\0(\w+)\0/g, ((II, JI) => iI[JI]))
-    }
-
-    function EI(II) {
-      return null === II.file ? null : II.line > 0 ? `${II.file}:${II.line}` : II.file
-    }
-
-    function gI(II) {
-      const JI = new Map(II.map((II => [wI(II).join("."), II])));
-      if (0 === JI.size) return [];
-      const iI = uI([...JI.values()]);
-      return 0 === iI[0].length ? [] : iI
-    }
-
-    function wI(II) {
-      return rI.map((JI => JI(II)))
-    }
-    const MI = rI.map((II => new Set(pI.g.map(II)).size));
-
-    function uI(II) {
-      const JI = rI.map((JI => new Set(II.map(JI)))),
-        iI = JI.reduce(((II, JI) => II * JI.size), 1),
-        pI = JI.every(((II, JI) => 1 === II.size || II.size === MI[JI]));
-      if (iI === II.length && pI) return [rI.filter(((II, iI) => 1 === JI[iI].size)).map((JI => JI(II[0])))];
-      let mI = null;
-      for (let EI = 0; EI < rI.length; EI++) {
-        if (1 === JI[EI].size) continue;
-        const iI = xI(II, rI[EI]).flatMap(uI);
-        (null === mI || iI.length < mI.length) && (mI = iI)
-      }
-      return mI
-    }
-
-    function xI(II, JI) {
-      const iI = new Map;
-      for (const rI of II) {
-        var pI;
-        const II = JI(rI);
-        iI.set(II, [...null !== (pI = iI.get(II)) && void 0 !== pI ? pI : [], rI])
-      }
-      return [...iI.values()]
-    }
-  },
-  38295: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => uI,
-      h: () => xI
-    });
-    var pI = iI(1639),
-      rI = (iI(66), iI(1427)),
-      mI = iI.n(rI),
-      EI = iI(7172),
-      gI = iI(453),
-      wI = iI(1566),
-      MI = iI(1453);
-
-    function uI(II) {
-      let {
-        value: JI,
-        onChange: iI,
-        showAll: rI,
-        disabled: uI = !1
-      } = II;
+        }), [MO], OO && !SO, "Failed to load the creator product review queue", {
+          keepOnReload: () => !0
+        }), [kO, aO] = (0, TO.useState)(!1);
+        return {
+          state: HO,
+          loadingMore: kO,
+          loadMore: OO => {
+            aO(!0), (0, QO.c)(MO, OO).then((OO => {
+              IO((DO => ({
+                items: [...DO.items, ...OO.items],
+                cursor: OO.cursor,
+                games: FO(DO.games, OO.items)
+              })))
+            })).catch((OO => {
+              console.error("Failed to load more of the creator product review queue", OO), cO.NotificationProvider.showAlertPopup({
+                title: "creatorMonetise:queueFailed"
+              })
+            })).finally((() => {
+              aO(!1)
+            }))
+          },
+          onProduct: (0, TO.useCallback)((OO => {
+            IO((DO => {
+              const MO = DO.items.flatMap((DO => DO.product.schematicId !== OO.schematicId || DO.product.sku !== OO.sku ? [DO] : (0, LO.c)(OO) ? [{
+                ...DO,
+                product: OO
+              }] : []));
+              return {
+                ...DO,
+                items: MO
+              }
+            })), DO(OO)
+          }), [IO, DO])
+        }
+      }(pO, XO.onProduct), [ZO, KO] = (0, TO.useState)(!1);
+      if (!ZO && "loaded" === CO.state.status && CO.state.data.games.length > 0 && KO(!0), "loading" === gO.kind || pO && "loading" === CO.state.status) return (0, wO.jsx)("div", {
+        className: "StudioPage",
+        children: (0, wO.jsx)("div", {
+          className: "StudioPageLoader AnimFadeIn",
+          children: (0, wO.jsx)(IO.c, {})
+        })
+      });
+      if ("error" === gO.kind) return (0, wO.jsx)("div", {
+        className: "StudioPage",
+        children: (0, wO.jsx)("div", {
+          className: "StudioPageMessage AnimFadeIn",
+          children: OO("creatorMonetise:failedToLoad")
+        })
+      });
       const {
-        t: xI
-      } = (0, wI.D)();
-      return (0, MI.jsxs)("div", {
-        className: mI()("BloxdForm GamemodeForm", {
-          BasicOptions: !rI
-        }),
-        children: [(0, MI.jsx)("div", {
-          className: "SectionTitle",
-          children: xI("classic:defaultGamemode")
-        }), (0, MI.jsx)(pI.d, {
-          level: 2,
-          className: "SectionBody",
-          children: EI.E.map((II => rI || (0, EI.x)(II) ? (0, MI.jsx)("button", {
-            type: "button",
-            className: mI()("WorldGamemode", {
-              Selected: JI === II
-            }),
-            disabled: uI,
-            onClick: () => {
-              iI(II)
-            },
-            style: {
-              "--background-image": `url(${gI.z[II]})`
-            },
-            children: gI.x[II]
-          }, II) : null))
-        })]
-      })
-    }
-
-    function xI(II) {
-      let {
-        mapTypes: JI,
-        value: iI,
-        onChange: rI,
-        showAll: uI,
-        disabled: xI = !1,
-        children: kI
-      } = II;
-      const {
-        t: eI
-      } = (0, wI.D)();
-      return (0, MI.jsxs)("div", {
-        className: mI()("BloxdForm MapTypeForm", {
-          BasicOptions: !uI
-        }),
-        children: [(0, MI.jsx)("div", {
-          className: "SectionTitle",
-          children: eI("customLobby:mapType")
-        }), (0, MI.jsx)(pI.d, {
-          level: 2,
-          className: "SectionBody",
-          children: JI.map((II => uI || (0, EI.z)(II) ? (0, MI.jsx)("button", {
-            type: "button",
-            className: mI()("MapType", {
-              Selected: iI === II
-            }),
-            disabled: xI,
-            onClick: () => {
-              rI(II)
-            },
-            style: {
-              "--background-image": `url(${gI.n[II]})`
-            },
-            children: gI.m[II]
-          }, II) : null))
-        }), kI]
+        status: sO
+      } = gO, AO = (0, wO.jsx)(oO, {
+        load: CO
+      });
+      return (0, wO.jsxs)("div", {
+        className: "StudioPage StudioMonetise AnimFadeIn",
+        children: [pO && ZO && AO, "monetiseOnboarding" === sO.tab && (0, wO.jsx)(rO, {
+          status: sO,
+          isOwn: PO,
+          onAccepted: () => {
+            EO(!0)
+          }
+        }), "monetiseRevoked" === sO.tab && PO && (0, wO.jsx)(kO.b, {
+          status: sO
+        }), xO && (0, wO.jsx)(UO, {
+          owner: PO ? null : sO,
+          justAccepted: PO && zO,
+          state: XO.state
+        }), null === sO.tab && !pO && (0, wO.jsx)("div", {
+          className: "StudioPageMessage",
+          children: OO("creatorMonetise:notOpenYet")
+        }), pO && !ZO && AO]
       })
     }
   },
-  8096: (II, JI, iI) => {
-    function pI(II, JI) {
-      return EI(II, JI)
-    }
-
-    function rI(II, JI) {
-      return EI(mI(II), mI(JI))
-    }
-
-    function mI(II) {
-      var JI, iI, pI, rI, mI;
-      return {
-        textureOverrides: null !== (JI = II.textureOverrides) && void 0 !== JI ? JI : {},
-        modelOverrides: null !== (iI = II.modelOverrides) && void 0 !== iI ? iI : {},
-        skyBoxes: null !== (pI = II.skyBoxes) && void 0 !== pI ? pI : {},
-        customCss: null !== (rI = II.customCss) && void 0 !== rI ? rI : {
-          fontFaces: [],
-          classStyles: {}
-        },
-        animations: null !== (mI = II.animations) && void 0 !== mI ? mI : {}
-      }
-    }
-
-    function EI(II, JI) {
-      if (II === JI) return !0;
-      if ("object" !== typeof II || "object" !== typeof JI || null === II || null === JI || Array.isArray(II) !== Array.isArray(JI)) return !1;
-      const iI = II,
-        pI = JI,
-        rI = Object.keys(iI);
-      return rI.length === Object.keys(pI).length && rI.every((II => Object.prototype.hasOwnProperty.call(pI, II) && EI(iI[II], pI[II])))
-    }
-    iI.d(JI, {
-      c: () => rI,
-      f: () => pI
-    })
-  },
-  8092: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => EI,
-      e: () => gI
+  7836: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => EO,
+      f: () => gO,
+      h: () => aO,
+      i: () => zO,
+      l: () => QO,
+      p: () => LO
     });
-    var pI = iI(3070),
-      rI = iI(8096);
-    let mI = null;
-
-    function EI(II) {
-      mI = {
-        pack: II.metaData.id === pI.b ? null : II
+    var TO = MO(63),
+      SO = MO(1989),
+      HO = MO(4750),
+      IO = MO(1410);
+    const uO = {
+        kind: "loading"
+      },
+      kO = "own";
+    const aO = new class {
+      constructor() {
+        this.states = new Map, this.listeners = new Set, this.fetching = new Set, this.generations = new Map, this.userContext = null
       }
+      getState() {
+        return this.states
+      }
+      subscribe(OO) {
+        return this.listeners.add(OO), () => {
+          this.listeners.delete(OO)
+        }
+      }
+      load(OO, DO, MO) {
+        OO !== this.userContext && (this.userContext = OO, this.states = new Map, this.fetching.clear(), this.generations.clear());
+        const TO = this.states.get(DO);
+        if (this.fetching.has(DO) || "loaded" === (null === TO || void 0 === TO ? void 0 : TO.kind) && !MO) return;
+        this.fetching.add(DO), "loaded" !== (null === TO || void 0 === TO ? void 0 : TO.kind) && this.set(DO, uO);
+        const HO = DO === kO ? {} : {
+            dbId: DO
+          },
+          IO = this.generations.get(DO),
+          aO = MO => {
+            var TO;
+            OO === this.userContext && (this.fetching.delete(DO), IO === this.generations.get(DO) && ("loaded" !== MO.kind && "loaded" === (null === (TO = this.states.get(DO)) || void 0 === TO ? void 0 : TO.kind) || this.set(DO, MO)))
+          };
+        SO.d.makeSocialApiRequest("/social/creator-monetisation/status", OO, HO, {
+          retries: 2
+        }).then((OO => {
+          aO("ok" === OO.outcome ? {
+            kind: "loaded",
+            status: OO.status
+          } : {
+            kind: "error"
+          })
+        })).catch((OO => {
+          console.error("Failed to load creator monetisation status", OO), aO({
+            kind: "error"
+          })
+        }))
+      }
+      answered(OO, DO) {
+        OO === this.userContext && (this.setAnswer(DO.dbId, DO), this.setAnswer(kO, DO))
+      }
+      setAnswer(OO, DO) {
+        var MO;
+        this.generations.set(OO, (null !== (MO = this.generations.get(OO)) && void 0 !== MO ? MO : 0) + 1), this.set(OO, {
+          kind: "loaded",
+          status: DO
+        })
+      }
+      set(OO, DO) {
+        this.states = new Map(this.states).set(OO, DO);
+        for (const MO of this.listeners) MO()
+      }
+    };
+
+    function QO(OO) {
+      var DO;
+      let {
+        refresh: MO = !1
+      } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      const {
+        userContext: SO,
+        isUserContextUpdating: QO
+      } = (0, IO.d)(), LO = null !== OO && void 0 !== OO ? OO : kO, gO = (0, HO.b)(aO);
+      return (0, TO.useEffect)((() => {
+        QO || aO.load(SO, LO, MO)
+      }), [SO, QO, LO, MO]), null !== (DO = gO.get(LO)) && void 0 !== DO ? DO : uO
     }
 
-    function gI(II) {
-      return !(null === mI || !(0, rI.f)(mI.pack, II)) && (mI = null, !0)
+    function LO(OO, DO) {
+      const MO = QO();
+      return DO || !OO ? DO : "loaded" === MO.kind ? null !== MO.status.tab : null
+    }
+    const gO = new class {
+      constructor() {
+        this.prefetched = null
+      }
+      prefetch(OO) {
+        const DO = {
+          userContext: OO,
+          response: this.fetch(OO)
+        };
+        this.prefetched = DO;
+        const MO = () => {
+          this.prefetched === DO && (this.prefetched = null)
+        };
+        return DO.response.then((OO => {
+          "ok" !== OO.outcome && MO()
+        }), MO), MO
+      }
+      load(OO) {
+        const DO = this.prefetched;
+        return this.prefetched = null, (null === DO || void 0 === DO ? void 0 : DO.userContext) === OO ? DO.response : this.fetch(OO)
+      }
+      fetch(OO) {
+        const DO = SO.d.makeSocialApiRequest("/social/creator-monetisation/agreement", OO, {}, {
+          retries: 2
+        });
+        return DO.catch((OO => {
+          console.error("Failed to load the creator agreement", OO)
+        })), DO
+      }
+    };
+
+    function zO(OO, DO) {
+      var MO;
+      return OO("creatorMonetise:creatorTitle", {
+        name: null !== (MO = DO.name) && void 0 !== MO ? MO : DO.dbId
+      })
+    }
+    async function EO(OO, DO) {
+      return await SO.d.makeSocialApiRequest("/social/creator-monetisation/accept", OO, {
+        agreementVersion: DO
+      }, {
+        retries: 1
+      })
     }
   },
-  38283: () => {}
+  9398: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => IO,
+      f: () => HO,
+      h: () => SO
+    });
+    var TO = MO(63);
+
+    function SO(OO, DO, MO, SO) {
+      let {
+        keepOnReload: HO
+      } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+      const [IO, uO] = (0, TO.useState)({
+        status: "loading"
+      });
+      (0, TO.useEffect)((() => {
+        if (!MO) return;
+        let DO = !1;
+        return uO((OO => "loaded" === OO.status && !0 === (null === HO || void 0 === HO ? void 0 : HO(OO.data)) ? OO : {
+          status: "loading"
+        })), OO().then((OO => {
+          DO || uO({
+            status: "loaded",
+            data: OO
+          })
+        })).catch((OO => {
+          console.error(SO, OO), DO || uO({
+            status: "error"
+          })
+        })), () => {
+          DO = !0
+        }
+      }), [MO, ...DO]);
+      return [IO, (0, TO.useCallback)((OO => {
+        uO((DO => "loaded" === DO.status ? {
+          status: "loaded",
+          data: OO(DO.data)
+        } : DO))
+      }), [])]
+    }
+
+    function HO(OO, DO, MO, TO) {
+      return SO(OO, DO, MO, TO)[0]
+    }
+
+    function IO() {
+      for (var OO = arguments.length, DO = new Array(OO), MO = 0; MO < OO; MO++) DO[MO] = arguments[MO];
+      return DO.some((OO => "error" === OO.status)) ? "error" : DO.some((OO => "loading" === OO.status)) ? "loading" : "ready"
+    }
+  },
+  7884: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => kO
+    });
+    var TO = MO(63),
+      SO = MO(1348),
+      HO = MO.n(SO),
+      IO = MO(7035),
+      uO = MO(1386);
+
+    function kO(OO) {
+      let {
+        children: DO,
+        className: MO,
+        padDefaultFocus: SO = !1,
+        onScrolledToEnd: kO
+      } = OO;
+      const aO = (0, TO.useRef)(null),
+        {
+          after: QO
+        } = (0, IO.e)(aO, "y");
+      return (0, TO.useEffect)((() => {
+        QO || null === kO || void 0 === kO || kO()
+      }), [QO, kO]), (0, uO.jsx)("div", {
+        ref: aO,
+        className: HO()("ScrollToEndText", MO, {
+          ScrollToEndTextMoreBelow: QO
+        }),
+        tabIndex: 0,
+        "data-pad-focusable": !0,
+        "data-pad-default-focus": SO || void 0,
+        children: DO
+      })
+    }
+  },
+  7846: () => {}
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

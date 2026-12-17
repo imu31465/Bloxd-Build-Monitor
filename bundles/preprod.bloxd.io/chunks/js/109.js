@@ -1,30 +1,30 @@
 export const id = 109;
 export const ids = [109];
 export const modules = {
-  7657: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => uI
+  7545: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => QO
     });
-    var pI = iI(12),
-      rI = iI(19),
-      mI = iI(1680),
-      EI = iI(1746);
-    const gI = 3e4,
-      wI = 1e3;
+    var TO = MO(13),
+      SO = MO(18),
+      HO = MO(1609),
+      IO = MO(1687);
+    const uO = 3e4,
+      kO = 1e3;
 
-    function MI() {
-      return "visible" === document.visibilityState && "inGame" === pI.d.get("gameState") && (0, mI.y)()
+    function aO() {
+      return "visible" === document.visibilityState && "inGame" === TO.e.get("gameState") && (0, HO.t)()
     }
 
-    function uI(II, JI) {
-      (0, EI.u)() || function(II, JI, iI) {
-        let pI = 0;
-        const rI = setInterval((() => {
-          JI() && (pI += wI, pI >= II && (clearInterval(rI), iI()))
-        }), wI)
-      }(gI, MI, (() => {
-        JI().then((() => {
-          II(`saved for the player after ${gI/1e3} s of play`), (0, EI.H)(), rI.p.Mx("chat", {
+    function QO(OO, DO) {
+      (0, IO.m)() || function(OO, DO, MO) {
+        let TO = 0;
+        const SO = setInterval((() => {
+          DO() && (TO += kO, TO >= OO && (clearInterval(SO), MO()))
+        }), kO)
+      }(uO, aO, (() => {
+        DO().then((() => {
+          OO(`saved for the player after ${uO/1e3} s of play`), (0, IO.y)(), SO.k.kL("chat", {
             content: [{
               str: "Saved a debug file to your downloads: please send it to us with a screenshot of the game.",
               style: {
@@ -36,391 +36,391 @@ export const modules = {
       }))
     }
   },
-  44497: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => DI,
-      f: () => LI,
-      j: () => cI,
-      m: () => yI
+  44106: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => PO,
+      f: () => xO,
+      i: () => sO,
+      l: () => UO
     });
-    var pI = iI(7657),
-      rI = iI(12418),
-      mI = iI(1746),
-      EI = iI(7864);
-    const gI = {
+    var TO = MO(7545),
+      SO = MO(12702),
+      HO = MO(1687),
+      IO = MO(7740);
+    const uO = {
       Empty: "all air",
       OldGeneration: "an older store's mesh",
       Waiting: "a newer mesh waiting",
       KeptLast: "its last job failed"
     };
 
-    function wI(II) {
-      return Math.round(II / 100) / 10
+    function kO(OO) {
+      return Math.round(OO / 100) / 10
     }
 
-    function MI(II) {
-      return II === EI.Jb.Waiting ? 3e4 : 5e3
+    function aO(OO) {
+      return OO === IO.Nb.Waiting ? 3e4 : 5e3
     }
-    class uI {
-      constructor(II, JI) {
-        this.line = II, this.maxLines = JI, this.lastJobs = new Map, this.staleChunks = new Map, this.audits = 0, this.staleSeen = 0, this.lastAudit = null, this.lost = !1, this.lines = 0, this.leftOut = 0, this.lastLeftOut = 0
+    class QO {
+      constructor(OO, DO) {
+        this.line = OO, this.maxLines = DO, this.lastJobs = new Map, this.staleChunks = new Map, this.audits = 0, this.staleSeen = 0, this.lastAudit = null, this.lost = !1, this.lines = 0, this.leftOut = 0, this.lastLeftOut = 0
       }
       recordsLost() {
         this.lost = !0
       }
-      staleLine(II) {
-        this.lines < this.maxLines && (this.lines++, this.line(II))
+      staleLine(OO) {
+        this.lines < this.maxLines && (this.lines++, this.line(OO))
       }
-      jobSent(II, JI, iI) {
-        if (this.lastJobs.delete(II), this.lastJobs.set(II, {
-            jobId: JI,
-            sentAt: iI,
+      jobSent(OO, DO, MO) {
+        if (this.lastJobs.delete(OO), this.lastJobs.set(OO, {
+            jobId: DO,
+            sentAt: MO,
             receivedAt: 0,
             endedAt: 0,
             end: null
           }), this.lastJobs.size > 4096)
-          for (const pI of this.lastJobs.keys())
-            if (!this.staleChunks.has(pI)) {
-              this.lastJobs.delete(pI);
+          for (const TO of this.lastJobs.keys())
+            if (!this.staleChunks.has(TO)) {
+              this.lastJobs.delete(TO);
               break
             }
       }
-      emptied(II, JI) {
-        const iI = this.staleChunks.get(II);
-        void 0 !== iI && (iI.emptiedAt = JI)
+      emptied(OO, DO) {
+        const MO = this.staleChunks.get(OO);
+        void 0 !== MO && (MO.emptiedAt = DO)
       }
-      jobBack(II, JI, iI) {
-        const pI = this.lastJobs.get(II);
-        (null === pI || void 0 === pI ? void 0 : pI.jobId) === JI && (pI.receivedAt = iI)
+      jobBack(OO, DO, MO) {
+        const TO = this.lastJobs.get(OO);
+        (null === TO || void 0 === TO ? void 0 : TO.jobId) === DO && (TO.receivedAt = MO)
       }
-      jobEnded(II, JI, iI, pI) {
-        const rI = this.lastJobs.get(II);
-        (null === rI || void 0 === rI ? void 0 : rI.jobId) === JI && (rI.end = iI, rI.endedAt = pI)
+      jobEnded(OO, DO, MO, TO) {
+        const SO = this.lastJobs.get(OO);
+        (null === SO || void 0 === SO ? void 0 : SO.jobId) === DO && (SO.end = MO, SO.endedAt = TO)
       }
-      stale(II, JI, iI, pI, rI) {
+      stale(OO, DO, MO, TO, SO) {
         this.staleSeen++;
-        const mI = this.staleChunks.get(II);
-        if (void 0 !== mI && mI.version === JI) return mI.shown = iI, mI.flags = pI, mI.audit = this.audits, void(mI.leftAt = 0);
-        void 0 === mI && this.staleChunks.size >= 512 && !this.makeRoom() ? this.leftOut++ : this.staleChunks.set(II, {
-          version: JI,
-          shown: iI,
-          flags: pI,
-          since: rI,
+        const HO = this.staleChunks.get(OO);
+        if (void 0 !== HO && HO.version === DO) return HO.shown = MO, HO.flags = TO, HO.audit = this.audits, void(HO.leftAt = 0);
+        void 0 === HO && this.staleChunks.size >= 512 && !this.makeRoom() ? this.leftOut++ : this.staleChunks.set(OO, {
+          version: DO,
+          shown: MO,
+          flags: TO,
+          since: SO,
           audit: this.audits,
           reported: !1,
           leftAt: 0,
           emptiedAt: 0
         })
       }
-      audited(II, JI, iI, pI) {
+      audited(OO, DO, MO, TO) {
         this.lastAudit = {
-          checked: II,
-          stale: JI,
-          due: iI
+          checked: OO,
+          stale: DO,
+          due: MO
         }, this.lastLeftOut = this.leftOut, this.leftOut = 0;
-        const rI = this.staleSeen === JI && !this.lost;
+        const SO = this.staleSeen === DO && !this.lost;
         this.staleSeen = 0, this.lost = !1;
-        let mI = 0;
-        for (const [EI, gI] of this.staleChunks) gI.audit === this.audits ? gI.reported || pI - gI.since < MI(gI.flags) || mI >= 5 || (mI++, gI.reported = !0, this.staleLine(this.foundLine(EI, gI, pI))) : rI && this.left(EI, gI, pI);
+        let HO = 0;
+        for (const [IO, uO] of this.staleChunks) uO.audit === this.audits ? uO.reported || TO - uO.since < aO(uO.flags) || HO >= 5 || (HO++, uO.reported = !0, this.staleLine(this.foundLine(IO, uO, TO))) : SO && this.left(IO, uO, TO);
         this.audits++
       }
-      left(II, JI, iI) {
-        if (!JI.reported) return void this.staleChunks.delete(II);
-        const pI = this.lastJobs.get(II);
-        return "shown" === (null === pI || void 0 === pI ? void 0 : pI.end) && pI.endedAt >= JI.since ? (this.staleChunks.delete(II), void this.staleLine(`stale mesh (${II}) fixed after ${wI(iI-JI.since)} s: job ${pI.jobId} shown`)) : JI.emptiedAt > 0 ? (this.staleChunks.delete(II), void this.staleLine(`stale mesh (${II}) fixed after ${wI(iI-JI.since)} s: its old mesh went (all air)`)) : (0 === JI.leftAt && (JI.leftAt = iI), void(iI - JI.leftAt >= 1e4 && (this.staleChunks.delete(II), this.staleLine(`stale mesh (${II}) no longer audited for ${wI(iI-JI.leftAt)} s (due, meshing or unloaded), no mesh of it shown since it went stale ${wI(iI-JI.since)} s ago`))))
+      left(OO, DO, MO) {
+        if (!DO.reported) return void this.staleChunks.delete(OO);
+        const TO = this.lastJobs.get(OO);
+        return "shown" === (null === TO || void 0 === TO ? void 0 : TO.end) && TO.endedAt >= DO.since ? (this.staleChunks.delete(OO), void this.staleLine(`stale mesh (${OO}) fixed after ${kO(MO-DO.since)} s: job ${TO.jobId} shown`)) : DO.emptiedAt > 0 ? (this.staleChunks.delete(OO), void this.staleLine(`stale mesh (${OO}) fixed after ${kO(MO-DO.since)} s: its old mesh went (all air)`)) : (0 === DO.leftAt && (DO.leftAt = MO), void(MO - DO.leftAt >= 1e4 && (this.staleChunks.delete(OO), this.staleLine(`stale mesh (${OO}) no longer audited for ${kO(MO-DO.leftAt)} s (due, meshing or unloaded), no mesh of it shown since it went stale ${kO(MO-DO.since)} s ago`))))
       }
       makeRoom() {
-        let II = null,
-          JI = 1 / 0;
-        for (const [iI, pI] of this.staleChunks) {
-          if (pI.audit === this.audits) continue;
-          const rI = pI.audit + (pI.reported ? 30 : 0);
-          rI < JI && (II = iI, JI = rI)
+        let OO = null,
+          DO = 1 / 0;
+        for (const [MO, TO] of this.staleChunks) {
+          if (TO.audit === this.audits) continue;
+          const SO = TO.audit + (TO.reported ? 30 : 0);
+          SO < DO && (OO = MO, DO = SO)
         }
-        return null !== II && (this.staleChunks.delete(II), !0)
+        return null !== OO && (this.staleChunks.delete(OO), !0)
       }
       anyStale() {
         return null !== this.lastAudit && this.lastAudit.stale > 0
       }
-      summary(II) {
-        const JI = this.lastAudit;
-        if (null === JI) return "";
-        let iI = 0;
-        for (const rI of this.staleChunks.values()) !rI.reported && II - rI.since >= MI(rI.flags) && iI++;
-        const pI = this.lastLeftOut > 0 ? `, ${this.lastLeftOut} left out` : "";
-        return ` | audit: ${JI.stale} stale, ${JI.due} due of ${JI.checked} chunks${iI>0?`, ${iI} stale unlisted`:""}${pI}`
+      summary(OO) {
+        const DO = this.lastAudit;
+        if (null === DO) return "";
+        let MO = 0;
+        for (const SO of this.staleChunks.values()) !SO.reported && OO - SO.since >= aO(SO.flags) && MO++;
+        const TO = this.lastLeftOut > 0 ? `, ${this.lastLeftOut} left out` : "";
+        return ` | audit: ${DO.stale} stale, ${DO.due} due of ${DO.checked} chunks${MO>0?`, ${MO} stale unlisted`:""}${TO}`
       }
-      foundLine(II, JI, iI) {
-        const pI = Object.keys(gI).filter((II => 0 !== (JI.flags & EI.Jb[II]))).map((II => `, ${gI[II]}`)),
-          rI = JI.shown < 0 ? "no mesh on screen" : `mesh on screen v${JI.shown}`,
-          mI = this.lastJobs.get(II),
-          MI = II => `${wI(iI-II)} s ago`,
-          uI = void 0 === mI ? "no job seen" : `last job ${mI.jobId} sent ${MI(mI.sentAt)}` + (mI.receivedAt > 0 ? `, back ${MI(mI.receivedAt)}` : ", not back") + (null !== mI.end ? `, ${mI.end} ${MI(mI.endedAt)}` : "");
-        return `stale mesh (${II}) for ${wI(iI-JI.since)} s: voxels v${JI.version}, ${rI}${pI.join("")} | ${uI}`
+      foundLine(OO, DO, MO) {
+        const TO = Object.keys(uO).filter((OO => 0 !== (DO.flags & IO.Nb[OO]))).map((OO => `, ${uO[OO]}`)),
+          SO = DO.shown < 0 ? "no mesh on screen" : `mesh on screen v${DO.shown}`,
+          HO = this.lastJobs.get(OO),
+          aO = OO => `${kO(MO-OO)} s ago`,
+          QO = void 0 === HO ? "no job seen" : `last job ${HO.jobId} sent ${aO(HO.sentAt)}` + (HO.receivedAt > 0 ? `, back ${aO(HO.receivedAt)}` : ", not back") + (null !== HO.end ? `, ${HO.end} ${aO(HO.endedAt)}` : "");
+        return `stale mesh (${OO}) for ${kO(MO-DO.since)} s: voxels v${DO.version}, ${SO}${TO.join("")} | ${QO}`
       }
     }
-    const xI = 20,
-      kI = ["totalMs", "slotMs", "workerMs", "applyMs", "ahead", "inFlight", "capacity", "jobMs"];
-    let eI = 0;
+    const LO = 20,
+      gO = ["totalMs", "slotMs", "workerMs", "applyMs", "ahead", "inFlight", "capacity", "jobMs"];
+    let zO = 0;
 
-    function PI(II) {
-      return [...II].sort(((II, JI) => II - JI))
+    function EO(OO) {
+      return [...OO].sort(((OO, DO) => OO - DO))
     }
-    const DI = [];
+    const PO = [];
 
-    function LI(II, JI, iI) {
-      return `${II},${JI},${iI}`
+    function xO(OO, DO, MO) {
+      return `${OO},${DO},${MO}`
     }
-    class XI {
+    class XO {
       constructor() {
-        this.remote = (0, mI.u)(), this.summaryMs = this.remote ? 6e4 : 1e3, this.outlierMs = this.remote ? 1e3 : 100, this.staleMeshes = new uI((II => {
-          this.line(II)
+        this.remote = (0, HO.m)(), this.summaryMs = this.remote ? 6e4 : 1e3, this.outlierMs = this.remote ? 1e3 : 100, this.staleMeshes = new QO((OO => {
+          this.line(OO)
         }), this.remote ? 120 : Number.POSITIVE_INFINITY), this.pending = new Map, this.jobs = new Map, this.edits = [], this.nextEdit = 0, this.reported = 0, this.windowStart = performance.now(), this.frames = 0, this.lastFrameAt = 0, this.maxFrameMs = 0, this.jobsSent = 0, this.maxAhead = 0, this.maxCapacity = 0, this.roundTrips = [], this.windowEdits = [], this.outliers = 0, this.gaveUp = 0
       }
-      edit(II, JI) {
-        var iI;
-        const pI = null !== (iI = this.pending.get(II)) && void 0 !== iI ? iI : [];
-        pI.push({
-          editAt: JI,
+      edit(OO, DO) {
+        var MO;
+        const TO = null !== (MO = this.pending.get(OO)) && void 0 !== MO ? MO : [];
+        TO.push({
+          editAt: DO,
           meshJobId: 0
-        }), this.pending.set(II, pI)
+        }), this.pending.set(OO, TO)
       }
-      frame(II) {
-        this.lastFrameAt > 0 && (this.maxFrameMs = Math.max(this.maxFrameMs, II - this.lastFrameAt)), this.lastFrameAt = II, this.frames++, II - this.windowStart >= this.summaryMs && this.summarise(II)
+      frame(OO) {
+        this.lastFrameAt > 0 && (this.maxFrameMs = Math.max(this.maxFrameMs, OO - this.lastFrameAt)), this.lastFrameAt = OO, this.frames++, OO - this.windowStart >= this.summaryMs && this.summarise(OO)
       }
-      sent(II, JI, iI, pI, rI, mI, EI) {
-        this.jobs.set(JI, {
-          key: II,
-          sentAt: EI,
+      sent(OO, DO, MO, TO, SO, HO, IO) {
+        this.jobs.set(DO, {
+          key: OO,
+          sentAt: IO,
           receivedAt: 0,
-          ahead: iI,
-          inFlight: pI,
-          capacity: rI,
+          ahead: MO,
+          inFlight: TO,
+          capacity: SO,
           jobMs: 0
-        }), this.staleMeshes.jobSent(II, JI, EI), this.jobsSent++, this.maxAhead = Math.max(this.maxAhead, iI), this.maxCapacity = Math.max(this.maxCapacity, rI);
-        for (const wI of null !== (gI = this.pending.get(II)) && void 0 !== gI ? gI : []) {
-          var gI;
-          mI.includes(wI.meshJobId) || (wI.meshJobId = JI)
+        }), this.staleMeshes.jobSent(OO, DO, IO), this.jobsSent++, this.maxAhead = Math.max(this.maxAhead, MO), this.maxCapacity = Math.max(this.maxCapacity, SO);
+        for (const kO of null !== (uO = this.pending.get(OO)) && void 0 !== uO ? uO : []) {
+          var uO;
+          HO.includes(kO.meshJobId) || (kO.meshJobId = DO)
         }
       }
-      received(II, JI, iI) {
-        const pI = this.jobs.get(II);
-        void 0 !== pI && (this.roundTrips.push(iI - pI.sentAt), pI.receivedAt = iI, pI.jobMs = JI, this.staleMeshes.jobBack(pI.key, II, iI))
+      received(OO, DO, MO) {
+        const TO = this.jobs.get(OO);
+        void 0 !== TO && (this.roundTrips.push(MO - TO.sentAt), TO.receivedAt = MO, TO.jobMs = DO, this.staleMeshes.jobBack(TO.key, OO, MO))
       }
-      failed(II, JI) {
-        const iI = this.jobs.get(II);
-        void 0 !== iI && this.staleMeshes.jobEnded(iI.key, II, "failed", JI), this.jobs.delete(II)
+      failed(OO, DO) {
+        const MO = this.jobs.get(OO);
+        void 0 !== MO && this.staleMeshes.jobEnded(MO.key, OO, "failed", DO), this.jobs.delete(OO)
       }
-      reassign(II, JI, iI, pI) {
-        this.staleMeshes.jobEnded(II, JI, "replaced", pI), this.jobs.delete(JI);
-        for (const mI of null !== (rI = this.pending.get(II)) && void 0 !== rI ? rI : []) {
-          var rI;
-          mI.meshJobId === JI && (mI.meshJobId = iI)
+      reassign(OO, DO, MO, TO) {
+        this.staleMeshes.jobEnded(OO, DO, "replaced", TO), this.jobs.delete(DO);
+        for (const HO of null !== (SO = this.pending.get(OO)) && void 0 !== SO ? SO : []) {
+          var SO;
+          HO.meshJobId === DO && (HO.meshJobId = MO)
         }
       }
-      applied(II, JI, iI) {
-        this.staleMeshes.jobEnded(II, JI, "shown", iI);
-        const pI = this.jobs.get(JI);
-        this.jobs.delete(JI), void 0 !== pI && this.show(II, pI, iI, (II => II.meshJobId === JI))
+      applied(OO, DO, MO) {
+        this.staleMeshes.jobEnded(OO, DO, "shown", MO);
+        const TO = this.jobs.get(DO);
+        this.jobs.delete(DO), void 0 !== TO && this.show(OO, TO, MO, (OO => OO.meshJobId === DO))
       }
-      emptied(II, JI, iI) {
-        if (this.staleMeshes.emptied(II, iI), !JI) return;
-        const pI = {
-          key: II,
-          sentAt: iI,
-          receivedAt: iI,
+      emptied(OO, DO, MO) {
+        if (this.staleMeshes.emptied(OO, MO), !DO) return;
+        const TO = {
+          key: OO,
+          sentAt: MO,
+          receivedAt: MO,
           ahead: 0,
           inFlight: 0,
           capacity: 0,
           jobMs: 0
         };
-        this.show(II, pI, iI, (() => !0))
+        this.show(OO, TO, MO, (() => !0))
       }
-      stale(II, JI, iI, pI, rI) {
-        this.staleMeshes.stale(II, JI, iI, pI, rI)
+      stale(OO, DO, MO, TO, SO) {
+        this.staleMeshes.stale(OO, DO, MO, TO, SO)
       }
-      audited(II, JI, iI, pI) {
-        this.staleMeshes.audited(II, JI, iI, pI)
+      audited(OO, DO, MO, TO) {
+        this.staleMeshes.audited(OO, DO, MO, TO)
       }
-      recordsLost(II) {
-        this.staleMeshes.recordsLost(), this.line(`${II} core records lost to a full log`)
+      recordsLost(OO) {
+        this.staleMeshes.recordsLost(), this.line(`${OO} core records lost to a full log`)
       }
-      line(II) {
+      line(OO) {
         if (this.remote) {
-          if (200 === eI && (eI++, (0, mI.k)("remesh", "line cap (200) reached: no more remesh lines this page")), eI > 200) return;
-          eI++
-        }(0, mI.k)("remesh", II)
+          if (200 === zO && (zO++, (0, HO.f)("remesh", "line cap (200) reached: no more remesh lines this page")), zO > 200) return;
+          zO++
+        }(0, HO.f)("remesh", OO)
       }
-      show(II, JI, iI, pI) {
-        const rI = this.pending.get(II);
-        if (!rI) return;
-        const mI = rI.filter((rI => !pI(rI) || (this.record(II, rI.editAt, JI, iI), !1)));
-        mI.length > 0 ? this.pending.set(II, mI) : this.pending.delete(II)
+      show(OO, DO, MO, TO) {
+        const SO = this.pending.get(OO);
+        if (!SO) return;
+        const HO = SO.filter((SO => !TO(SO) || (this.record(OO, SO.editAt, DO, MO), !1)));
+        HO.length > 0 ? this.pending.set(OO, HO) : this.pending.delete(OO)
       }
-      qx(II) {
-        this.reported += II, this === HI && this.reported >= xI && null !== qI && (qI(), qI = null)
+      xL(OO) {
+        this.reported += OO, this === pO && this.reported >= LO && null !== wO && (wO(), wO = null)
       }
-      record(II, JI, iI, pI) {
-        const rI = {
-          totalMs: pI - JI,
-          slotMs: iI.sentAt - JI,
-          workerMs: iI.receivedAt - iI.sentAt,
-          applyMs: pI - iI.receivedAt,
-          ahead: iI.ahead,
-          inFlight: iI.inFlight,
-          capacity: iI.capacity,
-          jobMs: iI.jobMs
+      record(OO, DO, MO, TO) {
+        const SO = {
+          totalMs: TO - DO,
+          slotMs: MO.sentAt - DO,
+          workerMs: MO.receivedAt - MO.sentAt,
+          applyMs: TO - MO.receivedAt,
+          ahead: MO.ahead,
+          inFlight: MO.inFlight,
+          capacity: MO.capacity,
+          jobMs: MO.jobMs
         };
-        if (this.edits[this.nextEdit] = rI, this.nextEdit = (this.nextEdit + 1) % 500, this.windowEdits.push(rI.totalMs), this.qx(1), rI.totalMs < this.outlierMs || ++this.outliers > 5) return;
-        const mI = II => Math.round(II);
-        this.line(`slow edit (${II}) shown in ${mI(rI.totalMs)} ms: slot ${mI(rI.slotMs)}, worker ${mI(rI.workerMs)} (${rI.ahead} ahead, ${rI.inFlight}/${rI.capacity} in flight; job ${mI(rI.jobMs)}), apply ${mI(rI.applyMs)}`)
+        if (this.edits[this.nextEdit] = SO, this.nextEdit = (this.nextEdit + 1) % 500, this.windowEdits.push(SO.totalMs), this.xL(1), SO.totalMs < this.outlierMs || ++this.outliers > 5) return;
+        const HO = OO => Math.round(OO);
+        this.line(`slow edit (${OO}) shown in ${HO(SO.totalMs)} ms: slot ${HO(SO.slotMs)}, worker ${HO(SO.workerMs)} (${SO.ahead} ahead, ${SO.inFlight}/${SO.capacity} in flight; job ${HO(SO.jobMs)}), apply ${HO(SO.applyMs)}`)
       }
-      summarise(II) {
-        const JI = (II - this.windowStart) / 1e3;
-        for (const [iI, pI] of this.pending) {
-          const JI = pI.filter((JI => II - JI.editAt <= 1e4));
-          this.gaveUp += pI.length - JI.length, this.qx(pI.length - JI.length), JI.length > 0 ? this.pending.set(iI, JI) : this.pending.delete(iI)
+      summarise(OO) {
+        const DO = (OO - this.windowStart) / 1e3;
+        for (const [MO, TO] of this.pending) {
+          const DO = TO.filter((DO => OO - DO.editAt <= 1e4));
+          this.gaveUp += TO.length - DO.length, this.xL(TO.length - DO.length), DO.length > 0 ? this.pending.set(MO, DO) : this.pending.delete(MO)
         }
-        for (const [iI, pI] of this.jobs) II - pI.sentAt > (pI.receivedAt > 0 ? 1e4 : 6e4) && this.jobs.delete(iI);
+        for (const [MO, TO] of this.jobs) OO - TO.sentAt > (TO.receivedAt > 0 ? 1e4 : 6e4) && this.jobs.delete(MO);
         if (this.jobsSent > 0 || this.roundTrips.length > 0 || this.windowEdits.length > 0 || this.gaveUp > 0 || this.staleMeshes.anyStale()) {
-          const iI = PI(this.roundTrips),
-            pI = PI(this.windowEdits),
-            mI = Math.max(0, this.outliers - 5);
-          this.line(`${Math.round(this.frames/JI)} fps (longest ${Math.round(this.maxFrameMs)} ms) | ${this.jobsSent} jobs sent, up to ${this.maxAhead} ahead on a worker, capacity ${this.maxCapacity} | round trip p50 ${Math.round((0,rI.f)(iI,.5))} max ${Math.round((0,rI.f)(iI,1))} ms | ${pI.length} edits shown, p50 ${Math.round((0,rI.f)(pI,.5))} max ${Math.round((0,rI.f)(pI,1))} ms${mI>0?`, ${mI} more slow`:""}${this.gaveUp>0?`, ${this.gaveUp} never shown`:""}${this.staleMeshes.summary(II)}`)
+          const MO = EO(this.roundTrips),
+            TO = EO(this.windowEdits),
+            HO = Math.max(0, this.outliers - 5);
+          this.line(`${Math.round(this.frames/DO)} fps (longest ${Math.round(this.maxFrameMs)} ms) | ${this.jobsSent} jobs sent, up to ${this.maxAhead} ahead on a worker, capacity ${this.maxCapacity} | round trip p50 ${Math.round((0,SO.f)(MO,.5))} max ${Math.round((0,SO.f)(MO,1))} ms | ${TO.length} edits shown, p50 ${Math.round((0,SO.f)(TO,.5))} max ${Math.round((0,SO.f)(TO,1))} ms${HO>0?`, ${HO} more slow`:""}${this.gaveUp>0?`, ${this.gaveUp} never shown`:""}${this.staleMeshes.summary(OO)}`)
         }
-        this.windowStart = II, this.frames = 0, this.maxFrameMs = 0, this.jobsSent = 0, this.maxAhead = 0, this.maxCapacity = 0, this.roundTrips = [], this.windowEdits = [], this.outliers = 0, this.gaveUp = 0
+        this.windowStart = OO, this.frames = 0, this.maxFrameMs = 0, this.jobsSent = 0, this.maxAhead = 0, this.maxCapacity = 0, this.roundTrips = [], this.windowEdits = [], this.outliers = 0, this.gaveUp = 0
       }
       stats() {
-        const II = kI.map((II => {
-          const JI = PI(this.edits.map((JI => JI[II])));
-          return `${II}: p50 ${Math.round((0,rI.f)(JI,.5))} p90 ${Math.round((0,rI.f)(JI,.9))} max ${Math.round((0,rI.f)(JI,1))}`
+        const OO = gO.map((OO => {
+          const DO = EO(this.edits.map((DO => DO[OO])));
+          return `${OO}: p50 ${Math.round((0,SO.f)(DO,.5))} p90 ${Math.round((0,SO.f)(DO,.9))} max ${Math.round((0,SO.f)(DO,1))}`
         }));
-        return [`${this.edits.length} edits`, ...II].join("\n")
+        return [`${this.edits.length} edits`, ...OO].join("\n")
       }
       dump() {
-        const II = this.edits.map((II => kI.map((JI => Math.round(10 * II[JI]) / 10)).join(",")));
-        return [this.stats(), kI.join(","), ...II].join("\n")
+        const OO = this.edits.map((OO => gO.map((DO => Math.round(10 * OO[DO]) / 10)).join(",")));
+        return [this.stats(), gO.join(","), ...OO].join("\n")
       }
     }
-    let HI = null,
-      qI = null,
-      hI = !1,
-      ZI = null;
+    let pO = null,
+      wO = null,
+      CO = !1,
+      ZO = null;
 
-    function KI() {
-      return new Promise((II => {
-        null !== HI && HI.reported >= xI ? II() : qI = II
+    function KO() {
+      return new Promise((OO => {
+        null !== pO && pO.reported >= LO ? OO() : wO = OO
       }))
     }
 
-    function yI() {
-      const II = new XI;
-      return HI = II, (0, mI.u)() || ((0, mI.g)("remesh", (() => II.dump())), (0, mI.b)("remeshStats", (() => {
-        console.log(II.stats())
-      })), hI || (hI = !0, (0, pI.d)((JI => {
-        II.line(JI)
-      }), KI))), II
+    function UO() {
+      const OO = new XO;
+      return pO = OO, (0, HO.m)() || ((0, HO.e)("remesh", (() => OO.dump())), (0, HO.b)("remeshStats", (() => {
+        console.log(OO.stats())
+      })), CO || (CO = !0, (0, TO.c)((DO => {
+        OO.line(DO)
+      }), KO))), OO
     }
 
-    function cI(II, JI, iI) {
-      var pI;
-      null === (pI = ZI) || void 0 === pI || pI.edit(II, JI, iI)
+    function sO(OO, DO, MO) {
+      var TO;
+      null === (TO = ZO) || void 0 === TO || TO.edit(OO, DO, MO)
     }
   },
-  44504: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => WI,
-      e: () => GI,
-      f: () => FI,
-      j: () => jI,
-      n: () => sI,
-      p: () => tI,
-      r: () => CI
+  44118: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => WO,
+      f: () => fO,
+      j: () => jO,
+      m: () => NO,
+      p: () => qO,
+      s: () => hO,
+      w: () => RO
     });
-    var pI = iI(44512),
-      rI = iI(51),
-      mI = iI(4);
+    var TO = MO(44124),
+      SO = MO(42),
+      HO = MO(6);
 
-    function EI(II, JI) {
-      for (let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0; iI + JI.length <= II.length; iI++) {
-        let pI = 0;
-        for (; pI < JI.length && II[iI + pI] === JI[pI];) pI++;
-        if (pI === JI.length) return iI
+    function IO(OO, DO) {
+      for (let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0; MO + DO.length <= OO.length; MO++) {
+        let TO = 0;
+        for (; TO < DO.length && OO[MO + TO] === DO[TO];) TO++;
+        if (TO === DO.length) return MO
       }
       return -1
     }
-    const gI = ["chrome-extension", "extension"],
-      wI = ["http", "https", "ws", "wss", "ftp"],
-      MI = ["local", "lan", "home", "internal", "localdomain", "intranet", "corp", "localhost", "arpa", "domain", "workgroup", "localnet", "private", "lab", "test", "example", "invalid", "router", "gateway"],
-      uI = ["co", "com", "net", "org", "gov", "edu", "ac", "ne", "or", "go"];
+    const uO = ["chrome-extension", "extension"],
+      kO = ["http", "https", "ws", "wss", "ftp"],
+      aO = ["local", "lan", "home", "internal", "localdomain", "intranet", "corp", "localhost", "arpa", "domain", "workgroup", "localnet", "private", "lab", "test", "example", "invalid", "router", "gateway"],
+      QO = ["co", "com", "net", "org", "gov", "edu", "ac", "ne", "or", "go"];
 
-    function xI(II) {
-      const JI = EI("ABCDEFGHIJKLMNOPQRSTUVWXYZ", II);
-      return -1 === JI ? II : "abcdefghijklmnopqrstuvwxyz" [JI]
+    function LO(OO) {
+      const DO = IO("ABCDEFGHIJKLMNOPQRSTUVWXYZ", OO);
+      return -1 === DO ? OO : "abcdefghijklmnopqrstuvwxyz" [DO]
     }
 
-    function kI(II, JI, iI, pI) {
-      for (let rI = 0; rI < pI.length; rI++)
-        if (iI - JI === pI[rI].length && EI(II, pI[rI], JI) === JI) return !0;
+    function gO(OO, DO, MO, TO) {
+      for (let SO = 0; SO < TO.length; SO++)
+        if (MO - DO === TO[SO].length && IO(OO, TO[SO], DO) === DO) return !0;
       return !1
     }
 
-    function eI(II, JI) {
-      const iI = EI(II, "://");
-      if (-1 === iI) return II;
-      let pI = "";
-      for (let EI = 0; EI < iI; EI++) pI += xI(II[EI]);
-      const rI = pI + "://";
-      let mI = "";
-      for (let EI = iI + 3; EI < II.length && (":" !== II[EI] || "[" === mI[0]); EI++) mI += xI(II[EI]);
-      if ("" === mI) return rI;
-      if (function(II, JI) {
-          for (let iI = EI(II, JI); - 1 !== iI; iI = EI(II, JI, iI + 1))
-            for (let pI = iI + JI.length; pI < II.length; pI++) {
-              const JI = II[pI];
-              if ("@" === JI) return !0;
-              if ("/" === JI || "\n" === JI || " " === JI || "?" === JI || "#" === JI) break
+    function zO(OO, DO) {
+      const MO = IO(OO, "://");
+      if (-1 === MO) return OO;
+      let TO = "";
+      for (let IO = 0; IO < MO; IO++) TO += LO(OO[IO]);
+      const SO = TO + "://";
+      let HO = "";
+      for (let IO = MO + 3; IO < OO.length && (":" !== OO[IO] || "[" === HO[0]); IO++) HO += LO(OO[IO]);
+      if ("" === HO) return SO;
+      if (function(OO, DO) {
+          for (let MO = IO(OO, DO); - 1 !== MO; MO = IO(OO, DO, MO + 1))
+            for (let TO = MO + DO.length; TO < OO.length; TO++) {
+              const DO = OO[TO];
+              if ("@" === DO) return !0;
+              if ("/" === DO || "\n" === DO || " " === DO || "?" === DO || "#" === DO) break
             }
           return !1
-        }(JI, II)) return rI + "-";
-      const eI = kI(pI, 0, pI.length, wI);
-      if (eI && "[" === mI[0]) return rI + "ip";
-      for (let EI = 0; EI < mI.length; EI++)
-        if (!((PI = mI[EI]) >= "a" && PI <= "z" || PI >= "0" && PI <= "9" || "." === PI || "-" === PI || "_" === PI)) return rI + "-";
-      var PI;
-      return kI(pI, 0, pI.length, gI) ? rI + mI : rI + (eI ? function(II) {
-        let JI = II.length;
-        JI > 0 && "." === II[JI - 1] && JI--;
-        let iI = 0,
-          pI = -1,
-          rI = -1;
-        for (let gI = 0; gI < JI; gI++) "." === II[gI] && (rI = pI, pI = iI, iI = gI + 1);
-        let mI = iI < JI;
-        for (let gI = iI; gI < JI; gI++) mI = mI && II[gI] >= "0" && II[gI] <= "9";
-        if (mI || JI - iI > 2 && "0" === II[iI] && "x" === II[iI + 1]) return "ip";
-        if (-1 === pI || kI(II, iI, JI, MI)) return "local";
-        let EI = "";
-        for (let gI = JI - iI === 2 && kI(II, pI, iI - 1, uI) && -1 !== rI ? rI : pI; gI < JI; gI++) EI += II[gI];
-        return EI
-      }(mI) : "-")
+        }(DO, OO)) return SO + "-";
+      const zO = gO(TO, 0, TO.length, kO);
+      if (zO && "[" === HO[0]) return SO + "ip";
+      for (let IO = 0; IO < HO.length; IO++)
+        if (!((EO = HO[IO]) >= "a" && EO <= "z" || EO >= "0" && EO <= "9" || "." === EO || "-" === EO || "_" === EO)) return SO + "-";
+      var EO;
+      return gO(TO, 0, TO.length, uO) ? SO + HO : SO + (zO ? function(OO) {
+        let DO = OO.length;
+        DO > 0 && "." === OO[DO - 1] && DO--;
+        let MO = 0,
+          TO = -1,
+          SO = -1;
+        for (let uO = 0; uO < DO; uO++) "." === OO[uO] && (SO = TO, TO = MO, MO = uO + 1);
+        let HO = MO < DO;
+        for (let uO = MO; uO < DO; uO++) HO = HO && OO[uO] >= "0" && OO[uO] <= "9";
+        if (HO || DO - MO > 2 && "0" === OO[MO] && "x" === OO[MO + 1]) return "ip";
+        if (-1 === TO || gO(OO, MO, DO, aO)) return "local";
+        let IO = "";
+        for (let uO = DO - MO === 2 && gO(OO, TO, MO - 1, QO) && -1 !== SO ? SO : TO; uO < DO; uO++) IO += OO[uO];
+        return IO
+      }(HO) : "-")
     }
-    const PI = /[(@\s]([^\s(@]+)$/,
-      DI = /:\d/;
+    const EO = /[(@\s]([^\s(@]+)$/,
+      PO = /:\d/;
 
-    function LI(II) {
-      return "(" === II || ")" === II || "@" === II || "," === II || " " === II || "\t" === II
+    function xO(OO) {
+      return "(" === OO || ")" === OO || "@" === OO || "," === OO || " " === OO || "\t" === OO
     }
 
-    function XI(II, JI) {
-      let iI = JI;
-      for (; iI > 0 && !LI(II[iI - 1]);) iI--;
-      let pI = JI;
-      for (; pI < II.length && !LI(II[pI]);) pI++;
-      let rI = "";
-      for (let mI = iI; mI < pI; mI++) rI += II[mI];
-      return rI
+    function XO(OO, DO) {
+      let MO = DO;
+      for (; MO > 0 && !xO(OO[MO - 1]);) MO--;
+      let TO = DO;
+      for (; TO < OO.length && !xO(OO[TO]);) TO++;
+      let SO = "";
+      for (let HO = MO; HO < TO; HO++) SO += OO[HO];
+      return SO
     }
-    const HI = [{
+    const pO = [{
         origin: "chrome-extension://dhdgffkkebhmkfjojejmpbldmpobfkfo",
         tag: "TM"
       }, {
@@ -430,367 +430,367 @@ export const modules = {
         origin: "chrome-extension://gcalenpjmijncebpfijmoaglllgpjagf",
         tag: "TM-Beta"
       }],
-      qI = /^\/[^\s?#]*\?(?:[^\s&#]*&)*?name=([^\s&#]*?)(?::\d+)*(?:[\s&#]|\)(?:[,\s]|$)|$)/,
-      hI = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 .-",
-      ZI = ".user.js";
-    const KI = /^(\/[^\s?#)]*?)(?::\d+)*(?:[\s?#)]|$)/;
+      wO = /^\/[^\s?#]*\?(?:[^\s&#]*&)*?name=([^\s&#]*?)(?::\d+)*(?:[\s&#]|\)(?:[,\s]|$)|$)/,
+      CO = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789 .-",
+      ZO = ".user.js";
+    const KO = /^(\/[^\s?#)]*?)(?::\d+)*(?:[\s?#)]|$)/;
 
-    function yI(II, JI) {
-      let iI = "";
-      for (let pI = JI.index + JI[0].length; pI < II.length; pI++) iI += II[pI];
-      return iI
+    function UO(OO, DO) {
+      let MO = "";
+      for (let TO = DO.index + DO[0].length; TO < OO.length; TO++) MO += OO[TO];
+      return MO
     }
 
-    function cI(II, JI) {
-      return 0 === EI(JI[0], rI.c) ? function(II, JI) {
-        if (function(II, JI) {
-            const iI = "blob:",
-              pI = JI.index - 5;
-            let rI = 0;
-            for (; pI >= 0 && rI < 5 && II[pI + rI] === iI[rI];) rI++;
-            return 5 === rI
-          }(II, JI)) return "blob:" + rI.c;
-        const iI = (0, mI.k)(mI.$, KI, [yI(II, JI)]);
-        return rI.c + (null === iI ? "" : iI[1])
-      }(II, JI) : eI(JI[0], II)
+    function sO(OO, DO) {
+      return 0 === IO(DO[0], SO.c) ? function(OO, DO) {
+        if (function(OO, DO) {
+            const MO = "blob:",
+              TO = DO.index - 5;
+            let SO = 0;
+            for (; TO >= 0 && SO < 5 && OO[TO + SO] === MO[SO];) SO++;
+            return 5 === SO
+          }(OO, DO)) return "blob:" + SO.c;
+        const MO = (0, HO.o)(HO.X, KO, [UO(OO, DO)]);
+        return SO.c + (null === MO ? "" : MO[1])
+      }(OO, DO) : zO(DO[0], OO)
     }
 
-    function nI(II, JI) {
-      let iI = 0;
-      for (; iI < HI.length && HI[iI].origin !== JI[0];) iI++;
-      if (iI === HI.length) return cI(II, JI);
-      const pI = (0, mI.k)(mI.$, qI, [yI(II, JI)]),
-        rI = null === pI ? "" : function(II) {
-          let JI = II.length,
-            iI = 0;
-          for (; iI < ZI.length && JI > ZI.length && II[JI - ZI.length + iI] === ZI[iI];) iI++;
-          iI === ZI.length && (JI -= ZI.length);
-          let pI = "",
-            rI = !1;
-          for (let mI = 0; mI < JI; mI++) {
-            let JI = II[mI];
-            "+" === JI ? JI = " " : "%" === JI && (JI = "2" === II[mI + 1] && "0" === II[mI + 2] ? " " : "_", mI += 2), -1 !== EI(hI, JI) ? (pI += JI, rI = !1) : rI || (pI += "_", rI = !0)
+    function AO(OO, DO) {
+      let MO = 0;
+      for (; MO < pO.length && pO[MO].origin !== DO[0];) MO++;
+      if (MO === pO.length) return sO(OO, DO);
+      const TO = (0, HO.o)(HO.X, wO, [UO(OO, DO)]),
+        SO = null === TO ? "" : function(OO) {
+          let DO = OO.length,
+            MO = 0;
+          for (; MO < ZO.length && DO > ZO.length && OO[DO - ZO.length + MO] === ZO[MO];) MO++;
+          MO === ZO.length && (DO -= ZO.length);
+          let TO = "",
+            SO = !1;
+          for (let HO = 0; HO < DO; HO++) {
+            let DO = OO[HO];
+            "+" === DO ? DO = " " : "%" === DO && (DO = "2" === OO[HO + 1] && "0" === OO[HO + 2] ? " " : "_", HO += 2), -1 !== IO(CO, DO) ? (TO += DO, SO = !1) : SO || (TO += "_", SO = !0)
           }
-          return pI
-        }(pI[1]);
-      return "" === rI ? JI[0] : HI[iI].tag + " " + rI
+          return TO
+        }(TO[1]);
+      return "" === SO ? DO[0] : pO[MO].tag + " " + SO
     }
 
-    function CI(II, JI) {
-      return (0, pI.F)(NI(II, JI))
+    function RO(OO, DO) {
+      return (0, TO.t)(eO(OO, DO))
     }
 
-    function FI(II, JI, iI) {
-      const mI = (0, rI.e)(II);
-      let gI = 0;
-      for (; gI < iI && -1 === EI(mI, JI[gI]);) gI++;
-      return (0, pI.l)(NI(mI, gI < iI ? JI[gI] : null))
+    function jO(OO, DO, MO) {
+      const HO = (0, SO.e)(OO);
+      let uO = 0;
+      for (; uO < MO && -1 === IO(HO, DO[uO]);) uO++;
+      return (0, TO.g)(eO(HO, uO < MO ? DO[uO] : null))
     }
 
-    function NI(II, JI) {
-      var iI;
-      const pI = /[^\n]+/g,
-        rI = /\b(?!wasm:)[a-z][\w+.-]*:\/\/[\w.:%~+[\]-]*/i,
-        gI = /^([^?#)]*?)(?::\d+)*(?:[?#)]|$)/;
-      let wI = null,
-        MI = null,
-        uI = (0, mI.k)(mI.$, pI, [II]);
-      for (; null !== uI;) {
-        const iI = (0, mI.k)(mI.$, rI, [uI[0]]),
-          xI = null === JI ? -1 : EI(uI[0], JI);
-        if (-1 !== xI) {
-          if (null !== iI) return nI(uI[0], iI);
-          const II = XI(uI[0], xI),
-            JI = (0, mI.k)(mI.$, PI, [uI[0]]),
-            pI = null !== (0, mI.k)(mI.$, DI, [II]) ? II : null === JI ? null : JI[1],
-            rI = null === pI ? null : (0, mI.k)(mI.$, gI, [pI]);
-          if (null !== rI && "" !== rI[1]) return rI[1]
+    function eO(OO, DO) {
+      var MO;
+      const TO = /[^\n]+/g,
+        SO = /\b(?!wasm:)[a-z][\w+.-]*:\/\/[\w.:%~+[\]-]*/i,
+        uO = /^([^?#)]*?)(?::\d+)*(?:[?#)]|$)/;
+      let kO = null,
+        aO = null,
+        QO = (0, HO.o)(HO.X, TO, [OO]);
+      for (; null !== QO;) {
+        const MO = (0, HO.o)(HO.X, SO, [QO[0]]),
+          LO = null === DO ? -1 : IO(QO[0], DO);
+        if (-1 !== LO) {
+          if (null !== MO) return AO(QO[0], MO);
+          const OO = XO(QO[0], LO),
+            DO = (0, HO.o)(HO.X, EO, [QO[0]]),
+            TO = null !== (0, HO.o)(HO.X, PO, [OO]) ? OO : null === DO ? null : DO[1],
+            SO = null === TO ? null : (0, HO.o)(HO.X, uO, [TO]);
+          if (null !== SO && "" !== SO[1]) return SO[1]
         }
-        null !== iI && (null === wI ? wI = iI[0] : null === MI && iI[0] !== wI && (MI = cI(uI[0], iI))), uI = (0, mI.k)(mI.$, pI, [II])
+        null !== MO && (null === kO ? kO = MO[0] : null === aO && MO[0] !== kO && (aO = sO(QO[0], MO))), QO = (0, HO.o)(HO.X, TO, [OO])
       }
-      return null !== (iI = MI) && void 0 !== iI ? iI : null === wI ? "none" : "own"
+      return null !== (MO = aO) && void 0 !== MO ? MO : null === kO ? "none" : "own"
     }
-    const AI = /:(\d+):(\d+)\)?$/;
+    const yO = /:(\d+):(\d+)\)?$/;
 
-    function VI(II, JI) {
-      const iI = (0, mI.k)(mI.$, AI, [JI]);
-      return null === iI ? II : II + ":" + iI[1] + ":" + iI[2]
+    function iO(OO, DO) {
+      const MO = (0, HO.o)(HO.X, yO, [DO]);
+      return null === MO ? OO : OO + ":" + MO[1] + ":" + MO[2]
     }
 
-    function bI(II) {
-      const JI = /[^\n]+/g,
-        iI = /\b(?!wasm:)((?:blob:)?)(([a-z][\w+.-]*):\/\/[\w.:%~+[\]-]*)((?:[^\s()@?#]*\/)?)([^\s()@?#:]*)/i;
-      let pI = null,
-        rI = "",
-        gI = !1,
-        wI = (0, mI.k)(mI.$, JI, [II]);
-      for (; null !== wI;) {
-        const MI = (0, mI.k)(mI.$, iI, [wI[0]]),
-          uI = null === MI ? (0, mI.k)(mI.$, PI, [wI[0]]) : null,
-          xI = null !== uI && null !== (0, mI.k)(mI.$, DI, [uI[1]]) && 0 !== EI(uI[1], "wasm:") ? uI[1] : null;
-        if (null === pI) null !== MI ? (pI = MI[2], rI = MI[4]) : null !== xI && (pI = "");
-        else if (null !== MI) {
-          if (gI = !0, "" !== MI[1]) return {
+    function YO(OO) {
+      const DO = /[^\n]+/g,
+        MO = /\b(?!wasm:)((?:blob:)?)(([a-z][\w+.-]*):\/\/[\w.:%~+[\]-]*)((?:[^\s()@?#]*\/)?)([^\s()@?#:]*)/i;
+      let TO = null,
+        SO = "",
+        uO = !1,
+        kO = (0, HO.o)(HO.X, DO, [OO]);
+      for (; null !== kO;) {
+        const aO = (0, HO.o)(HO.X, MO, [kO[0]]),
+          QO = null === aO ? (0, HO.o)(HO.X, EO, [kO[0]]) : null,
+          LO = null !== QO && null !== (0, HO.o)(HO.X, PO, [QO[1]]) && 0 !== IO(QO[1], "wasm:") ? QO[1] : null;
+        if (null === TO) null !== aO ? (TO = aO[2], SO = aO[4]) : null !== LO && (TO = "");
+        else if (null !== aO) {
+          if (uO = !0, "" !== aO[1]) return {
             reader: "inline",
-            frame: VI("blob", wI[0])
+            frame: iO("blob", kO[0])
           };
-          if (MI[2] !== pI) {
-            const II = "moz-extension" === MI[3] || "safari-web-extension" === MI[3];
-            let JI = "";
-            for (let iI = 0; iI < MI[5].length && iI < 20; iI++) JI += MI[5][iI];
+          if (aO[2] !== TO) {
+            const OO = "moz-extension" === aO[3] || "safari-web-extension" === aO[3];
+            let DO = "";
+            for (let MO = 0; MO < aO[5].length && MO < 20; MO++) DO += aO[5][MO];
             return {
-              reader: II ? MI[3] : MI[2],
-              frame: VI("" === JI ? "-" : JI, wI[0])
+              reader: OO ? aO[3] : aO[2],
+              frame: iO("" === DO ? "-" : DO, kO[0])
             }
           }
-          if (MI[4] !== rI) return {
+          if (aO[4] !== SO) return {
             reader: "inline",
-            frame: VI("inline", wI[0])
+            frame: iO("inline", kO[0])
           }
-        } else if (null !== xI) {
-          const II = -1 !== EI(wI[0], "userscript") || -1 !== EI(wI[0], ".user.js");
+        } else if (null !== LO) {
+          const OO = -1 !== IO(kO[0], "userscript") || -1 !== IO(kO[0], ".user.js");
           return {
-            reader: II ? "userscript" : "inline",
-            frame: VI(II ? "userscript" : "eval", wI[0])
+            reader: OO ? "userscript" : "inline",
+            frame: iO(OO ? "userscript" : "eval", kO[0])
           }
         }
-        wI = (0, mI.k)(mI.$, JI, [II])
+        kO = (0, HO.o)(HO.X, DO, [OO])
       }
-      const MI = gI ? "own" : "unknown";
+      const aO = uO ? "own" : "unknown";
       return {
-        reader: MI,
-        frame: MI
+        reader: aO,
+        frame: aO
       }
     }
 
-    function WI(II) {
-      return (0, pI.j)(eI(bI(II).reader, II))
+    function WO(OO) {
+      return (0, TO.e)(zO(YO(OO).reader, OO))
     }
 
-    function GI(II, JI) {
-      return (0, pI.h)(SI(JI), bI(II).frame)
+    function fO(OO, DO) {
+      return (0, TO.d)(rO(DO), YO(OO).frame)
     }
 
-    function jI(II, JI) {
-      if (null === II) return null;
-      let iI = "";
-      for (let pI = EI(II, "://") + 3; pI < II.length && "/" !== II[pI]; pI++) iI += II[pI];
-      return (0, pI.m)(iI, JI)
+    function NO(OO, DO) {
+      if (null === OO) return null;
+      let MO = "";
+      for (let TO = IO(OO, "://") + 3; TO < OO.length && "/" !== OO[TO]; TO++) MO += OO[TO];
+      return (0, TO.h)(MO, DO)
     }
-    const oI = /@moz-extension:\/\/[0-9a-f-]+\/js\/js\.js:\d+:\d+$/;
+    const lO = /@moz-extension:\/\/[0-9a-f-]+\/js\/js\.js:\d+:\d+$/;
 
-    function fI(II) {
-      let JI = "",
-        iI = 0,
-        pI = 0;
-      for (let rI = 0; rI <= II.length; rI++)
-        if (rI === II.length || "\n" === II[rI]) {
-          let gI = "";
-          for (let JI = pI; JI < rI; JI++) gI += II[JI];
-          if (1 === iI && null !== (0, mI.k)(mI.$, oI, [gI])) {
-            pI = rI + 1;
+    function dO(OO) {
+      let DO = "",
+        MO = 0,
+        TO = 0;
+      for (let SO = 0; SO <= OO.length; SO++)
+        if (SO === OO.length || "\n" === OO[SO]) {
+          let uO = "";
+          for (let DO = TO; DO < SO; DO++) uO += OO[DO];
+          if (1 === MO && null !== (0, HO.o)(HO.X, lO, [uO])) {
+            TO = SO + 1;
             continue
           }
-          1 === iI ? iI = 2 : 0 === iI && -1 !== EI(gI, "://") && (iI = 1), JI += gI + "\n", pI = rI + 1
-        } return JI
+          1 === MO ? MO = 2 : 0 === MO && -1 !== IO(uO, "://") && (MO = 1), DO += uO + "\n", TO = SO + 1
+        } return DO
     }
 
-    function sI(II) {
-      const JI = fI(II);
-      return (0, pI.A)(eI(bI(JI).reader, JI))
+    function qO(OO) {
+      const DO = dO(OO);
+      return (0, TO.r)(zO(YO(DO).reader, DO))
     }
 
-    function tI(II, JI) {
-      return (0, pI.z)(SI(JI), bI(fI(II)).frame)
+    function hO(OO, DO) {
+      return (0, TO.p)(rO(DO), YO(dO(OO)).frame)
     }
 
-    function SI(II) {
-      if ("string" !== typeof II || 0 === II.length) return "-";
-      let JI = 2166136261;
-      const iI = II.length < 4096 ? II.length : 4096;
-      for (let rI = 0; rI <= iI; rI++) JI ^= rI === iI ? II.length : (0, mI.k)(mI.ib, II, [rI]), JI = JI + (JI << 1) + (JI << 4) + (JI << 7) + (JI << 8) + (JI << 24) >>> 0;
-      let pI = "";
-      for (let rI = 28; rI >= 0; rI -= 4) pI += "0123456789abcdef" [JI >>> rI & 15];
-      return pI
+    function rO(OO) {
+      if ("string" !== typeof OO || 0 === OO.length) return "-";
+      let DO = 2166136261;
+      const MO = OO.length < 4096 ? OO.length : 4096;
+      for (let SO = 0; SO <= MO; SO++) DO ^= SO === MO ? OO.length : (0, HO.o)(HO.ib, OO, [SO]), DO = DO + (DO << 1) + (DO << 4) + (DO << 7) + (DO << 8) + (DO << 24) >>> 0;
+      let TO = "";
+      for (let SO = 28; SO >= 0; SO -= 4) TO += "0123456789abcdef" [DO >>> SO & 15];
+      return TO
     }
   },
-  44512: (II, JI, iI) => {
-    function pI(II) {
-      return "string" !== typeof II || 2 !== II.length && ":" !== II[2] ? null : II[0] + II[1]
+  44124: (OO, DO, MO) => {
+    function TO(OO) {
+      return "string" !== typeof OO || 2 !== OO.length && ":" !== OO[2] ? null : OO[0] + OO[1]
     }
-    iI.d(JI, {
-      A: () => FI,
-      E: () => wI,
-      F: () => qI,
-      J: () => XI,
-      e: () => HI,
-      h: () => NI,
-      j: () => CI,
-      l: () => VI,
-      m: () => WI,
-      p: () => gI,
-      s: () => EI,
-      w: () => mI,
-      z: () => AI
+    MO.d(DO, {
+      b: () => pO,
+      d: () => eO,
+      e: () => RO,
+      g: () => iO,
+      h: () => WO,
+      i: () => uO,
+      l: () => IO,
+      o: () => HO,
+      p: () => yO,
+      r: () => jO,
+      s: () => kO,
+      t: () => wO,
+      v: () => XO
     });
-    const rI = ["op:ytInitialPlayerResponse.adPlacements", "op:ytInitialPlayerResponse.playerAds", "op:ytInitialPlayerResponse.adSlots", "op:playerResponse.adPlacements", "op:playerResponse.playerAds", "op:playerResponse.adSlots"];
+    const SO = ["op:ytInitialPlayerResponse.adPlacements", "op:ytInitialPlayerResponse.playerAds", "op:ytInitialPlayerResponse.adSlots", "op:playerResponse.adPlacements", "op:playerResponse.playerAds", "op:playerResponse.adSlots"];
 
-    function mI(II) {
-      if (function(II) {
-          for (let JI = 0; JI < rI.length; JI++)
-            if (II === rI[JI]) return !0;
+    function HO(OO) {
+      if (function(OO) {
+          for (let DO = 0; DO < SO.length; DO++)
+            if (OO === SO[DO]) return !0;
           return !1
-        }(II)) return !1;
-      const JI = pI(II);
-      return "op" === JI || "ep" === JI || "wi" === JI || "pp" === JI || "fp:call" === II || "fp:t" === II
+        }(OO)) return !1;
+      const DO = TO(OO);
+      return "op" === DO || "ep" === DO || "wi" === DO || "pp" === DO || "fp:call" === OO || "fp:t" === OO
     }
 
-    function EI(II) {
-      return "fp" === pI(II) && !mI(II)
+    function IO(OO) {
+      return "fp" === TO(OO) && !HO(OO)
     }
 
-    function gI(II) {
-      if ("string" !== typeof II) return !1;
-      return "o" === II[0] && "p" === II[1] && (2 === II.length || ":" === II[2]) || "fp:call" === II || "2" === II || "t" === II || "a" === II
+    function uO(OO) {
+      if ("string" !== typeof OO) return !1;
+      return "o" === OO[0] && "p" === OO[1] && (2 === OO.length || ":" === OO[2]) || "fp:call" === OO || "2" === OO || "t" === OO || "a" === OO
     }
 
-    function wI(II, JI) {
-      return `~${function(II){return II.length<2?II:":"===II[1]?II[0]:II[0]+II[1]}(JI)}~${II}`
+    function kO(OO, DO) {
+      return `~${function(OO){return OO.length<2?OO:":"===OO[1]?OO[0]:OO[0]+OO[1]}(DO)}~${OO}`
     }
-    const MI = 200;
+    const aO = 200;
 
-    function uI(II) {
-      let JI = II.length - 1;
-      for (let iI = 0; iI < 2; iI++) {
-        const iI = JI;
-        for (; JI >= 0 && II[JI] >= "0" && II[JI] <= "9";) JI--;
-        if (JI < 0 || JI === iI || ":" !== II[JI]) return -1;
-        JI--
+    function QO(OO) {
+      let DO = OO.length - 1;
+      for (let MO = 0; MO < 2; MO++) {
+        const MO = DO;
+        for (; DO >= 0 && OO[DO] >= "0" && OO[DO] <= "9";) DO--;
+        if (DO < 0 || DO === MO || ":" !== OO[DO]) return -1;
+        DO--
       }
-      return JI + 1
+      return DO + 1
     }
 
-    function xI(II) {
-      return "unknown" === II || uI(II) >= 0
+    function LO(OO) {
+      return "unknown" === OO || QO(OO) >= 0
     }
 
-    function kI(II, JI) {
-      return II[JI] >= "\ud800" && II[JI] <= "\udbff" && JI + 1 < II.length && II[JI + 1] >= "\udc00" && II[JI + 1] <= "\udfff" ? 2 : 1
+    function gO(OO, DO) {
+      return OO[DO] >= "\ud800" && OO[DO] <= "\udbff" && DO + 1 < OO.length && OO[DO + 1] >= "\udc00" && OO[DO + 1] <= "\udfff" ? 2 : 1
     }
 
-    function eI(II, JI, iI) {
-      return 2 === iI ? 4 : II[JI] <= "\x7f" ? 1 : II[JI] <= "\u07ff" ? 2 : 3
+    function zO(OO, DO, MO) {
+      return 2 === MO ? 4 : OO[DO] <= "\x7f" ? 1 : OO[DO] <= "\u07ff" ? 2 : 3
     }
 
-    function PI(II, JI, iI) {
-      let pI = 0;
-      for (; pI < JI;) {
-        const JI = kI(II, pI),
-          rI = eI(II, pI, JI);
-        if (rI > iI) break;
-        iI -= rI, pI += JI
+    function EO(OO, DO, MO) {
+      let TO = 0;
+      for (; TO < DO;) {
+        const DO = gO(OO, TO),
+          SO = zO(OO, TO, DO);
+        if (SO > MO) break;
+        MO -= SO, TO += DO
       }
-      return pI
+      return TO
     }
 
-    function DI(II, JI) {
-      let iI = JI + 8;
-      if (JI < II.length && "-" === II[JI]) iI = JI + 1;
+    function PO(OO, DO) {
+      let MO = DO + 8;
+      if (DO < OO.length && "-" === OO[DO]) MO = DO + 1;
       else
-        for (let pI = JI; pI < iI; pI++)
-          if (pI >= II.length || !(II[pI] >= "0" && II[pI] <= "9" || II[pI] >= "a" && II[pI] <= "f")) return -1;
-      return iI < II.length && " " === II[iI] ? iI + 1 : -1
+        for (let TO = DO; TO < MO; TO++)
+          if (TO >= OO.length || !(OO[TO] >= "0" && OO[TO] <= "9" || OO[TO] >= "a" && OO[TO] <= "f")) return -1;
+      return MO < OO.length && " " === OO[MO] ? MO + 1 : -1
     }
 
-    function LI(II, JI) {
-      const iI = DI(II, JI),
-        pI = iI < 0 ? -1 : DI(II, iI);
-      return pI < 0 ? null : {
-        script: iI,
-        where: pI
+    function xO(OO, DO) {
+      const MO = PO(OO, DO),
+        TO = MO < 0 ? -1 : PO(OO, MO);
+      return TO < 0 ? null : {
+        script: MO,
+        where: TO
       }
     }
 
-    function XI(II) {
-      let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1 / 0;
-      if ("string" !== typeof II) return "t";
-      const iI = LI(II, 0);
-      if (null === iI || II.length - iI.where > MI) return "t";
-      let pI = "";
-      for (let MI = iI.where; MI < II.length; MI++) pI += II[MI];
-      if (!xI(pI)) return "t";
-      let rI = 2;
-      for (let MI = 0; MI < II.length;) {
-        const JI = kI(II, MI);
-        rI += eI(II, MI, JI), MI += JI
+    function XO(OO) {
+      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1 / 0;
+      if ("string" !== typeof OO) return "t";
+      const MO = xO(OO, 0);
+      if (null === MO || OO.length - MO.where > aO) return "t";
+      let TO = "";
+      for (let aO = MO.where; aO < OO.length; aO++) TO += OO[aO];
+      if (!LO(TO)) return "t";
+      let SO = 2;
+      for (let aO = 0; aO < OO.length;) {
+        const DO = gO(OO, aO);
+        SO += zO(OO, aO, DO), aO += DO
       }
-      if (rI <= JI) return `t ${II}`;
-      const mI = uI(II),
-        EI = JI - 2 - (II.length - mI);
-      if (EI < iI.where) return "t";
-      const gI = PI(II, mI, EI);
-      let wI = "t ";
-      for (let MI = 0; MI < gI; MI++) wI += II[MI];
-      for (let MI = mI; MI < II.length; MI++) wI += II[MI];
-      return wI
+      if (SO <= DO) return `t ${OO}`;
+      const HO = QO(OO),
+        IO = DO - 2 - (OO.length - HO);
+      if (IO < MO.where) return "t";
+      const uO = EO(OO, HO, IO);
+      let kO = "t ";
+      for (let aO = 0; aO < uO; aO++) kO += OO[aO];
+      for (let aO = HO; aO < OO.length; aO++) kO += OO[aO];
+      return kO
     }
-    const HI = 62;
+    const pO = 62;
 
-    function qI(II) {
-      let JI = "so:";
-      const iI = PI(II, II.length, HI - JI.length);
-      for (let pI = 0; pI < iI; pI++) JI += II[pI];
-      return JI
+    function wO(OO) {
+      let DO = "so:";
+      const MO = EO(OO, OO.length, pO - DO.length);
+      for (let TO = 0; TO < MO; TO++) DO += OO[TO];
+      return DO
     }
-    const hI = "BABYLON ",
-      ZI = "DECODE ",
-      KI = "BABYLON@ ",
-      yI = "BABYLON~ ",
-      cI = "BABYLON~@ ",
-      nI = "BABYLON+ ";
+    const CO = "BABYLON ",
+      ZO = "DECODE ",
+      KO = "BABYLON@ ",
+      UO = "BABYLON~ ",
+      sO = "BABYLON~@ ",
+      AO = "BABYLON+ ";
 
-    function CI(II) {
-      return qI(hI + II)
-    }
-
-    function FI(II) {
-      return qI(yI + II)
+    function RO(OO) {
+      return wO(CO + OO)
     }
 
-    function NI(II, JI) {
-      return qI(KI + II + " " + JI)
+    function jO(OO) {
+      return wO(UO + OO)
     }
 
-    function AI(II, JI) {
-      return qI(cI + II + " " + JI)
+    function eO(OO, DO) {
+      return wO(KO + OO + " " + DO)
     }
 
-    function VI(II) {
-      return qI(ZI + II)
+    function yO(OO, DO) {
+      return wO(sO + OO + " " + DO)
     }
-    const bI = ["1", "2+", "10+", "100+", "1000+"];
 
-    function WI(II, JI) {
-      return qI(nI + II + " " + function(II) {
-        return bI[II >= 1e3 ? 4 : II >= 100 ? 3 : II >= 10 ? 2 : II >= 2 ? 1 : 0]
-      }(JI))
+    function iO(OO) {
+      return wO(ZO + OO)
+    }
+    const YO = ["1", "2+", "10+", "100+", "1000+"];
+
+    function WO(OO, DO) {
+      return wO(AO + OO + " " + function(OO) {
+        return YO[OO >= 1e3 ? 4 : OO >= 100 ? 3 : OO >= 10 ? 2 : OO >= 2 ? 1 : 0]
+      }(DO))
     }
   },
-  44462: II => {
-    II.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
+  44073: OO => {
+    OO.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
   },
-  44446: II => {
-    II.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
+  44056: OO => {
+    OO.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
   },
-  44453: II => {
-    II.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  44062: OO => {
+    OO.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
   },
-  44443: II => {
-    II.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
+  44050: OO => {
+    OO.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
   },
-  44457: II => {
-    II.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  44070: OO => {
+    OO.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

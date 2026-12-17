@@ -1,1033 +1,892 @@
 export const id = 130;
-export const ids = [130, 298, 316];
+export const ids = [130];
 export const modules = {
-  41769: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => gI,
-      i: () => EI
+  9523: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => kO
     });
-    var pI = iI(6337);
-    let rI = null,
-      mI = null;
+    MO(9531);
+    var TO = MO(1489),
+      SO = MO(2248),
+      HO = MO(1386);
+    const IO = "help@bloxd.io";
 
-    function EI() {
-      return mI ??= iI.e(311).then((() => iI(41596))).then((II => {
-        let {
-          ITEM_SPRITES: JI,
-          ITEM_SPRITES_WITHOUT_FILE: iI,
-          ITEM_FILES_WITHOUT_SPRITE: mI
-        } = II;
-        rI = function(II, JI, iI) {
-          const rI = new Set,
-            mI = (0, pI.u)(JI);
-          let EI = 0;
-          for (const [pI, gI] of II.entries()) pI === mI[EI] ? EI++ : rI.add(gI);
-          if ("" !== iI)
-            for (const gI of iI.split(pI.r)) rI.add(gI);
-          return rI
-        }(JI.split(pI.r), iI, mI)
-      }), (II => {
-        throw mI = null, II
-      })), mI
-    }
-
-    function gI(II) {
-      var JI, iI;
-      return null !== (JI = null === (iI = rI) || void 0 === iI ? void 0 : iI.has(II)) && void 0 !== JI && JI
-    }
-  },
-  41669: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => KI,
-      f: () => FI,
-      g: () => NI,
-      h: () => AI
-    });
-    var pI = iI(41673),
-      rI = iI(10254),
-      mI = iI(10335),
-      EI = iI(41677),
-      gI = iI(41681),
-      wI = iI(41690),
-      MI = iI(10689),
-      uI = iI(10803),
-      xI = iI(41693),
-      kI = iI(11008),
-      eI = iI(10089),
-      PI = iI(11270),
-      DI = iI(41696),
-      LI = iI(41705),
-      XI = iI(11308),
-      HI = iI(41713),
-      qI = iI(41722),
-      hI = iI(468);
-    const ZI = {
-        redTeam: mI.h,
-        blueTeam: LI.e,
-        greenTeam: qI.c,
-        yellowTeam: XI.h,
-        cyanTeam: wI.f,
-        whiteTeam: eI.faPlus,
-        pinkTeam: uI.e,
-        grayTeam: xI.d,
-        blackTeam: DI.f,
-        orangeTeam: HI.f,
-        lilacTeam: EI.g,
-        purpleTeam: kI.c,
-        magentaTeam: gI.g,
-        brownTeam: pI.f,
-        limeTeam: rI.faBolt,
-        lightGrayTeam: MI.f,
-        lightBlueTeam: PI.e
-      },
-      KI = Object.fromEntries(Object.values(ZI).map((II => [yI(II), II])));
-
-    function yI(II) {
-      return `team-${II.iconName}`
-    }
-    const cI = new Map;
-    for (const [VI, bI] of Object.entries(ZI)) {
-      const II = yI(bI),
-        JI = hI.D[VI];
-      JI && cI.set(JI.toLowerCase(), {
-        icon: II,
-        mainRGB: "transparent",
-        chatTag: [],
-        nameTag: {
-          iconRGB: "white",
-          iconShadowRGB: "black"
-        },
-        visible: !0
+    function uO(OO, DO, MO) {
+      return "deletionPending" === MO.reason ? OO("creatorMonetise:heldDeletionPending") : null === MO.until ? OO("creatorMonetise:heldBanned") : OO("creatorMonetise:heldBannedUntil", {
+        date: (0, TO.g)(DO, "creatorMonetise:heldBannedUntil", MO.until, {
+          dateStyle: "medium"
+        })
       })
     }
-    let nI = !1;
-    const CI = new Set;
 
-    function FI(II) {
-      if (II !== nI) {
-        nI = II;
-        for (const II of CI) II()
-      }
-    }
-
-    function NI(II) {
-      var JI;
-      return "string" === typeof II && nI && null !== (JI = cI.get(II.toLowerCase())) && void 0 !== JI ? JI : null
-    }
-
-    function AI(II) {
-      return CI.add(II), () => {
-        CI.delete(II)
-      }
-    }
-  },
-  41658: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => EI,
-      h: () => wI,
-      l: () => xI,
-      p: () => uI,
-      t: () => kI
-    });
-    var pI = iI(11396);
-    var rI = iI(41661),
-      mI = iI(1923);
-
-    function EI(II) {
-      const [JI, iI, , , pI] = II.icon;
-      return {
-        width: JI,
-        height: iI,
-        path: "string" === typeof pI ? pI : pI.join(" ")
-      }
-    }
-    const gI = new Map([
-      ["trophy", EI(pI.h)]
-    ]);
-
-    function wI(II) {
-      var JI;
-      return null !== (JI = gI.get(II)) && void 0 !== JI ? JI : null
-    }
-    const MI = new Set(["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "minus", "minus-square", "mitten", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"].filter((II => II !== rI.c)));
-
-    function uI(II, JI) {
-      return MI.has(II) && !JI(II)
-    }
-
-    function xI() {
-      return void 0 !== (0, mI.i)("brands") && void 0 !== (0, mI.i)("solid")
-    }
-
-    function kI(II) {
-      const JI = (0, mI.f)(II, (0, mI.l)(II));
-      return JI ? EI(JI) : null
-    }
-  },
-  41741: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => uI,
-      f: () => wI,
-      j: () => gI,
-      n: () => MI
-    });
-    var pI = iI(2692);
-    let rI = null,
-      mI = 0;
-    const EI = new Set;
-
-    function gI() {
-      return rI
-    }
-
-    function wI() {
-      return mI
-    }
-
-    function MI(II) {
-      rI = II, mI++, (0, pI.e)();
-      for (const JI of EI) JI()
-    }
-
-    function uI(II) {
-      EI.add(II)
-    }
-  },
-  41764: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => EI,
-      d: () => gI
-    });
-    var pI = iI(41769);
-    let rI = null,
-      mI = null;
-
-    function EI() {
-      return rI ??= iI.e(89).then((() => iI(46280))).catch((II => {
-        throw rI = null, II
-      })), rI
-    }
-
-    function gI() {
-      return mI ??= Promise.all([EI(), (0, pI.i)()]).then((II => {
-        let [JI] = II;
-        return JI
-      }), (II => {
-        throw mI = null, II
-      })), mI
-    }
-  },
-  41664: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => nI
-    });
-    var pI = iI(7895),
-      rI = iI(1630),
-      mI = iI(756),
-      EI = iI(2860),
-      gI = iI(2858);
-    const wI = "#22283b",
-      MI = "#1a1e2d",
-      uI = 10,
-      xI = 3,
-      kI = 3;
-    var eI = iI(2748),
-      PI = iI(41669),
-      DI = iI(41649);
-    const LI = [{
-        healthFraction: .25,
-        colour: "#ff0000"
-      }, {
-        healthFraction: .5,
-        colour: "#ffaa00"
-      }, {
-        healthFraction: 1,
-        colour: "#00ff00"
-      }],
-      XI = 64,
-      HI = 69;
-
-    function qI(II) {
-      return "object" !== typeof II || null === II || Array.isArray(II) ? void 0 : II
-    }
-    const hI = new Set(pI.e);
-
-    function ZI(II, JI) {
-      return "string" === typeof II ? (0, DI.n)(II, JI) : JI
-    }
-
-    function KI(II) {
-      return ZI(II.width, xI)
-    }
-
-    function yI(II, JI) {
-      var iI;
-      const pI = null !== (iI = II.applyTo) && void 0 !== iI ? iI : "both";
-      return "both" === pI || pI === JI
-    }
-
-    function cI(II) {
-      const JI = KI(II);
-      return "glow" === II.style ? JI * kI : Math.ceil(JI / 2) + 1
-    }
-
-    function nI(II, JI, iI) {
-      var pI, xI;
-      const nI = null !== (pI = qI(II.info)) && void 0 !== pI ? pI : {},
-        CI = "string" === typeof II.name ? II.name : "",
-        FI = nI.subtitle;
-      if (Array.isArray(nI.content) && 0 === nI.content.length && !(Array.isArray(FI) && FI.length > 0)) return null;
-      const NI = "number" === typeof II.hideNameSeed ? II.hideNameSeed : null,
-        AI = "" === CI || !0 === II.mesh ? CI : (0, rI.e)(CI, !iI.canSeeRealPlayerNames, NI);
-      if (!AI && !nI.content) return null;
-      const VI = "string" === typeof II.colour ? II.colour : "default",
-        bI = Object.hasOwn(mI.v, VI) ? mI.v[VI] : void 0,
-        WI = nI.content ? (0, DI.e)(nI.content, DI.b.DEFAULT_FONT_SIZE, iI, bI) : [{
-          kind: "text",
-          text: AI,
-          size: DI.b.DEFAULT_FONT_SIZE,
-          colour: bI
-        }],
-        GI = [],
-        jI = "boolean" === typeof II.player ? II.player : Array.isArray(II.ranks),
-        oI = jI ? (0, PI.g)(nI.backgroundColor) : null;
-      oI && GI.push({
-        kind: "rank",
-        rank: oI
+    function kO(OO) {
+      let {
+        status: DO
+      } = OO;
+      const {
+        t: MO,
+        selectedLanguage: kO
+      } = (0, TO.E)();
+      if (null === DO.revokedAt && null !== DO.hold) return (0, HO.jsx)("div", {
+        className: "StudioPageMessage",
+        children: uO(MO, kO.code, DO.hold)
       });
-      for (const rI of Array.isArray(II.ranks) ? II.ranks : []) {
-        const II = (0, DI.o)(rI);
-        null !== II && void 0 !== II && II.nameTag && II.visible && GI.push({
-          kind: "rank",
-          rank: II
-        })
-      }
-      GI.push(...WI);
-      const fI = jI && "" !== CI ? iI.socialBadge(CI) : null;
-      null !== fI && GI.push({
-        kind: "rank",
-        rank: eI.k[fI]
-      }), "number" === typeof II.Ru && GI.push({
-        kind: "text",
-        text: ` ${II.Ru}m`,
-        size: DI.b.DEFAULT_FONT_SIZE,
-        colour: "#cef3ff"
-      });
-      const sI = FI ? (0, DI.e)(FI, DI.b.DEFAULT_SUBTITLE_FONT_SIZE, iI) : null,
-        tI = qI(nI.healthbar),
-        SI = qI(nI.border),
-        TI = Array.isArray(II.effects) ? II.effects.filter((II => "string" === typeof II && hI.has(II))) : [],
-        dI = "number" === typeof II.health ? Math.max(0, Math.min(1, II.health)) : null,
-        aI = (0, DI.d)(GI, JI, iI),
-        OI = (0, DI.d)(null !== sI && void 0 !== sI ? sI : [], JI, iI),
-        YI = {
-          width: DI.b.EFFECT_ICON_SIZE * TI.length,
-          height: TI.length > 0 ? DI.b.EFFECT_ICON_SIZE : 0
-        },
-        RI = SI && yI(SI, "nametag") ? cI(SI) : 0,
-        QI = ZI(null === tI || void 0 === tI ? void 0 : tI.height, uI),
-        UI = SI && yI(SI, "healthbar") ? cI(SI) : 0,
-        lI = "never" === (null !== (xI = null === tI || void 0 === tI ? void 0 : tI.display) && void 0 !== xI ? xI : "onDamage") ? 0 : QI + UI,
-        vI = Math.max(YI.height, RI),
-        zI = Math.max(DI.b.VERTICAL_PADDING, lI, RI);
-      let BI = Math.max(aI.width, OI.width, YI.width);
-      if (SI) {
-        const II = cI(SI) + DI.b.HORIZONTAL_PADDING / 2;
-        BI = Math.max(BI, Math.max(aI.width, OI.width) + DI.b.HORIZONTAL_PADDING + 2 * II)
-      }
-      const IJ = aI.height + OI.height + vI + zI,
-        JJ = aI.width + DI.b.HORIZONTAL_PADDING,
-        iJ = OI.width + DI.b.HORIZONTAL_PADDING,
-        pJ = Math.max(JJ, iJ),
-        rJ = (BI - pJ) / 2,
-        mJ = Math.max(YI.height, RI);
-      return {
-        width: BI,
-        height: IJ,
-        draw: II => {
-          const JI = [],
-            pI = {
-              x: rJ,
-              y: mJ,
-              width: pJ,
-              height: aI.height
-            };
-          if ((0, gI.y)(II, nI.backgroundColor, pI, wI), (0, DI.l)(GI, (BI - JJ) / 2 + DI.b.HORIZONTAL_PADDING / 2, mJ, aI.height, II, iI, JI), sI) {
-            const pI = mJ + aI.height,
-              rI = {
-                x: rJ,
-                y: pI,
-                width: pJ,
-                height: OI.height
-              };
-            (0, gI.y)(II, nI.subtitleBackgroundColor, rI, MI), (0, DI.l)(sI, (BI - iJ) / 2 + DI.b.HORIZONTAL_PADDING / 2, pI, OI.height, II, iI, JI)
-          }
-          let rI = null;
-          if (null !== dI) {
-            const JI = IJ - QI - UI;
-            null !== tI && void 0 !== tI && tI.backgroundColour && (II.fillStyle = tI.backgroundColour, II.fillRect(rJ, JI, pJ, QI)), II.fillStyle = function(II, JI) {
-              const iI = null === II || void 0 === II ? void 0 : II.foregroundColour;
-              if ("string" === typeof iI) return iI;
-              const pI = [...Array.isArray(iI) && iI.length > 0 ? iI : LI].sort(((II, JI) => II.healthFraction - JI.healthFraction)),
-                rI = pI.find((II => JI <= II.healthFraction));
-              return (null !== rI && void 0 !== rI ? rI : pI[pI.length - 1]).colour
-            }(tI, dI), II.fillRect(rJ, JI, Math.round(pJ * dI), QI), rI = {
-              x: rJ,
-              y: JI,
-              width: pJ,
-              height: QI
-            }
-          }
-          if (SI) {
-            const JI = [];
-            yI(SI, "nametag") && JI.push({
-              x: rJ,
-              y: mJ,
-              width: pJ,
-              height: aI.height + (sI ? OI.height : 0)
-            }), rI && yI(SI, "healthbar") && JI.push(rI), JI.length > 0 && function(II, JI, iI) {
-              const pI = KI(JI),
-                rI = pI / 2,
-                mI = II => II.width > 0 && II.height > 0,
-                wI = iI.map((II => ({
-                  x: II.x + rI,
-                  y: II.y + rI,
-                  width: II.width - pI,
-                  height: II.height - pI
-                }))).filter(mI);
-              if (0 === wI.length) return;
-              const MI = JI => {
-                const iI = JI.filter(mI);
-                if (0 !== iI.length) {
-                  II.beginPath();
-                  for (const JI of iI) II.rect(JI.x, JI.y, JI.width, JI.height);
-                  II.stroke()
-                }
-              };
-              if (II.save(), (0, gI.E)(II, "strokeStyle", (0, gI.n)(II, JI.colour, (0, gI.g)(wI), "black"), "black"), II.lineWidth = pI, II.lineJoin = "round", "glow" === JI.style) {
-                var uI;
-                (0, gI.E)(II, "shadowColor", null !== (uI = (0, EI.c)(JI.colour)) && void 0 !== uI ? uI : "black", "black"), II.shadowBlur = pI * kI, MI(wI), MI(wI)
-              } else if ("double" === JI.style) {
-                MI(wI);
-                const II = pI + 2;
-                MI(wI.map((JI => ({
-                  x: JI.x + II,
-                  y: JI.y + II,
-                  width: JI.width - 2 * II,
-                  height: JI.height - 2 * II
-                }))))
-              } else MI(wI);
-              II.restore()
-            }(II, SI, JI)
-          }(0, DI.g)(JI, II);
-          for (let mI = 0; mI < TI.length; mI++) {
-            const JI = iI.effectImage(TI[mI]);
-            JI && (II.imageSmoothingEnabled = !1, II.drawImage(JI, 5 + HI * mI, 5, XI, XI))
-          }
-        }
-      }
+      null === DO.revokedAt && console.warn("Monetise tab off with neither a revoke nor a hold", DO.dbId);
+      const [aO, QO] = (0, SO.e)(MO, "creatorMonetise:revokedLine", "email");
+      return (0, HO.jsxs)("div", {
+        className: "StudioPageMessage",
+        children: [aO, (0, HO.jsx)("a", {
+          className: "StudioMonetiseLink",
+          href: `mailto:${IO}`,
+          children: IO
+        }), QO]
+      })
     }
   },
-  41649: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => wI,
-      d: () => ZI,
-      e: () => LI,
-      g: () => cI,
-      h: () => yI,
-      l: () => KI,
-      n: () => kI,
-      o: () => PI
+  9790: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => kO
     });
-    var pI = iI(756),
-      rI = iI(453),
-      mI = iI(2858),
-      EI = iI(2849),
-      gI = iI(41658);
-    const wI = {
-        DEFAULT_FONT_SIZE: 47,
-        DEFAULT_SUBTITLE_FONT_SIZE: 30,
-        HORIZONTAL_PADDING: 30,
-        VERTICAL_PADDING: 22,
-        TEXT_SHADOW_WIDTH: 2,
-        LINE_SPACING: 8,
-        EFFECT_ICON_SIZE: 70
-      },
-      MI = 41;
+    var TO = MO(63),
+      SO = MO(9552),
+      HO = MO(1844),
+      IO = MO(2765),
+      uO = MO(1386);
+    const kO = (0, TO.memo)((function(OO) {
+      var DO;
+      let {
+        name: MO,
+        assets: kO
+      } = OO;
+      const aO = (0, SO.h)(MO),
+        QO = aO ? null : null !== (DO = null === kO || void 0 === kO ? void 0 : kO.getItemIconUrl(MO)) && void 0 !== DO ? DO : null,
+        LO = (0, SO.g)(MO),
+        [gO, zO] = (0, TO.useState)(null),
+        EO = null !== QO && QO !== gO ? QO : null,
+        PO = () => {
+          console.warn(`Creator product icon: could not load ${MO}'s texture`), zO(EO)
+        };
+      return (0, uO.jsxs)("span", {
+        className: "CreatorProductIcon",
+        children: [aO && (0, uO.jsx)(HO.b, {
+          name: MO
+        }), null !== EO && null !== LO && (0, uO.jsx)(IO.c, {
+          url: EO,
+          colour: `rgb(${LO.join(", ")})`,
+          alt: "",
+          onError: PO
+        }), null !== EO && null === LO && (0, uO.jsx)("img", {
+          src: EO,
+          alt: "",
+          loading: "lazy",
+          onError: PO
+        })]
+      })
+    }))
+  },
+  9796: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => HO,
+      c: () => IO
+    });
+    var TO = MO(4203),
+      SO = MO(1386);
 
-    function uI(II) {
-      return (0, mI.r)(II.size, II.face)
+    function HO(OO) {
+      let {
+        kind: DO
+      } = OO;
+      return "product" === DO ? (0, SO.jsx)(TO.k, {}) : (0, SO.jsx)(TO.f, {})
     }
 
-    function xI(II) {
-      return "object" === typeof II && null !== II
+    function IO(OO) {
+      let {
+        kind: DO,
+        price: MO
+      } = OO;
+      return (0, SO.jsxs)("span", {
+        className: "CreatorProductPrice",
+        children: [(0, SO.jsx)(HO, {
+          kind: DO
+        }), MO.toLocaleString()]
+      })
+    }
+  },
+  9777: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => ZO
+    });
+    var TO = MO(1348),
+      SO = MO.n(TO),
+      HO = MO(63),
+      IO = MO(9543),
+      uO = MO(1489),
+      kO = MO(1844),
+      aO = MO(1564),
+      QO = MO(1940),
+      LO = MO(1410),
+      gO = MO(9779),
+      zO = MO(9790),
+      EO = MO(9796),
+      PO = MO(9802),
+      xO = MO(9782),
+      XO = MO(9810),
+      pO = MO(1386);
+
+    function wO(OO) {
+      var DO;
+      let {
+        listing: MO,
+        sku: TO
+      } = OO;
+      const {
+        t: SO
+      } = (0, uO.E)();
+      return (0, pO.jsxs)("div", {
+        className: "CreatorProductRowText",
+        children: [(0, pO.jsx)("div", {
+          className: "CreatorProductRowName",
+          children: null !== (DO = null === MO || void 0 === MO ? void 0 : MO.name) && void 0 !== DO ? DO : TO
+        }), null !== MO && "" !== MO.description && (0, pO.jsx)("div", {
+          className: "CreatorProductRowDescription",
+          children: MO.description
+        }), (0, pO.jsx)("div", {
+          className: "CreatorProductRowSku",
+          children: SO("creatorMonetise:skuShort", {
+            sku: TO
+          })
+        })]
+      })
     }
 
-    function kI(II, JI) {
-      const iI = "number" === typeof II ? II : "string" === typeof II ? Number(II.replace("px", "")) : NaN;
-      return Number.isFinite(iI) && iI > 0 ? iI : JI
-    }
-
-    function eI(II) {
-      return xI(II) ? II : void 0
-    }
-
-    function PI(II) {
-      const JI = "number" === typeof II ? pI.x[II] : II;
-      return "string" === typeof JI && Object.hasOwn(pI.l, JI) ? pI.l[JI] : void 0
-    }
-
-    function DI(II, JI) {
-      return "string" === typeof II ? II : xI(II) ? "string" === typeof II.translationKey ? JI.translate(II.translationKey, II.params).map((II => "string" === typeof II ? II : II.icon)).join("") : "string" === typeof II.entityName ? JI.shownPlayerName(II.entityName) : "" : void 0 === II || null === II ? "" : String(II)
-    }
-
-    function LI(II, JI, iI, pI) {
-      if (!Array.isArray(II)) return [];
-      const EI = [];
-      for (const XI of II) {
-        var gI, MI, uI, PI, LI;
-        if (xI(XI) && "chatTag" in XI) {
-          EI.push({
-            kind: "rank",
-            rank: XI
-          });
-          continue
-        }
-        if (xI(XI) && "icon" in XI && !("mainRGB" in XI)) {
-          const II = eI(XI.style);
-          EI.push({
-            kind: "icon",
-            icon: String(XI.icon),
-            size: kI(null === II || void 0 === II ? void 0 : II.fontSize, wI.DEFAULT_FONT_SIZE),
-            colour: (0, rI.Dc)(II),
-            opacity: (0, mI.j)(null === II || void 0 === II ? void 0 : II.opacity)
-          });
-          continue
-        }
-        if (xI(XI) && (0, rI.Rb)(XI)) {
-          const II = XI;
-          EI.push({
-            kind: "bar",
-            bar: II,
-            ...(0, mI.B)(II, JI)
-          });
-          continue
-        }
-        let II, HI;
-        xI(XI) && (0, rI.Nb)(XI) ? (II = iI.keyBindingText(String(XI.action)), HI = eI(XI.style)) : xI(XI) && "str" in XI ? (II = XI.str, HI = eI(XI.style)) : (II = XI, HI = xI(XI) && "entityName" in XI ? {
-          color: (0, rI.Dc)(eI(XI.style))
-        } : void 0);
-        const qI = kI(null === (gI = HI) || void 0 === gI ? void 0 : gI.fontSize, JI),
-          hI = null !== (MI = (0, rI.Dc)(HI)) && void 0 !== MI ? MI : pI,
-          ZI = {
-            fontWeight: null === (uI = HI) || void 0 === uI ? void 0 : uI.fontWeight,
-            fontStyle: null === (PI = HI) || void 0 === PI ? void 0 : PI.fontStyle
+    function CO(OO) {
+      let {
+        product: DO,
+        assets: MO,
+        withSaleActions: TO,
+        onProduct: SO
+      } = OO;
+      const {
+        t: aO
+      } = (0, uO.E)(), {
+        userContext: PO
+      } = (0, LO.d)(), [CO, ZO] = (0, HO.useState)(!1), [KO, UO] = (0, HO.useState)(!1);
+      if (!(0, XO.i)(DO, TO)) return null;
+      const sO = TO && (0, XO.d)(DO),
+        AO = (0, IO.c)(DO),
+        RO = OO => {
+          ZO(!0), OO.then((OO => {
+            let {
+              product: DO,
+              problemKey: MO
+            } = OO;
+            ZO(!1), null !== DO && SO(DO), null !== MO && (0, xO.e)(MO)
+          }))
+        };
+      return (0, pO.jsxs)("div", {
+        className: "CreatorProductDev",
+        children: [null !== DO.draft && null !== DO.live && (0, pO.jsxs)("div", {
+          className: "CreatorProductDevChange",
+          children: [(0, pO.jsx)("span", {
+            className: "CreatorProductDevChangeLabel",
+            children: aO("creatorMonetise:devChange")
+          }), (0, pO.jsx)(zO.b, {
+            name: DO.draft.icon,
+            assets: MO
+          }), (0, pO.jsx)(wO, {
+            listing: DO.draft,
+            sku: DO.sku
+          }), (0, pO.jsx)(EO.c, {
+            kind: DO.kind,
+            price: DO.draft.price
+          })]
+        }), AO && (0, pO.jsxs)("div", {
+          className: "CreatorProductDevButtons",
+          children: [(0, pO.jsxs)(QO.m, {
+            loading: CO,
+            disabled: KO,
+            onClick: () => {
+              RO((0, xO.r)(PO, DO, "approve"))
+            },
+            children: [(0, pO.jsx)(kO.b, {
+              name: "check"
+            }), aO("creatorMonetise:approve")]
+          }), (0, pO.jsxs)(QO.R, {
+            disabled: CO || KO,
+            onClick: () => {
+              UO(!0), (0, xO.g)(DO).then((OO => {
+                UO(!1), null !== OO && RO((0, xO.r)(PO, DO, "reject", OO))
+              }))
+            },
+            children: [(0, pO.jsx)(kO.b, {
+              name: "xmark"
+            }), aO("creatorMonetise:reject")]
+          })]
+        }), sO && (0, pO.jsx)(gO.d, {
+          product: DO,
+          disabled: CO || KO,
+          asDeveloper: !0,
+          askStop: () => {
+            UO(!0), (0, xO.k)(DO).then((OO => {
+              UO(!1), OO && RO((0, xO.u)(PO, DO, !1))
+            }))
           },
-          KI = (0, mI.j)(null === (LI = HI) || void 0 === LI ? void 0 : LI.opacity);
-        if (xI(II) && "string" === typeof II.translationKey) {
-          const JI = iI.translate(II.translationKey, II.params);
-          if (JI.some((II => "string" !== typeof II))) {
-            for (const II of JI) EI.push("string" === typeof II ? {
-              kind: "text",
-              text: II,
-              size: qI,
-              colour: hI,
-              face: ZI,
-              opacity: KI
-            } : {
-              kind: "icon",
-              icon: II.icon,
-              size: qI,
-              opacity: KI
-            });
-            continue
+          act: RO
+        })]
+      })
+    }
+    const ZO = (0, HO.memo)((function(OO) {
+      var DO;
+      let {
+        product: MO,
+        assets: TO,
+        isDeveloper: HO,
+        onEdit: LO,
+        onProduct: gO,
+        inReviewQueue: xO = !1
+      } = OO;
+      const {
+        t: XO
+      } = (0, uO.E)(), ZO = null !== (DO = MO.live) && void 0 !== DO ? DO : MO.draft;
+      return (0, pO.jsxs)(aO.b, {
+        level: 2,
+        surface: "card",
+        as: "li",
+        className: SO()("CreatorProductRow", {
+          CreatorProductRowReviewing: HO && (0, IO.c)(MO)
+        }),
+        children: [(0, pO.jsxs)("div", {
+          className: "CreatorProductRowMain",
+          children: [null !== ZO && (0, pO.jsx)(zO.b, {
+            name: ZO.icon,
+            assets: TO
+          }), (0, pO.jsx)(wO, {
+            listing: ZO,
+            sku: MO.sku
+          }), (0, pO.jsxs)("div", {
+            className: "CreatorProductRowSide",
+            children: [null !== ZO && (0, pO.jsx)(EO.c, {
+              kind: MO.kind,
+              price: ZO.price
+            }), (0, pO.jsx)(PO.d, {
+              product: MO,
+              inReviewQueue: xO
+            })]
+          }), void 0 !== LO && (0, pO.jsxs)(QO.X, {
+            className: "CreatorProductRowEdit",
+            onClick: () => {
+              LO(MO.sku)
+            },
+            children: [(0, pO.jsx)(kO.b, {
+              name: "pen"
+            }), XO("general:edit")]
+          })]
+        }), (0, pO.jsx)(PO.h, {
+          product: MO
+        }), HO && (0, pO.jsx)(CO, {
+          product: MO,
+          assets: TO,
+          withSaleActions: !xO && (void 0 === LO || MO.disabledByDeveloper),
+          onProduct: gO
+        })]
+      })
+    }))
+  },
+  9779: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => aO,
+      h: () => QO
+    });
+    var TO = MO(1489),
+      SO = MO(1809),
+      HO = MO(1940),
+      IO = MO(1410),
+      uO = MO(9782),
+      kO = MO(1386);
+
+    function aO(OO) {
+      let {
+        product: DO,
+        disabled: MO,
+        asDeveloper: SO,
+        askStop: aO,
+        act: QO
+      } = OO;
+      const {
+        t: LO
+      } = (0, TO.E)(), {
+        userContext: gO
+      } = (0, IO.d)(), zO = "disabled" === DO.status && !DO.disabledByDeveloper;
+      return (0, kO.jsxs)("div", {
+        className: "CreatorProductSaleActions",
+        children: ["approved" === DO.status && (0, kO.jsx)(HO.U, {
+          disabled: MO,
+          padDestructive: !0,
+          onClick: aO,
+          children: LO("creatorMonetise:stop")
+        }), "disabled" === DO.status && (SO || zO) && (0, kO.jsx)(HO.f, {
+          disabled: MO,
+          onClick: () => {
+            QO((0, uO.u)(gO, DO, !0))
+          },
+          children: LO("creatorMonetise:sellAgain")
+        }), SO && zO && (0, kO.jsx)(HO.U, {
+          disabled: MO,
+          padDestructive: !0,
+          onClick: () => {
+            QO((0, uO.u)(gO, DO, !1))
+          },
+          children: LO("creatorMonetise:lockOffSale")
+        })]
+      })
+    }
+
+    function QO(OO) {
+      let {
+        product: DO,
+        saving: MO,
+        answer: TO,
+        act: HO,
+        onKeep: aO
+      } = OO;
+      const {
+        userContext: QO
+      } = (0, IO.d)(), {
+        confirmText: LO,
+        cancelText: gO,
+        ...zO
+      } = (0, uO.n)(DO);
+      return (0, kO.jsx)(SO.g, {
+        close: aO,
+        disablePressBackgroundToClose: MO,
+        className: "CreatorProductEditorStop",
+        ...zO,
+        confirm: {
+          text: LO,
+          loading: MO,
+          onClick: () => {
+            HO((0, uO.u)(QO, DO, !1))
           }
+        },
+        cancel: {
+          text: gO,
+          disabled: MO,
+          onClick: aO
+        },
+        footer: TO
+      })
+    }
+  },
+  9802: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => aO,
+      h: () => LO,
+      j: () => gO
+    });
+    var TO = MO(1348),
+      SO = MO.n(TO),
+      HO = MO(1489),
+      IO = MO(9810),
+      uO = MO(9796),
+      kO = MO(1386);
+
+    function aO(OO) {
+      let {
+        product: DO,
+        inReviewQueue: MO
+      } = OO;
+      const {
+        t: TO
+      } = (0, HO.E)();
+      return (0, kO.jsx)("span", {
+        className: "CreatorProductBadges",
+        children: (0, IO.g)(DO, MO).map((OO => (0, kO.jsx)("span", {
+          className: SO()("CreatorProductBadge", `CreatorProductBadge_${OO}`),
+          children: TO(`creatorMonetise:badge_${OO}`)
+        }, OO)))
+      })
+    }
+
+    function QO(OO) {
+      return "approved" === OO.status ? null === OO.draft ? "creatorMonetise:statusLine_approved" : "creatorMonetise:statusLine_editPending" : "disabled" === OO.status ? OO.disabledByDeveloper ? "creatorMonetise:statusLine_disabledByDeveloper" : "creatorMonetise:statusLine_disabled" : `creatorMonetise:statusLine_${OO.status}`
+    }
+
+    function LO(OO) {
+      let {
+        product: DO
+      } = OO;
+      const {
+        t: MO
+      } = (0, HO.E)();
+      return null === DO.rejectionReason ? null : (0, kO.jsx)("div", {
+        className: "CreatorProductRejection",
+        children: "" === DO.rejectionReason ? MO("creatorMonetise:rejectedNoReason") : MO("creatorMonetise:rejectedBecause", {
+          reason: DO.rejectionReason
+        })
+      })
+    }
+
+    function gO(OO) {
+      let {
+        product: DO
+      } = OO;
+      const {
+        t: MO
+      } = (0, HO.E)();
+      return (0, kO.jsxs)("div", {
+        className: "CreatorProductStatusLine",
+        children: [(0, kO.jsx)(aO, {
+          product: DO,
+          inReviewQueue: !1
+        }), (0, kO.jsx)("span", {
+          className: "CreatorProductStatusLineText",
+          children: MO(QO(DO))
+        }), null !== DO.draft && null !== DO.live && (0, kO.jsxs)("span", {
+          className: "CreatorProductStatusLineLive",
+          children: [MO("creatorMonetise:sellingNow", {
+            name: DO.live.name
+          }), (0, kO.jsx)(uO.c, {
+            kind: DO.kind,
+            price: DO.live.price
+          })]
+        }), (0, kO.jsx)(LO, {
+          product: DO
+        })]
+      })
+    }
+  },
+  9782: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => gO,
+      g: () => aO,
+      k: () => LO,
+      n: () => QO,
+      r: () => kO,
+      u: () => uO
+    });
+    var TO = MO(1804),
+      SO = MO(9545),
+      HO = MO(9533);
+    async function IO(OO, DO) {
+      try {
+        const OO = await DO();
+        return "saved" === OO.outcome ? {
+          product: OO.product,
+          problemKey: null
+        } : {
+          product: "conflict" === OO.outcome ? OO.product : null,
+          problemKey: (0, SO.k)(OO)
         }
-        EI.push({
-          kind: "text",
-          text: DI(II, iI),
-          size: qI,
-          colour: hI,
-          face: ZI,
-          opacity: KI
-        })
+      } catch (MO) {
+        return console.error(`Failed to ${OO} a creator product`, MO), {
+          product: null,
+          problemKey: "creatorMonetise:saveFailed"
+        }
       }
-      return EI
+    }
+    async function uO(OO, DO, MO) {
+      return await IO("turn on or off", (() => (0, HO.j)(OO, {
+        schematicId: DO.schematicId,
+        sku: DO.sku,
+        enabled: MO,
+        expectedVersion: DO.version
+      })))
+    }
+    async function kO(OO, DO, MO, TO) {
+      return await IO(MO, (() => (0, HO.g)(OO, {
+        schematicId: DO.schematicId,
+        sku: DO.sku,
+        decision: MO,
+        reason: TO,
+        expectedVersion: DO.version
+      })))
+    }
+    async function aO(OO) {
+      var DO, MO;
+      const SO = await TO.NotificationProvider.showInputPopup({
+        title: "creatorMonetise:rejectTitle",
+        subtitle: "creatorMonetise:rejectLine",
+        textOpts: {
+          title: {
+            name: null !== (DO = null === (MO = OO.draft) || void 0 === MO ? void 0 : MO.name) && void 0 !== DO ? DO : OO.sku
+          }
+        },
+        maxLength: 500,
+        multiline: !0,
+        submitText: "creatorMonetise:reject",
+        secondaryButtonText: "general:cancel",
+        tone: "destructive",
+        disableExitButton: !0
+      }).getResult();
+      return "object" === typeof SO && "submit" === (null === SO || void 0 === SO ? void 0 : SO.type) ? SO.value.trim() : null
     }
 
-    function XI(II) {
-      return void 0 !== II && "rank" !== II.kind
-    }
-
-    function HI(II, JI) {
-      const iI = XI(II),
-        pI = XI(JI);
-      return void 0 === II && !pI || !iI && void 0 === JI ? 0 : iI !== pI ? .5 * wI.HORIZONTAL_PADDING : 0
-    }
-
-    function qI(II) {
-      return "bar" === II.kind ? II.height : "rank" === II.kind ? wI.DEFAULT_FONT_SIZE : II.size
-    }
-
-    function hI(II, JI, iI) {
-      return "icon" === II.kind ? II.size : "bar" === II.kind ? II.width : "rank" === II.kind ? II.rank.icon === pI.p ? EI.b + wI.HORIZONTAL_PADDING : function(II, JI) {
-        const iI = JI.rankIcon(II.rank.icon);
-        return iI ? MI * (iI.width / iI.height) : MI
-      }(II, iI) + wI.HORIZONTAL_PADDING : (iI.glyphsShown(II.text), JI.font = uI(II), JI.measureText(II.text).width)
-    }
-
-    function ZI(II, JI, iI) {
-      if (0 === II.length) return {
-        width: 0,
-        height: 0,
-        sizes: []
-      };
-      let pI = 0;
-      for (const EI of II) pI = Math.max(pI, qI(EI));
-      const rI = [];
-      let mI = HI(void 0, II[0]);
-      for (let EI = 0; EI < II.length; EI++) {
-        const pI = mI;
-        mI += hI(II[EI], JI, iI), mI += HI(II[EI], II[EI + 1]), rI.push({
-          x: pI,
-          width: mI - pI
-        })
-      }
+    function QO(OO) {
+      var DO, MO;
       return {
-        width: mI,
-        height: pI + wI.VERTICAL_PADDING,
-        sizes: rI
+        title: "creatorMonetise:stopTitle",
+        subtitle: `creatorMonetise:stopLine_${OO.kind}`,
+        textOpts: {
+          title: {
+            name: null !== (DO = null === (MO = OO.live) || void 0 === MO ? void 0 : MO.name) && void 0 !== DO ? DO : OO.sku
+          }
+        },
+        confirmText: "creatorMonetise:stop",
+        cancelText: "creatorMonetise:keepSelling",
+        tone: "destructive"
       }
     }
-
-    function KI(II, JI, iI, pI, rI, mI, EI) {
-      JI += HI(void 0, II[0]);
-      for (let gI = 0; gI < II.length; gI++) {
-        const wI = yI(II[gI], JI, iI, pI, rI, mI, EI);
-        JI += 0 === wI ? 0 : wI + HI(II[gI], II[gI + 1])
-      }
+    async function LO(OO) {
+      return !0 === await TO.NotificationProvider.showPromptPopup(QO(OO)).getResult()
     }
 
-    function yI(II, JI, iI, rI, xI, kI, eI, PI) {
-      var DI;
-      if ("icon" === II.kind) {
-        var LI;
-        const pI = iI + wI.VERTICAL_PADDING / 2,
-          rI = null !== (LI = II.opacity) && void 0 !== LI ? LI : 1,
-          mI = (0, gI.h)(II.icon);
-        var XI;
-        if (mI) return nI(mI, JI, pI, II.size, null !== (XI = II.colour) && void 0 !== XI ? XI : "white", rI, xI), II.size;
-        if ((0, gI.p)(II.icon, kI.isItemName)) {
-          const iI = kI.rankIcon(II.icon);
-          var HI;
-          if (iI) nI(iI, JI, pI, II.size, null !== (HI = II.colour) && void 0 !== HI ? HI : "white", rI, xI);
-          return II.size
-        }
-        const EI = kI.iconImage(II.icon);
-        return EI && eI.push({
-          image: EI,
-          x: JI,
-          y: pI,
-          size: II.size,
-          opacity: rI
-        }), II.size
-      }
-      if ("bar" === II.kind) return (0, mI.u)(xI, II.bar, {
-        x: JI,
-        y: iI + (rI - II.height) / 2,
-        width: II.width,
-        height: II.height
-      }), II.width;
-      if ("rank" === II.kind) {
-        const mI = null !== PI && void 0 !== PI ? PI : hI(II, xI, kI);
-        return function(II, JI, iI, rI, mI, gI, wI) {
-          var uI, xI;
-          const {
-            rank: kI
-          } = II;
-          if (kI.icon === pI.p) return void(0, EI.f)(gI, JI, iI, rI, mI, ((II, JI, iI, pI, rI, mI) => {
-            CI(gI, II, JI, iI, pI, rI, mI)
-          }));
-          gI.fillStyle = kI.mainRGB, gI.fillRect(JI, iI, rI, mI);
-          const eI = wI.rankIcon(kI.icon);
-          if (!eI) return;
-          const PI = MI / eI.height,
-            DI = JI + (rI - eI.width * PI) / 2,
-            LI = iI + (mI - MI) / 2;
-          CI(gI, new Path2D(eI.path), DI, LI, PI, (null === (uI = kI.nameTag) || void 0 === uI ? void 0 : uI.iconRGB) || "white", (null === (xI = kI.nameTag) || void 0 === xI ? void 0 : xI.iconShadowRGB) || "black")
-        }(II, JI, iI, mI, rI, xI, kI), mI
-      }
-      if (0 === II.text.length) return 0;
-      const qI = uI(II);
-      xI.font = qI;
-      const ZI = null !== PI && void 0 !== PI ? PI : xI.measureText(II.text).width;
-      return (0, mI.I)(xI, null !== (DI = II.opacity) && void 0 !== DI ? DI : 1, (() => {
-        var pI;
-        ! function(II, JI, iI, pI, rI, mI) {
-          const EI = wI.TEXT_SHADOW_WIDTH;
-          mI.font = pI, mI.fillStyle = "black";
-          for (const gI of [-1, 1])
-            for (const pI of [-1, 1]) mI.fillText(II, JI + EI * gI, iI + EI * pI);
-          mI.fillStyle = rI, mI.fillText(II, JI, iI)
-        }(II.text, JI, iI + rI - wI.VERTICAL_PADDING + 5, qI, null !== (pI = II.colour) && void 0 !== pI ? pI : "white", xI)
-      })), ZI
-    }
-
-    function cI(II, JI) {
-      for (const {
-          image: iI,
-          x: pI,
-          y: rI,
-          size: EI,
-          opacity: gI
-        }
-        of II) JI.imageSmoothingEnabled = !1, (0, mI.I)(JI, gI, (() => {
-        JI.drawImage(iI, pI, rI, EI, EI)
-      }))
-    }
-
-    function nI(II, JI, iI, pI, rI, EI, gI) {
-      const wI = pI / Math.max(II.width, II.height);
-      (0, mI.I)(gI, EI, (() => {
-        CI(gI, new Path2D(II.path), JI + (pI - II.width * wI) / 2, iI + (pI - II.height * wI) / 2, wI, rI, "black")
-      }))
-    }
-
-    function CI(II, JI, iI, pI, rI, mI, EI) {
-      const gI = wI.TEXT_SHADOW_WIDTH;
-      for (const wI of [-1, 1])
-        for (const mI of [-1, 1]) FI(II, JI, iI + gI * wI, pI + gI * mI, rI, EI);
-      FI(II, JI, iI, pI, rI, mI)
-    }
-
-    function FI(II, JI, iI, pI, rI, mI) {
-      II.save(), II.translate(iI, pI), II.scale(rI, rI), II.fillStyle = mI, II.fill(JI), II.restore()
+    function gO(OO) {
+      TO.NotificationProvider.showAlertPopup({
+        title: OO
+      })
     }
   },
-  41732: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => JJ,
-      g: () => gJ,
-      h: () => lI,
-      l: () => zI,
-      p: () => BI,
-      q: () => IJ,
-      s: () => uJ,
-      w: () => vI,
-      x: () => QI
+  9545: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => aO,
+      e: () => HO,
+      g: () => zO,
+      h: () => gO,
+      k: () => PO,
+      o: () => QO,
+      s: () => xO,
+      w: () => EO,
+      z: () => uO
     });
-    var pI = iI(7895),
-      rI = iI(41777),
-      mI = iI(39084),
-      EI = iI(6334),
-      gI = iI(6327),
-      wI = iI(1923),
-      MI = iI(41645),
-      uI = iI(114),
-      xI = iI(1622),
-      kI = iI(41669),
-      eI = iI(41741),
-      PI = iI(468),
-      DI = iI(41748);
-    const LI = "Jetbrains Mono",
-      XI = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
-      HI = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
+    var TO = MO(9543),
+      SO = MO(9552);
+    const HO = {
+        nameMax: TO.k,
+        descriptionMax: TO.d,
+        productMin: TO.n.product.min.toLocaleString(),
+        productMax: TO.n.product.max.toLocaleString(),
+        membershipMin: TO.n.membership.min,
+        membershipMax: TO.n.membership.max,
+        skusMax: TO.j,
+        pendingMax: TO.g
+      },
+      IO = {
+        product: "Gold Coin",
+        membership: "Gold Trophy"
+      };
 
-    function qI(II) {
-      return II.split(",").map((II => {
-        const [JI, iI = JI] = II.slice(2).split("-");
-        return [parseInt(JI, 16), parseInt(iI, 16)]
+    function uO(OO) {
+      return {
+        sku: "",
+        name: "",
+        description: "",
+        icon: IO[OO],
+        price: String(TO.n[OO].min)
+      }
+    }
+
+    function kO(OO) {
+      var DO;
+      return null !== (DO = OO.draft) && void 0 !== DO ? DO : OO.live
+    }
+
+    function aO(OO) {
+      const DO = kO(OO);
+      return null === DO ? {
+        ...uO(OO.kind),
+        sku: OO.sku
+      } : {
+        sku: OO.sku,
+        name: DO.name,
+        description: DO.description,
+        icon: DO.icon,
+        price: String(DO.price)
+      }
+    }
+
+    function QO(OO) {
+      return OO.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_+|_+$/g, "").slice(0, TO.o).replace(/_+$/, "")
+    }
+
+    function LO(OO) {
+      const DO = OO.replace(/\s/g, "");
+      return /^\d+$|^\d{1,3}([,.']\d{3})+$/.test(DO) ? Number(DO.replace(/[,.']/g, "")) : NaN
+    }
+
+    function gO(OO) {
+      return {
+        name: OO.name.trim(),
+        description: OO.description.trim(),
+        icon: OO.icon,
+        price: LO(OO.price)
+      }
+    }
+
+    function zO(OO, DO, MO) {
+      const HO = {};
+      null !== MO && ((0, TO.r)(DO.sku) ? MO.some((OO => OO.sku === DO.sku)) && (HO.sku = "creatorMonetise:skuTaken") : HO.sku = "" === DO.sku ? "creatorMonetise:skuMissing" : "creatorMonetise:skuFormat");
+      const IO = DO.name.trim();
+      "" === IO ? HO.name = "creatorMonetise:nameMissing" : IO.length > TO.k && (HO.name = "creatorMonetise:nameTooLong"), DO.description.trim().length > TO.d && (HO.description = "creatorMonetise:descriptionTooLong");
+      const {
+        min: uO,
+        max: kO
+      } = TO.n[OO], aO = LO(DO.price);
+      return aO >= uO && aO <= kO || (HO.price = `creatorMonetise:priceRange_${OO}`), (0, SO.j)(DO.icon) || (HO.icon = "creatorMonetise:iconMissing"), HO
+    }
+
+    function EO(OO, DO) {
+      const MO = OO && kO(OO);
+      if (!MO) return !1;
+      const TO = gO(DO);
+      return TO.name === MO.name && TO.description === MO.description && TO.icon === MO.icon && TO.price === MO.price
+    }
+
+    function PO(OO) {
+      switch (OO.outcome) {
+        case "conflict":
+          return "creatorMonetise:saveConflict";
+        case "limit":
+          return `creatorMonetise:limit_${OO.limit}`;
+        case "notAllowed":
+          return "creatorMonetise:saveNotAllowed";
+        case "failed":
+          return "creatorMonetise:saveFailed"
+      }
+      return console.warn("Unknown creator product write outcome", OO), "creatorMonetise:saveFailed"
+    }
+
+    function xO(OO, DO) {
+      if ("invalid" === OO.outcome) switch (OO.problem) {
+        case "name":
+        case "description":
+        case "price":
+        case "icon":
+        case "sku":
+          return {
+            field: OO.problem, key: `creatorMonetise:invalid_${OO.problem}`
+          };
+        case "membershipPrice":
+          return {
+            field: "price", key: "creatorMonetise:membershipPriceLocked"
+          };
+        case "kindChange":
+          return {
+            field: null, key: "creatorMonetise:saveConflict"
+          }
+      }
+      return "conflict" === OO.outcome && DO ? {
+        field: "sku",
+        key: "creatorMonetise:skuTaken"
+      } : {
+        field: null,
+        key: PO(OO)
+      }
+    }
+  },
+  9539: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => HO,
+      g: () => SO
+    });
+    var TO = MO(9543);
+
+    function SO(OO, DO) {
+      return OO.some((OO => OO.sku === DO.sku)) ? OO.map((OO => OO.sku === DO.sku ? DO : OO)) : [...OO, DO]
+    }
+
+    function HO(OO) {
+      return OO.reduce(((OO, DO) => OO + DO.products.filter(TO.c).length), 0)
+    }
+  },
+  9810: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => HO,
+      g: () => SO,
+      i: () => IO,
+      j: () => kO
+    });
+    var TO = MO(9543);
+
+    function SO(OO, DO) {
+      const MO = [];
+      return "disabled" === OO.status ? MO.push(OO.disabledByDeveloper ? "disabledByDeveloper" : "disabled") : ("rejected" === OO.status || "pendingReview" === OO.status && !DO) && MO.push(OO.status), null === OO.draft || null === OO.live || DO || MO.push("editPending"), MO
+    }
+
+    function HO(OO) {
+      return "approved" === OO.status || "disabled" === OO.status
+    }
+
+    function IO(OO, DO) {
+      return (0, TO.c)(OO) || DO && HO(OO)
+    }
+    const uO = {
+      rejected: 0,
+      pendingReview: 1,
+      approved: 2,
+      disabled: 3
+    };
+
+    function kO(OO) {
+      return [...OO].sort(((OO, DO) => {
+        const MO = (0, TO.c)(OO) ? 0 : 1,
+          SO = (0, TO.c)(DO) ? 0 : 1;
+        return uO[OO.status] - uO[DO.status] || MO - SO
       }))
     }
-    const hI = {
-        latin: qI(XI),
-        rest: qI(HI)
-      },
-      ZI = new RegExp(`[${hI.rest.map((II=>{let[JI,iI]=II;return`\\u{${JI.toString(16)}}-\\u{${iI.toString(16)}}`})).join("")}]`, "u");
-
-    function KI(II) {
-      return JI => {
-        console.warn(`[bloxd-wasm-client] the text font's ${II} file did not load`, JI)
-      }
-    }
-    const yI = ["latin", "rest"];
-    const cI = new Set,
-      nI = new Set;
-    let CI = !1;
-    var FI = iI(41764),
-      NI = iI(11681),
-      AI = iI(11095),
-      VI = iI(11287),
-      bI = iI(11408),
-      WI = iI(11520),
-      GI = iI(11542),
-      jI = iI(11557),
-      oI = iI(41658);
-    const fI = {
-        youtube: NI.d,
-        "person-military-pointing": AI.c,
-        sparkle: VI.d,
-        user: bI.d,
-        wifi: WI.faWifi,
-        wrench: GI.g,
-        zap: jI.e,
-        ...kI.d
-      },
-      sI = new Map(Object.entries(fI).map((II => {
-        let [JI, iI] = II;
-        return [JI, (0, oI.e)(iI)]
-      })));
-    let tI = !1;
-    const SI = new Set;
-    const TI = 397,
-      dI = 1,
-      aI = {
-        translate: II => [II],
-        keyBindingText: II => II,
-        socialBadge: () => null,
-        hiddenNames: {},
-        loadsFontRest: !1
-      };
-    let OI = null,
-      YI = 0,
-      RI = "none";
-
-    function QI() {
-      return YI
-    }
-    const UI = new Set;
-
-    function lI(II) {
-      return UI.add(II), () => {
-        UI.delete(II)
-      }
-    }
-
-    function vI() {
-      YI++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? (cI.clear(), nI.clear(), CI = !1, RI = "all") : "none" === RI && (RI = "notBoards");
-      for (const II of UI) II()
-    }(0, kI.h)((() => {
-      vI(!1)
-    })), (0, wI.u)((() => {
-      (function() {
-        const II = tI;
-        return tI = !1, II
-      })() && vI(!1)
-    }));
-    const zI = new class {
-      constructor(II) {
-        this.loaded = II, this.latin = null, this.landed = new Set, this.rest = null, this.restWanted = !1
-      }
-      load() {
-        if (null === this.latin) {
-          this.latin = new FontFace(LI, `url(${(0,DI.h)()}) format("woff2")`, {
-            unicodeRange: XI
-          }).load().then((II => {
-            document.fonts.add(II), this.land("latin")
-          }), KI("Latin"));
-          const II = new FontFace(LI, `url(${(0,DI.j)()}) format("woff2")`, {
-            unicodeRange: HI,
-            display: "swap"
-          });
-          document.fonts.add(II), II.loaded.then((() => {
-            this.land("rest")
-          }), KI("rest")), this.rest = II, this.restWanted && II.load()
-        }
-        return this.latin
-      }
-      land(II) {
-        this.landed.add(II), this.loaded(II)
-      }
-      drawsWithout(II, JI) {
-        return !this.landed.has(II) && ("latin" === II || ZI.test(JI) || JI.includes("\\u"))
-      }
-      loadRest() {
-        var II;
-        this.restWanted || (this.restWanted = !0, null === (II = this.rest) || void 0 === II || II.load())
-      }
-      async untilLoadedFor(II) {
-        await this.load(), this.loadFor(II), await document.fonts.load(`16px '${LI}'`, II).catch((JI => {
-          console.warn("[bloxd-wasm-client] the text font did not load for", II, JI)
-        }))
-      }
-      loadFor(II) {
-        !this.restWanted && ZI.test(II) && this.loadRest()
-      }
-    }((II => {
-      vI(function(II) {
-        return cI.has(II)
-      }(II))
-    }));
-
-    function BI(II) {
-      Object.assign(aI, II), aI.loadsFontRest && zI.loadRest(), vI(!1)
-    }
-
-    function IJ(II) {
-      if (II === OI) return;
-      const JI = OI;
-      OI = II,
-        function(II) {
-          if (CI) return !0;
-          const JI = II.flatMap((II => null === II ? [] : [(0, PI.zc)(II)]));
-          for (const iI of nI)
-            for (const II of JI)
-              if (iI.includes(II)) return !0;
-          return !1
-        }([JI, II]) && vI()
-    }
-
-    function JJ(II) {
-      if ("none" === RI || null === II) return;
-      II(TI, "all" === RI ? 0 : dI, new Uint8Array(0)) && (RI = "none")
-    }
-    const iJ = new Map,
-      pJ = new Map;
-
-    function rJ(II, JI, iI) {
-      var pI;
-      const rI = iI ? `${II}#${iI.join(",")}` : II,
-        mI = iJ.get(rI);
-      if (mI) return mI.image;
-      const EI = {
-        image: null !== (pI = pJ.get(rI)) && void 0 !== pI ? pI : null
-      };
-      return iJ.set(rI, EI), JI().then((async II => {
-        if (null === II) return null;
-        const JI = new Image;
-        JI.crossOrigin = "anonymous", JI.src = II, await JI.decode();
-        const pI = await createImageBitmap(JI);
-        if (!iI) return pI;
-        try {
-          return function(II, JI) {
-            let [iI, pI, rI] = JI;
-            const mI = (0, MI.g)(II.width, II.height),
-              {
-                canvas: EI
-              } = mI;
-            return mI.drawImage(II, 0, 0), mI.globalCompositeOperation = "multiply", mI.fillStyle = `rgb(${iI}, ${pI}, ${rI})`, mI.fillRect(0, 0, EI.width, EI.height), mI.globalCompositeOperation = "destination-in", mI.drawImage(II, 0, 0), EI
-          }(pI, iI)
-        } finally {
-          pI.close()
-        }
-      })).then((II => {
-        iJ.get(rI) === EI && pJ.delete(rI), II !== EI.image && (EI.image = II, vI(!1))
-      }), (JI => {
-        console.warn(`[bloxd-wasm-client] text icon ${II} did not load`, JI), iJ.get(rI) === EI && (iJ.delete(rI), pJ.delete(rI), null !== EI.image && vI(!1))
-      })), EI.image
-    }(0, eI.e)((() => {
-      pJ.clear();
-      for (const [II, {
-          image: JI
-        }] of iJ) null !== JI && pJ.set(II, JI);
-      iJ.clear(), vI(!1)
-    }));
-    const mJ = new Set(pI.e),
-      EJ = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
-
-    function gJ() {
-      (0, FI.d)().catch((() => {}))
-    }
-
-    function wJ(II) {
-      return mJ.has(II) ? rJ(`icon:${II}`, (async () => {
-        var JI, iI;
-        return null !== (JI = null === (iI = (0, eI.j)()) || void 0 === iI ? void 0 : iI.textureUrl(II)) && void 0 !== JI ? JI : (await (0, FI.c)()).ingameIconUrl(II)
-      })) : null
-    }
-    let MJ = "unasked";
-    const uJ = {
-      get canSeeRealPlayerNames() {
-        return uI.featureFlags.canSeeRealPlayerNames
-      },
-      get canSeePlayerWrittenText() {
-        return uI.featureFlags.canSeePlayerWrittenText
-      },
-      get localPlayerDbId() {
-        return OI
-      },
-      shownPlayerName: II => (0, xI.d)(II, aI.hiddenNames),
-      translate: (II, JI) => {
-        const iI = "object" === typeof JI && null !== JI ? JI : void 0;
-        return aI.translate(II, (0, xI.g)(iI, aI.hiddenNames))
-      },
-      keyBindingText: II => aI.keyBindingText(II),
-      socialBadge: II => aI.socialBadge(II, aI.hiddenNames),
-      iconImage: function(II) {
-        if (mJ.has(II)) return wJ(II);
-        if ("unasked" === MJ && (MJ = "loading", (0, gI.g)().then((() => {
-            MJ = "in", vI(!1)
-          }), (II => {
-            MJ = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", II)
-          }))), "in" !== MJ) return null;
-        const JI = (0, EI.e)(II),
-          iI = void 0 === JI ? void 0 : (0, mI.itemTypeNameOf)(JI);
-        if ("Gun" === iI) return null;
-        const pI = (0, gI.e)(II),
-          wI = void 0 !== iI && EJ.has(iI);
-        if (wI && void 0 === pI) return null;
-        const MI = void 0 !== JI && "GrayscaleArmour" === (0, mI.itemTypeOf)(JI) || Object.hasOwn(rI.c, II),
-          uI = null !== pI && void 0 !== pI ? pI : II;
-        return rJ(wI ? `block:${uI}` : `item:${uI}`, (async () => {
-          var II, JI;
-          const iI = (0, eI.j)(),
-            pI = await (0, FI.d)();
-          return null !== (II = null !== (JI = null === iI || void 0 === iI ? void 0 : iI.textureUrl(uI)) && void 0 !== JI ? JI : pI.itemSpriteUrl(uI)) && void 0 !== II ? II : wI ? null : pI.notFoundUrl()
-        }), MI ? (0, rI.e)(II) : void 0)
-      },
-      effectImage: wJ,
-      rankIcon: function(II) {
-        const JI = sI.get(II);
-        if (JI) return JI;
-        const iI = (0, oI.t)(II);
-        return iI ? (sI.set(II, iI), iI) : ((0, oI.l)() ? SI.has(II) || (SI.add(II), console.warn(`[bloxd-wasm-client] unknown rank icon "${II}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : tI = !0, null)
-      },
-      isItemName: II => void 0 !== (0, EI.e)(II),
-      glyphsShown: II => {
-        zI.loadFor(II)
-      },
-      boardDrawn: (II, JI) => {
-        ! function(II, JI, iI) {
-          for (const pI of yI) iI.drawsWithout(pI, II) && cI.add(pI);
-          !JI || CI || nI.has(II) || (nI.add(II), nI.size > 64 && (nI.clear(), CI = !0))
-        }(II, JI, zI)
-      }
-    }
   },
-  41748: (II, JI, iI) => {
-    function pI() {
-      return iI(41755)
-    }
-
-    function rI() {
-      return iI(41758)
-    }
-
-    function mI(II) {
-      return ["pl", "ru", "tr", "uk", "vi"].includes(II)
-    }
-    iI.d(JI, {
-      d: () => mI,
-      h: () => pI,
-      j: () => rI
-    })
-  },
-  41777: (II, JI, iI) => {
-    function pI(II) {
-      let JI = mI[II];
-      const iI = II.split(" ");
-      if (iI.splice(iI.length - 2, 2), iI.length > 0) {
-        const II = iI.join(" "),
-          pI = rI[II];
-        pI && (JI = pI)
-      }
-      return JI
-    }
-    iI.d(JI, {
-      c: () => mI,
-      e: () => pI
+  9533: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => LO,
+      d: () => gO,
+      g: () => QO,
+      j: () => aO,
+      k: () => kO,
+      n: () => zO,
+      q: () => EO
     });
-    const rI = {
+    var TO = MO(63),
+      SO = MO(1989),
+      HO = MO(1410),
+      IO = MO(9398),
+      uO = MO(9539);
+    async function kO(OO, DO) {
+      return await SO.d.makeSocialApiRequest("/social/creator-products/upsert", OO, DO)
+    }
+    async function aO(OO, DO) {
+      return await SO.d.makeSocialApiRequest("/social/creator-products/set-enabled", OO, DO)
+    }
+    async function QO(OO, DO) {
+      return await SO.d.makeSocialApiRequest("/social/creator-products/review", OO, DO)
+    }
+    async function LO(OO, DO) {
+      const MO = await SO.d.makeSocialApiRequest("/social/creator-products/review-queue", OO, {
+        cursor: DO
+      }, {
+        retries: 2
+      });
+      if ("ok" !== MO.outcome) throw new Error(`Creator product review queue answered ${MO.outcome}`);
+      return {
+        items: MO.items,
+        cursor: MO.cursor
+      }
+    }
+    async function gO(OO, DO) {
+      return await SO.d.makeSocialApiRequest("/social/creator-sales/summary", OO, {
+        schematicId: DO
+      }, {
+        retries: 2
+      })
+    }
+
+    function zO(OO) {
+      const {
+        userContext: DO,
+        isUserContextUpdating: MO
+      } = (0, HO.d)(), [kO, aO] = (0, IO.h)((async () => await async function(OO, DO) {
+        const MO = await SO.d.makeSocialApiRequest("/social/creator-products/list", OO, {
+          schematicId: DO
+        }, {
+          retries: 2
+        });
+        if ("ok" !== MO.outcome) throw new Error(`Creator products answered ${MO.outcome}`);
+        return {
+          schematicId: DO,
+          ownerDbId: MO.ownerDbId,
+          products: MO.products
+        }
+      }(DO, OO)), [DO, OO], !MO, "Failed to load creator products", {
+        keepOnReload: DO => DO.schematicId === OO
+      });
+      return {
+        state: kO,
+        onProduct: (0, TO.useCallback)((OO => {
+          aO((DO => ({
+            ...DO,
+            products: (0, uO.g)(DO.products, OO)
+          })))
+        }), [aO])
+      }
+    }
+
+    function EO(OO, DO) {
+      const {
+        userContext: MO,
+        isUserContextUpdating: kO
+      } = (0, HO.d)(), [aO, QO] = (0, IO.h)((async () => await async function(OO, DO) {
+        const MO = await SO.d.makeSocialApiRequest("/social/creator-products/games", OO, void 0 === DO ? {} : {
+          ownerDbId: DO
+        }, {
+          retries: 2
+        });
+        if ("ok" !== MO.outcome) throw new Error(`Creator product games answered ${MO.outcome}`);
+        return MO.games
+      }(MO, OO)), [MO, OO], DO && !kO, "Failed to load creator products");
+      return {
+        state: aO,
+        onProduct: (0, TO.useCallback)((OO => {
+          QO((DO => DO.map((DO => DO.schematicId !== OO.schematicId ? DO : {
+            ...DO,
+            products: (0, uO.g)(DO.products, OO)
+          }))))
+        }), [QO])
+      }
+    }
+  },
+  9770: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => IO,
+      d: () => HO,
+      e: () => uO
+    });
+    var TO = MO(1309),
+      SO = MO(2028);
+
+    function HO(OO) {
+      return (0, SO.r)((0, TO.e)(OO), "monetise")
+    }
+
+    function IO(OO) {
+      return `${SO.v.monetise}/${encodeURIComponent(OO)}`
+    }
+    const uO = "/docs/how-to-monetise-your-game"
+  },
+  7753: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => HO
+    });
+    var TO = MO(63);
+    let SO = null;
+
+    function HO() {
+      const [OO, DO] = (0, TO.useState)(null);
+      return (0, TO.useEffect)((() => {
+        let OO = !1;
+        return SO ??= Promise.all([MO.e(104), MO.e(105), MO.e(107), MO.e(106), MO.e(108), MO.e(103), MO.e(178), MO.e(40), MO.e(181)]).then((() => MO(42724))), SO.then((MO => {
+          OO || DO(MO)
+        }), (OO => {
+          console.error("Could not load the default textures", OO), SO = null
+        })), () => {
+          OO = !0
+        }
+      }), []), OO
+    }
+  },
+  9569: (OO, DO, MO) => {
+    function TO(OO) {
+      let DO = HO[OO];
+      const MO = OO.split(" ");
+      if (MO.splice(MO.length - 2, 2), MO.length > 0) {
+        const OO = MO.join(" "),
+          TO = SO[OO];
+        TO && (DO = TO)
+      }
+      return DO
+    }
+    MO.d(DO, {
+      d: () => HO,
+      f: () => TO
+    });
+    const SO = {
         Black: [29, 29, 33],
         Red: [176, 46, 38],
         Green: [94, 124, 22],
@@ -1045,7 +904,7 @@ export const modules = {
         Orange: [249, 128, 29],
         White: [249, 255, 254]
       },
-      mI = {
+      HO = {
         "Wood Helmet": [163, 120, 69],
         "Wood Chestplate": [163, 120, 69],
         "Wood Leggings": [163, 120, 69],
@@ -1053,95 +912,267 @@ export const modules = {
         "Wood Gauntlets": [163, 120, 69]
       }
   },
-  41661: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => rI,
-      c: () => DI,
-      d: () => PI,
-      g: () => xI
+  9758: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => TO
     });
-    var pI = iI(39331);
-    const rI = !1,
-      mI = 12e3,
-      EI = 101,
-      gI = pI.d,
-      wI = (() => {
-        const II = (mI / 1e3) ** (1 / (EI - 2)),
-          JI = 1e3 / gI,
-          iI = [0, 0];
-        for (let pI = 2; pI <= EI; pI++) iI.push(iI[pI - 1] + Math.round(JI * II ** (pI - 2)) * gI);
-        return iI
-      })();
-
-    function MI(II) {
-      return II < EI ? wI[II + 1] - wI[II] : mI
-    }
-
-    function uI(II) {
-      return II <= EI ? wI[Math.max(II, 1)] : wI[EI] + (II - EI) * mI
-    }
-
-    function xI(II) {
-      let JI;
-      if (II >= wI[EI]) JI = EI + Math.floor((II - wI[EI]) / mI);
-      else
-        for (JI = 1; wI[JI + 1] <= II;) JI++;
-      return {
-        level: JI,
-        xpIntoLevel: II - uI(JI),
-        xpForNextLevel: MI(JI)
+    const TO = {
+      "skyblock:forged:astral-astral-astral": {
+        name: "Heart of the Cosmos",
+        lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
+        damageMultiplier: 1.8,
+        cooldownMultiplier: .8,
+        ability: "starfall"
+      },
+      "skyblock:forged:astral-moonstone-sanguine": {
+        name: "Eclipse Edge",
+        lore: "Moonlight over starlight over blood: the sky goes dark wherever it is drawn.",
+        damageMultiplier: 1.7,
+        cooldownMultiplier: .81,
+        ability: "eclipseField"
+      },
+      "skyblock:forged:astral-diamond-moonstone": {
+        name: "Starcutter",
+        lore: "A blade so sharp the Forge Mother swears it once cut a falling star in two.",
+        damageMultiplier: 1.65,
+        cooldownMultiplier: .83,
+        ability: "starfall"
+      },
+      "skyblock:forged:astral-sanguine-magmasteel": {
+        name: "Triune Flame",
+        lore: "Each of Lord Vulcan's three faces, bound into one burning edge.",
+        damageMultiplier: 1.65,
+        cooldownMultiplier: .83,
+        ability: "magmaWave"
+      },
+      "skyblock:forged:magmasteel-magmasteel-magmasteel": {
+        name: "Vulcan's Bane",
+        lore: "Forged in the heat of his own rift. It remembers the way down.",
+        damageMultiplier: 1.56,
+        cooldownMultiplier: .83,
+        ability: "magmaWave"
+      },
+      "skyblock:forged:magmasteel-astral-sanguine": {
+        name: "Comet's Wake",
+        lore: "It leaves a trail of fire through the air, like something falling from very far up.",
+        damageMultiplier: 1.56,
+        cooldownMultiplier: .83,
+        ability: "starfall"
+      },
+      "skyblock:forged:magmasteel-sanguine-astral": {
+        name: "Vulcan's Ruin",
+        lore: "The Forge Mother made only one, then sat down for a long while.",
+        damageMultiplier: 1.6,
+        cooldownMultiplier: .83,
+        ability: "warcry"
+      },
+      "skyblock:forged:magmasteel-iron-stone": {
+        name: "Forgehand",
+        lore: "A smith's sword: plain to look at, and it hits like a hammer.",
+        damageMultiplier: 1.4,
+        cooldownMultiplier: .9,
+        ability: "quake"
+      },
+      "skyblock:forged:sanguine-sanguine-sanguine": {
+        name: "Crimson Covenant",
+        lore: "It drinks, and so do you.",
+        damageMultiplier: 1.53,
+        cooldownMultiplier: .83,
+        ability: "bloodPact"
+      },
+      "skyblock:forged:sanguine-astral-moonstone": {
+        name: "Nightbloom",
+        lore: "A red flower that only opens after dark.",
+        damageMultiplier: 1.56,
+        cooldownMultiplier: .83,
+        ability: "eclipseField"
+      },
+      "skyblock:forged:sanguine-iron-wood": {
+        name: "Butcher's Oath",
+        lore: "Heavy, honest and always hungry.",
+        damageMultiplier: 1.35,
+        cooldownMultiplier: .95,
+        ability: "bloodPact"
+      },
+      "skyblock:forged:moonstone-moonstone-moonstone": {
+        name: "Lunar Requiem",
+        lore: "Swung, it leaves a pale arc that lingers like a second moon.",
+        damageMultiplier: 1.35,
+        cooldownMultiplier: .85,
+        ability: "moonDash"
+      },
+      "skyblock:forged:moonstone-astral-moonstone": {
+        name: "Silver Tide",
+        lore: "Pulled by the same moon that pulls the sea.",
+        damageMultiplier: 1.4,
+        cooldownMultiplier: .84,
+        ability: "moonDash"
+      },
+      "skyblock:forged:diamond-diamond-diamond": {
+        name: "Prism Fang",
+        lore: "Every facet catches a different light, and every strike finds a different weakness.",
+        damageMultiplier: 1.29,
+        cooldownMultiplier: .88,
+        ability: "gildedEdge",
+        traits: {
+          crit: 1.8
+        }
+      },
+      "skyblock:forged:diamond-moonstone-gold": {
+        name: "Jeweller's Pride",
+        lore: "Too pretty to fight with. Fight with it anyway.",
+        damageMultiplier: 1.24,
+        cooldownMultiplier: .91,
+        ability: "gildedEdge"
+      },
+      "skyblock:forged:gold-gold-gold": {
+        name: "King's Ransom",
+        lore: "Worth more than the treasure it guards.",
+        damageMultiplier: 1.18,
+        cooldownMultiplier: .91,
+        ability: "gildedEdge",
+        traits: {
+          coins: 2.5
+        }
+      },
+      "skyblock:forged:gold-moonstone-gold": {
+        name: "Midas Moon",
+        lore: "Mobs it fells seem to rattle with coins.",
+        damageMultiplier: 1.18,
+        cooldownMultiplier: .92,
+        ability: "gildedEdge",
+        traits: {
+          coins: 2,
+          bossBane: .6
+        }
+      },
+      "skyblock:forged:iron-iron-iron": {
+        name: "Old Faithful",
+        lore: "It has never let anyone down. It never will.",
+        damageMultiplier: 1.15,
+        cooldownMultiplier: .94,
+        ability: "warcry"
+      },
+      "skyblock:forged:iron-wood-wood": {
+        name: "Militia Blade",
+        lore: "Handed out at the outpost gate when the rift first opened.",
+        damageMultiplier: 1.09,
+        cooldownMultiplier: .97,
+        ability: "warcry"
+      },
+      "skyblock:forged:stone-stone-stone": {
+        name: "Quarryman's Cleaver",
+        lore: "Chipped from one block of stone, handle and all.",
+        damageMultiplier: 1.09,
+        cooldownMultiplier: .97,
+        ability: "quake"
+      },
+      "skyblock:forged:wood-wood-wood": {
+        name: "Lorenzo's Lesson",
+        lore: "Courage matters more than the blade. This one is mostly courage.",
+        damageMultiplier: 1.06,
+        cooldownMultiplier: .97,
+        ability: "warcry"
       }
     }
-    const kI = [
-        ["plain", 1],
-        ["bronze", 10],
-        ["silver", 20],
-        ["gold", 30],
-        ["diamond", 40],
-        ["emerald", 60],
-        ["amethyst", 80],
-        ["ruby", 100]
-      ],
-      eI = {
-        plain: "#959eab",
-        bronze: "#e3965a",
-        silver: "#aac6ea",
-        gold: "#f5d142",
-        diamond: "#66e6f5",
-        emerald: "#5fe08a",
-        amethyst: "#c79bff",
-        ruby: "#ff6b81"
-      };
+  },
+  9552: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => EO,
+      g: () => PO,
+      h: () => LO,
+      j: () => gO
+    });
+    var TO = MO(9561),
+      SO = MO(9572),
+      HO = MO(9569),
+      IO = MO(115);
+    const uO = new Set(["Air", "Unloaded", "temp"]),
+      kO = /[|_]|^Caught Mob |^Reserved|^UNUSED |Projectile$|placeholder/i,
+      aO = new Set(TO.c);
 
-    function PI(II) {
-      return eI[function(II) {
-        var JI;
-        return (null !== (JI = kI.findLast((JI => {
-          let [, iI] = JI;
-          return II >= iI
-        }))) && void 0 !== JI ? JI : kI[0])[0]
-      }(II)]
+    function QO(OO) {
+      var DO;
+      return !uO.has(OO) && !kO.test(OO) && (null === (DO = (0, IO.e)(SO.l, OO)) || void 0 === DO ? void 0 : DO.name) === OO
     }
-    const DI = "trophy"
+
+    function LO(OO) {
+      return aO.has(OO)
+    }
+
+    function gO(OO) {
+      return QO(OO) || LO(OO)
+    }
+    let zO = null;
+
+    function EO() {
+      return zO ??= Object.keys(SO.l).filter(QO).sort(((OO, DO) => Number(void 0 === SO.l[OO].type) - Number(void 0 === SO.l[DO].type))), zO
+    }
+
+    function PO(OO) {
+      var DO, MO;
+      return ("GrayscaleArmour" === (null === (DO = (0, IO.e)(SO.l, OO)) || void 0 === DO ? void 0 : DO.type) || Object.hasOwn(HO.d, OO)) && null !== (MO = (0, HO.f)(OO)) && void 0 !== MO ? MO : null
+    }
   },
-  39331: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => pI
+  9543: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => gO,
+      d: () => uO,
+      g: () => LO,
+      h: () => aO,
+      j: () => QO,
+      k: () => IO,
+      n: () => kO,
+      o: () => TO,
+      r: () => HO
     });
-    const pI = 10
+    const TO = 32,
+      SO = new RegExp(`^[a-z0-9_]{1,${TO}}$`);
+
+    function HO(OO) {
+      return "string" === typeof OO && SO.test(OO)
+    }
+    const IO = 40,
+      uO = 200,
+      kO = {
+        product: {
+          min: 250,
+          max: 1e4
+        },
+        membership: {
+          min: 1,
+          max: 10
+        }
+      },
+      aO = {
+        product: 30,
+        membership: 5
+      },
+      QO = 100,
+      LO = 20;
+
+    function gO(OO) {
+      return void 0 !== OO.draft && null !== OO.draft && "rejected" !== OO.status
+    }
   },
-  7895: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => pI
+  9561: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => TO,
+      c: () => SO
     });
-    const pI = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
+    const TO = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "chrome", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "cog", "coins", "comment-dots", "comment-smile", "commenting", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "cut", "deer", "dice", "discord", "dizzy", "door-closed", "door-open", "download", "edit", "ellipsis", "ellipsis-h", "exclamation", "exclamation-triangle", "expand", "external-link", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-alt", "feather-pointed", "file-alt", "file-clipboard", "file-lines", "file-text", "film", "fire", "fist-raised", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "google-play", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "heart-music-camera-bolt", "history", "horse-saddle", "hourglass", "hourglass-clock", "hourglass-empty", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "info-circle", "instagram", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "list-squares", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "male", "map-marker-check", "map-marker-times", "map-marker-xmark", "masks-theater", "minus", "minus-square", "mitten", "moon", "mouse", "mug-hot", "music", "music-slash", "navicon", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "planet-ringed", "play", "plus", "plus-circle", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "reddit-alien", "redo-alt", "refresh", "right-from-bracket", "robot", "rocket-launch", "rotate-forward", "rotate-left", "rotate-right", "scarf", "scissors", "search", "shield", "shield-alt", "shield-blank", "shield-halved", "shirt", "shoe", "shopping-cart", "sign-out-alt", "skull", "smile", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "subtract", "sun-bright", "sword", "swords", "sync", "t-shirt", "tachometer-alt", "tachometer-alt-fast", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "tiktok", "trash-alt", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "tshirt", "twitch", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-friends", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-crown", "users-gear", "video", "video-camera", "volume", "volume-down", "volume-low", "volume-medium", "volume-slash", "warning", "wifi", "wifi-3", "wifi-strong", "windows", "wrench", "x", "x-twitter", "xmark", "youtube", "zap"],
+      SO = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack", "ban", "bars", "bed", "bee", "bell", "bells", "block-brick", "block-question", "bolt", "boot", "bug", "calendar", "camera-alt", "candy-cane", "caret-down", "caret-left", "caret-right", "caret-up", "cart-shopping", "check", "chess-knight", "chess-rook", "child-reaching", "circle", "circle-check", "circle-info", "circle-plus", "circle-question", "circle-xmark", "clock-rotate-left", "cloud-bolt", "cloud-fog", "cloud-rain", "cloud-snow", "clover", "code", "coins", "comment-dots", "comment-smile", "compress", "computer-mouse", "cookie", "copy", "crosshairs", "crown", "cube", "cubes", "deer", "dice", "door-closed", "door-open", "download", "ellipsis", "exclamation", "expand", "eye", "eye-slash", "eyes", "face-diagonal-mouth", "face-dizzy", "face-raised-eyebrow", "face-smile", "face-worried", "feather-pointed", "file-lines", "film", "fire", "flag", "folder", "folder-image", "folder-open", "gamepad", "gamepad-modern", "gauge-high", "gavel", "gear", "gem", "gift", "gingerbread-man", "globe", "grid-2", "grip-dots-vertical", "hammer", "hand-back-point-up", "hand-fist", "hand-holding-box", "hand-holding-medical", "hand-point-left", "hand-wave", "hands-clapping", "hat-santa", "hat-winter", "hat-witch", "hat-wizard", "heart", "heart-crack", "horse-saddle", "hourglass", "hourglass-clock", "house", "ice-skate", "icicles", "icons", "image", "image-slash", "joystick", "lamp-street", "layer-group", "left-from-bracket", "lightbulb", "link", "list", "location-check", "location-xmark", "lock", "lock-open", "magnifying-glass", "magnifying-glass-plus", "masks-theater", "minus", "mitten", "moon", "mug-hot", "music", "music-slash", "palette", "pants", "party-horn", "paste", "pause", "paw", "pen", "pen-field", "pen-to-square", "person", "person-arrow-down-to-line", "person-arrow-up-from-line", "person-falling-burst", "person-military-pointing", "person-running", "person-skiing", "person-walking", "play", "plus", "power-off", "qrcode", "rainbow", "ranking-star", "recycle", "right-from-bracket", "robot", "rocket-launch", "rotate-left", "rotate-right", "scarf", "scissors", "shield", "shield-halved", "shirt", "shoe", "skull", "snooze", "snowflake", "snowman", "sparkle", "square-dashed", "square-minus", "star", "star-christmas", "stopwatch", "store", "sun-bright", "sword", "swords", "teddy-bear", "terminal", "thumbs-up", "ticket-perforated", "trash-can", "tree-christmas", "triangle-exclamation", "trophy", "truck", "up-from-bracket", "upload", "user", "user-astronaut", "user-check", "user-clock", "user-group", "user-group-crown", "user-magnifying-glass", "user-minus", "user-plus", "user-secret", "user-slash", "user-unlock", "users-gear", "video", "volume", "volume-low", "volume-slash", "wifi", "wrench", "x", "xmark"]
   },
-  41755: (II, JI, iI) => {
-    II.exports = iI.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  9713: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => SO,
+      h: () => HO
+    });
+    var TO = MO(9620);
+    const SO = "Air",
+      HO = Object.freeze(new TO.h(SO, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   },
-  41758: (II, JI, iI) => {
-    II.exports = iI.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
-  }
+  9531: () => {}
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

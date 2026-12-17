@@ -1,3 +1,19 @@
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .EverythingMenuBar:has(.EverythingMenuBarPage .CharCustomisationViewProfile) .EverythingMenuBarStart {
+  display: contents
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .EverythingMenuBar:has(.EverythingMenuBarPage .CharCustomisationViewProfile) .EverythingMenuBarStart .EverythingMenuBarPage {
+  contain: none;
+  flex: none;
+  min-width: max-content;
+  order: 1;
+  width: auto
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .EverythingMenuBar:has(.EverythingMenuBarPage .CharCustomisationViewProfile) .EverythingMenuBarControls {
+  order: 2
+}
+
 html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 {
   --h37-balance-room: calc(max(7.5rem, 2.6rem + 54px) + 4px)
 }
@@ -32,40 +48,23 @@ html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.
   right: calc(max(max(var(--notchRight), env(safe-area-inset-right, 0px), 0px), var(--home-design-nav-right, 0px)) + var(--h22-x-right))
 }
 
-html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .CenteredDivMiddle>.SeasonPassStripBar .H37StripBalance {
-  background-color: #2e3a66;
-  box-sizing: border-box;
-  flex-shrink: 0;
-  height: var(--h35-strip-zoomed);
-  margin-left: calc(8px/var(--h12-strip-zoom));
-  padding: 0 calc(10px/var(--h12-strip-zoom))
-}
-
-html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .CenteredDivMiddle>.SeasonPassStripBar .H37StripBalance .PremiumCurrencyAmountBalance {
-  font-size: calc(18px/var(--h12-strip-zoom))
-}
-
-html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .CenteredDivMiddle>.SeasonPassStripBar .H37StripBalance .StoreWalletPlusContainer {
-  height: calc(18px/var(--h12-strip-zoom));
-  width: calc(18px/var(--h12-strip-zoom))
-}
-
-html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .CenteredDivMiddle>.SeasonPassStripBar .H37StripBalance .StoreWalletPlusContainer .StoreWalletPlus {
-  font-size: calc(13px/var(--h12-strip-zoom))
-}
-
 @media(orientation:portrait) {
-  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.H20MenuOnHome.HomeDesignNewMenus .EverythingMenuContainer .EverythingMenu .EverythingMenuBar {
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.H20MenuOnHome.HomeDesign .EverythingMenuContainer .EverythingMenu .EverythingMenuBar {
     align-items: center;
     box-sizing: border-box;
     padding-top: max(var(--notchTop), env(safe-area-inset-top, 0px), 0px)
   }
 
-  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.H20MenuOnHome.HomeDesignNewMenus .EverythingMenuContainer .EverythingMenu .EverythingMenuBar .EverythingMenuBarTabs {
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.H20MenuOnHome.HomeDesign .EverythingMenuContainer .EverythingMenu .EverythingMenuBar .EverythingMenuBarTabs,
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.H20MenuOnHome.HomeDesign .EverythingMenuContainer .EverythingMenu .EverythingMenuBar .MenuPageTabsDropdown {
     align-items: center;
     align-self: flex-start;
     height: var(--h22-x-box);
     margin-top: var(--h22-x-top)
+  }
+
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.H20MenuOnHome.HomeDesign .EverythingMenuContainer .EverythingMenu .EverythingMenuBar .EverythingMenuBarTabs .MenuBarTabsDropdown {
+    align-self: center
   }
 }
 
@@ -290,8 +289,339 @@ html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.
   }
 }
 
+@media(orientation:portrait) {
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .StudioLayout .StudioLayoutRight .StudioTop {
+    padding-bottom: 0
+  }
+
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .StudioLayout .StudioLayoutRight .StudioBottom .StudioContent {
+    padding: 8px 8px 0
+  }
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H1Nav.H12Nav {
+  gap: 0
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H1Nav.H12Nav .H1ActionLabel {
+  font-size: 12px
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H1Nav.H12Nav>.H1NavItem {
+  flex: 0 0 auto
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H1Nav.H12Nav .H12NavScroll {
+  gap: 4px;
+  padding-top: 8px
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H1Nav.H12Nav .H12NavScroll>:first-child {
+  margin-left: 0;
+  margin-top: 0
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H1Nav.H12Nav .H12NavScroll>:last-child {
+  margin-bottom: 0;
+  margin-right: 0
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H1Nav.H12Nav .H12NavScroll>.H1NavItem+.H1NavItem:before {
+  background-color: hsla(0, 0%, 96%, .1);
+  content: "";
+  height: 1px;
+  left: 25%;
+  pointer-events: none;
+  position: absolute;
+  top: -2.5px;
+  width: 50%
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H1Nav.H12Nav .H12NavScroll>.H1NavItem:after {
+  content: "";
+  inset: -2px 0;
+  position: absolute
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H1Nav.H12Nav .H12NavScroll>.H1NavItem:last-child:after {
+  bottom: 0
+}
+
+@media(orientation:landscape)and (max-height:500px) {
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 :is(.H16NavFrame, .H1Shell):not(.H1ShellBar):not(.H1ShellTablet)>.H1Nav.H12Nav>.H1NavItem {
+    height: 56px
+  }
+
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 :is(.H16NavFrame, .H1Shell):not(.H1ShellBar):not(.H1ShellTablet)>.H1Nav.H12Nav .H12NavScroll {
+    container-type: size;
+    --h12-fade-before: min(var(--h12-nav-scrolled, 0px), 16px);
+    padding-top: 2.5px
+  }
+
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 :is(.H16NavFrame, .H1Shell):not(.H1ShellBar):not(.H1ShellTablet)>.H1Nav.H12Nav .H12NavScroll>.H1NavItem:first-child:before {
+    background-color: hsla(0, 0%, 96%, .1);
+    content: "";
+    height: 1px;
+    left: 25%;
+    pointer-events: none;
+    position: absolute;
+    top: -2.5px;
+    width: 50%
+  }
+
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 :is(.H16NavFrame, .H1Shell):not(.H1ShellBar):not(.H1ShellTablet)>.H1Nav.H12Nav .H12NavScroll>.H1NavItem {
+    height: min((100cqh - 3 * 4px)/3.5, max((100cqh - 4 * 4px)/4.5, (44px - (100cqh - 4 * 4px)/4.5) * 100000), max((100cqh - 5 * 4px)/5.5, (44px - (100cqh - 5 * 4px)/5.5) * 100000), max((100cqh - 6 * 4px)/6.5, (44px - (100cqh - 6 * 4px)/6.5) * 100000), max((100cqh - 7 * 4px)/7.5, (44px - (100cqh - 7 * 4px)/7.5) * 100000), max((100cqh - 8 * 4px)/8.5, (44px - (100cqh - 8 * 4px)/8.5) * 100000));
+    min-height: 44px
+  }
+
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 :is(.H16NavFrame, .H1Shell):not(.H1ShellBar):not(.H1ShellTablet)>.H1Nav.H12Nav .H12NavScroll>.H1Action-achievements {
+    height: calc(1.1*min((100cqh - 3 * 4px) / 3.5, max((100cqh - 4 * 4px) / 4.5, (44px - (100cqh - 4 * 4px) / 4.5) * 100000), max((100cqh - 5 * 4px) / 5.5, (44px - (100cqh - 5 * 4px) / 5.5) * 100000), max((100cqh - 6 * 4px) / 6.5, (44px - (100cqh - 6 * 4px) / 6.5) * 100000), max((100cqh - 7 * 4px) / 7.5, (44px - (100cqh - 7 * 4px) / 7.5) * 100000), max((100cqh - 8 * 4px) / 8.5, (44px - (100cqh - 8 * 4px) / 8.5) * 100000)));
+    min-height: 48.4px
+  }
+
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 :is(.H16NavFrame, .H1Shell):not(.H1ShellBar):not(.H1ShellTablet)>.H1Nav.H12Nav .H12NavScroll .H1ActionBadge {
+    top: 2px
+  }
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H1ShellTablet:not(.H1ShellBar) .H1Nav.H12Nav>.H1NavItem {
+  height: 64px;
+  min-height: 0
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H1ShellTablet:not(.H1ShellBar) .H1Nav.H12Nav .H12NavScroll>.H1NavItem {
+  flex-basis: 60px
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H1ShellTablet:not(.H1ShellBar) .H1Nav.H12Nav .H1ActionLabel {
+  font-size: 13px
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H1ShellBar .H1Nav.H12Nav .H12NavScroll {
+  padding: 0 0 0 8px
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H1ShellBar .H1Nav.H12Nav .H12NavScroll>.H1NavItem+.H1NavItem:before {
+  height: 50%;
+  left: -2.5px;
+  top: 25%;
+  width: 1px
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H1ShellBar .H1Nav.H12Nav .H12NavScroll>.H1NavItem:after {
+  inset: 0 -2px
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H1ShellBar .H1Nav.H12Nav .H12NavScroll>.H1NavItem:last-child:after {
+  right: 0
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H1ShellBar .H1Nav.H12Nav .H12NavScroll>.H1NavItem,
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H1ShellBar .H1Nav.H12Nav>.H1NavItem {
+  height: 60px;
+  justify-content: flex-start;
+  min-height: 0;
+  min-width: 0;
+  padding: 6px 4px 0;
+  width: 60px
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H1ShellBar .H1Nav.H12Nav .H1ActionLabel {
+  font-size: 10px;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+  line-height: 1.1;
+  max-width: 100%;
+  min-height: 0;
+  overflow-wrap: anywhere;
+  text-align: center;
+  white-space: normal
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .CenteredDivMiddle .SeasonPassStrip .SeasonPassStripSeason .SeasonPassStripSeasonName {
+  overflow: visible;
+  padding-right: 1px
+}
+
+@media(orientation:portrait) {
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .SeasonPassHeader .SeasonPassHeaderTitleBlock {
+    align-items: center;
+    flex-flow: row wrap;
+    gap: .3rem .6rem;
+    min-width: 0
+  }
+
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .SeasonPassHeader .SeasonPassHeaderTitleBlock .SeasonPassHeaderTitleRow {
+    flex: 1 1;
+    min-width: 6rem
+  }
+
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .SeasonPassHeader .SeasonPassHeaderTitleBlock .SeasonPassHeaderTitle {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap
+  }
+
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .SeasonPassHeader .SeasonPassHeaderTitleBlock .SeasonPassHeaderTimeLeft {
+    min-width: 0
+  }
+
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .SeasonPassHeader .SeasonPassHeaderBar {
+    height: 1.5rem
+  }
+
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .SeasonPassHeader .SeasonPassHeaderTierBadge {
+    font-size: 1.3rem;
+    height: 2.6rem;
+    width: 2.6rem
+  }
+
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .SeasonPassHeader .SeasonPassHeaderNextTier {
+    font-size: 1rem;
+    height: 2.2rem;
+    width: 2.2rem
+  }
+
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .SeasonPassTrack {
+    --seasonPassRowHeight: 6.95rem;
+    --seasonPassFinalRowHeight: 9.1rem
+  }
+
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .SeasonPassTrack .SeasonPassTrackColumn:not(.SeasonPassTrackColumnFinal):has(.SeasonPassRewardTileClaim) {
+    height: max(var(--seasonPassRowHeight), 44px + 3.4rem)
+  }
+
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .SeasonPassTrack .SeasonPassTrackRoad .SeasonPassTrackRoadHalf {
+    margin-left: -.2rem;
+    width: .4rem
+  }
+
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .SeasonPassTrack .SeasonPassTrackColumn:not(.SeasonPassTrackColumnFinal) .SeasonPassTrackRoad {
+    --seasonPassRoadBadgeHalf: 1.1rem
+  }
+
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .SeasonPassTrack .SeasonPassTrackColumn:not(.SeasonPassTrackColumnFinal) .SeasonPassTrackRoad .SeasonPassTierNode.SeasonPassTierNodeLarge {
+    --tier-node-size: 2.2rem;
+    --tier-node-font-size: 1rem
+  }
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .CenteredDivMiddle>.SeasonPassStripBar .H37StripBalance {
+  align-items: center;
+  box-sizing: border-box;
+  cursor: pointer;
+  display: flex;
+  flex-shrink: 0;
+  height: var(--h35-strip-zoomed);
+  margin-left: calc(8px/var(--h12-strip-zoom));
+  padding: 0 calc(10px/var(--h12-strip-zoom))
+}
+
+@media(hover:hover) {
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .CenteredDivMiddle>.SeasonPassStripBar .H37StripBalance:hover {
+    filter: brightness(1.15)
+  }
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .CenteredDivMiddle>.SeasonPassStripBar .H37StripBalance.pad-focused {
+  filter: brightness(1.15)
+}
+
+@media(hover:none) {
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .CenteredDivMiddle>.SeasonPassStripBar .H37StripBalance:active {
+    filter: brightness(1.15)
+  }
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .CenteredDivMiddle>.SeasonPassStripBar .H37StripBalance[data-pressing] {
+  --boxEdgeColour: #ffb914;
+  filter: brightness(.8);
+  transition: none
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .CenteredDivMiddle>.SeasonPassStripBar .H37StripBalance .PremiumCurrencyAmountBalance {
+  font-size: calc(18px/var(--h12-strip-zoom))
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .CenteredDivMiddle>.SeasonPassStripBar .H37StripBalance .StoreWalletPlusContainer {
+  height: calc(18px/var(--h12-strip-zoom));
+  width: calc(18px/var(--h12-strip-zoom))
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .CenteredDivMiddle>.SeasonPassStripBar .H37StripBalance .StoreWalletPlusContainer .StoreWalletPlus {
+  font-size: calc(13px/var(--h12-strip-zoom))
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .HomeDesignPageTitle {
+  color: #fff;
+  flex-shrink: 0;
+  font-weight: 800;
+  margin: 0;
+  overflow: hidden;
+  white-space: nowrap
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .EverythingMenuBar:has(.MenuBarTabsDropdown) .HomeDesignPageTitle {
+    flex: 1000 1;
+    font-size: 22px
+  }
+
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .EverythingMenuBar:has(.MenuBarTabsDropdown):has(.HomeDesignPageTitle) .EverythingMenuBarTabs {
+    margin-right: 24px
+  }
+}
+
+@media(orientation:portrait) {
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.H20MenuOnHome.HomeDesign .EverythingMenuContainer .EverythingMenu .EverythingMenuBar .EverythingMenuBarStart:has(>.HomeDesignPageTitle) {
+    align-self: stretch
+  }
+
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.H20MenuOnHome.HomeDesign .EverythingMenuContainer .EverythingMenu .EverythingMenuBar .HomeDesignPageTitle {
+    align-self: flex-start;
+    line-height: var(--h22-x-box);
+    margin-top: var(--h22-x-top)
+  }
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .EverythingMenuBar:has(.HomeDesignPageTitle) .EverythingMenuBarStart {
+  min-width: max-content
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .EverythingMenuBar:has(.HomeDesignPageTitle) .EverythingMenuBarStart .EverythingMenuBarPage {
+  contain: none;
+  min-width: max-content
+}
+
+@media(orientation:portrait)and (max-width:600px) {
+  html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .EverythingMenuBar:has(.HomeDesignPageTitle) .MenuBarTabsDropdown .BloxdDropdownControl .MenuBarTab>:not(.MenuBarTabLabel) {
+    display: none
+  }
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H16PartyPage>.HomeDesignPageTitle {
+  left: max(max(var(--notchLeft), env(safe-area-inset-left, 0px), 0px) + 8px, 16px);
+  line-height: var(--h22-x-box);
+  position: absolute;
+  right: calc(max(var(--notchRight), env(safe-area-inset-right, 0px), 0px) + var(--h22-x-right) + var(--h22-x-box) + max(1rem, 14px) + var(--h37-balance-room) + 24px);
+  top: calc(max(var(--notchTop), env(safe-area-inset-top, 0px), 0px) + var(--h22-x-top))
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17:is(.H16NavOnLeft, .H16NavOnRight, .H16NavOnBottom) .H16PartyPage>.HomeDesignPageTitle {
+  right: calc(max(var(--notchRight), env(safe-area-inset-right, 0px), 0px) + var(--h22-x-right) + var(--h37-balance-room) + 24px)
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H16PartyPage .PartyHomeOldPage .SocialMenuParty .SocialSectionTitle {
+  display: none
+}
+
+html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H16PartyPage:has(.PartyQrButton.GenericPopupCornerButton)>.HomeDesignPageTitle {
+  left: calc(max(var(--notchLeft), env(safe-area-inset-left, 0px), 0px) + var(--h22-x-right) + 23px + var(--h22-x-box))
+}
+
 html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDevicePhone {
-  --home-tile-gap: 10px;
+  --home-tile-gap: 5px;
   --home-tile-target: var(--home-tile-target-phone-landscape);
   --home-tile-height-per-width: var(--home-tile-height-per-width-phone-landscape)
 }
@@ -311,7 +641,7 @@ html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.
 }
 
 html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDeviceTablet {
-  --home-tile-gap: 12px;
+  --home-tile-gap: 6px;
   --home-tile-target: var(--home-tile-target-tablet-landscape);
   --home-tile-height-per-width: var(--home-tile-height-per-width-tablet-landscape)
 }
@@ -417,26 +747,42 @@ html.HomeDesign-H37.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.
 }
 
 html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .HomeDesignAd-anchor {
-  left: var(--home-design-nav-left, 0);
-  right: var(--home-design-nav-right, 0);
   z-index: 17
 }
 
-html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H16NavFrame.H1ShellBar {
-  bottom: var(--home-ad-anchor-clearance, 0)
+@media(orientation:landscape) {
+  html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .HomeDesignAd-anchor {
+    left: var(--home-design-nav-left, 0);
+    right: var(--home-design-nav-right, 0)
+  }
+}
+
+@media(orientation:portrait) {
+  html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H16NavFrame:not(.H1ShellBar) {
+    bottom: var(--home-ad-anchor-clearance, 0)
+  }
+}
+
+html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign .EverythingMenuContainer {
+  --menuFootClear: max(0px, calc(var(--home-ad-anchor-clearance, 0px) - var(--notchBottom)))
 }
 
 html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H16PartyPage,
-html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus .EverythingMenuContainer {
-  --home-design-menu-height: calc(100dvh - var(--home-design-nav-bottom, 0px) - var(--home-ad-anchor-clearance, 0px))
+html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H20AlertsPage,
+html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .StudioLayout {
+  --menuFootClear: var(--home-ad-anchor-clearance, 0px)
 }
 
 html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H20AlertsPage {
-  bottom: calc(var(--home-design-nav-bottom, 0px) + var(--home-ad-anchor-clearance, 0px))
+  padding-bottom: 0
 }
 
-html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .StudioLayout {
-  padding-bottom: calc(var(--home-design-nav-bottom, 0px) + var(--home-ad-anchor-clearance, 0px))
+html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H20AlertsPage .NotificationTrayRows {
+  padding-bottom: calc(var(--h20-page-end) + var(--menuFootClear))
+}
+
+html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .StudioLayout .StudioContent {
+  padding-bottom: var(--menuFootClear)
 }
 
 html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 {
@@ -469,13 +815,6 @@ html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.
   zoom: var(--h35-strip-track)
 }
 
-html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .CenteredDivMiddle>.SeasonPassStripBar .H33SearchBox {
-  font-size: calc(var(--h35-strip)*.45/var(--h12-strip-zoom));
-  height: var(--h35-strip-zoomed);
-  margin-left: calc(8px/var(--h12-strip-zoom));
-  width: var(--h35-strip-zoomed)
-}
-
 @media(orientation:portrait) {
   html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .SeasonPassRewardTile.SeasonPassRewardTile-large:has(>.SeasonPassRewardTileClaim) .SeasonPassRewardTileName {
     align-self: flex-start;
@@ -488,29 +827,33 @@ html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.
   padding: 0
 }
 
-html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H35GiftRowBalanceShown .EverythingMenuContainer .EverythingMenu.EverythingMenuWithBar {
+html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H35GiftRowBalanceShown .EverythingMenuContainer .EverythingMenu.EverythingMenuWithBar {
   --menuBarBottom: 0px
 }
 
-html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H35GiftRowBalanceShown .EverythingMenuContainer .EverythingMenuBar {
+html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H35GiftRowBalanceShown .EverythingMenuContainer .EverythingMenuBar {
   display: none
 }
 
-html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H35GiftRowBalanceShown .EverythingMenuContainer .CosmeticShopDetail .CosmeticShopDetailHeader {
+html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H35GiftRowBalanceShown .EverythingMenuContainer .CosmeticShopDetail .CosmeticShopDetailHeader {
   padding-top: calc(max(var(--notchTop), env(safe-area-inset-top, 0px), 0px) + .6rem)
 }
 
-html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H35GiftRowBalanceShown .EverythingMenuContainer .CosmeticShopGiftToggle {
+html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H35GiftRowBalanceShown .EverythingMenuContainer .CosmeticShopGiftToggle {
   align-items: center;
   display: flex;
   gap: 16px;
   justify-content: center
 }
 
-html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H35GiftRowBalanceShown .EverythingMenuContainer .CosmeticShopGiftToggle .H35GiftRowWallet {
+html.HomeDesign-H35.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H35GiftRowBalanceShown .EverythingMenuContainer .CosmeticShopGiftToggle .H35GiftRowWallet {
   color: #fff;
   height: auto;
   padding: 2px 6px
+}
+
+html.HomeDesignAnchorAd {
+  --home-ad-foot: max(var(--notchBottom), env(safe-area-inset-bottom, 0px), 0px)
 }
 
 html.HomeDesignAnchorAd .HomePage {
@@ -534,90 +877,47 @@ html:where(.HomeDesignAnchorAd) .LiveStreamPromotion {
   bottom: max(var(--notchBottom), 1rem, var(--home-ad-anchor-clearance, 0px) + 8px)
 }
 
-.HomeDesignAd {
+.HomeDesignAd.HomeDesignAd-anchor {
   align-items: center;
+  bottom: 0;
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
-  pointer-events: auto
-}
-
-.HomeDesignAd.HomeDesignAdHidden {
-  visibility: hidden
-}
-
-.HomeDesignAd .HomeDesignAdLabel {
-  align-self: flex-start;
-  color: #d2d2d2;
-  font-size: var(--home-text-small);
-  height: 16px;
-  line-height: 16px;
-  line-height: 1.2;
-  text-transform: uppercase
-}
-
-.HomeDesignAd.HomeDesignAd-anchor {
-  background-color: #1d2540;
-  bottom: 0;
+  height: var(--home-ad-anchor-clearance);
+  justify-content: flex-end;
   left: 0;
-  padding: 16px max(var(--notchRight), env(safe-area-inset-right, 0px), 16px) max(var(--notchBottom), env(safe-area-inset-bottom, 0px), 8px) max(var(--notchLeft), env(safe-area-inset-left, 0px), 16px);
+  padding: 0 max(var(--notchRight), env(safe-area-inset-right, 0px), 0px) var(--home-ad-foot) max(var(--notchLeft), env(safe-area-inset-left, 0px), 0px);
+  pointer-events: none;
   position: fixed;
   right: 0;
   z-index: 3
 }
 
-.HomeDesignAd.HomeDesignAd-anchor .HomeDesignAdLabel {
-  align-self: center
+.HomeDesignAd.HomeDesignAd-anchor.HomeDesignAdHidden {
+  visibility: hidden
 }
 
-@media(orientation:landscape) {
-  .HomeDesignAd.HomeDesignAd-anchor {
-    flex-direction: row;
-    gap: 6px;
-    justify-content: center
+.HomeDesignAd.HomeDesignAd-anchor .HomeDesignAdRemProbe {
+  height: 0;
+  position: absolute;
+  width: 1rem
+}
+
+.HomeDesignAd.HomeDesignAd-anchor .HomeDesignAdHolder {
+  position: relative
+}
+
+.HomeDesignAd.HomeDesignAd-anchor .HomeDesignAdRing {
+  pointer-events: auto;
+  position: absolute
+}
+
+@media(hover:none) {
+
+  .HomeDesignAd.HomeDesignAd-anchor .AdBanner,
+  .HomeDesignAd.HomeDesignAd-anchor .HomeDesignAdRing {
+    transform: translateZ(0)
   }
-}
-
-.HomeDesignAd.HomeDesignAd-anchor.HomeDesignAdFlush {
-  padding: 0 max(var(--notchRight), env(safe-area-inset-right, 0px), 0px) max(var(--notchBottom), env(safe-area-inset-bottom, 0px), 0px) max(var(--notchLeft), env(safe-area-inset-left, 0px), 0px)
-}
-
-.H33SearchBox {
-  align-items: center;
-  align-self: center;
-  background: none;
-  background-color: #3c4b68;
-  border: none;
-  box-sizing: content-box;
-  box-sizing: border-box;
-  color: inherit;
-  color: #fff;
-  display: flex;
-  flex-shrink: 0;
-  font: inherit;
-  font-size: calc(var(--h22-x-glyph)*.8);
-  height: var(--h22-x-box);
-  justify-content: center;
-  letter-spacing: inherit;
-  line-height: inherit;
-  margin: 0 0 0 8px;
-  padding: 0;
-  text-align: inherit;
-  text-shadow: inherit;
-  text-transform: inherit;
-  width: var(--h22-x-box)
-}
-
-.H33SearchBox[data-pressing] {
-  background-color: #394980;
-  transition: none
-}
-
-.H33SearchBox.H33SearchBoxCorner {
-  position: fixed;
-  right: calc(max(max(var(--notchRight), env(safe-area-inset-right, 0px), 0px), var(--home-design-nav-right, 0px)) + var(--h22-x-right));
-  top: calc(max(var(--notchTop), env(safe-area-inset-top, 0px), 0px) + var(--h22-x-top));
-  z-index: 17
 }
 
 @media(orientation:portrait)and (max-width:500px) {
@@ -642,29 +942,35 @@ html:where(.HomeDesignAnchorAd) .LiveStreamPromotion {
   }
 }
 
-html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome .EverythingMenuContainer .EverythingMenu {
+html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome .EverythingMenuContainer .EverythingMenu {
   --h29-balance-room: calc(max(7.5rem, 2.6rem + 54px) + 4px)
 }
 
-html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome .EverythingMenuContainer .EverythingMenu .EverythingMenuBar {
+html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome .EverythingMenuContainer .EverythingMenu .EverythingMenuBar {
   padding-bottom: 0;
   padding-top: 0
 }
 
+html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome .EverythingMenuContainer .EverythingMenu .EverythingMenuBar .EverythingMenuBarTabs,
+html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome .EverythingMenuContainer .EverythingMenu .EverythingMenuBar .MenuPageTabs {
+  margin-bottom: 0
+}
+
 @media(orientation:landscape) {
-  html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome .EverythingMenuContainer .EverythingMenu {
+  html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome .EverythingMenuContainer .EverythingMenu {
     --h33-bar: calc(var(--h22-x-row)*0.8);
     --h22-x-top: calc((var(--h33-bar) - var(--h22-x-box))/2);
     --menuCornerBottom: calc(max(var(--notchTop), env(safe-area-inset-top, 0px), 0px) + var(--h33-bar))
   }
 
-  html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome .EverythingMenuContainer .EverythingMenu.EverythingMenuWithBar {
+  html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome .EverythingMenuContainer .EverythingMenu.EverythingMenuWithBar {
     --menuBarBottom: calc(max(var(--notchTop), env(safe-area-inset-top, 0px), 0px) + var(--h33-bar))
   }
 }
 
 html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H16PartyPage .H16PartyPageBody .PartyJoinSheet .PromptGenericPopupTitle,
 html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H20AlertsPage .NotificationTray.NotificationTrayOnPage .NotificationTrayHeader .NotificationTrayTitle,
+html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .HomeDesignPageTitle,
 html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 :is(.LinksPopup, .CreateCustomLobby)>.PopupHeader {
   font-size: 26px;
   line-height: 1.1
@@ -688,35 +994,37 @@ html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.
   font-size: 18px
 }
 
-html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome .EverythingMenuContainer .MenuBarTabs,
-html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome .EverythingMenuContainer .MenuBarTabsDropdown {
+html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome .EverythingMenuContainer .MenuBarTabs,
+html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome .EverythingMenuContainer .MenuBarTabsDropdown,
+html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome .EverythingMenuContainer .MenuPageTabsDropdown,
+html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome .EverythingMenuContainer .MenuPageTabsRow {
   font-size: max(1.2rem, 14px)
 }
 
-html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome .EverythingMenuContainer .MenuBarWallet .PremiumCurrencyAmountBalance {
+html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome .EverythingMenuContainer .MenuBarWallet .PremiumCurrencyAmountBalance {
   font-size: max(1.6rem, 18px)
 }
 
-html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome .EverythingMenuContainer .MenuBarWallet .StoreWalletPlusContainer {
+html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome .EverythingMenuContainer .MenuBarWallet .StoreWalletPlusContainer {
   height: max(1.6rem, 18px);
   width: max(1.6rem, 18px)
 }
 
-html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome .EverythingMenuContainer .MenuBarWallet .StoreWalletPlusContainer .StoreWalletPlus {
+html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome .EverythingMenuContainer .MenuBarWallet .StoreWalletPlusContainer .StoreWalletPlus {
   font-size: max(1.2rem, 13px)
 }
 
 @media(orientation:landscape) {
-  html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome .EverythingMenuContainer .StoreRecipientStrip :is(.StoreRecipientLabel, .StoreRecipientMe, .StoreRecipientSearchInput) {
+  html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome .EverythingMenuContainer .StoreRecipientStrip :is(.StoreRecipientLabel, .StoreRecipientMe, .StoreRecipientSearchInput) {
     font-size: max(1.4rem, 14px)
   }
 
-  html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome .EverythingMenuContainer .StoreRecipientStrip .StoreRecipientChip {
+  html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome .EverythingMenuContainer .StoreRecipientStrip .StoreRecipientChip {
     font-size: max(1.2rem, 15px)
   }
 }
 
-html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome .EverythingMenuContainer .CharCustomisationViewProfile {
+html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome .EverythingMenuContainer .CharCustomisationViewProfile {
   font-size: max(1.2rem, 14px)
 }
 
@@ -773,19 +1081,19 @@ html.HomeDesign-H33.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.
 }
 
 html.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17:is(.H16NavOnLeft, .H16NavOnRight, .H16NavOnBottom):not(.H31SearchOpen) .HomeDesignCloseButton,
-html.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17:is(.H16NavOnLeft, .H16NavOnRight, .H16NavOnBottom):not(.H31SearchOpen).HomeDesignNewMenus .EverythingMenuContainer .EverythingMenuCloseButtonClickZone {
+html.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17:is(.H16NavOnLeft, .H16NavOnRight, .H16NavOnBottom):not(.H31SearchOpen).HomeDesign .EverythingMenuContainer .EverythingMenuCloseButtonClickZone {
   display: none
 }
 
-html.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H16NavOnLeft .EverythingMenuContainer {
+html.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H16NavOnLeft .EverythingMenuContainer {
   --notchLeft: 0px
 }
 
-html.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H16NavOnRight .EverythingMenuContainer {
+html.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H16NavOnRight .EverythingMenuContainer {
   --notchRight: 0px
 }
 
-html.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H16NavOnBottom .EverythingMenuContainer {
+html.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H16NavOnBottom .EverythingMenuContainer {
   --notchBottom: 0px
 }
 
@@ -859,11 +1167,11 @@ html.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.
   }
 }
 
-html.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus:is(.H16NavOnLeft, .H16NavOnRight, .H16NavOnBottom).H20MenuOnHome .EverythingMenuContainer .EverythingMenu {
+html.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign:is(.H16NavOnLeft, .H16NavOnRight, .H16NavOnBottom).H20MenuOnHome .EverythingMenuContainer .EverythingMenu {
   --h29-balance-right: calc(max(max(var(--notchRight), env(safe-area-inset-right, 0px), 0px), var(--home-design-nav-right, 0px)) + var(--h22-x-right))
 }
 
-html.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus:is(.H16NavOnLeft, .H16NavOnRight, .H16NavOnBottom).H20MenuOnHome .EverythingMenuContainer .EverythingMenu .EverythingMenuBar .EverythingMenuBarControls {
+html.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign:is(.H16NavOnLeft, .H16NavOnRight, .H16NavOnBottom).H20MenuOnHome .EverythingMenuContainer .EverythingMenu .EverythingMenuBar .EverythingMenuBarControls {
   padding-right: calc(var(--h22-x-right) + var(--h29-balance-room))
 }
 
@@ -942,12 +1250,12 @@ html.HomeDesign-H31.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.
   }
 }
 
-html.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome .EverythingMenuContainer .EverythingMenu {
+html.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome .EverythingMenuContainer .EverythingMenu {
   --h29-balance-right: calc(max(max(var(--notchRight), env(safe-area-inset-right, 0px), 0px), var(--home-design-nav-right, 0px)) + var(--h22-x-right) + var(--h22-x-box) + max(1rem, 14px));
   --h29-balance-room: calc(7.5rem + 4px)
 }
 
-html.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome .EverythingMenuContainer .EverythingMenu .EverythingMenuBar .EverythingMenuBarControls .MenuBarWallet {
+html.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome .EverythingMenuContainer .EverythingMenu .EverythingMenuBar .EverythingMenuBarControls .MenuBarWallet {
   box-sizing: border-box;
   height: var(--h22-x-box);
   pointer-events: auto;
@@ -956,7 +1264,7 @@ html.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.
   top: calc(max(var(--notchTop), env(safe-area-inset-top, 0px), 0px) + var(--h22-x-top))
 }
 
-html.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome .EverythingMenuContainer .EverythingMenu .EverythingMenuBar .EverythingMenuBarControls {
+html.HomeDesign-H29.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome .EverythingMenuContainer .EverythingMenu .EverythingMenuBar .EverythingMenuBarControls {
   padding-right: calc(var(--h22-x-box) + var(--h22-x-right) + max(1rem, 14px) + var(--h29-balance-room))
 }
 
@@ -1013,8 +1321,8 @@ html.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.
 
 html.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H16PartyPage .PlayerRows,
 html.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H16PartyPage .PlayerRows :is(.SocialMenuFriendsLazy, .SocialMenuRequestsLazy, .SocialMenuRecentPlayersLazy, .PartyInviteFriendsLazy),
-html.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus .EverythingMenuContainer .PlayerRows,
-html.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus .EverythingMenuContainer .PlayerRows :is(.SocialMenuFriendsLazy, .SocialMenuRequestsLazy, .SocialMenuRecentPlayersLazy, .PartyInviteFriendsLazy) {
+html.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign .EverythingMenuContainer .PlayerRows,
+html.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign .EverythingMenuContainer .PlayerRows :is(.SocialMenuFriendsLazy, .SocialMenuRequestsLazy, .SocialMenuRecentPlayersLazy, .PartyInviteFriendsLazy) {
   gap: 8px
 }
 
@@ -1106,12 +1414,12 @@ html.HomeDesign-H28.HomeDesign-H27.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.
   flex-direction: column;
   min-height: 0;
   overflow-y: auto;
-  padding: 2rem
+  padding: 2rem 2rem calc(2rem + var(--menuFootClear, 0px))
 }
 
 @media(max-height:500px), (max-width:700px), (orientation:portrait) {
   .SocialMenu {
-    padding: 1rem
+    padding: 1rem 1rem calc(1rem + var(--menuFootClear, 0px))
   }
 }
 
@@ -1721,12 +2029,12 @@ html.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.
 }
 
 @media(orientation:landscape)and (max-height:500px) {
-  html.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)) .EverythingMenuBar .EverythingMenuBarControls {
+  html.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)) .EverythingMenuBar .EverythingMenuBarControls {
     gap: 8px;
     top: calc(max(var(--notchTop), env(safe-area-inset-top, 0px), 0px) + var(--h22-x-row) + 8px)
   }
 
-  html.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)) .EverythingMenuBar .EverythingMenuBarControls .EverythingMenuDiscordExit {
+  html.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)) .EverythingMenuBar .EverythingMenuBarControls .EverythingMenuDiscordExit {
     box-sizing: border-box;
     font-size: 12px;
     height: auto;
@@ -1736,7 +2044,7 @@ html.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.
     width: var(--h22-x-box)
   }
 
-  html.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)) .EverythingMenuBar .EverythingMenuBarControls .EverythingMenuDiscordExit .ButtonBody {
+  html.HomeDesign-H26.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)) .EverythingMenuBar .EverythingMenuBarControls .EverythingMenuDiscordExit .ButtonBody {
     line-height: 1.1;
     padding: 2px;
     white-space: normal
@@ -1787,29 +2095,29 @@ html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.
     min-width: 0
   }
 
-  html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)) {
+  html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)) {
     --h25-rail-right: calc(max(max(var(--notchRight), env(safe-area-inset-right, 0px), 0px), var(--home-design-nav-right, 0px)) + var(--h22-x-right));
     --h25-rail: calc(var(--h25-rail-right) + var(--h22-x-box) + 4px)
   }
 
-  html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)).EverythingMenuWithBar {
+  html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)).EverythingMenuWithBar {
     --menuBarBottom: calc(max(var(--notchTop), env(safe-area-inset-top, 0px), 0px) + 52px)
   }
 
-  html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)) .EverythingMenuBody {
+  html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)) .EverythingMenuBody {
     --notchRight: var(--h25-rail)
   }
 
-  html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)) .TabbedMenu:not(.TabbedMenuTabsInBar) {
+  html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)) .TabbedMenu:not(.TabbedMenuTabsInBar) {
     --tabbedMenuCornerClear: 0px
   }
 
-  html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)) .EverythingMenuBar {
+  html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)) .EverythingMenuBar {
     padding-block: 4px;
     right: var(--h25-rail)
   }
 
-  html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)) .EverythingMenuBar .EverythingMenuBarControls {
+  html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)) .EverythingMenuBar .EverythingMenuBarControls {
     align-items: center;
     flex-direction: column;
     margin: 0;
@@ -1821,36 +2129,36 @@ html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.
     width: var(--h22-x-box)
   }
 
-  html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)) .EverythingMenuBar .EverythingMenuBarControls .MenuBarWallet {
+  html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)) .EverythingMenuBar .EverythingMenuBarControls .MenuBarWallet {
     height: auto;
     justify-content: center;
     padding: 4px 0;
     width: var(--h22-x-box)
   }
 
-  html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)) .EverythingMenuBar .EverythingMenuBarControls .MenuBarWallet .PremiumCurrencyAmountBalance,
-  html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)) .EverythingMenuBar .EverythingMenuBarControls .MenuBarWallet .StoreWallet {
+  html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)) .EverythingMenuBar .EverythingMenuBarControls .MenuBarWallet .PremiumCurrencyAmountBalance,
+  html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)) .EverythingMenuBar .EverythingMenuBarControls .MenuBarWallet .StoreWallet {
     flex-direction: column;
     gap: 2px
   }
 
-  html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)) .EverythingMenuBar .EverythingMenuBarControls .MenuBarWallet .PremiumCurrencyAmountBalance {
+  html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)) .EverythingMenuBar .EverythingMenuBarControls .MenuBarWallet .PremiumCurrencyAmountBalance {
     font-size: max(1.2rem, 12px)
   }
 
-  html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)) .EverythingMenuBar .StoreBarControls .StoreRecipientStrip {
+  html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)) .EverythingMenuBar .StoreBarControls .StoreRecipientStrip {
     --stripHeight: 44px
   }
 
-  html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)) .EverythingMenuBarTabs:has(.SegmentedToggleOption):not(:has(.SegmentedToggleOption+.SegmentedToggleOption)) {
+  html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)) .EverythingMenuBarTabs:has(.SegmentedToggleOption):not(:has(.SegmentedToggleOption+.SegmentedToggleOption)) {
     display: none
   }
 
-  html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)).EverythingMenuWithBar:has(.EverythingMenuBarPage:empty):is(:has(.EverythingMenuBarTabs:empty), :has(.EverythingMenuBarTabs .SegmentedToggleOption):not(:has(.SegmentedToggleOption+.SegmentedToggleOption))) {
+  html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)).EverythingMenuWithBar:has(.EverythingMenuBarPage:empty):is(:has(.EverythingMenuBarTabs:empty), :has(.EverythingMenuBarTabs .SegmentedToggleOption):not(:has(.SegmentedToggleOption+.SegmentedToggleOption))) {
     --menuBarBottom: 0px
   }
 
-  html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)).EverythingMenuWithBar:has(.EverythingMenuBarPage:empty):is(:has(.EverythingMenuBarTabs:empty), :has(.EverythingMenuBarTabs .SegmentedToggleOption):not(:has(.SegmentedToggleOption+.SegmentedToggleOption))) .EverythingMenuBar {
+  html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome:not(.HomeDesign-H29) .EverythingMenuContainer .EverythingMenu:not(:has(.CharCustomisation)).EverythingMenuWithBar:has(.EverythingMenuBarPage:empty):is(:has(.EverythingMenuBarTabs:empty), :has(.EverythingMenuBarTabs .SegmentedToggleOption):not(:has(.SegmentedToggleOption+.SegmentedToggleOption))) .EverythingMenuBar {
     border: none;
     height: 0;
     padding: 0;
@@ -1961,16 +2269,6 @@ html.HomeDesign-H25.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.
   --achievement-tile-dark: #9246d4
 }
 
-html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H12Nav:is(.H12NavMoreBefore, .H12NavMoreAfter) .H12NavBody {
-  box-sizing: border-box;
-  padding-block: 20px
-}
-
-html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H1ShellBar .H12Nav:is(.H12NavMoreBefore, .H12NavMoreAfter) .H12NavBody {
-  padding-block: 0;
-  padding-inline: 20px
-}
-
 html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H1ShellTablet:not(.H1ShellBar) .H12Nav .H12NavBody {
   padding-bottom: max(20px, max(var(--notchBottom), env(safe-area-inset-bottom, 0px), 0px))
 }
@@ -2035,15 +2333,15 @@ html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.
 html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .SocialMenuInvite .NewButton,
 html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .StudioNavTabs .SecondaryButton,
 html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .StudioPageHeader .NewButton,
-html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus .EverythingMenuBar .MenuBarWallet,
-html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus .EverythingMenuContainer :is(.StoreDetailBackButton, .CosmeticShopDetailBackButton) {
+html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign .EverythingMenuBar .MenuBarWallet,
+html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign .EverythingMenuContainer :is(.StoreDetailBackButton, .CosmeticShopDetailBackButton) {
   box-sizing: border-box;
   min-height: 44px;
   min-width: 44px
 }
 
 html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .SettingsMenu :is(.Dropdown-control, .SegmentedSettingRow .SegmentedToggleOption),
-html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus .EverythingMenuContainer :is(.StoreDetailBackButton, .CosmeticShopDetailBackButton) {
+html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign .EverythingMenuContainer :is(.StoreDetailBackButton, .CosmeticShopDetailBackButton) {
   align-items: center;
   display: flex
 }
@@ -2069,18 +2367,22 @@ html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.
   scroll-padding-top: 0
 }
 
-html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus .MenuBarTabsDropdownMenu {
-  max-height: calc(var(--home-design-menu-height) - var(--menuBarBottom) - var(--notchBottom) - 16px)
+html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign .MenuBarTabsDropdownMenu,
+html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign .MenuPageTabsDropdownMenu {
+  max-height: calc(var(--home-design-menu-height) - var(--menuBarBottom) - var(--notchBottom) - var(--menuFootClear, 0px) - 16px)
 }
 
 @supports(max-height:round(down, 1px, 1px)) {
-  html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus .MenuBarTabsDropdownMenu {
-    --menu-bar-tabs-whole-rows: round(down, calc(var(--home-design-menu-height) - var(--menuBarBottom) - var(--notchBottom) - 16px) - 22px, 44px);
+
+  html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign .MenuBarTabsDropdownMenu,
+  html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign .MenuPageTabsDropdownMenu {
+    --menu-bar-tabs-whole-rows: round(down, calc(var(--home-design-menu-height) - var(--menuBarBottom) - var(--notchBottom) - var(--menuFootClear, 0px) - 16px) - 22px, 44px);
     max-height: calc(var(--menu-bar-tabs-whole-rows) + 22px)
   }
 }
 
-html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus .MenuBarTabsDropdownMenu .Dropdown-option {
+html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign .MenuBarTabsDropdownMenu .Dropdown-option,
+html.HomeDesign-H24.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign .MenuPageTabsDropdownMenu .Dropdown-option {
   align-items: center;
   box-sizing: border-box;
   display: flex;
@@ -2111,15 +2413,15 @@ html.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.
   min-height: 44px
 }
 
-html.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H16NavOnLeft .EverythingMenuContainer {
+html.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H16NavOnLeft .EverythingMenuContainer {
   --notchLeft: inherit
 }
 
-html.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H16NavOnRight .EverythingMenuContainer {
+html.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H16NavOnRight .EverythingMenuContainer {
   --notchRight: inherit
 }
 
-html.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H16NavOnBottom .EverythingMenuContainer {
+html.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H16NavOnBottom .EverythingMenuContainer {
   --notchBottom: inherit
 }
 
@@ -2140,7 +2442,7 @@ html.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.
 }
 
 html.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H16PartyPage :is(.ProfilePreview, .SecondaryButton),
-html.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus .EverythingMenuContainer .ProfilePreview {
+html.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign .EverythingMenuContainer .ProfilePreview {
   min-height: 44px
 }
 
@@ -2152,8 +2454,8 @@ html.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.
   margin-top: 8px
 }
 
-html.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus .EverythingMenuContainer .CosmeticShopDetailBackButton,
-html.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus .EverythingMenuContainer .StoreDetailBackButton {
+html.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign .EverythingMenuContainer .CosmeticShopDetailBackButton,
+html.HomeDesign-H23.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign .EverythingMenuContainer .StoreDetailBackButton {
   visibility: visible
 }
 
@@ -2277,7 +2579,7 @@ html.HomeDesign-H22 {
 }
 
 html.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .HomeDesignCloseButton,
-html.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome .EverythingMenuContainer .EverythingMenuCloseButtonClickZone {
+html.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome .EverythingMenuContainer .EverythingMenuCloseButtonClickZone {
   box-sizing: border-box;
   height: var(--h22-x-box);
   padding: 0;
@@ -2288,33 +2590,28 @@ html.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.
 }
 
 html.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .HomeDesignCloseButton:before,
-html.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome .EverythingMenuContainer .EverythingMenuCloseButtonClickZone:before {
+html.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome .EverythingMenuContainer .EverythingMenuCloseButtonClickZone:before {
   content: none
 }
 
 html.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .HomeDesignCloseButton .ExitButton,
-html.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome .EverythingMenuContainer .EverythingMenuCloseButtonClickZone .ExitButton {
+html.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome .EverythingMenuContainer .EverythingMenuCloseButtonClickZone .ExitButton {
   flex-grow: 1;
   font-size: var(--h22-x-glyph);
   height: 100%;
   width: 100%
 }
 
-html.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome .EverythingMenuContainer .EverythingMenu {
+html.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome .EverythingMenuContainer .EverythingMenu {
   --menuCornerBottom: calc(max(var(--notchTop), env(safe-area-inset-top, 0px), 0px) + var(--h22-x-top) + var(--h22-x-box))
 }
 
-html.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome .EverythingMenuContainer .EverythingMenu.EverythingMenuWithBar {
+html.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome .EverythingMenuContainer .EverythingMenu.EverythingMenuWithBar {
   --menuBarBottom: calc(max(var(--notchTop), env(safe-area-inset-top, 0px), 0px) + var(--h22-x-row))
 }
 
-html.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome .EverythingMenuContainer .EverythingMenu .EverythingMenuBar .EverythingMenuBarControls {
+html.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign.H20MenuOnHome .EverythingMenuContainer .EverythingMenu .EverythingMenuBar .EverythingMenuBarControls {
   padding-right: calc(var(--h22-x-box) + var(--h22-x-right))
-}
-
-html.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus.H20MenuOnHome .EverythingMenuContainer .EverythingMenuTabList {
-  box-sizing: border-box;
-  height: calc(max(var(--notchTop), env(safe-area-inset-top, 0px), 0px) + var(--h22-x-row))
 }
 
 html.HomeDesign-H22.HomeDesign-H21.HomeDesign-H20.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .GenericPopup .GenericPopupWrapper .GenericPopupCornerButton,
@@ -2379,12 +2676,13 @@ html.HomeDesign-H21 .GenericPopup .GenericPopupWrapper .PopupHeader {
 }
 
 html.HomeDesign-H20.HomeDesign-H19 .H20AlertsPage {
+  --h20-page-end: 8px;
   background-color: #1d2540;
   box-sizing: border-box;
   display: flex;
   flex-direction: column;
   inset: 0;
-  padding: var(--notchTop) max(var(--notchRight), env(safe-area-inset-right, 0px), 16px) 8px max(var(--notchLeft), env(safe-area-inset-left, 0px), 16px);
+  padding: var(--notchTop) max(var(--notchRight), env(safe-area-inset-right, 0px), 16px) var(--h20-page-end) max(var(--notchLeft), env(safe-area-inset-left, 0px), 16px);
   position: fixed;
   z-index: 16
 }
@@ -2399,11 +2697,6 @@ html.HomeDesign-H20.HomeDesign-H19 .H20AlertsPage .NotificationTray.Notification
   box-sizing: border-box;
   min-height: 4rem;
   padding: 0 calc(4rem + 8px) 0 0
-}
-
-html.HomeDesign-H20.HomeDesign-H19.HomeDesignNewMenus.H20MenuOnHome .EverythingMenuContainer .EverythingMenuTabList .EverythingMenuTabListButtonContainerStart,
-html.HomeDesign-H20.HomeDesign-H19.HomeDesignNewMenus.H20MenuOnHome .EverythingMenuContainer .EverythingMenuTabList .EverythingMenuTabListInner {
-  display: none
 }
 
 @media(orientation:portrait) {
@@ -2438,8 +2731,7 @@ html.HomeDesign-H20.HomeDesign-H19 .HomePageFooter .H20FooterLink {
 }
 
 html.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .HomeDesignCloseButton,
-html.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus .EverythingMenuContainer .EverythingMenuCloseButtonClickZone,
-html.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus .EverythingMenuContainer .EverythingMenuTabList .EverythingMenuCloseButtonClickZone {
+html.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign .EverythingMenuContainer .EverythingMenuCloseButtonClickZone {
   padding: 0;
   width: 3.6rem
 }
@@ -2447,8 +2739,7 @@ html.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus .Everything
 @media(max-width:600px) {
 
   html.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .HomeDesignCloseButton,
-  html.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus .EverythingMenuContainer .EverythingMenuCloseButtonClickZone,
-  html.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus .EverythingMenuContainer .EverythingMenuTabList .EverythingMenuCloseButtonClickZone {
+  html.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign .EverythingMenuContainer .EverythingMenuCloseButtonClickZone {
     width: calc(max(4rem, 48px) - .4rem)
   }
 }
@@ -2516,8 +2807,8 @@ html.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17 .H16PartyPage .H16PartyPageBod
   }
 }
 
-html.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus .EverythingMenuContainer .CosmeticShopDetailBackButton,
-html.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesignNewMenus .EverythingMenuContainer .StoreDetailBackButton {
+html.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign .EverythingMenuContainer .CosmeticShopDetailBackButton,
+html.HomeDesign-H19.HomeDesign-H18.HomeDesign-H17.HomeDesign .EverythingMenuContainer .StoreDetailBackButton {
   visibility: hidden
 }
 
@@ -2586,14 +2877,13 @@ html.HomeDesign-H17.HomeDesign-H16.H16NavOnRight .H16PartyPage .H16PartyPageBody
   padding-right: 12px
 }
 
-html.HomeDesign-H17.HomeDesign-H16.HomeDesignNewMenus .EverythingMenuContainer .AchievementsMenu .AchievementsMenuInner,
-html.HomeDesign-H17.HomeDesign-H16.HomeDesignNewMenus .EverythingMenuContainer .SettingsMenu .SettingsMenuRight .SettingsMenuRightInner,
-html.HomeDesign-H17.HomeDesign-H16.HomeDesignNewMenus .EverythingMenuContainer .SocialMenu .SocialMenuInner {
+html.HomeDesign-H17.HomeDesign-H16.HomeDesign .EverythingMenuContainer .AchievementsMenu .AchievementsMenuInner,
+html.HomeDesign-H17.HomeDesign-H16.HomeDesign .EverythingMenuContainer .SettingsMenu .SettingsMenuRight .SettingsMenuRightInner {
   max-width: none
 }
 
-html.HomeDesign-H17.HomeDesign-H16.HomeDesignNewMenus .EverythingMenuContainer .FullScreenMenu .SocialMenu,
-html.HomeDesign-H17.HomeDesign-H16.HomeDesignNewMenus .EverythingMenuContainer .SettingsMenu .SettingsMenuRight {
+html.HomeDesign-H17.HomeDesign-H16.HomeDesign .EverythingMenuContainer .FullScreenMenu .SocialMenu,
+html.HomeDesign-H17.HomeDesign-H16.HomeDesign .EverythingMenuContainer .SettingsMenu .SettingsMenuRight {
   width: 100%
 }
 
@@ -2633,8 +2923,7 @@ html.HomeDesign-H12 .H12NavBody {
   display: flex;
   flex: 1 1 auto;
   min-height: 0;
-  min-width: 0;
-  position: relative
+  min-width: 0
 }
 
 html.HomeDesign-H12 .H12NavScroll {
@@ -2691,27 +2980,6 @@ html.HomeDesign-H12 .H12NavMoreBefore .H12NavScroll {
 
 html.HomeDesign-H12 .H12NavMoreAfter .H12NavScroll {
   --h12-fade-after: 36px
-}
-
-html.HomeDesign-H12 .H12NavCue {
-  align-items: center;
-  color: #fff;
-  display: flex;
-  font-size: 20px;
-  height: 20px;
-  justify-content: center;
-  left: 0;
-  pointer-events: none;
-  position: absolute;
-  right: 0
-}
-
-html.HomeDesign-H12 .H12NavCueBefore {
-  top: 0
-}
-
-html.HomeDesign-H12 .H12NavCueAfter {
-  bottom: 0
 }
 
 html.HomeDesign-H12 .H12NavAlerts .NotificationBellContainer {
@@ -2796,23 +3064,6 @@ html.HomeDesign-H12 .H1ShellBar .H1Nav.H12Nav .H12NavScroll .H1ActionLabel {
   white-space: nowrap
 }
 
-html.HomeDesign-H12 .H1ShellBar .H1Nav.H12Nav .H12NavCue {
-  bottom: 0;
-  height: auto;
-  left: auto;
-  right: auto;
-  top: 0;
-  width: 20px
-}
-
-html.HomeDesign-H12 .H1ShellBar .H1Nav.H12Nav .H12NavCueBefore {
-  left: 0
-}
-
-html.HomeDesign-H12 .H1ShellBar .H1Nav.H12Nav .H12NavCueAfter {
-  right: 0
-}
-
 html.HomeDesign-H12.H1HomeShown.H1RailOnRight .NotificationToasts.NotificationToasts-page,
 html.HomeDesign-H12.H1HomeShown.H1RailOnRight.H1RailWide .NotificationToasts.NotificationToasts-page {
   right: calc(var(--h12-nav-width) + 8px)
@@ -2833,6 +3084,16 @@ html.HomeDesign-H12.H1HomeShown.H1RailOnLeft.H1RailWide .LiveStreamPromotion {
   html.HomeDesign-H12.H1HomeShown.H1RailOnRight .HomeDesignAd.HomeDesignAd-anchor,
   html.HomeDesign-H12.H1HomeShown.H1RailOnRight.H1RailWide .HomeDesignAd.HomeDesignAd-anchor {
     right: var(--h12-nav-width)
+  }
+}
+
+@media(orientation:portrait)and (max-width:599.98px) {
+  html.HomeDesign-H12.HomeDesignAnchorAd {
+    --home-ad-foot: 0px
+  }
+
+  html.HomeDesign-H12 .HomeDesignAd.HomeDesignAd-anchor {
+    bottom: var(--h12-nav-height, 0)
   }
 }
 
@@ -3101,7 +3362,7 @@ html.HomeDesign-H16 .H16NavFrame.H1ShellBar {
 }
 
 html.HomeDesign-H16 .H16PartyPage,
-html.HomeDesign-H16.HomeDesignNewMenus .EverythingMenuContainer {
+html.HomeDesign-H16.HomeDesign .EverythingMenuContainer {
   --home-design-menu-height: calc(100dvh - var(--home-design-nav-bottom, 0px));
   height: var(--home-design-menu-height);
   left: var(--home-design-nav-left, 0);
@@ -3109,25 +3370,25 @@ html.HomeDesign-H16.HomeDesignNewMenus .EverythingMenuContainer {
   width: calc(100vw - var(--home-design-nav-left, 0px) - var(--home-design-nav-right, 0px))
 }
 
-html.HomeDesign-H16.HomeDesignNewMenus .EverythingMenuContainer .EverythingMenu,
-html.HomeDesign-H16.HomeDesignNewMenus .EverythingMenuContainer .GameBackgroundScreen {
+html.HomeDesign-H16.HomeDesign .EverythingMenuContainer .EverythingMenu,
+html.HomeDesign-H16.HomeDesign .EverythingMenuContainer .GameBackgroundScreen {
   height: 100%;
   width: 100%
 }
 
-html.HomeDesign-H16.HomeDesignNewMenus .EverythingMenuContainer .EverythingMenu .EverythingMenuBody {
+html.HomeDesign-H16.HomeDesign .EverythingMenuContainer .EverythingMenu .EverythingMenuBody {
   width: 100%
 }
 
-html.HomeDesign-H16.HomeDesignNewMenus.H16NavOnLeft .EverythingMenuContainer {
+html.HomeDesign-H16.HomeDesign.H16NavOnLeft .EverythingMenuContainer {
   --notchLeft: 0px
 }
 
-html.HomeDesign-H16.HomeDesignNewMenus.H16NavOnRight .EverythingMenuContainer {
+html.HomeDesign-H16.HomeDesign.H16NavOnRight .EverythingMenuContainer {
   --notchRight: 0px
 }
 
-html.HomeDesign-H16.HomeDesignNewMenus.H16NavOnBottom .EverythingMenuContainer {
+html.HomeDesign-H16.HomeDesign.H16NavOnBottom .EverythingMenuContainer {
   --notchBottom: 0px
 }
 
@@ -3137,7 +3398,7 @@ html.HomeDesign-H16 .H16PartyPage {
   display: flex;
   flex-direction: column;
   overflow-y: auto;
-  padding: max(var(--notchTop), env(safe-area-inset-top, 0px), 8px) 0 8px;
+  padding: max(var(--notchTop), env(safe-area-inset-top, 0px), 8px) 0 calc(8px + var(--menuFootClear, 0px));
   position: fixed;
   z-index: 16
 }
@@ -3288,17 +3549,12 @@ html.HomeDesign-H1 .H1InsetProbeBottom {
 html.HomeDesign-H1 .HomePage .HomePageInner.H1Shell {
   --home-page-ad-height: 0px;
   align-items: stretch;
-  flex-direction: row;
-  padding-bottom: var(--home-ad-anchor-clearance, 0)
+  flex-direction: row
 }
 
-@media(orientation:landscape) {
-  html.HomeDesign-H1 .HomePage .HomePageInner.H1Shell {
-    padding-bottom: 0
-  }
-
-  html.HomeDesign-H1 .HomePage .HomePageInner.H1Shell .H1Column {
-    padding-bottom: var(--home-ad-anchor-clearance, 0)
+@media(orientation:portrait) {
+  html.HomeDesign-H1 .HomePage .HomePageInner.H1Shell:not(.H1ShellBar)>.H1Nav {
+    margin-bottom: var(--home-ad-anchor-clearance, 0)
   }
 }
 
@@ -3332,7 +3588,7 @@ html.HomeDesign-H1 .HomePage .HomePageInner.H1Shell .HomePageInnerRight.H1Scroll
 }
 
 html.HomeDesign-H1 .HomePage .HomePageInner.H1Shell .HomePageInnerRight.H1Scroll .HomePageInnerRightBody {
-  padding-bottom: 16px
+  padding-bottom: calc(16px + var(--home-ad-anchor-clearance, 0px))
 }
 
 html.HomeDesign-H1 .HomePage .HomePageInner.H1Shell .HomePageInnerRight.H1Scroll .HomePageFooter {
@@ -3497,6 +3753,11 @@ html.HomeDesign-H1 .H1ActionBadge.H1ActionBadgeOnline {
   background-color: #1dd06d
 }
 
+html.HomeDesign-H1 .H1ActionBadgeIcon {
+  font-size: .85em;
+  margin-right: 2px
+}
+
 html.HomeDesign-H1 .H1Action-pass .H1ActionBadge {
   background-color: #b3820e
 }
@@ -3595,7 +3856,7 @@ html.HomeDesign-H1 .H1ShellBar .H1Nav {
   flex-direction: row;
   gap: 10px;
   justify-content: space-between;
-  padding: 0 max(var(--notchRight), env(safe-area-inset-right, 0px), 8px) max(0px, max(var(--notchBottom), env(safe-area-inset-bottom, 0px), 0px) - var(--home-ad-anchor-clearance, 0px)) max(var(--notchLeft), env(safe-area-inset-left, 0px), 8px);
+  padding: 0 max(var(--notchRight), env(safe-area-inset-right, 0px), 8px) max(var(--notchBottom), env(safe-area-inset-bottom, 0px), 0px) max(var(--notchLeft), env(safe-area-inset-left, 0px), 8px);
   width: auto
 }
 
@@ -4423,7 +4684,7 @@ html.HomeDesign-H10 .H10Shell .H1Column>.H10Layer>* {
 }
 
 html.HomeDesign-H10 .H10Shell.H1ShellBar .H1Column>.H10Layer {
-  --h10-layer-height: calc(var(--home-inner-height) - var(--home-ad-anchor-clearance, 0px) - calc(61px + max(0px, max(var(--notchBottom), env(safe-area-inset-bottom, 0px), 0px) - var(--home-ad-anchor-clearance, 0px))))
+  --h10-layer-height: calc(var(--home-inner-height) - var(--home-ad-anchor-clearance, 0px) - 61px - max(var(--notchBottom), env(safe-area-inset-bottom, 0px), 0px))
 }
 
 html.HomeDesign-H10 .HomePage .HomePageInner.H1Shell.H10DocScroll {

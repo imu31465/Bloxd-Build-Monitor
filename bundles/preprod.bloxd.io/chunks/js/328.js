@@ -1,470 +1,394 @@
 export const id = 328;
 export const ids = [328];
 export const modules = {
-  56046: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      CLASSIC_MAX_PLAYERS: () => WI.b,
-      DOCS_AGENT_PART_CHARS: () => sJ.d,
-      DOCS_LLMS_FULL_TXT_PATH: () => sJ.e,
-      DOCS_LLMS_TXT_PATH: () => sJ.i,
-      DOCS_LLMS_TXT_URL: () => sJ.j,
-      DOCS_SLUG_PATTERN: () => sJ.n,
-      ROOT_LLMS_TXT_PATH: () => sJ.o,
-      allGamemodeSettings: () => pI.d,
-      arcadeModeStaticConfig: () => DI.c,
-      arenaStaticConfig: () => EJ,
-      backroomsStaticConfig: () => mJ.c,
-      battleBoxStaticConfig: () => uJ,
-      bedwarsStaticConfig: () => AI.e,
-      bloxdAggregatorConfig: () => gI.d,
-      bloxdPreprodAggregatorConfig: () => wI.e,
-      bloxdStagingAggregatorConfig: () => MI.c,
-      bridgeBattleStaticConfig: () => SI.b,
-      canCreateCustomLobbies: () => pI.f,
-      captureTheFlagStaticConfig: () => DJ,
-      carDashStaticConfig: () => RI.d,
-      classicStaticConfig: () => WI.d,
-      clutchStaticConfig: () => lI.b,
-      conquerorStaticConfig: () => PJ,
-      containmentBreachStaticConfig: () => iJ.c,
-      cookingStaticConfig: () => aI.b,
-      coolMathGamesAggregatorConfig: () => uI.d,
-      coreDefendersStaticConfig: () => JJ.e,
-      crazyGamesNinetyNineNightsBundle: () => xI.e,
-      ctfStaticConfig: () => eJ,
-      customGameSettings: () => pI.h,
-      customGamesListingHeading: () => oJ.c,
-      customGamesListingPath: () => oJ.g,
-      defusalStaticConfig: () => kJ,
-      docsPageHtmlPath: () => sJ.q,
-      docsPageMarkdownPath: () => sJ.u,
-      docsPagePartPath: () => sJ.w,
-      docsPageTitles: () => FJ.b,
-      docsSitePageMarkdownPath: () => sJ.A,
-      dodgeBowStaticConfig: () => MJ,
-      doodleStaticConfig: () => FI.e,
-      dressUpStaticConfig: () => vI.c,
-      eatToGrowStaticConfig: () => rJ.d,
-      escapeHtml: () => FJ.e,
-      eviltowerStaticConfig: () => HI.c,
-      exampleStaticConfig: () => LI.d,
-      extractionStaticConfig: () => OI.e,
-      firstPartyStudioGames: () => mI.e,
-      fishingStaticConfig: () => PI.c,
-      gameImageVariantHeights: () => nJ.b,
-      gameImageVariantsEncoding: () => cJ.c,
-      getAllAggregatorGameNames: () => EI.d,
-      getConfiguredGameImagePaths: () => CJ.d,
-      getCustomGameFromPath: () => FJ.i,
-      getCustomGameListingPage: () => oJ.k,
-      getCustomGamePagePath: () => FJ.k,
-      getCustomGamePageRedirectPath: () => FJ.o,
-      getCustomGameSchematicIdFromPath: () => FJ.p,
-      getCustomGameThumbnailCandidates: () => ZJ.b,
-      getCustomGameThumbnailUrls: () => ZJ.e,
-      getCustomGameUrlIdFromPath: () => FJ.q,
-      getFirstPartyStudioGameName: () => mI.h,
-      getGameCanonicalUrl: () => FJ.r,
-      getGameImageBlurhash: () => KJ.d,
-      getGameImagePath: () => CJ.f,
-      getGameImageVariantPath: () => nJ.g,
-      getGameImageVariantSource: () => yJ.c,
-      getGameImageVariants: () => yJ.f,
-      getGamePage: () => FJ.x,
-      getGamePageContentHeadings: () => NJ.g,
-      getGamePagePath: () => FJ.t,
-      getGamePageRedirectPath: () => FJ.u,
-      getGameSeoMetadata: () => FJ.B,
-      getGameTileImagePaths: () => yJ.i,
-      getIndexedCustomGameListingPaths: () => oJ.m,
-      getIndexedGamePages: () => FJ.D,
-      getJsonLdScriptText: () => FJ.E,
-      getPathGamePageContentGame: () => FJ.F,
-      getPathSeoMetadata: () => FJ.H,
-      getPlayableGame: () => rI.e,
-      getPlayerSeoMetadata: () => FJ.I,
-      getSeoMetaTagAttributes: () => FJ.J,
-      getShaderPackPolicy: () => pI.i,
-      getShaderPackSeoMetadata: () => FJ.M,
-      getStaticGameConfig: () => pI.m,
-      getStaticPageSeoMetadata: () => FJ.N,
-      getUndescribedPageSeoMetadata: () => FJ.O,
-      goalRushStaticConfig: () => BI.d,
-      goldrushStaticConfig: () => gJ,
-      greenvilleStaticConfig: () => NI.c,
-      heroesvbrainrotsStaticConfig: () => IJ.d,
-      hideseekStaticConfig: () => bI.e,
-      infectionStaticConfig: () => GI.e,
-      isGameIndexed: () => FJ.Q,
-      knockoutStaticConfig: () => UI.c,
-      lastStandStaticConfig: () => sI.b,
-      loadGamePageContent: () => NJ.k,
-      luckyBattlegroundsStaticConfig: () => CI.b,
-      luckyTowersStaticConfig: () => nI.e,
-      murderMysteryStaticConfig: () => VI.b,
-      naturalDisasterStaticConfig: () => oI.b,
-      ninetyNineNightsStaticConfig: () => fI.b,
-      normaliseFirstPartyGameNames: () => mI.k,
-      oneBlockStaticConfig: () => qI.d,
-      paintballStaticConfig: () => jI.d,
-      parkourStaticConfig: () => kI.d,
-      petSimulatorStaticConfig: () => xJ,
-      piratesStaticConfig: () => yI.b,
-      plotsStaticConfig: () => KI.b,
-      prisonStaticConfig: () => hJ,
-      pvpCivStaticConfig: () => pJ.b,
-      racingStaticConfig: () => qJ,
-      rankedStaticConfig: () => TI.b,
-      readDocsPageMarkdownPath: () => sJ.C,
-      renderGamePageContentHtml: () => jJ,
-      renderSeoMetaTags: () => FJ.U,
-      rocketParkourStaticConfig: () => tI.e,
-      rocketSpleefStaticConfig: () => cI.e,
-      seoSiteOrigin: () => fJ.c,
-      shootingStaticConfig: () => eI.b,
-      simonSaysStaticConfig: () => QI.e,
-      skyIslandsStaticConfig: () => zI.e,
-      skyblockStaticConfig: () => hI.c,
-      skywarsStaticConfig: () => ZI.d,
-      snowballFortsStaticConfig: () => YI.e,
-      survivalRoyaleStaticConfig: () => LJ,
-      testGymStaticConfig: () => XI.d,
-      thePitStaticConfig: () => HJ,
-      tsunamiStaticConfig: () => dI.b,
-      uchStaticConfig: () => XJ,
-      wallsStaticConfig: () => wJ
+  41761: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => uO,
+      e: () => IO,
+      h: () => SO
     });
-    var pI = iI(134),
-      rI = iI(42217),
-      mI = iI(1390),
-      EI = iI(1408),
-      gI = iI(1383),
-      wI = iI(1369),
-      MI = iI(1376),
-      uI = iI(1360),
-      xI = iI(1351),
-      kI = iI(145),
-      eI = iI(172),
-      PI = iI(150),
-      DI = iI(155),
-      LI = iI(158),
-      XI = iI(165),
-      HI = iI(178),
-      qI = iI(180),
-      hI = iI(187),
-      ZI = iI(205),
-      KI = iI(208),
-      yI = iI(214),
-      cI = iI(218),
-      nI = iI(223),
-      CI = iI(232),
-      FI = iI(239),
-      NI = iI(244),
-      AI = iI(247),
-      VI = iI(249),
-      bI = iI(254),
-      WI = iI(259),
-      GI = iI(262),
-      jI = iI(264),
-      oI = iI(273),
-      fI = iI(278),
-      sI = iI(281),
-      tI = iI(290),
-      SI = iI(297),
-      TI = iI(300),
-      dI = iI(306),
-      aI = iI(309),
-      OI = iI(318),
-      YI = iI(326),
-      RI = iI(334),
-      QI = iI(343),
-      UI = iI(349),
-      lI = iI(354),
-      vI = iI(363),
-      zI = iI(366),
-      BI = iI(372),
-      IJ = iI(374),
-      JJ = iI(382),
-      iJ = iI(387),
-      pJ = iI(396),
-      rJ = iI(400),
-      mJ = iI(405);
-    const EJ = {
-        type: "Arena",
-        title: "Battle Arena",
-        description: "Fight for glory in a 2v2v2v2v2v2v2v2 arena!",
-        smallPicture: "battle_arena",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      gJ = {
-        type: "Arena",
-        title: "Goldrush",
-        description: "Who is the best miner?\nMine gold and deposit it at your spawn, but beware of others killing you",
-        smallPicture: "goldrushThumbnail",
-        largePicture: "goldrushThumbnailLarge",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      wJ = {
-        type: "Arena",
-        title: "Walls",
-        description: "Prepare with your team before the walls comes down and you need to fight to the death!",
-        smallPicture: "wallsThumbnail2",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      MJ = {
-        type: "Arena",
-        title: "Dodge Bow",
-        description: "Runners use speed and cover to survive until the timer ends. Hunters use bows, trying to eliminate all runners before time runs out.",
-        smallPicture: "image-c",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        firebaseConfig: {
-          apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
-          projectId: "bloxd-ee1aa",
-          storageBucket: "bloxd-ee1aa.appspot.com",
-          messagingSenderId: "758847442742",
-          appId: "1:758847442742:web:65e726de81c0cd0bf02d97",
-          measurementId: "G-KYV287K7XD"
-        },
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      uJ = {
-        type: "Arena",
-        title: "BattleBox",
-        description: "Battle other teams in rounds!",
-        largePicture: "bloxd_battlebox_thumbnail_large",
-        smallPicture: "bloxd_battlebox_thumbnail_small",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        countdownInformation: {
-          type: "releaseCountdown",
-          previewText: "general:comingSoon",
-          countdownStartTime: new Date("2025-08-13T12:00:00Z"),
-          countdownToTime: new Date("2025-08-18T13:30:00Z")
-        },
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: ""
-      },
-      xJ = {
-        type: "Simulator",
-        title: "game:petSim",
-        description: "game:petSimDescription",
-        smallPicture: "bloxd_pet_sim_thumbnail_small_1",
-        largePicture: "bloxd_pet_sim_thumbnail_large_1",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      kJ = {
-        type: "Shooting",
-        title: "Defusal",
-        description: "Defuse or detonate the spike!",
-        smallPicture: "thumbnail",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      eJ = {
-        type: "Arena",
-        title: "Capture the Flag",
-        description: "Classic 'Capture the Flag' with kits.",
-        smallPicture: "ctf",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: []
-      },
-      PJ = {
-        type: "Arena",
-        title: "Conqueror",
-        description: "Make tactical choices to conquer your enemies!",
-        smallPicture: "duos_combined_pic",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        firebaseConfig: {
-          apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
-          projectId: "bloxd-ee1aa",
-          storageBucket: "bloxd-ee1aa.appspot.com",
-          messagingSenderId: "758847442742",
-          appId: "1:758847442742:web:c3d095738f8bde05f02d97",
-          measurementId: "G-SCYFMGGGEW"
-        },
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      DJ = {
-        type: "Arena",
-        title: "Capture the Flag",
-        description: "Capture the flag to win! It's that simple!",
-        smallPicture: "bloxd_capture_the_flag_thumbnail_small",
-        largePicture: "bloxd_capture_the_flag_thumbnail_large",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: []
-      },
-      LJ = {
-        type: "Survival",
-        title: "Survival Royale",
-        description: "Fortnite but way better ofc ;)",
-        smallPicture: "survivalRoyale",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      XJ = {
-        type: "Parkour",
-        title: "Parkour Builder",
-        description: "Race through a parkour map with a twist - each round, you get to add a new block to the course!",
-        smallPicture: "uchThumbnail",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        visibleBetweenDates: {
-          startDate: new Date("2025-10-24T14:00:00Z"),
-          endDate: new Date("2025-10-25T14:00:00Z")
-        },
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      HJ = {
-        type: "Arena",
-        title: "The Pit",
-        description: "Jump in the pit, beat everyone else!",
-        smallPicture: "thePitThumbnail",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      qJ = {
-        type: "Racing",
-        title: "Rush Racing",
-        description: "Compete against other players in a fast-paced racing game!",
-        smallPicture: "racing_thumbnail_compressed",
-        thumbnailUseLongRatio: !1,
-        badges: [{
-          type: "limitedTimeGame"
-        }],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      },
-      hJ = {
-        title: "Prison",
-        type: "Roleplay",
-        description: "Survive in maximum security prison!",
-        smallPicture: "prison_thumbnail",
-        thumbnailUseLongRatio: !1,
-        badges: [],
-        useRejoinLastLobbyButton: !1,
-        additionalMetaTags: [],
-        firebaseConfig: {
-          apiKey: "AIzaSyCJ-G6m_NyA3P021v-ugDmMmkcKysUebSE",
-          projectId: "bloxd-ee1aa",
-          storageBucket: "bloxd-ee1aa.appspot.com",
-          messagingSenderId: "758847442742",
-          appId: "1:758847442742:web:bd6d1461bd147389f02d97",
-          measurementId: "G-3NHZG8TJSS"
-        },
-        gameMonId: "wzap3u9jp9ki78o4dohtfdfnklxyci19"
-      };
-    var ZJ = iI(2148),
-      KJ = iI(2158),
-      yJ = iI(6578),
-      cJ = iI(6584),
-      nJ = iI(2152),
-      CJ = iI(5224),
-      FJ = iI(2114),
-      NJ = iI(2176);
-
-    function AJ(II, JI, iI) {
-      return `<${II}><h2>${(0,FJ.e)(JI)}</h2>${iI}</${II}>`
+    const TO = 1024,
+      SO = 16,
+      HO = 36e4;
+    class IO {
+      constructor(OO) {
+        this.boneCount = OO, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * OO), this.position = new Float64Array(3 * OO), this.scale = new Float64Array(3 * OO).fill(1), this.touched = new Uint8Array(OO)
+      }
+      clampToLimits() {
+        for (let OO = 0; OO < this.boneCount; OO++)
+          if (0 !== this.touched[OO])
+            for (let DO = 3 * OO; DO < 3 * OO + 3; DO++) {
+              const OO = this.rotation[DO],
+                MO = this.position[DO],
+                IO = this.scale[DO];
+              OO >= -36e4 && OO <= HO || (this.rotation[DO] = kO(OO, HO)), MO >= -1024 && MO <= TO || (this.position[DO] = kO(MO, TO)), IO >= -SO && IO <= SO || (this.scale[DO] = kO(IO, SO, 1))
+            }
+      }
+      reset() {
+        for (let OO = 0; OO < this.boneCount; OO++)
+          if (0 !== this.touched[OO]) {
+            this.touched[OO] = 0;
+            for (let DO = 3 * OO; DO < 3 * OO + 3; DO++) this.rotation[DO] = 0, this.position[DO] = 0, this.scale[DO] = 1
+          }
+      }
+    }
+    class uO {
+      constructor(OO) {
+        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * OO), this.position = new Float64Array(3 * OO), this.scaleDelta = new Float64Array(3 * OO), this.boneWeight = new Float64Array(OO), this.touched = new Uint8Array(OO), this.overrides = new Uint8Array(OO), this.touchedBones = new Int32Array(OO)
+      }
+      touch(OO, DO, MO) {
+        0 === this.touched[OO] && (this.touched[OO] = 1, this.touchedBones[this.touchedCount++] = OO), this.boneWeight[OO] += DO, MO && (this.overrides[OO] = 1)
+      }
+      applyTo(OO, DO, MO) {
+        let TO = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        for (let SO = 0; SO < this.touchedCount; SO++) {
+          const HO = this.touchedBones[SO],
+            IO = this.boneWeight[HO];
+          if (MO || 1 === this.overrides[HO]) {
+            const MO = DO * Math.min(1, IO);
+            for (let DO = 3 * HO; DO < 3 * HO + 3; DO++) OO.rotation[DO] += (this.rotation[DO] / IO - OO.rotation[DO]) * MO, OO.position[DO] += (this.position[DO] / IO - OO.position[DO]) * MO, OO.scale[DO] += (1 + this.scaleDelta[DO] / IO - OO.scale[DO]) * MO
+          } else {
+            const MO = TO && IO > 1 ? DO / IO : DO;
+            for (let DO = 3 * HO; DO < 3 * HO + 3; DO++) OO.rotation[DO] += this.rotation[DO] * MO, OO.position[DO] += this.position[DO] * MO, OO.scale[DO] *= 1 + this.scaleDelta[DO] * MO
+          }
+          OO.touched[HO] = 1
+        }
+      }
+      clear() {
+        for (let OO = 0; OO < this.touchedCount; OO++) {
+          const DO = this.touchedBones[OO];
+          this.touched[DO] = 0, this.overrides[DO] = 0, this.boneWeight[DO] = 0;
+          for (let OO = 3 * DO; OO < 3 * DO + 3; OO++) this.rotation[OO] = 0, this.position[OO] = 0, this.scaleDelta[OO] = 0
+        }
+        this.touchedCount = 0
+      }
     }
 
-    function VJ(II) {
-      return II.map((II => `<p>${(0,FJ.e)(II)}</p>`)).join("")
+    function kO(OO, DO) {
+      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      return Number.isNaN(OO) ? MO : Math.min(DO, Math.max(-DO, OO))
     }
-
-    function bJ(II) {
-      return `<ul>${II.map((II=>`<li>${II}</li>`)).join("")}</ul>`
-    }
-
-    function WJ(II) {
-      return bJ(II.map(FJ.e))
-    }
-
-    function GJ(II, JI) {
-      return bJ(II.similarGames.map((II => {
-        var iI, rI;
-        const mI = null !== (iI = null === (rI = NJ.e[II]) || void 0 === rI ? void 0 : rI.name) && void 0 !== iI ? iI : JI(pI.d[II].title);
-        return `<a href="${(0,FJ.e)((0,FJ.t)(II))}">${(0,FJ.e)(mI)}</a>`
-      })))
-    }
-    async function jJ(II, JI) {
-      const iI = (0, FJ.x)(II);
-      if (!iI) return null;
-      const pI = await (0, NJ.k)(iI),
-        rI = (0, NJ.g)(pI),
-        mI = pI.faq.map((II => {
-          let {
-            question: JI,
-            answer: iI
-          } = II;
-          return `<h3>${(0,FJ.e)(JI)}</h3><p>${(0,FJ.e)(iI)}</p>`
-        })).join("");
-      return `<main style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"><article>${[`<header><h1>${(0,FJ.e)(pI.name)}</h1><p>${(0,FJ.e)(pI.description)}</p></header>`,AJ("section",rI.whatIs,VJ(pI.whatIs)),AJ("section",rI.howToPlay,VJ(pI.howToPlay)),AJ("section",rI.features,WJ(pI.features)),AJ("aside",rI.tips,WJ(pI.tips)),AJ("section",rI.faq,mI),AJ("nav",rI.similarGames,GJ(pI,JI))].join("")}</article></main>`
-    }
-    var oJ = iI(2168),
-      fJ = iI(820),
-      sJ = iI(2163)
   },
-  42217: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => rI
+  41754: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => kO,
+      g: () => uO
     });
-    var pI = iI(134);
+    var TO = MO(41766),
+      SO = MO(390),
+      HO = MO(2555),
+      IO = MO(41761);
 
-    function rI(II) {
-      var JI, iI;
-      return null !== (JI = null === (iI = (0, pI.m)(II)) || void 0 === iI ? void 0 : iI.defaultListedVariation) && void 0 !== JI ? JI : II
+    function uO(OO) {
+      if ("uT" in OO) return AO.createAnimationScript(OO);
+      return new QO(OO).createAnimationScript()
     }
+
+    function kO(OO, DO, MO, SO) {
+      const HO = OO.uT <= 0 ? 1 : DO + MO * Math.max(0, SO) / OO.uT;
+      return OO.kT === TO.g.LoopOnLastFrame ? HO % 1 : OO.kT === TO.g.NoLoop && HO >= 1 ? null : Math.min(1, HO)
+    }
+    class aO {
+      createAnimationScript(OO) {
+        const {
+          uT: DO,
+          loop: MO,
+          aT: TO
+        } = OO;
+        return {
+          uT: Math.round(DO),
+          kT: this.createLoopMode(null !== MO && void 0 !== MO && MO),
+          aT: this.createNodeSkeletonAnimationScript(null !== TO && void 0 !== TO ? TO : null)
+        }
+      }
+      createLoopMode(OO) {
+        switch (OO) {
+          case !1:
+            return TO.g.NoLoop;
+          case !0:
+            return TO.g.LoopOnLastFrame;
+          case "hold-on-last-frame":
+            return TO.g.HoldOnLastFrame
+        }
+        throw new Error(`Invalid loop mode schema: ${OO}`)
+      }
+      createNodeSkeletonAnimationScript(OO) {
+        if (null === OO) return null;
+        const DO = {};
+        for (const MO in OO) {
+          const TO = OO[MO];
+          DO[MO] = this.createNodeAnimationScript(TO)
+        }
+        return DO
+      }
+      createNodeAnimationScript(OO) {
+        const {
+          timeline: DO
+        } = OO, MO = DO.filter((OO => Number.isFinite(OO.timeFraction)));
+        return MO.sort(((OO, DO) => OO.timeFraction - DO.timeFraction)), {
+          rotation: this.createTimelineFromKeyframes(MO, "rotation", zO),
+          position: this.createTimelineFromKeyframes(MO, "position", PO),
+          scale: this.createTimelineFromKeyframes(MO, "scale", PO, XO)
+        }
+      }
+      createTimelineFromKeyframes(OO, DO, MO) {
+        let TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : OO => OO;
+        const SO = [];
+        for (const aO of OO) {
+          const OO = aO[DO];
+          if (OO) {
+            const DO = this.createAnimationFrameWithoutPrecomputes(aO.timeFraction, OO, TO);
+            LO(DO) && SO.push(DO)
+          }
+        }
+        const HO = [];
+        for (let aO = 0; aO < SO.length; aO++) {
+          var IO, uO, kO;
+          const OO = SO[aO],
+            DO = null !== (IO = SO[aO - 1]) && void 0 !== IO ? IO : OO,
+            TO = null !== (uO = SO[aO + 1]) && void 0 !== uO ? uO : OO,
+            QO = null !== (kO = SO[aO + 2]) && void 0 !== kO ? kO : TO;
+          HO.push({
+            ...OO,
+            ...MO(DO.post, DO.timeFraction, OO.post, OO.timeFraction, TO.pre, TO.timeFraction, QO.pre, QO.timeFraction)
+          })
+        }
+        return HO
+      }
+      createAnimationFrameWithoutPrecomputes(OO, DO, MO) {
+        let TO, SO, HO = null;
+        var IO;
+        if ("object" === typeof DO && "point" in DO) HO = null !== (IO = DO.zT) && void 0 !== IO ? IO : null, TO = DO.point, SO = DO.point;
+        else if ("object" === typeof DO && "pre" in DO) {
+          var uO;
+          HO = null !== (uO = DO.zT) && void 0 !== uO ? uO : null, TO = DO.pre, SO = DO.post
+        } else TO = DO, SO = DO;
+        return {
+          timeFraction: OO,
+          zT: this.createLerpMode(HO),
+          pre: MO(TO),
+          post: MO(SO)
+        }
+      }
+      createLerpMode(OO) {
+        return null === OO ? TO.f.Linear : aO.LERP_MODE_SCHEMA_MAPPING[OO]
+      }
+    }
+    aO.LERP_MODE_SCHEMA_MAPPING = {
+      linear: TO.f.Linear,
+      "catmull-rom-spline": TO.f.CatmullRomSpline
+    };
+    class QO {
+      constructor(OO) {
+        this.animationSchema = OO
+      }
+      createAnimationScript() {
+        const {
+          animation_length: OO,
+          loop: DO,
+          bones: MO
+        } = this.animationSchema;
+        return {
+          uT: Math.round(1e3 * OO),
+          kT: this.createLoopMode(null !== DO && void 0 !== DO && DO),
+          aT: this.createNodeSkeletonAnimationScript(null !== MO && void 0 !== MO ? MO : null)
+        }
+      }
+      createLoopMode(OO) {
+        switch (OO) {
+          case !1:
+            return TO.g.NoLoop;
+          case !0:
+            return TO.g.LoopOnLastFrame;
+          case "hold_on_last_frame":
+            return TO.g.HoldOnLastFrame
+        }
+        throw new Error(`Invalid Blockbench loop mode schema: ${OO}`)
+      }
+      createNodeSkeletonAnimationScript(OO) {
+        if (null === OO) return null;
+        const DO = {};
+        for (const MO in OO) {
+          const TO = OO[MO];
+          DO[MO] = this.createNodeAnimationScript(TO)
+        }
+        return DO
+      }
+      createNodeAnimationScript(OO) {
+        const {
+          rotation: DO,
+          position: MO,
+          scale: TO
+        } = OO;
+        return {
+          rotation: this.createAnimationTimeline(null !== DO && void 0 !== DO ? DO : null, wO, zO, !0),
+          position: this.createAnimationTimeline(null !== MO && void 0 !== MO ? MO : null, ZO, PO, !1),
+          scale: this.createAnimationTimeline(null !== TO && void 0 !== TO ? TO : null, xO, PO, !1)
+        }
+      }
+      createAnimationTimeline(OO, DO, MO, TO) {
+        if (null === OO) return [];
+        (Array.isArray(OO) || "number" === typeof OO) && (OO = {
+          "0.0": OO
+        });
+        const SO = Object.entries(OO).map((OO => {
+          let [MO, TO] = OO;
+          const SO = Number(MO) / this.animationSchema.animation_length;
+          return this.createAnimationFrameWithoutPrecomputes(SO, TO, DO)
+        })).filter(LO);
+        SO.sort(((OO, DO) => OO.timeFraction - DO.timeFraction)), TO && function(OO) {
+          for (let DO = 1; DO < OO.length; DO++) {
+            const MO = OO[DO - 1].post,
+              TO = OO[DO],
+              SO = KO(TO.pre),
+              HO = KO(TO.post),
+              IO = sO(MO, TO.pre);
+            sO(MO, SO) < IO && (OO[DO] = {
+              ...TO,
+              pre: SO,
+              post: HO
+            })
+          }
+        }(SO);
+        const HO = [];
+        for (let aO = 0; aO < SO.length; aO++) {
+          var IO, uO, kO;
+          const OO = SO[aO],
+            DO = null !== (IO = SO[aO - 1]) && void 0 !== IO ? IO : OO,
+            TO = null !== (uO = SO[aO + 1]) && void 0 !== uO ? uO : OO,
+            QO = null !== (kO = SO[aO + 2]) && void 0 !== kO ? kO : TO;
+          HO.push({
+            ...OO,
+            ...MO(DO.post, DO.timeFraction, OO.post, OO.timeFraction, TO.pre, TO.timeFraction, QO.pre, QO.timeFraction)
+          })
+        }
+        return HO
+      }
+      createAnimationFrameWithoutPrecomputes(OO, DO, MO) {
+        let TO, SO, HO = null;
+        if ("object" === typeof DO && "post" in DO) {
+          var IO;
+          HO = null !== (IO = DO.lerp_mode) && void 0 !== IO ? IO : null, SO = MO(DO.post), TO = void 0 !== DO.pre ? MO(DO.pre) : SO
+        } else {
+          const OO = MO(DO);
+          SO = OO, TO = OO
+        }
+        return {
+          timeFraction: OO,
+          zT: this.createLerpMode(HO),
+          pre: TO,
+          post: SO
+        }
+      }
+      createLerpMode(OO) {
+        return null === OO ? TO.f.Linear : QO.LERP_MODE_SCHEMA_MAPPING[OO]
+      }
+    }
+
+    function LO(OO) {
+      return Number.isFinite(OO.timeFraction) && gO(OO.pre) && gO(OO.post)
+    }
+
+    function gO(OO) {
+      return Number.isFinite(OO[0]) && Number.isFinite(OO[1]) && Number.isFinite(OO[2])
+    }
+
+    function zO(OO, DO, MO, TO, SO, HO, IO, uO) {
+      const kO = HO - DO,
+        aO = HO - TO,
+        QO = uO - TO,
+        LO = [null, null, null];
+      for (let gO = 0; gO < LO.length; gO++) LO[gO] = EO(OO[gO], MO[gO], SO[gO], IO[gO], kO, QO);
+      return {
+        ET: aO,
+        PT: LO
+      }
+    }
+
+    function EO(OO, DO, MO, TO, HO, IO) {
+      return {
+        XT: SO.e.computeShortestRotation(OO, MO) / HO,
+        pT: SO.e.computeShortestRotation(DO, TO) / IO,
+        delta: SO.e.computeShortestRotation(DO, MO)
+      }
+    }
+
+    function PO(OO, DO, MO, TO, SO, HO, IO, uO) {
+      const kO = HO - DO,
+        aO = HO - TO,
+        QO = uO - TO,
+        LO = [null, null, null];
+      for (let gO = 0; gO < LO.length; gO++) LO[gO] = {
+        XT: (SO[gO] - OO[gO]) / kO,
+        pT: (IO[gO] - MO[gO]) / QO,
+        delta: SO[gO] - MO[gO]
+      };
+      return {
+        ET: aO,
+        PT: LO
+      }
+    }
+
+    function xO(OO) {
+      return XO("number" === typeof OO ? [OO, OO, OO] : OO)
+    }
+
+    function XO(OO) {
+      return [pO(OO[0]), pO(OO[1]), pO(OO[2])]
+    }
+
+    function pO(OO) {
+      return Number.isFinite(OO) ? Math.min(IO.h, Math.max(-IO.h, OO)) : OO
+    }
+
+    function wO(OO) {
+      const [DO, MO, TO] = OO, IO = -(0, HO.j)(DO), uO = -(0, HO.j)(MO), kO = (0, HO.j)(TO), aO = SO.e.quaternionFromEulerZYX(IO, uO, kO);
+      return SO.e.eulerYXZFromQuaternion(aO)
+    }
+    QO.LERP_MODE_SCHEMA_MAPPING = {
+      linear: TO.f.Linear,
+      catmullrom: TO.f.CatmullRomSpline
+    };
+    const CO = 1 / 16;
+
+    function ZO(OO) {
+      return [-OO[0] * CO, OO[1] * CO, OO[2] * CO]
+    }
+
+    function KO(OO) {
+      const [DO, MO, TO] = OO;
+      return [DO >= 0 ? Math.PI - DO : -Math.PI - DO, UO(MO + Math.PI), UO(TO + Math.PI)]
+    }
+
+    function UO(OO) {
+      return SO.e.mod(OO + Math.PI, 2 * Math.PI) - Math.PI
+    }
+
+    function sO(OO, DO) {
+      return Math.abs(SO.e.computeShortestRotation(OO[0], DO[0])) + Math.abs(SO.e.computeShortestRotation(OO[1], DO[1])) + Math.abs(SO.e.computeShortestRotation(OO[2], DO[2]))
+    }
+    const AO = new aO
+  },
+  41766: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => IO,
+      d: () => HO,
+      f: () => TO,
+      g: () => SO
+    });
+    let TO = function(OO) {
+        return OO[OO.Linear = 0] = "Linear", OO[OO.CatmullRomSpline = 1] = "CatmullRomSpline", OO
+      }({}),
+      SO = function(OO) {
+        return OO[OO.NoLoop = 0] = "NoLoop", OO[OO.LoopOnLastFrame = 1] = "LoopOnLastFrame", OO[OO.HoldOnLastFrame = 2] = "HoldOnLastFrame", OO
+      }({}),
+      HO = function(OO) {
+        return OO[OO.Movement = 0] = "Movement", OO[OO.Action = 1] = "Action", OO[OO.Emote = 2] = "Emote", OO[OO.Custom = 3] = "Custom", OO
+      }({}),
+      IO = function(OO) {
+        return OO[OO.Start = 0] = "Start", OO[OO.Stop = 1] = "Stop", OO
+      }({})
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

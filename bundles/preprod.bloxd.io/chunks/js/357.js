@@ -1,332 +1,206 @@
 export const id = 357;
 export const ids = [357];
 export const modules = {
-  45178: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      LobbyManageView: () => WI
+  44623: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      AchievementsMenuBody: () => RO,
+      AchievementsTabLabel: () => CO,
+      AchievementsTabShown: () => sO,
+      default: () => KO
     });
-    var pI = iI(66),
-      rI = iI(2048),
-      mI = iI(42792),
-      EI = iI(4398),
-      gI = iI(4405),
-      wI = iI(42649),
-      MI = iI(1427),
-      uI = iI.n(MI),
-      xI = iI(1566),
-      kI = iI(39137),
-      eI = iI(1908),
-      PI = iI(2021),
-      DI = iI(45180),
-      LI = iI(45185),
-      XI = iI(45207),
-      HI = iI(45215),
-      qI = iI(45223),
-      hI = iI(38629),
-      ZI = iI(38624),
-      KI = iI(5605),
-      yI = iI(1453);
+    MO(41639);
+    var TO = MO(63),
+      SO = MO(383),
+      HO = MO(1357),
+      IO = MO(1489),
+      uO = MO(1960),
+      kO = MO(44265),
+      aO = MO(44258),
+      QO = MO(44630),
+      LO = MO(44636),
+      gO = MO(44670),
+      zO = MO(44643),
+      EO = MO(44673),
+      PO = MO(41666),
+      xO = MO(44691),
+      XO = MO(38727),
+      pO = MO(1386);
+    const wO = 9;
 
-    function cI(II) {
+    function CO(OO) {
+      var DO, MO;
       let {
-        sectionRef: JI,
-        held: iI,
-        heading: pI,
-        children: rI
-      } = II;
-      return (0, yI.jsxs)("section", {
-        ref: JI,
-        className: "ScrollSection",
-        "data-pad-initial-area": iI || void 0,
-        children: [pI && (0, yI.jsx)("div", {
-          className: "ScrollSectionHeading",
-          "data-pad-focusable": iI || void 0,
-          "data-pad-unavailable": iI || void 0,
-          children: (0, yI.jsx)(KI.e, {
-            label: pI
-          })
-        }), rI]
-      })
-    }
-    var nI = iI(45015);
-    const CI = {
-        players: {
-          icon: "user-group",
-          title: "lobbyManage:players"
-        },
-        joining: {
-          icon: "door-open",
-          title: "lobbyManage:joining"
-        },
-        rules: {
-          icon: "list",
-          title: "lobbyManage:rules"
-        },
-        leaderboard: {
-          icon: "trophy",
-          title: "lobbyManage:leaderboard"
-        }
-      },
-      FI = 5,
-      NI = (0, pI.memo)((function(II) {
-        let {
-          page: JI,
-          manage: iI,
-          leaderboard: rI,
-          focusRequest: mI,
-          onFocused: EI,
-          ruleRowsShown: gI
-        } = II;
-        return "leaderboard" === JI ? (0, yI.jsx)(pI.Suspense, {
-          fallback: (0, yI.jsx)("div", {
-            className: "LobbyManageLoading",
-            children: (0, yI.jsx)(PI.d, {})
+        nameClassName: TO
+      } = OO;
+      const {
+        t: SO,
+        selectedLanguage: HO
+      } = (0, IO.E)(), {
+        claimable: uO
+      } = (0, aO.f)(), kO = (0, aO.j)(), QO = (0, PO.j)(kO ? null : EO.i), LO = (0, EO.m)("loaded" === QO.status ? QO.response : null, null), gO = kO ? uO.length : null !== (DO = null === (MO = LO.snapshot) || void 0 === MO ? void 0 : MO.claimable.length) && void 0 !== DO ? DO : 0, zO = HO.code;
+      return (0, pO.jsxs)(pO.Fragment, {
+        children: [(0, pO.jsx)("span", {
+          className: TO,
+          children: SO("achievements:tab")
+        }), gO > 0 && (0, pO.jsx)("span", {
+          className: "AchievementsTabCount",
+          role: "img",
+          "aria-label": SO("achievements:toClaim", {
+            count: gO.toLocaleString(zO)
           }),
-          children: rI
-        }) : "joining" === JI ? (0, yI.jsx)(XI.b, {
-          manage: iI
-        }) : "rules" === JI ? (0, yI.jsx)(HI.b, {
-          manage: iI,
-          rowsShown: gI
-        }) : (0, yI.jsx)(LI.b, {
-          manage: iI,
-          focusRequest: mI,
-          onFocused: EI
-        })
-      }));
+          children: gO > wO ? `${wO.toLocaleString(zO)}+` : gO.toLocaleString(zO)
+        })]
+      })
+    }
+    const ZO = {
+      claim: async OO => {
+        if (!kO.achievementClientState.claim(OO)) throw new Error("The claim request wasn't sent");
+        (0, PO.g)()
+      },
+      claimAll: async () => {
+        if (!kO.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
+        (0, PO.g)()
+      }
+    };
 
-    function AI(II) {
-      let {
-        page: JI
-      } = II;
-      const {
-        t: iI
-      } = (0, xI.D)(), pI = CI[JI];
-      return (0, yI.jsxs)(yI.Fragment, {
-        children: [(0, yI.jsx)(eI.d, {
-          name: pI.icon
-        }), " ", iI(pI.title)]
+    function KO() {
+      const OO = (0, aO.f)(),
+        DO = !0 === OO.hidden;
+      (0, TO.useEffect)((() => {
+        DO && HO.i.openPage(SO.s.SETTINGS)
+      }), [DO]);
+      const MO = (0, aO.j)(),
+        IO = (0, zO.e)(),
+        [kO] = (0, TO.useState)(xO.g);
+      (0, TO.useEffect)((() => {
+        (0, uO.reportAnalyticsClick)({
+          id: "achievements.open_menu"
+        }), (0, xO.d)()
+      }), []);
+      const QO = (0, PO.j)(MO ? null : EO.i),
+        LO = (0, EO.m)("loaded" === QO.status ? QO.response : null, EO.e);
+      return MO || null !== LO.snapshot ? (0, pO.jsx)(RO, {
+        snapshot: MO ? OO : LO.snapshot,
+        canChange: MO,
+        saveShowcase: MO ? AO : LO.saveShowcase,
+        claims: MO ? ZO : LO.claims,
+        friends: IO,
+        openOnKey: kO
+      }) : (0, pO.jsx)(UO, {
+        failed: "loading" !== QO.status
       })
     }
 
-    function VI(II) {
-      var JI;
+    function UO(OO) {
+      let {
+        failed: DO
+      } = OO;
       const {
-        t: iI
-      } = (0, xI.D)(), {
-        pages: mI,
-        landing: EI
-      } = II, gI = (0, pI.useRef)(null), wI = (0, pI.useRef)(null), MI = (0, pI.useRef)(null), [eI] = (0, pI.useState)(null !== (JI = null === EI || void 0 === EI ? void 0 : EI.page) && void 0 !== JI ? JI : null), PI = null !== eI && mI.includes(eI) ? [eI, ...mI.filter((II => II !== eI))] : mI, [LI] = (0, pI.useState)((() => {
-        const JI = (0, qI.b)((0, qI.c)(II.manage.state.rules, (II => II.value)));
-        return Math.max(1, Math.ceil(JI.length / FI))
-      })), XI = PI.flatMap((II => "rules" === II ? Array(LI).fill(II) : [II])), HI = (0, DI.b)(1, XI.length), KI = XI.slice(0, HI), VI = new Set(KI), bI = HI < XI.length, WI = bI ? KI.filter((II => "rules" === II)).length * FI : 1 / 0, GI = (0, pI.useRef)(II.focusRequest);
-      GI.current = II.focusRequest;
-      const jI = (0, nI.c)({
-          pages: mI,
-          bodyRef: gI,
-          innerRef: wI,
-          tabsRef: MI,
-          mountedCount: HI,
-          lastMounted: bI ? XI[HI - 1] : null,
-          placeFocused: II => {
-            const JI = document.activeElement,
-              iI = GI.current,
-              pI = null === iI ? null : II.querySelector(`[data-lobby-manage-row="${CSS.escape(iI.name)}"]`);
-            return !!(JI instanceof HTMLElement && null !== pI && void 0 !== pI && pI.contains(JI)) && (JI.scrollIntoView({
-              block: "center"
-            }), !0)
-          }
-        }),
-        oI = II => {
-          (0, rI.reportAnalyticsClick)({
-            id: "lobby_manage.page",
-            value: II
-          }), jI.jumpTo(II)
-        };
-      (0, pI.useLayoutEffect)((() => {
-        null !== EI && mI.includes(EI.page) && oI(EI.page)
-      }), [null === EI || void 0 === EI ? void 0 : EI.seq]);
+        t: MO
+      } = (0, IO.E)();
+      return (0, pO.jsx)(XO.b, {
+        className: "AchievementsMenu",
+        children: (0, pO.jsx)("div", {
+          className: "AchievementsMenuInner",
+          children: (0, pO.jsx)("div", {
+            className: "AchievementsMenuHeader",
+            children: DO && (0, pO.jsx)("span", {
+              className: "AchievementsMenuNotice",
+              children: MO("achievements:loadFailed")
+            })
+          })
+        })
+      })
+    }
+
+    function sO(OO) {
+      let {
+        children: DO
+      } = OO;
       const {
-        onFocused: fI
-      } = II, {
-        placeHeld: sI
-      } = jI, tI = (0, pI.useCallback)((II => {
-        sI(), fI(II)
-      }), [fI]);
-      return (0, yI.jsx)(ZI.e, {
-        children: (0, yI.jsxs)("div", {
-          ref: gI,
-          className: "LobbyManage",
-          ...jI.scrollerProps,
-          children: [mI.length > 1 && (0, yI.jsx)(hI.c, {
-            tabs: mI.map((II => ({
-              value: II,
-              icon: CI[II].icon,
-              label: iI(CI[II].title)
-            }))),
-            value: jI.lit,
-            ariaLabel: iI("lobbyManageEntry:manageLobby"),
-            reselectable: !0,
-            onChange: oI,
-            rowRef: MI
-          }), (0, yI.jsx)(kI.d, {}), (0, yI.jsx)("div", {
-            ref: wI,
-            className: uI()("ScrollSections", {
-              Staging: bI
-            }),
-            children: mI.filter((II => VI.has(II))).map((JI => (0, yI.jsx)(cI, {
-              sectionRef: jI.sectionRef(JI),
-              held: JI === jI.held,
-              heading: mI.length > 1 && (0, yI.jsx)(AI, {
-                page: JI
-              }),
-              children: (0, yI.jsx)(NI, {
-                page: JI,
-                manage: II.manage,
-                leaderboard: II.leaderboard,
-                focusRequest: II.focusRequest,
-                onFocused: tI,
-                ruleRowsShown: "rules" === JI ? WI : 1 / 0
-              })
-            }, JI)))
+        hidden: MO
+      } = (0, aO.f)();
+      return !0 === MO ? null : (0, pO.jsx)(pO.Fragment, {
+        children: DO
+      })
+    }
+    async function AO(OO) {
+      if (!kO.achievementClientState.setShowcase(OO)) throw new Error("The showcase request wasn't sent")
+    }
+
+    function RO(OO) {
+      let {
+        snapshot: DO,
+        canChange: MO,
+        saveShowcase: TO = (MO ? AO : null),
+        claims: SO = (MO ? ZO : null),
+        friends: HO,
+        openOnKey: uO = null,
+        tabsInMenuBar: kO = !0
+      } = OO;
+      const {
+        t: zO
+      } = (0, IO.E)(), EO = {
+        claims: SO,
+        saveShowcase: TO,
+        rarities: (0, aO.d)(),
+        friends: HO
+      };
+      return (0, pO.jsx)(XO.b, {
+        className: "AchievementsMenu",
+        children: (0, pO.jsxs)("div", {
+          className: "AchievementsMenuInner",
+          children: [(0, pO.jsxs)("div", {
+            className: "AchievementsMenuHeader",
+            children: [(0, pO.jsx)(gO.d, {
+              level: DO.level,
+              wide: !0
+            }), SO && (0, pO.jsx)(LO.b, {
+              snapshot: DO,
+              claims: SO,
+              className: "AchievementsMenuClaimAll",
+              failedClassName: "AchievementsMenuNotice"
+            }), !DO.hasRecord && (0, pO.jsx)("span", {
+              className: "AchievementsMenuNotice",
+              children: zO("achievements:noRecordYet")
+            }), !MO && 0 === DO.claimable.length && DO.unclaimed.length > 0 && (0, pO.jsx)("span", {
+              className: "AchievementsMenuNotice",
+              children: zO("achievements:readOnly")
+            })]
+          }), (0, pO.jsx)(QO.d, {
+            snapshot: DO,
+            context: EO,
+            openOnKey: uO,
+            tabsInMenuBar: kO
           })]
         })
       })
     }
-
-    function bI(II) {
-      return void 0 === (null === II || void 0 === II ? void 0 : II.page) ? null : {
-        page: II.page,
-        seq: II.seq
-      }
-    }
-
-    function WI(II) {
-      let {
-        leaderboard: JI
-      } = II;
-      const iI = (0, wI.b)(),
-        MI = (0, gI.g)((0, mI.d)()),
-        uI = (0, EI.l)(),
-        [xI, kI] = (0, pI.useState)((() => bI(uI))),
-        [eI, PI] = (0, pI.useState)(null);
-      return (0, pI.useEffect)((() => {
-        null === uI && (0, rI.reportAnalyticsClick)({
-          id: "lobby_manage.open",
-          value: "menu_tab"
-        })
-      }), []), (0, pI.useEffect)((() => {
-        null !== uI && (kI((II => (null === II || void 0 === II ? void 0 : II.seq) === uI.seq ? II : bI(uI))), void 0 !== uI.focusName && "players" === uI.page ? PI({
-          name: uI.focusName,
-          seq: uI.seq
-        }) : (0, EI.h)(uI.seq))
-      }), [null === uI || void 0 === uI ? void 0 : uI.seq]), null === iI ? null : (0, yI.jsx)(VI, {
-        pages: (0, gI.c)(iI.state, MI),
-        manage: iI,
-        leaderboard: JI,
-        focusRequest: eI,
-        onFocused: EI.h,
-        landing: xI
-      })
-    }
   },
-  45015: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => rI
+  44691: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => uO,
+      g: () => IO,
+      h: () => HO
     });
-    var pI = iI(66);
+    const TO = 5e3;
+    let SO = null;
 
-    function rI(II) {
-      let {
-        pages: JI,
-        bodyRef: iI,
-        innerRef: rI,
-        tabsRef: mI,
-        mountedCount: EI,
-        lastMounted: gI,
-        placeFocused: wI
-      } = II;
-      const MI = (0, pI.useRef)(new Map),
-        [uI, xI] = (0, pI.useState)(null),
-        kI = (0, pI.useRef)(uI),
-        eI = (0, pI.useRef)(0),
-        [PI, DI] = (0, pI.useState)(JI[0]),
-        LI = null !== uI && void 0 !== uI ? uI : JI.includes(PI) ? PI : JI[0],
-        XI = (0, pI.useRef)(wI);
-      XI.current = wI;
-      const HI = II => {
-          kI.current = II, xI(II)
-        },
-        qI = II => {
-          var JI;
-          const pI = iI.current,
-            rI = MI.current.get(II);
-          void 0 !== rI && (!0 !== (null === (JI = XI.current) || void 0 === JI ? void 0 : JI.call(XI, rI)) && (null === rI.previousElementSibling ? pI.scrollTop = 0 : rI.scrollIntoView({
-            block: "start"
-          })), eI.current = pI.scrollTop)
-        },
-        hI = () => {
-          null !== kI.current && qI(kI.current)
-        },
-        ZI = () => {
-          const II = iI.current,
-            pI = II.getBoundingClientRect().top,
-            rI = JI.map((II => {
-              var JI, iI;
-              return (null !== (JI = null === (iI = MI.current.get(II)) || void 0 === iI ? void 0 : iI.getBoundingClientRect().top) && void 0 !== JI ? JI : 1 / 0) - pI
-            })),
-            mI = null === gI && II.scrollTop + II.clientHeight >= II.scrollHeight - 1;
-          DI(JI[function(II, JI) {
-            if (JI) return II.length - 1;
-            const iI = II.findLastIndex((II => II <= 1));
-            return Math.max(0, iI)
-          }(rI, mI)])
-        },
-        KI = () => {
-          null !== kI.current && (HI(null), ZI())
-        };
-      (0, pI.useLayoutEffect)((() => {
-        null === kI.current || JI.includes(kI.current) || KI()
-      })), (0, pI.useLayoutEffect)((() => {
-        const II = kI.current;
-        null !== II && (null === gI || JI.indexOf(gI) < JI.indexOf(II)) && qI(II)
-      }), [EI]), (0, pI.useEffect)((() => {
-        const II = new ResizeObserver(hI);
-        return II.observe(iI.current), II.observe(rI.current), () => {
-          II.disconnect()
-        }
-      }), []);
-      const yI = (0, pI.useRef)(new Map);
-      return {
-        lit: LI,
-        held: uI,
-        jumpTo: II => {
-          HI(II), qI(II)
-        },
-        placeHeld: hI,
-        sectionRef: II => {
-          let JI = yI.current.get(II);
-          return void 0 === JI && (JI = JI => {
-            JI ? MI.current.set(II, JI) : MI.current.delete(II)
-          }, yI.current.set(II, JI)), JI
-        },
-        scrollerProps: {
-          onScroll: () => {
-            null === kI.current ? ZI() : Math.abs(iI.current.scrollTop - eI.current) > 1 && KI()
-          },
-          onClick: II => {
-            var JI;
-            null !== (JI = mI.current) && void 0 !== JI && JI.contains(II.target) || KI()
-          },
-          onFocus: II => {
-            var JI;
-            const iI = null === kI.current ? null : MI.current.get(kI.current);
-            !iI || iI.contains(II.target) || null !== (JI = mI.current) && void 0 !== JI && JI.contains(II.target) || KI()
-          }
-        }
+    function HO(OO) {
+      SO = {
+        key: OO,
+        atMs: performance.now()
       }
+    }
+
+    function IO() {
+      return SO && performance.now() - SO.atMs < TO ? SO.key : null
+    }
+
+    function uO() {
+      SO = null
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

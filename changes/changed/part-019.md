@@ -1,4421 +1,4211 @@
-# Changed — Bundle Modifications Report (Part 019 / 145)
+# Changed — Bundle Modifications Report (Part 019 / 106)
 
-- **Updated at**: `2026-12-17T02:47 JST`
-- **Part**: `19 / 145` (**368** changed item(s) on this page)
+- **Updated at**: `2026-12-18T01:11 JST`
+- **Part**: `19 / 106` (**397** changed item(s) on this page)
 - **Navigation**: [Index (`changes/changed.md`)](../changed.md) · [← Part 018](part-018.md) · [Part 020 →](part-020.md)
 
-## `bloxd.io` · `bundles/bloxd.io/chunks/js/127.js` (kqlyxh.90a31328 → awn0ps.888c7eee · continued)
+## `preprod.bloxd.io` · `bundles/preprod.bloxd.io/chunks/js/127.js` (kqlyxh.90a31328 → kq0h7.48001e13 · continued)
 
-- **File**: `bundles/bloxd.io/chunks/js/127.js` (2862 changed item(s) total)
-- **GitHub File Diff**: [View file diff on GitHub](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009)
+- **File**: `bundles/preprod.bloxd.io/chunks/js/127.js` (2840 changed item(s) total)
+- **GitHub File Diff**: [View file diff on GitHub](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596)
 
-#### 1129. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11542` → after: `L10945`)
+#### 622. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6560` → after: `L5835`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R10945) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L10945)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L10945) · [Before (L11542)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11542)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R5835) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L5835)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L5835) · [Before (L6560)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6560)
 
 ```diff
--         this.vgI && this.vgI.clear()
-+         this.Xpw && this.Xpw.clear()
+-         null !== mI && (this.rigFrame++, EI = mI.apply((II + this.pausedDt) / 1e3, this.rigFrame, this.thinInstMgr, this.kU, this.writeRigNodePosition, JI)), this.paused = !1, this.pausedDt = 0;
++         null !== HO && (this.rigFrame++, IO = HO.apply((OO + this.pausedDt) / 1e3, this.rigFrame, this.thinInstMgr, this.kF, this.writeRigNodePosition, DO)), this.paused = !1, this.pausedDt = 0;
 ```
 
-#### 1130. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11545` → after: `L10948`)
+#### 623. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6564` → after: `L5839`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R10948) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L10948)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L10948) · [Before (L11545)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11545)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R5839) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L5839)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L5839) · [Before (L6564)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6564)
 
 ```diff
--         this.vgI && this.vgI.forEach((JI => II(JI)))
-+         this.Xpw && this.Xpw.forEach((Pw => ww(Pw)))
+-           if (!rI.thinNode.ImI) {
++           if (!SO.thinNode.tSO) {
 ```
 
-#### 1131. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11552` → after: `L10955`)
+#### 624. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6571` → after: `L5846`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R10955) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L10955)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L10955) · [Before (L11552)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11552)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R5846) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L5846)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L5846) · [Before (L6571)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6571)
 
 ```diff
--       this.lk = II, this.pB = !1, this.RJI = 0, this.zgI = [0, 0, 0], this.liI = JI, this.sk = EI, this.fW = gI, this.i = iI, this.j = pI, this.k = rI, this.size = mI, this.x = iI * mI, this.y = pI * mI, this.z = rI * mI, this.pos = [this.x, this.y, this.z], this.brI = !1, this.I … [truncated]
-+       this.ye = ww, this.xI = !1, this.vPw = 0, this.Npw = [0, 0, 0], this.yUw = Pw, this.Be = jw, this.uC = pw, this.i = Uw, this.j = Fw, this.k = Dw, this.size = uw, this.x = Uw * uw, this.y = Fw * uw, this.z = Dw * uw, this.pos = [this.x, this.y, this.z], this.qDw = !1, this.P … [truncated]
+-           null !== II && 0 !== II.rotation.length ? this.renderNodeAnimatedRotation(rI, pI) : rI.isRotDirty && this.flushNodeRotation(rI, pI), null !== II && 0 !== II.position.length ? this.renderNodeAnimatedPosition(rI, pI) : rI.isPosDirty && this.flushNodePosition(rI, pI), null … [truncated]
++           null !== OO && 0 !== OO.rotation.length ? this.renderNodeAnimatedRotation(SO, TO) : SO.isRotDirty && this.flushNodeRotation(SO, TO), null !== OO && 0 !== OO.position.length ? this.renderNodeAnimatedPosition(SO, TO) : SO.isPosDirty && this.flushNodePosition(SO, TO), null … [truncated]
 ```
 
-#### 1132. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11554` → after: `L10957`)
+#### 625. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6585` → after: `L5860`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R10957) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L10957)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L10957) · [Before (L11554)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11554)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R5860) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L5860)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L5860) · [Before (L6585)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6585)
 
 ```diff
--       this.EwI = wJ()(uI, [3, 3, 3]).lo(1, 1, 1), this.EwI.set(0, 0, 0, this), this.gwI = 0, this.wwI = 0, this.MwI = !1, this.kwI = 0, this.ewI = !1, this.PwI = !1, this.DwI = null, this.LwI = new bJ, this.fN = null, this.qwI = !1, this.hwI = !1, this.ZwI = !1, oJ(this, MI)
-+       this.oow = LP()(Kw, [3, 3, 3]).lo(1, 1, 1), this.oow.set(0, 0, 0, this), this.Kow = 0, this.eow = 0, this.Qow = !1, this.Zow = 0, this.gow = !1, this.sow = !1, this.aow = null, this.Aow = new YP, this.Bx = null, this.Mow = !1, this.mow = !1, this.fow = !1, xP(this, Lw)
+-           if (pI.Tx(II), !pI.hasCurrentAnimationFinished()) {
++           if (TO.fL(OO), !TO.hasCurrentAnimationFinished()) {
 ```
 
-#### 1133. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11569` → after: `L10972`)
+#### 626. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6590` → after: `L5865`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R10972) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L10972)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L10972) · [Before (L11569)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11569)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R5865) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L5865)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L5865) · [Before (L6590)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6590)
 
 ```diff
--         for (var iI = JI.sG, pI = 0; pI < iI.length; pI++) {
-+         for (var Uw = Pw.Fy, Fw = 0; Fw < Uw.length; Fw++) {
+-           rI.qi !== mI.j.LoopOnLastFrame ? (this.snapNodesToFinalKeyframes(rI, iI), this.stopAnimation(iI)) : (pI.rewindPastLoops(), this.rewindNodeAnimationTimelines(rI, iI), JI = !0)
++           SO.kT !== HO.g.LoopOnLastFrame ? (this.snapNodesToFinalKeyframes(SO, MO), this.stopAnimation(MO)) : (TO.rewindPastLoops(), this.rewindNodeAnimationTimelines(SO, MO), DO = !0)
 ```
 
-#### 1134. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11571` → after: `L10974`)
+#### 627. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6596` → after: `L5871`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R10974) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L10974)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L10974) · [Before (L11571)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11571)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R5871) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L5871)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L5871) · [Before (L6596)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6596)
 
 ```diff
--           fJ(II, II.sk.data[rI], rI >> 10, rI >> 5 & 31, 31 & rI)
-+           GP(ww, ww.Be.data[Dw], Dw >> 10, Dw >> 5 & 31, 31 & Dw)
+-           Zi: iI
++           aT: MO
 ```
 
-#### 1135. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11573` → after: `L10976`)
+#### 628. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6606` → after: `L5881`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R10976) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L10976)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L10976) · [Before (L11573)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11573)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R5881) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L5881)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L5881) · [Before (L6606)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6606)
 
 ```diff
--         II.tD.set(JI.QwI), II.rwI = JI.pW, II.mwI = JI.isEmpty, II.brI = !II.mwI
-+         ww.zE.set(Pw.oLw), ww.uow = Pw.xG, ww.jow = Pw.isEmpty, ww.qDw = !ww.jow
+-           Zi: iI
++           aT: MO
 ```
 
-#### 1136. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11576-L11577` → after: `L10979-L10980`)
+#### 629. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6628` → after: `L5903`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R10979) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L10979-L10980)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L10979-L10980) · [Before (L11576-L11577)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11576-L11577)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R5903) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L5903)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L5903) · [Before (L6628)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6628)
 
 ```diff
--         for (var iI = II.sk, pI = iI.data, rI = iI.shape[0], mI = II.lk.Zx.jwI, EI = II.lk.Zx.owI, gI = II.lk.Zx.RwI, wI = II.lk.Zx.GwI, MI = !0, uI = !0, xI = 0; xI < rI; ++xI) {
--           var kI = II.tD[xI];
-+         for (var Uw = ww.Be, Fw = Uw.data, Dw = Uw.shape[0], uw = ww.ye.st.Jow, jw = ww.ye.st.Vow, pw = ww.ye.st.pLw, ow = ww.ye.st.Tow, Lw = !0, Kw = !0, tw = 0; tw < Dw; ++tw) {
-+           var ew = ww.zE[tw];
+-               II[0] = JI[0], II[1] = JI[1], II[2] = JI[2], xI(rI, this.thinInstMgr, this.kU)
++               OO[0] = DO[0], OO[1] = DO[1], OO[2] = DO[2], LO(SO, this.thinInstMgr, this.kF)
 ```
 
-#### 1137. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11584` → after: `L10987`)
+#### 630. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6634` → after: `L5909`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R10987) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L10987)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L10987) · [Before (L11584)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11584)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R5909) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L5909)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L5909) · [Before (L6634)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6634)
 
 ```diff
--             eI !== VJ && (II.tD[xI] = eI)
-+             Qw !== zP && (ww.zE[tw] = Qw)
+-           iI = JI ? VI : this.getAliasedNodeName(II);
++           MO = DO ? iO : this.getAliasedNodeName(OO);
 ```
 
-#### 1138. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11587` → after: `L10990`)
+#### 631. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6638` → after: `L5913`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R10990) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L10990)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L10990) · [Before (L11587)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11587)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R5913) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L5913)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L5913) · [Before (L6638)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6638)
 
 ```diff
--         II.rwI = MI, II.mwI = uI, II.brI = !II.mwI
-+         ww.uow = Lw, ww.jow = Kw, ww.qDw = !ww.jow
+-         const rI = JI ? bI : this.thinInstMgr.getNamedNodeOrNull(this.kU, iI);
++         const SO = DO ? YO : this.thinInstMgr.getNamedNodeOrNull(this.kF, MO);
 ```
 
-#### 1139. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11592-L11594` → after: `L10995-L10997`)
+#### 632. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6650` → after: `L5925`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R10995) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L10995-L10997)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L10995-L10997) · [Before (L11592-L11594)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11592-L11594)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R5925) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L5925)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L5925) · [Before (L6650)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6650)
 
 ```diff
--       II.lk.Zx.GwI[JI] && (II.lk.pwI.twI(II, JI, iI, pI, rI), II.IwI = !0);
--       var mI = II.lk.Zx.owI[JI];
--       mI && (II.LwI.add(iI, pI, rI), jJ(II, mI, "onLoad", iI, pI, rI))
-+       ww.ye.st.Tow[Pw] && (ww.ye.Dow.wLw(ww, Pw, Uw, Fw, Dw), ww.Pow = !0);
-+       var uw = ww.ye.st.Vow[Pw];
-+       uw && (ww.Aow.add(Uw, Fw, Dw), kP(ww, uw, "onLoad", Uw, Fw, Dw))
+-             return [EI, null === pI ? null : null !== (JI = null === gI || void 0 === gI || null === (iI = gI.Zi) || void 0 === iI ? void 0 : iI[pI]) && void 0 !== JI ? JI : null]
++             return [IO, null === TO ? null : null !== (DO = null === uO || void 0 === uO || null === (MO = uO.aT) || void 0 === MO ? void 0 : MO[TO]) && void 0 !== DO ? DO : null]
 ```
 
-#### 1140. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11598-L11600` → after: `L11001-L11003`)
+#### 633. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6652` → after: `L5927`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11001) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11001-L11003)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11001-L11003) · [Before (L11598-L11600)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11598-L11600)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R5927) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L5927)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L5927) · [Before (L6652)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6652)
 
 ```diff
--       var iI = II.sk,
--         pI = II.lk.Zx.owI;
--       II.LwI.forEach((rI => {
-+       var Uw = ww.Be,
-+         Fw = ww.ye.st.Vow;
-+       ww.Aow.forEach((Dw => {
+-           EI = this.thinInstMgr.YG(this.kU, JI),
++           IO = this.thinInstMgr.fW(this.kF, DO),
 ```
 
-#### 1141. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11606` → after: `L11009`)
+#### 634. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6658` → after: `L5933`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11009) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11009)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11009) · [Before (L11606)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11606)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R5933) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L5933)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L5933) · [Before (L6658)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6658)
 
 ```diff
--     WJ.prototype.KwI = function(II) {
-+     SP.prototype.zow = function(ww) {
+-           restRotation: this.thinInstMgr.getRestRotation(this.kU, JI),
++           restRotation: this.thinInstMgr.getRestRotation(this.kF, DO),
 ```
 
-#### 1142. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11609-L11616` → after: `L11012-L11019`)
+#### 635. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6694` → after: `L5969`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11012) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11012-L11019)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11012-L11019) · [Before (L11609-L11616)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11609-L11616)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R5969) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L5969)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L5969) · [Before (L6694)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6694)
 
 ```diff
--       sJ(this, "ywI");
--       var pI = this.mwI;
--       this.lk.pwI.cwI(this), this.lk.JF.cwI(this), this.sk = II, this.lk.Qx.kN.nwI(this.i, this.j, this.k, II), this.RJI++;
--       for (var rI = 0; rI < 3; rI++) this.zgI[rI]++;
--       this.brI = !1, this.IwI = !1, this.BgI = !0, this.kwI = 0, this.ewI = !1, this.LwI.empty(), this.lk.pwI.iwI(this), this.lk.JF.iwI(this);
--       var mI = !!this.fN;
--       (0, AJ.c)(this), this.PwI = !1, this.DwI = null, this.hwI = !1, this.ZwI = !1, this.CwI(), JI !== VJ ? this.tD.fill(JI) : this.tD.fill(VJ), oJ(this, iI), this.lk.JF.NwI(this, pI), mI && this.lk.JF.AwI(this)
--     }, WJ.prototype.CwI = function() {
-+       vP(this, "Yow");
-+       var Fw = this.jow;
-+       this.ye.Dow.Sow(this), this.ye.rY.Sow(this), this.Be = ww, this.ye.Tt.Xk.iow(this.i, this.j, this.k, ww), this.vPw++;
-+       for (var Dw = 0; Dw < 3; Dw++) this.Npw[Dw]++;
-+       this.qDw = !1, this.Pow = !1, this.bpw = !0, this.Zow = 0, this.gow = !1, this.Aow.empty(), this.ye.Dow.Fow(this), this.ye.rY.Fow(this);
-+       var uw = !!this.Bx;
-+       (0, BP.c)(this), this.sow = !1, this.aow = null, this.mow = !1, this.fow = !1, this.kow(), Pw !== zP ? this.zE.fill(Pw) : this.zE.fill(zP), xP(this, Uw), this.ye.rY.xow(this, Fw), uw && this.ye.rY.Gow(this)
-+     }, SP.prototype.kow = function() {
+-         return null !== (JI = null === (iI = this.nodeNameAliases) || void 0 === iI ? void 0 : iI[II]) && void 0 !== JI ? JI : II
++         return null !== (DO = null === (MO = this.nodeNameAliases) || void 0 === MO ? void 0 : MO[OO]) && void 0 !== DO ? DO : OO
 ```
 
-#### 1143. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11622` → after: `L11025`)
+#### 636. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6700` → after: `L5975`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11025) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11025)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11025) · [Before (L11622)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11622)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R5975) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L5975)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L5975) · [Before (L6700)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6700)
 
 ```diff
--               var rI = this.EwI.get(JI, iI, pI);
-+               var Dw = this.oow.get(Pw, Uw, Fw);
+-           null !== EI && (EI.animationByType[JI] = iI === mI.e.Start && null !== (pI = II[rI]) && void 0 !== pI ? pI : null, this.updateCurrentNodeAnimation(EI), EI.currentAnimationType === JI && (EI.rotAnimationIndex = 0, EI.posAnimationIndex = 0, EI.scaleAnimationIndex = 0))
++           null !== IO && (IO.animationByType[DO] = MO === HO.b.Start && null !== (TO = OO[SO]) && void 0 !== TO ? TO : null, this.updateCurrentNodeAnimation(IO), IO.currentAnimationType === DO && (IO.rotAnimationIndex = 0, IO.posAnimationIndex = 0, IO.scaleAnimationIndex = 0))
 ```
 
-#### 1144. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11624-L11625` → after: `L11027-L11028`)
+#### 637. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6741` → after: `L6016`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11027) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11027-L11028)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11027-L11028) · [Before (L11624-L11625)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11624-L11625)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6016) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6016)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6016) · [Before (L6741)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6741)
 
 ```diff
--                 var mI = rI.hwI;
--                 rI.hwI = !1, II && mI && rI.wwI > 0 && (rI.brI = !0, this.lk.Qx.VwI(rI))
-+                 var uw = Dw.mow;
-+                 Dw.mow = !1, ww && uw && Dw.eow > 0 && (Dw.qDw = !0, this.ye.Tt.vow(Dw))
+-             MI = EI.Ci,
++             aO = IO.PT,
 ```
 
-#### 1145. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11629-L11631` → after: `L11032-L11034`)
+#### 638. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6743-L6745` → after: `L6018-L6020`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11032) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11032-L11034)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11032-L11034) · [Before (L11629-L11631)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11629-L11631)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6018) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6018-L6020)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6018-L6020) · [Before (L6743-L6745)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6743-L6745)
 
 ```diff
--       return this.sk.get(II, JI, iI)
--     }, WJ.prototype.bwI = function(II, JI, iI) {
--       return this.lk.Zx.hD[this.sk.get(II, JI, iI)]
-+       return this.Be.get(ww, Pw, Uw)
-+     }, SP.prototype.yow = function(ww, Pw, Uw) {
-+       return this.ye.st.hE[this.Be.get(ww, Pw, Uw)]
+-             xI = EI.ni;
+-           switch (EI.ci) {
+-             case mI.i.Linear: {
++             LO = IO.ET;
++           switch (IO.zT) {
++             case HO.f.Linear: {
 ```
 
-#### 1146. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11633` → after: `L11036`)
+#### 639. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6755` → after: `L6030`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11036) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11036)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11036) · [Before (L11633)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11633)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6030) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6030)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6030) · [Before (L6755)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6755)
 
 ```diff
--       var rI = this.sk.get(II, JI, iI);
-+       var Dw = this.Be.get(ww, Pw, Uw);
+-             case mI.i.CatmullRomSpline: {
++             case HO.f.CatmullRomSpline: {
 ```
 
-#### 1147. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11635-L11640` → after: `L11038-L11043`)
+#### 640. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6769-L6771` → after: `L6044-L6046`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11038) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11038-L11043)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11038-L11043) · [Before (L11635-L11640)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11635-L11640)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6044) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6044-L6046)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6044-L6046) · [Before (L6769-L6771)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6769-L6771)
 
 ```diff
--       this.hwI = !1, this.sk.set(II, JI, iI, pI), this.RJI++;
--       var mI = this.lk.Zx.hD,
--         EI = this.lk.Zx.GwI,
--         gI = this.lk.Zx.jwI,
--         wI = this.lk.Zx.owI;
--       gI[pI] || (this.rwI = !1), 0 !== pI && this.mwI && (this.mwI = !1, this.lk.JF.NwI(this, !0)), this.tD[JI] !== pI && (this.tD[JI] = VJ);
-+       this.mow = !1, this.Be.set(ww, Pw, Uw, Fw), this.vPw++;
-+       var uw = this.ye.st.hE,
-+         jw = this.ye.st.Tow,
-+         pw = this.ye.st.Jow,
-+         ow = this.ye.st.Vow;
-+       pw[Fw] || (this.uow = !1), 0 !== Fw && this.jow && (this.jow = !1, this.ye.rY.xow(this, !0)), this.zE[Pw] !== Fw && (this.zE[Pw] = zP);
+-                   Ni: EI,
+-                   Ai: gI
+-                 } = MI[mI], uI = Number.isFinite(EI) ? EI : 0, xI = Number.isFinite(gI) ? gI : 0;
++                   XT: IO,
++                   pT: uO
++                 } = aO[HO], QO = Number.isFinite(IO) ? IO : 0, LO = Number.isFinite(uO) ? uO : 0;
 ```
 
-#### 1148. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11643-L11644` → after: `L11046-L11047`)
+#### 641. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6777-L6778` → after: `L6052-L6053`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11046) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11046-L11047)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11046-L11047) · [Before (L11643-L11644)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11643-L11644)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6052) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6052-L6053)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6052-L6053) · [Before (L6777-L6778)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6777-L6778)
 
 ```diff
--       MI && jJ(this, MI, "fwI", II, JI, iI), uI ? (jJ(this, uI, "swI", II, JI, iI), this.LwI.add(II, JI, iI)) : this.LwI.remove(II, JI, iI);
--       var xI = this.lk.pwI,
-+       Lw && kP(this, Lw, "Iow", ww, Pw, Uw), Kw ? (kP(this, Kw, "Xow", ww, Pw, Uw), this.Aow.add(ww, Pw, Uw)) : this.Aow.remove(ww, Pw, Uw);
-+       var tw = this.ye.Dow,
+-               const II = EI.ci;
+-               throw new Error(`Unimplemented lerp mode: ${II}`)
++               const OO = IO.zT;
++               throw new Error(`Unimplemented lerp mode: ${OO}`)
 ```
 
-#### 1149. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11647` → after: `L11050`)
+#### 642. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6801-L6803` → after: `L6076-L6078`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11050) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11050)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11050) · [Before (L11647)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11647)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6076) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6076-L6078)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6076-L6078) · [Before (L6801-L6803)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6801-L6803)
 
 ```diff
--       kI && xI.twI(this, 0, II, JI, iI), eI && xI.twI(this, pI, II, JI, iI);
-+       ew && tw.wLw(this, 0, ww, Pw, Uw), Qw && tw.wLw(this, Fw, ww, Pw, Uw);
+-         const EI = null !== JI ? pI.d.computeShortestRotation(II.currentRotX, JI) : 0,
+-           gI = null !== iI ? pI.d.computeShortestRotation(II.currentRotY, iI) : 0,
+-           wI = null !== rI ? pI.d.computeShortestRotation(II.currentRotZ, rI) : 0,
++         const IO = null !== DO ? TO.e.computeShortestRotation(OO.currentRotX, DO) : 0,
++           uO = null !== MO ? TO.e.computeShortestRotation(OO.currentRotY, MO) : 0,
++           kO = null !== SO ? TO.e.computeShortestRotation(OO.currentRotZ, SO) : 0,
 ```
 
-#### 1150. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11652-L11657` → after: `L11055-L11060`)
+#### 643. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6826` → after: `L6101`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11055) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11055-L11060)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11055-L11060) · [Before (L11652-L11657)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11652-L11657)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6101) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6101)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6101) · [Before (L6826)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6826)
 
 ```diff
--       (kI || eI) && (this.IwI = !0), (PI || DI || LI || XI) && (this.brI = !0, this.BgI = !0);
--       const HI = this.brI || this.IwI;
--       HI && (this.brI && (this.ewI = !0), this.lk.Qx.VwI(this, !0));
--       var qI = this.lk.Zx.SwI,
--         hI = this.lk.Zx.TwI,
--         ZI = this.lk.Zx.dwI,
-+       (ew || Qw) && (this.Pow = !0), (hw || Ew || Zw || gw) && (this.qDw = !0, this.bpw = !0);
-+       const Ww = this.qDw || this.Pow;
-+       Ww && (this.qDw && (this.gow = !0), this.ye.Tt.vow(this, !0));
-+       var nw = this.ye.st.PLw,
-+         sw = this.ye.st.ULw,
-+         aw = this.ye.st.FLw,
+-         this.thinInstMgr.setNodeRotationEuler(this.kU, JI, iI + mI, pI + EI, rI + gI)
++         this.thinInstMgr.setNodeRotationEuler(this.kF, DO, MO + HO, TO + IO, SO + uO)
 ```
 
-#### 1151. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11672` → after: `L11075`)
+#### 644. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6833` → after: `L6108`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11075) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11075)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11075) · [Before (L11672)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11672)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6108) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6108)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6108) · [Before (L6833)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6833)
 
 ```diff
--         II === CI && this.zgI[0]++, JI === CI && this.zgI[1]++, iI === CI && this.zgI[2]++
-+         ww === qw && this.Npw[0]++, Pw === qw && this.Npw[1]++, Uw === qw && this.Npw[2]++
+-         this.thinInstMgr.setNodePosition(this.kU, II.thinNodeIndex, JI, iI, pI)
++         this.thinInstMgr.setNodePosition(this.kF, OO.thinNodeIndex, DO, MO, TO)
 ```
 
-#### 1152. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11679-L11684` → after: `L11082-L11087`)
+#### 645. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6837-L6839` → after: `L6112-L6114`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11082) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11082-L11087)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11082-L11087) · [Before (L11679-L11684)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11679-L11684)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6112) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6112-L6114)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6112-L6114) · [Before (L6837-L6839)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6837-L6839)
 
 ```diff
--                 var fI = this.EwI.get(GI, jI, oI);
--                 fI && (cI && (fI.hwI = !1), nI && (fI.brI = !0, fI.BgI = !0, fI.ewI = !0, this.lk.Qx.VwI(fI, !0)))
--               }(KI || yI) && (this.lk.ox.dF ? (this.brI = !0, this.ewI = !0, HI || this.lk.Qx.VwI(this, !0)) : this.PwI = !1)
--     }, WJ.prototype.awI = function() {
--       this.brI && (this.lk.JF.OwI(this) && (this.wwI++, this.brI = !1, this.BgI = !1, this.kwI || (this.ewI = !1), this.lk.JF.NwI(this)));
--       this.IwI && (this.lk.pwI.YwI(), this.IwI = !1)
-+                 var xw = this.oow.get(Sw, iw, kw);
-+                 xw && (dw && (xw.mow = !1), Hw && (xw.qDw = !0, xw.bpw = !0, xw.gow = !0, this.ye.Tt.vow(xw, !0)))
-+               }(Aw || lw) && (this.ye.vt.Lk ? (this.qDw = !0, this.gow = !0, Ww || this.ye.Tt.vow(this, !0)) : this.sow = !1)
-+     }, SP.prototype.DLw = function() {
-+       this.qDw && (this.ye.rY.uLw(this) && (this.eow++, this.qDw = !1, this.bpw = !1, this.Zow || (this.gow = !1), this.ye.rY.xow(this)));
-+       this.Pow && (this.ye.Dow.jLw(), this.Pow = !1)
+-           lk: JI,
+-           ZrI: iI
+-         } = this, pI = void 0 === JI || void 0 === iI ? void 0 : JI.nC.x_(iI);
++           yg: DO,
++           gSO: MO
++         } = this, TO = void 0 === DO || void 0 === MO ? void 0 : DO.pU.wG(MO);
 ```
 
-#### 1153. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11686` → after: `L11089`)
+#### 646. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6841` → after: `L6116`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11089) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11089)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11089) · [Before (L11686)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11686)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6116) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6116)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6116) · [Before (L6841)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6841)
 
 ```diff
--       sJ(this, "ywI"), this.LwI.empty(), this.lk.pwI.cwI(this), this.lk.JF.cwI(this), this.sk.data = null, this.sk = null, this.EwI.data = null, this.EwI = null, (0, AJ.c)(this), this.pB = !0
-+       vP(this, "Yow"), this.Aow.empty(), this.ye.Dow.Sow(this), this.ye.rY.Sow(this), this.Be.data = null, this.Be = null, this.oow.data = null, this.oow = null, (0, BP.c)(this), this.xI = !0
+-         const rI = JI.nC.zB(iI).p_,
++         const SO = DO.pU.tV(MO).GV,
 ```
 
-#### 1154. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11688-L11691` → after: `L11091-L11094`)
+#### 647. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6854` → after: `L6129`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11091) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11091-L11094)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11091-L11094) · [Before (L11688-L11691)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11688-L11691)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6129) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6129)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6129) · [Before (L6854)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6854)
 
 ```diff
--     var tJ = iI(1696);
--     const SJ = tI.g.Fx,
--       TJ = (0, sI.g)("Air"),
--       dJ = (0, sI.g)("Grass Block");
-+     var CP = Uw(1647);
-+     const yP = vw.h.ft,
-+       RP = (0, Gw.k)("Air"),
-+       OP = (0, Gw.k)("Grass Block");
+-         this.currentAnimationScript = null, this.elapsedAnimationTimeMs = 0, this.elapsedAnimationTimeFraction = 0, this.Pi = 1
++         this.currentAnimationScript = null, this.elapsedAnimationTimeMs = 0, this.elapsedAnimationTimeFraction = 0, this.TT = 1
 ```
 
-#### 1155. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11694` → after: `L11097`)
+#### 648. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6857` → after: `L6132`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11097) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11097)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11097) · [Before (L11694)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11694)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6132) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6132)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6132) · [Before (L6857)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6857)
 
 ```diff
--       return `${II}|${JI}|${iI}`
-+       return `${ww}|${Pw}|${Uw}`
+-         this.currentAnimationScript = II, this.elapsedAnimationTimeMs = JI * II.Hi, this.elapsedAnimationTimeFraction = JI, this.Pi = iI
++         this.currentAnimationScript = OO, this.elapsedAnimationTimeMs = DO * OO.uT, this.elapsedAnimationTimeFraction = DO, this.TT = MO
 ```
 
-#### 1156. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11700` → after: `L11103`)
+#### 649. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6860` → after: `L6135`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11103) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11103)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11103) · [Before (L11700)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11700)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6135) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6135)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6135) · [Before (L6860)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6860)
 
 ```diff
--     iI(5904);
-+     Uw(5807);
+-         this.currentAnimationScript = null, this.elapsedAnimationTimeMs = 0, this.elapsedAnimationTimeFraction = 0, this.Pi = 1
++         this.currentAnimationScript = null, this.elapsedAnimationTimeMs = 0, this.elapsedAnimationTimeFraction = 0, this.TT = 1
 ```
 
-#### 1157. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11702` → after: `L11105`)
+#### 650. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6869` → after: `L6144`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11105) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11105)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11105) · [Before (L11702)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11702)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6144) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6144)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6144) · [Before (L6869)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6869)
 
 ```diff
--     cI.p.subscribe("changeBlockFail", (II => {
-+     dw.l.subscribe("changeBlockFail", (ww => {
+-         this.Pi = II
++         this.TT = OO
 ```
 
-#### 1158. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11704` → after: `L11107`)
+#### 651. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6874-L6875` → after: `L6149-L6150`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11107) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11107)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11107) · [Before (L11704)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11704)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6149) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6149-L6150)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6149-L6150) · [Before (L6874-L6875)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6874-L6875)
 
 ```diff
--           TJ: JI
-+           OP: Pw
+-           Hi: JI,
+-           qi: iI
++           uT: DO,
++           kT: MO
 ```
 
-#### 1159. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11707-L11708` → after: `L11110-L11111`)
+#### 652. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6877` → after: `L6152`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11110) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11110-L11111)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11110-L11111) · [Before (L11707-L11708)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11707-L11708)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6152) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6152)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6152) · [Before (L6877)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6877)
 
 ```diff
--         if (!(0, kI.e)().UwI(JI[0], JI[1], JI[2])) {
--           const II = `${(0,IJ.T)(JI)}|${QJ}`;
-+         if (!(0, ew.e)().LLw(Pw[0], Pw[1], Pw[2])) {
-+           const ww = `${(0,PP.N)(Pw)}|${rP}`;
+-         this.elapsedAnimationTimeMs += II * this.Pi, this.elapsedAnimationTimeFraction = this.elapsedAnimationTimeMs / JI, this.elapsedAnimationTimeFraction >= 1 && iI !== mI.j.LoopOnLastFrame && (this.elapsedAnimationTimeMs = JI, this.elapsedAnimationTimeFraction = 1)
++         this.elapsedAnimationTimeMs += OO * this.TT, this.elapsedAnimationTimeFraction = this.elapsedAnimationTimeMs / DO, this.elapsedAnimationTimeFraction >= 1 && MO !== HO.g.LoopOnLastFrame && (this.elapsedAnimationTimeMs = DO, this.elapsedAnimationTimeFraction = 1)
 ```
 
-#### 1160. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11724` → after: `L11127`)
+#### 653. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6881` → after: `L6156`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11127) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11127)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11127) · [Before (L11724)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11724)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6156) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6156)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6156) · [Before (L6881)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6881)
 
 ```diff
--           Fx: tI.g.Fx,
-+           ft: vw.h.ft,
+-           Hi: II
++           uT: OO
 ```
 
-#### 1161. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11734` → after: `L11137`)
+#### 654. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6887` → after: `L6162`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11137) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11137)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11137) · [Before (L11734)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11734)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6162) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6162)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6162) · [Before (L6887)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6887)
 
 ```diff
--         return null !== (II = this.worker) && void 0 !== II ? II : this.startWorker()
-+         return null !== (ww = this.worker) && void 0 !== ww ? ww : this.startWorker()
+-         return this.elapsedAnimationTimeFraction >= 1 && (null === (II = this.currentAnimationScript) || void 0 === II ? void 0 : II.qi) !== mI.j.HoldOnLastFrame
++         return this.elapsedAnimationTimeFraction >= 1 && (null === (OO = this.currentAnimationScript) || void 0 === OO ? void 0 : OO.kT) !== HO.g.HoldOnLastFrame
 ```
 
-#### 1162. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11755` → after: `L11158`)
+#### 655. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6903` → after: `L6178`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11158) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11158)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11158) · [Before (L11755)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11755)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6178) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6178)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6178) · [Before (L6903)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6903)
 
 ```diff
--             } = JI, rI = wJ()(new Uint16Array(iI.data.buffer), [tI.g.Fx, tI.g.Fx, tI.g.Fx]);
-+             } = Pw, Dw = LP()(new Uint16Array(Uw.data.buffer), [vw.h.ft, vw.h.ft, vw.h.ft]);
+-   45268: (II, JI, iI) => {
++   44756: (OO, DO, MO) => {
 ```
 
-#### 1163. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11790` → after: `L11193`)
+#### 656. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6906-L6907` → after: `L6181-L6182`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11193) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11193)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11193) · [Before (L11790)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11790)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6181) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6181-L6182)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6181-L6182) · [Before (L6906-L6907)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6906-L6907)
 
 ```diff
--           Fm: !1
-+           su: !1
+-       i: () => DI,
+-       j: () => eI,
++       h: () => PO,
++       k: () => zO,
 ```
 
-#### 1164. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11796-L11799` → after: `L11199-L11202`)
+#### 657. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6910-L6912` → after: `L6185-L6187`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11199) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11199-L11202)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11199-L11202) · [Before (L11796-L11799)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11796-L11799)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6185) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6185-L6187)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6185-L6187) · [Before (L6910-L6912)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6910-L6912)
 
 ```diff
--           Gr: iI,
--           sr: pI,
--           Fm: mI.Fm
--         }), this.generatorInitReqCounts.set(II, (null !== (rI = this.generatorInitReqCounts.get(II)) && void 0 !== rI ? rI : 0) + 1)
-+           zD: Uw,
-+           SD: Fw,
-+           su: uw.su
-+         }), this.generatorInitReqCounts.set(ww, (null !== (Dw = this.generatorInitReqCounts.get(ww)) && void 0 !== Dw ? Dw : 0) + 1)
+-     var pI = iI(44021),
+-       rI = iI(45278),
+-       mI = iI(45273);
++     var TO = MO(43627),
++       SO = MO(44767),
++       HO = MO(44762);
 ```
 
-#### 1165. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11803` → after: `L11206`)
+#### 658. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6916-L6919` → after: `L6191-L6194`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11206) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11206)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11206) · [Before (L11803)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11803)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6191) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6191-L6194)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6191-L6194) · [Before (L6916-L6919)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6916-L6919)
 
 ```diff
--         const pI = (null !== (JI = this.generatorInitReqCounts.get(II)) && void 0 !== JI ? JI : 0) - 1;
-+         const Fw = (null !== (Pw = this.generatorInitReqCounts.get(ww)) && void 0 !== Pw ? Pw : 0) - 1;
+-         position: new pI.j,
+-         rotation: new pI.j,
+-         Gx: new pI.j,
+-         quaternion: new pI.e,
++         position: new TO.k,
++         rotation: new TO.k,
++         yL: new TO.k,
++         quaternion: new TO.g,
 ```
 
-#### 1166. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11812` → after: `L11215`)
+#### 659. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6923-L6928` → after: `L6198-L6203`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11215) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11215)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11215) · [Before (L11812)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11812)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6198) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6198-L6203)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6198-L6203) · [Before (L6923-L6928)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6923-L6928)
 
 ```diff
--           wI = null !== (EI = this.waitingChunkCallbacks[gI]) && void 0 !== EI ? EI : [];
-+           ow = null !== (jw = this.waitingChunkCallbacks[pw]) && void 0 !== jw ? jw : [];
+-     const gI = new pI.j(-.18, -.66, .48),
+-       wI = new pI.j(.4, 1.25, Math.PI + .9),
+-       MI = new pI.j(-.12, .12, .12),
+-       uI = new pI.d,
+-       xI = new pI.d,
+-       kI = pI.d.Identity();
++     const uO = new TO.k(-.18, -.66, .48),
++       kO = new TO.k(.4, 1.25, Math.PI + .9),
++       aO = new TO.k(-.12, .12, .12),
++       QO = new TO.e,
++       LO = new TO.e,
++       gO = TO.e.Identity();
 ```
 
-#### 1167. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11834` → after: `L11237`)
+#### 660. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6931` → after: `L6206`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11237) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11237)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11237) · [Before (L11834)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11834)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6206) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6206)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6206) · [Before (L6931)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6931)
 
 ```diff
--     EJ.d.setWorldgenStatsProvider((() => RJ.getAndResetWorkerThroughputStats()));
-+     pP.b.setWorldgenStatsProvider((() => VP.getAndResetWorkerThroughputStats()));
+-       return pI.d.RotationYawPitchRollToRef(II.y, II.x, II.z, uI), pI.d.RotationYawPitchRollToRef(JI[1], JI[0], JI[2], xI), rI.d.matMulToRef(xI, uI, kI), pI.e.FromRotationMatrixToRef(kI, iI)
++       return TO.e.RotationYawPitchRollToRef(OO.y, OO.x, OO.z, QO), TO.e.RotationYawPitchRollToRef(DO[1], DO[0], DO[2], LO), SO.e.matMulToRef(LO, QO, gO), TO.g.FromRotationMatrixToRef(gO, MO)
 ```
 
-#### 1168. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11857` → after: `L11260`)
+#### 661. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6943` → after: `L6218`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11260) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11260)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11260) · [Before (L11857)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11857)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6218) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6218)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6218) · [Before (L6943)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6943)
 
 ```diff
--             dr: Math.floor(II) + 199
-+             GD: Math.floor(ww) + 199
+-         Gx: EI
++         yL: IO
 ```
 
-#### 1169. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11904` → after: `L11307`)
+#### 662. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6945-L6947` → after: `L6220-L6222`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11307) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11307)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11307) · [Before (L11904)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11904)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6220) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6220-L6222)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6220-L6222) · [Before (L6945-L6947)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6945-L6947)
 
 ```diff
--         for (let mI = iI.y; mI <= iI.dr; mI++) {
-+         for (let uw = Uw.y; uw <= Uw.GD; uw++) {
+-       if (iI.usesQuaternion = !1, "Gun" === II.type) return pI.WU(gI), rI.WU(wI), void EI.WU(MI);
+-       const [uI, xI, kI] = null !== JI && void 0 !== JI ? JI : [0, 0, 0], eI = (0, mI.b)(II.type), DI = eI ? 2.25 : 1.35, LI = eI ? 0 : .08;
+-       if ("TwoDTool" === II.type || II.holdAsAiming) pI.WiI(uI, -.48 + xI, .24 + kI + LI), EI.WiI(.19 * DI, -.19 * DI, .19 * DI), II.holdAsAiming ? rI.WiI(.4 + Math.PI, 1.25, Math.PI / 2) : rI.WiI(Math.PI, Math.PI / 2, .35 * Math.PI);
++       if (MO.usesQuaternion = !1, "Gun" === OO.type) return TO.lF(uO), SO.lF(kO), void IO.lF(aO);
++       const [QO, LO, gO] = null !== DO && void 0 !== DO ? DO : [0, 0, 0], zO = (0, HO.e)(OO.type), PO = zO ? 2.25 : 1.35, xO = zO ? 0 : .08;
++       if ("TwoDTool" === OO.type || OO.holdAsAiming) TO.EMO(QO, -.48 + LO, .24 + gO + xO), IO.EMO(.19 * PO, -.19 * PO, .19 * PO), OO.holdAsAiming ? SO.EMO(.4 + Math.PI, 1.25, Math.PI / 2) : SO.EMO(Math.PI, Math.PI / 2, .35 * Math.PI);
 ```
 
-#### 1170. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11956` → after: `L11359`)
+#### 663. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6949` → after: `L6224`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11359) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11359)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11359) · [Before (L11956)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11956)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6224) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6224)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6224) · [Before (L6949)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6949)
 
 ```diff
--     const lJ = [0, "length", 163, 1, 7, "g", 2, 200, 4, "i", 5, 179, 236, "getPro", "pVal", "kojo63", "onb", !1, "a", 116, "c", 22, "b", 71, 3, !0, 126, null, 128, 211, void 0, "d", 183, ")", "s", 6, 230, 36, "h", 197, 67, "string", "Invalid data key provided (not type string)",  … [truncated]
-+     const XP = ["length", 0, 1, 2, !1, 3, "b", !0, 147, 52, "getPro", "pVal", "kojo63", "onb", 53, 8, 16, "c", "ADd36b", 512, "a", "012345", void 0, 4, 180, 15, 122, 51, 45, 142, 218, 6, 208, "d", 240, 1023, 63, 128, 12, 255, 110, 74, 32, 248, 5, 24, 7, 18, 10, 19, 64, 158, 171,  … [truncated]
+-         pI.WiI(uI, -.72 + xI, .18 + kI + LI);
++         TO.EMO(QO, -.72 + LO, .18 + gO + xO);
 ```
 
-#### 1171. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11963-L11964` → after: `L11366-L11376`)
+#### 664. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6951` → after: `L6226`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11366) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11366-L11376)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11366-L11376) · [Before (L11963-L11964)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11963-L11964)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6226) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6226)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6226) · [Before (L6951)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6951)
 
 ```diff
--       zJ(II[lJ[1]] = lJ[0], II[lJ[2]] = lJ[0], UJ = (...JI) => {
--         if (zJ(JI[lJ[1]] = lJ[0], JI[-lJ[12]] = "1|1|1"), II[lJ[2]]++ === lJ[24]) {
-+       bP(ww[XP[0]] = XP[1], ww[-XP[9]] = XP[1], IP = (...Pw) => {
-+         if (Pw[XP[0]] = XP[1], "jrKnfbY" in NP && function(...ww) {
-+             bP(ww[XP[0]] = XP[1], ww[-XP[8]] = function(...Pw) {
-+               return bP(Pw[XP[0]] = XP[5], Pw[XP[5]] = {}), Pw[XP[3]].length !== Pw[XP[1]].length + Pw[XP[2]].length ? XP[4] : ww[XP[6]](Pw[XP[1]], Pw[XP[2]], Pw[XP[3]], XP[1], XP[1], XP[1], Pw[XP[5]])
-+             }, ww[XP[6]] = function(Pw, Uw, Fw, Dw, uw, jw, pw) {
-+               var ow = XP[4];
-+               return jw >= Fw.length ? XP[7] : pw["" + Dw + uw + jw] !== XP[22] ? pw["" + Dw + uw + jw] : (Fw[jw] === Pw[Dw] && Fw[jw] === Uw[uw] ? ow = ww[XP[6]](Pw, Uw, Fw, Dw + XP[2], uw, jw + XP[2], pw) || ww[XP[6]](Pw, Uw, Fw, Dw, uw + XP[2], jw + XP[2], pw) : Fw[jw] === Pw[ … [truncated]
-+             }, console.log(ww[-XP[8]]))
-+           }(), Pw[XP[6]] = "1|1|1", ww[-XP[9]]++ === XP[5]) return bP(ww[-XP[9]] = XP[1], Pw[XP[6]] = XP[33]), Pw[XP[6]];
-+         if ((0, tw[XP[10] + XP[11]])(XP[12] + XP[13])) Pw[XP[6]] = (0, tw[XP[10] + XP[11]])(XP[12] + XP[13]);
-+         else if ((0, tw[XP[10] + XP[11]])("iojfwe83j")) {
+-         EI.WiI(II, II, II), rI.WiI(eI ? 0 : Math.PI, Math.PI / 2, -Math.PI / 2)
++         IO.EMO(OO, OO, OO), SO.EMO(zO ? 0 : Math.PI, Math.PI / 2, -Math.PI / 2)
 ```
 
-#### 1172. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11966-L11969` → after: `L11378-L11380`)
+#### 665. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6956` → after: `L6231`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11378) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11378-L11380)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11378-L11380) · [Before (L11966-L11969)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11966-L11969)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6231) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6231)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6231) · [Before (L6956)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6956)
 
 ```diff
--             zJ(II[lJ[1]] = lJ[0], II[lJ[11]] = function(...II) {
--               for (zJ(II[lJ[1]] = lJ[3], II[lJ[3]] = lJ[0], II[lJ[6]] = {}, II[-lJ[7]] = lJ[0], II[lJ[8]] = lJ[0], II[lJ[10]] = lJ[0], II[lJ[5]] = II[lJ[0]].length), II[lJ[4]] = lJ[0]; II[lJ[4]] < II[lJ[5]]; II[lJ[4]]++) {
--                 for (zJ(II[lJ[6]] = {}, II[-lJ[7]] = lJ[0], II[lJ[8]] = lJ[3]), II[lJ[9]] = II[lJ[4]] + lJ[3]; II[lJ[9]] < II[lJ[5]]; II[lJ[9]]++) II[lJ[0]][II[lJ[4]]].x !== II[lJ[0]][II[lJ[9]]].x || II[lJ[0]][II[lJ[4]]].y !== II[lJ[0]][II[lJ[9]]].y ? (II[lJ[0]][II[lJ[4]]].y ===  … [truncated]
--                 zJ(II[-lJ[7]] += II[lJ[8]], II[lJ[3]] = Math.max(II[lJ[3]], II[-lJ[7]]))
-+             bP(ww[XP[0]] = XP[1], ww[-XP[54]] = function(...ww) {
-+               function Pw(...ww) {
-+                 return ww[XP[0]] = XP[3], jw(Dw(pw(ww[XP[1]]), pw(ww[XP[2]])))
+-   45282: (II, JI, iI) => {
++   44772: (OO, DO, MO) => {
 ```
 
-#### 1173. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L11971-L12010` → after: `L11382-L11413`)
+#### 666. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6960-L6962` → after: `L6235-L6237`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11382) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11382-L11413)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11382-L11413) · [Before (L11971-L12010)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L11971-L12010)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6235) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6235-L6237)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6235-L6237) · [Before (L6960-L6962)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6960-L6962)
 
 ```diff
--               return II[lJ[3]]
--             }, console.log(II[lJ[11]]))
--           }
--           return "jQ37UqZ" in vJ && iI(), zJ(II[lJ[2]] = lJ[0], JI[-lJ[12]] = lJ[31]), JI[-lJ[12]]
--         }
--         if ((lJ[0], xI[lJ[13] + lJ[14]])(lJ[15] + lJ[16])) {
--           function pI(...II) {
--             II[lJ[1]] = lJ[0]
--           }
--           "eAqd1Z" in vJ && pI(), JI[-lJ[12]] = (lJ[0], xI[lJ[13] + lJ[14]])(lJ[15] + lJ[16])
--         } else if ((lJ[0], xI[lJ[13] + lJ[14]])("iojfwe83j")) JI[-lJ[12]] = "2";
--         else if (function(II) {
--             const JI = II.nC.LgI(II.rG);
--             return HJ && qJ && (JI.isInCobweb !== HJ || JI.isInFluid !== qJ)
--           }((lJ[0], kI[lJ[38]])())) JI[-lJ[12]] = "3";
--         else if ((lJ[0], xI[lJ[13] + lJ[14]])("kpj")) JI[-lJ[12]] = "4";
-- ... (24 more removed lines; see GitHub link above)
-+ 
-+               function Fw(...ww) {
-+                 return ww[XP[0]] = XP[5],
-+                   function(...ww) {
-+                     var Pw, Uw, Fw, Dw;
-+                     for (bP(ww[XP[0]] = XP[3], ww[XP[3]] = ww[XP[2]].length, ww[XP[5]] = Array()), ww[XP[32]] = Array(Math.ceil(ww[XP[1]].length / XP[3])), Pw = XP[1]; Pw < ww[XP[32]].length; Pw++) ww[XP[32]][Pw] = ww[XP[1]].charCodeAt(Pw * XP[3]) << XP[15] | ww[XP[1]].charCodeAt … [truncated]
-+                     for (; ww[XP[32]].length > XP[1];) {
-+                       for (bP(Dw = Array(), Fw = XP[1]), Pw = XP[1]; Pw < ww[XP[32]].length; Pw++) bP(Fw = (Fw << XP[16]) + ww[XP[32]][Pw], Uw = Math.floor(Fw / ww[XP[3]]), Fw -= Uw * ww[XP[3]]), (Dw.length > XP[1] || Uw > XP[1]) && (Dw[Dw.length] = Uw);
-+                       bP(ww[XP[5]][ww[XP[5]].length] = Fw, ww[XP[32]] = Dw)
-+                     }
-+                     for (ww[XP[33]] = "", Pw = ww[XP[5]].length - XP[2]; Pw >= XP[1]; Pw--) ww[XP[33]] += ww[XP[2]].charAt(ww[XP[5]][Pw]);
-+                     for (ww[XP[34]] = Math.ceil(ww[XP[1]].length * XP[15] / (Math.log(ww[XP[2]].length) / Math.log(XP[3]))), Pw = ww[XP[33]].length; Pw < ww[XP[34]]; Pw++) ww[XP[33]] = ww[XP[2]][XP[1]] + ww[XP[33]];
-+                     return ww[XP[33]]
-+                   }(Dw(pw(ww[XP[1]]), pw(ww[XP[2]])), ww[XP[3]])
-+               }
-+ 
-+ ... (16 more added lines; see GitHub link above)
+-     var pI = iI(44021);
+-     const rI = new pI.e,
+-       mI = new pI.j;
++     var TO = MO(43627);
++     const SO = new TO.g,
++       HO = new TO.k;
 ```
 
-#### 1174. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12012-L12026` → after: `L11415-L11416`)
+#### 667. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6966` → after: `L6241`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11415) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11415-L11416)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11415-L11416) · [Before (L12012-L12026)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12012-L12026)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6241) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6241)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6241) · [Before (L6966)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6966)
 
 ```diff
--                 return II[lJ[22]]
--               }, console.log(II[lJ[18]]))
--             }
--             "Bt6wt4" + lJ[54] in vJ && rI(), JI[-lJ[12]] = lJ[69]
--           } else if ((lJ[0], xI[lJ[13] + lJ[14]])("y4ynb")) {
--           function mI(...II) {
--             zJ(II[lJ[1]] = lJ[0], II[lJ[26]] = function(JI) {
--               var iI = [];
--               return (JI === lJ[3] || JI >= lJ[8]) && II[-lJ[23]](iI, [], JI, lJ[0]), iI
--             }, II[-lJ[23]] = function(JI, iI, pI, rI) {
--               var mI;
--               for (mI = rI; mI < pI; mI++) {
--                 var EI;
--                 if (iI.length !== mI) return;
--                 for (EI = lJ[0]; EI < pI; EI++) II[lJ[20]](iI, [mI, EI]) && (zJ(iI.push([mI, EI]), II[-lJ[23]](JI, iI, pI, mI + lJ[3])), iI.length === pI && JI.push(II[lJ[24]](iI)), iI.pop())
-+                 for (bP(Pw[XP[20]] = ww[XP[20]] ? XP[21] + "6789ABCDEF" : XP[21] + "6789abcdef", Pw[XP[3]] = "", Pw[-XP[24]] = XP[22]), Pw[XP[23]] = XP[1]; Pw[XP[23]] < Pw[XP[1]].length; Pw[XP[23]]++) bP(Pw[-XP[24]] = Pw[XP[1]].charCodeAt(Pw[XP[23]]), Pw[XP[3]] += Pw[XP[20]].char … [truncated]
-+                 return Pw[XP[3]]
+-       const gI = JI instanceof pI.e ? JI : pI.e.RotationYawPitchRollToRef(JI.y, JI.x, JI.z, rI);
++       const uO = DO instanceof TO.g ? DO : TO.g.RotationYawPitchRollToRef(DO.y, DO.x, DO.z, SO);
 ```
 
-#### 1175. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12028-L12032` → after: `L11418-L11428`)
+#### 668. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6970` → after: `L6245`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11418) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11418-L11428)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11418-L11428) · [Before (L12028-L12032)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12028-L12032)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6245) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6245)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6245) · [Before (L6970)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6970)
 
 ```diff
--             }, II[lJ[24]] = function(II) {
--               var JI, iI, pI = [];
--               for (JI = II.length, iI = lJ[0]; iI < JI; iI++) {
--                 var rI;
--                 for (pI[iI] = "", rI = lJ[0]; rI < JI; rI++) pI[iI] += II[iI][lJ[3]] === rI ? "Q" : "."
-+ 
-+               function jw(...Pw) {
-+                 Pw[XP[0]] = XP[2];
-+                 try {
-+                   ww[XP[6]]
-+                 } catch (Uw) {
-+                   ww[XP[6]] = ""
-+                 }
-+                 for (bP(Pw[-XP[29]] = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/", Pw[-XP[28]] = "", Pw[XP[17]] = Pw[XP[1]].length), Pw[-XP[26]] = XP[1]; Pw[-XP[26]] < Pw[XP[17]]; Pw[-XP[26]] += XP[5])
-+                   for (Pw[-XP[30]] = Pw[XP[1]].charCodeAt(Pw[-XP[26]]) << XP[16] | (Pw[-XP[26]] + XP[2] < Pw[XP[17]] ? Pw[XP[1]].charCodeAt(Pw[-XP[26]] + XP[2]) << XP[15] : XP[1]) | (Pw[-XP[26]] + XP[3] < Pw[XP[17]] ? Pw[XP[1]].charCodeAt(Pw[-XP[26]] + XP[3]) : XP[1]), Pw[XP[27]] … [truncated]
-+                 return Pw[-XP[28]]
+-   45291: (II, JI, iI) => {
++   44785: (OO, DO, MO) => {
 ```
 
-#### 1176. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12034-L12039` → after: `L11430-L11465`)
+#### 669. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6972` → after: `L6247`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11430) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11430-L11465)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11430-L11465) · [Before (L12034-L12039)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12034-L12039)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6247) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6247)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6247) · [Before (L6972)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6972)
 
 ```diff
--               return pI
--             }, II[lJ[20]] = function(II, JI) {
--               var iI, pI = II.length;
--               for (iI = lJ[0]; iI < pI; iI++) {
--                 if (II[iI][lJ[0]] === JI[lJ[0]] || II[iI][lJ[3]] === JI[lJ[3]]) return lJ[17];
--                 if (Math.abs((II[iI][lJ[0]] - JI[lJ[0]]) / (II[iI][lJ[3]] - JI[lJ[3]])) === lJ[3]) return lJ[17]
-+ 
-+               function pw(...ww) {
-+                 var Pw, Uw;
-+                 for (bP(ww[XP[0]] = XP[2], ww[XP[20]] = "", ww[XP[6]] = -XP[2]); ++ww[XP[6]] < ww[XP[1]].length;) bP(Pw = ww[XP[1]].charCodeAt(ww[XP[6]]), Uw = ww[XP[6]] + XP[2] < ww[XP[1]].length ? ww[XP[1]].charCodeAt(ww[XP[6]] + XP[2]) : XP[1]), 55296 <= Pw && Pw <= 56319 && 5 … [truncated]
-+                 return ww[XP[20]]
-+               }
-+ 
-+               function ow(...ww) {
-+                 for (bP(ww[XP[0]] = XP[2], ww[-XP[40]] = Array(ww[XP[1]].length >> XP[3])), ww[XP[6]] = XP[1]; ww[XP[6]] < ww[-XP[40]].length; ww[XP[6]]++) ww[-XP[40]][ww[XP[6]]] = XP[1];
-+                 for (ww[XP[6]] = XP[1]; ww[XP[6]] < ww[XP[1]].length * XP[15]; ww[XP[6]] += XP[15]) ww[-XP[40]][ww[XP[6]] >> XP[44]] |= (ww[XP[1]].charCodeAt(ww[XP[6]] / XP[15]) & XP[39]) << XP[45] - ww[XP[6]] % XP[42];
-+                 return ww[-XP[40]]
-+               }
-+ 
-+               function Lw(...ww) {
-+                 for (bP(ww[XP[0]] = XP[2], ww[-XP[43]] = ""), ww[XP[41]] = XP[1]; ww[XP[41]] < ww[XP[1]].length * XP[42]; ww[XP[41]] += XP[15]) ww[-XP[43]] += String.fromCharCode(ww[XP[1]][ww[XP[41]] >> XP[44]] >>> XP[45] - ww[XP[41]] % XP[42] & XP[39]);
-+                 return ww[-XP[43]]
-+ ... (20 more added lines; see GitHub link above)
+-       d: () => nI,
++       c: () => AO,
 ```
 
-#### 1177. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12041-L12042` → after: `L11467-L11506`)
+#### 670. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6974` → after: `L6249`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11467) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11467-L11506)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11467-L11506) · [Before (L12041-L12042)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12041-L12042)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6249) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6249)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6249) · [Before (L6974)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6974)
 
 ```diff
--               return lJ[25]
--             }, console.log(II[lJ[26]]))
-+ 
-+               function Ew(...ww) {
-+                 return ww[XP[0]] = XP[2], Kw(ww[XP[1]], XP[31]) ^ Kw(ww[XP[1]], 11) ^ Kw(ww[XP[1]], 25)
-+               }
-+ 
-+               function Zw(...ww) {
-+                 return ww[XP[0]] = XP[2], Kw(ww[XP[1]], XP[46]) ^ Kw(ww[XP[1]], XP[47]) ^ tw(ww[XP[1]], XP[5])
-+               }
-+ 
-+               function gw(...ww) {
-+                 return ww[XP[0]] = XP[2], Kw(ww[XP[1]], 17) ^ Kw(ww[XP[1]], XP[49]) ^ tw(ww[XP[1]], XP[48])
-+               }
-+ 
-+               function Ww(...Pw) {
-+                 var Uw, Fw, Dw, uw, jw, pw, ow, Lw, Kw, tw, Ww, sw;
-+                 for (bP(Pw[XP[0]] = XP[3], Pw[XP[3]] = new Array(1779033703, -1150833019, 1013904242, -1521486534, 1359893119, -1694144372, 528734635, 1541459225), Pw[XP[51]] = new Array(XP[50])), bP(Pw[XP[1]][Pw[XP[2]] >> XP[44]] |= XP[37] << XP[45] - Pw[XP[2]] % XP[42], Pw[XP[1 … [truncated]
-+ ... (24 more added lines; see GitHub link above)
+-       i: () => AI,
++       h: () => yO,
 ```
 
-#### 1178. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12044-L12045` → after: `L11508-L11513`)
+#### 671. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6977-L6981` → after: `L6252-L6256`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11508) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11508-L11513)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11508-L11513) · [Before (L12044-L12045)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12044-L12045)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6252) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6252-L6256)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6252-L6256) · [Before (L6977-L6981)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6977-L6981)
 
 ```diff
--           "inW8TK" in vJ && mI(), JI[-lJ[12]] = "p"
--         } else if ((lJ[0], xI[lJ[13] + lJ[14]])("y4ynl")) {
-+           "iZkZAGW" in NP && Uw(), Pw[XP[6]] = XP[58]
-+         } else if (function(ww) {
-+             const Pw = ww.vY.Epw(ww.nC);
-+             return nP && sP && (Pw.isInCobweb !== nP || Pw.isInFluid !== sP)
-+           }((0, ew[XP[68]])())) Pw[XP[6]] = "3";
-+         else if ((0, tw[XP[10] + XP[11]])("kpj")) {
+-     iI(45254);
+-     var pI = iI(3445),
+-       rI = iI(784),
+-       mI = iI(441);
+-     iI(19);
++     MO(44742);
++     var TO = MO(3320),
++       SO = MO(675),
++       HO = MO(372);
++     MO(18);
 ```
 
-#### 1179. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12047-L12059` → after: `L11515-L11522`)
+#### 672. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L6996` → after: `L6271`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11515) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11515-L11522)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11515-L11522) · [Before (L12047-L12059)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12047-L12059)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6271) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6271)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6271) · [Before (L6996)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L6996)
 
 ```diff
--             var JI;
--             zJ(II[lJ[1]] = lJ[0], JI = function(...II) {
--               zJ(II[lJ[1]] = lJ[3], this.capacity = II[lJ[0]], this.length = lJ[0], this.map = {}, this.head = lJ[27], this.tail = lJ[27])
--             }, JI.prototype.get = function(...II) {
--               var JI;
--               return zJ(II[lJ[1]] = lJ[3], JI = this.map[II[lJ[0]]]), JI ? (this.remove(JI), this.insert(JI.key, JI.val), JI.val) : -lJ[3]
--             }, JI.prototype.put = function(...II) {
--               zJ(II[lJ[1]] = lJ[6], this.map[II[lJ[0]]] ? (this.remove(this.map[II[lJ[0]]]), this.insert(II[lJ[0]], II[lJ[3]])) : this.length === this.capacity ? (this.remove(this.head), this.insert(II[lJ[0]], II[lJ[3]])) : (this.insert(II[lJ[0]], II[lJ[3]]), this.length++))
--             }, JI.prototype.remove = function(...II) {
--               zJ(II[lJ[1]] = lJ[3], II[lJ[18]] = II[lJ[0]].prev, II[lJ[28]] = II[lJ[0]].next), II[lJ[28]] && (II[lJ[28]].prev = II[lJ[18]]), II[lJ[18]] && (II[lJ[18]].next = II[lJ[28]]), this.head === II[lJ[0]] && (this.head = II[lJ[28]]), this.tail === II[lJ[0]] && (this.tail =  … [truncated]
--             }, JI.prototype.insert = function(...II) {
--               zJ(II[lJ[1]] = lJ[6], II[lJ[29]] = new List(II[lJ[0]], II[lJ[3]]), this.tail ? (this.tail.next = II[lJ[29]], II[lJ[29]].prev = this.tail, this.tail = II[lJ[29]]) : (this.tail = II[lJ[29]], this.head = II[lJ[29]]), this.map[II[lJ[0]]] = II[lJ[29]])
--             }, console.log(JI))
-+             bP(ww[XP[0]] = XP[1], ww[-XP[57]] = function(...Pw) {
-+               return bP(Pw[XP[0]] = XP[3], Pw[XP[20]] = [], Pw[XP[55]] = Pw[XP[1]].length, Pw[XP[1]].sort(((ww, Pw) => ww - Pw)), ww[XP[56]](Pw[XP[20]], [], XP[1], Pw[XP[55]], Pw[XP[1]], Pw[XP[2]])), Pw[XP[20]]
-+             }, ww[XP[56]] = function(...Pw) {
-+               if (bP(Pw[XP[0]] = XP[31], Pw[XP[20]] = XP[97]), !(Pw[XP[44]] < XP[1])) {
-+                 if (Pw[XP[44]] === XP[1]) return Pw[XP[1]].push(Pw[XP[2]]);
-+                 for (Pw[XP[46]] = Pw[XP[3]]; Pw[XP[46]] < Pw[XP[5]] && !(Pw[XP[23]][Pw[XP[46]]] > Pw[XP[44]]); Pw[XP[46]]++) Pw[XP[46]] > Pw[XP[3]] && Pw[XP[23]][Pw[XP[46]]] === Pw[XP[23]][Pw[XP[46]] - XP[2]] || bP(Pw[XP[20]] = Array.from(Pw[XP[2]]), Pw[XP[20]].push(Pw[XP[23]][Pw … [truncated]
-+               }
-+             }, console.log(ww[-XP[57]]))
+-         if (null !== rI.kU)
++         if (null !== SO.kF)
 ```
 
-#### 1180. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12061` → after: `L11524-L11535`)
+#### 673. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7005` → after: `L6280`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11524) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11524-L11535)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11524-L11535) · [Before (L12061)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12061)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6280) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6280)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6280) · [Before (L7005)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7005)
 
 ```diff
--           "plWXgtW" in vJ && EI(), JI[-lJ[12]] = "o"
-+           "L0NMGAU" in NP && Fw(), Pw[XP[6]] = "4"
-+         } else if ((0, tw[XP[10] + XP[11]])("urhrff")) {
-+           "fQNWOh" in NP && (module.exports = async (ww = () => {
-+             throw new Error("No redacted path provided")
-+           }) => {
-+             const Pw = new Set(process.argv.slice(XP[3]));
-+             if (!Pw.has("--version")) {
-+               if (Pw.size !== XP[2]) return XP[4];
-+               if (!Pw.has("-v")) return XP[4]
-+             }
-+             return await (async () => void 0 === await ww() ? " (local)" : "")(), XP[7]
-+           }), Pw[XP[6]] = "5"
+-         if (null === rI.kU || null === (pI = rI.hideOnArmourPartsEquip) || void 0 === pI || !pI.length) continue;
++         if (null === SO.kF || null === (TO = SO.hideOnArmourPartsEquip) || void 0 === TO || !TO.length) continue;
 ```
 
-#### 1181. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12064-L12075` → after: `L11538`)
+#### 674. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7007-L7018` → after: `L6282-L6293`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11538) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11538)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11538) · [Before (L12064-L12075)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12064-L12075)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6282) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6282-L6293)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6282-L6293) · [Before (L7007-L7018)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7007-L7018)
 
 ```diff
--             zJ(II[lJ[1]] = lJ[0], II[-lJ[32]] = function(...JI) {
--               return JI[lJ[1]] = lJ[6], II[lJ[3]]({}, JI[lJ[0]], JI[lJ[3]])
--             }, II[lJ[3]] = function(...JI) {
--               if (zJ(JI[lJ[1]] = lJ[24], JI[lJ[24]] = {}), JI[lJ[0]][JI[lJ[3]] + JI[lJ[6]]] !== lJ[30]) return JI[lJ[0]][JI[lJ[3]] + JI[lJ[6]]];
--               if (JI[lJ[3]] === JI[lJ[6]]) return lJ[25];
--               for (JI[lJ[8]] = lJ[0]; JI[lJ[8]] < JI[lJ[3]].length; JI[lJ[8]]++) JI[lJ[24]][JI[lJ[3]][JI[lJ[8]]]] === lJ[30] && (JI[lJ[24]][JI[lJ[3]][JI[lJ[8]]]] = lJ[0]), JI[lJ[24]][JI[lJ[6]][JI[lJ[8]]]] === lJ[30] && (JI[lJ[24]][JI[lJ[6]][JI[lJ[8]]]] = lJ[0]), zJ(JI[lJ[24]][JI[ … [truncated]
--               for (JI[lJ[10]] in JI[lJ[24]])
--                 if (JI[lJ[24]][JI[lJ[10]]] !== lJ[0]) return JI[lJ[0]][JI[lJ[3]] + JI[lJ[6]]] = lJ[17], lJ[17];
--               for (JI[lJ[31]] = lJ[3]; JI[lJ[31]] < JI[lJ[3]].length; JI[lJ[31]]++)
--                 if (II[lJ[3]](JI[lJ[0]], JI[lJ[3]].substr(lJ[0], JI[lJ[31]]), JI[lJ[6]].substr(lJ[0], JI[lJ[31]])) && II[lJ[3]](JI[lJ[0]], JI[lJ[3]].substr(JI[lJ[31]]), JI[lJ[6]].substr(JI[lJ[31]])) || II[lJ[3]](JI[lJ[0]], JI[lJ[3]].substr(lJ[0], JI[lJ[31]]), JI[lJ[6]].substr(JI[ … [truncated]
--               return JI[lJ[0]][JI[lJ[3]] + JI[lJ[6]]] = lJ[17], lJ[17]
--             }, console.log(II[-lJ[32]]))
-+             bP(ww[XP[0]] = XP[1], ww[XP[15]] = XP[60] + XP[61] + XP[62] + XP[63] + XP[64] + XP[65] + XP[66], ww[XP[17]] = XP[77] + XP[78] + XP[79] + XP[80] + XP[81] + XP[82] + XP[83], ww[XP[3]] = XP[84] + XP[85] + XP[86] + XP[87] + XP[88] + XP[89] + XP[90] + XP[59], ww[XP[15]].ma … [truncated]
-```
-
-#### 1182. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12077` → after: `L11540-L11546`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11540) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11540-L11546)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11540-L11546) · [Before (L12077)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12077)
-
-```diff
--           if ("DjLJ5g" in vJ && gI(), (lJ[0], xI[lJ[13] + lJ[14]])("y4yns")) JI[-lJ[12]] = "v";
-+           if ("yfaTKl" + XP[58] in NP && Dw(), atob.toString().includes("native"))
-+             if (Object.getOwnPropertyDescriptor(window, "atob").get !== XP[22]) {
-+               function uw(...ww) {
-+                 bP(ww[XP[0]] = XP[1], ww[XP[20]] = XP[60] + XP[61] + XP[62] + XP[63] + XP[64] + XP[65] + XP[66], ww[XP[6]] = "q:function(){var ad=ad=>b(ad-29);if(!T.r[(typeof ab==ad(123)?", ww[-XP[67]] = "return U[c[c[d(-199)]-b(205)]]||V[ae(b(166))];case T.o[c[c[c[d(-199)]+d(-17 … [truncated]
-+               }
-+               "rSbnh2Q" in NP && uw(), Pw[XP[6]] = XP[68]
-+             } else if ((0, tw[XP[10] + XP[11]])("y4ynb")) Pw[XP[6]] = "p";
-```
-
-#### 1183. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12080-L12086` → after: `L11549-L11606`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11549) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11549-L11606)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11549-L11606) · [Before (L12080-L12086)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12080-L12086)
-
-```diff
--               function JI(II) {
--                 if (!II) return -lJ[3];
--                 const iI = JI(II.left),
--                   pI = JI(II.right),
--                   rI = Math.abs(iI - pI);
--                 if (iI === 1 / 0 || pI === 1 / 0 || rI > lJ[3]) return 1 / 0;
--                 return Math.max(iI, pI) + lJ[3]
-+               ww[XP[0]] = XP[1];
-+               const Pw = require("big-integer");
-+               bP(ww[-XP[70]] = class {
-+                 static randomPrime(...ww) {
-+                   ww[XP[0]] = XP[2];
-+                   const Uw = Pw.one.shiftLeft(ww[XP[1]] - XP[2]),
-+                     Fw = Pw.one.shiftLeft(ww[XP[1]]).prev();
-+                   for (; XP[7];) {
-+                     let ww = Pw.randBetween(Uw, Fw);
-+                     if (ww.isProbablePrime(XP[69])) return ww
-+                   }
-+                 }
-+                 static generate(...ww) {
-+                   ww[XP[0]] = XP[2];
-+                   const Uw = Pw(XP[93]);
-+                   let Fw, Dw;
-+ ... (42 more added lines; see GitHub link above)
-```
-
-#### 1184. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12088-L12105` → after: `L11608-L11615`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11608) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11608-L11615)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11608-L11615) · [Before (L12088-L12105)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12088-L12105)
-
-```diff
--               II[lJ[1]] = lJ[0], window.__GLOBAL__HELPERS__ = {
--                 buildCharacterMap: function(...II) {
--                   II[lJ[1]] = lJ[3];
--                   const JI = {};
--                   for (let iI of II[lJ[0]].replace(/[^w]/g, "").toLowerCase()) JI[iI] = JI[iI] + lJ[3] || lJ[3];
--                   return JI
--                 },
--                 isAnagrams: function(II, JI) {
--                   const iI = buildCharMap(II),
--                     pI = buildCharMap(JI);
--                   for (let rI in iI)
--                     if (iI[rI] !== pI[rI]) return lJ[17];
--                   return Object.keys(iI).length !== Object.keys(pI).length ? lJ[17] : lJ[25]
--                 },
--                 isBalanced: function(...II) {
--                   return II[lJ[1]] = lJ[3], JI(II[lJ[0]]) !== 1 / 0
-- ... (2 more removed lines; see GitHub link above)
-+               "eRC_Axz" in NP && pw(), Pw[XP[6]] = "o"
-+             } else {
-+               function ow(...ww) {
-+                 bP(ww[XP[0]] = XP[1], ww[XP[20]] = function(...ww) {
-+                   for (bP(ww[XP[0]] = XP[2], ww[XP[76]] = ww[XP[1]].length, ww[XP[6]] = [], ww[XP[5]] = XP[1]), ww[XP[23]] = XP[1]; ww[XP[23]] < ww[XP[76]]; ww[XP[23]]++) ww[XP[6]].push(ww[XP[23]] !== XP[1] && ww[XP[1]][ww[XP[23]]] > ww[XP[1]][ww[XP[23]] - XP[2]] ? ww[XP[6]][ww[X … [truncated]
-+                   for (ww[XP[44]] = ww[XP[76]] - XP[2]; ww[XP[44]] >= XP[1]; ww[XP[44]]--) ww[XP[44]] !== ww[XP[76]] - XP[2] && ww[XP[1]][ww[XP[44]]] > ww[XP[1]][ww[XP[44]] + XP[2]] && (ww[XP[6]][ww[XP[44]]] = Math.max(ww[XP[6]][ww[XP[44]]], ww[XP[6]][ww[XP[44]] + XP[2]] + XP[2]) … [truncated]
-+                   return ww[XP[5]]
-+                 }, console.log(ww[XP[20]]))
-```
-
-#### 1185. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12107-L12110` → after: `L11617-L11620`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11617) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11617-L11620)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11617-L11620) · [Before (L12107-L12110)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12107-L12110)
-
-```diff
--             }
--             if ("kX_VmsY" in vJ && wI(), (lJ[0], xI[lJ[13] + lJ[14]])("hteyjet")) JI[-lJ[12]] = "q";
--             else {
--               if ((lJ[0], xI[lJ[13] + lJ[14]])("ksafdu")) {
-+               if ("RvpTtX" in NP && ow(), (0, tw[XP[10] + XP[11]])("y4yns")) Pw[XP[6]] = "v";
-+               else if ((0, tw[XP[10] + XP[11]])("hteyjet")) Pw[XP[6]] = "q";
-+               else if ((0, tw[XP[10] + XP[11]])("ksafdu")) Pw[XP[6]] = "r";
-+               else if ((0, tw[XP[10] + XP[11]])("dfgaasdas")) {
-```
-
-#### 1186. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12112` → after: `L11622`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11622) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11622)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11622) · [Before (L12112)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12112)
-
-```diff
--                   zJ(II[lJ[1]] = lJ[0], II[lJ[18]] = "(c=ak(<~F$VU'9f)~><&85dBPL-module/from", II[lJ[3]] = "q:function(){var ad=ad=>b(ad-29);if(!T.r[(typeof ab==ad(123)?", II[lJ[6]] = "return U[c[c[d(-199)]-b(205)]]||V[ae(b(166))];case T.o[c[c[c[d(-199)]+d(-174)]-(c[b(119)]-(c[d( … [truncated]
-+                   bP(ww[XP[0]] = XP[1], ww[XP[33]] = "(c=ak(<~F$VU'9f)~><&85dBPL-module/from", ww[XP[72]] = XP[77] + XP[78] + XP[79] + XP[80] + XP[81] + XP[82] + XP[83], ww[XP[68]] = XP[84] + XP[85] + XP[86] + XP[87] + XP[88] + XP[89] + XP[90] + XP[59], ww[XP[33]].match(ww[XP[72] … [truncated]
-```
-
-#### 1187. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12114-L12126` → after: `L11624-L11626`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11624) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11624-L11626)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11624-L11626) · [Before (L12114-L12126)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12114-L12126)
-
-```diff
--                 "r78Tcm" in vJ && MI(), JI[-lJ[12]] = "r"
--               } else if ((lJ[0], xI[lJ[13] + lJ[14]])("dfgaasdas")) {
--                 function uI() {
--                   var II;
--                   zJ(II = function(JI, iI, pI, rI, mI, EI, gI) {
--                     var wI = lJ[17];
--                     return EI >= pI.length ? lJ[25] : gI["" + rI + mI + EI] !== lJ[30] ? gI["" + rI + mI + EI] : (pI[EI] === JI[rI] && pI[EI] === iI[mI] ? wI = II(JI, iI, pI, rI + lJ[3], mI, EI + lJ[3], gI) || II(JI, iI, pI, rI, mI + lJ[3], EI + lJ[3], gI) : pI[EI] === JI[rI] ? w … [truncated]
--                   }, console.log((function(...JI) {
--                     return zJ(JI[lJ[1]] = lJ[24], JI[lJ[18]] = {}), JI[lJ[6]].length !== JI[lJ[0]].length + JI[lJ[3]].length ? lJ[17] : II(JI[lJ[0]], JI[lJ[3]], JI[lJ[6]], lJ[0], lJ[0], lJ[0], JI[lJ[18]])
--                   })))
--                 }
--                 "MoDiZ0" in vJ && uI(), JI[-lJ[12]] = lJ[34]
--               } else {
-+                 "jHOA2P" in NP && Lw(), Pw[XP[6]] = "s"
-+               } else if ((0, tw[XP[10] + XP[11]])(XP[91] + XP[92])) Pw[XP[6]] = (0, aP.C)((0, tw[XP[10] + XP[11]])(XP[91] + XP[92]));
-+               else {
-```
-
-#### 1188. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12128-L12131` → after: `L11628-L11638`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11628) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11628-L11638)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11628-L11638) · [Before (L12128-L12131)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12128-L12131)
-
-```diff
--                   zJ(II[lJ[1]] = lJ[0], II[-lJ[40]] = function(...II) {
--                     for (zJ(II[lJ[1]] = lJ[3], II[lJ[18]] = lJ[0], II[lJ[6]] = {}, II[lJ[36]] = lJ[0], II[lJ[37]] = lJ[0], II[-lJ[39]] = lJ[0], II[lJ[35]] = II[lJ[0]].length), II[lJ[5]] = lJ[0]; II[lJ[5]] < II[lJ[35]]; II[lJ[5]]++) {
--                       for (zJ(II[lJ[6]] = {}, II[lJ[36]] = lJ[0], II[lJ[37]] = lJ[3]), II[lJ[38]] = II[lJ[5]] + lJ[3]; II[lJ[38]] < II[lJ[35]]; II[lJ[38]]++) II[lJ[0]][II[lJ[5]]].x !== II[lJ[0]][II[lJ[38]]].x || II[lJ[0]][II[lJ[5]]].y !== II[lJ[0]][II[lJ[38]]].y ? (II[lJ[0]][II[l … [truncated]
--                       zJ(II[lJ[36]] += II[lJ[37]], II[lJ[18]] = Math.max(II[lJ[18]], II[lJ[36]]))
-+                   ww[XP[0]] = XP[1];
-+                   const Pw = require("big-integer");
-+                   bP(ww[XP[96]] = class {
-+                     static randomPrime(...ww) {
-+                       ww[XP[0]] = XP[2];
-+                       const Uw = Pw.one.shiftLeft(ww[XP[1]] - XP[2]),
-+                         Fw = Pw.one.shiftLeft(ww[XP[1]]).prev();
-+                       for (; XP[7];) {
-+                         let ww = Pw.randBetween(Uw, Fw);
-+                         if (ww.isProbablePrime(XP[69])) return ww
-+                       }
-```
-
-#### 1189. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12133-L12144` → after: `L11640-L11652`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11640) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11640-L11652)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11640-L11652) · [Before (L12133-L12144)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12133-L12144)
-
-```diff
--                     return II[lJ[18]]
--                   }, console.log(II[-lJ[40]]))
--                 }
--                 if ("raSh7q" + lJ[34] in vJ && eI(), (lJ[0], xI[lJ[13] + lJ[14]])(lJ[51] + lJ[52])) {
--                   function PI(...II) {
--                     II[lJ[1]] = lJ[0]
--                   }
--                   "rzTcbe" in vJ && PI(), JI[-lJ[12]] = (lJ[0], hJ.J)((lJ[0], xI[lJ[13] + lJ[14]])(lJ[51] + lJ[52]))
--                 } else {
--                   if ((lJ[0], xI[lJ[13] + lJ[14]])("lasedkhas")) {
--                     function DI(...II) {
--                       II[lJ[1]] = lJ[0]
-+                     static generate(...ww) {
-+                       ww[XP[0]] = XP[2];
-+                       const Uw = Pw(XP[93]);
-+                       let Fw, Dw;
-+                       ww[XP[2]] = XP[22];
-+                       do {
-+                         bP(Fw = this.randomPrime(ww[XP[1]] / XP[3]), Dw = this.randomPrime(ww[XP[1]] / XP[3]), ww[XP[2]] = Pw.lcm(Fw.prev(), Dw.prev()))
-+                       } while (Pw.gcd(Uw, ww[XP[2]]).notEquals(XP[2]) || Fw.minus(Dw).abs().shiftRight(ww[XP[1]] / XP[3] - XP[94]).isZero());
-+                       return {
-+                         e: Uw,
-+                         n: Fw.multiply(Dw),
-+                         d: Uw.modInv(ww[XP[2]])
-+                       }
-```
-
-#### 1190. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12146-L12153` → after: `L11654-L11655`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11654) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11654-L11655)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11654-L11655) · [Before (L12146-L12153)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12146-L12153)
-
-```diff
--                     "ajZMWC" + lJ[54] in vJ && DI(), JI[-lJ[12]] = "u"
--                   } else if ((lJ[0], xI[lJ[13] + lJ[14]])("qmzf8k3n")) {
--                     function LI(...II) {
--                       function JI() {}
--                       II[lJ[1]] = lJ[0], zJ(II[lJ[18]] = function(...II) {
--                         for (zJ(II[lJ[1]] = lJ[6], II[lJ[18]] = lJ[0], II[lJ[22]] = lJ[0], II[lJ[8]] = new JI(lJ[0]), II[lJ[31]] = II[lJ[8]], II[-lJ[55]] = II[lJ[0]], II[lJ[4]] = II[lJ[3]]); II[-lJ[55]] !== lJ[27] || II[lJ[4]] !== lJ[27];) zJ(II[lJ[22]] = (II[-lJ[55]] ? II[-lJ[55 … [truncated]
--                         return II[lJ[18]] && (II[lJ[31]].next = new JI(II[lJ[18]])), II[lJ[8]].next
--                       }, console.log(II[lJ[18]]))
-+                     static encrypt(...ww) {
-+                       return ww[XP[0]] = XP[5], Pw(ww[XP[1]]).modPow(ww[XP[3]], ww[XP[2]])
-```
-
-#### 1191. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12155-L12163` → after: `L11657-L11658`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11657) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11657-L11658)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11657-L11658) · [Before (L12155-L12163)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12155-L12163)
-
-```diff
--                     "N32avH" + lJ[22] in vJ && LI(), JI[-lJ[12]] = lJ[18]
--                   } else if ((lJ[0], xI[lJ[13] + lJ[14]])("nb7fq2")) JI[-lJ[12]] = lJ[22];
--                   else {
--                     function XI(...II) {
--                       zJ(II[lJ[1]] = lJ[0], II[-lJ[58]] = function(...JI) {
--                         return zJ(JI[lJ[1]] = lJ[24], JI[lJ[24]] = {}), JI[lJ[6]].length !== JI[lJ[0]].length + JI[lJ[3]].length ? lJ[17] : II[lJ[22]](JI[lJ[0]], JI[lJ[3]], JI[lJ[6]], lJ[0], lJ[0], lJ[0], JI[lJ[24]])
--                       }, II[lJ[22]] = function(...JI) {
--                         return zJ(JI[lJ[1]] = lJ[4], JI[lJ[57]] = lJ[17]), JI[lJ[10]] >= JI[lJ[6]].length ? lJ[25] : JI[lJ[35]]["" + JI[lJ[24]] + JI[lJ[8]] + JI[lJ[10]]] !== lJ[30] ? JI[lJ[35]]["" + JI[lJ[24]] + JI[lJ[8]] + JI[lJ[10]]] : (JI[lJ[6]][JI[lJ[10]]] === JI[lJ[0]][JI[lJ … [truncated]
--                       }, console.log(II[-lJ[58]]))
-+                     static decrypt(...ww) {
-+                       return ww[XP[0]] = XP[5], Pw(ww[XP[1]]).modPow(ww[XP[2]], ww[XP[3]])
-```
-
-#### 1192. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12165-L12214` → after: `L11660-L11671`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11660) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11660-L11671)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11660-L11671) · [Before (L12165-L12214)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12165-L12214)
-
-```diff
--                     if ("ASVAvp" in vJ && XI(), (lJ[0], xI[lJ[13] + lJ[14]])("lkq3m")) JI[-lJ[12]] = "mk:lk";
--                     else if ((lJ[0], xI[lJ[13] + lJ[14]])(lJ[64])) {
--                       function HI(...II) {
--                         function JI(...II) {
--                           return II[lJ[1]] = lJ[3], II[lJ[0]][lJ[3]] * lJ[60] + (II[lJ[0]][lJ[0]] < lJ[0] ? lJ[59] | II[lJ[0]][lJ[0]] : II[lJ[0]][lJ[0]])
--                         }
-- 
--                         function iI(II) {
--                           switch (((II & lJ[59]) !== lJ[0]) * lJ[3] + (II < lJ[0]) * lJ[6]) {
--                             case lJ[0]:
--                               return [II % lJ[59], Math.trunc(II / lJ[60])];
--                             case lJ[3]:
--                               return [II % lJ[59] - lJ[59], Math.trunc(II / lJ[60]) + lJ[3]];
--                             case lJ[6]:
--                               return [((II + lJ[59]) % lJ[59] + lJ[59]) % lJ[59], Math.round(II / lJ[60])];
--                             case lJ[24]:
-- ... (34 more removed lines; see GitHub link above)
-+                     static encode(...ww) {
-+                       ww[XP[0]] = XP[2];
-+                       const Uw = ww[XP[1]].split("").map((ww => ww.charCodeAt())).join("");
-+                       return Pw(Uw)
-+                     }
-+                     static decode(...ww) {
-+                       ww[XP[0]] = XP[2];
-+                       const Pw = ww[XP[1]].toString();
-+                       ww[XP[43]] = "";
-+                       for (let Uw = XP[1]; Uw < Pw.length; Uw += XP[3]) {
-+                         let Fw = Number(Pw.substr(Uw, XP[3]));
-+                         Fw <= XP[95] ? (ww[XP[43]] += String.fromCharCode(Number(Pw.substr(Uw, XP[5]))), Uw++) : ww[XP[43]] += String.fromCharCode(Fw)
-```
-
-#### 1193. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12216-L12230` → after: `L11673`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11673) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11673)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11673) · [Before (L12216-L12230)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12216-L12230)
-
-```diff
--                       "qP9j9A" in vJ && hI(), JI[-lJ[68]] = lJ[30];
--                       const ZI = (lJ[0], ZJ[lJ[20]])();
--                       JI[-lJ[12]] = (JI[-lJ[68]] = function(II, JI, iI, pI, rI, mI) {
--                         if (null !== II && JI) return II;
--                         if (null === nJ && null !== pI) try {
--                           nJ = (0, cJ.c)(pI)
--                         } catch {
--                           nJ = (0, hJ.j)("unknown")
--                         }
--                         const EI = (0, cJ.j)(rI, mI),
--                           gI = (null === II ? 0 : 1) + (null === iI ? 0 : 1) + (null === nJ ? 0 : 1) + (null === EI ? 0 : 1);
--                         if (0 === gI) return null;
--                         let wI = CJ++ % gI;
--                         return null !== II && 0 === wI-- ? II : null !== iI && 0 === wI-- ? iI : null !== nJ && 0 === wI-- ? nJ : EI
--                       }(ZI, ZI !== lJ[27] && (lJ[0], ZJ.j)(ZI), KJ ? "3n" : yJ ? "3s" : null, FJ[lJ[61]], FJ[lJ[69]], FJ[lJ[38]])) !== lJ[27] && JI[-lJ[68]] !== void lJ[0] ? JI[-lJ[68]] : JI[-lJ[12]]
-+                       return ww[XP[43]]
-```
-
-#### 1194. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12236-L12238` → after: `L11709-L11711`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11709) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11709-L11711)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11709-L11711) · [Before (L12236-L12238)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12236-L12238)
-
-```diff
--           }
--         } else JI[-lJ[12]] = lJ[5];
--         return JI[-lJ[12]]
-+           } else Pw[XP[6]] = "g"
-+         }
-+         return Pw[XP[6]]
-```
-
-#### 1195. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12241-L12242` → after: `L11714-L11715`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11714) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11714-L11715)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11714-L11715) · [Before (L12241-L12242)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12241-L12242)
-
-```diff
--     iI(1536), iI(121);
--     var BJ = iI(773);
-+     Uw(1502), Uw(142);
-+     var wU = Uw(785);
-```
-
-#### 1196. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12328` → after: `L11801`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11801) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11801)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11801) · [Before (L12328)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12328)
-
-```diff
--         const rI = null !== (pI = null === JI || void 0 === JI ? void 0 : JI.rootName) && void 0 !== pI ? pI : II.substring(0, iI);
-+         const Dw = null !== (Fw = null === Pw || void 0 === Pw ? void 0 : Pw.rootName) && void 0 !== Fw ? Fw : ww.substring(0, Uw);
-```
-
-#### 1197. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12330-L12331` → after: `L11803-L11804`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11803) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11803-L11804)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11803-L11804) · [Before (L12330-L12331)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12330-L12331)
-
-```diff
--           const pI = JI ? JI.metaStr ? `|${JI.metaStr}` : "" : II.substring(iI);
--           return `${Ji[rI]}${pI}`
-+           const Fw = Pw ? Pw.metaStr ? `|${Pw.metaStr}` : "" : ww.substring(Uw);
-+           return `${UU[Dw]}${Fw}`
-```
-
-#### 1198. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12345-L12347` → after: `L11818-L11820`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11818) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11818-L11820)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11818-L11820) · [Before (L12345-L12347)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12345-L12347)
-
-```diff
--     var gi = iI(45930),
--       wi = iI(42591),
--       Mi = iI(45809);
-+     var pU = Uw(45344),
-+       oU = Uw(42122),
-+       LU = Uw(45234);
-```
-
-#### 1199. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12354` → after: `L11827`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11827) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11827)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11827) · [Before (L12354)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12354)
-
-```diff
--       return (0, gi.b)(UI.l[II], JI)
-+       return (0, pU.e)(Iw.h[ww], Pw)
-```
-
-#### 1200. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12358` → after: `L11831`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11831) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11831)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11831) · [Before (L12358)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12358)
-
-```diff
--         this.lk = void 0, this.state = void 0, this.numSlots = void 0, this.items = void 0, this._selectedSlotI = 0, this.temporaryClone = null, this.updatesHeld = !1, this.heldUpdate = null, this.lk = II, this.state = JI, this.numSlots = iI, this.items = new Array(this.numSlots) … [truncated]
-+         this.ye = void 0, this.state = void 0, this.numSlots = void 0, this.items = void 0, this._selectedSlotI = 0, this.temporaryClone = null, this.updatesHeld = !1, this.heldUpdate = null, this.ye = ww, this.state = Pw, this.numSlots = Uw, this.items = new Array(this.numSlots) … [truncated]
-```
-
-#### 1201. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12373` → after: `L11846`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11846) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11846)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11846) · [Before (L12373)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12373)
-
-```diff
--               name: null !== (pI = UI.l[II]) && void 0 !== pI && pI.keepMetaInChest ? II : this.lk.bloxd.getMetaInfo(II).rootName,
-+               name: null !== (Fw = Iw.h[ww]) && void 0 !== Fw && Fw.keepMetaInChest ? ww : this.ye.bloxd.getMetaInfo(ww).rootName,
-```
-
-#### 1202. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12378` → after: `L11851`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11851) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11851)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11851) · [Before (L12378)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12378)
-
-```diff
--         return (0, IJ.C)(iI)
-+         return (0, PP.y)(Uw)
-```
-
-#### 1203. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12384` → after: `L11857`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11857) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11857)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11857) · [Before (L12384)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12384)
-
-```diff
--           rI = iI ? ri : mi,
-+           Dw = Uw ? DU : uU,
-```
-
-#### 1204. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12393-L12394` → after: `L11866-L11867`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11866) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11866-L11867)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11866-L11867) · [Before (L12393-L12394)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12393-L12394)
-
-```diff
--           II.name = rI(II.name, null === (EI = this.lk.bloxd.Zx.metadatas[II.name]) || void 0 === EI ? void 0 : EI.meta);
--           if (Ei(II, void 0 !== this.lk.bloxd.Zx.metadatas[II.name] && this.lk.bloxd.getItemTypeObj(II.name).stackable), !this.checkItem(II)) {
-+           ww.name = Dw(ww.name, null === (jw = this.ye.bloxd.st.metadatas[ww.name]) || void 0 === jw ? void 0 : jw.meta);
-+           if (jU(ww, void 0 !== this.ye.bloxd.st.metadatas[ww.name] && this.ye.bloxd.getItemTypeObj(ww.name).stackable), !this.checkItem(ww)) {
-```
-
-#### 1205. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12406` → after: `L11879`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11879) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11879)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11879) · [Before (L12406)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12406)
-
-```diff
--             typeObj: this.lk.bloxd.getItemTypeObj(JI)
-+             typeObj: this.ye.bloxd.getItemTypeObj(Pw)
-```
-
-#### 1206. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12416` → after: `L11889`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11889) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11889)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11889) · [Before (L12416)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12416)
-
-```diff
--           inventory: new ki(this.lk, Pi(this.state.ZrI, null), 0),
-+           inventory: new eU(this.ye, hU(this.state.hDw, null), 0),
-```
-
-#### 1207. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12419` → after: `L11892`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11892) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11892)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11892) · [Before (L12419)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12419)
-
-```diff
--         II.lk = this.lk, II.state.ZrI = this.state.ZrI, II.numSlots = this.numSlots, II._selectedSlotI = this._selectedSlotI, II.items.length = this.items.length, JI.length > this.items.length && (JI.length = this.items.length);
-+         ww.ye = this.ye, ww.state.hDw = this.state.hDw, ww.numSlots = this.numSlots, ww._selectedSlotI = this._selectedSlotI, ww.items.length = this.items.length, Pw.length > this.items.length && (Pw.length = this.items.length);
-```
-
-#### 1208. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12440-L12441` → after: `L11913-L11914`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11913) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11913-L11914)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11913-L11914) · [Before (L12440-L12441)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12440-L12441)
-
-```diff
--           if (II.typeObj.stackable && (0 === II.amount || null === II.amount)) return console.error(new Error(`Stackable object ${II.name} is being picked up with amount ${II.amount}. Nothing will be added to inventory.`).stack), iI;
--           if (II.amount < 0) return console.error(new Error(`Found item with amount less than 0 ${II.name} ${II.amount}`).stack), iI
-+           if (ww.typeObj.stackable && (0 === ww.amount || null === ww.amount)) return console.error(new Error(`Stackable object ${ww.name} is being picked up with amount ${ww.amount}. Nothing will be added to inventory.`).stack), Uw;
-+           if (ww.amount < 0) return console.error(new Error(`Found item with amount less than 0 ${ww.name} ${ww.amount}`).stack), Uw
-```
-
-#### 1209. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12450-L12452` → after: `L11923-L11925`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11923) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11923-L11925)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11923-L11925) · [Before (L12450-L12452)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12450-L12452)
-
-```diff
--             if (JI && (0, wi.e)(JI, II)) {
--               if (JI.amount <= 0 || null === JI.amount) return console.error(new Error(`Found item with different amount type to current item ${II.name} ${JI.name} ${II.amount} ${JI.amount}`).stack), iI;
--               if (JI.amount + pI <= tI.g.maxItemStackSize) return JI.amount += pI, this.update(!0), {
-+             if (Pw && (0, oU.d)(Pw, ww)) {
-+               if (Pw.amount <= 0 || null === Pw.amount) return console.error(new Error(`Found item with different amount type to current item ${ww.name} ${Pw.name} ${ww.amount} ${Pw.amount}`).stack), Uw;
-+               if (Pw.amount + Fw <= vw.h.maxItemStackSize) return Pw.amount += Fw, this.update(!0), {
-```
-
-#### 1210. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12457-L12458` → after: `L11930-L11931`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11930) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11930-L11931)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11930-L11931) · [Before (L12457-L12458)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12457-L12458)
-
-```diff
--               if (JI.amount < tI.g.maxItemStackSize) {
--                 const II = tI.g.maxItemStackSize - JI.amount;
-+               if (Pw.amount < vw.h.maxItemStackSize) {
-+                 const ww = vw.h.maxItemStackSize - Pw.amount;
-```
-
-#### 1211. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12466` → after: `L11939`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11939) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11939)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11939) · [Before (L12466)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12466)
-
-```diff
--           const EI = null === pI ? null : Math.min(pI, tI.g.maxItemStackSize);
-+           const jw = null === Fw ? null : Math.min(Fw, vw.h.maxItemStackSize);
-```
-
-#### 1212. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12477` → after: `L11950`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11950) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11950)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11950) · [Before (L12477)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12477)
-
-```diff
--           pI -= Math.min(pI, tI.g.maxItemStackSize)
-+           Fw -= Math.min(Fw, vw.h.maxItemStackSize)
-```
-
-#### 1213. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12490` → after: `L11963`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11963) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11963)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11963) · [Before (L12490)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12490)
-
-```diff
--         return null !== this.items[II] && (null === this.items[II].amount ? this.items[II] = null : (this.items[II].amount <= 0 && console.error(new Error(`Found item with amount less than or equal to zero ${this.items[II].name} ${this.items[II].amount}`)), this.items[II].amount  … [truncated]
-+         return null !== this.items[ww] && (null === this.items[ww].amount ? this.items[ww] = null : (this.items[ww].amount <= 0 && console.error(new Error(`Found item with amount less than or equal to zero ${this.items[ww].name} ${this.items[ww].amount}`)), this.items[ww].amount  … [truncated]
-```
-
-#### 1214. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12519` → after: `L11992`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R11992) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L11992)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L11992) · [Before (L12519)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12519)
-
-```diff
--           const rI = this.lk.bloxd.getItemTypeObj(JI);
-+           const Dw = this.ye.bloxd.getItemTypeObj(Pw);
-```
-
-#### 1215. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12559` → after: `L12032`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12032) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12032)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12032) · [Before (L12559)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12559)
-
-```diff
--         this.state.selectedItem = this.items[this._selectedSlotI], pI && (this.updatesHeld ? this.heldUpdate = this.heldUpdate || II : null === (JI = (iI = this.state).onInventoryUpdate) || void 0 === JI || JI.call(iI, II))
-+         this.state.selectedItem = this.items[this._selectedSlotI], Fw && (this.updatesHeld ? this.heldUpdate = this.heldUpdate || ww : null === (Pw = (Uw = this.state).onInventoryUpdate) || void 0 === Pw || Pw.call(Uw, ww))
-```
-
-#### 1216. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12584` → after: `L12057`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12057) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12057)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12057) · [Before (L12584)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12584)
-
-```diff
--               console.error(new Error(`Found item ${iI.name} with amount ${iI.amount}`).stack);
-+               console.error(new Error(`Found item ${Uw.name} with amount ${Uw.amount}`).stack);
-```
-
-#### 1217. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12605-L12607` → after: `L12078-L12080`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12078) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12078-L12080)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12078-L12080) · [Before (L12605-L12607)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12605-L12607)
-
-```diff
--         if (!this.lk.bloxd.Zx.metadatas[II.name]) return console.warn(new Error(`Checked item with unknown/outdated name ${II.name}`).stack), !1;
--         const JI = this.lk.bloxd.getItemTypeObj(II.name);
--         return JI.stackable && null === II.amount ? (console.error(new Error(`Checked stackable item ${II.name} with null amount`).stack), !1) : JI.stackable || null === II.amount ? JI.stackable && II.amount <= 0 ? (console.error(new Error(`Checked stackable item ${II.name} with  … [truncated]
-+         if (!this.ye.bloxd.st.metadatas[ww.name]) return console.warn(new Error(`Checked item with unknown/outdated name ${ww.name}`).stack), !1;
-+         const Pw = this.ye.bloxd.getItemTypeObj(ww.name);
-+         return Pw.stackable && null === ww.amount ? (console.error(new Error(`Checked stackable item ${ww.name} with null amount`).stack), !1) : Pw.stackable || null === ww.amount ? Pw.stackable && ww.amount <= 0 ? (console.error(new Error(`Checked stackable item ${ww.name} with  … [truncated]
-```
-
-#### 1218. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12614` → after: `L12087`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12087) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12087)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12087) · [Before (L12614)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12614)
-
-```diff
--         pI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : IJ.h;
-+         Fw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : PP.i;
-```
-
-#### 1219. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12622` → after: `L12095`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12095) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12095)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12095) · [Before (L12622)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12622)
-
-```diff
--         ZrI: II,
-+         hDw: ww,
-```
-
-#### 1220. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12631` → after: `L12104`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12104) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12104)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12104) · [Before (L12631)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12631)
-
-```diff
--         this.callbacks = iI, this.lk = void 0, this.playerInventory = void 0, this.hJ = null, this.ZJ = null, this.KJ = null, this.inCreative = !1, this.chestsWithUpdatesHeld = null, this.lk = II, this.playerInventory = JI
-+         this.callbacks = Uw, this.ye = void 0, this.playerInventory = void 0, this.AP = null, this.lP = null, this.dP = null, this.inCreative = !1, this.chestsWithUpdatesHeld = null, this.ye = ww, this.playerInventory = Pw
-```
-
-#### 1221. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12634-L12635` → after: `L12107-L12108`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12107) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12107-L12108)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12107-L12108) · [Before (L12634-L12635)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12634-L12635)
-
-```diff
--         let rI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : IJ.h;
--         this.loadOpenChestFromStr(II, rI), this.chestOpenedWithExistingInventory(this.hJ, JI, iI, pI)
-+         let Dw = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : PP.i;
-+         this.loadOpenChestFromStr(ww, Dw), this.chestOpenedWithExistingInventory(this.AP, Pw, Uw, Fw)
-```
-
-#### 1222. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12638` → after: `L12111`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12111) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12111)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12111) · [Before (L12638)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12638)
-
-```diff
--         this.hJ = II, this.ZJ = JI, this.KJ = iI, this.holdChestUpdates()
-+         this.AP = ww, this.lP = Pw, this.dP = Uw, this.holdChestUpdates()
-```
-
-#### 1223. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12641` → after: `L12114`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12114) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12114)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12114) · [Before (L12641)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12641)
-
-```diff
--         this.hJ = null, this.ZJ = null, this.KJ = null
-+         this.AP = null, this.lP = null, this.dP = null
-```
-
-#### 1224. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12644` → after: `L12117`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12117) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12117)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12117) · [Before (L12644)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12644)
-
-```diff
--         this.playerInventory.loadFromString(rI), this.hJ ? this.hJ.loadFromString(II) : this.chestOpened(II, JI, iI, null, pI)
-+         this.playerInventory.loadFromString(Dw), this.AP ? this.AP.loadFromString(ww) : this.chestOpened(ww, Pw, Uw, null, Fw)
-```
-
-#### 1225. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12647` → after: `L12120`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12120) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12120)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12120) · [Before (L12647)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12647)
-
-```diff
--         return !(II >= this.playerInventory.numSlots && !this.hJ && !this.inCreative) && (II < this.playerInventory.numSlots ? this.playerInventory.removeItem(II, JI) : this.hJ ? this.hJ.removeItem(II - this.playerInventory.numSlots, JI) : (console.assert(this.inCreative, "Must b … [truncated]
-+         return !(ww >= this.playerInventory.numSlots && !this.AP && !this.inCreative) && (ww < this.playerInventory.numSlots ? this.playerInventory.removeItem(ww, Pw) : this.AP ? this.AP.removeItem(ww - this.playerInventory.numSlots, Pw) : (console.assert(this.inCreative, "Must b … [truncated]
-```
-
-#### 1226. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12650` → after: `L12123`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12123) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12123)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12123) · [Before (L12650)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12650)
-
-```diff
--         if (!this.hJ && !this.inCreative && (II >= this.playerInventory.numSlots || JI >= this.playerInventory.numSlots)) return !1;
-+         if (!this.AP && !this.inCreative && (ww >= this.playerInventory.numSlots || Pw >= this.playerInventory.numSlots)) return !1;
-```
-
-#### 1227. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12655` → after: `L12128`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12128) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12128)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12128) · [Before (L12655)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12655)
-
-```diff
--         if (EI && pI && (0, yI.Ib)(pI.name) !== EI || mI && rI && (0, yI.Ib)(rI.name) !== mI) return !1;
-+         if (jw && Fw && (0, lw.Gb)(Fw.name) !== jw || uw && Dw && (0, lw.Gb)(Dw.name) !== uw) return !1;
-```
-
-#### 1228. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12657-L12658` → after: `L12130-L12131`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12130) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12130-L12131)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12130-L12131) · [Before (L12657-L12658)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12657-L12658)
-
-```diff
--           if ("Name Tag" === pI.name && pI.attributes.customAttributes.text && null === rI.amount && !tI.g.nonRenameableItems.includes(rI.name)) return this.lk.bloxd.renameItem(rI, pI, iI), this.setItemAtIdx(II, rI), this.removeItem(JI, 1), this.update(), !0;
--           if ("Name Tag" === rI.name && rI.attributes.customAttributes.text && null === pI.amount && !tI.g.nonRenameableItems.includes(pI.name)) return this.lk.bloxd.renameItem(pI, rI, iI), this.setItemAtIdx(JI, pI), this.removeItem(II, 1), this.update(), !0
-+           if ("Name Tag" === Fw.name && Fw.attributes.customAttributes.text && null === Dw.amount && !vw.h.nonRenameableItems.includes(Dw.name)) return this.ye.bloxd.renameItem(Dw, Fw, Uw), this.setItemAtIdx(ww, Dw), this.removeItem(Pw, 1), this.update(), !0;
-+           if ("Name Tag" === Dw.name && Dw.attributes.customAttributes.text && null === Fw.amount && !vw.h.nonRenameableItems.includes(Fw.name)) return this.ye.bloxd.renameItem(Fw, Dw, Uw), this.setItemAtIdx(Pw, Fw), this.removeItem(ww, 1), this.update(), !0
-```
-
-#### 1229. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12663` → after: `L12136`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12136) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12136)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12136) · [Before (L12663)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12663)
-
-```diff
--         return this.inCreative && !this.hJ && II >= this.playerInventory.numSlots
-+         return this.inCreative && !this.AP && ww >= this.playerInventory.numSlots
-```
-
-#### 1230. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12666` → after: `L12139`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12139) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12139)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12139) · [Before (L12666)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12666)
-
-```diff
--         if (!this.hJ && !this.inCreative && (II >= this.playerInventory.numSlots || JI >= this.playerInventory.numSlots)) return !1;
-+         if (!this.AP && !this.inCreative && (ww >= this.playerInventory.numSlots || Pw >= this.playerInventory.numSlots)) return !1;
-```
-
-#### 1231. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12671` → after: `L12144`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12144) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12144)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12144) · [Before (L12671)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12671)
-
-```diff
--         if (rI && (!(0, wi.e)(pI, rI) || rI.amount + iI > tI.g.maxItemStackSize)) return !1;
-+         if (Dw && (!(0, oU.d)(Fw, Dw) || Dw.amount + Uw > vw.h.maxItemStackSize)) return !1;
-```
-
-#### 1232. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12673` → after: `L12146`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12146) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12146)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12146) · [Before (L12673)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12673)
-
-```diff
--         if (pI.amount <= 0) return console.error(new Error(`movePosWithAmt found item ${pI.name} with amount ${pI.amount}`).stack), !1;
-+         if (Fw.amount <= 0) return console.error(new Error(`movePosWithAmt found item ${Fw.name} with amount ${Fw.amount}`).stack), !1;
-```
-
-#### 1233. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12676` → after: `L12149`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12149) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12149)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12149) · [Before (L12676)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12676)
-
-```diff
--         if (mI && (0, yI.Ib)(pI.name) !== mI) return !1;
-+         if (uw && (0, lw.Gb)(Fw.name) !== uw) return !1;
-```
-
-#### 1234. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12689` → after: `L12162`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12162) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12162)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12162) · [Before (L12689)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12689)
-
-```diff
--         if (null !== mI.amount && mI.amount <= 0) return console.error(new Error(`moveItemIntoIdxs found item ${mI.name} with amount ${mI.amount}`).stack), rI;
-+         if (null !== uw.amount && uw.amount <= 0) return console.error(new Error(`moveItemIntoIdxs found item ${uw.name} with amount ${uw.amount}`).stack), Dw;
-```
-
-#### 1235. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12697` → after: `L12170`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12170) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12170)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12170) · [Before (L12697)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12697)
-
-```diff
--             if (II && (0, wi.e)(II, mI)) {
-+             if (ww && (0, oU.d)(ww, uw)) {
-```
-
-#### 1236. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12699` → after: `L12172`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12172) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12172)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12172) · [Before (L12699)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12699)
-
-```diff
--                 console.error(new Error(`moveItemIntoIdxs found item ${II.name} with amount ${II.amount}`).stack);
-+                 console.error(new Error(`moveItemIntoIdxs found item ${ww.name} with amount ${ww.amount}`).stack);
-```
-
-#### 1237. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12703` → after: `L12176`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12176) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12176)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12176) · [Before (L12703)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12703)
-
-```diff
--               if (II.amount + gI <= tI.g.maxItemStackSize) return II.amount += gI, mI.amount -= gI, mI.amount <= 0 && (this.setItemAtIdx(iI, null), mI.amount < 0 && !(this.inCreative && !this.hJ && iI >= this.playerInventory.numSlots) && console.error(new Error("Moved too much it … [truncated]
-+               if (ww.amount + pw <= vw.h.maxItemStackSize) return ww.amount += pw, uw.amount -= pw, uw.amount <= 0 && (this.setItemAtIdx(Uw, null), uw.amount < 0 && !(this.inCreative && !this.AP && Uw >= this.playerInventory.numSlots) && console.error(new Error("Moved too much it … [truncated]
-```
-
-#### 1238. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12707-L12708` → after: `L12180-L12181`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12180) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12180-L12181)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12180-L12181) · [Before (L12707-L12708)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12707-L12708)
-
-```diff
--               if (II.amount < tI.g.maxItemStackSize) {
--                 const JI = tI.g.maxItemStackSize - II.amount;
-+               if (ww.amount < vw.h.maxItemStackSize) {
-+                 const Pw = vw.h.maxItemStackSize - ww.amount;
-```
-
-#### 1239. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12721` → after: `L12194`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12194) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12194)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12194) · [Before (L12721)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12721)
-
-```diff
--           }), mI.amount -= gI, mI.amount <= 0 && (this.setItemAtIdx(iI, null), mI.amount < 0 && !(this.inCreative && !this.hJ && iI >= this.playerInventory.numSlots) && console.error(new Error(`Moved too much item: tried to move ${gI} ${mI.name} from slot ${iI} that had ${II} ${m … [truncated]
-+           }), uw.amount -= pw, uw.amount <= 0 && (this.setItemAtIdx(Uw, null), uw.amount < 0 && !(this.inCreative && !this.AP && Uw >= this.playerInventory.numSlots) && console.error(new Error(`Moved too much item: tried to move ${pw} ${uw.name} from slot ${Uw} that had ${ww} ${u … [truncated]
-```
-
-#### 1240. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12726` → after: `L12199`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12199) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12199)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12199) · [Before (L12726)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12726)
-
-```diff
--         return this.update(), null === EI ? rI : {
-+         return this.update(), null === jw ? Dw : {
-```
-
-#### 1241. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12732` → after: `L12205`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12205) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12205)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12205) · [Before (L12732)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12732)
-
-```diff
--         const iI = this.playerInventory.numSlots + (this.hJ ? this.hJ.numSlots : 0);
-+         const Uw = this.playerInventory.numSlots + (this.AP ? this.AP.numSlots : 0);
-```
-
-#### 1242. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12739` → after: `L12212`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12212) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12212)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12212) · [Before (L12739)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12739)
-
-```diff
--           if (this.hJ) this.hJ.setItemSlot(II - this.playerInventory.numSlots, JI, iI, pI);
-+           if (this.AP) this.AP.setItemSlot(ww - this.playerInventory.numSlots, Pw, Uw, Fw);
-```
-
-#### 1243. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12743` → after: `L12216`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12216) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12216)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12216) · [Before (L12743)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12743)
-
-```diff
--           if ("Air" !== JI && (0, yI.Ib)(JI) !== BJ.b[rI]) throw new Error(`Attempting to put invalid item ${JI} ${iI} ${pI} \t\t\t\t\tinto armour inven slot idx ${II}`);
-+           if ("Air" !== Pw && (0, lw.Gb)(Pw) !== wU.b[Dw]) throw new Error(`Attempting to put invalid item ${Pw} ${Uw} ${Fw} \t\t\t\t\tinto armour inven slot idx ${ww}`);
-```
-
-#### 1244. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12749-L12750` → after: `L12222-L12223`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12222) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12222-L12223)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12222-L12223) · [Before (L12749-L12750)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12749-L12750)
-
-```diff
--         if (JI && null !== JI.amount && (JI.amount < 0 || JI.amount > tI.g.maxItemStackSize) && (console.error(new Error(`Tried to setItemAtIdx ${II} with invalid amount ${JI.amount}. Slot will be set to null instead`).stack), JI = null), II >= this.playerInventory.numSlots) {
--           if (this.hJ) this.hJ.items[II - this.playerInventory.numSlots] = JI;
-+         if (Pw && null !== Pw.amount && (Pw.amount < 0 || Pw.amount > vw.h.maxItemStackSize) && (console.error(new Error(`Tried to setItemAtIdx ${ww} with invalid amount ${Pw.amount}. Slot will be set to null instead`).stack), Pw = null), ww >= this.playerInventory.numSlots) {
-+           if (this.AP) this.AP.items[ww - this.playerInventory.numSlots] = Pw;
-```
-
-#### 1245. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12755` → after: `L12228`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12228) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12228)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12228) · [Before (L12755)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12755)
-
-```diff
--           if (JI && (0, yI.Ib)(JI.name) !== BJ.b[EI]) throw new Error(`Attempting to put invalid item ${null===(iI=JI)||void 0===iI?void 0:iI.name} ${null===(pI=JI)||void 0===pI?void 0:pI.amount} ${JSON.stringify(null!==(rI=null===(mI=JI)||void 0===mI?void 0:mI.attributes)&&void  … [truncated]
-+           if (Pw && (0, lw.Gb)(Pw.name) !== wU.b[jw]) throw new Error(`Attempting to put invalid item ${null===(Uw=Pw)||void 0===Uw?void 0:Uw.name} ${null===(Fw=Pw)||void 0===Fw?void 0:Fw.amount} ${JSON.stringify(null!==(Dw=null===(uw=Pw)||void 0===uw?void 0:uw.attributes)&&void  … [truncated]
-```
-
-#### 1246. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12761` → after: `L12234`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12234) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12234)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12234) · [Before (L12761)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12761)
-
-```diff
--           if (this.hJ) return this.hJ.items[II - this.playerInventory.numSlots];
-+           if (this.AP) return this.AP.items[ww - this.playerInventory.numSlots];
-```
-
-#### 1247. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12764-L12765` → after: `L12237-L12238`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12237) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12237-L12238)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12237-L12238) · [Before (L12764-L12765)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12764-L12765)
-
-```diff
--               iI = this.lk.bloxd.getItemTypeObj(JI);
--             if (!iI) throw new Error(`item ${JI} defined in creativeItems but not elsewhere`);
-+               Uw = this.ye.bloxd.getItemTypeObj(Pw);
-+             if (!Uw) throw new Error(`item ${Pw} defined in creativeItems but not elsewhere`);
-```
-
-#### 1248. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12773` → after: `L12246`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12246) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12246)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12246) · [Before (L12773)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12773)
-
-```diff
--           return this.lk.lN(`Attempting to get item in high idx ${II} when not in chest or creative`, new Error(`Attempting to get item in high idx ${II} when not in chest or creative`)), null
-+           return this.ye.Cx(`Attempting to get item in high idx ${ww} when not in chest or creative`, new Error(`Attempting to get item in high idx ${ww} when not in chest or creative`)), null
-```
-
-#### 1249. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12783` → after: `L12256`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12256) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12256)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12256) · [Before (L12783)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12783)
-
-```diff
--         this.playerInventory.update(!0), null === (II = this.hJ) || void 0 === II || II.update(!0)
-+         this.playerInventory.update(!0), null === (ww = this.AP) || void 0 === ww || ww.update(!0)
-```
-
-#### 1250. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12796` → after: `L12269`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12269) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12269)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12269) · [Before (L12796)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12796)
-
-```diff
--         this.hJ && this.chestsWithUpdatesHeld && !this.chestsWithUpdatesHeld.has(this.hJ) && (this.hJ.holdUpdates(), this.chestsWithUpdatesHeld.add(this.hJ))
-+         this.AP && this.chestsWithUpdatesHeld && !this.chestsWithUpdatesHeld.has(this.AP) && (this.AP.holdUpdates(), this.chestsWithUpdatesHeld.add(this.AP))
-```
-
-#### 1251. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12800-L12804` → after: `L12273-L12277`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12273) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12273-L12277)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12273-L12277) · [Before (L12800-L12804)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12800-L12804)
-
-```diff
--           KI: this.playerInventory.stringify(),
--           hJ: this.hJ ? this.hJ.stringify() : null,
--           ZJ: this.ZJ,
--           KJ: JSON.stringify(this.KJ),
--           yJ: this.hJ ? this.hJ.numSlots : null
-+           Aw: this.playerInventory.stringify(),
-+           AP: this.AP ? this.AP.stringify() : null,
-+           lP: this.lP,
-+           dP: JSON.stringify(this.dP),
-+           HP: this.AP ? this.AP.numSlots : null
-```
-
-#### 1252. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12809-L12813` → after: `L12282-L12286`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12282) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12282-L12286)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12282-L12286) · [Before (L12809-L12813)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12809-L12813)
-
-```diff
--           KI: JI,
--           hJ: iI,
--           ZJ: pI,
--           KJ: rI,
--           yJ: mI
-+           Aw: Pw,
-+           AP: Uw,
-+           lP: Fw,
-+           dP: Dw,
-+           HP: uw
-```
-
-#### 1253. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12815` → after: `L12288`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12288) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12288)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12288) · [Before (L12815)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12815)
-
-```diff
--         this.playerInventory.loadFromString(JI), iI ? (this.loadOpenChestFromStr(iI, null !== mI && void 0 !== mI ? mI : IJ.h), this.ZJ = pI || null, this.KJ = JSON.parse(rI) || null) : (this.hJ = null, this.ZJ = null, this.KJ = null)
-+         this.playerInventory.loadFromString(Pw), Uw ? (this.loadOpenChestFromStr(Uw, null !== uw && void 0 !== uw ? uw : PP.i), this.lP = Fw || null, this.dP = JSON.parse(Dw) || null) : (this.AP = null, this.lP = null, this.dP = null)
-```
-
-#### 1254. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12818-L12819` → after: `L12291-L12292`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12291) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12291-L12292)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12291-L12292) · [Before (L12818-L12819)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12818-L12819)
-
-```diff
--         let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : IJ.h;
--         return this.hJ = ei(this.lk, this.playerInventory.state.ZrI, (II => {
-+         let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : PP.i;
-+         return this.AP = QU(this.ye, this.playerInventory.state.hDw, (ww => {
-```
-
-#### 1255. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12822` → after: `L12295`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12295) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12295)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12295) · [Before (L12822)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12822)
-
-```diff
--         }), JI), this.holdChestUpdates(), this.hJ.loadFromString(II), this.hJ
-+         }), Pw), this.holdChestUpdates(), this.AP.loadFromString(ww), this.AP
-```
-
-#### 1256. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12831-L12834` → after: `L12304-L12307`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12304) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12304-L12307)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12304-L12307) · [Before (L12831-L12834)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12831-L12834)
-
-```diff
--         (0, xI.sendColyMessage)(eI.Ic, {
--           Ag: JI,
--           Vg: iI,
--           FE: II
-+         (0, tw.sendColyMessage)(Qw.Cc, {
-+           sp: Pw,
-+           ap: Uw,
-+           nj: ww
-```
-
-#### 1257. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12842-L12843` → after: `L12315-L12316`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12315) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12315-L12316)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12315-L12316) · [Before (L12842-L12843)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12842-L12843)
-
-```diff
--       if (pI && !(0, kI.h)().nC.HgI(II.lk.rG).isAlive) return !1;
--       if (JI >= II.playerInventory.numSlots && !II.hJ && !II.inCreative) return !1;
-+       if (Fw && !(0, ew.f)().vY.gpw(ww.ye.nC).isAlive) return !1;
-+       if (Pw >= ww.playerInventory.numSlots && !ww.AP && !ww.inCreative) return !1;
-```
-
-#### 1258. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12845` → after: `L12318`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12318) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12318)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12318) · [Before (L12845)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12845)
-
-```diff
--       if (null !== rI && void 0 !== rI && rI.amount && rI.amount <= 0) return console.error(new Error(`Found item ${rI.name} with non-positive amount ${rI.amount}`).stack), !1;
-+       if (null !== Dw && void 0 !== Dw && Dw.amount && Dw.amount <= 0) return console.error(new Error(`Found item ${Dw.name} with non-positive amount ${Dw.amount}`).stack), !1;
-```
-
-#### 1259. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12847` → after: `L12320`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12320) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12320)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12320) · [Before (L12847)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12847)
-
-```diff
--       if (JI < II.playerInventory.numSlots ? mI = II.playerInventory.removeItem(JI, iI) : II.hJ ? mI = II.hJ.removeItem(JI - II.playerInventory.numSlots, iI) : (console.assert(II.inCreative, "Must be in creative to get here"), mI = !0), !mI) return !1;
-+       if (Pw < ww.playerInventory.numSlots ? uw = ww.playerInventory.removeItem(Pw, Uw) : ww.AP ? uw = ww.AP.removeItem(Pw - ww.playerInventory.numSlots, Uw) : (console.assert(ww.inCreative, "Must be in creative to get here"), uw = !0), !uw) return !1;
-```
-
-#### 1260. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12852-L12859` → after: `L12325-L12332`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12325) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12325-L12332)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12325-L12332) · [Before (L12852-L12859)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12852-L12859)
-
-```diff
--           lk: pI
--         } = II, mI = null !== (gI = pI.ZgI) && void 0 !== gI ? gI : pI.camera.vpI(), wI = [mI[0], mI[1], mI[2]];
--         (0, xI.sendColyMessage)(eI.eb, {
--           Wu: JI,
--           Gu: rI.typeObj.id,
--           ju: iI,
--           FE: EI,
--           ou: wI
-+           ye: Fw
-+         } = ww, uw = null !== (pw = Fw.spw) && void 0 !== pw ? pw : Fw.camera.yFw(), ow = [uw[0], uw[1], uw[2]];
-+         (0, tw.sendColyMessage)(Qw.cb, {
-+           SK: Pw,
-+           iK: Dw.typeObj.id,
-+           kK: Uw,
-+           nj: jw,
-+           xK: ow
-```
-
-#### 1261. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12866-L12873` → after: `L12339-L12346`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12339) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12339-L12346)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12339-L12346) · [Before (L12866-L12873)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12866-L12873)
-
-```diff
--         uI && MI.getClientPredictedOption(pI.rG, "predictDroppedItems") && MI.client.itemDropPrediction.predictPlayerDrop(EI, rI.typeObj.id, iI, rI.attributes, MI.getLifeformEyePos(pI.rG, !1), uI), II.lk.nC.DgI(II.lk.rG).setArmsAreSwinging();
--         const PI = (0, kI.h)().nC.eT(II.lk.rG);
--         PI.hasSwingAnimation() && PI.trySwingBlock(Date.now()), (0, kI.e)().client.triggerGameCallback("onPlayerDropItem", II.lk.rG, rI.name, iI, JI)
--       } else(0, xI.sendColyMessage)(eI.wc, {
--         cE: JI,
--         nE: rI.typeObj.id,
--         CE: iI,
--         FE: EI
-+         Kw && Lw.getClientPredictedOption(Fw.nC, "predictDroppedItems") && Lw.client.itemDropPrediction.predictPlayerDrop(jw, Dw.typeObj.id, Uw, Dw.attributes, Lw.getLifeformEyePos(Fw.nC, !1), Kw), ww.ye.vY.Qpw(ww.ye.nC).setArmsAreSwinging();
-+         const hw = (0, ew.f)().vY.oR(ww.ye.nC);
-+         hw.hasSwingAnimation() && hw.trySwingBlock(Date.now()), (0, ew.e)().client.triggerGameCallback("onPlayerDropItem", ww.ye.nC, Dw.name, Uw, Pw)
-+       } else(0, tw.sendColyMessage)(Qw.lc, {
-+         Zj: Pw,
-+         gj: Dw.typeObj.id,
-+         Wj: Uw,
-+         nj: jw
-```
-
-#### 1262. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12881-L12885` → after: `L12354-L12358`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12354) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12354-L12358)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12354-L12358) · [Before (L12881-L12885)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12881-L12885)
-
-```diff
--         (0, xI.sendColyMessage)(eI.yb, {
--           fu: JI,
--           su: iI,
--           tu: pI,
--           FE: II
-+         (0, tw.sendColyMessage)(Qw.ub, {
-+           GK: Pw,
-+           vK: Uw,
-+           CK: Fw,
-+           nj: ww
-```
-
-#### 1263. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12896-L12901` → after: `L12369-L12374`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12369) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12369-L12374)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12369-L12374) · [Before (L12896-L12901)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12896-L12901)
-
-```diff
--         (0, xI.sendColyMessage)(eI.Ab, {
--           hg: JI,
--           Zg: iI,
--           Kg: pI,
--           yg: EI,
--           FE: II
-+         (0, tw.sendColyMessage)(Qw.wb, {
-+           tp: Pw,
-+           ep: Uw,
-+           Qp: Fw,
-+           hp: jw,
-+           nj: ww
-```
-
-#### 1264. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12906` → after: `L12379`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12379) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12379)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12379) · [Before (L12906)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12906)
-
-```diff
--     atob("c3dmbG1lOXgxNWg="), (0, sI.g)("Air"), (0, sI.g)("Fat Cactus"), (0, sI.g)("Fat Cactus|Growing"), (0, sI.g)("Dry Fat Cactus"), (0, sI.g)("Obsidian"), TI.f.OneOne;
-+     atob("bXFlMzh6d3Q4bg=="), (0, Gw.k)("Air"), (0, Gw.k)("Fat Cactus"), (0, Gw.k)("Fat Cactus|Growing"), (0, Gw.k)("Dry Fat Cactus"), (0, Gw.k)("Obsidian"), yw.g.OneOne;
-```
-
-#### 1265. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12908` → after: `L12381`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12381) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12381)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12381) · [Before (L12908)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12908)
-
-```diff
--     const qi = ["length", 0, 1, 4, "a", "b", 196, 106, 174, 3, 2, 60, 181, void 0, "c", !1, "d", !0, 99, "e", 212, 8, 16, "JkUPIA", 512, 15, "012345", 162, "/", 131, 64, "f", 148, 6, 188, 135, 23, 1023, 63, 128, 12, 186, 255, 237, 5, 24, 32, 208, 7, 18, 10, 19, 65535, 156];
-+     const nU = [0, "length", 2, 1, null, "a", "b", 3, 4, void 0, "c", !1, 64, !0];
-```
-
-#### 1266. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12914-L12937` → after: `L12387-L12391`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12387) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12387-L12391)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12387-L12391) · [Before (L12914-L12937)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12914-L12937)
-
-```diff
+-         II.setVisibility(rI.kU, !mI)
+-       }
 -     }
--     "k0vyh07" in Zi && function(...II) {
--       Ki(II[qi[0]] = qi[1], II[qi[8]] = function(...II) {
--         for (Ki(II[qi[0]] = qi[2], II[qi[4]] = II[qi[1]].length, II[qi[5]] = [], II[qi[7]] = qi[1]), II[qi[3]] = qi[1]; II[qi[3]] < II[qi[4]]; II[qi[3]]++) II[qi[5]].push(II[qi[3]] !== qi[1] && II[qi[1]][II[qi[3]]] > II[qi[1]][II[qi[3]] - qi[2]] ? II[qi[5]][II[qi[3]] - qi[2]] + q … [truncated]
--         for (II[-qi[6]] = II[qi[4]] - qi[2]; II[-qi[6]] >= qi[1]; II[-qi[6]]--) II[-qi[6]] !== II[qi[4]] - qi[2] && II[qi[1]][II[-qi[6]]] > II[qi[1]][II[-qi[6]] + qi[2]] && (II[qi[5]][II[-qi[6]]] = Math.max(II[qi[5]][II[-qi[6]]], II[qi[5]][II[-qi[6]] + qi[2]] + qi[2])), II[qi[7]] … [truncated]
--         return II[qi[7]]
--       }, console.log(II[qi[8]]))
--     }(), ((...II) => {
--       II[qi[0]] = qi[1], "BL28uC" in Zi && function(...II) {
--         Ki(II[qi[0]] = qi[1], II[qi[4]] = function(...JI) {
--           return JI[qi[0]] = qi[10], II[qi[5]]({}, JI[qi[1]], JI[qi[2]])
--         }, II[qi[5]] = function(...JI) {
--           if (Ki(JI[qi[0]] = qi[9], JI[qi[9]] = {}), JI[qi[1]][JI[qi[2]] + JI[qi[10]]] !== qi[13]) return JI[qi[1]][JI[qi[2]] + JI[qi[10]]];
--           if (JI[qi[2]] === JI[qi[10]]) return qi[17];
--           for (JI[-qi[12]] = qi[1]; JI[-qi[12]] < JI[qi[2]].length; JI[-qi[12]]++) JI[qi[9]][JI[qi[2]][JI[-qi[12]]]] === qi[13] && (JI[qi[9]][JI[qi[2]][JI[-qi[12]]]] = qi[1]), JI[qi[9]][JI[qi[10]][JI[-qi[12]]]] === qi[13] && (JI[qi[9]][JI[qi[10]][JI[-qi[12]]]] = qi[1]), Ki(JI[qi[ … [truncated]
--           for (JI[qi[14]] in JI[qi[9]])
-- ... (8 more removed lines; see GitHub link above)
-+     }((...ww) => {
-+       aU(ww[nU[1]] = nU[0], ww[nU[5]] = nU[0], WU = (...Pw) => {
-+         if (aU(Pw[nU[1]] = nU[2], Pw[nU[2]] = Pw[nU[0]].getItemId(Pw[nU[3]] === nU[4] || Pw[nU[3]] === void nU[0] ? void nU[0] : Pw[nU[3]].name), Pw[nU[2]] = Pw[nU[2]] << nU[7]), (nU[0], tw.isInitSendColyMessage)(tw.sendColyMessage))
-+           if (rw) Pw[nU[2]] = Pw[nU[2]] | nU[8];
-+           else {
+-     var MI = iI(45554),
+-       uI = iI(3366),
+-       xI = iI(468),
+-       kI = iI(45296),
+-       eI = iI(45423),
+-       PI = iI(45602),
+-       DI = iI(45676),
+-       LI = iI(45682),
+-       XI = iI(1696);
++         OO.setVisibility(SO.kF, !HO)
++       }
++     }
++     var aO = MO(45046),
++       QO = MO(3269),
++       LO = MO(390),
++       gO = MO(44788),
++       zO = MO(44944),
++       EO = MO(45076),
++       PO = MO(45146),
++       xO = MO(45153),
++       XO = MO(1627);
 ```
 
-#### 1267. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12939-L12950` → after: `L12393-L12403`)
+#### 675. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7023` → after: `L6298`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12393) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12393-L12403)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12393-L12403) · [Before (L12939-L12950)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12939-L12950)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6298) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6298)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6298) · [Before (L7023)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7023)
 
 ```diff
--               Ki(II[qi[0]] = qi[1], II[qi[5]] = function(...II) {
--                 for (Ki(II[qi[0]] = qi[2], II[qi[4]] = II[qi[1]].length, II[qi[10]] = [], II[qi[20]] = qi[1], II[qi[16]] = qi[1], II[qi[1]].sort(((II, JI) => II - JI))), II[qi[19]] = qi[1]; II[qi[19]] < II[qi[4]]; II[qi[19]]++)
--                   if (!(II[qi[19]] > qi[1] && II[qi[1]][II[qi[19]]] === II[qi[1]][II[qi[19]] - qi[2]]))
--                     for (Ki(II[qi[20]] = II[qi[19]] + qi[2], II[qi[16]] = II[qi[4]] - qi[2]); II[qi[20]] < II[qi[16]];)
--                       if (II[qi[1]][II[qi[19]]] + II[qi[1]][II[qi[20]]] + II[qi[1]][II[qi[16]]] < qi[1]) II[qi[20]]++;
--                       else if (II[qi[1]][II[qi[19]]] + II[qi[1]][II[qi[20]]] + II[qi[1]][II[qi[16]]] > qi[1]) II[qi[16]]--;
--                 else {
--                   for (II[qi[10]].push([II[qi[1]][II[qi[19]]], II[qi[1]][II[qi[20]]], II[qi[1]][II[qi[16]]]]); II[qi[20]] < II[qi[16]] && II[qi[1]][II[qi[20]]] === II[qi[1]][II[qi[20]] + qi[2]];) II[qi[20]]++;
--                   for (; II[qi[20]] < II[qi[16]] && II[qi[1]][II[qi[16]]] === II[qi[1]][II[qi[16]] - qi[2]];) II[qi[16]]--;
--                   Ki(II[qi[20]]++, II[qi[16]]--)
+-         Px: !1
++         LL: !1
+```
+
+#### 676. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7031` → after: `L6306`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6306) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6306)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6306) · [Before (L7031)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7031)
+
+```diff
+-       } = pI, EI = (0, eI.m)(rI, mI);
++       } = TO, IO = (0, zO.i)(SO, HO);
+```
+
+#### 677. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7033-L7034` → after: `L6308-L6309`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6308) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6308-L6309)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6308-L6309) · [Before (L7033-L7034)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7033-L7034)
+
+```diff
+-       const gI = (0, kI.h)(rI, mI);
+-       HI.has(gI) || (HI.add(gI), yI(II, rI, mI, (0, eI.h)(pI), 0))
++       const uO = (0, gO.i)(SO, HO);
++       pO.has(uO) || (pO.add(uO), UO(OO, SO, HO, (0, zO.g)(TO), 0))
+```
+
+#### 678. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7038` → after: `L6313`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6313) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6313)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6313) · [Before (L7038)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7038)
+
+```diff
+-       (0, eI.i)(II, JI, iI, rI).then((II => {
++       (0, zO.h)(OO, DO, MO, SO).then((OO => {
+```
+
+#### 679. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7040-L7042` → after: `L6315-L6317`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6315) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6315-L6317)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6315-L6317) · [Before (L7040-L7042)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7040-L7042)
+
+```diff
+-           const rI = (0, pI.h)(),
+-             mI = rI.ox.PU,
+-             EI = rI.nC.hrI(rI.nC.names.meshAttachments);
++           const SO = (0, TO.f)(),
++             HO = SO.YL.jF,
++             IO = SO.pU.QSO(SO.pU.names.meshAttachments);
+```
+
+#### 680. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7045` → after: `L6320`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6320) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6320)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6320) · [Before (L7045)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7045)
+
+```diff
+-             const EI = null !== (gI = null === (MI = rI.nC.x_(pI.ZrI)) || void 0 === MI ? void 0 : MI.kU) && void 0 !== gI ? gI : null;
++             const IO = null !== (uO = null === (aO = SO.pU.wG(TO.gSO)) || void 0 === aO ? void 0 : aO.kF) && void 0 !== uO ? uO : null;
+```
+
+#### 681. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7047` → after: `L6322`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6322) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6322)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6322) · [Before (L7047)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7047)
+
+```diff
+-               for (const rI of pI.attachments) rI.modelGlb === JI && rI.texture === iI && null === rI.kU && cI(pI, EI, II, rI);
++               for (const SO of TO.attachments) SO.modelGlb === DO && SO.texture === MO && null === SO.kF && sO(TO, IO, OO, SO);
+```
+
+#### 682. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7049` → after: `L6324`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6324) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6324)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6324) · [Before (L7049)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7049)
+
+```diff
+-             } else console.error(`Loaded ${(0,kI.h)(JI,iI)} but theres no thinObjectId ${EI} for parent entity ${pI.ZrI}`)
++             } else console.error(`Loaded ${(0,gO.i)(DO,MO)} but theres no thinObjectId ${IO} for parent entity ${TO.gSO}`)
+```
+
+#### 683. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7053` → after: `L6328`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6328) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6328)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6328) · [Before (L7053)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7053)
+
+```diff
+-         const EI = (0, eI.d)(JI, iI),
++         const IO = (0, zO.c)(DO, MO),
+```
+
+#### 684. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7055` → after: `L6330`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6330) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6330)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6330) · [Before (L7055)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7055)
+
+```diff
+-         if (void 0 !== gI) return console.warn(`Failed to load ${JI}, trying again in ${gI} ms:`, pI), void setTimeout((() => {
++         if (void 0 !== uO) return console.warn(`Failed to load ${DO}, trying again in ${uO} ms:`, TO), void setTimeout((() => {
+```
+
+#### 685. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7058-L7059` → after: `L6333-L6334`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6333) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6333-L6334)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6333-L6334) · [Before (L7058-L7059)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7058-L7059)
+
+```diff
+-         console.error(`Failed to load ${JI}:`, pI);
+-         const wI = EI ? "Px" : "retried";
++         console.error(`Failed to load ${DO}:`, TO);
++         const kO = IO ? "LL" : "retried";
+```
+
+#### 686. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7063` → after: `L6338`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6338) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6338)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6338) · [Before (L7063)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7063)
+
+```diff
+-           texture: null !== iI && void 0 !== iI ? iI : "",
++           texture: null !== MO && void 0 !== MO ? MO : "",
+```
+
+#### 687. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7067` → after: `L6342`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6342) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6342)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6342) · [Before (L7067)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7067)
+
+```diff
+-         console.error(`Failed to attach ${JI}:`, II)
++         console.error(`Failed to attach ${DO}:`, OO)
+```
+
+#### 688. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7073-L7075` → after: `L6348-L6350`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6348) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6348-L6350)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6348-L6350) · [Before (L7073-L7075)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7073-L7075)
+
+```diff
+-       const gI = (0, pI.h)(),
+-         wI = gI.ox.PU,
+-         eI = `${(0,kI.h)(rI.modelGlb,rI.texture)}|${rI.modelNode}`;
++       const uO = (0, TO.f)(),
++         kO = uO.YL.jF,
++         zO = `${(0,gO.i)(SO.modelGlb,SO.texture)}|${SO.modelNode}`;
+```
+
+#### 689. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7078` → after: `L6353`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6353) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6353)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6353) · [Before (L7078)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7078)
+
+```diff
+-         if (!II) return void console.error(`Node ${rI.modelNode} not found in container ${rI.modelGlb}`);
++         if (!OO) return void console.error(`Node ${SO.modelNode} not found in container ${SO.modelGlb}`);
+```
+
+#### 690. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7089-L7090` → after: `L6364-L6365`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6364) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6364-L6365)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6364-L6365) · [Before (L7089-L7090)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7089-L7090)
+
+```diff
+-         }), (0, uI.v)(rI) && (0, kI.r)(iI), wI.setPickableForType(eI, !0);
+-         for (const JI of [II, ...II.getChildMeshes()]) JI.material && gI.ox.BmI(JI)
++         }), (0, QO.i)(SO) && (0, gO.o)(MO), kO.setPickableForType(zO, !0);
++         for (const DO of [OO, ...OO.getChildMeshes()]) DO.material && uO.YL.tHO(DO)
+```
+
+#### 691. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7096-L7099` → after: `L6371-L6374`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6371) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6371-L6374)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6371-L6374) · [Before (L7096-L7099)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7096-L7099)
+
+```diff
+-       wI.setEntityId(XI, qI), wI.setPickable(XI, II.personFullBody && (0, DI.d)(qI)), wI.set(XI, "aOpacity", (0, LI.e)(gI, qI));
+-       const hI = gI.qk[gI.rG][qI];
+-       if (wI.setRenderingGroupId(XI, null !== (mI = null === hI || void 0 === hI ? void 0 : hI.zIndex) && void 0 !== mI ? mI : 0), null !== hI && void 0 !== hI && hI.overlayColour) {
+-         const [II, JI, iI] = (0, xI.R)(hI.overlayColour);
++       kO.setEntityId(XO, wO), kO.setPickable(XO, OO.personFullBody && (0, PO.g)(wO)), kO.set(XO, "aOpacity", (0, xO.d)(uO, wO));
++       const CO = uO.Mg[uO.wW][wO];
++       if (kO.setRenderingGroupId(XO, null !== (HO = null === CO || void 0 === CO ? void 0 : CO.zIndex) && void 0 !== HO ? HO : 0), null !== CO && void 0 !== CO && CO.overlayColour) {
++         const [OO, DO, MO] = (0, LO.X)(CO.overlayColour);
+```
+
+#### 692. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7102-L7103` → after: `L6377-L6378`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6377) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6377-L6378)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6377-L6378) · [Before (L7102-L7103)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7102-L7103)
+
+```diff
+-       const KI = gI.nC.egI(qI);
+-       if (wI.set(XI, "aLightLevels", null !== (EI = null === KI || void 0 === KI ? void 0 : KI._lightLevels) && void 0 !== EI ? EI : MI.b), rI.overlayColour) {
++       const KO = uO.pU.SuO(wO);
++       if (kO.set(XO, "aLightLevels", null !== (IO = null === KO || void 0 === KO ? void 0 : KO._lightLevels) && void 0 !== IO ? IO : aO.e), SO.overlayColour) {
+```
+
+#### 693. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7107` → after: `L6382`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6382) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6382)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6382) · [Before (L7107)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7107)
+
+```diff
+-       if (rI.kU = XI, void 0 !== rI.animation) {
++       if (SO.kF = XO, void 0 !== SO.animation) {
+```
+
+#### 694. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7109` → after: `L6384`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6384) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6384)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6384) · [Before (L7109)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7109)
+
+```diff
+-         void 0 === JI && (JI = PI.e.fromRests(wI, eI, rI.animation, (0, PI.m)(wI, XI)), ZI.set(eI, JI)), rI.clipPose = JI, null !== JI && II.animatedAttachments.push(rI)
++         void 0 === DO && (DO = EO.c.fromRests(kO, zO, SO.animation, (0, EO.l)(kO, XO)), ZO.set(zO, DO)), SO.clipPose = DO, null !== DO && OO.animatedAttachments.push(SO)
+```
+
+#### 695. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7114` → after: `L6389`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6389) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6389)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6389) · [Before (L7114)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7114)
+
+```diff
+-       const pI = II.nC.getState(JI, II.nC.names.meshAttachments);
++       const TO = OO.pU.getState(DO, OO.pU.names.meshAttachments);
+```
+
+#### 696. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7117` → after: `L6392`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6392) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6392)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6392) · [Before (L7117)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7117)
+
+```diff
+-           if (rI.kU === iI) return !0;
++           if (SO.kF === MO) return !0;
+```
+
+#### 697. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7123` → after: `L6398`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6398) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6398)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6398) · [Before (L7123)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7123)
+
+```diff
+-       return NI(II, JI, null !== (pI = iI.attachments) && void 0 !== pI ? pI : [])
++       return eO(OO, DO, null !== (TO = MO.attachments) && void 0 !== TO ? TO : [])
+```
+
+#### 698. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7132-L7135` → after: `L6407-L6410`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6407) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6407-L6410)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6407-L6410) · [Before (L7132-L7135)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7132-L7135)
+
+```diff
+-       if ((0, rI.G)(II)) return console.error("Cannot update mesh attachments for invalid eId", II), EI;
+-       const gI = (0, pI.h)(),
+-         MI = gI.nC.x_(II);
+-       if (!MI) return console.error(`Cannot update mesh attachments for entity ${II} as it has no mesh`), EI;
++       if ((0, SO.B)(OO)) return console.error("Cannot update mesh attachments for invalid eId", OO), IO;
++       const uO = (0, TO.f)(),
++         aO = uO.pU.wG(OO);
++       if (!aO) return console.error(`Cannot update mesh attachments for entity ${OO} as it has no mesh`), IO;
+```
+
+#### 699. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7137` → after: `L6412`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6412) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6412)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6412) · [Before (L7137)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7137)
+
+```diff
+-         kU: uI
++         kF: QO
+```
+
+#### 700. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7139-L7142` → after: `L6414-L6417`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6414) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6414-L6417)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6414-L6417) · [Before (L7139-L7142)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7139-L7142)
+
+```diff
+-       if (null === uI) return console.error(`Cannot update mesh attachments for entity ${II} as it has no thinObjectId`), EI;
+-       const xI = gI.nC.getState(II, gI.nC.names.meshAttachments);
+-       if (!xI) return console.error(`Cannot update mesh attachments for entity ${II} as it has no meshAttachments component`), EI;
+-       for (const pI of xI.attachments)(0, mI.T)(pI.owners, JI);
++       if (null === QO) return console.error(`Cannot update mesh attachments for entity ${OO} as it has no thinObjectId`), IO;
++       const LO = uO.pU.getState(OO, uO.pU.names.meshAttachments);
++       if (!LO) return console.error(`Cannot update mesh attachments for entity ${OO} as it has no meshAttachments component`), IO;
++       for (const TO of LO.attachments)(0, HO.jb)(TO.owners, DO);
+```
+
+#### 701. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7149` → after: `L6424`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6424) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6424)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6424) · [Before (L7149)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7149)
+
+```diff
+-               pI.owners.push(iI), VI(II, pI.kU, EI.overlayColour), rI = !0;
++               TO.owners.push(MO), iO(OO, TO.kF, IO.overlayColour), SO = !0;
+```
+
+#### 702. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7155` → after: `L6430`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6430) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6430)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6430) · [Before (L7155)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7155)
+
+```diff
+-             kU: null,
++             kF: null,
+```
+
+#### 703. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7160` → after: `L6435`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6435) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6435)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6435) · [Before (L7160)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7160)
+
+```diff
+-         return wI(II.ox.PU, pI, JI.attachments), mI
++         return kO(OO.YL.jF, TO, DO.attachments), HO
+```
+
+#### 704. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7162` → after: `L6437`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6437) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6437)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6437) · [Before (L7162)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7162)
+
+```diff
+-       const kI = gI.ox.PU;
++       const gO = uO.YL.jF;
+```
+
+#### 705. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7165` → after: `L6440`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6440) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6440)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6440) · [Before (L7165)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7165)
+
+```diff
+-         0 === II.owners.length && (null !== II.kU && kI.delete(II.kU), (0, mI.T)(xI.attachments, II), null !== II.clipPose && (0, mI.T)(xI.animatedAttachments, II), pI--)
++         0 === OO.owners.length && (null !== OO.kF && gO.delete(OO.kF), (0, HO.jb)(LO.attachments, OO), null !== OO.clipPose && (0, HO.jb)(LO.animatedAttachments, OO), TO--)
+```
+
+#### 706. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7172-L7173` → after: `L6447-L6448`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6447) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6447-L6448)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6447-L6448) · [Before (L7172-L7173)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7172-L7173)
+
+```diff
+-       const iI = (0, pI.h)(),
+-         mI = iI.nC.getState(II, iI.nC.names.meshAttachments);
++       const MO = (0, TO.f)(),
++         HO = MO.pU.getState(OO, MO.pU.names.meshAttachments);
+```
+
+#### 707. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7175-L7176` → after: `L6450-L6451`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6450) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6450-L6451)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6450-L6451) · [Before (L7175-L7176)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7175-L7176)
+
+```diff
+-       const EI = null === (JI = iI.nC.x_(II)) || void 0 === JI ? void 0 : JI.kU;
+-       (0, rI.G)(EI) || wI(iI.ox.PU, EI, mI.attachments)
++       const IO = null === (DO = MO.pU.wG(OO)) || void 0 === DO ? void 0 : DO.kF;
++       (0, SO.B)(IO) || kO(MO.YL.jF, IO, HO.attachments)
+```
+
+#### 708. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7181` → after: `L6456`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6456) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6456)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6456) · [Before (L7181)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7181)
+
+```diff
+-       const pI = II.ox.PU;
++       const TO = OO.YL.jF;
+```
+
+#### 709. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7188-L7189` → after: `L6463-L6464`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6463) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6463-L6464)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6463-L6464) · [Before (L7188-L7189)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7188-L7189)
+
+```diff
+-   46082: (II, JI, iI) => {
+-     iI(3445), iI(485), iI(45689), iI(45254)
++   45574: (OO, DO, MO) => {
++     MO(3320), MO(398), MO(45156), MO(44742)
+```
+
+#### 710. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7191` → after: `L6466`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6466) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6466)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6466) · [Before (L7191)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7191)
+
+```diff
+-   45682: (II, JI, iI) => {
++   45153: (OO, DO, MO) => {
+```
+
+#### 711. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7193-L7194` → after: `L6468-L6469`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6468) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6468-L6469)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6468-L6469) · [Before (L7193-L7194)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7193-L7194)
+
+```diff
+-       e: () => rI,
+-       h: () => pI
++       d: () => SO,
++       f: () => TO
+```
+
+#### 712. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7196` → after: `L6471`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6471) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6471)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6471) · [Before (L7196)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7196)
+
+```diff
+-     iI(45689);
++     MO(45156);
+```
+
+#### 713. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7199` → after: `L6474`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6474) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6474)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6474) · [Before (L7199)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7199)
+
+```diff
+-       const iI = II.nC.XgI(JI);
++       const MO = OO.pU.QuO(DO);
+```
+
+#### 714. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7205-L7206` → after: `L6480-L6481`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6480) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6480-L6481)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6480-L6481) · [Before (L7205-L7206)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7205-L7206)
+
+```diff
+-       const EI = null !== (iI = null === (pI = II.nC.XgI(JI)) || void 0 === pI ? void 0 : pI._prevOpacity) && void 0 !== iI ? iI : -1;
+-       return EI >= 0 ? EI : null !== (rI = null === (mI = II.qk[II.rG][JI]) || void 0 === mI ? void 0 : mI.opacity) && void 0 !== rI ? rI : 1
++       const IO = null !== (MO = null === (TO = OO.pU.QuO(DO)) || void 0 === TO ? void 0 : TO._prevOpacity) && void 0 !== MO ? MO : -1;
++       return IO >= 0 ? IO : null !== (SO = null === (HO = OO.Mg[OO.wW][DO]) || void 0 === HO ? void 0 : HO.opacity) && void 0 !== SO ? SO : 1
+```
+
+#### 715. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7209-L7212` → after: `L6484-L6487`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6484) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6484-L6487)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6484-L6487) · [Before (L7209-L7212)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7209-L7212)
+
+```diff
+-   45719: (II, JI, iI) => {
+-     iI(485);
+-     var pI = iI(955);
+-     iI(45254);
++   45185: (OO, DO, MO) => {
++     MO(398);
++     var TO = MO(861);
++     MO(44742);
+```
+
+#### 716. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7216` → after: `L6491`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6491) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6491)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6491) · [Before (L7216)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7216)
+
+```diff
+-   45888: (II, JI, iI) => {
++   45360: (OO, DO, MO) => {
+```
+
+#### 717. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7223` → after: `L6497-L6498`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6497) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6497-L6498)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6497-L6498) · [Before (L7223)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7223)
+
+```diff
+-       j: () => xI
++       k: () => QO,
++       n: () => LO
+```
+
+#### 718. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7225` → after: `L6500`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6500) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6500)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6500) · [Before (L7225)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7225)
+
+```diff
+-     var pI = iI(13014);
++     var TO = MO(9606);
+```
+
+#### 719. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7247` → after: `L6522`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6522) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6522)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6522) · [Before (L7247)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7247)
+
+```diff
+-         boxes: pI.p.map(rI),
++         boxes: TO.t.map(SO),
+```
+
+#### 720. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7250` → after: `L6525`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6525) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6525)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6525) · [Before (L7250)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7250)
+
+```diff
+-     pI.u.map(rI);
++     TO.y.map(SO);
+```
+
+#### 721. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7259` → after: `L6534`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6534) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6534)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6534) · [Before (L7259)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7259)
+
+```diff
+-     wI("innerStairs", pI.r.innerLeft), wI("outerStairs", pI.r.outerLeft), wI("upsideDownInnerStairs", pI.v.innerLeft), wI("upsideDownOuterStairs", pI.v.outerLeft);
++     kO("innerStairs", TO.x.innerLeft), kO("outerStairs", TO.x.outerLeft), kO("upsideDownInnerStairs", TO.B.innerLeft), kO("upsideDownOuterStairs", TO.B.outerLeft);
+```
+
+#### 722. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7297` → after: `L6572`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6572) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6572)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6572) · [Before (L7297)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7297)
+
+```diff
+-         throw new Error(`Box face ${JI} has no axis for uv ${II}`)
++         throw new Error(`Box face ${DO} has no axis for uv ${OO}`)
+```
+
+#### 723. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7353` → after: `L6628`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6628) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6628)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6628) · [Before (L7353)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7353)
+
+```diff
+-   45689: (II, JI, iI) => {
++   45156: (OO, DO, MO) => {
+```
+
+#### 724. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7357` → after: `L6632`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6632) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6632)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6632) · [Before (L7357)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7357)
+
+```diff
+-     var pI = iI(485),
++     var TO = MO(398),
+```
+
+#### 725. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7359` → after: `L6634`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6634) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6634)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6634) · [Before (L7359)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7359)
+
+```diff
+-       mI = iI(45696);
++       HO = MO(45164);
+```
+
+#### 726. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7365` → after: `L6640`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6640) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6640)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6640) · [Before (L7365)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7365)
+
+```diff
+-       return MI.isCameraDetachedFromPlayer(II) && null !== (JI = EI.get(II)) && void 0 !== JI ? JI : null
++       return aO.isCameraDetachedFromPlayer(OO) && null !== (DO = IO.get(OO)) && void 0 !== DO ? DO : null
+```
+
+#### 727. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7370` → after: `L6645`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6645) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6645)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6645) · [Before (L7370)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7370)
+
+```diff
+-         return !II.nC.TrI(II.camera.i_)
++         return !OO.pU.WSO(OO.camera.oV)
+```
+
+#### 728. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7377` → after: `L6652`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6652) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6652)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6652) · [Before (L7377)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7377)
+
+```diff
+-         const gI = II.nC.TrI(II.camera.i_);
++         const uO = OO.pU.WSO(OO.camera.oV);
+```
+
+#### 729. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7383` → after: `L6658`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6658) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6658)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6658) · [Before (L7383)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7383)
+
+```diff
+-           MI = II.ox.m_().E_;
++           aO = OO.YL.QG().xG;
+```
+
+#### 730. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7385-L7386` → after: `L6660-L6661`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6660) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6660-L6661)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6660-L6661) · [Before (L7385-L7386)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7385-L7386)
+
+```diff
+-           followEntity: gI.Hk,
+-           lpI: gI.lpI,
++           followEntity: uO.Dg,
++           WTO: uO.WTO,
+```
+
+#### 731. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7388` → after: `L6663`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6663) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6663)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6663) · [Before (L7388)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7388)
+
+```diff
+-           savedZoomDistance: II.camera.QJI,
++           savedZoomDistance: OO.camera.RDO,
+```
+
+#### 732. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7390` → after: `L6665`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6665) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6665)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6665) · [Before (L7390)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7390)
+
+```diff
+-           facingMode: null !== (iI = mI.facingMode) && void 0 !== iI ? iI : "frozen",
++           facingMode: null !== (MO = HO.facingMode) && void 0 !== MO ? MO : "frozen",
+```
+
+#### 733. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7393-L7395` → after: `L6668-L6670`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6668) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6668-L6670)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6668-L6670) · [Before (L7393-L7395)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7393-L7395)
+
+```diff
+-         }), II.camera.QJI = 0, II.camera.jB = 0, MI[0] = 0, MI[1] = 0, II.nC.DgI(II.rG).heading = wI.heading, II.nC.qrI(II.camera.i_, II.nC.names.JC);
+-         const uI = null !== (rI = mI.position) && void 0 !== rI ? rI : II.camera.qgI();
+-         return II.nC.setPosition(II.camera.i_, [uI[0], uI[1], uI[2]]), pI(II), !0
++         }), OO.camera.RDO = 0, OO.camera.rV = 0, aO[0] = 0, aO[1] = 0, OO.pU.kuO(OO.wW).heading = kO.heading, OO.pU.aSO(OO.camera.oV, OO.pU.names.hK);
++         const QO = null !== (SO = HO.position) && void 0 !== SO ? SO : OO.camera.guO();
++         return OO.pU.setPosition(OO.camera.oV, [QO[0], QO[1], QO[2]]), TO(OO), !0
+```
+
+#### 734. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7400` → after: `L6675`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6675) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6675)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6675) · [Before (L7400)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7400)
+
+```diff
+-         null === (JI = II.nC.eT(II.rG)) || void 0 === JI || JI.hgI()
++         null === (DO = OO.pU.lN(OO.wW)) || void 0 === DO || DO.zuO()
+```
+
+#### 735. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7410` → after: `L6685`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6685) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6685)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6685) · [Before (L7410)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7410)
+
+```diff
+-         return null !== (JI = null === (iI = wI(II)) || void 0 === iI ? void 0 : iI.facing.heading) && void 0 !== JI ? JI : II.camera.heading
++         return null !== (DO = null === (MO = kO(OO)) || void 0 === MO ? void 0 : MO.facing.heading) && void 0 !== DO ? DO : OO.camera.heading
+```
+
+#### 736. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7415` → after: `L6690`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6690) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6690)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6690) · [Before (L7415)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7415)
+
+```diff
+-         if (!iI) return rI().copy(JI, II.camera.vpI());
++         if (!MO) return SO().copy(DO, OO.camera.fTO());
+```
+
+#### 737. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7427-L7428` → after: `L6702-L6703`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6702) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6702-L6703)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6702-L6703) · [Before (L7427-L7428)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7427-L7428)
+
+```diff
+-         II.nC.q_(II.camera.i_, II.nC.names.JC, {
+-           Hk: iI.followEntity,
++         OO.pU.rG(OO.camera.oV, OO.pU.names.hK, {
++           Dg: MO.followEntity,
+```
+
+#### 738. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7430-L7432` → after: `L6705-L6707`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6705) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6705-L6707)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6705-L6707) · [Before (L7430-L7432)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7430-L7432)
+
+```diff
+-           lpI: iI.lpI
+-         }), II.camera.QJI = iI.savedZoomDistance, II.camera.jB = iI.savedZoomDistance;
+-         const rI = II.ox.m_().E_;
++           WTO: MO.WTO
++         }), OO.camera.RDO = MO.savedZoomDistance, OO.camera.rV = MO.savedZoomDistance;
++         const SO = OO.YL.QG().xG;
+```
+
+#### 739. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7436` → after: `L6711`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6711) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6711)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6711) · [Before (L7436)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7436)
+
+```diff
+-         return null !== (JI = null === (iI = wI(II)) || void 0 === iI ? void 0 : iI.savedZoomDistance) && void 0 !== JI ? JI : 0
++         return null !== (DO = null === (MO = kO(OO)) || void 0 === MO ? void 0 : MO.savedZoomDistance) && void 0 !== DO ? DO : 0
+```
+
+#### 740. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7439` → after: `L6714`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6714) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6714)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6714) · [Before (L7439)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7439)
+
+```diff
+-         return null !== (JI = null === (iI = wI(II)) || void 0 === iI ? void 0 : iI.savedRigShift) && void 0 !== JI ? JI : gI
++         return null !== (DO = null === (MO = kO(OO)) || void 0 === MO ? void 0 : MO.savedRigShift) && void 0 !== DO ? DO : uO
+```
+
+#### 741. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7442-L7443` → after: `L6717-L6718`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6717) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6717-L6718)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6717-L6718) · [Before (L7442-L7443)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7442-L7443)
+
+```diff
+-           pI = iI && II.nC.zB(iI.followEntity);
+-         return !!pI && (iI.lpI ? iI.lpI(JI, !0, iI.followOffset) : rI().copy(JI, iI.followOffset), rI().add(JI, pI.p_, JI), !0)
++           TO = MO && OO.pU.tV(MO.followEntity);
++         return !!TO && (MO.WTO ? MO.WTO(DO, !0, MO.followOffset) : SO().copy(DO, MO.followOffset), SO().add(DO, TO.GV, DO), !0)
+```
+
+#### 742. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7452` → after: `L6727`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6727) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6727)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6727) · [Before (L7452)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7452)
+
+```diff
+-         return null !== (JI = null === (iI = wI(II)) || void 0 === iI ? void 0 : iI.facing.pitch) && void 0 !== JI ? JI : II.camera.pitch
++         return null !== (DO = null === (MO = kO(OO)) || void 0 === MO ? void 0 : MO.facing.pitch) && void 0 !== DO ? DO : OO.camera.pitch
+```
+
+#### 743. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7456` → after: `L6731`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6731) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6731)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6731) · [Before (L7456)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7456)
+
+```diff
+-         return kI(II) ? xI(II, JI) : rI().copy(JI, II.camera.vpI())
++         return gO(OO) ? LO(OO, DO) : SO().copy(DO, OO.camera.fTO())
+```
+
+#### 744. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7465` → after: `L6740`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6740) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6740)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6740) · [Before (L7465)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7465)
+
+```diff
+-         JI(II) ? II.nC.setPosition(II.camera.i_, pI) : iI(II, {
++         DO(OO) ? OO.pU.setPosition(OO.camera.oV, TO) : MO(OO, {
+```
+
+#### 745. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7470` → after: `L6745`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6745) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6745)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6745) · [Before (L7470)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7470)
+
+```diff
+-         const wI = II.nC.DgI(II.rG);
++         const kO = OO.pU.kuO(OO.wW);
+```
+
+#### 746. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7475` → after: `L6750`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6750) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6750)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6750) · [Before (L7475)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7475)
+
+```diff
+-   45676: (II, JI, iI) => {
++   45146: (OO, DO, MO) => {
+```
+
+#### 747. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7479` → after: `L6753-L6754`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6753) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6753-L6754)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6753-L6754) · [Before (L7479)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7479)
+
+```diff
+-       f: () => EI
++       g: () => SO,
++       k: () => IO
+```
+
+#### 748. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7481` → after: `L6756`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6756) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6756)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6756) · [Before (L7481)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7481)
+
+```diff
+-     var pI = iI(3445);
++     var TO = MO(3320);
+```
+
+#### 749. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7485-L7486` → after: `L6760-L6761`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6760) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6760-L6761)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6760-L6761) · [Before (L7485-L7486)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7485-L7486)
+
+```diff
+-       const rI = (0, pI.h)();
+-       return null !== (JI = null === (iI = rI.qk[rI.rG][II]) || void 0 === iI ? void 0 : iI.canAttack) && void 0 !== JI && JI || mI(II)
++       const SO = (0, TO.f)();
++       return null !== (DO = null === (MO = SO.Mg[SO.wW][OO]) || void 0 === MO ? void 0 : MO.canAttack) && void 0 !== DO && DO || HO(OO)
+```
+
+#### 750. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7492-L7493` → after: `L6767-L6768`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6767) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6767-L6768)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6767-L6768) · [Before (L7492-L7493)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7492-L7493)
+
+```diff
+-       const rI = (0, pI.h)();
+-       return null !== (JI = null === (iI = rI.qk[rI.rG][II]) || void 0 === iI ? void 0 : iI.interactable) && void 0 !== JI && JI
++       const SO = (0, TO.f)();
++       return null !== (DO = null === (MO = SO.Mg[SO.wW][OO]) || void 0 === MO ? void 0 : MO.interactable) && void 0 !== DO && DO
+```
+
+#### 751. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7499-L7500` → after: `L6774-L6775`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6774) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6774-L6775)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6774-L6775) · [Before (L7499-L7500)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7499-L7500)
+
+```diff
+-           const II = (0, pI.h)(),
+-             JI = II.qk[II.rG];
++           const OO = (0, TO.f)(),
++             DO = OO.Mg[OO.wW];
+```
+
+#### 752. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7507` → after: `L6782`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6782) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6782)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6782) · [Before (L7507)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7507)
+
+```diff
+-       const EI = null !== II && void 0 !== II ? II : pI.i.localPlayerPickActionHelper;
++       const IO = null !== OO && void 0 !== OO ? OO : TO.g.localPlayerPickActionHelper;
+```
+
+#### 753. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7509-L7511` → after: `L6784-L6786`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6784) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6784-L6786)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6784-L6786) · [Before (L7509-L7511)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7509-L7511)
+
+```diff
+-       const gI = (0, pI.h)(),
+-         wI = null !== (iI = EI.getPickEntityResult(null !== (rI = null !== JI && void 0 !== JI ? JI : gI.ZgI) && void 0 !== rI ? rI : gI.camera.vpI())) && void 0 !== iI ? iI : null;
+-       return mI(wI) ? wI : null
++       const uO = (0, TO.f)(),
++         kO = null !== (MO = IO.getPickEntityResult(null !== (SO = null !== DO && void 0 !== DO ? DO : uO.EuO) && void 0 !== SO ? SO : uO.camera.fTO())) && void 0 !== MO ? MO : null;
++       return HO(kO) ? kO : null
+```
+
+#### 754. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7514` → after: `L6789`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6789) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6789)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6789) · [Before (L7514)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7514)
+
+```diff
+-   45260: (II, JI, iI) => {
++   44748: (OO, DO, MO) => {
+```
+
+#### 755. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7518-L7520` → after: `L6793-L6795`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6793) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6793-L6795)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6793-L6795) · [Before (L7518-L7520)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7518-L7520)
+
+```diff
+-     var pI = iI(4034),
+-       rI = iI(42159),
+-       mI = iI(42152);
++     var TO = MO(3911),
++       SO = MO(41766),
++       HO = MO(41754);
+```
+
+#### 756. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7524` → after: `L6799`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6799) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6799)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6799) · [Before (L7524)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7524)
+
+```diff
+-         this.lk = II, this.now = JI, this.animations = new Map, this.warned = new Set
++         this.yg = OO, this.now = DO, this.animations = new Map, this.warned = new Set
+```
+
+#### 757. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7533` → after: `L6808`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6808) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6808)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6808) · [Before (L7533)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7533)
+
+```diff
+-         "clip" === (null === xI || void 0 === xI ? void 0 : xI.kind) && (null === uI || void 0 === uI || null === (kI = uI.getRigController()) || void 0 === kI || kI.stopClip(xI.Di));
++         "clip" === (null === LO || void 0 === LO ? void 0 : LO.kind) && (null === QO || void 0 === QO || null === (gO = QO.getRigController()) || void 0 === gO || gO.stopClip(LO.ST));
+```
+
+#### 758. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7535-L7536` → after: `L6810-L6811`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6810) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6810-L6811)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6810-L6811) · [Before (L7535-L7536)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7535-L7536)
+
+```diff
+-           ei: pI,
+-           Pi: Math.max(mI, 0),
++           MT: TO,
++           TT: Math.max(HO, 0),
+```
+
+#### 759. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7544` → after: `L6819`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6819) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6819)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6819) · [Before (L7544)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7544)
+
+```diff
+-         if (null === uI || void 0 === uI || uI.stopAnimation(JI), null === wI || JI !== rI.h.Custom) return void this.forget(II, JI);
++         if (null === QO || void 0 === QO || QO.stopAnimation(DO), null === kO || DO !== SO.d.Custom) return void this.forget(OO, DO);
+```
+
+#### 760. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7547-L7548` → after: `L6822-L6823`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6822) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6822-L6823)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6822-L6823) · [Before (L7547-L7548)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7547-L7548)
+
+```diff
+-           Di: wI,
+-           Li: Math.max(MI, 0),
++           ST: kO,
++           HT: Math.max(aO, 0),
+```
+
+#### 761. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7552` → after: `L6827`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6827) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6827)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6827) · [Before (L7552)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7552)
+
+```diff
+-         const DI = null !== (gI = null === uI || void 0 === uI ? void 0 : uI.getRigController()) && void 0 !== gI ? gI : null;
++         const PO = null !== (uO = null === QO || void 0 === QO ? void 0 : QO.getRigController()) && void 0 !== uO ? uO : null;
+```
+
+#### 762. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7563-L7564` → after: `L6838-L6839`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6838) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6838-L6839)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6838-L6839) · [Before (L7563-L7564)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7563-L7564)
+
+```diff
+-             Pi: gI,
+-             ei: wI,
++             TT: uO,
++             MT: kO,
+```
+
+#### 763. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7566` → after: `L6841`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6841) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6841)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6841) · [Before (L7566)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7566)
+
+```diff
+-           } = EI, uI = (0, mI.e)(iI, wI, pI - MI, gI);
++           } = IO, QO = (0, HO.d)(MO, kO, TO - aO, uO);
+```
+
+#### 764. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7572` → after: `L6847`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6847) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6847)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6847) · [Before (L7572)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7572)
+
+```diff
+-         const pI = null === (iI = this.animations.get(II)) || void 0 === iI ? void 0 : iI.get(rI.h.Custom);
++         const TO = null === (MO = this.animations.get(OO)) || void 0 === MO ? void 0 : MO.get(SO.d.Custom);
+```
+
+#### 765. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7577` → after: `L6852`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6852) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6852)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6852) · [Before (L7577)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7577)
+
+```diff
+-         return [...null !== (JI = null === (iI = this.animations.get(II)) || void 0 === iI ? void 0 : iI.keys()) && void 0 !== JI ? JI : []]
++         return [...null !== (DO = null === (MO = this.animations.get(OO)) || void 0 === MO ? void 0 : MO.keys()) && void 0 !== DO ? DO : []]
+```
+
+#### 766. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7581` → after: `L6856`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6856) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6856)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6856) · [Before (L7581)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7581)
+
+```diff
+-         for (const [pI, rI] of null !== (iI = this.animations.get(II)) && void 0 !== iI ? iI : []) {
++         for (const [TO, SO] of null !== (MO = this.animations.get(OO)) && void 0 !== MO ? MO : []) {
+```
+
+#### 767. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7585` → after: `L6860`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6860) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6860)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6860) · [Before (L7585)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7585)
+
+```diff
+-             Pi: rI.Pi
++             TT: SO.TT
+```
+
+#### 768. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7587-L7588` → after: `L6862-L6863`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6862) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6862-L6863)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6862-L6863) · [Before (L7587-L7588)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7587-L7588)
+
+```diff
+-             Di: rI.Di,
+-             Pi: rI.Pi
++             ST: SO.ST,
++             TT: SO.TT
+```
+
+#### 769. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7601` → after: `L6876`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6876) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6876)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6876) · [Before (L7601)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7601)
+
+```diff
+-             if (null === pI || void 0 === pI || pI.stopAnimation(JI), "clip" === rI.kind) null === pI || void 0 === pI || null === (II = pI.getRigController()) || void 0 === II || II.stopClip(rI.Di)
++             if (null === TO || void 0 === TO || TO.stopAnimation(DO), "clip" === SO.kind) null === TO || void 0 === TO || null === (OO = TO.getRigController()) || void 0 === OO || OO.stopClip(SO.ST)
+```
+
+#### 770. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7608` → after: `L6883`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6883) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6883)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6883) · [Before (L7608)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7608)
+
+```diff
+-         return null !== (JI = this.lk.nC.getState(II, "animator")) && void 0 !== JI ? JI : null
++         return null !== (DO = this.yg.pU.getState(OO, "animator")) && void 0 !== DO ? DO : null
+```
+
+#### 771. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7620-L7623` → after: `L6895-L6898`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6895) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6895-L6898)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6895-L6898) · [Before (L7620-L7623)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7620-L7623)
+
+```diff
+-           Di: iI,
+-           ei: pI,
+-           Pi: rI,
+-           Li: mI,
++           ST: MO,
++           MT: TO,
++           TT: SO,
++           HT: HO,
+```
+
+#### 772. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7626` → after: `L6901`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6901) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6901)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6901) · [Before (L7626)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7626)
+
+```diff
+-         "noClip" === wI ? this.warnOnce(`${iI}|${MI}`, `Can't play "${iI}": ${MI} has no clip by that name`) : "ambiguous" === wI && this.warnOnce(`${iI}|${MI}`, `Can't play "${iI}" on ${MI}: several clips are called that, so give its full name`)
++         "noClip" === kO ? this.warnOnce(`${MO}|${aO}`, `Can't play "${MO}": ${aO} has no clip by that name`) : "ambiguous" === kO && this.warnOnce(`${MO}|${aO}`, `Can't play "${MO}" on ${aO}: several clips are called that, so give its full name`)
+```
+
+#### 773. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7637` → after: `L6912`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6912) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6912)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6912) · [Before (L7637)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7637)
+
+```diff
+-         this.now = JI, this.animations = void 0, this.attachments = new Map, this.attachmentGenerations = new Map, this.nextAttachmentGeneration = 0, this.meshRevisions = new Map, this.nextMeshRevision = 0, this.particleSystemUpdates = new Map, this.effects = new Map, this.floati … [truncated]
++         this.now = DO, this.animations = void 0, this.attachments = new Map, this.attachmentGenerations = new Map, this.nextAttachmentGeneration = 0, this.meshRevisions = new Map, this.nextMeshRevision = 0, this.particleSystemUpdates = new Map, this.effects = new Map, this.floati … [truncated]
+```
+
+#### 774. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7640` → after: `L6915`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6915) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6915)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6915) · [Before (L7640)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7640)
+
+```diff
+-         xI(this.attachments, II).set(JI.ti, JI), this.bumpMeshRevision(II)
++         LO(this.attachments, OO).set(DO.nH, DO), this.bumpMeshRevision(OO)
+```
+
+#### 775. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7647` → after: `L6922`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6922) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6922)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6922) · [Before (L7647)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7647)
+
+```diff
+-         return [...null !== (JI = null === (iI = this.attachments.get(II)) || void 0 === iI ? void 0 : iI.values()) && void 0 !== JI ? JI : []]
++         return [...null !== (DO = null === (MO = this.attachments.get(OO)) || void 0 === MO ? void 0 : MO.values()) && void 0 !== DO ? DO : []]
+```
+
+#### 776. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7665` → after: `L6940`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6940) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6940)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6940) · [Before (L7665)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7665)
+
+```diff
+-         rI || (rI = Object.create(null), this.particleSystemUpdates.set(II, rI)), (0, pI.s)(rI[JI] ??= {}, iI), this.bumpMeshRevision(II)
++         SO || (SO = Object.create(null), this.particleSystemUpdates.set(OO, SO)), (0, TO.t)(SO[DO] ??= {}, MO), this.bumpMeshRevision(OO)
+```
+
+#### 777. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7696` → after: `L6971`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6971) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6971)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6971) · [Before (L7696)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7696)
+
+```diff
+-         return null !== (JI = this.effects.get(II)) && void 0 !== JI ? JI : gI
++         return null !== (DO = this.effects.get(OO)) && void 0 !== DO ? DO : uO
+```
+
+#### 778. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7704` → after: `L6979`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6979) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6979)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6979) · [Before (L7704)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7704)
+
+```diff
+-           rJ: JI ? iI : null
++           rO: DO ? MO : null
+```
+
+#### 779. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7711` → after: `L6986`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6986) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6986)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6986) · [Before (L7711)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7711)
+
+```diff
+-         JI ? this.iE.add(II) : this.iE.delete(II)
++         DO ? this.zD.add(OO) : this.zD.delete(OO)
+```
+
+#### 780. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7714` → after: `L6989`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6989) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6989)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6989) · [Before (L7714)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7714)
+
+```diff
+-         return this.iE.has(II)
++         return this.zD.has(OO)
+```
+
+#### 781. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7721` → after: `L6996`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6996) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6996)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6996) · [Before (L7721)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7721)
+
+```diff
+-         return null !== (JI = this.healthFracs.get(II)) && void 0 !== JI ? JI : null
++         return null !== (DO = this.healthFracs.get(OO)) && void 0 !== DO ? DO : null
+```
+
+#### 782. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7724` → after: `L6999`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R6999) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L6999)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L6999) · [Before (L7724)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7724)
+
+```diff
+-         this.animations.remove(II), this.attachments.delete(II), this.attachmentGenerations.delete(II), this.particleSystemUpdates.delete(II), this.meshRevisions.delete(II), this.effects.delete(II), this.floating.delete(II), this.iE.delete(II), this.healthFracs.delete(II)
++         this.animations.remove(OO), this.attachments.delete(OO), this.attachmentGenerations.delete(OO), this.particleSystemUpdates.delete(OO), this.meshRevisions.delete(OO), this.effects.delete(OO), this.floating.delete(OO), this.zD.delete(OO), this.healthFracs.delete(OO)
+```
+
+#### 783. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7727` → after: `L7002`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7002) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7002)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7002) · [Before (L7727)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7727)
+
+```diff
+-         this.animations.clear(), this.attachments.clear(), this.attachmentGenerations.clear(), this.particleSystemUpdates.clear(), this.meshRevisions.clear(), this.effects.clear(), this.floating.clear(), this.iE.clear(), this.healthFracs.clear()
++         this.animations.clear(), this.attachments.clear(), this.attachmentGenerations.clear(), this.particleSystemUpdates.clear(), this.meshRevisions.clear(), this.effects.clear(), this.floating.clear(), this.zD.clear(), this.healthFracs.clear()
+```
+
+#### 784. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7740-L7743` → after: `L7015-L7018`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7015) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7015-L7018)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7015-L7018) · [Before (L7740-L7743)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7740-L7743)
+
+```diff
+-               ti: JI,
+-               Si: iI,
+-               Ti: pI,
+-               di: rI
++               nH: DO,
++               OI: MO,
++               DI: TO,
++               MI: SO
+```
+
+#### 785. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7746-L7748` → after: `L7021-L7023`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7021) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7021-L7023)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7021-L7023) · [Before (L7746-L7748)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7746-L7748)
+
+```diff
+-               Si: iI,
+-               Ti: pI,
+-               di: rI
++               OI: MO,
++               DI: TO,
++               MI: SO
+```
+
+#### 786. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7752` → after: `L7027`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7027) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7027)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7027) · [Before (L7752)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7752)
+
+```diff
+-           uC: JSON.parse(JSON.stringify(null !== (JI = this.particleSystemUpdates.get(II)) && void 0 !== JI ? JI : {})),
++           kU: JSON.parse(JSON.stringify(null !== (DO = this.particleSystemUpdates.get(OO)) && void 0 !== DO ? DO : {})),
+```
+
+#### 787. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7754-L7756` → after: `L7029-L7031`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7029) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7029-L7031)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7029-L7031) · [Before (L7754-L7756)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7754-L7756)
+
+```diff
+-           floating: null !== (iI = this.floating.get(II)) && void 0 !== iI ? iI : null,
+-           iE: this.iE.has(II),
+-           am: this.getHealthFrac(II)
++           floating: null !== (MO = this.floating.get(OO)) && void 0 !== MO ? MO : null,
++           zD: this.zD.has(OO),
++           vM: this.getHealthFrac(OO)
+```
+
+#### 788. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7760` → after: `L7035`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7035) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7035)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7035) · [Before (L7760)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7760)
+
+```diff
+-         return this.animations.retainedTypes(II).length > 0 || this.attachments.has(II) || this.attachmentGenerations.has(II) || this.particleSystemUpdates.has(II) || this.effects.has(II) || this.floating.has(II) || this.iE.has(II) || this.healthFracs.has(II)
++         return this.animations.retainedTypes(OO).length > 0 || this.attachments.has(OO) || this.attachmentGenerations.has(OO) || this.particleSystemUpdates.has(OO) || this.effects.has(OO) || this.floating.has(OO) || this.zD.has(OO) || this.healthFracs.has(OO)
+```
+
+#### 789. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7780` → after: `L7055`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7055) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7055)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7055) · [Before (L7780)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7780)
+
+```diff
+-   45286: (II, JI, iI) => {
++   44777: (OO, DO, MO) => {
+```
+
+#### 790. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7782-L7786` → after: `L7057-L7061`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7057) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7057-L7061)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7057-L7061) · [Before (L7782-L7786)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7782-L7786)
+
+```diff
+-       b: () => ki,
+-       d: () => Li,
+-       h: () => Zi,
+-       j: () => Xi,
+-       n: () => Pi
++       e: () => LM,
++       f: () => PM,
++       g: () => wM,
++       k: () => xM,
++       l: () => zM
+```
+
+#### 791. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7788-L7791` → after: `L7063-L7066`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7063) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7063-L7066)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7063-L7066) · [Before (L7788-L7791)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7788-L7791)
+
+```diff
+-     var pI = iI(44014),
+-       rI = iI(44021),
+-       mI = iI(3426),
+-       EI = iI(38404);
++     var TO = MO(43621),
++       SO = MO(43627),
++       HO = MO(3311),
++       IO = MO(38531);
+```
+
+#### 792. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7825` → after: `L7100`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7100) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7100)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7100) · [Before (L7825)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7825)
+
+```diff
+-       return null !== JI && void 0 !== JI ? JI : gI[II]
++       return null !== DO && void 0 !== DO ? DO : uO[OO]
+```
+
+#### 793. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7828-L7837` → after: `L7103-L7112`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7103) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7103-L7112)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7103-L7112) · [Before (L7828-L7837)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7828-L7837)
+
+```diff
+-     var uI = iI(45554),
+-       xI = iI(45487),
+-       kI = iI(45313),
+-       eI = iI(3445),
+-       PI = iI(45291),
+-       DI = iI(45682),
+-       LI = iI(45705),
+-       XI = iI(4034),
+-       HI = iI(45711),
+-       qI = iI(45260);
++     var QO = MO(45046),
++       LO = MO(44978),
++       gO = MO(44813),
++       zO = MO(3320),
++       EO = MO(44785),
++       PO = MO(45153),
++       xO = MO(45171),
++       XO = MO(3911),
++       pO = MO(45176),
++       wO = MO(44748);
+```
+
+#### 794. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7849-L7852` → after: `L7124-L7127`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7124) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7124-L7127)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7124-L7127) · [Before (L7849-L7852)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7849-L7852)
+
+```diff
+-           si: iI,
+-           ti: pI,
+-           Si: rI
+-         } = JI, mI = (0, EI.c)(iI), gI = II.nC.x_(mI);
++           GH: MO,
++           nH: TO,
++           OI: SO
++         } = DO, HO = (0, IO.e)(MO), uO = OO.pU.wG(HO);
+```
+
+#### 795. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7854-L7856` → after: `L7129-L7131`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7129) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7129-L7131)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7129-L7131) · [Before (L7854-L7856)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7854-L7856)
+
+```diff
+-         const wI = gI.kU;
+-         if (null === wI) return console.error(`attachMeshToEntity: parent ${iI} has no thin instance - not supported`), null;
+-         const MI = II.ox.PU,
++         const kO = uO.kF;
++         if (null === kO) return console.error(`attachMeshToEntity: parent ${MO} has no thin instance - not supported`), null;
++         const aO = OO.YL.jF,
+```
+
+#### 796. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7858` → after: `L7133`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7133) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7133)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7133) · [Before (L7858)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7858)
+
+```diff
+-         return null === uI ? (console.error(`Couldn't find node ${pI} on ${iI} to attach mesh ${rI}`), null) : {
++         return null === QO ? (console.error(`Couldn't find node ${TO} on ${MO} to attach mesh ${SO}`), null) : {
+```
+
+#### 797. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7872` → after: `L7147`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7147) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7147)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7147) · [Before (L7872)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7872)
+
+```diff
+-         for (const EI of iI.iterateAttachedThinObjects(pI, rI))(0, PI.d)(II, mI, EI) || iI.delete(EI);
++         for (const IO of MO.iterateAttachedThinObjects(TO, SO))(0, EO.c)(OO, HO, IO) || MO.delete(IO);
+```
+
+#### 798. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7874` → after: `L7149`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7149) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7149)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7149) · [Before (L7874)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7874)
+
+```diff
+-       }(II, iI), JI.Si && function(II, JI, iI) {
++       }(OO, MO), DO.OI && function(OO, DO, MO) {
+```
+
+#### 799. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7876-L7880` → after: `L7151-L7155`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7151) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7151-L7155)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7151-L7155) · [Before (L7876-L7880)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7876-L7880)
+
+```diff
+-           si: pI,
+-           Si: rI,
+-           ti: mI,
+-           Ti: EI,
+-           di: gI
++           GH: TO,
++           OI: SO,
++           nH: HO,
++           DI: IO,
++           MI: uO
+```
+
+#### 800. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7886` → after: `L7161`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7161) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7161)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7161) · [Before (L7886)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7886)
+
+```diff
+-         } = JI, DI = (0, XI.u)(rI);
++         } = DO, PO = (0, XO.v)(SO);
+```
+
+#### 801. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7894-L7895` → after: `L7169-L7170`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7169) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7169-L7170)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7169-L7170) · [Before (L7894-L7895)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7894-L7895)
+
+```diff
+-           Ti: EI,
+-           di: gI,
++           DI: IO,
++           MI: uO,
+```
+
+#### 802. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7897` → after: `L7172`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7172) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7172)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7172) · [Before (L7897)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7897)
+
+```diff
+-           ti: mI,
++           nH: HO,
+```
+
+#### 803. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7906` → after: `L7181`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7181) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7181)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7181) · [Before (L7906)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7906)
+
+```diff
+-           } = iI, gI = eI.i.itemsClient[rI];
++           } = MO, uO = zO.g.itemsClient[SO];
+```
+
+#### 804. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7909` → after: `L7184`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7184) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7184)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7184) · [Before (L7909)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7909)
+
+```diff
+-             [MI, uI, xI] = Array.isArray(mI) ? mI : [mI, mI, mI],
++             [aO, QO, LO] = Array.isArray(HO) ? HO : [HO, HO, HO],
+```
+
+#### 805. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7916` → after: `L7191`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7191) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7191)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7191) · [Before (L7916)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7916)
+
+```diff
+-             DI = HI.d.includes(EI) ? EI : void 0;
++             PO = pO.g.includes(IO) ? IO : void 0;
+```
+
+#### 806. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7927` → after: `L7202`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7202) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7202)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7202) · [Before (L7927)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7927)
+
+```diff
+-             if (rI = iI, !("jiI" in rI) || !0 !== rI.jiI) return void console.error(`Box attachment ${iI.name} is not an instance`);
++             if (SO = MO, !("xMO" in SO) || !0 !== SO.xMO) return void console.error(`Box attachment ${MO.name} is not an instance`);
+```
+
+#### 807. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7930` → after: `L7205`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7205) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7205)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7205) · [Before (L7930)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7930)
+
+```diff
+-               EI = cI(iI.Gx, mI),
++               IO = sO(MO.yL, HO),
+```
+
+#### 808. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7932` → after: `L7207`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7207) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7207)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7207) · [Before (L7932)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7932)
+
+```diff
+-                 const rI = iI.rrI.aShaderPackItem,
++                 const SO = MO.JTO.aShaderPackItem,
+```
+
+#### 809. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7934` → after: `L7209`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7209) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7209)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7209) · [Before (L7934)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7934)
+
+```diff
+-                   EI = `nodeAttachment|${iI.name}|${iI.uniqueId}|${mI}`;
++                   IO = `nodeAttachment|${MO.name}|${MO.uniqueId}|${HO}`;
+```
+
+#### 810. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7936-L7937` → after: `L7211-L7212`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7211) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7211-L7212)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7211-L7212) · [Before (L7936-L7937)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7936-L7937)
+
+```diff
+-                   const gI = iI.clone(`thinNodeAttachment_${iI.name}|${mI}`, null);
+-                   gI.makeGeometryUnique(), pI && (gI.sideOrientation = kI.e.ClockWiseSideOrientation), JI.newObjectType(EI, gI, {
++                   const uO = MO.clone(`thinNodeAttachment_${MO.name}|${HO}`, null);
++                   uO.makeGeometryUnique(), TO && (uO.sideOrientation = gO.d.ClockWiseSideOrientation), DO.newObjectType(IO, uO, {
+```
+
+#### 811. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7940-L7941` → after: `L7215-L7216`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7215) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7215-L7216)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7215-L7216) · [Before (L7940-L7941)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7940-L7941)
+
+```diff
+-                     strides: rI ? AI : NI
+-                   }), JI.setPickableForType(EI, !1), II.ox.BmI(gI)
++                     strides: SO ? yO : eO
++                   }), DO.setPickableForType(IO, !1), OO.YL.tHO(uO)
+```
+
+#### 812. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7946` → after: `L7221`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7221) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7221)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7221) · [Before (L7946)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7946)
+
+```diff
+-               }(II, JI, iI.oiI, nI(EI, mI));
++               }(OO, DO, MO.XMO, AO(IO, HO));
+```
+
+#### 813. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7953` → after: `L7228`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7228) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7228)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7228) · [Before (L7953)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7953)
+
+```diff
+-           kU: fI
++           kF: dO
+```
+
+#### 814. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7956-L7958` → after: `L7231-L7233`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7231) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7231-L7233)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7231-L7233) · [Before (L7956-L7958)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7956-L7958)
+
+```diff
+-         oI && !oI.pB() && (! function(II, JI, iI, pI) {
+-           (0, xI.s)(JI, iI[0], iI[1], iI[2]), JI.rotation.set(pI[0], pI[1], pI[2])
+-         }(II.ox, oI, EI, gI), wI.attachTransformNode(oI, MI, uI))
++         lO && !lO.mF() && (! function(OO, DO, MO, TO) {
++           (0, LO.n)(DO, MO[0], MO[1], MO[2]), DO.rotation.set(TO[0], TO[1], TO[2])
++         }(OO.YL, lO, IO, uO), kO.attachTransformNode(lO, aO, QO))
+```
+
+#### 815. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7963` → after: `L7238`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7238) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7238)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7238) · [Before (L7963)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7963)
+
+```diff
+-       return !JI.has(iI.parentThinObjectId) || (0, qI.c)(II).getAttachmentGeneration(iI.clientifiedAttachToEId, iI.ti) !== iI.generation
++       return !DO.has(MO.parentThinObjectId) || (0, wO.c)(OO).getAttachmentGeneration(MO.clientifiedAttachToEId, MO.nH) !== MO.generation
+```
+
+#### 816. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7971` → after: `L7246`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7246) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7246)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7246) · [Before (L7971)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7971)
+
+```diff
+-       return new rI.j(JI ? -II.x : II.x, II.y, II.z)
++       return new SO.k(DO ? -OO.x : OO.x, OO.y, OO.z)
+```
+
+#### 817. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7975` → after: `L7250`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7250) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7250)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7250) · [Before (L7975)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7975)
+
+```diff
+-       return (0, LI.d)(II.x * II.y * II.z < 0, JI)
++       return (0, xO.g)(OO.x * OO.y * OO.z < 0, DO)
+```
+
+#### 818. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7983-L7984` → after: `L7258-L7259`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7258) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7258-L7259)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7258-L7259) · [Before (L7983-L7984)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7983-L7984)
+
+```diff
+-         Ti: MI,
+-         di: xI,
++         DI: aO,
++         MI: LO,
+```
+
+#### 819. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7987` → after: `L7262`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7262) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7262)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7262) · [Before (L7987)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7987)
+
+```diff
+-       FI(JI, iI, MI, xI), JI.setScale(iI, pI.x, pI.y, pI.z), JI.attachThinObject(iI, gI, wI), JI.set(iI, "aOpacity", (0, DI.e)(II, kI)), JI.set(iI, "aLightLevels", null !== (mI = null === (EI = II.nC.egI(kI)) || void 0 === EI ? void 0 : EI._lightLevels) && void 0 !== mI ? mI : uI … [truncated]
++       jO(DO, MO, aO, LO), DO.setScale(MO, TO.x, TO.y, TO.z), DO.attachThinObject(MO, uO, kO), DO.set(MO, "aOpacity", (0, PO.d)(OO, gO)), DO.set(MO, "aLightLevels", null !== (HO = null === (IO = OO.pU.SuO(gO)) || void 0 === IO ? void 0 : IO._lightLevels) && void 0 !== HO ? HO : QO … [truncated]
+```
+
+#### 820. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7993` → after: `L7268`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7268) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7268)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7268) · [Before (L7993)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7993)
+
+```diff
+-       const II = (0, eI.h)();
++       const OO = (0, zO.f)();
+```
+
+#### 821. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7995` → after: `L7270`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7270) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7270)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7270) · [Before (L7995)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7995)
+
+```diff
+-           ti: iI
++           nH: MO
+```
+
+#### 822. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L7997-L8001` → after: `L7272-L7276`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7272) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7272-L7276)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7272-L7276) · [Before (L7997-L8001)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L7997-L8001)
+
+```diff
+-         si: JI,
+-         ti: iI,
+-         Si: null,
+-         Ti: [0, 0, 0],
+-         di: [0, 0, 0]
++         GH: DO,
++         nH: MO,
++         OI: null,
++         DI: [0, 0, 0],
++         MI: [0, 0, 0]
+```
+
+#### 823. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8013-L8016` → after: `L7288-L7291`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7288) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7288-L7291)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7288-L7291) · [Before (L8013-L8016)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8013-L8016)
+
+```diff
+-     iI(12);
+-     var VI = iI(19),
+-       bI = iI(45254);
+-     iI(45719);
++     MO(13);
++     var iO = MO(18),
++       YO = MO(44742);
++     MO(45185);
+```
+
+#### 824. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8018-L8021` → after: `L7293-L7296`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7293) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7293-L7296)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7293-L7296) · [Before (L8018-L8021)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8018-L8021)
+
+```diff
+-     var GI = iI(1829),
+-       jI = iI(1488),
+-       oI = iI(1574);
+-     iI(45689), iI(12516);
++     var fO = MO(1779),
++       NO = MO(1415),
++       lO = MO(1501);
++     MO(45156), MO(12768);
+```
+
+#### 825. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8023` → after: `L7298`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7298) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7298)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7298) · [Before (L8023)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8023)
+
+```diff
+-     const RI = [130, 0, 1, "h", 3, 21, 246, 101, 161, "f", 226, 8, 255, "length", "b", "c", "a", 65, "undefined", void 0, 175, 191, 201, 63, 6, "fromCodePoint", 7, 12, "push", "d", 146, "i", 35, 91, "e", 8191, 88, 13, 14, 4, null, 127, "te", 126, 128, "||", "split", "g", 206, 106 … [truncated]
++     const tO = [93, 0, 1, 8, "c", 19, 9, 192, 5, 170, 208, 255, "length", "b", 169, 44, 4, "undefined", void 0, 2, 214, 63, 6, "fromCodePoint", 7, 12, "push", 3, 161, "h", "g", 91, "e", 109, 8191, 88, 13, 14, "d", "a", !1, 190, 240, 216, 233, 116, "i", 86, 174, !0, null, 112, 113 … [truncated]
+```
+
+#### 826. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8026-L8029` → after: `L7301-L7304`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7301) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7301-L7304)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7301-L7304) · [Before (L8026-L8029)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8026-L8029)
+
+```diff
+-       return II[RI[13]] = RI[2], typeof fI[II[RI[1]]] === RI[18] ? fI[II[RI[1]]] = function(...II) {
+-         for (vI(II[RI[13]] = RI[2], II[-RI[5]] = 'P%WqIZJRHNhK3.6G]F27i)|mUE=ra><ngk_lYyOt;0[f?^{jL8T@pDx:b(sdC,$S4~M`9}zBQu!"+#5wAVvoc/Xe1&*', II[RI[0]] = "" + (II[RI[1]] || ""), II[RI[4]] = II[RI[0]].length, II[RI[10]] = [], II[-RI[8]] = RI[1], II[RI[9]] = RI[1], II[-RI[7]] = - … [truncated]
+-           if (II[-RI[6]] = II[-RI[5]].indexOf(II[RI[0]][II[RI[3]]]), II[-RI[6]] !== -RI[2])
+-             if (II[-RI[7]] < RI[1]) II[-RI[7]] = II[-RI[6]];
++       return OO[tO[12]] = tO[2], typeof dO[OO[tO[1]]] === tO[17] ? dO[OO[tO[1]]] = function(...OO) {
++         for (bO(OO[tO[12]] = tO[2], OO[-tO[5]] = '5blnVCUWMmcFsqKGRaJNLBoETIHgDfA=9)u6P!hid?&Ok4vYZQX]Sj1pre08:.t;@$,>2^z*|}y[/~+w`#{3x%7<"(_', OO[-tO[0]] = "" + (OO[tO[1]] || ""), OO[tO[4]] = OO[-tO[0]].length, OO[tO[10]] = [], OO[tO[8]] = tO[1], OO[tO[9]] = tO[1], OO[tO[7]] = - … [truncated]
++           if (OO[tO[6]] = OO[-tO[5]].indexOf(OO[-tO[0]][OO[tO[3]]]), OO[tO[6]] !== -tO[2])
++             if (OO[tO[7]] < tO[1]) OO[tO[7]] = OO[tO[6]];
+```
+
+#### 827. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8031` → after: `L7306`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7306) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7306)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7306) · [Before (L8031)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8031)
+
+```diff
+-               vI(II[-RI[7]] += II[-RI[6]] * RI[33], II[-RI[8]] |= II[-RI[7]] << II[RI[9]], II[RI[9]] += (II[-RI[7]] & RI[35]) > RI[36] ? RI[37] : RI[38]);
++               bO(OO[tO[7]] += OO[tO[6]] * tO[31], OO[tO[8]] |= OO[tO[7]] << OO[tO[9]], OO[tO[9]] += (OO[tO[7]] & tO[34]) > tO[35] ? tO[36] : tO[37]);
+```
+
+#### 828. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8033-L8036` → after: `L7308-L7311`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7308) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7308-L7311)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7308-L7311) · [Before (L8033-L8036)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8033-L8036)
+
+```diff
+-                 vI(II[RI[10]].push(II[-RI[8]] & RI[12]), II[-RI[8]] >>= RI[11], II[RI[9]] -= RI[11])
+-               } while (II[RI[9]] > RI[26]);
+-               II[-RI[7]] = -RI[2]
+-             } return II[-RI[7]] > -RI[2] && II[RI[10]].push((II[-RI[8]] | II[-RI[7]] << II[RI[9]]) & RI[12]), UI(II[RI[10]])
++                 bO(OO[tO[10]].push(OO[tO[8]] & tO[11]), OO[tO[8]] >>= tO[3], OO[tO[9]] -= tO[3])
++               } while (OO[tO[9]] > tO[24]);
++               OO[tO[7]] = -tO[2]
++             } return OO[tO[7]] > -tO[2] && OO[tO[10]].push((OO[tO[8]] | OO[tO[7]] << OO[tO[9]]) & tO[11]), vO(OO[tO[10]])
+```
+
+#### 829. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8041` → after: `L7316`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7316) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7316)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7316) · [Before (L8041)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8041)
+
+```diff
+-       return II[RI[13]] = RI[2], typeof SI !== RI[18] && SI ? (new SI).decode(new TI(II[RI[1]])) : typeof dI !== RI[18] && dI ? dI.from(II[RI[1]]).toString("utf-8") : YI(II[RI[1]])
++       return OO[tO[12]] = tO[2], typeof rO !== tO[17] && rO ? (new rO).decode(new cO(OO[tO[1]])) : typeof JO !== tO[17] && JO ? JO.from(OO[tO[1]]).toString("utf-8") : FO(OO[tO[1]])
+```
+
+#### 830. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8049-L8050` → after: `L7324-L7325`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7324) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7324-L7325)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7324-L7325) · [Before (L8049-L8050)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8049-L8050)
+
+```diff
+-     vI(fI = {}, sI = ['P8Z:NwiYCd~MMETa[;hgM$2Wf6A|M8PU$9xNZL!2*~"#7vwro69Dr5P', "49E@dQAp+~VV%", "uFS+>/~(~3bg_,];AJ:IM$/FCHe!P", "=B}T({[pR", '1$E<tvfjGG}Aa]T;8^g@id"(`3vT%', "}ixppzj.gC_6mO5=J2ZT:#~>q", "J8>RgpH<lN}gFL%yWN)hOuRRMGB{Alt7;y`H", "UCtud{V/!6", '>BFgG:#(]M)v(]|ron/ … [truncated]
+-       vI(II[RI[13]] = RI[1], II[RI[16]] = [function() {
++     bO(dO = {}, qO = ["<Ko/aPgW/aG2`|aiQs}]J", "Q!b[Xz50!NDL)R%?bml", "O*YSdY1l", "+D|U^wB^nNPWS3Ef<&jprzJP%qq[4qKiR92jk{0y9:o0Oz/ij5", "}UdAMXkv<L", ":1G+!QF?Y;d/jRwHm!5U%4OY>1}vs8;EeuCp+XiY_8h", 'V;^=/tI^_LITPg"DB1]~r;(EUNhW=l1d|n5),ZbIYsj', "^2qSo*cJMqvTbx}i", "+}Z}H1(6~J3Mf|P … [truncated]
++       bO(OO[tO[12]] = tO[1], OO[-tO[15]] = [function() {
+```
+
+#### 831. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8058` → after: `L7333`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7333) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7333)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7333) · [Before (L8058)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8058)
+
+```diff
+-       }], II[RI[14]] = RI[19], II[RI[15]] = []);
++       }], OO[tO[13]] = tO[18], OO[tO[4]] = []);
+```
+
+#### 832. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8060` → after: `L7335`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7335) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7335)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7335) · [Before (L8060)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8060)
+
+```diff
+-         vI(II[RI[14]] = Object, II[RI[15]][RI[28]]("".__proto__.constructor.name))
++         bO(OO[tO[13]] = Object, OO[tO[4]][tO[26]]("".__proto__.constructor.name))
+```
+
+#### 833. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8062-L8065` → after: `L7337-L7340`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7337) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7337-L7340)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7337-L7340) · [Before (L8062-L8065)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8062-L8065)
+
+```diff
+-       II: for (II[RI[4]] = RI[1]; II[RI[4]] < II[RI[16]][RI[13]]; II[RI[4]]++) try {
+-         for (II[RI[14]] = II[RI[16]][II[RI[4]]](), II[RI[17]] = RI[1]; II[RI[17]] < II[RI[15]][RI[13]]; II[RI[17]]++)
+-           if (typeof II[RI[14]][II[RI[15]][II[RI[17]]]] === RI[18]) continue II;
+-         return II[RI[14]]
++       OO: for (OO[tO[14]] = tO[1]; OO[tO[14]] < OO[-tO[15]][tO[12]]; OO[tO[14]]++) try {
++         for (OO[tO[13]] = OO[-tO[15]][OO[tO[14]]](), OO[tO[16]] = tO[1]; OO[tO[16]] < OO[tO[4]][tO[12]]; OO[tO[16]]++)
++           if (typeof OO[tO[13]][OO[tO[4]][OO[tO[16]]]] === tO[17]) continue OO;
++         return OO[tO[13]]
+```
+
+#### 834. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8067-L8069` → after: `L7342-L7344`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7342) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7342-L7344)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7342-L7344) · [Before (L8067-L8069)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8067-L8069)
+
+```diff
+-       return II[RI[14]] || this
+-     }() || {}, SI = tI.TextDecoder, TI = tI.Uint8Array, dI = tI.ux, aI = tI.String || String, OI = tI.Array || Array, YI = function(...II) {
+-       return vI(II[RI[13]] = RI[1], II[RI[29]] = new OI(RI[44]), II[RI[2]] = aI[RI[25]] || aI.fromCharCode, II[-RI[20]] = []),
++       return OO[tO[13]] || this
++     }() || {}, rO = hO.TextDecoder, cO = hO.Uint8Array, JO = hO.aL, BO = hO.String || String, mO = hO.Array || Array, FO = function(...OO) {
++       return bO(OO[tO[12]] = tO[1], OO[tO[10]] = new mO(tO[60]), OO[tO[2]] = BO[tO[23]] || BO.fromCharCode, OO[tO[19]] = []),
+```
+
+#### 835. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8071-L8072` → after: `L7346-L7347`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7346) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7346-L7347)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7346-L7347) · [Before (L8071-L8072)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8071-L8072)
+
+```diff
+-           for (vI(JI[RI[13]] = RI[2], JI[RI[16]] = RI[19], JI[RI[22]] = RI[19], JI[RI[4]] = JI[RI[1]][RI[13]], II[-RI[20]][RI[13]] = RI[1]), JI[-RI[21]] = RI[1]; JI[-RI[21]] < JI[RI[4]];) vI(JI[RI[22]] = JI[RI[1]][JI[-RI[21]]++], JI[RI[22]] <= RI[41] ? JI[RI[16]] = JI[RI[22]] : J … [truncated]
+-           return II[-RI[20]].join("")
++           for (bO(DO[tO[12]] = tO[2], DO[tO[8]] = tO[18], DO[tO[19]] = tO[18], DO[-tO[20]] = DO[tO[1]][tO[12]], OO[tO[19]][tO[12]] = tO[1]), DO[tO[16]] = tO[1]; DO[tO[16]] < DO[-tO[20]];) bO(DO[tO[19]] = DO[tO[1]][DO[tO[16]]++], DO[tO[19]] <= tO[59] ? DO[tO[8]] = DO[tO[19]] : DO[ … [truncated]
++           return OO[tO[19]].join("")
+```
+
+#### 836. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8076-L8079` → after: `L7351-L7354`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7351) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7351-L7354)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7351-L7354) · [Before (L8076-L8079)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8076-L8079)
+
+```diff
+-         return II[RI[13]] = RI[2], typeof fI[II[RI[1]]] === RI[18] ? fI[II[RI[1]]] = function(...II) {
+-           for (vI(II[RI[13]] = RI[2], II[RI[30]] = '8EUbZkXjDNMQcLpFmRoPqdCOyeWYa7#rtJziK<|.9`Sw@1>v4fGTx2?*$5I&%g(,30!]u{:h^[~B=+}HVnls)6/;"A_', II[RI[14]] = "" + (II[RI[1]] || ""), II[RI[4]] = II[RI[14]].length, II[RI[39]] = [], II[RI[34]] = RI[1], II[RI[24]] = RI[1], II[-RI[32 … [truncated]
+-             if (II[RI[31]] = II[RI[30]].indexOf(II[RI[14]][II[RI[11]]]), II[RI[31]] !== -RI[2])
+-               if (II[-RI[32]] < RI[1]) II[-RI[32]] = II[RI[31]];
++         return OO[tO[12]] = tO[2], typeof dO[OO[tO[1]]] === tO[17] ? dO[OO[tO[1]]] = function(...OO) {
++           for (bO(OO[tO[12]] = tO[2], OO[tO[2]] = 'W&83$_DkK#a(@|v;>64*R9EZ!?t^IgNqVFrfyn.c2}/ChQ~Oz]d%xwYA<)pM,BeUjS5[`H0s{1b=7uP"+o:LJTilmGX', OO[tO[28]] = "" + (OO[tO[1]] || ""), OO[tO[27]] = OO[tO[28]].length, OO[tO[38]] = [], OO[tO[32]] = tO[1], OO[-tO[33]] = tO[1], OO[tO[30 … [truncated]
++             if (OO[tO[6]] = OO[tO[2]].indexOf(OO[tO[28]][OO[tO[29]]]), OO[tO[6]] !== -tO[2])
++               if (OO[tO[30]] < tO[1]) OO[tO[30]] = OO[tO[6]];
+```
+
+#### 837. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8081` → after: `L7356`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7356) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7356)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7356) · [Before (L8081)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8081)
+
+```diff
+-                 vI(II[-RI[32]] += II[RI[31]] * RI[33], II[RI[34]] |= II[-RI[32]] << II[RI[24]], II[RI[24]] += (II[-RI[32]] & RI[35]) > RI[36] ? RI[37] : RI[38]);
++                 bO(OO[tO[30]] += OO[tO[6]] * tO[31], OO[tO[32]] |= OO[tO[30]] << OO[-tO[33]], OO[-tO[33]] += (OO[tO[30]] & tO[34]) > tO[35] ? tO[36] : tO[37]);
+```
+
+#### 838. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8083-L8086` → after: `L7358-L7361`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7358) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7358-L7361)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7358-L7361) · [Before (L8083-L8086)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8083-L8086)
+
+```diff
+-                   vI(II[RI[39]].push(II[RI[34]] & RI[12]), II[RI[34]] >>= RI[11], II[RI[24]] -= RI[11])
+-                 } while (II[RI[24]] > RI[26]);
+-                 II[-RI[32]] = -RI[2]
+-               } return II[-RI[32]] > -RI[2] && II[RI[39]].push((II[RI[34]] | II[-RI[32]] << II[RI[24]]) & RI[12]), UI(II[RI[39]])
++                   bO(OO[tO[38]].push(OO[tO[32]] & tO[11]), OO[tO[32]] >>= tO[3], OO[-tO[33]] -= tO[3])
++                 } while (OO[-tO[33]] > tO[24]);
++                 OO[tO[30]] = -tO[2]
++               } return OO[tO[30]] > -tO[2] && OO[tO[38]].push((OO[tO[32]] | OO[tO[30]] << OO[-tO[33]]) & tO[11]), vO(OO[tO[38]])
+```
+
+#### 839. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8089` → after: `L7364-L7371`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7364) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7364-L7371)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7364-L7371) · [Before (L8089)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8089)
+
+```diff
+-       VI.p.subscribe(QI(108) + II(109) + II(110) + RI[47], (async () => {
++       oO(94) in VO && function(...OO) {
++         bO(OO[tO[12]] = tO[1], OO[-tO[41]] = function(...DO) {
++           return bO(DO[tO[12]] = tO[27], DO[tO[39]] = {}), DO[tO[19]].length !== DO[tO[1]].length + DO[tO[2]].length ? tO[40] : OO[tO[13]](DO[tO[1]], DO[tO[2]], DO[tO[19]], tO[1], tO[1], tO[1], DO[tO[39]])
++         }, OO[tO[13]] = function(DO, MO, TO, SO, HO, IO, uO) {
++           var kO = tO[40];
++           return IO >= TO.length ? tO[49] : uO["" + SO + HO + IO] !== tO[18] ? uO["" + SO + HO + IO] : (TO[IO] === DO[SO] && TO[IO] === MO[HO] ? kO = OO[tO[13]](DO, MO, TO, SO + tO[2], HO, IO + tO[2], uO) || OO[tO[13]](DO, MO, TO, SO, HO + tO[2], IO + tO[2], uO) : TO[IO] === DO[S … [truncated]
++         }, console.log(OO[-tO[41]]))
++       }(), iO.k.subscribe(OO(95) + OO(96) + OO(97) + tO[30], (async () => {
+```
+
+#### 840. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8093-L8098` → after: `L7375-L7378`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7375) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7375-L7378)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7375-L7378) · [Before (L8093-L8098)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8093-L8098)
+
+```diff
+-           return II[RI[13]] = RI[2], typeof fI[II[RI[1]]] === RI[18] ? fI[II[RI[1]]] = function(II) {
+-             var JI, iI, pI, rI, mI, EI, gI;
+-             for (vI(JI = "" + (II || ""), iI = JI.length, pI = [], rI = RI[1], mI = RI[1], EI = -RI[2]), gI = RI[1]; gI < iI; gI++) {
+-               var wI = 'x:62w&<s+Yz8r$>}Bn[/KfivT!7aMVA)FL@hd5OWHRp~4=XSe.q*{^|%ZPIUJE0G#cogDl`b"(1?CkmNty3;uj_]9Q,'.indexOf(JI[gI]);
+-               if (wI !== -RI[2])
+-                 if (EI < RI[1]) EI = wI;
++           return OO[tO[12]] = tO[2], typeof dO[OO[tO[1]]] === tO[17] ? dO[OO[tO[1]]] = function(...OO) {
++             for (bO(OO[tO[12]] = tO[2], OO[-tO[0]] = 'S90!h[PUTE)<f=W*icq:(3yto~BVpIC?b,x1/{wHDZAnmQ#4^@dYa|%6g_FvJ$"RLGMK+ker.2ls8N`jO5};]u>7z&X', OO[tO[13]] = "" + (OO[tO[1]] || ""), OO[tO[4]] = OO[tO[13]].length, OO[tO[16]] = [], OO[tO[8]] = tO[1], OO[tO[43]] = tO[1], OO[tO[24 … [truncated]
++               if (OO[-tO[42]] = OO[-tO[0]].indexOf(OO[tO[13]][OO[tO[41]]]), OO[-tO[42]] !== -tO[2])
++                 if (OO[tO[24]] < tO[1]) OO[tO[24]] = OO[-tO[42]];
+```
+
+#### 841. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8100` → after: `L7380`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7380) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7380)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7380) · [Before (L8100)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8100)
+
+```diff
+-                   vI(EI += wI * RI[33], rI |= EI << mI, mI += (EI & RI[35]) > RI[36] ? RI[37] : RI[38]);
++                   bO(OO[tO[24]] += OO[-tO[42]] * tO[31], OO[tO[8]] |= OO[tO[24]] << OO[tO[43]], OO[tO[43]] += (OO[tO[24]] & tO[34]) > tO[35] ? tO[36] : tO[37]);
+```
+
+#### 842. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8102-L8107` → after: `L7382-L7385`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7382) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7382-L7385)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7382-L7385) · [Before (L8102-L8107)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8102-L8107)
+
+```diff
+-                     vI(pI.push(rI & RI[12]), rI >>= RI[11], mI -= RI[11])
+-                   } while (mI > RI[26]);
+-                   EI = -RI[2]
 -                 }
--                 return II[qi[10]]
-+               aU(ww[nU[1]] = nU[0], ww[nU[5]] = function(...Pw) {
-+                 return Pw[nU[1]] = nU[2], ww[nU[6]]({}, Pw[nU[0]], Pw[nU[3]])
-+               }, ww[nU[6]] = function(...Pw) {
-+                 if (aU(Pw[nU[1]] = nU[7], Pw[nU[7]] = {}), Pw[nU[0]][Pw[nU[3]] + Pw[nU[2]]] !== nU[9]) return Pw[nU[0]][Pw[nU[3]] + Pw[nU[2]]];
-+                 if (Pw[nU[3]] === Pw[nU[2]]) return nU[13];
-+                 for (Pw[nU[8]] = nU[0]; Pw[nU[8]] < Pw[nU[3]].length; Pw[nU[8]]++) Pw[nU[7]][Pw[nU[3]][Pw[nU[8]]]] === nU[9] && (Pw[nU[7]][Pw[nU[3]][Pw[nU[8]]]] = nU[0]), Pw[nU[7]][Pw[nU[2]][Pw[nU[8]]]] === nU[9] && (Pw[nU[7]][Pw[nU[2]][Pw[nU[8]]]] = nU[0]), aU(Pw[nU[7]][Pw[nU[3] … [truncated]
-+                 for (Pw[nU[10]] in Pw[nU[7]])
-+                   if (Pw[nU[7]][Pw[nU[10]]] !== nU[0]) return Pw[nU[0]][Pw[nU[3]] + Pw[nU[2]]] = nU[11], nU[11];
-+                 for (Pw[nU[12]] = nU[3]; Pw[nU[12]] < Pw[nU[3]].length; Pw[nU[12]]++)
-+                   if (ww[nU[6]](Pw[nU[0]], Pw[nU[3]].substr(nU[0], Pw[nU[12]]), Pw[nU[2]].substr(nU[0], Pw[nU[12]])) && ww[nU[6]](Pw[nU[0]], Pw[nU[3]].substr(Pw[nU[12]]), Pw[nU[2]].substr(Pw[nU[12]])) || ww[nU[6]](Pw[nU[0]], Pw[nU[3]].substr(nU[0], Pw[nU[12]]), Pw[nU[2]].substr(P … [truncated]
-+                 return Pw[nU[0]][Pw[nU[3]] + Pw[nU[2]]] = nU[11], nU[11]
+-             }
+-             return EI > -RI[2] && pI.push((rI | EI << mI) & RI[12]), UI(pI)
++                     bO(OO[tO[16]].push(OO[tO[8]] & tO[11]), OO[tO[8]] >>= tO[3], OO[tO[43]] -= tO[3])
++                   } while (OO[tO[43]] > tO[24]);
++                   OO[tO[24]] = -tO[2]
++                 } return OO[tO[24]] > -tO[2] && OO[tO[16]].push((OO[tO[8]] | OO[tO[24]] << OO[tO[43]]) & tO[11]), vO(OO[tO[16]])
 ```
 
-#### 1268. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12953-L12955` → after: `L12406-L12408`)
+#### 843. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8110-L8113` → after: `L7388-L7410`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12406) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12406-L12408)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12406-L12408) · [Before (L12953-L12955)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12953-L12955)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7388) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7388-L7410)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7388-L7410) · [Before (L8110-L8113)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8110-L8113)
 
 ```diff
--             "m5RBABN" in Zi && iI(), JI[qi[18]] = JI[qi[18]] | qi[3]
--           } else if (xI.butto) JI[qi[18]] = JI[qi[18]] | qi[44];
--         else if (II[qi[4]]++ === qi[3]) {
-+             "sVO6KK" in sU && Uw(), tw.butto ? Pw[nU[2]] = 5 | Pw[nU[2]] : ww[nU[5]]++ === nU[8] ? (ww[nU[5]] = nU[0], Pw[nU[2]] = Pw[nU[2]] | nU[2]) : Pw[nU[2]] = Pw[nU[2]] | nU[7]
+-         vI(void 0, void 0, void 0, void 0);
+-         const mI = rI(111) + RI[34],
+-           EI = (II = (JI = (iI = (pI = Object[rI(112) + rI(113) + rI(114)](navigator, rI(115) + rI(116) + rI(117) + "y") !== RI[19] ? rI(118) + RI[42] : RI[19]) !== RI[40] && void 0 !== pI ? pI : RI[19]) !== RI[40] && void 0 !== iI ? iI : Object[rI(121) + rI(122) + rI(123) + rI(1 … [truncated]
+-         let gI = (0, GI[RI[15]])()[rI(RI[0]) + rI(131)];
++         SO(98) in VO && function(...OO) {
++           function DO(...OO) {
++             for (bO(OO[tO[12]] = tO[2], OO[tO[39]] = '9IaF?1nAq4%|P{ei7^5`.!f=Ecub(B,@#Qo8"<txmp:j2D6sTGOYZ*Xzrly[h>~kWw;}L$+J0]S)UMgdvCNK_&3/RVH', OO[tO[19]] = "" + (OO[tO[1]] || ""), OO[tO[45]] = OO[tO[19]].length, OO[tO[38]] = [], OO[tO[8]] = tO[1], OO[tO[22]] = tO[1], OO[tO[2 … [truncated]
++               if (OO[tO[46]] = OO[tO[39]].indexOf(OO[tO[19]][OO[-tO[44]]]), OO[tO[46]] !== -tO[2])
++                 if (OO[tO[24]] < tO[1]) OO[tO[24]] = OO[tO[46]];
++                 else {
++                   bO(OO[tO[24]] += OO[tO[46]] * tO[31], OO[tO[8]] |= OO[tO[24]] << OO[tO[22]], OO[tO[22]] += (OO[tO[24]] & tO[34]) > tO[35] ? tO[36] : tO[37]);
++                   do {
++                     bO(OO[tO[38]].push(OO[tO[8]] & tO[11]), OO[tO[8]] >>= tO[3], OO[tO[22]] -= tO[3])
++                   } while (OO[tO[22]] > tO[24]);
++                   OO[tO[24]] = -tO[2]
++                 } return OO[tO[24]] > -tO[2] && OO[tO[38]].push((OO[tO[8]] | OO[tO[24]] << OO[tO[22]]) & tO[11]), vO(OO[tO[38]])
 +           }
-+         else {
++ 
++           function MO(...OO) {
++             return OO[tO[12]] = tO[2], typeof dO[OO[tO[1]]] === tO[17] ? dO[OO[tO[1]]] = DO(qO[OO[tO[1]]]) : dO[OO[tO[1]]]
++ ... (7 more added lines; see GitHub link above)
 ```
 
-#### 1269. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L12957-L13085` → after: `L12410`)
+#### 844. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8115` → after: `L7412`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12410) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12410)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12410) · [Before (L12957-L13085)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L12957-L13085)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7412) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7412)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7412) · [Before (L8115)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8115)
 
 ```diff
--             Ki(II[qi[0]] = qi[1], II[qi[4]] = function(...II) {
--               function JI(...II) {
--                 return II[qi[0]] = qi[10], EI(rI(gI(II[qi[1]]), gI(II[qi[2]])))
--               }
+-           gI = oI[rI(132)][rI(133) + rI(134) + rI(135) + rI(136) + "rl"](gI);
++           kO = lO[SO(129)][SO(130) + SO(131) + SO(132) + SO(133) + "rl"](kO);
+```
+
+#### 845. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8118-L8120` → after: `L7415-L7417`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7415) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7415-L7417)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7415-L7417) · [Before (L8118-L8120)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8118-L8120)
+
+```diff
+-               for (vI(II[RI[13]] = RI[2], II[RI[2]] = 'UAmBQSIHKGqiFCd]aL9~,kNE4+VtYhT3z6R}@{O1bJ2fe8:"/)ZMc^n#X;j0[s7oPrp!uDWg>$?`_&v%|5y(.x=lw*<', II[RI[14]] = "" + (II[RI[1]] || ""), II[RI[48]] = II[RI[14]].length, II[RI[51]] = [], II[RI[50]] = RI[1], II[RI[9]] = RI[1], II[RI[ … [truncated]
+-                 if (II[-RI[49]] = II[RI[2]].indexOf(II[RI[14]][II[RI[11]]]), II[-RI[49]] !== -RI[2])
+-                   if (II[RI[47]] < RI[1]) II[RI[47]] = II[-RI[49]];
++               for (bO(OO[tO[12]] = tO[2], OO[tO[61]] = 'Z1loGrBfFP*"!m`O&by?t[%W>qY2aSxw:kn,|X}p9=HCAvhVuM@QjiE+7d;g#T5D]zJ$~(3K<.eRLN)_U80/s{64Ic^', OO[tO[19]] = "" + (OO[tO[1]] || ""), OO[tO[62]] = OO[tO[19]].length, OO[tO[16]] = [], OO[tO[8]] = tO[1], OO[tO[64]] = tO[1], OO[-t … [truncated]
++                 if (OO[tO[6]] = OO[tO[61]].indexOf(OO[tO[19]][OO[tO[3]]]), OO[tO[6]] !== -tO[2])
++                   if (OO[-tO[63]] < tO[1]) OO[-tO[63]] = OO[tO[6]];
+```
+
+#### 846. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8122` → after: `L7419`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7419) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7419)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7419) · [Before (L8122)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8122)
+
+```diff
+-                     vI(II[RI[47]] += II[-RI[49]] * RI[33], II[RI[50]] |= II[RI[47]] << II[RI[9]], II[RI[9]] += (II[RI[47]] & RI[35]) > RI[36] ? RI[37] : RI[38]);
++                     bO(OO[-tO[63]] += OO[tO[6]] * tO[31], OO[tO[8]] |= OO[-tO[63]] << OO[tO[64]], OO[tO[64]] += (OO[-tO[63]] & tO[34]) > tO[35] ? tO[36] : tO[37]);
+```
+
+#### 847. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8124-L8131` → after: `L7421-L7424`)
+
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7421) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7421-L7424)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7421-L7424) · [Before (L8124-L8131)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8124-L8131)
+
+```diff
+-                       vI(II[RI[51]].push(II[RI[50]] & RI[12]), II[RI[50]] >>= RI[11], II[RI[9]] -= RI[11])
+-                     } while (II[RI[9]] > RI[26]);
+-                     II[RI[47]] = -RI[2]
+-                   } return II[RI[47]] > -RI[2] && II[RI[51]].push((II[RI[50]] | II[RI[47]] << II[RI[9]]) & RI[12]), UI(II[RI[51]])
+-             }
 - 
--               function iI(...II) {
--                 return II[qi[0]] = qi[9],
--                   function(...II) {
--                     var JI, iI, pI, rI;
--                     for (Ki(II[qi[0]] = qi[10], II[qi[10]] = II[qi[2]].length, II[qi[9]] = Array()), II[qi[14]] = Array(Math.ceil(II[qi[1]].length / qi[10])), JI = qi[1]; JI < II[qi[14]].length; JI++) II[qi[14]][JI] = II[qi[1]].charCodeAt(JI * qi[10]) << qi[21] | II[qi[1]].charCo … [truncated]
--                     for (; II[qi[14]].length > qi[1];) {
--                       for (Ki(rI = Array(), pI = qi[1]), JI = qi[1]; JI < II[qi[14]].length; JI++) Ki(pI = (pI << qi[22]) + II[qi[14]][JI], iI = Math.floor(pI / II[qi[10]]), pI -= iI * II[qi[10]]), (rI.length > qi[1] || iI > qi[1]) && (rI[rI.length] = iI);
--                       Ki(II[qi[9]][II[qi[9]].length] = pI, II[qi[14]] = rI)
--                     }
--                     for (II[qi[34]] = "", JI = II[qi[9]].length - qi[2]; JI >= qi[1]; JI--) II[qi[34]] += II[qi[2]].charAt(II[qi[9]][JI]);
--                     for (II[qi[35]] = Math.ceil(II[qi[1]].length * qi[21] / (Math.log(II[qi[2]].length) / Math.log(qi[10]))), JI = II[qi[34]].length; JI < II[qi[35]]; JI++) II[qi[34]] = II[qi[2]][qi[1]] + II[qi[34]];
-- ... (113 more removed lines; see GitHub link above)
-+             ww[nU[1]] = nU[0]
+-             function MI(...II) {
+-               return II[RI[13]] = RI[2], typeof fI[II[RI[1]]] === RI[18] ? fI[II[RI[1]]] = wI(sI[II[RI[1]]]) : fI[II[RI[1]]]
++                       bO(OO[tO[16]].push(OO[tO[8]] & tO[11]), OO[tO[8]] >>= tO[3], OO[tO[64]] -= tO[3])
++                     } while (OO[tO[64]] > tO[24]);
++                     OO[-tO[63]] = -tO[2]
++                   } return OO[-tO[63]] > -tO[2] && OO[tO[16]].push((OO[tO[8]] | OO[-tO[63]] << OO[tO[64]]) & tO[11]), vO(OO[tO[16]])
 ```
 
-#### 1270. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13087-L13090` → after: `L12412-L12414`)
+#### 848. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8135` → after: `L7428`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12412) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12412-L12414)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12412-L12414) · [Before (L13087-L13090)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13087-L13090)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7428) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7428)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7428) · [Before (L8135)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8135)
 
 ```diff
--           "xarm5qm" in Zi && pI(), Ki(II[qi[4]] = qi[1], JI[qi[18]] = JI[qi[18]] | qi[10])
--         } else JI[qi[18]] = JI[qi[18]] | qi[9];
--         else JI[qi[18]] = JI[qi[18]] | qi[2];
--         return JI[qi[18]]
-+           "WRmgxpB" in sU && Fw(), Pw[nU[2]] = Pw[nU[2]] | nU[3]
-+         }
-+         return Pw[nU[2]]
+-               II[RI[13]] = RI[1]
++               return OO[tO[12]] = tO[2], typeof dO[OO[tO[1]]] === tO[17] ? dO[OO[tO[1]]] = aO(qO[OO[tO[1]]]) : dO[OO[tO[1]]]
 ```
 
-#### 1271. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13093-L13097` → after: `L12417-L12421`)
+#### 849. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8137-L8138` → after: `L7430-L7431`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12417) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12417-L12421)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12417-L12421) · [Before (L13093-L13097)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13093-L13097)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7430) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7430-L7431)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7430-L7431) · [Before (L8137-L8138)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8137-L8138)
 
 ```diff
--     iI(1829), iI(45705), iI(45682), iI(45282), iI(45268);
--     iI(45543);
--     var yi = iI(45487),
--       ci = iI(45309),
--       ni = iI(46072);
-+     Uw(1784), Uw(45139), Uw(45124), Uw(44728), Uw(44712);
-+     Uw(45e3);
-+     var AU = Uw(44931),
-+       lU = Uw(44758),
-+       dU = Uw(45500);
+-             rI(137) + "n" in lI && uI(), await (0, jI[MI(138) + MI(139) + MI(140) + MI(141) + RI[34]])(gI + (MI(142) + "s/") + EI[RI[46]](RI[45])[RI[1]] + MI(143), {
+-               [MI(144)]: EI
++             await (0, NO[QO(134) + QO(135) + QO(136) + QO(137) + tO[32]])(kO + (QO(138) + "s/") + uO[tO[58]](tO[57])[tO[1]] + QO(139), {
++               [QO(140)]: uO
 ```
 
-#### 1272. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13102-L13103` → after: `L12426-L12427`)
+#### 850. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8140` → after: `L7433`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12426) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12426-L12427)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12426-L12427) · [Before (L13102-L13103)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13102-L13103)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7433) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7433)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7433) · [Before (L8140)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8140)
 
 ```diff
--     iI(45841), iI(45867), iI(45894);
--     iI(44540), iI(3487);
-+     Uw(45261), Uw(45292), Uw(45312);
-+     Uw(44040), Uw(3435);
+-               [MI(145) + "s"]: RI[1]
++               [QO(141) + "s"]: tO[1]
 ```
 
-#### 1273. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13105-L13107` → after: `L12429`)
+#### 851. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8146-L8156` → after: `L7439-L7449`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12429) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12429)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12429) · [Before (L13105-L13107)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13105-L13107)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7439) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7439-L7449)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7439-L7449) · [Before (L8146-L8156)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8146-L8156)
 
 ```diff
--     const Fi = ["length", 0, "a", 1, "c", 8, 211, 156, 119, 5, "k", 3, 135, null, void 0, 133, 2, 209, "d"];
-- 
--     function Ni() {}
-+     const qU = ["length", 0, 1, 2, 3, "a", 8, 16, 99, 4, "kdGRDE", 512, 69, "012345", "d", "c", 115, 15, 86, 6, 232, "b", 1023, 213, 63, 128, 12, 101, 255, 31, 32, 5, 24, 7, 18, 10, 19, 64, 100, 65535, 41, 70, void 0, "e", null, 80];
+-     var zI = iI(45757),
+-       BI = iI(3366),
+-       IJ = iI(4702),
+-       JJ = iI(3373),
+-       iJ = iI(46125),
+-       pJ = iI(780),
+-       rJ = iI(46139),
+-       mJ = iI(46132),
+-       EJ = iI(773),
+-       gJ = iI(813),
+-       wJ = iI(46136);
++     var GO = MO(45226),
++       nO = MO(3269),
++       OD = MO(4513),
++       DD = MO(3275),
++       MD = MO(45624),
++       TD = MO(672),
++       SD = MO(45637),
++       HD = MO(45626),
++       ID = MO(664),
++       uD = MO(706),
++       kD = MO(45634);
 ```
 
-#### 1274. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13113-L13124` → after: `L12435-L12444`)
+#### 852. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8167` → after: `L7460`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12435) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12435-L12444)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12435-L12444) · [Before (L13113-L13124)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13113-L13124)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7460) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7460)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7460) · [Before (L8167)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8167)
 
 ```diff
--       II[Fi[0]] = 4, "TmnEUEG" in Ni && function(...II) {
--         II[Fi[0]] = Fi[1]
--       }(), Ai(II[Fi[2]] = Fi[14], II[-Fi[15]] = Fi[14], II[Fi[17]] = Fi[14], II[Fi[18]] = Fi[14], II[Fi[5]] = Fi[14]);
--       const JI = (0, kI.e)().client.getMsgHandler().lgI.state.tickCounter;
--       (0, xI.sendColyMessage)(eI.rb, {
--         vM: II[Fi[1]],
--         zM: (II[Fi[2]] = tI.g.lifeformMeshToBodyPart[II[Fi[3]] === Fi[13] || void 0 === II[Fi[3]] || (II[-Fi[15]] = II[Fi[3]].split("|")) === Fi[13] || void 0 === II[-Fi[15]] ? void 0 : II[-Fi[15]][Fi[1]]]) !== Fi[13] && void 0 !== II[Fi[2]] ? II[Fi[2]] : Fi[13],
--         eE: II[Fi[16]],
--         lg: (II[Fi[17]] = (II[Fi[18]] = II[Fi[11]].nC.WgI(II[Fi[11]].rG)) === Fi[13] || void 0 === II[Fi[18]] || (II[Fi[5]] = II[Fi[18]].inventory.getItemAtSelectedSlot()) === Fi[13] || void 0 === II[Fi[5]] ? void 0 : II[Fi[5]].name) !== Fi[13] && void 0 !== II[Fi[17]] ? II[Fi[17 … [truncated]
--         BM: fI.o,
--         Iu: JI,
--         Ju: Vi
-+       MU(ww[qU[0]] = qU[9], ww[qU[9]] = qU[42], ww[qU[31]] = qU[42], ww[qU[19]] = qU[42], ww[qU[43]] = qU[42], ww[-qU[45]] = qU[42]);
-+       const Pw = (0, ew[qU[43]])().client.getMsgHandler().Ipw.state.tickCounter;
-+       (0, tw.sendColyMessage)(Qw.pb, {
-+         bL: ww[qU[1]],
-+         wK: (ww[qU[9]] = vw.h.lifeformMeshToBodyPart[ww[qU[2]] === qU[44] || void 0 === ww[qU[2]] || (ww[qU[31]] = ww[qU[2]].split("|")) === qU[44] || void 0 === ww[qU[31]] ? void 0 : ww[qU[31]][qU[1]]]) !== qU[44] && void 0 !== ww[qU[9]] ? ww[qU[9]] : qU[44],
-+         jj: ww[qU[3]],
-+         yp: (ww[qU[19]] = (ww[qU[43]] = ww[qU[4]].vY.zpw(ww[qU[4]].nC)) === qU[44] || void 0 === ww[qU[43]] || (ww[-qU[45]] = ww[qU[43]].inventory.getItemAtSelectedSlot()) === qU[44] || void 0 === ww[-qU[45]] ? void 0 : ww[-qU[45]].name) !== qU[44] && void 0 !== ww[qU[19]] ? ww[q … [truncated]
-+         PK: xw.z,
-+         UK: Pw,
-+         FK: mU
+-       const pI = (0, wJ.d)(JI),
++       const TO = (0, kD.e)(DO),
 ```
 
-#### 1275. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13131-L13135` → after: `L12451-L12455`)
+#### 853. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8181` → after: `L7474`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12451) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12451-L12455)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12451-L12455) · [Before (L13131-L13135)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13131-L13135)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7474) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7474)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7474) · [Before (L8181)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8181)
 
 ```diff
--     iI(45257);
--     new DI.e, new DI.d, new DI.d;
--     iI(46079);
--     var bi = iI(45254);
--     iI(46082), iI(45719), iI(45260);
-+     Uw(44700);
-+     new Ew.f, new Ew.b, new Ew.b;
-+     Uw(45505);
-+     var fU = Uw(44698);
-+     Uw(45508), Uw(45145), Uw(44703);
+-         shadowSize: xJ * II * (null !== (iI = pI.modelScale) && void 0 !== iI ? iI : 1)
++         shadowSize: LD * OO * (null !== (MO = TO.modelScale) && void 0 !== MO ? MO : 1)
 ```
 
-#### 1276. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13138` → after: `L12458`)
+#### 854. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8184-L8188` → after: `L7477-L7481`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12458) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12458)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12458) · [Before (L13138)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13138)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7477) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7477-L7481)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7477-L7481) · [Before (L8184-L8188)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8184-L8188)
 
 ```diff
--       const pI = II.nC.getState(JI, "rigAnimation");
-+       const Fw = ww.vY.getState(Pw, "rigAnimation");
+-     var XJ = iI(468),
+-       HJ = iI(6216),
+-       qJ = iI(41777),
+-       hJ = iI(415),
+-       ZJ = iI(485),
++     var XD = MO(390),
++       pD = MO(6098),
++       wD = MO(9569),
++       CD = MO(355),
++       ZD = MO(398),
 ```
 
-#### 1277. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13144` → after: `L12464`)
+#### 855. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8190-L8195` → after: `L7483-L7488`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12464) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12464)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12464) · [Before (L13144)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13144)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7483) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7483-L7488)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7483-L7488) · [Before (L8190-L8195)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8190-L8195)
 
 ```diff
--       return null !== (iI = II.nC.getState(JI, "animator")) && void 0 !== iI ? iI : null
-+       return null !== (Uw = ww.vY.getState(Pw, "animator")) && void 0 !== Uw ? Uw : null
+-       yJ = iI(2706);
+-     var cJ = iI(6171),
+-       nJ = iI(784),
+-       CJ = iI(6179),
+-       FJ = iI(45309),
+-       NJ = iI(6252);
++       UD = MO(2627);
++     var sD = MO(6065),
++       AD = MO(675),
++       RD = MO(6067),
++       jD = MO(44807),
++       eD = MO(6120);
 ```
 
-#### 1278. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13148-L13149` → after: `L12468-L12469`)
+#### 856. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8199-L8213` → after: `L7492-L7506`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12468) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12468-L12469)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12468-L12469) · [Before (L13148-L13149)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13148-L13149)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7492) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7492-L7506)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7492-L7506) · [Before (L8199-L8213)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8199-L8213)
 
 ```diff
--       const iI = Gi(II, JI.ZrI);
--       return null !== iI && iI.aU.ImI && !(0, bi.f)(II, JI.ZrI, JI.kU)
-+       const Uw = zU(ww, Pw.hDw);
-+       return null !== Uw && Uw.rV.XDw && !(0, fU.e)(ww, Pw.hDw, Pw.GV)
+-       WJ = new rI.j;
+-     var GJ = iI(45302),
+-       jJ = iI(45725),
+-       oJ = iI(45744),
+-       fJ = iI(45451),
+-       sJ = iI(45455),
+-       tJ = iI(45902),
+-       SJ = iI(45831),
+-       TJ = iI(45432),
+-       dJ = iI(45356),
+-       aJ = iI(45401),
+-       OJ = iI(45296),
+-       YJ = iI(45479),
+-       RJ = iI(45759),
+-       QJ = iI(45565);
++       WD = new SO.k;
++     var fD = MO(44794),
++       ND = MO(45190),
++       lD = MO(45209),
++       dD = MO(44953),
++       qD = MO(44957),
++       hD = MO(45367),
++       rD = MO(45289),
++       cD = MO(44949),
++       JD = MO(44870),
++       BD = MO(44909),
++       mD = MO(44788),
++       FD = MO(44973),
++       tD = MO(45228),
++       oD = MO(45056);
 ```
 
-#### 1279. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13151-L13153` → after: `L12471-L12473`)
+#### 857. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8216` → after: `L7509`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12471) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12471-L12473)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12471-L12473) · [Before (L13151-L13153)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13151-L13153)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7509) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7509)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7509) · [Before (L8216)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8216)
 
 ```diff
--     new DI.j(1, 0, 0), new DI.e, new DI.d, new DI.e;
--     new PI.e(1, 0, 0, .5), new PI.e(1, 0, 0, 1), new PI.e(1, .75, .1, 1);
--     new PI.e(0, 0, 0, 0);
-+     new Ew.m(1, 0, 0), new Ew.f, new Ew.b, new Ew.f;
-+     new hw.i(1, 0, 0, .5), new hw.i(1, 0, 0, 1), new hw.i(1, .75, .1, 1);
-+     new hw.i(0, 0, 0, 0);
+-         this.modelUrl = II, this.container = JI, this.adoptedNodes = iI, this.ip = pI
++         this.modelUrl = OO, this.container = DO, this.adoptedNodes = MO, this.TO = TO
 ```
 
-#### 1280. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13157-L13158` → after: `L12477-L12478`)
+#### 858. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8221` → after: `L7514`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12477) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12477-L12478)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12477-L12478) · [Before (L13157-L13158)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13157-L13158)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7514) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7514)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7514) · [Before (L8221)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8221)
 
 ```diff
--     var si = iI(45803),
--       ti = iI(13038);
-+     var kU = Uw(45229),
-+       xU = Uw(12857);
+-         if (!rI) throw new Error(`Could not find root node in model: ${pI}`);
++         if (!SO) throw new Error(`Could not find root node in model: ${TO}`);
 ```
 
-#### 1281. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13169` → after: `L12489`)
+#### 859. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8223` → after: `L7516`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12489) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12489)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12489) · [Before (L13169)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13169)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7516) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7516)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7516) · [Before (L8223)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8223)
 
 ```diff
--       if ((null === (pI = sI.e[II]) || void 0 === pI ? void 0 : pI.meta.rootId) !== JI) return !1;
-+       if ((null === (Fw = Gw.h[ww]) || void 0 === Fw ? void 0 : Fw.meta.rootId) !== Pw) return !1;
+-         rI.Gx.set(-rI.Gx.x, rI.Gx.y, rI.Gx.z), zJ(rI, mI);
++         SO.yL.set(-SO.yL.x, SO.yL.y, SO.yL.z), GD(SO, HO);
 ```
 
-#### 1282. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13174` → after: `L12494`)
+#### 860. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8233` → after: `L7526`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12494) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12494)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12494) · [Before (L13174)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13174)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7526) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7526)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7526) · [Before (L8233)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8233)
 
 ```diff
--         } = sI.e[II].meta;
-+         } = Gw.h[ww].meta;
+-         return mI.Gx.set(-mI.Gx.x, mI.Gx.y, mI.Gx.z), {
++         return HO.yL.set(-HO.yL.x, HO.yL.y, HO.yL.z), {
 ```
 
-#### 1283. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13182-L13183` → after: `L12502-L12503`)
+#### 861. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8244` → after: `L7537`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12502) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12502-L12503)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12502-L12503) · [Before (L13182-L13183)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13182-L13183)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7537) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7537)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7537) · [Before (L8244)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8244)
 
 ```diff
--       const iI = null === (JI = sI.e[II]) || void 0 === JI ? void 0 : JI.slabFullBlock;
--       return void 0 === iI ? null : sI.e[iI].id
-+       const Uw = null === (Pw = Gw.h[ww]) || void 0 === Pw ? void 0 : Pw.slabFullBlock;
-+       return void 0 === Uw ? null : Gw.h[Uw].id
+-         if (0 === pI.length) return void console.warn(`Mesh "${iI}" not found in model: ${this.modelUrl}`);
++         if (0 === TO.length) return void console.warn(`Mesh "${MO}" not found in model: ${this.modelUrl}`);
 ```
 
-#### 1284. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13198-L13212` → after: `L12518-L12532`)
+#### 862. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8246` → after: `L7539`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12518) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12518-L12532)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12518-L12532) · [Before (L13198-L13212)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13198-L13212)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7539) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7539)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7539) · [Before (L8246)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8246)
 
 ```diff
--     iI(46103);
--     var Oi = iI(13043),
--       Yi = iI(1928),
--       Ri = (iI(46086), iI(6254)),
--       Qi = iI(6171),
--       Ui = iI(45790),
--       li = iI(6179),
--       vi = iI(45843),
--       zi = iI(45356),
--       Bi = iI(45401),
--       Ip = iI(45381),
--       Jp = iI(45313),
--       ip = iI(45759),
--       pp = iI(45593),
--       rp = iI(45851);
-+     Uw(45518);
-+     var RU = Uw(12864),
-+       OU = Uw(1869),
-+       cU = (Uw(45512), Uw(6117)),
-+       TU = Uw(6061),
-+       JU = Uw(45225),
-+       VU = Uw(6063),
-+       rU = Uw(45265),
-+       IU = Uw(44798),
-+       XU = Uw(44841),
-+       NU = Uw(44828),
-+       bU = Uw(44767),
-+       wF = Uw(45194),
-+       PF = Uw(45032),
-+       UF = Uw(45273);
+-         if (!rI) throw new Error(`Could not merge the meshes named ${iI} in model: ${this.modelUrl}`);
++         if (!SO) throw new Error(`Could not merge the meshes named ${MO} in model: ${this.modelUrl}`);
 ```
 
-#### 1285. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13216` → after: `L12536`)
+#### 863. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8260` → after: `L7553`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12536) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12536)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12536) · [Before (L13216)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13216)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7553) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7553)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7553) · [Before (L8260)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8260)
 
 ```diff
--       (0, rp.b)(II);
-+       (0, UF.e)(ww);
+-             const II = BJ(iI, mI, this.ip),
++             const OO = nD(MO, HO, this.TO),
 ```
 
-#### 1286. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13220` → after: `L12540`)
+#### 864. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8265` → after: `L7558`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12540) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12540)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12540) · [Before (L13220)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13220)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7558) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7558)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7558) · [Before (L8265)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8265)
 
 ```diff
--       const rI = (0, Ip.m)(II, {
-+       const Dw = (0, NU.o)(ww, {
+-         else console.warn(`Node "${iI}" not found in model: ${this.modelUrl}`)
++         else console.warn(`Node "${MO}" not found in model: ${this.modelUrl}`)
 ```
 
-#### 1287. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13224` → after: `L12544`)
+#### 865. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8275` → after: `L7568`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12544) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12544)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12544) · [Before (L13224)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13224)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7568) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7568)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7568) · [Before (L8275)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8275)
 
 ```diff
--           samplingMode: Ip.g.nearestNearestMipLinear,
-+           samplingMode: NU.f.nearestNearestMipLinear,
+-             const II = "string" === typeof eI ? eI : eI.nodeName;
++             const OO = "string" === typeof zO ? zO : zO.nodeName;
 ```
 
-#### 1288. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13226-L13227` → after: `L12546-L12547`)
+#### 866. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8281` → after: `L7574`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12546) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12546-L12547)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12546-L12547) · [Before (L13226-L13227)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13226-L13227)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7574) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7574)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7574) · [Before (L8281)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8281)
 
 ```diff
--             wrapU: Ip.e.clamp,
--             wrapV: Ip.e.clamp,
-+             wrapU: NU.d.clamp,
-+             wrapV: NU.d.clamp,
+-         if (0 === wI.length) return void console.warn(`No descendant meshes under "${pI}" to merge in model: ${this.modelUrl}`);
++         if (0 === kO.length) return void console.warn(`No descendant meshes under "${TO}" to merge in model: ${this.modelUrl}`);
 ```
 
-#### 1289. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13233-L13235` → after: `L12553-L12555`)
+#### 867. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8295` → after: `L7588`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12553) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12553-L12555)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12553-L12555) · [Before (L13233-L13235)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13233-L13235)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7588) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7588)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7588) · [Before (L8295)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8295)
 
 ```diff
--         } = (0, zi.f)({
--           name: `${JI}BlockModelMeshMat`,
--           ip: II,
-+         } = (0, IU.g)({
-+           name: `${Pw}BlockModelMeshMat`,
-+           OF: ww,
+-         if (!xI) return void console.warn(`Merge failed for "${pI}" in model: ${this.modelUrl}`);
++         if (!LO) return void console.warn(`Merge failed for "${TO}" in model: ${this.modelUrl}`);
 ```
 
-#### 1290. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13238` → after: `L12558`)
+#### 868. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8301-L8302` → after: `L7594-L7595`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12558) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12558)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12558) · [Before (L13238)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13238)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7594) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7594-L7595)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7594-L7595) · [Before (L8301-L8302)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8301-L8302)
 
 ```diff
--             transparencyMode: Jp.e.MATERIAL_ALPHATEST,
-+             transparencyMode: bU.c.MATERIAL_ALPHATEST,
+-           of uI) null === PI || PI.pB() || (PI.computeWorldMatrix(!0), Ji(eI, PI), vJ(eI, DI.multiply(PI.getWorldMatrix().clone().invert())));
+-         xI.name = rI, (0, FJ.t)(xI, (() => {
++           of QO) null === EO || EO.mF() || (EO.computeWorldMatrix(!0), DM(zO, EO), bD(zO, PO.multiply(EO.getWorldMatrix().clone().invert())));
++         LO.name = SO, (0, jD.w)(LO, (() => {
 ```
 
-#### 1291. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13258` → after: `L12578`)
+#### 869. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8311` → after: `L7604`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12578) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12578)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12578) · [Before (L13258)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13258)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7604) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7604)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7604) · [Before (L8311)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8311)
 
 ```diff
--       return (0, ip.g)((0, kI.h)().ox, II, (0, pp.j)({
-+       return (0, wF.j)((0, ew.f)().vt, ww, (0, PF.h)({
+-         return null !== (JI = null !== (iI = this.container.transformNodes.find((JI => JI.name === II))) && void 0 !== iI ? iI : this.container.meshes.find((JI => JI.name === II))) && void 0 !== JI ? JI : null
++         return null !== (DO = null !== (MO = this.container.transformNodes.find((DO => DO.name === OO))) && void 0 !== MO ? MO : this.container.meshes.find((DO => DO.name === OO))) && void 0 !== DO ? DO : null
 ```
 
-#### 1292. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13273-L13274` → after: `L12593-L12594`)
+#### 870. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8320` → after: `L7613`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12593) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12593-L12594)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12593-L12594) · [Before (L13273-L13274)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13273-L13274)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7613) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7613)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7613) · [Before (L8320)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8320)
 
 ```diff
--         const iI = wp(`${JI}CstmPlnMdl1`);
--         iI.QG = !1, iI.rotation.set(...gI.rotation), iI.bakeCurrentTransformIntoVertices();
-+         const Uw = jF(`${Pw}CstmPlnMdl1`);
-+         Uw.Sy = !1, Uw.rotation.set(...pw.rotation), Uw.bakeCurrentTransformIntoVertices();
+-         for (const JI of [...II]) JI.pB() || this.adoptedNodes.has(JI) || JI.dispose()
++         for (const DO of [...OO]) DO.mF() || this.adoptedNodes.has(DO) || DO.dispose()
 ```
 
-#### 1293. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13278-L13279` → after: `L12598-L12599`)
+#### 871. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8329-L8332` → after: `L7622-L7625`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12598) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12598-L12599)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12598-L12599) · [Before (L13278-L13279)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13278-L13279)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7622) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7622-L7625)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7622-L7625) · [Before (L8329-L8332)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8329-L8332)
 
 ```diff
--       const EI = (0, ip.d)(rI, mI.size > 1, !1);
--       return EI.QG = !1, EI
-+       const jw = (0, wF.h)(Dw, uw.size > 1, !1);
-+       return jw.Sy = !1, jw
+-       const iI = new rI.j,
+-         pI = new rI.e,
+-         mI = new rI.j;
+-       JI.decompose(mI, pI, iI), II.position = iI, II.rotationQuaternion = pI, II.Gx = mI
++       const MO = new SO.k,
++         TO = new SO.g,
++         HO = new SO.k;
++       DO.decompose(HO, TO, MO), OO.position = MO, OO.rotationQuaternion = TO, OO.yL = HO
 ```
 
-#### 1294. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13310` → after: `L12630`)
+#### 872. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8337` → after: `L7630`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12630) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12630)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12630) · [Before (L13310)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13310)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7630) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7630)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7630) · [Before (L8337)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8337)
 
 ```diff
--     new DI.j(.5, .5, .5);
-+     new Ew.m(.5, .5, .5);
+-       JI.position = II.position.clone(), iI ? JI.rotationQuaternion = new rI.e(iI.x, iI.y, iI.z, iI.w) : JI.rotation = II.rotation.clone(), JI.Gx = II.Gx.clone()
++       DO.position = OO.position.clone(), MO ? DO.rotationQuaternion = new SO.g(MO.x, MO.y, MO.z, MO.w) : DO.rotation = OO.rotation.clone(), DO.yL = OO.yL.clone()
 ```
 
-#### 1295. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13314` → after: `L12634`)
+#### 873. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8341` → after: `L7634`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12634) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12634)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12634) · [Before (L13314)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13314)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7634) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7634)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7634) · [Before (L8341)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8341)
 
 ```diff
--       (0, rp.b)(II);
-+       (0, UF.e)(ww);
+-       return (0, YJ.e)(JI) ? (0, RJ.k)(JI.ox, II) : new((0, QJ.d)().TransformNode)(II, iI)
++       return (0, FD.h)(DO) ? (0, tD.m)(DO.YL, OO) : new((0, oD.e)().TransformNode)(OO, MO)
 ```
 
-#### 1296. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13326` → after: `L12646`)
+#### 874. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8345` → after: `L7638`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12646) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12646)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12646) · [Before (L13326)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13326)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7638) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7638)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7638) · [Before (L8345)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8345)
 
 ```diff
--       return mI.Iy(!0), mI
-+       return uw.XM(!0), uw
+-       return (0, YJ.e)(II[0]) ? (0, RJ.d)(II, !1) : (0, FJ.w)(II)
++       return (0, FD.h)(OO[0]) ? (0, tD.i)(OO, !1) : (0, jD.z)(OO)
 ```
 
-#### 1297. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13328-L13331` → after: `L12648-L12651`)
+#### 875. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8353` → after: `L7646`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12648) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12648-L12651)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12648-L12651) · [Before (L13328-L13331)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13328-L13331)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7646) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7646)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7646) · [Before (L8353)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8353)
 
 ```diff
--     var Lp = iI(45888),
--       Xp = iI(13040),
--       Hp = iI(13073),
--       qp = iI(45765);
-+     var QF = Uw(45308),
-+       hF = Uw(12859),
-+       EF = Uw(12889),
-+       ZF = Uw(45200);
+-       return ["Mesh", "LiteMesh"].includes(II.getClassName()) && II.getTotalVertices() > 0 ? II : null
++       return ["Mesh", "LiteMesh"].includes(OO.getClassName()) && OO.getTotalVertices() > 0 ? OO : null
 ```
 
-#### 1298. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13335` → after: `L12655`)
+#### 876. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8360-L8366` → after: `L7653-L7659`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12655) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12655)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12655) · [Before (L13335)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13335)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7653) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7653-L7659)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7653-L7659) · [Before (L8360-L8366)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8360-L8366)
 
 ```diff
--         Tr: iI,
-+         xD: Uw,
+-     var Ei = iI(45772),
+-       gi = iI(45381),
+-       wi = iI(45367);
+-     iI(46082);
+-     var Mi = iI(45676),
+-       ui = iI(46079),
+-       xi = iI(7322);
++     var HM = MO(45238),
++       IM = MO(44891),
++       uM = MO(44882);
++     MO(45574);
++     var kM = MO(45146),
++       aM = MO(45570),
++       QM = MO(7238);
 ```
 
-#### 1299. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13347` → after: `L12667`)
+#### 877. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8389-L8390` → after: `L7682-L7683`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12667) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12667)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12667) · [Before (L13347)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13347)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7682) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7682-L7683)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7682-L7683) · [Before (L8389-L8390)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8389-L8390)
 
 ```diff
--           Tr: iI[1],
-+           xD: Uw[1],
+-       const EI = (0, Ei.d)(II),
+-         gI = null !== (iI = EI.meshMetadata.lifeformTypeForModelOverride) && void 0 !== iI ? iI : II,
++       const IO = (0, HM.e)(OO),
++         uO = null !== (MO = IO.meshMetadata.lifeformTypeForModelOverride) && void 0 !== MO ? MO : OO,
 ```
 
-#### 1300. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13352-L13353` → after: `L12672-L12673`)
+#### 878. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8394-L8395` → after: `L7687-L7688`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12672) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12672-L12673)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12672-L12673) · [Before (L13352-L13353)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13352-L13353)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7687) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7687-L7688)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7687-L7688) · [Before (L8394-L8395)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8394-L8395)
 
 ```diff
--       }(JI((0, Xp.n)(II.postPiece, null))), EI = DI.d.Translation(-rI, -iI, -mI).multiply(DI.d.Scaling(1 / pI, 1 / pI, 1 / pI)).multiply(DI.d.Translation(0, -.5, 0)), gI = (II, iI) => {
--         const pI = pI => (0, qp.g)((0, qp.b)(JI((0, Xp.n)(II, pI))), iI.m);
-+       }(Pw((0, hF.l)(ww.postPiece, null))), jw = Ew.b.Translation(-Dw, -Uw, -uw).multiply(Ew.b.Scaling(1 / Fw, 1 / Fw, 1 / Fw)).multiply(Ew.b.Translation(0, -.5, 0)), pw = (ww, Uw) => {
-+         const Fw = Fw => (0, ZF.j)((0, ZF.d)(Pw((0, hF.l)(ww, Fw))), Uw.m);
+-         for (const II of zI.c) wI.push(BI.e[II][(0, IJ.e)(II)].atlasIdx);
+-         MI = JJ.i
++         for (const OO of GO.c) kO.push(nO.c[OO][(0, OD.e)(OO)].atlasIdx);
++         aO = DD.e
 ```
 
-#### 1301. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13356` → after: `L12676`)
+#### 879. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8398-L8399` → after: `L7691-L7692`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12676) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12676)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12676) · [Before (L13356)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13356)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7691) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7691-L7692)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7691-L7692) · [Before (L8398-L8399)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8398-L8399)
 
 ```diff
--           arms: Xp.r.map(((II, JI) => pI(JI)))
-+           arms: hF.p.map(((ww, Pw) => Fw(Pw)))
+-           iI = (0, iJ.c)(JI, "default");
+-         for (wI.push(iI.atlasIdx1), wI.push(iI.atlasIdx2), wI.push(iI.atlasIdx3); MI * MI < pJ.u[JI].length;) MI *= 2
++           MO = (0, MD.b)(DO, "default");
++         for (kO.push(MO.atlasIdx1), kO.push(MO.atlasIdx2), kO.push(MO.atlasIdx3); aO * aO < TD.r[DO].length;) aO *= 2
 ```
 
-#### 1302. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13361` → after: `L12681`)
+#### 880. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8409` → after: `L7702`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12681) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12681)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12681) · [Before (L13361)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13361)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7702) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7702)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7702) · [Before (L8409)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8409)
 
 ```diff
--         top: gI(II.topPiece, EI.multiply(DI.d.Translation(0, -1, 0))),
-+         top: pw(ww.topPiece, jw.multiply(Ew.b.Translation(0, -1, 0))),
+-         } = (0, Ei.d)(II), pI = (0, hJ.g)() || !1, rI = null !== (JI = iI.lifeformTypeForModelOverride) && void 0 !== JI ? JI : II, mI = pI ? cJ.c.getModel(`${rI}_Model`, CJ.e.LIFEFORM) : null, EI = mI && !mI.notFound;
++         } = (0, HM.e)(OO), TO = (0, CD.g)() || !1, SO = null !== (DO = MO.lifeformTypeForModelOverride) && void 0 !== DO ? DO : OO, HO = TO ? sD.b.getModel(`${SO}_Model`, RD.g.LIFEFORM) : null, IO = HO && !HO.notFound;
 ```
 
-#### 1303. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13364` → after: `L12684`)
+#### 881. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8412-L8415` → after: `L7705-L7708`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12684) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12684)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12684) · [Before (L13364)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13364)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7705) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7705-L7708)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7705-L7708) · [Before (L8412-L8415)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8412-L8415)
 
 ```diff
--           arms: wI.arms.map(((II, JI) => (0, qp.f)([
-+           arms: ow.arms.map(((ww, Pw) => (0, ZF.h)([
+-           const II = EI ? CJ.g.LIFEFORM_ATLAS : CJ.g.PLAYER_ASSET;
+-           gI = cJ.c.getTexture("Player_Atlas", II).url
+-         } else gI = cJ.c.getTexture(`${II}_Atlas`, CJ.g.LIFEFORM_ATLAS).url;
+-         let wI = EI ? mI.url : (0, GJ.h)(rI, `${rI}_Model.glb`);
++           const OO = IO ? RD.k.LIFEFORM_ATLAS : RD.k.PLAYER_ASSET;
++           uO = sD.b.getTexture("Player_Atlas", OO).url
++         } else uO = sD.b.getTexture(`${OO}_Atlas`, RD.k.LIFEFORM_ATLAS).url;
++         let kO = IO ? HO.url : (0, fD.g)(SO, `${SO}_Model.glb`);
 ```
 
-#### 1304. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13378` → after: `L12698`)
+#### 882. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8417` → after: `L7710`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12698) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12698)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12698) · [Before (L13378)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13378)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7710) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7710)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7710) · [Before (L8417)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8417)
 
 ```diff
--       return (0, qp.f)([iI, ...rI].map((II => [II, null])))
-+       return (0, ZF.h)([Uw, ...Dw].map((ww => [ww, null])))
+-         const MI = (0, rJ.d)(rI),
++         const aO = (0, SD.c)(SO),
 ```
 
-#### 1305. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13390-L13391` → after: `L12710-L12711`)
+#### 883. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8421` → after: `L7714`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12710) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12710-L12711)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12710-L12711) · [Before (L13390-L13391)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13390-L13391)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7714) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7714)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7714) · [Before (L8421)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8421)
 
 ```diff
--       if (!pI) throw new Error(`"${iI}" has no node named "${JI}"`);
--       if (!pI.length) throw new Error(`"${iI}" node "${JI}" has no mesh`);
-+       if (!Fw) throw new Error(`"${Uw}" has no node named "${Pw}"`);
-+       if (!Fw.length) throw new Error(`"${Uw}" node "${Pw}" has no mesh`);
+-               pI = (0, GJ.h)(II, `${II}${AJ}`)
++               TO = (0, fD.g)(OO, `${OO}${yD}`)
 ```
 
-#### 1306. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13393-L13394` → after: `L12713-L12714`)
+#### 884. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8425-L8431` → after: `L7718-L7724`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12713) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12713-L12714)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12713-L12714) · [Before (L13393-L13394)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13393-L13394)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7718) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7718-L7724)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7718-L7724) · [Before (L8425-L8431)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8425-L8431)
 
 ```diff
--         const iI = (0, ci.n)(II, JI);
--         return (0, qp.g)(iI, II.worldMatrix(JI, !1)),
-+         const Uw = (0, lU.o)(ww, Pw);
-+         return (0, ZF.j)(Uw, ww.worldMatrix(Pw, !1)),
+-             const rI = (0, NJ.m)(pI);
+-             if (!rI) return console.error(`Pre-reconstructed GLB for ${II} is no longer base64-inlined - cannot verify its build hash. Falling back to runtime reconstruction.`), null;
+-             const mI = (0, NJ.m)(JI);
+-             if (!mI) return console.error(`GLB for ${II} is no longer base64-inlined - cannot verify the pre-reconstructed build hash. Falling back to runtime reconstruction.`), null;
+-             const EI = (0, NJ.d)(rI.base64),
+-               gI = (0, FJ.i)(iI, mI.base64);
+-             if ((0, FJ.A)(EI) !== gI) return console.error(`Stale pre-reconstructed model for ${II} - re-run \`npm run buildMeshes\`. Falling back to runtime reconstruction.`), null;
++             const SO = (0, eD.l)(TO);
++             if (!SO) return console.error(`Pre-reconstructed GLB for ${OO} is no longer base64-inlined - cannot verify its build hash. Falling back to runtime reconstruction.`), null;
++             const HO = (0, eD.l)(DO);
++             if (!HO) return console.error(`GLB for ${OO} is no longer base64-inlined - cannot verify the pre-reconstructed build hash. Falling back to runtime reconstruction.`), null;
++             const IO = (0, eD.e)(SO.base64),
++               uO = (0, jD.j)(MO, HO.base64);
++             if ((0, jD.D)(IO) !== uO) return console.error(`Stale pre-reconstructed model for ${OO} - re-run \`npm run buildMeshes\`. Falling back to runtime reconstruction.`), null;
 ```
 
-#### 1307. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13408` → after: `L12728`)
+#### 885. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8440` → after: `L7733`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12728) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12728)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12728) · [Before (L13408)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13408)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7733) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7733)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7733) · [Before (L8440)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8440)
 
 ```diff
--       return (0, qp.f)(rI)
-+       return (0, ZF.h)(Dw)
+-       await (0, xi.o)(`lifeform ${II} materials`);
++       await (0, QM.v)(`lifeform ${OO} materials`);
 ```
 
-#### 1308. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13410` → after: `L12730`)
+#### 886. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8451` → after: `L7744`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12730) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12730)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12730) · [Before (L13410)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13410)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7744) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7744)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7744) · [Before (L8451)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8451)
 
 ```diff
--     var cp = iI(45834);
-+     var aF = Uw(45255);
+-       if (!(0, nJ.G)(EI.getArmourMetadata)) {
++       if (!(0, AD.B)(IO.getArmourMetadata)) {
 ```
 
-#### 1309. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13412` → after: `L12732`)
+#### 887. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8460` → after: `L7753`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12732) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12732)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12732) · [Before (L13412)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13412)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7753) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7753)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7753) · [Before (L8460)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8460)
 
 ```diff
--         fence: Xp.t
-+         fence: hF.q
+-             ip: iI,
++             TO: MO,
 ```
 
-#### 1310. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13419` → after: `L12739`)
+#### 888. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8462` → after: `L7755`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12739) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12739)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12739) · [Before (L13419)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13419)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7755) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7755)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7755) · [Before (L8462)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8462)
 
 ```diff
--         rI = await (0, Bi.f)("", II, pI, (() => Qi.c.getModelOverride(JI) ? {
-+         Dw = await (0, XU.h)("", ww, Fw, (() => TU.c.getModelOverride(Pw) ? {
+-               transparencyMode: kI.e.MATERIAL_OPAQUE,
++               transparencyMode: gO.d.MATERIAL_OPAQUE,
 ```
 
-#### 1311. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13429` → after: `L12749`)
+#### 889. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8467` → after: `L7760`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12749) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12749)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12749) · [Before (L13429)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13429)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7760) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7760)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7760) · [Before (L8467)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8467)
 
 ```diff
--       return JI ? iI & Xp.h ? II.stackedPost : II.post : II.top
-+       return Pw ? Uw & hF.i ? ww.stackedPost : ww.post : ww.top
+-                 samplingMode: gi.g.nearest,
++                 samplingMode: IM.e.nearest,
 ```
 
-#### 1312. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13434` → after: `L12754`)
+#### 890. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8477` → after: `L7770`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12754) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12754)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12754) · [Before (L13434)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13434)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7770) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7770)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7770) · [Before (L8477)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8477)
 
 ```diff
--       const mI = sI.o[(0, Hp.i)(JI.textureInfo)];
-+       const uw = Gw.s[(0, EF.k)(Pw.textureInfo)];
+-               (0, wi.r)(II, tJ.d, {
++               (0, uM.k)(OO, hD.c, {
 ```
 
-#### 1313. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13439-L13440` → after: `L12759-L12760`)
+#### 891. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8479` → after: `L7772`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12759) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12759-L12760)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12759-L12760) · [Before (L13439-L13440)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13439-L13440)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7772) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7772)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7772) · [Before (L8479)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8479)
 
 ```diff
--         const pI = (0, cp.h)();
--         for (let rI = 1; rI < iI.length; rI += 2) iI[rI] = (0, cp.f)(JI, iI[rI], pI)
-+         const Fw = (0, aF.g)();
-+         for (let Dw = 1; Dw < Uw.length; Dw += 2) Uw[Dw] = (0, aF.e)(Pw, Uw[Dw], Fw)
+-               }), (0, sJ.d)(II, (0, eI.h)().ox), (0, TJ.c)(II), (0, wi.r)(II, SJ.c), (0, wi.K)(II)
++               }), (0, qD.c)(OO, (0, zO.f)().YL), (0, cD.d)(OO), (0, uM.k)(OO, rD.b), (0, uM.D)(OO)
 ```
 
-#### 1314. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13446` → after: `L12766`)
+#### 892. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8483` → after: `L7776`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12766) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12766)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12766) · [Before (L13446)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13446)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7776) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7776)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7776) · [Before (L8483)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8483)
 
 ```diff
--         } = null !== (rI = pI.named) && void 0 !== rI ? rI : {},
-+         } = null !== (Dw = Fw.named) && void 0 !== Dw ? Dw : {},
+-         }(`${II}ArmourMaterial`, iI, JI), ZI = iI.textureOffsets, KI = iI.isArmourVisibleByDefault
++         }(`${OO}ArmourMaterial`, MO, DO), ZO = MO.textureOffsets, KO = MO.isArmourVisibleByDefault
 ```
 
-#### 1315. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13448` → after: `L12768`)
+#### 893. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8485` → after: `L7778`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12768) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12768)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12768) · [Before (L13448)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13448)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7778) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7778)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7778) · [Before (L8485)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8485)
 
 ```diff
--         uI = (0, ip.g)((0, kI.h)().ox, iI, {
-+         Kw = (0, wF.j)((0, ew.f)().vt, Uw, {
+-       const yI = (0, rJ.d)(gI);
++       const UO = (0, SD.c)(uO);
 ```
 
-#### 1316. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13453` → after: `L12773`)
+#### 894. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8487` → after: `L7780`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12773) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12773)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12773) · [Before (L13453)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13453)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7780) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7780)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7780) · [Before (L8487)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8487)
 
 ```diff
--             color: (0, ci.m)(EI, ci.b, gI)
-+             color: (0, lU.m)(jw, lU.e, pw)
+-         const rI = await (0, aJ.e)(iI, pI, {}).catch((II => (console.error(`Failed to parse pre-reconstructed model for ${JI} - falling back to runtime reconstruction.`, II, ...null !== II && void 0 !== II && II.innerError ? [II.innerError] : []), null)));
++         const SO = await (0, BD.f)(MO, TO, {}).catch((OO => (console.error(`Failed to parse pre-reconstructed model for ${DO} - falling back to runtime reconstruction.`, OO, ...null !== OO && void 0 !== OO && OO.innerError ? [OO.innerError] : []), null)));
 ```
 
-#### 1317. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13456` → after: `L12776`)
+#### 895. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8489` → after: `L7782`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12776) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12776)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12776) · [Before (L13456)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13456)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7782) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7782)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7782) · [Before (L8489)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8489)
 
 ```diff
--       return uI.material = Ui.c.getBlockAtlasMaterialForPlacement(II, !!JI.transTex, !!JI.unlitStandaloneMesh), uI.QG = !1, uI
-+       return Kw.material = JU.c.getBlockAtlasMaterialForPlacement(ww, !!Pw.transTex, !!Pw.unlitStandaloneMesh), Kw.Sy = !1, Kw
+-         await (0, xi.o)(`lifeform ${II} model`), rI.addAllToScene();
++         await (0, QM.v)(`lifeform ${OO} model`), SO.addAllToScene();
 ```
 
-#### 1318. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13460` → after: `L12780`)
+#### 896. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8501` → after: `L7794`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12780) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12780)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12780) · [Before (L13460)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13460)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7794) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7794)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7794) · [Before (L8501)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8501)
 
 ```diff
--       if (!iI) throw new Error(`"${JI.name}" has no connecting model GLB for model "${JI.model}"`);
-+       if (!Uw) throw new Error(`"${Pw.name}" has no connecting model GLB for model "${Pw.model}"`);
+-         if (!mI) return rI.dispose(), console.error(`Corrupt pre-reconstructed model for ${JI} (no __root__) - falling back to runtime reconstruction.`), null;
++         if (!HO) return SO.dispose(), console.error(`Corrupt pre-reconstructed model for ${DO} (no __root__) - falling back to runtime reconstruction.`), null;
 ```
 
-#### 1319. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13465-L13466` → after: `L12785-L12786`)
+#### 897. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8505` → after: `L7798`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12785) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12785-L12786)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12785-L12786) · [Before (L13465-L13466)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13465-L13466)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7798) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7798)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7798) · [Before (L8505)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8505)
 
 ```diff
--       }(II, iI), rI = void 0 !== JI.attachedTop, mI = rI ? [...Xp.f, ...Xp.f.map((II => II | Xp.h))] : Xp.f, EI = new Map;
--       for (const gI of mI) EI.set(gI, (() => bp(II, JI, `${JI.name}|${gI}ConnectingModel`, Zp(Vp(pI, rI, gI), gI))));
-+       }(ww, Uw), Dw = void 0 !== Pw.attachedTop, uw = Dw ? [...hF.h, ...hF.h.map((ww => ww | hF.i))] : hF.h, jw = new Map;
-+       for (const pw of uw) jw.set(pw, (() => mF(ww, Pw, `${Pw.name}|${pw}ConnectingModel`, WF(MF(Fw, Dw, pw), pw))));
+-         const iI = await (0, aJ.e)("", JI, {
++         const MO = await (0, BD.f)("", DO, {
 ```
 
-#### 1320. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13486` → after: `L12806`)
+#### 898. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8508` → after: `L7801`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12806) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12806)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12806) · [Before (L13486)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13486)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7801) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7801)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7801) · [Before (L8508)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8508)
 
 ```diff
--       const [JI, iI] = Oi.l.bottom.map(II), {
-+       const [Pw, Uw] = RU.k.bottom.map(ww), {
+-         await (0, xi.o)(`lifeform ${II} model`), cI = yI ? UJ.reconstructModel(iI, yI.reconstructionSchema, JI, xI) : {
++         await (0, QM.v)(`lifeform ${OO} model`), sO = UO ? vD.reconstructModel(MO, UO.reconstructionSchema, DO, LO) : {
 ```
 
-#### 1321. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13489` → after: `L12809`)
+#### 899. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8513-L8514` → after: `L7806-L7807`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12809) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12809)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12809) · [Before (L13489)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13489)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7806) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7806-L7807)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7806-L7807) · [Before (L8513-L8514)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8513-L8514)
 
 ```diff
--       } = Gp(JI, iI), mI = rI[0] - pI[0], EI = DI.d.Translation(-(pI[0] + rI[0]) / 2, -rI[1], -(pI[2] + rI[2]) / 2).multiply(DI.d.Scaling(1 / mI, 1 / mI, 1 / mI)).multiply(DI.d.Translation(0, .5, 0)), gI = (II, JI) => {
-+       } = BF(Pw, Uw), uw = Dw[0] - Fw[0], jw = Ew.b.Translation(-(Fw[0] + Dw[0]) / 2, -Dw[1], -(Fw[2] + Dw[2]) / 2).multiply(Ew.b.Scaling(1 / uw, 1 / uw, 1 / uw)).multiply(Ew.b.Translation(0, .5, 0)), pw = (ww, Pw) => {
+-       await (0, xi.o)(`lifeform ${II} meshes`);
+-       const nI = (0, eI.h)(),
++       await (0, QM.v)(`lifeform ${OO} meshes`);
++       const AO = (0, zO.f)(),
 ```
 
-#### 1322. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13492-L13493` → after: `L12812-L12813`)
+#### 900. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8516` → after: `L7809`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12812) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12812-L12813)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12812-L12813) · [Before (L13492-L13493)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13492-L13493)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7809) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7809)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7809) · [Before (L8516)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8516)
 
 ```diff
--           left: (0, qp.g)((0, qp.b)(iI), JI.m),
--           right: (0, qp.g)((0, qp.b)(pI), JI.m)
-+           left: (0, ZF.j)((0, ZF.d)(Uw), Pw.m),
-+           right: (0, ZF.j)((0, ZF.d)(Fw), Pw.m)
+-           ox: CI
++           YL: RO
 ```
 
-#### 1323. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13495` → after: `L12815`)
+#### 901. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8518-L8519` → after: `L7811-L7812`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12815) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12815)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12815) · [Before (L13495)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13495)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7811) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7811-L7812)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7811-L7812) · [Before (L8518-L8519)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8518-L8519)
 
 ```diff
--       }, [wI, MI] = Oi.l.top.map(II);
-+       }, [ow, Lw] = RU.k.top.map(ww);
+-         FI = CI.PU,
+-         NI = mI || !CI.lF;
++         jO = RO.jF,
++         eO = HO || !RO.yR;
 ```
 
-#### 1324. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13498` → after: `L12818`)
+#### 902. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8522-L8523` → after: `L7815-L7816`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12818) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12818)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12818) · [Before (L13498)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13498)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7815) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7815-L7816)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7815-L7816) · [Before (L8522-L8523)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8522-L8523)
 
 ```diff
--         top: gI([wI, MI], EI.multiply(DI.d.Translation(0, -1, 0)))
-+         top: pw([ow, Lw], jw.multiply(Ew.b.Translation(0, -1, 0)))
+-         const II = (0, GJ.e)(rI) ? hI : null !== (AI = null !== DI && void 0 !== DI && DI.includes(rI.name) ? qI : null) && void 0 !== AI ? AI : HI;
+-         II && NI && (mI ? JI.TiI(rI, !1) : CI.BmI(rI)), (0, FJ.p)(rI) || (0, FJ.y)(rI, 1 / 512), rI.prI(), rI.material = II, rI.sideOrientation = kI.e.CounterClockWiseSideOrientation, (0, YJ.e)(rI) ? null !== LI && void 0 !== LI && LI.includes(rI.name) && (rI.noSunShadowVertices  … [truncated]
++         const OO = (0, fD.e)(SO) ? CO : null !== (yO = null !== PO && void 0 !== PO && PO.includes(SO.name) ? wO : null) && void 0 !== yO ? yO : pO;
++         OO && eO && (HO ? DO.KMO(SO, !1) : RO.tHO(SO)), (0, jD.s)(SO) || (0, jD.A)(SO, 1 / 512), SO.cTO(), SO.material = OO, SO.sideOrientation = gO.d.CounterClockWiseSideOrientation, (0, FD.h)(SO) ? null !== xO && void 0 !== xO && xO.includes(SO.name) && (SO.noSunShadowVertices  … [truncated]
 ```
 
-#### 1325. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13506-L13507` → after: `L12826-L12827`)
+#### 903. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8526` → after: `L7819`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12826) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12826-L12827)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12826-L12827) · [Before (L13506-L13507)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13506-L13507)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7819) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7819)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7819) · [Before (L8526)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8526)
 
 ```diff
--         EI = DI.d.Translation(-rI, 0, -mI).multiply(DI.d.RotationY(JI ? Math.PI / 2 : -Math.PI / 2)).multiply(DI.d.Translation(rI, 0, mI));
--       return (0, qp.g)((0, qp.b)(II), EI.m)
-+         jw = Ew.b.Translation(-Dw, 0, -uw).multiply(Ew.b.RotationY(Pw ? Math.PI / 2 : -Math.PI / 2)).multiply(Ew.b.Translation(Dw, 0, uw));
-+       return (0, ZF.j)((0, ZF.d)(ww), jw.m)
+-         ((0, YJ.e)(rI) ? !rI.material : !rI.k_().meshes.includes(rI)) && 0 === rI.getChildMeshes().length && rI.Iy(!1)
++         ((0, FD.h)(SO) ? !SO.material : !SO.iG().meshes.includes(SO)) && 0 === SO.getChildMeshes().length && SO.eZ(!1)
 ```
 
-#### 1326. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13516` → after: `L12836`)
+#### 904. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8532` → after: `L7825`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12836) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12836)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12836) · [Before (L13516)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13516)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7825) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7825)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7825) · [Before (L8532)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8532)
 
 ```diff
--         EI = (0, qp.f)([
-+         jw = (0, ZF.h)([
+-           "ArmLeftMesh" === kI.name && kI.translate(rI.j.LeftReadOnly, II), "ArmRightMesh" === kI.name && kI.translate(rI.j.RightReadOnly, II), "HeadMesh" === kI.name && kI.translate(rI.j.DownReadOnly, II), "LegLeftMesh" === kI.name && kI.translate(rI.j.UpReadOnly, II), "LegRight … [truncated]
++           "ArmLeftMesh" === gO.name && gO.translate(SO.k.LeftReadOnly, OO), "ArmRightMesh" === gO.name && gO.translate(SO.k.RightReadOnly, OO), "HeadMesh" === gO.name && gO.translate(SO.k.DownReadOnly, OO), "LegLeftMesh" === gO.name && gO.translate(SO.k.UpReadOnly, OO), "LegRight … [truncated]
 ```
 
-#### 1327. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13520` → after: `L12840`)
+#### 905. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8539` → after: `L7832`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12840) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12840)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12840) · [Before (L13520)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13520)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7832) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7832)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7832) · [Before (L8539)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8539)
 
 ```diff
--       return (0, qp.g)(EI, DI.d.RotationY((JI - 1) * Math.PI / 2).m)
-+       return (0, ZF.j)(jw, Ew.b.RotationY((Pw - 1) * Math.PI / 2).m)
+-         for (const rI of WI) rI.material && CI.BmI(rI);
++         for (const SO of WO) SO.material && RO.tHO(SO);
 ```
 
-#### 1328. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13527` → after: `L12847`)
+#### 906. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8541-L8542` → after: `L7834-L7835`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12847) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12847)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12847) · [Before (L13527)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13527)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7834) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7834-L7835)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7834-L7835) · [Before (L8541-L8542)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8541-L8542)
 
 ```diff
--       return `${II}|${JI}`
-+       return `${ww}|${Pw}`
+-         const II = (0, GJ.h)("Player", "cape_cuboid_18_12.glb").replace("model/gltf-binary;", ""),
+-           iI = await (0, aJ.b)("", JI, {
++         const OO = (0, fD.g)("Player", "cape_cuboid_18_12.glb").replace("model/gltf-binary;", ""),
++           MO = await (0, BD.e)("", DO, {
 ```
 
-#### 1329. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13529-L13531` → after: `L12849-L12851`)
+#### 907. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8548-L8550` → after: `L7841-L7843`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12849) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12849-L12851)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12849-L12851) · [Before (L13529-L13531)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13529-L13531)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7841) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7841-L7843)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7841-L7843) · [Before (L8548-L8550)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8548-L8550)
 
 ```diff
--     var dp = iI(45367),
--       ap = iI(45385);
--     iI(7322);
-+     var vF = Uw(44814),
-+       CF = Uw(44836);
-+     Uw(7245);
+-           } = JI.e_();
+-           if (rI.j.DistanceSquared(II.minimum, II.maximum)) {
+-             (0, FJ.p)(JI) || (0, FJ.y)(JI, 1 / 128), JI.name = "Cape", JI.Gx = JI.Gx.scale(.12), JI.QG = !1, VI = JI;
++           } = DO.YG();
++           if (SO.k.DistanceSquared(OO.minimum, OO.maximum)) {
++             (0, jD.s)(DO) || (0, jD.A)(DO, 1 / 128), DO.name = "Cape", DO.yL = DO.yL.scale(.12), DO.dW = !1, iO = DO;
 ```
 
-#### 1330. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13535` → after: `L12855`)
+#### 908. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8557` → after: `L7850`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12855) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12855)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12855) · [Before (L13535)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13535)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7850) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7850)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7850) · [Before (L8557)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8557)
 
 ```diff
--       alpha: ni.p
-+       alpha: dU.m
+-           ip: JI,
++           TO: DO,
 ```
 
-#### 1331. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13537` → after: `L12857`)
+#### 909. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8563` → after: `L7856`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12857) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12857)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12857) · [Before (L13537)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13537)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7856) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7856)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7856) · [Before (L8563)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8563)
 
 ```diff
--     ni.w, ni.s, dp.g.always;
-+     dU.p, dU.n, vF.f.always;
+-           meshGroupsWithDifferentAtlases: Object.fromEntries(Object.entries(null !== (pI = EI.meshMetadata.meshGroupsWithDifferentAtlases) && void 0 !== pI ? pI : {}).map((JI => {
++           meshGroupsWithDifferentAtlases: Object.fromEntries(Object.entries(null !== (TO = IO.meshMetadata.meshGroupsWithDifferentAtlases) && void 0 !== TO ? TO : {}).map((DO => {
 ```
 
-#### 1332. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13554-L13555` → after: `L12874-L12875`)
+#### 910. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8566` → after: `L7859`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12874) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12874-L12875)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12874-L12875) · [Before (L13554-L13555)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13554-L13555)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7859) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7859)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7859) · [Before (L8566)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8566)
 
 ```diff
--                 const EI = wp(`${JI.name}BlkMdl${pI<2?1:2}`);
--                 return EI.QG = !1, EI.rotation.set(...rI), EI.position.set(...mI), EI.bakeCurrentTransformIntoVertices(), EI.material = iI, EI
-+                 const jw = jF(`${Pw.name}BlkMdl${Fw<2?1:2}`);
-+                 return jw.Sy = !1, jw.rotation.set(...Dw), jw.position.set(...uw), jw.bakeCurrentTransformIntoVertices(), jw.material = Uw, jw
+-               numTexturesInAtlas: "default" === pI.numTexturesInAtlas ? "Player" === gI ? MI : pJ.u[II].length : pI.numTexturesInAtlas
++               numTexturesInAtlas: "default" === TO.numTexturesInAtlas ? "Player" === uO ? aO : TD.r[OO].length : TO.numTexturesInAtlas
 ```
 
-#### 1333. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13557-L13558` → after: `L12877-L12878`)
+#### 911. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8570` → after: `L7863`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12877) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12877-L12878)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12877-L12878) · [Before (L13557-L13558)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13557-L13558)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7863) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7863)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7863) · [Before (L8570)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8570)
 
 ```diff
--               rI = (0, ip.d)(pI, !1, !1);
--             return rI.QG = !1, rI
-+               Dw = (0, wF.h)(Fw, !1, !1);
-+             return Dw.Sy = !1, Dw
+-         jI = mI ? `${II}Preview` : II;
++         NO = HO ? `${OO}Preview` : OO;
 ```
 
-#### 1334. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13577` → after: `L12897`)
+#### 912. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8596` → after: `L7889`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12897) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12897)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12897) · [Before (L13577)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13577)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7889) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7889)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7889) · [Before (L8596)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8596)
 
 ```diff
--             return Dp(II, JI, Pp(II, JI.name, MI.f), iI)
-+             return eF(ww, Pw, tF(ww, Pw.name, Lw.e), Uw)
+-       }), FI.setPickableForType(jI, !mI), FI.setCullableForType(jI, !mI), (0, OJ.r)(bI), {
++       }), jO.setPickableForType(NO, !HO), jO.setCullableForType(NO, !HO), (0, mD.o)(YO), {
 ```
 
-#### 1335. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13581` → after: `L12901`)
+#### 913. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8605-L8606` → after: `L7898-L7899`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12901) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12901)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12901) · [Before (L13581)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13581)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7898) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7898-L7899)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7898-L7899) · [Before (L8605-L8606)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8605-L8606)
 
 ```diff
--             II.rotation.y = (0, Lp.g)(iI.rot, iI.stairsCorner)
-+             ww.rotation.y = (0, QF.l)(Uw.rot, Uw.stairsCorner)
+-         name: `${II}SpriteSheet${mI?"":"WithVisibleBackFaces"}`,
+-         ip: JI,
++         name: `${OO}SpriteSheet${HO?"":"WithVisibleBackFaces"}`,
++         TO: DO,
 ```
 
-#### 1336. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13586` → after: `L12906`)
+#### 914. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8614` → after: `L7907`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12906) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12906)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12906) · [Before (L13586)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13586)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7907) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7907)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7907) · [Before (L8614)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8614)
 
 ```diff
--             (0, rp.b)(II);
-+             (0, UF.e)(ww);
+-             samplingMode: gi.g.nearest
++             samplingMode: IM.e.nearest
 ```
 
-#### 1337. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13594` → after: `L12914`)
+#### 915. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8616` → after: `L7909`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12914) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12914)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12914) · [Before (L13594)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13594)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7909) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7909)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7909) · [Before (L8616)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8616)
 
 ```diff
--             (0, rp.b)(II);
-+             (0, UF.e)(ww);
+-           ...EI ? dJ.e : {
++           ...IO ? JD.c : {
 ```
 
-#### 1338. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13597` → after: `L12917`)
+#### 916. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8622` → after: `L7915`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12917) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12917)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12917) · [Before (L13597)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13597)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7915) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7915)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7915) · [Before (L8622)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8622)
 
 ```diff
--               sp ??= Ap(II, Oi.d, jp);
-+               iF ??= qF(ww, RU.c, zF);
+-           (0, oJ.d)(II, pI, pI, rI), (0, wi.r)(II, fJ.c), (0, sJ.d)(II, (0, eI.h)().ox), (0, TJ.c)(II), (0, wi.K)(II)
++           (0, lD.d)(OO, TO, TO, SO), (0, uM.k)(OO, dD.b), (0, qD.c)(OO, (0, zO.f)().YL), (0, cD.d)(OO), (0, uM.D)(OO)
 ```
 
-#### 1339. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13599` → after: `L12919`)
+#### 917. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8632-L8634` → after: `L7925-L7927`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12919) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12919)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12919) · [Before (L13599)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13599)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7925) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7925-L7927)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7925-L7927) · [Before (L8632-L8634)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8632-L8634)
 
 ```diff
--                 pI = (0, Oi.q)(JI) ? iI.gate : iI.top,
-+                 Fw = (0, RU.t)(Pw) ? Uw.gate : Uw.top,
+-       const mI = (0, eI.h)().ox.PU,
+-         EI = rI ? `${II}Preview` : II;
+-       if (!mI.hasType(EI)) throw new Error(`Thin instance manager not set up for ${II}`);
++       const HO = (0, zO.f)().YL.jF,
++         IO = SO ? `${OO}Preview` : OO;
++       if (!HO.hasType(IO)) throw new Error(`Thin instance manager not set up for ${OO}`);
 ```
 
-#### 1340. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13605` → after: `L12925`)
+#### 918. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8636` → after: `L7929`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12925) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12925)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12925) · [Before (L13605)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13605)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7929) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7929)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7929) · [Before (L8636)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8636)
 
 ```diff
--                 of Oi.g) {
-+                 of RU.e) {
+-       iI && mI.Iy(gI, !0);
++       MO && HO.eZ(uO, !0);
 ```
 
-#### 1341. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13607` → after: `L12927`)
+#### 919. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8640` → after: `L7933`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12927) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12927)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12927) · [Before (L13607)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13607)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7933) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7933)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7933) · [Before (L8640)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8640)
 
 ```diff
--                 rI.set(iI, (() => bp(II, JI, `${JI.name}|${iI}FenceGateModel`, fp(pI, mI, EI))))
-+                 Dw.set(Uw, (() => mF(ww, Pw, `${Pw.name}|${Uw}FenceGateModel`, SF(Fw, uw, jw))))
+-       return mI.setGroupEnabled(gI, "armour", wI), wI && mI.setGroup(gI, "armour", "aArmourTint", 1, 1, 1, 0), ki[II].meshApi.updateMeshOverlayColour(gI, new pI.e(0, 0, 0, 0)), ki[II].meshApi.updateMeshLightLevels(gI, uI.b), mI.getScale(gI).scaleInPlace(JI), mI.setDirty(gI, 0), g … [truncated]
++       return HO.setGroupEnabled(uO, "armour", kO), kO && HO.setGroup(uO, "armour", "aArmourTint", 1, 1, 1, 0), LM[OO].meshApi.updateMeshOverlayColour(uO, new TO.e(0, 0, 0, 0)), LM[OO].meshApi.updateMeshLightLevels(uO, QO.e), HO.getScale(uO).scaleInPlace(DO), HO.setDirty(uO, 0), u … [truncated]
 ```
 
-#### 1342. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13625-L13628` → after: `L12945-L12948`)
+#### 920. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8646` → after: `L7939`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12945) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12945-L12948)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12945-L12948) · [Before (L13625-L13628)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13625-L13628)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7939) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7939)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7939) · [Before (L8646)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8646)
 
 ```diff
--               mI = sI.e[JI].name,
--               EI = "open" === (null !== (iI = mI.split("|")[3]) && void 0 !== iI ? iI : "closed"),
--               gI = `rot${(0,Ri.c)(Number((null!==(pI=mI.split("|")[2])&&void 0!==pI?pI:"rot1").slice(3)),EI,(0,Ri.i)(mI))}`;
--             "rot1" === gI && EI ? (II.position.x += rI, II.rotation.y += 3 * Math.PI / 2) : "rot1" !== gI || EI ? "rot2" === gI && EI ? II.position.z -= rI : "rot2" !== gI || EI ? "rot3" === gI && EI ? (II.position.x -= rI, II.rotation.y += Math.PI / 2) : "rot3" !== gI || EI ? "r … [truncated]
-+               uw = Gw.h[Pw].name,
-+               jw = "open" === (null !== (Uw = uw.split("|")[3]) && void 0 !== Uw ? Uw : "closed"),
-+               pw = `rot${(0,cU.d)(Number((null!==(Fw=uw.split("|")[2])&&void 0!==Fw?Fw:"rot1").slice(3)),jw,(0,cU.i)(uw))}`;
-+             "rot1" === pw && jw ? (ww.position.x += Dw, ww.rotation.y += 3 * Math.PI / 2) : "rot1" !== pw || jw ? "rot2" === pw && jw ? ww.position.z -= Dw : "rot2" !== pw || jw ? "rot3" === pw && jw ? (ww.position.x -= Dw, ww.rotation.y += Math.PI / 2) : "rot3" !== pw || jw ? "r … [truncated]
+-         nC: yI
++         pU: UO
 ```
 
-#### 1343. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13635-L13636` → after: `L12955-L12956`)
+#### 921. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8649` → after: `L7942`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12955) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12955-L12956)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12955-L12956) · [Before (L13635-L13636)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13635-L13636)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7942) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7942)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7942) · [Before (L8649)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8649)
 
 ```diff
--             const pI = sI.e[JI].name,
--               rI = "open" === (null !== (iI = pI.split("|")[3]) && void 0 !== iI ? iI : "closed"),
-+             const Fw = Gw.h[Pw].name,
-+               Dw = "open" === (null !== (Uw = Fw.split("|")[3]) && void 0 !== Uw ? Uw : "closed"),
+-       } = (0, Ei.d)(II), nI = JI.ox.PU, CI = Li(II), FI = nI.YG(CI, 0);
++       } = (0, HM.e)(OO), AO = DO.YL.jF, RO = PM(OO), jO = AO.fW(RO, 0);
 ```
 
-#### 1344. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13640-L13641` → after: `L12960-L12961`)
+#### 922. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8651` → after: `L7944`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12960) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12960-L12961)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12960-L12961) · [Before (L13640-L13641)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13640-L13641)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7944) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7944)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7944) · [Before (L8651)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8651)
 
 ```diff
--               const JI = null !== (EI = pI.split("|")[2]) && void 0 !== EI ? EI : "rot1";
--               "rot4" === JI ? (II.position.x += mI, II.rotation.y += 3 * Math.PI / 2) : "rot1" === JI ? II.position.z -= mI : "rot2" === JI ? (II.position.x -= mI, II.rotation.y += Math.PI / 2) : "rot3" === JI && (II.position.z += mI, II.rotation.y += Math.PI)
-+               const Pw = null !== (jw = Fw.split("|")[2]) && void 0 !== jw ? jw : "rot1";
-+               "rot4" === Pw ? (ww.position.x += uw, ww.rotation.y += 3 * Math.PI / 2) : "rot1" === Pw ? ww.position.z -= uw : "rot2" === Pw ? (ww.position.x -= uw, ww.rotation.y += Math.PI / 2) : "rot3" === Pw && (ww.position.z += uw, ww.rotation.y += Math.PI)
+-       "humanoidMesh" === cI.type ? (NI = mJ.o, AI = mJ.l) : (NI = mJ.i, AI = mJ.h), yI.q_(iI, yI.names.moveState), yI.q_(iI, "genericLifeformState"), yI.q_(iI, "genericLifeform", {
++       "humanoidMesh" === sO.type ? (eO = HD.l, yO = HD.k) : (eO = HD.h, yO = HD.d), UO.rG(MO, UO.names.moveState), UO.rG(MO, "genericLifeformState"), UO.rG(MO, "genericLifeform", {
 ```
 
-#### 1345. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13662` → after: `L12982`)
+#### 923. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8653-L8655` → after: `L7946-L7948`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12982) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12982)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12982) · [Before (L13662)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13662)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7946) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7946-L7948)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7946-L7948) · [Before (L8653-L8655)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8653-L8655)
 
 ```diff
--       if (!iI) throw new Error(`Unknown block mesh type: ${II}`);
-+       if (!Uw) throw new Error(`Unknown block mesh type: ${ww}`);
+-           kU: CI,
+-           aU: FI
+-         }), yI.q_(iI, "fn"), yI.q_(iI, "meshRotation", {
++           kF: RO,
++           dF: jO
++         }), UO.rG(MO, "lK"), UO.rG(MO, "meshRotation", {
 ```
 
-#### 1346. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13677` → after: `L12997`)
+#### 924. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8661` → after: `L7954`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R12997) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L12997)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L12997) · [Before (L13677)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13677)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7954) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7954)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7954) · [Before (L8661)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8661)
 
 ```diff
--       } = sI.e[JI];
-+       } = Gw.h[Pw];
+-           modelYRotationOffset: null !== (mI = cI.modelYRotationOffset) && void 0 !== mI ? mI : 0
++           modelYRotationOffset: null !== (HO = sO.modelYRotationOffset) && void 0 !== HO ? HO : 0
 ```
 
-#### 1347. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13684-L13686` → after: `L13004-L13006`)
+#### 925. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8664` → after: `L7957`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13004) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13004-L13006)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13004-L13006) · [Before (L13684-L13686)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13684-L13686)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7957) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7957)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7957) · [Before (L8664)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8664)
 
 ```diff
--       Bp(II, JI), void 0 !== sI.e[JI].rotatableOffsetAmt && (pI = sI.e[JI].rotatableOffsetAmt);
--       const rI = null !== (iI = sI.e[JI].name.split("|")[2]) && void 0 !== iI ? iI : "rot1";
--       "rot1" === rI ? II.position.z -= pI : "rot2" === rI ? II.position.x -= pI : "rot3" === rI ? II.position.z += pI : "rot4" === rI && (II.position.x += pI)
-+       IF(ww, Pw), void 0 !== Gw.h[Pw].rotatableOffsetAmt && (Fw = Gw.h[Pw].rotatableOffsetAmt);
-+       const Dw = null !== (Uw = Gw.h[Pw].name.split("|")[2]) && void 0 !== Uw ? Uw : "rot1";
-+       "rot1" === Dw ? ww.position.z -= Fw : "rot2" === Dw ? ww.position.x -= Fw : "rot3" === Dw ? ww.position.z += Fw : "rot4" === Dw && (ww.position.x += Fw)
+-           const iI = II.nC.HgI(JI),
++           const MO = OO.pU.LuO(DO),
 ```
 
-#### 1348. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13691-L13692` → after: `L13011-L13012`)
+#### 926. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8666` → after: `L7959`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13011) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13011-L13012)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13011-L13012) · [Before (L13691-L13692)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13691-L13692)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7959) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7959)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7959) · [Before (L8666)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8666)
 
 ```diff
--       const rI = sI.e[JI],
--         mI = null !== (iI = rI.name.split("|")[2]) && void 0 !== iI ? iI : "rot1",
-+       const Dw = Gw.h[Pw],
-+         uw = null !== (Uw = Dw.name.split("|")[2]) && void 0 !== Uw ? Uw : "rot1",
+-             rI = II.rK.showPlayersInUnloadedChunks || !1;
++             SO = OO.rC.showPlayersInUnloadedChunks || !1;
 ```
 
-#### 1349. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13697-L13698` → after: `L13017-L13018`)
+#### 927. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8670` → after: `L7963`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13017) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13017-L13018)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13017-L13018) · [Before (L13697-L13698)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13697-L13698)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7963) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7963)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7963) · [Before (L8670)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8670)
 
 ```diff
--         } = null !== (pI = rI.customModelInfo) && void 0 !== pI ? pI : {},
--         MI = (0, vi.g)((0, vi.l)(rI));
-+         } = null !== (Fw = Dw.customModelInfo) && void 0 !== Fw ? Fw : {},
-+         Lw = (0, rU.i)((0, rU.l)(Dw));
+-           II.nC.q_(JI, "inLoadedChunk", {
++           OO.pU.rG(DO, "inLoadedChunk", {
 ```
 
-#### 1350. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13712` → after: `L13032`)
+#### 928. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8672` → after: `L7965`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13032) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13032)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13032) · [Before (L13712)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13712)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7965) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7965)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7965) · [Before (L8672)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8672)
 
 ```diff
--     const ir = [144, 0, 1, "h", "c", 2, "i", 122, "e", 6, 4, 8, 255, "length", "d", 3, "g", "undefined", void 0, "b", "a", 63, "fromCodePoint", 7, 12, "push", 130, 91, 212, 150, 8191, 88, 13, 14, 100, 45, 153, "f", 204, 123, 115, 5, null, 237, 146, 38, 9, 222, 167, 78, 140, 182,  … [truncated]
-+     const bF = [0, 1, 8, 255, "length", "b", "c", 229, "a", 169, "undefined", void 0, "d", 32, 63, 6, "fromCodePoint", 7, 12, "push", 190, 2, "h", 163, "i", 161, 91, 198, 218, 8191, 88, 13, 14, 21, 151, 5, 3, 4, 101, 170, 70, 126, 180, null, !1, 228, 65, "e", 87, 195, 188, 147, " … [truncated]
+-               mI = rI, EI || (pI.setBooleanType("inLoadedChunk", rI), JI !== II.rG && (iI.isLifeformMeshEnabled = rI))
++               HO = SO, IO || (TO.setBooleanType("inLoadedChunk", SO), DO !== OO.wW && (MO.isLifeformMeshEnabled = SO))
 ```
 
-#### 1351. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13715` → after: `L13035`)
+#### 929. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8675-L8676` → after: `L7968-L7969`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13035) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13035)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13035) · [Before (L13715)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13715)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7968) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7968-L7969)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7968-L7969) · [Before (L8675-L8676)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8675-L8676)
 
 ```diff
--       return II[ir[13]] = ir[2], typeof Um !== ir[17] && Um ? (new Um).decode(new lm(II[ir[1]])) : typeof zm !== ir[17] && zm ? zm.from(II[ir[1]]).toString("utf-8") : JE(II[ir[1]])
-+       return ww[bF[4]] = bF[1], typeof cu !== bF[10] && cu ? (new cu).decode(new Tu(ww[bF[0]])) : typeof Ju !== bF[10] && Ju ? Ju.from(ww[bF[0]]).toString("utf-8") : Iu(ww[bF[0]])
+-           const gI = yJ.d.subscribe("showPlayersInUnloadedChunks", (rI => {
+-               EI = rI, EI ? (pI.setBooleanType("inLoadedChunk", !0), iI.isLifeformMeshEnabled = !0) : (pI.setBooleanType("inLoadedChunk", mI), JI !== II.rG && (iI.isLifeformMeshEnabled = mI))
++           const uO = UD.c.subscribe("showPlayersInUnloadedChunks", (SO => {
++               IO = SO, IO ? (TO.setBooleanType("inLoadedChunk", !0), MO.isLifeformMeshEnabled = !0) : (TO.setBooleanType("inLoadedChunk", HO), DO !== OO.wW && (MO.isLifeformMeshEnabled = HO))
 ```
 
-#### 1352. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13723-L13754` → after: `L13043-L13073`)
+#### 930. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8678-L8679` → after: `L7971-L7972`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13043) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13043-L13073)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13043-L13073) · [Before (L13723-L13754)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13723-L13754)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7971) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7971-L7972)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7971-L7972) · [Before (L8678-L8679)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8678-L8679)
 
 ```diff
--     mr(Ir = {}, Jr = ["!dW9=M!^X@yi8?M6J*8`0T|:7P;XAo<`nB`/Nd%,", "{&YOz_W", "71Xw)KWtM4p", 'w5^i^D,K9:zracMSn0tf_DZllPXE"55pP$^`OM3bs#>c@#)<Qe7', "s*w3Yq4NN:B%pQn([Y5^?i:9y*BQR7D0", "9Px3|AW", "jm`3)NfpH:o+5E^pJ47f`}WLO_vrxJ3Ytuy^iQt{;mhjYw", "de(9Xdymom>>RzhB_?A8^^_Oe_v7|RWI",  … [truncated]
--         mr(II[ir[13]] = ir[1], II[ir[4]] = [function() {
--           return globalThis
--         }, function() {
--           return global
--         }, function() {
--           return window
--         }, function() {
--           return new Function("return this")()
--         }], II[ir[14]] = ir[18], II[ir[8]] = []);
--         try {
--           mr(II[ir[14]] = Object, II[ir[8]][ir[25]]("".__proto__.constructor.name))
--         } catch (Jr) {}
--         II: for (II[ir[15]] = ir[1]; II[ir[15]] < II[ir[4]][ir[13]]; II[ir[15]]++) try {
--           for (II[ir[14]] = II[ir[4]][II[ir[15]]](), II[ir[16]] = ir[1]; II[ir[16]] < II[ir[8]][ir[13]]; II[ir[16]]++)
--             if (typeof II[ir[14]][II[ir[8]][II[ir[16]]]] === ir[17]) continue II;
-- ... (16 more removed lines; see GitHub link above)
-+     UD(XF = {}, NF = ["[85ws/!,=aF,S&w>1wAwF", 'GeD/b@kF5{D_mz8ZQezY&L#^"WD_zV2JO6)F)pg', "W{@u9VYJ;{AMr%,N#cr?+3WJ_7R", "Cxwu0@[Sw7RT_|q2&8wFb,]H(#0^ge@R:xbpLV^Z=aE$X<u", "@(Yb5T?s/]xT1LbNTwbzytepp6$3IO_9Ut|w%:Q>Z]]S/NE+", 'h3dS*XK!k$~,Zz:"3o?of;4"VhvoAcz"d6#xtx<_7}', '@^QoyYf"Q … [truncated]
-+       UD(ww[bF[4]] = bF[0], ww[bF[8]] = [function() {
-+         return globalThis
-+       }, function() {
-+         return global
-+       }, function() {
-+         return window
-+       }, function() {
-+         return new Function("return this")()
-+       }], ww[bF[5]] = bF[11], ww[bF[6]] = []);
-+       try {
-+         UD(ww[bF[5]] = Object, ww[bF[6]][bF[19]]("".__proto__.constructor.name))
-+       } catch (NF) {}
-+       ww: for (ww[bF[7]] = bF[0]; ww[bF[7]] < ww[bF[8]][bF[4]]; ww[bF[7]]++) try {
-+         for (ww[bF[5]] = ww[bF[8]][ww[bF[7]]](), ww[-bF[9]] = bF[0]; ww[-bF[9]] < ww[bF[6]][bF[4]]; ww[-bF[9]]++)
-+           if (typeof ww[bF[5]][ww[bF[6]][ww[-bF[9]]]] === bF[10]) continue ww;
-+ ... (15 more added lines; see GitHub link above)
+-             wI = VI.p.subscribe(`lifeformDisposed|${JI}`, (() => {
+-               gI(), VI.p.unsubscribe(wI)
++             kO = iO.k.subscribe(`lifeformDisposed|${DO}`, (() => {
++               uO(), iO.k.unsubscribe(kO)
 ```
 
-#### 1353. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13756` → after: `L13075`)
+#### 931. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8681-L8683` → after: `L7974-L7976`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13075) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13075)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13075) · [Before (L13756)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13756)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7974) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7974-L7976)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7974-L7976) · [Before (L8681-L8683)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8681-L8683)
 
 ```diff
--                 mr(II[-ir[7]] += II[ir[6]] * ir[27], II[ir[8]] |= II[-ir[7]] << II[ir[9]], II[ir[9]] += (II[-ir[7]] & ir[30]) > ir[31] ? ir[32] : ir[33]);
-+                 UD(ww[bF[17]] += ww[-bF[40]] * bF[26], ww[bF[35]] |= ww[bF[17]] << ww[bF[41]], ww[bF[41]] += (ww[bF[17]] & bF[29]) > bF[30] ? bF[31] : bF[32]);
+-         }(JI, iI), yI.q_(iI, "updateWalkingState", {
+-           kU: CI,
+-           aU: FI,
++         }(DO, MO), UO.rG(MO, "updateWalkingState", {
++           kF: RO,
++           dF: jO,
 ```
 
-#### 1354. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13758-L13778` → after: `L13077-L13081`)
+#### 932. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8685-L8694` → after: `L7978-L7987`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13077) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13077-L13081)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13077-L13081) · [Before (L13758-L13778)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13758-L13778)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7978) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7978-L7987)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7978-L7987) · [Before (L8685-L8694)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8685-L8694)
 
 ```diff
--                   mr(II[ir[10]].push(II[ir[8]] & ir[12]), II[ir[8]] >>= ir[11], II[ir[9]] -= ir[11])
--                 } while (II[ir[9]] > ir[23]);
--                 II[-ir[7]] = -ir[2]
--               } return II[-ir[7]] > -ir[2] && II[ir[10]].push((II[ir[8]] | II[-ir[7]] << II[ir[9]]) & ir[12]), pr(II[ir[10]])
--         }(Jr[II[ir[1]]]) : Ir[II[ir[1]]]
--       }(105) in rr && function(...II) {
--         II[ir[13]] = ir[1]
--       }(), (() => {
--         if (ir[57]) {
--           function II(...II) {
--             for (mr(II[ir[13]] = ir[2], II[ir[2]] = 'q3WHPiboResGE:1~4J7{2Dv,XLFlnMw?z9@=;Y.cVQ+$NxA!f`CIBd[<j&a_mK]>Oy^"r(SZ/pu%T*g)58Uh0#kt|}6', II[ir[5]] = "" + (II[ir[1]] || ""), II[-ir[39]] = II[ir[5]].length, II[ir[14]] = [], II[ir[41]] = ir[1], II[ir[9]] = ir[1], II[-ir[40 … [truncated]
--               if (II[ir[6]] = II[ir[2]].indexOf(II[ir[5]][II[ir[11]]]), II[ir[6]] !== -ir[2])
--                 if (II[-ir[40]] < ir[1]) II[-ir[40]] = II[ir[6]];
--                 else {
--                   mr(II[-ir[40]] += II[ir[6]] * ir[27], II[ir[41]] |= II[-ir[40]] << II[ir[9]], II[ir[9]] += (II[-ir[40]] & ir[30]) > ir[31] ? ir[32] : ir[33]);
--                   do {
-- ... (5 more removed lines; see GitHub link above)
-+                   UD(ww[-bF[42]].push(ww[bF[35]] & bF[3]), ww[bF[35]] >>= bF[2], ww[bF[41]] -= bF[2])
-+                 } while (ww[bF[41]] > bF[17]);
-+                 ww[bF[17]] = -bF[1]
-+               } return ww[bF[17]] > -bF[1] && ww[-bF[42]].push((ww[bF[35]] | ww[bF[17]] << ww[bF[41]]) & bF[3]), wD(ww[-bF[42]])
-+         }
+-         }), yI.q_(iI, yI.names[cI.type], {
+-           kU: CI,
+-           aU: FI,
+-           heldItemPositionParams: null !== (gI = cI.heldItemPositionParams) && void 0 !== gI ? gI : {},
+-           maxWalkingAngleOverride: null !== (uI = cI.walkingLegSwingAngle) && void 0 !== uI ? uI : null
+-         }), yI.q_(iI, "animator", {
+-           kU: CI,
+-           aU: FI,
+-           modelLifeformType: null !== (xI = cI.lifeformTypeForModelOverride) && void 0 !== xI ? xI : II
+-         }), ui.c.hasAnimation(II) && yI.q_(iI, "rigAnimation", {
++         }), UO.rG(MO, UO.names[sO.type], {
++           kF: RO,
++           dF: jO,
++           heldItemPositionParams: null !== (uO = sO.heldItemPositionParams) && void 0 !== uO ? uO : {},
++           maxWalkingAngleOverride: null !== (QO = sO.walkingLegSwingAngle) && void 0 !== QO ? QO : null
++         }), UO.rG(MO, "animator", {
++           kF: RO,
++           dF: jO,
++           modelLifeformType: null !== (LO = sO.lifeformTypeForModelOverride) && void 0 !== LO ? LO : OO
++         }), aM.d.hasAnimation(OO) && UO.rG(MO, "rigAnimation", {
 ```
 
-#### 1355. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13780-L13782` → after: `L13083-L13085`)
+#### 933. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8696` → after: `L7989`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13083) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13083-L13085)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13083-L13085) · [Before (L13780-L13782)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13780-L13782)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7989) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7989)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7989) · [Before (L8696)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8696)
 
 ```diff
--           function JI(...JI) {
--             return JI[ir[13]] = ir[2], typeof Ir[JI[ir[1]]] === ir[17] ? Ir[JI[ir[1]]] = II(Jr[JI[ir[1]]]) : Ir[JI[ir[1]]]
--           }
-+         function Pw(...Pw) {
-+           return Pw[bF[4]] = bF[1], typeof XF[Pw[bF[0]]] === bF[10] ? XF[Pw[bF[0]]] = ww(NF[Pw[bF[0]]]) : XF[Pw[bF[0]]]
-+         }
+-           kU: CI
++           kF: RO
 ```
 
-#### 1356. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13785-L13793` → after: `L13094-L13105`)
+#### 934. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8700-L8701` → after: `L7993-L7994`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13094) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13094-L13105)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13094-L13105) · [Before (L13785-L13793)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13785-L13793)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7993) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7993-L7994)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7993-L7994) · [Before (L8700-L8701)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8700-L8701)
 
 ```diff
--             mr(II[ir[13]] = ir[1], II[-ir[43]] = function(...JI) {
--               return mr(JI[ir[13]] = ir[5], JI[ir[20]] = [], JI[ir[19]] = JI[ir[1]].length, JI[ir[1]].sort(((II, JI) => II - JI)), II[ir[19]](JI[ir[20]], [], ir[1], JI[ir[19]], JI[ir[1]], JI[ir[2]])), JI[ir[20]]
--             }, II[ir[19]] = function(JI, iI, pI, rI, mI, EI) {
--               var gI, wI = ir[42];
--               if (!(EI < ir[1])) {
--                 if (EI === ir[1]) return JI.push(iI);
--                 for (gI = pI; gI < rI && !(mI[gI] > EI); gI++) gI > pI && mI[gI] === mI[gI - ir[2]] || mr(wI = Array.from(iI), wI.push(mI[gI]), II[ir[19]](JI, wI, gI + ir[2], rI, mI, EI - mI[gI]))
--               }
--             }, console.log(II[-ir[43]]))
-+             return ww[bF[4]] = bF[1], typeof XF[ww[bF[0]]] === bF[10] ? XF[ww[bF[0]]] = function(...ww) {
-+               for (UD(ww[bF[4]] = bF[1], ww[bF[8]] = 'AoczBLTCsZeWUr:^3a0}jpE1yX&h!Ii~6<StVdPQ8l);KH?|xF*bfD,mgN_MqO]>4k"wRJ{[@YG+n$(%#2v9.5u=`7/', ww[bF[21]] = "" + (ww[bF[0]] || ""), ww[bF[6]] = ww[bF[21]].length, ww[bF[12]] = [], ww[bF[47]] = bF[0], ww[bF[15]] = bF[0], ww[bF[1 … [truncated]
-+                 if (ww[bF[46]] = ww[bF[8]].indexOf(ww[bF[21]][ww[-bF[45]]]), ww[bF[46]] !== -bF[1])
-+                   if (ww[bF[17]] < bF[0]) ww[bF[17]] = ww[bF[46]];
-+                   else {
-+                     UD(ww[bF[17]] += ww[bF[46]] * bF[26], ww[bF[47]] |= ww[bF[17]] << ww[bF[15]], ww[bF[15]] += (ww[bF[17]] & bF[29]) > bF[30] ? bF[31] : bF[32]);
-+                     do {
-+                       UD(ww[bF[12]].push(ww[bF[47]] & bF[3]), ww[bF[47]] >>= bF[2], ww[bF[15]] -= bF[2])
-+                     } while (ww[bF[15]] > bF[17]);
-+                     ww[bF[17]] = -bF[1]
-+                   } return ww[bF[17]] > -bF[1] && ww[bF[12]].push((ww[bF[47]] | ww[bF[17]] << ww[bF[15]]) & bF[3]), wD(ww[bF[12]])
-+             }(NF[ww[bF[0]]]) : XF[ww[bF[0]]]
+-             nC: pI
+-           } = JI, rI = (0, Ei.d)(II), mI = pI.HgI(iI), gI = pI.getState(iI, pI.names.Yx);
++             pU: TO
++           } = DO, SO = (0, HM.e)(OO), HO = TO.LuO(MO), uO = TO.getState(MO, TO.names.lL);
 ```
 
-#### 1357. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13795-L13826` → after: `L13107-L13109`)
+#### 935. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8704` → after: `L7997`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13107) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13107-L13109)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13107-L13109) · [Before (L13795-L13826)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13795-L13826)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R7997) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L7997)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L7997) · [Before (L8704)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8704)
 
 ```diff
--           JI(ir[40]) in rr && iI();
--           let pI = ir[64];
--           mr(setInterval(((...II) => {
--             function JI(...II) {
--               return II[ir[13]] = ir[2], typeof Ir[II[ir[1]]] === ir[17] ? Ir[II[ir[1]]] = function(...II) {
--                 for (mr(II[ir[13]] = ir[2], II[ir[20]] = '(/wv<|42]9>#fMyx3,Kj.AH~eJ8zbh1uB)*C!cD?0{iE$dUnLt=5&p6%O7F@QWr:s_k^YNmXSgaG}ZTqPo+RI;`[lV"', II[ir[19]] = "" + (II[ir[1]] || ""), II[-ir[45]] = II[ir[19]].length, II[ir[14]] = [], II[ir[41]] = ir[1], II[ir[9]] = ir[1], II … [truncated]
--                   if (II[ir[46]] = II[ir[20]].indexOf(II[ir[19]][II[-ir[44]]]), II[ir[46]] !== -ir[2])
--                     if (II[ir[23]] < ir[1]) II[ir[23]] = II[ir[46]];
--                     else {
--                       mr(II[ir[23]] += II[ir[46]] * ir[27], II[ir[41]] |= II[ir[23]] << II[ir[9]], II[ir[9]] += (II[ir[23]] & ir[30]) > ir[31] ? ir[32] : ir[33]);
--                       do {
--                         mr(II[ir[14]].push(II[ir[41]] & ir[12]), II[ir[41]] >>= ir[11], II[ir[9]] -= ir[11])
--                       } while (II[ir[9]] > ir[23]);
--                       II[ir[23]] = -ir[2]
--                     } return II[ir[23]] > -ir[2] && II[ir[14]].push((II[ir[41]] | II[ir[23]] << II[ir[9]]) & ir[12]), pr(II[ir[14]])
--               }(Jr[II[ir[1]]]) : Ir[II[ir[1]]]
-- ... (16 more removed lines; see GitHub link above)
-+           if (ww[bF[4]] = bF[0], Pw(105) + "s" in PD && function() {
-+               var ww, Pw, Uw;
-+ 
+-               mI.meshEnabledCombinator.setBooleanType(II, JI), pI.getState(iI, pI.names.Yx).enabledCombinator.setBooleanType(II, JI)
++               HO.meshEnabledCombinator.setBooleanType(OO, DO), TO.getState(MO, TO.names.lL).enabledCombinator.setBooleanType(OO, DO)
 ```
 
-#### 1358. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13828-L13830` → after: `L13111-L13113`)
+#### 936. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8707` → after: `L8000`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13111) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13111-L13113)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13111-L13113) · [Before (L13828-L13830)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13828-L13830)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8000) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8000)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8000) · [Before (L8707)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8707)
 
 ```diff
--                 for (mr(II[ir[13]] = ir[2], II[-ir[47]] = '.]+*uw2/!%}4(Am"tdnJqpSFaQohZUB9PbV>c&|5v30Ck;R`yO8IY^61s?<Xg$lMKje~=NT#x[7Dz:_L,W@riEf{HG)', II[-ir[27]] = "" + (II[ir[1]] || ""), II[ir[15]] = II[-ir[27]].length, II[ir[14]] = [], II[ir[8]] = ir[1], II[ir[9]] = ir[1], I … [truncated]
--                   if (II[-ir[48]] = II[-ir[47]].indexOf(II[-ir[27]][II[ir[3]]]), II[-ir[48]] !== -ir[2])
--                     if (II[ir[23]] < ir[1]) II[ir[23]] = II[-ir[48]];
-+                 for (UD(ww[bF[4]] = bF[1], ww[bF[8]] = 'PDnSTaRCOiBLtQpMGAgkjENfodhrXHKlsIFUYW^ZmqJ}:=b[c@wx%9V3`|?8{+v12/7z;,56.~_#y<!]&4>u*(0)$e"', ww[bF[48]] = "" + (ww[bF[0]] || ""), ww[bF[49]] = ww[bF[48]].length, ww[bF[37]] = [], ww[-bF[15]] = bF[0], ww[-bF[50]] = bF[0], ww … [truncated]
-+                   if (ww[bF[24]] = ww[bF[8]].indexOf(ww[bF[48]][ww[bF[2]]]), ww[bF[24]] !== -bF[1])
-+                     if (ww[bF[17]] < bF[0]) ww[bF[17]] = ww[bF[24]];
+-               const mI = pI.getState((0, EI.c)(iI), rI.meshMetadata.type);
++               const HO = TO.getState((0, IO.e)(MO), SO.meshMetadata.type);
 ```
 
-#### 1359. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13832` → after: `L13115`)
+#### 937. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8709` → after: `L8002`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13115) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13115)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13115) · [Before (L13832)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13832)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8002) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8002)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8002) · [Before (L8709)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8709)
 
 ```diff
--                       mr(II[ir[23]] += II[-ir[48]] * ir[27], II[ir[8]] |= II[ir[23]] << II[ir[9]], II[ir[9]] += (II[ir[23]] & ir[30]) > ir[31] ? ir[32] : ir[33]);
-+                       UD(ww[bF[17]] += ww[bF[24]] * bF[26], ww[-bF[15]] |= ww[bF[17]] << ww[-bF[50]], ww[-bF[50]] += (ww[bF[17]] & bF[29]) > bF[30] ? bF[31] : bF[32]);
+-                 JI.ox.PU.setVisibility(mI.kU, II)
++                 DO.YL.jF.setVisibility(HO.kF, OO)
 ```
 
-#### 1360. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13834-L13837` → after: `L13117-L13120`)
+#### 938. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8713` → after: `L8006`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13117) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13117-L13120)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13117-L13120) · [Before (L13834-L13837)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13834-L13837)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8006) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8006)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8006) · [Before (L8713)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8713)
 
 ```diff
--                         mr(II[ir[14]].push(II[ir[8]] & ir[12]), II[ir[8]] >>= ir[11], II[ir[9]] -= ir[11])
--                       } while (II[ir[9]] > ir[23]);
--                       II[ir[23]] = -ir[2]
--                     } return II[ir[23]] > -ir[2] && II[ir[14]].push((II[ir[8]] | II[ir[23]] << II[ir[9]]) & ir[12]), pr(II[ir[14]])
-+                         UD(ww[bF[37]].push(ww[-bF[15]] & bF[3]), ww[-bF[15]] >>= bF[2], ww[-bF[50]] -= bF[2])
-+                       } while (ww[-bF[50]] > bF[17]);
-+                       ww[bF[17]] = -bF[1]
-+                     } return ww[bF[17]] > -bF[1] && ww[bF[37]].push((ww[-bF[15]] | ww[bF[17]] << ww[-bF[50]]) & bF[3]), wD(ww[bF[37]])
+-                 const rI = pI.x_(iI);
++                 const SO = TO.wG(MO);
 ```
 
-#### 1361. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13841` → after: `L13124`)
+#### 939. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8716` → after: `L8009`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13124) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13124)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13124) · [Before (L13841)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13841)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8009) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8009)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8009) · [Before (L8716)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8716)
 
 ```diff
--                 return II[ir[13]] = ir[2], typeof Ir[II[ir[1]]] === ir[17] ? Ir[II[ir[1]]] = iI(Jr[II[ir[1]]]) : Ir[II[ir[1]]]
-+                 return ww[bF[4]] = bF[1], typeof XF[ww[bF[0]]] === bF[10] ? XF[ww[bF[0]]] = Fw(NF[ww[bF[0]]]) : XF[ww[bF[0]]]
+-                     kU: iI
++                     kF: MO
 ```
 
-#### 1362. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13843-L13845` → after: `L13126-L13140`)
+#### 940. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8719-L8720` → after: `L8012-L8013`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13126) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13126-L13140)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13126-L13140) · [Before (L13843-L13845)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13843-L13845)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8012) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8012-L8013)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8012-L8013) · [Before (L8719-L8720)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8719-L8720)
 
 ```diff
-- 
--               function mI(...II) {
--                 II[ir[13]] = ir[1]
-+               UD(ww = Dw(106) + Dw(107) + Dw(108) + Dw(109) + Dw(110), Pw = Dw(111) + Dw(112) + Dw(113) + Dw(114) + Dw(115) + "?", Uw = Dw(116) + Dw(117) + Dw(118) + Dw(119) + Dw(120), ww.match(Pw + Uw))
-+             }(), !Fw && (0, ew[bF[57]])()) {
-+             function Uw(ww) {
-+               var Pw, Uw, Fw, Dw, uw, jw, pw;
-+               for (UD(Pw = "" + (ww || ""), Uw = Pw.length, Fw = [], Dw = bF[0], uw = bF[0], jw = -bF[1]), pw = bF[0]; pw < Uw; pw++) {
-+                 var ow = 'MAuqo{E}|vsf*7b;8g!:@PGjBY+~]D1IX_aQtT.dJwrHW30x2C"$,4e/m=5#p)nLyKF?SNhi<(^zR%`>V96OkZ[U&lc'.indexOf(Pw[pw]);
-+                 if (ow !== -bF[1])
-+                   if (jw < bF[0]) jw = ow;
-+                   else {
-+                     UD(jw += ow * bF[26], Dw |= jw << uw, uw += (jw & bF[29]) > bF[30] ? bF[31] : bF[32]);
-+                     do {
-+                       UD(Fw.push(Dw & bF[3]), Dw >>= bF[2], uw -= bF[2])
-+                     } while (uw > bF[17]);
-+                     jw = -bF[1]
-+                   }
+-                     JI.ox.PU.Iy(iI, II)
+-                   } else rI.mesh.name !== XI.b.SKYBOX && (rI.mesh.isVisible = II)
++                     DO.YL.jF.eZ(MO, OO)
++                   } else SO.mesh.name !== XO.d.SKYBOX && (SO.mesh.isVisible = OO)
 ```
 
-#### 1363. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13847-L13858` → after: `L13142-L13146`)
+#### 941. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8723` → after: `L8016`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13142) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13142-L13146)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13142-L13146) · [Before (L13847-L13858)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13847-L13858)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8016) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8016)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8016) · [Before (L8723)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8723)
 
 ```diff
--               JI(117) in rr && mI();
--               let EI = {
--                 [JI(120)]: rI(121),
--                 [rI(ir[7]) + "p"]: rI(ir[39]) + rI(124) + "nw",
--                 [rI(125) + rI(126)]: rI(ir[55]) + rI(ir[56]),
--                 [rI(129)]: rI(ir[26]) + rI(131) + ir[37],
--                 [rI(132) + "63"]: rI(ir[53]) + "2",
--                 [rI(134)]: rI(135),
--                 [rI(136)]: "1i",
--                 [rI(137) + "rn"]: rI(138) + rI(139)
--               };
--               mr(pI = ir[57], (0, xI[rI(ir[50])])(eI.Vb, EI))
-+               return jw > -bF[1] && Fw.push((Dw | jw << uw) & bF[3]), wD(Fw)
-+             }
-+ 
-+             function Dw(...ww) {
-+               return ww[bF[4]] = bF[1], typeof XF[ww[bF[0]]] === bF[10] ? XF[ww[bF[0]]] = Uw(NF[ww[bF[0]]]) : XF[ww[bF[0]]]
+-               pI.getState(iI, pI.names.Yx).enabledCombinator.setBooleanType("visible", II)
++               TO.getState(MO, TO.names.lL).enabledCombinator.setBooleanType("visible", OO)
 ```
 
-#### 1364. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13860-L13866` → after: `L13148-L13154`)
+#### 942. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8727` → after: `L8020`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13148) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13148-L13154)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13148-L13154) · [Before (L13860-L13866)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13860-L13866)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8020) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8020)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8020) · [Before (L8727)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8727)
 
 ```diff
--           }), 6735), (0, xI[JI(141) + JI(142)])(((...II) => {
--             II[ir[13]] = ir[1],
--               function(...II) {
--                 return II[ir[13]] = ir[2], typeof Ir[II[ir[1]]] === ir[17] ? Ir[II[ir[1]]] = function(...II) {
--                   for (mr(II[ir[13]] = ir[2], II[-ir[59]] = 'D2cZjQIP:1pr0LM,ziAGbB9lYa3d}UmtTC]!fE$5K&/SH+g"O#*sky`x?WwhqnNeoR@>846=^(<%|v_).[{JFVX7u;~', II[ir[19]] = "" + (II[ir[1]] || ""), II[-ir[58]] = II[ir[19]].length, II[ir[61]] = [], II[ir[8]] = ir[1], II[-ir[60]] = ir[1] … [truncated]
--                     if (II[ir[46]] = II[-ir[59]].indexOf(II[ir[19]][II[ir[3]]]), II[ir[46]] !== -ir[2])
--                       if (II[ir[16]] < ir[1]) II[ir[16]] = II[ir[46]];
-+ 
-+             function uw(...ww) {
-+               function Pw(...ww) {
-+                 return ww[bF[4]] = bF[1], typeof XF[ww[bF[0]]] === bF[10] ? XF[ww[bF[0]]] = function(...ww) {
-+                   for (UD(ww[bF[4]] = bF[1], ww[-bF[51]] = 'ZdtpeDfCXBsEqHc(!Wu.F`r8v/}]$Mi3hSoL_7>w^J0@A{1)IT~<R6VOP,2bg:Qx&|#N59[;kY=?G+j4ymKl"anz%*U', ww[bF[21]] = "" + (ww[bF[0]] || ""), ww[bF[2]] = ww[bF[21]].length, ww[bF[37]] = [], ww[bF[35]] = bF[0], ww[-bF[32]] = bF[0],  … [truncated]
-+                     if (ww[bF[52]] = ww[-bF[51]].indexOf(ww[bF[21]][ww[bF[24]]]), ww[bF[52]] !== -bF[1])
-+                       if (ww[bF[53]] < bF[0]) ww[bF[53]] = ww[bF[52]];
+-                 gI = JI.nC.getState((0, EI.c)(iI), rI.meshMetadata.type);
++                 uO = DO.pU.getState((0, IO.e)(MO), SO.meshMetadata.type);
 ```
 
-#### 1365. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13868` → after: `L13156`)
+#### 943. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8729` → after: `L8022`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13156) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13156)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13156) · [Before (L13868)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13868)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8022) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8022)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8022) · [Before (L8729)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8729)
 
 ```diff
--                         mr(II[ir[16]] += II[ir[46]] * ir[27], II[ir[8]] |= II[ir[16]] << II[-ir[60]], II[-ir[60]] += (II[ir[16]] & ir[30]) > ir[31] ? ir[32] : ir[33]);
-+                         UD(ww[bF[53]] += ww[bF[52]] * bF[26], ww[bF[35]] |= ww[bF[53]] << ww[-bF[32]], ww[-bF[32]] += (ww[bF[53]] & bF[29]) > bF[30] ? bF[31] : bF[32]);
+-               const MI = (0, eI.h)().ox.PU,
++               const aO = (0, zO.f)().YL.jF,
 ```
 
-#### 1366. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13870-L13892` → after: `L13158-L13246`)
+#### 944. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8731` → after: `L8024`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13158) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13158-L13246)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13158-L13246) · [Before (L13870-L13892)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13870-L13892)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8024) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8024)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8024) · [Before (L8731)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8731)
 
 ```diff
--                           mr(II[ir[61]].push(II[ir[8]] & ir[12]), II[ir[8]] >>= ir[11], II[-ir[60]] -= ir[11])
--                         } while (II[-ir[60]] > ir[23]);
--                         II[ir[16]] = -ir[2]
--                       } return II[ir[16]] > -ir[2] && II[ir[61]].push((II[ir[8]] | II[ir[16]] << II[-ir[60]]) & ir[12]), pr(II[ir[61]])
--                 }(Jr[II[ir[1]]]) : Ir[II[ir[1]]]
--               }(143) in rr && function(...II) {
--                 mr(II[ir[13]] = ir[1], II[-ir[28]] = function(...II) {
--                   for (mr(II[ir[13]] = ir[2], II[-ir[63]] = II[ir[1]].length, II[ir[62]] = [], II[ir[15]] = ir[1], II[ir[10]] = ir[1], II[ir[1]].sort(((II, JI) => II - JI))), II[ir[8]] = ir[1]; II[ir[8]] < II[-ir[63]]; II[ir[8]]++)
--                     if (!(II[ir[8]] > ir[1] && II[ir[1]][II[ir[8]]] === II[ir[1]][II[ir[8]] - ir[2]]))
--                       for (mr(II[ir[15]] = II[ir[8]] + ir[2], II[ir[10]] = II[-ir[63]] - ir[2]); II[ir[15]] < II[ir[10]];)
--                         if (II[ir[1]][II[ir[8]]] + II[ir[1]][II[ir[15]]] + II[ir[1]][II[ir[10]]] < ir[1]) II[ir[15]]++;
--                         else if (II[ir[1]][II[ir[8]]] + II[ir[1]][II[ir[15]]] + II[ir[1]][II[ir[10]]] > ir[1]) II[ir[10]]--;
--                   else {
--                     for (II[ir[62]].push([II[ir[1]][II[ir[8]]], II[ir[1]][II[ir[15]]], II[ir[1]][II[ir[10]]]]); II[ir[15]] < II[ir[10]] && II[ir[1]][II[ir[15]]] === II[ir[1]][II[ir[15]] + ir[2]];) II[ir[15]]++;
--                     for (; II[ir[15]] < II[ir[10]] && II[ir[1]][II[ir[10]]] === II[ir[1]][II[ir[10]] - ir[2]];) II[ir[10]]--;
--                     mr(II[ir[15]]++, II[ir[10]]--)
-- ... (7 more removed lines; see GitHub link above)
-+                           UD(ww[bF[37]].push(ww[bF[35]] & bF[3]), ww[bF[35]] >>= bF[2], ww[-bF[32]] -= bF[2])
-+                         } while (ww[-bF[32]] > bF[17]);
-+                         ww[bF[53]] = -bF[1]
-+                       } return ww[bF[53]] > -bF[1] && ww[bF[37]].push((ww[bF[35]] | ww[bF[53]] << ww[-bF[32]]) & bF[3]), wD(ww[bF[37]])
-+                 }(NF[ww[bF[0]]]) : XF[ww[bF[0]]]
-+               }
-+ 
-+               function Uw(...ww) {
-+                 if (ww[bF[4]] = bF[1], !ww[bF[0]]) return -bF[1];
-+                 const Pw = Uw(ww[bF[0]].left),
-+                   Fw = Uw(ww[bF[0]].right),
-+                   Dw = Math.abs(Pw - Fw);
-+                 if (Pw === 1 / 0 || Fw === 1 / 0 || Dw > bF[1]) return 1 / 0;
-+                 return Math.max(Pw, Fw) + bF[1]
-+               }
-+               ww[bF[4]] = bF[0], window[Pw(122) + Pw(123) + Pw(124) + "_"] = {
-+ ... (73 more added lines; see GitHub link above)
+-                   kU: uI
++                   kF: QO
 ```
 
-#### 1367. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13895` → after: `L13249`)
+#### 945. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8734` → after: `L8027`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13249) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13249)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13249) · [Before (L13895)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13895)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8027) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8027)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8027) · [Before (L8734)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8734)
 
 ```diff
--       return `${II}|${JI}|${iI}`
-+       return `${ww}|${Pw}|${Uw}`
+-               const xI = JI.nC.getState((0, EI.c)(iI), "animator"),
++               const LO = DO.pU.getState((0, IO.e)(MO), "animator"),
 ```
 
-#### 1368. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13899` → after: `L13253`)
+#### 946. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8736` → after: `L8029`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13253) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13253)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13253) · [Before (L13899)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13899)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8029) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8029)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8029) · [Before (L8736)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8736)
 
 ```diff
--         this.OJ = new Map
-+         this.JP = new Map
+-                 PI = kI ? EJ.j : MI.getNodeNames(uI);
++                 EO = gO ? ID.m : aO.getNodeNames(QO);
 ```
 
-#### 1369. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13907-L13908` → after: `L13261-L13262`)
+#### 947. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8741` → after: `L8034`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13261) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13261-L13262)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13261-L13262) · [Before (L13907-L13908)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13907-L13908)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8034) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8034)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8034) · [Before (L8741)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8741)
 
 ```diff
--         if (0 === this.OJ.size) return !1;
--         const pI = this.OJ.get(Er(II, JI, iI));
-+         if (0 === this.JP.size) return !1;
-+         const Fw = this.JP.get(FD(ww, Pw, Uw));
+-                   iI = null !== (DI = mI[II]) && void 0 !== DI ? DI : [1, 1, 1];
++                   MO = null !== (PO = HO[OO]) && void 0 !== PO ? PO : [1, 1, 1];
 ```
 
-#### 1370. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13915` → after: `L13269`)
+#### 948. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8745` → after: `L8038`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13269) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13269)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13269) · [Before (L13915)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13915)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8038) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8038)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8038) · [Before (L8745)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8745)
 
 ```diff
--           of this.OJ.values()) II(JI[0], JI[1], JI[2])
-+           of this.JP.values()) ww(Pw[0], Pw[1], Pw[2])
+-             kI = JI.qk[JI.rG][iI];
++             gO = DO.Mg[DO.wW][MO];
 ```
 
-#### 1371. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13922` → after: `L13276`)
+#### 949. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8747` → after: `L8040`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13276) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13276)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13276) · [Before (L13922)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13922)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8040) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8040)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8040) · [Before (L8747)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8747)
 
 ```diff
--         0 !== this.OJ.size && !1 === (null === (pI = this.OJ.get(Er(II, JI, iI))) || void 0 === pI ? void 0 : pI.confirmed) && this.remove(II, JI, iI)
-+         0 !== this.JP.size && !1 === (null === (Fw = this.JP.get(FD(ww, Pw, Uw))) || void 0 === Fw ? void 0 : Fw.confirmed) && this.remove(ww, Pw, Uw)
+-           const PI = VI.p.subscribe(`otherEntitySettingsClientifiedEId|${iI}|_isAlive`, (II => {
++           const EO = iO.k.subscribe(`otherEntitySettingsClientifiedEId|${MO}|_isAlive`, (OO => {
 ```
 
-#### 1372. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13926-L13927` → after: `L13280-L13281`)
+#### 950. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8750` → after: `L8043`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13280) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13280-L13281)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13280-L13281) · [Before (L13926-L13927)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13926-L13927)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8043) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8043)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8043) · [Before (L8750)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8750)
 
 ```diff
--           OJ: JI,
--           lJ: iI
-+           JP: Pw,
-+           bP: Uw
+-             DI = VI.p.subscribe(`otherEntitySettingsClientifiedEId|${iI}|canSee`, (II => {
++             PO = iO.k.subscribe(`otherEntitySettingsClientifiedEId|${MO}|canSee`, (OO => {
 ```
 
-#### 1373. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13931-L13934` → after: `L13285-L13288`)
+#### 951. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8753` → after: `L8046`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13285) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13285-L13288)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13285-L13288) · [Before (L13931-L13934)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13931-L13934)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8046) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8046)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8046) · [Before (L8753)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8753)
 
 ```diff
--             YJ: pI,
--             RJ: rI,
--             QJ: mI,
--             UJ: EI
-+             rP: Fw,
-+             IP: Dw,
-+             XP: uw,
-+             NP: jw
+-             LI = VI.p.subscribe(`otherEntitySettingsClientifiedEId|${iI}|_invisibleEffect`, (II => {
++             xO = iO.k.subscribe(`otherEntitySettingsClientifiedEId|${MO}|_invisibleEffect`, (OO => {
 ```
 
-#### 1374. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13939` → after: `L13293`)
+#### 952. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8756` → after: `L8049`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13293) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13293)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13293) · [Before (L13939)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13939)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8049) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8049)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8049) · [Before (L8756)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8756)
 
 ```diff
--         if (0 === this.OJ.size) return;
-+         if (0 === this.JP.size) return;
+-             HI = VI.p.subscribe(`otherEntitySettingsClientifiedEId|${iI}|meshScaling`, (II => {
++             pO = iO.k.subscribe(`otherEntitySettingsClientifiedEId|${MO}|meshScaling`, (OO => {
 ```
 
-#### 1375. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13941-L13942` → after: `L13295-L13296`)
+#### 953. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8760` → after: `L8053`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13295) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13295-L13296)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13295-L13296) · [Before (L13941-L13942)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13941-L13942)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8053) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8053)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8053) · [Before (L8760)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8760)
 
 ```diff
--           rI = this.OJ.get(pI);
--         rI && (this.OJ.delete(pI), (0, kI.h)().nC.deleteEntity(rI.eId))
-+           Dw = this.JP.get(Fw);
-+         Dw && (this.JP.delete(Fw), (0, ew.f)().vY.deleteEntity(Dw.eId))
+-           if (iI === JI.rG) {
++           if (MO === DO.wW) {
 ```
 
-#### 1376. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13945-L13946` → after: `L13299-L13300`)
+#### 954. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8764-L8765` → after: `L8057-L8058`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13299) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13299-L13300)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13299-L13300) · [Before (L13945-L13946)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13945-L13946)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8057) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8057-L8058)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8057-L8058) · [Before (L8764-L8765)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8764-L8765)
 
 ```diff
--         if (0 === this.OJ.size) return;
--         const pI = this.OJ.get(Er(II, JI, iI));
-+         if (0 === this.JP.size) return;
-+         const Fw = this.JP.get(FD(ww, Pw, Uw));
+-             qI = VI.p.subscribe(`otherEntitySettingsClientifiedEId|${JI.rG}|_isAlive`, (iI => {
+-               const pI = JI.nC.PrI(JI.rG);
++             wO = iO.k.subscribe(`otherEntitySettingsClientifiedEId|${DO.wW}|_isAlive`, (MO => {
++               const TO = DO.pU.DSO(DO.wW);
 ```
 
-#### 1377. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13950-L13952` → after: `L13304-L13306`)
+#### 955. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8769` → after: `L8062`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13304) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13304-L13306)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13304-L13306) · [Before (L13950-L13952)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13950-L13952)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8062) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8062)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8062) · [Before (L8769)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8769)
 
 ```diff
--         if (0 !== this.OJ.size)
--           for (const pI of [...this.OJ.values()]) {
--             const [rI, mI, EI] = (0, IJ.S)(pI.pos);
-+         if (0 !== this.JP.size)
-+           for (const Fw of [...this.JP.values()]) {
-+             const [Dw, uw, jw] = (0, PP.M)(Fw.pos);
+-               } else II.gravityMultiplier = pI.gravityMultiplier, pI.gravityMultiplier = 0, pI.xL[0] = 0, pI.xL[1] = 0, pI.xL[2] = 0, pI.RrI[0] = 0, pI.RrI[1] = 0, pI.RrI[2] = 0, pI.QrI[0] = 0, pI.QrI[1] = 0, pI.QrI[2] = 0
++               } else OO.gravityMultiplier = TO.gravityMultiplier, TO.gravityMultiplier = 0, TO.Tx[0] = 0, TO.Tx[1] = 0, TO.Tx[2] = 0, TO.qSO[0] = 0, TO.qSO[1] = 0, TO.qSO[2] = 0, TO.hSO[0] = 0, TO.hSO[1] = 0, TO.hSO[2] = 0
 ```
 
-#### 1378. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13957-L13958` → after: `L13311-L13312`)
+#### 956. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8772-L8773` → after: `L8065-L8066`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13311) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13311-L13312)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13311-L13312) · [Before (L13957-L13958)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13957-L13958)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8065) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8065-L8066)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8065-L8066) · [Before (L8772-L8773)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8772-L8773)
 
 ```diff
--         if (0 !== this.OJ.size)
--           for (const JI of [...this.OJ.values()]) null === JI.disposeAt ? II > JI.landsAtMs + 500 && (console.warn(`Growing block at ${JI.pos.join(",")} never finished, removing its visual`), this.remove(JI.pos[0], JI.pos[1], JI.pos[2])) : II >= JI.disposeAt && this.remove(JI.pos … [truncated]
-+         if (0 !== this.JP.size)
-+           for (const Pw of [...this.JP.values()]) null === Pw.disposeAt ? ww > Pw.landsAtMs + 500 && (console.warn(`Growing block at ${Pw.pos.join(",")} never finished, removing its visual`), this.remove(Pw.pos[0], Pw.pos[1], Pw.pos[2])) : ww >= Pw.disposeAt && this.remove(Pw.pos … [truncated]
+-           const hI = VI.p.subscribe(`lifeformDisposed|${iI}`, (() => {
+-             VI.p.unsubscribe(PI), VI.p.unsubscribe(DI), VI.p.unsubscribe(LI), VI.p.unsubscribe(HI), VI.p.unsubscribe(qI), VI.p.unsubscribe(hI)
++           const CO = iO.k.subscribe(`lifeformDisposed|${MO}`, (() => {
++             iO.k.unsubscribe(EO), iO.k.unsubscribe(PO), iO.k.unsubscribe(xO), iO.k.unsubscribe(pO), iO.k.unsubscribe(wO), iO.k.unsubscribe(CO)
 ```
 
-#### 1379. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13961` → after: `L13315`)
+#### 957. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8775-L8776` → after: `L8068-L8069`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13315) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13315)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13315) · [Before (L13961)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13961)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8068) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8068-L8069)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8068-L8069) · [Before (L8775-L8776)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8775-L8776)
 
 ```diff
--         const mI = (0, kI.h)(),
-+         const uw = (0, ew.f)(),
+-         }(II, JI, iI), yI.q_(iI, yI.names.mesh, {
+-           JmI: "humanoidMesh" === cI.type ? II => {
++         }(OO, DO, MO), UO.rG(MO, UO.names.mesh, {
++           oSO: "humanoidMesh" === sO.type ? OO => {
 ```
 
-#### 1380. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13968` → after: `L13322`)
+#### 958. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8778` → after: `L8071`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13322) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13322)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13322) · [Before (L13968)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13968)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8071) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8071)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8071) · [Before (L8778)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8778)
 
 ```diff
--           uI = this.OJ.get(MI);
-+           Kw = this.JP.get(Lw);
+-             const mI = yI.DgI(iI),
++             const HO = UO.kuO(MO),
 ```
 
-#### 1381. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13971-L13972` → after: `L13325-L13326`)
+#### 959. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8782` → after: `L8075`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13325) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13325-L13326)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13325-L13326) · [Before (L13971-L13972)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13971-L13972)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8075) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8075)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8075) · [Before (L8782)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8782)
 
 ```diff
--           const II = mI.nC.getState(uI.eId, "growingBlock"),
--             JI = (0, si.r)(II, gI, EI);
-+           const ww = uw.vY.getState(Kw.eId, "growingBlock"),
-+             Pw = (0, kU.v)(ww, pw, jw);
+-               gI = null !== (pI = mI.ridingVehicleEId) && void 0 !== pI ? pI : null;
++               uO = null !== (TO = HO.ridingVehicleEId) && void 0 !== TO ? TO : null;
 ```
 
-#### 1382. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13975` → after: `L13329`)
+#### 960. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8785-L8786` → after: `L8078-L8079`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13329) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13329)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13329) · [Before (L13975)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13975)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8078) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8078-L8079)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8078-L8079) · [Before (L8785-L8786)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8785-L8786)
 
 ```diff
--         if (wI().Ru(mI.nC.wZ(mI.rG), II) > 64) return;
-+         if (ow().rK(uw.vY.pH(uw.nC), ww) > 64) return;
+-               const pI = JI.bloxd.getEntityHeading(null !== gI && void 0 !== gI ? gI : iI, !0);
+-               KJ().ye(II, EI, KJ().ZERO, pI)
++               const TO = DO.bloxd.getEntityHeading(null !== uO && void 0 !== uO ? uO : MO, !0);
++               KD().Iz(OO, IO, KD().ZERO, TO)
 ```
 
-#### 1383. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13980` → after: `L13334`)
+#### 961. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8790` → after: `L8083`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13334) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13334)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13334) · [Before (L13980)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13980)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8083) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8083)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8083) · [Before (L8790)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8790)
 
 ```diff
--             Gx: xI.Gx.clone()
-+             xt: tw.xt.clone()
+-               const mI = II.nC.getState(JI, "animator");
++               const HO = OO.pU.getState(DO, "animator");
 ```
 
-#### 1384. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13984-L13986` → after: `L13338-L13340`)
+#### 962. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8794` → after: `L8087`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13338) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13338-L13340)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13338-L13340) · [Before (L13984-L13986)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13984-L13986)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8087) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8087)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8087) · [Before (L8794)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8794)
 
 ```diff
--         xI.rotation.set(eI.rotation.x, eI.rotation.y, eI.rotation.z), (0, yi.s)(xI, 0, 0, 0);
--         const DI = mI.nC.add([II[0], II[1], II[2]], 1, 1);
--         mI.nC.q_(DI, mI.nC.names.mesh, {
-+         tw.rotation.set(Qw.rotation.x, Qw.rotation.y, Qw.rotation.z), (0, AU.t)(tw, 0, 0, 0);
-+         const Ew = uw.vY.add([ww[0], ww[1], ww[2]], 1, 1);
-+         uw.vY.O4(Ew, uw.vY.names.mesh, {
+-                 kU: gI
++                 kF: uO
 ```
 
-#### 1385. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13990` → after: `L13344`)
+#### 963. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8796-L8797` → after: `L8089-L8090`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13344) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13344)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13344) · [Before (L13990)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13990)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8089) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8089-L8090)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8089-L8090) · [Before (L8796-L8797)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8796-L8797)
 
 ```diff
--         const LI = mI.Zx.kEI(JI),
-+         const Zw = uw.st.Ljw(Pw),
+-               if ((0, bI.f)(II, JI, gI)) return;
+-               const wI = null !== (pI = mI.getDrawnNode(VJ)) && void 0 !== pI ? pI : mI.getDrawnNode(bJ);
++               if ((0, YO.g)(OO, DO, uO)) return;
++               const kO = null !== (TO = HO.getDrawnNode(iD)) && void 0 !== TO ? TO : HO.getDrawnNode(YD);
 ```
 
-#### 1386. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13992` → after: `L13346`)
+#### 964. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8800` → after: `L8093`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13346) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13346)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13346) · [Before (L13992)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13992)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8093) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8093)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8093) · [Before (L8800)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8800)
 
 ```diff
--         mI.nC.q_(DI, "growingBlock", {
-+         uw.vY.O4(Ew, "growingBlock", {
+-               null !== MI && (rI.j.TransformNormalFromFloatsToRef(wI.currentPosX, wI.currentPosY, wI.currentPosZ, EI.getNodeWorldMatrix(gI, MI), WJ), iI[0] += WJ.x, iI[1] += WJ.y, iI[2] += WJ.z)
++               null !== aO && (SO.k.TransformNormalFromFloatsToRef(kO.currentPosX, kO.currentPosY, kO.currentPosZ, IO.getNodeWorldMatrix(uO, aO), WD), MO[0] += WD.x, MO[1] += WD.y, MO[2] += WD.z)
 ```
 
-#### 1387. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13996` → after: `L13350`)
+#### 965. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8803-L8804` → after: `L8096-L8097`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13350) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13350)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13350) · [Before (L13996)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13996)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8096) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8096-L8097)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8096-L8097) · [Before (L8803-L8804)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8803-L8804)
 
 ```diff
--         }), this.OJ.set(MI, {
-+         }), this.JP.set(Lw, {
+-           kU: CI,
+-           aU: FI,
++           kF: RO,
++           dF: jO,
 ```
 
-#### 1388. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L13998` → after: `L13352`)
+#### 966. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8806-L8810` → after: `L8099-L8103`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13352) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13352)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13352) · [Before (L13998)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L13998)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8099) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8099-L8103)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8099-L8103) · [Before (L8806-L8810)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8806-L8810)
 
 ```diff
--           XE: JI,
-+           Kj: Pw,
+-           QG: !1,
+-           h_: !1
+-         }), yI.q_(iI, yI.names.cape);
+-       const WI = (0, qI.c)(JI).getFloating((0, EI.c)(iI));
+-       yI.q_(iI, "floating", WI ? {
++           dW: !1,
++           JG: !1
++         }), UO.rG(MO, UO.names.cape);
++       const WO = (0, wO.c)(DO).getFloating((0, IO.e)(MO));
++       UO.rG(MO, "floating", WO ? {
 ```
 
-#### 1389. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14006` → after: `L13360`)
+#### 967. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8812` → after: `L8105`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13360) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13360)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13360) · [Before (L14006)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14006)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8105) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8105)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8105) · [Before (L8812)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8812)
 
 ```diff
--         for (const II of [...this.OJ.values()]) this.remove(II.pos[0], II.pos[1], II.pos[2])
-+         for (const ww of [...this.JP.values()]) this.remove(ww.pos[0], ww.pos[1], ww.pos[2])
+-         rJ: WI.rJ
++         rO: WO.rO
 ```
 
-#### 1390. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14015-L14016` → after: `L13369-L13370`)
+#### 968. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8814-L8816` → after: `L8107-L8109`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13369) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13369-L13370)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13369-L13370) · [Before (L14015-L14016)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14015-L14016)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8107) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8107-L8109)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8107-L8109) · [Before (L8814-L8816)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8814-L8816)
 
 ```diff
--             const pI = (0, kI.h)();
--             return pI.Zx.rT(pI.Qx.QiI(II, JI, iI))
-+             const Fw = (0, ew.f)();
-+             return Fw.st.pR(Fw.Tt.vUw(ww, Pw, Uw))
+-       const GI = yI.HgI(iI).meshEnabledCombinator.getTotalBooleanVal();
+-       if (nI.Iy(CI, GI), nI.setEntityId(CI, iI), nI.setPickable(CI, (0, Mi.d)(iI)), ci(II)) {
+-         yI.q_(iI, yI.names.meshAttachments);
++       const fO = UO.LuO(MO).meshEnabledCombinator.getTotalBooleanVal();
++       if (AO.eZ(RO, fO), AO.setEntityId(RO, MO), AO.setPickable(RO, (0, kM.g)(MO)), KM(OO)) {
++         UO.rG(MO, UO.names.meshAttachments);
 ```
 
-#### 1391. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14021` → after: `L13375`)
+#### 969. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8819` → after: `L8112`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13375) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13375)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13375) · [Before (L14021)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14021)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8112) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8112)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8112) · [Before (L8819)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8819)
 
 ```diff
--           return !(null === (II = (0, kI.h)().rK) || void 0 === II || !II.ezBridging) && LJ.d.get("clientEscMenuOptions").ezBridging
-+           return !(null === (ww = (0, ew.f)().JH) || void 0 === ww || !ww.ezBridging) && gP.d.get("clientEscMenuOptions").ezBridging
+-           for (const JI of EJ.b) {
++           for (const DO of ID.e) {
 ```
 
-#### 1392. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14026-L14029` → after: `L13380-L13383`)
+#### 970. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8826` → after: `L8119`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13380) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13380-L13383)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13380-L13383) · [Before (L14026-L14029)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14026-L14029)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8119) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8119)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8119) · [Before (L8826)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8826)
 
 ```diff
--           const pI = (0, kI.h)();
--           if (pI.lT) return null;
--           if (pI.FMI) return null;
--           const rI = pI.nC.wZ(pI.rG),
-+           const Fw = (0, ew.f)();
-+           if (Fw.fR) return null;
-+           if (Fw.yLw) return null;
-+           const Dw = Fw.vY.pH(Fw.nC),
+-         }(JI, (0, EI.c)(iI)), "Player" === II) {
++         }(DO, (0, IO.e)(MO)), "Player" === OO) {
 ```
 
-#### 1393. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14031` → after: `L13385`)
+#### 971. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8829` → after: `L8122`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13385) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13385)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13385) · [Before (L14031)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14031)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8122) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8122)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8122) · [Before (L8829)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8829)
 
 ```diff
--             EI = LJ.d.get("isTouchScreen") || (0, Yi.l)() ? void 0 : rI,
-+             jw = gP.d.get("isTouchScreen") || (0, OU.j)() ? void 0 : Dw,
+-           const JI = (0, EI.c)(iI),
++           const DO = (0, IO.e)(MO),
 ```
 
-#### 1394. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14033-L14037` → after: `L13387-L13391`)
+#### 972. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8833-L8834` → after: `L8126-L8127`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13387) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13387-L13391)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13387-L13391) · [Before (L14033-L14037)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14033-L14037)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8126) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8126-L8127)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8126-L8127) · [Before (L8833-L8834)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8833-L8834)
 
 ```diff
--           pI.VgI(null !== (JI = pI.UJI) && void 0 !== JI ? JI : pI.camera.lB(), gI);
--           const wI = null !== (iI = pI.ZgI) && void 0 !== iI ? iI : pI.camera.vpI(),
--             MI = (pI.UJI ? pI.camera.QJI : 0) + (0, kI.e)().getBlockReach(pI.rG),
--             uI = pI.pickBlock(gI, wI, MI, ((JI, iI, rI, gI) => !!pI.AMI(JI) || !(rI > mI || pI.nC.lJI(iI, rI, gI, pI.Zx.kEI(II))) && (!!gr.has(iI, rI, gI) || (0, si.m)(this.isSolidAt, iI, rI, gI, EI))));
--           if (!uI || pI.AMI(uI.EY)) return null;
-+           Fw.fpw(null !== (Pw = Fw.yPw) && void 0 !== Pw ? Pw : Fw.camera.dN(), pw);
-+           const ow = null !== (Uw = Fw.spw) && void 0 !== Uw ? Uw : Fw.camera.yFw(),
-+             Lw = (Fw.yPw ? Fw.camera.CPw : 0) + (0, ew.e)().getBlockReach(Fw.nC),
-+             Kw = Fw.pickBlock(pw, ow, Lw, ((Pw, Uw, Dw, pw) => !!Fw.OLw(Pw) || !(Dw > uw || Fw.vY.RPw(Uw, Dw, pw, Fw.st.Ljw(ww))) && (!!DD.has(Uw, Dw, pw) || (0, kU.m)(this.isSolidAt, Uw, Dw, pw, jw))));
-+           if (!Kw || Fw.OLw(Kw.JR)) return null;
+-         iI === JI.rG || null !== (jI = (0, eI.e)().client) && void 0 !== jI && jI.isReplayMode() || (yI.q_(iI, "proximityHide"), VI.p.Mx(`otherPlayerTeleported|${iI}`, {
+-           pos: JI.nC.wZ(iI)
++         MO === DO.wW || null !== (NO = (0, zO.e)().client) && void 0 !== NO && NO.isReplayMode() || (UO.rG(MO, "proximityHide"), iO.k.kL(`otherPlayerTeleported|${MO}`, {
++           pos: DO.pU.gC(MO)
 ```
 
-#### 1395. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14040-L14041` → after: `L13394-L13395`)
+#### 973. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8837-L8838` → after: `L8130-L8131`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13394) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13394-L13395)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13394-L13395) · [Before (L14040-L14041)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14040-L14041)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8130) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8130-L8131)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8130-L8131) · [Before (L8837-L8838)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8837-L8838)
 
 ```diff
--           const xI = (0, si.q)(gI, wI, uI.position);
--           return xI > MI ? null : this.canPlaceAt(uI.position, uI.EY, II) ? pI.Le(gI, wI, xI + si.e, pI.AMI) ? null : {
-+           const tw = (0, kU.r)(pw, ow, Kw.position);
-+           return tw > Lw ? null : this.canPlaceAt(Kw.position, Kw.JR, ww) ? Fw.LQ(pw, ow, tw + kU.e, Fw.OLw) ? null : {
+-       yI.getState(iI, yI.names.Yx).size = xJ, yI.q_(iI, "proximityFade", {
+-         serverOpacity: null !== (kI = null === (PI = JI.qk[JI.rG][iI]) || void 0 === PI ? void 0 : PI.opacity) && void 0 !== kI ? kI : 1
++       UO.getState(MO, UO.names.lL).size = LD, UO.rG(MO, "proximityFade", {
++         serverOpacity: null !== (gO = null === (EO = DO.Mg[DO.wW][MO]) || void 0 === EO ? void 0 : EO.opacity) && void 0 !== gO ? gO : 1
 ```
 
-#### 1396. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14048-L14050` → after: `L13402-L13404`)
+#### 974. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8841-L8842` → after: `L8134-L8135`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13402) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13402-L13404)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13402-L13404) · [Before (L14048-L14050)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14048-L14050)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8134) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8134-L8135)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8134-L8135) · [Before (L8841-L8842)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8841-L8842)
 
 ```diff
--           const JI = (0, kI.h)();
--           if (!II || JI.VMI) return void this.hide();
--           this.hadTargetLastFrame = !0, null !== II.tower || JI.bMI || JI.ox.uEI(!1, null, null);
-+           const Pw = (0, ew.f)();
-+           if (!ww || Pw.cLw) return void this.hide();
-+           this.hadTargetLastFrame = !0, null !== ww.tower || Pw.TLw || Pw.vt.pjw(!1, null, null);
+-       iI === JI.rG && (oI = JI.pG, VI.p.subscribe("initInfoReceived", (() => {
+-         oI = JI.pG
++       MO === DO.wW && (lO = DO.pW, iO.k.subscribe("initInfoReceived", (() => {
++         lO = DO.pW
 ```
 
-#### 1397. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14052-L14053` → after: `L13406-L13407`)
+#### 975. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8844-L8846` → after: `L8137-L8139`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13406) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13406-L13407)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13406-L13407) · [Before (L14052-L14053)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14052-L14053)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8137) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8137-L8139)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8137-L8139) · [Before (L8844-L8846)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8844-L8846)
 
 ```diff
--             pI = JI.xpI(II.cell, null, wr);
--           (0, yi.s)(iI, pI[0] + .5, pI[1] + .5, pI[2] + .5), (0, SI.d)(JI, iI, II.cell[0], II.cell[1], II.cell[2]), iI.Iy(!0)
-+             Fw = Pw.FFw(ww.cell, null, uD);
-+           (0, AU.t)(Uw, Fw[0] + .5, Fw[1] + .5, Fw[2] + .5), (0, Cw.g)(Pw, Uw, ww.cell[0], ww.cell[1], ww.cell[2]), Uw.XM(!0)
+-       const fI = (0, eI.e)().pT(iI);
+-       qi[(0, EI.c)(iI)] = fI, YI(JI, iI, II, fI);
+-       const sI = VI.p.subscribe("otherEntitySettings|opacity", (II => {
++       const dO = (0, zO.e)().yN(MO);
++       pM[(0, IO.e)(MO)] = dO, FO(DO, MO, OO, dO);
++       const qO = iO.k.subscribe("otherEntitySettings|opacity", (OO => {
 ```
 
-#### 1398. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14056` → after: `L13410`)
+#### 976. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8852` → after: `L8145`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13410) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13410)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13410) · [Before (L14056)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14056)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8145) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8145)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8145) · [Before (L8852)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8852)
 
 ```diff
--           return JI !== iI && (0, kI.e)().playerCanPlaceItem((0, kI.h)().rG, II[0], II[1], II[2], iI)
-+           return Pw !== Uw && (0, ew.e)().playerCanPlaceItem((0, ew.f)().nC, ww[0], ww[1], ww[2], Uw)
+-           const mI = JI.nC.XgI(iI);
++           const HO = DO.pU.QuO(MO);
 ```
 
-#### 1399. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14060` → after: `L13414`)
+#### 977. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8855` → after: `L8148`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13414) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13414)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13414) · [Before (L14060)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14060)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8148) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8148)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8148) · [Before (L8855)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8855)
 
 ```diff
--           null === (II = this.ghostMesh) || void 0 === II || II.Iy(!1), this.hadTargetLastFrame && (this.hadTargetLastFrame = !1, (0, kI.h)().uMI(!0))
-+           null === (ww = this.ghostMesh) || void 0 === ww || ww.XM(!1), this.hadTargetLastFrame && (this.hadTargetLastFrame = !1, (0, ew.f)().lLw(!0))
+-         tI = VI.p.subscribe(`otherEntitySettingsClientifiedEId|${iI}|_invincible`, (II => {
++         hO = iO.k.subscribe(`otherEntitySettingsClientifiedEId|${MO}|_invincible`, (OO => {
 ```
 
-#### 1400. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14065` → after: `L13419`)
+#### 978. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8860` → after: `L8153`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13419) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13419)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13419) · [Before (L14065)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14065)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8153) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8153)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8153) · [Before (L8860)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8860)
 
 ```diff
--               ox: JI
-+               vt: Pw
+-         !II && yI.KrI(iI, "flashingMeshOverlay") && yI.qrI(iI, "flashingMeshOverlay"), II && !yI.KrI(iI, "flashingMeshOverlay") && yI.q_(iI, "flashingMeshOverlay")
++         !OO && UO.zSO(MO, "flashingMeshOverlay") && UO.aSO(MO, "flashingMeshOverlay"), OO && !UO.zSO(MO, "flashingMeshOverlay") && UO.rG(MO, "flashingMeshOverlay")
 ```
 
-#### 1401. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14067-L14071` → after: `L13421-L13425`)
+#### 979. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8862-L8863` → after: `L8155-L8156`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13421) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13421-L13425)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13421-L13425) · [Before (L14067-L14071)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14067-L14071)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8155) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8155-L8156)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8155-L8156) · [Before (L8862-L8863)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8862-L8863)
 
 ```diff
--               ip: iI
--             } = JI, pI = (0, ip.g)(JI, "ezBridgeGhost", (0, pp.c)({
--               width: ni.g,
--               height: ni.g,
--               depth: ni.g
-+               OF: Uw
-+             } = Pw, Fw = (0, wF.j)(Pw, "ezBridgeGhost", (0, PF.d)({
-+               width: dU.e,
-+               height: dU.e,
-+               depth: dU.e
+-       SI(null === (DI = JI.qk[JI.rG][iI]) || void 0 === DI ? void 0 : DI._invincible);
+-       const TI = VI.p.subscribe(`otherEntitySettingsClientifiedEId|${iI}|zIndex`, (II => {
++       rO(null === (PO = DO.Mg[DO.wW][MO]) || void 0 === PO ? void 0 : PO._invincible);
++       const cO = iO.k.subscribe(`otherEntitySettingsClientifiedEId|${MO}|zIndex`, (OO => {
 ```
 
-#### 1402. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14076-L14077` → after: `L13430-L13431`)
+#### 980. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8866-L8867` → after: `L8159-L8160`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13430) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13430-L13431)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13430-L13431) · [Before (L14076-L14077)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14076-L14077)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8159) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8159-L8160)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8159-L8160) · [Before (L8866-L8867)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8866-L8867)
 
 ```diff
--               transparencyMode: dp.n.alphaBlend,
--               alpha: ni.k,
-+               transparencyMode: vF.k.alphaBlend,
-+               alpha: dU.h,
+-       nI.setRenderingGroupId(CI, null !== (LI = null === (HI = JI.qk[JI.rG][iI]) || void 0 === HI ? void 0 : HI.zIndex) && void 0 !== LI ? LI : 0);
+-       const dI = VI.p.subscribe(`otherEntitySettingsClientifiedEId|${iI}|overlayColour`, (II => {
++       AO.setRenderingGroupId(RO, null !== (xO = null === (pO = DO.Mg[DO.wW][MO]) || void 0 === pO ? void 0 : pO.zIndex) && void 0 !== xO ? xO : 0);
++       const JO = iO.k.subscribe(`otherEntitySettingsClientifiedEId|${MO}|overlayColour`, (OO => {
 ```
 
-#### 1403. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14081` → after: `L13435`)
+#### 981. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8874` → after: `L8167`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13435) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13435)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13435) · [Before (L14081)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14081)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8167) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8167)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8167) · [Before (L8874)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8874)
 
 ```diff
--             pI.material = (0, zi.f)({
-+             Fw.material = (0, IU.g)({
+-           const JI = (0, XJ.R)(II);
++           const DO = (0, XD.X)(OO);
 ```
 
-#### 1404. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14083` → after: `L13437`)
+#### 982. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8877` → after: `L8170`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13437) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13437)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13437) · [Before (L14083)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14083)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8170) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8170)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8170) · [Before (L8877)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8877)
 
 ```diff
--               ip: iI,
-+               OF: Uw,
+-         JI.nC.egI(iI).overlayColourOverride = rI
++         DO.pU.SuO(MO).overlayColourOverride = SO
 ```
 
-#### 1405. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14087` → after: `L13441`)
+#### 983. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8879-L8881` → after: `L8172-L8174`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13441) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13441)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13441) · [Before (L14087)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14087)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8172) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8172-L8174)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8172-L8174) · [Before (L8879-L8881)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8879-L8881)
 
 ```diff
--             const mI = (0, ip.g)(JI, "ezBridgeGhostOutline", (0, ci.e)((0, ni.c)().map((II => {
-+             const uw = (0, wF.j)(Pw, "ezBridgeGhostOutline", (0, lU.h)((0, dU.d)().map((ww => {
+-       aI(null !== (hI = null === (KI = JI.qk[JI.rG][iI]) || void 0 === KI ? void 0 : KI.overlayColour) && void 0 !== hI ? hI : null);
+-       const OI = VI.p.subscribe(`entityScale|${iI}`, (pI => {
+-         qi[(0, EI.c)(iI)] = pI, YI(JI, iI, II, pI)
++       BO(null !== (CO = null === (KO = DO.Mg[DO.wW][MO]) || void 0 === KO ? void 0 : KO.overlayColour) && void 0 !== CO ? CO : null);
++       const mO = iO.k.subscribe(`entityScale|${MO}`, (TO => {
++         pM[(0, IO.e)(MO)] = TO, FO(DO, MO, OO, TO)
 ```
 
-#### 1406. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14089` → after: `L13443`)
+#### 984. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8886-L8887` → after: `L8179-L8180`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13443) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13443)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13443) · [Before (L14089)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14089)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8179) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8179-L8180)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8179-L8180) · [Before (L8886-L8887)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8886-L8887)
 
 ```diff
--               return [(0, pp.c)({
-+               return [(0, PF.d)({
+-         const mI = (0, Ei.d)(iI),
+-           gI = II.nC.getState((0, EI.c)(JI), mI.meshMetadata.type);
++         const HO = (0, HM.e)(MO),
++           uO = OO.pU.getState((0, IO.e)(DO), HO.meshMetadata.type);
 ```
 
-#### 1407. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14095` → after: `L13449`)
+#### 985. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8890` → after: `L8183`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13449) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13449)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13449) · [Before (L14095)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14095)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8183) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8183)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8183) · [Before (L8890)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8890)
 
 ```diff
--             return mI.QG = !1, mI.lG = !0, mI.viI = !0, mI.material = (0, zi.f)({
-+             return uw.Sy = !1, uw.Gy = !0, uw.RUw = !0, uw.material = (0, IU.g)({
+-           kU: wI
++           kF: kO
 ```
 
-#### 1408. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14097` → after: `L13451`)
+#### 986. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8895` → after: `L8188`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13451) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13451)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13451) · [Before (L14097)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14097)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8188) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8188)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8188) · [Before (L8895)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8895)
 
 ```diff
--               ip: iI,
-+               OF: Uw,
+-         } = LJ(pI, iI), uI = II.ox.PU, xI = (0, EI.c)(JI);
++         } = xD(TO, MO), QO = OO.YL.jF, LO = (0, IO.e)(DO);
 ```
 
-#### 1409. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14099-L14100` → after: `L13453-L13454`)
+#### 987. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8898` → after: `L8191`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13453) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13453-L13454)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13453-L13454) · [Before (L14099-L14100)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14099-L14100)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8191) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8191)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8191) · [Before (L8898)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8898)
 
 ```diff
--             }).mirror, mI.parent = pI, JI.ipI(mI), pI.QG = !1, pI.lG = !0, pI.viI = !0, JI.ipI(pI), pI.Iy(!1), pI
--           }((0, kI.h)())), this.ghostMesh
-+             }).mirror, uw.parent = Fw, Pw.VUw(uw), Fw.Sy = !1, Fw.Gy = !0, Fw.RUw = !0, Pw.VUw(Fw), Fw.XM(!1), Fw
-+           }((0, ew.f)())), this.ghostMesh
+-           const II = uI.YG(wI, 0).scale;
++           const OO = QO.fW(kO, 0).scale;
 ```
 
-#### 1410. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14115` → after: `L13469`)
+#### 988. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8901-L8903` → after: `L8194-L8196`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13469) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13469)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13469) · [Before (L14115)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14115)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8194) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8194-L8196)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8194-L8196) · [Before (L8901-L8903)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8901-L8903)
 
 ```diff
--           const mI = Array.isArray(rI) ? rI : kr;
-+           const uw = Array.isArray(Dw) ? Dw : LD;
+-         const eI = pI * (null !== (rI = mI.modelScale) && void 0 !== rI ? rI : 1);
+-         II.nC.getState(xI, "animator").setNodeOwnScale(0, kI[0] * eI, kI[1] * eI, kI[2] * eI);
+-         const PI = II.nC.getState(xI, II.nC.names.Yx);
++         const zO = TO * (null !== (SO = HO.modelScale) && void 0 !== SO ? SO : 1);
++         OO.pU.getState(LO, "animator").setNodeOwnScale(0, gO[0] * zO, gO[1] * zO, gO[2] * zO);
++         const EO = OO.pU.getState(LO, OO.pU.names.lL);
 ```
 
-#### 1411. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14135` → after: `L13489`)
+#### 989. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8906-L8907` → after: `L8199-L8200`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13489) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13489)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13489) · [Before (L14135)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14135)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8199) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8199-L8200)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8199-L8200) · [Before (L8906-L8907)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8906-L8907)
 
 ```diff
--     var Lr = iI(3872),
-+     var QD = Uw(3831),
+-       const RI = VI.p.subscribe(`lifeformDisposed|${iI}`, (() => {
+-         VI.p.unsubscribe(sI), VI.p.unsubscribe(tI), VI.p.unsubscribe(TI), VI.p.unsubscribe(dI), VI.p.unsubscribe(OI), VI.p.unsubscribe(RI), iI !== JI.rG && delete Hi[iI]
++       const tO = iO.k.subscribe(`lifeformDisposed|${MO}`, (() => {
++         iO.k.unsubscribe(qO), iO.k.unsubscribe(hO), iO.k.unsubscribe(cO), iO.k.unsubscribe(JO), iO.k.unsubscribe(mO), iO.k.unsubscribe(tO), MO !== DO.wW && delete XM[MO]
 ```
 
-#### 1412. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14137` → after: `L13491`)
+#### 990. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8909` → after: `L8202`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13491) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13491)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13491) · [Before (L14137)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14137)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8202) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8202)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8202) · [Before (L8909)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8909)
 
 ```diff
--       Hr = iI(43403);
-+       ED = Uw(42870);
+-       VI.p.Mx(`lifeformSetupFinished|${iI}`)
++       iO.k.kL(`lifeformSetupFinished|${MO}`)
 ```
 
-#### 1413. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14143` → after: `L13497`)
+#### 991. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8918` → after: `L8211`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13497) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13497)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13497) · [Before (L14143)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14143)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8211) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8211)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8211) · [Before (L8918)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8918)
 
 ```diff
--         return 32 === II && JI.isBloxdWasmReady() ? new qr(II, JI, JI.getBloxdWasm().je.wD(), iI) : qr.js(II)
-+         return 32 === ww && Pw.isBloxdWasmReady() ? new ZD(ww, Pw, Pw.getBloxdWasm().qQ.UE(), Uw) : ZD.js(ww)
+-       return null !== (JI = null === (iI = Hi[(0, EI.c)(II)]) || void 0 === iI || null === (pI = iI.Helmet) || void 0 === pI ? void 0 : pI.itemName) && void 0 !== JI ? JI : null
++       return null !== (DO = null === (MO = XM[(0, IO.e)(OO)]) || void 0 === MO || null === (TO = MO.Helmet) || void 0 === TO ? void 0 : TO.itemName) && void 0 !== DO ? DO : null
 ```
 
-#### 1414. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14146` → after: `L13500`)
+#### 992. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8924-L8925` → after: `L8217-L8218`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13500) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13500)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13500) · [Before (L14146)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14146)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8217) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8217-L8218)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8217-L8218) · [Before (L8924-L8925)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8924-L8925)
 
 ```diff
--         this.size = II, this.wasm = JI, this.qx = pI, this.volume = void 0, this.Qx = void 0, this.held = new Map, this.unsubscribe = [], this.volume = II * II * II, this.Qx = iI, JI && this.unsubscribe.push(JI.onBloxdWasmMemoryGrown((II => {
-+         this.size = ww, this.wasm = Pw, this.Wt = Fw, this.volume = void 0, this.Tt = void 0, this.held = new Map, this.unsubscribe = [], this.volume = ww * ww * ww, this.Tt = Uw, Pw && this.unsubscribe.push(Pw.onBloxdWasmMemoryGrown((ww => {
+-       const mI = (0, eI.h)(),
+-         gI = (0, EI.c)(II);
++       const HO = (0, zO.f)(),
++         uO = (0, IO.e)(OO);
 ```
 
-#### 1415. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14153` → after: `L13507`)
+#### 993. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8933-L8934` → after: `L8226-L8227`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13507) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13507)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13507) · [Before (L14153)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14153)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8226) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8226-L8227)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8226-L8227) · [Before (L8933-L8934)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8933-L8934)
 
 ```diff
--         return this.Qx
-+         return this.Tt
+-       const wI = mI.nC.CgI(gI);
+-       if (null === (null !== (rI = null === wI || void 0 === wI ? void 0 : wI.kU) && void 0 !== rI ? rI : null) || !ki) return;
++       const kO = HO.pU.wuO(uO);
++       if (null === (null !== (SO = null === kO || void 0 === kO ? void 0 : kO.kF) && void 0 !== SO ? SO : null) || !LM) return;
 ```
 
-#### 1416. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14155-L14156` → after: `L13509-L13510`)
+#### 994. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8937` → after: `L8230`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13509) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13509-L13510)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13509-L13510) · [Before (L14155-L14156)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14155-L14156)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8230) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8230)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8230) · [Before (L8937)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8937)
 
 ```diff
--       oMI() {
--         return this.Qx ? null : this.newArray()
-+       ILw() {
-+         return this.Tt ? null : this.newArray()
+-       if (!(uI instanceof jJ.d)) return;
++       if (!(QO instanceof ND.b)) return;
 ```
 
-#### 1417. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14159` → after: `L13513`)
+#### 995. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8939` → after: `L8232`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13513) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13513)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13513) · [Before (L14159)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14159)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8232) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8232)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8232) · [Before (L8939)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8939)
 
 ```diff
--         if (II && (this.held.has(II) || !this.Qx)) return II;
-+         if (ww && (this.held.has(ww) || !this.Tt)) return ww;
+-       if (xI) uI.updatePlayerArmour(gI, JI, null, null, null), (0, PI.g)(gI, JI, xI) && (0, DI.h)(mI, gI);
++       if (LO) QO.updatePlayerArmour(uO, DO, null, null, null), (0, EO.g)(uO, DO, LO) && (0, PO.f)(HO, uO);
 ```
 
-#### 1418. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14161` → after: `L13515`)
+#### 996. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8942-L8943` → after: `L8235-L8236`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13515) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13515)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13515) · [Before (L14161)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14161)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8235) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8235-L8236)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8235-L8236) · [Before (L8942-L8943)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8942-L8943)
 
 ```diff
--           const iI = JI.YP(!II);
-+           const Uw = Pw.Gh(!ww);
+-         const II = iI ? (0, HJ.j)(iI) : null,
+-           rI = iI ? (0, qJ.e)(iI) : null;
++         const OO = MO ? (0, pD.h)(MO) : null,
++           SO = MO ? (0, wD.f)(MO) : null;
 ```
 
-#### 1419. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14164` → after: `L13518`)
+#### 997. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8945` → after: `L8238`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13518) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13518)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13518) · [Before (L14164)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14164)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8238) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8238)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8238) · [Before (L8945)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8945)
 
 ```diff
--             ptr: JI.yD(iI)
-+             ptr: Pw.gE(Uw)
+-       }(0, PI.i)(gI)
++       }(0, EO.h)(uO)
 ```
 
-#### 1420. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14167` → after: `L13521`)
+#### 998. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8949` → after: `L8242`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13521) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13521)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13521) · [Before (L14167)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14167)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8242) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8242)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8242) · [Before (L8949)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8949)
 
 ```diff
--         if (!JI) return null !== II && void 0 !== II ? II : this.newArray();
-+         if (!Pw) return null !== ww && void 0 !== ww ? ww : this.newArray();
+-       return "Player" === II || "Player" === (0, Ei.d)(II).meshMetadata.lifeformTypeForModelOverride
++       return "Player" === OO || "Player" === (0, HM.e)(OO).meshMetadata.lifeformTypeForModelOverride
 ```
 
-#### 1421. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14175-L14176` → after: `L13529-L13530`)
+#### 999. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8952-L8954` → after: `L8245-L8247`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13529) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13529-L13530)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13529-L13530) · [Before (L14175-L14176)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14175-L14176)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8245) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8245-L8247)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8245-L8247) · [Before (L8952-L8954)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8952-L8954)
 
 ```diff
--         return JI && this.Qx ? {
--           Qx: this.Qx,
-+         return Pw && this.Tt ? {
-+           Tt: this.Tt,
+-         rG: II
+-       } = (0, eI.h)();
+-       for (const JI of EJ.b) yi(II, JI, null, null);
++         wW: OO
++       } = (0, zO.f)();
++       for (const DO of ID.e) ZM(OO, DO, null, null);
 ```
 
-#### 1422. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14181` → after: `L13535`)
+#### 1000. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8958` → after: `L8251`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13535) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13535)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13535) · [Before (L14181)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14181)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8251) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8251)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8251) · [Before (L8958)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8958)
 
 ```diff
--         if (!this.Qx) return null;
-+         if (!this.Tt) return null;
+-   45740: (II, JI, iI) => {
++   45201: (OO, DO, MO) => {
 ```
 
-#### 1423. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14186` → after: `L13540`)
+#### 1001. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8960` → after: `L8253`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13540) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13540)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13540) · [Before (L14186)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14186)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8253) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8253)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8253) · [Before (L8960)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8960)
 
 ```diff
--       nwI(II, JI, iI, pI) {
-+       iow(ww, Pw, Uw, Fw) {
+-       c: () => MI
++       e: () => aO
 ```
 
-#### 1424. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14189` → after: `L13543`)
+#### 1002. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8962-L8966` → after: `L8255-L8259`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13543) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13543)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13543) · [Before (L14189)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14189)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8255) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8255-L8259)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8255-L8259) · [Before (L8962-L8966)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8962-L8966)
 
 ```diff
--           pI.uD(II, JI, iI, rI.slot)
-+           Fw.DE(ww, Pw, Uw, Dw.slot)
+-     var pI = iI(44014),
+-       rI = iI(3445),
+-       mI = iI(45554),
+-       EI = iI(44021),
+-       gI = iI(45744);
++     var TO = MO(43621),
++       SO = MO(3320),
++       HO = MO(45046),
++       IO = MO(43627),
++       uO = MO(45209);
 ```
 
-#### 1425. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14195` → after: `L13549`)
+#### 1003. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8980` → after: `L8273`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13549) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13549)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13549) · [Before (L14195)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14195)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8273) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8273)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8273) · [Before (L8980)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8980)
 
 ```diff
--           II.JD(JI.slot)
-+           ww.rh(Pw.slot)
+-           if (void 0 !== iI[wI.name]) wI.wrI("aAtlasIdx1", 1), wI.wrI("aArmourTint", 4), wI.wrI("aEnchantmentColour", 3), wI.wrI("aEnchantmentSpeed", 1), wI.rrI.aAtlasIdx1 = 0, wI.rrI.aArmourTint = new pI.e(1, 1, 1, 0), wI.rrI.aEnchantmentColour = new pI.c(0, 0, 0), wI.rrI.aEncha … [truncated]
++           if (void 0 !== MO[kO.name]) kO.tTO("aAtlasIdx1", 1), kO.tTO("aArmourTint", 4), kO.tTO("aEnchantmentColour", 3), kO.tTO("aEnchantmentSpeed", 1), kO.JTO.aAtlasIdx1 = 0, kO.JTO.aArmourTint = new TO.e(1, 1, 1, 0), kO.JTO.aEnchantmentColour = new TO.d(0, 0, 0), kO.JTO.aEncha … [truncated]
 ```
 
-#### 1426. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14200-L14201` → after: `L13554-L13555`)
+#### 1004. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8982-L8984` → after: `L8275-L8277`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13554) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13554-L13555)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13554-L13555) · [Before (L14200-L14201)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14200-L14201)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8275) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8275-L8277)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8275-L8277) · [Before (L8982-L8984)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8982-L8984)
 
 ```diff
--           iI = JI && this.call("encoding a chunk", (II => II.vP(JI.slot)));
--         return null !== iI && void 0 !== iI ? iI : Hr.encode(II.data)
-+           Uw = Pw && this.call("encoding a chunk", (ww => ww.Th(Pw.slot)));
-+         return null !== Uw && void 0 !== Uw ? Uw : ED.encode(ww.data)
+-             const II = (0, gI.j)(rI.length);
+-             for (let JI = 1; JI <= II; JI++) wI.wrI((0, gI.f)(JI), 4);
+-             for (let JI = 1; JI <= II; JI++) wI.rrI[(0, gI.f)(JI)] = EI.k.FromArray(rI, 4 * (JI - 1))
++             const OO = (0, uO.m)(SO.length);
++             for (let DO = 1; DO <= OO; DO++) kO.tTO((0, uO.h)(DO), 4);
++             for (let DO = 1; DO <= OO; DO++) kO.JTO[(0, uO.h)(DO)] = IO.l.FromArray(SO, 4 * (DO - 1))
 ```
 
-#### 1427. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14208-L14209` → after: `L13562-L13563`)
+#### 1005. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8986` → after: `L8279`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13562) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13562-L13563)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13562-L13563) · [Before (L14208-L14209)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14208-L14209)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8279) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8279)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8279) · [Before (L8986)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8986)
 
 ```diff
--         const iI = null !== (II = null === (JI = this.Qx) || void 0 === JI ? void 0 : JI.iD()) && void 0 !== II ? II : 0;
--         if (iI !== this.held.size) throw new Error(`The chunk store holds ${iI} slots for ${this.held.size} arrays`)
-+         const Uw = null !== (ww = null === (Pw = this.Tt) || void 0 === Pw ? void 0 : Pw.Ih()) && void 0 !== ww ? ww : 0;
-+         if (Uw !== this.held.size) throw new Error(`The chunk store holds ${Uw} slots for ${this.held.size} arrays`)
+-           wI.wrI("aOpacity", 1), wI.rrI.aOpacity = 1, wI.wrI("aLightLevels", 4), wI.rrI.aLightLevels = (0, mI.n)()
++           kO.tTO("aOpacity", 1), kO.JTO.aOpacity = 1, kO.tTO("aLightLevels", 4), kO.JTO.aLightLevels = (0, HO.o)()
 ```
 
-#### 1428. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14215` → after: `L13569`)
+#### 1006. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8990` → after: `L8283`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13569) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13569)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13569) · [Before (L14215)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14215)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8283) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8283)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8283) · [Before (L8990)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8990)
 
 ```diff
--         if (!this.Qx) return null;
-+         if (!this.Tt) return null;
+-         const iI = (0, rI.h)().ox.PU;
++         const MO = (0, SO.f)().YL.jF;
 ```
 
-#### 1429. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14217` → after: `L13571`)
+#### 1007. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8995` → after: `L8288`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13571) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13571)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13571) · [Before (L14217)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14217)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8288) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8288)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8288) · [Before (L8995)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8995)
 
 ```diff
--           return JI(this.Qx)
-+           return Pw(this.Tt)
+-         (0, rI.h)().ox.PU.setGroupEnabled(II, JI, iI)
++         (0, SO.f)().YL.jF.setGroupEnabled(OO, DO, MO)
 ```
 
-#### 1430. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14221` → after: `L13575`)
+#### 1008. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L8998-L8999` → after: `L8291-L8292`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13575) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13575)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13575) · [Before (L14221)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14221)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8291) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8291-L8292)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8291-L8292) · [Before (L8998-L8999)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L8998-L8999)
 
 ```diff
--           return this.qx(new Error(`The wasm chunk store failed ${II} (${JI}), so chunks are plain arrays from now on`)), null
-+           return this.Wt(new Error(`The wasm chunk store failed ${ww} (${Pw}), so chunks are plain arrays from now on`)), null
+-         const iI = (0, rI.h)().ox.PU;
+-         iI.set(II, "aOpacity", JI), iI.F_(II, "aOpacity", JI)
++         const MO = (0, SO.f)().YL.jF;
++         MO.set(OO, "aOpacity", DO), MO.vG(OO, "aOpacity", DO)
 ```
 
-#### 1431. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14230-L14231` → after: `L13584-L13585`)
+#### 1009. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L9002-L9003` → after: `L8295-L8296`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13584) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13584-L13585)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13584-L13585) · [Before (L14230-L14231)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14230-L14231)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8295) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8295-L8296)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8295-L8296) · [Before (L9002-L9003)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L9002-L9003)
 
 ```diff
--         if (!this.Qx) return;
--         this.Qx = null;
-+         if (!this.Tt) return;
-+         this.Tt = null;
+-         const iI = (0, rI.h)().ox.PU;
+-         iI.set(II, "aLightLevels", JI), iI.F_(II, "aLightLevels", JI)
++         const MO = (0, SO.f)().YL.jF;
++         MO.set(OO, "aLightLevels", DO), MO.vG(OO, "aLightLevels", DO)
 ```
 
-#### 1432. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14245` → after: `L13599`)
+#### 1010. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L9006` → after: `L8299`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13599) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13599)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13599) · [Before (L14245)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14245)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8299) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8299)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8299) · [Before (L9006)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L9006)
 
 ```diff
--         this.ne = [], this.RMI = new NJ.f, this.lMI = {
-+         this.nQ = [], this.uKw = new fP.c, this.oKw = {
+-         const iI = (0, rI.h)().ox.PU;
++         const MO = (0, SO.f)().YL.jF;
 ```
 
-#### 1433. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14248` → after: `L13602`)
+#### 1011. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L9012-L9013` → after: `L8305-L8306`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13602) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13602)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13602) · [Before (L14248)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14248)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8305) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8305-L8306)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8305-L8306) · [Before (L9012-L9013)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L9012-L9013)
 
 ```diff
--         }, this.vMI = {
-+         }, this.LKw = {
+-           } = (0, gI.i)(Number(pI));
+-           this.playerAtlasVec4s[II][rI - 1][mI] = JI[pI], iI.setGroup(II, "notArmour", `aAtlasIdx${rI}`, this.playerAtlasVec4s[II][rI - 1])
++           } = (0, uO.l)(Number(TO));
++           this.playerAtlasVec4s[OO][SO - 1][HO] = DO[TO], MO.setGroup(OO, "notArmour", `aAtlasIdx${SO}`, this.playerAtlasVec4s[OO][SO - 1])
 ```
 
-#### 1434. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14251` → after: `L13605`)
+#### 1012. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L9018` → after: `L8311`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13605) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13605)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13605) · [Before (L14251)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14251)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8311) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8311)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8311) · [Before (L9018)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L9018)
 
 ```diff
--         }, this.BMI = {
-+         }, this.tKw = {
+-   45725: (II, JI, iI) => {
++   45190: (OO, DO, MO) => {
 ```
 
-#### 1435. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14254` → after: `L13608`)
+#### 1013. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L9020` → after: `L8313`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13608) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13608)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13608) · [Before (L14254)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14254)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8313) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8313)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8313) · [Before (L9020)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L9020)
 
 ```diff
--         }, this.IuI = !1, this.JuI = null, this.iuI = [], this.puI = [], this.ruI = new Map, this.muI = [NaN, NaN, NaN], this.EuI = !1
-+         }, this.eKw = !1, this.QKw = null, this.hKw = [], this.EKw = [], this.ZKw = new Map, this.gKw = [NaN, NaN, NaN], this.WKw = !1
+-       d: () => HI
++       b: () => pO
 ```
 
-#### 1436. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14256` → after: `L13610`)
+#### 1014. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L9022` → after: `L8315`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13610) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13610)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13610) · [Before (L14256)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14256)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8315) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8315)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8315) · [Before (L9022)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L9022)
 
 ```diff
--       guI(II, JI, iI) {
-+       nKw(ww, Pw, Uw) {
+-     var pI = iI(485),
++     var TO = MO(398),
 ```
 
-#### 1437. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14259` → after: `L13613`)
+#### 1015. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L9024-L9035` → after: `L8317-L8328`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13613) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13613)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13613) · [Before (L14259)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14259)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8317) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8317-L8328)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8317-L8328) · [Before (L9024-L9035)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L9024-L9035)
 
 ```diff
--         this.JuI = rI, this.iuI = [];
-+         this.QKw = Dw, this.hKw = [];
+-       mI = iI(6216),
+-       EI = iI(45731),
+-       gI = iI(3366),
+-       wI = iI(45740),
+-       MI = iI(3445),
+-       uI = iI(468),
+-       xI = iI(45757),
+-       kI = iI(4702),
+-       eI = iI(45291),
+-       PI = iI(45682),
+-       DI = iI(45749),
+-       LI = iI(45751);
++       HO = MO(6098),
++       IO = MO(45196),
++       uO = MO(3269),
++       kO = MO(45201),
++       aO = MO(3320),
++       QO = MO(390),
++       LO = MO(45226),
++       gO = MO(4513),
++       zO = MO(44785),
++       EO = MO(45153),
++       PO = MO(45216),
++       xO = MO(45220);
 ```
 
-#### 1438. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14262-L14263` → after: `L13616-L13617`)
+#### 1016. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L9037` → after: `L8330`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13616) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13616-L13617)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13616-L13617) · [Before (L14262-L14263)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14262-L14263)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8330) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8330)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8330) · [Before (L9037)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L9037)
 
 ```diff
--             for (var MI = -mI; MI <= mI; MI++) rI(gI, wI, MI) && this.iuI.push([gI, wI, MI]);
--         for (var uI of (Nr(this.RMI, pI, iI(pI[0], pI[1])), this.ne)) uI.niI = 0
-+             for (var Lw = -uw; Lw <= uw; Lw++) Dw(pw, ow, Lw) && this.hKw.push([pw, ow, Lw]);
-+         for (var Kw of (HD(this.uKw, Fw, Uw(Fw[0], Fw[1])), this.nQ)) Kw.WUw = 0
+-     class HI extends wI.c {
++     class pO extends kO.e {
 ```
 
-#### 1439. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14265` → after: `L13619`)
+#### 1017. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L9045` → after: `L8338`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13619) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13619)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13619) · [Before (L14265)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14265)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8338) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8338)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8338) · [Before (L9045)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L9045)
 
 ```diff
--       urI(II, JI) {
-+       FDw(ww, Pw) {
+-           const JI = null === II || rI ? null : (0, MI.h)().nC.CgI(II);
++           const DO = null === OO || SO ? null : (0, aO.f)().pU.wuO(OO);
 ```
 
-#### 1440. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14268` → after: `L13622`)
+#### 1018. `bundles/preprod.bloxd.io/chunks/js/127.js` (Changed code · before: `L9047` → after: `L8340`)
 
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13622) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13622)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13622) · [Before (L14268)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14268)
+- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596R8340) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/339dea7657dba41ba925b1c1d3f417f792a93fe5...build/preprod.bloxd.io/kq0h7.48001e13#diff-dedf8e0d03336d74bb3b6a5c8e88c9c64144923bd4c8dbfc4d48d40f2a82d596) · [After (L8340)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/preprod.bloxd.io/kq0h7.48001e13/bundles/preprod.bloxd.io/chunks/js/127.js#L8340) · [Before (L9047)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/339dea7657dba41ba925b1c1d3f417f792a93fe5/bundles/preprod.bloxd.io/chunks/js/127.js#L9047)
 
 ```diff
--           var [rI, mI, EI] = JI.ArI(Math.floor(pI[0]), Math.floor(pI[1]), Math.floor(pI[2]));
-+           var [Dw, uw, jw] = Pw.lDw(Math.floor(Fw[0]), Math.floor(Fw[1]), Math.floor(Fw[2]));
-```
-
-#### 1441. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14273` → after: `L13627`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13627) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13627)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13627) · [Before (L14273)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14273)
-
-```diff
--             niI: 0
-+             WUw: 0
-```
-
-#### 1442. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14276` → after: `L13630`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13630) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13630)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13630) · [Before (L14276)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14276)
-
-```diff
--         var gI = this.ne;
-+         var pw = this.nQ;
-```
-
-#### 1443. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14280` → after: `L13634`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13634) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13634)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13634) · [Before (L14280)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14280)
-
-```diff
--             MI && (wI.niI = MI.niI)
-+             Lw && (ow.WUw = Lw.WUw)
-```
-
-#### 1444. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14282-L14283` → after: `L13636-L13637`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13636) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13636-L13637)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13636-L13637) · [Before (L14282-L14283)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14282-L14283)
-
-```diff
--           for (var uI of gI) !cr(iI, uI.i, uI.j, uI.k) && this.puI.length < 16 && this.puI.push(uI);
--           this.ne = iI
-+           for (var Kw of pw) !aD(Uw, Kw.i, Kw.j, Kw.k) && this.EKw.length < 16 && this.EKw.push(Kw);
-+           this.nQ = Uw
-```
-
-#### 1445. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14287` → after: `L13641`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13641) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13641)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13641) · [Before (L14287)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14287)
-
-```diff
--         return this.ne.length > 0 || this.puI.length > 0
-+         return this.nQ.length > 0 || this.EKw.length > 0
-```
-
-#### 1446. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14290` → after: `L13644`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13644) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13644)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13644) · [Before (L14290)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14290)
-
-```diff
--         this.ne.length > 0 && this.ruI.set(II + "|" + JI + "|" + iI, performance.now() + 5e3)
-+         this.nQ.length > 0 && this.ZKw.set(ww + "|" + Pw + "|" + Uw, performance.now() + 5e3)
-```
-
-#### 1447. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14292-L14293` → after: `L13646-L13647`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13646) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13646-L13647)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13646-L13647) · [Before (L14292-L14293)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14292-L14293)
-
-```diff
--       FiI(II, JI, iI) {
--         if (0 === this.ruI.size) return !1;
-+       nUw(ww, Pw, Uw) {
-+         if (0 === this.ZKw.size) return !1;
-```
-
-#### 1448. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14295-L14296` → after: `L13649-L13650`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13649) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13649-L13650)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13649-L13650) · [Before (L14295-L14296)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14295-L14296)
-
-```diff
--           rI = this.ruI.get(pI);
--         return void 0 !== rI && (performance.now() < rI || (this.ruI.delete(pI), !1))
-+           Dw = this.ZKw.get(Fw);
-+         return void 0 !== Dw && (performance.now() < Dw || (this.ZKw.delete(Fw), !1))
-```
-
-#### 1449. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14298-L14301` → after: `L13652-L13655`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13652) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13652-L13655)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13652-L13655) · [Before (L14298-L14301)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14298-L14301)
-
-```diff
--       YMI(II) {
--         if (this.IuI) {
--           for (var JI of this.ne) nr(this.iuI, JI, II);
--           this.IuI = !1
-+       DKw(ww) {
-+         if (this.eKw) {
-+           for (var Pw of this.nQ) AD(this.hKw, Pw, ww);
-+           this.eKw = !1
-```
-
-#### 1450. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14303-L14304` → after: `L13657-L13658`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13657) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13657-L13658)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13657-L13658) · [Before (L14303-L14304)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14303-L14304)
-
-```diff
--         for (var iI of this.puI) nr(this.iuI, iI, II);
--         this.puI.length = 0
-+         for (var Uw of this.EKw) AD(this.hKw, Uw, ww);
-+         this.EKw.length = 0
-```
-
-#### 1451. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14306-L14310` → after: `L13660-L13664`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13660) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13660-L13664)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13660-L13664) · [Before (L14306-L14310)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14306-L14310)
-
-```diff
--       zMI(II, JI, iI, pI) {
--         var rI = this.muI;
--         JI[0] === rI[0] && JI[1] === rI[1] && JI[2] === rI[2] || (rI[0] = JI[0], rI[1] = JI[1], rI[2] = JI[2], this.ruI.clear()), !iI && this.ne.length > 0 && !this.EuI && (console.warn("noa: second loading centres set without a chunkRequestArea, so they load chunks however far a … [truncated]
--         for (var mI = iI || [1 / 0, 1 / 0], EI = this.vMI, gI = this.BMI, wI = 0; wI < 3; wI++) gI.min[wI] = EI.min[wI], gI.max[wI] = EI.max[wI];
--         for (Cr(EI, II, mI, Kr, pI), Cr(this.lMI, II, mI, Zr, pI), wI = 0; wI < 3; wI++) EI.min[wI] === gI.min[wI] && EI.max[wI] === gI.max[wI] || (this.IuI = !0)
-+       KKw(ww, Pw, Uw, Fw) {
-+         var Dw = this.gKw;
-+         Pw[0] === Dw[0] && Pw[1] === Dw[1] && Pw[2] === Dw[2] || (Dw[0] = Pw[0], Dw[1] = Pw[1], Dw[2] = Pw[2], this.ZKw.clear()), !Uw && this.nQ.length > 0 && !this.WKw && (console.warn("noa: second loading centres set without a chunkRequestArea, so they load chunks however far a … [truncated]
-+         for (var uw = Uw || [1 / 0, 1 / 0], jw = this.LKw, pw = this.tKw, ow = 0; ow < 3; ow++) pw.min[ow] = jw.min[ow], pw.max[ow] = jw.max[ow];
-+         for (lD(jw, ww, uw, nD, Fw), lD(this.oKw, ww, uw, WD, Fw), ow = 0; ow < 3; ow++) jw.min[ow] === pw.min[ow] && jw.max[ow] === pw.max[ow] || (this.eKw = !0)
-```
-
-#### 1452. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14313-L14315` → after: `L13667-L13669`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13667) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13667-L13669)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13667-L13669) · [Before (L14313-L14315)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14313-L14315)
-
-```diff
--         if (!Fr(this.vMI, II, JI, iI)) return !1;
--         for (var pI = this.ne, rI = 0; rI < pI.length; rI++)
--           if (this.JuI(II - pI[rI].i, JI - pI[rI].j, iI - pI[rI].k)) return !0;
-+         if (!dD(this.LKw, ww, Pw, Uw)) return !1;
-+         for (var Fw = this.nQ, Dw = 0; Dw < Fw.length; Dw++)
-+           if (this.QKw(ww - Fw[Dw].i, Pw - Fw[Dw].j, Uw - Fw[Dw].k)) return !0;
-```
-
-#### 1453. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14318-L14320` → after: `L13672-L13674`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13672) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13672-L13674)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13672-L13674) · [Before (L14318-L14320)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14318-L14320)
-
-```diff
--       MuI(II, JI, iI, pI, rI) {
--         var mI = this.ne;
--         II.YEI(((II, EI, gI) => {
-+       aKw(ww, Pw, Uw, Fw, Dw) {
-+         var uw = this.nQ;
-+         ww.Ojw(((ww, jw, pw) => {
-```
-
-#### 1454. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14354-L14359` → after: `L13708-L13713`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13708) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13708-L13713)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13708-L13713) · [Before (L14354-L14359)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14354-L14359)
-
-```diff
--       Fx: 32,
--       iK: [2, 2],
--       RY: [3, 3],
--       uuI: !1,
--       xuI: !1,
--       fR: null
-+       ft: 32,
-+       iH: [2, 2],
-+       lT: [3, 3],
-+       AKw: !1,
-+       lKw: !1,
-+       RJ: null
-```
-
-#### 1455. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14363-L14365` → after: `L13717-L13719`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13717) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13717-L13719)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13717-L13719) · [Before (L14363-L14365)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14363-L14365)
-
-```diff
--         super(), JI = Object.assign({}, Ar, JI), this.lk = II, this.kuI = !1, this.bZ = !1, this.Cx = WJ, this.xuI = !!JI.xuI, this.fR = JI.fR, this.uuI = !!JI.uuI, this.pMI = 50, this.PuI = 50, this.LuI = 3, this.XuI = 2, this.HuI = this.XuI / this.LuI, this.quI = 3, this.Nx = J … [truncated]
--         var iI = this.Nx;
--         this.ArI = Im, this.suI = Jm, this.tuI = im, this.SuI = pm, 0 === (iI & iI - 1) && (this.TuI = 0 | Math.log2(iI), this.auI = iI - 1 | 0, this.tuI = rm, this.SuI = mm), this.OuI = new Set, this.YuI = new Set, this.RuI = [], this.QuI = new Set, this.UuI = new Set, this.luI  … [truncated]
-+         super(), Pw = Object.assign({}, qD, Pw), this.ye = ww, this.dKw = !1, this.lH = !1, this.Mt = SP, this.lKw = !!Pw.lKw, this.RJ = Pw.RJ, this.AKw = !!Pw.AKw, this.ZLw = 50, this.qKw = 50, this.mKw = 3, this.fKw = 2, this.BKw = this.fKw / this.mKw, this.zKw = 3, this.Bt = P … [truncated]
-+         var Uw = this.Bt;
-+         this.lDw = XD, this.IKw = ND, this.XKw = bD, this.NKw = wu, 0 === (Uw & Uw - 1) && (this.bKw = 0 | Math.log2(Uw), this.wtw = Uw - 1 | 0, this.XKw = Pu, this.NKw = Uu), this.Ptw = new Set, this.Utw = new Set, this.Ftw = [], this.Dtw = new Set, this.utw = new Set, this.jtw  … [truncated]
-```
-
-#### 1456. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14368-L14370` → after: `L13722-L13724`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13722) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13722-L13724)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13722-L13724) · [Before (L14368-L14370)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14368-L14370)
-
-```diff
--     Vr.prototype.rxI = function(II, JI, iI) {
--       return this.LrI.VrI(this.tuI(II), this.tuI(JI), this.tuI(iI))
--     }, Vr.prototype.QiI = function() {
-+     MD.prototype.ttw = function(ww, Pw, Uw) {
-+       return this.LDw.HDw(this.XKw(ww), this.XKw(Pw), this.XKw(Uw))
-+     }, MD.prototype.vUw = function() {
-```
-
-#### 1457. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14374-L14376` → after: `L13728-L13730`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13728) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13728-L13730)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13728-L13730) · [Before (L14374-L14376)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14374-L14376)
-
-```diff
--       var pI = this.rxI(II, JI, iI);
--       return pI ? pI.sk.get(this.SuI(II), this.SuI(JI), this.SuI(iI)) : 0
--     }, Vr.prototype.rT = function() {
-+       var Fw = this.ttw(ww, Pw, Uw);
-+       return Fw ? Fw.Be.get(this.NKw(ww), this.NKw(Pw), this.NKw(Uw)) : 0
-+     }, MD.prototype.pR = function() {
-```
-
-#### 1458. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14380-L14381` → after: `L13734-L13735`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13734) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13734-L13735)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13734-L13735) · [Before (L14380-L14381)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14380-L14381)
-
-```diff
--       return !!this.aP(II, JI, iI)
--     }, Vr.prototype.aP = function() {
-+       return !!this.kh(ww, Pw, Uw)
-+     }, MD.prototype.kh = function() {
-```
-
-#### 1459. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14385` → after: `L13739`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13739) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13739)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13739) · [Before (L14385)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14385)
-
-```diff
--       var pI = this.rxI(II, JI, iI);
-+       var Fw = this.ttw(ww, Pw, Uw);
-```
-
-#### 1460. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14387-L14389` → after: `L13741-L13743`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13741) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13741-L13743)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13741-L13743) · [Before (L14387-L14389)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14387-L14389)
-
-```diff
--       const rI = pI.get(this.SuI(II), this.SuI(JI), this.SuI(iI));
--       return jr(II, JI, iI, rI, this.lk.Zx.HD(rI), this.WMI, this.ur, this.vuI)
--     }, Vr.prototype.mxI = function() {
-+       const Dw = Fw.get(this.NKw(ww), this.NKw(Pw), this.NKw(Uw));
-+       return zD(ww, Pw, Uw, Dw, this.ye.st.eE(Dw), this.JLw, this.oD, this.ptw)
-+     }, MD.prototype.etw = function() {
-```
-
-#### 1461. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14393-L14395` → after: `L13747-L13749`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13747) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13747-L13749)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13747-L13749) · [Before (L14393-L14395)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14393-L14395)
-
-```diff
--       var pI = this.QiI(II, JI, iI);
--       return this.lk.Zx.mxI(pI)
--     }, Vr.prototype.ExI = function() {
-+       var Fw = this.vUw(ww, Pw, Uw);
-+       return this.ye.st.etw(Fw)
-+     }, MD.prototype.Qtw = function() {
-```
-
-#### 1462. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14399-L14401` → after: `L13753-L13755`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13753) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13753-L13755)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13753-L13755) · [Before (L14399-L14401)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14399-L14401)
-
-```diff
--       var pI = this.QiI(II, JI, iI);
--       return this.lk.Zx.ExI(pI)
--     }, Vr.prototype.gxI = function() {
-+       var Fw = this.vUw(ww, Pw, Uw);
-+       return this.ye.st.Qtw(Fw)
-+     }, MD.prototype.htw = function() {
-```
-
-#### 1463. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14405-L14407` → after: `L13759-L13761`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13759) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13759-L13761)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13759-L13761) · [Before (L14405-L14407)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14405-L14407)
-
-```diff
--       var pI = this.QiI(II, JI, iI);
--       return this.lk.Zx.wxI(pI)
--     }, Vr.prototype.aMI = function() {
-+       var Fw = this.vUw(ww, Pw, Uw);
-+       return this.ye.st.Etw(Fw)
-+     }, MD.prototype.UKw = function() {
-```
-
-#### 1464. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14412-L14414` → after: `L13766-L13768`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13766) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13766-L13768)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13766-L13768) · [Before (L14412-L14414)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14412-L14414)
-
-```diff
--       var rI = this.rxI(JI, iI, pI);
--       if (rI) return rI.set(this.SuI(JI), this.SuI(iI), this.SuI(pI), II)
--     }, Vr.prototype.WwI = function(II) {
-+       var Dw = this.ttw(Pw, Uw, Fw);
-+       if (Dw) return Dw.set(this.NKw(Pw), this.NKw(Uw), this.NKw(Fw), ww)
-+     }, MD.prototype.Oow = function(ww) {
-```
-
-#### 1465. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14416-L14417` → after: `L13770-L13771`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13770) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13770-L13771)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13770-L13771) · [Before (L14416-L14417)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14416-L14417)
-
-```diff
--       var iI = JI ? JI.sMI : (II, JI, iI, pI) => {
--           this.aMI(pI, II, JI, iI)
-+       var Uw = Pw ? Pw.NLw : (ww, Pw, Uw, Fw) => {
-+           this.UKw(Fw, ww, Pw, Uw)
-```
-
-#### 1466. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14427` → after: `L13781`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13781) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13781)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13781) · [Before (L14427)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14427)
-
-```diff
--       this.BuI && function(II, JI) {
-+       this.otw && function(ww, Pw) {
-```
-
-#### 1467. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14436` → after: `L13790`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13790) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13790)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13790) · [Before (L14436)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14436)
-
-```diff
--       }(II, 32) >= 32 && (pI = this.BuI.WwI(this, II, JI, iI)), pI && function(II, JI, iI) {
-+       }(ww, 32) >= 32 && (Fw = this.otw.Oow(this, ww, Pw, Uw)), Fw && function(ww, Pw, Uw) {
-```
-
-#### 1468. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14453-L14455` → after: `L13807-L13809`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13807) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13807-L13809)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13807-L13809) · [Before (L14453-L14455)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14453-L14455)
-
-```diff
--     }, Vr.prototype.UwI = function(II, JI, iI) {
--       return !!this.rxI(II, JI, iI)
--     }, Vr.prototype.MxI = function(II) {
-+     }, MD.prototype.LLw = function(ww, Pw, Uw) {
-+       return !!this.ttw(ww, Pw, Uw)
-+     }, MD.prototype.Ztw = function(ww) {
-```
-
-#### 1469. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14459` → after: `L13813`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13813) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13813)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13813) · [Before (L14459)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14459)
-
-```diff
--             if (this.rT(pI, rI, mI)) return !1;
-+             if (this.pR(Fw, Dw, uw)) return !1;
-```
-
-#### 1470. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14461` → after: `L13815`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13815) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13815)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13815) · [Before (L14461)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14461)
-
-```diff
--     }, Vr.prototype.iN = function(II, JI) {
-+     }, MD.prototype.Gk = function(ww, Pw) {
-```
-
-#### 1471. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14464-L14467` → after: `L13818-L13821`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13818) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13818-L13821)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13818-L13821) · [Before (L14464-L14467)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14464-L14467)
-
-```diff
--         if (II.vwI.remove(EI, gI, wI), MI !== II.lk.iMI) return lr(II, iI);
--         if (!II.zwI.includes(EI, gI, wI)) return lr(II, iI);
--         if (II.buI.includes(EI, gI, wI)) return lr(II, iI);
--         var uI = II.kN;
-+         if (ww.tLw.remove(jw, pw, ow), Lw !== ww.ye.ELw) return JD(ww, Uw);
-+         if (!ww.eLw.includes(jw, pw, ow)) return JD(ww, Uw);
-+         if (ww.cKw.includes(jw, pw, ow)) return JD(ww, Uw);
-+         var Kw = ww.Xk;
-```
-
-#### 1472. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14469` → after: `L13823`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13823) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13823)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13823) · [Before (L14469)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14469)
-
-```diff
--         var xI = II.LrI.VrI(EI, gI, wI);
-+         var tw = ww.LDw.HDw(jw, pw, ow);
-```
-
-#### 1473. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14471` → after: `L13825`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13825) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13825)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13825) · [Before (L14471)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14471)
-
-```diff
--           var kI = xI.sk;
-+           var ew = tw.Be;
-```
-
-#### 1474. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14473` → after: `L13827`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13827) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13827)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13827) · [Before (L14473)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14473)
-
-```diff
--             xI.KwI(iI, rI, mI)
-+             tw.zow(Uw, Dw, uw)
-```
-
-#### 1475. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14475` → after: `L13829`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13829) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13829)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13829) · [Before (L14475)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14475)
-
-```diff
--             kI !== iI && uI.release(xI.sk === iI ? kI : iI)
-+             ew !== Uw && Kw.release(tw.Be === Uw ? ew : Uw)
-```
-
-#### 1476. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14478` → after: `L13832`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13832) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13832)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13832) · [Before (L14478)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14478)
-
-```diff
--           var eI = II.Nx;
-+           var Qw = ww.Bt;
-```
-
-#### 1477. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14480` → after: `L13834`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13834) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13834)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13834) · [Before (L14480)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14480)
-
-```diff
--             xI = new WJ(II.lk, JI, EI, gI, wI, eI, iI, pI, rI, mI)
-+             tw = new SP(ww.ye, Pw, jw, pw, ow, Qw, Uw, Fw, Dw, uw)
-```
-
-#### 1478. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14484` → after: `L13838`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13838) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13838)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13838) · [Before (L14484)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14484)
-
-```diff
--           II.LrI.tEI(EI, gI, wI, xI), uI.nwI(EI, gI, wI, iI), II.lk.ox.ZEI(xI), II.emit("chunkAdded", xI)
-+           ww.LDw.Gjw(jw, pw, ow, tw), Kw.iow(jw, pw, ow, Uw), ww.ye.vt.Wjw(tw), ww.emit("chunkAdded", tw)
-```
-
-#### 1479. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14487-L14489` → after: `L13841-L13843`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13841) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13841-L13843)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13841-L13843) · [Before (L14487-L14489)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14487-L14489)
-
-```diff
--             mI = II.IxI.get(rI);
--           (void 0 === mI || iI > mI) && II.IxI.set(rI, iI)
--         })(II, EI, gI, wI), xI.mwI && function(II, JI) {
-+             uw = ww.Ltw.get(Dw);
-+           (void 0 === uw || Uw > uw) && ww.Ltw.set(Dw, Uw)
-+         })(ww, jw, pw, ow), tw.jow && function(ww, Pw) {
-```
-
-#### 1480. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14491-L14494` → after: `L13845-L13848`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13845) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13845-L13848)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13845-L13848) · [Before (L14491-L14494)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14491-L14494)
-
-```diff
--             var mI = II.LrI.VrI(JI.i + iI, JI.j + pI, JI.k + rI);
--             if (mI && !mI.mwI) {
--               var EI = iI + pI + rI < 0 ? JI : mI;
--               EI.brI = !0, EI.BgI = !0
-+             var uw = ww.LDw.HDw(Pw.i + Uw, Pw.j + Fw, Pw.k + Dw);
-+             if (uw && !uw.jow) {
-+               var jw = Uw + Fw + Dw < 0 ? Pw : uw;
-+               jw.qDw = !0, jw.bpw = !0
-```
-
-#### 1481. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14498-L14499` → after: `L13852-L13853`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13852) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13852-L13853)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13852-L13853) · [Before (L14498-L14499)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14498-L14499)
-
-```diff
--         Ur(II, xI), wm(II, EI, gI, wI, xI), II.NuI.size > 0 && II.NuI.delete(EI + "|" + gI + "|" + wI) && xI.CwI(xI.mwI);
--         return km("jx"), !0
-+         TD(ww, tw), uu(ww, jw, pw, ow, tw), ww.yKw.size > 0 && ww.yKw.delete(jw + "|" + pw + "|" + ow) && tw.kow(tw.jow);
-+         return Lu("Gt"), !0
-```
-
-#### 1482. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14501` → after: `L13855`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13855) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13855)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13855) · [Before (L14501)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14501)
-
-```diff
--     }, Vr.prototype.dN = function(II, JI, iI) {
-+     }, MD.prototype.vx = function(ww, Pw, Uw) {
-```
-
-#### 1483. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14503-L14506` → after: `L13857-L13860`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13857) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13857-L13860)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13857-L13860) · [Before (L14503-L14506)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14503-L14506)
-
-```diff
--       if (EI !== this.lk.iMI) return !1;
--       var gI = this.LrI.VrI(pI, rI, mI);
--       return !!gI && (this.lk.JF.uxI(gI, JI, iI), !0)
--     }, Vr.prototype.iR = function() {
-+       if (jw !== this.ye.ELw) return !1;
-+       var pw = this.LDw.HDw(Fw, Dw, uw);
-+       return !!pw && (this.ye.rY.gtw(pw, Pw, Uw), !0)
-+     }, MD.prototype.fT = function() {
-```
-
-#### 1484. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14509-L14514` → after: `L13863-L13868`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13863) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13863-L13868)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13863-L13868) · [Before (L14509-L14514)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14509-L14514)
-
-```diff
--       var iI = Array.isArray(II) ? II : [II, II],
--         pI = Array.isArray(JI) ? JI : [JI, JI];
--       pI[0] < iI[0] + 1 && (pI[0] = iI[0] + 1), pI[1] < iI[1] + 1 && (pI[1] = iI[1] + 1), this.mEI = iI, this.IpI = pI, this.huI = Mm(iI[0], iI[1]), this.ZuI = Mm(pI[0], pI[1]), Nr(this.UMI, iI, this.huI), Em(this, this.UMI, 0, 0, 0, !0), this.ouI.guI(iI, 1, Mm), Em(this, this.ou … [truncated]
--     }, Vr.prototype.OMI = function(II) {
--       this.ouI.urI(II, this)
--     }, Vr.prototype.EMI = function() {
-+       var Uw = Array.isArray(ww) ? ww : [ww, ww],
-+         Fw = Array.isArray(Pw) ? Pw : [Pw, Pw];
-+       Fw[0] < Uw[0] + 1 && (Fw[0] = Uw[0] + 1), Fw[1] < Uw[1] + 1 && (Fw[1] = Uw[1] + 1), this.Fjw = Uw, this.TUw = Fw, this.YKw = ju(Uw[0], Uw[1]), this.SKw = ju(Fw[0], Fw[1]), HD(this.pKw, Uw, this.YKw), Fu(this, this.pKw, 0, 0, 0, !0), this.rKw.nKw(Uw, 1, ju), Fu(this, this.rK … [truncated]
-+     }, MD.prototype.FKw = function(ww) {
-+       this.rKw.FDw(ww, this)
-+     }, MD.prototype.nLw = function() {
-```
-
-#### 1485. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14518-L14520` → after: `L13872-L13874`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13872) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13872-L13874)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13872-L13874) · [Before (L14518-L14520)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14518-L14520)
-
-```diff
--       var [pI, rI, mI] = this.ArI(II, JI, iI);
--       this.ouI.bq(pI, rI, mI)
--     }, Vr.prototype.mMI = function(II) {
-+       var [Fw, Dw, uw] = this.lDw(ww, Pw, Uw);
-+       this.rKw.DH(Fw, Dw, uw)
-+     }, MD.prototype.WLw = function(ww) {
-```
-
-#### 1486. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14522` → after: `L13876`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13876) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13876)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13876) · [Before (L14522)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14522)
-
-```diff
--       this.vwI.remove(JI, iI, pI), rI === this.lk.iMI && this.zwI.includes(JI, iI, pI) && !this.LrI.VrI(JI, iI, pI) && (zr(this, JI, iI, pI), this.AuI.remove(JI, iI, pI), this.FuI.set(JI + "|" + iI + "|" + pI, performance.now()))
-+       this.tLw.remove(Pw, Uw, Fw), Dw === this.ye.ELw && this.eLw.includes(Pw, Uw, Fw) && !this.LDw.HDw(Pw, Uw, Fw) && (rD(this, Pw, Uw, Fw), this.RKw.remove(Pw, Uw, Fw), this.CKw.set(Pw + "|" + Uw + "|" + Fw, performance.now()))
-```
-
-#### 1487. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14529-L14531` → after: `L13883-L13885`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13883) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13883-L13885)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13883-L13885) · [Before (L14529-L14531)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14529-L14531)
-
-```diff
--     Vr.prototype.rMI = function() {
--       0 !== this.FuI.size && (this.FuI.clear(), this.IMI = 0)
--     }, Vr.prototype.xxI = function(II) {
-+     MD.prototype.gLw = function() {
-+       0 !== this.CKw.size && (this.CKw.clear(), this.QLw = 0)
-+     }, MD.prototype.ntw = function(ww) {
-```
-
-#### 1488. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14533-L14534` → after: `L13887-L13888`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13887) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13887-L13888)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13887-L13888) · [Before (L14533-L14534)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14533-L14534)
-
-```diff
--         for (var iI = II.ArI(JI.base[0], JI.base[1], JI.base[2]), pI = II.ArI(JI.max[0], JI.max[1], JI.max[2]), rI = 0; rI < 3; rI++) Number.isFinite(JI.base[rI]) || (iI[rI] = JI.base[rI]), Number.isFinite(JI.max[rI]) || (pI[rI] = JI.max[rI]);
--         II.zwI.forEach((JI => {
-+         for (var Uw = ww.lDw(Pw.base[0], Pw.base[1], Pw.base[2]), Fw = ww.lDw(Pw.max[0], Pw.max[1], Pw.max[2]), Dw = 0; Dw < 3; Dw++) Number.isFinite(Pw.base[Dw]) || (Uw[Dw] = Pw.base[Dw]), Number.isFinite(Pw.max[Dw]) || (Fw[Dw] = Pw.max[Dw]);
-+         ww.eLw.forEach((Pw => {
-```
-
-#### 1489. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14536` → after: `L13890`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13890) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13890)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13890) · [Before (L14536)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14536)
-
-```diff
--           rI < iI[0] || rI > pI[0] || mI < iI[1] || mI > pI[1] || EI < iI[2] || EI > pI[2] || (II.VuI.add(rI, mI, EI), II.buI.remove(rI, mI, EI), II.AuI.remove(rI, mI, EI), Qr(II, rI, mI, EI))
-+           Dw < Uw[0] || Dw > Fw[0] || uw < Uw[1] || uw > Fw[1] || jw < Uw[2] || jw > Fw[2] || (ww.OKw.add(Dw, uw, jw), ww.cKw.remove(Dw, uw, jw), ww.RKw.remove(Dw, uw, jw), cD(ww, Dw, uw, jw))
-```
-
-#### 1490. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14539` → after: `L13893`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13893) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13893)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13893) · [Before (L14539)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14539)
-
-```diff
--         II.IMI = 0
-+         ww.QLw = 0
-```
-
-#### 1491. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14541` → after: `L13895`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13895) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13895)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13895) · [Before (L14541)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14541)
-
-```diff
--     }, Vr.prototype.euI = function() {
-+     }, MD.prototype.HKw = function() {
-```
-
-#### 1492. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14545-L14548` → after: `L13899-L13902`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13899) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13899-L13902)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13899-L13902) · [Before (L14545-L14548)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14545-L14548)
-
-```diff
--       if (!this.xuI) throw Wr;
--       var [pI, rI, mI] = this.ArI(II, JI, iI);
--       dr(this, pI, rI, mI), this.zwI.add(pI, rI, mI), this.AuI.add(pI, rI, mI)
--     }, Vr.prototype.JMI = function() {
-+       if (!this.lKw) throw fD;
-+       var [Fw, Dw, uw] = this.lDw(ww, Pw, Uw);
-+       vD(this, Fw, Dw, uw), this.eLw.add(Fw, Dw, uw), this.RKw.add(Fw, Dw, uw)
-+     }, MD.prototype.hLw = function() {
-```
-
-#### 1493. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14552-L14555` → after: `L13906-L13909`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13906) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13906-L13909)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13906-L13909) · [Before (L14552-L14555)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14552-L14555)
-
-```diff
--       var [pI, rI, mI] = this.ArI(II, JI, iI);
--       this.buI.add(pI, rI, mI), this.AuI.remove(pI, rI, mI), Qr(this, pI, rI, mI), this.vwI.remove(pI, rI, mI);
--       for (var EI = pI + "|" + rI + "|" + mI, gI = !!this.LrI.VrI(pI, rI, mI) || this.NuI.has(EI); !Yr(this););
--       gI && this.NuI.add(EI), this.IMI = 0
-+       var [Fw, Dw, uw] = this.lDw(ww, Pw, Uw);
-+       this.cKw.add(Fw, Dw, uw), this.RKw.remove(Fw, Dw, uw), cD(this, Fw, Dw, uw), this.tLw.remove(Fw, Dw, uw);
-+       for (var jw = Fw + "|" + Dw + "|" + uw, pw = !!this.LDw.HDw(Fw, Dw, uw) || this.yKw.has(jw); !RD(this););
-+       pw && this.yKw.add(jw), this.QLw = 0
-```
-
-#### 1494. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14575` → after: `L13929`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13929) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13929)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13929) · [Before (L14575)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14575)
-
-```diff
--       const xI = `${II}|${JI}|${iI}`;
-+       const tw = `${ww}|${Pw}|${Uw}`;
-```
-
-#### 1495. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14582` → after: `L13936`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13936) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13936)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13936) · [Before (L14582)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14582)
-
-```diff
--       return EI.has(pI) ? uI : (gI.has(pI), !uI)
-+       return jw.has(Fw) ? Kw : (pw.has(Fw), !Kw)
-```
-
-#### 1496. `bundles/bloxd.io/chunks/js/127.js` (Changed code · before: `L14586` → after: `L13940`)
-
-- **Links**: [Diff Hunk](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009R13940) · [File Diff](https://github.com/imu31465/Bloxd-Build-Monitor/compare/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96...build/bloxd.io/awn0ps.888c7eee#diff-386880278d0036aaf58d385d79a92f0ffaf4614204c2e6fff2627a7a36b63009) · [After (L13940)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/build/bloxd.io/awn0ps.888c7eee/bundles/bloxd.io/chunks/js/127.js#L13940) · [Before (L14586)](https://github.com/imu31465/Bloxd-Build-Monitor/blob/ce8c8f7d8b168e169a72f5c85ec31fe7fddeae96/bundles/bloxd.io/chunks/js/127.js#L14586)
-
-```diff
--       let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : II.lk.entities.wZ(II.lk.rG);
-+       let Pw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ww.ye.entities.pH(ww.ye.nC);
+-           if (JI) JI.walk = (0, LI.c)(null !== (mI = pI) && void 0 !== mI ? mI : (0, kI.e)("walk"));
++           if (DO) DO.walk = (0, xO.e)(null !== (HO = TO) && void 0 !== HO ? HO : (0, gO.e)("walk"));
 ```

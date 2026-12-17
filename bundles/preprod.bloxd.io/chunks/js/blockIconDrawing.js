@@ -1,311 +1,311 @@
 export const id = 2;
 export const ids = [2];
 export const modules = {
-  66628: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      drawBlockIcon: () => qI,
-      drawBlockIconUrl: () => hI,
-      getDrawnBlockIcon: () => HI,
-      resetBlockIconDrawingForTests: () => DI
+  66303: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      drawBlockIcon: () => wO,
+      drawBlockIconUrl: () => CO,
+      getDrawnBlockIcon: () => pO,
+      resetBlockIconDrawingForTests: () => PO
     });
-    var pI = iI(56538);
-    const rI = {
+    var TO = MO(55904);
+    const SO = {
         boxes: [
           [0, 0, 0, 1, 1, 1]
         ],
         cropFaces: !1
       },
-      mI = {
+      HO = {
         boxes: [
           [0, 0, 0, 1, .5, 1]
         ],
         cropFaces: !1
       },
-      EI = {
+      IO = {
         boxes: [
           [0, 0, 0, 1, .5, 1],
           [0, .5, 0, .5, 1, 1]
         ],
         cropFaces: !0
       };
-    const gI = 1e-6;
+    const uO = 1e-6;
 
-    function wI(II, JI, iI, pI) {
+    function kO(OO, DO, MO, TO) {
       let {
-        origin: rI,
-        across: mI,
-        down: EI,
-        texture: wI,
-        rect: [MI, uI, xI, kI],
-        shade: eI
-      } = pI;
-      const PI = mI.x * EI.y - mI.y * EI.x;
-      if (Math.abs(PI) < 1e-9) return;
-      const DI = [rI.x, rI.x + mI.x, rI.x + EI.x, rI.x + mI.x + EI.x],
-        LI = [rI.y, rI.y + mI.y, rI.y + EI.y, rI.y + mI.y + EI.y],
-        XI = Math.max(0, Math.floor(Math.min(...DI))),
-        HI = Math.min(iI - 1, Math.ceil(Math.max(...DI))),
-        qI = Math.max(0, Math.floor(Math.min(...LI))),
-        hI = Math.min(iI - 1, Math.ceil(Math.max(...LI)));
-      for (let ZI = qI; ZI <= hI; ZI++)
-        for (let pI = XI; pI <= HI; pI++) {
-          const DI = pI + .5 - rI.x,
-            LI = ZI + .5 - rI.y,
-            XI = (DI * EI.y - LI * EI.x) / PI,
-            HI = (mI.x * LI - mI.y * DI) / PI;
-          if (XI < -gI || XI > 1 + gI || HI < -gI || HI > 1 + gI) continue;
-          const qI = ZI * iI + pI;
-          JI[qI] = 1;
-          const hI = MI + Math.min(Math.max(XI, 0), 1) * (xI - MI),
-            KI = uI + Math.min(Math.max(HI, 0), 1) * (kI - uI),
-            yI = Math.min(wI.width - 1, Math.floor(hI * wI.width)),
-            cI = 4 * (Math.min(wI.height - 1, Math.floor(KI * wI.height)) * wI.width + yI),
-            nI = wI.pixels[cI + 3] / 255;
-          if (0 === nI) continue;
-          const CI = 4 * qI,
-            FI = II[CI + 3] / 255 * (1 - nI),
-            NI = nI + FI;
-          for (let JI = 0; JI < 3; JI++) II[CI + JI] = (wI.pixels[cI + JI] * eI * nI + II[CI + JI] * FI) / NI;
-          II[CI + 3] = 255 * NI
+        origin: SO,
+        across: HO,
+        down: IO,
+        texture: kO,
+        rect: [aO, QO, LO, gO],
+        shade: zO
+      } = TO;
+      const EO = HO.x * IO.y - HO.y * IO.x;
+      if (Math.abs(EO) < 1e-9) return;
+      const PO = [SO.x, SO.x + HO.x, SO.x + IO.x, SO.x + HO.x + IO.x],
+        xO = [SO.y, SO.y + HO.y, SO.y + IO.y, SO.y + HO.y + IO.y],
+        XO = Math.max(0, Math.floor(Math.min(...PO))),
+        pO = Math.min(MO - 1, Math.ceil(Math.max(...PO))),
+        wO = Math.max(0, Math.floor(Math.min(...xO))),
+        CO = Math.min(MO - 1, Math.ceil(Math.max(...xO)));
+      for (let ZO = wO; ZO <= CO; ZO++)
+        for (let TO = XO; TO <= pO; TO++) {
+          const PO = TO + .5 - SO.x,
+            xO = ZO + .5 - SO.y,
+            XO = (PO * IO.y - xO * IO.x) / EO,
+            pO = (HO.x * xO - HO.y * PO) / EO;
+          if (XO < -uO || XO > 1 + uO || pO < -uO || pO > 1 + uO) continue;
+          const wO = ZO * MO + TO;
+          DO[wO] = 1;
+          const CO = aO + Math.min(Math.max(XO, 0), 1) * (LO - aO),
+            KO = QO + Math.min(Math.max(pO, 0), 1) * (gO - QO),
+            UO = Math.min(kO.width - 1, Math.floor(CO * kO.width)),
+            sO = 4 * (Math.min(kO.height - 1, Math.floor(KO * kO.height)) * kO.width + UO),
+            AO = kO.pixels[sO + 3] / 255;
+          if (0 === AO) continue;
+          const RO = 4 * wO,
+            jO = OO[RO + 3] / 255 * (1 - AO),
+            eO = AO + jO;
+          for (let DO = 0; DO < 3; DO++) OO[RO + DO] = (kO.pixels[sO + DO] * zO * AO + OO[RO + DO] * jO) / eO;
+          OO[RO + 3] = 255 * eO
         }
     }
-    var MI = iI(44564),
-      uI = iI(38549);
-    const xI = new Map,
-      kI = new Map,
-      eI = new Map,
-      PI = new Map;
+    var aO = MO(44175),
+      QO = MO(38658);
+    const LO = new Map,
+      gO = new Map,
+      zO = new Map,
+      EO = new Map;
 
-    function DI() {
-      xI.clear(), kI.clear(), eI.clear(), PI.clear()
+    function PO() {
+      LO.clear(), gO.clear(), zO.clear(), EO.clear()
     }
 
-    function LI(II, JI, iI) {
-      return `${JI}|${iI}|${II}`
+    function xO(OO, DO, MO) {
+      return `${DO}|${MO}|${OO}`
     }
 
-    function XI(II, JI, iI) {
-      let pI = II.get(JI);
-      return void 0 === pI && (pI = iI().catch((iI => {
-        throw II.delete(JI), iI
-      })), II.set(JI, pI)), pI
+    function XO(OO, DO, MO) {
+      let TO = OO.get(DO);
+      return void 0 === TO && (TO = MO().catch((MO => {
+        throw OO.delete(DO), MO
+      })), OO.set(DO, TO)), TO
     }
 
-    function HI(II, JI) {
-      let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      return kI.get(LI(II, JI, iI))
+    function pO(OO, DO) {
+      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return gO.get(xO(OO, DO, MO))
     }
 
-    function qI(II, JI, iI, pI) {
-      const rI = LI(II, JI, iI);
-      return XI(xI, rI, (async () => {
-        const mI = await ZI(pI(II), JI, iI);
-        return kI.set(rI, mI), mI
+    function wO(OO, DO, MO, TO) {
+      const SO = xO(OO, DO, MO);
+      return XO(LO, SO, (async () => {
+        const HO = await ZO(TO(OO), DO, MO);
+        return gO.set(SO, HO), HO
       }))
     }
 
-    function hI(II, JI, iI, pI) {
-      return XI(eI, LI(II, JI, iI), (async () => {
-        const rI = pI(II),
-          mI = await (0, MI.c)(rI, JI, iI);
-        if (null !== mI) return mI;
-        const EI = await ZI(rI, JI, iI);
-        return (0, uI.r)("encodeMs", (() => EI.toDataURL()))
+    function CO(OO, DO, MO, TO) {
+      return XO(zO, xO(OO, DO, MO), (async () => {
+        const SO = TO(OO),
+          HO = await (0, aO.d)(SO, DO, MO);
+        if (null !== HO) return HO;
+        const IO = await ZO(SO, DO, MO);
+        return (0, QO.p)("encodeMs", (() => IO.toDataURL()))
       }))
     }
-    async function ZI(II, JI, iI) {
+    async function ZO(OO, DO, MO) {
       let {
-        top: gI,
-        left: MI,
-        right: xI,
-        itemType: kI
-      } = II;
-      const [eI, PI, DI] = await Promise.all([KI(gI), KI(MI), KI(xI)]);
-      return (0, uI.n)(!1), (0, uI.r)("rasterMs", (() => {
-        const II = function(II, JI, iI, rI) {
-            const mI = (0, pI.i)(iI, rI),
-              EI = mI * pI.d.across,
-              gI = mI * pI.d.down,
-              MI = mI * pI.d.up,
-              uI = Math.max(...JI.boxes.map((II => II[4]))),
-              xI = iI / 2,
-              kI = gI + (iI - gI - gI - uI * MI) / 2,
-              eI = (II, JI, iI) => ({
-                x: xI + (II - iI) * EI,
-                y: kI - gI + (II + iI) * gI + (uI - JI) * MI
+        top: uO,
+        left: aO,
+        right: LO,
+        itemType: gO
+      } = OO;
+      const [zO, EO, PO] = await Promise.all([KO(uO), KO(aO), KO(LO)]);
+      return (0, QO.m)(!1), (0, QO.p)("rasterMs", (() => {
+        const OO = function(OO, DO, MO, SO) {
+            const HO = (0, TO.k)(MO, SO),
+              IO = HO * TO.e.across,
+              uO = HO * TO.e.down,
+              aO = HO * TO.e.up,
+              QO = Math.max(...DO.boxes.map((OO => OO[4]))),
+              LO = MO / 2,
+              gO = uO + (MO - uO - uO - QO * aO) / 2,
+              zO = (OO, DO, MO) => ({
+                x: LO + (OO - MO) * IO,
+                y: gO - uO + (OO + MO) * uO + (QO - DO) * aO
               }),
-              PI = (II, iI, pI, rI, mI, EI) => ({
-                origin: II,
+              EO = (OO, MO, TO, SO, HO, IO) => ({
+                origin: OO,
                 across: {
-                  x: iI.x - II.x,
-                  y: iI.y - II.y
+                  x: MO.x - OO.x,
+                  y: MO.y - OO.y
                 },
                 down: {
-                  x: pI.x - II.x,
-                  y: pI.y - II.y
+                  x: TO.x - OO.x,
+                  y: TO.y - OO.y
                 },
-                texture: rI,
-                rect: JI.cropFaces ? mI : [0, 0, 1, 1],
-                shade: EI
+                texture: SO,
+                rect: DO.cropFaces ? HO : [0, 0, 1, 1],
+                shade: IO
               }),
-              DI = new Uint8ClampedArray(iI * iI * 4),
-              LI = new Uint8Array(iI * iI),
-              XI = pI.h;
-            for (const [pI, HI, qI, hI, ZI, KI] of JI.boxes) {
-              const JI = PI(eI(hI, ZI, KI), eI(hI, ZI, qI), eI(hI, HI, KI), II.right, [1 - KI, 1 - ZI, 1 - qI, 1 - HI], XI.right),
-                rI = PI(eI(pI, ZI, KI), eI(hI, ZI, KI), eI(pI, HI, KI), II.left, [pI, 1 - ZI, hI, 1 - HI], XI.left),
-                mI = PI(eI(pI, ZI, qI), eI(hI, ZI, qI), eI(pI, ZI, KI), II.top, [pI, qI, hI, KI], XI.top);
-              for (const II of [JI, rI, mI]) wI(DI, LI, iI, II)
+              PO = new Uint8ClampedArray(MO * MO * 4),
+              xO = new Uint8Array(MO * MO),
+              XO = TO.g;
+            for (const [TO, pO, wO, CO, ZO, KO] of DO.boxes) {
+              const DO = EO(zO(CO, ZO, KO), zO(CO, ZO, wO), zO(CO, pO, KO), OO.right, [1 - KO, 1 - ZO, 1 - wO, 1 - pO], XO.right),
+                SO = EO(zO(TO, ZO, KO), zO(CO, ZO, KO), zO(TO, pO, KO), OO.left, [TO, 1 - ZO, CO, 1 - pO], XO.left),
+                HO = EO(zO(TO, ZO, wO), zO(CO, ZO, wO), zO(TO, ZO, KO), OO.top, [TO, wO, CO, KO], XO.top);
+              for (const OO of [DO, SO, HO]) kO(PO, xO, MO, OO)
             }
-            return (0, pI.m)(DI, iI, rI, (II => 1 === LI[II])), DI
+            return (0, TO.l)(PO, MO, SO, (OO => 1 === xO[OO])), PO
           }({
-            top: eI,
-            left: PI,
-            right: DI
-          }, function(II) {
-            return "SlabBlock" === II ? mI : "StairsBlock" === II ? EI : rI
-          }(kI), JI, iI),
-          gI = document.createElement("canvas");
-        gI.width = JI, gI.height = JI;
-        const MI = gI.getContext("2d", {
+            top: zO,
+            left: EO,
+            right: PO
+          }, function(OO) {
+            return "SlabBlock" === OO ? HO : "StairsBlock" === OO ? IO : SO
+          }(gO), DO, MO),
+          uO = document.createElement("canvas");
+        uO.width = DO, uO.height = DO;
+        const aO = uO.getContext("2d", {
           willReadFrequently: !0
         });
-        if (!MI) throw new Error("Failed to get 2D context");
-        return MI.putImageData(new ImageData(II, JI, JI), 0, 0), gI
+        if (!aO) throw new Error("Failed to get 2D context");
+        return aO.putImageData(new ImageData(OO, DO, DO), 0, 0), uO
       }))
     }
 
-    function KI(II) {
-      return XI(PI, II, (async () => {
-        const JI = await (0, MI.l)(II);
-        return (0, uI.r)("textureMs", (() => {
-          const II = document.createElement("canvas");
-          II.width = JI.width, II.height = JI.height;
-          const iI = II.getContext("2d", {
+    function KO(OO) {
+      return XO(EO, OO, (async () => {
+        const DO = await (0, aO.i)(OO);
+        return (0, QO.p)("textureMs", (() => {
+          const OO = document.createElement("canvas");
+          OO.width = DO.width, OO.height = DO.height;
+          const MO = OO.getContext("2d", {
             willReadFrequently: !0
           });
-          if (!iI) throw new Error("Failed to get 2D context");
-          return iI.drawImage(JI, 0, 0), {
-            width: JI.width,
-            height: JI.height,
-            pixels: iI.getImageData(0, 0, JI.width, JI.height).data
+          if (!MO) throw new Error("Failed to get 2D context");
+          return MO.drawImage(DO, 0, 0), {
+            width: DO.width,
+            height: DO.height,
+            pixels: MO.getImageData(0, 0, DO.width, DO.height).data
           }
         }))
       }))
     }
   },
-  56538: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => pI,
-      h: () => wI,
-      i: () => EI,
-      m: () => kI,
-      o: () => MI
+  55904: (OO, DO, MO) => {
+    MO.d(DO, {
+      e: () => TO,
+      g: () => kO,
+      k: () => IO,
+      l: () => gO,
+      m: () => aO
     });
-    const pI = {
+    const TO = {
         across: Math.SQRT1_2,
         down: Math.SQRT1_2 / 2,
         up: Math.sqrt(3) / 2
       },
-      rI = .6,
-      mI = {
-        width: 2 * pI.across,
-        height: 2 * pI.down + pI.up
+      SO = .6,
+      HO = {
+        width: 2 * TO.across,
+        height: 2 * TO.down + TO.up
       };
 
-    function EI(II, JI) {
-      const iI = JI > 0 ? JI + 1 : 0,
-        EI = II * rI - JI / pI.across;
-      return Math.max(0, Math.min(EI, (II - 2 * iI) / mI.height))
+    function IO(OO, DO) {
+      const MO = DO > 0 ? DO + 1 : 0,
+        IO = OO * SO - DO / TO.across;
+      return Math.max(0, Math.min(IO, (OO - 2 * MO) / HO.height))
     }
-    const gI = [15, 15, 15],
-      wI = {
+    const uO = [15, 15, 15],
+      kO = {
         top: 1,
         left: .85,
         right: .7
       };
 
-    function MI(II, JI, iI, pI) {
+    function aO(OO, DO, MO, TO) {
       const {
-        vertices: rI,
-        uvs: gI,
-        indices: wI,
-        shades: MI
-      } = II, uI = function(II, JI) {
-        const iI = EI(II, JI),
-          pI = mI.width * iI,
-          rI = mI.height * iI;
+        vertices: SO,
+        uvs: uO,
+        indices: kO,
+        shades: aO
+      } = OO, QO = function(OO, DO) {
+        const MO = IO(OO, DO),
+          TO = HO.width * MO,
+          SO = HO.height * MO;
         return {
-          left: (II - pI) / 2,
-          top: (II - rI) / 2,
-          width: pI,
-          height: rI
+          left: (OO - TO) / 2,
+          top: (OO - SO) / 2,
+          width: TO,
+          height: SO
         }
-      }(iI, pI), xI = new Float32Array(rI.length);
-      for (let mI = 0; mI < rI.length; mI += 3) xI[mI] = uI.left + rI[mI] * uI.width, xI[mI + 1] = uI.top + rI[mI + 1] * uI.height, xI[mI + 2] = rI[mI + 2];
-      const eI = new Float32Array(iI * iI).fill(-1 / 0),
-        PI = new Uint8ClampedArray(iI * iI * 4),
-        DI = 255 * II.alphaCutoff;
-      for (let mI = 0; mI < wI.length; mI += 3) {
-        const [II, pI, rI] = [wI[mI], wI[mI + 1], wI[mI + 2]], [EI, uI, kI] = [3 * II, 3 * pI, 3 * rI], [LI, XI, HI, qI, hI, ZI] = [xI[EI], xI[EI + 1], xI[uI], xI[uI + 1], xI[kI], xI[kI + 1]], KI = (HI - LI) * (ZI - XI) - (hI - LI) * (qI - XI);
-        if (Math.abs(KI) < 1e-9) continue;
-        const yI = MI[mI / 3],
-          [cI, nI, CI, FI, NI, AI] = [gI[2 * II], gI[2 * II + 1], gI[2 * pI], gI[2 * pI + 1], gI[2 * rI], gI[2 * rI + 1]],
-          VI = Math.max(0, Math.floor(Math.min(LI, HI, hI))),
-          bI = Math.min(iI - 1, Math.ceil(Math.max(LI, HI, hI))),
-          WI = Math.max(0, Math.floor(Math.min(XI, qI, ZI))),
-          GI = Math.min(iI - 1, Math.ceil(Math.max(XI, qI, ZI)));
-        for (let mI = WI; mI <= GI; mI++)
-          for (let II = VI; II <= bI; II++) {
-            const [pI, rI] = [II + .5, mI + .5], gI = ((pI - LI) * (ZI - XI) - (hI - LI) * (rI - XI)) / KI, wI = ((HI - LI) * (rI - XI) - (pI - LI) * (qI - XI)) / KI, MI = 1 - gI - wI;
-            if (MI < 0 || gI < 0 || wI < 0) continue;
-            const VI = MI * xI[EI + 2] + gI * xI[uI + 2] + wI * xI[kI + 2],
-              bI = mI * iI + II;
-            if (VI <= eI[bI]) continue;
-            const WI = Math.max(0, Math.min(JI.width - 1, Math.floor((MI * cI + gI * CI + wI * NI) * JI.width))),
-              GI = 4 * (Math.max(0, Math.min(JI.height - 1, Math.floor((MI * nI + gI * FI + wI * AI) * JI.height))) * JI.width + WI);
-            JI.pixels[GI + 3] < DI || (eI[bI] = VI, PI[4 * bI] = JI.pixels[GI] * yI, PI[4 * bI + 1] = JI.pixels[GI + 1] * yI, PI[4 * bI + 2] = JI.pixels[GI + 2] * yI, PI[4 * bI + 3] = 255)
+      }(MO, TO), LO = new Float32Array(SO.length);
+      for (let HO = 0; HO < SO.length; HO += 3) LO[HO] = QO.left + SO[HO] * QO.width, LO[HO + 1] = QO.top + SO[HO + 1] * QO.height, LO[HO + 2] = SO[HO + 2];
+      const zO = new Float32Array(MO * MO).fill(-1 / 0),
+        EO = new Uint8ClampedArray(MO * MO * 4),
+        PO = 255 * OO.alphaCutoff;
+      for (let HO = 0; HO < kO.length; HO += 3) {
+        const [OO, TO, SO] = [kO[HO], kO[HO + 1], kO[HO + 2]], [IO, QO, gO] = [3 * OO, 3 * TO, 3 * SO], [xO, XO, pO, wO, CO, ZO] = [LO[IO], LO[IO + 1], LO[QO], LO[QO + 1], LO[gO], LO[gO + 1]], KO = (pO - xO) * (ZO - XO) - (CO - xO) * (wO - XO);
+        if (Math.abs(KO) < 1e-9) continue;
+        const UO = aO[HO / 3],
+          [sO, AO, RO, jO, eO, yO] = [uO[2 * OO], uO[2 * OO + 1], uO[2 * TO], uO[2 * TO + 1], uO[2 * SO], uO[2 * SO + 1]],
+          iO = Math.max(0, Math.floor(Math.min(xO, pO, CO))),
+          YO = Math.min(MO - 1, Math.ceil(Math.max(xO, pO, CO))),
+          WO = Math.max(0, Math.floor(Math.min(XO, wO, ZO))),
+          fO = Math.min(MO - 1, Math.ceil(Math.max(XO, wO, ZO)));
+        for (let HO = WO; HO <= fO; HO++)
+          for (let OO = iO; OO <= YO; OO++) {
+            const [TO, SO] = [OO + .5, HO + .5], uO = ((TO - xO) * (ZO - XO) - (CO - xO) * (SO - XO)) / KO, kO = ((pO - xO) * (SO - XO) - (TO - xO) * (wO - XO)) / KO, aO = 1 - uO - kO;
+            if (aO < 0 || uO < 0 || kO < 0) continue;
+            const iO = aO * LO[IO + 2] + uO * LO[QO + 2] + kO * LO[gO + 2],
+              YO = HO * MO + OO;
+            if (iO <= zO[YO]) continue;
+            const WO = Math.max(0, Math.min(DO.width - 1, Math.floor((aO * sO + uO * RO + kO * eO) * DO.width))),
+              fO = 4 * (Math.max(0, Math.min(DO.height - 1, Math.floor((aO * AO + uO * jO + kO * yO) * DO.height))) * DO.width + WO);
+            DO.pixels[fO + 3] < PO || (zO[YO] = iO, EO[4 * YO] = DO.pixels[fO] * UO, EO[4 * YO + 1] = DO.pixels[fO + 1] * UO, EO[4 * YO + 2] = DO.pixels[fO + 2] * UO, EO[4 * YO + 3] = 255)
           }
       }
-      return kI(PI, iI, pI), PI
+      return gO(EO, MO, TO), EO
     }
-    let uI = NaN,
-      xI = new Int32Array(0);
+    let QO = NaN,
+      LO = new Int32Array(0);
 
-    function kI(II, JI, iI) {
-      let pI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : JI => 0 !== II[4 * JI + 3];
-      const rI = new Uint8Array(JI * JI);
-      for (let gI = 0; gI < JI * JI; gI++) rI[gI] = pI(gI) ? 1 : 0;
-      const mI = (II, iI) => II >= 0 && iI >= 0 && II < JI && iI < JI && 0 === rI[iI * JI + II],
-        EI = new Float32Array(JI * JI).fill(1 / 0),
-        wI = function(II) {
-          if (II !== uI) {
-            const JI = Math.ceil(II + 1),
-              iI = [];
-            for (let pI = -JI; pI <= JI; pI++)
-              for (let rI = -JI; rI <= JI; rI++) {
-                const JI = rI * rI + pI * pI;
-                JI > 0 && JI < (II + 1) ** 2 && iI.push(rI, pI, JI)
+    function gO(OO, DO, MO) {
+      let TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : DO => 0 !== OO[4 * DO + 3];
+      const SO = new Uint8Array(DO * DO);
+      for (let uO = 0; uO < DO * DO; uO++) SO[uO] = TO(uO) ? 1 : 0;
+      const HO = (OO, MO) => OO >= 0 && MO >= 0 && OO < DO && MO < DO && 0 === SO[MO * DO + OO],
+        IO = new Float32Array(DO * DO).fill(1 / 0),
+        kO = function(OO) {
+          if (OO !== QO) {
+            const DO = Math.ceil(OO + 1),
+              MO = [];
+            for (let TO = -DO; TO <= DO; TO++)
+              for (let SO = -DO; SO <= DO; SO++) {
+                const DO = SO * SO + TO * TO;
+                DO > 0 && DO < (OO + 1) ** 2 && MO.push(SO, TO, DO)
               }
-            uI = II, xI = Int32Array.from(iI)
+            QO = OO, LO = Int32Array.from(MO)
           }
-          return xI
-        }(iI);
-      for (let gI = 0; gI < JI; gI++)
-        for (let II = 0; II < JI; II++) {
-          if (1 === rI[gI * JI + II] && (mI(II - 1, gI) || mI(II + 1, gI) || mI(II, gI - 1) || mI(II, gI + 1)))
-            for (let iI = 0; iI < wI.length; iI += 3) {
-              const pI = II + wI[iI],
-                rI = gI + wI[iI + 1];
-              if (pI >= 0 && rI >= 0 && pI < JI && rI < JI) {
-                const II = rI * JI + pI;
-                EI[II] = Math.min(EI[II], wI[iI + 2])
+          return LO
+        }(MO);
+      for (let uO = 0; uO < DO; uO++)
+        for (let OO = 0; OO < DO; OO++) {
+          if (1 === SO[uO * DO + OO] && (HO(OO - 1, uO) || HO(OO + 1, uO) || HO(OO, uO - 1) || HO(OO, uO + 1)))
+            for (let MO = 0; MO < kO.length; MO += 3) {
+              const TO = OO + kO[MO],
+                SO = uO + kO[MO + 1];
+              if (TO >= 0 && SO >= 0 && TO < DO && SO < DO) {
+                const OO = SO * DO + TO;
+                IO[OO] = Math.min(IO[OO], kO[MO + 2])
               }
             }
         }
-      for (let MI = 0; MI < JI * JI; MI++) 1 !== rI[MI] && EI[MI] !== 1 / 0 && (II.set(gI, 4 * MI), II[4 * MI + 3] = Math.round(255 * Math.min(1, iI + 1 - Math.sqrt(EI[MI]))))
+      for (let aO = 0; aO < DO * DO; aO++) 1 !== SO[aO] && IO[aO] !== 1 / 0 && (OO.set(uO, 4 * aO), OO[4 * aO + 3] = Math.round(255 * Math.min(1, MO + 1 - Math.sqrt(IO[aO]))))
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

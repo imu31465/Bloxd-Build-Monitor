@@ -1,48 +1,48 @@
 export const id = 101;
 export const ids = [101];
 export const modules = {
-  57218: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => mI,
-      f: () => rI
+  56572: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => HO,
+      g: () => SO
     });
-    let pI = 0;
+    let TO = 0;
 
-    function rI() {
-      return pI
+    function SO() {
+      return TO
     }
 
-    function mI(II) {
-      pI++;
-      let JI = !1;
-      const iI = II.terminate.bind(II);
-      return II.terminate = () => {
-        JI || (JI = !0, pI--), iI()
-      }, II
+    function HO(OO) {
+      TO++;
+      let DO = !1;
+      const MO = OO.terminate.bind(OO);
+      return OO.terminate = () => {
+        DO || (DO = !0, TO--), MO()
+      }, OO
     }
   },
-  41625: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => rI
+  41217: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => SO
     });
-    const pI = {
-      wait: function(II) {
-        return new Promise((JI => {
-          setTimeout(JI, II)
+    const TO = {
+      wait: function(OO) {
+        return new Promise((DO => {
+          setTimeout(DO, OO)
         }))
       },
       stallMs: 2e4
     };
-    class rI {
-      constructor(II) {
-        let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : pI;
-        this.url = II, this.options = JI, this.timing = iI, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = II
+    class SO {
+      constructor(OO) {
+        let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : TO;
+        this.url = OO, this.options = DO, this.timing = MO, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = OO
       }
       ready() {
         if (null === this.fetched) {
-          const II = new AbortController;
-          this.fetchAbort = II, this.fetched = this.fetchWithRetries(II.signal).then((JI => (this.fetchAbort === II && (this.fetchAbort = null), JI)))
+          const OO = new AbortController;
+          this.fetchAbort = OO, this.fetched = this.fetchWithRetries(OO.signal).then((DO => (this.fetchAbort === OO && (this.fetchAbort = null), DO)))
         }
         return this.fetched
       }
@@ -58,87 +58,87 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(II) {
-        for (let JI = 0;; JI++) {
-          const iI = new URL(this.url);
-          if (JI > 0 && iI.searchParams.set("cache-bust", `${Date.now()}-${JI}`), await this.fetchWhole(iI, II)) return this.scriptUrl = iI, !0;
-          if (JI >= 3 || II.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** JI), II.aborted) return !1
+      async fetchWithRetries(OO) {
+        for (let DO = 0;; DO++) {
+          const MO = new URL(this.url);
+          if (DO > 0 && MO.searchParams.set("cache-bust", `${Date.now()}-${DO}`), await this.fetchWhole(MO, OO)) return this.scriptUrl = MO, !0;
+          if (DO >= 3 || OO.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** DO), OO.aborted) return !1
         }
       }
-      async fetchWhole(II, JI) {
-        const iI = new AbortController;
-        let pI;
-        const rI = () => {
-            clearTimeout(pI), pI = setTimeout((() => {
-              iI.abort()
+      async fetchWhole(OO, DO) {
+        const MO = new AbortController;
+        let TO;
+        const SO = () => {
+            clearTimeout(TO), TO = setTimeout((() => {
+              MO.abort()
             }), this.timing.stallMs)
           },
-          mI = () => {
-            iI.abort()
+          HO = () => {
+            MO.abort()
           };
-        JI.addEventListener("abort", mI, {
+        DO.addEventListener("abort", HO, {
           once: !0
-        }), rI();
+        }), SO();
         try {
-          var EI;
-          const JI = await fetch(II, {
-            signal: iI.signal
+          var IO;
+          const DO = await fetch(OO, {
+            signal: MO.signal
           });
-          if (!JI.ok) return !1;
-          const pI = null === (EI = JI.body) || void 0 === EI ? void 0 : EI.getReader();
-          if (!pI) return !1;
+          if (!DO.ok) return !1;
+          const TO = null === (IO = DO.body) || void 0 === IO ? void 0 : IO.getReader();
+          if (!TO) return !1;
           for (;;) {
             const {
-              done: II
-            } = await pI.read();
-            if (II) return !0;
-            rI()
+              done: OO
+            } = await TO.read();
+            if (OO) return !0;
+            SO()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(pI), JI.removeEventListener("abort", mI)
+          clearTimeout(TO), DO.removeEventListener("abort", HO)
         }
       }
     }
   },
-  57214: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      createWorldgenWorker: () => xI,
-      prefetchWorldgenWorker: () => wI,
-      stopWorldgenWorkerPrefetch: () => MI,
-      worldgenWorkerReady: () => gI,
-      worldgenWorkerScriptUrl: () => uI
+  56564: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      createWorldgenWorker: () => LO,
+      prefetchWorldgenWorker: () => kO,
+      stopWorldgenWorkerPrefetch: () => aO,
+      worldgenWorkerReady: () => uO,
+      worldgenWorkerScriptUrl: () => QO
     });
-    var pI = iI(57218);
-    const rI = new(iI(41625).d)(new URL(iI.p + iI.u(100), iI.b), {
+    var TO = MO(56572);
+    const SO = new(MO(41217).b)(new URL(MO.p + MO.u(100), MO.b), {
       name: "worldgenWorker",
       type: "module"
     });
-    let mI = !1,
-      EI = !1;
+    let HO = !1,
+      IO = !1;
 
-    function gI() {
-      return mI = !0, rI.ready()
+    function uO() {
+      return HO = !0, SO.ready()
     }
 
-    function wI() {
-      rI.ready()
+    function kO() {
+      SO.ready()
     }
 
-    function MI() {
-      mI || EI || (EI = !0, rI.cancel())
+    function aO() {
+      HO || IO || (IO = !0, SO.cancel())
     }
 
-    function uI() {
-      return rI.href
+    function QO() {
+      return SO.href
     }
 
-    function xI() {
-      return (0, pI.d)(rI.start())
+    function LO() {
+      return (0, TO.d)(SO.start())
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

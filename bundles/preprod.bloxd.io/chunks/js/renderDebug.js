@@ -1,30 +1,30 @@
 export const id = 69;
 export const ids = [69];
 export const modules = {
-  7657: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => uI
+  7545: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => QO
     });
-    var pI = iI(12),
-      rI = iI(19),
-      mI = iI(1680),
-      EI = iI(1746);
-    const gI = 3e4,
-      wI = 1e3;
+    var TO = MO(13),
+      SO = MO(18),
+      HO = MO(1609),
+      IO = MO(1687);
+    const uO = 3e4,
+      kO = 1e3;
 
-    function MI() {
-      return "visible" === document.visibilityState && "inGame" === pI.d.get("gameState") && (0, mI.y)()
+    function aO() {
+      return "visible" === document.visibilityState && "inGame" === TO.e.get("gameState") && (0, HO.t)()
     }
 
-    function uI(II, JI) {
-      (0, EI.u)() || function(II, JI, iI) {
-        let pI = 0;
-        const rI = setInterval((() => {
-          JI() && (pI += wI, pI >= II && (clearInterval(rI), iI()))
-        }), wI)
-      }(gI, MI, (() => {
-        JI().then((() => {
-          II(`saved for the player after ${gI/1e3} s of play`), (0, EI.H)(), rI.p.Mx("chat", {
+    function QO(OO, DO) {
+      (0, IO.m)() || function(OO, DO, MO) {
+        let TO = 0;
+        const SO = setInterval((() => {
+          DO() && (TO += kO, TO >= OO && (clearInterval(SO), MO()))
+        }), kO)
+      }(uO, aO, (() => {
+        DO().then((() => {
+          OO(`saved for the player after ${uO/1e3} s of play`), (0, IO.y)(), SO.k.kL("chat", {
             content: [{
               str: "Saved a debug file to your downloads: please send it to us with a screenshot of the game.",
               style: {
@@ -36,462 +36,462 @@ export const modules = {
       }))
     }
   },
-  7652: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      installRenderDebug: () => SJ,
-      renderDebugPlayable: () => dJ,
-      startRenderDebug: () => TJ,
-      waitForDraw: () => aJ
+  7542: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      installRenderDebug: () => rD,
+      renderDebugPlayable: () => JD,
+      startRenderDebug: () => cD,
+      waitForDraw: () => BD
     });
-    var pI = iI(2549),
-      rI = iI(7657),
-      mI = iI(1746);
-    const EI = ["+x", "-x", "+y", "-y", "+z", "-z", "dir6", "dir7"];
+    var TO = MO(2476),
+      SO = MO(7545),
+      HO = MO(1687);
+    const IO = ["+x", "-x", "+y", "-y", "+z", "-z", "dir6", "dir7"];
 
-    function gI(II) {
-      return 7 & II
+    function uO(OO) {
+      return 7 & OO
     }
 
-    function wI(II) {
-      return II >>> 11 & 1
+    function kO(OO) {
+      return OO >>> 11 & 1
     }
 
-    function MI(II) {
-      return [1 + (II >>> 18 & 63), 1 + (II >>> 24 & 63)]
+    function aO(OO) {
+      return [1 + (OO >>> 18 & 63), 1 + (OO >>> 24 & 63)]
     }
 
-    function uI(II, JI) {
-      const [iI, , pI] = II, rI = gI(pI), mI = function(II, JI, iI) {
-        return JI + (1 === (22 >>> II & 1) ? 4 - iI : iI) & 3
-      }(rI, wI(pI), JI), EI = rI >>> 1, [uI, xI] = MI(iI), kI = 1 === mI || 2 === mI ? uI : 0, eI = mI >= 2 ? xI : 0, PI = [63 & iI, iI >>> 6 & 63, iI >>> 12 & 63];
-      return PI[2 === EI ? 0 : 2] += kI, PI[1 === EI ? 0 : 1] += eI, PI[1] += function(II, JI, iI) {
-        if (II >>> 21 & 1) return 0;
-        const pI = JI >>> 1 !== 1;
-        return (pI ? iI >= 2 : 2 === JI) ? -(II >>> 12 & 15) / 16 : pI ? (II >>> 24 & 15) / 16 : 0
-      }(pI, rI, mI), PI
+    function QO(OO, DO) {
+      const [MO, , TO] = OO, SO = uO(TO), HO = function(OO, DO, MO) {
+        return DO + (1 === (22 >>> OO & 1) ? 4 - MO : MO) & 3
+      }(SO, kO(TO), DO), IO = SO >>> 1, [QO, LO] = aO(MO), gO = 1 === HO || 2 === HO ? QO : 0, zO = HO >= 2 ? LO : 0, EO = [63 & MO, MO >>> 6 & 63, MO >>> 12 & 63];
+      return EO[2 === IO ? 0 : 2] += gO, EO[1 === IO ? 0 : 1] += zO, EO[1] += function(OO, DO, MO) {
+        if (OO >>> 21 & 1) return 0;
+        const TO = DO >>> 1 !== 1;
+        return (TO ? MO >= 2 : 2 === DO) ? -(OO >>> 12 & 15) / 16 : TO ? (OO >>> 24 & 15) / 16 : 0
+      }(TO, SO, HO), EO
     }
 
-    function xI(II) {
-      const JI = Math.max(...MI(II[0]));
-      return 1 === JI ? "1" : JI <= 4 ? "2-4" : JI <= 16 ? "5-16" : "17-64"
+    function LO(OO) {
+      const DO = Math.max(...aO(OO[0]));
+      return 1 === DO ? "1" : DO <= 4 ? "2-4" : DO <= 16 ? "5-16" : "17-64"
     }
-    const kI = 16;
+    const gO = 16;
 
-    function eI(II) {
-      let JI = 2166136261;
-      for (let iI = 0; iI < II.length; iI++) JI = Math.imul(JI ^ II[iI], 16777619);
-      return JI >>> 0
+    function zO(OO) {
+      let DO = 2166136261;
+      for (let MO = 0; MO < OO.length; MO++) DO = Math.imul(DO ^ OO[MO], 16777619);
+      return DO >>> 0
     }
 
-    function PI(II, JI) {
-      let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 12;
-      const pI = Math.max(0, JI - iI),
-        rI = Math.min(II.length, JI + iI),
-        mI = [];
-      for (let EI = pI; EI < rI; EI++) {
-        const iI = II[EI].toString(16).padStart(2, "0");
-        mI.push(EI === JI ? `[${iI}]` : iI)
+    function EO(OO, DO) {
+      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 12;
+      const TO = Math.max(0, DO - MO),
+        SO = Math.min(OO.length, DO + MO),
+        HO = [];
+      for (let IO = TO; IO < SO; IO++) {
+        const MO = OO[IO].toString(16).padStart(2, "0");
+        HO.push(IO === DO ? `[${MO}]` : MO)
       }
-      return mI.join(" ")
+      return HO.join(" ")
     }
-    var DI = iI(7666);
-    class LI {
-      constructor(II, JI) {
-        this.print = II, this.now = JI, this.shown = 0, this.held = 0, this.sections = 0, this.second = -1 / 0, this.inSecond = 0, this.Px = [], this.dropped = 0
+    var PO = MO(7553);
+    class xO {
+      constructor(OO, DO) {
+        this.print = OO, this.now = DO, this.shown = 0, this.held = 0, this.sections = 0, this.second = -1 / 0, this.inSecond = 0, this.LL = [], this.dropped = 0
       }
-      line(II) {
-        const JI = this.now();
-        if (JI - this.second >= 1e3 && (this.second = JI, this.inSecond = 0), this.shown >= 400 || this.inSecond >= 20) return this.held++, void this.store(II);
-        this.shown++, this.inSecond++, this.print(400 === this.shown ? `${II} (the last line here: the rest go to bloxdDebug.save())` : II)
+      line(OO) {
+        const DO = this.now();
+        if (DO - this.second >= 1e3 && (this.second = DO, this.inSecond = 0), this.shown >= 400 || this.inSecond >= 20) return this.held++, void this.store(OO);
+        this.shown++, this.inSecond++, this.print(400 === this.shown ? `${OO} (the last line here: the rest go to bloxdDebug.save())` : OO)
       }
-      keep(II) {
-        this.sections++, this.store(II)
+      keep(OO) {
+        this.sections++, this.store(OO)
       }
-      store(II) {
-        this.Px.push(`${new Date(Date.now()).toISOString()} ${II}`), this.Px.length > 2e4 && (this.Px.shift(), this.dropped++)
+      store(OO) {
+        this.LL.push(`${new Date(Date.now()).toISOString()} ${OO}`), this.LL.length > 2e4 && (this.LL.shift(), this.dropped++)
       }
       dump() {
-        return [`${this.shown} lines logged (above); kept here: ${this.held} lines past the console's budget, ${this.sections} sections; ${this.dropped} oldest dropped`, ...this.Px].join("\n")
+        return [`${this.shown} lines logged (above); kept here: ${this.held} lines past the console's budget, ${this.sections} sections; ${this.dropped} oldest dropped`, ...this.LL].join("\n")
       }
     }
-    let XI = null;
+    let XO = null;
 
-    function HI() {
-      if (null === XI) {
-        const II = new LI((II => {
-          (0, mI.k)("render", II)
+    function pO() {
+      if (null === XO) {
+        const OO = new xO((OO => {
+          (0, HO.f)("render", OO)
         }), (() => performance.now()));
-        (0, mI.g)("render", (() => II.dump())), XI = II
+        (0, HO.e)("render", (() => OO.dump())), XO = OO
       }
-      return XI
+      return XO
     }
 
-    function qI(II) {
-      HI().line(II)
+    function wO(OO) {
+      pO().line(OO)
     }
 
-    function hI(II) {
-      HI().keep(II)
+    function CO(OO) {
+      pO().keep(OO)
     }
 
-    function ZI(II) {
-      let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 4096;
-      return II.length <= JI ? II : `${II.slice(0,JI)}... (${II.length-JI} more characters)`
+    function ZO(OO) {
+      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 4096;
+      return OO.length <= DO ? OO : `${OO.slice(0,DO)}... (${OO.length-DO} more characters)`
     }
 
-    function KI(II, JI, iI, pI, rI, mI) {
-      const EI = DI.L.pendingCheck;
-      if (null === EI) return;
-      const gI = "undefined" !== typeof WebGL2RenderingContext && II instanceof WebGL2RenderingContext,
-        wI = {
-          gl: II,
-          program: iI,
-          call: pI,
-          Lk: rI,
-          instances: mI,
+    function KO(OO, DO, MO, TO, SO, HO) {
+      const IO = PO.M.pendingCheck;
+      if (null === IO) return;
+      const uO = "undefined" !== typeof WebGL2RenderingContext && OO instanceof WebGL2RenderingContext,
+        kO = {
+          gl: OO,
+          program: MO,
+          call: TO,
+          nL: SO,
+          instances: HO,
           attributes: [],
           group: -1,
           chunk: "",
           pages: []
         };
-      if (EI.draws.push(wI), gI) try {
-        const pI = function(II) {
-          const JI = [],
-            iI = new Map,
-            pI = Math.min(16, II.getParameter(DI.o.MAX_VERTEX_ATTRIBS));
-          for (let rI = 0; rI < pI; rI++) {
-            if (!II.getVertexAttrib(rI, DI.o.VERTEX_ATTRIB_ARRAY_ENABLED)) continue;
-            const pI = II.getVertexAttrib(rI, DI.o.VERTEX_ATTRIB_ARRAY_BUFFER_BINDING),
-              mI = II.getVertexAttribOffset(rI, DI.o.VERTEX_ATTRIB_ARRAY_POINTER),
-              EI = II.getVertexAttrib(rI, DI.o.VERTEX_ATTRIB_ARRAY_STRIDE),
-              gI = II.getVertexAttrib(rI, DI.o.VERTEX_ATTRIB_ARRAY_SIZE),
-              wI = II.getVertexAttrib(rI, DI.o.VERTEX_ATTRIB_ARRAY_TYPE),
-              MI = "VERTEX_ATTRIB_ARRAY_INTEGER" in II && II.getVertexAttrib(rI, DI.o.VERTEX_ATTRIB_ARRAY_INTEGER),
-              uI = "VERTEX_ATTRIB_ARRAY_DIVISOR" in II ? II.getVertexAttrib(rI, DI.o.VERTEX_ATTRIB_ARRAY_DIVISOR) : 0;
-            iI.set(rI, {
-              buffer: pI,
-              offset: mI,
-              stride: EI
-            }), JI.push(`@${rI} buf#${(0,DI.N)(pI)} +${mI} stride ${EI} ${gI}x0x${wI.toString(16)}${MI?" int":""} div ${uI}`)
+      if (IO.draws.push(kO), uO) try {
+        const TO = function(OO) {
+          const DO = [],
+            MO = new Map,
+            TO = Math.min(16, OO.getParameter(PO.h.MAX_VERTEX_ATTRIBS));
+          for (let SO = 0; SO < TO; SO++) {
+            if (!OO.getVertexAttrib(SO, PO.h.VERTEX_ATTRIB_ARRAY_ENABLED)) continue;
+            const TO = OO.getVertexAttrib(SO, PO.h.VERTEX_ATTRIB_ARRAY_BUFFER_BINDING),
+              HO = OO.getVertexAttribOffset(SO, PO.h.VERTEX_ATTRIB_ARRAY_POINTER),
+              IO = OO.getVertexAttrib(SO, PO.h.VERTEX_ATTRIB_ARRAY_STRIDE),
+              uO = OO.getVertexAttrib(SO, PO.h.VERTEX_ATTRIB_ARRAY_SIZE),
+              kO = OO.getVertexAttrib(SO, PO.h.VERTEX_ATTRIB_ARRAY_TYPE),
+              aO = "VERTEX_ATTRIB_ARRAY_INTEGER" in OO && OO.getVertexAttrib(SO, PO.h.VERTEX_ATTRIB_ARRAY_INTEGER),
+              QO = "VERTEX_ATTRIB_ARRAY_DIVISOR" in OO ? OO.getVertexAttrib(SO, PO.h.VERTEX_ATTRIB_ARRAY_DIVISOR) : 0;
+            MO.set(SO, {
+              buffer: TO,
+              offset: HO,
+              stride: IO
+            }), DO.push(`@${SO} buf#${(0,PO.P)(TO)} +${HO} stride ${IO} ${uO}x0x${kO.toString(16)}${aO?" int":""} div ${QO}`)
           }
           return {
-            lines: JI,
-            byLocation: iI
+            lines: DO,
+            byLocation: MO
           }
-        }(II);
-        if (wI.attributes = pI.lines, "inst" === iI.terrain) {
+        }(OO);
+        if (kO.attributes = TO.lines, "inst" === MO.terrain) {
           const {
-            group: rI,
-            chunk: gI
-          } = function(II, JI, iI) {
-            const pI = JI.get(DI.c),
-              rI = II.getVertexAttrib(DI.c, DI.o.CURRENT_VERTEX_ATTRIB),
-              mI = pI ? `+${pI.offset}` : rI ? Array.from(rI).slice(0, 3).join(",") : "?";
-            let EI = iI.groups.get(mI);
-            return void 0 === EI && (EI = iI.groups.size, iI.groups.set(mI, EI)), {
-              group: EI,
-              chunk: mI
+            group: SO,
+            chunk: uO
+          } = function(OO, DO, MO) {
+            const TO = DO.get(PO.d),
+              SO = OO.getVertexAttrib(PO.d, PO.h.CURRENT_VERTEX_ATTRIB),
+              HO = TO ? `+${TO.offset}` : SO ? Array.from(SO).slice(0, 3).join(",") : "?";
+            let IO = MO.groups.get(HO);
+            return void 0 === IO && (IO = MO.groups.size, MO.groups.set(HO, IO)), {
+              group: IO,
+              chunk: HO
             }
-          }(II, pI.byLocation, EI);
-          wI.group = rI, wI.chunk = gI;
-          for (const II of [DI.G, DI.t]) {
-            var MI;
-            const JI = null === (MI = pI.byLocation.get(II)) || void 0 === MI ? void 0 : MI.buffer;
-            JI && wI.pages.push({
+          }(OO, TO.byLocation, IO);
+          kO.group = SO, kO.chunk = uO;
+          for (const OO of [PO.E, PO.l]) {
+            var aO;
+            const DO = null === (aO = TO.byLocation.get(OO)) || void 0 === aO ? void 0 : aO.buffer;
+            DO && kO.pages.push({
               kind: "buf",
-              buffer: JI
+              buffer: DO
             })
-          }! function(II, JI, iI, pI, rI, mI, EI) {
-            const gI = pI.get(DI.G),
-              wI = EI.parts.get(mI);
-            if (void 0 === wI && EI.parts.size >= DI.w) return;
-            const MI = Math.min(rI, DI.C, DI.A - (null !== wI && void 0 !== wI ? wI : 0));
-            if (null === gI || void 0 === gI || !gI.buffer || MI <= 0) return;
-            const uI = yI(II, JI, iI);
-            if (!uI) return;
-            const xI = gI.stride || 12,
-              kI = NI(II, gI.buffer, gI.offset, (MI - 1) * xI + 12),
-              eI = new DataView(kI.buffer),
-              PI = function(II, JI) {
-                const iI = function(II) {
-                    const JI = bI.get(II);
-                    if (void 0 !== JI && (null === JI || II.isProgram(JI))) return JI;
-                    DI.L.inProbe = !0;
-                    let iI = null;
+          }! function(OO, DO, MO, TO, SO, HO, IO) {
+            const uO = TO.get(PO.E),
+              kO = IO.parts.get(HO);
+            if (void 0 === kO && IO.parts.size >= PO.p) return;
+            const aO = Math.min(SO, PO.w, PO.r - (null !== kO && void 0 !== kO ? kO : 0));
+            if (null === uO || void 0 === uO || !uO.buffer || aO <= 0) return;
+            const QO = UO(OO, DO, MO);
+            if (!QO) return;
+            const LO = uO.stride || 12,
+              gO = eO(OO, uO.buffer, uO.offset, (aO - 1) * LO + 12),
+              zO = new DataView(gO.buffer),
+              EO = function(OO, DO) {
+                const MO = function(OO) {
+                    const DO = YO.get(OO);
+                    if (void 0 !== DO && (null === DO || OO.isProgram(DO))) return DO;
+                    PO.M.inProbe = !0;
+                    let MO = null;
                     try {
-                      iI = cI(II, AI, VI, "fed", "the record feed")
+                      MO = sO(OO, yO, iO, "fed", "the record feed")
                     } finally {
-                      DI.L.inProbe = !1
+                      PO.M.inProbe = !1
                     }
-                    return bI.set(II, iI), iI
-                  }(II),
-                  pI = iI ? FI(II, iI, JI, (() => {
-                    II.drawArraysInstanced(DI.o.POINTS, 0, 1, JI)
+                    return YO.set(OO, MO), MO
+                  }(OO),
+                  TO = MO ? jO(OO, MO, DO, (() => {
+                    OO.drawArraysInstanced(PO.h.POINTS, 0, 1, DO)
                   }), "decode probe input (the record feed)") : null;
-                return pI ? new Uint32Array(pI.buffer) : null
-              }(II, MI);
-            PI || EI.fed.failed++;
-            const LI = FI(II, uI, 4 * MI, (() => {
-              II.drawArraysInstanced(DI.o.POINTS, 0, 4, MI)
+                return TO ? new Uint32Array(TO.buffer) : null
+              }(OO, aO);
+            EO || IO.fed.failed++;
+            const xO = jO(OO, QO, 4 * aO, (() => {
+              OO.drawArraysInstanced(PO.h.POINTS, 0, 4, aO)
             }));
-            if (!LI) return;
-            EI.parts.set(mI, (null !== wI && void 0 !== wI ? wI : 0) + MI);
-            for (let DI = 0; DI < MI; DI++) {
-              const II = DI * xI,
-                JI = [eI.getUint32(II, !0), eI.getUint32(II + 4, !0), eI.getUint32(II + 8, !0)],
-                iI = PI ? [PI[3 * DI], PI[3 * DI + 1], PI[3 * DI + 2]] : JI;
-              PI && (EI.fed.records++, iI.some(((II, iI) => II !== JI[iI])) && (EI.fed.differing++, EI.fed.first.length < 8 && EI.fed.first.push(`part ${mI} instance ${DI}: fed ${iI.map(fI).join(" ")} buffer ${JI.map(fI).join(" ")}`)));
-              for (let pI = 0; pI < 4; pI++) {
-                const II = 3 * (4 * DI + pI);
-                EI.vertices.push({
-                  record: iI,
-                  slot: pI,
-                  group: mI,
-                  gpu: [LI[II], LI[II + 1], LI[II + 2]]
+            if (!xO) return;
+            IO.parts.set(HO, (null !== kO && void 0 !== kO ? kO : 0) + aO);
+            for (let PO = 0; PO < aO; PO++) {
+              const OO = PO * LO,
+                DO = [zO.getUint32(OO, !0), zO.getUint32(OO + 4, !0), zO.getUint32(OO + 8, !0)],
+                MO = EO ? [EO[3 * PO], EO[3 * PO + 1], EO[3 * PO + 2]] : DO;
+              EO && (IO.fed.records++, MO.some(((OO, MO) => OO !== DO[MO])) && (IO.fed.differing++, IO.fed.first.length < 8 && IO.fed.first.push(`part ${HO} instance ${PO}: fed ${MO.map(dO).join(" ")} buffer ${DO.map(dO).join(" ")}`)));
+              for (let TO = 0; TO < 4; TO++) {
+                const OO = 3 * (4 * PO + TO);
+                IO.vertices.push({
+                  record: MO,
+                  slot: TO,
+                  group: HO,
+                  gpu: [xO[OO], xO[OO + 1], xO[OO + 2]]
                 })
               }
             }
-          }(II, JI, iI, pI.byLocation, mI, rI, EI)
+          }(OO, DO, MO, TO.byLocation, HO, SO, IO)
         } else {
-          const pI = WI(II, JI, 16),
-            mI = WI(II, JI, 8);
-          for (const II of [pI, mI]) II && wI.pages.push({
+          const TO = WO(OO, DO, 16),
+            HO = WO(OO, DO, 8);
+          for (const OO of [TO, HO]) OO && kO.pages.push({
             kind: "tex",
-            texture: II
+            texture: OO
           });
-          pI && function(II, JI, iI, pI, rI, mI) {
-            if (mI.parts.size >= DI.w) return;
-            const EI = yI(II, JI, iI);
-            if (!EI) return;
-            let gI = 6 * DI.A;
-            const wI = [];
-            for (const [eI, PI] of rI) {
-              const II = Math.min(PI, gI, Math.max(6, 6 * Math.floor(DI.A / rI.length)));
-              II > 0 && (wI.push([eI, II]), gI -= II)
+          TO && function(OO, DO, MO, TO, SO, HO) {
+            if (HO.parts.size >= PO.p) return;
+            const IO = UO(OO, DO, MO);
+            if (!IO) return;
+            let uO = 6 * PO.r;
+            const kO = [];
+            for (const [zO, EO] of SO) {
+              const OO = Math.min(EO, uO, Math.max(6, 6 * Math.floor(PO.r / SO.length)));
+              OO > 0 && (kO.push([zO, OO]), uO -= OO)
             }
-            const MI = wI.reduce(((II, JI) => {
-                let [, iI] = JI;
-                return II + iI
+            const aO = kO.reduce(((OO, DO) => {
+                let [, MO] = DO;
+                return OO + MO
               }), 0),
-              uI = FI(II, EI, MI, (() => {
-                for (const [JI, iI] of wI) II.drawArrays(DI.o.POINTS, JI, iI)
+              QO = jO(OO, IO, aO, (() => {
+                for (const [DO, MO] of kO) OO.drawArrays(PO.h.POINTS, DO, MO)
               }));
-            if (!uI) return;
-            let xI = 0;
-            for (const [eI, PI] of wI) {
-              const JI = Math.floor(eI / 6),
-                iI = Math.floor((eI + PI - 1) / 6) - JI + 1,
-                rI = GI(II, pI, DI.k, JI, iI);
-              for (let II = eI; II < eI + PI; II++, xI++) {
-                var kI;
-                const iI = 4 * (Math.floor(II / 6) - JI),
-                  pI = [rI[iI], rI[iI + 1], rI[iI + 2]];
-                mI.parts.set(rI[iI + 3], (null !== (kI = mI.parts.get(rI[iI + 3])) && void 0 !== kI ? kI : 0) + (II % 6 === 0 ? 1 : 0)), mI.vertices.push({
-                  record: pI,
-                  slot: DI.g[II % 6],
-                  group: rI[iI + 3],
-                  gpu: [uI[3 * xI], uI[3 * xI + 1], uI[3 * xI + 2]]
+            if (!QO) return;
+            let LO = 0;
+            for (const [zO, EO] of kO) {
+              const DO = Math.floor(zO / 6),
+                MO = Math.floor((zO + EO - 1) / 6) - DO + 1,
+                SO = fO(OO, TO, PO.f, DO, MO);
+              for (let OO = zO; OO < zO + EO; OO++, LO++) {
+                var gO;
+                const MO = 4 * (Math.floor(OO / 6) - DO),
+                  TO = [SO[MO], SO[MO + 1], SO[MO + 2]];
+                HO.parts.set(SO[MO + 3], (null !== (gO = HO.parts.get(SO[MO + 3])) && void 0 !== gO ? gO : 0) + (OO % 6 === 0 ? 1 : 0)), HO.vertices.push({
+                  record: TO,
+                  slot: PO.e[OO % 6],
+                  group: SO[MO + 3],
+                  gpu: [QO[3 * LO], QO[3 * LO + 1], QO[3 * LO + 2]]
                 })
               }
             }
-          }(II, JI, iI, pI, rI, EI)
+          }(OO, DO, MO, TO, SO, IO)
         }
-      } catch (uI) {
-        qI(`decode probe failed on program ${(0,DI.V)(iI)}: ${String(uI)}`)
+      } catch (QO) {
+        wO(`decode probe failed on program ${(0,PO.X)(MO)}: ${String(QO)}`)
       }
     }
 
-    function yI(II, JI, iI) {
-      if (void 0 !== iI.probe) return iI.probe && nI(II, JI, iI.probe), iI.probe;
-      iI.probe = null, DI.L.inProbe = !0;
+    function UO(OO, DO, MO) {
+      if (void 0 !== MO.probe) return MO.probe && AO(OO, DO, MO.probe), MO.probe;
+      MO.probe = null, PO.M.inProbe = !0;
       try {
-        iI.probe = function(II, JI) {
-          return cI(II, (0, DI.R)(JI.vertex), JI.fragment, DI.B, `program ${(0,DI.V)(JI)}'s twin`)
-        }(II, iI)
+        MO.probe = function(OO, DO) {
+          return sO(OO, (0, PO.V)(DO.vertex), DO.fragment, PO.s, `program ${(0,PO.X)(DO)}'s twin`)
+        }(OO, MO)
       } finally {
-        DI.L.inProbe = !1
+        PO.M.inProbe = !1
       }
-      return iI.probe && nI(II, JI, iI.probe), iI.probe
+      return MO.probe && AO(OO, DO, MO.probe), MO.probe
     }
 
-    function cI(II, JI, iI, pI, rI) {
-      const mI = [II.createShader(DI.o.VERTEX_SHADER), II.createShader(DI.o.FRAGMENT_SHADER)],
-        EI = II.createProgram();
-      if (!EI || !mI[0] || !mI[1]) return null;
-      II.shaderSource(mI[0], JI), II.shaderSource(mI[1], iI);
-      for (const wI of mI) II.compileShader(wI), II.attachShader(EI, wI);
-      II.transformFeedbackVaryings(EI, [pI], DI.o.INTERLEAVED_ATTRIBS), II.linkProgram(EI);
-      for (const wI of mI) II.deleteShader(wI);
-      var gI;
-      return II.getProgramParameter(EI, DI.o.LINK_STATUS) ? EI : (qI(`decode probe: ${rI} failed to link: ${ZI(null!==(gI=II.getProgramInfoLog(EI))&&void 0!==gI?gI:"",300)}`), II.deleteProgram(EI), null)
+    function sO(OO, DO, MO, TO, SO) {
+      const HO = [OO.createShader(PO.h.VERTEX_SHADER), OO.createShader(PO.h.FRAGMENT_SHADER)],
+        IO = OO.createProgram();
+      if (!IO || !HO[0] || !HO[1]) return null;
+      OO.shaderSource(HO[0], DO), OO.shaderSource(HO[1], MO);
+      for (const kO of HO) OO.compileShader(kO), OO.attachShader(IO, kO);
+      OO.transformFeedbackVaryings(IO, [TO], PO.h.INTERLEAVED_ATTRIBS), OO.linkProgram(IO);
+      for (const kO of HO) OO.deleteShader(kO);
+      var uO;
+      return OO.getProgramParameter(IO, PO.h.LINK_STATUS) ? IO : (wO(`decode probe: ${SO} failed to link: ${ZO(null!==(uO=OO.getProgramInfoLog(IO))&&void 0!==uO?uO:"",300)}`), OO.deleteProgram(IO), null)
     }
 
-    function nI(II, JI, iI) {
-      const pI = II.getProgramParameter(JI, DI.o.ACTIVE_UNIFORM_BLOCKS);
-      for (let gI = 0; gI < pI; gI++) {
-        const pI = II.getActiveUniformBlockName(JI, gI),
-          rI = null === pI ? DI.o.INVALID_INDEX : II.getUniformBlockIndex(iI, pI);
-        rI !== DI.o.INVALID_INDEX && II.uniformBlockBinding(iI, rI, II.getActiveUniformBlockParameter(JI, gI, DI.o.UNIFORM_BLOCK_BINDING))
+    function AO(OO, DO, MO) {
+      const TO = OO.getProgramParameter(DO, PO.h.ACTIVE_UNIFORM_BLOCKS);
+      for (let uO = 0; uO < TO; uO++) {
+        const TO = OO.getActiveUniformBlockName(DO, uO),
+          SO = null === TO ? PO.h.INVALID_INDEX : OO.getUniformBlockIndex(MO, TO);
+        SO !== PO.h.INVALID_INDEX && OO.uniformBlockBinding(MO, SO, OO.getActiveUniformBlockParameter(DO, uO, PO.h.UNIFORM_BLOCK_BINDING))
       }
-      const rI = II.getParameter(DI.o.CURRENT_PROGRAM);
-      II.useProgram(iI);
-      const mI = II.getProgramParameter(JI, DI.o.ACTIVE_UNIFORMS),
-        EI = II.getActiveUniforms(JI, [...Array(mI).keys()], DI.o.UNIFORM_BLOCK_INDEX);
-      for (let gI = 0; gI < mI; gI++) {
-        const pI = II.getActiveUniform(JI, gI);
-        if (!pI || -1 !== EI[gI]) continue;
-        const rI = pI.name.replace(/\[0\]$/, "");
-        for (let mI = 0; mI < pI.size; mI++) {
-          const EI = pI.size > 1 ? `${rI}[${mI}]` : pI.name,
-            gI = II.getUniformLocation(JI, EI),
-            wI = II.getUniformLocation(iI, EI);
-          gI && wI && CI(II, wI, pI.type, II.getUniform(JI, gI))
+      const SO = OO.getParameter(PO.h.CURRENT_PROGRAM);
+      OO.useProgram(MO);
+      const HO = OO.getProgramParameter(DO, PO.h.ACTIVE_UNIFORMS),
+        IO = OO.getActiveUniforms(DO, [...Array(HO).keys()], PO.h.UNIFORM_BLOCK_INDEX);
+      for (let uO = 0; uO < HO; uO++) {
+        const TO = OO.getActiveUniform(DO, uO);
+        if (!TO || -1 !== IO[uO]) continue;
+        const SO = TO.name.replace(/\[0\]$/, "");
+        for (let HO = 0; HO < TO.size; HO++) {
+          const IO = TO.size > 1 ? `${SO}[${HO}]` : TO.name,
+            uO = OO.getUniformLocation(DO, IO),
+            kO = OO.getUniformLocation(MO, IO);
+          uO && kO && RO(OO, kO, TO.type, OO.getUniform(DO, uO))
         }
       }
-      II.useProgram(rI)
+      OO.useProgram(SO)
     }
 
-    function CI(II, JI, iI, pI) {
-      const rI = ArrayBuffer.isView(pI) ? Array.from(pI) : [Number(pI)];
-      switch (iI) {
-        case DI.o.FLOAT:
-          return void II.uniform1f(JI, rI[0]);
-        case DI.o.FLOAT_VEC2:
-          return void II.uniform2fv(JI, rI);
-        case DI.o.FLOAT_VEC3:
-          return void II.uniform3fv(JI, rI);
-        case DI.o.FLOAT_VEC4:
-          return void II.uniform4fv(JI, rI);
-        case DI.o.FLOAT_MAT3:
-          return void II.uniformMatrix3fv(JI, !1, rI);
-        case DI.o.FLOAT_MAT4:
-          return void II.uniformMatrix4fv(JI, !1, rI);
-        case DI.o.UNSIGNED_INT:
-          return void II.uniform1ui(JI, rI[0]);
-        case DI.o.UNSIGNED_INT_VEC2:
-          return void II.uniform2uiv(JI, rI);
-        case DI.o.UNSIGNED_INT_VEC3:
-          return void II.uniform3uiv(JI, rI);
-        case DI.o.UNSIGNED_INT_VEC4:
-          return void II.uniform4uiv(JI, rI);
-        case DI.o.INT_VEC2:
-          return void II.uniform2iv(JI, rI);
-        case DI.o.INT_VEC3:
-          return void II.uniform3iv(JI, rI);
-        case DI.o.INT_VEC4:
-          return void II.uniform4iv(JI, rI);
+    function RO(OO, DO, MO, TO) {
+      const SO = ArrayBuffer.isView(TO) ? Array.from(TO) : [Number(TO)];
+      switch (MO) {
+        case PO.h.FLOAT:
+          return void OO.uniform1f(DO, SO[0]);
+        case PO.h.FLOAT_VEC2:
+          return void OO.uniform2fv(DO, SO);
+        case PO.h.FLOAT_VEC3:
+          return void OO.uniform3fv(DO, SO);
+        case PO.h.FLOAT_VEC4:
+          return void OO.uniform4fv(DO, SO);
+        case PO.h.FLOAT_MAT3:
+          return void OO.uniformMatrix3fv(DO, !1, SO);
+        case PO.h.FLOAT_MAT4:
+          return void OO.uniformMatrix4fv(DO, !1, SO);
+        case PO.h.UNSIGNED_INT:
+          return void OO.uniform1ui(DO, SO[0]);
+        case PO.h.UNSIGNED_INT_VEC2:
+          return void OO.uniform2uiv(DO, SO);
+        case PO.h.UNSIGNED_INT_VEC3:
+          return void OO.uniform3uiv(DO, SO);
+        case PO.h.UNSIGNED_INT_VEC4:
+          return void OO.uniform4uiv(DO, SO);
+        case PO.h.INT_VEC2:
+          return void OO.uniform2iv(DO, SO);
+        case PO.h.INT_VEC3:
+          return void OO.uniform3iv(DO, SO);
+        case PO.h.INT_VEC4:
+          return void OO.uniform4iv(DO, SO);
         default:
-          II.uniform1i(JI, rI[0])
+          OO.uniform1i(DO, SO[0])
       }
     }
 
-    function FI(II, JI, iI, pI) {
-      let rI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "decode probe";
-      const mI = II.getParameter(DI.o.CURRENT_PROGRAM),
-        EI = II.getParameter(DI.o.TRANSFORM_FEEDBACK_BINDING),
-        gI = II.getParameter(DI.o.TRANSFORM_FEEDBACK_BUFFER_BINDING),
-        wI = II.getParameter(DI.o.COPY_READ_BUFFER_BINDING),
-        MI = II.isEnabled(DI.o.RASTERIZER_DISCARD),
-        uI = II.createTransformFeedback(),
-        xI = II.createBuffer();
-      DI.L.inProbe = !0;
+    function jO(OO, DO, MO, TO) {
+      let SO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "decode probe";
+      const HO = OO.getParameter(PO.h.CURRENT_PROGRAM),
+        IO = OO.getParameter(PO.h.TRANSFORM_FEEDBACK_BINDING),
+        uO = OO.getParameter(PO.h.TRANSFORM_FEEDBACK_BUFFER_BINDING),
+        kO = OO.getParameter(PO.h.COPY_READ_BUFFER_BINDING),
+        aO = OO.isEnabled(PO.h.RASTERIZER_DISCARD),
+        QO = OO.createTransformFeedback(),
+        LO = OO.createBuffer();
+      PO.M.inProbe = !0;
       try {
-        const mI = II.getError();
-        mI !== DI.o.NO_ERROR && qI(`GL error 0x${mI.toString(16)} pending before the decode probe (the renderer's)`), II.useProgram(JI), II.bindTransformFeedback(DI.o.TRANSFORM_FEEDBACK, uI), II.bindBuffer(DI.o.TRANSFORM_FEEDBACK_BUFFER, xI), II.bufferData(DI.o.TRANSFORM_FEEDBACK_BUFFER, 12 * iI, DI.o.STREAM_READ), II.bindBufferBase(DI.o.TRANSFORM_FEEDBACK_BUFFER, 0, xI), II.enable(DI.o.RASTERIZER_DISCARD), II.beginTransformFeedback(DI.o.POINTS), pI(), II.endTransformFeedback(), II.bindBufferBase(DI.o.TRANSFORM_FEEDBACK_BUFFER, 0, null);
-        const EI = II.getError();
-        if (EI !== DI.o.NO_ERROR) return qI(`${rI}: GL error 0x${EI.toString(16)} on the feedback draw`), null;
-        const gI = new Float32Array(3 * iI);
-        return II.bindBuffer(DI.o.COPY_READ_BUFFER, xI), II.getBufferSubData(DI.o.COPY_READ_BUFFER, 0, gI), gI
+        const HO = OO.getError();
+        HO !== PO.h.NO_ERROR && wO(`GL error 0x${HO.toString(16)} pending before the decode probe (the renderer's)`), OO.useProgram(DO), OO.bindTransformFeedback(PO.h.TRANSFORM_FEEDBACK, QO), OO.bindBuffer(PO.h.TRANSFORM_FEEDBACK_BUFFER, LO), OO.bufferData(PO.h.TRANSFORM_FEEDBACK_BUFFER, 12 * MO, PO.h.STREAM_READ), OO.bindBufferBase(PO.h.TRANSFORM_FEEDBACK_BUFFER, 0, LO), OO.enable(PO.h.RASTERIZER_DISCARD), OO.beginTransformFeedback(PO.h.POINTS), TO(), OO.endTransformFeedback(), OO.bindBufferBase(PO.h.TRANSFORM_FEEDBACK_BUFFER, 0, null);
+        const IO = OO.getError();
+        if (IO !== PO.h.NO_ERROR) return wO(`${SO}: GL error 0x${IO.toString(16)} on the feedback draw`), null;
+        const uO = new Float32Array(3 * MO);
+        return OO.bindBuffer(PO.h.COPY_READ_BUFFER, LO), OO.getBufferSubData(PO.h.COPY_READ_BUFFER, 0, uO), uO
       } finally {
-        MI || II.disable(DI.o.RASTERIZER_DISCARD), II.bindTransformFeedback(DI.o.TRANSFORM_FEEDBACK, EI), II.bindBuffer(DI.o.TRANSFORM_FEEDBACK_BUFFER, gI), II.bindBuffer(DI.o.COPY_READ_BUFFER, wI), II.deleteTransformFeedback(uI), II.deleteBuffer(xI), II.useProgram(mI), DI.L.inProbe = !1
+        aO || OO.disable(PO.h.RASTERIZER_DISCARD), OO.bindTransformFeedback(PO.h.TRANSFORM_FEEDBACK, IO), OO.bindBuffer(PO.h.TRANSFORM_FEEDBACK_BUFFER, uO), OO.bindBuffer(PO.h.COPY_READ_BUFFER, kO), OO.deleteTransformFeedback(QO), OO.deleteBuffer(LO), OO.useProgram(HO), PO.M.inProbe = !1
       }
     }
 
-    function NI(II, JI, iI, pI) {
-      const rI = II.getParameter(DI.o.COPY_READ_BUFFER_BINDING),
-        mI = new Uint8Array(pI);
-      return II.bindBuffer(DI.o.COPY_READ_BUFFER, JI), II.getBufferSubData(DI.o.COPY_READ_BUFFER, iI, mI), II.bindBuffer(DI.o.COPY_READ_BUFFER, rI), mI
+    function eO(OO, DO, MO, TO) {
+      const SO = OO.getParameter(PO.h.COPY_READ_BUFFER_BINDING),
+        HO = new Uint8Array(TO);
+      return OO.bindBuffer(PO.h.COPY_READ_BUFFER, DO), OO.getBufferSubData(PO.h.COPY_READ_BUFFER, MO, HO), OO.bindBuffer(PO.h.COPY_READ_BUFFER, SO), HO
     }
-    const AI = `#version 300 es\nlayout(location = ${DI.G}) in uvec3 record;\nflat out uvec3 fed;\nvoid main() {\n\tfed = record;\n\tgl_Position = vec4(0.0);\n\tgl_PointSize = 1.0;\n}\n`,
-      VI = "#version 300 es\nprecision highp float;\nout vec4 color;\nvoid main() {\n\tcolor = vec4(0.0);\n}\n",
-      bI = new WeakMap;
+    const yO = `#version 300 es\nlayout(location = ${PO.E}) in uvec3 record;\nflat out uvec3 fed;\nvoid main() {\n\tfed = record;\n\tgl_Position = vec4(0.0);\n\tgl_PointSize = 1.0;\n}\n`,
+      iO = "#version 300 es\nprecision highp float;\nout vec4 color;\nvoid main() {\n\tcolor = vec4(0.0);\n}\n",
+      YO = new WeakMap;
 
-    function WI(II, JI, iI) {
-      const pI = II.getProgramParameter(JI, DI.o.ACTIVE_UNIFORMS),
-        rI = II.getParameter(DI.o.ACTIVE_TEXTURE);
+    function WO(OO, DO, MO) {
+      const TO = OO.getProgramParameter(DO, PO.h.ACTIVE_UNIFORMS),
+        SO = OO.getParameter(PO.h.ACTIVE_TEXTURE);
       try {
-        for (let rI = 0; rI < pI; rI++) {
-          const pI = II.getActiveUniform(JI, rI);
-          if ((null === pI || void 0 === pI ? void 0 : pI.type) !== DI.o.UNSIGNED_INT_SAMPLER_2D) continue;
-          const mI = II.getUniformLocation(JI, pI.name),
-            EI = mI ? II.getUniform(JI, mI) : -1;
-          if (EI < 0) continue;
-          II.activeTexture(DI.o.TEXTURE0 + EI);
-          const gI = II.getParameter(DI.o.TEXTURE_BINDING_2D);
-          if (gI && DI.K.get(gI) === iI) return gI
+        for (let SO = 0; SO < TO; SO++) {
+          const TO = OO.getActiveUniform(DO, SO);
+          if ((null === TO || void 0 === TO ? void 0 : TO.type) !== PO.h.UNSIGNED_INT_SAMPLER_2D) continue;
+          const HO = OO.getUniformLocation(DO, TO.name),
+            IO = HO ? OO.getUniform(DO, HO) : -1;
+          if (IO < 0) continue;
+          OO.activeTexture(PO.h.TEXTURE0 + IO);
+          const uO = OO.getParameter(PO.h.TEXTURE_BINDING_2D);
+          if (uO && PO.I.get(uO) === MO) return uO
         }
         return null
       } finally {
-        II.activeTexture(rI)
+        OO.activeTexture(SO)
       }
     }
 
-    function GI(II, JI, iI, pI, rI) {
-      const mI = new Uint32Array(4 * rI),
-        EI = II.getParameter(DI.o.READ_FRAMEBUFFER_BINDING),
-        gI = II.createFramebuffer();
-      II.bindFramebuffer(DI.o.READ_FRAMEBUFFER, gI), II.framebufferTexture2D(DI.o.READ_FRAMEBUFFER, DI.o.COLOR_ATTACHMENT0, DI.o.TEXTURE_2D, JI, 0);
+    function fO(OO, DO, MO, TO, SO) {
+      const HO = new Uint32Array(4 * SO),
+        IO = OO.getParameter(PO.h.READ_FRAMEBUFFER_BINDING),
+        uO = OO.createFramebuffer();
+      OO.bindFramebuffer(PO.h.READ_FRAMEBUFFER, uO), OO.framebufferTexture2D(PO.h.READ_FRAMEBUFFER, PO.h.COLOR_ATTACHMENT0, PO.h.TEXTURE_2D, DO, 0);
       try {
-        let JI = 0;
-        for (; JI < rI;) {
-          const EI = pI + JI,
-            gI = EI % iI,
-            wI = Math.min(rI - JI, iI - gI);
-          II.readPixels(gI, Math.floor(EI / iI), wI, 1, DI.o.RGBA_INTEGER, DI.o.UNSIGNED_INT, mI.subarray(4 * JI, 4 * (JI + wI))), JI += wI
+        let DO = 0;
+        for (; DO < SO;) {
+          const IO = TO + DO,
+            uO = IO % MO,
+            kO = Math.min(SO - DO, MO - uO);
+          OO.readPixels(uO, Math.floor(IO / MO), kO, 1, PO.h.RGBA_INTEGER, PO.h.UNSIGNED_INT, HO.subarray(4 * DO, 4 * (DO + kO))), DO += kO
         }
       } finally {
-        II.bindFramebuffer(DI.o.READ_FRAMEBUFFER, EI), II.deleteFramebuffer(gI)
+        OO.bindFramebuffer(PO.h.READ_FRAMEBUFFER, IO), OO.deleteFramebuffer(uO)
       }
-      return mI
+      return HO
     }
 
-    function jI(II, JI, iI) {
-      let pI = 0,
-        rI = 0;
-      for (let wI = 0; wI < JI.bytes.length; wI += DI.s) {
-        pI++;
-        const II = Math.min(wI + DI.s, JI.bytes.length);
-        eI(JI.bytes.subarray(wI, II)) !== eI(iI.subarray(wI, II)) && rI++
+    function NO(OO, DO, MO) {
+      let TO = 0,
+        SO = 0;
+      for (let kO = 0; kO < DO.bytes.length; kO += PO.j) {
+        TO++;
+        const OO = Math.min(kO + PO.j, DO.bytes.length);
+        zO(DO.bytes.subarray(kO, OO)) !== zO(MO.subarray(kO, OO)) && SO++
       }
-      const mI = `${II} ${JI.bytes.length} B cpu ${eI(JI.bytes).toString(16)} gpu ${eI(iI).toString(16)}, ${rI}/${pI} blocks differ${JI.missed?`, ${JI.missed} GPU-side writes uncopied`:""}`;
-      if (0 === rI) return mI;
+      const HO = `${OO} ${DO.bytes.length} B cpu ${zO(DO.bytes).toString(16)} gpu ${zO(MO).toString(16)}, ${SO}/${TO} blocks differ${DO.missed?`, ${DO.missed} GPU-side writes uncopied`:""}`;
+      if (0 === SO) return HO;
       const {
-        count: EI,
-        offsets: gI
-      } = function(II, JI) {
-        let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 8;
-        const pI = Math.min(II.length, JI.length);
-        let rI = Math.abs(II.length - JI.length);
-        const mI = [];
-        for (let EI = 0; EI < pI; EI++) II[EI] !== JI[EI] && (rI++, mI.length < iI && mI.push(EI));
+        count: IO,
+        offsets: uO
+      } = function(OO, DO) {
+        let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 8;
+        const TO = Math.min(OO.length, DO.length);
+        let SO = Math.abs(OO.length - DO.length);
+        const HO = [];
+        for (let IO = 0; IO < TO; IO++) OO[IO] !== DO[IO] && (SO++, HO.length < MO && HO.push(IO));
         return {
-          count: rI,
-          offsets: mI
+          count: SO,
+          offsets: HO
         }
-      }(JI.bytes, iI);
-      return hI([`${mI}: ${EI} bytes differ`, ...gI.map((II => `  +${II}: cpu ${PI(JI.bytes,II)} | gpu ${PI(iI,II)}`))].join("\n")), `${mI}: ${EI} bytes differ, first at ${gI.join(", ")} (context in the saved file)`
+      }(DO.bytes, MO);
+      return CO([`${HO}: ${IO} bytes differ`, ...uO.map((OO => `  +${OO}: cpu ${EO(DO.bytes,OO)} | gpu ${EO(MO,OO)}`))].join("\n")), `${HO}: ${IO} bytes differ, first at ${uO.join(", ")} (context in the saved file)`
     }
 
-    function oI(II) {
-      if (0 === II.vertices.length) return void qI(`decode probe (${II.reason}): no terrain draw probed (${II.draws.length} seen)`);
-      const JI = function(II) {
-          const JI = new Map;
-          for (const pI of II) {
-            const II = JI.get(pI.group);
-            II ? II.push(pI) : JI.set(pI.group, [pI])
+    function lO(OO) {
+      if (0 === OO.vertices.length) return void wO(`decode probe (${OO.reason}): no terrain draw probed (${OO.draws.length} seen)`);
+      const DO = function(OO) {
+          const DO = new Map;
+          for (const TO of OO) {
+            const OO = DO.get(TO.group);
+            OO ? OO.push(TO) : DO.set(TO.group, [TO])
           }
-          const iI = {
-            vertices: II.length,
+          const MO = {
+            vertices: OO.length,
             mismatches: 0,
             byDirection: new Array(8).fill(0),
             byDiagonal: [0, 0],
@@ -499,67 +499,67 @@ export const modules = {
             translations: new Map,
             first: []
           };
-          for (const [pI, rI] of JI) {
-            const II = new Map,
-              JI = rI.map((JI => {
-                const iI = uI(JI.record, JI.slot),
-                  pI = [JI.gpu[0] - iI[0], JI.gpu[1] - iI[1], JI.gpu[2] - iI[2]],
-                  rI = pI.map((II => Math.round(64 * II))).join(","),
-                  mI = II.get(rI);
-                return mI ? mI.count++ : II.set(rI, {
+          for (const [TO, SO] of DO) {
+            const OO = new Map,
+              DO = SO.map((DO => {
+                const MO = QO(DO.record, DO.slot),
+                  TO = [DO.gpu[0] - MO[0], DO.gpu[1] - MO[1], DO.gpu[2] - MO[2]],
+                  SO = TO.map((OO => Math.round(64 * OO))).join(","),
+                  HO = OO.get(SO);
+                return HO ? HO.count++ : OO.set(SO, {
                   count: 1,
-                  offset: pI
-                }), iI
+                  offset: TO
+                }), MO
               }));
-            let mI = [0, 0, 0],
-              EI = 0;
-            for (const iI of II.values()) iI.count > EI && (EI = iI.count, mI = iI.offset);
-            iI.translations.set(pI, mI), rI.forEach(((II, pI) => {
-              var rI;
-              const EI = [JI[pI][0] + mI[0], JI[pI][1] + mI[1], JI[pI][2] + mI[2]];
-              if (EI.every(((JI, iI) => {
-                  return pI = II.gpu[iI], rI = JI, Math.abs(pI - rI) <= Math.max(.001, 1e-6 * Math.abs(rI));
-                  var pI, rI
+            let HO = [0, 0, 0],
+              IO = 0;
+            for (const MO of OO.values()) MO.count > IO && (IO = MO.count, HO = MO.offset);
+            MO.translations.set(TO, HO), SO.forEach(((OO, TO) => {
+              var SO;
+              const IO = [DO[TO][0] + HO[0], DO[TO][1] + HO[1], DO[TO][2] + HO[2]];
+              if (IO.every(((DO, MO) => {
+                  return TO = OO.gpu[MO], SO = DO, Math.abs(TO - SO) <= Math.max(.001, 1e-6 * Math.abs(SO));
+                  var TO, SO
                 }))) return;
-              iI.mismatches++, iI.byDirection[gI(II.record[2])]++, iI.byDiagonal[wI(II.record[2])]++;
-              const MI = xI(II.record);
-              iI.byBand[MI] = (null !== (rI = iI.byBand[MI]) && void 0 !== rI ? rI : 0) + 1, iI.first.length < kI && iI.first.push({
-                ...II,
-                expected: EI
+              MO.mismatches++, MO.byDirection[uO(OO.record[2])]++, MO.byDiagonal[kO(OO.record[2])]++;
+              const aO = LO(OO.record);
+              MO.byBand[aO] = (null !== (SO = MO.byBand[aO]) && void 0 !== SO ? SO : 0) + 1, MO.first.length < gO && MO.first.push({
+                ...OO,
+                expected: IO
               })
             }))
           }
-          return iI
-        }(II.vertices),
-        iI = JI.byDirection.map(((II, JI) => II ? `${EI[JI]} ${II}` : "")).filter(Boolean).join(" "),
-        pI = Object.entries(JI.byBand).map((II => {
-          let [JI, iI] = II;
-          return `${JI}: ${iI}`
+          return MO
+        }(OO.vertices),
+        MO = DO.byDirection.map(((OO, DO) => OO ? `${IO[DO]} ${OO}` : "")).filter(Boolean).join(" "),
+        TO = Object.entries(DO.byBand).map((OO => {
+          let [DO, MO] = OO;
+          return `${DO}: ${MO}`
         })).join(" ");
-      if (qI(`decode probe (${II.reason}): ${JI.mismatches}/${JI.vertices} vertices differ from the CPU decode over ${II.parts.size} parts, in the probe's own transform feedback draw (the frame's draws can still differ)` + (JI.mismatches ? ` by direction [${iI}] diagonal [0: ${JI.byDiagonal[0]} 1: ${JI.byDiagonal[1]}] extent [${pI}]` : "")), II.fed.records > 0 || II.fed.failed > 0) {
-        qI(`decode probe input: ${II.fed.differing}/${II.fed.records} instanced records the vertex input fed differ from the buffer's readback` + (II.fed.differing ? " (H2: the GPU's vertex copy differs, unless the feed's own integer pass-through is the fault)" : "") + (II.fed.failed ? `; the feed failed on ${II.fed.failed} draws, whose decode is held to the buffer's readback` : ""));
-        for (const JI of II.fed.first) qI(`  ${JI}`)
+      if (wO(`decode probe (${OO.reason}): ${DO.mismatches}/${DO.vertices} vertices differ from the CPU decode over ${OO.parts.size} parts, in the probe's own transform feedback draw (the frame's draws can still differ)` + (DO.mismatches ? ` by direction [${MO}] diagonal [0: ${DO.byDiagonal[0]} 1: ${DO.byDiagonal[1]}] extent [${TO}]` : "")), OO.fed.records > 0 || OO.fed.failed > 0) {
+        wO(`decode probe input: ${OO.fed.differing}/${OO.fed.records} instanced records the vertex input fed differ from the buffer's readback` + (OO.fed.differing ? " (H2: the GPU's vertex copy differs, unless the feed's own integer pass-through is the fault)" : "") + (OO.fed.failed ? `; the feed failed on ${OO.fed.failed} draws, whose decode is held to the buffer's readback` : ""));
+        for (const DO of OO.fed.first) wO(`  ${DO}`)
       }
-      for (const rI of JI.first) {
-        const [II, JI, iI] = rI.record;
-        qI(`  mismatch part ${rI.group} r0 ${II.toString(16)} r1 ${JI.toString(16)} r2 ${iI.toString(16)} slot ${rI.slot} (${EI[gI(iI)]}): expected ${rI.expected.map(sI).join(",")} gpu ${rI.gpu.map(sI).join(",")}`)
+      for (const SO of DO.first) {
+        const [OO, DO, MO] = SO.record;
+        wO(`  mismatch part ${SO.group} r0 ${OO.toString(16)} r1 ${DO.toString(16)} r2 ${MO.toString(16)} slot ${SO.slot} (${IO[uO(MO)]}): expected ${SO.expected.map(qO).join(",")} gpu ${SO.gpu.map(qO).join(",")}`)
       }
-      hI(`decode probe translations: ${[...JI.translations].map((II=>{let[JI,iI]=II;return`${JI}: ${iI.map(sI).join(",")}`})).join("; ")}`)
+      CO(`decode probe translations: ${[...DO.translations].map((OO=>{let[DO,MO]=OO;return`${DO}: ${MO.map(qO).join(",")}`})).join("; ")}`)
     }
 
-    function fI(II) {
-      return II.toString(16)
+    function dO(OO) {
+      return OO.toString(16)
     }
 
-    function sI(II) {
-      return Number.isInteger(II) ? String(II) : II.toFixed(3)
+    function qO(OO) {
+      return Number.isInteger(OO) ? String(OO) : OO.toFixed(3)
     }
 
-    function tI(II) {
-      return null !== DI.L.pendingCheck ? Promise.resolve() : new Promise((JI => {
-        let iI = !1;
-        const pI = {
-          reason: II,
+    function hO(OO) {
+      return null !== PO.M.pendingCheck ? Promise.resolve() : new Promise((DO => {
+        let MO = !1;
+        const TO = {
+          reason: OO,
           terrainDraws: 0,
           draws: [],
           vertices: [],
@@ -572,73 +572,73 @@ export const modules = {
             failed: 0
           }
         };
-        DI.L.pendingCheck = pI;
-        const rI = () => {
-            DI.L.pendingCheck = null;
+        PO.M.pendingCheck = TO;
+        const SO = () => {
+            PO.M.pendingCheck = null;
             try {
-              ! function(II) {
-                qI(`draw ranges (${II.reason}): ${II.terrainDraws} terrain draws in the frame, the first ${II.draws.length} here`);
-                for (const JI of II.draws) {
-                  const II = JI.Lk.slice(0, 8).map((II => {
-                      let [JI, iI] = II;
-                      return `${JI}+${iI}`
+              ! function(OO) {
+                wO(`draw ranges (${OO.reason}): ${OO.terrainDraws} terrain draws in the frame, the first ${OO.draws.length} here`);
+                for (const DO of OO.draws) {
+                  const OO = DO.nL.slice(0, 8).map((OO => {
+                      let [DO, MO] = OO;
+                      return `${DO}+${MO}`
                     })).join(" "),
-                    iI = JI.Lk.length > 8 ? ` (+${JI.Lk.length-8} ranges)` : "";
-                  qI(`  ${(0,DI.V)(JI.program)} ${JI.program.terrain} ${JI.call} ${II}${iI} x${JI.instances}${JI.group>=0?` part ${JI.group} chunk ${JI.chunk}`:""} | ${JI.attributes.join(" | ")}`)
+                    MO = DO.nL.length > 8 ? ` (+${DO.nL.length-8} ranges)` : "";
+                  wO(`  ${(0,PO.X)(DO.program)} ${DO.program.terrain} ${DO.call} ${OO}${MO} x${DO.instances}${DO.group>=0?` part ${DO.group} chunk ${DO.chunk}`:""} | ${DO.attributes.join(" | ")}`)
                 }
-              }(pI), oI(pI);
-              pI.draws.some((II => "undefined" !== typeof WebGL2RenderingContext && II.gl instanceof WebGL2RenderingContext)) || 0 === pI.draws.length ? function(II) {
-                const JI = [],
-                  iI = new Map;
-                for (const pI of II)
-                  if ("undefined" !== typeof WebGL2RenderingContext && pI.gl instanceof WebGL2RenderingContext)
-                    for (const II of pI.pages) iI.set("buf" === II.kind ? II.buffer : II.texture, {
-                      page: II,
-                      gl: pI.gl
+              }(TO), lO(TO);
+              TO.draws.some((OO => "undefined" !== typeof WebGL2RenderingContext && OO.gl instanceof WebGL2RenderingContext)) || 0 === TO.draws.length ? function(OO) {
+                const DO = [],
+                  MO = new Map;
+                for (const TO of OO)
+                  if ("undefined" !== typeof WebGL2RenderingContext && TO.gl instanceof WebGL2RenderingContext)
+                    for (const OO of TO.pages) MO.set("buf" === OO.kind ? OO.buffer : OO.texture, {
+                      page: OO,
+                      gl: TO.gl
                     });
-                for (const [pI, {
-                    page: rI,
-                    gl: mI
-                  }] of iI) {
-                  const II = DI.W.get(pI);
-                  if (!II) {
-                    JI.push(`${rI.kind}#${(0,DI.N)(pI)}: no CPU copy (${DI.L.uncopied} pages over the copy budget)`);
+                for (const [TO, {
+                    page: SO,
+                    gl: HO
+                  }] of MO) {
+                  const OO = PO.Y.get(TO);
+                  if (!OO) {
+                    DO.push(`${SO.kind}#${(0,PO.P)(TO)}: no CPU copy (${PO.M.uncopied} pages over the copy budget)`);
                     continue
                   }
-                  if ("buf" === rI.kind) {
-                    JI.push(jI(`buf#${II.id}`, II, NI(mI, rI.buffer, 0, II.bytes.length)));
+                  if ("buf" === SO.kind) {
+                    DO.push(NO(`buf#${OO.id}`, OO, eO(HO, SO.buffer, 0, OO.bytes.length)));
                     continue
                   }
-                  const iI = GI(mI, rI.texture, II.width, 0, II.width * II.height),
-                    EI = 16 === II.texelBytes ? new Uint8Array(iI.buffer) : new Uint8Array(new Uint16Array(iI).buffer);
-                  JI.push(jI(`tex#${II.id} (${16===II.texelBytes?"records":"light"})`, II, EI))
+                  const MO = fO(HO, SO.texture, OO.width, 0, OO.width * OO.height),
+                    IO = 16 === OO.texelBytes ? new Uint8Array(MO.buffer) : new Uint8Array(new Uint16Array(MO).buffer);
+                  DO.push(NO(`tex#${OO.id} (${16===OO.texelBytes?"records":"light"})`, OO, IO))
                 }
-                for (const pI of JI) qI(`page readback ${pI}`)
-              }(pI.draws) : qI("page readback: none on WebGL1 (no buffer readback)")
-            } catch (II) {
-              qI(`check failed: ${String(II)}`)
+                for (const TO of DO) wO(`page readback ${TO}`)
+              }(TO.draws) : wO("page readback: none on WebGL1 (no buffer readback)")
+            } catch (OO) {
+              wO(`check failed: ${String(OO)}`)
             }
-            JI()
+            DO()
           },
-          mI = () => {
-            if (pI.draws.length > 0 && !iI) return iI = !0, void setTimeout(rI, 0);
-            iI || requestAnimationFrame(mI)
+          HO = () => {
+            if (TO.draws.length > 0 && !MO) return MO = !0, void setTimeout(SO, 0);
+            MO || requestAnimationFrame(HO)
           };
-        requestAnimationFrame(mI), setTimeout((() => {
-          iI || (iI = !0, rI())
+        requestAnimationFrame(HO), setTimeout((() => {
+          MO || (MO = !0, SO())
         }), 5e3)
       }))
     }
-    var SI = iI(7668);
-    let TI = !1;
-    const dI = new WeakMap,
-      aI = new WeakMap,
-      OI = new WeakMap,
-      YI = {
+    var rO = MO(7559);
+    let cO = !1;
+    const JO = new WeakMap,
+      BO = new WeakMap,
+      mO = new WeakMap,
+      FO = {
         gl: 0,
         lost: 0
       };
-    let RI = {
+    let tO = {
         inst: {
           draws: 0,
           faces: 0
@@ -652,307 +652,307 @@ export const modules = {
           faces: 0
         }
       },
-      QI = {
+      oO = {
         buffer: 0,
         texture: 0
       },
-      UI = 0;
+      vO = 0;
 
-    function lI(II) {
-      let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      if (II instanceof ArrayBuffer) return new Uint8Array(II, JI, iI || void 0);
-      if (!ArrayBuffer.isView(II)) return null;
-      const pI = "BYTES_PER_ELEMENT" in II ? II.BYTES_PER_ELEMENT : 1,
-        rI = II.byteOffset + JI * pI,
-        mI = iI ? iI * pI : II.byteLength - JI * pI;
-      return new Uint8Array(II.buffer, rI, Math.max(0, mI))
+    function VO(OO) {
+      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      if (OO instanceof ArrayBuffer) return new Uint8Array(OO, DO, MO || void 0);
+      if (!ArrayBuffer.isView(OO)) return null;
+      const TO = "BYTES_PER_ELEMENT" in OO ? OO.BYTES_PER_ELEMENT : 1,
+        SO = OO.byteOffset + DO * TO,
+        HO = MO ? MO * TO : OO.byteLength - DO * TO;
+      return new Uint8Array(OO.buffer, SO, Math.max(0, HO))
     }
 
-    function vI(II, JI) {
-      const iI = function(II) {
-        switch (II) {
-          case DI.o.ARRAY_BUFFER:
-            return DI.o.ARRAY_BUFFER_BINDING;
-          case DI.o.ELEMENT_ARRAY_BUFFER:
-            return DI.o.ELEMENT_ARRAY_BUFFER_BINDING;
-          case DI.o.COPY_READ_BUFFER:
-            return DI.o.COPY_READ_BUFFER_BINDING;
-          case DI.o.COPY_WRITE_BUFFER:
-            return DI.o.COPY_WRITE_BUFFER_BINDING;
-          case DI.o.UNIFORM_BUFFER:
-            return DI.o.UNIFORM_BUFFER_BINDING;
-          case DI.o.PIXEL_UNPACK_BUFFER:
-            return DI.o.PIXEL_UNPACK_BUFFER_BINDING;
-          case DI.o.TRANSFORM_FEEDBACK_BUFFER:
-            return DI.o.TRANSFORM_FEEDBACK_BUFFER_BINDING;
+    function bO(OO, DO) {
+      const MO = function(OO) {
+        switch (OO) {
+          case PO.h.ARRAY_BUFFER:
+            return PO.h.ARRAY_BUFFER_BINDING;
+          case PO.h.ELEMENT_ARRAY_BUFFER:
+            return PO.h.ELEMENT_ARRAY_BUFFER_BINDING;
+          case PO.h.COPY_READ_BUFFER:
+            return PO.h.COPY_READ_BUFFER_BINDING;
+          case PO.h.COPY_WRITE_BUFFER:
+            return PO.h.COPY_WRITE_BUFFER_BINDING;
+          case PO.h.UNIFORM_BUFFER:
+            return PO.h.UNIFORM_BUFFER_BINDING;
+          case PO.h.PIXEL_UNPACK_BUFFER:
+            return PO.h.PIXEL_UNPACK_BUFFER_BINDING;
+          case PO.h.TRANSFORM_FEEDBACK_BUFFER:
+            return PO.h.TRANSFORM_FEEDBACK_BUFFER_BINDING;
           default:
             return 0
         }
-      }(JI);
-      return iI ? II.getParameter(iI) : null
+      }(DO);
+      return MO ? OO.getParameter(MO) : null
     }
 
-    function zI(II) {
-      const JI = DI.W.get(II);
-      JI && (DI.L.shadowBytes -= JI.bytes.length, DI.W.delete(II))
+    function GO(OO) {
+      const DO = PO.Y.get(OO);
+      DO && (PO.M.shadowBytes -= DO.bytes.length, PO.Y.delete(OO))
     }
 
-    function BI(II, JI) {
-      let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        pI = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-        rI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0;
-      zI(II), DI.L.shadowBytes + JI > DI.I ? DI.L.uncopied++ : (DI.L.shadowBytes += JI, DI.W.set(II, {
-        id: (0, DI.N)(II),
-        bytes: new Uint8Array(JI),
-        width: iI,
-        height: pI,
-        texelBytes: rI,
+    function nO(OO, DO) {
+      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+        SO = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0;
+      GO(OO), PO.M.shadowBytes + DO > PO.G ? PO.M.uncopied++ : (PO.M.shadowBytes += DO, PO.Y.set(OO, {
+        id: (0, PO.P)(OO),
+        bytes: new Uint8Array(DO),
+        width: MO,
+        height: TO,
+        texelBytes: SO,
         missed: 0
       }))
     }
 
-    function IJ(II, JI) {
-      for (const iI of ["deleteBuffer", "deleteTexture"])(0, SI.j)(II, iI, (II => function() {
-        for (var JI = arguments.length, iI = new Array(JI), pI = 0; pI < JI; pI++) iI[pI] = arguments[pI];
-        return iI[0] && zI(iI[0]), (0, SI.i)(II, this, iI)
+    function OD(OO, DO) {
+      for (const MO of ["deleteBuffer", "deleteTexture"])(0, rO.n)(OO, MO, (OO => function() {
+        for (var DO = arguments.length, MO = new Array(DO), TO = 0; TO < DO; TO++) MO[TO] = arguments[TO];
+        return MO[0] && GO(MO[0]), (0, rO.j)(OO, this, MO)
       }));
-      (0, SI.j)(II, "shaderSource", (II => function() {
-        for (var JI = arguments.length, iI = new Array(JI), pI = 0; pI < JI; pI++) iI[pI] = arguments[pI];
-        return iI[0] && "string" === typeof iI[1] && dI.set(iI[0], iI[1]), (0, SI.i)(II, this, iI)
-      })), (0, SI.j)(II, "attachShader", (II => function() {
-        for (var JI, iI = arguments.length, pI = new Array(iI), rI = 0; rI < iI; rI++) pI[rI] = arguments[rI];
-        const mI = pI[0],
-          EI = null !== (JI = aI.get(mI)) && void 0 !== JI ? JI : [];
-        return EI.push(pI[1]), aI.set(mI, EI), (0, SI.i)(II, this, pI)
-      })), (0, SI.j)(II, "linkProgram", (II => function() {
-        for (var JI = arguments.length, iI = new Array(JI), pI = 0; pI < JI; pI++) iI[pI] = arguments[pI];
-        const rI = (0, SI.i)(II, this, iI);
-        return DI.L.inProbe || function(II, JI) {
-          var iI, pI, rI;
-          "undefined" !== typeof HTMLCanvasElement && II.canvas instanceof HTMLCanvasElement && function(II) {
-            if (EJ.has(II)) return;
-            EJ.add(II);
-            for (const JI of ["webglcontextlost", "webglcontextrestored", "webglcontextcreationerror"]) II.addEventListener(JI, (II => {
-              YI.lost < SI.c && (YI.lost++, qI(`${JI}${"statusMessage"in II?`: ${String(II.statusMessage)}`:""}`))
+      (0, rO.n)(OO, "shaderSource", (OO => function() {
+        for (var DO = arguments.length, MO = new Array(DO), TO = 0; TO < DO; TO++) MO[TO] = arguments[TO];
+        return MO[0] && "string" === typeof MO[1] && JO.set(MO[0], MO[1]), (0, rO.j)(OO, this, MO)
+      })), (0, rO.n)(OO, "attachShader", (OO => function() {
+        for (var DO, MO = arguments.length, TO = new Array(MO), SO = 0; SO < MO; SO++) TO[SO] = arguments[SO];
+        const HO = TO[0],
+          IO = null !== (DO = BO.get(HO)) && void 0 !== DO ? DO : [];
+        return IO.push(TO[1]), BO.set(HO, IO), (0, rO.j)(OO, this, TO)
+      })), (0, rO.n)(OO, "linkProgram", (OO => function() {
+        for (var DO = arguments.length, MO = new Array(DO), TO = 0; TO < DO; TO++) MO[TO] = arguments[TO];
+        const SO = (0, rO.j)(OO, this, MO);
+        return PO.M.inProbe || function(OO, DO) {
+          var MO, TO, SO;
+          "undefined" !== typeof HTMLCanvasElement && OO.canvas instanceof HTMLCanvasElement && function(OO) {
+            if (ID.has(OO)) return;
+            ID.add(OO);
+            for (const DO of ["webglcontextlost", "webglcontextrestored", "webglcontextcreationerror"]) OO.addEventListener(DO, (OO => {
+              FO.lost < rO.d && (FO.lost++, wO(`${DO}${"statusMessage"in OO?`: ${String(OO.statusMessage)}`:""}`))
             }))
-          }(II.canvas);
-          DI.L.context ??= II;
-          const mI = null !== (iI = aI.get(JI)) && void 0 !== iI ? iI : [];
-          let EI = "",
-            gI = "";
-          for (const uI of mI) {
-            var wI;
-            const II = null !== (wI = dI.get(uI)) && void 0 !== wI ? wI : "";
-            /\bgl_Position\b/.test(II) ? EI = II : gI = II
+          }(OO.canvas);
+          PO.M.context ??= OO;
+          const HO = null !== (MO = BO.get(DO)) && void 0 !== MO ? MO : [];
+          let IO = "",
+            uO = "";
+          for (const QO of HO) {
+            var kO;
+            const OO = null !== (kO = JO.get(QO)) && void 0 !== kO ? kO : "";
+            /\bgl_Position\b/.test(OO) ? IO = OO : uO = OO
           }
-          const MI = {
-            id: (0, DI.N)(JI),
-            name: null !== (pI = null === (rI = DI.D.exec(EI)) || void 0 === rI ? void 0 : rI[1]) && void 0 !== pI ? pI : null,
-            gl: II,
-            vertex: EI,
-            fragment: gI,
-            terrain: iJ(EI),
+          const aO = {
+            id: (0, PO.P)(DO),
+            name: null !== (TO = null === (SO = PO.A.exec(IO)) || void 0 === SO ? void 0 : SO[1]) && void 0 !== TO ? TO : null,
+            gl: OO,
+            vertex: IO,
+            fragment: uO,
+            terrain: MD(IO),
             checked: !1,
             firstDraw: !1
           };
-          if (OI.set(JI, MI), DI.P.push([JI, MI]), null !== MI.terrain) {
-            const JI = mI.map((JI => {
-              var iI;
-              return null !== (iI = II.getShaderInfoLog(JI)) && void 0 !== iI ? iI : ""
-            })).filter((II => "" !== II.trim()));
-            JI.length > 0 && hI(`program ${(0,DI.V)(MI)} (${MI.terrain}) shader logs:\n${ZI(JI.join("\n"))}`)
+          if (mO.set(DO, aO), PO.T.push([DO, aO]), null !== aO.terrain) {
+            const DO = HO.map((DO => {
+              var MO;
+              return null !== (MO = OO.getShaderInfoLog(DO)) && void 0 !== MO ? MO : ""
+            })).filter((OO => "" !== OO.trim()));
+            DO.length > 0 && CO(`program ${(0,PO.X)(aO)} (${aO.terrain}) shader logs:\n${ZO(DO.join("\n"))}`)
           }
-        }(this, iI[0]), rI
-      })), (0, SI.j)(II, "bufferData", (II => function() {
-        for (var JI = arguments.length, iI = new Array(JI), pI = 0; pI < JI; pI++) iI[pI] = arguments[pI];
-        const rI = (0, SI.i)(II, this, iI);
-        if (!DI.L.inProbe) {
-          const II = vI(this, iI[0]);
-          if (II) {
-            var mI, EI, gI;
-            const JI = "number" === typeof iI[1] ? null : lI(iI[1], null !== (mI = iI[3]) && void 0 !== mI ? mI : 0, null !== (EI = iI[4]) && void 0 !== EI ? EI : 0);
-            var wI;
-            if (BI(II, "number" === typeof iI[1] ? iI[1] : null !== (gI = null === JI || void 0 === JI ? void 0 : JI.length) && void 0 !== gI ? gI : 0), JI) null === (wI = DI.W.get(II)) || void 0 === wI || wI.bytes.set(JI)
-          }
-        }
-        return rI
-      })), (0, SI.j)(II, "bufferSubData", (II => function() {
-        for (var JI = arguments.length, iI = new Array(JI), pI = 0; pI < JI; pI++) iI[pI] = arguments[pI];
-        const rI = (0, SI.i)(II, this, iI);
-        if (!DI.L.inProbe) {
-          var mI, EI;
-          const II = vI(this, iI[0]),
-            JI = II ? DI.W.get(II) : void 0,
-            pI = lI(iI[2], null !== (mI = iI[3]) && void 0 !== mI ? mI : 0, null !== (EI = iI[4]) && void 0 !== EI ? EI : 0);
-          if (JI && pI) {
-            const II = iI[1];
-            JI.bytes.set(pI.subarray(0, Math.max(0, JI.bytes.length - II)), II), JJ("buffer", JI, II, pI.length)
+        }(this, MO[0]), SO
+      })), (0, rO.n)(OO, "bufferData", (OO => function() {
+        for (var DO = arguments.length, MO = new Array(DO), TO = 0; TO < DO; TO++) MO[TO] = arguments[TO];
+        const SO = (0, rO.j)(OO, this, MO);
+        if (!PO.M.inProbe) {
+          const OO = bO(this, MO[0]);
+          if (OO) {
+            var HO, IO, uO;
+            const DO = "number" === typeof MO[1] ? null : VO(MO[1], null !== (HO = MO[3]) && void 0 !== HO ? HO : 0, null !== (IO = MO[4]) && void 0 !== IO ? IO : 0);
+            var kO;
+            if (nO(OO, "number" === typeof MO[1] ? MO[1] : null !== (uO = null === DO || void 0 === DO ? void 0 : DO.length) && void 0 !== uO ? uO : 0), DO) null === (kO = PO.Y.get(OO)) || void 0 === kO || kO.bytes.set(DO)
           }
         }
-        return rI
-      })), JI && ((0, SI.j)(II, "copyBufferSubData", (II => function() {
-        for (var JI = arguments.length, iI = new Array(JI), pI = 0; pI < JI; pI++) iI[pI] = arguments[pI];
-        const rI = (0, SI.i)(II, this, iI);
-        if (!DI.L.inProbe) {
-          const [II, JI, pI, rI, mI] = iI, EI = vI(this, II), gI = vI(this, JI), wI = EI ? DI.W.get(EI) : void 0, MI = gI ? DI.W.get(gI) : void 0;
-          MI && (wI ? MI.bytes.set(wI.bytes.slice(pI, pI + mI), rI) : MI.missed++)
-        }
-        return rI
-      })), (0, SI.j)(II, "texStorage2D", (II => function() {
-        for (var JI = arguments.length, iI = new Array(JI), pI = 0; pI < JI; pI++) iI[pI] = arguments[pI];
-        const rI = (0, SI.i)(II, this, iI),
-          [, , mI, EI, gI] = iI;
-        if (!DI.L.inProbe && (mI === DI.o.RGBA32UI || mI === DI.o.RGBA16UI)) {
-          const II = this.getParameter(DI.o.TEXTURE_BINDING_2D),
-            JI = mI === DI.o.RGBA32UI ? 16 : 8;
-          II && (DI.K.set(II, JI), BI(II, EI * gI * JI, EI, gI, JI))
-        }
-        return rI
-      })), (0, SI.j)(II, "texSubImage2D", (II => function() {
-        for (var JI = arguments.length, iI = new Array(JI), pI = 0; pI < JI; pI++) iI[pI] = arguments[pI];
-        const rI = (0, SI.i)(II, this, iI);
-        return !DI.L.inProbe && iI.length >= 9 && iI[0] === DI.o.TEXTURE_2D && 0 === iI[1] && function(II, JI) {
-          var iI;
-          const pI = II.getParameter(DI.o.TEXTURE_BINDING_2D),
-            rI = pI ? DI.W.get(pI) : void 0;
-          if (!rI) return;
-          const [, , mI, EI, gI, wI] = JI;
-          let MI = lI(JI[8], null !== (iI = JI[9]) && void 0 !== iI ? iI : 0);
-          if (null === MI && "number" === typeof JI[8]) {
-            const iI = vI(II, DI.o.PIXEL_UNPACK_BUFFER),
-              pI = iI ? DI.W.get(iI) : void 0;
-            MI = pI ? pI.bytes.subarray(JI[8]) : null
+        return SO
+      })), (0, rO.n)(OO, "bufferSubData", (OO => function() {
+        for (var DO = arguments.length, MO = new Array(DO), TO = 0; TO < DO; TO++) MO[TO] = arguments[TO];
+        const SO = (0, rO.j)(OO, this, MO);
+        if (!PO.M.inProbe) {
+          var HO, IO;
+          const OO = bO(this, MO[0]),
+            DO = OO ? PO.Y.get(OO) : void 0,
+            TO = VO(MO[2], null !== (HO = MO[3]) && void 0 !== HO ? HO : 0, null !== (IO = MO[4]) && void 0 !== IO ? IO : 0);
+          if (DO && TO) {
+            const OO = MO[1];
+            DO.bytes.set(TO.subarray(0, Math.max(0, DO.bytes.length - OO)), OO), DD("buffer", DO, OO, TO.length)
           }
-          if (null === MI) return void rI.missed++;
-          const uI = II.getParameter(DI.o.UNPACK_ROW_LENGTH) || gI,
-            xI = II.getParameter(DI.o.UNPACK_SKIP_ROWS),
-            kI = II.getParameter(DI.o.UNPACK_SKIP_PIXELS),
-            eI = rI.texelBytes;
-          for (let PI = 0; PI < wI; PI++) {
-            const II = ((xI + PI) * uI + kI) * eI,
-              JI = ((EI + PI) * rI.width + mI) * eI;
-            rI.bytes.set(MI.subarray(II, II + gI * eI), JI)
+        }
+        return SO
+      })), DO && ((0, rO.n)(OO, "copyBufferSubData", (OO => function() {
+        for (var DO = arguments.length, MO = new Array(DO), TO = 0; TO < DO; TO++) MO[TO] = arguments[TO];
+        const SO = (0, rO.j)(OO, this, MO);
+        if (!PO.M.inProbe) {
+          const [OO, DO, TO, SO, HO] = MO, IO = bO(this, OO), uO = bO(this, DO), kO = IO ? PO.Y.get(IO) : void 0, aO = uO ? PO.Y.get(uO) : void 0;
+          aO && (kO ? aO.bytes.set(kO.bytes.slice(TO, TO + HO), SO) : aO.missed++)
+        }
+        return SO
+      })), (0, rO.n)(OO, "texStorage2D", (OO => function() {
+        for (var DO = arguments.length, MO = new Array(DO), TO = 0; TO < DO; TO++) MO[TO] = arguments[TO];
+        const SO = (0, rO.j)(OO, this, MO),
+          [, , HO, IO, uO] = MO;
+        if (!PO.M.inProbe && (HO === PO.h.RGBA32UI || HO === PO.h.RGBA16UI)) {
+          const OO = this.getParameter(PO.h.TEXTURE_BINDING_2D),
+            DO = HO === PO.h.RGBA32UI ? 16 : 8;
+          OO && (PO.I.set(OO, DO), nO(OO, IO * uO * DO, IO, uO, DO))
+        }
+        return SO
+      })), (0, rO.n)(OO, "texSubImage2D", (OO => function() {
+        for (var DO = arguments.length, MO = new Array(DO), TO = 0; TO < DO; TO++) MO[TO] = arguments[TO];
+        const SO = (0, rO.j)(OO, this, MO);
+        return !PO.M.inProbe && MO.length >= 9 && MO[0] === PO.h.TEXTURE_2D && 0 === MO[1] && function(OO, DO) {
+          var MO;
+          const TO = OO.getParameter(PO.h.TEXTURE_BINDING_2D),
+            SO = TO ? PO.Y.get(TO) : void 0;
+          if (!SO) return;
+          const [, , HO, IO, uO, kO] = DO;
+          let aO = VO(DO[8], null !== (MO = DO[9]) && void 0 !== MO ? MO : 0);
+          if (null === aO && "number" === typeof DO[8]) {
+            const MO = bO(OO, PO.h.PIXEL_UNPACK_BUFFER),
+              TO = MO ? PO.Y.get(MO) : void 0;
+            aO = TO ? TO.bytes.subarray(DO[8]) : null
           }
-          JJ("texture", rI, (EI * rI.width + mI) * eI, gI * wI * eI)
-        }(this, iI), rI
-      })), (0, SI.j)(II, "copyTexSubImage2D", (II => function() {
-        for (var JI = arguments.length, iI = new Array(JI), pI = 0; pI < JI; pI++) iI[pI] = arguments[pI];
-        const rI = iI[0] === DI.o.TEXTURE_2D ? this.getParameter(DI.o.TEXTURE_BINDING_2D) : null,
-          mI = rI ? DI.W.get(rI) : void 0;
-        return mI && mI.missed++, (0, SI.i)(II, this, iI)
+          if (null === aO) return void SO.missed++;
+          const QO = OO.getParameter(PO.h.UNPACK_ROW_LENGTH) || uO,
+            LO = OO.getParameter(PO.h.UNPACK_SKIP_ROWS),
+            gO = OO.getParameter(PO.h.UNPACK_SKIP_PIXELS),
+            zO = SO.texelBytes;
+          for (let EO = 0; EO < kO; EO++) {
+            const OO = ((LO + EO) * QO + gO) * zO,
+              DO = ((IO + EO) * SO.width + HO) * zO;
+            SO.bytes.set(aO.subarray(OO, OO + uO * zO), DO)
+          }
+          DD("texture", SO, (IO * SO.width + HO) * zO, uO * kO * zO)
+        }(this, MO), SO
+      })), (0, rO.n)(OO, "copyTexSubImage2D", (OO => function() {
+        for (var DO = arguments.length, MO = new Array(DO), TO = 0; TO < DO; TO++) MO[TO] = arguments[TO];
+        const SO = MO[0] === PO.h.TEXTURE_2D ? this.getParameter(PO.h.TEXTURE_BINDING_2D) : null,
+          HO = SO ? PO.Y.get(SO) : void 0;
+        return HO && HO.missed++, (0, rO.j)(OO, this, MO)
       })));
-      for (const iI of ["drawArrays", "drawElements", "drawArraysInstanced", "drawElementsInstanced"])(0, SI.j)(II, iI, (II => function() {
-        for (var JI = arguments.length, pI = new Array(JI), rI = 0; rI < JI; rI++) pI[rI] = arguments[rI];
-        const mI = (0, SI.i)(II, this, pI);
-        return DI.L.inProbe || rJ(this, iI, pI), mI
+      for (const MO of ["drawArrays", "drawElements", "drawArraysInstanced", "drawElementsInstanced"])(0, rO.n)(OO, MO, (OO => function() {
+        for (var DO = arguments.length, TO = new Array(DO), SO = 0; SO < DO; SO++) TO[SO] = arguments[SO];
+        const HO = (0, rO.j)(OO, this, TO);
+        return PO.M.inProbe || SD(this, MO, TO), HO
       }));
-      (0, SI.j)(II, "getExtension", (II => function() {
-        for (var JI = arguments.length, iI = new Array(JI), pI = 0; pI < JI; pI++) iI[pI] = arguments[pI];
-        const rI = (0, SI.i)(II, this, iI);
-        return rI && "object" === typeof rI && function(II, JI, iI) {
-          const pI = {
+      (0, rO.n)(OO, "getExtension", (OO => function() {
+        for (var DO = arguments.length, MO = new Array(DO), TO = 0; TO < DO; TO++) MO[TO] = arguments[TO];
+        const SO = (0, rO.j)(OO, this, MO);
+        return SO && "object" === typeof SO && function(OO, DO, MO) {
+          const TO = {
             WEBGL_multi_draw: ["multiDrawArraysWEBGL", "multiDrawElementsWEBGL", "multiDrawArraysInstancedWEBGL", "multiDrawElementsInstancedWEBGL"],
             ANGLE_instanced_arrays: ["drawArraysInstancedANGLE", "drawElementsInstancedANGLE"]
           };
-          if (!(JI in pI) || iI.bloxdRenderDebug) return;
-          iI.bloxdRenderDebug = !0;
-          for (const rI of pI[JI]) {
-            const JI = iI[rI];
-            "function" === typeof JI && (iI[rI] = function() {
-              for (var pI = arguments.length, mI = new Array(pI), EI = 0; EI < pI; EI++) mI[EI] = arguments[EI];
-              const gI = (0, SI.i)(JI, iI, mI);
-              return DI.L.inProbe || rJ(II, rI, mI), gI
+          if (!(DO in TO) || MO.bloxdRenderDebug) return;
+          MO.bloxdRenderDebug = !0;
+          for (const SO of TO[DO]) {
+            const DO = MO[SO];
+            "function" === typeof DO && (MO[SO] = function() {
+              for (var TO = arguments.length, HO = new Array(TO), IO = 0; IO < TO; IO++) HO[IO] = arguments[IO];
+              const uO = (0, rO.j)(DO, MO, HO);
+              return PO.M.inProbe || SD(OO, SO, HO), uO
             })
           }
-        }(this, iI[0], rI), rI
+        }(this, MO[0], SO), SO
       }))
     }
 
-    function JJ(II, JI, iI, pI) {
-      QI[II] += pI, UI < 32 && JI.bytes.length >= 1 << 20 && (UI++, hI(`upload ${II} #${JI.id} +${iI} ${pI} B`))
+    function DD(OO, DO, MO, TO) {
+      oO[OO] += TO, vO < 32 && DO.bytes.length >= 1 << 20 && (vO++, CO(`upload ${OO} #${DO.id} +${MO} ${TO} B`))
     }
 
-    function iJ(II) {
-      if (!II.includes("decodeQuad")) return null;
-      return !/^\s*#version 300 es/.test(II) || /in uvec3 _p2vs_location0\b/.test(II) ? "inst" : "tex"
+    function MD(OO) {
+      if (!OO.includes("decodeQuad")) return null;
+      return !/^\s*#version 300 es/.test(OO) || /in uvec3 _p2vs_location0\b/.test(OO) ? "inst" : "tex"
     }
 
-    function pJ(II, JI, iI) {
-      var pI;
-      if (iI.checked) return;
-      iI.checked = !0;
-      const rI = II.getProgramParameter(JI, DI.o.LINK_STATUS),
-        mI = (null !== (pI = II.getProgramInfoLog(JI)) && void 0 !== pI ? pI : "").trim();
-      var EI;
-      null === iI.terrain && rI || (qI(`program ${(0,DI.V)(iI)} ${null!==(EI=iI.terrain)&&void 0!==EI?EI:"other"} link ${rI?"ok":"FAILED"}${mI?`: ${ZI(mI,300)}`:""}`), mI && hI(`program ${(0,DI.V)(iI)} link log:\n${ZI(mI)}`))
+    function TD(OO, DO, MO) {
+      var TO;
+      if (MO.checked) return;
+      MO.checked = !0;
+      const SO = OO.getProgramParameter(DO, PO.h.LINK_STATUS),
+        HO = (null !== (TO = OO.getProgramInfoLog(DO)) && void 0 !== TO ? TO : "").trim();
+      var IO;
+      null === MO.terrain && SO || (wO(`program ${(0,PO.X)(MO)} ${null!==(IO=MO.terrain)&&void 0!==IO?IO:"other"} link ${SO?"ok":"FAILED"}${HO?`: ${ZO(HO,300)}`:""}`), HO && CO(`program ${(0,PO.X)(MO)} link log:\n${ZO(HO)}`))
     }
 
-    function rJ(II, JI, iI) {
-      var pI;
-      const rI = II.getParameter(DI.o.CURRENT_PROGRAM),
-        mI = rI ? OI.get(rI) : void 0;
-      if (!rI || !mI) return;
-      const EI = null !== (pI = mI.terrain) && void 0 !== pI ? pI : "other",
+    function SD(OO, DO, MO) {
+      var TO;
+      const SO = OO.getParameter(PO.h.CURRENT_PROGRAM),
+        HO = SO ? mO.get(SO) : void 0;
+      if (!SO || !HO) return;
+      const IO = null !== (TO = HO.terrain) && void 0 !== TO ? TO : "other",
         {
-          Lk: gI,
-          instances: wI
-        } = function(II, JI) {
-          switch (II) {
+          nL: uO,
+          instances: kO
+        } = function(OO, DO) {
+          switch (OO) {
             case "drawArrays":
               return {
-                Lk: [
-                  [JI[1], JI[2]]
+                nL: [
+                  [DO[1], DO[2]]
                 ], instances: 1
               };
             case "drawArraysInstanced":
             case "drawArraysInstancedANGLE":
               return {
-                Lk: [
-                  [JI[1], JI[2]]
-                ], instances: JI[3]
+                nL: [
+                  [DO[1], DO[2]]
+                ], instances: DO[3]
               };
             case "drawElements":
               return {
-                Lk: [
-                  [0, JI[1]]
+                nL: [
+                  [0, DO[1]]
                 ], instances: 1
               };
             case "drawElementsInstanced":
             case "drawElementsInstancedANGLE":
               return {
-                Lk: [
-                  [0, JI[1]]
-                ], instances: JI[4]
+                nL: [
+                  [0, DO[1]]
+                ], instances: DO[4]
               };
             case "multiDrawArraysWEBGL": {
-              const II = JI[1],
-                iI = JI[3],
-                pI = JI[2],
-                rI = JI[4],
-                mI = [];
-              for (let EI = 0; EI < JI[5]; EI++) mI.push([II[pI + EI], iI[rI + EI]]);
+              const OO = DO[1],
+                MO = DO[3],
+                TO = DO[2],
+                SO = DO[4],
+                HO = [];
+              for (let IO = 0; IO < DO[5]; IO++) HO.push([OO[TO + IO], MO[SO + IO]]);
               return {
-                Lk: mI,
+                nL: HO,
                 instances: 1
               }
             }
             default:
               return {
-                Lk: [], instances: 0
+                nL: [], instances: 0
               }
           }
-        }(JI, iI),
-        MI = "inst" === mI.terrain ? wI : gI.reduce(((II, JI) => {
-          let [, iI] = JI;
-          return II + iI
+        }(DO, MO),
+        aO = "inst" === HO.terrain ? kO : uO.reduce(((OO, DO) => {
+          let [, MO] = DO;
+          return OO + MO
         }), 0) / 6;
-      if (RI[EI].draws++, RI[EI].faces += MI, null === mI.terrain) return;
-      if (DI.L.context = II, !mI.firstDraw) {
-        mI.firstDraw = !0, pJ(II, rI, mI), mJ || (mJ = !0, qI(function(II) {
-          var JI;
-          const iI = II.getParameter(DI.o.DEPTH_FUNC),
-            pI = {
+      if (tO[IO].draws++, tO[IO].faces += aO, null === HO.terrain) return;
+      if (PO.M.context = OO, !HO.firstDraw) {
+        HO.firstDraw = !0, TD(OO, SO, HO), HD || (HD = !0, wO(function(OO) {
+          var DO;
+          const MO = OO.getParameter(PO.h.DEPTH_FUNC),
+            TO = {
               513: "less",
               514: "equal",
               515: "lequal",
@@ -960,319 +960,319 @@ export const modules = {
               518: "gequal",
               519: "always"
             };
-          let rI = "default framebuffer";
-          if ("DRAW_FRAMEBUFFER" in II && II.getParameter(DI.o.DRAW_FRAMEBUFFER_BINDING)) {
-            const JI = II;
-            rI = JI.getFramebufferAttachmentParameter(DI.o.DRAW_FRAMEBUFFER, DI.o.DEPTH_ATTACHMENT, DI.o.FRAMEBUFFER_ATTACHMENT_OBJECT_TYPE) ? `depth ${String(JI.getFramebufferAttachmentParameter(DI.o.DRAW_FRAMEBUFFER,DI.o.DEPTH_ATTACHMENT,DI.o.FRAMEBUFFER_ATTACHMENT_DEPTH_SIZE))} bits type 0x${Number(JI.getFramebufferAttachmentParameter(DI.o.DRAW_FRAMEBUFFER,DI.o.DEPTH_ATTACHMENT,DI.o.FRAMEBUFFER_ATTACHMENT_COMPONENT_TYPE)).toString(16)}` : "no depth attachment"
+          let SO = "default framebuffer";
+          if ("DRAW_FRAMEBUFFER" in OO && OO.getParameter(PO.h.DRAW_FRAMEBUFFER_BINDING)) {
+            const DO = OO;
+            SO = DO.getFramebufferAttachmentParameter(PO.h.DRAW_FRAMEBUFFER, PO.h.DEPTH_ATTACHMENT, PO.h.FRAMEBUFFER_ATTACHMENT_OBJECT_TYPE) ? `depth ${String(DO.getFramebufferAttachmentParameter(PO.h.DRAW_FRAMEBUFFER,PO.h.DEPTH_ATTACHMENT,PO.h.FRAMEBUFFER_ATTACHMENT_DEPTH_SIZE))} bits type 0x${Number(DO.getFramebufferAttachmentParameter(PO.h.DRAW_FRAMEBUFFER,PO.h.DEPTH_ATTACHMENT,PO.h.FRAMEBUFFER_ATTACHMENT_COMPONENT_TYPE)).toString(16)}` : "no depth attachment"
           }
-          const mI = II.getParameter(DI.o.DEPTH_CLEAR_VALUE);
-          return `depth ${null!==(JI=pI[iI])&&void 0!==JI?JI:`0x${iI.toString(16)}`} clear ${mI}${516===iI||518===iI?" (reverse-Z)":""}, samples ${String(II.getParameter(DI.o.SAMPLES))}, ${rI}`
-        }(II)));
-        const iI = II.getError();
-        iI !== DI.o.NO_ERROR && YI.gl < SI.c && (YI.gl++, qI(`GL error 0x${iI.toString(16)} after program ${(0,DI.V)(mI)}'s first terrain draw (${JI})`))
+          const HO = OO.getParameter(PO.h.DEPTH_CLEAR_VALUE);
+          return `depth ${null!==(DO=TO[MO])&&void 0!==DO?DO:`0x${MO.toString(16)}`} clear ${HO}${516===MO||518===MO?" (reverse-Z)":""}, samples ${String(OO.getParameter(PO.h.SAMPLES))}, ${SO}`
+        }(OO)));
+        const MO = OO.getError();
+        MO !== PO.h.NO_ERROR && FO.gl < rO.d && (FO.gl++, wO(`GL error 0x${MO.toString(16)} after program ${(0,PO.X)(HO)}'s first terrain draw (${DO})`))
       }
-      const uI = DI.L.pendingCheck;
-      null !== uI && (uI.terrainDraws++, uI.draws.length < SI.e && KI(II, rI, mI, JI, gI, wI))
+      const QO = PO.M.pendingCheck;
+      null !== QO && (QO.terrainDraws++, QO.draws.length < rO.h && KO(OO, SO, HO, DO, uO, kO))
     }
-    let mJ = !1;
-    const EJ = new WeakSet;
-    var gJ = iI(7020),
-      wJ = iI(7676);
-    const MJ = ["maxStorageBuffersPerShaderStage", "maxStorageBufferBindingSize", "maxBufferSize", "maxUniformBufferBindingSize", "minUniformBufferOffsetAlignment", "maxTextureDimension2D", "maxTextureArrayLayers", "maxVertexBuffers", "maxVertexAttributes", "maxVertexBufferArrayStride", "maxBindGroups", "maxColorAttachmentBytesPerSample"];
-    let uJ = !1;
-    const xJ = new WeakSet,
-      kJ = new WeakMap,
-      eJ = new WeakMap,
-      PJ = {
+    let HD = !1;
+    const ID = new WeakSet;
+    var uD = MO(6939),
+      kD = MO(7564);
+    const aD = ["maxStorageBuffersPerShaderStage", "maxStorageBufferBindingSize", "maxBufferSize", "maxUniformBufferBindingSize", "minUniformBufferOffsetAlignment", "maxTextureDimension2D", "maxTextureArrayLayers", "maxVertexBuffers", "maxVertexAttributes", "maxVertexBufferArrayStride", "maxBindGroups", "maxColorAttachmentBytesPerSample"];
+    let QD = !1;
+    const LD = new WeakSet,
+      gD = new WeakMap,
+      zD = new WeakMap,
+      ED = {
         uncaptured: 0,
         compile: 0,
         rejected: 0
       };
-    let DJ = 0,
-      LJ = !1,
-      XJ = null,
-      HJ = {
+    let PD = 0,
+      xD = !1,
+      XD = null,
+      pD = {
         draws: 0,
         faces: 0
       };
 
-    function qJ(II) {
-      const JI = globalThis[II];
-      return null === JI || void 0 === JI ? void 0 : JI.prototype
+    function wD(OO) {
+      const DO = globalThis[OO];
+      return null === DO || void 0 === DO ? void 0 : DO.prototype
     }
 
-    function hJ(II) {
-      return II && "function" === typeof II[Symbol.iterator] ? [...II].sort().join(" ") : ""
+    function CD(OO) {
+      return OO && "function" === typeof OO[Symbol.iterator] ? [...OO].sort().join(" ") : ""
     }
 
-    function ZJ(II, JI) {
-      const iI = null !== II && void 0 !== II ? II : {},
-        pI = null !== JI && void 0 !== JI ? JI : Object.keys(Object.getPrototypeOf(iI)).concat(Object.keys(iI));
-      return [...new Set(pI)].filter((II => "number" === typeof iI[II])).map((II => `${II} ${String(iI[II])}`)).join(", ")
+    function ZD(OO, DO) {
+      const MO = null !== OO && void 0 !== OO ? OO : {},
+        TO = null !== DO && void 0 !== DO ? DO : Object.keys(Object.getPrototypeOf(MO)).concat(Object.keys(MO));
+      return [...new Set(TO)].filter((OO => "number" === typeof MO[OO])).map((OO => `${OO} ${String(MO[OO])}`)).join(", ")
     }
 
-    function KJ(II, JI) {
-      var iI;
-      const pI = null !== (iI = JI.vertex) && void 0 !== iI ? iI : {};
-      if (pI.module && xJ.has(pI.module)) {
-        var rI;
-        const iI = String(null !== (rI = pI.entryPoint) && void 0 !== rI ? rI : "");
-        if (iI.startsWith("vs_packed") && kJ.set(II, iI), !LJ) {
-          var mI, EI, gI, wI, MI;
-          LJ = !0;
-          const II = null !== (mI = JI.depthStencil) && void 0 !== mI ? mI : {},
-            pI = null !== (EI = JI.multisample) && void 0 !== EI ? EI : {},
-            rI = String(null !== (gI = II.depthCompare) && void 0 !== gI ? gI : "");
-          qI(`WebGPU terrain pipeline ${iI}: depth ${String(null!==(wI=II.format)&&void 0!==wI?wI:"none")} ${rI}${rI.startsWith("greater")?" (reverse-Z)":""}, MSAA ${String(null!==(MI=pI.count)&&void 0!==MI?MI:1)}`)
+    function KD(OO, DO) {
+      var MO;
+      const TO = null !== (MO = DO.vertex) && void 0 !== MO ? MO : {};
+      if (TO.module && LD.has(TO.module)) {
+        var SO;
+        const MO = String(null !== (SO = TO.entryPoint) && void 0 !== SO ? SO : "");
+        if (MO.startsWith("vs_packed") && gD.set(OO, MO), !xD) {
+          var HO, IO, uO, kO, aO;
+          xD = !0;
+          const OO = null !== (HO = DO.depthStencil) && void 0 !== HO ? HO : {},
+            TO = null !== (IO = DO.multisample) && void 0 !== IO ? IO : {},
+            SO = String(null !== (uO = OO.depthCompare) && void 0 !== uO ? uO : "");
+          wO(`WebGPU terrain pipeline ${MO}: depth ${String(null!==(kO=OO.format)&&void 0!==kO?kO:"none")} ${SO}${SO.startsWith("greater")?" (reverse-Z)":""}, MSAA ${String(null!==(aO=TO.count)&&void 0!==aO?aO:1)}`)
         }
       }
     }
 
-    function yJ(II) {
-      (0, SI.j)(II, "setPipeline", (II => function() {
-        for (var JI = arguments.length, iI = new Array(JI), pI = 0; pI < JI; pI++) iI[pI] = arguments[pI];
-        return eJ.set(this, iI[0]), (0, SI.i)(II, this, iI)
+    function UD(OO) {
+      (0, rO.n)(OO, "setPipeline", (OO => function() {
+        for (var DO = arguments.length, MO = new Array(DO), TO = 0; TO < DO; TO++) MO[TO] = arguments[TO];
+        return zD.set(this, MO[0]), (0, rO.j)(OO, this, MO)
       }));
-      for (const JI of ["draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect"])(0, SI.j)(II, JI, (II => function() {
-        const iI = eJ.get(this),
-          pI = iI ? kJ.get(iI) : void 0;
-        for (var rI = arguments.length, mI = new Array(rI), EI = 0; EI < rI; EI++) mI[EI] = arguments[EI];
-        return void 0 !== pI && cJ(JI, pI, mI), (0, SI.i)(II, this, mI)
+      for (const DO of ["draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect"])(0, rO.n)(OO, DO, (OO => function() {
+        const MO = zD.get(this),
+          TO = MO ? gD.get(MO) : void 0;
+        for (var SO = arguments.length, HO = new Array(SO), IO = 0; IO < SO; IO++) HO[IO] = arguments[IO];
+        return void 0 !== TO && sD(DO, TO, HO), (0, rO.j)(OO, this, HO)
       }))
     }
 
-    function cJ(II, JI, iI) {
-      var pI;
-      (HJ.draws++, "draw" === II || "drawIndexed" === II) && (HJ.faces += iI[0] * (null !== (pI = iI[1]) && void 0 !== pI ? pI : 1) / 6);
-      if (null !== XJ && XJ.length < SI.e) {
-        const pI = ("draw" === II ? ["vertices", "instances", "firstVertex", "firstInstance"] : "drawIndexed" === II ? ["indices", "instances", "firstIndex", "baseVertex", "firstInstance"] : ["indirectOffset"]).map(((JI, pI) => {
-          const rI = II.endsWith("Indirect") ? iI[1] : iI[pI];
-          return `${JI} ${String(null!==rI&&void 0!==rI?rI:"instances"===JI?1:0)}`
+    function sD(OO, DO, MO) {
+      var TO;
+      (pD.draws++, "draw" === OO || "drawIndexed" === OO) && (pD.faces += MO[0] * (null !== (TO = MO[1]) && void 0 !== TO ? TO : 1) / 6);
+      if (null !== XD && XD.length < rO.h) {
+        const TO = ("draw" === OO ? ["vertices", "instances", "firstVertex", "firstInstance"] : "drawIndexed" === OO ? ["indices", "instances", "firstIndex", "baseVertex", "firstInstance"] : ["indirectOffset"]).map(((DO, TO) => {
+          const SO = OO.endsWith("Indirect") ? MO[1] : MO[TO];
+          return `${DO} ${String(null!==SO&&void 0!==SO?SO:"instances"===DO?1:0)}`
         }));
-        XJ.push(`  ${JI} ${II} ${pI.join(" ")}`)
+        XD.push(`  ${DO} ${OO} ${TO.join(" ")}`)
       }
     }
 
-    function nJ() {
-      if (uJ || "undefined" === typeof navigator || !("gpu" in navigator)) return;
-      uJ = !0, (0, SI.j)(qJ("GPU"), "requestAdapter", (II => function() {
-        for (var JI = arguments.length, iI = new Array(JI), pI = 0; pI < JI; pI++) iI[pI] = arguments[pI];
-        return (0, SI.i)(II, this, iI).then((II => {
-          var JI;
-          II ? function(II) {
-            var JI;
-            const iI = null !== (JI = II.info) && void 0 !== JI ? JI : {};
-            qI(`WebGPU adapter ${["vendor","architecture","device","description"].map((II=>{var JI;return`${II} "${String(null!==(JI=iI[II])&&void 0!==JI?JI:"")}"`})).join(" ")}${II.isFallbackAdapter?" (fallback)":""}`), qI(`WebGPU adapter features ${hJ(II.features)}`), qI(`WebGPU adapter limits ${ZJ(II.limits,MJ)}`), hI(`WebGPU adapter all limits ${ZJ(II.limits,null)}`)
-          }(II) : qI(`WebGPU requestAdapter(${JSON.stringify(null!==(JI=iI[0])&&void 0!==JI?JI:{})}) gave none`);
-          return II
+    function AD() {
+      if (QD || "undefined" === typeof navigator || !("gpu" in navigator)) return;
+      QD = !0, (0, rO.n)(wD("GPU"), "requestAdapter", (OO => function() {
+        for (var DO = arguments.length, MO = new Array(DO), TO = 0; TO < DO; TO++) MO[TO] = arguments[TO];
+        return (0, rO.j)(OO, this, MO).then((OO => {
+          var DO;
+          OO ? function(OO) {
+            var DO;
+            const MO = null !== (DO = OO.info) && void 0 !== DO ? DO : {};
+            wO(`WebGPU adapter ${["vendor","architecture","device","description"].map((OO=>{var DO;return`${OO} "${String(null!==(DO=MO[OO])&&void 0!==DO?DO:"")}"`})).join(" ")}${OO.isFallbackAdapter?" (fallback)":""}`), wO(`WebGPU adapter features ${CD(OO.features)}`), wO(`WebGPU adapter limits ${ZD(OO.limits,aD)}`), CO(`WebGPU adapter all limits ${ZD(OO.limits,null)}`)
+          }(OO) : wO(`WebGPU requestAdapter(${JSON.stringify(null!==(DO=MO[0])&&void 0!==DO?DO:{})}) gave none`);
+          return OO
         }))
-      })), (0, SI.j)(qJ("GPUAdapter"), "requestDevice", (II => function() {
-        for (var JI = arguments.length, iI = new Array(JI), pI = 0; pI < JI; pI++) iI[pI] = arguments[pI];
-        return (0, SI.i)(II, this, iI).then((II => (function(II) {
-          qI(`WebGPU device features ${hJ(II.features)}`), qI(`WebGPU device limits ${ZJ(II.limits,MJ)}`), II.addEventListener("uncapturederror", (II => {
-            if (PJ.uncaptured < SI.c) {
-              var JI, iI, pI;
-              PJ.uncaptured++;
-              const rI = II.error;
-              qI(`WebGPU uncaptured ${null!==(JI=null===rI||void 0===rI||null===(iI=rI.constructor)||void 0===iI?void 0:iI.name)&&void 0!==JI?JI:"error"}: ${ZI(String(null!==(pI=null===rI||void 0===rI?void 0:rI.message)&&void 0!==pI?pI:""),600)}`)
+      })), (0, rO.n)(wD("GPUAdapter"), "requestDevice", (OO => function() {
+        for (var DO = arguments.length, MO = new Array(DO), TO = 0; TO < DO; TO++) MO[TO] = arguments[TO];
+        return (0, rO.j)(OO, this, MO).then((OO => (function(OO) {
+          wO(`WebGPU device features ${CD(OO.features)}`), wO(`WebGPU device limits ${ZD(OO.limits,aD)}`), OO.addEventListener("uncapturederror", (OO => {
+            if (ED.uncaptured < rO.d) {
+              var DO, MO, TO;
+              ED.uncaptured++;
+              const SO = OO.error;
+              wO(`WebGPU uncaptured ${null!==(DO=null===SO||void 0===SO||null===(MO=SO.constructor)||void 0===MO?void 0:MO.name)&&void 0!==DO?DO:"error"}: ${ZO(String(null!==(TO=null===SO||void 0===SO?void 0:SO.message)&&void 0!==TO?TO:""),600)}`)
             }
           }));
-          const JI = II.lost;
-          null === JI || void 0 === JI || JI.then((II => {
-            var JI;
-            qI(`WebGPU device lost (${String(II.reason)}): ${ZI(String(null!==(JI=II.message)&&void 0!==JI?JI:""),600)}`)
+          const DO = OO.lost;
+          null === DO || void 0 === DO || DO.then((OO => {
+            var DO;
+            wO(`WebGPU device lost (${String(OO.reason)}): ${ZO(String(null!==(DO=OO.message)&&void 0!==DO?DO:""),600)}`)
           }))
-        }(II), II)), (II => {
-          throw qI(`WebGPU requestDevice failed: ${String(II)}`), II
+        }(OO), OO)), (OO => {
+          throw wO(`WebGPU requestDevice failed: ${String(OO)}`), OO
         }))
       }));
-      const II = qJ("GPUDevice");
-      (0, SI.j)(II, "createShaderModule", (II => function() {
-        for (var JI, iI, pI = arguments.length, rI = new Array(pI), mI = 0; mI < pI; mI++) rI[mI] = arguments[mI];
-        const EI = (0, SI.i)(II, this, rI);
-        return function(II, JI) {
-          const iI = JI.includes("decodeQuad");
-          iI && xJ.add(II);
-          const pI = II.getCompilationInfo;
-          null === pI || void 0 === pI || pI.call(II).then((II => {
-            if (0 === II.messages.length && !iI) return;
-            const JI = {};
-            for (const iI of II.messages) {
-              var pI;
-              JI[String(iI.type)] = (null !== (pI = JI[String(iI.type)]) && void 0 !== pI ? pI : 0) + 1
+      const OO = wD("GPUDevice");
+      (0, rO.n)(OO, "createShaderModule", (OO => function() {
+        for (var DO, MO, TO = arguments.length, SO = new Array(TO), HO = 0; HO < TO; HO++) SO[HO] = arguments[HO];
+        const IO = (0, rO.j)(OO, this, SO);
+        return function(OO, DO) {
+          const MO = DO.includes("decodeQuad");
+          MO && LD.add(OO);
+          const TO = OO.getCompilationInfo;
+          null === TO || void 0 === TO || TO.call(OO).then((OO => {
+            if (0 === OO.messages.length && !MO) return;
+            const DO = {};
+            for (const MO of OO.messages) {
+              var TO;
+              DO[String(MO.type)] = (null !== (TO = DO[String(MO.type)]) && void 0 !== TO ? TO : 0) + 1
             }
-            const rI = II.messages.map((II => `${String(II.type)} ${String(II.lineNum)}:${String(II.linePos)} ${String(II.message)}`)).join("\n");
-            PJ.compile < SI.c && (PJ.compile++, qI(`WebGPU ${iI?"terrain ":""}shader module compiled: ${JSON.stringify(JI)}${rI?` first: ${ZI(rI.split("\n")[0],300)}`:""}`)), rI && hI(`WebGPU shader module messages:\n${ZI(rI)}`)
+            const SO = OO.messages.map((OO => `${String(OO.type)} ${String(OO.lineNum)}:${String(OO.linePos)} ${String(OO.message)}`)).join("\n");
+            ED.compile < rO.d && (ED.compile++, wO(`WebGPU ${MO?"terrain ":""}shader module compiled: ${JSON.stringify(DO)}${SO?` first: ${ZO(SO.split("\n")[0],300)}`:""}`)), SO && CO(`WebGPU shader module messages:\n${ZO(SO)}`)
           }))
-        }(EI, String(null !== (JI = (null !== (iI = rI[0]) && void 0 !== iI ? iI : {}).code) && void 0 !== JI ? JI : "")), EI
-      })), (0, SI.j)(II, "createRenderPipeline", (II => function() {
-        for (var JI, iI = arguments.length, pI = new Array(iI), rI = 0; rI < iI; rI++) pI[rI] = arguments[rI];
-        const mI = (0, SI.i)(II, this, pI);
-        return KJ(mI, null !== (JI = pI[0]) && void 0 !== JI ? JI : {}), mI
-      })), (0, SI.j)(II, "createRenderPipelineAsync", (II => function() {
-        for (var JI = arguments.length, iI = new Array(JI), pI = 0; pI < JI; pI++) iI[pI] = arguments[pI];
-        return (0, SI.i)(II, this, iI).then((II => {
-          var JI;
-          return KJ(II, null !== (JI = iI[0]) && void 0 !== JI ? JI : {}), II
-        }), (II => {
-          var JI;
-          throw function(II, JI) {
-            var iI, pI, rI;
-            if (PJ.rejected >= SI.c) return;
-            PJ.rejected++;
+        }(IO, String(null !== (DO = (null !== (MO = SO[0]) && void 0 !== MO ? MO : {}).code) && void 0 !== DO ? DO : "")), IO
+      })), (0, rO.n)(OO, "createRenderPipeline", (OO => function() {
+        for (var DO, MO = arguments.length, TO = new Array(MO), SO = 0; SO < MO; SO++) TO[SO] = arguments[SO];
+        const HO = (0, rO.j)(OO, this, TO);
+        return KD(HO, null !== (DO = TO[0]) && void 0 !== DO ? DO : {}), HO
+      })), (0, rO.n)(OO, "createRenderPipelineAsync", (OO => function() {
+        for (var DO = arguments.length, MO = new Array(DO), TO = 0; TO < DO; TO++) MO[TO] = arguments[TO];
+        return (0, rO.j)(OO, this, MO).then((OO => {
+          var DO;
+          return KD(OO, null !== (DO = MO[0]) && void 0 !== DO ? DO : {}), OO
+        }), (OO => {
+          var DO;
+          throw function(OO, DO) {
+            var MO, TO, SO;
+            if (ED.rejected >= rO.d) return;
+            ED.rejected++;
             const {
-              reason: mI,
-              message: EI
-            } = null !== JI && void 0 !== JI ? JI : {}, gI = String(null !== (iI = (null !== (pI = II.vertex) && void 0 !== pI ? pI : {}).entryPoint) && void 0 !== iI ? iI : "");
-            qI(`WebGPU pipeline "${String(null!==(rI=II.label)&&void 0!==rI?rI:"")}" ${gI} rejected (${String(null!==mI&&void 0!==mI?mI:"no reason")}): ${ZI(String(null!==EI&&void 0!==EI?EI:JI),600)}`)
-          }(null !== (JI = iI[0]) && void 0 !== JI ? JI : {}, II), II
+              reason: HO,
+              message: IO
+            } = null !== DO && void 0 !== DO ? DO : {}, uO = String(null !== (MO = (null !== (TO = OO.vertex) && void 0 !== TO ? TO : {}).entryPoint) && void 0 !== MO ? MO : "");
+            wO(`WebGPU pipeline "${String(null!==(SO=OO.label)&&void 0!==SO?SO:"")}" ${uO} rejected (${String(null!==HO&&void 0!==HO?HO:"no reason")}): ${ZO(String(null!==IO&&void 0!==IO?IO:DO),600)}`)
+          }(null !== (DO = MO[0]) && void 0 !== DO ? DO : {}, OO), OO
         }))
-      })), (0, SI.j)(qJ("GPUCanvasContext"), "configure", (II => function() {
-        for (var JI, iI = arguments.length, pI = new Array(iI), rI = 0; rI < iI; rI++) pI[rI] = arguments[rI];
-        const mI = null !== (JI = pI[0]) && void 0 !== JI ? JI : {};
-        var EI, gI;
-        DJ++ < 3 && qI(`WebGPU canvas ${String(mI.format)} ${String(null!==(EI=mI.colorSpace)&&void 0!==EI?EI:"srgb")} alpha ${String(null!==(gI=mI.alphaMode)&&void 0!==gI?gI:"opaque")}`);
-        return (0, SI.i)(II, this, pI)
-      })), yJ(qJ("GPURenderPassEncoder")), yJ(qJ("GPURenderBundleEncoder"))
+      })), (0, rO.n)(wD("GPUCanvasContext"), "configure", (OO => function() {
+        for (var DO, MO = arguments.length, TO = new Array(MO), SO = 0; SO < MO; SO++) TO[SO] = arguments[SO];
+        const HO = null !== (DO = TO[0]) && void 0 !== DO ? DO : {};
+        var IO, uO;
+        PD++ < 3 && wO(`WebGPU canvas ${String(HO.format)} ${String(null!==(IO=HO.colorSpace)&&void 0!==IO?IO:"srgb")} alpha ${String(null!==(uO=HO.alphaMode)&&void 0!==uO?uO:"opaque")}`);
+        return (0, rO.j)(OO, this, TO)
+      })), UD(wD("GPURenderPassEncoder")), UD(wD("GPURenderBundleEncoder"))
     }
-    const CJ = 1e4,
-      FJ = 6e4,
-      NJ = 5e3,
-      AJ = 3e3,
-      VJ = 100;
-    let bJ = null,
-      WJ = !1,
-      GJ = {
-        ...gJ.e
+    const RD = 1e4,
+      jD = 6e4,
+      eD = 5e3,
+      yD = 3e3,
+      iD = 100;
+    let YD = null,
+      WD = !1,
+      fD = {
+        ...uD.e
       },
-      jJ = !1,
-      oJ = null,
-      fJ = 0,
-      sJ = () => {};
-    const tJ = new Promise((II => {
-      sJ = II
+      ND = !1,
+      lD = null,
+      dD = 0,
+      qD = () => {};
+    const hD = new Promise((OO => {
+      qD = OO
     }));
 
-    function SJ() {
-      var II;
-      WJ || (WJ = !0, GJ = Object.assign(window.bloxdRenderDebug ??= {
-        ...gJ.e
+    function rD() {
+      var OO;
+      WD || (WD = !0, fD = Object.assign(window.bloxdRenderDebug ??= {
+        ...uD.e
       }, {
-        faceCull: "0" === (0, mI.n)("faceCull") ? "0" : "1",
-        adrenoProbe: null !== (II = (0, mI.n)("adrenoProbe")) && void 0 !== II ? II : ""
-      }), qI("quality steps off while the topic is on (util/weakGpu.ts): no stepped MSAA or scale, no weak-GPU tier"), TI || "undefined" === typeof window || (TI = !0, "undefined" !== typeof WebGL2RenderingContext && IJ(WebGL2RenderingContext.prototype, !0), "undefined" !== typeof WebGLRenderingContext && IJ(WebGLRenderingContext.prototype, !1)), nJ(), (0, mI.b)("renderProbe", (() => {
-        RJ("console")
-      })), OJ(), setInterval(UJ, NJ))
+        faceCull: "0" === (0, HO.i)("faceCull") ? "0" : "1",
+        adrenoProbe: null !== (OO = (0, HO.i)("adrenoProbe")) && void 0 !== OO ? OO : ""
+      }), wO("quality steps off while the topic is on (util/weakGpu.ts): no stepped MSAA or scale, no weak-GPU tier"), cO || "undefined" === typeof window || (cO = !0, "undefined" !== typeof WebGL2RenderingContext && OD(WebGL2RenderingContext.prototype, !0), "undefined" !== typeof WebGLRenderingContext && OD(WebGLRenderingContext.prototype, !1)), AD(), (0, HO.b)("renderProbe", (() => {
+        tD("console")
+      })), mD(), setInterval(vD, eD))
     }
 
-    function TJ(II) {
-      var JI, iI;
-      SJ(), bJ = null !== (JI = null === II || void 0 === II ? void 0 : II.backend) && void 0 !== JI ? JI : null;
-      const pI = `, renderer param ${null!==(iI=(0,mI.n)("renderer"))&&void 0!==iI?iI:"none"}, faceCull ${"0"===GJ.faceCull?"off (whole parts)":"on"}, adrenoProbe ${GJ.adrenoProbe||"none"}`;
-      qI(`${(0,wJ.c)(II)}${null===II?"":pI}`)
+    function cD(OO) {
+      var DO, MO;
+      rD(), YD = null !== (DO = null === OO || void 0 === OO ? void 0 : OO.backend) && void 0 !== DO ? DO : null;
+      const TO = `, renderer param ${null!==(MO=(0,HO.i)("renderer"))&&void 0!==MO?MO:"none"}, faceCull ${"0"===fD.faceCull?"off (whole parts)":"on"}, adrenoProbe ${fD.adrenoProbe||"none"}`;
+      wO(`${(0,kD.d)(OO)}${null===OO?"":TO}`)
     }
 
-    function dJ() {
-      const II = performance.now(),
-        JI = aJ(tJ, CJ, FJ).then((JI => RJ(`${Math.round((performance.now()-II)/1e3)} s after playable${JI?"":", no terrain drawn yet"}`)));
-      (0, rI.d)(qI, (async () => {
-        await JI, await oJ
+    function JD() {
+      const OO = performance.now(),
+        DO = BD(hD, RD, jD).then((DO => tD(`${Math.round((performance.now()-OO)/1e3)} s after playable${DO?"":", no terrain drawn yet"}`)));
+      (0, SO.c)(wO, (async () => {
+        await DO, await lD
       }))
     }
-    async function aJ(II, JI, iI) {
-      const rI = (0, pI.c)(iI).then((() => !1));
-      return await (0, pI.c)(JI), Promise.race([II.then((() => !0)), rI])
+    async function BD(OO, DO, MO) {
+      const SO = (0, TO.d)(MO).then((() => !1));
+      return await (0, TO.d)(DO), Promise.race([OO.then((() => !0)), SO])
     }
 
-    function OJ() {
+    function mD() {
       requestAnimationFrame((() => {
-        fJ++, OJ()
+        dD++, mD()
       }))
     }
 
-    function YJ() {
-      var II, JI, iI;
-      if (jJ) return;
-      (jJ = !0, qI(`renderer caps ${null!==(II=GJ.caps)&&void 0!==II?II:"(not noted)"}; terrain fetch ${null!==(JI=GJ.fetch)&&void 0!==JI?JI:"(not noted)"}`), GJ.adrenoProbe) && qI(`adrenoProbe ${GJ.adrenoProbe} asked; in force (storage fetch only): ${null!==(iI=GJ.probe)&&void 0!==iI?iI:"(not noted)"}`);
-      const pI = DI.L.context;
-      if (pI) {
-        for (const II of function(II) {
-            var JI;
-            const iI = [],
-              pI = II.getExtension("WEBGL_debug_renderer_info"),
-              rI = pI ? II.getParameter(pI.UNMASKED_VENDOR_WEBGL) : "(masked)",
-              mI = pI ? II.getParameter(pI.UNMASKED_RENDERER_WEBGL) : "(masked)";
-            iI.push(`GL ${String(II.getParameter(II.VERSION))} | ${String(II.getParameter(II.SHADING_LANGUAGE_VERSION))} | ${String(II.getParameter(II.VENDOR))} / ${String(II.getParameter(II.RENDERER))}`), iI.push(`GL unmasked ${rI} / ${mI}`);
-            const EI = [
-              ["MAX_TEXTURE_SIZE", II.MAX_TEXTURE_SIZE],
-              ["MAX_VERTEX_ATTRIBS", II.MAX_VERTEX_ATTRIBS],
-              ["MAX_VERTEX_UNIFORM_VECTORS", II.MAX_VERTEX_UNIFORM_VECTORS],
-              ["MAX_VERTEX_TEXTURE_IMAGE_UNITS", II.MAX_VERTEX_TEXTURE_IMAGE_UNITS],
-              ["MAX_COMBINED_TEXTURE_IMAGE_UNITS", II.MAX_COMBINED_TEXTURE_IMAGE_UNITS],
-              ["MAX_VARYING_VECTORS", II.MAX_VARYING_VECTORS],
-              ["MAX_RENDERBUFFER_SIZE", II.MAX_RENDERBUFFER_SIZE]
+    function FD() {
+      var OO, DO, MO;
+      if (ND) return;
+      (ND = !0, wO(`renderer caps ${null!==(OO=fD.caps)&&void 0!==OO?OO:"(not noted)"}; terrain fetch ${null!==(DO=fD.fetch)&&void 0!==DO?DO:"(not noted)"}`), fD.adrenoProbe) && wO(`adrenoProbe ${fD.adrenoProbe} asked; in force (storage fetch only): ${null!==(MO=fD.probe)&&void 0!==MO?MO:"(not noted)"}`);
+      const TO = PO.M.context;
+      if (TO) {
+        for (const OO of function(OO) {
+            var DO;
+            const MO = [],
+              TO = OO.getExtension("WEBGL_debug_renderer_info"),
+              SO = TO ? OO.getParameter(TO.UNMASKED_VENDOR_WEBGL) : "(masked)",
+              HO = TO ? OO.getParameter(TO.UNMASKED_RENDERER_WEBGL) : "(masked)";
+            MO.push(`GL ${String(OO.getParameter(OO.VERSION))} | ${String(OO.getParameter(OO.SHADING_LANGUAGE_VERSION))} | ${String(OO.getParameter(OO.VENDOR))} / ${String(OO.getParameter(OO.RENDERER))}`), MO.push(`GL unmasked ${SO} / ${HO}`);
+            const IO = [
+              ["MAX_TEXTURE_SIZE", OO.MAX_TEXTURE_SIZE],
+              ["MAX_VERTEX_ATTRIBS", OO.MAX_VERTEX_ATTRIBS],
+              ["MAX_VERTEX_UNIFORM_VECTORS", OO.MAX_VERTEX_UNIFORM_VECTORS],
+              ["MAX_VERTEX_TEXTURE_IMAGE_UNITS", OO.MAX_VERTEX_TEXTURE_IMAGE_UNITS],
+              ["MAX_COMBINED_TEXTURE_IMAGE_UNITS", OO.MAX_COMBINED_TEXTURE_IMAGE_UNITS],
+              ["MAX_VARYING_VECTORS", OO.MAX_VARYING_VECTORS],
+              ["MAX_RENDERBUFFER_SIZE", OO.MAX_RENDERBUFFER_SIZE]
             ];
-            "MAX_UNIFORM_BLOCK_SIZE" in II && EI.push(["MAX_UNIFORM_BLOCK_SIZE", II.MAX_UNIFORM_BLOCK_SIZE], ["MAX_VERTEX_UNIFORM_BLOCKS", II.MAX_VERTEX_UNIFORM_BLOCKS], ["MAX_SAMPLES", II.MAX_SAMPLES], ["MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS", II.MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS]), iI.push(`GL limits ${EI.map((JI=>{let[iI,pI]=JI;return`${iI} ${String(II.getParameter(pI))}`})).join(", ")}`);
-            const gI = (JI, iI) => {
-              const pI = II.getShaderPrecisionFormat(JI, II.HIGH_FLOAT),
-                rI = II.getShaderPrecisionFormat(JI, II.HIGH_INT);
-              return `${iI} highp float ${pI?`${pI.rangeMin}/${pI.rangeMax}/${pI.precision}`:"?"} int ${rI?`${rI.rangeMin}/${rI.rangeMax}/${rI.precision}`:"?"}`
+            "MAX_UNIFORM_BLOCK_SIZE" in OO && IO.push(["MAX_UNIFORM_BLOCK_SIZE", OO.MAX_UNIFORM_BLOCK_SIZE], ["MAX_VERTEX_UNIFORM_BLOCKS", OO.MAX_VERTEX_UNIFORM_BLOCKS], ["MAX_SAMPLES", OO.MAX_SAMPLES], ["MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS", OO.MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS]), MO.push(`GL limits ${IO.map((DO=>{let[MO,TO]=DO;return`${MO} ${String(OO.getParameter(TO))}`})).join(", ")}`);
+            const uO = (DO, MO) => {
+              const TO = OO.getShaderPrecisionFormat(DO, OO.HIGH_FLOAT),
+                SO = OO.getShaderPrecisionFormat(DO, OO.HIGH_INT);
+              return `${MO} highp float ${TO?`${TO.rangeMin}/${TO.rangeMax}/${TO.precision}`:"?"} int ${SO?`${SO.rangeMin}/${SO.rangeMax}/${SO.precision}`:"?"}`
             };
-            iI.push(`GL precision ${gI(II.VERTEX_SHADER,"VS")}, ${gI(II.FRAGMENT_SHADER,"FS")}`);
-            const wI = II.getContextAttributes();
-            return iI.push(`GL context ${JSON.stringify(wI)} drawingBuffer ${II.drawingBufferWidth}x${II.drawingBufferHeight}${"drawingBufferFormat"in II?` format 0x${Number(II.drawingBufferFormat).toString(16)}`:""}${"drawingBufferColorSpace"in II?` ${String(II.drawingBufferColorSpace)}`:""}`), iI.push(`GL extensions ${(null!==(JI=II.getSupportedExtensions())&&void 0!==JI?JI:[]).join(" ")}`), iI
-          }(pI)) qI(II);
+            MO.push(`GL precision ${uO(OO.VERTEX_SHADER,"VS")}, ${uO(OO.FRAGMENT_SHADER,"FS")}`);
+            const kO = OO.getContextAttributes();
+            return MO.push(`GL context ${JSON.stringify(kO)} drawingBuffer ${OO.drawingBufferWidth}x${OO.drawingBufferHeight}${"drawingBufferFormat"in OO?` format 0x${Number(OO.drawingBufferFormat).toString(16)}`:""}${"drawingBufferColorSpace"in OO?` ${String(OO.drawingBufferColorSpace)}`:""}`), MO.push(`GL extensions ${(null!==(DO=OO.getSupportedExtensions())&&void 0!==DO?DO:[]).join(" ")}`), MO
+          }(TO)) wO(OO);
         ! function() {
-          if (!DI.L.context) return;
-          let II = 0,
-            JI = 0;
-          for (const [iI, pI] of DI.P) !pI.gl.isContextLost() && pI.gl.isProgram(iI) && (JI++, pJ(pI.gl, iI, pI), null !== pI.terrain && II++);
-          qI(`programs: ${JI} live of ${DI.P.length} linked, ${II} packed terrain; CPU page copies ${Math.round(DI.L.shadowBytes/1048576)} MiB (${DI.L.uncopied} over budget)`)
+          if (!PO.M.context) return;
+          let OO = 0,
+            DO = 0;
+          for (const [MO, TO] of PO.T) !TO.gl.isContextLost() && TO.gl.isProgram(MO) && (DO++, TD(TO.gl, MO, TO), null !== TO.terrain && OO++);
+          wO(`programs: ${DO} live of ${PO.T.length} linked, ${OO} packed terrain; CPU page copies ${Math.round(PO.M.shadowBytes/1048576)} MiB (${PO.M.uncopied} over budget)`)
         }()
       }
     }
 
-    function RJ(II) {
-      return oJ ??= async function(II) {
-        YJ(), "webgpu" === bJ ? (QJ(), "1" === GJ.slotCheck && qI("slot check: the last request is still unanswered, so the next answer reads the slots as they were then"), GJ.slotCheck = "1", await
-          function(II) {
-            if (null !== XJ) return Promise.resolve();
-            const JI = [];
-            return XJ = JI, new Promise((iI => {
+    function tD(OO) {
+      return lD ??= async function(OO) {
+        FD(), "webgpu" === YD ? (oD(), "1" === fD.slotCheck && wO("slot check: the last request is still unanswered, so the next answer reads the slots as they were then"), fD.slotCheck = "1", await
+          function(OO) {
+            if (null !== XD) return Promise.resolve();
+            const DO = [];
+            return XD = DO, new Promise((MO => {
               setTimeout((() => {
-                XJ = null, qI(`WebGPU draw ranges (${II}): ${JI.length} terrain draws recorded in a second (first ${SI.e}; bundles replay without new ones)`);
-                for (const II of JI) qI(II);
-                iI()
+                XD = null, wO(`WebGPU draw ranges (${OO}): ${DO.length} terrain draws recorded in a second (first ${rO.h}; bundles replay without new ones)`);
+                for (const OO of DO) wO(OO);
+                MO()
               }), 1e3)
             }))
-          }(II), await async function() {
-            if (await (0, gJ.j)(GJ, "slotCheck", ["1"], AJ, VJ), "1" === GJ.slotCheck) return void qI(`slot check: no answer in ${AJ} ms (only the storage fetch has one; a later answer logs on its own)`);
-            QJ()
-          }()) : await tI(II);
-        qI(`check (${II}) done: bloxdDebug.save() downloads it all`)
-      }(II).catch((JI => {
-        qI(`check (${II}) failed: ${String(JI)}`)
+          }(OO), await async function() {
+            if (await (0, uD.j)(fD, "slotCheck", ["1"], yD, iD), "1" === fD.slotCheck) return void wO(`slot check: no answer in ${yD} ms (only the storage fetch has one; a later answer logs on its own)`);
+            oD()
+          }()) : await hO(OO);
+        wO(`check (${OO}) done: bloxdDebug.save() downloads it all`)
+      }(OO).catch((DO => {
+        wO(`check (${OO}) failed: ${String(DO)}`)
       })).finally((() => {
-        oJ = null
-      })), oJ
+        lD = null
+      })), lD
     }
 
-    function QJ() {
-      void 0 !== GJ.slotCheck && "1" !== GJ.slotCheck && (qI(GJ.slotCheck), delete GJ.slotCheck)
+    function oD() {
+      void 0 !== fD.slotCheck && "1" !== fD.slotCheck && (wO(fD.slotCheck), delete fD.slotCheck)
     }
 
-    function UJ() {
-      const II = II => fJ ? (II / fJ).toFixed(1) : "0",
-        JI = function() {
-          const II = HJ;
-          return HJ = {
+    function vD() {
+      const OO = OO => dD ? (OO / dD).toFixed(1) : "0",
+        DO = function() {
+          const OO = pD;
+          return pD = {
             draws: 0,
             faces: 0
-          }, II
+          }, OO
         }(),
-        iI = function() {
-          const II = RI;
-          return RI = {
+        MO = function() {
+          const OO = tO;
+          return tO = {
             inst: {
               draws: 0,
               faces: 0
@@ -1285,44 +1285,44 @@ export const modules = {
               draws: 0,
               faces: 0
             }
-          }, II
+          }, OO
         }(),
-        pI = function() {
-          const II = QI;
-          return QI = {
+        TO = function() {
+          const OO = oO;
+          return oO = {
             buffer: 0,
             texture: 0
-          }, II
+          }, OO
         }();
-      QJ(), ("webgpu" === bJ ? JI.draws : iI.inst.draws + iI.tex.draws) > 0 && sJ();
-      const rI = "webgpu" === bJ ? [`terrain ${II(JI.draws)} draws ${II(JI.faces)} faces a frame (bundles' replays uncounted)`] : ["inst", "tex", "other"].filter((II => iI[II].draws > 0)).map((JI => `${JI} ${II(iI[JI].draws)} draws ${II(iI[JI].faces)} faces a frame`));
-      qI(`${fJ} frames: ${rI.join(", ")||"no draws"}; uploaded ${Math.round(pI.buffer/1024)} KiB to buffers, ${Math.round(pI.texture/1024)} KiB to data textures`), fJ = 0
+      oD(), ("webgpu" === YD ? DO.draws : MO.inst.draws + MO.tex.draws) > 0 && qD();
+      const SO = "webgpu" === YD ? [`terrain ${OO(DO.draws)} draws ${OO(DO.faces)} faces a frame (bundles' replays uncounted)`] : ["inst", "tex", "other"].filter((OO => MO[OO].draws > 0)).map((DO => `${DO} ${OO(MO[DO].draws)} draws ${OO(MO[DO].faces)} faces a frame`));
+      wO(`${dD} frames: ${SO.join(", ")||"no draws"}; uploaded ${Math.round(TO.buffer/1024)} KiB to buffers, ${Math.round(TO.texture/1024)} KiB to data textures`), dD = 0
     }
   },
-  7666: (II, JI, iI) => {
-    iI.d(JI, {
-      A: () => kI,
-      B: () => rI,
-      C: () => eI,
-      D: () => LI,
-      G: () => EI,
-      I: () => PI,
-      K: () => hI,
-      L: () => ZI,
-      N: () => cI,
-      P: () => HI,
-      R: () => mI,
-      V: () => XI,
-      W: () => qI,
-      c: () => wI,
-      g: () => MI,
-      k: () => uI,
-      o: () => pI,
-      s: () => DI,
-      t: () => gI,
-      w: () => xI
+  7553: (OO, DO, MO) => {
+    MO.d(DO, {
+      A: () => xO,
+      E: () => IO,
+      G: () => EO,
+      I: () => CO,
+      M: () => ZO,
+      P: () => sO,
+      T: () => pO,
+      V: () => HO,
+      X: () => XO,
+      Y: () => wO,
+      d: () => kO,
+      e: () => aO,
+      f: () => QO,
+      h: () => TO,
+      j: () => PO,
+      l: () => uO,
+      p: () => LO,
+      r: () => gO,
+      s: () => SO,
+      w: () => zO
     });
-    const pI = {
+    const TO = {
         NO_ERROR: 0,
         POINTS: 0,
         ARRAY_BUFFER: 34962,
@@ -1402,76 +1402,76 @@ export const modules = {
         FLOAT_MAT3: 35675,
         FLOAT_MAT4: 35676
       },
-      rI = "_vs2fs_location0";
+      SO = "_vs2fs_location0";
 
-    function mI(II) {
-      return II.replace(`\nvec3 ${rI} = vec3(0);\n`, `\nout vec3 ${rI};\n`)
+    function HO(OO) {
+      return OO.replace(`\nvec3 ${SO} = vec3(0);\n`, `\nout vec3 ${SO};\n`)
     }
-    const EI = 0,
-      gI = 4,
-      wI = 6,
-      MI = [0, 1, 2, 0, 2, 3],
-      uI = 2048,
-      xI = 4,
-      kI = 256,
-      eI = 64,
-      PI = 268435456,
-      DI = 65536,
-      LI = /^#version [^\n]*\/\/ program (\S+)$/m;
+    const IO = 0,
+      uO = 4,
+      kO = 6,
+      aO = [0, 1, 2, 0, 2, 3],
+      QO = 2048,
+      LO = 4,
+      gO = 256,
+      zO = 64,
+      EO = 268435456,
+      PO = 65536,
+      xO = /^#version [^\n]*\/\/ program (\S+)$/m;
 
-    function XI(II) {
-      return null === II.name ? `#${II.id}` : `#${II.id} ${II.name}`
+    function XO(OO) {
+      return null === OO.name ? `#${OO.id}` : `#${OO.id} ${OO.name}`
     }
-    const HI = [],
-      qI = new WeakMap,
-      hI = new WeakMap,
-      ZI = {
+    const pO = [],
+      wO = new WeakMap,
+      CO = new WeakMap,
+      ZO = {
         context: null,
         inProbe: !1,
         pendingCheck: null,
         shadowBytes: 0,
         uncopied: 0
       };
-    let KI = 1;
-    const yI = new WeakMap;
+    let KO = 1;
+    const UO = new WeakMap;
 
-    function cI(II) {
-      if (null === II) return 0;
-      let JI = yI.get(II);
-      return void 0 === JI && (JI = KI++, yI.set(II, JI)), JI
+    function sO(OO) {
+      if (null === OO) return 0;
+      let DO = UO.get(OO);
+      return void 0 === DO && (DO = KO++, UO.set(OO, DO)), DO
     }
   },
-  7668: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => rI,
-      e: () => mI,
-      i: () => EI,
-      j: () => gI
+  7559: (OO, DO, MO) => {
+    MO.d(DO, {
+      d: () => SO,
+      h: () => HO,
+      j: () => IO,
+      n: () => uO
     });
-    var pI = iI(7672);
-    const rI = 20,
-      mI = 24,
-      EI = Reflect.apply;
+    var TO = MO(7561);
+    const SO = 20,
+      HO = 24,
+      IO = Reflect.apply;
 
-    function gI(II, JI, iI) {
-      if (!II) return;
-      const rI = II[JI];
-      if ("function" === typeof rI) {
-        const mI = iI(rI);
-        II[JI] = mI, (0, pI.k)(mI, rI)
+    function uO(OO, DO, MO) {
+      if (!OO) return;
+      const SO = OO[DO];
+      if ("function" === typeof SO) {
+        const HO = MO(SO);
+        OO[DO] = HO, (0, TO.k)(HO, SO)
       }
     }
   },
-  7676: (II, JI, iI) => {
-    function pI(II) {
-      if (null === II) return "backend: none picked (no renderer build)";
-      const JI = II.adapter ? `${II.adapter.vendor}/${II.adapter.architecture}` : "none";
-      return `backend ${II.backend}: reason ${II.reason}, source ${II.source}, adapter ${JI}`
+  7564: (OO, DO, MO) => {
+    function TO(OO) {
+      if (null === OO) return "backend: none picked (no renderer build)";
+      const DO = OO.adapter ? `${OO.adapter.vendor}/${OO.adapter.architecture}` : "none";
+      return `backend ${OO.backend}: reason ${OO.reason}, source ${OO.source}, adapter ${DO}`
     }
-    iI.d(JI, {
-      c: () => pI
+    MO.d(DO, {
+      d: () => TO
     })
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

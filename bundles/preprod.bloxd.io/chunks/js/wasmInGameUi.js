@@ -1,22 +1,22 @@
 export const id = 90;
 export const ids = [90];
 export const modules = {
-  42229: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      evaluateInGameUi: () => rI
+  41834: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      evaluateInGameUi: () => SO
     });
-    const pI = [() => iI(42238)];
-    async function rI(II) {
-      for (const iI of pI) await II(), iI();
-      await II();
-      const JI = iI(42245).b;
-      return await II(), {
-        InGameUi: JI,
-        LobbyLeaderboard: iI(42790).e,
-        JoinWaitPrewarm: iI(42799).c
+    const TO = [() => MO(41836)];
+    async function SO(OO) {
+      for (const MO of TO) await OO(), MO();
+      await OO();
+      const DO = MO(41842).b;
+      return await OO(), {
+        InGameUi: DO,
+        LobbyLeaderboard: MO(42416).d,
+        JoinWaitPrewarm: MO(42427).e
       }
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

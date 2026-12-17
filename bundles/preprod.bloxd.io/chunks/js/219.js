@@ -1,863 +1,285 @@
 export const id = 219;
 export const ids = [219];
 export const modules = {
-  46247: (II, JI, iI) => {
-    var pI = {
-      "./cape_cow_cream.png": 31724,
-      "./cape_cow_normal.png": 31733,
-      "./cape_creator_level1.png": 31742,
-      "./cape_creator_level2.png": 31749,
-      "./cape_creator_level3.png": 31758,
-      "./cape_gift.png": 31763,
-      "./cape_none.png": 31772,
-      "./cape_pig.png": 31780,
-      "./cape_sheep.png": 31782,
-      "./cape_super.png": 31784,
-      "./cape_super_inverted.png": 31791,
-      "./cape_youtuber.png": 31794
-    };
-
-    function rI(II) {
-      var JI = mI(II);
-      return iI(JI)
-    }
-
-    function mI(II) {
-      if (!iI.o(pI, II)) {
-        var JI = new Error("Cannot find module '" + II + "'");
-        throw JI.code = "MODULE_NOT_FOUND", JI
-      }
-      return pI[II]
-    }
-    rI.keys = function() {
-      return Object.keys(pI)
-    }, rI.resolve = mI, II.exports = rI, rI.id = 46247
+  11930: (OO, DO) => {
+    var MO = "youtube",
+      TO = [61802],
+      SO = "f167",
+      HO = "M549.7 124.1C543.5 100.4 524.9 81.8 501.4 75.5 458.9 64 288.1 64 288.1 64S117.3 64 74.7 75.5C51.2 81.8 32.7 100.4 26.4 124.1 15 167 15 256.4 15 256.4s0 89.4 11.4 132.3c6.3 23.6 24.8 41.5 48.3 47.8 42.6 11.5 213.4 11.5 213.4 11.5s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zM232.2 337.6l0-162.4 142.7 81.2-142.7 81.2z";
+    DO.c = {
+      prefix: "fab",
+      iconName: MO,
+      icon: [576, 512, TO, SO, HO]
+    }, DO.e = DO.c
   },
-  46243: (II, JI, iI) => {
-    function pI(II) {
-      return void 0 === II ? void 0 : [II[0], II[1], II[2]]
-    }
-
-    function rI(II) {
-      const JI = II.particles;
-      return {
-        opts: {
-          texture: JI.texture,
-          capacity: JI.capacity,
-          minLifeTime: JI.minLifeTime,
-          maxLifeTime: JI.maxLifeTime,
-          minSize: JI.minSize,
-          maxSize: JI.maxSize,
-          minEmitPower: JI.minEmitPower,
-          maxEmitPower: JI.maxEmitPower,
-          emitRate: JI.emitRate,
-          gravity: pI(JI.gravity),
-          dir1: pI(JI.dir1),
-          dir2: pI(JI.dir2),
-          colorGradients: JI.colorGradients,
-          blendMode: JI.blendMode
-        },
-        half: [JI.width / 2, JI.height / 2, JI.depth / 2]
-      }
-    }
-    iI.d(JI, {
-      e: () => rI
-    })
+  41275: (OO, DO) => {
+    var MO = "anchor",
+      TO = [9875],
+      SO = "f13d",
+      HO = "M288 64a32 32 0 1 0 0 64 32 32 0 1 0 0-64zM192 96c0-53 43-96 96-96s96 43 96 96c0 41.8-26.7 77.4-64 90.5l0 257.9c62.9-14.3 110.2-69.7 111.9-136.5l-16.1 14.1c-10 8.7-25.1 7.7-33.9-2.3s-7.7-25.1 2.3-33.9l64-56c9-7.9 22.6-7.9 31.6 0l64 56c10 8.7 11 23.9 2.3 33.9s-23.9 11-33.9 2.3L496 307.9C493.9 421 401.6 512 288 512S82.1 421 80 307.9L63.8 322.1c-10 8.7-25.1 7.7-33.9-2.3s-7.7-25.1 2.3-33.9l64-56c9-7.9 22.6-7.9 31.6 0l64 56c10 8.7 11 23.9 2.3 33.9s-23.9 11-33.9 2.3l-16.1-14.1c1.8 66.8 49.1 122.2 111.9 136.5l0-257.9c-37.3-13.2-64-48.7-64-90.5z";
+    DO.d = {
+      prefix: "fas",
+      iconName: MO,
+      icon: [576, 512, TO, SO, HO]
+    }, DO.e = DO.d
   },
-  46241: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => wI,
-      f: () => uI,
-      i: () => MI,
-      m: () => kI
+  10445: (OO, DO) => {
+    Object.defineProperty(DO, "__esModule", {
+      value: !0
     });
-    var pI = iI(139),
-      rI = iI(3366),
-      mI = iI(5e3);
-    const EI = {
-        hat: {
-          hat_0_0: 132,
-          hat_0_1: 132,
-          hat_0_2: 132,
-          hat_0_3: 132,
-          hat_0_4: 132,
-          hat_0_5: 132,
-          hat_0_6: 132,
-          hat_13_0: 147,
-          hat_13_1: 147,
-          hat_13_2: 147,
-          hat_13_3: 147,
-          hat_13_4: 147,
-          hat_13_5: 147,
-          hat_13_6: 147,
-          hat_14_0: 170,
-          hat_14_1: 170,
-          hat_14_2: 170,
-          hat_14_3: 170,
-          hat_14_4: 170,
-          hat_14_5: 170,
-          hat_14_6: 170,
-          hat_15_0: 135,
-          hat_15_1: 135,
-          hat_15_2: 135,
-          hat_15_3: 135,
-          hat_15_4: 135,
-          hat_15_5: 135,
-          hat_15_6: 135,
-          hat_17_0: 148,
-          hat_17_1: 148,
-          hat_17_2: 148,
-          hat_17_3: 148,
-          hat_17_4: 148,
-          hat_18_0: 131,
-          hat_18_1: 131,
-          hat_18_2: 131,
-          hat_18_3: 131,
-          hat_18_4: 131,
-          hat_18_5: 131,
-          hat_1_0: 133,
-          hat_1_1: 133,
-          hat_1_2: 133,
-          hat_1_3: 133,
-          hat_1_4: 133,
-          hat_1_5: 133,
-          hat_1_6: 133,
-          hat_20_0: 132,
-          hat_20_1: 132,
-          hat_20_2: 132,
-          hat_20_3: 132,
-          hat_20_4: 132,
-          hat_20_5: 132,
-          hat_22_0: 138,
-          hat_22_1: 138,
-          hat_22_2: 138,
-          hat_22_3: 138,
-          hat_22_4: 138,
-          hat_22_5: 138,
-          hat_22_6: 138,
-          hat_22_7: 138,
-          hat_24_0: 136,
-          hat_24_1: 136,
-          hat_24_2: 136,
-          hat_25_0: 136,
-          hat_25_1: 136,
-          hat_25_2: 136,
-          hat_26_0: 140,
-          hat_27_0: 183,
-          hat_27_1: 183,
-          hat_27_2: 183,
-          hat_27_3: 183,
-          hat_27_4: 183,
-          hat_28_0: 161,
-          hat_28_1: 161,
-          hat_28_2: 161,
-          hat_29_0: 155,
-          hat_29_1: 155,
-          hat_29_2: 155,
-          hat_29_3: 155,
-          hat_2_0: 133,
-          hat_2_1: 133,
-          hat_2_2: 133,
-          hat_2_3: 133,
-          hat_2_4: 133,
-          hat_2_5: 133,
-          hat_2_6: 133,
-          hat_30_0: 172,
-          hat_30_1: 172,
-          hat_30_2: 172,
-          hat_31: 132,
-          hat_32: 142,
-          hat_33: 147,
-          hat_34: 135,
-          hat_35: 151,
-          hat_36: 170,
-          hat_37: 150,
-          hat_38: 168,
-          hat_39: 164,
-          hat_41: 144,
-          hat_42: 162
-        },
-        head: {
-          head_11_0: 140,
-          head_11_1: 140,
-          head_11_2: 140,
-          head_11_3: 140,
-          head_11_4: 140,
-          head_11_5: 140,
-          head_11_6: 140,
-          head_15_0: 137,
-          head_15_1: 137,
-          head_15_2: 137,
-          head_15_3: 137,
-          head_15_4: 137,
-          head_15_5: 137,
-          head_21_0: 131,
-          head_21_1: 131,
-          head_21_2: 131,
-          head_21_3: 131,
-          head_21_4: 131
-        }
-      },
-      gI = ["hat", "head"];
-    class wI {
-      constructor() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Math.random;
-        this.random = II, this.pose = {
-          pos: [0, 0, 0],
-          yaw: 0,
-          mode: "flying",
-          seated: !1,
-          moving: !1,
-          clip: void 0
-        }, this.xL = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN
-      }
-      step(II) {
-        var JI;
-        const {
-          feet: iI,
-          heading: pI,
-          tuning: rI
-        } = II, mI = Math.min(Math.max(II.dt, 0), .1), {
-          pose: EI,
-          xL: gI,
-          target: wI
-        } = this;
-        if (this.started && mI > 0) {
-          const II = Math.hypot(iI[0] - this.lastFeet[0], iI[1] - this.lastFeet[1], iI[2] - this.lastFeet[2]);
-          this.speed += (II / mI - this.speed) * Math.min(mI / .15, 1)
-        }
-        this.lastFeet[0] = iI[0], this.lastFeet[1] = iI[1], this.lastFeet[2] = iI[2];
-        const uI = this.speed > .3;
-        this.stillS = uI ? 0 : this.stillS + mI;
-        const xI = this.stillS >= .6 && !this.tricking(rI) ? "perched" : "flying";
-        "flying" === xI && "perched" === EI.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += mI, this.stepTrick(rI, "flying" === xI && uI && this.sinceTakeOffS >= .4, mI), EI.mode = xI, EI.moving = uI;
-        const eI = Math.sin(pI),
-          PI = Math.cos(pI);
-        "perched" === xI ? (kI(wI, iI, rI.perchOffset, eI, PI), wI[1] += II.headTopY - iI[1]) : (kI(wI, iI, rI.followOffset, eI, PI), wI[1] += MI(rI, II.timeS));
-        const {
-          pos: DI
-        } = EI, LI = Math.hypot(wI[0] - DI[0], wI[1] - DI[1], wI[2] - DI[2]);
-        if (!this.started || LI > 8 || "perched" === xI && (this.perchLocked || LI < .05)) this.perchLocked = this.started && "perched" === xI, DI[0] = wI[0], DI[1] = wI[1], DI[2] = wI[2], gI[0] = gI[1] = gI[2] = 0;
-        else {
-          const II = rI.followStiffness;
-          for (let JI = 0; JI < 3; JI++) gI[JI] += (II * II * (wI[JI] - DI[JI]) - 2 * II * gI[JI]) * mI, DI[JI] += gI[JI] * mI
-        }
-        const XI = pI + rI.yawOffset;
-        var HI;
-        return this.started ? EI.yaw += ((HI = XI - EI.yaw) - 2 * Math.PI * Math.round(HI / (2 * Math.PI))) * Math.min(8 * mI, 1) : EI.yaw = XI, this.started = !0, EI.seated = "perched" === xI && this.perchLocked, EI.clip = null === (JI = rI.clips) || void 0 === JI ? void 0 : JI[this.Di(xI, rI)], EI
-      }
-      reset() {
-        this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.trickS = 1 / 0, this.untilTrickS = Number.NaN, this.pose.mode = "flying", this.pose.seated = !1, this.pose.moving = !1
-      }
-      tricking(II) {
-        return void 0 !== II.trick && this.trickS < II.trick.lengthS
-      }
-      stepTrick(II, JI, iI) {
-        var pI;
-        this.trickS += iI;
-        const {
-          trick: rI
-        } = II;
-        rI && void 0 !== (null === (pI = II.clips) || void 0 === pI ? void 0 : pI.trick) && JI && (Number.isNaN(this.untilTrickS) && (this.untilTrickS = this.trickGap(rI)), this.untilTrickS -= iI, this.untilTrickS <= 0 && !this.tricking(II) && (this.trickS = 0, this.untilTrickS = this.trickGap(rI)))
-      }
-      trickGap(II) {
-        let {
-          minGapS: JI,
-          maxGapS: iI
-        } = II;
-        return JI + (iI - JI) * this.random()
-      }
-      Di(II, JI) {
-        return "perched" === II ? this.perchLocked ? "perch" : "land" : this.tricking(JI) ? "trick" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
-      }
-    }
-
-    function MI(II, JI) {
-      return II.bobAmplitude * Math.sin(2 * Math.PI * II.bobHz * JI)
-    }
-
-    function uI(II, JI) {
-      let iI = mI.f;
-      for (const mI of gI) {
-        const gI = II[mI];
-        if (void 0 === gI) continue;
-        const wI = (0, pI.b)(EI[mI], gI);
-        void 0 !== wI && wI > iI && !xI((0, pI.b)(rI.e[mI], gI), JI) && (iI = wI)
-      }
-      return (iI - mI.f) / 64
-    }
-
-    function xI(II, JI) {
-      var iI;
-      const pI = null !== (iI = null === II || void 0 === II ? void 0 : II.attachments) && void 0 !== iI ? iI : [];
-      return pI.length > 0 && pI.every((II => {
-        var iI, pI;
-        return null !== (iI = null === (pI = II.hideOnArmourPartsEquip) || void 0 === pI ? void 0 : pI.some(JI)) && void 0 !== iI && iI
-      }))
-    }
-
-    function kI(II, JI, iI, pI, rI) {
-      const [mI, EI, gI] = iI;
-      II[0] = JI[0] + mI * rI + gI * pI, II[1] = JI[1] + EI, II[2] = JI[2] - mI * pI + gI * rI
-    }
+    var MO = "bolt",
+      TO = [9889, "zap"],
+      SO = "f0e7",
+      HO = "M338.8-9.9c11.9 8.6 16.3 24.2 10.9 37.8L271.3 224 416 224c13.5 0 25.5 8.4 30.1 21.1s.7 26.9-9.6 35.5l-288 240c-11.3 9.4-27.4 9.9-39.3 1.3s-16.3-24.2-10.9-37.8L176.7 288 32 288c-13.5 0-25.5-8.4-30.1-21.1s-.7-26.9 9.6-35.5l288-240c11.3-9.4 27.4-9.9 39.3-1.3z";
+    DO.definition = {
+      prefix: "fas",
+      iconName: MO,
+      icon: [448, 512, TO, SO, HO]
+    }, DO.faBolt = DO.definition, DO.prefix = "fas", DO.iconName = MO, DO.width = 448, DO.height = 512, DO.ligatures = TO, DO.unicode = SO, DO.svgPathData = HO, DO.aliases = TO
   },
-  44577: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => rI,
-      i: () => EI
+  10535: (OO, DO) => {
+    var MO = "circle",
+      TO = [128308, 128309, 128992, 128993, 128994, 128995, 128996, 9679, 9898, 9899, 11044, 61708, 61915],
+      SO = "f111",
+      HO = "M0 256a256 256 0 1 1 512 0 256 256 0 1 1 -512 0z";
+    DO.b = {
+      prefix: "fas",
+      iconName: MO,
+      icon: [512, 512, TO, SO, HO]
+    }, DO.f = DO.b
+  },
+  41281: (OO, DO) => {
+    var MO = "cloud",
+      TO = [9729],
+      SO = "f0c2",
+      HO = "M0 336c0 79.5 64.5 144 144 144l304 0c70.7 0 128-57.3 128-128 0-51.6-30.5-96.1-74.5-116.3 6.7-13.1 10.5-28 10.5-43.7 0-53-43-96-96-96-17.7 0-34.2 4.8-48.4 13.1-24.1-45.8-72.2-77.1-127.6-77.1-79.5 0-144 64.5-144 144 0 8 .7 15.9 1.9 23.5-56.9 19.2-97.9 73.1-97.9 136.5z";
+    DO.d = {
+      prefix: "fas",
+      iconName: MO,
+      icon: [576, 512, TO, SO, HO]
+    }, DO.f = DO.d
+  },
+  41289: (OO, DO) => {
+    var MO = "club",
+      TO = [9827],
+      SO = "f327",
+      HO = "M380 160.1c2.6-10.2 4-21 4-32.1 0-70.7-57.3-128-128-128S128 57.3 128 128c0 11.1 1.4 21.8 4 32.1-1.3 0-2.7-.1-4-.1-70.7 0-128 57.3-128 128S57.3 416 128 416c38.2 0 72.5-16.8 96-43.3l0 75.3-32 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l128 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-32 0 0-75.3c23.5 26.6 57.8 43.3 96 43.3 70.7 0 128-57.3 128-128S454.7 160 384 160c-1.4 0-2.7 0-4 .1z";
+    DO.e = {
+      prefix: "fas",
+      iconName: MO,
+      icon: [512, 512, TO, SO, HO]
+    }, DO.h = DO.e
+  },
+  41298: (OO, DO) => {
+    var MO = "diamond",
+      TO = [9830],
+      SO = "f219",
+      HO = "M17 215L215 17C225.9 6.1 240.6 0 256 0s30.1 6.1 41 17L495 215c10.9 10.9 17 25.6 17 41s-6.1 30.1-17 41L297 495c-10.9 10.9-25.6 17-41 17s-30.1-6.1-41-17L17 297C6.1 286.1 0 271.4 0 256s6.1-30.1 17-41z";
+    DO.d = {
+      prefix: "fas",
+      iconName: MO,
+      icon: [512, 512, TO, SO, HO]
+    }, DO.h = DO.d
+  },
+  10884: (OO, DO) => {
+    var MO = "flag",
+      TO = [127988, 61725],
+      SO = "f024",
+      HO = "M64 32C64 14.3 49.7 0 32 0S0 14.3 0 32L0 480c0 17.7 14.3 32 32 32s32-14.3 32-32l0-121.6 62.7-18.8c41.9-12.6 87.1-8.7 126.2 10.9 42.7 21.4 92.5 24 137.2 7.2l37.1-13.9c12.5-4.7 20.8-16.6 20.8-30l0-247.7c0-23-24.2-38-44.8-27.7l-11.8 5.9c-44.9 22.5-97.8 22.5-142.8 0-36.4-18.2-78.3-21.8-117.2-10.1L64 54.4 64 32z";
+    DO.b = {
+      prefix: "fas",
+      iconName: MO,
+      icon: [448, 512, TO, SO, HO]
+    }, DO.d = DO.b
+  },
+  11019: (OO, DO) => {
+    var MO = "heart",
+      TO = [128153, 128154, 128155, 128156, 128420, 129293, 129294, 129505, 9829, 10084, 61578],
+      SO = "f004",
+      HO = "M241 87.1l15 20.7 15-20.7C296 52.5 336.2 32 378.9 32 452.4 32 512 91.6 512 165.1l0 2.6c0 112.2-139.9 242.5-212.9 298.2-12.4 9.4-27.6 14.1-43.1 14.1s-30.8-4.6-43.1-14.1C139.9 410.2 0 279.9 0 167.7l0-2.6C0 91.6 59.6 32 133.1 32 175.8 32 216 52.5 241 87.1z";
+    DO.e = {
+      prefix: "fas",
+      iconName: MO,
+      icon: [512, 512, TO, SO, HO]
+    }, DO.f = DO.e
+  },
+  41302: (OO, DO) => {
+    var MO = "hexagon",
+      TO = [11043],
+      SO = "f312",
+      HO = "M33.5 220.3c-12.7 22.2-12.7 49.4 0 71.5l96.2 168.1c12.8 22.4 36.7 36.2 62.5 36.2l191.6 0c25.8 0 49.7-13.8 62.5-36.2l96.2-168.1c12.7-22.2 12.7-49.4 0-71.5L446.3 52.2C433.5 29.8 409.6 16 383.8 16L192.2 16c-25.8 0-49.7 13.8-62.5 36.2L33.5 220.3z";
+    DO.d = {
+      prefix: "fas",
+      iconName: MO,
+      icon: [576, 512, TO, SO, HO]
+    }, DO.h = DO.d
+  },
+  11241: (OO, DO) => {
+    var MO = "moon",
+      TO = [127769, 9214],
+      SO = "f186",
+      HO = "M256 0C114.6 0 0 114.6 0 256S114.6 512 256 512c68.8 0 131.3-27.2 177.3-71.4 7.3-7 9.4-17.9 5.3-27.1s-13.7-14.9-23.8-14.1c-4.9 .4-9.8 .6-14.8 .6-101.6 0-184-82.4-184-184 0-72.1 41.5-134.6 102.1-164.8 9.1-4.5 14.3-14.3 13.1-24.4S322.6 8.5 312.7 6.3C294.4 2.2 275.4 0 256 0z";
+    DO.d = {
+      prefix: "fas",
+      iconName: MO,
+      icon: [512, 512, TO, SO, HO]
+    }, DO.f = DO.d
+  },
+  11342: (OO, DO) => {
+    var MO = "person-military-pointing",
+      TO = [],
+      SO = "e54a",
+      HO = "M214.9 14.1C202 15.2 192 26 192 39 192 52.8 203.2 64 217 64l151 0c8.8 0 16-7.2 16-16l0-30.6C384 8 376 .7 366.7 1.4L214.9 14.1zM208 112c0 44.2 35.8 80 80 80s80-35.8 80-80c0-5.5-.6-10.8-1.6-16L209.6 96c-1 5.2-1.6 10.5-1.6 16zM40 224c-22.1 0-40 17.9-40 40s17.9 40 40 40l152 0 0 89.4 162.8-162.8c-13.3-4.3-27.3-6.5-41.6-6.5L40 224zm345.7 20.9l-171.1 171.1 169.4 0 0-46.3 53.6 90.6c11.2 19 35.8 25.3 54.8 14.1s25.3-35.8 14.1-54.8L430.3 290.8c-11.2-19-26.6-34.5-44.6-45.9zM192 448l0 32c0 17.7 14.3 32 32 32l128 0c17.7 0 32-14.3 32-32l0-32-192 0z";
+    DO.e = {
+      prefix: "fas",
+      iconName: MO,
+      icon: [512, 512, TO, SO, HO]
+    }, DO.g = DO.e
+  },
+  10270: (OO, DO) => {
+    Object.defineProperty(DO, "__esModule", {
+      value: !0
     });
-    var pI = iI(7895);
-    const rI = "particle-",
-      mI = new Set(pI.e);
-
-    function EI(II) {
-      return mI.has(II)
-    }
+    var MO = "plus",
+      TO = [10133, 61543, "add"],
+      SO = "M256 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 160-160 0c-17.7 0-32 14.3-32 32s14.3 32 32 32l160 0 0 160c0 17.7 14.3 32 32 32s32-14.3 32-32l0-160 160 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-160 0 0-160z";
+    DO.definition = {
+      prefix: "fas",
+      iconName: MO,
+      icon: [448, 512, TO, "2b", SO]
+    }, DO.faPlus = DO.definition, DO.prefix = "fas", DO.iconName = MO, DO.width = 448, DO.height = 512, DO.ligatures = TO, DO.unicode = "2b", DO.svgPathData = SO, DO.aliases = TO
   },
-  12428: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => EI,
-      g: () => wI,
-      i: () => gI
+  11524: (OO, DO) => {
+    var MO = "snowflake",
+      TO = [10052, 10054],
+      SO = "f2dc",
+      HO = "M288.2 0c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 62.1-15-15c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l49 49 0 70.6-61.2-35.3-17.9-66.9c-3.4-12.8-16.6-20.4-29.4-17S95.3 98 98.7 110.8l5.5 20.5-53.7-31C35.2 91.5 15.6 96.7 6.8 112s-3.6 34.9 11.7 43.7l53.7 31-20.5 5.5c-12.8 3.4-20.4 16.6-17 29.4s16.6 20.4 29.4 17l66.9-17.9 61.2 35.3-61.2 35.3-66.9-17.9c-12.8-3.4-26 4.2-29.4 17s4.2 26 17 29.4l20.5 5.5-53.7 31C3.2 365.1-2 384.7 6.8 400s28.4 20.6 43.7 11.7l53.7-31-5.5 20.5c-3.4 12.8 4.2 26 17 29.4s26-4.2 29.4-17l17.9-66.9 61.2-35.3 0 70.6-49 49c-9.4 9.4-9.4 24.6 0 33.9s24.6 9.4 33.9 0l15-15 0 62.1c0 17.7 14.3 32 32 32s32-14.3 32-32l0-62.1 15 15c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-49-49 0-70.6 61.2 35.3 17.9 66.9c3.4 12.8 16.6 20.4 29.4 17s20.4-16.6 17-29.4l-5.5-20.5 53.7 31c15.3 8.8 34.9 3.6 43.7-11.7s3.6-34.9-11.7-43.7l-53.7-31 20.5-5.5c12.8-3.4 20.4-16.6 17-29.4s-16.6-20.4-29.4-17l-66.9 17.9-61.2-35.3 61.2-35.3 66.9 17.9c12.8 3.4 26-4.2 29.4-17s-4.2-26-17-29.4l-20.5-5.5 53.7-31c15.3-8.8 20.6-28.4 11.7-43.7s-28.4-20.5-43.7-11.7l-53.7 31 5.5-20.5c3.4-12.8-4.2-26-17-29.4s-26 4.2-29.4 17l-17.9 66.9-61.2 35.3 0-70.6 49-49c9.4-9.4 9.4-24.6 0-33.9s-24.6-9.4-33.9 0l-15 15 0-62.1z";
+    DO.b = {
+      prefix: "fas",
+      iconName: MO,
+      icon: [512, 512, TO, SO, HO]
+    }, DO.c = DO.b
+  },
+  41304: (OO, DO) => {
+    var MO = "spade",
+      TO = [9824],
+      SO = "f2f4",
+      HO = "M220.6 14.9C230.1 5.3 243 0 256.5 0s26.4 5.3 35.9 14.9L475 197.5c50 50 50 131 0 181s-131 50-181 0l-5.5-5.5 0 75 32 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-128 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l32 0 0-75-5.5 5.5c-50 50-131 50-181 0s-50-131 0-181L220.6 14.9z";
+    DO.d = {
+      prefix: "fas",
+      iconName: MO,
+      icon: [512, 512, TO, SO, HO]
+    }, DO.h = DO.d
+  },
+  11536: (OO, DO) => {
+    var MO = "sparkle",
+      TO = [],
+      SO = "e5d6",
+      HO = "M278.5 15.6C275 6.2 266 0 256 0s-19 6.2-22.5 15.6L174.2 174.2 15.6 233.5C6.2 237 0 246 0 256s6.2 19 15.6 22.5l158.6 59.4 59.4 158.6C237 505.8 246 512 256 512s19-6.2 22.5-15.6l59.4-158.6 158.6-59.4C505.8 275 512 266 512 256s-6.2-19-15.6-22.5L337.8 174.2 278.5 15.6z";
+    DO.c = {
+      prefix: "fas",
+      iconName: MO,
+      icon: [512, 512, TO, SO, HO]
+    }, DO.f = DO.c
+  },
+  41306: (OO, DO) => {
+    var MO = "square",
+      TO = [9632, 9723, 9724, 61590],
+      SO = "f0c8",
+      HO = "M64 32l320 0c35.3 0 64 28.7 64 64l0 320c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 96C0 60.7 28.7 32 64 32z";
+    DO.d = {
+      prefix: "fas",
+      iconName: MO,
+      icon: [448, 512, TO, SO, HO]
+    }, DO.f = DO.d
+  },
+  11550: (OO, DO) => {
+    var MO = "star",
+      TO = [11088, 61446],
+      SO = "f005",
+      HO = "M309.5-18.9c-4.1-8-12.4-13.1-21.4-13.1s-17.3 5.1-21.4 13.1L193.1 125.3 33.2 150.7c-8.9 1.4-16.3 7.7-19.1 16.3s-.5 18 5.8 24.4l114.4 114.5-25.2 159.9c-1.4 8.9 2.3 17.9 9.6 23.2s16.9 6.1 25 2L288.1 417.6 432.4 491c8 4.1 17.7 3.3 25-2s11-14.2 9.6-23.2L441.7 305.9 556.1 191.4c6.4-6.4 8.6-15.8 5.8-24.4s-10.1-14.9-19.1-16.3L383 125.3 309.5-18.9z";
+    DO.e = {
+      prefix: "fas",
+      iconName: MO,
+      icon: [576, 512, TO, SO, HO]
+    }, DO.h = DO.e
+  },
+  41309: (OO, DO) => {
+    var MO = [9728],
+      TO = "f185",
+      SO = "M288-32c8.4 0 16.3 4.4 20.6 11.7L364.1 72.3 468.9 46c8.2-2 16.9 .4 22.8 6.3S500 67 498 75.1l-26.3 104.7 92.7 55.5c7.2 4.3 11.7 12.2 11.7 20.6s-4.4 16.3-11.7 20.6L471.7 332.1 498 436.8c2 8.2-.4 16.9-6.3 22.8S477 468 468.9 466l-104.7-26.3-55.5 92.7c-4.3 7.2-12.2 11.7-20.6 11.7s-16.3-4.4-20.6-11.7L211.9 439.7 107.2 466c-8.2 2-16.8-.4-22.8-6.3S76 445 78 436.8l26.2-104.7-92.6-55.5C4.4 272.2 0 264.4 0 256s4.4-16.3 11.7-20.6L104.3 179.9 78 75.1c-2-8.2 .3-16.8 6.3-22.8S99 44 107.2 46l104.7 26.2 55.5-92.6 1.8-2.6c4.5-5.7 11.4-9.1 18.8-9.1zm0 144a144 144 0 1 0 0 288 144 144 0 1 0 0-288zm0 240a96 96 0 1 1 0-192 96 96 0 1 1 0 192z";
+    DO.b = {
+      prefix: "fas",
+      iconName: "sun",
+      icon: [576, 512, MO, TO, SO]
+    }, DO.e = DO.b
+  },
+  41311: (OO, DO) => {
+    var MO = "triangle",
+      TO = [9650],
+      SO = "f2ec",
+      HO = "M291.2 21C284.2 8.1 270.7 0 256 0s-28.2 8.1-35.2 21L4.8 421c-6.7 12.4-6.4 27.4 .8 39.5S25.9 480 40 480l432 0c14.1 0 27.1-7.4 34.4-19.5s7.5-27.1 .8-39.5L291.2 21z";
+    DO.e = {
+      prefix: "fas",
+      iconName: MO,
+      icon: [512, 512, TO, SO, HO]
+    }, DO.i = DO.e
+  },
+  11640: (OO, DO) => {
+    var MO = "trophy",
+      TO = [127942],
+      SO = "f091",
+      HO = "M144.3 0l224 0c26.5 0 48.1 21.8 47.1 48.2-.2 5.3-.4 10.6-.7 15.8l49.6 0c26.1 0 49.1 21.6 47.1 49.8-7.5 103.7-60.5 160.7-118 190.5-15.8 8.2-31.9 14.3-47.2 18.8-20.2 28.6-41.2 43.7-57.9 51.8l0 73.1 64 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-192 0c-17.7 0-32-14.3-32-32s14.3-32 32-32l64 0 0-73.1c-16-7.7-35.9-22-55.3-48.3-18.4-4.8-38.4-12.1-57.9-23.1-54.1-30.3-102.9-87.4-109.9-189.9-1.9-28.1 21-49.7 47.1-49.7l49.6 0c-.3-5.2-.5-10.4-.7-15.8-1-26.5 20.6-48.2 47.1-48.2zM101.5 112l-52.4 0c6.2 84.7 45.1 127.1 85.2 149.6-14.4-37.3-26.3-86-32.8-149.6zM380 256.8c40.5-23.8 77.1-66.1 83.3-144.8L411 112c-6.2 60.9-17.4 108.2-31 144.8z";
+    DO.d = {
+      prefix: "fas",
+      iconName: MO,
+      icon: [512, 512, TO, SO, HO]
+    }, DO.f = DO.d
+  },
+  11664: (OO, DO) => {
+    var MO = "user",
+      TO = [128100, 62144, 62470, "user-alt", "user-large"],
+      SO = "f007",
+      HO = "M224 248a120 120 0 1 0 0-240 120 120 0 1 0 0 240zm-29.7 56C95.8 304 16 383.8 16 482.3 16 498.7 29.3 512 45.7 512l356.6 0c16.4 0 29.7-13.3 29.7-29.7 0-98.5-79.8-178.3-178.3-178.3l-59.4 0z";
+    DO.c = {
+      prefix: "fas",
+      iconName: MO,
+      icon: [448, 512, TO, SO, HO]
+    }, DO.f = DO.c
+  },
+  11781: (OO, DO) => {
+    Object.defineProperty(DO, "__esModule", {
+      value: !0
     });
-    iI(19);
-    var pI = iI(2670),
-      rI = iI(1946),
-      mI = iI(1928);
-    const EI = II => {
-        var JI, iI;
-        return (0, mI.l)() && null !== (JI = null === (iI = (0, rI.g)()) || void 0 === iI ? void 0 : iI.getGlyphForNoaAction(II)) && void 0 !== JI ? JI : null
-      },
-      gI = "controllerGlyph:",
-      wI = II => II.startsWith(gI);
-    mI.b, pI.h, pI.e
+    var MO = "wifi",
+      TO = ["wifi-3", "wifi-strong"],
+      SO = "f1eb",
+      HO = "M288 96c-90.9 0-173.2 36-233.7 94.6-12.7 12.3-33 12-45.2-.7s-12-33 .7-45.2C81.7 74.9 179.9 32 288 32S494.3 74.9 566.3 144.7c12.7 12.3 13 32.6 .7 45.2s-32.6 13-45.2 .7C461.2 132 378.9 96 288 96zM240 432a48 48 0 1 1 96 0 48 48 0 1 1 -96 0zM168 326.2c-11.7 13.3-31.9 14.5-45.2 2.8s-14.5-31.9-2.8-45.2C161 237.4 221.1 208 288 208s127 29.4 168 75.8c11.7 13.3 10.4 33.5-2.8 45.2s-33.5 10.4-45.2-2.8C378.6 292.9 335.8 272 288 272s-90.6 20.9-120 54.2z";
+    DO.definition = {
+      prefix: "fas",
+      iconName: MO,
+      icon: [576, 512, TO, SO, HO]
+    }, DO.faWifi = DO.definition, DO.prefix = "fas", DO.iconName = MO, DO.width = 576, DO.height = 512, DO.ligatures = TO, DO.unicode = SO, DO.svgPathData = HO, DO.aliases = TO
   },
-  46239: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      openCharacterPreview: () => NJ
-    });
-    var pI = iI(45286),
-      rI = iI(3445),
-      mI = iI(756),
-      EI = iI(42152),
-      gI = iI(3371),
-      wI = iI(42159),
-      MI = iI(43428),
-      uI = iI(43726),
-      xI = iI(45233),
-      kI = iI(44021),
-      eI = iI(43910),
-      PI = iI(44014),
-      DI = iI(43918),
-      LI = iI(46182),
-      XI = iI(45254),
-      HI = iI(46142),
-      qI = iI(45246),
-      hI = iI(45381);
-    iI(5795), iI(5797);
-    new Set;
-    iI(12), iI(6964), iI(5931);
-    iI(121), iI(114), iI(32), iI(1029), iI(828);
-
-    function ZI() {
-      return Promise.all([iI.e(341), iI.e(409), iI.e(0)]).then((() => iI(66672)))
-    }
-    var KI = iI(45392),
-      yI = iI(46241),
-      cI = iI(46243),
-      nI = iI(45731);
-    var CI = iI(6171),
-      FI = iI(45602);
-    const NI = [0, 1, 0];
-    class AI {
-      constructor(II) {
-        this.node = II, this.nodesByName = new Map, this.rests = new Map, this.clips = new Map;
-        for (const JI of II.getChildTransformNodes()) this.nodesByName.set(JI.name, JI), this.rests.set(JI.name, (0, FI.f)(JI))
-      }
-      play(II, JI) {
-        const iI = this.clip(II);
-        iI && (iI.pose.pose(JI), (0, FI.n)(iI.pose, iI.nodes))
-      }
-      clip(II) {
-        let JI = this.clips.get(II);
-        if (void 0 === JI) {
-          const iI = (0, FI.j)(II, (II => {
-            var JI;
-            return null !== (JI = this.rests.get(II)) && void 0 !== JI ? JI : null
-          }));
-          JI = iI && {
-            pose: iI,
-            nodes: iI.boneNames.map((II => this.nodesByName.get(II)))
-          }, this.clips.set(II, JI)
-        }
-        return JI
-      }
-    }
-
-    function VI(II) {
-      let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      return new kI.j(II[0] * JI, II[1] * JI, II[2] * JI)
-    }
-    class bI {
-      constructor(II, JI) {
-        this.ip = II, this.scale = JI, this.petNodes = new Map, this.particleTextures = new Map, this.petName = "pet_none", this.shownPet = null, this.petIsolated = !1, this.auraSeq = 0, this.aura = null, this.auraName = "aura_none", this.auraTuning = null, this.auraDrawn = Promise.resolve()
-      }
-      async setPet(II) {
-        var JI;
-        this.petName = II, null === (JI = this.shownPet) || void 0 === JI || JI.node.Iy(!1), this.shownPet = null;
-        const iI = (0, KI.k)(II);
-        if (!iI) return;
-        let pI;
-        try {
-          pI = await this.petNode(iI.model)
-        } catch {
-          return
-        }
-        this.petName === II && (pI.node.Iy(!0), this.shownPet = pI)
-      }
-      setAura(II) {
-        const JI = (0, KI.h)(II);
-        return II === this.auraName && JI === this.auraTuning || (this.auraName = II, this.auraTuning = JI, this.auraDrawn = this.showAura(II, JI)), this.auraDrawn
-      }
-      async showAura(II, JI) {
-        var iI, pI, rI;
-        const mI = ++this.auraSeq;
-        if (null === (iI = this.aura) || void 0 === iI || iI.dispose(!1), this.aura = null, !JI) return;
-        const EI = await async function() {
-          return (await ZI()).createSceneParticleSystem
-        }().catch((JI => (console.error(`Couldn't load the preview's particles for ${II}:`, JI), null)));
-        if (!EI || mI !== this.auraSeq) return;
-        const {
-          scale: gI
-        } = this, {
-          opts: wI,
-          half: MI
-        } = (0, cI.e)(JI), uI = EI(this.ip, `aura|${II}`, wI.capacity), xI = this.particleTexture(JI.particles.texture);
-        uI.texture = xI,
-          function(II, JI) {
-            var iI;
-            II.blendMode = JI.blendMode, II.minLifeTime = JI.minLifeTime, II.maxLifeTime = JI.maxLifeTime, II.minSize = JI.minSize, II.maxSize = JI.maxSize, II.minEmitPower = JI.minEmitPower, II.maxEmitPower = JI.maxEmitPower;
-            const pI = null !== (iI = JI.gravity) && void 0 !== iI ? iI : [0, 0, 0];
-            II.gravity = new kI.j(pI[0], pI[1], pI[2]);
-            for (const rI of JI.colorGradients) II.addColorGradient(rI.timeFraction, (0, nI.d)(rI.minColor), rI.maxColor ? (0, nI.d)(rI.maxColor) : void 0)
-          }(uI, {
-            ...wI,
-            minSize: wI.minSize * gI,
-            maxSize: wI.maxSize * gI,
-            minEmitPower: wI.minEmitPower * gI,
-            maxEmitPower: wI.maxEmitPower * gI,
-            gravity: wI.gravity && [wI.gravity[0] * gI, wI.gravity[1] * gI, wI.gravity[2] * gI]
-          }), uI.emitRate = wI.emitRate, uI.createBoxEmitter(VI(null !== (pI = wI.dir1) && void 0 !== pI ? pI : NI), VI(null !== (rI = wI.dir2) && void 0 !== rI ? rI : NI), VI(MI, -gI), VI(MI, gI));
-        const [eI, PI, DI] = JI.offset;
-        uI.emitter = new kI.j(eI * gI, (PI - 1) * gI, DI * gI), uI.start(), this.aura = uI;
-        const LI = xI.mirror;
-        LI.isReady() || LI.loadingError || await new Promise((JI => {
-          LI.onLoadObservable.addOnce((() => {
-            JI()
-          })), LI.getInternalTexture().onErrorObservable.addOnce((iI => {
-            let {
-              message: pI
-            } = iI;
-            console.error(`Preview aura ${II}'s texture failed to load: ${pI}`), JI()
-          }))
-        }))
-      }
-      writePose(II) {
-        var JI;
-        if (!this.shownPet) return;
-        const iI = (0, KI.k)(this.petName),
-          {
-            scale: pI
-          } = this;
-        if (this.petIsolated) return void this.writeIsolatedPose(this.shownPet, iI);
-        const [rI, mI, EI] = iI.followOffset, {
-          node: gI
-        } = this.shownPet;
-        gI.position.set(rI * pI, (mI + (0, yI.i)(iI, II) - 1) * pI, EI * pI), gI.rotation.y = iI.yawOffset, gI.Gx.PB(iI.scale * pI), null !== (JI = iI.clips) && void 0 !== JI && JI.fly && this.shownPet.play(iI.clips.fly, II)
-      }
-      isolatePet() {
-        this.petIsolated = !0
-      }
-      writeIsolatedPose(II, JI) {
-        var iI, pI, rI;
-        const {
-          node: mI
-        } = II;
-        mI.position.PB(0), mI.rotation.y = JI.yawOffset, mI.Gx.PB(1);
-        const EI = null !== (iI = null === (pI = JI.clips) || void 0 === pI ? void 0 : pI.perch) && void 0 !== iI ? iI : null === (rI = JI.clips) || void 0 === rI ? void 0 : rI.fly;
-        EI && II.play(EI, 0);
-        const {
-          min: gI,
-          max: wI
-        } = mI.getHierarchyBoundingVectors(!0), MI = 2 * this.scale / (wI.y - gI.y);
-        mI.Gx.PB(MI), mI.position.set(-(gI.x + wI.x) / 2 * MI, -(gI.y + wI.y) / 2 * MI, -(gI.z + wI.z) / 2 * MI)
-      }
-      petNode(II) {
-        let JI = this.petNodes.get(II);
-        return JI || (JI = (0, HI.h)(this.ip, II, void 0, {
-          keepTransforms: !0,
-          backFaceCulling: !0
-        }).then((JI => {
-          const iI = new qI.b(`pet|${II}`, this.ip);
-          iI.Iy(!1);
-          for (const II of JI.rootNodes) II.parent = iI, (0, HI.n)(II, !0);
-          return new AI(iI)
-        }), (JI => {
-          throw this.petNodes.delete(II), console.error(`Failed to load preview pet ${II}:`, JI), JI
-        })), this.petNodes.set(II, JI)), JI
-      }
-      particleTexture(II) {
-        let JI = this.particleTextures.get(II);
-        return JI || (JI = (0, hI.l)(this.ip, (0, CI.g)(II)), this.particleTextures.set(II, JI)), JI
-      }
-    }
-    var WI = iI(44028),
-      GI = iI(44034),
-      jI = iI(44053);
-
-    function oI(II) {
-      const JI = [],
-        iI = [],
-        pI = [],
-        rI = [],
-        mI = void 0 !== II.width ? II.width : void 0 !== II.size ? II.size : 1,
-        EI = void 0 !== II.height ? II.height : void 0 !== II.size ? II.size : 1,
-        gI = 0 === II.sideOrientation ? 0 : II.sideOrientation || GI.d.DEFAULTSIDE,
-        wI = mI / 2,
-        MI = EI / 2;
-      iI.push(-wI, -MI, 0), pI.push(0, 0, -1), rI.push(0, jI.d ? 1 : 0), iI.push(wI, -MI, 0), pI.push(0, 0, -1), rI.push(1, jI.d ? 1 : 0), iI.push(wI, MI, 0), pI.push(0, 0, -1), rI.push(1, jI.d ? 0 : 1), iI.push(-wI, MI, 0), pI.push(0, 0, -1), rI.push(0, jI.d ? 0 : 1), JI.push(0), JI.push(1), JI.push(2), JI.push(0), JI.push(2), JI.push(3), GI.d._ComputeSides(gI, iI, JI, pI, rI, II.frontUVs, II.backUVs);
-      const uI = new GI.d;
-      return uI.indices = JI, uI.positions = iI, uI.normals = pI, uI.uvs = rI, uI
-    }
-
-    function fI(II) {
-      let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const pI = new WI.b(II, iI);
-      JI.sideOrientation = WI.b._GetDefaultSideOrientation(JI.sideOrientation), pI._originalBuilderSideOrientation = JI.sideOrientation;
-      return oI(JI).applyToMesh(pI, JI.updatable), JI.sourcePlane && (pI.translate(JI.sourcePlane.normal, -JI.sourcePlane.d), pI.setDirection(JI.sourcePlane.normal.scale(-1))), pI
-    }
-    let sI = !1;
-    sI || (sI = !0, GI.d.CreatePlane = oI, WI.b.CreatePlane = (II, JI, iI, pI, rI) => fI(II, {
-      size: JI,
-      width: JI,
-      height: JI,
-      sideOrientation: rI,
-      updatable: pI
-    }, iI));
-    var tI = iI(46225),
-      SI = iI(46211),
-      TI = iI(41645),
-      dI = iI(41664),
-      aI = iI(41732);
-    iI(1566), iI(1612), iI(2849), iI(2858), iI(485);
-    new WeakMap;
-    iI(45877), iI(46232);
-    iI(45356), iI(1622), iI(2687), iI(6179), iI(2651), iI(12428);
-    iI(44577);
-    iI(41658), iI(41669);
-    Object.create(null), Object.create(null);
-    const OI = .2 / 64;
-    var YI = iI(6529);
-    class RI {
-      constructor(II, JI) {
-        this.scale = JI, this.plane = void 0, this.canvas = document.createElement("canvas"), this.texture = void 0, this.widthPx = 0, this.heightPx = 0, this.shown = null, this.stopRedrawing = null, this.texture = new tI.c("previewNametag", this.canvas, II, !1, LI.e.BILINEAR_SAMPLINGMODE), this.texture.hasAlpha = !0, this.texture.update(), this.texture.isBlocking = !1;
-        const iI = new DI.d("previewNametag", II);
-        iI.diffuseTexture = this.texture, iI.useAlphaFromDiffuseTexture = !0, iI.emissiveColor = PI.c.White(), iI.disableLighting = !0, this.plane = fI("previewNametag", {
-          size: 1
-        }, II), this.plane.material = iI, this.plane.billboardMode = SI.b.BILLBOARDMODE_ALL, this.plane.renderingGroupId = 1, this.plane.QG = !1, this.plane.Iy(!1)
-      }
-      set(II) {
-        var JI;
-        if (II !== this.shown) {
-          if (this.shown = II, null === (JI = this.stopRedrawing) || void 0 === JI || JI.call(this), this.stopRedrawing = null, null === II || void 0 === II || !II.name) return this.heightPx = 0, void this.plane.Iy(!1);
-          aI.l.untilLoadedFor(II.name).then((() => {
-            this.shown === II && (this.draw(II), this.stopRedrawing = (0, aI.h)((() => {
-              this.draw(II)
-            })))
-          }))
-        }
-      }
-      update(II, JI) {
-        if (0 === this.heightPx) return;
-        const iI = -this.scale,
-          pI = YI.b + JI,
-          rI = pI * this.scale + iI,
-          mI = II.position,
-          EI = Math.hypot(mI.x, mI.y - rI, mI.z) / this.scale,
-          gI = 2 * EI * Math.tan(II.fov / 2) * II.DH().getAspectRatio(II),
-          wI = Math.min((0, YI.d)(EI), .9 * gI / (OI * this.widthPx)),
-          MI = wI * OI * this.heightPx;
-        this.plane.position.set(0, iI + (pI + .5 * MI - .05) * this.scale, 0);
-        const uI = wI * OI * this.scale;
-        this.plane.Gx.set(uI * this.widthPx, uI * this.heightPx, 1)
-      }
-      draw(II) {
-        const JI = (0, TI.d)(this.canvas),
-          iI = (0, dI.b)({
-            name: II.name,
-            ranks: II.ranks,
-            colour: II.nameColour,
-            mesh: !0
-          }, JI, aI.s);
-        if (null === iI) return this.heightPx = 0, void this.plane.Iy(!1);
-        this.texture.scaleTo(Math.ceil(2 * iI.width), Math.ceil(2 * iI.height)), JI.scale(2, 2), iI.draw(JI), this.texture.update(), this.widthPx = iI.width, this.heightPx = iI.height, this.plane.Iy(!0)
-      }
-    }
-    var QI = iI(6524),
-      UI = iI(46132);
-    const lI = (vI = 4, zI = UI.s, vI / (8 * zI));
-    var vI, zI;
-    class BI {
-      constructor(II, JI) {
-        this.animator = II, this.attachments = JI, this.walk = null, this.cycle = 0, this.shown = !1
-      }
-      set(II) {
-        II !== this.walk && (this.release(), this.walk = II, this.cycle = 0)
-      }
-      write(II) {
-        const {
-          walk: JI,
-          animator: iI
-        } = this;
-        null !== JI && (iI.isAnimationPlaying(wI.h.Emote) ? this.release() : (this.cycle = (this.cycle + II * lI) % 1, JI.bodyPose(iI).apply(iI, JI.clipTime(this.cycle), 1, !0), this.attachments.writeWalk(JI, this.cycle, 1), this.shown = !0))
-      }
-      release() {
-        null !== this.walk && this.shown && (this.walk.bodyPose(this.animator).release(this.animator, !0), this.attachments.writeWalk(this.walk, 0, 0), this.shown = !1)
-      }
-    }
-    var IJ = iI(45751),
-      JJ = iI(46139),
-      iJ = (iI(46145), iI(44086), iI(46153), iI(4984)),
-      pJ = iI(41606),
-      rJ = iI(46245);
-    let mJ, EJ, gJ, wJ, MJ, uJ, xJ, kJ, eJ, PJ, DJ, LJ, XJ, HJ;
-    const qJ = 8.33,
-      hJ = document.createElement("canvas");
-    async function ZJ() {
-      await new Promise((II => {
-        setTimeout((() => {
-          II()
-        }), 100)
-      }))
-    }
-    hJ.classList.add("CharCustomisationPreviewCanvas");
-    const KJ = {};
-
-    function yJ(II, JI) {
-      if (!wJ) return;
-      const EI = (0, rI.h)();
-      if (EI.RV(!1), pI.b.Player.meshApi.updatePlayerCosmetic(EI.rG, xJ, II, JI, !0), LJ.wear(II, JI), "cape" === II)
-        if (JI === mI.i) MJ.Iy(!1);
-        else {
-          MJ.Iy(!0);
-          MJ.material.diffuseTexture = new LI.e(iI(46247)(`./cape_${JI}.png`), MJ.k_(), {
-            invertY: !1,
-            samplingMode: LI.e.NEAREST_NEAREST_MIPLINEAR
-          })
-        }
-      "walk" !== II ? "pet" === II ? KJ.pet = PJ.setPet(JI) : "aura" === II ? KJ.aura = PJ.setAura(JI) : KJ[II] = eJ.update(II, JI) : HJ.set((0, IJ.c)(JI))
-    }
-
-    function cJ(II, JI) {
-      const [iI, pI] = (0, pJ.h)(II, JI, window.devicePixelRatio);
-      mJ.setSize(Math.max(iI, Math.floor(II)), Math.max(pI, Math.floor(JI)))
-    }
-    let nJ = 0;
-    class CJ {
-      constructor(II, JI) {
-        var iI;
-        this.framing = JI, this.ready = XJ, this.dev = {
-          canvas: () => hJ,
-          captureFrame: II => (0, rJ.c)((() => this.closed ? null : hJ), (II => {
-            const JI = gJ.onAfterRenderObservable.addOnce(II);
-            return () => {
-              gJ.onAfterRenderObservable.remove(JI)
-            }
-          }), II),
-          isolateHead(II) {
-            const JI = uJ.getNodeNames(xJ);
-            for (let iI = 0; iI < JI.length; iI++) "HeadMesh" !== JI[iI] && "__root__" !== JI[iI] && "TorsoNode" !== JI[iI] && uJ.setNodeEnabled(xJ, iI, !1);
-            if (II) {
-              const II = uJ.getNamedNode(xJ, "HeadMesh");
-              uJ.setNodeDisableColorWrite(xJ, II, !0, (II => {
-                const JI = new DI.d(`${II.name}_depthOnly`, II.k_());
-                return JI.disableColorWrite = !0, JI
-              }))
-            }
-            uJ.setPosition(xJ, 0, -12, 0), DJ.set(null), yJ("pet", "pet_none"), yJ("aura", "aura_none"), yJ("walk", "walk_none")
-          },
-          fitOutfit: II => {
-            LJ.setFits(II && "player" === this.framing)
-          },
-          drawAt() {
-            console.warn("drawAt: the wasm client's character preview only")
-          },
-          isolatePet() {
-            const II = uJ.getNodeNames(xJ).length;
-            for (let JI = 0; JI < II; JI++) uJ.setNodeEnabled(xJ, JI, !1);
-            MJ.Iy(!1), yJ("aura", "aura_none"), DJ.set(null), PJ.isolatePet()
-          }
-        }, this.closed = !1, this.resetCamera(), null === (iI = DJ) || void 0 === iI || iI.set(null);
-        const pI = II.getBoundingClientRect();
-        cJ(pI.width, pI.height), nJ++, mJ.stopRenderLoop(), mJ.runRenderLoop((() => {
-          var II, JI, iI, pI, rI;
-          const mI = mJ.getDeltaTime();
-          null === (II = HJ) || void 0 === II || II.write(mI), null === (JI = kJ) || void 0 === JI || JI.render(mI);
-          const EI = performance.now() / 1e3;
-          null === (iI = eJ) || void 0 === iI || iI.writePoses(EI), null === (pI = PJ) || void 0 === pI || pI.writePose(EI), null === (rI = DJ) || void 0 === rI || rI.update(EJ, LJ.rise), gJ.render()
-        }))
-      }
-      isReady() {
-        return !!wJ
-      }
-      setCosmetic(II, JI) {
-        yJ(II, JI)
-      }
-      setArmour(II) {}
-      setParked(II) {}
-      setStill(II) {}
-      setNametag(II) {
-        var JI;
-        null === (JI = DJ) || void 0 === JI || JI.set(II)
-      }
-      playEmote(II) {
-        if (!kJ) return;
-        if (!II) return void kJ.stopAnimation(wI.h.Emote);
-        const JI = (0, EI.h)((0, gI.f)(II).animation);
-        kJ.startAnimation(JI, wI.h.Emote, 0, gI.d)
-      }
-      async untilDrawn(II) {
-        if (await ZJ(), "cape" === II && MJ) {
-          const II = MJ.material,
-            JI = null === II || void 0 === II ? void 0 : II.diffuseTexture;
-          JI && !JI.isReady() && (await new Promise((II => {
-            JI.onLoadObservable.addOnce((() => {
-              II()
-            }))
-          })), await ZJ())
-        }
-        KJ[II] && (await KJ[II], await ZJ()), await gJ.whenReadyAsync(), await new Promise((II => {
-          gJ.onAfterRenderObservable.addOnce((() => {
-            II()
-          }))
-        }))
-      }
-      setOrbit(II) {
-        FJ(II)
-      }
-      resetCamera() {
-        EJ.inertialAlphaOffset = 0, EJ.inertialBetaOffset = 0, EJ.inertialRadiusOffset = 0, this.setZoom(null), LJ.setFits("player" === this.framing), FJ(iJ.e[this.framing])
-      }
-      setZoom(II) {
-        var JI, iI;
-        EJ.lowerRadiusLimit = null !== (JI = null === II || void 0 === II ? void 0 : II.min) && void 0 !== JI ? JI : null, EJ.upperRadiusLimit = null !== (iI = null === II || void 0 === II ? void 0 : II.max) && void 0 !== iI ? iI : null, null !== II && FJ({
-          yaw: EJ.alpha,
-          pitch: EJ.beta,
-          radius: II.radius
-        })
-      }
-      resize(II, JI) {
-        cJ(II, JI)
-      }
-      close() {
-        var II;
-        this.closed || (this.closed = !0, nJ--, 0 === nJ && (mJ.stopRenderLoop(), null === (II = DJ) || void 0 === II || II.set(null)))
-      }
-    }
-
-    function FJ(II) {
-      let {
-        yaw: JI,
-        pitch: iI,
-        radius: pI,
-        target: rI
-      } = II;
-      LJ.orbit((() => {
-        EJ.alpha = JI, EJ.beta = iI, pI && (EJ.radius = pI), rI && EJ.target.set(rI[0], rI[1], rI[2])
-      }))
-    }
-
-    function NJ(II, JI) {
-      return II.appendChild(hJ), mJ || function() {
-        mJ = new MI.e(hJ, !0, {
-          preserveDrawingBuffer: !0
-        });
-        const II = (0, rI.h)();
-        mJ.KU = II.ox.engine.KU, gJ = new uI.e(mJ), gJ.clearColor = new PI.e(0, 0, 0, 0), gJ.ambientColor = new PI.c(1, 1, 1), EJ = new xI.c("ie", 0, 0, 1, kI.j.Zero(), gJ), EJ.attachControl(hJ, !0), EJ.panningSensibility = 0, LJ = new QI.c(EJ, qJ, iJ.e.player.pitch), XJ = (0, pI.n)("Player", gJ, !0).then((JI => {
-          wJ = JI.meshApi, MJ = JI.capeMesh, uJ = II.ox.PU, xJ = (0, pI.d)("Player", qJ, !0, !0), uJ.setPosition(xJ, 0, -qJ, 0);
-          const iI = uJ.getNamedNode(xJ, "BodyMesh");
-          uJ.attachTransformNode(MJ, xJ, iI), uJ.set(xJ, "aOpacity", 1), uJ.F_(xJ, "aOpacity", 1), eJ = new HI.d(gJ, uJ, xJ), PJ = new bI(gJ, qJ), DJ = new RI(gJ, qJ), kJ = new XI.b, kJ.lk = II, kJ.thinInstMgr = uJ, kJ.kU = xJ, kJ.aU = uJ.YG(xJ, 0), kJ.modelLifeformType = "Player", kJ.nodeNameAliases = (0, JJ.d)("Player").nodeNameAliases, HJ = new BI(kJ, eJ);
-          const rI = MJ.e_().boundingBox;
-          MJ.position.y = ((24 - rI.maximum.y + rI.minimum.y) / 2 - 1 / 32) / qJ, MJ.position.z = -1 / qJ, MJ.rotationQuaternion = null;
-          const mI = Math.PI / 18,
-            EI = rI.maximum.y / qJ;
-          MJ.rotation.x = mI;
-          const gI = Math.cos(mI),
-            wI = Math.sin(mI);
-          MJ.position.y += EI * (1 - gI) + 0 * wI, MJ.position.z -= EI * wI + 0 * (1 - gI);
-          const MI = new DI.d("capeMaterial", MJ.k_());
-          MJ.material = MI;
-          const uI = new PI.c(1, 1, 1);
-          MI.diffuseColor = new PI.c, MI.specularColor = new PI.c, MI.emissiveColor = new PI.c, MI.ambientColor = new PI.c, uI.scaleToRef(.43, MI.diffuseColor), uI.scaleToRef(1.75, MI.ambientColor), MI.freeze();
-          const xI = new eI.e("light", new kI.j(-.1, 1, -.3), gJ);
-          xI.diffuse = new PI.c(1, 1, 1), xI.specular = new PI.c(1, 1, 1), xI.groundColor = new PI.c(.5, .5, .5)
-        }))
-      }(), new CJ(II, JI)
-    }
+  11797: (OO, DO) => {
+    var MO = "wrench",
+      TO = [128295],
+      SO = "f0ad",
+      HO = "M509.4 98.6c7.6-7.6 20.3-5.7 24.1 4.3 6.8 17.7 10.5 37 10.5 57.1 0 88.4-71.6 160-160 160-17.5 0-34.4-2.8-50.2-8L146.9 498.9c-28.1 28.1-73.7 28.1-101.8 0s-28.1-73.7 0-101.8L232 210.2c-5.2-15.8-8-32.6-8-50.2 0-88.4 71.6-160 160-160 20.1 0 39.4 3.7 57.1 10.5 10 3.8 11.8 16.5 4.3 24.1l-88.7 88.7c-3 3-4.7 7.1-4.7 11.3l0 41.4c0 8.8 7.2 16 16 16l41.4 0c4.2 0 8.3-1.7 11.3-4.7l88.7-88.7z";
+    DO.c = {
+      prefix: "fas",
+      iconName: MO,
+      icon: [576, 512, TO, SO, HO]
+    }, DO.e = DO.c
   },
-  41645: (II, JI, iI) => {
-    function pI(II, JI, iI) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(II, JI).getContext("2d", iI);
-      const pI = document.createElement("canvas");
-      return pI.width = II, pI.height = JI, pI.getContext("2d", iI)
-    }
-
-    function rI(II, JI) {
-      return II.getContext("2d", JI)
-    }
-    iI.d(JI, {
-      d: () => rI,
-      g: () => pI
-    })
-  },
-  46245: (II, JI, iI) => {
-    function pI(II, JI, iI) {
-      return new Promise((pI => {
-        const rI = setTimeout((() => {
-            mI(), pI(null)
-          }), iI),
-          mI = JI((() => {
-            clearTimeout(rI);
-            const JI = II();
-            pI(null === JI ? null : function(II) {
-              if (0 === II.width || 0 === II.height) return null;
-              const JI = document.createElement("canvas");
-              JI.width = II.width, JI.height = II.height;
-              const iI = JI.getContext("2d");
-              return iI ? (iI.drawImage(II, 0, 0), JI) : null
-            }(JI))
-          }))
-      }))
-    }
-    iI.d(JI, {
-      c: () => pI
-    })
-  },
-  41606: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => pI,
-      h: () => mI
-    });
-    const pI = 4e5,
-      rI = 2;
-
-    function mI(II, JI, iI) {
-      let [mI, EI] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [II, JI], gI = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : pI, wI = Math.min(Number.isFinite(iI) && iI > 0 ? iI : 1, rI);
-      const MI = Math.max(0, mI, II) * Math.max(0, EI, JI) * wI * wI;
-      return MI > gI && (wI *= Math.sqrt(gI / MI)), [Math.max(1, Math.floor(Math.max(0, II) * wI)), Math.max(1, Math.floor(Math.max(0, JI) * wI))]
-    }
+  11814: (OO, DO, MO) => {
+    var TO = MO(10445);
+    DO.e = {
+      prefix: TO.prefix,
+      iconName: TO.iconName,
+      icon: [TO.width, TO.height, TO.aliases, TO.unicode, TO.svgPathData]
+    }, DO.g = DO.e, TO.prefix, TO.iconName, TO.width, TO.height, TO.aliases, TO.unicode, TO.svgPathData, TO.aliases
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

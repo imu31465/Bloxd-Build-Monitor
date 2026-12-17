@@ -1,825 +1,983 @@
 export const id = 334;
 export const ids = [334];
 export const modules = {
-  42941: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => MI
+  43009: (OO, DO, MO) => {
+    MO.r(DO), MO.d(DO, {
+      default: () => aD
     });
-    var pI = iI(7359);
-    const rI = ["recordings", "videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"];
+    MO(9414);
+    var TO = MO(63),
+      SO = MO(43017),
+      HO = MO(43310),
+      IO = MO(43449),
+      uO = MO(43497),
+      kO = MO(43514),
+      aO = MO(43621),
+      QO = MO(43627),
+      LO = MO(43183),
+      gO = MO(43256),
+      zO = MO(43635),
+      EO = MO(43647),
+      PO = MO(43667);
 
-    function mI(II) {
-      return new Promise(((JI, iI) => {
-        II.onsuccess = () => {
-          JI(II.result)
-        }, II.onerror = () => {
-          iI(II.error)
-        }
-      }))
+    function xO(OO) {
+      let DO = [0, 1, 2, 0, 2, 3, 4, 5, 6, 4, 6, 7, 8, 9, 10, 8, 10, 11, 12, 13, 14, 12, 14, 15, 16, 17, 18, 16, 18, 19, 20, 21, 22, 20, 22, 23];
+      const MO = [0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0],
+        TO = [],
+        SO = OO.width || OO.size || 1,
+        HO = OO.height || OO.size || 1,
+        IO = OO.depth || OO.size || 1,
+        uO = OO.wrap || !1;
+      let kO = void 0 === OO.topBaseAt ? 1 : OO.topBaseAt,
+        aO = void 0 === OO.bottomBaseAt ? 0 : OO.bottomBaseAt;
+      kO = (kO + 4) % 4, aO = (aO + 4) % 4;
+      let QO = [2, 0, 3, 1][kO],
+        zO = [2, 0, 1, 3][aO],
+        xO = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1];
+      if (uO) {
+        DO = [2, 3, 0, 2, 0, 1, 4, 5, 6, 4, 6, 7, 9, 10, 11, 9, 11, 8, 12, 14, 15, 12, 13, 14], xO = [-1, 1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, -1, 1, -1, 1, -1, -1, 1, 1, -1, -1, 1, -1, -1, -1];
+        let OO = [
+            [1, 1, 1],
+            [-1, 1, 1],
+            [-1, 1, -1],
+            [1, 1, -1]
+          ],
+          MO = [
+            [-1, -1, 1],
+            [1, -1, 1],
+            [1, -1, -1],
+            [-1, -1, -1]
+          ];
+        const TO = [17, 18, 19, 16],
+          SO = [22, 23, 20, 21];
+        for (; QO > 0;) OO.unshift(OO.pop()), TO.unshift(TO.pop()), QO--;
+        for (; zO > 0;) MO.unshift(MO.pop()), SO.unshift(SO.pop()), zO--;
+        OO = OO.flat(), MO = MO.flat(), xO = xO.concat(OO).concat(MO), DO.push(TO[0], TO[2], TO[3], TO[0], TO[1], TO[2]), DO.push(SO[0], SO[2], SO[3], SO[0], SO[1], SO[2])
+      }
+      const XO = [SO / 2, HO / 2, IO / 2],
+        pO = xO.reduce(((OO, DO, MO) => OO.concat(DO * XO[MO % 3])), []),
+        wO = 0 === OO.sideOrientation ? 0 : OO.sideOrientation || EO.b.DEFAULTSIDE,
+        CO = OO.faceUV || new Array(6),
+        ZO = OO.faceColors,
+        KO = [];
+      for (let EO = 0; EO < 6; EO++) void 0 === CO[EO] && (CO[EO] = new LO.q(0, 0, 1, 1)), ZO && void 0 === ZO[EO] && (ZO[EO] = new gO.e(1, 1, 1, 1));
+      for (let LO = 0; LO < 6; LO++)
+        if (TO.push(CO[LO].z, PO.e ? 1 - CO[LO].w : CO[LO].w), TO.push(CO[LO].x, PO.e ? 1 - CO[LO].w : CO[LO].w), TO.push(CO[LO].x, PO.e ? 1 - CO[LO].y : CO[LO].y), TO.push(CO[LO].z, PO.e ? 1 - CO[LO].y : CO[LO].y), ZO)
+          for (let OO = 0; OO < 4; OO++) KO.push(ZO[LO].r, ZO[LO].g, ZO[LO].b, ZO[LO].a);
+      EO.b._ComputeSides(wO, pO, DO, MO, TO, OO.frontUVs, OO.backUVs);
+      const UO = new EO.b;
+      if (UO.indices = DO, UO.positions = pO, UO.normals = MO, UO.uvs = TO, ZO) {
+        const OO = wO === EO.b.DOUBLESIDE ? KO.concat(KO) : KO;
+        UO.colors = OO
+      }
+      return UO
     }
 
-    function EI(II) {
-      return new Promise(((JI, iI) => {
-        II.oncomplete = () => {
-          JI()
-        }, II.onerror = () => {
-          iI(II.error)
-        }, II.onabort = () => {
-          var JI;
-          iI(null !== (JI = II.error) && void 0 !== JI ? JI : new Error("IndexedDB transaction aborted"))
-        }
-      }))
+    function XO(OO) {
+      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const TO = new zO.d(OO, MO);
+      DO.sideOrientation = zO.d._GetDefaultSideOrientation(DO.sideOrientation), TO._originalBuilderSideOrientation = DO.sideOrientation;
+      return xO(DO).applyToMesh(TO, DO.updatable), TO
     }
+    let pO = !1;
+    pO || (pO = !0, EO.b.CreateBox = xO, zO.d.CreateBox = function(OO, DO) {
+      return XO(OO, {
+        size: DO,
+        sideOrientation: arguments.length > 4 ? arguments[4] : void 0,
+        updatable: arguments.length > 3 ? arguments[3] : void 0
+      }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
+    });
+    var wO = MO(43682),
+      CO = MO(43360),
+      ZO = MO(43048);
 
-    function gI(II) {
-      return IDBKeyRange.bound([II], [II, []])
-    }
-
-    function wI(II, JI) {
-      return IDBKeyRange.bound([II, JI], [II, JI, []])
-    }
-    class MI {
-      constructor() {
-        this.db = null, this.opening = null, this.failed = !1, this.tailRecordings = new Set
-      }
-      get working() {
-        return !this.failed
-      }
-      static get supported() {
-        try {
-          return "undefined" !== typeof indexedDB
-        } catch {
-          return !1
-        }
-      }
-      putRecording(II) {
-        this.write(["recordings"], (JI => {
-          JI.objectStore("recordings").put(II)
-        }))
-      }
-      putVideoSequence(II, JI, iI) {
-        this.write(["recordings", "videoSequences"], (pI => {
-          pI.objectStore("recordings").put(II), pI.objectStore("videoSequences").put({
-            recordingId: II.recordingId,
-            segmentId: JI,
-            sequence: iI
-          })
-        }))
-      }
-      appendVideo(II, JI) {
-        this.write(["videoHeaders", "videoChunks"], (iI => {
-          iI.objectStore("videoHeaders").put(II);
-          const pI = iI.objectStore("videoChunks");
-          for (const II of JI) pI.put(II)
-        }))
-      }
-      putVideoProgress(II, JI) {
-        this.write(["videoProgress", "videoChunks"], (iI => {
-          if (iI.objectStore("videoProgress").put(II), JI > 0) {
-            const {
-              recordingId: pI,
-              segmentId: rI
-            } = II;
-            iI.objectStore("videoChunks").delete(IDBKeyRange.bound([pI, rI, 0], [pI, rI, JI], !1, !0))
+    function KO(OO) {
+      const DO = [],
+        MO = [],
+        TO = OO.lines,
+        SO = OO.colors,
+        HO = [];
+      let IO = 0;
+      for (let kO = 0; kO < TO.length; kO++) {
+        const OO = TO[kO];
+        for (let TO = 0; TO < OO.length; TO++) {
+          const {
+            x: uO,
+            y: aO,
+            z: QO
+          } = OO[TO];
+          if (MO.push(uO, aO, QO), SO) {
+            const OO = SO[kO],
+              {
+                r: DO,
+                g: MO,
+                b: IO,
+                a: uO
+              } = OO[TO];
+            HO.push(DO, MO, IO, uO)
           }
-        }))
+          TO > 0 && (DO.push(IO - 1), DO.push(IO)), IO++
+        }
       }
-      removeVideoChunks(II, JI) {
-        this.write(["videoChunks"], (iI => {
-          iI.objectStore("videoChunks").delete(wI(II, JI))
-        }))
+      const uO = new EO.b;
+      return uO.indices = DO, uO.positions = MO, SO && (uO.colors = HO), uO
+    }
+
+    function UO(OO) {
+      const DO = OO.dashSize || 3,
+        MO = OO.gapSize || 1,
+        TO = OO.dashNb || 200,
+        SO = OO.points,
+        HO = [],
+        IO = [],
+        uO = LO.p.Zero();
+      let kO, aO, QO, gO = 0,
+        zO = 0;
+      for (QO = 0; QO < SO.length - 1; QO++) SO[QO + 1].subtractToRef(SO[QO], uO), gO += uO.length();
+      const PO = gO / TO,
+        xO = DO * PO / (DO + MO);
+      for (QO = 0; QO < SO.length - 1; QO++) {
+        SO[QO + 1].subtractToRef(SO[QO], uO), kO = Math.floor(uO.length() / PO), uO.normalize();
+        for (let OO = 0; OO < kO; OO++) aO = PO * OO, HO.push(SO[QO].x + aO * uO.x, SO[QO].y + aO * uO.y, SO[QO].z + aO * uO.z), HO.push(SO[QO].x + (aO + xO) * uO.x, SO[QO].y + (aO + xO) * uO.y, SO[QO].z + (aO + xO) * uO.z), IO.push(zO, zO + 1), zO += 2
       }
-      removeVideo(II, JI) {
-        this.write(["videoHeaders", "videoChunks", "videoSequences", "videoProgress"], (iI => {
-          iI.objectStore("videoHeaders").delete([II, JI]), iI.objectStore("videoChunks").delete(wI(II, JI)), iI.objectStore("videoSequences").delete([II, JI]), iI.objectStore("videoProgress").delete([II, JI])
-        }))
+      const XO = new EO.b;
+      return XO.positions = HO, XO.indices = IO, XO
+    }
+
+    function sO(OO, DO) {
+      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const TO = DO.instance,
+        SO = DO.lines,
+        HO = DO.colors;
+      if (TO) {
+        const OO = TO.getVerticesData(CO.l.PositionKind);
+        let DO, MO;
+        HO && (DO = TO.getVerticesData(CO.l.ColorKind));
+        let IO = 0,
+          uO = 0;
+        for (let TO = 0; TO < SO.length; TO++) {
+          const kO = SO[TO];
+          for (let SO = 0; SO < kO.length; SO++) OO[IO] = kO[SO].x, OO[IO + 1] = kO[SO].y, OO[IO + 2] = kO[SO].z, HO && DO && (MO = HO[TO], DO[uO] = MO[SO].r, DO[uO + 1] = MO[SO].g, DO[uO + 2] = MO[SO].b, DO[uO + 3] = MO[SO].a, uO += 4), IO += 3
+        }
+        return TO.updateVerticesData(CO.l.PositionKind, OO, !1, !1), HO && DO && TO.updateVerticesData(CO.l.ColorKind, DO, !1, !1), TO.refreshBoundingInfo(), TO
       }
-      putTelemetry(II) {
-        this.write(["telemetry"], (JI => {
-          JI.objectStore("telemetry").put(II)
-        }))
+      const IO = !!HO,
+        uO = new wO.e(OO, MO, null, void 0, void 0, IO, DO.useVertexAlpha, DO.material);
+      return KO(DO).applyToMesh(uO, DO.updatable), uO
+    }
+
+    function AO(OO, DO) {
+      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const TO = DO.colors ? [DO.colors] : null;
+      return sO(OO, {
+        lines: [DO.points],
+        updatable: DO.updatable,
+        instance: DO.instance,
+        colors: TO,
+        useVertexAlpha: DO.useVertexAlpha,
+        material: DO.material
+      }, MO)
+    }
+
+    function RO(OO, DO) {
+      let MO = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const TO = DO.points,
+        SO = DO.instance,
+        HO = DO.gapSize || 1,
+        IO = DO.dashSize || 3;
+      if (SO) {
+        const OO = OO => {
+          const DO = LO.p.Zero(),
+            MO = OO.length / 6;
+          let HO, IO, uO, kO, aO = 0,
+            QO = 0;
+          for (uO = 0; uO < TO.length - 1; uO++) TO[uO + 1].subtractToRef(TO[uO], DO), aO += DO.length();
+          const gO = aO / MO,
+            zO = SO._creationDataStorage.dashSize,
+            EO = zO * gO / (zO + SO._creationDataStorage.gapSize);
+          for (uO = 0; uO < TO.length - 1; uO++)
+            for (TO[uO + 1].subtractToRef(TO[uO], DO), HO = Math.floor(DO.length() / gO), DO.normalize(), kO = 0; kO < HO && QO < OO.length;) IO = gO * kO, OO[QO] = TO[uO].x + IO * DO.x, OO[QO + 1] = TO[uO].y + IO * DO.y, OO[QO + 2] = TO[uO].z + IO * DO.z, OO[QO + 3] = TO[uO].x + (IO + EO) * DO.x, OO[QO + 4] = TO[uO].y + (IO + EO) * DO.y, OO[QO + 5] = TO[uO].z + (IO + EO) * DO.z, QO += 6, kO++;
+          for (; QO < OO.length;) OO[QO] = TO[uO].x, OO[QO + 1] = TO[uO].y, OO[QO + 2] = TO[uO].z, QO += 3
+        };
+        return (DO.dashNb || DO.dashSize || DO.gapSize || DO.useVertexAlpha || DO.material) && ZO.e.Warn("You have used an option other than points with the instance option. Please be aware that these other options will be ignored."), SO.updateMeshPositions(OO, !1), SO
       }
-      removeTelemetry(II, JI) {
-        this.write(["telemetry"], (iI => {
-          iI.objectStore("telemetry").delete([II, JI])
-        }))
-      }
-      putDom(II) {
-        this.write(["dom"], (JI => {
-          JI.objectStore("dom").put(II)
-        }))
-      }
-      queueDom(II, JI, iI) {
-        this.write(["recordings", "dom", "domTail"], (pI => {
-          pI.objectStore("recordings").put(II), pI.objectStore("dom").put(JI), pI.objectStore("domTail").delete(wI(JI.recordingId, iI))
-        }), (pI => {
-          console.warn(`Session replay couldn't journal page recording chunk ${JI.sequence}; a closing tab may lose it.`, pI), this.write(["recordings", "domTail"], (pI => {
-            pI.objectStore("recordings").put(II), pI.objectStore("domTail").delete(wI(JI.recordingId, iI))
-          }))
-        }))
-      }
-      putDomTail(II) {
-        this.tailRecordings.add(II.recordingId), this.write(["domTail"], (JI => {
-          JI.objectStore("domTail").put(II)
-        }))
-      }
-      removeDomTail(II, JI) {
-        this.write(["domTail"], (iI => {
-          iI.objectStore("domTail").delete(wI(II, JI))
-        }))
-      }
-      removeDom(II, JI) {
-        this.write(["dom"], (iI => {
-          iI.objectStore("dom").delete([II, JI])
-        }))
-      }
-      putTimeline(II) {
-        this.write(["timeline"], (JI => {
-          JI.objectStore("timeline").put(II)
-        }))
-      }
-      removeTimeline(II, JI) {
-        0 !== JI.length && this.write(["timeline"], (iI => {
-          const pI = iI.objectStore("timeline");
-          for (const rI of JI) pI.delete([II, rI])
-        }))
-      }
-      async listRecordings() {
-        const II = await this.open();
-        return await mI(II.transaction("recordings", "readonly").objectStore("recordings").getAll())
-      }
-      async read(II) {
-        const JI = (await this.open()).transaction(["videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"], "readonly"),
-          iI = gI(II.recordingId),
-          pI = II => mI(JI.objectStore(II).getAll(iI)),
-          [rI, EI, wI, MI, uI, xI, kI, eI] = await Promise.all([pI("videoHeaders"), pI("videoChunks"), pI("videoSequences"), pI("videoProgress"), pI("telemetry"), pI("dom"), pI("domTail"), pI("timeline")]);
-        return {
-          recording: II,
-          telemetry: uI,
-          dom: xI,
-          domTails: kI,
-          timeline: eI,
-          video: rI.map((II => {
-            var JI, iI, pI;
-            return {
-              header: II,
-              sequence: null !== (JI = null === (iI = wI.find((JI => JI.segmentId === II.segmentId))) || void 0 === iI ? void 0 : iI.sequence) && void 0 !== JI ? JI : null,
-              progress: null !== (pI = MI.find((JI => JI.segmentId === II.segmentId))) && void 0 !== pI ? pI : null,
-              chunks: EI.filter((JI => JI.segmentId === II.segmentId))
+      const uO = new wO.e(OO, MO, null, void 0, void 0, void 0, DO.useVertexAlpha, DO.material);
+      return UO(DO).applyToMesh(uO, DO.updatable), uO._creationDataStorage = new zO.i, uO._creationDataStorage.dashSize = IO, uO._creationDataStorage.gapSize = HO, uO
+    }
+    let jO = !1;
+    jO || (jO = !0, EO.b.CreateLineSystem = KO, EO.b.CreateDashedLines = UO, zO.d.CreateLines = function(OO, DO) {
+      return AO(OO, {
+        points: DO,
+        updatable: arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+        instance: arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null
+      }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
+    }, zO.d.CreateDashedLines = function(OO, DO, MO, TO, SO) {
+      return RO(OO, {
+        points: DO,
+        dashSize: MO,
+        gapSize: TO,
+        dashNb: SO,
+        updatable: arguments.length > 6 ? arguments[6] : void 0,
+        instance: arguments.length > 7 ? arguments[7] : void 0
+      }, arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null)
+    });
+    MO(43692);
+    var eO = MO(372),
+      yO = MO(861),
+      iO = MO(1489),
+      YO = MO(13),
+      WO = MO(5591),
+      fO = MO(1940),
+      NO = MO(1844),
+      lO = MO(9411),
+      dO = MO(9420),
+      qO = MO(43701),
+      hO = MO(42106),
+      rO = MO(1386);
+    const cO = 1.2,
+      JO = .2,
+      BO = new Set(["Escape", "KeyG"]),
+      mO = {
+        ArrowLeft: -1,
+        ArrowRight: 1
+      },
+      FO = "ArrowUp",
+      tO = new Set([...Object.keys(mO), FO, "ArrowDown"]),
+      oO = 32,
+      vO = 1,
+      VO = 10,
+      bO = "F4",
+      GO = "Period",
+      nO = Math.PI / 2 - .001,
+      OD = Math.PI / 6,
+      DD = Math.PI / 6,
+      MD = 1.08,
+      TD = [{
+        name: "X",
+        direction: [1, 0, 0],
+        colour: "#e5534b"
+      }, {
+        name: "Y",
+        direction: [0, 1, 0],
+        colour: "#57ab5a"
+      }, {
+        name: "Z",
+        direction: [0, 0, 1],
+        colour: "#539bf5"
+      }],
+      SD = 24,
+      HD = 7,
+      ID = 4,
+      uD = .01,
+      kD = 4;
+
+    function aD(OO) {
+      let {
+        heatmap: DO,
+        scale: MO,
+        fullyOpaqueFrom: LO,
+        bounds: gO,
+        fitBounds: zO,
+        schematic: EO,
+        controls: PO,
+        onStepTime: xO,
+        onShowAllTime: pO,
+        onTogglePlaying: wO,
+        getReadout: CO = null
+      } = OO;
+      const {
+        t: ZO
+      } = (0, iO.E)(), {
+        clientEscMenuOptions: KO
+      } = (0, YO.n)(["clientEscMenuOptions"]), UO = (0, TO.useRef)(null), AO = (0, TO.useRef)(null), RO = (0, TO.useRef)(null), jO = (0, WO.b)(UO), [vO, OD] = (0, TO.useState)(!1), [DD, MD] = (0, TO.useState)(!1), [TD, SD] = (0, TO.useState)(!0), HD = (0, TO.useRef)(!1), [ID, kD] = (0, TO.useState)(!1), aD = DD || !TD && ID, [CD, UD] = (0, TO.useState)(!1), [sD, AD] = (0, TO.useState)(!0), [RD, jD] = (0, TO.useState)(null), eD = gO.min, [yD, iD] = (0, TO.useState)(eD);
+      yD[0] === eD[0] && yD[1] === eD[1] && yD[2] === eD[2] || (iD(eD), null !== RD && jD({
+        ...RD,
+        position: ZD(RD.position, ZD(yD, KD(eD, -1)))
+      }));
+      const YD = (0, TO.useMemo)((() => function(OO) {
+          return [OO.max[0] - OO.min[0] + 1, OO.max[1] - OO.min[1] + 1, OO.max[2] - OO.min[2] + 1]
+        }(gO)), [gO]),
+        WD = (0, TO.useMemo)((() => function(OO, DO) {
+          const MO = [],
+            TO = [];
+          for (const [SO, HO] of Object.entries(OO.frequencies)) {
+            const OO = Number(SO);
+            for (const [SO, IO] of Object.entries(HO)) {
+              const HO = Number(SO);
+              for (const [SO, uO] of Object.entries(IO)) uO <= 0 || (MO.push(OO - DO[0], HO - DO[1], Number(SO) - DO[2]), TO.push(uO))
             }
-          }))
-        }
-      }
-      async deleteRecording(II) {
-        const JI = (await this.open()).transaction([...rI], "readwrite");
-        JI.objectStore("recordings").delete(II);
-        for (const iI of rI.slice(1)) JI.objectStore(iI).delete(gI(II));
-        await EI(JI)
-      }
-      async forgetSent(II, JI) {
-        const iI = (await this.open()).transaction([...rI], "readwrite"),
-          {
-            recordingId: pI
-          } = II;
-        iI.objectStore("recordings").put(II);
-        for (const rI of JI.videoSegmentIds) iI.objectStore("videoHeaders").delete([pI, rI]), iI.objectStore("videoChunks").delete(wI(pI, rI)), iI.objectStore("videoSequences").delete([pI, rI]), iI.objectStore("videoProgress").delete([pI, rI]);
-        for (const rI of JI.telemetrySequences) iI.objectStore("telemetry").delete([pI, rI]);
-        for (const rI of JI.domSequences) iI.objectStore("dom").delete([pI, rI]);
-        for (const rI of JI.domTailChunks) iI.objectStore("domTail").delete(wI(pI, rI));
-        for (const rI of JI.timelineUuids) iI.objectStore("timeline").delete([pI, rI]);
-        await EI(iI)
-      }
-      write(II, JI) {
-        let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : II => {
-          this.fail(II)
-        };
-        if (this.failed) return;
-        const pI = pI => {
-          try {
-            var rI;
-            const mI = pI.transaction(II, "readwrite");
-            JI(mI), null === (rI = mI.commit) || void 0 === rI || rI.call(mI), EI(mI).catch(iI)
-          } catch (mI) {
-            iI(mI)
           }
-        };
-        null === this.db ? this.open().then(pI, (II => {
-          this.fail(II)
-        })) : pI(this.db)
-      }
-      fail(II) {
-        this.failed || (this.failed = !0, console.warn("Session replay can't keep its upload journal; what a closing tab leaves unsent will be lost.", II), this.dropTails())
-      }
-      dropTails() {
-        if (null === this.db || 0 === this.tailRecordings.size) return;
-        const II = II => {
-          console.warn("Session replay couldn't drop its page recording tails from its upload journal.", II)
-        };
+          return {
+            positions: Int32Array.from(MO),
+            values: Float64Array.from(TO),
+            count: TO.length
+          }
+        }(DO, eD)), [DO, eD]),
+        fD = cO * KO.cameraFOV / 100,
+        ND = jO.height > 0 ? jO.width / jO.height : 1,
+        lD = (0, TO.useMemo)((() => function(OO, DO) {
+          return {
+            min: [OO.min[0] - DO[0], OO.min[1] - DO[1], OO.min[2] - DO[2]],
+            max: [OO.max[0] - DO[0] + 1, OO.max[1] - DO[1] + 1, OO.max[2] - DO[2] + 1]
+          }
+        }(zO, eD)), [zO, eD]),
+        dD = XD(lD, ND, fD),
+        qD = null !== RD && void 0 !== RD ? RD : dD,
+        hD = (0, TO.useRef)({
+          fittedView: dD,
+          fieldOfView: fD,
+          mouseSensitivity: KO.mouseSensitivity,
+          canLock: TD
+        });
+      hD.current = {
+        fittedView: dD,
+        fieldOfView: fD,
+        mouseSensitivity: KO.mouseSensitivity,
+        canLock: TD
+      };
+      const rD = (0, TO.useMemo)((() => {
+          if (!aD) return null;
+          const OO = (OO, MO, TO) => {
+              var SO, HO, IO;
+              return null !== (SO = null === (HO = DO.frequencies[OO + eD[0]]) || void 0 === HO || null === (IO = HO[MO + eD[1]]) || void 0 === IO ? void 0 : IO[TO + eD[2]]) && void 0 !== SO ? SO : 0
+            },
+            TO = function(OO, DO, MO, TO) {
+              let SO = 0,
+                HO = 1 / 0;
+              for (const LO of [0, 1, 2]) {
+                if (0 === DO[LO]) {
+                  if (OO[LO] < 0 || OO[LO] > MO[LO]) return null;
+                  continue
+                }
+                const TO = (0 - OO[LO]) / DO[LO],
+                  IO = (MO[LO] - OO[LO]) / DO[LO];
+                SO = Math.max(SO, Math.min(TO, IO)), HO = Math.min(HO, Math.max(TO, IO))
+              }
+              if (SO > HO) return null;
+              const IO = [0, 1, 2].map((TO => Math.min(MO[TO] - 1, Math.max(0, Math.floor(OO[TO] + DO[TO] * SO))))),
+                uO = [0, 1, 2].map((OO => Math.sign(DO[OO]))),
+                kO = [0, 1, 2].map((MO => {
+                  if (0 === uO[MO]) return 1 / 0;
+                  return ((uO[MO] > 0 ? IO[MO] + 1 : IO[MO]) - OO[MO]) / DO[MO]
+                })),
+                aO = [0, 1, 2].map((OO => 0 === uO[OO] ? 1 / 0 : Math.abs(1 / DO[OO])));
+              let QO = null;
+              for (;;) {
+                const OO = TO(IO[0], IO[1], IO[2]);
+                if (OO >= 1) return IO;
+                OO > 0 && (QO = [IO[0], IO[1], IO[2]]);
+                const DO = kO[0] < kO[1] ? kO[0] < kO[2] ? 0 : 2 : kO[1] < kO[2] ? 1 : 2;
+                if (kO[DO] > HO) return QO;
+                if (IO[DO] += uO[DO], kO[DO] += aO[DO], IO[DO] < 0 || IO[DO] >= MO[DO]) return QO
+              }
+            }(qD.position, PD(qD), YD, ((DO, TO, SO) => (0, lO.x)(OO(DO, TO, SO), MO, LO)));
+          return null === TO ? null : {
+            x: TO[0] + eD[0],
+            y: TO[1] + eD[1],
+            z: TO[2] + eD[2],
+            value: OO(TO[0], TO[1], TO[2])
+          }
+        }), [aD, DO, eD, qD, YD, MO, LO]),
+        {
+          keyHandlers: cD
+        } = (0, dO.f)({
+          isEnabled: aD,
+          claimedKeyCodes: tO,
+          UE: OO => {
+            jD((DO => function(OO, DO) {
+              const MO = [Math.sin(OO.heading), 0, Math.cos(OO.heading)],
+                TO = ZD(ZD(KD(MO, DO.forward), KD(xD(OO.heading), DO.right)), [0, DO.up, 0]);
+              return {
+                ...OO,
+                position: ZD(OO.position, TO)
+              }
+            }(null !== DO && void 0 !== DO ? DO : hD.current.fittedView, OO)))
+          },
+          onZoomChange: UD
+        });
+      (0, TO.useEffect)((() => {
+        const OO = AO.current;
+        if (!OO) return;
+        let DO;
         try {
-          const JI = this.db.transaction(["domTail"], "readwrite");
-          for (const II of this.tailRecordings) JI.objectStore("domTail").delete(gI(II));
-          EI(JI).catch(II)
-        } catch (JI) {
-          II(JI)
+          DO = function(OO, DO) {
+            const MO = new SO.d(OO, !0, {
+                stencil: !1
+              }, !0),
+              TO = new HO.e(MO),
+              [LO, gO, zO] = lO.N;
+            TO.clearColor = new aO.e(LO / 255, gO / 255, zO / 255, 1);
+            const EO = new IO.c("Heatmap3DCamera", QO.k.Zero(), TO);
+            EO.fov = DO, EO.minZ = .05;
+            const PO = new uO.c("Heatmap3DLight", new QO.k(.4, 1, -.6), TO);
+            PO.diffuse = aO.d.White(), PO.groundColor = aO.d.Black(), PO.specular = aO.d.Black();
+            const xO = new kO.c("Heatmap3DCellMaterial", TO);
+            xO.diffuseColor = new aO.d(.4, .4, .4), xO.emissiveColor = new aO.d(.62, .62, .62), xO.specularColor = aO.d.Black();
+            const pO = XO("Heatmap3DCells", {
+              size: 1
+            }, TO);
+            pO.material = xO, pO.dW = !1, pO.FW = !0, pO.isVisible = !1;
+            const wO = XO("Heatmap3DTranslucentCells", {
+              size: 1
+            }, TO);
+            wO.material = xO, wO.hasVertexAlpha = !0, wO.dW = !1, wO.FW = !0, wO.isVisible = !1;
+            const CO = new kO.c("Heatmap3DSchematicMaterial", TO);
+            CO.diffuseColor = new aO.d(.6, .6, .6), CO.emissiveColor = new aO.d(.4, .4, .4), CO.specularColor = aO.d.Black();
+            const ZO = XO("Heatmap3DSchematicBlocks", {
+              size: 1
+            }, TO);
+            ZO.material = CO, ZO.dW = !1, ZO.FW = !0, ZO.isVisible = !1;
+            const KO = sO("Heatmap3DTarget", {
+              lines: ED([-.52, -.52, -.52], [.52, .52, .52])
+            }, TO);
+            return KO.color = new aO.d(.06, .14, .23), KO.renderingGroupId = 1, KO.dW = !1, KO.isVisible = !1, {
+              engine: MO,
+              TO: TO,
+              camera: EO,
+              cells: pO,
+              translucentCells: wO,
+              translucent: {
+                Qz: new Float32Array(0),
+                colours: new Float32Array(0),
+                count: 0
+              },
+              translucentSortedFrom: null,
+              schematicBlocks: ZO,
+              targetOutline: KO,
+              chunkGrid: null,
+              chunkGridCentre: null,
+              chunkGridOrigin: null,
+              targetFieldOfView: DO,
+              needsRender: !0
+            }
+          }(OO, hD.current.fieldOfView)
+        } catch (MO) {
+          return console.error("Failed to start the 3D heatmap", MO), void OD(!0)
         }
-      }
-      open() {
-        return this.opening ??= new Promise(((II, JI) => {
-          const iI = indexedDB.open(pI.g, 5);
-          iI.onupgradeneeded = II => {
-            const JI = iI.result;
-            II.oldVersion < 1 && (JI.createObjectStore("recordings", {
-              keyPath: "recordingId"
-            }), JI.createObjectStore("videoHeaders", {
-              keyPath: ["recordingId", "segmentId"]
-            }), JI.createObjectStore("videoChunks", {
-              keyPath: ["recordingId", "segmentId", "index"]
-            }), JI.createObjectStore("videoSequences", {
-              keyPath: ["recordingId", "segmentId"]
-            }), JI.createObjectStore("telemetry", {
-              keyPath: ["recordingId", "sequence"]
-            })), II.oldVersion < 2 && JI.createObjectStore("videoProgress", {
-              keyPath: ["recordingId", "segmentId"]
-            }), II.oldVersion < 3 && JI.createObjectStore("dom", {
-              keyPath: ["recordingId", "sequence"]
-            }), II.oldVersion < 4 && JI.createObjectStore("domTail", {
-              keyPath: ["recordingId", "chunkIndex", "fromChar"]
-            }), JI.createObjectStore("timeline", {
-              keyPath: ["recordingId", "uuid"]
-            })
+        return RO.current = DO, DO.engine.runRenderLoop((() => {
+          const OO = DO.camera;
+          OO.fov !== DO.targetFieldOfView && (OO.fov += (DO.targetFieldOfView - OO.fov) * (OO.fov > DO.targetFieldOfView ? .3 : .2), Math.abs(DO.targetFieldOfView - OO.fov) < 5e-4 && (OO.fov = DO.targetFieldOfView), DO.needsRender = !0), DO.needsRender && (DO.TO.render(), DO.needsRender = !DO.TO.isReady() || !DO.engine.areAllEffectsReady())
+        })), () => {
+          RO.current = null, DO.engine.dispose()
+        }
+      }), []), (0, TO.useEffect)((() => {
+        const OO = AO.current;
+        if (!OO) return;
+        const DO = () => {
+            HD.current = !1, MD(document.pointerLockElement === OO)
+          },
+          MO = () => {
+            HD.current && (HD.current = !1, SD(!1))
+          },
+          TO = DO => {
+            const MO = !hD.current.canLock && document.activeElement === OO && 0 !== (1 & DO.buttons);
+            if (document.pointerLockElement !== OO && !MO) return;
+            const TO = hD.current.mouseSensitivity * hO.f;
+            jD((OO => function(OO, DO, MO) {
+              const TO = 2 * Math.PI;
+              return {
+                ...OO,
+                heading: ((OO.heading + DO) % TO + TO) % TO,
+                pitch: Math.max(-nO, Math.min(nO, OO.pitch + MO))
+              }
+            }(null !== OO && void 0 !== OO ? OO : hD.current.fittedView, DO.movementX * TO, DO.movementY * TO)))
           };
-          let rI = !1;
-          iI.onblocked = () => {
-            rI = !0, JI(new Error("An older tab holds the upload journal at an earlier version"))
-          }, iI.onsuccess = () => {
-            rI ? iI.result.close() : (this.db = iI.result, this.db.onversionchange = () => {
-              var II;
-              this.dropTails(), null === (II = this.db) || void 0 === II || II.close(), this.db = null, this.opening = null
-            }, II(iI.result))
-          }, iI.onerror = () => {
-            JI(iI.error)
+        return document.addEventListener("pointerlockchange", DO), document.addEventListener("pointerlockerror", MO), document.addEventListener("pointermove", TO), () => {
+          document.removeEventListener("pointerlockchange", DO), document.removeEventListener("pointerlockerror", MO), document.removeEventListener("pointermove", TO), document.pointerLockElement === OO && (0, qO.c)()
+        }
+      }), []), (0, TO.useEffect)((() => {
+        const OO = RO.current;
+        null !== OO && 0 !== jO.width && 0 !== jO.height && (OO.engine.resize(), OO.needsRender = !0)
+      }), [jO.width, jO.height]), (0, TO.useEffect)((() => {
+        const OO = RO.current;
+        null !== OO && (OO.targetFieldOfView = fD * (CD ? JO : 1))
+      }), [fD, CD]), (0, TO.useEffect)((() => {
+        const OO = RO.current;
+        null !== OO && function(OO, DO, MO, TO) {
+          const SO = [],
+            HO = [],
+            IO = [],
+            uO = [];
+          for (let kO = 0; kO < DO.count; kO++) {
+            const OO = DO.values[kO],
+              aO = (0, lO.x)(OO, MO, TO);
+            if (aO <= 0) continue;
+            const [QO, LO, gO] = (0, lO.q)((0, lO.F)(OO, MO)), zO = aO >= 1;
+            (zO ? SO : IO).push(DO.positions[3 * kO] + .5, DO.positions[3 * kO + 1] + .5, DO.positions[3 * kO + 2] + .5), (zO ? HO : uO).push(QO / 255, LO / 255, gO / 255, aO)
           }
-        })), this.opening
-      }
-    }
-  },
-  42894: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => wI,
-      g: () => mI,
-      h: () => gI
-    });
-    var pI = iI(42882);
-    const rI = new TextEncoder;
-
-    function mI(II, JI) {
-      return new Blob([rI.encode(`${JSON.stringify(II)}\n`), JI], {
-        type: "text/plain"
+          gD(OO.cells, Float32Array.from(SO), Float32Array.from(HO), HO.length / 4), OO.translucent = {
+            Qz: Float32Array.from(IO),
+            colours: Float32Array.from(uO),
+            count: uO.length / 4
+          }, OO.translucentSortedFrom = null, zD(OO), OO.needsRender = !0
+        }(OO, WD, MO, LO)
+      }), [WD, MO, LO]), (0, TO.useEffect)((() => {
+        const OO = RO.current;
+        null !== OO && function(OO, DO) {
+          OO.chunkGridOrigin = DO, OO.chunkGridCentre = null, LD(OO)
+        }(OO, gO.min)
+      }), [gO]), (0, TO.useEffect)((() => {
+        const OO = RO.current;
+        null !== OO && function(OO, DO, MO) {
+          const TO = [],
+            SO = [];
+          if (null !== DO) {
+            const {
+              positions: OO,
+              colours: HO,
+              count: IO
+            } = DO.surface;
+            for (let DO = 0; DO < IO; DO++) {
+              const IO = [OO[3 * DO], OO[3 * DO + 1], OO[3 * DO + 2]];
+              [0, 1, 2].every((OO => IO[OO] >= MO.min[OO] - oO && IO[OO] <= MO.max[OO] + oO)) && (TO.push(IO[0] - MO.min[0] + .5, IO[1] - MO.min[1] + .5, IO[2] - MO.min[2] + .5), SO.push(HO[3 * DO] / 255, HO[3 * DO + 1] / 255, HO[3 * DO + 2] / 255, 1))
+            }
+          }
+          gD(OO.schematicBlocks, Float32Array.from(TO), Float32Array.from(SO), SO.length / 4), OO.needsRender = !0
+        }(OO, EO, gO)
+      }), [EO, gO]), (0, TO.useEffect)((() => {
+        const OO = RO.current;
+        null !== OO && null !== OO.chunkGrid && (OO.chunkGrid.isVisible = sD, OO.needsRender = !0)
+      }), [sD, gO]), (0, TO.useEffect)((() => {
+        const OO = RO.current;
+        null !== OO && function(OO, DO, MO) {
+          const {
+            camera: TO
+          } = OO;
+          TO.position.set(DO.position[0], DO.position[1], DO.position[2]), TO.rotation.set(DO.pitch, DO.heading, 0);
+          const SO = (VO + 1) * yO.g.UL * Math.sqrt(3);
+          TO.maxZ = Math.max(SO, Math.hypot(...ZD(DO.position, KD(wD({
+            min: [0, 0, 0],
+            max: MO
+          }), -1))) + 2 * Math.hypot(...MO)), LD(OO), zD(OO), OO.needsRender = !0
+        }(OO, qD, YD)
+      }), [qD, YD]), (0, TO.useEffect)((() => {
+        const OO = RO.current;
+        null !== OO && (OO.targetOutline.isVisible = null !== rD, null !== rD && OO.targetOutline.position.set(rD.x - eD[0] + .5, rD.y - eD[1] + .5, rD.z - eD[2] + .5), OO.needsRender = !0)
+      }), [rD, eD]);
+      return (0, rO.jsxs)("div", {
+        className: "StudioHeatmapMap StudioHeatmap3D",
+        ref: UO,
+        children: [(0, rO.jsx)("canvas", {
+          className: "StudioHeatmapMapCanvas",
+          ref: AO,
+          style: {
+            width: `${jO.width}px`,
+            height: `${jO.height}px`
+          },
+          tabIndex: 0,
+          "aria-label": ZO("3D heatmap"),
+          onClick: () => {
+            const OO = AO.current;
+            if (null === OO) return;
+            if (OO.focus({
+                preventScroll: !0
+              }), DD || !TD) return;
+            const DO = OO.requestPointerLock();
+            DO instanceof Promise ? DO.catch((OO => {
+              OO instanceof DOMException && ("WrongDocumentError" === OO.name || "NotSupportedError" === OO.name) && SD(!1)
+            })) : HD.current = !0
+          },
+          ...cD,
+          onKeyDown: OO => {
+            if (aD && BO.has(OO.code)) return OO.preventDefault(), void(() => {
+              const OO = AO.current;
+              null !== OO && document.pointerLockElement === OO ? (0, qO.c)() : null === OO || void 0 === OO || OO.blur()
+            })();
+            const DO = mO[OO.code];
+            return aD && void 0 !== DO ? (OO.preventDefault(), void xO(DO)) : aD && (0, dO.d)("replayPlayPause", OO.code) && !(0, dO.d)("Zoom", OO.code) ? (OO.preventDefault(), void(OO.repeat || wO())) : aD && OO.code === FO ? (OO.preventDefault(), void pO()) : aD && OO.code === GO ? (OO.preventDefault(), void jD(null)) : aD && OO.code === bO ? (OO.preventDefault(), void AD((OO => !OO))) : void cD.onKeyDown(OO)
+          },
+          onFocus: () => {
+            kD(!0)
+          },
+          onBlur: () => {
+            kD(!1), cD.onBlur()
+          }
+        }), vO && (0, rO.jsx)("div", {
+          className: "StudioHeatmap3DUnavailable SmallTextLight",
+          children: ZO("3D view isn't available in this browser.")
+        }), aD && (0, rO.jsx)("div", {
+          className: "StudioHeatmap3DCrosshair"
+        }), (0, rO.jsx)("div", {
+          className: "StudioHeatmap3DCoordinates SmallTextLight",
+          children: qD.position.map(((OO, DO) => (OO + eD[DO]).toFixed(2))).join(" ")
+        }), sD && (0, rO.jsx)(QD, {
+          heading: qD.heading,
+          pitch: qD.pitch,
+          onViewFrom: OO => {
+            const DO = KD(OO, -1),
+              MO = 0 === DO[1] ? {
+                heading: Math.atan2(DO[0], DO[2]),
+                pitch: 0
+              } : {
+                heading: qD.heading,
+                pitch: DO[1] < 0 ? nO : -nO
+              };
+            jD(XD(lD, ND, fD, MO))
+          },
+          onTurn: (OO, DO) => {
+            jD((MO => function(OO, DO, MO, TO) {
+              return pD(OO, DO, {
+                heading: OO.heading + MO * uD,
+                pitch: Math.max(-nO, Math.min(nO, OO.pitch + TO * uD))
+              })
+            }(null !== MO && void 0 !== MO ? MO : hD.current.fittedView, wD(lD), OO, DO)))
+          },
+          onFlip: () => {
+            jD((OO => function(OO, DO) {
+              return pD(OO, DO, {
+                heading: OO.heading + Math.PI,
+                pitch: -OO.pitch
+              })
+            }(null !== OO && void 0 !== OO ? OO : hD.current.fittedView, wD(lD))))
+          }
+        }), null !== rD && (0, rO.jsx)("div", {
+          className: "StudioHeatmapMapReadout SmallTextLight",
+          children: null === CO ? ZO("studio:heatmapBlockReadout", {
+            x: rD.x,
+            y: rD.y,
+            z: rD.z,
+            count: (0, eO.M)(rD.value)
+          }) : CO(rD.x, rD.y, rD.z, rD.value)
+        }), (0, rO.jsxs)("div", {
+          className: "StudioHeatmapMapControls",
+          children: [PO, (0, rO.jsx)(fO.X, {
+            active: null === RD,
+            onClick: () => {
+              jD(null)
+            },
+            children: (0, rO.jsx)(NO.b, {
+              name: "eye"
+            })
+          })]
+        })]
       })
     }
-    class EI {
-      constructor(II, JI) {
-        let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
-        this.token = II, this.relay = JI, this.nowMs = iI, this.refused = !1, this.skipUntilMs = 0
-      }
-      async send(II, JI, iI, rI, EI) {
-        if (this.goesDirect(JI, iI)) return null;
-        const gI = mI({
-            token: this.token,
-            contentType: iI,
-            target: II
-          }, JI),
-          wI = {
-            method: "POST",
-            headers: {
-              "Content-Type": "text/plain"
-            },
-            body: gI,
-            signal: rI
-          };
-        let MI;
-        try {
-          const II = JI.byteLength <= pI.e ? await pI.h.fetch(this.relay.url, wI, gI.size, iI) : await fetch(this.relay.url, wI);
-          if (!II.ok) throw new Error(`HTTP ${II.status}`);
-          if (MI = await II.json(), "refused" !== MI.outcome && ("forwarded" !== MI.outcome || !Number.isInteger(MI.status))) throw new Error(`Unexpected relay answer ${JSON.stringify(MI)}`)
-        } catch (uI) {
-          if (!0 === (null === EI || void 0 === EI ? void 0 : EI.aborted)) throw uI;
-          return console.warn("Session replay couldn't relay an upload through the part joiner; uploading straight to storage.", uI), this.skipUntilMs = this.nowMs() + 12e4, null
-        }
-        return "refused" === MI.outcome ? (console.info(`Session replay's part joiner refused to relay (${MI.reason}); uploading straight to storage.`), this.refused = !0, null) : MI.status
-      }
-      beacon(II, JI, iI, pI) {
-        if (this.goesDirect(JI, iI)) return null;
-        const rI = mI({
-          token: this.token,
-          contentType: iI,
-          target: II
-        }, JI);
-        return pI.sendUploadBeacon(this.relay.url, rI, rI.size)
-      }
-      goesDirect(II, JI) {
-        return this.refused || this.nowMs() < this.skipUntilMs || II.byteLength > this.relay.maxBytes || "video/mp4" === JI
-      }
-    }
 
-    function gI(II) {
-      return void 0 === (null === II || void 0 === II ? void 0 : II.relay) ? null : new EI(II.token, II.relay)
-    }
-    class wI {
-      constructor() {
-        this.relays = new Map
-      }
-      for (II) {
-        let JI = this.relays.get(II.recordingId);
-        return void 0 === JI && (JI = gI(II.partJoiner), this.relays.set(II.recordingId, JI)), JI
-      }
-    }
-  },
-  42907: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => PI,
-      g: () => eI,
-      i: () => wI
-    });
-    var pI = iI(42882),
-      rI = iI(1592),
-      mI = iI(42898);
-    const EI = 1024;
-
-    function gI(II) {
-      return 6e4 + Math.ceil(II / 16384 * 1e3)
-    }
-
-    function wI(II, JI, iI) {
-      const rI = new FormData;
-      let mI = JI.byteLength + EI;
-      for (const [EI, gI] of Object.entries(II.fields)) rI.append(EI, gI), mI += (0, pI.k)(EI) + (0, pI.k)(gI);
-      return rI.append("file", new Blob([JI], {
-        type: iI
-      })), {
-        form: rI,
-        byteLength: mI
-      }
-    }
-
-    function MI(II, JI, iI) {
-      return new mI.c(`Segment ${II} failed with ${JI}${null===iI?"":` (${iI})`}`, JI, iI)
-    }
-
-    function uI(II) {
-      if (II < 200 || II > 299) throw MI("POST", II, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
-    }
-
-    function xI(II, JI) {
-      if ((II < 200 || II > 299) && (!JI || 412 !== II)) throw MI("PUT", II, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
-    }
-    async function kI(II) {
-      var JI, iI;
-      if (II.ok) return null;
-      let pI;
-      try {
-        pI = await II.text()
-      } catch (rI) {
-        return console.warn("Session replay couldn't read storage's error answer", rI), null
-      }
-      return null !== (JI = null === (iI = /<Code>([^<]+)<\/Code>/.exec(pI)) || void 0 === iI ? void 0 : iI[1]) && void 0 !== JI ? JI : null
-    }
-    class eI {
-      constructor(II) {
-        var JI;
-        let iI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this.segmentUploadUrl = II, this.deadline = void 0, this.relay = void 0, this.deadline = iI.deadline, this.relay = null !== (JI = iI.relay) && void 0 !== JI ? JI : null
-      }
-      requestPutUrl(II) {
-        return this.presign(II)
-      }
-      requestPostTargets(II) {
-        return this.presign(II)
-      }
-      async presign(II) {
-        const JI = await fetch(this.segmentUploadUrl, {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json"
-          },
-          body: JSON.stringify(II),
-          signal: this.signal(6e4)
-        });
-        if (!JI.ok) throw new mI.c(`Segment presign failed with ${JI.status}`, JI.status);
-        return await JI.json()
-      }
-      async put(II, JI, iI, rI) {
-        const mI = await this.sendThroughRelay({
-          method: "PUT",
-          url: II,
-          ifNoneMatch: rI
-        }, JI, iI);
-        if (null !== mI) return void xI(mI, rI);
-        const EI = {
-            method: "PUT",
-            headers: {
-              "Content-Type": iI,
-              ...rI ? {
-                "If-None-Match": "*"
-              } : {}
-            },
-            body: JI,
-            signal: this.signal(gI(JI.byteLength))
-          },
-          wI = JI.byteLength <= pI.e ? await pI.h.fetch(II, EI, JI.byteLength, iI) : await fetch(II, EI);
-        xI(wI.status, rI, await kI(wI))
-      }
-      async post(II, JI, iI) {
-        const rI = await this.sendThroughRelay({
-          method: "POST",
-          url: II.url,
-          fields: II.fields
-        }, JI, iI);
-        if (null !== rI) return void uI(rI);
-        const {
-          form: mI,
-          byteLength: EI
-        } = wI(II, JI, iI), MI = {
-          method: "POST",
-          body: mI,
-          signal: this.signal(gI(EI))
-        }, xI = EI <= pI.e ? await pI.h.fetch(II.url, MI, EI, iI) : await fetch(II.url, MI);
-        uI(xI.status, await kI(xI))
-      }
-      async sendThroughRelay(II, JI, iI) {
-        return null === this.relay ? null : await this.relay.send(II, JI, iI, this.signal(gI(JI.byteLength)), this.deadline)
-      }
-      signal(II) {
-        const JI = (0, rI.v)(II);
-        return void 0 === this.deadline ? JI : (0, rI.n)([this.deadline, JI])
-      }
-    }
-    class PI {
-      async requestPutUrl(II) {
-        return {
-          uploadUrl: "",
-          ifNoneMatch: !1
-        }
-      }
-      async requestPostTargets(II) {
-        return {
-          targets: Array.from({
-            length: II.parts.count
-          }, (() => ({
-            url: "",
-            fields: {}
-          }))),
-          expiresInSecs: 900
-        }
-      }
-      put() {
-        return Promise.resolve()
-      }
-      post() {
-        return Promise.resolve()
-      }
-    }
-  },
-  42857: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => EI
-    });
-    var pI = iI(41562),
-      rI = iI.n(pI);
-
-    function mI() {
-      return rI()('(()=>{var II={12:(II,JI,iI)=>{function pI(){return"object"===typeof process&&"object"===typeof process.versions&&"undefined"!==typeof process.versions.node}function rI(II){return II instanceof Uint8Array&&(!pI()||!Buffer.isBuffer(II))}function mI(II){return II instanceof ArrayBuffer}function EI(II){return!!pI()&&Buffer.isBuffer(II)}var gI=iI(21).c,wI=iI(28).e,MI="Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";JI.c=function(II){if(!rI(II)&&!mI(II)&&!EI(II))throw new TypeError(MI);var JI=!1,iI=!1;rI(II)?JI=!0:mI(II)&&(iI=!0,II=new Uint8Array(II));var pI,gI,uI,xI=new wI(II),kI=xI.maxCompressedLength();if(JI?(pI=new Uint8Array(kI),uI=xI.compressToBuffer(pI)):iI?(pI=new ArrayBuffer(kI),gI=new Uint8Array(pI),uI=xI.compressToBuffer(gI)):(pI=Buffer.alloc(kI),uI=xI.compressToBuffer(pI)),!pI.slice){var eI=new Uint8Array(Array.prototype.slice.call(pI,0,uI));if(JI)return eI;if(iI)return eI.buffer;throw new Error("Not implemented")}return pI.slice(0,uI)}},28:(II,JI)=>{var iI=new Array(15);function pI(II,JI){return 506832829*II>>>JI}function rI(II,JI){return II[JI]+(II[JI+1]<<8)+(II[JI+2]<<16)+(II[JI+3]<<24)}function mI(II,JI,iI){return II[JI]===II[iI]&&II[JI+1]===II[iI+1]&&II[JI+2]===II[iI+2]&&II[JI+3]===II[iI+3]}function EI(II,JI,iI,pI,rI){return iI<=60?(pI[rI]=iI-1<<2,rI+=1):iI<256?(pI[rI]=240,pI[rI+1]=iI-1,rI+=2):(pI[rI]=244,pI[rI+1]=iI-1&255,pI[rI+2]=iI-1>>>8,rI+=3),function(II,JI,iI,pI,rI){var mI;for(mI=0;mI<rI;mI++)iI[pI+mI]=II[JI+mI]}(II,JI,pI,rI,iI),rI+iI}function gI(II,JI,iI,pI){return pI<12&&iI<2048?(II[JI]=1+(pI-4<<2)+(iI>>>8<<5),II[JI+1]=255&iI,JI+2):(II[JI]=2+(pI-1<<2),II[JI+1]=255&iI,II[JI+2]=iI>>>8,JI+3)}function wI(II,JI,iI,pI){for(;pI>=68;)JI=gI(II,JI,iI,64),pI-=64;return pI>64&&(JI=gI(II,JI,iI,60),pI-=60),gI(II,JI,iI,pI)}function MI(II,JI,gI,MI,uI){for(var xI=1;1<<xI<=gI&&xI<=14;)xI+=1;var kI=32-(xI-=1);"undefined"===typeof iI[xI]&&(iI[xI]=new Uint16Array(1<<xI));var eI,PI=iI[xI];for(eI=0;eI<PI.length;eI++)PI[eI]=0;var DI,LI,XI,HI,qI,hI,ZI,KI,yI,cI,nI=JI+gI,CI=JI,FI=JI,NI=!0;if(gI>=15)for(DI=nI-15,XI=pI(rI(II,JI+=1),kI);NI;){hI=32,HI=JI;do{if(LI=XI,ZI=hI>>>5,hI+=1,HI=(JI=HI)+ZI,JI>DI){NI=!1;break}XI=pI(rI(II,HI),kI),qI=CI+PI[LI],PI[LI]=JI-CI}while(!mI(II,JI,qI));if(!NI)break;uI=EI(II,FI,JI-FI,MI,uI);do{for(KI=JI,yI=4;JI+yI<nI&&II[JI+yI]===II[qI+yI];)yI+=1;if(JI+=yI,uI=wI(MI,uI,KI-qI,yI),FI=JI,JI>=DI){NI=!1;break}PI[pI(rI(II,JI-1),kI)]=JI-1-CI,qI=CI+PI[cI=pI(rI(II,JI),kI)],PI[cI]=JI-CI}while(mI(II,JI,qI));if(!NI)break;XI=pI(rI(II,JI+=1),kI)}return FI<nI&&(uI=EI(II,FI,nI-FI,MI,uI)),uI}function uI(II){this.array=II}uI.prototype.maxCompressedLength=function(){var II=this.array.length;return 32+II+Math.floor(II/6)},uI.prototype.compressToBuffer=function(II){var JI,iI=this.array,pI=iI.length,rI=0,mI=0;for(mI=function(II,JI,iI){do{JI[iI]=127&II,(II>>>=7)>0&&(JI[iI]+=128),iI+=1}while(II>0);return iI}(pI,II,mI);rI<pI;)mI=MI(iI,rI,JI=Math.min(pI-rI,65536),II,mI),rI+=JI;return mI},JI.e=uI},21:(II,JI)=>{var iI=[0,255,65535,16777215,4294967295];function pI(II,JI,iI,pI,rI){var mI;for(mI=0;mI<rI;mI++)iI[pI+mI]=II[JI+mI]}function rI(II,JI,iI,pI){var rI;for(rI=0;rI<pI;rI++)II[JI+rI]=II[JI-iI+rI]}function mI(II){this.array=II,this.pos=0}mI.prototype.readUncompressedLength=function(){for(var II,JI,iI=0,pI=0;pI<32&&this.pos<this.array.length;){if(II=this.array[this.pos],this.pos+=1,(JI=127&II)<<pI>>>pI!==JI)return-1;if(iI|=JI<<pI,II<128)return iI;pI+=7}return-1},mI.prototype.uncompressToBuffer=function(II){for(var JI,mI,EI,gI,wI=this.array,MI=wI.length,uI=this.pos,xI=0;uI<wI.length;)if(JI=wI[uI],uI+=1,0===(3&JI)){if((mI=1+(JI>>>2))>60){if(uI+3>=MI)return!1;EI=mI-60,mI=1+((mI=wI[uI]+(wI[uI+1]<<8)+(wI[uI+2]<<16)+(wI[uI+3]<<24))&iI[EI]),uI+=EI}if(uI+mI>MI)return!1;pI(wI,uI,II,xI,mI),uI+=mI,xI+=mI}else{switch(3&JI){case 1:mI=4+(JI>>>2&7),gI=wI[uI]+(JI>>>5<<8),uI+=1;break;case 2:if(uI+1>=MI)return!1;mI=1+(JI>>>2),gI=wI[uI]+(wI[uI+1]<<8),uI+=2;break;case 3:if(uI+3>=MI)return!1;mI=1+(JI>>>2),gI=wI[uI]+(wI[uI+1]<<8)+(wI[uI+2]<<16)+(wI[uI+3]<<24),uI+=4}if(0===gI||gI>xI)return!1;rI(II,xI,gI,mI),xI+=mI}return!0},JI.c=mI}},JI={};var iI=function iI(pI){var rI=JI[pI];if(void 0!==rI)return rI.exports;var mI=JI[pI]={exports:{}};return II[pI](mI,mI.exports,iI),mI.exports}(12);function pI(II){const JI=(new TextEncoder).encode(II);return{bytes:(0,iI.c)(JI),inflatedBytes:JI.byteLength}}const rI=self;self.onmessage=II=>{const{id:JI,text:iI}=II.data,mI={id:JI,...pI(iI)};rI.postMessage(mI,[mI.bytes.buffer])}})();', "Worker", void 0, iI.p + "replayDomChunk.worker.37b0a6d9.worker.js")
-    }
-    class EI {
-      constructor() {
-        let II = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1e4;
-        this.quietMs = II, this.worker = null, this.failure = null, this.nextId = 0, this.waiting = new Map, this.watchdog = null, this.rearmed = !1
-      }
-      pack(II) {
-        return new Promise(((JI, iI) => {
-          var pI;
-          const rI = null !== (pI = this.worker) && void 0 !== pI ? pI : this.start();
-          if (null === rI) return void iI(this.failure);
-          const mI = this.nextId++;
-          this.waiting.set(mI, {
-            resolve: JI,
-            reject: iI
-          });
-          const EI = {
-            id: mI,
-            text: II
-          };
-          rI.postMessage(EI), this.watchdog ??= this.startWatchdog()
-        }))
-      }
-      forgetWaiting() {
-        this.waiting.clear(), this.stopWatchdog()
-      }
-      close() {
-        this.fail(new Error("page recording packer closed"))
-      }
-      start() {
-        if (null !== this.failure) return null;
-        try {
-          this.worker = new mI
-        } catch (II) {
-          return this.broke(`didn't start: ${String(II)}`), null
-        }
-        return this.worker.onmessage = II => {
-          const {
-            id: JI,
-            bytes: iI,
-            inflatedBytes: pI
-          } = II.data, rI = this.waiting.get(JI);
-          this.waiting.delete(JI), this.stopWatchdog(), this.waiting.size > 0 && (this.watchdog = this.startWatchdog()), null === rI || void 0 === rI || rI.resolve({
-            bytes: iI,
-            inflatedBytes: pI
-          })
-        }, this.worker.onerror = II => {
-          this.broke(II.message || "it didn't load")
-        }, this.worker.onmessageerror = () => {
-          this.broke("a reply couldn't be read")
-        }, this.worker
-      }
-      startWatchdog() {
-        const II = performance.now();
-        return setTimeout((() => {
-          if (!this.rearmed && performance.now() - II > this.quietMs + 2e3) return this.rearmed = !0, void(this.watchdog = this.startWatchdog());
-          this.watchdog = null, this.broke(`no reply in ${this.quietMs} ms`)
-        }), this.quietMs)
-      }
-      stopWatchdog() {
-        this.rearmed = !1, null !== this.watchdog && (clearTimeout(this.watchdog), this.watchdog = null)
-      }
-      broke(II) {
-        console.warn(`Session replay: page recording worker failed, packing on the main thread: ${II}`), this.fail(new Error(`page recording worker failed: ${II}`))
-      }
-      fail(II) {
-        var JI;
-        this.failure ??= II, this.stopWatchdog(), null === (JI = this.worker) || void 0 === JI || JI.terminate(), this.worker = null;
-        for (const {
-            reject: iI
-          }
-          of this.waiting.values()) iI(II);
-        this.waiting.clear()
-      }
-    }
-  },
-  42838: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => rI
-    });
-    var pI = iI(42842);
-
-    function rI(II) {
-      const JI = (new TextEncoder).encode(II);
-      return {
-        bytes: (0, pI.e)(JI),
-        inflatedBytes: JI.byteLength
-      }
-    }
-  },
-  42865: (II, JI, iI) => {
-    iI.d(JI, {
-      b: () => mI
-    });
-    const pI = 20;
-    let rI = Date.now() - performance.now();
-
-    function mI() {
-      const II = performance.now(),
-        JI = Date.now();
-      return Math.abs(JI - (II + rI)) > pI && (rI = JI - II), II + rI
-    }
-  },
-  42869: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => EI
-    });
-    var pI = iI(42872),
-      rI = iI(42876),
-      mI = iI(1574);
-
-    function EI() {
-      return {
-        segmentUploadUrl: `${mI.clientSideServerUrls.indexUrl}${pI.p}`,
-        manifestUrl: `${mI.clientSideServerUrls.indexUrl}${pI.k}`,
-        timeline: {
-          url: `${mI.clientSideServerUrls.indexUrl}${rI.l}`,
-          maxEvents: rI.d,
-          maxBodyBytes: rI.c
-        }
-      }
-    }
-  },
-  42882: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => rI,
-      h: () => EI,
-      k: () => mI
-    });
-    var pI = iI(2311);
-    const rI = 32768;
-
-    function mI(II) {
-      return (new TextEncoder).encode(II).byteLength
-    }
-    const EI = new class {
-      constructor() {
-        this.inFlightBytes = 0, this.inFlightLabels = new Map
-      }
-      async fetch(II, JI, iI, rI, mI) {
-        if (this.inFlightBytes + iI > 49152) return await fetch(II, JI);
-        this.inFlightBytes += iI, this.countLabel(rI, 1), null === mI || void 0 === mI || mI(!0);
-        const EI = () => {
-          this.inFlightBytes -= iI, this.countLabel(rI, -1)
-        };
-        let gI;
-        try {
-          gI = await fetch(II, {
-            ...JI,
-            keepalive: !0
-          })
-        } catch (MI) {
-          var wI;
-          if (EI(), null !== (wI = JI.signal) && void 0 !== wI && wI.aborted || (0, pI.b)()) throw MI;
-          return console.info("Session replay keepalive request failed; retrying without keepalive.", MI), null === mI || void 0 === mI || mI(!1), await fetch(II, JI)
-        }
-        return EI(), gI
-      }
-      isInFlight(II) {
-        var JI;
-        return (null !== (JI = this.inFlightLabels.get(II)) && void 0 !== JI ? JI : 0) > 0
-      }
-      sendBeacon(II, JI) {
-        const iI = mI(JI);
-        return !(this.inFlightBytes + iI > 57344) && this.beaconSent(navigator.sendBeacon(II, new Blob([JI], {
-          type: "text/plain"
-        })), iI)
-      }
-      sendUploadBeacon(II, JI, iI) {
-        return !(this.inFlightBytes + iI > 40960) && this.beaconSent(navigator.sendBeacon(II, JI), iI)
-      }
-      countLabel(II, JI) {
-        var iI;
-        void 0 !== II && this.inFlightLabels.set(II, (null !== (iI = this.inFlightLabels.get(II)) && void 0 !== iI ? iI : 0) + JI)
-      }
-      beaconSent(II, JI) {
-        return II && (this.inFlightBytes += JI, setTimeout((() => {
-          this.inFlightBytes -= JI
-        }), 1e4)), II
-      }
-    }
-  },
-  42884: (II, JI, iI) => {
-    iI.d(JI, {
-      e: () => EI
-    });
-    var pI = iI(42882),
-      rI = iI(1592);
-    const mI = 6e4;
-    async function EI(II, JI) {
-      const iI = JSON.stringify(JI);
-      try {
-        const JI = await pI.h.fetch(II, {
-          method: "POST",
-          headers: {
-            "Content-Type": "text/plain"
-          },
-          body: iI,
-          signal: (0, rI.v)(mI)
-        }, (0, pI.k)(iI));
-        return await async function(II) {
-          if (!II.ok) return 413 === II.status ? "refused" : "retryLater";
-          const JI = await II.json();
-          return "rejected" in JI ? (console.warn(`Session replay manifest refused: ${JI.reason}`), JI.retryable ? "retryLater" : "refused") : "uploaded"
-        }(JI)
-      } catch (EI) {
-        return console.warn("Session replay manifest upload failed.", EI), "retryLater"
-      }
-    }
-  },
-  42887: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => gI,
-      h: () => wI
-    });
-    var pI = iI(42882);
-    const rI = 16384,
-      mI = 100,
-      EI = (0, pI.k)(',"domSegments":[]');
-
-    function gI(II, JI) {
-      let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : rI;
+    function QD(OO) {
+      let {
+        heading: DO,
+        pitch: MO,
+        onViewFrom: SO,
+        onTurn: HO,
+        onFlip: IO
+      } = OO;
       const {
-        domSegments: gI,
-        ...wI
-      } = II.manifest, MI = () => ({
-        ...II,
-        manifest: {
-          ...wI,
-          videoSegments: [],
-          telemetrySegments: [],
-          games: []
+        t: uO
+      } = (0, iO.E)(), kO = (0, TO.useRef)(null), aO = PD({
+        heading: DO,
+        pitch: MO
+      }), QO = xD(DO), LO = sD(aO, QO), gO = SD + HD + 2, zO = TD.flatMap((OO => [1, -1].map((DO => {
+        const MO = KD(OO.direction, DO);
+        return {
+          ...OO,
+          sign: DO,
+          direction: MO,
+          endX: gO + UD(MO, QO) * SD,
+          endY: gO - UD(MO, LO) * SD,
+          depth: UD(MO, aO)
+        }
+      })))).sort(((OO, DO) => DO.depth - OO.depth));
+      return (0, rO.jsxs)("svg", {
+        className: "StudioHeatmap3DGizmo",
+        width: 2 * gO,
+        height: 2 * gO,
+        "aria-hidden": !0,
+        onPointerDown: OO => {
+          var DO, MO;
+          OO.currentTarget.setPointerCapture(OO.pointerId);
+          const TO = OO.target,
+            SO = TO.getAttribute("data-end");
+          kO.current = {
+            pointerId: OO.pointerId,
+            x: OO.clientX,
+            y: OO.clientY,
+            travel: 0,
+            side: null === SO ? null : null !== (DO = null === (MO = zO[Number(SO)]) || void 0 === MO ? void 0 : MO.direction) && void 0 !== DO ? DO : null,
+            isOnMiddle: TO.hasAttribute("data-middle")
+          }
         },
-        creatorGrants: []
-      }), uI = (0, pI.k)(JSON.stringify(MI())), xI = [];
-      let kI = {
-          request: MI(),
-          items: []
+        onPointerMove: OO => {
+          const DO = kO.current;
+          if (null === DO || DO.pointerId !== OO.pointerId) return;
+          const MO = OO.clientX - DO.x,
+            TO = OO.clientY - DO.y;
+          DO.x = OO.clientX, DO.y = OO.clientY, DO.travel += Math.abs(MO) + Math.abs(TO), DO.travel >= kD && HO(MO, TO)
         },
-        eI = uI;
-      const PI = (II, JI) => {
-          var iI;
-          return "domSegments" === JI ? null !== (iI = II.manifest.domSegments) && void 0 !== iI ? iI : [] : "creatorGrants" === JI ? II.creatorGrants : II.manifest[JI]
+        onPointerUp: OO => {
+          const DO = kO.current;
+          kO.current = null, null === DO || DO.pointerId !== OO.pointerId || DO.travel >= kD || (null !== DO.side ? SO(DO.side) : DO.isOnMiddle && IO())
         },
-        DI = (II, JI, iI) => iI + (II.length > 0 ? 1 : "domSegments" === JI.list ? EI : 0);
-      for (const rI of JI) {
-        const II = (0, pI.k)(JSON.stringify(rI.value));
-        let JI = PI(kI.request, rI.list);
-        kI.items.length > 0 && (eI + DI(JI, rI, II) > iI || JI.length >= mI) && (xI.push(kI), kI = {
-          request: MI(),
-          items: []
-        }, eI = uI, JI = PI(kI.request, rI.list)), eI += DI(JI, rI, II), "domSegments" === rI.list && (kI.request.manifest.domSegments = JI), JI.push(rI.value), kI.items.push(rI)
-      }
-      return xI.push(kI), xI
+        onPointerCancel: () => {
+          kO.current = null
+        },
+        children: [zO.map(((OO, DO) => {
+          const MO = OO.sign > 0;
+          return (0, rO.jsxs)("g", {
+            children: [(0, rO.jsx)("line", {
+              x1: gO,
+              y1: gO,
+              x2: OO.endX,
+              y2: OO.endY,
+              stroke: OO.colour,
+              strokeOpacity: MO ? 1 : .5,
+              strokeWidth: 2,
+              strokeLinecap: "round"
+            }), (0, rO.jsx)("circle", {
+              className: "StudioHeatmap3DGizmoEnd",
+              "data-end": DO,
+              cx: OO.endX,
+              cy: OO.endY,
+              r: MO ? HD : HD - 1,
+              fill: OO.colour,
+              fillOpacity: MO ? 1 : .3,
+              stroke: OO.colour,
+              strokeWidth: MO ? 0 : 1.5,
+              children: (0, rO.jsx)("title", {
+                children: `${uO("View from")} ${MO?"+":"\u2212"}${OO.name}`
+              })
+            }), MO && (0, rO.jsx)("text", {
+              pointerEvents: "none",
+              x: OO.endX,
+              y: OO.endY,
+              fill: "#151515",
+              fontSize: 9,
+              fontWeight: "bold",
+              textAnchor: "middle",
+              dominantBaseline: "central",
+              children: OO.name
+            })]
+          }, `${MO?"+":"-"}${OO.name}`)
+        })), (0, rO.jsx)("circle", {
+          className: "StudioHeatmap3DGizmoEnd",
+          "data-middle": !0,
+          cx: gO,
+          cy: gO,
+          r: ID,
+          fill: "#d0d0d0",
+          fillOpacity: .85,
+          children: (0, rO.jsx)("title", {
+            children: uO("View from the opposite side")
+          })
+        })]
+      })
     }
 
-    function wI(II) {
-      let JI = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rI;
-      return gI(II, function(II) {
-        var JI;
-        return [...II.creatorGrants.map((II => ({
-          list: "creatorGrants",
-          value: II
-        }))), ...II.manifest.games.map((II => ({
-          list: "games",
-          value: II
-        }))), ...II.manifest.videoSegments.map((II => ({
-          list: "videoSegments",
-          value: II
-        }))), ...II.manifest.telemetrySegments.map((II => ({
-          list: "telemetrySegments",
-          value: II
-        }))), ...(null !== (JI = II.manifest.domSegments) && void 0 !== JI ? JI : []).map((II => ({
-          list: "domSegments",
-          value: II
-        })))]
-      }(II), JI).map((II => {
-        let {
-          request: JI
-        } = II;
-        return JI
-      }))
+    function LD(OO) {
+      var DO, MO, TO;
+      const {
+        chunkGridOrigin: SO,
+        camera: HO
+      } = OO;
+      if (null === SO) return;
+      const IO = [HO.position.x, HO.position.y, HO.position.z],
+        uO = [0, 2].map((OO => Math.floor((IO[OO] + SO[OO]) / yO.g.UL))),
+        kO = OO.chunkGridCentre;
+      if (null !== kO && kO.every(((OO, DO) => OO === uO[DO]))) return;
+      const LO = null === (DO = null === (MO = OO.chunkGrid) || void 0 === MO ? void 0 : MO.isVisible) || void 0 === DO || DO;
+      null === (TO = OO.chunkGrid) || void 0 === TO || TO.dispose();
+      const [gO, zO] = [0, 2].map(((OO, DO) => {
+        const MO = [];
+        for (let TO = uO[DO] - VO; TO <= uO[DO] + VO + 1; TO++) MO.push(TO * yO.g.UL - SO[OO]);
+        return MO
+      })), EO = -SO[1], PO = [];
+      for (const aO of zO) PO.push([new QO.k(gO[0], EO, aO), new QO.k(gO[gO.length - 1], EO, aO)]);
+      for (const aO of gO) PO.push([new QO.k(aO, EO, zO[0]), new QO.k(aO, EO, zO[zO.length - 1])]);
+      const xO = sO("Heatmap3DChunkGrid", {
+        lines: PO
+      }, OO.TO);
+      xO.color = new aO.d(.45, .6, .78), xO.dW = !1, xO.isVisible = LO, OO.chunkGrid = xO, OO.chunkGridCentre = uO, OO.needsRender = !0
     }
-  },
-  42898: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => pI
-    });
-    class pI extends Error {
-      constructor(II, JI) {
-        let iI = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        super(II), this.status = JI, this.storageCode = iI
-      }
-    }
-  },
-  42876: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => rI,
-      d: () => mI,
-      g: () => EI,
-      i: () => gI,
-      l: () => pI
-    });
-    const pI = "/index/replay/timeline",
-      rI = 102400,
-      mI = 100,
-      EI = 64,
-      gI = 32768
-  },
-  42872: (II, JI, iI) => {
-    iI.d(JI, {
-      d: () => gI,
-      g: () => wI,
-      k: () => rI,
-      o: () => mI,
-      p: () => pI,
-      s: () => EI
-    });
-    const pI = "/index/replay/segment-upload-url",
-      rI = "/index/replay/manifest";
-    const mI = 65536;
 
-    function EI(II) {
+    function gD(OO, DO, MO, TO) {
+      OO.kN("matrix", function(OO, DO) {
+        const MO = new Float32Array(16 * DO);
+        for (let TO = 0; TO < DO; TO++) {
+          const DO = 16 * TO;
+          MO[DO] = 1, MO[DO + 5] = 1, MO[DO + 10] = 1, MO[DO + 12] = OO[3 * TO], MO[DO + 13] = OO[3 * TO + 1], MO[DO + 14] = OO[3 * TO + 2], MO[DO + 15] = 1
+        }
+        return MO
+      }(DO, TO), 16, !0), OO.kN("color", MO, 4, !0), OO.isVisible = TO > 0
+    }
+
+    function zD(OO) {
+      const {
+        camera: DO,
+        translucent: MO
+      } = OO, TO = [DO.position.x, DO.position.y, DO.position.z], SO = OO.translucentSortedFrom;
+      if (null !== SO && Math.hypot(TO[0] - SO[0], TO[1] - SO[1], TO[2] - SO[2]) < vO) return;
+      OO.translucentSortedFrom = TO;
+      const HO = new Float64Array(MO.count),
+        IO = new Uint32Array(MO.count);
+      for (let aO = 0; aO < MO.count; aO++) {
+        const OO = MO.Qz[3 * aO] - TO[0],
+          DO = MO.Qz[3 * aO + 1] - TO[1],
+          SO = MO.Qz[3 * aO + 2] - TO[2];
+        HO[aO] = OO * OO + DO * DO + SO * SO, IO[aO] = aO
+      }
+      IO.sort(((OO, DO) => HO[DO] - HO[OO]));
+      const uO = new Float32Array(3 * MO.count),
+        kO = new Float32Array(4 * MO.count);
+      IO.forEach(((OO, DO) => {
+        uO.set(MO.Qz.subarray(3 * OO, 3 * OO + 3), 3 * DO), kO.set(MO.colours.subarray(4 * OO, 4 * OO + 4), 4 * DO)
+      })), gD(OO.translucentCells, uO, kO, MO.count), OO.needsRender = !0
+    }
+
+    function ED(OO, DO) {
+      const MO = (MO, TO, SO) => new QO.k(0 === MO ? OO[0] : DO[0], 0 === TO ? OO[1] : DO[1], 0 === SO ? OO[2] : DO[2]),
+        TO = [];
+      for (const SO of [0, 1])
+        for (const OO of [0, 1]) TO.push([MO(0, SO, OO), MO(1, SO, OO)], [MO(SO, 0, OO), MO(SO, 1, OO)], [MO(SO, OO, 0), MO(SO, OO, 1)]);
+      return TO
+    }
+
+    function PD(OO) {
+      return [Math.sin(OO.heading) * Math.cos(OO.pitch), -Math.sin(OO.pitch), Math.cos(OO.heading) * Math.cos(OO.pitch)]
+    }
+
+    function xD(OO) {
+      return [Math.cos(OO), 0, -Math.sin(OO)]
+    }
+
+    function XD(OO, DO, MO) {
+      let TO = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
+        heading: OD,
+        pitch: DD
+      };
+      const SO = [OO.max[0] - OO.min[0], OO.max[1] - OO.min[1], OO.max[2] - OO.min[2]],
+        HO = PD(TO),
+        IO = xD(TO.heading),
+        uO = sD(HO, IO),
+        kO = Math.tan(MO / 2),
+        aO = kO * DO;
+      let QO = 1;
+      for (const LO of [-SO[0] / 2, SO[0] / 2])
+        for (const OO of [-SO[1] / 2, SO[1] / 2])
+          for (const DO of [-SO[2] / 2, SO[2] / 2]) {
+            const MO = [LO, OO, DO],
+              TO = UD(MO, HO);
+            QO = Math.max(QO, Math.abs(UD(MO, IO)) / aO - TO, Math.abs(UD(MO, uO)) / kO - TO)
+          }
       return {
-        count: Math.ceil(II.segmentDurationMs / II.partDurationMs) + 1,
-        maxBytes: Math.ceil(1.5 * II.bitrate / 8 * (II.partDurationMs / 1e3)) + 32768
+        position: ZD([OO.min[0] + SO[0] / 2, OO.min[1] + SO[1] / 2, OO.min[2] + SO[2] / 2], KD(HO, -QO * MD)),
+        heading: TO.heading,
+        pitch: TO.pitch
       }
     }
-    const gI = 24576,
-      wI = (Math.ceil(gI / 3), 432e5)
+
+    function pD(OO, DO, MO) {
+      const TO = CD(OO),
+        SO = CD(MO),
+        HO = ZD(OO.position, KD(DO, -1)),
+        IO = [0, 1, 2].reduce(((OO, DO) => ZD(OO, KD(SO[DO], UD(HO, TO[DO])))), [0, 0, 0]);
+      return {
+        position: ZD(DO, IO),
+        heading: MO.heading,
+        pitch: MO.pitch
+      }
+    }
+
+    function wD(OO) {
+      return KD(ZD(OO.min, OO.max), .5)
+    }
+
+    function CD(OO) {
+      const DO = PD(OO),
+        MO = xD(OO.heading);
+      return [DO, MO, sD(DO, MO)]
+    }
+
+    function ZD(OO, DO) {
+      return [OO[0] + DO[0], OO[1] + DO[1], OO[2] + DO[2]]
+    }
+
+    function KD(OO, DO) {
+      return [OO[0] * DO, OO[1] * DO, OO[2] * DO]
+    }
+
+    function UD(OO, DO) {
+      return OO[0] * DO[0] + OO[1] * DO[1] + OO[2] * DO[2]
+    }
+
+    function sD(OO, DO) {
+      return [OO[1] * DO[2] - OO[2] * DO[1], OO[2] * DO[0] - OO[0] * DO[2], OO[0] * DO[1] - OO[1] * DO[0]]
+    }
+  },
+  42106: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => TO,
+      f: () => SO,
+      g: () => gO,
+      i: () => LO,
+      l: () => uO,
+      o: () => EO,
+      r: () => PO,
+      t: () => aO,
+      x: () => kO,
+      y: () => QO
+    });
+    const TO = Math.PI / 2 - .001,
+      SO = .0066 * Math.PI / 180,
+      HO = 2 * Math.PI,
+      IO = 1e-9;
+
+    function uO(OO, DO) {
+      DO.heading = OO.heading, DO.pitch = OO.pitch
+    }
+
+    function kO(OO, DO) {
+      const MO = DO - OO;
+      return MO - HO * Math.floor((MO + Math.PI) / HO)
+    }
+
+    function aO(OO) {
+      if (!Number.isFinite(OO)) return OO;
+      const DO = OO - HO * Math.floor(OO / HO);
+      return DO < HO ? DO : 0
+    }
+
+    function QO(OO, DO) {
+      return OO + kO(OO, DO)
+    }
+
+    function LO(OO) {
+      return Math.max(-TO, Math.min(TO, OO))
+    }
+
+    function gO(OO, DO, MO) {
+      const TO = Math.cos(DO);
+      return MO[0] = TO * Math.sin(OO), MO[1] = -Math.sin(DO), MO[2] = TO * Math.cos(OO), MO
+    }
+
+    function zO(OO, DO, MO, TO) {
+      const SO = Math.sqrt(OO * OO + MO * MO);
+      return SO < IO && Math.abs(DO) < IO || (SO >= IO && (TO.heading = Math.atan2(OO, MO)), TO.pitch = LO(Math.atan2(-DO, SO) + 0)), TO
+    }
+
+    function EO(OO, DO) {
+      return zO(OO[0], OO[1], OO[2], DO)
+    }
+
+    function PO(OO, DO, MO) {
+      return zO(DO[0] - OO[0], DO[1] - OO[1], DO[2] - OO[2], MO)
+    }
+  },
+  43701: (OO, DO, MO) => {
+    MO.d(DO, {
+      c: () => IO
+    });
+    var TO = MO(4205),
+      SO = MO(4209);
+
+    function HO() {
+      document.pointerLockElement && document.exitPointerLock()
+    }
+
+    function IO() {
+      let OO = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : HO;
+      (0, SO.r)(TO.i.PointerLock, TO.k.Releasing, 0, 0, 0), OO()
+    }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);

@@ -1,246 +1,437 @@
 export const id = 337;
 export const ids = [337];
 export const modules = {
-  43091: (II, JI, iI) => {
-    iI.r(JI), iI.d(JI, {
-      getBlockFaces: () => kI,
-      getBlockTextureUrl: () => eI,
-      getIngameIconUrl: () => LI,
-      getItemIconUrl: () => DI,
-      getItemTextureUrl: () => PI,
-      getParticleTextureUrl: () => XI
+  43962: (OO, DO, MO) => {
+    MO.d(DO, {
+      C: () => cO,
+      F: () => WO,
+      I: () => lO,
+      L: () => NO,
+      O: () => nO,
+      S: () => rO,
+      U: () => YO,
+      X: () => qO,
+      Y: () => dO,
+      ab: () => iO,
+      bb: () => oO,
+      e: () => vO,
+      eb: () => tO,
+      gb: () => fO,
+      h: () => JO,
+      l: () => eO,
+      p: () => VO,
+      t: () => yO,
+      w: () => hO,
+      z: () => jO
     });
-    var pI = iI(13073),
-      rI = iI(43099),
-      mI = iI(12984),
-      EI = iI(6179);
-    const gI = new Set,
-      wI = new Set;
-    let MI = null;
+    var TO = MO(1856),
+      SO = MO(18),
+      HO = MO(1609),
+      IO = MO(4205),
+      uO = MO(7615),
+      kO = MO(7725),
+      aO = MO(6378);
+    let QO, LO = !1,
+      gO = !1,
+      zO = !1,
+      EO = !1;
+    const PO = 1300,
+      xO = 3e3;
+    let XO = 0,
+      pO = !1,
+      wO = !1,
+      CO = 0;
+    const ZO = 2;
+    let KO = !1,
+      UO = !1,
+      sO = !1;
+    const AO = new Set,
+      RO = new Set;
 
-    function uI(II) {
-      gI.has(II) || (gI.add(II), wI.add(II), MI ??= setTimeout((() => {
-        console.warn(`Docs gallery: no default texture for ${wI.size} names`, [...wI]), wI.clear(), MI = null
-      }), 1e3))
+    function jO() {
+      return LO
     }
 
-    function xI(II, JI) {
-      try {
-        return (0, mI.getDefaultTexture)(II, JI).url
-      } catch {
-        return uI(II), null
+    function eO() {
+      return wO
+    }
+
+    function yO() {
+      return sO
+    }
+
+    function iO() {
+      return (0, HO.t)() && !sO
+    }
+
+    function YO(OO) {
+      let DO = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+      if (OO !== sO) {
+        sO = OO;
+        for (const OO of [...RO]) OO(sO);
+        DO && tO()
       }
     }
 
-    function kI(II) {
-      var JI, iI;
-      const mI = rI.l[II];
-      if (!mI || mI.itemTexture || !mI.textureInfo) return null;
-      const {
-        textureInfo: gI,
-        texturePerSide: wI
-      } = mI, MI = II => {
-        return "string" === typeof(JI = wI && Array.isArray(gI) ? gI[wI[II]] : gI) ? xI(JI, EI.g.BLOCK) : JI && "object" === typeof JI && "animTextures" in JI ? xI((0, pI.i)(JI), EI.g.BLOCK) : null;
-        var JI
-      }, uI = MI(2);
-      return uI ? {
-        top: uI,
-        left: null !== (JI = MI(4)) && void 0 !== JI ? JI : uI,
-        right: null !== (iI = MI(0)) && void 0 !== iI ? iI : uI
-      } : null
-    }
-
-    function eI(II) {
-      return xI(II.replace(/\.png$/, ""), EI.g.BLOCK)
-    }
-
-    function PI(II) {
-      var JI;
-      const iI = rI.l[II];
-      return xI(null !== (JI = null === iI || void 0 === iI ? void 0 : iI.itemTexture) && void 0 !== JI ? JI : "string" === typeof(null === iI || void 0 === iI ? void 0 : iI.textureInfo) ? iI.textureInfo : II, EI.g.ITEM)
-    }
-
-    function DI(II) {
-      var JI, iI;
-      return rI.l[II] ? null !== (JI = null === (iI = kI(II)) || void 0 === iI ? void 0 : iI.top) && void 0 !== JI ? JI : PI(II) : null
-    }
-
-    function LI(II) {
-      return xI(II, EI.g.ICON)
-    }
-
-    function XI(II) {
-      try {
-        return iI(6364)(`./${II}.png`)
-      } catch {
-        return uI(II), null
+    function WO(OO) {
+      return RO.add(OO), () => {
+        RO.delete(OO)
       }
+    }
+
+    function fO() {
+      (0, uO.k)(IO.w.Menu, (0, HO.t)() ? 0 : IO.w.Menu)
+    }
+
+    function NO() {
+      wO = !1, CO = 0, fO(), tO()
+    }
+
+    function lO(OO) {
+      return AO.add(OO), () => {
+        AO.delete(OO)
+      }
+    }
+
+    function dO(OO) {
+      let DO = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+      gO = !1, OO !== LO && (LO = OO, EO = !1, clearTimeout(QO), zO = !LO && KO, LO ? (pO = !1, wO = !1, CO = 0) : iO() && !KO && (wO = !0), KO = !1, LO && !iO() && GO(), OD(DO), zO && tO())
+    }
+
+    function qO(OO) {
+      UO = OO
+    }
+
+    function hO() {
+      return UO
+    }
+
+    function rO(OO) {
+      OO !== pO && (pO = OO, OO || tO())
+    }
+
+    function cO() {
+      gO = !1, EO || !0 !== (0, aO.l)() || (EO = !0, clearTimeout(QO), QO = setTimeout(BO, PO))
+    }
+
+    function JO() {
+      return (!gO || performance.now() - XO > xO) && (gO = (0, kO.F)().lockPointer(), XO = performance.now()), gO
+    }
+
+    function BO() {
+      mO() && FO() && JO()
+    }
+
+    function mO() {
+      return iO() && !LO && !pO && !UO && !(0, TO.m)()
+    }
+
+    function FO() {
+      return zO && (!navigator.userAgent.includes("Firefox/") || Boolean(document.fullscreenElement)) || (0, aO.d)()
+    }
+
+    function tO() {
+      iO() ? mO() && !wO && FO() && JO() : LO && !KO && GO()
+    }
+
+    function oO() {
+      wO ? (0, aO.h)() ? bO() : CO = ZO : tO()
+    }
+
+    function vO() {
+      CO > 0 && 0 === --CO && bO()
+    }
+
+    function VO() {
+      CO = 0
+    }
+
+    function bO() {
+      mO() && !0 === (0, aO.l)() && JO()
+    }
+
+    function GO() {
+      KO = !0, (0, kO.F)().unlockPointer()
+    }
+
+    function nO() {
+      gO = !1, zO = !1, EO = !1, clearTimeout(QO), pO = !1, UO = !1, wO = !1, CO = 0, KO = !1;
+      const OO = LO;
+      LO = !1, OO && OD(performance.now())
+    }
+
+    function OD(OO) {
+      for (const DO of [...AO]) DO(LO, OO);
+      SO.k.kL("pointerLockUpdate", LO)
     }
   },
-  43125: (II, JI, iI) => {
-    iI.d(JI, {
-      c: () => pI
+  42557: (OO, DO, MO) => {
+    MO.d(DO, {
+      b: () => PO,
+      c: () => xO,
+      f: () => XO,
+      j: () => QO,
+      l: () => EO,
+      p: () => gO,
+      s: () => aO,
+      u: () => zO,
+      x: () => LO
     });
-    const pI = {
-      "skyblock:forged:astral-astral-astral": {
-        name: "Heart of the Cosmos",
-        lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
-        damageMultiplier: 1.8,
-        cooldownMultiplier: .8,
-        ability: "starfall"
-      },
-      "skyblock:forged:astral-moonstone-sanguine": {
-        name: "Eclipse Edge",
-        lore: "Moonlight over starlight over blood: the sky goes dark wherever it is drawn.",
-        damageMultiplier: 1.7,
-        cooldownMultiplier: .81,
-        ability: "eclipseField"
-      },
-      "skyblock:forged:astral-diamond-moonstone": {
-        name: "Starcutter",
-        lore: "A blade so sharp the Forge Mother swears it once cut a falling star in two.",
-        damageMultiplier: 1.65,
-        cooldownMultiplier: .83,
-        ability: "starfall"
-      },
-      "skyblock:forged:astral-sanguine-magmasteel": {
-        name: "Triune Flame",
-        lore: "Each of Lord Vulcan's three faces, bound into one burning edge.",
-        damageMultiplier: 1.65,
-        cooldownMultiplier: .83,
-        ability: "magmaWave"
-      },
-      "skyblock:forged:magmasteel-magmasteel-magmasteel": {
-        name: "Vulcan's Bane",
-        lore: "Forged in the heat of his own rift. It remembers the way down.",
-        damageMultiplier: 1.56,
-        cooldownMultiplier: .83,
-        ability: "magmaWave"
-      },
-      "skyblock:forged:magmasteel-astral-sanguine": {
-        name: "Comet's Wake",
-        lore: "It leaves a trail of fire through the air, like something falling from very far up.",
-        damageMultiplier: 1.56,
-        cooldownMultiplier: .83,
-        ability: "starfall"
-      },
-      "skyblock:forged:magmasteel-sanguine-astral": {
-        name: "Vulcan's Ruin",
-        lore: "The Forge Mother made only one, then sat down for a long while.",
-        damageMultiplier: 1.6,
-        cooldownMultiplier: .83,
-        ability: "warcry"
-      },
-      "skyblock:forged:magmasteel-iron-stone": {
-        name: "Forgehand",
-        lore: "A smith's sword: plain to look at, and it hits like a hammer.",
-        damageMultiplier: 1.4,
-        cooldownMultiplier: .9,
-        ability: "quake"
-      },
-      "skyblock:forged:sanguine-sanguine-sanguine": {
-        name: "Crimson Covenant",
-        lore: "It drinks, and so do you.",
-        damageMultiplier: 1.53,
-        cooldownMultiplier: .83,
-        ability: "bloodPact"
-      },
-      "skyblock:forged:sanguine-astral-moonstone": {
-        name: "Nightbloom",
-        lore: "A red flower that only opens after dark.",
-        damageMultiplier: 1.56,
-        cooldownMultiplier: .83,
-        ability: "eclipseField"
-      },
-      "skyblock:forged:sanguine-iron-wood": {
-        name: "Butcher's Oath",
-        lore: "Heavy, honest and always hungry.",
-        damageMultiplier: 1.35,
-        cooldownMultiplier: .95,
-        ability: "bloodPact"
-      },
-      "skyblock:forged:moonstone-moonstone-moonstone": {
-        name: "Lunar Requiem",
-        lore: "Swung, it leaves a pale arc that lingers like a second moon.",
-        damageMultiplier: 1.35,
-        cooldownMultiplier: .85,
-        ability: "moonDash"
-      },
-      "skyblock:forged:moonstone-astral-moonstone": {
-        name: "Silver Tide",
-        lore: "Pulled by the same moon that pulls the sea.",
-        damageMultiplier: 1.4,
-        cooldownMultiplier: .84,
-        ability: "moonDash"
-      },
-      "skyblock:forged:diamond-diamond-diamond": {
-        name: "Prism Fang",
-        lore: "Every facet catches a different light, and every strike finds a different weakness.",
-        damageMultiplier: 1.29,
-        cooldownMultiplier: .88,
-        ability: "gildedEdge",
-        traits: {
-          crit: 1.8
-        }
-      },
-      "skyblock:forged:diamond-moonstone-gold": {
-        name: "Jeweller's Pride",
-        lore: "Too pretty to fight with. Fight with it anyway.",
-        damageMultiplier: 1.24,
-        cooldownMultiplier: .91,
-        ability: "gildedEdge"
-      },
-      "skyblock:forged:gold-gold-gold": {
-        name: "King's Ransom",
-        lore: "Worth more than the treasure it guards.",
-        damageMultiplier: 1.18,
-        cooldownMultiplier: .91,
-        ability: "gildedEdge",
-        traits: {
-          coins: 2.5
-        }
-      },
-      "skyblock:forged:gold-moonstone-gold": {
-        name: "Midas Moon",
-        lore: "Mobs it fells seem to rattle with coins.",
-        damageMultiplier: 1.18,
-        cooldownMultiplier: .92,
-        ability: "gildedEdge",
-        traits: {
-          coins: 2,
-          bossBane: .6
-        }
-      },
-      "skyblock:forged:iron-iron-iron": {
-        name: "Old Faithful",
-        lore: "It has never let anyone down. It never will.",
-        damageMultiplier: 1.15,
-        cooldownMultiplier: .94,
-        ability: "warcry"
-      },
-      "skyblock:forged:iron-wood-wood": {
-        name: "Militia Blade",
-        lore: "Handed out at the outpost gate when the rift first opened.",
-        damageMultiplier: 1.09,
-        cooldownMultiplier: .97,
-        ability: "warcry"
-      },
-      "skyblock:forged:stone-stone-stone": {
-        name: "Quarryman's Cleaver",
-        lore: "Chipped from one block of stone, handle and all.",
-        damageMultiplier: 1.09,
-        cooldownMultiplier: .97,
-        ability: "quake"
-      },
-      "skyblock:forged:wood-wood-wood": {
-        name: "Lorenzo's Lesson",
-        lore: "Courage matters more than the blade. This one is mostly courage.",
-        damageMultiplier: 1.06,
-        cooldownMultiplier: .97,
-        ability: "warcry"
+    var TO = MO(41160);
+    const SO = {
+      memoryBytes: () => 0,
+      busy: () => !1
+    };
+    let HO = null,
+      IO = null,
+      uO = null,
+      kO = SO;
+
+    function aO(OO) {
+      HO = OO
+    }
+
+    function QO() {
+      return HO
+    }
+
+    function LO(OO) {
+      IO = OO, kO = null === OO ? SO : arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : SO
+    }
+
+    function gO() {
+      return IO
+    }
+
+    function zO(OO) {
+      uO = OO
+    }
+
+    function EO() {
+      return uO
+    }
+
+    function PO() {
+      var OO, DO;
+      return !0 === (null === (OO = IO) || void 0 === OO || null === (DO = OO.currentViewer) || void 0 === DO ? void 0 : DO.inPlayback)
+    }
+
+    function xO(OO, DO, MO) {
+      let SO = "off";
+      return !0 === (null === OO || void 0 === OO ? void 0 : OO.recording) ? SO = "rec" : DO ? SO = "busy" : !0 === (null === OO || void 0 === OO ? void 0 : OO.clipping) && (SO = "clip"), "off" === SO && 0 === MO ? null : {
+        recState: SO,
+        recorderMiB: Math.round(MO / TO.d)
       }
+    }
+
+    function XO() {
+      var OO, DO;
+      return xO(null !== (OO = null === (DO = IO) || void 0 === DO ? void 0 : DO.recorder.current) && void 0 !== OO ? OO : null, kO.busy(), kO.memoryBytes())
+    }
+  },
+  43789: (OO, DO, MO) => {
+    MO.d(DO, {
+      B: () => NO,
+      C: () => jO,
+      F: () => AO,
+      J: () => UO,
+      K: () => yO,
+      N: () => CO,
+      O: () => ZO,
+      R: () => xO,
+      V: () => RO,
+      Z: () => YO,
+      _: () => EO,
+      ab: () => dO,
+      bb: () => pO,
+      cb: () => XO,
+      d: () => SO,
+      eb: () => wO,
+      f: () => fO,
+      fb: () => KO,
+      g: () => WO,
+      h: () => iO,
+      l: () => zO,
+      n: () => PO,
+      r: () => eO,
+      v: () => lO,
+      x: () => sO
+    });
+    var TO = MO(3881);
+    const SO = {
+      Chat: 49,
+      UiRequestResponded: 91,
+      CodeCollab: 89,
+      SetCustomLobbyBlock: 60,
+      UpdateBook: 56,
+      UpdateBoard: 33,
+      UpdateMyCosmetic: 45,
+      PlayEmote: 90,
+      ReqDiscordReportKey: 9,
+      UserReport: 11,
+      LobbyReport: 12,
+      CustomGameReport: 13,
+      IgnoreUser: 34,
+      ShopMenuChanged: 26,
+      GeneralCookieSet: 72,
+      CompleteTask: 69,
+      OpenIronChest: 80,
+      ChangeIronChestPasskey: 81,
+      StopSleeping: 78,
+      AnalyticsUpdate: 3,
+      AchievementRequest: 97,
+      GameCodeMessage: 98,
+      CreatorPurchaseAnswer: 99,
+      UiRequestResp: 15,
+      QteResponse: 16,
+      ItemBought: 25,
+      LeaderboardRequest: 40,
+      UpdateNameTag: 53,
+      LobbyManage: 96
+    };
+
+    function HO(OO, DO) {
+      return !ArrayBuffer.isView(OO) || OO instanceof DataView ? Array.isArray(OO) ? OO.map((OO => DO(OO))) : OO : Array.from(OO, (OO => DO(OO)))
+    }
+
+    function IO(OO) {
+      if ("string" !== typeof OO) return OO;
+      for (let DO = 0; DO < OO.length; DO++) {
+        const MO = OO.charCodeAt(DO);
+        if (MO >= 55296 && MO <= 57343) return kO.decode(uO.encode(OO))
+      }
+      return OO
+    }
+    const uO = new TextEncoder,
+      kO = new TextDecoder;
+
+    function aO(OO) {
+      return OO
+    }
+    let QO;
+
+    function LO(OO) {
+      return null === OO || "object" !== typeof OO ? OO : [IO(OO.policy), IO(OO.Ku)]
+    }
+
+    function gO(OO) {
+      return null === OO || "object" !== typeof OO ? OO : [HO(OO.WM, aO), HO(OO.AI, aO)]
+    }
+
+    function zO(OO) {
+      return null === (DO = OO) || "object" !== typeof DO ? DO : [IO(DO.xu), IO(DO.Xu)];
+      var DO
+    }
+
+    function EO(OO) {
+      return null === (DO = OO) || "object" !== typeof DO ? DO : [DO.id, DO.accepted];
+      var DO
+    }
+
+    function PO(OO) {
+      return null === (DO = OO) || "object" !== typeof DO ? DO : [DO.sT, IO(DO.AT), DO.RT, IO(DO.yT), DO.fT, DO.NT, DO.sQ, IO(DO.AQ), IO(DO.RQ)];
+      var DO
+    }
+
+    function xO(OO) {
+      return null === (DO = OO) || "object" !== typeof DO ? DO : [HO(DO.lQ, aO), DO.dQ];
+      var DO
+    }
+
+    function XO(OO) {
+      return null === (DO = OO) || "object" !== typeof DO ? DO : [HO(DO.XI, (OO => IO(OO))), IO(DO.pI), DO.wI];
+      var DO
+    }
+
+    function pO(OO) {
+      return null === (DO = OO) || "object" !== typeof DO ? DO : [HO(DO.Su, aO), IO(DO.Hu), IO(DO.Iu), DO.uu];
+      var DO
+    }
+
+    function wO(OO) {
+      return null === (DO = OO) || "object" !== typeof DO ? DO : [IO(DO.lD), IO(DO.dD)];
+      var DO
+    }
+
+    function CO(OO) {
+      return null === (DO = OO) || "object" !== typeof DO ? DO : [IO(DO.sa)];
+      var DO
+    }
+
+    function ZO(OO) {
+      return IO(OO)
+    }
+
+    function KO(OO) {
+      return null === (DO = OO) || "object" !== typeof DO ? DO : [IO(DO.ta), IO(DO.oa), IO(DO.policy), IO(DO.Ku), HO(DO.va, (OO => IO(OO)))];
+      var DO
+    }
+
+    function UO(OO) {
+      return LO(OO)
+    }
+
+    function sO(OO) {
+      return LO(OO)
+    }
+
+    function AO(OO) {
+      return null === (DO = OO) || "object" !== typeof DO ? DO : [IO(DO.QQ)];
+      var DO
+    }
+
+    function RO(OO) {
+      return OO
+    }
+
+    function jO(OO) {
+      return null === (DO = OO) || "object" !== typeof DO ? DO : [IO(DO.YI), IO(DO.WI)];
+      var DO
+    }
+
+    function eO(OO) {
+      return IO(OO)
+    }
+
+    function yO(OO) {
+      return gO(OO)
+    }
+
+    function iO(OO) {
+      return gO(OO)
+    }
+
+    function YO(OO) {
+      return null === (DO = OO) || "object" !== typeof DO ? DO : [IO(DO.ha)];
+      var DO
+    }
+
+    function WO(OO) {
+      return (QO ??= (0, TO.g)().map((OO => OO.name)), QO).map((DO => {
+        return "string" === typeof(MO = OO[DO]) ? IO(MO) : HO(MO, aO);
+        var MO
+      }))
+    }
+
+    function fO(OO) {
+      return IO(OO)
+    }
+
+    function NO(OO) {
+      return null === (DO = OO) || "object" !== typeof DO ? DO : [IO(DO.gQ), IO(DO.zQ)];
+      var DO
+    }
+
+    function lO(OO) {
+      return null === (DO = OO) || "object" !== typeof DO ? DO : [IO(DO.rI), DO.accepted, DO.cI];
+      var DO
+    }
+
+    function dO(OO) {
+      return null === (DO = OO) || "object" !== typeof DO ? DO : [DO.dI, DO.qI, DO.hI];
+      var DO
     }
   }
 };
 Object.freeze(modules);
-for (const II in modules) Object.freeze(modules[II]);
+for (const OO in modules) Object.freeze(modules[OO]);
